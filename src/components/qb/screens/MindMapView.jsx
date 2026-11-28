@@ -26,6 +26,7 @@ import { approvePersonalMapGan } from '@/lib/study-accounts';
 import { buildNodeFlashcardRecord, canPersistFlashcardCandidate } from '@/lib/node-flashcards';
 import { approveGanReview, runGanRound } from '@/lib/gan-review';
 import { centralGanRound, buildGanSource, buildGanQuestionRecord } from '@/lib/gan-queue';
+import { QUESTION_FILTERS, pickQuestionRound } from '@/lib/study-session-rules';
 
 export default function MindMapView({
   topicId: topicIdProp,
@@ -55,6 +56,7 @@ export default function MindMapView({
   const ganReviewButton = React.useRef(null);
   const { flashcardsLoading, setFlashcardsLoading, flashcardReviews, setFlashcardReviews, ganLoading, setGanLoading, ganError, setGanError, ganReviews, setGanReviews, ganTask, setNotice } = useMapGeneration();
   const [mapMaximized, setMapMaximized] = React.useState(false);
+  const [questionFilter, setQuestionFilter] = React.useState('all');
   const [showPanelInMax, setShowPanelInMax] = React.useState(true);
 
   const allSubjects = D.studySubjects?.length ? D.studySubjects : E.subjects || [];
@@ -305,7 +307,9 @@ export default function MindMapView({
   }
   const review = conceptReviewItems(chosen, node.id, D.questionBank, D.flashcards);
   const concept = { nodeId: node.id, label: node.label, topicId: chosen.topicId, cardIds: review.cardIds };
-  const reviewQuestions = () => go('questions', { topicId: chosen.topicId, questionIds: review.questionIds, filter: 'all', concept });
+  const filterCounts = Object.fromEntries(QUESTION_FILTERS.map(({ id }) =>
+    [id, pickQuestionRound(D.questionBank, { questionIds: review.questionIds, filter: id }, { unique: true }).length]));
+  const reviewQuestions = () => go('questions', { topicId: chosen.topicId, questionIds: review.questionIds, filter: questionFilter, concept });
   const reviewCards = () => go('flashcards', { topicId: chosen.topicId, cardIds: review.cardIds, concept });
   const qn = review.questionIds.length;
   const assessmentSample = () => {
@@ -680,6 +684,9 @@ export default function MindMapView({
               flashcardCount={review.cardIds.length}
               reviewIncludesChildren={review.includesChildren}
               onReviewQuestions={reviewQuestions}
+              questionFilter={questionFilter}
+              onQuestionFilterChange={setQuestionFilter}
+              questionFilterCounts={filterCounts}
               onReviewCards={reviewCards}
               assessmentQuota={node.performance?.quota}
               onAssessQuestions={assessQuestions}

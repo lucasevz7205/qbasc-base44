@@ -4,6 +4,7 @@ import { IconButton } from '@/components/qb/core/IconButton';
 import { Badge } from '@/components/qb/core/Badge';
 import { Button } from '@/components/qb/core/Button';
 import { describePending } from '@/lib/mind-map-pending';
+import { QuestionFilters } from '@/components/qb/questions/QuestionFilters';
 
 const H = ({ children }) => (
   <h3 className="qb-overline" style={{ color: 'var(--qb-gold)' }}>
@@ -24,6 +25,9 @@ export default function ConceptPanel({
   sources = [],
   onNavigate,
   onReviewQuestions,
+  questionFilter,
+  onQuestionFilterChange,
+  questionFilterCounts,
   onReviewCards,
   questionCount = 0,
   flashcardCount = 0,
@@ -169,8 +173,14 @@ export default function ConceptPanel({
                     <Button variant="secondary" icon="layers" disabled={!flashcardCount} onClick={onReviewCards} fullWidth>
                       Flashcards ({flashcardCount})
                     </Button>
-                    <Button variant="secondary" icon="list-checks" disabled={!questionCount} onClick={onReviewQuestions} fullWidth>
-                      Questões ({questionCount})
+                    {onQuestionFilterChange && questionCount > 0 && (
+                      <>
+                        <small style={{ color: 'var(--text-muted)' }}>Filtro da rodada de questões:</small>
+                        <QuestionFilters value={questionFilter} onChange={onQuestionFilterChange} counts={questionFilterCounts} />
+                      </>
+                    )}
+                    <Button variant="secondary" icon="list-checks" disabled={!questionCount || (questionFilterCounts && questionFilterCounts[questionFilter || 'all'] === 0)} onClick={onReviewQuestions} fullWidth>
+                      Questões ({questionFilterCounts && questionFilter && questionFilter !== 'all' ? questionFilterCounts[questionFilter] : questionCount})
                     </Button>
                     {assessmentQuota > 1 && (onAssessQuestions || onAssessCards) && (
                       <>
