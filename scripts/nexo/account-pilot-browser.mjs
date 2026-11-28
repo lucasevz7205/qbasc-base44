@@ -597,7 +597,9 @@ try {
   }
   assert.equal(await text('Correto', { exact: true }).count(), 0);
   await press(button('Conferir respostas'));
-  await isVisible(text(/8\/8 associações corretas/));
+  const score = page.getByRole('region', { name: 'Resultado dos encaixes' }).getByRole('status');
+  await isVisible(score);
+  assert.match(await score.innerText(), /8\/8\s+associações corretas/);
   await press(button('Julgar item inicial (D0)'));
   await isVisible(text(/triagem de encomendas/));
   await page.getByRole('radio', { name: 'Certo' }).check();
