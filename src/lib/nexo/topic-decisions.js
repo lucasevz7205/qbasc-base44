@@ -31,16 +31,21 @@ const CONDITION = 'scenario-condition';
 const INPUT = 'scenario-input';
 const OUTPUT = 'scenario-output';
 
-export function buildScenarioBoard(puzzle, decision) {
+export function buildScenarioBoard(puzzle, decision, { unlabelledFragments = false } = {}) {
   if (!validScenario(decision)) throw new Error('Cenário associativo inválido.');
   const rows = [
     [CONDITION, '1. Condição do cenário', decision.conditions, 'Condição'],
     [INPUT, '2. Dado que varia', decision.inputs, 'Dado'],
     [OUTPUT, `3. Resultado · ${decision.question}`, decision.destinations, 'Resultado'],
   ];
-  const pieces = rows.flatMap(([slot, , data, kind]) => Object.entries(data).map(([id, label]) => ({ id: `${slot}-${id}`, label: kind + ': ' + label })));
+  const pieces = rows.flatMap(([slot, , data, kind]) => Object.entries(data).map(([id, label]) => ({ id: `${slot}-${id}`, label: unlabelledFragments ? label : kind + ': ' + label })));
   const slots = rows.map(([id, label, data]) => ({ id, label, accepts: Object.keys(data).map(key => `${id}-${key}`) }));
-  return { ...puzzle, layout: 'ladder', instruction: `${puzzle.instruction} Para concluir o cenário, encaixe uma condição, um dado e o resultado que a combinação produz.`,
+  const total = puzzle.slots.length + slots.length;
+  const extras = puzzle.pieces.length + pieces.length - total;
+  const instruction = puzzle.instruction + (unlabelledFragments
+    ? ' Complete os ' + puzzle.slots.length + ' primeiros alvos para conferir o aquecimento. Depois, use mais 3 fragmentos no cenário: uma condição, um dado e o resultado que decorre dos dois. Se fizer as duas partes, use ' + total + ' fragmentos no total; ' + extras + ' sobram.'
+    : ' Para concluir o cenário, encaixe uma condição, um dado e o resultado que a combinação produz.');
+  return { ...puzzle, layout: 'ladder', instruction,
     pieces: [...puzzle.pieces, ...pieces], slots: [...puzzle.slots, ...slots],
     connection: { inputs: [CONDITION, INPUT], output: OUTPUT } };
 }
