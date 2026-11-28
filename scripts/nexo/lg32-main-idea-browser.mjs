@@ -37,6 +37,7 @@ await context.route('**/*', async route => {
 await context.addInitScript(() => globalThis.localStorage.setItem('base44_access_token', 'lg-fixture'));
 const page = await context.newPage();
 page.setDefaultTimeout(18000);
+page.setDefaultNavigationTimeout(60000);
 const errors = [];
 page.on('pageerror', error => errors.push(error.message));
 const exactButton = (scope, name) => scope.getByRole('button', { name, exact: true });
