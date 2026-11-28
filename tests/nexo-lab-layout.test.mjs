@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { URL } from 'node:url';
 
 const css = readFileSync(new URL('../src/components/qb/architect/nexo-experiments.css', import.meta.url), 'utf8');
 

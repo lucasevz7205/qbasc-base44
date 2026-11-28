@@ -1,6 +1,8 @@
 # Kits visuais do NEXO · revisão de 28/11/2026
 
-Pacote de conteúdo para integração futura no **Tutor ou O Arquiteto → Laboratório Visual**. A prévia navega os modelos, corrige casos e libera as referências. Toda a sessão da prévia fica em memória, inclusive os itens D0 e D+7. Os dois dias podem ser inspecionados diretamente para homologação; o agendamento e o registro de tentativas são responsabilidades do piloto existente quando houver integração.
+Os três visuais estão no **Tutor ou O Arquiteto → Laboratório Visual → Tarefa de estudo**, seguindo o acesso existente do piloto. Escolha PL 3.1, RF 1.2 ou TI 5.2 e um nó. A fonte aparece durante a exploração e após a correção. Só o julgamento C/E confirmado conta no piloto local, e D+7 é liberado sete dias após D0.
+
+A prévia independente permite inspecionar os dois itens diretamente. A sessão dessa prévia fica em memória.
 
 ## Kits montados
 
@@ -28,21 +30,9 @@ Nós do mapa sem ficha de prática neste lote: r1.1–r1.2, r2.1, r2.4, r3.3, r4
 
 Os oito nós têm fichas. A comparação central está em **r5.1** e encaminha a revisão para rótulos, descoberta de estrutura ou decisões com recompensa. As fichas seguintes distinguem classificação e regressão, agrupamento e redução dimensional, política e retorno. A proveniência de cada nó vem do [mapa TI 5.2](../../src/data/kits/ti/ti-5-2/mapa.json), incluindo as referências específicas de r4.1 e r4.2.
 
-## Recortes dos outros blocos da agenda
-
-| Bloco | Evidência disponível | Decisão para o lote |
-| --- | --- | --- |
-| Teoria Política (CP) | A [Aula 00 de Ciência Política e teoria política](../cp-estrategia/LEIA-ME.md) tem o [mapa CP-0](../../src/data/kits/cp/cp-0/mapa.json), com o ramo **Teoria política e principais abordagens** (`est-a00-r4`). | Há recorte verificável no material. Falta vincular o bloco da agenda a esse ramo ou indicar se inclui ideias clássicas e teoria da justiça. CP-0 é complementar ao edital numerado. |
-| 8 Temas (CP) | [CP-8](../../src/data/kits/cp/cp-8/mapa.json) tem oito ramos de política internacional e brasileira contemporânea, com Etapas 11 e 12. | É um candidato com mapa. Falta confirmar se “8 Temas” designa CP-8 e quais ramos entram. |
-| Discursiva | Nome da modalidade, sem tema, enunciado ou mapa ligado de forma verificável ao bloco. | Falta o recorte ou a proposta de discursiva. |
-| Língua Portuguesa | Há mapas para [compreensão/interpretação](../../src/data/kits/lp/lp-1/mapa.md) e [tipos e gêneros textuais](../../src/data/kits/lp/lp-2/mapa.json). | Falta o tópico, a etapa ou o conjunto de nós do bloco. |
-| Direito Administrativo | Há mapas de [DA 8.1](../../src/data/kits/da/da-8-1/mapa.json) e [DA 8.2](../../src/data/kits/da/da-8-2/mapa.json), entre outros. | Falta vincular um tópico ou material ao horário. |
-
-Exercícios, CP-10 às 16h30 e Linguística 3.3 às 17h30 estão fora do lote.
-
 ## Integração e verificação local
 
-Cada módulo exporta um kit vinculado aos IDs originais do mapa. Use `(materia, topico, id)` para identificar o nó e a combinação com `d0` ou `d7` para identificar cada item. `praticas` guarda os enunciados, opções e correções, `visual` guarda os passos ou as colunas e `saidas` e `desfechos` descrevem a navegação do RCCN. `reduzirCtc` recebe símbolos já atribuídos aos quadros e retorna as duas etapas; a prévia não faz reconhecimento de áudio. O piloto pode adaptar os itens às suas chaves de tentativa e ao bloqueio de D+7 existente. Use `explicacao` e `referencia` apenas na exploração ou após a correção.
+Cada módulo exporta um kit vinculado aos IDs originais do mapa. `revision-activities.js` qualifica os IDs do piloto pelo tópico e confere o vínculo com o mapa efetivo da conta. `praticas` guarda os enunciados, opções e correções, `visual` guarda os passos ou as colunas e `saidas` e `desfechos` descrevem a navegação. `reduzirCtc` recebe símbolos já atribuídos aos quadros e retorna as duas etapas. O demonstrador trabalha com caminhos de exemplo.
 
 O conteúdo de PL 3.1 e RF 1.2 em `234ccfa` coincide com os mapas na base da branch. O mapa de TI 5.2 veio de `a7c1016`. Não houve edição dos mapas-base.
 

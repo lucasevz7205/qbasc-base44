@@ -18,6 +18,7 @@ import { PILOT_BINDINGS } from '@/lib/nexo/controlled-pilot';
 import { LG_LESSON, PILOT_BOARDS } from '@/lib/nexo/pilot-lessons';
 import NexoPilotReadingBoard from './NexoPilotReadingBoard';
 import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
+import { recommendRevision } from '@/lib/nexo/revision-activities';
 import NexoControlledPilot from './NexoControlledPilot';
 import './nexo-experiments.css';
 const fmt=(v,d=0)=>v.toLocaleString('pt-BR',{maximumFractionDigits:d});
@@ -66,6 +67,12 @@ export default function AccountPilot({accountId,subjects,onBack}) {
   const { QB_DATA } = useRealStudy();
   return <NexoControlledPilot key={accountId} accountId={accountId}
     recommend={(task,activity)=>{
+      if (activity.revision) {
+        if (!subjects.some(s => s.id === activity.subjectId && s.topics.some(t => t.id === activity.topicId))) {
+          return { status: 'review', reason: 'O tópico não está disponível no edital desta conta.' };
+        }
+        return recommendRevision(activity, getEffectiveSources(QB_DATA, activity.subjectId, activity.topicId));
+      }
       if(activity.modelId === 'lg32-leitura') {
         const available = subjects.some(s=>s.id===activity.subjectId && s.topics.some(t=>t.id===activity.topicId));
         const lesson = { id: activity.modelId, title: PILOT_BOARDS[activity.modelId].title,

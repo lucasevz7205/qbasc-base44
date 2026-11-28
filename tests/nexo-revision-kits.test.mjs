@@ -7,6 +7,9 @@ import { BRANCO, reduzirCtc } from '../kits-complemento/nexo-revisao-2026-11-28/
 import { rccn } from '../kits-complemento/nexo-revisao-2026-11-28/pl-3-1.js';
 import { fala } from '../kits-complemento/nexo-revisao-2026-11-28/rf-1-2.js';
 import { ti } from '../kits-complemento/nexo-revisao-2026-11-28/ti-5-2.js';
+import { ALL_PILOT_ACTIVITIES, pilotNavigator, submitPilotAttempt } from '../src/lib/nexo/controlled-pilot.js';
+import { recommendRevision } from '../src/lib/nexo/revision-activities.js';
+import { generationSources } from '../src/lib/nexo/generation.js';
 
 const kits = [[rccn, 10, 10, 12], [fala, 19, 10, 11], [ti, 8, 8, 8]];
 const enunciados = new Set();
@@ -69,4 +72,31 @@ test('CTC primeiro funde adjacentes, depois remove brancos e preserva repetiçõ
     { fundidos: [BRANCO, 'M', BRANCO, 'M'], texto: 'MM' });
   assert.deepEqual(reduzirCtc([BRANCO, BRANCO]), { fundidos: [BRANCO], texto: '' });
   for (const pratica of ctc.praticas) assert.equal(reduzirCtc(pratica.quadros).texto, pratica.opcoes[pratica.correta]);
+});
+
+test('o piloto usa o nó efetivo exato e separa o progresso entre IDs de mapa iguais', () => {
+  const revisions = ALL_PILOT_ACTIVITIES.filter(activity => activity.revision);
+  assert.equal(revisions.length, 28);
+  assert.equal(new Set(revisions.map(activity => activity.progressNodeId)).size, 28);
+  for (const activity of revisions) {
+    const { subjectId, topicId, nodeId } = activity;
+    const path = '../src/data/kits/' + subjectId + '/' + topicId + '/mapa.json';
+    const map = JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
+    const [original] = generationSources({ [path]: map }, subjectId, topicId, nodeId);
+    const source = { ...original, referenceLevel: 'node', central: true };
+    assert.equal(recommendRevision(activity, [source]).status, 'recommended');
+    assert.equal(recommendRevision(activity, [{ ...source, topicId: 'outro' }]).status, 'review');
+    assert.equal(recommendRevision(activity, [{ ...source, central: false }]).status, 'review');
+    assert.equal(recommendRevision(activity, [source, source]).status, 'review');
+  }
+  const repeated = revisions.filter(activity => activity.nodeId === 'r1.1');
+  assert.equal(repeated.length, 2);
+  const now = new Date('2026-11-28T15:00:00Z');
+  let attempts = {};
+  for (const { items: [first, later] } of repeated) {
+    assert.throws(() => submitPilotAttempt(attempts, later.id, later.gabarito, now), /bloqueado/);
+    attempts = submitPilotAttempt(attempts, first.id, first.gabarito, now);
+  }
+  const progress = pilotNavigator(attempts, 'conta-teste');
+  assert.deepEqual(progress.nodes.map(node => node.nodeId).sort(), repeated.map(activity => activity.progressNodeId).sort());
 });
