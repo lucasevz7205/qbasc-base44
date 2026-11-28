@@ -24,7 +24,7 @@ test('RF 1.2 vincula cada um dos seis Tópicos aos Ramos e aos respectivos mater
     if (board.puzzle) {
       assert.ok(validPuzzle(board.puzzle));
       assert.equal(board.puzzle.reviewTogether, true);
-      assert.deepEqual(new Set(board.puzzle.pieces.map(piece => piece.nodeId)), new Set(board.sources.map(source => source.id)));
+      assert.deepEqual(new Set(board.puzzle.pieces.filter(piece => piece.nodeId).map(piece => piece.nodeId)), new Set(board.sources.map(source => source.id)));
     }
   }
   const support = REVISION_ACTIVITIES.filter(entry => entry.topicId === 'rf-1-2' && !entry.revision.board);
@@ -78,4 +78,42 @@ test('a resolução de fontes usada no app libera as seis práticas com o mapa c
   const activities = REVISION_ACTIVITIES.filter(activity => activity.topicId === id && activity.revision.board);
   assert.equal(activities.length, 6);
   for (const activity of activities) assert.equal(recommendRevision(activity, sources).status, 'recommended');
+});
+
+test('cada tabuleiro RF fora do CTC integra os Ramos numa conclusão do próprio quadro', () => {
+  const anchors = {
+    r1: [/espectrograma/i, /treino conjunto/i, /alinha.*quadros/i],
+    r3: [/legenda parcial/i, /quadro acústico seguinte/i, /mesmo histórico/i],
+    r4: [/trecho já conferido/i, /continuação incerta/i, /cotejo com o áudio/i],
+    r5: [/conformer.*codificador/i, /wav2vec 2\.0.*gravações sem texto/i, /pares imperfeitos.*whisper/i],
+    r6: [/não publicar.*sem apoio acústico/i, /voz antes da decodificação/i, /revisão do áudio depois/i],
+  };
+  const associate = RF_ASR_TOPICS.filter(board => board.puzzle);
+  assert.deepEqual(associate.map(board => board.id), Object.keys(anchors));
+  assert.equal(RF_ASR_TOPICS.find(board => board.id === 'r2').puzzle, undefined);
+  for (const { id, puzzle, sources } of associate) {
+    const [terminal] = puzzle.slots.filter(slot => slot.dependsOn);
+    assert.equal(puzzle.slots.filter(slot => slot.dependsOn).length, 1);
+    assert.equal(puzzle.slots.at(-1), terminal);
+    assert.ok(terminal.dependsOn.length >= 2);
+    const predecessors = puzzle.slots.slice(0, -1);
+    assert.deepEqual(terminal.dependsOn, predecessors.map(slot => slot.id));
+    const synthesized = puzzle.pieces.find(piece => piece.id === terminal.expected);
+    assert.deepEqual(new Set(synthesized.sourceIds), new Set(sources.map(source => source.id)));
+    for (const anchor of anchors[id]) assert.match(synthesized.label, anchor, id);
+
+    const evidence = Object.fromEntries(predecessors.map(slot => [slot.id, slot.expected]));
+    assert.equal(evaluatePuzzle(puzzle, evidence).status, 'incomplete');
+    assert.equal(evaluatePuzzle(puzzle, { [terminal.id]: terminal.expected }).status, 'incomplete');
+    const distractors = puzzle.pieces.filter(piece => piece.kind === 'conclusion' && piece !== synthesized);
+    assert.equal(distractors.length, 2);
+    for (const distractor of distractors) {
+      assert.equal(evaluatePuzzle(puzzle, { ...evidence, [terminal.id]: distractor.id }).status, 'incorrect');
+    }
+    assert.equal(evaluatePuzzle(puzzle, { ...evidence, [terminal.id]: terminal.expected }).status, 'correct');
+    const [first, second] = terminal.dependsOn;
+    assert.equal(evaluatePuzzle(puzzle, {
+      ...evidence, [first]: evidence[second], [second]: evidence[first], [terminal.id]: terminal.expected,
+    }).status, 'incorrect');
+  }
 });
