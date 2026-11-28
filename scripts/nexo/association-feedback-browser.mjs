@@ -16,9 +16,18 @@ const { outputFiles } = await build({
       import NexoAssociationPuzzle from './src/components/qb/architect/NexoAssociationPuzzle.jsx';
       import './src/components/qb/architect/nexo-experiments.css';
       import { KIT_PUZZLES } from './src/lib/nexo/kit-visuals.js';
+      import NexoLp2Practice from './src/components/qb/architect/NexoLp2Practice.jsx';
+      import { LP2_REVISION_ACTIVITIES } from './src/lib/nexo/lp-2-revision.js';
       const stages = KIT_PUZZLES.find(model => model.id === 'ti53-gendisc').stages;
-      createRoot(document.getElementById('app')).render(
-        <NexoAssociationPuzzle puzzle={stages.find(stage => stage.id === 'aplicacao')} mode="train" />
+      const app = document.getElementById('app');
+      const lp = LP2_REVISION_ACTIVITIES.find(entry => entry.revision.association.id === app.dataset.fixture);
+      const duplicates = { id:'duplicates', layout:'matrix', reviewTogether:true, instruction:'Textos iguais, peças distintas.',
+        pieces: [{id:'first',label:'Mesmo texto'},{id:'second',label:'Mesmo texto'}],
+        slots: [{id:'a',label:'Encaixe A',expected:'first',explanation:'Primeira peça.'},
+                {id:'b',label:'Encaixe B',expected:'second',explanation:'Segunda peça.'}] };
+      createRoot(app).render(lp
+        ? <NexoLp2Practice revision={lp.revision} reference={lp.revision.lesson.referencia} />
+        : <NexoAssociationPuzzle puzzle={app.dataset.fixture === 'duplicates' ? duplicates : stages.find(stage => stage.id === 'aplicacao')} mode="train" />
       );
     `,
     resolveDir: process.cwd(),
@@ -41,9 +50,13 @@ try {
     const context = await browser.newContext({ viewport: { width, height: 850 }, hasTouch: width === 360 });
     try {
       const page = await context.newPage();
-      await page.setContent('<meta name="viewport" content="width=device-width, initial-scale=1"><div id="app"></div>');
-      await page.addStyleTag({ content: outputFiles.find(file => file.path.endsWith('.css')).text });
-      await page.addScriptTag({ content: outputFiles.find(file => file.path.endsWith('.js')).text });
+      const mount = async fixture => {
+        await page.goto('about:blank');
+        await page.setContent('<meta name="viewport" content="width=device-width, initial-scale=1"><div id="app" data-fixture="' + fixture + '"></div>');
+        await page.addStyleTag({ content: outputFiles.find(file => file.path.endsWith('.css')).text });
+        await page.addScriptTag({ content: outputFiles.find(file => file.path.endsWith('.js')).text });
+      };
+      await mount('ti');
       const choose = (name) => page.getByRole('group', { name: 'Peças disponíveis' }).getByRole('button', { name });
       const slot = (name) => page.getByRole('group', { name: 'Tabuleiro de associações' }).getByRole('button', { name });
       const check = page.getByRole('button', { name: 'Conferir respostas' });
@@ -76,8 +89,16 @@ try {
       assert.match(await explanation.innerText(), /Encaixe esperado:\s*Discriminativo/);
       assert.match(await explanation.innerText(), /Pegadinha/);
 
-      await act(choose(/^Discriminativo/));
+      assert.equal(await choose(/^Discriminativo$/).count(), 0);
+      assert.equal(await choose(/^Generativo$/).count(), 0);
+      await act(slot(/DALL·E produzindo/));
+      if (width === 360) await act(page.getByRole('button', {name:'Retirar peça do encaixe em foco'}));
+      else await slot(/DALL·E produzindo/).press('Delete');
+      assert.equal(await choose(/^Discriminativo$/).count(), 1);
+      await act(choose(/^Discriminativo$/));
       await act(slot(/Sistemas de recomendação/));
+      assert.equal(await choose(/^Discriminativo$/).count(), 0);
+      assert.equal(await choose(/^Generativo$/).count(), 1);
       assert.equal(await review.count(), 0);
       assert.equal(await associations('neutral').count(), 2);
       await act(choose(/^Generativo/));
@@ -91,6 +112,68 @@ try {
       assert.equal(await review.count(), 0);
       assert.equal(await check.isDisabled(), true);
       process.stdout.write('Feedback TI 5.3 verificado em ' + width + ' px.\n');
+      await mount('duplicates');
+      const twins = choose(/^Mesmo texto$/);
+      await twins.first().waitFor();
+      await act(twins.first());
+      await act(slot(/Encaixe A/));
+      assert.equal(await twins.count(), 1);
+      assert.match(await slot(/Encaixe A/).innerText(), /Mesmo texto/);
+      await act(twins.first());
+      await act(slot(/Encaixe B/));
+      assert.equal(await twins.count(), 0);
+      await act(check);
+      assert.match(await score.innerText(), /2\/2/);
+      await act(slot(/Encaixe A/));
+      await act(page.getByRole('button', { name: 'Retirar peça do encaixe em foco' }));
+      assert.equal(await twins.count(), 1);
+      assert.match(await slot(/Encaixe B/).innerText(), /Mesmo texto/);
+
+      const panel = page.getByRole('complementary', {name:'Fonte do experimento'});
+      const attempt = panel.getByRole('list', {name:'Análise dos seus encaixes'});
+      await mount('lp-2-r1');
+      const place = async (text, destination) => {
+        await act(choose(text));
+        await act(slot(destination));
+      };
+      await place(/^Antes de guardar o aparelho/, /^Receita culinária/);
+      await place(/^Bolo de caneca/, /^Manual/);
+      await place(/^A prefeitura abriu hoje/, /^Notícia/);
+      await place(/^Atravessei a ponte/, /^Crônica/);
+      assert.equal(await attempt.count(), 0);
+      await act(check);
+      assert.match(await score.innerText(), /2\/4/);
+      const manual = attempt.getByRole('listitem').filter({hasText:/^Errado Receita culinária/});
+      const recipe = attempt.getByRole('listitem').filter({hasText:/^Errado Manual/});
+      assert.match(await manual.innerText(), /Gênero textual: Manual/);
+      assert.match(await manual.innerText(), /O que você acertou: Tipo textual/);
+      assert.match(await manual.innerText(), /desligue o cabo/);
+      assert.match(await recipe.innerText(), /Gênero textual: Receita culinária/);
+      assert.match(await recipe.innerText(), /Misture a farinha/);
+
+      const narrative = [
+        [/^Cheguei.*disse:.*O barco/, /^Narrador personagem · discurso direto/],
+        [/^Cheguei.*disse que o barco/, /^Narrador personagem · discurso indireto/],
+        [/^Leo chegou.*disse:.*O barco/, /^Foco observador no trecho · discurso direto/],
+        [/^Leo chegou.*disse que o barco/, /^Foco observador no trecho · discurso indireto/],
+      ];
+      await mount('lp-2-r2');
+      for (const [text, destination] of narrative) await place(text,destination);
+      assert.equal(await attempt.count(), 0);
+      await act(check);
+      assert.match(await score.innerText(), /4\/4/);
+      assert.equal(await associations('correct').count(), 4);
+      assert.match(await attempt.innerText(), /Cheguei ao cais/);
+      await act(page.getByRole('button', { name: 'Recomeçar' }));
+      const mixed = [1,0,2,3];
+      for (const [i, other] of mixed.entries()) await place(narrative[i][0],narrative[other][1]);
+      await act(check);
+      assert.match(await score.innerText(), /2\/4/);
+      assert.equal(await associations('incorrect').count(), 2);
+      assert.match(await attempt.innerText(), /O que você acertou: Foco narrativo/);
+      assert.match(await attempt.innerText(), /Forma da fala: Discurso indireto/);
+      assert.match(await attempt.innerText(), /já havia partido/);
+      process.stdout.write('Bandeja e LP 2 verificados em ' + width + ' px.\n');
     } finally {
       await context.close();
     }

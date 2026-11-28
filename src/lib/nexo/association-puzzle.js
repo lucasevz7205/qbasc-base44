@@ -35,6 +35,15 @@ export function placePiece(p,placements,slotId,pieceId){
   if(!slot||!p.pieces.some(x=>x.id===pieceId)||
     (slot.accepts?!slot.accepts.includes(pieceId):p.slots.some(s=>s.accepts?.includes(pieceId))))return placements;
   const next={...Object.fromEntries(Object.entries(placements||{}).filter(([s,v])=>p.slots.some(x=>x.id===s)&&p.pieces.some(x=>x.id===v)&&v!==pieceId&&s!==slotId)),[slotId]:pieceId};
+  return clearDependentPlacements(p,placements,next);
+}
+export function removePuzzlePiece(p,placements,slotId){
+  if(!placements?.[slotId]||!validPuzzle(p)||!p.slots.some(slot=>slot.id===slotId))return placements;
+  const next={...placements};
+  delete next[slotId];
+  return clearDependentPlacements(p,placements,next);
+}
+function clearDependentPlacements(p,placements,next){
   if(p.connection?.inputs.some(id=>next[id]!==placements?.[id]))delete next[p.connection.output];
   const changed=new Set(p.slots.filter(s=>next[s.id]!==placements?.[s.id]).map(s=>s.id));
   for(let pass=0;pass<p.slots.length;pass+=1){

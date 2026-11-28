@@ -10,8 +10,8 @@ import { PILOT_TASKS } from '@/lib/nexo/pilot-recommendation';
 import { ALL_PILOT_ACTIVITIES, PILOT_VERSION, dueDay, readPilotAttempts, submitPilotAttempt } from '@/lib/nexo/controlled-pilot';
 import { REVISION_TASKS, revisionTaskId } from '@/lib/nexo/revision-activities';
 import NexoRevisionPractice, { RevisionSource } from './NexoRevisionPractice';
-import { LP2_TOPIC, shuffleLp2Pieces } from '@/lib/nexo/lp-2-revision';
-import NexoAssociationPuzzle from './NexoAssociationPuzzle';
+import { LP2_TOPIC } from '@/lib/nexo/lp-2-revision';
+import NexoLp2Practice from './NexoLp2Practice';
 import NexoDirectProcurement from './NexoDirectProcurement';
 import NexoPl31TopicPractice from './NexoPl31TopicPractice';
 import NexoTopicAssembly from './NexoTopicAssembly';
@@ -115,7 +115,6 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     !lp2Only && directProcurementAvailable && (entryTask ?? saved.pilotTask) === DIRECT_PROCUREMENT);
   const showDirectProcurement = directProcurementAvailable && directProcurementOpen;
   const [revisionMode, setRevisionMode] = React.useState('explore');
-  const [associationMode, setAssociationMode] = React.useState('train');
   const [revisionRevealed, setRevisionRevealed] = React.useState(false);
   const [readingRevealed, setReadingRevealed] = React.useState(false);
   const [readingMode, setReadingMode] = React.useState('train');
@@ -142,7 +141,6 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     setRevisionRevealed(false);
     setReadingRevealed(false);
     setRevisionMode('explore');
-    setAssociationMode('train');
     setReadingMode('train');
     setAssemblyMode(true);
   };
@@ -230,23 +228,17 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     : model&&showAssembly ? decision.assembly
       ? <NexoTopicAssembly key={task.id} assembly={decision.assembly} />
       : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
+    : model&&revision?.association ? <NexoLp2Practice key={modelId} revision={revision} reference={decision.reference} />
     : model&&(revision||Renderer)?<div className="nexo-exp-workbench">
       <div className="nexo-exp-main">
-        {revision?.association ? <>
-          <NexoModePicker value={associationMode} onChange={mode => {
-            setAssociationMode(mode);
-          }} />
-          <NexoAssociationPuzzle key={modelId} puzzle={revision.association} mode={associationMode}
-            shufflePieces={shuffleLp2Pieces} onReveal={setRevisionRevealed} />
-        </> : revision ? <NexoRevisionPractice key={modelId} revision={revision} mode={revisionMode} onMode={setRevisionMode}
+        {revision ? <NexoRevisionPractice key={modelId} revision={revision} mode={revisionMode} onMode={setRevisionMode}
           revealed={revisionRevealed} onReveal={setRevisionRevealed} onNavigate={practiceNavigation} />
           : <Renderer key={modelId} nodeId={nodeId} source={sources[modelId]} sourceNode={model.source}
             learningMode={readingModes ? readingMode : undefined} onPredictionMode={setPrediction}
             onReveal={reading ? setReadingRevealed : undefined} />}
       </div>
       {revision ? <RevisionSource revision={revision} reference={decision.reference}
-        visible={revision.board ? revisionRevealed : revision.association
-          ? associationMode === 'explore' || revisionRevealed : revisionMode === 'explore' || revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
+        visible={revision.board ? revisionRevealed : revisionMode === 'explore' || revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
         {reading && readingMode === 'train' && !readingRevealed ? <p>Disponível após a correção.</p> : <>
           <strong>Fonte registrada</strong>
           <p>{reference}</p>
