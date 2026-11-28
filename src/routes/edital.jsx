@@ -17,9 +17,10 @@ export const Route = createFileRoute('/edital')({
 function EditalRoute() {
   const topicFocus = useLocation({ select: location => location.hash.replace(/^#/, '') });
   const { ui, setUi, subs, setSub, go, openArchitect, toast } = useQBStudy();
+  const changeTab = React.useMemo(() => setSub('edital'), [setSub]);
   return (
     <AppShell ui={ui} setUi={setUi} view="edital" go={go}>
-      <EditalScreen topicFocus={topicFocus} tab={subs.edital} setTab={setSub('edital')} go={go} openArchitect={openArchitect} toast={toast} />
+      <EditalScreen topicFocus={topicFocus} tab={subs.edital} setTab={changeTab} go={go} openArchitect={openArchitect} toast={toast} />
     </AppShell>
   );
 }

@@ -73,7 +73,7 @@ const pilotModels = [
   { id:'cp8-influencia', title:PILOT_BOARDS['cp8-influencia'].title },
   ...lgBoards.map(([id, board]) => ({ id, title: board.title })),
 ];
-export default function AccountPilot({accountId,subjects,onBack,context}) {
+export default function AccountPilot({accountId,subjects,context}) {
   const { QB_DATA } = useRealStudy();
   const { go, setUi } = useQBStudy();
   const openLp2 = (view, target) => {
@@ -101,5 +101,5 @@ export default function AccountPilot({accountId,subjects,onBack,context}) {
       return { ...recommendPilotTask(task.id, effectiveSources,
         scopedVisualModels({subjects,...activity},pilotKits,pilotModels,PILOT_BINDINGS)),
         assembly: topicId === 'lg-3-2' ? verifiedTopicAssembly(topicId, nodeId, effectiveSources) : null };
-    }} renderers={pilotRenderers} sources={pilotSources} onBack={onBack}/>;
+    }} renderers={pilotRenderers} sources={pilotSources}/>;
 }

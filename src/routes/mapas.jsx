@@ -15,10 +15,15 @@ export const Route = createFileRoute('/mapas')({
 });
 
 function MapasRoute() {
-  const { ui, setUi, setSub, go, mapProps } = useQBStudy();
+  const { ui, setUi, setSub, go, mapProps, cards, dispatch, openArchitect } = useQBStudy();
+  const [tab, setTab] = React.useState('mapa');
+  const selectTab = next => {
+    setTab(next);
+    setSub('study')(next);
+  };
   return (
-    <AppShell ui={ui} setUi={setUi} view="study" go={go} mapReturn={mapProps.sessionReturn} wide>
-      <StudyScreen tab="mapa" setTab={setSub('study')} go={go} mapProps={mapProps} />
+    <AppShell ui={ui} setUi={setUi} view="study" go={go} mapReturn={tab === 'mapa' ? mapProps.sessionReturn : undefined} wide>
+      <StudyScreen tab={tab} setTab={selectTab} go={go} mapProps={mapProps} lastDeckTopicId={cards.topicId} dispatch={dispatch} openArchitect={openArchitect} />
     </AppShell>
   );
 }

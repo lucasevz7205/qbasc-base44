@@ -25,3 +25,10 @@ Usar sessão fictícia, com requisições de produção bloqueadas. Verificar `/
 - Se uma tarefa antiga não tem vínculo seguro, escolha um assunto no editor do cronograma, em vez de deduzi-lo a partir de um título aproximado. O título livre continua sendo exibido.
 - Em Treinar, a Revisão de hoje aparece primeiro em tela estreita. O filtro da rodada fica ao lado do seletor de prática e afeta somente as questões daquele seletor. A ação radial Revisão de hoje leva ao painel da fila e não muda para um baralho quando a fila está vazia.
 - O roteiro local em `scripts/qa/plan-training-browser.mjs` usa um navegador novo, conta fictícia, e bloqueia requisições externas e gravações. A rota real é `/planejamento`, e a checagem de layout é em `/treinar`.
+
+## Rodada de navegação · NEXO, Mapas e Edital
+
+- Dentro do NEXO, **Voltar ao Laboratório Visual** mostra a escolha de atividade sem sair da aba e sem desmontar o exercício. Navegar pelo seletor não troca a atividade até **Abrir atividade**. Reabrir a mesma mantém o contexto e as tentativas.
+- O endereço `/mapas` abre Mapas mentais e oferece as três abas funcionais. A troca de abas não limpa o assunto nem o nó selecionado. Selecionar um assunto ou abrir e fechar o radial move o foco para o título correspondente, sem esconder o destino atrás do cabeçalho fixo.
+- No Edital, os filtros aparecem com rótulos visíveis; no celular, a busca ocupa uma linha completa. A lista usa botões nativos de expansão, e escolher uma célula no mapa de calor abre o tópico e transfere o foco para ele. O recurso de evocação só aparece quando o Caderno Cornell está disponível.
+- Roteiro isolado: `scripts/qa/study-navigation-browser.mjs` (Mapas e Edital), `scripts/nexo/account-pilot-browser.mjs` (catálogo, contexto, sete revisões, transferência e tentativa D+7). Ambos usam contas fictícias e bloqueiam tráfego externo e gravações de dados de estudo.

@@ -87,7 +87,7 @@ function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBa
   </section>;
 }
 
-export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, onBack, context, onOpenLp2, getLp2Targets, getLp2BoardNode }) {
+export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, context, onOpenLp2, getLp2Targets, getLp2BoardNode }) {
   const key = 'qbasc:' + PILOT_VERSION + ':' + accountId;
   const saved = React.useMemo(()=>studioResume.read(accountId),[accountId]);
   const savedTask = TASKS.find(t=>t.id===saved.pilotTask);
@@ -111,6 +111,24 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const [assemblyMode, setAssemblyMode] = React.useState(Boolean(initialTask.topicTitle));
   const heading = React.useRef(null);
   const activitySelect = React.useId();
+  const workspaceId = React.useId();
+  const [catalogOpen, setCatalogOpen] = React.useState(false);
+  const [catalogChoice, setCatalogChoice] = React.useState(null);
+  const currentActivity = showDirectProcurement ? DIRECT_PROCUREMENT : selected;
+  const activitySelectRef = React.useRef(null);
+  const workspaceRef = React.useRef(null);
+  const pendingFocus = React.useRef(null);
+  const changeCatalog = open => {
+    if (open) setCatalogChoice(currentActivity);
+    pendingFocus.current = open ? 'catalog' : 'workspace';
+    setCatalogOpen(open);
+  };
+  React.useEffect(() => {
+    const target = pendingFocus.current === 'catalog' ? activitySelectRef.current
+      : pendingFocus.current === 'workspace' ? workspaceRef.current : null;
+    pendingFocus.current = null;
+    target?.focus();
+  }, [catalogOpen]);
   const task = TASKS.find(entry=>entry.id===selected);
   const activity = ALL_PILOT_ACTIVITIES.find(entry=>entry.modelId===task.modelId);
   const { modelId, topicId, nodeId, items, revision } = activity;
@@ -127,6 +145,12 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     setRevisionRevealed(false);
     setReadingRevealed(false);
     setAssemblyMode(Boolean(TASKS.find(task => task.id === id).topicTitle));
+  };
+
+  const chooseActivity = next => {
+    if (next === currentActivity) return;
+    setDirectProcurementOpen(next === DIRECT_PROCUREMENT);
+    if (next !== DIRECT_PROCUREMENT) selectActivity(next);
   };
 
   React.useEffect(()=>{
@@ -171,16 +195,14 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     <header>
       <h2 ref={heading} tabIndex={-1}>Piloto curado do NEXO</h2>
       <p>Escolha entre explorar o modelo, praticar ou julgar um item de transferência. O julgamento só é registrado ao confirmar e fica neste navegador.</p>
-      <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={onBack}>Voltar ao Laboratório Visual</button>
+      {!catalogOpen && <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm"
+        aria-controls={workspaceId} onClick={() => changeCatalog(true)}>Voltar ao Laboratório Visual</button>}
     </header>
+    {catalogOpen && <h3>Escolher uma atividade do Laboratório Visual</h3>}
     <div className="nexo-control">
       <label htmlFor={activitySelect}>{lp2Only ? "Tópico de Português 2" : "Tarefa de estudo"}</label>
-      <select id={activitySelect} className="qb-input" value={showDirectProcurement ? DIRECT_PROCUREMENT : selected}
-        onChange={event => {
-          const next = event.target.value;
-          setDirectProcurementOpen(next === DIRECT_PROCUREMENT);
-          if (next !== DIRECT_PROCUREMENT) selectActivity(next);
-        }}>
+      <select id={activitySelect} ref={activitySelectRef} className="qb-input" value={catalogOpen ? catalogChoice : currentActivity}
+        onChange={event => catalogOpen ? setCatalogChoice(event.target.value) : chooseActivity(event.target.value)}>
         {lp2Only ? LP2_TASKS.map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>) : <>
         {TASKS.filter(entry=>!entry.group).map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>)}
         {TASK_GROUPS.map(group=><optgroup key={group} label={group}>
@@ -191,6 +213,11 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
         </>}
       </select>
     </div>
+    {catalogOpen && <div className="nexo-pilot-actions">
+      <button type="button" className="qb-btn qb-btn--primary" onClick={() => { chooseActivity(catalogChoice); changeCatalog(false); }}>Abrir atividade</button>
+    </div>}
+    <div id={workspaceId} ref={workspaceRef} tabIndex={-1} aria-label="Área da atividade visual" role="region"
+      className="nexo-pilot-workspace" hidden={catalogOpen}>
     {showDirectProcurement ? <NexoDirectProcurement /> : <>
     {model&&revision?.association&&<div className="nexo-pilot-actions">
       <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.map} onClick={()=>onOpenLp2?.("map",lp2Targets?.map)}>Ver Tópico no mapa</button>
@@ -262,5 +289,6 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       })}</ul>:<p>Aguardando o primeiro julgamento C/E.</p>}
     </section>
     </>}
+    </div>
   </section>;
 }

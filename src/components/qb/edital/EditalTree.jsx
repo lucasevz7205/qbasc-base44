@@ -28,7 +28,7 @@ function Accuracy({ correct, wrong, blank }) {
 
 const ACTIONS = [['study', 'book-open', 'Estudo e revisão'], ['questions', 'target', 'Questões'], ['map', 'network', 'Mapa mental'], ['flashcards', 'layers', 'Flashcards'], ['architect', 'astrolabe', 'O Arquiteto']];
 
-export function TopicRow({ topic, highlight, onAction, evokeFirst }) {
+export function TopicRow({ topic, highlight, onAction, evokeFirst, architectAccess = true }) {
   const resources = topic.resources;
   const maps = (resources?.maps.length || 0) + (resources?.materials.filter(m => m.tipo === 'mapa').length || 0);
   const entries = [
@@ -38,7 +38,8 @@ export function TopicRow({ topic, highlight, onAction, evokeFirst }) {
     ['flashcards', resources?.cards, 'flashcard', 'flashcards'],
   ].filter(([, count]) => count > 0);
   return (
-    <div className={'qb-topic' + (highlight ? ' is-highlight' : '')} data-topic-id={topic.id}>
+    <div className={'qb-topic qb-edital-topic' + (highlight ? ' is-highlight' : '')} role="group"
+      aria-label={'Tópico ' + topic.num + ' · ' + (topic.title || 'Título indisponível')} tabIndex={-1} data-topic-id={topic.id}>
       <span style={{ font: '500 13px/1 var(--font-mono)', color: 'var(--qb-gold)', minWidth: 36 }}>{topic.num}</span>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 6, minWidth: 0 }}>
         <span style={{ font: '400 15px/1.35 var(--font-body)', color: topic.known === false ? 'var(--text-muted)' : 'var(--text-primary)', fontStyle: topic.known === false ? 'italic' : 'normal' }}>{topic.title || 'Título não disponível nos arquivos'}</span>
@@ -47,9 +48,9 @@ export function TopicRow({ topic, highlight, onAction, evokeFirst }) {
           {entries.map(([action,count,singular,plural])=><button key={action} type="button" className="qb-linkbtn" onClick={()=>onAction?.(action,topic)}>{count} {count===1?singular:plural}</button>)}
         </span>}
       </div>
-      <div style={{ display: 'flex', gap: 2 }}>
-        {ACTIONS.map(([id, icon, label]) => (
-          <button key={id} className="qb-iconbtn qb-iconbtn--sm" aria-label={(id === 'study' && evokeFirst ? 'Evocar e estudar' : label) + ': ' + topic.num} title={id === 'study' && evokeFirst ? 'Evocar antes de ler' : label} onClick={() => onAction && onAction(id, topic)}>
+      <div className="qb-edital-topic__actions">
+        {ACTIONS.filter(([id]) => id !== 'architect' || architectAccess).map(([id, icon, label]) => (
+          <button type="button" key={id} className="qb-iconbtn qb-iconbtn--sm" aria-label={(id === 'study' && evokeFirst ? 'Evocar e estudar' : label) + ': ' + topic.num} title={id === 'study' && evokeFirst ? 'Evocar antes de ler' : label} onClick={() => onAction && onAction(id, topic)}>
             <Icon name={id === 'study' && evokeFirst ? 'brain' : icon} size={17} />
           </button>
         ))}
@@ -75,37 +76,37 @@ export function subjectStats(s) {
   return { correct: c, wrong: w, blank: b, answered: c + w + b, valid: c + w, accuracy: c + w ? (c / (c + w)) * 100 : null, studied, total: s.topics.length, coverage: (studied / s.topics.length) * 100 };
 }
 
-export default function EditalTree({ subjects = [], expanded = [], onToggle, highlightId, onAction, evokeFirst = false, groupTitles = {}, style }) {
+export default function EditalTree({ subjects = [], expanded = [], onToggle, highlightId, onAction, evokeFirst = false, groupTitles = {}, architectAccess = true, style }) {
+  const treeId = React.useId();
   return (
-    <div role="tree" aria-label="Edital verticalizado" style={{ display: 'flex', flexDirection: 'column', gap: 8, ...style }}>
+    <div role="group" aria-label="Matérias do edital" style={{ display: 'flex', flexDirection: 'column', gap: 8, ...style }}>
       {subjects.map(s => {
         const open = expanded.includes(s.id);
         const st = subjectStats(s);
         const h = heatTier(st.correct, st.wrong);
+        const subjectPanel = treeId + '-' + s.id;
         return (
-          <div key={s.id} role="treeitem" aria-expanded={open} className="qb-panel" style={{ padding: 4 }}>
-            <button className="qb-subject" onClick={() => onToggle && onToggle(s.id)}>
+          <div key={s.id} className="qb-panel" style={{ padding: 4 }}>
+            <button type="button" className="qb-subject qb-edital-subject" aria-expanded={open} aria-controls={subjectPanel} onClick={() => onToggle?.(s.id)}>
               <Icon name={open ? 'chevron-down' : 'chevron-right'} size={18} color="var(--qb-gold)" />
               <span style={{ display: 'flex', flexDirection: 'column', gap: 3, flex: 1, minWidth: 0 }}>
                 <span style={{ font: '600 16px/1.25 var(--font-body)' }}>{s.name}</span>
                 <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>{s.block}{s.blockLabel ? ' · ' + s.blockLabel : ''} · {st.total} tópicos</span>
               </span>
-              <span style={{ display: 'flex', gap: 18, flexWrap: 'wrap', justifyContent: 'flex-end', font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)', textAlign: 'right' }}>
+              <span className="qb-edital-subject__metrics">
                 <span><span style={{ display: 'block', font: '600 15px/1.2 var(--font-body)', color: 'var(--text-primary)' }}>{h.pct == null ? '—' : Math.round(h.pct) + '%'}</span>acertos</span>
                 <span><span style={{ display: 'block', font: '600 15px/1.2 var(--font-body)', color: 'var(--text-primary)' }}>{st.studied}/{st.total}</span>cobertura</span>
                 <span><span style={{ display: 'block', font: '600 15px/1.2 var(--font-body)', color: 'var(--text-primary)' }}>{st.answered}</span>respostas</span>
               </span>
             </button>
-            {open && (
-              <div role="group" style={{ display: 'flex', flexDirection: 'column', gap: 2, padding: '4px 8px 10px 36px' }}>
-                {groupTopics(s.topics).map(g => (
+            <div id={subjectPanel} hidden={!open} className="qb-edital-subject__topics">
+              {open && groupTopics(s.topics).map(g => (
                   <div key={g.key} style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
                     {(g.items.length > 1 || groupTitles[s.id + ':' + g.key]) && <span className="qb-overline" style={{ padding: '10px 12px 2px' }}>Assunto {g.key}{groupTitles[s.id + ':' + g.key] ? ' · ' + groupTitles[s.id + ':' + g.key] : ''}</span>}
-                    {g.items.map(t => <TopicRow key={t.id} topic={t} highlight={t.id === highlightId} onAction={onAction} evokeFirst={evokeFirst} />)}
+                    {g.items.map(t => <TopicRow key={t.id} topic={t} highlight={t.id === highlightId} onAction={onAction} evokeFirst={evokeFirst} architectAccess={architectAccess} />)}
                   </div>
                 ))}
-              </div>
-            )}
+            </div>
           </div>
         );
       })}

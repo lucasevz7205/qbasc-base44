@@ -158,19 +158,9 @@ export function QBStudyProvider({ children }) {
   const openClock = React.useCallback(() => setUi({ studio: { open: true, tool: 'study-clock' } }), [setUi]);
   const toast = React.useCallback(t => setUi({ toast: t }), [setUi]);
 
-  const resetStudyMapSelection = React.useCallback(() => {
-    setStudyTopicId(null);
-    setMapSel(null);
-    setReturnTo(null);
-    setStudyRadialOpen(true);
-  }, []);
-
   const setSub = React.useCallback(
-    v => t => {
-      if (v === 'study' && t === 'mapa') resetStudyMapSelection();
-      setSubs(s => ({ ...s, [v]: t }));
-    },
-    [resetStudyMapSelection],
+    view => tab => setSubs(current => ({ ...current, [view]: tab })),
+    [],
   );
 
   const openArchitect = React.useCallback((ctx, tool) => {
@@ -362,7 +352,6 @@ export function QBStudyProvider({ children }) {
         });
       }
       if (nextView === 'study' && (arg === 'mapa' || (!arg && !['questions', 'flashcards'].includes(activeView)))) {
-        resetStudyMapSelection();
         setSubs(s => ({ ...s, study: 'mapa' }));
       }
       if (nextView === 'edital' && arg?.topicId) {
@@ -381,7 +370,7 @@ export function QBStudyProvider({ children }) {
       const targetPath = VIEW_TO_PATH[nextView] || '/';
       navigate({ to: targetPath });
     },
-    [navigate, setUi, QB_DATA, activeView, resetStudyMapSelection],
+    [navigate, setUi, QB_DATA, activeView],
   );
 
   const dispatch = React.useCallback(

@@ -30,7 +30,7 @@ export default function HeatmapGrid({ subjects = [], selectedTopicId, onSelect, 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 10, ...style }}>
       {subjects.map(s => (
-        <div key={s.id} role="group" aria-label={s.name} style={{ display: 'grid', gridTemplateColumns: 'minmax(140px,200px) minmax(0,1fr)', gap: 12, alignItems: 'start' }}>
+        <div key={s.id} role="group" aria-label={s.name} className="qb-edital-heatrow">
           <div style={{ display: 'flex', flexDirection: 'column', gap: 2, paddingTop: 6 }}>
             <span style={{ font: '600 14px/1.25 var(--font-body)', color: 'var(--text-primary)' }}>{s.name}</span>
             <span style={{ font: '400 12px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>{s.block} · {s.topics.length} tópicos</span>

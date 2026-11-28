@@ -18,7 +18,10 @@ import { useRealStudy } from '@/lib/qb-real-data';
 const STATUS = [['all', 'Todos os status'], ['not-started', 'Não iniciado'], ['studying', 'Em estudo'], ['reviewing', 'Revisando'], ['mastered', 'Dominado']];
 
 export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect, topicFocus }) {
-  const { QB_EDITAL } = useRealStudy();
+  const { QB_EDITAL, isAdmin, architectAccess } = useRealStudy();
+  const canEvoke = isAdmin && architectAccess;
+  const root = React.useRef(null);
+  const panelId = React.useId();
   const E = QB_EDITAL, M = QB_METRICS;
   const [q, setQ] = React.useState('');
   const [subj, setSubj] = React.useState('all');
@@ -29,11 +32,22 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
   const [hl, setHl] = React.useState(() => focusedSubjectId ? topicFocus : null);
   const tot = M.totals(E.subjects);
   const ql = q.trim().toLowerCase();
-  const filtered = E.subjects.filter(s => subj === 'all' || s.id === subj).map(s => ({ ...s, topics: s.topics.filter(t => (status === 'all' || t.status === status) && (!ql || t.num.toLowerCase().startsWith(ql) || (t.title || '').toLowerCase().includes(ql) || s.name.toLowerCase().includes(ql))) })).filter(s => s.topics.length);
+  const filtered = React.useMemo(() => E.subjects
+    .filter(s => subj === 'all' || s.id === subj)
+    .map(s => ({ ...s, topics: s.topics.filter(t => (status === 'all' || t.status === status) &&
+      (!ql || t.num.toLowerCase().startsWith(ql) || (t.title || '').toLowerCase().includes(ql) || s.name.toLowerCase().includes(ql))) }))
+    .filter(s => s.topics.length), [E.subjects, ql, status, subj]);
+  React.useEffect(() => {
+    if (ql || subj !== 'all' || status !== 'all') setOpen(filtered.map(s => s.id));
+  }, [filtered, ql, status, subj]);
   React.useEffect(() => {
     if (!hl || tab !== 'lista') return;
-    const t = setTimeout(() => { const el = document.querySelector('[data-topic-id="' + CSS.escape(hl) + '"]'); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 180, behavior: 'smooth' }); }, 60);
-    return () => clearTimeout(t);
+    const frame = window.requestAnimationFrame(() => {
+      const topic = root.current?.querySelector('[data-topic-id="' + CSS.escape(hl) + '"]');
+      topic?.focus({ preventScroll: true });
+      topic?.scrollIntoView({ block: 'start' });
+    });
+    return () => window.cancelAnimationFrame(frame);
   }, [hl, tab]);
   const reveal = (sid, tid) => { setSubj('all'); setStatus('all'); setQ(''); setOpen(o => o.includes(sid) ? o : [...o, sid]); setHl(tid); setTab && setTab('lista'); };
   React.useEffect(() => {
@@ -43,21 +57,22 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
     setQ('');
     setOpen(current => current.includes(focusedSubjectId) ? current : [...current, focusedSubjectId]);
     setHl(topicFocus);
-  }, [topicFocus, focusedSubjectId]);
+    setTab?.('lista');
+  }, [topicFocus, focusedSubjectId, setTab]);
   const onAction = (a, t) => {
     const s = E.subjects.find(x => x.topics.includes(t) || x.topics.some(y => y.id === t.id));
-    if (a === 'architect') return openArchitect && openArchitect({ subjectId: s.id, topicId: t.id, origin: 'edital ' + s.short + ' ' + t.num });
-    if (a === 'study' && evoke) return openArchitect && openArchitect({ subjectId: s.id, topicId: t.id, origin: 'Evocar antes de ler · ' + s.short + ' ' + t.num }, 'cornell');
+    if (a === 'architect' && architectAccess) return openArchitect && openArchitect({ subjectId: s.id, topicId: t.id, origin: 'edital ' + s.short + ' ' + t.num });
+    if (a === 'study' && evoke && canEvoke) return openArchitect && openArchitect({ subjectId: s.id, topicId: t.id, origin: 'Evocar antes de ler · ' + s.short + ' ' + t.num }, 'cornell');
     if (a === 'questions') return go('questions',{topicId:t.id});
     if (a === 'flashcards') return go('flashcards',{topicId:t.id});
     if(a==='map'&&t.resources?.maps.length) return go('map',{topicId:t.id});
     go('study',{topicId:t.id});
   };
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+    <div className="qb-edital" ref={root}>
       <PageHeader emblema="scroll-text" overline="Edital verticalizado" title="Edital" description="Bloco → matéria → assunto → tópico, com status de estudo e taxa de acertos separados."
-        actions={<Tabs label="Visualização do edital" value={tab} onChange={setTab} items={[{ id: 'lista', label: 'Lista', icon: 'list' }, { id: 'calor', label: 'Mapa de calor', icon: 'grid-3x3' }, { id: 'radial', label: 'Radial', icon: 'target' }]} />} />
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(200px,1fr))', gap: 10 }}>
+        actions={<Tabs label="Visualização do edital" className="qb-tabs--edital" panelId={panelId} value={tab} onChange={setTab} items={[{ id: 'lista', label: 'Lista', icon: 'list' }, { id: 'calor', label: 'Mapa de calor', icon: 'grid-3x3' }, { id: 'radial', label: 'Radial', icon: 'target' }]} />} />
+      <div className="qb-edital__stats">
         <StatCard compact label="Taxa de acertos" tone="correct" value={M.pct(tot.accuracy)} detail={tot.correct + ' de ' + tot.valid + ' respostas válidas'} note="acertos ÷ (acertos + erros)" />
         <StatCard compact label="Cobertura" value={M.pct(tot.coverage)} detail={tot.studied + ' de ' + tot.total + ' tópicos iniciados'} note="Tópico coberto = status diferente de Não iniciado" />
         <StatCard compact label="Respostas" value={tot.answered} detail={tot.blank + ' em branco'} />
@@ -66,14 +81,15 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
       <p style={{ font: '400 12px/1.5 var(--font-body)', color: 'var(--text-muted)' }}><Icon name="info" size={13} style={{ display: 'inline', verticalAlign: '-2px' }} /> Numeração dos tópicos conforme as referências enviadas. Títulos só aparecem quando constam nos arquivos; os demais ficam marcados como indisponíveis — importe o edital oficial para completar.</p>
 
       {tab !== 'radial' && (
-        <Panel padding={12} style={{ display: 'grid', gridTemplateColumns: 'minmax(220px,2fr) minmax(180px,1.4fr) minmax(160px,1fr) auto', gap: 10, alignItems: 'end' }}>
-          <SearchField value={q} onChange={setQ} placeholder="Buscar tópico, número ou palavra" label="Buscar no edital" />
-          <SelectField label="Matéria" hideLabel value={subj} onChange={setSubj} options={[{ value: 'all', label: 'Todas as matérias' }, { label: 'P1 · ' + E.blocks.P1, options: E.subjects.filter(s => s.block === 'P1').map(s => ({ value: s.id, label: s.name })) }, { label: 'P2', options: E.subjects.filter(s => s.block === 'P2').map(s => ({ value: s.id, label: s.name })) }]} />
-          <SelectField label="Status" hideLabel value={status} onChange={setStatus} options={STATUS.map(([v, l]) => ({ value: v, label: l }))} />
-          <label className="qb-check"><input type="checkbox" checked={evoke} onChange={e => setEvoke(e.target.checked)} />Evocar antes de ler</label>
+        <Panel as="section" aria-label="Filtros do edital" padding={12} className="qb-edital__filters">
+          <SearchField value={q} onChange={setQ} placeholder="Tópico, número ou palavra" label="Buscar no edital" showLabel />
+          <SelectField label="Matéria" value={subj} onChange={setSubj} options={[{ value: 'all', label: 'Todas as matérias' }, { label: 'P1 · ' + E.blocks.P1, options: E.subjects.filter(s => s.block === 'P1').map(s => ({ value: s.id, label: s.name })) }, { label: 'P2', options: E.subjects.filter(s => s.block === 'P2').map(s => ({ value: s.id, label: s.name })) }]} />
+          <SelectField label="Status de estudo" value={status} onChange={setStatus} options={STATUS.map(([v, l]) => ({ value: v, label: l }))} />
+          {tab === 'lista' && canEvoke && <label className="qb-check qb-edital__evoke"><input type="checkbox" checked={evoke} onChange={e => setEvoke(e.target.checked)} />Evocar antes de ler</label>}
         </Panel>
       )}
 
+      <div id={panelId} role="tabpanel" aria-labelledby={panelId + '-' + tab} className="qb-edital__pane" tabIndex={0}>
       {tab === 'lista' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
@@ -85,7 +101,7 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
           {['P1', 'P2'].map(b => filtered.some(s => s.block === b) && (
             <section key={b} style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               <h2 className="qb-overline" style={{ color: 'var(--qb-gold)', padding: '6px 2px' }}>{b} · {E.blocks[b]}</h2>
-              <EditalTree subjects={filtered.filter(s => s.block === b)} expanded={ql || status !== 'all' ? filtered.map(s => s.id) : open} onToggle={id => setOpen(o => o.includes(id) ? o.filter(x => x !== id) : [...o, id])} highlightId={hl} evokeFirst={evoke} onAction={onAction} groupTitles={E.groupTitles} />
+              <EditalTree subjects={filtered.filter(s => s.block === b)} expanded={open} onToggle={id => setOpen(o => o.includes(id) ? o.filter(x => x !== id) : [...o, id])} highlightId={hl} evokeFirst={evoke && canEvoke} architectAccess={architectAccess} onAction={onAction} groupTitles={E.groupTitles} />
             </section>
           ))}
           {!filtered.length && <EmptyState title="Nenhum tópico encontrado" description="Ajuste a busca ou os filtros." action={<Button size="sm" variant="secondary" onClick={() => { setQ(''); setSubj('all'); setStatus('all'); }}>Limpar filtros</Button>} />}
@@ -106,6 +122,7 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
           <SubjectRadial subjects={E.subjects} summary={tot} size={560} onSelectTopic={reveal} onOpenList={sid => { if (sid) setOpen(o => [...new Set([...o, sid])]); setTab && setTab('lista'); }} />
         </Panel>
       )}
+      </div>
     </div>
   );
 }
