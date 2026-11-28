@@ -18,6 +18,9 @@ Pela cota de 27/11 (`mind-map-quota.js`), o tópico precisa de 1 questão e 1 fl
 ## Conferência feita
 Script confere que cada trecho entre aspas “…” nos comentários, contextos, exemplos e cartões existe literalmente (espaços normalizados, cabeçalhos de página removidos) nas duas aulas: 100 trechos, 0 falhas. Os testes `central-kits`, `item-quality`, `flashcard-standard` e `flashcard-methodology` passam com o kit na pasta.
 
+## Textos dentro das questões (28/11)
+O app mostra só o campo `enunciado`; `contexto` e `comando` não aparecem. Por isso 17 itens que dependem de um texto (q09, q11, q14, q20, q21, q23, q27, q28, q31, q32, q33, q34, q35, q37, q39, q40, q41) agora trazem o trecho completo e literal da Aula 3 ou da Aula 11 dentro do `enunciado`, na forma: texto com fonte e página, comando, assertiva. A assertiva original continua no campo `assertiva`; `id`, gabarito, comentário e `no` não mudaram. Cada trecho foi conferido por script contra a aula.
+
 ## Divergências e limites (não resolvidos em silêncio)
 1. **Numeração.** O PDF da Aula 3 chama de "3.2" a Análise do Discurso; o item 3.2 do edital é "Ideia principal e detalhes de apoio". A Etapa 08 do Legislativo Facilitado lista o 3.2 como "outra etapa", que não está na pasta. Por isso este kit usa a Aula 3 (1.5 e 1.9) e a Aula 11. Se a etapa do 3.2 chegar, vale cruzar com ela.
 2. **"Detalhes de apoio" não é definido literalmente** em nenhuma das aulas. Usei "argumentos de apoio" (Aula 11, p. 36) e "ideias secundárias" (Aula 3, p. 65). A definição de ideia secundária no cartão lg-3-2-c03 é inferência do kit, marcada como tal.

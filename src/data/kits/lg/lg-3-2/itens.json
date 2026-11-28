@@ -148,9 +148,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r3",
     "tema": "Identificar tópico e apoio",
     "bloco": "Tópico frasal",
-    "contexto": "Parágrafo de exemplo da aula: “Os investimentos diretos realizados por brasileiros no exterior têm aumentado muito nos últimos anos. Em 2011, somaram US$202,6 bilhões, com crescimento de 7,4% em relação ao ano anterior, conforme pesquisa divulgada em abril de 2012 pelo Banco Central.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 47):\nOs investimentos diretos realizados por brasileiros no exterior têm aumentado muito nos últimos anos. Em 2011, somaram US$202,6 bilhões, com crescimento de 7,4% em relação ao ano anterior, conforme pesquisa divulgada em abril de 2012 pelo Banco Central.",
     "comando": "Com base no parágrafo apresentado, julgue o item a seguir.",
-    "enunciado": "O primeiro período expressa a ideia central do parágrafo, e o segundo período a sustenta com dado numérico.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 47):\nOs investimentos diretos realizados por brasileiros no exterior têm aumentado muito nos últimos anos. Em 2011, somaram US$202,6 bilhões, com crescimento de 7,4% em relação ao ano anterior, conforme pesquisa divulgada em abril de 2012 pelo Banco Central.\nCom base no parágrafo apresentado, julgue o item a seguir.\nO primeiro período expressa a ideia central do parágrafo, e o segundo período a sustenta com dado numérico.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V1",
@@ -159,7 +159,8 @@
     "comentario": "A assertiva está correta. A própria aula comenta o parágrafo: “Tópico frasal: Os investimentos têm aumentado.” e “Confirmação: Por exemplo, em 2011 cresceram em 7,4%.” (Aula 11, p. 47).",
     "fonte": "Aula 11, p. 47",
     "ref": "Língua Portuguesa, Aula 11, p. 47",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "O primeiro período expressa a ideia central do parágrafo, e o segundo período a sustenta com dado numérico."
   },
   {
     "id": "lg-3-2-q10",
@@ -184,9 +185,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r4",
     "tema": "Finalidade dos exemplos",
     "bloco": "Detalhes de apoio: técnicas de desenvolvimento",
-    "contexto": "Trecho comentado na aula: “existem vários assim chamados alfabetos que não começam por a e b. Ogham, o sistema do irlandês antigo, começava com BLF; a escrita medieval alemã, o rúnico, [...] começavam com seis letras que lhe deram o nome. O etíope começava com h-l.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 42):\n“O alfabeto? É um pouco difícil saber exatamente o que o ‘o’ significa, porque existem vários assim chamados alfabetos que não começam por a e b. Ogham, o sistema do irlandês antigo, começava com BLF; a escrita medieval alemã, o rúnico, cujos caracteres se chamavam runas, começavam com seis letras que lhe deram o nome. O etíope começava com h-l. (....) Porém, apesar das modificações, persistia um ideal comum: captar os sons da fala por meio de um conjunto de duas ou três dúzias de sinais únicos, cada um dos quais correspondendo a um som falado. Na verdade, como veremos, trata-se de uma vã esperança.”",
     "comando": "Com base no trecho apresentado, julgue o item a seguir.",
-    "enunciado": "Os exemplos dos alfabetos irlandês antigo, rúnico e etíope têm a finalidade de comprovar a afirmação anterior, de que existem alfabetos que não começam por a e b.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 42):\n“O alfabeto? É um pouco difícil saber exatamente o que o ‘o’ significa, porque existem vários assim chamados alfabetos que não começam por a e b. Ogham, o sistema do irlandês antigo, começava com BLF; a escrita medieval alemã, o rúnico, cujos caracteres se chamavam runas, começavam com seis letras que lhe deram o nome. O etíope começava com h-l. (....) Porém, apesar das modificações, persistia um ideal comum: captar os sons da fala por meio de um conjunto de duas ou três dúzias de sinais únicos, cada um dos quais correspondendo a um som falado. Na verdade, como veremos, trata-se de uma vã esperança.”\nCom base no trecho apresentado, julgue o item a seguir.\nOs exemplos dos alfabetos irlandês antigo, rúnico e etíope têm a finalidade de comprovar a afirmação anterior, de que existem alfabetos que não começam por a e b.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V1",
@@ -195,7 +196,8 @@
     "comentario": "A assertiva está correta. No comentário da aula sobre o trecho, “O exemplo é o que faz uma ideia abstrata parecer concreta para o ouvinte, como eventos verificáveis daquela ideia apresentada.” A afirmação inicial é a tese e os exemplos dos alfabetos são o argumento que a comprova (Aula 11, p. 43). Item inspirado em questão comentada na aula (FGV, MP-GO, 2022), reformulado.",
     "fonte": "Aula 11, p. 43",
     "ref": "Língua Portuguesa, Aula 11, p. 43",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "Os exemplos dos alfabetos irlandês antigo, rúnico e etíope têm a finalidade de comprovar a afirmação anterior, de que existem alfabetos que não começam por a e b."
   },
   {
     "id": "lg-3-2-q12",
@@ -238,9 +240,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r5",
     "tema": "Fórmulas combinadas",
     "bloco": "Como a introdução anuncia a ideia principal",
-    "contexto": "Introdução de prova comentada na aula: “Tem saído nos jornais: chuvas deixam São Paulo no caos. É verdade que os moradores estão sofrendo além da conta [...]. Três fatores criam a confusão: semáforos desligados; alagamentos nas ruas; falta de energia. Então, tudo culpa da chuva, certo? Errado.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 40):\nTem saído nos jornais: chuvas deixam São Paulo no caos. É verdade que os moradores estão sofrendo além da conta, quer estejam circulando pela cidade com seus carros ou nos ônibus e metrô, quer estejam em casa ou no trabalho. Três fatores criam a confusão: semáforos desligados; alagamentos nas ruas; falta de energia. Então, tudo culpa da chuva, certo? Errado.",
     "comando": "Com base na introdução apresentada, julgue o item a seguir.",
-    "enunciado": "As fórmulas de introdução são excludentes entre si; por isso, uma introdução que combine declaração inicial, divisão e indagação, como a apresentada, não é possível.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 40):\nTem saído nos jornais: chuvas deixam São Paulo no caos. É verdade que os moradores estão sofrendo além da conta, quer estejam circulando pela cidade com seus carros ou nos ônibus e metrô, quer estejam em casa ou no trabalho. Três fatores criam a confusão: semáforos desligados; alagamentos nas ruas; falta de energia. Então, tudo culpa da chuva, certo? Errado.\nCom base na introdução apresentada, julgue o item a seguir.\nAs fórmulas de introdução são excludentes entre si; por isso, uma introdução que combine declaração inicial, divisão e indagação, como a apresentada, não é possível.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
     "mecanismo": "F1",
@@ -249,7 +251,8 @@
     "comentario": "A assertiva está errada. A aula afirma que as fórmulas “podem ser mescladas e adaptadas aos seus argumentos” e, sobre este exemplo, comenta: “Nessa introdução constam uma declaração inicial, uma divisão e uma indagação.” (Aula 11, p. 40).",
     "fonte": "Aula 11, p. 40",
     "ref": "Língua Portuguesa, Aula 11, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "As fórmulas de introdução são excludentes entre si; por isso, uma introdução que combine declaração inicial, divisão e indagação, como a apresentada, não é possível."
   },
   {
     "id": "lg-3-2-q15",
@@ -346,9 +349,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7",
     "tema": "Ideias paralelas ≠ consequência",
     "bloco": "Armadilhas de prova sobre ideia central",
-    "contexto": "Texto resumido da aula (questão do CEBRASPE comentada): o autor sintetiza o diagnóstico do mercado financeiro em duas ideias centrais. A primeira: o elevado risco fiscal justifica juros altos. A segunda: a inflação decorre de um excesso de demanda.",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 68):\nResponsabilidade fiscal combina com responsabilidade social?\nQuando analistas do mercado financeiro e economistas ditos “ortodoxos” referem-se à necessidade de haver responsabilidade fiscal, parece, à primeira vista, que estão se referindo à necessidade de o Estado não realizar gastos (ou abrir mão de receitas públicas) de modo descontrolado, eleitoreiro e ineficiente, aumentando aceleradamente a dívida pública (em proporção do PIB) sem um planejamento econômico-orçamentário de médio e longo prazo. Se fosse somente isso, se fossem somente essas as suas preocupações, não haveria muita polêmica, visto que os políticos e os economistas que questionam a visão do mercado financeiro também concordam com esses parâmetros para qualificar a responsabilidade fiscal. O problema está em alguns diagnósticos e causalidades evocados pelos economistas porta-vozes do mercado financeiro, que podemos sintetizar em duas ideias centrais.\nA primeira ideia central é a de que a economia brasileira apresentaria historicamente um sério “risco fiscal”, suficiente para tirar o sono daqueles que compram títulos da dívida pública. Exatamente por esse grave risco fiscal, argumenta o economista ortodoxo, é que haveria a necessidade de o Banco Central manter a taxa de juros reais nas alturas, colocando o Brasil quase sempre na posição de país com a maior taxa de juros reais no mundo. Os maiores juros reais do mundo seriam uma espécie de prêmio exigido de modo justo e justificado pelos “investidores” que emprestam seus recursos ao governo: maior risco, maior incerteza, maior prêmio — uma simples e sadia “lei do mercado”.\nA segunda ideia central é a de que a inflação decorreria de um excesso de demanda na economia. Não adianta apresentar dados objetivos indicando que, em muitos casos, a inflação é gerada por choques de oferta que nada têm a ver com excesso de demanda. A partir desse diagnóstico imutável (e imune aos fatos) de que a inflação — ou o risco de inflação — seria sempre um problema de excesso de demanda, os porta-vozes do mercado estão sempre cobrando do governo que colabore para a redução da demanda e modere seus gastos (exceto o gasto com os juros da dívida pública), e estão sempre cobrando do Banco Central que aumente a taxa básica de juros diante de qualquer tipo de sinal de pressão inflacionária, pois o aumento dos juros causa refluxo da demanda — demissões, queda nos investimentos — e esse refluxo da demanda combateria eficazmente a inflação.\nPodemos agora formular com precisão: o mercado financeiro não vê antagonismo entre responsabilidade fiscal e responsabilidade social porque, em sua visão, a primeira é sempre uma pré-condição para a segunda. Como o mercado financeiro sempre vê um risco fiscal significativo na economia brasileira, nunca estará satisfeito com o nível de responsabilidade fiscal demonstrado pelo governo, nunca achará que já estamos em condições de avançar com segurança nas tarefas sociais e sempre tachará de “populista” ou “demagógica” qualquer alternativa que signifique abandonar esse beco sem saída ao qual o país foi condenado nas últimas décadas.\nInternet: <anima.pucminas.br> (com adaptações).",
     "comando": "Considerando as ideias centrais apresentadas, julgue o item a seguir.",
-    "enunciado": "Segundo a argumentação do texto, a segunda ideia central é uma consequência da primeira.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 68):\nResponsabilidade fiscal combina com responsabilidade social?\nQuando analistas do mercado financeiro e economistas ditos “ortodoxos” referem-se à necessidade de haver responsabilidade fiscal, parece, à primeira vista, que estão se referindo à necessidade de o Estado não realizar gastos (ou abrir mão de receitas públicas) de modo descontrolado, eleitoreiro e ineficiente, aumentando aceleradamente a dívida pública (em proporção do PIB) sem um planejamento econômico-orçamentário de médio e longo prazo. Se fosse somente isso, se fossem somente essas as suas preocupações, não haveria muita polêmica, visto que os políticos e os economistas que questionam a visão do mercado financeiro também concordam com esses parâmetros para qualificar a responsabilidade fiscal. O problema está em alguns diagnósticos e causalidades evocados pelos economistas porta-vozes do mercado financeiro, que podemos sintetizar em duas ideias centrais.\nA primeira ideia central é a de que a economia brasileira apresentaria historicamente um sério “risco fiscal”, suficiente para tirar o sono daqueles que compram títulos da dívida pública. Exatamente por esse grave risco fiscal, argumenta o economista ortodoxo, é que haveria a necessidade de o Banco Central manter a taxa de juros reais nas alturas, colocando o Brasil quase sempre na posição de país com a maior taxa de juros reais no mundo. Os maiores juros reais do mundo seriam uma espécie de prêmio exigido de modo justo e justificado pelos “investidores” que emprestam seus recursos ao governo: maior risco, maior incerteza, maior prêmio — uma simples e sadia “lei do mercado”.\nA segunda ideia central é a de que a inflação decorreria de um excesso de demanda na economia. Não adianta apresentar dados objetivos indicando que, em muitos casos, a inflação é gerada por choques de oferta que nada têm a ver com excesso de demanda. A partir desse diagnóstico imutável (e imune aos fatos) de que a inflação — ou o risco de inflação — seria sempre um problema de excesso de demanda, os porta-vozes do mercado estão sempre cobrando do governo que colabore para a redução da demanda e modere seus gastos (exceto o gasto com os juros da dívida pública), e estão sempre cobrando do Banco Central que aumente a taxa básica de juros diante de qualquer tipo de sinal de pressão inflacionária, pois o aumento dos juros causa refluxo da demanda — demissões, queda nos investimentos — e esse refluxo da demanda combateria eficazmente a inflação.\nPodemos agora formular com precisão: o mercado financeiro não vê antagonismo entre responsabilidade fiscal e responsabilidade social porque, em sua visão, a primeira é sempre uma pré-condição para a segunda. Como o mercado financeiro sempre vê um risco fiscal significativo na economia brasileira, nunca estará satisfeito com o nível de responsabilidade fiscal demonstrado pelo governo, nunca achará que já estamos em condições de avançar com segurança nas tarefas sociais e sempre tachará de “populista” ou “demagógica” qualquer alternativa que signifique abandonar esse beco sem saída ao qual o país foi condenado nas últimas décadas.\nInternet: <anima.pucminas.br> (com adaptações).\nConsiderando as ideias centrais apresentadas, julgue o item a seguir.\nSegundo a argumentação do texto, a segunda ideia central é uma consequência da primeira.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
     "mecanismo": "F6",
@@ -357,16 +360,17 @@
     "comentario": "A assertiva está errada. No comentário da aula: “Não. São ideias separadas. A primeira ideia central é a de que o elevado risco fiscal justifica juros altos. A segunda ideia central é a de que a inflação decorre de um excesso de demanda. Uma não é consequência da outra.” (Aula 11, p. 69).",
     "fonte": "Aula 11, p. 68 e 69",
     "ref": "Língua Portuguesa, Aula 11, p. 68 e 69",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "Segundo a argumentação do texto, a segunda ideia central é uma consequência da primeira."
   },
   {
     "id": "lg-3-2-q21",
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7",
     "tema": "Não extrapolar a tese",
     "bloco": "Armadilhas de prova sobre ideia central",
-    "contexto": "Trecho de Umberto Eco comentado na aula: “Uma primeira antítese é aquela entre beleza e percepção sensível.” e “Uma segunda antítese é aquela entre som e visão”. O autor conclui: “Desordem e música vão, assim, constituir uma espécie de lado obscuro da Beleza apolínea harmônica e visível”.",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 45 e 46):\nOs deuses de Delfos Segundo a mitologia, Zeus teria designado uma medida apropriada e um justo limite para cada ser: o governo do mundo coincide assim com uma harmonia precisa e mensurável, expressa nos quatro motes escritos nas paredes do templo de Delfos: “O mais justo é o mais belo”, “Observa o limite”, “Odeia a hybris (arrogância)”, “Nada em excesso”. Sobre estas regras se funda o senso comum grego da Beleza, em acordo com uma visão do mundo que interpreta a ordem e a harmonia como aquilo que impõe um limite ao “bocejante Caos”, de cuja goela saiu, segundo Hesíodo, o mundo. Esta visão é colocada sob a proteção de Apolo, que, de fato, é representado entre as Musas no frontão ocidental do templo de Delfos. Mas no mesmo templo (século IV a.C.), no frontão oriental figura Dioniso, deus do caos e da desenfreada infração de toda regra. Essa coabitação de duas divindades antitéticas não é casual, embora só tenha sido tematizada na idade moderna, com Nietzsche. Em geral, ela exprime a possibilidade, sempre presente e verificando-se periodicamente, da irrupção do caos na beleza da harmonia. Mais especificamente, expressam-se aqui algumas antíteses significativas que permanecem sem solução dentro da concepção grega da Beleza, que se mostra bem mais complexa e problemática do que as simplificações operadas pela tradição clássica.\nUma primeira antítese é aquela entre beleza e percepção sensível. Se de fato a Beleza é perceptível, mas não completamente, pois nem tudo nela se exprime em formas sensíveis, abre-se uma perigosa oposição entre Aparência e Beleza: oposição que os artistas tentarão manter entreaberta, mas que um filósofo como Heráclito abrirá em toda a sua amplidão, afirmando que a Beleza harmônica do mundo se evidencia como casual desordem. Uma segunda antítese é aquela entre som e visão, as duas formas perceptivas privilegiadas pela concepção grega (provavelmente porque, ao contrário do cheiro e do sabor, são recondutíveis a medidas e ordens numéricas): embora se reconheça à música o privilégio de exprimir a alma, é somente às formas visíveis que se aplica a definição de belo (Kalón) como “aquilo que agrada e atrai”. Desordem e música vão, assim, constituir uma espécie de lado obscuro da Beleza apolínea harmônica e visível e como tais colocam-se na esfera de ação de Dioniso.\nEsta diferença é compreensível se pensarmos que uma estátua devia representar uma “ideia” (presumindo, portanto, uma pacata contemplação), enquanto a música era entendida como algo que suscita paixões.\n(ECO, Umberto. História da beleza. Trad. Eliana Aguiar. Rio de Janeiro, Record, 2004, p. 55-56)",
     "comando": "Com base no trecho apresentado, julgue o item a seguir.",
-    "enunciado": "O autor expõe a opinião de que a beleza apolínea tem sido progressivamente substituída pelo conceito moderno de beleza dionisíaca.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 45 e 46):\nOs deuses de Delfos Segundo a mitologia, Zeus teria designado uma medida apropriada e um justo limite para cada ser: o governo do mundo coincide assim com uma harmonia precisa e mensurável, expressa nos quatro motes escritos nas paredes do templo de Delfos: “O mais justo é o mais belo”, “Observa o limite”, “Odeia a hybris (arrogância)”, “Nada em excesso”. Sobre estas regras se funda o senso comum grego da Beleza, em acordo com uma visão do mundo que interpreta a ordem e a harmonia como aquilo que impõe um limite ao “bocejante Caos”, de cuja goela saiu, segundo Hesíodo, o mundo. Esta visão é colocada sob a proteção de Apolo, que, de fato, é representado entre as Musas no frontão ocidental do templo de Delfos. Mas no mesmo templo (século IV a.C.), no frontão oriental figura Dioniso, deus do caos e da desenfreada infração de toda regra. Essa coabitação de duas divindades antitéticas não é casual, embora só tenha sido tematizada na idade moderna, com Nietzsche. Em geral, ela exprime a possibilidade, sempre presente e verificando-se periodicamente, da irrupção do caos na beleza da harmonia. Mais especificamente, expressam-se aqui algumas antíteses significativas que permanecem sem solução dentro da concepção grega da Beleza, que se mostra bem mais complexa e problemática do que as simplificações operadas pela tradição clássica.\nUma primeira antítese é aquela entre beleza e percepção sensível. Se de fato a Beleza é perceptível, mas não completamente, pois nem tudo nela se exprime em formas sensíveis, abre-se uma perigosa oposição entre Aparência e Beleza: oposição que os artistas tentarão manter entreaberta, mas que um filósofo como Heráclito abrirá em toda a sua amplidão, afirmando que a Beleza harmônica do mundo se evidencia como casual desordem. Uma segunda antítese é aquela entre som e visão, as duas formas perceptivas privilegiadas pela concepção grega (provavelmente porque, ao contrário do cheiro e do sabor, são recondutíveis a medidas e ordens numéricas): embora se reconheça à música o privilégio de exprimir a alma, é somente às formas visíveis que se aplica a definição de belo (Kalón) como “aquilo que agrada e atrai”. Desordem e música vão, assim, constituir uma espécie de lado obscuro da Beleza apolínea harmônica e visível e como tais colocam-se na esfera de ação de Dioniso.\nEsta diferença é compreensível se pensarmos que uma estátua devia representar uma “ideia” (presumindo, portanto, uma pacata contemplação), enquanto a música era entendida como algo que suscita paixões.\n(ECO, Umberto. História da beleza. Trad. Eliana Aguiar. Rio de Janeiro, Record, 2004, p. 55-56)\nCom base no trecho apresentado, julgue o item a seguir.\nO autor expõe a opinião de que a beleza apolínea tem sido progressivamente substituída pelo conceito moderno de beleza dionisíaca.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
     "mecanismo": "F7",
@@ -375,7 +379,8 @@
     "comentario": "A assertiva está errada. No comentário da aula: “Perceba que a beleza apolínea não tem sido substituída. O que ocorre é uma problemática, uma ponderação de antíteses sem solução clara.” (Aula 11, p. 46). Item inspirado em questão comentada na aula, reformulado; o texto de Eco aparece apenas em trecho.",
     "fonte": "Aula 11, p. 45 e 46",
     "ref": "Língua Portuguesa, Aula 11, p. 45 e 46",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "O autor expõe a opinião de que a beleza apolínea tem sido progressivamente substituída pelo conceito moderno de beleza dionisíaca."
   },
   {
     "id": "lg-3-2-q22",
@@ -400,9 +405,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r1.2",
     "tema": "Tese e exemplos finais",
     "bloco": "Ideia principal × ideias de apoio",
-    "contexto": "Crônica analisada na aula (“Um pouco de gentileza”): o autor lembra a polidez de décadas atrás e depois cita placas e avisos delicados vistos na cidade, como “Senhor Cão, favor não fazer suas necessidades neste local”.",
+    "contexto": "Texto (Aula 3 de Linguística, p. 63 e 64):\nUm pouco de gentileza Pessoas bem educadas pedem “por favor”. A ideia prática por trás da polidez sempre foi esta: se você pede com bons modos, tem mais chance de conseguir o que quer. Funcionava. Em algum momento, que não consigo localizar no tempo exato da minha vivência, mas calculo que tenha sido pela metade dos anos 1960, o desrespeito, e logo a grosseria, e daí a pouco a arrogância, e já, já a truculência, contrabandeados para a vida civil e aprendidos em culturas de fora, instalaram-se nos modos do morador civilizado das nossas cidades, aquele que dava lugar no bonde às senhoras e aos mais velhos, dizia “bom dia” aos que passavam, pedia licença, não economizava o “por favor”, deixava entrar primeiro as damas, abria a porta do carro para a namorada, e tantas gentilezas extintas ou em extinção. Noto, circulando pela cidade, que há sinais de amabilidade por aí, uma cordialidade escrita. Pedidos e avisos delicados, dirigidos aos cidadãos passantes. Pode ser uma retomada, por que não?\nUma placa bem no centro do muro do estacionamento de uma farmácia na Pompeia: “Este estabelecimento cuida da sua saúde, portanto o aspecto de limpeza é muito importante. Por favor, não piche. Contamos com a sua colaboração”. O muro tem estado limpo de rabiscos nestes dois anos em que venho andando por lá a caminho da hidroginástica. Há quem junte humor e ironia ao pedido, sem perder a delicadeza. Em uma aréola na Pompeia (Sabem o que é uma aréola? Pois aprendi que o pequeno ajardinado que circula o pé das árvores nas calçadas se chama aréola. Quem terá posto nome tão delicado quanto apropriado ao jardinzinho?), então, eu dizia, em uma aréola na Pompeia, encontro fincada uma plaquinha com os dizeres: “Senhor Cão, favor não fazer suas necessidades neste local”. Bem perto dali, em um ajardinado que contorna um poste, fincaram um repique* com nova dose de humor: “Senhor Cão, favor não deixar seu dono fazer xixi aqui”. Quem mora perto de boteco, sabe que não é fácil a convivência. Reclamações resultam inúteis. Quando a iniciativa de serenar os alegrados fregueses parte dos donos, e num tom amável, o resultado é melhor. Está dando certo em um boteco de Belo Horizonte, onde se lê: “Pedimos a colaboração dos frequentadores quanto às palmas, à cantoria etc. para não termos problemas com a vizinhança”.\nEm um posto de gasolina no Pari: “Senhor ladrão, favor passar outra hora. Seu colega já levou tudo”. Será que adianta? Até quem tem mais de 100 anos e boa memória se lembra do aviso nas casas do pequeno comércio de bairro: “Fiado, só amanhã”. Achávamos graça nessa habilidade com as palavras.\nAté nas estradas, lugar de bravatas e desafios, encontro pacíficos. Em um automóvel em Itaboraí, no Rio de Janeiro: “Calma... Eu sou 1000 e ando a gás...”. (http://vejasp.abril.com.br/materia/ivan-angelo-um-pouco-degentileza-cronica. Publicado em 12.02.2016. Adaptado)",
     "comando": "Com base no texto apresentado, julgue o item a seguir.",
-    "enunciado": "As placas e avisos delicados citados no final do texto constituem a tese da crônica.",
+    "enunciado": "Texto (Aula 3 de Linguística, p. 63 e 64):\nUm pouco de gentileza Pessoas bem educadas pedem “por favor”. A ideia prática por trás da polidez sempre foi esta: se você pede com bons modos, tem mais chance de conseguir o que quer. Funcionava. Em algum momento, que não consigo localizar no tempo exato da minha vivência, mas calculo que tenha sido pela metade dos anos 1960, o desrespeito, e logo a grosseria, e daí a pouco a arrogância, e já, já a truculência, contrabandeados para a vida civil e aprendidos em culturas de fora, instalaram-se nos modos do morador civilizado das nossas cidades, aquele que dava lugar no bonde às senhoras e aos mais velhos, dizia “bom dia” aos que passavam, pedia licença, não economizava o “por favor”, deixava entrar primeiro as damas, abria a porta do carro para a namorada, e tantas gentilezas extintas ou em extinção. Noto, circulando pela cidade, que há sinais de amabilidade por aí, uma cordialidade escrita. Pedidos e avisos delicados, dirigidos aos cidadãos passantes. Pode ser uma retomada, por que não?\nUma placa bem no centro do muro do estacionamento de uma farmácia na Pompeia: “Este estabelecimento cuida da sua saúde, portanto o aspecto de limpeza é muito importante. Por favor, não piche. Contamos com a sua colaboração”. O muro tem estado limpo de rabiscos nestes dois anos em que venho andando por lá a caminho da hidroginástica. Há quem junte humor e ironia ao pedido, sem perder a delicadeza. Em uma aréola na Pompeia (Sabem o que é uma aréola? Pois aprendi que o pequeno ajardinado que circula o pé das árvores nas calçadas se chama aréola. Quem terá posto nome tão delicado quanto apropriado ao jardinzinho?), então, eu dizia, em uma aréola na Pompeia, encontro fincada uma plaquinha com os dizeres: “Senhor Cão, favor não fazer suas necessidades neste local”. Bem perto dali, em um ajardinado que contorna um poste, fincaram um repique* com nova dose de humor: “Senhor Cão, favor não deixar seu dono fazer xixi aqui”. Quem mora perto de boteco, sabe que não é fácil a convivência. Reclamações resultam inúteis. Quando a iniciativa de serenar os alegrados fregueses parte dos donos, e num tom amável, o resultado é melhor. Está dando certo em um boteco de Belo Horizonte, onde se lê: “Pedimos a colaboração dos frequentadores quanto às palmas, à cantoria etc. para não termos problemas com a vizinhança”.\nEm um posto de gasolina no Pari: “Senhor ladrão, favor passar outra hora. Seu colega já levou tudo”. Será que adianta? Até quem tem mais de 100 anos e boa memória se lembra do aviso nas casas do pequeno comércio de bairro: “Fiado, só amanhã”. Achávamos graça nessa habilidade com as palavras.\nAté nas estradas, lugar de bravatas e desafios, encontro pacíficos. Em um automóvel em Itaboraí, no Rio de Janeiro: “Calma... Eu sou 1000 e ando a gás...”. (http://vejasp.abril.com.br/materia/ivan-angelo-um-pouco-degentileza-cronica. Publicado em 12.02.2016. Adaptado)\nCom base no texto apresentado, julgue o item a seguir.\nAs placas e avisos delicados citados no final do texto constituem a tese da crônica.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
     "mecanismo": "F3",
@@ -411,7 +416,8 @@
     "comentario": "A assertiva está errada. Na leitura da aula, a organização das ideias é: “1. Tese (ser educado é um hábito e traz benefícios) 2. Polidez em uma determinada época do passado 3. Exemplos de polidez na atualidade / no contexto do autor” (Aula 3, p. 65). As placas pertencem ao terceiro momento, como exemplos.",
     "fonte": "Aula 3, p. 65",
     "ref": "Aula 3 de Linguística, p. 65",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "As placas e avisos delicados citados no final do texto constituem a tese da crônica."
   },
   {
     "id": "lg-3-2-q24",
@@ -472,9 +478,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r3.1",
     "tema": "Exemplo de tópico frasal",
     "bloco": "Tópico frasal",
-    "contexto": "Frase de exemplo da aula, como início de um parágrafo de desenvolvimento: “A trajetória humana é marcada por uma constante disputa entre o altruísmo e o egoísmo.”",
+    "contexto": "Texto (Aula 3 de Linguística, p. 39):\n“A trajetória humana é marcada por uma constante disputa entre o altruísmo e o egoísmo.”",
     "comando": "Com base na frase apresentada, julgue o item a seguir.",
-    "enunciado": "A frase funciona como tópico frasal, pois permite identificar o assunto principal do parágrafo: o contraste entre altruísmo e egoísmo no ser humano.",
+    "enunciado": "Texto (Aula 3 de Linguística, p. 39):\n“A trajetória humana é marcada por uma constante disputa entre o altruísmo e o egoísmo.”\nCom base na frase apresentada, julgue o item a seguir.\nA frase funciona como tópico frasal, pois permite identificar o assunto principal do parágrafo: o contraste entre altruísmo e egoísmo no ser humano.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V1",
@@ -483,16 +489,17 @@
     "comentario": "A assertiva está correta. A aula comenta: “Veja que na oração acima já conseguimos identificar o assunto principal que será tratado no parágrafo” e que “a função do tópico frasal é explicitar o tema central a ser tratado.” (Aula 3, p. 39).",
     "fonte": "Aula 3, p. 39",
     "ref": "Aula 3 de Linguística, p. 39",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "A frase funciona como tópico frasal, pois permite identificar o assunto principal do parágrafo: o contraste entre altruísmo e egoísmo no ser humano."
   },
   {
     "id": "lg-3-2-q28",
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r3.2",
     "tema": "Tópico frasal no segundo período",
     "bloco": "Tópico frasal",
-    "contexto": "Parágrafo de exemplo da aula: “Dados do Tribunal Superior Eleitoral (TSE) ajudam a traçar o perfil do eleitor brasileiro da última eleição. A inclusão política dos brasileiros vem, a cada eleição, consolidando-se e os dados são irrefutáveis quanto a isso. A cada cinco pessoas aptas a votar nas eleições de 2010, uma era analfabeta ou nunca havia frequentado uma escola.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 48 e 49):\nDados do Tribunal Superior Eleitoral (TSE) ajudam a traçar o perfil do eleitor brasileiro da última eleição. A inclusão política dos brasileiros vem, a cada eleição, consolidando-se e os dados são irrefutáveis quanto a isso. A cada cinco pessoas aptas a votar nas eleições de 2010, uma era analfabeta ou nunca havia frequentado uma escola. São, ao todo, 27 milhões de eleitores nessa situação no cadastro do TSE. Desses, oito milhões se declararam analfabetos e 19 milhões declararam saber ler e escrever, sem, entretanto, nunca terem estado em uma sala de aula. No total, havia 135,8 milhões de eleitores no país em 2010.",
     "comando": "Com base no parágrafo apresentado, julgue o item a seguir.",
-    "enunciado": "O segundo período expressa a ideia central do parágrafo, a de que a inclusão política dos brasileiros se consolida a cada eleição, e as estatísticas seguintes a fundamentam.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 48 e 49):\nDados do Tribunal Superior Eleitoral (TSE) ajudam a traçar o perfil do eleitor brasileiro da última eleição. A inclusão política dos brasileiros vem, a cada eleição, consolidando-se e os dados são irrefutáveis quanto a isso. A cada cinco pessoas aptas a votar nas eleições de 2010, uma era analfabeta ou nunca havia frequentado uma escola. São, ao todo, 27 milhões de eleitores nessa situação no cadastro do TSE. Desses, oito milhões se declararam analfabetos e 19 milhões declararam saber ler e escrever, sem, entretanto, nunca terem estado em uma sala de aula. No total, havia 135,8 milhões de eleitores no país em 2010.\nCom base no parágrafo apresentado, julgue o item a seguir.\nO segundo período expressa a ideia central do parágrafo, a de que a inclusão política dos brasileiros se consolida a cada eleição, e as estatísticas seguintes a fundamentam.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V4",
@@ -501,7 +508,8 @@
     "comentario": "A assertiva está correta. A aula identifica: “Tópico frasal: A inclusão política dos brasileiros vem, a cada eleição. Em seguida as estatísticas fornecidas fundamentam essa tese.” (Aula 11, p. 48).",
     "fonte": "Aula 11, p. 48",
     "ref": "Língua Portuguesa, Aula 11, p. 48",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "O segundo período expressa a ideia central do parágrafo, a de que a inclusão política dos brasileiros se consolida a cada eleição, e as estatísticas seguintes a fundamentam."
   },
   {
     "id": "lg-3-2-q29",
@@ -544,9 +552,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r4.2",
     "tema": "Contraste e paralelo",
     "bloco": "Detalhes de apoio: técnicas de desenvolvimento",
-    "contexto": "Trecho de exemplo da aula: “Atualmente, há duas Américas Latinas. A primeira conta com um bloco de países — incluindo Brasil, Argentina e Venezuela — com acesso ao Oceano Atlântico [...] A segunda — composta por países de frente para o Pacífico, como México, Peru, Chile e Colômbia — adota o livre comércio e o mercado livre.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 48):\nAtualmente, há duas Américas Latinas. A primeira conta com um bloco de países — incluindo Brasil, Argentina e Venezuela — com acesso ao Oceano Atlântico, que confere ao Estado grande papel na economia. A segunda — composta por países de frente para o Pacífico, como México, Peru, Chile e Colômbia — adota o livre comércio e o mercado livre.",
     "comando": "Com base no trecho apresentado, julgue o item a seguir.",
-    "enunciado": "O trecho desenvolve a ideia central por meio de contraste entre dois blocos de países.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 48):\nAtualmente, há duas Américas Latinas. A primeira conta com um bloco de países — incluindo Brasil, Argentina e Venezuela — com acesso ao Oceano Atlântico, que confere ao Estado grande papel na economia. A segunda — composta por países de frente para o Pacífico, como México, Peru, Chile e Colômbia — adota o livre comércio e o mercado livre.\nCom base no trecho apresentado, julgue o item a seguir.\nO trecho desenvolve a ideia central por meio de contraste entre dois blocos de países.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V1",
@@ -555,16 +563,17 @@
     "comentario": "A assertiva está correta. A aula define: “Contraste e Paralelo: ressalta semelhanças ou diferenças entre elementos.” e usa esse trecho como exemplo (Aula 11, p. 48).",
     "fonte": "Aula 11, p. 48",
     "ref": "Língua Portuguesa, Aula 11, p. 48",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "O trecho desenvolve a ideia central por meio de contraste entre dois blocos de países."
   },
   {
     "id": "lg-3-2-q32",
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r4.3",
     "tema": "Causa e efeito",
     "bloco": "Detalhes de apoio: técnicas de desenvolvimento",
-    "contexto": "Trecho de exemplo da aula: “Se vivemos hoje a era do conhecimento é porque nos alçamos em ombros de gigantes do passado.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 50):\nSe vivemos hoje a era do conhecimento é porque nos alçamos em ombros de gigantes do passado. A Internet representa um poderoso agente de transformação do nosso modus vivendi et operandi.",
     "comando": "Com base no trecho apresentado, julgue o item a seguir.",
-    "enunciado": "No trecho, a causa é viver hoje a era do conhecimento, e o efeito é termos nos alçado em ombros de gigantes do passado.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 50):\nSe vivemos hoje a era do conhecimento é porque nos alçamos em ombros de gigantes do passado. A Internet representa um poderoso agente de transformação do nosso modus vivendi et operandi.\nCom base no trecho apresentado, julgue o item a seguir.\nNo trecho, a causa é viver hoje a era do conhecimento, e o efeito é termos nos alçado em ombros de gigantes do passado.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
     "mecanismo": "F6",
@@ -573,16 +582,17 @@
     "comentario": "A assertiva está errada, pois inverte a relação. A aula marca: “Causa: Nós nos alçamos em ombros de gigantes do passado.” e “Efeito: vivemos hoje a era do conhecimento.” (Aula 11, p. 49).",
     "fonte": "Aula 11, p. 49",
     "ref": "Língua Portuguesa, Aula 11, p. 49",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "No trecho, a causa é viver hoje a era do conhecimento, e o efeito é termos nos alçado em ombros de gigantes do passado."
   },
   {
     "id": "lg-3-2-q33",
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r5.1",
     "tema": "Fórmula de definição",
     "bloco": "Como a introdução anuncia a ideia principal",
-    "contexto": "Introdução de exemplo da aula: “Denomina-se política ambiental o conjunto de decisões e ações estratégicas que visam promover a conservação e o uso sustentável dos recursos naturais.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 38):\nDenomina-se política ambiental o conjunto de decisões e ações estratégicas que visam promover a conservação e o uso sustentável dos recursos naturais. A política ambiental, portanto, tem relação direta com todas as demais políticas que promovam o uso dos recursos. Por isso, embora a responsabilidade pelo seu estabelecimento seja dos órgãos ambientais, todas as demais áreas de governo têm um papel a cumprir na execução das políticas ambientais.",
     "comando": "Com base na introdução apresentada, julgue o item a seguir.",
-    "enunciado": "A introdução utiliza a fórmula da definição, ao apresentar o conceito de política ambiental.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 38):\nDenomina-se política ambiental o conjunto de decisões e ações estratégicas que visam promover a conservação e o uso sustentável dos recursos naturais. A política ambiental, portanto, tem relação direta com todas as demais políticas que promovam o uso dos recursos. Por isso, embora a responsabilidade pelo seu estabelecimento seja dos órgãos ambientais, todas as demais áreas de governo têm um papel a cumprir na execução das políticas ambientais.\nCom base na introdução apresentada, julgue o item a seguir.\nA introdução utiliza a fórmula da definição, ao apresentar o conceito de política ambiental.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V1",
@@ -591,16 +601,17 @@
     "comentario": "A assertiva está correta. A aula define: “Definição: é a apresentação de um conceito.” e traz este trecho como exemplo (Aula 11, p. 38).",
     "fonte": "Aula 11, p. 38",
     "ref": "Língua Portuguesa, Aula 11, p. 38",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "A introdução utiliza a fórmula da definição, ao apresentar o conceito de política ambiental."
   },
   {
     "id": "lg-3-2-q34",
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r5.2",
     "tema": "Frase nominal",
     "bloco": "Como a introdução anuncia a ideia principal",
-    "contexto": "Introdução de exemplo da aula: “Calamidade pública. Assim se referiu o secretário estadual de saúde ao atual estado dos hospitais do Rio de Janeiro...”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 38):\nCalamidade pública. Assim se referiu o secretário estadual de saúde ao atual estado dos hospitais do Rio de Janeiro...",
     "comando": "Com base na introdução apresentada, julgue o item a seguir.",
-    "enunciado": "A introdução emprega a fórmula da frase nominal, pois traz uma frase curta seguida de uma explicação.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 38):\nCalamidade pública. Assim se referiu o secretário estadual de saúde ao atual estado dos hospitais do Rio de Janeiro...\nCom base na introdução apresentada, julgue o item a seguir.\nA introdução emprega a fórmula da frase nominal, pois traz uma frase curta seguida de uma explicação.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V1",
@@ -609,16 +620,17 @@
     "comentario": "A assertiva está correta. A aula define: “Frases nominais : é o uso de uma frase seguida de uma explicação.” e traz este exemplo (Aula 11, p. 38).",
     "fonte": "Aula 11, p. 38",
     "ref": "Língua Portuguesa, Aula 11, p. 38",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "A introdução emprega a fórmula da frase nominal, pois traz uma frase curta seguida de uma explicação."
   },
   {
     "id": "lg-3-2-q35",
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r5.3",
     "tema": "Alusão",
     "bloco": "Como a introdução anuncia a ideia principal",
-    "contexto": "Introdução de exemplo da aula: “Na mitologia grega, Prometeu é o titã que rouba o fogo dos deuses e é por eles condenado a um suplício eterno [...] Trata-se de uma lenda altamente simbólica e aplicável à época atual.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 39):\nNa mitologia grega, Prometeu é o titã que rouba o fogo dos deuses e é por eles condenado a um suplício eterno. Preso a uma rocha, uma águia devora-lhe constantemente o fígado. Trata-se de uma lenda altamente simbólica e aplicável à época atual.",
     "comando": "Com base na introdução apresentada, julgue o item a seguir.",
-    "enunciado": "A introdução utiliza a narração de uma sequência de ações como fórmula, e não a alusão a outra obra.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 39):\nNa mitologia grega, Prometeu é o titã que rouba o fogo dos deuses e é por eles condenado a um suplício eterno. Preso a uma rocha, uma águia devora-lhe constantemente o fígado. Trata-se de uma lenda altamente simbólica e aplicável à época atual.\nCom base na introdução apresentada, julgue o item a seguir.\nA introdução utiliza a narração de uma sequência de ações como fórmula, e não a alusão a outra obra.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
     "mecanismo": "F3",
@@ -627,7 +639,8 @@
     "comentario": "A assertiva está errada. A aula define: “Alusão histórica/literária : é uma técnica de intertextualidade, comunicando a dissertação a outra obra.”, e o exemplo do mito de Prometeu ilustra essa fórmula (Aula 11, p. 39).",
     "fonte": "Aula 11, p. 39",
     "ref": "Língua Portuguesa, Aula 11, p. 39",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "A introdução utiliza a narração de uma sequência de ações como fórmula, e não a alusão a outra obra."
   },
   {
     "id": "lg-3-2-q36",
@@ -652,9 +665,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r6.2",
     "tema": "Fato × opinião",
     "bloco": "Leitura em etapas para achar a ideia principal",
-    "contexto": "Trecho da crônica analisada na aula: “Em um posto de gasolina no Pari: ‘Senhor ladrão, favor passar outra hora. Seu colega já levou tudo’. Será que adianta? [...] Achávamos graça nessa habilidade com as palavras.”",
+    "contexto": "Texto (Aula 3 de Linguística, p. 64):\nEm um posto de gasolina no Pari: “Senhor ladrão, favor passar outra hora. Seu colega já levou tudo”. Será que adianta? Até quem tem mais de 100 anos e boa memória se lembra do aviso nas casas do pequeno comércio de bairro: “Fiado, só amanhã”. Achávamos graça nessa habilidade com as palavras.",
     "comando": "Com base no trecho apresentado, julgue o item a seguir.",
-    "enunciado": "A frase “Achávamos graça nessa habilidade com as palavras” expressa um fato comprovável, e não a opinião do autor.",
+    "enunciado": "Texto (Aula 3 de Linguística, p. 64):\nEm um posto de gasolina no Pari: “Senhor ladrão, favor passar outra hora. Seu colega já levou tudo”. Será que adianta? Até quem tem mais de 100 anos e boa memória se lembra do aviso nas casas do pequeno comércio de bairro: “Fiado, só amanhã”. Achávamos graça nessa habilidade com as palavras.\nCom base no trecho apresentado, julgue o item a seguir.\nA frase “Achávamos graça nessa habilidade com as palavras” expressa um fato comprovável, e não a opinião do autor.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
     "mecanismo": "F3",
@@ -663,7 +676,8 @@
     "comentario": "A assertiva está errada. A aula explica que “A opinião demonstra o ponto de vista do autor: \"Será que adianta?\"; \"Achávamos graça nessa habilidade com as palavras\".” (Aula 3, p. 66). Fatos, por sua vez, são “comprováveis, objetivos”.",
     "fonte": "Aula 3, p. 65 e 66",
     "ref": "Aula 3 de Linguística, p. 65 e 66",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "A frase “Achávamos graça nessa habilidade com as palavras” expressa um fato comprovável, e não a opinião do autor."
   },
   {
     "id": "lg-3-2-q38",
@@ -688,9 +702,9 @@
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7.1",
     "tema": "Síntese em duas ideias",
     "bloco": "Armadilhas de prova sobre ideia central",
-    "contexto": "Trecho do texto comentado na aula: “O problema está em alguns diagnósticos e causalidades evocados pelos economistas porta-vozes do mercado financeiro, que podemos sintetizar em duas ideias centrais.”",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 68):\nResponsabilidade fiscal combina com responsabilidade social?\nQuando analistas do mercado financeiro e economistas ditos “ortodoxos” referem-se à necessidade de haver responsabilidade fiscal, parece, à primeira vista, que estão se referindo à necessidade de o Estado não realizar gastos (ou abrir mão de receitas públicas) de modo descontrolado, eleitoreiro e ineficiente, aumentando aceleradamente a dívida pública (em proporção do PIB) sem um planejamento econômico-orçamentário de médio e longo prazo. Se fosse somente isso, se fossem somente essas as suas preocupações, não haveria muita polêmica, visto que os políticos e os economistas que questionam a visão do mercado financeiro também concordam com esses parâmetros para qualificar a responsabilidade fiscal. O problema está em alguns diagnósticos e causalidades evocados pelos economistas porta-vozes do mercado financeiro, que podemos sintetizar em duas ideias centrais.\nA primeira ideia central é a de que a economia brasileira apresentaria historicamente um sério “risco fiscal”, suficiente para tirar o sono daqueles que compram títulos da dívida pública. Exatamente por esse grave risco fiscal, argumenta o economista ortodoxo, é que haveria a necessidade de o Banco Central manter a taxa de juros reais nas alturas, colocando o Brasil quase sempre na posição de país com a maior taxa de juros reais no mundo. Os maiores juros reais do mundo seriam uma espécie de prêmio exigido de modo justo e justificado pelos “investidores” que emprestam seus recursos ao governo: maior risco, maior incerteza, maior prêmio — uma simples e sadia “lei do mercado”.\nA segunda ideia central é a de que a inflação decorreria de um excesso de demanda na economia. Não adianta apresentar dados objetivos indicando que, em muitos casos, a inflação é gerada por choques de oferta que nada têm a ver com excesso de demanda. A partir desse diagnóstico imutável (e imune aos fatos) de que a inflação — ou o risco de inflação — seria sempre um problema de excesso de demanda, os porta-vozes do mercado estão sempre cobrando do governo que colabore para a redução da demanda e modere seus gastos (exceto o gasto com os juros da dívida pública), e estão sempre cobrando do Banco Central que aumente a taxa básica de juros diante de qualquer tipo de sinal de pressão inflacionária, pois o aumento dos juros causa refluxo da demanda — demissões, queda nos investimentos — e esse refluxo da demanda combateria eficazmente a inflação.\nPodemos agora formular com precisão: o mercado financeiro não vê antagonismo entre responsabilidade fiscal e responsabilidade social porque, em sua visão, a primeira é sempre uma pré-condição para a segunda. Como o mercado financeiro sempre vê um risco fiscal significativo na economia brasileira, nunca estará satisfeito com o nível de responsabilidade fiscal demonstrado pelo governo, nunca achará que já estamos em condições de avançar com segurança nas tarefas sociais e sempre tachará de “populista” ou “demagógica” qualquer alternativa que signifique abandonar esse beco sem saída ao qual o país foi condenado nas últimas décadas.\nInternet: <anima.pucminas.br> (com adaptações).",
     "comando": "Com base no trecho apresentado, julgue o item a seguir.",
-    "enunciado": "O autor sintetiza em duas ideias centrais os diagnósticos e causalidades criticados no texto.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 68):\nResponsabilidade fiscal combina com responsabilidade social?\nQuando analistas do mercado financeiro e economistas ditos “ortodoxos” referem-se à necessidade de haver responsabilidade fiscal, parece, à primeira vista, que estão se referindo à necessidade de o Estado não realizar gastos (ou abrir mão de receitas públicas) de modo descontrolado, eleitoreiro e ineficiente, aumentando aceleradamente a dívida pública (em proporção do PIB) sem um planejamento econômico-orçamentário de médio e longo prazo. Se fosse somente isso, se fossem somente essas as suas preocupações, não haveria muita polêmica, visto que os políticos e os economistas que questionam a visão do mercado financeiro também concordam com esses parâmetros para qualificar a responsabilidade fiscal. O problema está em alguns diagnósticos e causalidades evocados pelos economistas porta-vozes do mercado financeiro, que podemos sintetizar em duas ideias centrais.\nA primeira ideia central é a de que a economia brasileira apresentaria historicamente um sério “risco fiscal”, suficiente para tirar o sono daqueles que compram títulos da dívida pública. Exatamente por esse grave risco fiscal, argumenta o economista ortodoxo, é que haveria a necessidade de o Banco Central manter a taxa de juros reais nas alturas, colocando o Brasil quase sempre na posição de país com a maior taxa de juros reais no mundo. Os maiores juros reais do mundo seriam uma espécie de prêmio exigido de modo justo e justificado pelos “investidores” que emprestam seus recursos ao governo: maior risco, maior incerteza, maior prêmio — uma simples e sadia “lei do mercado”.\nA segunda ideia central é a de que a inflação decorreria de um excesso de demanda na economia. Não adianta apresentar dados objetivos indicando que, em muitos casos, a inflação é gerada por choques de oferta que nada têm a ver com excesso de demanda. A partir desse diagnóstico imutável (e imune aos fatos) de que a inflação — ou o risco de inflação — seria sempre um problema de excesso de demanda, os porta-vozes do mercado estão sempre cobrando do governo que colabore para a redução da demanda e modere seus gastos (exceto o gasto com os juros da dívida pública), e estão sempre cobrando do Banco Central que aumente a taxa básica de juros diante de qualquer tipo de sinal de pressão inflacionária, pois o aumento dos juros causa refluxo da demanda — demissões, queda nos investimentos — e esse refluxo da demanda combateria eficazmente a inflação.\nPodemos agora formular com precisão: o mercado financeiro não vê antagonismo entre responsabilidade fiscal e responsabilidade social porque, em sua visão, a primeira é sempre uma pré-condição para a segunda. Como o mercado financeiro sempre vê um risco fiscal significativo na economia brasileira, nunca estará satisfeito com o nível de responsabilidade fiscal demonstrado pelo governo, nunca achará que já estamos em condições de avançar com segurança nas tarefas sociais e sempre tachará de “populista” ou “demagógica” qualquer alternativa que signifique abandonar esse beco sem saída ao qual o país foi condenado nas últimas décadas.\nInternet: <anima.pucminas.br> (com adaptações).\nCom base no trecho apresentado, julgue o item a seguir.\nO autor sintetiza em duas ideias centrais os diagnósticos e causalidades criticados no texto.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V1",
@@ -699,16 +713,17 @@
     "comentario": "A assertiva está correta. O próprio texto afirma que os diagnósticos e causalidades “podemos sintetizar em duas ideias centrais.” (Aula 11, p. 68).",
     "fonte": "Aula 11, p. 68",
     "ref": "Língua Portuguesa, Aula 11, p. 68",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "O autor sintetiza em duas ideias centrais os diagnósticos e causalidades criticados no texto."
   },
   {
     "id": "lg-3-2-q40",
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7.2",
     "tema": "Antíteses de Eco",
     "bloco": "Armadilhas de prova sobre ideia central",
-    "contexto": "Trecho de Umberto Eco comentado na aula: “Uma primeira antítese é aquela entre beleza e percepção sensível.” e “Uma segunda antítese é aquela entre som e visão”.",
+    "contexto": "Texto (Língua Portuguesa, Aula 11, p. 45 e 46):\nOs deuses de Delfos Segundo a mitologia, Zeus teria designado uma medida apropriada e um justo limite para cada ser: o governo do mundo coincide assim com uma harmonia precisa e mensurável, expressa nos quatro motes escritos nas paredes do templo de Delfos: “O mais justo é o mais belo”, “Observa o limite”, “Odeia a hybris (arrogância)”, “Nada em excesso”. Sobre estas regras se funda o senso comum grego da Beleza, em acordo com uma visão do mundo que interpreta a ordem e a harmonia como aquilo que impõe um limite ao “bocejante Caos”, de cuja goela saiu, segundo Hesíodo, o mundo. Esta visão é colocada sob a proteção de Apolo, que, de fato, é representado entre as Musas no frontão ocidental do templo de Delfos. Mas no mesmo templo (século IV a.C.), no frontão oriental figura Dioniso, deus do caos e da desenfreada infração de toda regra. Essa coabitação de duas divindades antitéticas não é casual, embora só tenha sido tematizada na idade moderna, com Nietzsche. Em geral, ela exprime a possibilidade, sempre presente e verificando-se periodicamente, da irrupção do caos na beleza da harmonia. Mais especificamente, expressam-se aqui algumas antíteses significativas que permanecem sem solução dentro da concepção grega da Beleza, que se mostra bem mais complexa e problemática do que as simplificações operadas pela tradição clássica.\nUma primeira antítese é aquela entre beleza e percepção sensível. Se de fato a Beleza é perceptível, mas não completamente, pois nem tudo nela se exprime em formas sensíveis, abre-se uma perigosa oposição entre Aparência e Beleza: oposição que os artistas tentarão manter entreaberta, mas que um filósofo como Heráclito abrirá em toda a sua amplidão, afirmando que a Beleza harmônica do mundo se evidencia como casual desordem. Uma segunda antítese é aquela entre som e visão, as duas formas perceptivas privilegiadas pela concepção grega (provavelmente porque, ao contrário do cheiro e do sabor, são recondutíveis a medidas e ordens numéricas): embora se reconheça à música o privilégio de exprimir a alma, é somente às formas visíveis que se aplica a definição de belo (Kalón) como “aquilo que agrada e atrai”. Desordem e música vão, assim, constituir uma espécie de lado obscuro da Beleza apolínea harmônica e visível e como tais colocam-se na esfera de ação de Dioniso.\nEsta diferença é compreensível se pensarmos que uma estátua devia representar uma “ideia” (presumindo, portanto, uma pacata contemplação), enquanto a música era entendida como algo que suscita paixões.\n(ECO, Umberto. História da beleza. Trad. Eliana Aguiar. Rio de Janeiro, Record, 2004, p. 55-56)",
     "comando": "Com base no trecho apresentado, julgue o item a seguir.",
-    "enunciado": "O autor aponta, como primeira antítese, a oposição entre beleza e percepção sensível e, como segunda, a oposição entre som e visão.",
+    "enunciado": "Texto (Língua Portuguesa, Aula 11, p. 45 e 46):\nOs deuses de Delfos Segundo a mitologia, Zeus teria designado uma medida apropriada e um justo limite para cada ser: o governo do mundo coincide assim com uma harmonia precisa e mensurável, expressa nos quatro motes escritos nas paredes do templo de Delfos: “O mais justo é o mais belo”, “Observa o limite”, “Odeia a hybris (arrogância)”, “Nada em excesso”. Sobre estas regras se funda o senso comum grego da Beleza, em acordo com uma visão do mundo que interpreta a ordem e a harmonia como aquilo que impõe um limite ao “bocejante Caos”, de cuja goela saiu, segundo Hesíodo, o mundo. Esta visão é colocada sob a proteção de Apolo, que, de fato, é representado entre as Musas no frontão ocidental do templo de Delfos. Mas no mesmo templo (século IV a.C.), no frontão oriental figura Dioniso, deus do caos e da desenfreada infração de toda regra. Essa coabitação de duas divindades antitéticas não é casual, embora só tenha sido tematizada na idade moderna, com Nietzsche. Em geral, ela exprime a possibilidade, sempre presente e verificando-se periodicamente, da irrupção do caos na beleza da harmonia. Mais especificamente, expressam-se aqui algumas antíteses significativas que permanecem sem solução dentro da concepção grega da Beleza, que se mostra bem mais complexa e problemática do que as simplificações operadas pela tradição clássica.\nUma primeira antítese é aquela entre beleza e percepção sensível. Se de fato a Beleza é perceptível, mas não completamente, pois nem tudo nela se exprime em formas sensíveis, abre-se uma perigosa oposição entre Aparência e Beleza: oposição que os artistas tentarão manter entreaberta, mas que um filósofo como Heráclito abrirá em toda a sua amplidão, afirmando que a Beleza harmônica do mundo se evidencia como casual desordem. Uma segunda antítese é aquela entre som e visão, as duas formas perceptivas privilegiadas pela concepção grega (provavelmente porque, ao contrário do cheiro e do sabor, são recondutíveis a medidas e ordens numéricas): embora se reconheça à música o privilégio de exprimir a alma, é somente às formas visíveis que se aplica a definição de belo (Kalón) como “aquilo que agrada e atrai”. Desordem e música vão, assim, constituir uma espécie de lado obscuro da Beleza apolínea harmônica e visível e como tais colocam-se na esfera de ação de Dioniso.\nEsta diferença é compreensível se pensarmos que uma estátua devia representar uma “ideia” (presumindo, portanto, uma pacata contemplação), enquanto a música era entendida como algo que suscita paixões.\n(ECO, Umberto. História da beleza. Trad. Eliana Aguiar. Rio de Janeiro, Record, 2004, p. 55-56)\nCom base no trecho apresentado, julgue o item a seguir.\nO autor aponta, como primeira antítese, a oposição entre beleza e percepção sensível e, como segunda, a oposição entre som e visão.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
     "mecanismo": "V1",
@@ -717,16 +732,17 @@
     "comentario": "A assertiva está correta. O trecho diz: “Uma primeira antítese é aquela entre beleza e percepção sensível.” e “Uma segunda antítese é aquela entre som e visão” (Aula 11, p. 45 e 46).",
     "fonte": "Aula 11, p. 45 e 46",
     "ref": "Língua Portuguesa, Aula 11, p. 45 e 46",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "O autor aponta, como primeira antítese, a oposição entre beleza e percepção sensível e, como segunda, a oposição entre som e visão."
   },
   {
     "id": "lg-3-2-q41",
     "no": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7.3",
     "tema": "Soneto do Amor Total",
     "bloco": "Armadilhas de prova sobre ideia central",
-    "contexto": "Item comentado na aula, sobre o “Soneto do Amor Total”, de Vinícius de Moraes: versos como “Amo-te tanto, meu amor”, “Amo-te como amigo e como amante” e “Amo-te como um bicho, simplesmente”.",
+    "contexto": "Texto (Aula 3 de Linguística, p. 67):\nSoneto do Amor Total\nAmo-te tanto, meu amor... não cante\nO humano coração com mais verdade...\nAmo-te como amigo e como amante\nNuma sempre diversa realidade.\nAmo-te enfim, de um calmo amor prestante,\nE te amo além, presente na saudade.\nAmo-te, enfim, com grande liberdade\nDentro da eternidade e a cada instante.\nAmo-te como um bicho, simplesmente,\nDe um amor sem mistério e sem virtude\nCom um desejo maciço e permanente.\nE de te amar assim muito e amiúde,\nÉ que um dia em teu corpo de repente\nHei de morrer de amar mais do que pude.\nVinícius de Moraes. Livro de sonetos . Rio de Janeiro: Livros de Portugal, 1957, p. 73-74.",
     "comando": "Com base nos versos apresentados, julgue o item a seguir.",
-    "enunciado": "Os versos citados permitem concluir que há sentimento recíproco, de ambas as partes, entre o eu lírico e a pessoa amada.",
+    "enunciado": "Texto (Aula 3 de Linguística, p. 67):\nSoneto do Amor Total\nAmo-te tanto, meu amor... não cante\nO humano coração com mais verdade...\nAmo-te como amigo e como amante\nNuma sempre diversa realidade.\nAmo-te enfim, de um calmo amor prestante,\nE te amo além, presente na saudade.\nAmo-te, enfim, com grande liberdade\nDentro da eternidade e a cada instante.\nAmo-te como um bicho, simplesmente,\nDe um amor sem mistério e sem virtude\nCom um desejo maciço e permanente.\nE de te amar assim muito e amiúde,\nÉ que um dia em teu corpo de repente\nHei de morrer de amar mais do que pude.\nVinícius de Moraes. Livro de sonetos . Rio de Janeiro: Livros de Portugal, 1957, p. 73-74.\nCom base nos versos apresentados, julgue o item a seguir.\nOs versos citados permitem concluir que há sentimento recíproco, de ambas as partes, entre o eu lírico e a pessoa amada.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
     "mecanismo": "F7",
@@ -735,6 +751,7 @@
     "comentario": "A assertiva está errada. A aula comenta: “Note que em todos os versos destacados, é o eu-lírico quem \"ama\", ou seja, em nenhum deles há claramente um sentimento recíproco, de ambas as partes.” (Aula 3, p. 68).",
     "fonte": "Aula 3, p. 68",
     "ref": "Aula 3 de Linguística, p. 68",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "assertiva": "Os versos citados permitem concluir que há sentimento recíproco, de ambas as partes, entre o eu lírico e a pessoa amada."
   }
 ]
