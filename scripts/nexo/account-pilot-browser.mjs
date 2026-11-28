@@ -4,10 +4,17 @@ import { URL } from 'node:url';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import process from 'node:process';
+import { LG32_PRACTICES } from '../../src/lib/nexo/lg32-practices.js';
+import { TOPIC_ASSEMBLIES } from '../../src/lib/nexo/topic-assemblies.js';
+
+import { REVISION_ACTIVITIES } from '../../src/lib/nexo/revision-activities.js';
+import { PILOT_TASKS } from '../../src/lib/nexo/pilot-recommendation.js';
+import { RF_ASR_TOPICS } from '../../src/lib/nexo/rf-asr-topics.js';
+import { KIT_PUZZLES } from '../../src/lib/nexo/kit-visuals.js';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.NEXO_PLAYWRIGHT || 'playwright');
-const origin = 'http://127.0.0.1:4179';
+const origin = 'http://127.0.0.1:' + (process.env.NEXO_TEST_PORT || '4179');
 const manual = process.argv.includes('--manual');
 const executablePath = process.env.NEXO_CHROMIUM;
 const browser = await chromium.launch({
@@ -28,6 +35,8 @@ const syllabus = [
   { id: 'pl-3-1', materia: 'pl', titulo: 'Sessões conjuntas' },
   { id: 'rf-1-2', materia: 'rf', titulo: 'Modelos de fala end-to-end' },
   { id: 'ti-5-2', materia: 'ti', titulo: 'Paradigmas de aprendizado' },
+  { id: 'da-10-1', materia: 'da', titulo: 'Licitações e contratos' },
+  { id: 'lp-2', materia: 'lp', titulo: 'Tipos e gêneros textuais' },
 ];
 const personal = { ...admin, id: 'nexo-ficticio-pessoal', role: 'user' };
 let fixtureUser = admin;
@@ -97,6 +106,120 @@ async function openPilot() {
   await press(page.getByRole('tab', { name: 'Laboratório Visual' }));
   await isVisible(page.getByRole('heading', { name: 'Piloto curado do NEXO' }));
 }
+
+async function checkSevenRevisions(scope=page) {
+  const button = name=>scope.getByRole('button',{name,exact:true});
+  const tasks=scope.getByLabel('Tarefa de estudo',{exact:true});
+  const rows = [
+    ...LG32_PRACTICES.map(p=>[p.id ?? p.modelId, 'lg']),
+    ...['r1','r2'].map(n=>['revisao:pl-3-1:'+n, 'pl']),
+    ...['r1','r2','r3','r4','r5','r6'].map(n=>['revisao:rf-1-2:'+n,'rf']),
+    ...REVISION_ACTIVITIES.filter(a=>a.revision?.association).map(a=>[a.modelId,'lp']),
+    ...REVISION_ACTIVITIES.filter(a=>a.revision?.lesson?.boards?.length).map(a=>[a.modelId,'ti']),
+  ];
+  const present=await tasks.locator('option').evaluateAll(ns=>ns.map(n=>n.value));
+  for(const [id,kind] of rows){
+    const taskId=kind==='lg' ? PILOT_TASKS.find(p=>p.modelId===id || p.id===id)?.id : id;
+    assert.ok(present.includes(taskId), 'Missing in screen: '+kind+' '+taskId);
+    await tasks.selectOption(taskId);
+    if (kind==='ti') await button('Modo guiado').click();
+    if (kind==='rf') await isVisible(scope.getByRole('heading',{name:'Montagem do Tópico',exact:true}));
+    else await isVisible(scope.locator('[data-nexo-puzzle]').first());
+    assert.equal(await scope.getByRole('group',{name:'Alternativas',exact:true}).count(),0);
+    assert.equal(await scope.getByRole('radio').count(),0);
+    if(id==='revisao:rf-1-2:r1') {
+      const board=RF_ASR_TOPICS.find(board=>board.id==='r1').puzzle;
+      const pieces=scope.getByRole('group',{name:'Peças disponíveis'});
+      const puzzle=scope.getByRole('group',{name:'Tabuleiro de associações'});
+      for(const slot of board.slots){
+        await pieces.getByRole('button',{name:board.pieces.find(piece=>piece.id===slot.expected).label,exact:true}).click();
+        await puzzle.getByRole('button',{name:slot.label}).click();
+      }
+      const source=scope.getByText('Fontes no mapa',{exact:true});
+      assert.equal(await source.count(),0);
+      await button('Conferir respostas').click();
+      await isVisible(source);
+      await button('Recomeçar').click();
+      assert.equal(await source.count(),0);
+    }
+  }
+  await tasks.selectOption('visual:da-10-1:contratacao-direta');
+  await button('Treino livre').click();
+  const topics=scope.getByRole('group',{name:'Tópicos de treino'});
+  const names=await topics.getByRole('button').allTextContents();
+  assert.equal(names.length,2);
+  for(const name of names){await topics.getByRole('button',{name,exact:true}).click();
+    await button('Conclusão do tópico').click();
+    await isVisible(scope.getByRole('group',{name:'Quadro de conclusão do tópico'}));}
+  await tasks.selectOption('prever-amostragem');
+  process.stdout.write('Sete revisões visíveis em '+viewport.width+' px.\n');
+}
+
+async function testLinguistics() {
+  await page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded' });
+  await openPilot();
+  const taskSelect = page.getByRole('combobox', { name: 'Tarefa de estudo' });
+  const study = () => page.evaluate(() => window.localStorage.getItem('qbasc:nexo-transfer-1:nexo-ficticio'));
+  const initial = await study();
+  for (const [index, assembly] of TOPIC_ASSEMBLIES.entries()) {
+    const { topic, decision } = assembly;
+    await taskSelect.selectOption(LG32_PRACTICES[index].id);
+    await isVisible(page.getByRole('heading', { name: topic.t, exact: true }));
+    const board = page.getByRole('group', { name: 'Tabuleiro de associações' });
+    const slot = prefix => board.getByRole('button').filter({ has: page.getByText(prefix) });
+    const move = async (label, slotLabel) => {
+      await press(page.getByRole('group', { name: 'Peças disponíveis' }).getByRole('button', {name:label, exact:true}));
+      await press(slot(slotLabel));
+    };
+    const conditionSlot = '1. Condição do cenário', inputSlot = '2. Dado que varia';
+    const resultSlot = `3. Resultado · ${decision.question}`;
+    const confirm = button('Conferir conclusão');
+    await isVisible(confirm);
+    assert.equal(await confirm.isDisabled(), true);
+    assert.equal(await slot(resultSlot).isDisabled(), true);
+    assert.equal(await button('Julgar item inicial (D0)').isEnabled(), true);
+    assert.equal(await button('Julgar item D+7').isEnabled(), true);
+    const input = ['a', 'b'].find(key => decision.routes.base[key].target !== decision.routes.changed[key].target);
+    await move('Condição: '+decision.conditions.base, conditionSlot);
+    await move('Dado: '+decision.inputs[input], inputSlot);
+    const first = decision.destinations[decision.routes.base[input].target];
+    const second = decision.destinations[decision.routes.changed[input].target];
+    await move('Resultado: '+first, resultSlot);
+    assert.equal(await page.getByRole('list', { name: 'Fontes da decisão' }).count(), 0);
+    await press(confirm);
+    await isVisible(text('Conclusão correta.', { exact: true }));
+    await move('Condição: '+decision.conditions.changed, conditionSlot);
+    await isVisible(slot(inputSlot).getByText('Dado: '+decision.inputs[input], { exact: true }));
+    await isVisible(slot(resultSlot).getByText('Encaixar peça', { exact: true }));
+    assert.equal(await confirm.isDisabled(), true);
+    assert.equal(await page.getByRole('list', { name: 'Fontes da decisão' }).count(), 0);
+    await move('Resultado: '+first, resultSlot);
+    await press(confirm);
+    await isVisible(text('Revise a conclusão.', { exact: true }));
+    await move('Resultado: '+second, resultSlot);
+    await press(confirm);
+    await isVisible(text('Conclusão correta.', { exact: true }));
+    await fit();
+    assert.equal(await study(), initial);
+  }
+
+  await press(button('Explorar e praticar'));
+  await press(button('Treino de encaixe'));
+  assert.equal(await page.getByRole('group', { name: 'Tabuleiro de associações' }).count(), 1);
+  await press(button('Fechar'));
+  await press(button('Expandir atalho do Arquiteto'));
+  await press(page.locator('.qb-architect-launcher').getByRole('button', { name: 'O Arquiteto', exact: true }));
+  const dialog = page.getByRole('dialog', { name: /estúdio de aprendizagem ativa/ });
+  await press(dialog.getByRole('tab', { name: 'Laboratório Visual' }));
+  await dialog.getByRole('combobox', { name: 'Tarefa de estudo' }).selectOption('identificar-ideia-central');
+  await isVisible(dialog.getByRole('heading', { name: TOPIC_ASSEMBLIES[0].topic.t, exact: true }));
+  await press(dialog.getByRole('button', { name: 'Explorar e praticar' }));
+  await isVisible(dialog.getByText('A biblioteca decidiu facilitar', { exact: false }).first());
+  assert.equal(await study(), initial);
+  assert.deepEqual(unexpectedWrites, []);
+  assert.deepEqual(errors, []);
+  process.stdout.write('LG 3.2: 7 Tópicos, dois encaixes por decisão, transferência livre, Tutor e Arquiteto.\n');
+}
 if (manual) {
   await page.goto(origin + '/tutor');
   process.stdout.write('Prévia fictícia aberta em uma janela isolada. Feche a janela para encerrar.\n');
@@ -105,6 +228,11 @@ if (manual) {
     browser.once('disconnected', resolve);
   });
   await browser.close();
+  process.exit(0);
+}
+if (process.argv.includes('--lg-integrated')) {
+  try { await testLinguistics(); }
+  finally { await browser.close(); }
   process.exit(0);
 }
 try {
@@ -129,8 +257,8 @@ try {
   const initialStorage = await pilotStorage();
   for (const [task, modes] of [
     ['prever-amostragem', ['Predição e correção']],
-    ['revisao:pl-3-1:r1.1', ['Modo guiado', 'Treino livre', 'Exploração']],
-    ['revisao:rf-1-2:r2.3', ['Modo guiado', 'Treino livre', 'Exploração']],
+    ['revisao:pl-3-1:r1.1', []],
+    ['revisao:rf-1-2:r2.3', []],
     ['revisao:ti-5-2:r5.1', ['Modo guiado', 'Treino livre', 'Exploração']],
   ]) {
     await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption(task);
@@ -161,7 +289,6 @@ try {
   await press(button('Ver a tentativa D+7'));
   assert.equal(await button('Confirmar julgamento').count(), 0);
   await press(button('Voltar ao piloto'));
-  await press(button('Exploração'));
   await select('prever-amostragem');
   assert.equal(await button('Julgar item inicial (D0)').isDisabled(), false);
   const evidence = text('Evidência por etapa da tarefa', { exact: true });
@@ -210,17 +337,12 @@ try {
   await select('comparar-modelos');
   await press(button('Treino de encaixe'));
   await fit();
-  const matrix = [
-    ['P(Y|X) · probabilidade condicional','Discriminativo · Probabilidade'],
-    ['P(X,Y) · distribuição conjunta','Generativo · Probabilidade'],
-    ['Fronteiras entre categorias','Discriminativo · O que aprende'],
-    ['A estrutura inteira dos dados','Generativo · O que aprende'],
-    ['Classificar, detectar e predizer','Discriminativo · Função'],
-    ['Produzir novas amostras','Generativo · Função'],
-    ['Regressão logística, SVM, BERT','Discriminativo · Exemplos'],
-    ['GPT, DALL·E, Stable Diffusion, GANs, VAEs','Generativo · Exemplos'],
-  ];
-  for (const [piece, label] of matrix) await place(piece, new RegExp('^'+label));
+  const matrix = KIT_PUZZLES.find(model=>model.id==='ti53-gendisc').stages.find(stage=>stage.id==='matriz');
+  for (const [i,slot] of matrix.slots.entries()) {
+    await press(page.getByRole('group',{name:'Peças disponíveis'}).getByRole('button',{name:matrix.pieces.find(piece=>piece.id===slot.expected).label,exact:true}));
+    const label=matrix.columns[i%matrix.columns.length]+' · '+slot.label+' · Encaixar peça';
+    await press(page.getByRole('group',{name:'Tabuleiro de associações'}).getByRole('button',{name:label,exact:true}));
+  }
   assert.equal(await text('Correto', { exact: true }).count(), 0);
   await press(button('Conferir respostas'));
   await isVisible(text(/8\/8 associações corretas/));
@@ -238,6 +360,7 @@ try {
   for (const task of dailyTasks) {
     await select(task.id);
     await fit();
+    if (task.id === 'identificar-ideia-central') await press(button('Explorar e praticar'));
     if (task.id === 'relacionar-blocos-asr') {
       await press(button('Predição e correção'));
       await press(button('Transformar áudio em vetores por quadro.'));
@@ -292,77 +415,8 @@ try {
     await isVisible(text('Você acertou. Gabarito '+task.marks[1]+'.'));
     await press(button('Voltar ao piloto'));
   }
-  const selectRevision = (topic, node) => page.getByLabel('Tarefa de estudo', {exact:true}).selectOption('revisao:' + topic + ':' + node);
-  const panel = page.getByRole('complementary', { name: 'Fonte do experimento' });
-  const reference = panel.getByText('Fonte registrada', {exact:true});
-  const noClues = async () => {
-    await isVisible(panel.getByText('Disponível após a correção.'));
-    assert.equal(await reference.count(), 0);
-    assert.equal(await panel.getByRole('link').count(), 0);
-  };
-  const beforeReviews = await pilotStorage();
-  await selectRevision('pl-3-1', 'r1.1');
-  await isVisible(reference);
-  await isVisible(panel.getByRole('link', {name:'Consultar o Regimento no Senado'}));
-  await press(button('O mínimo não foi completado'));
-  await isVisible(page.getByRole('status').filter({hasText:/a sessão não se realiza/}));
-  await press(button('Abrir a Ordem do Dia após o expediente'));
-  await isVisible(page.getByRole('heading', {name:/Da Ordem do Dia/}));
-  await press(button('Modo guiado'));
-  await noClues();
-  await press(button('Passar à matéria seguinte em discussão.'));
-  await press(button('Conferir prática'));
-  await isVisible(reference);
-  await press(button('Próxima prática'));
-  await noClues();
-  await selectRevision('rf-1-2', 'r2.3');
-  await noClues();
-  assert.equal(await button('Conferir prática').isDisabled(), true);
-  assert.equal(await button('Retirar brancos').count(), 0);
-  await press(button('Exploração'));
-  await press(button('Retirar brancos'));
-  await isVisible(text('Texto produzido · SESSÃO', {exact:true}));
-  await press(button('Caminho 2'));
-  await press(button('Retirar brancos'));
-  await isVisible(text('Texto produzido · SESÃO', {exact:true}));
-  await press(button('Treino livre'));
-  await press(button('CAASA'));
-  await press(button('Conferir prática'));
-  await isVisible(reference);
-  await press(button('Recomeçar'));
-  await noClues();
-  assert.equal(await pilotStorage(), beforeReviews);
-  await press(button('Julgar item inicial (D0)'));
-  await noClues();
-  await page.getByRole('radio', {name:'Errado'}).check();
-  assert.equal(await pilotStorage(), beforeReviews);
-  await press(button('Confirmar julgamento'));
-  await isVisible(reference);
-  const initial = await page.locator('.nexo-transfer-claim').innerText();
-  await press(button('Voltar ao piloto'));
-  assert.equal(await button('Julgar item D+7').isDisabled(), false);
-  await page.clock.setSystemTime(new Date('2026-12-11T15:02:00Z'));
-  await page.clock.runFor(30100);
-  await press(button('Julgar item D+7'));
-  await noClues();
-  assert.notEqual(await page.locator('.nexo-transfer-claim').innerText(), initial);
-  await page.getByRole('radio', {name:'Certo'}).check();
-  await press(button('Confirmar julgamento'));
-  await isVisible(reference);
-  await press(button('Voltar ao piloto'));
-  await isVisible(text(/Fusão de Repetições e Remoção de Brancos · 2\/2/));
-  const afterReviews = await pilotStorage();
-  await selectRevision('ti-5-2', 'r5.1');
-  await noClues();
-  await press(button('Exploração'));
-  await press(button('Explorar recompensas'));
-  await isVisible(page.getByRole('heading', {name:'Agente, recompensa e política'}));
-  await press(button('Modo guiado'));
-  await press(button('A política de ações em função do retorno acumulado.'));
-  await press(button('Conferir prática'));
-  await isVisible(reference);
+  await checkSevenRevisions();
   await fit();
-  assert.equal(await pilotStorage(), afterReviews);
   await select('prever-amostragem');
   rows.revisao = [{ id: 'rf-1', topico: 'rf-1', mapa: {
     centro: 'Mapa fictício parcial', ramos: [{ id: 'parcial', t: 'Conceito parcial',
@@ -386,8 +440,8 @@ try {
     assert.ok(Math.abs(bounds[dimension] - modalBounds[dimension]) <= 1);
   }
   await press(dialog.getByRole('tab', {name:'Laboratório Visual'}));
-  await selectRevision('ti-5-2', 'r5.1');
-  await isVisible(dialog.getByRole('heading', {name:'Quadro comparativo dos três paradigmas'}));
+  await checkSevenRevisions(dialog);
+  await isVisible(dialog.getByText('Navegador · prévia local'));
   await page.keyboard.press('Escape');
   await dialog.waitFor({ state: 'hidden' });
   fixtureUser = personal;

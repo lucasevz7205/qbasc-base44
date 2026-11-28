@@ -2,12 +2,13 @@ import { moveReviewDay, reviewDay } from '../spaced-review.js';
 import { newState, record } from './core.js';
 import { VISUAL_BINDINGS } from './visual-catalog.js';
 import { REVISION_ACTIVITIES } from './revision-activities.js';
+import { LG32_PRACTICES } from './lg32-practices.js';
 
 export const PILOT_BINDINGS = [
   ...VISUAL_BINDINGS,
   { subjectId: 'cp', topicId: 'cp-8', modelId: 'cp8-influencia',
     nodeId: 'kit-arr-cp-8-temas-relevantes-de-politica-internacion-2026-11-25-r2.1' },
-  { subjectId: 'lg', topicId: 'lg-3-2', modelId: 'lg32-leitura', nodeId: 'piloto-lg-3-2-ideia-central' },
+  ...LG32_PRACTICES.map(({ subjectId, topicId, modelId, nodeId }) => ({ subjectId, topicId, modelId, nodeId })),
 ];
 
 export const PILOT_VERSION = 'nexo-transfer-1';
@@ -91,7 +92,7 @@ export const PILOT_ACTIVITIES = [
       correcaoMinima: 'Substituir “hard power” por “soft power”.',
     },
   ]),
-  activity('lg32-leitura', 'lg-3-2', '-ideia-central', 'LG-3.2 · Ideia principal e detalhes de apoio', [
+  activity('lg32-leitura', 'lg-3-2', '-r1', 'LG-3.2 · Ideia principal e detalhes de apoio', [
     {
       enunciado: 'Leia o texto fictício. “O plantão itinerante tornou o atendimento mais acessível aos moradores. Na serra, a equipe passou a visitar três povoados. Na várzea, abriu um posto às quartas-feiras.” Julgue o item. A abertura de um posto às quartas-feiras constitui a ideia principal do texto.',
       gabarito: 'E', mecanismo: 'F3', trechoDecisivo: 'constitui a ideia principal',
@@ -104,6 +105,8 @@ export const PILOT_ACTIVITIES = [
       comentario: 'Os reservatórios exemplificam uma das mudanças descritas e sustentam a afirmação mais abrangente sobre o desperdício.',
     },
   ]),
+  ...LG32_PRACTICES.slice(1).map(({ modelId, topicId, nodeId, topicTitle, items }) =>
+    activity(modelId, topicId, nodeId, 'LG-3.2 · ' + topicTitle, items)),
 ];
 
 export const ALL_PILOT_ACTIVITIES = [...PILOT_ACTIVITIES, ...REVISION_ACTIVITIES.map(activity => ({

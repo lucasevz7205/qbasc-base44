@@ -94,6 +94,20 @@
 .nexo-revision-options{display:grid;gap:8px;border:0;min-width:0;padding:0;margin:0}
 .nexo-revision-options .qb-btn{justify-content:flex-start;text-align:left;height:auto;padding-block:9px}
 .nexo-revision-options .qb-btn[aria-pressed=true]{border-color:var(--qb-gold);background:var(--qb-steel-blue)}
+.nexo-da-routes,.nexo-da-materials{display:grid;gap:8px;min-width:0}
+.nexo-da-visual,.nexo-da-training{display:grid;justify-items:stretch;gap:12px;min-width:0}
+.nexo-da-visual>.qb-seg,.nexo-da-training>.qb-seg{justify-self:start;flex-wrap:wrap}
+.nexo-da-training{padding:12px;border:1px solid var(--qb-bronze);border-radius:8px;background:var(--qb-midnight)}
+.nexo-da-training .nexo-association{padding:0}
+.nexo-da-conclusion{display:grid;gap:8px;min-width:0}
+.nexo-da-conclusion .nexo-puzzle-slot{grid-template-columns:1fr;align-content:start}
+.nexo-da-conclusion .nexo-puzzle-slot small{white-space:pre-line}
+@media(max-width:640px){.nexo-da-training .nexo-puzzle-pieces{grid-template-columns:1fr}}
+.nexo-da-routes .qb-btn{justify-content:flex-start;text-align:left;height:auto;padding-block:9px}
+.nexo-da-routes .qb-btn[aria-pressed=true]{border-color:var(--qb-gold);background:var(--qb-steel-blue)}
+.nexo-da-sources{margin:0;padding-inline-start:20px}
+.nexo-da-detail p{white-space:pre-line}
+.nexo-exp .nexo-da-detail summary{display:list-item;min-height:44px;padding-block:10px}
 .nexo-transfer-form fieldset{display:flex;gap:16px;flex-wrap:wrap}
 .nexo-transfer-form .qb-btn,.nexo-submit-puzzle .qb-btn{justify-self:start}
 .nexo-puzzle-act .nexo-puzzle-slot:nth-child(3){grid-column:1/-1}

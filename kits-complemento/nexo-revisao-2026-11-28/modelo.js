@@ -1,7 +1,3 @@
-export function pratica(pergunta, opcoes, correta, explicacao, quadros) {
-  return { pergunta, opcoes, correta, explicacao, ...(quadros ? { quadros } : {}) };
-}
-
 export function item(enunciado, gabarito, mecanismo, explicacao) {
   return { enunciado, gabarito, mecanismo, explicacao };
 }

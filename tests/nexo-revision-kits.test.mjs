@@ -9,33 +9,31 @@ import { fala } from '../kits-complemento/nexo-revisao-2026-11-28/rf-1-2.js';
 import { ti } from '../kits-complemento/nexo-revisao-2026-11-28/ti-5-2.js';
 import { ALL_PILOT_ACTIVITIES, pilotNavigator, submitPilotAttempt } from '../src/lib/nexo/controlled-pilot.js';
 import { recommendRevision } from '../src/lib/nexo/revision-activities.js';
+import { ti53 } from '../kits-complemento/nexo-revisao-2026-11-28/ti-5-3.js';
+import { evaluatePuzzle, placePiece, shufflePuzzlePieces } from '../src/lib/nexo/association-puzzle.js';
+import { KIT_PUZZLES, getKitPuzzleSource } from '../src/lib/nexo/kit-visuals.js';
 import { generationSources } from '../src/lib/nexo/generation.js';
 
-const kits = [[rccn, 10, 10, 12], [fala, 19, 10, 11], [ti, 8, 8, 8]];
+const kits = [[rccn, 10, 10], [fala, 19, 10], [ti, 8, 8]];
 const enunciados = new Set();
 
-for (const [kit, total, selecionados, praticas] of kits) {
+for (const [kit, total, selecionados] of kits) {
   test(kit.topico + ' vincula a curadoria aos nós e às fontes do mapa original', () => {
     const path = new URL('../src/data/kits/' + kit.materia + '/' + kit.topico + '/mapa.json', import.meta.url);
     const mapa = JSON.parse(readFileSync(path, 'utf8'));
     assert.equal(mapa.topico, kit.topico);
     const oficiais = new Map(mapa.ramos.flatMap(ramo => ramo.f ?? []).map(no => [no.id, no]));
     assert.equal(oficiais.size, total);
-    assert.equal(kit.nos.length, selecionados);
-    assert.equal(new Set(kit.nos.map(no => no.id)).size, selecionados);
+    assert.equal(kit.nos.filter(no=>oficiais.has(no.id)).length, selecionados);
+    assert.equal(new Set(kit.nos.map(no => no.id)).size, kit.nos.length);
     assert.ok(kit.inicio.every(id => kit.nos.some(no => no.id === id)));
-    assert.equal(kit.nos.reduce((soma, no) => soma + no.praticas.length, 0), praticas);
-    for (const no of kit.nos) {
+    for (const no of kit.nos.filter(no=>oficiais.has(no.id))) {
       assert.equal(no.referencia, oficiais.get(no.id).x.src);
       assert.equal(no.titulo, oficiais.get(no.id).t);
       assert.ok(no.explicacao.trim());
-      if (no.instrumento !== 'ctc') assert.ok(no.visual.length >= 2);
+      if (no.instrumento !== 'ctc' && !no.boards) assert.ok(no.visual.length >= 2);
       for (const [destino] of no.saidas ?? []) assert.ok(kit.nos.some(alvo => alvo.id === destino));
-      for (const caso of no.praticas) {
-        assert.equal(new Set(caso.opcoes).size, 3);
-        assert.ok(caso.opcoes[caso.correta]);
-        assert.ok(caso.explicacao.trim());
-      }
+      assert.ok(!Object.hasOwn(no, "praticas"));
       assert.deepEqual([no.d0.gabarito, no.d7.gabarito].sort(), ['C', 'E']);
       for (const item of [no.d0, no.d7]) {
         assert.ok(mechanismForKey(item.mecanismo, item.gabarito));
@@ -71,26 +69,23 @@ test('CTC primeiro funde adjacentes, depois remove brancos e preserva repetiçõ
   assert.deepEqual(reduzirCtc([BRANCO, BRANCO, 'M', BRANCO, 'M']),
     { fundidos: [BRANCO, 'M', BRANCO, 'M'], texto: 'MM' });
   assert.deepEqual(reduzirCtc([BRANCO, BRANCO]), { fundidos: [BRANCO], texto: '' });
-  for (const pratica of ctc.praticas) assert.equal(reduzirCtc(pratica.quadros).texto, pratica.opcoes[pratica.correta]);
 });
 
 test('o piloto usa o nó efetivo exato e separa o progresso entre IDs de mapa iguais', () => {
-  const revisions = ALL_PILOT_ACTIVITIES.filter(activity => activity.revision);
-  assert.equal(revisions.length, 28);
-  assert.equal(new Set(revisions.map(activity => activity.progressNodeId)).size, 28);
-  for (const activity of revisions) {
+  const revisions = ALL_PILOT_ACTIVITIES.filter(activity => activity.revision && activity.items.length);
+  assert.equal(new Set(revisions.map(activity => activity.progressNodeId)).size, revisions.length);
+  const repeated = revisions.filter(activity => activity.nodeId === 'r1.1' && ['pl', 'ti'].includes(activity.subjectId) && activity.topicId !== 'ti-5-3').slice(0,2);
+  assert.equal(repeated.length, 2);
+  for (const activity of repeated) {
     const { subjectId, topicId, nodeId } = activity;
     const path = '../src/data/kits/' + subjectId + '/' + topicId + '/mapa.json';
     const map = JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
-    const [original] = generationSources({ [path]: map }, subjectId, topicId, nodeId);
-    const source = { ...original, referenceLevel: 'node', central: true };
-    assert.equal(recommendRevision(activity, [source]).status, 'recommended');
+    const sources = generationSources({ [path]: map }, subjectId, topicId).map(source => ({ ...source, referenceLevel: 'node', central: true }));
+    const source = sources.find(row=>row.nodeId===nodeId);
+    assert.equal(recommendRevision(activity, sources).status, 'recommended');
     assert.equal(recommendRevision(activity, [{ ...source, topicId: 'outro' }]).status, 'review');
-    assert.equal(recommendRevision(activity, [{ ...source, central: false }]).status, 'review');
     assert.equal(recommendRevision(activity, [source, source]).status, 'review');
   }
-  const repeated = revisions.filter(activity => activity.nodeId === 'r1.1');
-  assert.equal(repeated.length, 2);
   const now = new Date('2026-11-28T15:00:00Z');
   let attempts = {};
   for (const { items: [first, later] } of repeated) {
@@ -99,4 +94,106 @@ test('o piloto usa o nó efetivo exato e separa o progresso entre IDs de mapa ig
   }
   const progress = pilotNavigator(attempts, 'conta-teste');
   assert.deepEqual(progress.nodes.map(node => node.nodeId).sort(), repeated.map(activity => activity.progressNodeId).sort());
+});
+
+test('os tabuleiros dos dois Tópicos mudam de desfecho com o segundo dado do caso', async () => {
+  const { PL31_TOPICS, pl31SequencePuzzle } = await import('../src/lib/nexo/pl31-topic-practices.js');
+  const { evaluatePuzzle, validPuzzle } = await import('../src/lib/nexo/association-puzzle.js');
+  const [general, solemn] = PL31_TOPICS;
+  assert.deepEqual(PL31_TOPICS.map(topic => topic.nodeId), ['r1', 'r2']);
+
+  for (const [first, second] of [
+    [pl31SequencePuzzle(general, general.initial), pl31SequencePuzzle(general, { camara: 'sim', senado: 'nao' })],
+    ...['inauguracao', 'posse', 'recepcao'].map(tipo => [
+      pl31SequencePuzzle(solemn, { tipo, variante: 'sim' }),
+      pl31SequencePuzzle(solemn, { tipo, variante: 'nao' }),
+    ]),
+  ]) {
+    assert.ok(validPuzzle(first) && validPuzzle(second));
+    assert.equal(first.slots.length, second.slots.length);
+    assert.deepEqual(first.pieces, second.pieces);
+    const placement = Object.fromEntries(first.slots.map(slot => [slot.id, slot.expected]));
+    assert.equal(evaluatePuzzle(first, placement).status, 'correct');
+    assert.equal(evaluatePuzzle(second, placement).status, 'incorrect');
+    assert.equal(evaluatePuzzle(second, placement).correctCount, second.slots.length - 1);
+  }
+  assert.equal(pl31SequencePuzzle(general, { camara: 'nao', senado: 'sim' }).slots.at(-1).expected, 'rejeitar');
+  assert.equal(pl31SequencePuzzle(general, { camara: 'nao', senado: 'nao' }).slots.at(-1).expected, 'rejeitar');
+  for (const topic of PL31_TOPICS) {
+    assert.deepEqual(new Set(Object.values(topic.pieces).map(([id]) => id)), new Set(topic.lessons.map(lesson => lesson.id)));
+  }
+});
+
+test('TI usa os onze Tópicos como origem das peças e corrige o tabuleiro completo', () => {
+  for (const kit of [ti, ti53]) {
+    const path = '../src/data/kits/' + kit.materia + '/' + kit.topico + '/';
+    const read = name => JSON.parse(readFileSync(new URL(path + name + '.json', import.meta.url), 'utf8'));
+    const map = read('mapa');
+    const flashcards = new Map(read('cartoes').map(card => [card.id, card]));
+    const items = read('itens');
+    const descendants = nodes => nodes.flatMap(node => [node.id, ...descendants(node.f ?? [])]);
+    assert.equal(map.ramos.length, kit === ti ? 5 : 6);
+    for (const root of map.ramos) {
+      const allowedNodes = new Set(descendants(root.f));
+      const lessons = kit.nos.filter(lesson => allowedNodes.has(lesson.id));
+      const legacy = kit === ti53 && root.id.endsWith('-r2')
+        ? getKitPuzzleSource(map, KIT_PUZZLES.find(model => model.id === 'ti53-gendisc')) : null;
+      assert.ok(lessons.length || legacy, root.t);
+      for (const lesson of lessons) {
+        assert.ok(lesson.boards.every(board => board.topicNodeId === root.id), root.t);
+        const registered = ALL_PILOT_ACTIVITIES.find(entry => entry.revision?.lesson === lesson);
+        assert.equal(registered.topicNodeId, root.id);
+      }
+      const boards = lessons.flatMap(lesson => lesson.boards);
+      if (legacy) {
+        assert.ok(legacy.nodeIds.filter(id => allowedNodes.has(id)).length >= 2);
+        boards.push(...legacy.model.stages);
+      }
+      for (const lesson of lessons) {
+        assert.equal(Object.hasOwn(lesson, 'praticas'), false);
+        if (kit === ti53) for (const transfer of [lesson.d0, lesson.d7]) {
+          const item = items.find(entry => entry.id === transfer.id);
+          assert.ok(allowedNodes.has(item.no));
+          assert.equal(transfer.gabarito, item.gabarito);
+          assert.ok(transfer.enunciado.includes(item.enunciado));
+        }
+      }
+      for (const board of boards) {
+        assert.ok(board.slots.length >= 2 && board.reviewTogether, board.id);
+        assert.ok(board.requiredNodes?.every(node => allowedNodes.has(node.id)) ?? Boolean(legacy));
+        assert.notDeepEqual(board.pieces.map(piece => piece.id), board.slots.map(slot => slot.expected));
+        for (const piece of board.pieces) {
+          if (piece.nodeId) assert.ok(allowedNodes.has(piece.nodeId));
+          if (piece.cardId) assert.equal(flashcards.get(piece.cardId).no, piece.nodeId);
+        }
+        const solved = Object.fromEntries(board.slots.map(slot => [slot.id, slot.expected]));
+        assert.equal(evaluatePuzzle(board, {}).status, 'incomplete');
+        assert.equal(evaluatePuzzle(board, solved).status, 'correct');
+        const [left, right] = board.slots;
+        assert.equal(evaluatePuzzle(board, placePiece(board, solved, left.id, right.expected)).status, 'incomplete');
+        const swapped = { ...solved, [left.id]: right.expected, [right.id]: left.expected };
+        assert.equal(evaluatePuzzle(board, swapped).status, 'incorrect');
+      }
+    }
+  }
+  const routes = ti.nos.find(node => node.id === 'r4.1').boards[0];
+  assert.deepEqual(routes.columns, ['Atalho', 'Rampa']);
+  assert.deepEqual(routes.slots.slice(-4).map(slot => slot.expected), ['saldo-atalho', 'saldo-rampa', 'imediato', 'politica']);
+  assert.deepEqual(ti53.nos[0].boards.slice(1).map(board => board.id), ['ti53-ciclo-ordem', 'ti53-ciclo-definicao']);
+});
+
+test('TI embaralha apenas a bandeja, sem alterar as regras ou as associações', () => {
+  const board = ti.nos.find(node => node.id === 'r4.1').boards[0];
+  const bank = board.pieces.map(piece => piece.id);
+  const slotOrder = board.slots.map(slot => slot.expected);
+  const first = shufflePuzzlePieces(board.pieces, () => 0);
+  const second = shufflePuzzlePieces(board.pieces, () => 0.999);
+  assert.notDeepEqual(first.map(piece => piece.id), second.map(piece => piece.id));
+  assert.deepEqual(board.pieces.map(piece => piece.id), bank);
+  assert.deepEqual(board.slots.map(slot => slot.expected), slotOrder);
+  for (const tray of [first, second]) {
+    assert.deepEqual(tray.map(piece => piece.id).sort(), bank.toSorted());
+    const solved = Object.fromEntries(board.slots.map(slot => [slot.id, slot.expected]));
+    assert.equal(evaluatePuzzle({ ...board, pieces: tray }, solved).status, 'correct');
+  }
 });

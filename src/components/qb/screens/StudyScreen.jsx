@@ -7,6 +7,7 @@ import { EmptyState } from '@/components/qb/data/EmptyState';
 import { MindMapScreen } from '@/components/qb/screens/MindMapView';
 import { StudyTopicPicker } from '@/components/qb/study/StudyTopicPicker';
 import { TrainingRadial } from '@/components/qb/navigation/TrainingRadial';
+import { useAccountPilotAccess } from '@/components/qb/architect/ArchitectStudio';
 import { useRealStudy } from '@/lib/qb-real-data';
 
 const txt = value => (typeof value === 'string' ? value : Array.isArray(value) ? value.map(txt).filter(Boolean).join('\n') : '');
@@ -45,11 +46,12 @@ function ReviewRecord({ item }) {
   );
 }
 
-export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDeckTopicId, dispatch }) {
+export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDeckTopicId, dispatch, openArchitect }) {
   const { QB_DATA, QB_EDITAL, QB_PLAN } = useRealStudy();
   const allSubjects = QB_DATA.studySubjects?.length ? QB_DATA.studySubjects : QB_EDITAL.subjects;
   const topics = allSubjects.flatMap(s => s.topics.map(t => ({ ...t, subject: s.name, subjectShort: s.short, subjectId: s.id })));
   const selected = topics.find(t => t.id === mapProps?.studyTopicId);
+  const showLp2Practice = useAccountPilotAccess(tab === 'recursos' && selected?.id === 'lp-2');
   const [deckTopicId, setDeckTopicId] = React.useState(lastDeckTopicId || '');
   const [resRadialOpen, setResRadialOpen] = React.useState(false);
   const [resRadialSel, setResRadialSel] = React.useState({ subjectId: selected?.subjectId || null, topicId: null });
@@ -158,6 +160,10 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
                       {selected.resources.questions} questões
                     </Button>
                   )}
+                  {showLp2Practice && <Button icon="network" variant="secondary"
+                    onClick={() => openArchitect({ subjectId: selected.subjectId, topicId: selected.id, origin: 'Materiais e revisão' }, 'visual-lab')}>
+                    Prática visual NEXO
+                  </Button>}
                   {selected.resources.cards > 0 && (
                     <Button icon="layers" variant="secondary" onClick={() => go('flashcards', { topicId: selected.id })}>
                       {selected.resources.cards} flashcards

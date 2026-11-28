@@ -2,7 +2,7 @@
 
 Os três visuais estão no **Tutor ou O Arquiteto → Laboratório Visual → Tarefa de estudo**, seguindo o acesso existente do piloto. Escolha PL 3.1, RF 1.2 ou TI 5.2 e um nó. A fonte aparece durante a exploração e após a correção. Você pode abrir o visual, o treino e os itens D0 e D+7 em qualquer ordem. Só o julgamento C/E confirmado conta no piloto local. Para espaçar a revisão, a sugestão é responder ao D+7 sete dias após o D0.
 
-A prévia independente permite inspecionar os dois itens diretamente. A sessão dessa prévia fica em memória.
+A prévia independente é para consulta e verificação dos dois itens C/E. Os treinos associativos por Tópico ficam no Laboratório Visual do app. Nenhum dos dois caminhos exige acertar um treino para abrir D0 ou D+7.
 
 ## Kits montados
 
