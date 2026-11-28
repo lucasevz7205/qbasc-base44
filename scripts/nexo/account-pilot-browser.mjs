@@ -7,7 +7,9 @@ import process from 'node:process';
 import { LG32_PRACTICES } from '../../src/lib/nexo/lg32-practices.js';
 import { TOPIC_ASSEMBLIES } from '../../src/lib/nexo/topic-assemblies.js';
 
-import { REVISION_ACTIVITIES } from '../../src/lib/nexo/revision-activities.js';
+import { REVISION_ACTIVITIES, REVISION_TASKS } from '../../src/lib/nexo/revision-activities.js';
+import { ALL_PILOT_ACTIVITIES } from '../../src/lib/nexo/controlled-pilot.js';
+import { DIRECT_PROCUREMENT } from '../../src/lib/nexo/activity-catalog.js';
 import { PILOT_TASKS } from '../../src/lib/nexo/pilot-recommendation.js';
 import { RF_ASR_TOPICS } from '../../src/lib/nexo/rf-asr-topics.js';
 import { KIT_PUZZLES } from '../../src/lib/nexo/kit-visuals.js';
@@ -23,21 +25,30 @@ const browser = await chromium.launch({
   args: ['--disable-background-networking'],
 });
 const viewport = manual || process.argv.includes('--wide') ? { width: 1360, height: 980 } : { width: 360, height: 800 };
-const context = await browser.newContext({ viewport, serviceWorkers: 'block', hasTouch: process.argv.includes('--orientation') });
+const context = await browser.newContext({ viewport, serviceWorkers: 'block', hasTouch: process.argv.includes('--orientation') || process.argv.includes('--catalog') });
 const admin = { id: 'nexo-ficticio', full_name: 'Pessoa Fictícia', email: 'piloto@example.invalid', role: 'admin' };
+const subjectNames = {
+  lp: 'Língua Portuguesa', lg: 'Linguística', da: 'Direito Administrativo', cp: 'Ciência Política',
+  pl: 'Processo Legislativo', rf: 'Reconhecimento de Fala', ti: 'Tecnologia da Informação',
+};
+const orderedSubjects = ['lp', 'lg', 'da', 'cp', 'pl', 'rf', 'ti'];
 const syllabus = [
-  { id: 'lg-3-2', materia: 'lg', titulo: 'Ideia principal e detalhes de apoio' },
-  { id: 'cp-8', materia: 'cp', titulo: 'Política internacional e brasileira' },
-  { id: 'rf-1-1', materia: 'rf', titulo: 'ASR' },
-  { id: 'rf-1', materia: 'rf', titulo: 'Amostragem' },
-  { id: 'cp-7', materia: 'cp', titulo: 'Consultas populares' },
-  { id: 'ti-5-3', materia: 'ti', titulo: 'Tipos de modelo' },
-  { id: 'pl-3-1', materia: 'pl', titulo: 'Sessões conjuntas' },
-  { id: 'rf-1-2', materia: 'rf', titulo: 'Modelos de fala end-to-end' },
-  { id: 'ti-5-2', materia: 'ti', titulo: 'Paradigmas de aprendizado' },
-  { id: 'da-10-1', materia: 'da', titulo: 'Licitações e contratos' },
-  { id: 'lp-2', materia: 'lp', titulo: 'Tipos e gêneros textuais' },
-];
+  ['lg-3-2', 32, 'Ideia principal e detalhes de apoio'],
+  ['cp-8', 8, 'Política internacional e brasileira'],
+  ['rf-1-1', 11, 'ASR'],
+  ['rf-1', 10, 'Amostragem'],
+  ['cp-7', 7, 'Consultas populares'],
+  ['ti-5-3', 53, 'Tipos de modelo'],
+  ['pl-3-1', 31, 'Sessões conjuntas'],
+  ['rf-1-2', 12, 'Modelos de fala end-to-end'],
+  ['ti-5-2', 52, 'Paradigmas de aprendizado'],
+  ['da-10-1', 101, 'Licitações e contratos'],
+  ['lp-2', 2, 'Tipos e gêneros textuais'],
+].map(([id, ordem, titulo]) => {
+  const [key, ...code] = id.split('-');
+  return { id, ordem, titulo, materia: subjectNames[key], sigla: key.toUpperCase(), num: code.join('.'),
+    materiaOrdem: orderedSubjects.indexOf(key) + 1 };
+});
 const personal = { ...admin, id: 'nexo-ficticio-pessoal', role: 'user' };
 let fixtureUser = admin;
 const rows = {
@@ -86,12 +97,32 @@ page.on('pageerror', error => errors.push(error.message));
 const button = name => page.getByRole('button', { name, exact: true });
 const text = (value, options) => page.getByText(value, options);
 const press = async locator => { await locator.focus(); await page.keyboard.press('Enter'); };
+const taskControl = scope => scope.getByRole('combobox', { name: /^(Tarefa de estudo|Tópico de Português 2)$/, exact: true });
+const pickerButton = scope => scope.getByRole('group', { name: 'Seleção de atividade visual' }).getByRole('button', { name: /^Matéria e assunto/ });
+const topicForTask = id => {
+  if (id === DIRECT_PROCUREMENT) return 'da-10-1';
+  const task = [...PILOT_TASKS, ...REVISION_TASKS].find(entry => entry.id === id);
+  return ALL_PILOT_ACTIVITIES.find(activity => activity.modelId === task?.modelId)?.topicId;
+};
+const getOptions = control => control.locator('option').evaluateAll(options => options.map(option => option.value));
+const selectTopicFor = async (id, scope) => {
+  const control = taskControl(scope);
+  if ((await getOptions(control)).includes(id)) return control;
+  const target = topicForTask(id);
+  assert.ok(target, 'Tarefa sem assunto de teste: ' + id);
+  await press(pickerButton(scope));
+  const picker = scope.getByRole('dialog', { name: 'Selecionar matéria e assunto' });
+  await picker.getByRole('combobox').fill(target.replaceAll('-', ' '));
+  await picker.locator('[role="option"][data-topic-id="' + target + '"]').click();
+  assert.ok((await getOptions(control)).includes(id), 'Tarefa não exposta no assunto: ' + id);
+  return control;
+};
+const selectTask = async (id, scope = page) => (await selectTopicFor(id, scope)).selectOption(id);
 const select = async value => {
-  const control = page.getByRole('combobox', { name: 'Tarefa de estudo', exact: true });
+  const control = await selectTopicFor(value, page);
   await control.focus();
   await page.keyboard.press('Home');
-  const values = await control.locator('option').evaluateAll(options => options.map(option => option.value));
-  assert.ok(values.includes(value));
+  const values = await getOptions(control);
   for (let i=0; i<values.indexOf(value); i++) await page.keyboard.press('ArrowDown');
   assert.equal(await control.inputValue(), value);
 };
@@ -109,7 +140,6 @@ async function openPilot() {
 
 async function checkSevenRevisions(scope=page) {
   const button = name=>scope.getByRole('button',{name,exact:true});
-  const tasks=scope.getByLabel('Tarefa de estudo',{exact:true});
   const rows = [
     ...LG32_PRACTICES.map(p=>[p.id ?? p.modelId, 'lg']),
     ...['r1','r2'].map(n=>['revisao:pl-3-1:'+n, 'pl']),
@@ -117,11 +147,9 @@ async function checkSevenRevisions(scope=page) {
     ...REVISION_ACTIVITIES.filter(a=>a.revision?.association).map(a=>[a.modelId,'lp']),
     ...REVISION_ACTIVITIES.filter(a=>a.revision?.lesson?.boards?.length).map(a=>[a.modelId,'ti']),
   ];
-  const present=await tasks.locator('option').evaluateAll(ns=>ns.map(n=>n.value));
   for(const [id,kind] of rows){
     const taskId=kind==='lg' ? PILOT_TASKS.find(p=>p.modelId===id || p.id===id)?.id : id;
-    assert.ok(present.includes(taskId), 'Missing in screen: '+kind+' '+taskId);
-    await tasks.selectOption(taskId);
+    await selectTask(taskId, scope);
     if (kind==='ti') await button('Modo guiado').click();
     if (kind==='rf') await isVisible(scope.getByRole('heading',{name:'Montagem do Tópico',exact:true}));
     else await isVisible(scope.locator('[data-nexo-puzzle]').first());
@@ -143,7 +171,7 @@ async function checkSevenRevisions(scope=page) {
       assert.equal(await source.count(),0);
     }
   }
-  await tasks.selectOption('visual:da-10-1:contratacao-direta');
+  await selectTask(DIRECT_PROCUREMENT, scope);
   await button('Treino livre').click();
   const topics=scope.getByRole('group',{name:'Tópicos de treino'});
   const names=await topics.getByRole('button').allTextContents();
@@ -151,19 +179,18 @@ async function checkSevenRevisions(scope=page) {
   for(const name of names){await topics.getByRole('button',{name,exact:true}).click();
     await button('Conclusão do tópico').click();
     await isVisible(scope.getByRole('group',{name:'Quadro de conclusão do tópico'}));}
-  await tasks.selectOption('prever-amostragem');
+  await selectTask('prever-amostragem', scope);
   process.stdout.write('Sete revisões visíveis em '+viewport.width+' px.\n');
 }
 
 async function testLinguistics() {
   await page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded' });
   await openPilot();
-  const taskSelect = page.getByRole('combobox', { name: 'Tarefa de estudo' });
   const study = () => page.evaluate(() => window.localStorage.getItem('qbasc:nexo-transfer-1:nexo-ficticio'));
   const initial = await study();
   for (const [index, assembly] of TOPIC_ASSEMBLIES.entries()) {
     const { topic, decision } = assembly;
-    await taskSelect.selectOption(LG32_PRACTICES[index].id);
+    await selectTask(LG32_PRACTICES[index].id);
     await isVisible(page.getByRole('heading', { name: topic.t, exact: true }));
     const board = page.getByRole('group', { name: 'Tabuleiro de associações' });
     const slot = prefix => board.getByRole('button').filter({ has: page.getByText(prefix) });
@@ -211,7 +238,7 @@ async function testLinguistics() {
   await press(page.locator('.qb-architect-launcher').getByRole('button', { name: 'O Arquiteto', exact: true }));
   const dialog = page.getByRole('dialog', { name: /^O Arquiteto$/ });
   await press(dialog.getByRole('tab', { name: 'Laboratório Visual' }));
-  await dialog.getByRole('combobox', { name: 'Tarefa de estudo' }).selectOption('identificar-ideia-central');
+  await selectTask('identificar-ideia-central', dialog);
   await isVisible(dialog.getByRole('heading', { name: TOPIC_ASSEMBLIES[0].topic.t, exact: true }));
   await press(dialog.getByRole('button', { name: 'Explorar e praticar' }));
   await isVisible(dialog.getByText('A biblioteca decidiu facilitar', { exact: false }).first());
@@ -219,6 +246,78 @@ async function testLinguistics() {
   assert.deepEqual(unexpectedWrites, []);
   assert.deepEqual(errors, []);
   process.stdout.write('LG 3.2: 7 Tópicos, dois encaixes por decisão, transferência livre, Tutor e Arquiteto.\n');
+}
+async function testCatalog() {
+  await page.goto(origin + '/treinar', { waitUntil: 'domcontentloaded' });
+  await isVisible(page.getByRole('heading', { name: 'Treinar', exact: true }));
+  await page.getByText('Mais ferramentas', { exact: true }).click();
+  await page.getByText('Armadilhas da banca', { exact: true }).click();
+  await press(button('Abrir O Arquiteto'));
+  const studio = page.getByRole('dialog', { name: 'O Arquiteto', exact: true });
+  await press(studio.getByRole('tab', { name: 'Laboratório Visual' }));
+  await isVisible(studio.getByRole('heading', { name: 'Piloto curado do NEXO' }));
+  const catalog = studio.getByRole('dialog', { name: 'Selecionar matéria e assunto' });
+  const control = taskControl(studio);
+  await isVisible(control);
+  await press(pickerButton(studio));
+  await isVisible(catalog.getByRole('combobox'));
+  const attr = (locator, name) => locator.evaluateAll((rows, key) => rows.map(row => row.getAttribute(key)), name);
+  assert.deepEqual(await attr(catalog.locator('[data-subject-id]'), 'data-subject-id'), orderedSubjects);
+  await catalog.locator('[data-subject-id="rf"]').click();
+  assert.deepEqual(await attr(catalog.locator('[data-topic-id]'), 'data-topic-id'), ['rf-1', 'rf-1-1', 'rf-1-2']);
+  await catalog.getByRole('combobox').press('Escape');
+  assert.equal(await catalog.isVisible(), true);
+  await catalog.getByRole('combobox').press('Escape');
+  assert.equal(await catalog.isVisible(), false);
+  assert.equal(await studio.isVisible(), true);
+
+  const initial = await control.inputValue();
+  const resume = () => page.evaluate(() => window.localStorage.getItem('qbasc-studio-ponto:v1:["nexo-ficticio"]'));
+  await press(studio.getByRole('button', { name: 'Voltar ao Laboratório Visual', exact: true }));
+  const workspace = studio.getByRole('region', { name: 'Área da atividade visual' });
+  const stored = await resume();
+  assert.equal(await workspace.isVisible(), false);
+  for (const width of [360, 390, 1360]) {
+    await page.setViewportSize({ width, height: 920 });
+    await fit();
+    const trigger = pickerButton(studio);
+    if (width === 390) await trigger.tap();
+    else await press(trigger);
+    assert.ok((await trigger.boundingBox()).height >= 44);
+    assert.ok((await control.boundingBox()).height >= 44);
+    await isVisible(catalog.getByRole('combobox'));
+    const search = catalog.getByRole('combobox');
+    await search.fill('dispensa');
+    assert.deepEqual(await attr(catalog.locator('[data-topic-id]'), 'data-topic-id'), ['da-10-1']);
+    await search.press('Enter');
+    assert.equal(await control.inputValue(), DIRECT_PROCUREMENT);
+    assert.equal(await workspace.isVisible(), false);
+    assert.equal(await resume(), stored, 'A navegação pelo catálogo não grava a seleção antes de Abrir');
+    await selectTask(initial, studio);
+    await fit();
+  }
+  await selectTask(DIRECT_PROCUREMENT, studio);
+  await press(studio.getByRole('button', { name: 'Abrir atividade', exact: true }));
+  await isVisible(workspace.getByRole('button', { name: 'Treino livre' }));
+  assert.equal(await workspace.evaluate(el => el === document.activeElement), true);
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await page.getByText('Mais ferramentas', { exact: true }).click();
+  await page.getByText('Armadilhas da banca', { exact: true }).click();
+  await press(button('Abrir O Arquiteto'));
+  await press(studio.getByRole('tab', { name: 'Laboratório Visual' }));
+  await isVisible(workspace.getByRole('button', { name: 'Treino livre' }));
+  assert.equal(await control.inputValue(), DIRECT_PROCUREMENT);
+  await page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded' });
+  await openPilot();
+  await isVisible(page.getByRole('region', { name: 'Área da atividade visual' }).getByRole('button', { name: 'Treino livre' }));
+  await selectTask('relacionar-blocos-asr');
+  await page.reload({ waitUntil: 'domcontentloaded' });
+  await openPilot();
+  assert.equal(await taskControl(page).inputValue(), 'relacionar-blocos-asr');
+  await isVisible(button('Predição e correção'));
+  assert.deepEqual(unexpectedWrites, []);
+  assert.deepEqual(errors, []);
+  process.stdout.write('Catálogo do NEXO: ordem do edital, busca, rascunho, retomada, DA e IDs legados; Treinar e Tutor em 360, 390 e 1360 px.\n');
 }
 if (manual) {
   await page.goto(origin + '/tutor');
@@ -228,6 +327,11 @@ if (manual) {
     browser.once('disconnected', resolve);
   });
   await browser.close();
+  process.exit(0);
+}
+if (process.argv.includes('--catalog')) {
+  try { await testCatalog(); }
+  finally { await browser.close(); }
   process.exit(0);
 }
 if (process.argv.includes('--lg-integrated')) {
@@ -241,7 +345,7 @@ try {
     await page.goto(origin + '/tutor');
     await openPilot();
     const task = PILOT_TASKS.find(entry => entry.topicTitle);
-    await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption(task.id);
+    await selectTask(task.id);
     const board = page.getByRole('group', { name: 'Peças disponíveis', exact: true });
     await isVisible(board);
     const guide = page.getByText('Como o mapa vira treino', { exact: true });
@@ -278,7 +382,7 @@ try {
     }
     if (!baseline) {
       await page.setViewportSize({ width: 390, height: 900 });
-      await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption('prever-amostragem');
+      await selectTask('prever-amostragem');
       await guide.locator('..').tap();
       await isVisible(page.getByRole('figure', { name: 'Guia geral da hierarquia' }));
     }
@@ -313,7 +417,7 @@ try {
     ['revisao:rf-1-2:r2.3', []],
     ['revisao:ti-5-2:r5.1', ['Modo guiado', 'Treino livre', 'Exploração']],
   ]) {
-    await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption(task);
+    await selectTask(task);
     for (const label of ['Julgar item D+7', 'Julgar item inicial (D0)']) {
       await press(button(label));
       await isVisible(page.getByRole('heading', { name: 'Item de transferência' }));
@@ -330,7 +434,7 @@ try {
       assert.equal(await pilotStorage(), initialStorage);
     }
   }
-  await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption('revisao:pl-3-1:r1.1');
+  await selectTask('revisao:pl-3-1:r1.1');
   await press(button('Julgar item D+7'));
   await page.getByRole('radio', { name: 'Certo' }).check();
   await press(button('Confirmar julgamento'));
@@ -347,7 +451,7 @@ try {
   await press(button('Voltar ao Laboratório Visual'));
   await isVisible(page.getByRole('heading', { name: 'Escolher uma atividade do Laboratório Visual' }));
   assert.equal(await workbench.isVisible(), false);
-  assert.equal(await activitySelect.evaluate(el => el === document.activeElement), true);
+  assert.equal(await page.getByRole('heading', { name: 'Escolher uma atividade do Laboratório Visual' }).evaluate(el => el === document.activeElement), true);
   assert.equal(await page.getByRole('tab', { name: 'Laboratório Visual' }).getAttribute('aria-selected'), 'true');
   await press(button('Abrir atividade'));
   await isVisible(workbench);

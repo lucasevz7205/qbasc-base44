@@ -75,7 +75,7 @@ const pilotModels = [
   ...lgBoards.map(([id, board]) => ({ id, title: board.title })),
 ];
 export default function AccountPilot({accountId,subjects,context}) {
-  const { QB_DATA } = useRealStudy();
+  const { QB_DATA, QB_EDITAL } = useRealStudy();
   const { go, setUi } = useQBStudy();
   const openLp2 = (view, target) => {
     if (!target) return;
@@ -84,8 +84,11 @@ export default function AccountPilot({accountId,subjects,context}) {
   };
   const directProcurementAvailable = subjects.some(subject => subject.id === 'da' &&
     subject.topics.some(topic => topic.id === 'da-10-1'));
-  return <NexoControlledPilot key={accountId + ':' + (context?.topicId === LP2_TOPIC ? context.nodeId ?? LP2_TOPIC : '')}
-    accountId={accountId} context={context} onOpenLp2={openLp2}
+  const entryKey = context?.visualLabEntry || context?.topicId === LP2_TOPIC
+    ? [context.topicId, context.nodeId].filter(Boolean).join(':') : '';
+  return <NexoControlledPilot key={accountId + ':' + entryKey}
+    accountId={accountId} context={context} subjects={QB_DATA.studySubjects ?? subjects}
+    syllabus={QB_EDITAL.subjects} onOpenLp2={openLp2}
     getLp2BoardNode={node => lp2BoardNode(node, QB_DATA)}
     getLp2Targets={node => lp2RevisionTargets(node, QB_DATA)}
     directProcurementAvailable={directProcurementAvailable}

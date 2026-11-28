@@ -104,7 +104,9 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
         {tool === 'cornell' && <CornellNotebook topicId={topic?.id || ''} topicLabel={tLabel} subjects={subjects}
           onTopicChange={changeTopic} />}
         {pilotAllowed && tool === 'visual-lab' && <React.Suspense fallback={<p role="status">Carregando o laboratório…</p>}>
-          <AccountPilot accountId={accountId} subjects={subjects} context={{ topicId: topic?.id, nodeId: context.nodeId }} />
+          <AccountPilot accountId={accountId} subjects={subjects} context={{
+            topicId: context.topicId ?? topic?.id, nodeId: context.nodeId, visualLabEntry: context.visualLabEntry,
+          }} />
         </React.Suspense>}
         {tool === 'study-clock' && <StudyClock />}
       </div>

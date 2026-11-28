@@ -1,5 +1,8 @@
 import NexoTopicOrientation from './NexoTopicOrientation';
 import React from 'react';
+import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
+import { SelectField } from '@/components/qb/data/SelectField';
+import { buildNexoActivityCatalog, DIRECT_PROCUREMENT } from '@/lib/nexo/activity-catalog';
 import { mechanismDetail } from '@/lib/cebraspe-v1-taxonomy';
 import { buildAnswerRecord } from '@/lib/study-store';
 import { studioResume } from '@/lib/studio-resume';
@@ -11,13 +14,10 @@ import { LP2_TOPIC, shuffleLp2Pieces } from '@/lib/nexo/lp-2-revision';
 import NexoAssociationPuzzle from './NexoAssociationPuzzle';
 import NexoDirectProcurement from './NexoDirectProcurement';
 import NexoPl31TopicPractice from './NexoPl31TopicPractice';
-
-const DIRECT_PROCUREMENT = 'visual:da-10-1:contratacao-direta';
 import NexoTopicAssembly from './NexoTopicAssembly';
 
 const TASKS = [...PILOT_TASKS, ...REVISION_TASKS];
 const LP2_TASKS=REVISION_TASKS.filter(task=>task.id.startsWith('revisao:'+LP2_TOPIC+':'));
-const TASK_GROUPS = [...new Set(TASKS.map(task => task.group).filter(Boolean))];
 
 function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBack }) {
   const heading = React.useRef(null);
@@ -88,35 +88,43 @@ function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBa
   </section>;
 }
 
-export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, context, onOpenLp2, getLp2Targets, getLp2BoardNode }) {
+export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, context, subjects, syllabus, onOpenLp2, getLp2Targets, getLp2BoardNode }) {
   const key = 'qbasc:' + PILOT_VERSION + ':' + accountId;
   const saved = React.useMemo(()=>studioResume.read(accountId),[accountId]);
   const savedTask = TASKS.find(t=>t.id===saved.pilotTask);
   const lp2Only = context?.topicId === LP2_TOPIC;
+  const catalog = React.useMemo(() => buildNexoActivityCatalog({
+    syllabus, subjects, tasks: lp2Only ? LP2_TASKS : TASKS, activities: ALL_PILOT_ACTIVITIES,
+    directProcurementAvailable: !lp2Only && directProcurementAvailable,
+  }), [syllabus, subjects, lp2Only, directProcurementAvailable]);
+  const entryOptions = context?.visualLabEntry ? catalog.topicById.get(context.topicId)?.options : null;
+  const entryTask = entryOptions?.find(option => option.value === context.initialTask)?.value ?? entryOptions?.[0]?.value;
   const initialTask = (lp2Only ? LP2_TASKS.find(task => task.id === revisionTaskId(LP2_TOPIC,getLp2BoardNode?.(context.nodeId)))
-    ?? LP2_TASKS.find(task=>task===savedTask) ?? LP2_TASKS[0] : savedTask) ?? TASKS[0];
+    ?? LP2_TASKS.find(task=>task===savedTask) ?? LP2_TASKS[0] : TASKS.find(task => task.id === entryTask) ?? savedTask) ?? TASKS[0];
   const [selected, setSelectedState] = React.useState(initialTask.id);
   const setSelected = id => { setSelectedState(id); studioResume.write(accountId,{pilotTask:id,pilotItem:null}); };
   const [attempts, setAttempts] = React.useState(null);
   const [storageError, setStorageError] = React.useState('');
   const [activeItem, setActiveItemState] = React.useState(()=>{
-    return ALL_PILOT_ACTIVITIES.find(e=>e.modelId===initialTask.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
+    return !entryTask && ALL_PILOT_ACTIVITIES.find(e=>e.modelId===initialTask.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
   });
   const setActiveItem = item => { setActiveItemState(item); studioResume.write(accountId,{pilotItem:item?.id||null}); };
   const [prediction, setPrediction] = React.useState(false);
-  const [directProcurementOpen, setDirectProcurementOpen] = React.useState(false);
+  const [directProcurementOpen, setDirectProcurementOpen] = React.useState(
+    !lp2Only && directProcurementAvailable && (entryTask ?? saved.pilotTask) === DIRECT_PROCUREMENT);
   const showDirectProcurement = directProcurementAvailable && directProcurementOpen;
   const [revisionMode, setRevisionMode] = React.useState('explore');
   const [revisionRevealed, setRevisionRevealed] = React.useState(false);
   const [readingRevealed, setReadingRevealed] = React.useState(false);
   const [assemblyMode, setAssemblyMode] = React.useState(Boolean(initialTask.topicTitle));
   const heading = React.useRef(null);
-  const activitySelect = React.useId();
+  const catalogHeading = React.useRef(null);
   const workspaceId = React.useId();
   const [catalogOpen, setCatalogOpen] = React.useState(false);
   const [catalogChoice, setCatalogChoice] = React.useState(null);
   const currentActivity = showDirectProcurement ? DIRECT_PROCUREMENT : selected;
-  const activitySelectRef = React.useRef(null);
+  const chosenActivity = catalogOpen ? catalogChoice : currentActivity;
+  const chosenTopic = catalog.topicByTask.get(chosenActivity);
   const workspaceRef = React.useRef(null);
   const pendingFocus = React.useRef(null);
   const changeCatalog = open => {
@@ -125,15 +133,16 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     setCatalogOpen(open);
   };
   React.useEffect(() => {
-    const target = pendingFocus.current === 'catalog' ? activitySelectRef.current
+    const target = pendingFocus.current === 'catalog' ? catalogHeading.current
       : pendingFocus.current === 'workspace' ? workspaceRef.current : null;
     pendingFocus.current = null;
     target?.focus();
   }, [catalogOpen]);
   const task = TASKS.find(entry=>entry.id===selected);
   const activity = ALL_PILOT_ACTIVITIES.find(entry=>entry.modelId===task.modelId);
-  const { modelId, topicId, nodeId, items, revision } = activity;
-  const decision = showDirectProcurement ? {} : recommend(task, activity);
+  const { modelId, topicId, nodeId, items = [], revision } = activity ?? {};
+  const decision = showDirectProcurement ? {} : activity
+    ? recommend(task, activity) : { reason: 'A atividade antiga não tem um vínculo publicado.' };
   const model = decision.model;
   const reference = task.reference && model ? `${decision.reference}. ${task.reference}.` : decision.reference;
   const reading = topicId === 'lg-3-2';
@@ -149,9 +158,17 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   };
 
   const chooseActivity = next => {
-    if (next === currentActivity) return;
+    if (next === currentActivity || !catalog.topicByTask.has(next)) return;
     setDirectProcurementOpen(next === DIRECT_PROCUREMENT);
-    if (next !== DIRECT_PROCUREMENT) selectActivity(next);
+    if (next === DIRECT_PROCUREMENT) studioResume.write(accountId, { pilotTask: next, pilotItem: null });
+    else selectActivity(next);
+  };
+
+  const chooseFromCatalog = next => catalogOpen ? setCatalogChoice(next) : chooseActivity(next);
+  const chooseTopic = ({ topicId: next }) => {
+    if (next === chosenTopic) return;
+    const first = catalog.topicById.get(next)?.options[0]?.value;
+    if (first) chooseFromCatalog(catalog.topicByTask.get(currentActivity) === next ? currentActivity : first);
   };
 
   React.useEffect(()=>{
@@ -199,22 +216,14 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
         aria-controls={workspaceId} onClick={() => changeCatalog(true)}>Voltar ao Laboratório Visual</button>}
     </header>
     {catalogOpen && <div>
-      <h3>Escolher uma atividade do Laboratório Visual</h3>
+      <h3 ref={catalogHeading} tabIndex={-1}>Escolher uma atividade do Laboratório Visual</h3>
       <p>Escolha uma atividade para explorar, praticar ou julgar um item.</p>
     </div>}
-    <div className="nexo-control">
-      <label htmlFor={activitySelect}>{lp2Only ? "Tópico de Português 2" : "Tarefa de estudo"}</label>
-      <select id={activitySelect} ref={activitySelectRef} className="qb-input" value={catalogOpen ? catalogChoice : currentActivity}
-        onChange={event => catalogOpen ? setCatalogChoice(event.target.value) : chooseActivity(event.target.value)}>
-        {lp2Only ? LP2_TASKS.map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>) : <>
-        {TASKS.filter(entry=>!entry.group).map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>)}
-        {TASK_GROUPS.map(group=><optgroup key={group} label={group}>
-          {TASKS.filter(entry=>entry.group===group).map(entry=>
-            <option key={entry.id} value={entry.id}>{entry.topicTitle ? `${entry.topicTitle} · ${entry.title}` : entry.title}</option>)}
-        </optgroup>)}
-        {directProcurementAvailable && <option value={DIRECT_PROCUREMENT}>DA 10.1 · Dispensa e inexigibilidade</option>}
-        </>}
-      </select>
+    <div className="nexo-catalog-selectors" role="group" aria-label="Seleção de atividade visual">
+      {!lp2Only && <StudyTopicPicker label="Matéria e assunto" subjects={catalog.subjects} value={chosenTopic}
+        onSelect={chooseTopic} placeholder="Buscar por matéria, código, assunto ou atividade" />}
+      <SelectField label={lp2Only ? 'Tópico de Português 2' : 'Tarefa de estudo'} value={chosenActivity}
+        onChange={chooseFromCatalog} options={catalog.topicById.get(chosenTopic)?.options ?? []} />
     </div>
     {catalogOpen && <div className="nexo-pilot-actions">
       <button type="button" className="qb-btn qb-btn--primary" onClick={() => { chooseActivity(catalogChoice); changeCatalog(false); }}>Abrir atividade</button>
