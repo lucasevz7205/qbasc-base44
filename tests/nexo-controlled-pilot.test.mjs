@@ -8,7 +8,7 @@ import { evaluatePuzzle } from '../src/lib/nexo/association-puzzle.js';
 import { mechanismForKey } from '../src/lib/cebraspe-v1-taxonomy.js';
 
 test('only the curated bindings offer distinct D0 and D+7 items with the existing editorial keys', () => {
-  assert.deepEqual(PILOT_ACTIVITIES.map(a => a.topicId), ['rf-1', 'cp-7', 'ti-5-3', 'rf-1-1', 'cp-8', 'lg-3-2']);
+  assert.deepEqual([...new Set(PILOT_ACTIVITIES.map(a => a.topicId))], ['rf-1', 'cp-7', 'ti-5-3', 'rf-1-1', 'cp-8', 'lg-3-2']);
   const ids = new Set();
   for (const activity of PILOT_ACTIVITIES) {
     assert.ok(activity.nodeId);
@@ -20,6 +20,17 @@ test('only the curated bindings offer distinct D0 and D+7 items with the existin
       ids.add(item.id);
     }
   }
+});
+
+test('the original LG-3.2 judgments keep their saved IDs under the canonical level-two topic', () => {
+  const keys = ['nexo-transfer-1:lg32-leitura:d0', 'nexo-transfer-1:lg32-leitura:d7'];
+  const at = '2026-11-28T15:00:00Z';
+  const history = { [keys[0]]: { marked: 'E', at }, [keys[1]]: { marked: 'C', at } };
+  const attempts = readPilotAttempts({ getItem: () => JSON.stringify(history) }, 'fake');
+  assert.deepEqual(attempts, history);
+  const result = pilotNavigator(attempts, 'fixture');
+  assert.match(result.nodes[0].nodeId, /-r1$/);
+  assert.deepEqual(result.nodes[0].recognition, { correct: 2, total: 2 });
 });
 
 test('CP-7 requires the two positions and the purpose before complete evaluation', () => {

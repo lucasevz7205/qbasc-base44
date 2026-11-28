@@ -1,14 +1,3 @@
-// The LG kit is absent from the checkout. This scoped pilot lesson cites the local course PDF.
-export const LG_LESSON = {
-  subjectId: 'lg', topicId: 'lg-3-2', nodeId: 'piloto-lg-3-2-ideia-central',
-  reference: 'Linguística, Etapa 09, cap. 3.2, p. 2 (síntese do piloto). Parágrafos de aplicação fictícios e originais.',
-  lines: [
-    'Uma formulação da ideia principal precisa abranger o parágrafo inteiro.',
-    'Um detalhe pode sustentar essa ideia ao apresentar um exemplo concreto.',
-  ],
-  referenceLevel: 'node',
-};
-
 const situation = (id, label) => ({ id, label });
 const match = (id, label, expected, explanation) => ({ id, label, expected, explanation });
 

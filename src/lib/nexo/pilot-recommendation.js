@@ -1,4 +1,4 @@
-import { LG_LESSON } from './pilot-lessons.js';
+import { LG32_PRACTICES } from './lg32-practices.js';
 import { PILOT_ACTIVITIES } from './controlled-pilot.js';
 
 export const PILOT_TASKS = [
@@ -46,14 +46,9 @@ export const PILOT_TASKS = [
       ['Reconhecer coerção econômica', 'Hard power é a coerção, militar ou econômica, como sanções e ameaças'],
     ],
   },
-  {
-    id: 'identificar-ideia-central', modelId: 'lg32-leitura', title: 'LG-3.2 · Distinguir ideia principal e detalhes de apoio',
-    reason: 'O quadro permite testar qual afirmação abrange o parágrafo e quais informações a sustentam.',
-    parts: [
-      ['Identificar a afirmação abrangente', LG_LESSON.lines[0]],
-      ['Reconhecer um exemplo de apoio', LG_LESSON.lines[1]],
-    ],
-  },
+  ...LG32_PRACTICES.map(({ id, modelId, title, topicTitle, parts, reference }) => ({
+    id, modelId, title, topicTitle, parts, reference, group: 'LG-3.2 · Ideia principal e detalhes de apoio',
+  })),
 ];
 
 export function recommendPilotTask(taskId, effectiveSources, models) {
@@ -65,7 +60,7 @@ export function recommendPilotTask(taskId, effectiveSources, models) {
   const matches = effectiveSources.filter(source => source.subjectId === subjectId &&
     source.topicId === topicId && source.nodeId === nodeId);
   const source = matches[0];
-  const reviewed = source && (source === LG_LESSON || source.central);
+  const reviewed = source?.central;
   if (matches.length !== 1 || !reviewed || source.referenceLevel !== 'node' || !source.reference?.trim()) {
     return review('Confira o nó e a referência individual no mapa efetivo.');
   }

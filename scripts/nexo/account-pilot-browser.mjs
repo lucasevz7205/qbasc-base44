@@ -4,10 +4,12 @@ import { URL } from 'node:url';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import process from 'node:process';
+import { LG32_PRACTICES } from '../../src/lib/nexo/lg32-practices.js';
+import { TOPIC_ASSEMBLIES } from '../../src/lib/nexo/topic-assemblies.js';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.NEXO_PLAYWRIGHT || 'playwright');
-const origin = 'http://127.0.0.1:4179';
+const origin = 'http://127.0.0.1:' + (process.env.NEXO_TEST_PORT || '4179');
 const manual = process.argv.includes('--manual');
 const executablePath = process.env.NEXO_CHROMIUM;
 const browser = await chromium.launch({
@@ -97,6 +99,72 @@ async function openPilot() {
   await press(page.getByRole('tab', { name: 'Laboratório Visual' }));
   await isVisible(page.getByRole('heading', { name: 'Piloto curado do NEXO' }));
 }
+
+async function testLinguistics() {
+  await page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded' });
+  await openPilot();
+  const taskSelect = page.getByRole('combobox', { name: 'Tarefa de estudo' });
+  const study = () => page.evaluate(() => window.localStorage.getItem('qbasc:nexo-transfer-1:nexo-ficticio'));
+  const initial = await study();
+  for (const [index, assembly] of TOPIC_ASSEMBLIES.entries()) {
+    const { topic, decision } = assembly;
+    await taskSelect.selectOption(LG32_PRACTICES[index].id);
+    await isVisible(page.getByRole('heading', { name: topic.t, exact: true }));
+    const board = page.getByRole('group', { name: 'Tabuleiro de associações' });
+    const slot = prefix => board.getByRole('button').filter({ has: page.getByText(prefix) });
+    const move = async (label, slotLabel) => {
+      await press(page.getByRole('group', { name: 'Peças disponíveis' }).getByRole('button', {name:label, exact:true}));
+      await press(slot(slotLabel));
+    };
+    const conditionSlot = '1. Condição do cenário', inputSlot = '2. Dado que varia';
+    const resultSlot = `3. Resultado · ${decision.question}`;
+    const confirm = button('Conferir conclusão');
+    await isVisible(confirm);
+    assert.equal(await confirm.isDisabled(), true);
+    assert.equal(await slot(resultSlot).isDisabled(), true);
+    assert.equal(await button('Julgar item inicial (D0)').isEnabled(), true);
+    assert.equal(await button('Julgar item D+7').isEnabled(), true);
+    const input = ['a', 'b'].find(key => decision.routes.base[key].target !== decision.routes.changed[key].target);
+    await move(decision.conditions.base, conditionSlot);
+    await move(decision.inputs[input], inputSlot);
+    const first = decision.destinations[decision.routes.base[input].target];
+    const second = decision.destinations[decision.routes.changed[input].target];
+    await move(first, resultSlot);
+    assert.equal(await page.getByRole('list', { name: 'Fontes da decisão' }).count(), 0);
+    await press(confirm);
+    await isVisible(text('Conclusão correta.', { exact: true }));
+    await move(decision.conditions.changed, conditionSlot);
+    await isVisible(slot(inputSlot).getByText(decision.inputs[input], { exact: true }));
+    await isVisible(slot(resultSlot).getByText('Encaixar peça', { exact: true }));
+    assert.equal(await confirm.isDisabled(), true);
+    assert.equal(await page.getByRole('list', { name: 'Fontes da decisão' }).count(), 0);
+    await move(first, resultSlot);
+    await press(confirm);
+    await isVisible(text('Revise a conclusão.', { exact: true }));
+    await move(second, resultSlot);
+    await press(confirm);
+    await isVisible(text('Conclusão correta.', { exact: true }));
+    await fit();
+    assert.equal(await study(), initial);
+  }
+
+  await press(button('Explorar e praticar'));
+  await press(button('Treino de encaixe'));
+  assert.equal(await page.getByRole('group', { name: 'Tabuleiro de associações' }).count(), 1);
+  await press(button('Fechar'));
+  await press(button('Expandir atalho do Arquiteto'));
+  await press(page.locator('.qb-architect-launcher').getByRole('button', { name: 'O Arquiteto', exact: true }));
+  const dialog = page.getByRole('dialog', { name: /estúdio de aprendizagem ativa/ });
+  await press(dialog.getByRole('tab', { name: 'Laboratório Visual' }));
+  await dialog.getByRole('combobox', { name: 'Tarefa de estudo' }).selectOption('identificar-ideia-central');
+  await isVisible(dialog.getByRole('heading', { name: TOPIC_ASSEMBLIES[0].topic.t, exact: true }));
+  await press(dialog.getByRole('button', { name: 'Explorar e praticar' }));
+  await isVisible(dialog.getByText('A biblioteca decidiu facilitar', { exact: false }).first());
+  assert.equal(await study(), initial);
+  assert.deepEqual(unexpectedWrites, []);
+  assert.deepEqual(errors, []);
+  process.stdout.write('LG 3.2: 7 Tópicos, dois encaixes por decisão, transferência livre, Tutor e Arquiteto.\n');
+}
 if (manual) {
   await page.goto(origin + '/tutor');
   process.stdout.write('Prévia fictícia aberta em uma janela isolada. Feche a janela para encerrar.\n');
@@ -105,6 +173,11 @@ if (manual) {
     browser.once('disconnected', resolve);
   });
   await browser.close();
+  process.exit(0);
+}
+if (process.argv.includes('--lg-integrated')) {
+  try { await testLinguistics(); }
+  finally { await browser.close(); }
   process.exit(0);
 }
 try {
@@ -238,6 +311,7 @@ try {
   for (const task of dailyTasks) {
     await select(task.id);
     await fit();
+    if (task.id === 'identificar-ideia-central') await press(button('Explorar e praticar'));
     if (task.id === 'relacionar-blocos-asr') {
       await press(button('Predição e correção'));
       await press(button('Transformar áudio em vetores por quadro.'));

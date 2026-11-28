@@ -6,9 +6,10 @@ import { PILOT_TASKS } from '@/lib/nexo/pilot-recommendation';
 import { ALL_PILOT_ACTIVITIES, PILOT_VERSION, dueDay, pilotNavigator, readPilotAttempts, submitPilotAttempt } from '@/lib/nexo/controlled-pilot';
 import { REVISION_TASKS, revisionTaskId } from '@/lib/nexo/revision-activities';
 import NexoRevisionPractice, { RevisionSource } from './NexoRevisionPractice';
+import NexoTopicAssembly from './NexoTopicAssembly';
 
 const TASKS = [...PILOT_TASKS, ...REVISION_TASKS];
-const REVISION_GROUPS = [...new Set(REVISION_TASKS.map(task => task.group))];
+const TASK_GROUPS = [...new Set(TASKS.map(task => task.group).filter(Boolean))];
 
 function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBack }) {
   const heading = React.useRef(null);
@@ -93,6 +94,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const [prediction, setPrediction] = React.useState(false);
   const [revisionMode, setRevisionMode] = React.useState('explore');
   const [revisionRevealed, setRevisionRevealed] = React.useState(false);
+  const [readingRevealed, setReadingRevealed] = React.useState(false);
+  const [assemblyMode, setAssemblyMode] = React.useState(Boolean(initialTask.topicTitle));
   const heading = React.useRef(null);
   const activitySelect = React.useId();
   const task = TASKS.find(entry=>entry.id===selected);
@@ -100,11 +103,16 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const { modelId, topicId, nodeId, items, revision } = activity;
   const decision = recommend(task, activity);
   const model = decision.model;
+  const reference = task.reference && model ? `${decision.reference}. ${task.reference}.` : decision.reference;
+  const reading = topicId === 'lg-3-2';
+  const showAssembly = assemblyMode && Boolean(task.topicTitle);
   const Renderer = renderers[modelId];
   const selectActivity = id => {
     setSelected(id);
     setPrediction(false);
     setRevisionRevealed(false);
+    setReadingRevealed(false);
+    setAssemblyMode(Boolean(TASKS.find(task => task.id === id).topicTitle));
   };
 
   React.useEffect(()=>{
@@ -139,8 +147,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   };
 
   if(activeItem&&model) return <TransferItem key={activeItem.id} item={activeItem}
-    attempt={attempts?.[activeItem.id]} source={decision.reference} topicId={topicId} revision={revision}
-    onSubmit={submit} onBack={()=>{setActiveItem(null);setPrediction(false);setRevisionRevealed(false);}}/>;
+    attempt={attempts?.[activeItem.id]} source={reference} topicId={topicId} revision={revision}
+    onSubmit={submit} onBack={()=>{setActiveItem(null);setPrediction(false);setRevisionRevealed(false);setReadingRevealed(false);}}/>;
 
   const [first, followUp] = items;
   const due = dueDay(attempts?.[first.id]);
@@ -154,34 +162,50 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     <div className="nexo-control">
       <label htmlFor={activitySelect}>Tarefa de estudo</label>
       <select id={activitySelect} className="qb-input" value={selected} onChange={event=>selectActivity(event.target.value)}>
-        {PILOT_TASKS.map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>)}
-        {REVISION_GROUPS.map(group=><optgroup key={group} label={group}>
-          {REVISION_TASKS.filter(entry=>entry.group===group).map(entry=>
-            <option key={entry.id} value={entry.id}>{entry.title}</option>)}
+        {TASKS.filter(entry=>!entry.group).map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>)}
+        {TASK_GROUPS.map(group=><optgroup key={group} label={group}>
+          {TASKS.filter(entry=>entry.group===group).map(entry=>
+            <option key={entry.id} value={entry.id}>{entry.topicTitle ? `${entry.topicTitle} · ${entry.title}` : entry.title}</option>)}
         </optgroup>)}
       </select>
     </div>
     {model && <div aria-live="polite">
-      <h3>{model.title}</h3>
-      {decision.reason&&<p>{decision.reason}</p>}
+      <h3>{showAssembly ? task.topicTitle : model.title}</h3>
+      {!showAssembly&&decision.reason&&<p>{decision.reason}</p>}
     </div>}
-    {model&&(revision||Renderer)?<div className="nexo-exp-workbench">
+    {model&&task.topicTitle&&<div className="qb-seg" role="group" aria-label="Atividades do Tópico">
+      <button type="button" className="qb-seg__opt" aria-pressed={showAssembly}
+        onClick={() => {
+          setAssemblyMode(true);
+          setPrediction(false);
+          setRevisionRevealed(false);
+          setReadingRevealed(false);
+        }}>Montagem do Tópico</button>
+      <button type="button" className="qb-seg__opt" aria-pressed={!showAssembly}
+        onClick={() => setAssemblyMode(false)}>Explorar e praticar</button>
+    </div>}
+    {model&&showAssembly ? decision.assembly
+      ? <NexoTopicAssembly key={task.id} assembly={decision.assembly} />
+      : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
+    : model&&(revision||Renderer)?<div className="nexo-exp-workbench">
       <div className="nexo-exp-main">
         {revision ? <NexoRevisionPractice key={modelId} revision={revision} mode={revisionMode} onMode={setRevisionMode}
           revealed={revisionRevealed} onReveal={setRevisionRevealed}
           onNavigate={id=>selectActivity(revisionTaskId(topicId,id))} />
           : <Renderer key={modelId} nodeId={nodeId} source={sources[modelId]} sourceNode={model.source}
-            onPredictionMode={setPrediction} />}
+            onPredictionMode={setPrediction} onReveal={reading ? setReadingRevealed : undefined} />}
       </div>
       {revision ? <RevisionSource revision={revision} reference={decision.reference}
         visible={revisionMode==='explore'||revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
-        <strong>Fonte registrada</strong>
-        <p>{decision.reference}</p>
-        {!prediction&&<details key={selected}><summary>{modelId==='lg32-leitura'?'Síntese da fonte por etapa':'Evidência por etapa da tarefa'}</summary>
-          <dl>{decision.evidence.map(row=><React.Fragment key={row.part}>
-            <dt>{row.part}</dt><dd>{row.excerpt}</dd>
-          </React.Fragment>)}</dl>
-        </details>}
+        {reading&&!readingRevealed ? <p>Disponível após a correção.</p> : <>
+          <strong>Fonte registrada</strong>
+          <p>{reference}</p>
+          {(reading||!prediction)&&<details key={selected}><summary>Evidência por etapa da tarefa</summary>
+            <dl>{decision.evidence.map(row=><React.Fragment key={row.part}>
+              <dt>{row.part}</dt><dd>{row.excerpt}</dd>
+            </React.Fragment>)}</dl>
+          </details>}
+        </>}
       </aside>}
     </div>:<p role="status">Modelo e prática visual indisponíveis. {decision.reason}</p>}
     {storageError&&<p role="alert">{storageError}</p>}
