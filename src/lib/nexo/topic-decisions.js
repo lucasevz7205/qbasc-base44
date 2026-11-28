@@ -34,11 +34,11 @@ const OUTPUT = 'scenario-output';
 export function buildScenarioBoard(puzzle, decision) {
   if (!validScenario(decision)) throw new Error('Cenário associativo inválido.');
   const rows = [
-    [CONDITION, '1. Condição do cenário', decision.conditions],
-    [INPUT, '2. Dado que varia', decision.inputs],
-    [OUTPUT, `3. Resultado · ${decision.question}`, decision.destinations],
+    [CONDITION, '1. Condição do cenário', decision.conditions, 'Condição'],
+    [INPUT, '2. Dado que varia', decision.inputs, 'Dado'],
+    [OUTPUT, `3. Resultado · ${decision.question}`, decision.destinations, 'Resultado'],
   ];
-  const pieces = rows.flatMap(([slot, , data]) => Object.entries(data).map(([id, label]) => ({ id: `${slot}-${id}`, label })));
+  const pieces = rows.flatMap(([slot, , data, kind]) => Object.entries(data).map(([id, label]) => ({ id: `${slot}-${id}`, label: kind + ': ' + label })));
   const slots = rows.map(([id, label, data]) => ({ id, label, accepts: Object.keys(data).map(key => `${id}-${key}`) }));
   return { ...puzzle, layout: 'ladder', instruction: `${puzzle.instruction} Para concluir o cenário, encaixe uma condição, um dado e o resultado que a combinação produz.`,
     pieces: [...puzzle.pieces, ...pieces], slots: [...puzzle.slots, ...slots],
