@@ -88,7 +88,7 @@ Conferidos na versão md5 `24b02c9f` (eram problemas da versão lida no início;
 
 ## Resolução (28/11/2026): fonte primária = texto da Lei 14.133/2021 (Planalto)
 
-Regra aplicada a pedido do Lucas: onde aula, kit antigo e Lei divergem, prevalece a Lei. O mapa do kit antigo (`src/data/kits/da-10-1/mapa.json`) NÃO foi alterado; só cartões e itens antigos foram sobrescritos (texto anterior guardado em `originalAnterior`, lote `conferencia-lei-2026-11-28`, e histórico no git).
+Regra aplicada a pedido do Lucas: onde aula, kit antigo e Lei divergem, prevalece a Lei. Cartões, itens e (depois da autorização do Lucas) nós do mapa antigo foram sobrescritos (texto anterior guardado em `originalAnterior`, lote `conferencia-lei-2026-11-28`, e histórico no git).
 
 ### Sobrescritos no kit antigo (`src/data/kits/da-10-1`)
 | # | Registro | O que mudou | Prevaleceu | Por quê |
@@ -102,11 +102,16 @@ Regra aplicada a pedido do Lucas: onde aula, kit antigo e Lei divergem, prevalec
 | 15 | cartões `da-10-1-c30`, `da-10-1-c33` | "Dispensada" deixa de ser "a verificar": arts. 74, 75 e 76 | Lei, art. 76 ("dispensada a realização de licitação nos casos de...") | O art. 76 trata das alienações e usa a expressão. |
 | 20 | item `da101-53` (comentário) | Saiu "valores atualizados para 2026"; fica "Decreto 12.807/2025, conforme a aula" | Aula 8, pp. 3 a 5 (a Lei não traz o decreto) | O ano de vigência era inferência do kit. |
 
-### Não alterados e por quê
-- Nós do mapa antigo (r5.2.3, r5.2.4.x, r5.3.x, r7.1, r7.4, r7.6, r7.7): pedido do Lucas de não mexer em mapa. Continuam com os textos antigos listados nas linhas 9, 11, 12, 14, 15, 19 e 20; ficam como pendência.
-- Nº 16 (`da101-c15`, `da101-23`): hipótese, não conflito. O item está certo pelo art. 75, III, a e b; falta só a alínea b no nó r7.3 (mapa).
-- Nº 17, 18, 19, 21: sem cartão ou item antigo que afirme o ponto de forma errada; só texto de nós do mapa.
-- Nº 1 a 8: ficam nos itens novos já alinhados à Lei (art. 74, § 3º; art. 75, VIII; art. 76, I e II).
+### Mapa antigo (`src/data/kits/da-10-1/mapa.json`), alterado com autorização do Lucas (28/11)
+Só o texto dos nós foi atualizado para a Lei; ids, estrutura e vínculos com cartões e itens antigos ficam. O texto anterior de cada nó está em `originalAnterior` (lote `conferencia-lei-2026-11-28`).
+- `r7.1` (valores: base da Lei e Decreto 12.807/2025, sem "2026"), `r7.3` (art. 75, III, alíneas a e b e ressalva da inabilitação), `r7.4` (art. 75, VIII e tese da ADI 6890), `r7.6` (art. 76, I e II), `r7.7` (art. 72 e divulgação em sítio oficial, sem "PNCP").
+- `r5.2.1` (art. 72: sem a frase "três documentos isolados não bastam"), `r5.2.2` (art. 74, III: vedação de inexigibilidade para publicidade; Lei 12.232/2010 só para agências de propaganda), `r5.2.3` (art. 75, VIII e § 6º, sem "o contrato dura no máximo 1 ano").
+- `r5.2.4` e filhos `r5.2.4.1` a `r5.2.4.3` (art. 75, I, II, §§ 1º, 2º, 3º, 4º e 7º; sem "verificar"), `r5.3` e `r5.3.3` (art. 76 resolvido; título "Dispensada (art. 76)").
+
+### Sem alteração
+- Nº 16 (`da101-c15`, `da101-23`): hipótese, não conflito. O item está certo pelo art. 75, III, a e b; o nó `r7.3` já recebeu a alínea b.
+- Nº 21 (mnemônico NQVPC, art. 18): fora do recorte desta aula; não verificado.
+- Nº 1 a 8: já alinhados à Lei nos itens novos (art. 74, § 3º; art. 75, VIII; art. 76, I e II).
 
 ### Fora dos itens, para decisão do Lucas
 - ADI 6890: se a prorrogação até 1 ano é admitida (aula, p. 42) ou vedada (Lei e aula, p. 44). Nenhum item ou cartão depende disso.
