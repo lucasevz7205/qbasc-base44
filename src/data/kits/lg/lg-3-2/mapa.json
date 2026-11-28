@@ -13,7 +13,29 @@
         "ex": "Texto sobre polidez: tese (ser educado é um hábito e traz benefícios); depois, a polidez no passado; depois, exemplos de polidez na atualidade.",
         "trap": "Tomar um exemplo ou dado de apoio como se fosse a ideia principal, ou tomar o tópico frasal de um parágrafo como se fosse a tese do texto inteiro.",
         "src": "Aula 3, p. 65 e 67; Aula 11, p. 36 e 40"
-      }
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r1.1",
+          "t": "Tese: a ideia principal do texto",
+          "n": "afirmação sustentada ao longo dos parágrafos",
+          "x": {
+            "e": "A tese é a afirmação, geralmente composta por uma sentença, que o texto sustenta no decorrer dos parágrafos. É a ideia principal que o leitor deve conseguir resumir em uma frase.",
+            "src": "Aula 3, p. 38; Aula 11, p. 37",
+            "trap": "Tomar a tese por um conjunto de parágrafos ou por um detalhe isolado."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r1.2",
+          "t": "Sequência lógica e ideias de apoio",
+          "n": "tese → contexto → exemplos",
+          "x": {
+            "e": "Ao reler, organize as ideias em sequência lógica. Na crônica da aula: 1) tese (ser educado é um hábito e traz benefícios); 2) polidez em época do passado; 3) exemplos de polidez na atualidade.",
+            "src": "Aula 3, p. 65",
+            "trap": "Confundir os exemplos finais com a tese que eles ilustram."
+          }
+        }
+      ]
     },
     {
       "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r2",
@@ -25,7 +47,39 @@
         "ex": "Se o autor pudesse sintetizar todo o texto numa sentença, essa seria a tese.",
         "trap": "Dizer que a tese está sempre na introdução (a aula admite tese no final) ou inverter brando e forte entre introdução e conclusão.",
         "src": "Aula 3, p. 38 a 40; Aula 11, p. 36 e 37"
-      }
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r2.1",
+          "t": "Introdução: tema, tese e atração do leitor",
+          "n": "apresenta o recorte e conquista o leitor",
+          "x": {
+            "e": "Na introdução o autor apresenta o recorte temático e a tese, e tenta seduzir o leitor, captar seu interesse e atraí-lo para a leitura.",
+            "src": "Aula 3, p. 38 e 39",
+            "trap": "Achar que a introdução só informa e não se preocupa com o leitor."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r2.2",
+          "t": "Desenvolvimento: fundamentação",
+          "n": "corpo do texto: fatos e exemplos como argumentos",
+          "x": {
+            "e": "O desenvolvimento é o corpo do texto: fundamenta o assunto trazido na introdução com fatos e exemplos que constituem os argumentos do autor.",
+            "src": "Aula 3, p. 38 e 39",
+            "trap": "Trocar a função do desenvolvimento pela da introdução (apresentar a tese)."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r2.3",
+          "t": "Conclusão: consequência lógica",
+          "n": "condensa os pontos centrais · logo, portanto",
+          "x": {
+            "e": "A conclusão condensa os pontos centrais do tema e decorre naturalmente dos argumentos apresentados. Costuma ser iniciada por operadores como logo, portanto, em suma, em síntese.",
+            "src": "Aula 3, p. 39 e 40",
+            "trap": "Tratar a conclusão como algo independente dos argumentos."
+          }
+        }
+      ]
     },
     {
       "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r3",
@@ -37,7 +91,39 @@
         "ex": "“Os investimentos têm aumentado.” (tópico frasal) seguido de “Confirmação: Por exemplo, em 2011 cresceram em 7,4%.”",
         "trap": "Achar que o tópico frasal é sempre o primeiro período. No exemplo dos dados do IBGE, o tópico frasal veio depois da estatística, sustentado por ela.",
         "src": "Aula 3, p. 39; Aula 11, p. 40, 41 e 48"
-      }
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r3.1",
+          "t": "Conceito: tópico frasal ou pequena tese",
+          "n": "síntese do argumento do parágrafo",
+          "x": {
+            "e": "O tópico frasal (ou pequena tese) é a síntese do argumento e a ideia mais importante do parágrafo; ele explicita o tema central a ser tratado.",
+            "src": "Aula 3, p. 39; Aula 11, p. 40",
+            "trap": "Chamar de tópico frasal a tese do texto inteiro."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r3.2",
+          "t": "Posição: início, mas não necessariamente",
+          "n": "pode vir depois dos dados que o sustentam",
+          "x": {
+            "e": "O tópico frasal geralmente vem no início, mas não necessariamente: no parágrafo do TSE, aparece no segundo período e as estatísticas seguintes o fundamentam.",
+            "src": "Aula 11, p. 40 e 48",
+            "trap": "Dar por certo que o primeiro período é sempre o tópico frasal."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r3.3",
+          "t": "Um argumento por parágrafo e fecho",
+          "n": "tópico → ampliação → retomada ou anúncio",
+          "x": {
+            "e": "O parágrafo tem estrutura análoga à do texto: o tópico frasal funciona como sua introdução, o período seguinte o amplia, e o fecho pode retomar a ideia-núcleo ou anunciar o tópico frasal do próximo argumento.",
+            "src": "Aula 11, p. 40 e 41",
+            "trap": "Pôr mais de uma ideia no mesmo parágrafo de desenvolvimento."
+          }
+        }
+      ]
     },
     {
       "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r4",
@@ -49,7 +135,39 @@
         "ex": "Alfabetos que não começam por a e b: os exemplos (Ogham, rúnico, etíope) comprovam a afirmação anterior.",
         "trap": "Confundir a função do exemplo: ele comprova a afirmação anterior; não abre nova discussão nem é a ideia principal.",
         "src": "Aula 11, p. 41, 43, 47 a 49"
-      }
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r4.1",
+          "t": "Exemplo, fato histórico e dados",
+          "n": "casos, eventos do passado, números objetivos",
+          "x": {
+            "e": "Exemplificação destaca alguns casos para ratificar a tese; a citação de fato histórico relaciona evento do passado ao presente; dados estatísticos, por serem objetivos, dão credibilidade ao argumento.",
+            "src": "Aula 11, p. 47 e 48",
+            "trap": "Ler o dado ou o exemplo como a ideia principal, e não como apoio dela."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r4.2",
+          "t": "Enumeração, detalhamento, contraste e paralelo",
+          "n": "listar aspectos · ressaltar diferenças e semelhanças",
+          "x": {
+            "e": "Enumeração ou detalhamento lista aspectos ou subdivide um aspecto amplo em menores; contraste e paralelo ressalta semelhanças ou diferenças entre elementos.",
+            "src": "Aula 11, p. 48",
+            "trap": "Confundir enumerar aspectos com exemplificar casos."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r4.3",
+          "t": "Explicação, testemunho e causa-efeito",
+          "n": "esclarece sentido · cita especialista · liga fato à causa",
+          "x": {
+            "e": "Explicação explicita o sentido de uma palavra ou afirmação; testemunho de autoridade traz a opinião de um especialista; causa-efeito relaciona um fato à sua causa.",
+            "src": "Aula 11, p. 49",
+            "trap": "Inverter causa e efeito ao identificar a relação no parágrafo."
+          }
+        }
+      ]
     },
     {
       "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r5",
@@ -61,7 +179,39 @@
         "ex": "Introdução de prova com declaração inicial, divisão e indagação: “Tem saído nos jornais: chuvas deixam São Paulo no caos. [...] Três fatores criam a confusão [...] Então, tudo culpa da chuva, certo? Errado.”",
         "trap": "Tratar as fórmulas como excludentes, ou achar que toda indagação inicial tem de ser respondida na conclusão.",
         "src": "Aula 11, p. 37 a 40"
-      }
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r5.1",
+          "t": "Divisão e definição",
+          "n": "enumera aspectos · apresenta um conceito",
+          "x": {
+            "e": "Na divisão a introdução enumera explicitamente os aspectos que serão tratados; na definição ela apresenta um conceito.",
+            "src": "Aula 11, p. 37 e 38",
+            "trap": "Confundir a enumeração de aspectos com a definição de um conceito."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r5.2",
+          "t": "Indagação, frase nominal e declaração",
+          "n": "pergunta · frase + explicação · afirmação forte",
+          "x": {
+            "e": "A indagação usa uma pergunta; a frase nominal, uma frase seguida de explicação; a declaração, uma oração desenvolvida que surpreende o leitor e o induz a seguir lendo.",
+            "src": "Aula 11, p. 38 e 39",
+            "trap": "Tratar frase nominal e declaração como a mesma coisa."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r5.3",
+          "t": "Citação, alusão e narração",
+          "n": "voz alheia · outra obra · relato que insinua o tema",
+          "x": {
+            "e": "A citação reproduz a fala de alguém relevante e pode introduzir um argumento de autoridade; a alusão comunica a dissertação a outra obra; a narração traz um relato que insinua o tema.",
+            "src": "Aula 11, p. 38 e 39",
+            "trap": "Confundir alusão (intertextualidade) com narração (sequência de ações)."
+          }
+        }
+      ]
     },
     {
       "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r6",
@@ -73,7 +223,39 @@
         "ex": "Parágrafo sobre polidez: fatos (as placas citadas) × opinião do autor (“Será que adianta?”).",
         "trap": "Querer entender tudo na primeira leitura, ou sublinhar demais cedo demais (o excesso de marcações dificulta a leitura).",
         "src": "Aula 3, p. 62 a 67"
-      }
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r6.1",
+          "t": "Ler e reler",
+          "n": "1ª leitura: sentido global · releituras: ideias de cada parágrafo",
+          "x": {
+            "e": "Na primeira leitura busca-se o sentido global e o objetivo do texto, sem pressa de entender tudo. As releituras identificam mais facilmente as ideias principais de cada parágrafo e a relação lógica entre elas.",
+            "src": "Aula 3, p. 63 a 65",
+            "trap": "Esperar entender tudo já na primeira leitura."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r6.2",
+          "t": "Sublinhar e separar fato de opinião",
+          "n": "marcar só depois · fato comprovável × opinião pessoal",
+          "x": {
+            "e": "Sublinhar só depois de ter noção da ideia principal e das secundárias; separar fato (verdadeiro, objetivo e comprovável) de opinião (pessoal, tendenciosa e mutável).",
+            "src": "Aula 3, p. 65 e 66",
+            "trap": "Tomar uma opinião do autor por fato comprovável."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r6.3",
+          "t": "Voltar ao texto e ler o enunciado",
+          "n": "sem pressa · enunciado lido com atenção",
+          "x": {
+            "e": "Há textos que não se entendem na primeira ou segunda leitura: volte ao texto, não tenha pressa e leia o enunciado com atenção, sem deixar as próprias ideias prevalecerem sobre o texto.",
+            "src": "Aula 3, p. 66",
+            "trap": "Responder pela opinião própria, e não pelo que o texto diz."
+          }
+        }
+      ]
     },
     {
       "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7",
@@ -85,7 +267,39 @@
         "ex": "Texto com duas ideias centrais (risco fiscal justifica juros altos; inflação vem de excesso de demanda): a segunda não é consequência da primeira.",
         "trap": "Atribuir ao autor uma relação ou uma tese (consequência, substituição) que o texto não afirma: extrapolação.",
         "src": "Aula 3, p. 67; Aula 11, p. 46, 68 e 69"
-      }
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7.1",
+          "t": "Ideias paralelas não são causa e efeito",
+          "n": "duas ideias centrais lado a lado",
+          "x": {
+            "e": "Quando o texto sintetiza o diagnóstico em duas ideias centrais, elas podem ser independentes. Uma relação de consequência entre elas só existe se o texto a estabelecer.",
+            "src": "Aula 11, p. 68 e 69",
+            "trap": "Ligar as duas ideias por causa e consequência sem apoio do texto."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7.2",
+          "t": "Não extrapolar o que o texto diz",
+          "n": "antíteses sem solução ≠ substituição",
+          "x": {
+            "e": "O trecho de Eco apresenta antíteses (beleza × percepção sensível; som × visão) sem solução clara; isso não equivale a dizer que um conceito substitui o outro.",
+            "src": "Aula 11, p. 45 e 46",
+            "trap": "Atribuir ao autor uma tese que o texto não afirma."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.2-ideia-principal-e-detalhes-de-apoio-2026-11-27-r7.3",
+          "t": "Recorrência, inferência e reciprocidade",
+          "n": "paráfrase · dedução · não supor o que não está dito",
+          "x": {
+            "e": "Questão de recorrência pede a paráfrase; a de inferência, uma dedução apoiada no texto. No poema do item comentado, só o eu lírico ama: não há reciprocidade explícita.",
+            "src": "Aula 3, p. 67 e 68",
+            "trap": "Inferir sentimento de ambas as partes quando só uma fala."
+          }
+        }
+      ]
     }
   ],
   "ligacoes": [
