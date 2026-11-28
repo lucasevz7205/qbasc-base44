@@ -94,7 +94,7 @@ test('o piloto usa o nó efetivo exato e separa o progresso entre IDs de mapa ig
   const now = new Date('2026-11-28T15:00:00Z');
   let attempts = {};
   for (const { items: [first, later] } of repeated) {
-    assert.throws(() => submitPilotAttempt(attempts, later.id, later.gabarito, now), /bloqueado/);
+    attempts = submitPilotAttempt(attempts, later.id, later.gabarito, now);
     attempts = submitPilotAttempt(attempts, first.id, first.gabarito, now);
   }
   const progress = pilotNavigator(attempts, 'conta-teste');

@@ -61,7 +61,7 @@ function Exploration({ lesson, isFlow, onNavigate }) {
   </>;
 }
 
-export default function NexoRevisionPractice({ revision, mode, onMode, revealed, onReveal, onPracticeComplete, onNavigate }) {
+export default function NexoRevisionPractice({ revision, mode, onMode, revealed, onReveal, onNavigate }) {
   const { lesson, kit } = revision;
   const [index, setIndex] = React.useState(0);
   const [marked, setMarked] = React.useState(null);
@@ -93,7 +93,7 @@ export default function NexoRevisionPractice({ revision, mode, onMode, revealed,
       </fieldset>
       <div className="nexo-pilot-actions">
         {!revealed && <button type="button" className="qb-btn qb-btn--primary" disabled={marked === null}
-          onClick={() => { onReveal(true); onPracticeComplete(); }}>Conferir prática</button>}
+          onClick={() => onReveal(true)}>Conferir prática</button>}
         <button type="button" className="qb-btn qb-btn--secondary" onClick={reset}>Recomeçar</button>
         {mode === 'guided' && revealed && index + 1 < lesson.praticas.length &&
           <button type="button" className="qb-btn qb-btn--secondary"

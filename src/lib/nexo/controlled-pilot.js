@@ -124,9 +124,6 @@ export function readPilotAttempts(storage, key) {
         attempts[item.id] = { marked: saved.marked, at: saved.at };
       }
     }
-    const [first, followUp] = items;
-    if (attempts[followUp.id] && (!attempts[first.id] ||
-      reviewDay(attempts[followUp.id].at) < dueDay(attempts[first.id]))) delete attempts[followUp.id];
   }
   return attempts;
 }
@@ -139,9 +136,6 @@ export function submitPilotAttempt(attempts, itemId, marked, now) {
     throw new Error('Tentativa inválida.');
   }
   if (attempts[itemId]) return attempts;
-  const [first, followUp] = activity.items;
-  const due = dueDay(attempts[first.id]);
-  if (itemId === followUp.id && (!due || reviewDay(now) < due)) throw new Error('O item D+7 ainda está bloqueado.');
   return { ...attempts, [itemId]: { marked, at: now.toISOString() } };
 }
 

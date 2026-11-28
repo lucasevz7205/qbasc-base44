@@ -1,6 +1,5 @@
 import React from 'react';
 import { mechanismDetail } from '@/lib/cebraspe-v1-taxonomy';
-import { reviewDay } from '@/lib/spaced-review';
 import { buildAnswerRecord } from '@/lib/study-store';
 import { studioResume } from '@/lib/studio-resume';
 import { PILOT_TASKS } from '@/lib/nexo/pilot-recommendation';
@@ -86,13 +85,11 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const [selected, setSelectedState] = React.useState(initialTask.id);
   const setSelected = id => { setSelectedState(id); studioResume.write(accountId,{pilotTask:id,pilotItem:null}); };
   const [attempts, setAttempts] = React.useState(null);
-  const [today, setToday] = React.useState(null);
   const [storageError, setStorageError] = React.useState('');
   const [activeItem, setActiveItemState] = React.useState(()=>{
     return ALL_PILOT_ACTIVITIES.find(e=>e.modelId===initialTask.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
   });
   const setActiveItem = item => { setActiveItemState(item); studioResume.write(accountId,{pilotItem:item?.id||null}); };
-  const [practiced, setPracticed] = React.useState(false);
   const [prediction, setPrediction] = React.useState(false);
   const [revisionMode, setRevisionMode] = React.useState('explore');
   const [revisionRevealed, setRevisionRevealed] = React.useState(false);
@@ -106,7 +103,6 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const Renderer = renderers[modelId];
   const selectActivity = id => {
     setSelected(id);
-    setPracticed(false);
     setPrediction(false);
     setRevisionRevealed(false);
   };
@@ -120,16 +116,10 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
         setStorageError('O armazenamento local do piloto está indisponível.');
       }
     };
-    const syncDate = () => setToday(reviewDay(new Date()));
     const onStorage = event => { if (event.key===key || event.key===null) sync(); };
     sync();
-    syncDate();
     window.addEventListener('storage',onStorage);
-    const timer = window.setInterval(syncDate, 30000);
-    return ()=>{
-      window.removeEventListener('storage',onStorage);
-      window.clearInterval(timer);
-    };
+    return () => window.removeEventListener('storage', onStorage);
   },[key]);
   React.useEffect(()=>{
     if(!activeItem) heading.current?.focus();
@@ -158,7 +148,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   return <section className="nexo-exp nexo-pilot" aria-label="Piloto curado do NEXO">
     <header>
       <h2 ref={heading} tabIndex={-1}>Piloto curado do NEXO</h2>
-      <p>Explore o modelo, faça o treino e julgue um item em outro cenário. As tentativas do piloto ficam neste navegador.</p>
+      <p>Escolha entre explorar o modelo, praticar ou julgar um item de transferência. O julgamento só é registrado ao confirmar e fica neste navegador.</p>
       <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={onBack}>Voltar ao Laboratório Visual</button>
     </header>
     <div className="nexo-control">
@@ -175,13 +165,13 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       <h3>{model.title}</h3>
       {decision.reason&&<p>{decision.reason}</p>}
     </div>}
-    {model?<div className="nexo-exp-workbench">
+    {model&&(revision||Renderer)?<div className="nexo-exp-workbench">
       <div className="nexo-exp-main">
         {revision ? <NexoRevisionPractice key={modelId} revision={revision} mode={revisionMode} onMode={setRevisionMode}
-          revealed={revisionRevealed} onReveal={setRevisionRevealed} onPracticeComplete={()=>setPracticed(true)}
+          revealed={revisionRevealed} onReveal={setRevisionRevealed}
           onNavigate={id=>selectActivity(revisionTaskId(topicId,id))} />
           : <Renderer key={modelId} nodeId={nodeId} source={sources[modelId]} sourceNode={model.source}
-            onPredictionMode={setPrediction} onPracticeComplete={()=>setPracticed(true)} />}
+            onPredictionMode={setPrediction} />}
       </div>
       {revision ? <RevisionSource revision={revision} reference={decision.reference}
         visible={revisionMode==='explore'||revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
@@ -193,18 +183,20 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
           </React.Fragment>)}</dl>
         </details>}
       </aside>}
-    </div>:<p role="status">Revisão necessária. {decision.reason}</p>}
+    </div>:<p role="status">Modelo e prática visual indisponíveis. {decision.reason}</p>}
     {storageError&&<p role="alert">{storageError}</p>}
     <section className="nexo-instrument nexo-pilot-results" aria-label="Transferência e Navegador">
       <h3>Transferência</h3>
-      {!practiced&&!due&&<p>Confira suas respostas no modelo para liberar o primeiro item.</p>}
+      {!model && <p>Itens de transferência indisponíveis para esta fonte.</p>}
       <div className="nexo-pilot-actions">
-        <button type="button" className="qb-btn qb-btn--primary" disabled={!model||!attempts||Boolean(storageError)||!(practiced||due)}
-          onClick={()=>setActiveItem(first)}>{due?'Ver a tentativa inicial':'Sair do modelo e julgar o item'}</button>
-        <button type="button" className="qb-btn qb-btn--secondary" disabled={!model||!today||!due||today<due||Boolean(storageError)}
+        <button type="button" className="qb-btn qb-btn--primary" disabled={!model||!attempts||Boolean(storageError)}
+          onClick={()=>setActiveItem(first)}>{attempts?.[first.id]?'Ver a tentativa inicial':'Julgar item inicial (D0)'}</button>
+        <button type="button" className="qb-btn qb-btn--secondary" disabled={!model||!attempts||Boolean(storageError)}
           onClick={()=>setActiveItem(followUp)}>{attempts?.[followUp.id]?'Ver a tentativa D+7':'Julgar item D+7'}</button>
       </div>
-      {due&&<p>D+7 disponível em <time dateTime={due}>{due.split('-').reverse().join('/')}</time>.</p>}
+      {model&&!attempts?.[followUp.id]&&(due
+        ? <p>Data sugerida para o D+7 <time dateTime={due}>{due.split('-').reverse().join('/')}</time>. Você pode julgar o item quando quiser.</p>
+        : <p>Para revisão espaçada, a sugestão é fazer o D+7 sete dias após o item inicial.</p>)}
       <h3>Navegador · prévia local</h3>
       {navigator?.nodes.length?<ul>{ALL_PILOT_ACTIVITIES.map(entry=>{
         const id = entry.progressNodeId ?? entry.nodeId;
