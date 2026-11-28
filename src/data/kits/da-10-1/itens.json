@@ -309,13 +309,17 @@
     "tema": "Dispensa",
     "enunciado": "Acerca da dispensa de licitação, julgue o item a seguir.\nNa dispensa por emergência, admite-se a prorrogação do contrato além de um ano, desde que persista a situação emergencial.",
     "gabarito": "E",
-    "comentario": "Errado. Art. 75, VIII: parcelas concluídas em até 1 ano, vedadas a prorrogação e a recontratação da mesma empresa. Versão correta: “Na dispensa por emergência, o prazo máximo é de 1 ano, vedada a prorrogação.”",
+    "comentario": "Errado. Art. 75, VIII: as parcelas de obras e serviços devem poder ser concluídas em até 1 ano, contado da ocorrência da emergência ou da calamidade, \"vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no disposto neste inciso\". Versão correta: na dispensa por emergência, é vedada a prorrogação dos contratos (literalidade da Lei).",
     "ref": "Art. 75, VIII",
     "origem": "inédito Claude",
     "mecanismo": "F5",
     "confianca": "alta",
     "evidencia": "emergência com prorrogação além de um ano",
-    "vacina": "Ao ver emergência com prazo maior que um ano, confira art. 75, VIII"
+    "vacina": "Ao ver emergência com prazo maior que um ano, confira art. 75, VIII",
+    "originalAnterior": {
+      "comentario": "Errado. Art. 75, VIII: parcelas concluídas em até 1 ano, vedadas a prorrogação e a recontratação da mesma empresa. Versão correta: “Na dispensa por emergência, o prazo máximo é de 1 ano, vedada a prorrogação.”"
+    },
+    "revisadoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da101-23",
@@ -751,13 +755,17 @@
     "tema": "Dispensa",
     "enunciado": "Uma autarquia federal pretende contratar serviço de manutenção dos veículos automotores de sua frota, estimado em R$ 80.000. Com base nos valores originais da Lei n.º 14.133/2021, julgue o item a seguir.\nA contratação por dispensa não é admitida nesse caso, pois os serviços de manutenção de veículos automotores sujeitam-se ao limite aplicável a outros serviços e compras, fixado em valores inferiores a R$ 50 mil.",
     "gabarito": "E",
-    "comentario": "Errado. Lei 14.133/2021, art. 75, I: é dispensável a licitação \"para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores\". O limite de R$ 50 mil (inciso II) vale para \"outros serviços e compras\". Versão correta: \"A contratação por dispensa é admitida nesse caso, pois os serviços de manutenção de veículos automotores sujeitam-se ao limite aplicável a obras e serviços de engenharia, fixado em valores inferiores a R$ 100 mil.\" Pelos valores atualizados para 2026 (Decreto 12.807/2025, segundo o mapa), R$ 130.984,20 e R$ 65.492,11; o gabarito não muda.",
+    "comentario": "Errado. Lei 14.133/2021, art. 75, I: é dispensável a licitação \"para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores\". O limite de R$ 50 mil (inciso II) vale para \"outros serviços e compras\". Versão correta: \"A contratação por dispensa é admitida nesse caso, pois os serviços de manutenção de veículos automotores sujeitam-se ao limite aplicável a obras e serviços de engenharia, fixado em valores inferiores a R$ 100 mil.\" Pelos valores atualizados pelo Decreto 12.807/2025, conforme a aula 8 (R$ 130.984,20 e R$ 65.492,11), o gabarito não muda.",
     "ref": "Lei 14.133/2021, art. 75, I e II",
     "origem": "inédito Claude",
     "mecanismo": "F3",
     "confianca": "alta",
     "evidencia": "manutenção de veículos segue limite de R$ 100 mil",
-    "vacina": "Ao ver manutenção de veículos em dispensa por valor, confira o inciso: vai com obras e engenharia (art. 75, I), e não com compras"
+    "vacina": "Ao ver manutenção de veículos em dispensa por valor, confira o inciso: vai com obras e engenharia (art. 75, I), e não com compras",
+    "originalAnterior": {
+      "comentario": "Errado. Lei 14.133/2021, art. 75, I: é dispensável a licitação \"para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores\". O limite de R$ 50 mil (inciso II) vale para \"outros serviços e compras\". Versão correta: \"A contratação por dispensa é admitida nesse caso, pois os serviços de manutenção de veículos automotores sujeitam-se ao limite aplicável a obras e serviços de engenharia, fixado em valores inferiores a R$ 100 mil.\" Pelos valores atualizados para 2026 (Decreto 12.807/2025, segundo o mapa), R$ 130.984,20 e R$ 65.492,11; o gabarito não muda."
+    },
+    "revisadoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da101-54",
@@ -1658,7 +1666,7 @@
     "id": "da-10-1-i06",
     "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.1",
     "enunciado": "Na dispensa em razão do valor, o inciso I do art. 75 cuida de obras e serviços de engenharia, e o inciso II, de outros serviços e compras.",
-    "comentario": "Certo. Art. 75, I: obras e serviços de engenharia. Art. 75, II: outros serviços e compras. Os limites monetários são distintos e são atualizados conforme o decreto vigente; este item não traz valores.",
+    "comentario": "Certo. Art. 75, I: obras e serviços de engenharia (e também serviços de manutenção de veículos automotores). Art. 75, II: outros serviços e compras. Os limites monetários são distintos e são atualizados conforme o decreto vigente; este item não traz valores.",
     "ref": "Lei 14.133/2021, art. 75, I e II",
     "origem": "inédito Claude",
     "gabarito": "C",
@@ -1666,7 +1674,11 @@
     "mecanismo": "V1",
     "evidencia": "Mapa complemento, r5.2.4.1 (campo d: 'Trocar um pelo outro é pegadinha provável').",
     "vacina": "Item certo: a pegadinha é trocar os incisos; confira qual inciso cuida de engenharia.",
-    "tema": "Dispensa por valor (art. 75, I e II)"
+    "tema": "Dispensa por valor (art. 75, I e II)",
+    "originalAnterior": {
+      "comentario": "Certo. Art. 75, I: obras e serviços de engenharia. Art. 75, II: outros serviços e compras. Os limites monetários são distintos e são atualizados conforme o decreto vigente; este item não traz valores."
+    },
+    "revisadoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da-10-1-i07",
@@ -1756,15 +1768,20 @@
     "id": "da-10-1-i13",
     "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.3",
     "enunciado": "A lei permite dividir uma compra em parcelas para que cada uma se enquadre no limite de dispensa por valor.",
-    "comentario": "Errado. A regra impede o fracionamento da despesa para caber na faixa de dispensa por valor. O art. 75, § 1º trata da soma das despesas (texto a conferir; a leitura do parágrafo não foi feita nesta sessão). O texto diz que a soma é verificada; o item autoriza a divisão.",
-    "ref": "Lei 14.133/2021, art. 75, § 1º (conferir texto)",
+    "comentario": "Errado. Art. 75, § 1º: para aferir os limites dos incisos I e II, observam-se o somatório despendido no exercício financeiro pela respectiva unidade gestora e o somatório da despesa com objetos de mesma natureza (mesmo ramo de atividade). Dividir a compra em parcelas não afasta o limite; o item autoriza a divisão.",
+    "ref": "Lei 14.133/2021, art. 75, § 1º, I e II",
     "origem": "inédito Claude",
     "gabarito": "E",
     "gabaritoDiscriminador": "E",
     "mecanismo": "F3",
     "evidencia": "Mapa complemento, r5.2.4.3 (texto a verificar).",
     "vacina": "Fracionamento é a conduta vedada; o verbo 'permitir' é o ponto a cobrar. Confirme no § 1º antes de marcar.",
-    "tema": "Dispensa por valor (art. 75, I e II)"
+    "tema": "Dispensa por valor (art. 75, I e II)",
+    "originalAnterior": {
+      "comentario": "Errado. A regra impede o fracionamento da despesa para caber na faixa de dispensa por valor. O art. 75, § 1º trata da soma das despesas (texto a conferir; a leitura do parágrafo não foi feita nesta sessão). O texto diz que a soma é verificada; o item autoriza a divisão.",
+      "ref": "Lei 14.133/2021, art. 75, § 1º (conferir texto)"
+    },
+    "revisadoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da-10-1-i14",

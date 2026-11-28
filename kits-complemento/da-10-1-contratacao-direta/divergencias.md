@@ -85,3 +85,31 @@ Conferidos na versão md5 `24b02c9f` (eram problemas da versão lida no início;
 - Itens descartados na revisão cega (arquivados em `_revisao/itens-descartados.json`): `r1.1-q3` (depende de "dispensada só trata de alienação", ponto em divergência com a Lei), `r6.6-q3` (compara preço de mercado do XVI com o inc. XII, ambíguo), `r7.4-q2` (doação com encargo x dispensada do art. 76, II, a, ambíguo) e `r2.3-q1` (estado do contratante não informado).
 - `r7.1-q3`: o revisor cego discordou por não ter o art. 77 no texto de apoio (arts. 72 a 76); a aula traz a preferência do ocupante do imóvel (art. 77). Mantido.
 - `r2.3-q4` foi incluído depois da revisão cega para restaurar um item certo no nó r2.3; precisa passar pela revisão cega.
+
+## Resolução (28/11/2026): fonte primária = texto da Lei 14.133/2021 (Planalto)
+
+Regra aplicada a pedido do Lucas: onde aula, kit antigo e Lei divergem, prevalece a Lei. O mapa do kit antigo (`src/data/kits/da-10-1/mapa.json`) NÃO foi alterado; só cartões e itens antigos foram sobrescritos (texto anterior guardado em `originalAnterior`, lote `conferencia-lei-2026-11-28`, e histórico no git).
+
+### Sobrescritos no kit antigo (`src/data/kits/da-10-1`)
+| # | Registro | O que mudou | Prevaleceu | Por quê |
+|---|---|---|---|---|
+| 9 | cartão `da101-comp-c12` | "prazo máximo do contrato = um ano" virou "parcelas concluídas em até 1 ano, contado da emergência ou calamidade" | Lei, art. 75, VIII | O inciso fala em parcelas de obras e serviços e conta o prazo da ocorrência, não da assinatura. |
+| 10, 11 | cartão `da101-c14` | Pergunta passa a cobrar o que o inciso veda: prorrogação dos contratos e recontratação de empresa já contratada com base no inciso | Lei, art. 75, VIII (literalidade) | A aula se contradiz (p. 42 x p. 44); a letra da Lei é clara. Sem ADI 6890 no cartão. |
+| 10 | item `da101-22` (E) | Comentário reescrito com a letra do inciso; gabarito mantido | Lei, art. 75, VIII | "Além de um ano" é errado nas duas leituras. |
+| 12 | cartão `da-10-1-c28` | Saiu "PNCP, deve ser divulgado"; entrou "aviso preferencialmente em sítio eletrônico oficial, mínimo 3 dias úteis" | Lei, art. 75, § 3º | O PNCP aparece no § 4º, para o extrato do cartão de pagamento. |
+| 13 | cartão `da-10-1-c27`; item `da-10-1-i06` | Inciso I passa a incluir manutenção de veículos automotores (gabarito de i06 mantido) | Lei, art. 75, I | Descrição completa do inciso. |
+| 14 | cartão `da-10-1-c29`; item `da-10-1-i13` | Removida a marca "texto a conferir"; cobram os dois somatórios do § 1º (unidade gestora no exercício; objetos de mesma natureza) | Lei, art. 75, § 1º, I e II | A pendência estava resolvida pelo texto legal. |
+| 15 | cartões `da-10-1-c30`, `da-10-1-c33` | "Dispensada" deixa de ser "a verificar": arts. 74, 75 e 76 | Lei, art. 76 ("dispensada a realização de licitação nos casos de...") | O art. 76 trata das alienações e usa a expressão. |
+| 20 | item `da101-53` (comentário) | Saiu "valores atualizados para 2026"; fica "Decreto 12.807/2025, conforme a aula" | Aula 8, pp. 3 a 5 (a Lei não traz o decreto) | O ano de vigência era inferência do kit. |
+
+### Não alterados e por quê
+- Nós do mapa antigo (r5.2.3, r5.2.4.x, r5.3.x, r7.1, r7.4, r7.6, r7.7): pedido do Lucas de não mexer em mapa. Continuam com os textos antigos listados nas linhas 9, 11, 12, 14, 15, 19 e 20; ficam como pendência.
+- Nº 16 (`da101-c15`, `da101-23`): hipótese, não conflito. O item está certo pelo art. 75, III, a e b; falta só a alínea b no nó r7.3 (mapa).
+- Nº 17, 18, 19, 21: sem cartão ou item antigo que afirme o ponto de forma errada; só texto de nós do mapa.
+- Nº 1 a 8: ficam nos itens novos já alinhados à Lei (art. 74, § 3º; art. 75, VIII; art. 76, I e II).
+
+### Fora dos itens, para decisão do Lucas
+- ADI 6890: se a prorrogação até 1 ano é admitida (aula, p. 42) ou vedada (Lei e aula, p. 44). Nenhum item ou cartão depende disso.
+- Redação vigente do art. 75, XVI (Lei 14.628/2023 x Lei 15.471/2026): nenhum item depende de "insumos" ou "produtos".
+- Inabilitação de todos os licitantes no art. 75, III: a aula diz que não consta expressamente; nenhum item depende.
+- Páginas 28, 29, 61 e 76 da aula, vazias na extração.
