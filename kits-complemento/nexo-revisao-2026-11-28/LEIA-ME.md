@@ -1,6 +1,6 @@
 # Kits visuais do NEXO · revisão de 28/11/2026
 
-Os três visuais estão no **Tutor ou O Arquiteto → Laboratório Visual → Tarefa de estudo**, seguindo o acesso existente do piloto. Escolha PL 3.1, RF 1.2 ou TI 5.2 e um nó. A fonte aparece durante a exploração e após a correção. Só o julgamento C/E confirmado conta no piloto local, e D+7 é liberado sete dias após D0.
+Os três visuais estão no **Tutor ou O Arquiteto → Laboratório Visual → Tarefa de estudo**, seguindo o acesso existente do piloto. Escolha PL 3.1, RF 1.2 ou TI 5.2 e um nó. A fonte aparece durante a exploração e após a correção. Você pode abrir o visual, o treino e os itens D0 e D+7 em qualquer ordem. Só o julgamento C/E confirmado conta no piloto local. Para espaçar a revisão, a sugestão é responder ao D+7 sete dias após o D0.
 
 A prévia independente permite inspecionar os dois itens diretamente. A sessão dessa prévia fica em memória.
 

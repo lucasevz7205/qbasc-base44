@@ -125,7 +125,45 @@ try {
   assert.equal(await page.getByRole('tab', { name: 'Laboratório Visual' }).getAttribute('aria-selected'), 'true');
   await openPilot();
   await fit();
-  assert.equal(await button('Sair do modelo e julgar o item').isDisabled(), true);
+  const pilotStorage = () => page.evaluate(() => window.localStorage.getItem('qbasc:nexo-transfer-1:nexo-ficticio'));
+  const initialStorage = await pilotStorage();
+  for (const [task, modes] of [
+    ['prever-amostragem', ['Predição e correção']],
+    ['revisao:pl-3-1:r1.1', ['Modo guiado', 'Treino livre', 'Exploração']],
+    ['revisao:rf-1-2:r2.3', ['Modo guiado', 'Treino livre', 'Exploração']],
+    ['revisao:ti-5-2:r5.1', ['Modo guiado', 'Treino livre', 'Exploração']],
+  ]) {
+    await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption(task);
+    for (const label of ['Julgar item D+7', 'Julgar item inicial (D0)']) {
+      await press(button(label));
+      await isVisible(page.getByRole('heading', { name: 'Item de transferência' }));
+      await page.getByRole('radio', { name: 'Certo' }).check();
+      assert.equal(await text('Trecho decisivo', { exact: true }).count(), 0);
+      assert.equal(await text('Fonte do conceito', { exact: true }).count(), 0);
+      assert.equal(await text('Fonte registrada', { exact: true }).count(), 0);
+      await press(button('Voltar ao piloto'));
+      assert.equal(await pilotStorage(), initialStorage);
+    }
+    for (const mode of modes) {
+      await press(button(mode));
+      assert.equal(await button(mode).getAttribute('aria-pressed'), 'true');
+      assert.equal(await pilotStorage(), initialStorage);
+    }
+  }
+  await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption('revisao:pl-3-1:r1.1');
+  await press(button('Julgar item D+7'));
+  await page.getByRole('radio', { name: 'Certo' }).check();
+  await press(button('Confirmar julgamento'));
+  await isVisible(text(/Gabarito Certo\./));
+  const earlyAttempt = JSON.parse(await pilotStorage());
+  assert.deepEqual(Object.keys(earlyAttempt), ['nexo-transfer-1:revisao:pl-3-1:r1.1:d7']);
+  await press(button('Voltar ao piloto'));
+  await press(button('Ver a tentativa D+7'));
+  assert.equal(await button('Confirmar julgamento').count(), 0);
+  await press(button('Voltar ao piloto'));
+  await press(button('Exploração'));
+  await select('prever-amostragem');
+  assert.equal(await button('Julgar item inicial (D0)').isDisabled(), false);
   const evidence = text('Evidência por etapa da tarefa', { exact: true });
   await evidence.focus();
   await page.keyboard.press('Enter');
@@ -140,8 +178,8 @@ try {
   await page.getByLabel('Frequência dobrada teórica (kHz)').fill('3');
   await press(button('Verificar no modelo'));
   await isVisible(text('Predição correta', { exact: true }));
-  assert.equal(await text('Aguardando o primeiro julgamento C/E.').count(), 1);
-  await press(button('Sair do modelo e julgar o item'));
+  assert.deepEqual(JSON.parse(await pilotStorage()), earlyAttempt);
+  await press(button('Julgar item inicial (D0)'));
   await isVisible(text(/sensor de vibração/));
   assert.equal(await page.locator('[data-nexo-live-graph]').count(), 0);
   assert.equal(await text('Fonte do conceito', { exact: true }).count(), 0);
@@ -152,7 +190,7 @@ try {
   await isVisible(text('Você errou. Gabarito Errado.'));
   await press(button('Voltar ao piloto'));
   await isVisible(text(/0\/1 itens C\/E corretos/));
-  assert.equal(await button('Julgar item D+7').isDisabled(), true);
+  assert.equal(await button('Julgar item D+7').isDisabled(), false);
   await select('situar-consultas');
   await press(button('Treino de encaixe'));
   await fit();
@@ -163,7 +201,7 @@ try {
   await place('Ratificar ou rejeitar o ato', /Finalidade do referendo/);
   await press(button('Conferir respostas'));
   await isVisible(text('No referendo, o povo ratifica ou rejeita o ato.'));
-  await press(button('Sair do modelo e julgar o item'));
+  await press(button('Julgar item inicial (D0)'));
   await isVisible(text(/uma lei foi editada/));
   await page.getByRole('radio', { name: 'Errado' }).check();
   await press(button('Confirmar julgamento'));
@@ -186,7 +224,7 @@ try {
   assert.equal(await text('Correto', { exact: true }).count(), 0);
   await press(button('Conferir respostas'));
   await isVisible(text(/8\/8 associações corretas/));
-  await press(button('Sair do modelo e julgar o item'));
+  await press(button('Julgar item inicial (D0)'));
   await isVisible(text(/triagem de encomendas/));
   await page.getByRole('radio', { name: 'Certo' }).check();
   await press(button('Confirmar julgamento'));
@@ -217,20 +255,20 @@ try {
       }
       await press(button('Conferir respostas'));
     }
-    await press(button('Sair do modelo e julgar o item'));
+    await press(button('Julgar item inicial (D0)'));
     await isVisible(text(task.first));
     assert.equal(await text('Fonte do conceito', {exact:true}).count(), 0);
     await page.getByRole('radio', {name:task.marks[0]}).check();
     await press(button('Confirmar julgamento'));
     await isVisible(text('Você acertou. Gabarito '+task.marks[0]+'.'));
     await press(button('Voltar ao piloto'));
-    assert.equal(await button('Julgar item D+7').isDisabled(), true);
+    assert.equal(await button('Julgar item D+7').isDisabled(), false);
   }
   await page.reload({ waitUntil: 'domcontentloaded' });
   await openPilot();
   await select('prever-amostragem');
   await isVisible(text(/0\/1 itens C\/E corretos/));
-  assert.equal(await button('Julgar item D+7').isDisabled(), true);
+  assert.equal(await button('Julgar item D+7').isDisabled(), false);
   await page.clock.setSystemTime(new Date('2026-12-04T15:00:00Z'));
   await page.clock.runFor(30100);
   await press(button('Julgar item D+7'));
@@ -262,7 +300,6 @@ try {
     assert.equal(await reference.count(), 0);
     assert.equal(await panel.getByRole('link').count(), 0);
   };
-  const pilotStorage = () => page.evaluate(() => window.localStorage.getItem('qbasc:nexo-transfer-1:nexo-ficticio'));
   const beforeReviews = await pilotStorage();
   await selectRevision('pl-3-1', 'r1.1');
   await isVisible(reference);
@@ -295,7 +332,7 @@ try {
   await press(button('Recomeçar'));
   await noClues();
   assert.equal(await pilotStorage(), beforeReviews);
-  await press(button('Sair do modelo e julgar o item'));
+  await press(button('Julgar item inicial (D0)'));
   await noClues();
   await page.getByRole('radio', {name:'Errado'}).check();
   assert.equal(await pilotStorage(), beforeReviews);
@@ -303,7 +340,7 @@ try {
   await isVisible(reference);
   const initial = await page.locator('.nexo-transfer-claim').innerText();
   await press(button('Voltar ao piloto'));
-  assert.equal(await button('Julgar item D+7').isDisabled(), true);
+  assert.equal(await button('Julgar item D+7').isDisabled(), false);
   await page.clock.setSystemTime(new Date('2026-12-11T15:02:00Z'));
   await page.clock.runFor(30100);
   await press(button('Julgar item D+7'));
@@ -333,7 +370,7 @@ try {
   } }];
   await page.reload({ waitUntil: 'domcontentloaded' });
   await openPilot();
-  await isVisible(text(/Revisão necessária/));
+  await isVisible(text(/Modelo e prática visual indisponíveis/));
   assert.equal(await button('Predição e correção').count(), 0);
   assert.equal(await button('Ver a tentativa inicial').isDisabled(), true);
   assert.equal(await button('Ver a tentativa D+7').isDisabled(), true);
