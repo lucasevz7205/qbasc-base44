@@ -86,6 +86,14 @@
 .nexo-pilot-actions{display:flex;gap:8px;flex-wrap:wrap}
 .nexo-pilot .qb-btn{white-space:normal}
 .nexo-pilot .qb-seg{flex-wrap:wrap}
+.nexo-revision-steps,.nexo-revision-symbols{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.nexo-revision-compare{grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr))}
+.nexo-revision-steps li{padding:10px 12px;border:1px solid var(--divider);border-inline-start:3px solid var(--qb-gold);border-radius:6px}
+.nexo-revision-symbols{display:flex;flex-wrap:wrap}
+.nexo-revision-symbols li{min-width:34px;text-align:center;padding:4px 6px;border:1px solid var(--divider);border-radius:5px;font-family:var(--font-mono)}
+.nexo-revision-options{display:grid;gap:8px;border:0;min-width:0;padding:0;margin:0}
+.nexo-revision-options .qb-btn{justify-content:flex-start;text-align:left;height:auto;padding-block:9px}
+.nexo-revision-options .qb-btn[aria-pressed=true]{border-color:var(--qb-gold);background:var(--qb-steel-blue)}
 .nexo-transfer-form fieldset{display:flex;gap:16px;flex-wrap:wrap}
 .nexo-transfer-form .qb-btn,.nexo-submit-puzzle .qb-btn{justify-self:start}
 .nexo-puzzle-act .nexo-puzzle-slot:nth-child(3){grid-column:1/-1}

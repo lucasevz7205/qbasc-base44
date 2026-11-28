@@ -4,9 +4,14 @@ import { reviewDay } from '@/lib/spaced-review';
 import { buildAnswerRecord } from '@/lib/study-store';
 import { studioResume } from '@/lib/studio-resume';
 import { PILOT_TASKS } from '@/lib/nexo/pilot-recommendation';
-import { PILOT_ACTIVITIES, PILOT_VERSION, dueDay, pilotNavigator, readPilotAttempts, submitPilotAttempt } from '@/lib/nexo/controlled-pilot';
+import { ALL_PILOT_ACTIVITIES, PILOT_VERSION, dueDay, pilotNavigator, readPilotAttempts, submitPilotAttempt } from '@/lib/nexo/controlled-pilot';
+import { REVISION_TASKS, revisionTaskId } from '@/lib/nexo/revision-activities';
+import NexoRevisionPractice, { RevisionSource } from './NexoRevisionPractice';
 
-function TransferItem({ item, attempt, source, topicId, onSubmit, onBack }) {
+const TASKS = [...PILOT_TASKS, ...REVISION_TASKS];
+const REVISION_GROUPS = [...new Set(REVISION_TASKS.map(task => task.group))];
+
+function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBack }) {
   const heading = React.useRef(null);
   const [marked, setMarked] = React.useState(null);
   const [saving, setSaving] = React.useState(false);
@@ -35,9 +40,7 @@ function TransferItem({ item, attempt, source, topicId, onSubmit, onBack }) {
   };
   const parts = /^([\s\S]*?)(\u201c[\s\S]*?\u201d)\s*Julgue o item\.\s*([\s\S]+)$/.exec(item.enunciado);
   const alt = !parts && /^([\s\S]*?)\s*Julgue o item\.\s*([\s\S]+)$/.exec(item.enunciado);
-  return <section className="nexo-exp nexo-pilot" aria-label="Item de transferência">
-    <h2 tabIndex={-1} ref={heading}>Item de transferência</h2>
-    <form onSubmit={submit} className="nexo-instrument nexo-transfer-form">
+  const form = <form onSubmit={submit} className="nexo-instrument nexo-transfer-form">
       {parts?<>
         <p className="nexo-transfer-instruction">{parts[1].trim()}</p>
         <blockquote className="nexo-transfer-text">{parts[2]}</blockquote>
@@ -61,12 +64,17 @@ function TransferItem({ item, attempt, source, topicId, onSubmit, onBack }) {
       {evaluation&&<div role="status" className="nexo-training-result">
         <strong>{evaluation.ok?'Você acertou.':'Você errou.'} Gabarito {item.gabarito==='C'?'Certo':'Errado'}.</strong>
         <p>{item.comentario}</p>
-        <p><strong>Trecho decisivo</strong> {item.trechoDecisivo}</p>
+        {item.trechoDecisivo&&<p><strong>Trecho decisivo</strong> {item.trechoDecisivo}</p>}
         {item.correcaoMinima&&<p><strong>Correção mínima</strong> {item.correcaoMinima}</p>}
         <p>{item.mecanismo} · {mechanismDetail(item.mecanismo)?.n}</p>
-        <p><strong>Fonte do conceito</strong> {source}</p>
+        {!revision&&<p><strong>Fonte do conceito</strong> {source}</p>}
       </div>}
-    </form>
+    </form>;
+  return <section className="nexo-exp nexo-pilot" aria-label="Item de transferência">
+    <h2 tabIndex={-1} ref={heading}>Item de transferência</h2>
+    {revision ? <div className="nexo-exp-workbench">{form}
+      <RevisionSource revision={revision} reference={source} visible={Boolean(evaluation)} />
+    </div> : form}
     <div><button type="button" className="qb-btn qb-btn--secondary" onClick={onBack}>Voltar ao piloto</button></div>
   </section>;
 }
@@ -74,26 +82,34 @@ function TransferItem({ item, attempt, source, topicId, onSubmit, onBack }) {
 export default function NexoControlledPilot({ accountId, recommend, renderers, sources, onBack }) {
   const key = 'qbasc:' + PILOT_VERSION + ':' + accountId;
   const saved = React.useMemo(()=>studioResume.read(accountId),[accountId]);
-  const [selected, setSelectedState] = React.useState(()=>PILOT_TASKS.some(t=>t.id===saved.pilotTask)?saved.pilotTask:PILOT_TASKS[0].id);
+  const initialTask = TASKS.find(t=>t.id===saved.pilotTask) ?? TASKS[0];
+  const [selected, setSelectedState] = React.useState(initialTask.id);
   const setSelected = id => { setSelectedState(id); studioResume.write(accountId,{pilotTask:id,pilotItem:null}); };
   const [attempts, setAttempts] = React.useState(null);
   const [today, setToday] = React.useState(null);
   const [storageError, setStorageError] = React.useState('');
   const [activeItem, setActiveItemState] = React.useState(()=>{
-    const t = PILOT_TASKS.find(e=>e.id===(PILOT_TASKS.some(x=>x.id===saved.pilotTask)?saved.pilotTask:PILOT_TASKS[0].id));
-    return PILOT_ACTIVITIES.find(e=>e.modelId===t.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
+    return ALL_PILOT_ACTIVITIES.find(e=>e.modelId===initialTask.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
   });
   const setActiveItem = item => { setActiveItemState(item); studioResume.write(accountId,{pilotItem:item?.id||null}); };
   const [practiced, setPracticed] = React.useState(false);
   const [prediction, setPrediction] = React.useState(false);
+  const [revisionMode, setRevisionMode] = React.useState('explore');
+  const [revisionRevealed, setRevisionRevealed] = React.useState(false);
   const heading = React.useRef(null);
   const activitySelect = React.useId();
-  const task = PILOT_TASKS.find(entry=>entry.id===selected);
-  const activity = PILOT_ACTIVITIES.find(entry=>entry.modelId===task.modelId);
-  const { modelId, topicId, nodeId, items } = activity;
+  const task = TASKS.find(entry=>entry.id===selected);
+  const activity = ALL_PILOT_ACTIVITIES.find(entry=>entry.modelId===task.modelId);
+  const { modelId, topicId, nodeId, items, revision } = activity;
   const decision = recommend(task, activity);
   const model = decision.model;
   const Renderer = renderers[modelId];
+  const selectActivity = id => {
+    setSelected(id);
+    setPracticed(false);
+    setPrediction(false);
+    setRevisionRevealed(false);
+  };
 
   React.useEffect(()=>{
     const sync = () => {
@@ -133,8 +149,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   };
 
   if(activeItem&&model) return <TransferItem key={activeItem.id} item={activeItem}
-    attempt={attempts?.[activeItem.id]} source={decision.reference} topicId={topicId}
-    onSubmit={submit} onBack={()=>{setActiveItem(null);setPrediction(false);}}/>;
+    attempt={attempts?.[activeItem.id]} source={decision.reference} topicId={topicId} revision={revision}
+    onSubmit={submit} onBack={()=>{setActiveItem(null);setPrediction(false);setRevisionRevealed(false);}}/>;
 
   const [first, followUp] = items;
   const due = dueDay(attempts?.[first.id]);
@@ -147,24 +163,28 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     </header>
     <div className="nexo-control">
       <label htmlFor={activitySelect}>Tarefa de estudo</label>
-      <select id={activitySelect} className="qb-input" value={selected} onChange={event=>{
-        setSelected(event.target.value);
-        setPracticed(false);
-        setPrediction(false);
-      }}>
+      <select id={activitySelect} className="qb-input" value={selected} onChange={event=>selectActivity(event.target.value)}>
         {PILOT_TASKS.map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>)}
+        {REVISION_GROUPS.map(group=><optgroup key={group} label={group}>
+          {REVISION_TASKS.filter(entry=>entry.group===group).map(entry=>
+            <option key={entry.id} value={entry.id}>{entry.title}</option>)}
+        </optgroup>)}
       </select>
     </div>
     {model && <div aria-live="polite">
       <h3>{model.title}</h3>
-      <p>{decision.reason}</p>
+      {decision.reason&&<p>{decision.reason}</p>}
     </div>}
     {model?<div className="nexo-exp-workbench">
       <div className="nexo-exp-main">
-        <Renderer key={modelId} nodeId={nodeId} source={sources[modelId]} sourceNode={model.source}
-          onPredictionMode={setPrediction} onPracticeComplete={()=>setPracticed(true)} />
+        {revision ? <NexoRevisionPractice key={modelId} revision={revision} mode={revisionMode} onMode={setRevisionMode}
+          revealed={revisionRevealed} onReveal={setRevisionRevealed} onPracticeComplete={()=>setPracticed(true)}
+          onNavigate={id=>selectActivity(revisionTaskId(topicId,id))} />
+          : <Renderer key={modelId} nodeId={nodeId} source={sources[modelId]} sourceNode={model.source}
+            onPredictionMode={setPrediction} onPracticeComplete={()=>setPracticed(true)} />}
       </div>
-      <aside className="nexo-exp-context" aria-label="Fonte do experimento">
+      {revision ? <RevisionSource revision={revision} reference={decision.reference}
+        visible={revisionMode==='explore'||revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
         <strong>Fonte registrada</strong>
         <p>{decision.reference}</p>
         {!prediction&&<details key={selected}><summary>{modelId==='lg32-leitura'?'Síntese da fonte por etapa':'Evidência por etapa da tarefa'}</summary>
@@ -172,7 +192,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
             <dt>{row.part}</dt><dd>{row.excerpt}</dd>
           </React.Fragment>)}</dl>
         </details>}
-      </aside>
+      </aside>}
     </div>:<p role="status">Revisão necessária. {decision.reason}</p>}
     {storageError&&<p role="alert">{storageError}</p>}
     <section className="nexo-instrument nexo-pilot-results" aria-label="Transferência e Navegador">
@@ -186,9 +206,10 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       </div>
       {due&&<p>D+7 disponível em <time dateTime={due}>{due.split('-').reverse().join('/')}</time>.</p>}
       <h3>Navegador · prévia local</h3>
-      {navigator?.nodes.length?<ul>{PILOT_ACTIVITIES.map(entry=>{
-        const signal = navigator.nodes.find(node=>node.nodeId===entry.nodeId)?.recognition;
-        return signal&&<li key={entry.nodeId}>{entry.label} · {signal.correct}/{signal.total} itens C/E corretos</li>;
+      {navigator?.nodes.length?<ul>{ALL_PILOT_ACTIVITIES.map(entry=>{
+        const id = entry.progressNodeId ?? entry.nodeId;
+        const signal = navigator.nodes.find(node=>node.nodeId===id)?.recognition;
+        return signal&&<li key={id}>{entry.label} · {signal.correct}/{signal.total} itens C/E corretos</li>;
       })}</ul>:<p>Aguardando o primeiro julgamento C/E.</p>}
     </section>
   </section>;

@@ -1,6 +1,7 @@
 import { moveReviewDay, reviewDay } from '../spaced-review.js';
 import { newState, record } from './core.js';
 import { VISUAL_BINDINGS } from './visual-catalog.js';
+import { REVISION_ACTIVITIES } from './revision-activities.js';
 
 export const PILOT_BINDINGS = [
   ...VISUAL_BINDINGS,
@@ -105,10 +106,18 @@ export const PILOT_ACTIVITIES = [
   ]),
 ];
 
+export const ALL_PILOT_ACTIVITIES = [...PILOT_ACTIVITIES, ...REVISION_ACTIVITIES.map(activity => ({
+  ...activity,
+  progressNodeId: activity.modelId,
+  items: activity.items.map((item, i) => ({
+    ...item, id: PILOT_VERSION + ':' + activity.modelId + ':' + (i ? 'd7' : 'd0'),
+  })),
+}))];
+
 export function readPilotAttempts(storage, key) {
   const raw = JSON.parse(storage.getItem(key) || '{}') || {};
   const attempts = {};
-  for (const { items } of PILOT_ACTIVITIES) {
+  for (const { items } of ALL_PILOT_ACTIVITIES) {
     for (const item of items) {
       const saved = raw[item.id];
       if (saved && ['C', 'E'].includes(saved.marked) && Number.isFinite(Date.parse(saved.at))) {
@@ -125,7 +134,7 @@ export function readPilotAttempts(storage, key) {
 export const dueDay = attempt => attempt ? moveReviewDay(reviewDay(attempt.at), 7) : null;
 
 export function submitPilotAttempt(attempts, itemId, marked, now) {
-  const activity = PILOT_ACTIVITIES.find(({ items }) => items.some(item => item.id === itemId));
+  const activity = ALL_PILOT_ACTIVITIES.find(({ items }) => items.some(item => item.id === itemId));
   if (!activity || !['C', 'E'].includes(marked) || !Number.isFinite(now.getTime())) {
     throw new Error('Tentativa inválida.');
   }
@@ -138,15 +147,15 @@ export function submitPilotAttempt(attempts, itemId, marked, now) {
 
 const graph = {
   version: PILOT_VERSION,
-  nodes: PILOT_ACTIVITIES.map(({ nodeId, label, topicId }) => ({
-    id: nodeId, label, sourceRefs: [topicId + '/' + nodeId],
+  nodes: ALL_PILOT_ACTIVITIES.map(({ nodeId, progressNodeId, label, topicId }) => ({
+    id: progressNodeId ?? nodeId, label, sourceRefs: [topicId + '/' + nodeId],
   })),
   edges: [],
 };
 
 export function pilotNavigator(attempts, learnerId) {
   let state = newState(learnerId, graph.version);
-  for (const activity of PILOT_ACTIVITIES) {
+  for (const activity of ALL_PILOT_ACTIVITIES) {
     for (const item of activity.items) {
       const attempt = attempts[item.id];
       if (!attempt || !['C', 'E'].includes(attempt.marked)) continue;
@@ -156,7 +165,7 @@ export function pilotNavigator(attempts, learnerId) {
         assessmentRef: PILOT_VERSION + '/' + item.id,
         studentId: learnerId,
         graphVersion: graph.version,
-        nodeId: activity.nodeId,
+        nodeId: activity.progressNodeId ?? activity.nodeId,
         modality: 'recognition',
         correct: attempt.marked === item.gabarito,
       });

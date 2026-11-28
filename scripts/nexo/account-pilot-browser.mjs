@@ -9,7 +9,12 @@ const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.NEXO_PLAYWRIGHT || 'playwright');
 const origin = 'http://127.0.0.1:4179';
 const manual = process.argv.includes('--manual');
-const browser = await chromium.launch({ channel: 'msedge', headless: !manual, args: ['--disable-background-networking'] });
+const executablePath = process.env.NEXO_CHROMIUM;
+const browser = await chromium.launch({
+  ...(executablePath ? { executablePath } : { channel: 'msedge' }),
+  headless: !manual,
+  args: ['--disable-background-networking'],
+});
 const viewport = manual || process.argv.includes('--wide') ? { width: 1360, height: 980 } : { width: 360, height: 800 };
 const context = await browser.newContext({ viewport, serviceWorkers: 'block' });
 const admin = { id: 'nexo-ficticio', full_name: 'Pessoa Fictícia', email: 'piloto@example.invalid', role: 'admin' };
@@ -20,6 +25,9 @@ const syllabus = [
   { id: 'rf-1', materia: 'rf', titulo: 'Amostragem' },
   { id: 'cp-7', materia: 'cp', titulo: 'Consultas populares' },
   { id: 'ti-5-3', materia: 'ti', titulo: 'Tipos de modelo' },
+  { id: 'pl-3-1', materia: 'pl', titulo: 'Sessões conjuntas' },
+  { id: 'rf-1-2', materia: 'rf', titulo: 'Modelos de fala end-to-end' },
+  { id: 'ti-5-2', materia: 'ti', titulo: 'Paradigmas de aprendizado' },
 ];
 const personal = { ...admin, id: 'nexo-ficticio-pessoal', role: 'user' };
 let fixtureUser = admin;
@@ -220,6 +228,7 @@ try {
   }
   await page.reload({ waitUntil: 'domcontentloaded' });
   await openPilot();
+  await select('prever-amostragem');
   await isVisible(text(/0\/1 itens C\/E corretos/));
   assert.equal(await button('Julgar item D+7').isDisabled(), true);
   await page.clock.setSystemTime(new Date('2026-12-04T15:00:00Z'));
@@ -245,6 +254,79 @@ try {
     await isVisible(text('Você acertou. Gabarito '+task.marks[1]+'.'));
     await press(button('Voltar ao piloto'));
   }
+  const selectRevision = (topic, node) => page.getByLabel('Tarefa de estudo', {exact:true}).selectOption('revisao:' + topic + ':' + node);
+  const panel = page.getByRole('complementary', { name: 'Fonte do experimento' });
+  const reference = panel.getByText('Fonte registrada', {exact:true});
+  const noClues = async () => {
+    await isVisible(panel.getByText('Disponível após a correção.'));
+    assert.equal(await reference.count(), 0);
+    assert.equal(await panel.getByRole('link').count(), 0);
+  };
+  const pilotStorage = () => page.evaluate(() => window.localStorage.getItem('qbasc:nexo-transfer-1:nexo-ficticio'));
+  const beforeReviews = await pilotStorage();
+  await selectRevision('pl-3-1', 'r1.1');
+  await isVisible(reference);
+  await isVisible(panel.getByRole('link', {name:'Consultar o Regimento no Senado'}));
+  await press(button('O mínimo não foi completado'));
+  await isVisible(page.getByRole('status').filter({hasText:/a sessão não se realiza/}));
+  await press(button('Abrir a Ordem do Dia após o expediente'));
+  await isVisible(page.getByRole('heading', {name:/Da Ordem do Dia/}));
+  await press(button('Modo guiado'));
+  await noClues();
+  await press(button('Passar à matéria seguinte em discussão.'));
+  await press(button('Conferir prática'));
+  await isVisible(reference);
+  await press(button('Próxima prática'));
+  await noClues();
+  await selectRevision('rf-1-2', 'r2.3');
+  await noClues();
+  assert.equal(await button('Conferir prática').isDisabled(), true);
+  assert.equal(await button('Retirar brancos').count(), 0);
+  await press(button('Exploração'));
+  await press(button('Retirar brancos'));
+  await isVisible(text('Texto produzido · SESSÃO', {exact:true}));
+  await press(button('Caminho 2'));
+  await press(button('Retirar brancos'));
+  await isVisible(text('Texto produzido · SESÃO', {exact:true}));
+  await press(button('Treino livre'));
+  await press(button('CAASA'));
+  await press(button('Conferir prática'));
+  await isVisible(reference);
+  await press(button('Recomeçar'));
+  await noClues();
+  assert.equal(await pilotStorage(), beforeReviews);
+  await press(button('Sair do modelo e julgar o item'));
+  await noClues();
+  await page.getByRole('radio', {name:'Errado'}).check();
+  assert.equal(await pilotStorage(), beforeReviews);
+  await press(button('Confirmar julgamento'));
+  await isVisible(reference);
+  const initial = await page.locator('.nexo-transfer-claim').innerText();
+  await press(button('Voltar ao piloto'));
+  assert.equal(await button('Julgar item D+7').isDisabled(), true);
+  await page.clock.setSystemTime(new Date('2026-12-11T15:02:00Z'));
+  await page.clock.runFor(30100);
+  await press(button('Julgar item D+7'));
+  await noClues();
+  assert.notEqual(await page.locator('.nexo-transfer-claim').innerText(), initial);
+  await page.getByRole('radio', {name:'Certo'}).check();
+  await press(button('Confirmar julgamento'));
+  await isVisible(reference);
+  await press(button('Voltar ao piloto'));
+  await isVisible(text(/Fusão de Repetições e Remoção de Brancos · 2\/2/));
+  const afterReviews = await pilotStorage();
+  await selectRevision('ti-5-2', 'r5.1');
+  await noClues();
+  await press(button('Exploração'));
+  await press(button('Explorar recompensas'));
+  await isVisible(page.getByRole('heading', {name:'Agente, recompensa e política'}));
+  await press(button('Modo guiado'));
+  await press(button('A política de ações em função do retorno acumulado.'));
+  await press(button('Conferir prática'));
+  await isVisible(reference);
+  await fit();
+  assert.equal(await pilotStorage(), afterReviews);
+  await select('prever-amostragem');
   rows.revisao = [{ id: 'rf-1', topico: 'rf-1', mapa: {
     centro: 'Mapa fictício parcial', ramos: [{ id: 'parcial', t: 'Conceito parcial',
       x: { e: 'Descrição fictícia sem cobertura da tarefa.', src: 'Material fictício' } }],
@@ -266,6 +348,9 @@ try {
   for (const dimension of ['x', 'y', 'width', 'height']) {
     assert.ok(Math.abs(bounds[dimension] - modalBounds[dimension]) <= 1);
   }
+  await press(dialog.getByRole('tab', {name:'Laboratório Visual'}));
+  await selectRevision('ti-5-2', 'r5.1');
+  await isVisible(dialog.getByRole('heading', {name:'Quadro comparativo dos três paradigmas'}));
   await page.keyboard.press('Escape');
   await dialog.waitFor({ state: 'hidden' });
   fixtureUser = personal;
