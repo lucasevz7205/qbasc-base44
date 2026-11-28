@@ -6,8 +6,6 @@ import { ti } from './ti-5-2.js';
 const kits = [rccn, fala, ti];
 const modos = [
   ['explorar', 'Exploração'],
-  ['guiado', 'Modo guiado'],
-  ['livre', 'Treino livre'],
   ['d0', 'Item D0'],
   ['d7', 'Item D+7'],
 ];
@@ -98,40 +96,24 @@ function exploracao(no, kit) {
   return desenho;
 }
 
-function praticaOuItem(no) {
-  const { modo, caso, marcado, corrigido } = estado;
-  const transferencia = modo === 'd0' || modo === 'd7';
-  const atual = transferencia ? no[modo] : no.praticas[caso];
-  const alternativas = transferencia ? ['Certo', 'Errado'] : atual.opcoes;
-  const correta = transferencia ? (atual.gabarito === 'C' ? 0 : 1) : atual.correta;
-  const titulo = transferencia ? (modo === 'd0' ? 'Item D0' : 'Item D+7') : 'Prática ' + (caso + 1) + ' de ' + no.praticas.length;
-  const opcoes = alternativas.map((opcao, i) =>
-    botao('alternativa-' + i, opcao, () => { estado.marcado = i; render('alternativa-' + i); },
-      { 'aria-pressed': marcado === i, ...(corrigido ? { disabled: '' } : {}) }));
-  const acoes = corrigido
-    ? [botao('reiniciar', 'Reiniciar', () => reiniciar('alternativa-0'))]
-    : [botao('conferir', 'Conferir resposta', () => {
-      estado.corrigido = true;
-      render('feedback');
-    }, { class: 'primary', ...(marcado === null ? { disabled: '' } : {}) })];
-  if (modo === 'guiado' && corrigido && caso + 1 < no.praticas.length) {
-    acoes.push(botao('proxima', 'Próxima prática', () => { estado.caso += 1; reiniciar('caso-titulo'); }));
-  }
-  const selecionarCaso = modo === 'livre' && no.praticas.length > 1
-    ? seletor('caso', 'Escolher prática', [{ entradas: no.praticas.map((_, i) => [i, 'Prática ' + (i + 1)]) }],
-      String(caso), valor => { estado.caso = Number(valor); reiniciar('caso'); })
-    : null;
-  return [
-    selecionarCaso,
-    elemento('h3', { id: 'caso-titulo', tabindex: '-1' }, titulo),
-    elemento('p', {}, transferencia ? atual.enunciado : atual.pergunta),
-    atual.quadros ? faixa(atual.quadros, 'Caminho CTC da prática') : null,
-    elemento('div', { class: 'options', role: 'group', 'aria-label': 'Alternativas' }, opcoes),
-    elemento('div', { class: 'actions' }, acoes),
+function transferencia(no) {
+  const { modo, marcado, corrigido } = estado;
+  const atual = no[modo];
+  const julgamentos = ['Certo', 'Errado'];
+  const correta = atual.gabarito === 'C' ? 0 : 1;
+  const titulo = modo === 'd0' ? 'Item D0' : 'Item D+7';
+  const botoes = julgamentos.map((rotulo, i) => botao('julgar-' + i, rotulo, () => {
+    estado.marcado = i; render('julgar-' + i);
+  }, { 'aria-pressed': marcado === i, ...(corrigido ? { disabled: '' } : {}) }));
+  const acao = corrigido ? botao('reiniciar', 'Reiniciar', () => reiniciar('julgar-0')) :
+    botao('conferir', 'Conferir resposta', () => { estado.corrigido = true; render('feedback'); },
+      { class: 'primary', ...(marcado === null ? { disabled: '' } : {}) });
+  return [elemento('h3', {}, titulo), elemento('p', {}, atual.enunciado),
+    elemento('div', { class: 'options', role: 'group', 'aria-label': 'Julgamento C/E' }, botoes),
+    elemento('div', { class: 'actions' }, acao),
     corrigido ? elemento('div', { class: 'feedback', id: 'feedback', role: 'status', tabindex: '-1' },
-      elemento('strong', {}, (marcado === correta ? 'Você acertou. ' : 'Revise sua resposta. ') + alternativas[correta]),
-      elemento('p', {}, atual.explicacao)) : null,
-  ];
+      elemento('strong', {}, marcado === correta ? 'Você acertou.' : 'Revise sua resposta.'),
+      elemento('p', {}, atual.explicacao)) : null];
 }
 
 function painel(no, kit) {
@@ -166,10 +148,11 @@ function render(foco) {
       limpar();
       render(id);
     }, { 'aria-pressed': modo === id })));
-  const conteudo = modo === 'explorar' ? exploracao(no, kit) : praticaOuItem(no);
+  const conteudo = modo === 'explorar' ? exploracao(no, kit) : transferencia(no);
   root.replaceChildren(
     elemento('header', {}, elemento('h1', {}, 'Kits visuais do NEXO'),
-      elemento('p', { class: 'intro' }, kit.introducao), kitsSelect, nosSelect, modoBotoes),
+      elemento('p', { class: 'intro' }, kit.introducao),
+      elemento('p', { class: 'muted' }, 'Os treinos associativos por Tópico ficam no Laboratório Visual do QBAsc.'), kitsSelect, nosSelect, modoBotoes),
     elemento('div', { class: 'workspace' },
       elemento('section', { class: 'card', 'aria-labelledby': 'no-titulo' },
         elemento('h2', { id: 'no-titulo', tabindex: '-1' }, no.titulo), conteudo),

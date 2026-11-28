@@ -3,6 +3,7 @@
 // restates text that already exists in the kit node, and the model is only offered
 // when each anchor is found verbatim in that node (fail closed on any kit change).
 import {validPuzzle} from './association-puzzle.js';
+import {withTiGenDiscConclusion} from '../../../kits-complemento/nexo-revisao-2026-11-28/ti-conclusoes.js';
 
 const CP6='kit-arr-cp-6-teoria-dos-partidos-politicos-2026-11-26-';
 const CP7='kit-arr-cp-7-organizacao-politica-brasileira-2026-11-26-';
@@ -251,7 +252,7 @@ export const KIT_PUZZLES=Object.freeze([
       ['r2.2.1','GPT, DALL·E, Stable Diffusion, as GANs e os VAEs']
     ],
     stages:[
-      {id:'matriz',label:'Matriz',node:'r2',layout:'matrix',structure:'comparative',format:'Matriz comparativa',columns:['Discriminativo','Generativo'],reviewTogether:true,
+      withTiGenDiscConclusion({id:'matriz',label:'Matriz',node:'r2',layout:'matrix',structure:'comparative',format:'Matriz comparativa',columns:['Discriminativo','Generativo'],reviewTogether:true,
         instruction:'Encaixe cada peça na coluna e na linha certas. Coluna da esquerda: discriminativo; da direita: generativo.',
         pieces:[piece('conjunta','P(X,Y) · distribuição conjunta'),piece('fronteiras','Fronteiras entre categorias'),piece('gerar','Produzir novas amostras'),piece('exdisc','Regressão logística, SVM, BERT'),piece('condicional','P(Y|X) · probabilidade condicional'),piece('estrutura','A estrutura inteira dos dados'),piece('exgen','GPT, DALL·E, Stable Diffusion, GANs, VAEs'),piece('classificar','Classificar, detectar e predizer')],
         slots:[
@@ -263,7 +264,7 @@ export const KIT_PUZZLES=Object.freeze([
           slot('m-fun-g','Função','gerar','Generativo: gera amostras novas semelhantes às originais.'),
           slot('m-ex-d','Exemplos','exdisc','Discriminativo: regressão logística, SVM e BERT.'),
           slot('m-ex-g','Exemplos','exgen','Generativo: GPT, DALL·E, Stable Diffusion, GANs e VAEs.')
-        ]},
+        ]}),
       {id:'aplicacao',label:'Aplicação',node:'r2.1.1',layout:'matrix',structure:'comparative',format:'Encaixe por aplicação',reviewTogether:true,
         instruction:'Classifique cada aplicação citada pela fonte.',
         pieces:[piece('gen','Generativo'),piece('disc','Discriminativo')],

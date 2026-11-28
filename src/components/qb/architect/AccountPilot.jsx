@@ -14,11 +14,16 @@ import ti53Kit from '@/data/kits/ti/ti-5-3/mapa.json';
 import {kitVisualSources} from '@/lib/nexo/kit-visuals';
 import NexoKitPuzzle from './NexoKitPuzzle';
 import cp8Kit from '@/data/kits/cp/cp-8/mapa.json';
+import lg32Kit from '@/data/kits/lg/lg-3-2/mapa.json';
 import { PILOT_BINDINGS } from '@/lib/nexo/controlled-pilot';
-import { LG_LESSON, PILOT_BOARDS } from '@/lib/nexo/pilot-lessons';
+import { PILOT_BOARDS } from '@/lib/nexo/pilot-lessons';
+import { LG32_PRACTICES } from '@/lib/nexo/lg32-practices';
 import NexoPilotReadingBoard from './NexoPilotReadingBoard';
 import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
+import { useQBStudy } from '@/lib/QBStudyContext';
+import { LP2_TOPIC, lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
 import { recommendRevision } from '@/lib/nexo/revision-activities';
+import { verifiedTopicAssembly } from '@/lib/nexo/topic-assemblies';
 import NexoControlledPilot from './NexoControlledPilot';
 import './nexo-experiments.css';
 const fmt=(v,d=0)=>v.toLocaleString('pt-BR',{maximumFractionDigits:d});
@@ -54,32 +59,47 @@ function Sampling({onPredictionMode,onPracticeComplete,guided}){
   </>}</NexoVisualTraining>;
 }
 
-const pilotKits = [rfKit, asrKit, cp7Kit, cp8Kit, ti53Kit];
-const pilotSources = { ...kitVisualSources([cp7Kit,ti53Kit]), asr:getAsrBoard(asrKit), ...PILOT_BOARDS };
+const pilotKits = [rfKit, asrKit, cp7Kit, cp8Kit, ti53Kit, lg32Kit];
+const lgBoards = LG32_PRACTICES.map(({ modelId, board }) => [modelId, board ?? PILOT_BOARDS[modelId]]);
+const pilotSources = { ...kitVisualSources([cp7Kit,ti53Kit]), asr:getAsrBoard(asrKit), ...PILOT_BOARDS,
+  ...Object.fromEntries(lgBoards) };
+const ti53Comparison = props => <NexoKitPuzzle {...props} nodeId={undefined} shuffle />;
 const pilotRenderers = { sampling:Sampling, asr:NexoAsrArchitecture, 'cp7-consulta':NexoKitPuzzle,
-  'ti53-gendisc':NexoKitPuzzle, 'cp8-influencia':NexoPilotReadingBoard, 'lg32-leitura':NexoPilotReadingBoard };
+  'ti53-gendisc':ti53Comparison, 'cp8-influencia':NexoPilotReadingBoard,
+  ...Object.fromEntries(lgBoards.map(([id]) => [id, NexoPilotReadingBoard])) };
 const pilotModels = [
   { id:'sampling', title:'Osciloscópio de amostragem' }, { id:'asr', title:'Arquitetura modular do ASR' },
   ...['cp7-consulta','ti53-gendisc'].flatMap(id=>pilotSources[id]?[pilotSources[id].model]:[]),
   { id:'cp8-influencia', title:PILOT_BOARDS['cp8-influencia'].title },
+  ...lgBoards.map(([id, board]) => ({ id, title: board.title })),
 ];
-export default function AccountPilot({accountId,subjects,onBack}) {
+export default function AccountPilot({accountId,subjects,onBack,context}) {
   const { QB_DATA } = useRealStudy();
-  return <NexoControlledPilot key={accountId} accountId={accountId}
+  const { go, setUi } = useQBStudy();
+  const openLp2 = (view, target) => {
+    if (!target) return;
+    setUi({ studio: { open: false } });
+    go(view, target);
+  };
+  const directProcurementAvailable = subjects.some(subject => subject.id === 'da' &&
+    subject.topics.some(topic => topic.id === 'da-10-1'));
+  return <NexoControlledPilot key={accountId + ':' + (context?.topicId === LP2_TOPIC ? context.nodeId ?? LP2_TOPIC : '')}
+    accountId={accountId} context={context} onOpenLp2={openLp2}
+    getLp2BoardNode={node => lp2BoardNode(node, QB_DATA)}
+    getLp2Targets={node => lp2RevisionTargets(node, QB_DATA)}
+    directProcurementAvailable={directProcurementAvailable}
     recommend={(task,activity)=>{
+      const { subjectId, topicId, nodeId } = activity;
+      const effectiveSources = getEffectiveSources(QB_DATA, subjectId, topicId);
       if (activity.revision) {
-        if (!subjects.some(s => s.id === activity.subjectId && s.topics.some(t => t.id === activity.topicId))) {
+        if (!subjects.some(s => s.id === subjectId && s.topics.some(t => t.id === topicId))) {
           return { status: 'review', reason: 'O tópico não está disponível no edital desta conta.' };
         }
-        return recommendRevision(activity, getEffectiveSources(QB_DATA, activity.subjectId, activity.topicId));
+        return { ...recommendRevision(activity, effectiveSources, task.practice),
+          assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
       }
-      if(activity.modelId === 'lg32-leitura') {
-        const available = subjects.some(s=>s.id===activity.subjectId && s.topics.some(t=>t.id===activity.topicId));
-        const lesson = { id: activity.modelId, title: PILOT_BOARDS[activity.modelId].title,
-          source: { id: LG_LESSON.nodeId }, binding: activity };
-        return recommendPilotTask(task.id, available ? [LG_LESSON] : [], [lesson]);
-      }
-      return recommendPilotTask(task.id, getEffectiveSources(QB_DATA,activity.subjectId,activity.topicId),
-        scopedVisualModels({subjects,...activity},pilotKits,pilotModels,PILOT_BINDINGS));
+      return { ...recommendPilotTask(task.id, effectiveSources,
+        scopedVisualModels({subjects,...activity},pilotKits,pilotModels,PILOT_BINDINGS)),
+        assembly: topicId === 'lg-3-2' ? verifiedTopicAssembly(topicId, nodeId, effectiveSources) : null };
     }} renderers={pilotRenderers} sources={pilotSources} onBack={onBack}/>;
 }

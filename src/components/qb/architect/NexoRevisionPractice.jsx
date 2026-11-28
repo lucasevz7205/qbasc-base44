@@ -1,4 +1,6 @@
 import React from 'react';
+import NexoRfAsrPractice from './NexoRfAsrPractice';
+import NexoAssociationPuzzle from './NexoAssociationPuzzle';
 import { BRANCO, reduzirCtc } from '../../../../kits-complemento/nexo-revisao-2026-11-28/modelo.js';
 
 const MODES = [['explore', 'Exploração'], ['guided', 'Modo guiado'], ['free', 'Treino livre']];
@@ -61,13 +63,43 @@ function Exploration({ lesson, isFlow, onNavigate }) {
   </>;
 }
 
+function AssociationPractice({ lesson, mode, index, onChoose, revealed, onReveal, onNavigate }) {
+  const board = lesson.boards[index];
+  const exploring = mode === 'explore';
+  return <>
+    {lesson.boards.length > 1 && <div className="qb-seg" role="group" aria-label="Escolher quadro" style={{ flexWrap: 'wrap' }}>
+      {lesson.boards.map(({ id, label }, i) => <button key={id} type="button" className="qb-seg__opt"
+        aria-pressed={index === i} onClick={() => { if (index !== i) onChoose(i); }}>{label}</button>)}
+    </div>}
+    <div className="nexo-instrument" data-nexo-live-graph>
+      <div className="nexo-instrument-head"><span>{board.label}</span></div>
+      {exploring && <p className="nexo-explain">{board.instruction}</p>}
+      <NexoAssociationPuzzle key={mode + ':' + board.id} puzzle={board} shuffle mode={exploring ? 'explore' : 'train'}
+        boardHeader={board.columns && <div className="nexo-matrix-columns" aria-hidden="true">
+          {board.columns.map(column => <strong key={column}>{column}</strong>)}
+        </div>}
+        onFeedback={check => { if (!exploring && !check) onReveal(false); }}
+        onReveal={onReveal} />
+    </div>
+    {exploring && lesson.saidas?.length > 0 && <div className="nexo-pilot-actions">
+      {lesson.saidas.map(([id, title]) => <button key={id} type="button" className="qb-btn qb-btn--secondary"
+        onClick={() => onNavigate(id)}>{title}</button>)}
+    </div>}
+    {mode === 'guided' && revealed && index + 1 < lesson.boards.length &&
+      <button type="button" className="qb-btn qb-btn--secondary" onClick={() => onChoose(index + 1)}>Próximo quadro</button>}
+  </>;
+}
+
 export default function NexoRevisionPractice({ revision, mode, onMode, revealed, onReveal, onNavigate }) {
   const { lesson, kit } = revision;
   const [index, setIndex] = React.useState(0);
-  const [marked, setMarked] = React.useState(null);
-  const practice = lesson.praticas[index];
-  const reset = () => { setMarked(null); onReveal(false); };
-  const choosePractice = value => { setIndex(value); reset(); };
+  const choosePractice = value => { setIndex(value); onReveal(false); };
+  if (revision.board) return <NexoRfAsrPractice board={revision.board} revealed={revealed} onReveal={onReveal} />;
+  if (!lesson.boards) return <div className="nexo-training">
+    <Exploration lesson={lesson} isFlow={kit.topico === 'pl-3-1'} onNavigate={onNavigate} />
+    {revision.practiceNodeId && <button type="button" className="qb-btn qb-btn--primary"
+      onClick={() => onNavigate(revision.practiceNodeId)}>Montagem do Tópico</button>}
+  </div>;
   return <div className="nexo-training">
     <div className="qb-seg" role="group" aria-label="Modo de aprendizagem">
       {MODES.map(([value, label]) => <button key={value} type="button" className="qb-seg__opt"
@@ -77,32 +109,7 @@ export default function NexoRevisionPractice({ revision, mode, onMode, revealed,
           onMode(value);
         }}>{label}</button>)}
     </div>
-    {mode === 'explore' ? <Exploration lesson={lesson} isFlow={kit.topico === 'pl-3-1'} onNavigate={onNavigate} /> : <>
-      {mode === 'free' && lesson.praticas.length > 1 &&
-        <div className="qb-seg" role="group" aria-label="Escolher prática">
-          {lesson.praticas.map((_, i) => <button key={i} type="button" className="qb-seg__opt"
-            aria-pressed={index === i} onClick={() => choosePractice(i)}>Prática {i + 1}</button>)}
-        </div>}
-      <h4>Prática {index + 1} de {lesson.praticas.length}</h4>
-      <p>{practice.pergunta}</p>
-      {practice.quadros && <Symbols values={practice.quadros} label="Caminho CTC da prática" />}
-      <fieldset className="nexo-revision-options" disabled={revealed}>
-        <legend>Alternativas</legend>
-        {practice.opcoes.map((label, i) => <button key={label} type="button" className="qb-btn qb-btn--secondary"
-          aria-pressed={marked === i} onClick={() => setMarked(i)}>{label}</button>)}
-      </fieldset>
-      <div className="nexo-pilot-actions">
-        {!revealed && <button type="button" className="qb-btn qb-btn--primary" disabled={marked === null}
-          onClick={() => onReveal(true)}>Conferir prática</button>}
-        <button type="button" className="qb-btn qb-btn--secondary" onClick={reset}>Recomeçar</button>
-        {mode === 'guided' && revealed && index + 1 < lesson.praticas.length &&
-          <button type="button" className="qb-btn qb-btn--secondary"
-            onClick={() => choosePractice(index + 1)}>Próxima prática</button>}
-      </div>
-      {revealed && <div className="nexo-training-result" role="status">
-        <strong>{marked === practice.correta ? 'Resposta correta.' : 'Revise sua resposta.'}</strong>
-        <p>{practice.explicacao}</p>
-      </div>}
-    </>}
+    <AssociationPractice lesson={lesson} mode={mode} index={index} onChoose={choosePractice}
+      revealed={revealed} onReveal={onReveal} onNavigate={onNavigate} />
   </div>;
 }

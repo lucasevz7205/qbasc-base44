@@ -4,8 +4,9 @@ import { readFileSync } from 'node:fs';
 import { URL } from 'node:url';
 import { generationSources } from '../src/lib/nexo/generation.js';
 import { scopedVisualModels } from '../src/lib/nexo/visual-catalog.js';
-import { LG_LESSON, PILOT_BOARDS } from '../src/lib/nexo/pilot-lessons.js';
-import { validPuzzle } from '../src/lib/nexo/association-puzzle.js';
+import { PILOT_BOARDS } from '../src/lib/nexo/pilot-lessons.js';
+import { LG32_PRACTICES } from '../src/lib/nexo/lg32-practices.js';
+import { evaluatePuzzle, validPuzzle } from '../src/lib/nexo/association-puzzle.js';
 import { PILOT_ACTIVITIES, PILOT_BINDINGS } from '../src/lib/nexo/controlled-pilot.js';
 import { PILOT_TASKS, recommendPilotTask } from '../src/lib/nexo/pilot-recommendation.js';
 
@@ -13,13 +14,6 @@ for (const task of PILOT_TASKS) {
   test(task.id + ' requires the exact effective concept, model and evidence for every part', () => {
     const activity = PILOT_ACTIVITIES.find(entry => entry.modelId === task.modelId);
     const { subjectId, topicId, nodeId, modelId } = activity;
-    if (modelId === 'lg32-leitura') {
-      const lessons = [{ id: modelId, source: { id: nodeId }, binding: activity }];
-      assert.equal(recommendPilotTask(task.id, [LG_LESSON], lessons).status, 'recommended');
-      assert.equal(recommendPilotTask(task.id, [], lessons).status, 'review');
-      assert.equal(recommendPilotTask(task.id, [{ ...LG_LESSON, lines: [] }], lessons).status, 'review');
-      return;
-    }
     const path = '../src/data/kits/' + subjectId + '/' + topicId + '/mapa.json';
     const kit = JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
     const [central] = generationSources({ [path]: kit }, subjectId, topicId, nodeId);
@@ -52,4 +46,19 @@ for (const task of PILOT_TASKS) {
 
 test('daily reading boards have complete, unique matches', () => {
   for (const board of Object.values(PILOT_BOARDS)) assert.ok(validPuzzle(board));
+});
+
+test('LG-3.2 offers exactly one practice for each level-two topic of the canonical map', () => {
+  const path = new URL('../src/data/kits/lg/lg-3-2/mapa.json', import.meta.url);
+  const { ramos } = JSON.parse(readFileSync(path, 'utf8'));
+  assert.equal(ramos.length, 7);
+  assert.deepEqual(LG32_PRACTICES.map(({ nodeId, topicTitle }) => [nodeId, topicTitle]), ramos.map(({ id, t }) => [id, t]));
+  for (const task of LG32_PRACTICES) {
+    const practice = task.board ?? PILOT_BOARDS[task.modelId];
+    assert.match(task.reference, /Etapa 09, cap\. 3\.2/);
+    assert.equal(PILOT_TASKS.find(({ id }) => id === task.id).topicTitle, task.topicTitle);
+    assert.ok(validPuzzle(practice));
+    const solved = Object.fromEntries(practice.slots.map(({ id, expected }) => [id, expected]));
+    assert.equal(evaluatePuzzle(practice, solved).status, 'correct');
+  }
 });
