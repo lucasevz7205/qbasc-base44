@@ -355,7 +355,8 @@ export function QBStudyProvider({ children }) {
         setCards({
           idx: 0, flipped: false, ratings: [], topicId: arg?.topicId, sessionId: crypto.randomUUID(),
           ...(arg?.scheduledReview ? { scheduledReview: true } : {}),
-          ...(arg?.concept ? { concept: arg.concept, scopeCardIds: [...new Set(arg.cardIds || [])] } : {}),
+          ...(arg?.concept ? { concept: arg.concept } : {}),
+          ...(arg?.concept || (arg?.lockScope && Array.isArray(arg.cardIds)) ? { scopeCardIds: [...new Set(arg.cardIds || [])] } : {}),
           ...(unseen ? { filter: 'unseen' } : {}),
           ...(arg?.scheduledReview || Array.isArray(initialQueue) ? { queue: [...new Set(initialQueue || [])] } : {}),
         });

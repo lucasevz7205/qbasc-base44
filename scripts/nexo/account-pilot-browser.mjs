@@ -209,7 +209,7 @@ async function testLinguistics() {
   await press(button('Fechar'));
   await press(button('Expandir atalho do Arquiteto'));
   await press(page.locator('.qb-architect-launcher').getByRole('button', { name: 'O Arquiteto', exact: true }));
-  const dialog = page.getByRole('dialog', { name: /estúdio de aprendizagem ativa/ });
+  const dialog = page.getByRole('dialog', { name: /^O Arquiteto$/ });
   await press(dialog.getByRole('tab', { name: 'Laboratório Visual' }));
   await dialog.getByRole('combobox', { name: 'Tarefa de estudo' }).selectOption('identificar-ideia-central');
   await isVisible(dialog.getByRole('heading', { name: TOPIC_ASSEMBLIES[0].topic.t, exact: true }));
@@ -433,7 +433,7 @@ try {
   await isVisible(button('Expandir atalho do Arquiteto'));
   await press(button('Expandir atalho do Arquiteto'));
   await press(page.locator('.qb-architect-launcher').getByRole('button', { name: 'O Arquiteto', exact: true }));
-  const dialog = page.getByRole('dialog', { name: /estúdio de aprendizagem ativa/ });
+  const dialog = page.getByRole('dialog', { name: /^O Arquiteto$/ });
   await isVisible(dialog);
   const modalBounds = await dialog.boundingBox();
   for (const dimension of ['x', 'y', 'width', 'height']) {

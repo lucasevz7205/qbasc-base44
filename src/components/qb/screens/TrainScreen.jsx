@@ -65,7 +65,6 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
   const [errorSubjectId, setErrorSubjectId] = React.useState('');
   const [errorTopicId, setErrorTopicId] = React.useState('');
   const reviewRef = React.useRef(null);
-  const labRef = React.useRef(null);
   const radialRef = React.useRef(null);
   const errorNotebook = React.useMemo(
     () => buildErrorNotebook(QB_DATA.questionBank, QB_DATA.studySubjects?.length ? QB_DATA.studySubjects : E.subjects),
@@ -122,8 +121,9 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
       const count = errorTrainingPool(QB_DATA.questionBank, { subjectId, topicId }).length;
       return { available: count > 0, note: count ? `${Math.min(count, ERROR_TRAINING_LIMIT)} de ${count} com erro` : 'Sem erros' };
     }
-    if (action === 'review' && topicId === topic?.id && (reviews.questions.due || reviews.flashcards.due)) {
-      return { available: true, note: reviews.questions.due + ' questões · ' + reviews.flashcards.due + ' flashcards a revisar' };
+    if (action === 'review') {
+      const availableNow = reviews.questions.ids.length + reviews.flashcards.ids.length;
+      return { available: true, note: availableNow ? availableNow + ' itens para revisar hoje' : 'Sem itens disponíveis na fila de hoje' };
     }
     const r = resolveIntent({ action, subjectId, topicId });
     return {
@@ -140,19 +140,36 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
     <div className="qb-train">
       <PageHeader emblema="target" overline="CEBRASPE · Certo/Errado" title="Treinar" />
 
-      <section className="qb-train__stats" aria-label={'Resumo · ' + scopeLabel}>
-        <StatCard icon="calendar-days" label="A revisar" value={dueTotal} unit={dueTotal === 1 ? 'item' : 'itens'}
-          detail={reviews.questions.ids.length + ' questões · ' + reviews.flashcards.ids.length + ' flashcards'} />
-        <StatCard icon="target" label="Acertos" value={accuracy === null ? '—' : Math.round(100 * accuracy)} unit={accuracy === null ? undefined : '%'}
-          detail={accuracy === null ? 'Sem respostas válidas' : correct + ' de ' + stats.valid + ' válidas'} />
-        <StatCard icon="list-checks" label="Concluídas" value={stats.completed} unit={'de ' + stats.total} detail={scopeLabel} />
-        <StatCard icon="calendar-clock" label="Atrasadas" value={late.length} tone={late.length ? 'incorrect' : undefined}
-          detail={late.length ? late.filter(t => t.auto).length + ' revisões automáticas' : 'Nada atrasado'}
-          onClick={() => go('plan', 'hoje')} />
-      </section>
-
       <div className="qb-train__main">
-        <div ref={radialRef} className="qb-panel qb-panel--ornate qb-train__radial">
+        <Panel as="section" ref={reviewRef} id="qb-scheduled-review" aria-labelledby="qb-scheduled-review-title" tabIndex={-1} className="qb-train__card qb-train__review">
+          <span className="qb-overline">Próxima ação</span>
+          <h2 id="qb-scheduled-review-title" className="nv-title qb-train__h">Revisão de hoje</h2>
+          <p className="qb-train__scope">{scopeLabel} · {dueTotal} {dueTotal === 1 ? 'item disponível' : 'itens disponíveis'}</p>
+          {[
+            ['Questões', 'target', reviews.questions, () => go('questions', { filter: 'all', questionIds: reviews.questions.ids, scheduledReview: true }), 'Revisar questões'],
+            ['Flashcards', 'layers', reviews.flashcards, () => go('flashcards', { topicId: topic?.id, cardIds: reviews.flashcards.ids, scheduledReview: true }), 'Revisar flashcards'],
+          ].map(([label, icon, queue, start, action], index) => (
+            <div key={label} className="qb-train__row">
+              <span className="qb-train__rowtext">
+                <span className="qb-train__num">{queue.ids.length}</span>
+                <span>{label}</span>
+                {queue.postponed > 0 && <small>{queue.postponed} além do limite de hoje</small>}
+              </span>
+              {queue.ids.length > 0 && (
+                <Button variant={index === 0 || !reviews.questions.ids.length ? 'primary' : 'secondary'} icon={icon} onClick={start}>{action}</Button>
+              )}
+            </div>
+          ))}
+          {!dueTotal && <p className="qb-train__scope">{reviews.questions.postponed + reviews.flashcards.postponed > 0 ? 'O limite diário de revisão foi atingido neste recorte.' : 'Nenhuma revisão devida neste recorte. Se quiser, pratique por assunto.'}</p>}
+        </Panel>
+        <section ref={radialRef} aria-labelledby="qb-train-practice-title" className="qb-panel qb-train__radial">
+          <div className="qb-train__practice-header">
+            <h2 id="qb-train-practice-title" className="nv-title qb-train__h">Praticar por assunto</h2>
+            <div className="qb-train__practice-filter">
+              <span className="qb-train__scope">Filtro da rodada de questões</span>
+              <QuestionFilters value={filter} onChange={setFilter} />
+            </div>
+          </div>
           <TrainingRadial
             subjects={E.subjects}
             value={sel}
@@ -162,31 +179,17 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
             linkInfo={linkInfo}
             onAction={i => {
               if (i.action === 'errors') { startErrorTraining(i.subjectId, i.topicId); return; }
-              if (i.action === 'review' && (reviews.questions.due || reviews.flashcards.due)) {
+              if (i.action === 'review') {
                 openAndScroll(reviewRef);
-              } else dispatch(i.action === 'train' || (i.action === 'flashcards' && filter === 'unseen') ? { ...i, filter } : i, 'train');
+                reviewRef.current?.focus({ preventScroll: true });
+                return;
+              }
+              dispatch(i.action === 'train' ? { ...i, filter } : i, 'train');
             }}
           />
-        </div>
+        </section>
 
         <aside className="qb-train__side">
-          <Panel ref={reviewRef} id="qb-scheduled-review" className="qb-train__card">
-            <h2 className="nv-title qb-train__h">Revisão espaçada</h2>
-            {[
-              ['Questões', 'target', reviews.questions, () => go('questions', { filter: 'all', questionIds: reviews.questions.ids, scheduledReview: true })],
-              ['Flashcards', 'layers', reviews.flashcards, () => go('flashcards', { topicId: topic?.id, cardIds: reviews.flashcards.ids, scheduledReview: true })],
-            ].map(([label, icon, queue, start]) => (
-              <div key={label} className="qb-train__row">
-                <span className="qb-train__rowtext">
-                  <span className="qb-train__num">{queue.ids.length}</span>
-                  <span>{label}</span>
-                  {queue.postponed > 0 && <small>{queue.postponed} no limite diário</small>}
-                </span>
-                <Button size="sm" variant="secondary" icon={icon} disabled={!queue.ids.length} onClick={start}>Revisar</Button>
-              </div>
-            ))}
-          </Panel>
-
           <Panel className="qb-train__card">
             <h2 className="nv-title qb-train__h">Treino de erros</h2>
             <div className="qb-train__fields">
@@ -222,13 +225,20 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
         </aside>
       </div>
 
+      <section className="qb-train__stats" aria-label={'Resumo · ' + scopeLabel}>
+        <StatCard icon="calendar-days" label="A revisar" value={dueTotal} unit={dueTotal === 1 ? 'item' : 'itens'}
+          detail={reviews.questions.ids.length + ' questões · ' + reviews.flashcards.ids.length + ' flashcards'} />
+        <StatCard icon="target" label="Acertos" value={accuracy === null ? '—' : Math.round(100 * accuracy)} unit={accuracy === null ? undefined : '%'}
+          detail={accuracy === null ? 'Sem respostas válidas' : correct + ' de ' + stats.valid + ' válidas'} />
+        <StatCard icon="list-checks" label="Concluídas" value={stats.completed} unit={'de ' + stats.total} detail={scopeLabel} />
+        <StatCard icon="calendar-clock" label="Atrasadas" value={late.length} tone={late.length ? 'incorrect' : undefined}
+          detail={late.length ? late.filter(t => t.auto).length + ' revisões automáticas' : 'Nada atrasado'}
+          onClick={() => go('plan', 'hoje')} />
+      </section>
+
       <details className="qb-panel qb-train-fold">
         <summary>Mais ferramentas</summary>
         <div className="qb-train-fold__body">
-          <details className="qb-train-fold qb-train-fold--nested">
-            <summary>Filtros da rodada</summary>
-            <div className="qb-train-fold__body"><QuestionFilters value={filter} onChange={setFilter} /></div>
-          </details>
           <details className="qb-train-fold qb-train-fold--nested">
             <summary>
               Caderno de erros{' '}
@@ -245,7 +255,7 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
               </Button>
             </div>
           </details>
-          <details ref={labRef} className="qb-train-fold qb-train-fold--nested">
+          <details className="qb-train-fold qb-train-fold--nested">
             <summary>Laboratório de mecanismos</summary>
             <div className="qb-train-fold__body"><PegadinhasLab questions={QB_DATA.questionBank} subjects={E.subjects} go={go} /></div>
           </details>

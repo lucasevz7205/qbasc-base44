@@ -18,3 +18,10 @@ Os ajustes seguem a identidade local: marinho no estudo, ouro para foco/seleçã
 ## Verificação pela entrada real
 
 Usar sessão fictícia, com requisições de produção bloqueadas. Verificar `/estudo` a 360, 390 e 1360 px: aba de recursos por seta, flashcards por End, retorno a mapas por Home, radial inicial sem botão morto, menu Preferências por teclado com Escape devolvendo foco, menus sem item homônimo do Arquiteto, abertura do Arquiteto, aba Laboratório Visual visível e carregamento de Piloto curado, fechamento pelo teclado. Verificar contraste/foco e ausência de estouro horizontal. Já existem percursos mais extensos dos modelos em `scripts/nexo/account-pilot-browser.mjs` e `scripts/nexo/revision-kits-browser.mjs`.
+
+## Rodada seguinte · Planejamento e Treinar
+
+- Em Planejamento → Hoje, selecione uma tarefa: as ações de início mostram o tipo e o assunto do edital. Uma tarefa de revisão abre só questões, cartões ou materiais do assunto vinculado; se trouxer IDs explícitos, esses IDs delimitam a rodada. Uma revisão automática usa os itens devidos no escopo, sem cair no banco geral. Abrir não conclui a tarefa nem registra respostas.
+- Se uma tarefa antiga não tem vínculo seguro, escolha um assunto no editor do cronograma, em vez de deduzi-lo a partir de um título aproximado. O título livre continua sendo exibido.
+- Em Treinar, a Revisão de hoje aparece primeiro em tela estreita. O filtro da rodada fica ao lado do seletor de prática e afeta somente as questões daquele seletor. A ação radial Revisão de hoje leva ao painel da fila e não muda para um baralho quando a fila está vazia.
+- O roteiro local em `scripts/qa/plan-training-browser.mjs` usa um navegador novo, conta fictícia, e bloqueia requisições externas e gravações. A rota real é `/planejamento`, e a checagem de layout é em `/treinar`.

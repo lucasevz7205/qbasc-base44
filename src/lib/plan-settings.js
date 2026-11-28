@@ -25,8 +25,8 @@ export function taskRecord(task, fields, timestamp) {
   const raw = task?.raw || { status: 'planejada', origem: 'qbasc', criadoEm: timestamp };
   const result = { ...raw, ...fields, atualizadoEm: timestamp };
   if (fields.materia !== undefined && fields.materia !== raw.materia) {
-    delete result.topico;
-    delete result.topicId;
+    if (fields.topico === undefined) delete result.topico;
+    if (fields.topicId === undefined) delete result.topicId;
   }
   return result;
 }

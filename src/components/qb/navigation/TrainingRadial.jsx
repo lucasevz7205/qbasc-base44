@@ -7,7 +7,7 @@ export const TRAINING_ACTIONS = [
   { id: 'train-random', action: 'train', randomOrder: true, label: 'Treinar aleatório', icon: 'shuffle', hint: 'Questões deste assunto em ordem aleatória' },
   { id: 'errors', label: 'Treinar erros', icon: 'rotate-ccw', hint: 'Até 20 questões erradas deste assunto' },
   { id: 'mindmap', label: 'Mapa Mental', icon: 'network', hint: 'Mapa do assunto' },
-  { id: 'review', label: 'Revisão Ativa', icon: 'calendar-days', hint: 'Revisão deste assunto' },
+  { id: 'review', label: 'Revisão de hoje', icon: 'calendar-days', hint: 'Ver a fila de hoje para este assunto' },
   { id: 'flashcards', label: 'Flashcards', icon: 'layers', hint: 'Baralho deste assunto' },
   { id: 'navegador', label: 'Navegador', icon: 'compass', hint: 'Análise de desempenho deste assunto' },
 ];
