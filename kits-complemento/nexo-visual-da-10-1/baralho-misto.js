@@ -56,14 +56,14 @@ export const casosDaContratacao = Object.freeze([
 
 export const indiciosDaContratacao = Object.freeze([
   { id: 'peca-1', caso: 'edital', texto: 'Certame com menos de um ano, nenhuma proposta válida e condições mantidas.' },
-  { id: 'peca-2', caso: 'bomba', texto: 'Compra da peça original é condição para preservar a garantia técnica vigente.' },
+  { id: 'peca-2', caso: 'bomba', texto: 'Comprar a peça do fornecedor original é indispensável para preservar a garantia técnica vigente.' },
   { id: 'peca-3', caso: 'show', texto: 'Consagração pública e representação exclusiva permanente, não limitada ao evento.' },
   { id: 'peca-4', caso: 'enchente', texto: 'Ameaça à continuidade do serviço e contratação limitada à resposta urgente.' },
   { id: 'peca-5', caso: 'sensor', texto: 'Ausência de substituto técnico e exclusividade demonstrada por prova idônea.' },
   { id: 'peca-6', caso: 'alimentacao', texto: 'Perecíveis ao preço do dia pelo tempo necessário à licitação.' },
   { id: 'peca-7', caso: 'terminal', texto: 'Localização e instalações determinam a escolha; faltam imóveis públicos vagos adequados.' },
   { id: 'peca-8', caso: 'garantia-vencida', texto: 'A garantia terminou e a indicação do fabricante não comprova exclusividade.' },
-  { id: 'peca-9', caso: 'parecer', texto: 'Análise intelectual essencial por especialistas de notória qualificação e comparação inviável.' },
+  { id: 'peca-9', caso: 'parecer', texto: 'Análise intelectual essencial por equipe de notória especialização e comparação inviável.' },
 ]);
 
 function embaralhar(cartas, aleatorio) {

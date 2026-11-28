@@ -174,12 +174,7 @@ async function checkSevenRevisions(scope=page) {
   }
   await selectTask(DIRECT_PROCUREMENT, scope);
   await button('Treino de avaliação').click();
-  const topics=scope.getByRole('group',{name:'Tópicos de treino'});
-  const names=await topics.getByRole('button').allTextContents();
-  assert.equal(names.length,2);
-  for(const name of names){await topics.getByRole('button',{name,exact:true}).click();
-    await button('Conclusão do tópico').click();
-    await isVisible(scope.getByRole('group',{name:'Quadro de conclusão do tópico'}));}
+  await verifyMixedProcurement(scope);
   await selectTask('prever-amostragem', scope);
   process.stdout.write('Sete revisões visíveis em '+viewport.width+' px.\n');
 }
@@ -189,7 +184,8 @@ async function testLinguistics() {
   await openPilot();
   const study = () => page.evaluate(() => window.localStorage.getItem('qbasc:nexo-transfer-1:nexo-ficticio'));
   const initial = await study();
-  for (const [index, assembly] of TOPIC_ASSEMBLIES.entries()) {
+  // The first LG topic has a dedicated two-text classification harness.
+  for (const [index, assembly] of [...TOPIC_ASSEMBLIES.entries()].slice(1)) {
     const { topic, decision } = assembly;
     await selectTask(LG32_PRACTICES[index].id);
     await isVisible(page.getByRole('heading', { name: topic.t, exact: true }));
@@ -208,23 +204,23 @@ async function testLinguistics() {
     assert.equal(await button('Julgar item inicial (D0)').isEnabled(), true);
     assert.equal(await button('Julgar item D+7').isEnabled(), true);
     const input = ['a', 'b'].find(key => decision.routes.base[key].target !== decision.routes.changed[key].target);
-    await move('Condição: '+decision.conditions.base, conditionSlot);
-    await move('Dado: '+decision.inputs[input], inputSlot);
+    await move(decision.conditions.base, conditionSlot);
+    await move(decision.inputs[input], inputSlot);
     const first = decision.destinations[decision.routes.base[input].target];
     const second = decision.destinations[decision.routes.changed[input].target];
-    await move('Resultado: '+first, resultSlot);
+    await move(first, resultSlot);
     assert.equal(await page.getByRole('list', { name: 'Fontes da decisão' }).count(), 0);
     await press(confirm);
     await isVisible(text('Conclusão correta.', { exact: true }));
-    await move('Condição: '+decision.conditions.changed, conditionSlot);
-    await isVisible(slot(inputSlot).getByText('Dado: '+decision.inputs[input], { exact: true }));
+    await move(decision.conditions.changed, conditionSlot);
+    await isVisible(slot(inputSlot).getByText(decision.inputs[input], { exact: true }));
     await isVisible(slot(resultSlot).getByText('Encaixar peça', { exact: true }));
     assert.equal(await confirm.isDisabled(), true);
     assert.equal(await page.getByRole('list', { name: 'Fontes da decisão' }).count(), 0);
-    await move('Resultado: '+first, resultSlot);
+    await move(first, resultSlot);
     await press(confirm);
     await isVisible(text('Revise a conclusão.', { exact: true }));
-    await move('Resultado: '+second, resultSlot);
+    await move(second, resultSlot);
     await press(confirm);
     await isVisible(text('Conclusão correta.', { exact: true }));
     await fit();
@@ -245,7 +241,7 @@ async function testLinguistics() {
   assert.equal(await study(), initial);
   assert.deepEqual(unexpectedWrites, []);
   assert.deepEqual(errors, []);
-  process.stdout.write('LG 3.2: 7 Tópicos, dois encaixes por decisão, transferência livre, Tutor e Arquiteto.\n');
+  process.stdout.write('LG 3.2: 6 decisões de cenário, transferência livre, Tutor e Arquiteto.\n');
 }
 async function testCatalog() {
   await page.goto(origin + '/treinar', { waitUntil: 'domcontentloaded' });
@@ -320,7 +316,7 @@ async function testCatalog() {
   process.stdout.write('Catálogo do NEXO: ordem do edital, busca sem gravação, retomada, DA e IDs legados; Treinar e Tutor em 360, 390 e 1360 px.\n');
 }
 const titleMap = prefix => JSON.parse(readFileSync(new URL('../../src/data/kits/' + prefix + '/mapa.json', import.meta.url), 'utf8')).ramos;
-const sevenRevisions = [
+const revisionMaps = [
   ['lg-3-2', 'lg/lg-3-2', (node) => LG32_PRACTICES.find(entry => entry.nodeId === node.id)?.id],
   ['lp-2', 'lp/lp-2', (node) => 'revisao:lp-2:' + node.id],
   ['pl-3-1', 'pl/pl-3-1', (node) => 'revisao:pl-3-1:' + node.id],
@@ -329,9 +325,41 @@ const sevenRevisions = [
     REVISION_ACTIVITIES.find(activity => activity.topicId === id && activity.topicNodeId === node.id)?.modelId ??
     (ALL_PILOT_ACTIVITIES.find(activity => activity.topicId === id && activity.nodeId === node.id)?.modelId === 'ti53-gendisc'
       ? 'comparar-modelos' : undefined)]),
-  // Today's DA scope is direct procurement, not the rest of Law 14.133.
-  ['da-10-1', 'da-10-1', () => DIRECT_PROCUREMENT, new Set(['r6', 'r7'])],
+
 ];
+
+async function verifyMixedProcurement(scope) {
+  const board = scope.getByRole('group', { name: 'Tabuleiro de classificação', exact: true });
+  const tray = scope.getByRole('group', { name: 'Peças disponíveis', exact: true });
+  await isVisible(board);
+  await isVisible(tray);
+  assert.equal(await tray.getByRole('button').count(), 9);
+  for (const name of ['Encaixar em Dispensa', 'Encaixar em Inexigibilidade', 'Encaixar em Fundamento ainda não demonstrado']) {
+    await isVisible(board.getByRole('button', { name, exact: true }));
+  }
+  await tray.getByRole('button').first().click();
+  await board.getByRole('button', { name: 'Encaixar em Dispensa', exact: true }).click();
+  assert.equal(await tray.getByRole('button').count(), 8);
+  const evidence = scope.getByRole('group', { name: 'Indícios disponíveis', exact: true });
+  await isVisible(evidence);
+  assert.equal(await evidence.getByRole('button').count(), 9);
+  assert.equal(await scope.getByRole('group', { name: 'Tópicos de treino', exact: true }).count(), 0);
+  assert.equal(await scope.getByRole('button', { name: 'Conclusão do tópico', exact: true }).count(), 0);
+  const confirm = scope.getByRole('button', { name: 'Conferir respostas', exact: true });
+  await isVisible(confirm);
+  assert.equal(await confirm.isDisabled(), true);
+  assert.equal(await scope.getByText(/gabarito|identificação correta/i).count(), 0);
+}
+
+async function verifyProcurementOnly(scope, label) {
+  await selectTask(DIRECT_PROCUREMENT, scope);
+  const train = scope.getByRole('group', { name: 'Modo de aprendizagem', exact: true })
+    .getByRole('button', { name: 'Treino de avaliação', exact: true });
+  await train.click();
+  await verifyMixedProcurement(scope);
+  await fit();
+  process.stdout.write(label + ': nove casos mistos, nove indícios e três destinos; nenhuma confirmação parcial.\n');
+}
 
 async function verifyEveryTopic(scope, label) {
   const result = [];
@@ -340,8 +368,8 @@ async function verifyEveryTopic(scope, label) {
   const train = modes.getByRole('button', { name: 'Treino de avaliação', exact: true });
   const tray = scope.getByRole('group', { name: 'Peças disponíveis', exact: true });
   const board = scope.getByRole('group', { name: 'Tabuleiro de associações', exact: true });
-  for (const [syllabusTopic, file, taskFor, subset] of sevenRevisions) {
-    const nodes = titleMap(file).filter(node => !subset || subset.has(node.id));
+  for (const [syllabusTopic, file, taskFor] of revisionMaps) {
+    const nodes = titleMap(file);
     let completed = 0;
     for (const node of nodes) {
       const task = taskFor(node);
@@ -353,11 +381,6 @@ async function verifyEveryTopic(scope, label) {
       assert.equal(await tray.count(), 0, label + ': bandeja apareceu em Exploração livre para ' + task);
       await train.click();
       assert.equal(await train.getAttribute('aria-pressed'), 'true', label + ': modo Treino de avaliação em ' + task);
-      if (task === DIRECT_PROCUREMENT) {
-        const title = node.t.replace('Contratação direta: ', '').replace(/^./, ch => ch.toUpperCase());
-        await scope.getByRole('button', { name: title, exact: true }).click();
-        await scope.getByRole('button', { name: 'Conclusão do tópico', exact: true }).click();
-      }
       if (task === 'revisao:rf-1-2:r2') {
         const frames = scope.getByRole('group', { name: 'Junções entre quadros', exact: true });
         await isVisible(frames);
@@ -366,6 +389,11 @@ async function verifyEveryTopic(scope, label) {
         await isVisible(board);
         await isVisible(tray);
         assert.ok(await tray.getByRole('button').count(), label + ': atividade abriu sem peças em ' + task);
+        if (syllabusTopic === 'lg-3-2') {
+          const pieces = await tray.getByRole('button').allTextContents();
+          assert.ok(pieces.every(piece => !/^\s*(Condição|Dado|Resultado)\s*:/iu.test(piece)),
+            label + ': etiqueta antecipa o encaixe em ' + task);
+        }
         assert.ok(await board.getByRole('button').count(), label + ': atividade abriu sem encaixes em ' + task);
       }
       assert.equal(await scope.getByText(/Modelo e prática visual indisponíveis|vínculo de peças inválido|Montagem indisponível/).count(), 0);
@@ -382,11 +410,19 @@ async function verifyEveryTopic(scope, label) {
     result.push(syllabusTopic + ' ' + completed + '/' + nodes.length);
     process.stdout.write(label + ' · ' + result.at(-1) + '\n');
   }
+  await selectTask(DIRECT_PROCUREMENT, scope);
+  await isVisible(train);
+  await explore.click();
+  assert.equal(await scope.getByRole('group', { name: 'Tabuleiro de classificação', exact: true }).count(), 0);
+  await train.click();
+  await verifyMixedProcurement(scope);
+  await fit();
+  result.push('da-10-1 9 casos + 9 indícios, três destinos sem rótulo antecipado');
   assert.equal(await scope.getByRole('button', { name: 'Voltar ao Laboratório Visual', exact: true }).count(), 0);
   assert.equal(await scope.getByText('Navegador · prévia local').count(), 0);
   process.stdout.write(label + ': ' + result.join('; ') + '.\n');
 }
-async function testSevenIntegrated() {
+async function testSevenIntegrated(verify = verifyEveryTopic) {
   await page.goto(origin + '/treinar', { waitUntil: 'domcontentloaded' });
   await isVisible(page.getByRole('heading', { name: 'Treinar', exact: true }));
   await page.getByText('Mais ferramentas', { exact: true }).click();
@@ -395,10 +431,10 @@ async function testSevenIntegrated() {
   const studio = page.getByRole('dialog', { name: 'O Arquiteto', exact: true });
   await press(studio.getByRole('tab', { name: 'Laboratório Visual' }));
   await isVisible(studio.getByRole('heading', { name: 'Piloto curado do NEXO' }));
-  await verifyEveryTopic(studio, 'Treinar / ' + viewport.width + ' px');
+  await verify(studio, 'Treinar / ' + viewport.width + ' px');
   await page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded' });
   await openPilot();
-  await verifyEveryTopic(page, 'Tutor / ' + viewport.width + ' px');
+  await verify(page, 'Tutor / ' + viewport.width + ' px');
   assert.deepEqual(unexpectedWrites, []);
   assert.deepEqual(errors, []);
 }
@@ -412,8 +448,8 @@ if (manual) {
   await browser.close();
   process.exit(0);
 }
-if (process.argv.includes('--seven-integrated')) {
-  try { await testSevenIntegrated(); }
+if (process.argv.includes('--seven-integrated') || process.argv.includes('--da-integrated')) {
+  try { await testSevenIntegrated(process.argv.includes('--da-integrated') ? verifyProcurementOnly : undefined); }
   finally { await browser.close(); }
   process.exit(0);
 }

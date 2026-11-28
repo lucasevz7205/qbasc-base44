@@ -32,3 +32,10 @@ Usar sessão fictícia, com requisições de produção bloqueadas. Verificar `/
 - O endereço `/mapas` abre Mapas mentais e oferece as três abas funcionais. A troca de abas não limpa o assunto nem o nó selecionado. Selecionar um assunto ou abrir e fechar o radial move o foco para o título correspondente, sem esconder o destino atrás do cabeçalho fixo.
 - No Edital, os filtros aparecem com rótulos visíveis; no celular, a busca ocupa uma linha completa. A lista usa botões nativos de expansão, e escolher uma célula no mapa de calor abre o tópico e transfere o foco para ele. O recurso de evocação só aparece quando o Caderno Cornell está disponível.
 - Roteiro isolado: `scripts/qa/study-navigation-browser.mjs` (Mapas e Edital), `scripts/nexo/account-pilot-browser.mjs` (catálogo, contexto, sete revisões, transferência e tentativa D+7). Ambos usam contas fictícias e bloqueiam tráfego externo e gravações de dados de estudo.
+
+## Rodada do catálogo e dos treinos visuais
+
+- O seletor reaproveita Matéria → Assunto do app. Matérias e assuntos com atividades seguem a ordem do edital. Vínculos legados aparecem por último; busca e consulta ao seletor não mudam a atividade.
+- **Exploração livre** e **Treino de avaliação** são modos distintos. O link de mapa, quando disponível, fica após o exercício. A prévia local do Navegador saiu do Laboratório Visual; o Navegador do produto e os dados de estudo não mudaram.
+- O aceite integrado percorre os 31 Tópicos diretos dos seis mapas de revisão e a bancada mista de contratação direta do DA 10.1. Em DA, a bancada avalia os casos e as evidências em conjunto, sem separar dispensa e inexigibilidade antes do treino.
+- Para conferir no navegador isolado, use o roteiro scripts/nexo/account-pilot-browser.mjs com --seven-integrated (360 px) e --seven-integrated --wide (1360 px). O roteiro abre tanto Treinar → Mais ferramentas → Armadilhas da banca → Abrir O Arquiteto quanto Tutor → Laboratório Visual com uma conta fictícia.
