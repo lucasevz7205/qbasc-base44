@@ -1,0 +1,338 @@
+[
+ {
+  "id": "da101cd-r3.1-q1",
+  "gabarito_cego": "E",
+  "motivo": "Dobro vale para consórcio público e autarquia/fundação qualificada como agência executiva (art. 75, § 2º), não organização social.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "troca de conceito: agência executiva por organização social"
+ },
+ {
+  "id": "da101cd-r3.1-q2",
+  "gabarito_cego": "E",
+  "motivo": "O art. 75, I exige valores inferiores a R$ 100 mil; valor exato de R$ 100 mil não cabe na dispensa.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "detalhe: inferior a trocado por não ultrapassa (limite incluído)"
+ },
+ {
+  "id": "da101cd-r3.1-q3",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, I inclui manutenção de veículos automotores no grupo de R$ 100 mil, o que a Lei 8.666 não previa.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r3.2-q1",
+  "gabarito_cego": "C",
+  "motivo": "Pelo § 1º, II, só se somam objetos de mesma natureza (mesmo ramo de atividade); expediente e informática são ramos distintos, mas a assertiva depende de classificação de ramo.",
+  "ambiguidade": "grave",
+  "qualidade": "fraco",
+  "alteracao": "Se E: natureza distinta presumida; depende de fato não dado (ramo de atividade)"
+ },
+ {
+  "id": "da101cd-r3.2-q2",
+  "gabarito_cego": "E",
+  "motivo": "O somatório é feito pela unidade gestora, não pelo ente federativo (art. 75, § 1º, I).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "troca de conceito: unidade gestora por ente federativo"
+ },
+ {
+  "id": "da101cd-r3.2-q3",
+  "gabarito_cego": "C",
+  "motivo": "Exercício financeiro coincide com o ano civil no Brasil (1º/1 a 31/12).",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r3.3-q1",
+  "gabarito_cego": "E",
+  "motivo": "O § 7º só afasta o somatório para veículos de propriedade do órgão, não locados.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "detalhe: propriedade do órgão substituída por ainda que locados"
+ },
+ {
+  "id": "da101cd-r3.3-q2",
+  "gabarito_cego": "E",
+  "motivo": "O § 7º inclui o fornecimento de peças, não o exclui.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "detalhe: incluído trocado por excluído"
+ },
+ {
+  "id": "da101cd-r3.3-q3",
+  "gabarito_cego": "C",
+  "motivo": "O § 7º afasta o § 1º (somatório) até R$ 8 mil; a assertiva omite 'de propriedade do órgão', mas não contradiz a Lei.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "Omissão do requisito de propriedade pode levar a leitura E"
+ },
+ {
+  "id": "da101cd-r3.4-q1",
+  "gabarito_cego": "E",
+  "motivo": "O aviso é preferencial, não obrigatório (art. 75, § 3º).",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "troca de modalidade: preferencialmente por obrigatoriamente"
+ },
+ {
+  "id": "da101cd-r3.4-q2",
+  "gabarito_cego": "C",
+  "motivo": "O § 3º prevê aviso manifestando interesse em propostas adicionais, selecionando-se a mais vantajosa.",
+  "ambiguidade": "leve",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r3.4-q3",
+  "gabarito_cego": "C",
+  "motivo": "O § 4º prevê pagamento preferencialmente por cartão, com extrato divulgado no PNCP.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r3.5-q1",
+  "gabarito_cego": "C",
+  "motivo": "A Lei mantém os valores originais no texto e o art. 182 autoriza atualização por decreto; 'reajuste real' é usado em sentido de atualização efetiva, termo impreciso.",
+  "ambiguidade": "grave",
+  "qualidade": "fraco",
+  "alteracao": "Se E: real (acima da inflação) em vez de monetário"
+ },
+ {
+  "id": "da101cd-r3.5-q2",
+  "gabarito_cego": "E",
+  "motivo": "A atualização é feita por decreto do Poder Executivo (art. 182), não por lei ordinária.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "troca de instrumento: decreto por lei ordinária"
+ },
+ {
+  "id": "da101cd-r3.5-q3",
+  "gabarito_cego": "E",
+  "motivo": "No Decreto 12.807/2025 R$ 130.984,20 é obras/engenharia e R$ 65.492,11 compras/outros serviços; a assertiva inverteu.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "inversão dos valores entre os grupos"
+ },
+ {
+  "id": "da101cd-r4-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, VI atribui ao Ministro da Defesa; guerra e estados excepcionais competem ao Presidente da República.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4-q2",
+  "gabarito_cego": "E",
+  "motivo": "O prazo de um ano da emergência conta da data de ocorrência da emergência, não da assinatura do contrato.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "detalhe: termo inicial do prazo"
+ },
+ {
+  "id": "da101cd-r4-q3",
+  "gabarito_cego": "C",
+  "motivo": "O § 6º considera emergencial a contratação para manter continuidade do serviço, sem prejuízo de apurar a responsabilidade de quem causou a situação.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.1-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, III, b permite dispensa quando propostas tiveram preços manifestamente superiores, mantidas as condições do edital, certame há menos de um ano.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.1-q2",
+  "gabarito_cego": "E",
+  "motivo": "A licitação deve ter sido realizada há menos de um ano; três anos ultrapassa o prazo.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "detalhe: independentemente da data"
+ },
+ {
+  "id": "da101cd-r4.1-q3",
+  "gabarito_cego": "E",
+  "motivo": "Com propostas apresentadas e desclassificadas a licitação é fracassada, não deserta (sem licitantes).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "troca de conceito: fracassada por deserta"
+ },
+ {
+  "id": "da101cd-r4.2-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, VIII admite parcelas de obras que possam ser concluídas em até um ano.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.2-q2",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa só abrange bens e parcelas necessários ao atendimento da situação, não escolas não atingidas.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "extensão indevida do objeto (preventiva)"
+ },
+ {
+  "id": "da101cd-r4.2-q3",
+  "gabarito_cego": "C",
+  "motivo": "O inciso VIII exige urgência que possa ocasionar prejuízo ou comprometer a continuidade.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.3-q1",
+  "gabarito_cego": "E",
+  "motivo": "O § 6º exige observância dos valores praticados pelo mercado (art. 23).",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "negação de exigência legal"
+ },
+ {
+  "id": "da101cd-r4.3-q2",
+  "gabarito_cego": "C",
+  "motivo": "O § 6º considera emergencial a dispensa para manter a continuidade do serviço, sem exigir morosidade.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.3-q3",
+  "gabarito_cego": "E",
+  "motivo": "O § 6º exige adotar providências para concluir a licitação, não sobrestá-la.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "troca de conduta: sobrestar por concluir"
+ },
+ {
+  "id": "da101cd-r4.4-q1",
+  "gabarito_cego": "C",
+  "motivo": "Pela tese do STF a vedação alcança a mesma situação emergencial; nova calamidade distinta permite nova contratação.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.4-q2",
+  "gabarito_cego": "E",
+  "motivo": "A vedação trata de recontratação por dispensa, não impede participar da licitação substitutiva.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "extensão indevida da vedação"
+ },
+ {
+  "id": "da101cd-r4.4-q3",
+  "gabarito_cego": "C",
+  "motivo": "Conforme a tese, a vedação incide na recontratação na mesma situação emergencial que ultrapassa o prazo de um ano.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.5-q1",
+  "gabarito_cego": "C",
+  "motivo": "O inciso VI usa 'possa acarretar', bastando risco potencial.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.5-q2",
+  "gabarito_cego": "E",
+  "motivo": "Os casos são estabelecidos pelo Ministro da Defesa, mediante demanda dos comandos ou demais ministérios; a assertiva trocou os agentes.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "inversão de competências"
+ },
+ {
+  "id": "da101cd-r4.5-q3",
+  "gabarito_cego": "E",
+  "motivo": "A demanda pode vir também dos demais ministérios, como o MRE.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "restrição indevida com exclusivamente"
+ },
+ {
+  "id": "da101cd-r4.6-q1",
+  "gabarito_cego": "C",
+  "motivo": "O inciso VII incluiu estado de defesa, sítio e intervenção federal além de guerra e grave perturbação.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.6-q2",
+  "gabarito_cego": "E",
+  "motivo": "O inciso VII não exige decretação ou autorização prévia para grave perturbação da ordem.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "extensão indevida de requisito"
+ },
+ {
+  "id": "da101cd-r4.6-q3",
+  "gabarito_cego": "C",
+  "motivo": "Os limites de prazo e vedação de recontratação são do inciso VIII, não do VII.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.7-q1",
+  "gabarito_cego": "C",
+  "motivo": "O inciso X dispensa quando a União intervém no domínio econômico para regular preços.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r4.7-q2",
+  "gabarito_cego": "E",
+  "motivo": "O inciso X só vale para a União, não para estado-membro.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "troca de ente: União por estado-membro"
+ },
+ {
+  "id": "da101cd-r4.7-q3",
+  "gabarito_cego": "E",
+  "motivo": "A finalidade é regular preços ou normalizar o abastecimento, não fomentar a indústria nacional.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "troca de finalidade"
+ },
+ {
+  "id": "da101cd-r5-q1",
+  "gabarito_cego": "C",
+  "motivo": "Algumas hipóteses combinam objeto com pessoa (ex.: ICT, associações) ou situação (ex.: abastecimento em estada eventual).",
+  "ambiguidade": "leve",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5-q2",
+  "gabarito_cego": "E",
+  "motivo": "A alínea d exige que seja realizada por ICT pública ou agência de fomento, logo a pessoa importa.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "negação da relevância da pessoa"
+ },
+ {
+  "id": "da101cd-r5-q3",
+  "gabarito_cego": "C",
+  "motivo": "O art. 75, IV, i prevê abastecimento de efetivos militares em estada eventual de curta duração fora da sede.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ }
+]

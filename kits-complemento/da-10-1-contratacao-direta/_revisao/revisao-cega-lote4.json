@@ -1,0 +1,314 @@
+[
+ {
+  "id": "da101cd-r6.6-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, XVI exige fundação criada para o fim específico em data anterior à vigência da Lei.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.6-q2",
+  "gabarito_cego": "E",
+  "motivo": "O adquirente deve ser pessoa jurídica de direito público interno; empresa pública é pessoa de direito privado.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "adquirente trocado (pessoa jurídica de direito público interno por empresa pública)"
+ },
+ {
+  "id": "da101cd-r6.6-q3",
+  "gabarito_cego": "E",
+  "motivo": "No inc. XVI o preço é compatível com o de mercado, mas no XII os valores são compatíveis com os do instrumento de transferência de tecnologia.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "parâmetro de preço do inc. XII trocado/generalizado"
+ },
+ {
+  "id": "da101cd-r6.7-q1",
+  "gabarito_cego": "E",
+  "motivo": "Inc. XVII beneficia famílias rurais de baixa renda, não urbanas.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "beneficiários ampliados (urbanas e rurais)"
+ },
+ {
+  "id": "da101cd-r6.7-q2",
+  "gabarito_cego": "C",
+  "motivo": "Reproduz o inc. XVIII (Cozinha Solidária).",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.7-q3",
+  "gabarito_cego": "E",
+  "motivo": "A água é para consumo humano e produção de alimentos.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "finalidade restringida (excluída produção de alimentos)"
+ },
+ {
+  "id": "da101cd-r7-q1",
+  "gabarito_cego": "C",
+  "motivo": "Licitação dispensada decorre de determinação legal (vinculada); dispensável é discricionária.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7-q2",
+  "gabarito_cego": "E",
+  "motivo": "Ambulâncias são bens móveis alienados a particulares; não há hipótese de dispensa, exige leilão (art. 76, II). A premissa sobre as hipóteses está certa, a conclusão não.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "conclusão invertida (venda sem licitação)"
+ },
+ {
+  "id": "da101cd-r7-q3",
+  "gabarito_cego": "C",
+  "motivo": "Dação em pagamento é dispensada (art. 76, I, a); imóvel recebido em dação exige avaliação e leilão, sem autorização legislativa (§ 1º).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7.1-q1",
+  "gabarito_cego": "E",
+  "motivo": "O leilão tem critério de maior lance, não maior desconto.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "critério de julgamento trocado"
+ },
+ {
+  "id": "da101cd-r7.1-q2",
+  "gabarito_cego": "C",
+  "motivo": "Imóveis exigem autorização legislativa (art. 76, I); bens móveis não.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7.1-q3",
+  "gabarito_cego": "C",
+  "motivo": "A lei prevê preferência ao licitante proprietário de imóvel lindeiro na mesma condição (texto do dispositivo não consta integralmente no arquivo).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7.2-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 76, § 1º: imóvel de dação dispensa autorização legislativa e exige avaliação e leilão.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7.2-q2",
+  "gabarito_cego": "E",
+  "motivo": "A autorização legislativa é exigida para imóveis, inclusive nos casos de licitação dispensada; as exceções são os §§ 1º e 4º.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "exceção inventada (autorização restrita ao leilão)"
+ },
+ {
+  "id": "da101cd-r7.2-q3",
+  "gabarito_cego": "E",
+  "motivo": "Nos termos do § 1º do art. 76 a modalidade é apenas leilão, não concorrência.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "modalidade ampliada (concorrência ou leilão)"
+ },
+ {
+  "id": "da101cd-r7.3-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 76, I, e: venda a outro órgão ou entidade de qualquer esfera tem licitação dispensada.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7.3-q2",
+  "gabarito_cego": "E",
+  "motivo": "O limite da diferença é a metade do valor do imóvel ofertado pela União, não um terço.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "valor numérico trocado (metade por um terço)"
+ },
+ {
+  "id": "da101cd-r7.3-q3",
+  "gabarito_cego": "E",
+  "motivo": "A doação de imóvel é permitida exclusivamente a órgão ou entidade da Administração Pública, ressalvadas as alíneas f, g e h.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "destinatários ampliados (entidade privada sem fins lucrativos)"
+ },
+ {
+  "id": "da101cd-r7.4-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 76, § 2º: reversão ao doador e vedada alienação pelo beneficiário.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7.4-q2",
+  "gabarito_cego": "E",
+  "motivo": "Na Lei 14.133 doação de bem móvel para fim de interesse social é dispensada (art. 76, II, a); a regra de doação com encargo licitada e nulidade é da Lei 8.666.",
+  "ambiguidade": "grave",
+  "qualidade": "fraco",
+  "alteracao": "regra da Lei 8.666 (doação com encargo licitada em regra) apresentada como da 14.133"
+ },
+ {
+  "id": "da101cd-r7.4-q3",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa na doação não se limita a donatário público; admite-se por interesse público/social justificado.",
+  "ambiguidade": "leve",
+  "qualidade": "fraco",
+  "alteracao": "condição restritiva inserida (apenas órgão ou entidade pública)"
+ },
+ {
+  "id": "da101cd-r7.5-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 76, II, d: venda de títulos tem licitação dispensada.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7.5-q2",
+  "gabarito_cego": "C",
+  "motivo": "Art. 76, II, f: materiais sem utilização previsível vendidos a outros órgãos ou entidades públicas.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r7.5-q3",
+  "gabarito_cego": "E",
+  "motivo": "A doação de bem móvel dispensada é exclusivamente para fins e uso de interesse social, não para órgão público.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "destinatário trocado (interesse social por órgão da Administração)"
+ },
+ {
+  "id": "da101cd-r8-q1",
+  "gabarito_cego": "C",
+  "motivo": "Sem singularidade do imóvel (vários atendem), não há inexigibilidade (art. 74, V) nem dispensa; exige licitação.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r8-q2",
+  "gabarito_cego": "E",
+  "motivo": "Inviabilidade de competição é inexigibilidade, em que a licitação é impossível, não dispensável.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "conceito trocado (inexigibilidade por dispensa)"
+ },
+ {
+  "id": "da101cd-r8-q3",
+  "gabarito_cego": "C",
+  "motivo": "O art. 74 usa 'em especial', rol exemplificativo; a inviabilidade de competição é o requisito.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r8.1-q1",
+  "gabarito_cego": "C",
+  "motivo": "Na Lei 14.133 o remanescente é aproveitamento da licitação (convocação de classificados), não dispensa.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r8.1-q2",
+  "gabarito_cego": "E",
+  "motivo": "O limite de R$ 100 mil também abrange serviços de manutenção de veículos automotores.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "objeto excluído (manutenção de veículos)"
+ },
+ {
+  "id": "da101cd-r8.1-q3",
+  "gabarito_cego": "E",
+  "motivo": "A parceria com OS não foi reproduzida como dispensa, mas não passou a exigir licitação da Lei 14.133 e suas modalidades (rege-se por lei própria e procedimento objetivo).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "consequência inventada (licitação nas modalidades da lei)"
+ },
+ {
+  "id": "da101cd-r8.2-q1",
+  "gabarito_cego": "E",
+  "motivo": "Aquisição de obra de arte de autenticidade certificada é dispensa (art. 75, IV, k), não inexigibilidade.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "fundamento trocado (dispensa por inexigibilidade)"
+ },
+ {
+  "id": "da101cd-r8.2-q2",
+  "gabarito_cego": "C",
+  "motivo": "Restauração de bens de valor histórico por notório especialista é inexigibilidade (art. 74, III, g); a natureza intelectual é ínsita ao enquadramento material, não exige rótulo formal.",
+  "ambiguidade": "grave",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r8.2-q3",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa do art. 75, IV, k exige apenas autenticidade certificada e compatibilidade com as finalidades, não notória especialização.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "requisito acrescentado (notória especialização)"
+ },
+ {
+  "id": "da101cd-r8.3-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, XIII: dispensa para profissional técnico de notória especialização na comissão de avaliação de técnica.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r8.3-q2",
+  "gabarito_cego": "E",
+  "motivo": "Serviço intelectual com notório especialista é inexigibilidade (art. 74, III), não dispensa.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "fundamento trocado (dispensável por inexigível)"
+ },
+ {
+  "id": "da101cd-r8.3-q3",
+  "gabarito_cego": "C",
+  "motivo": "O art. 74, III exige serviço técnico especializado enumerado e notória especialização cumulativamente.",
+  "ambiguidade": "leve",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r8.4-q1",
+  "gabarito_cego": "E",
+  "motivo": "Proposta única não gera exclusividade; exige-se prova de exclusividade (art. 74, § 1º) e a análise de proposta e habilitação continua necessária.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "consequência inventada (inexigibilidade por único proponente)"
+ },
+ {
+  "id": "da101cd-r8.4-q2",
+  "gabarito_cego": "C",
+  "motivo": "Credenciamento: todos que preencherem os requisitos são credenciados, sem disputa; hipótese de inexigibilidade (art. 74, IV).",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r8.4-q3",
+  "gabarito_cego": "E",
+  "motivo": "A exclusividade deve ser demonstrada por documento idôneo (art. 74, § 1º).",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "requisito suprimido (prova documental da exclusividade)"
+ }
+]

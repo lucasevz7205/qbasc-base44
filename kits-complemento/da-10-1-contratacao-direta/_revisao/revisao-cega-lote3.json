@@ -1,0 +1,338 @@
+[
+ {
+  "id": "da101cd-r5.1-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, IV, a admite bens/componentes/peças de origem nacional ou estrangeira do fornecedor original na garantia técnica quando a exclusividade é indispensável.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.1-q2",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa só vale durante o período de garantia técnica, já encerrado; preferência por peças genuínas não basta.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de requisito: garantia encerrada e preferência técnica como justificativa suficiente."
+ },
+ {
+  "id": "da101cd-r5.1-q3",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa exige que as condições ofertadas sejam manifestamente vantajosas; a aprovação do acordo não basta.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Supressão da condição de vantajosidade manifesta (independentemente das condições)."
+ },
+ {
+  "id": "da101cd-r5.2-q1",
+  "gabarito_cego": "C",
+  "motivo": "O limite de R$ 300 mil aplica-se apenas a obras e serviços de engenharia (art. 75, IV, c).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.2-q2",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa é para contratações por ICT pública ou agência de fomento, não por qualquer órgão da administração direta.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca do sujeito contratante (ICT pública/agência de fomento por qualquer órgão da administração direta)."
+ },
+ {
+  "id": "da101cd-r5.2-q3",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, V autoriza dispensa para cumprir os arts. 3º, 3º-A, 4º, 5º e 20 da Lei 10.973, observados seus princípios gerais.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.3-q1",
+  "gabarito_cego": "C",
+  "motivo": "Gêneros perecíveis (hortifrutigranjeiros, pães, ovos) podem ser dispensados no período necessário à licitação, pelo preço do dia (IV, e).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.3-q2",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa vale apenas pelo período necessário à realização das licitações, não por todo o exercício.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Extensão indevida do prazo (todo o exercício financeiro)."
+ },
+ {
+  "id": "da101cd-r5.3-q3",
+  "gabarito_cego": "E",
+  "motivo": "O preço é o preço do dia, não o do último contrato.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca do critério de preço (último contrato por preço do dia)."
+ },
+ {
+  "id": "da101cd-r5.4-q1",
+  "gabarito_cego": "E",
+  "motivo": "Alta complexidade tecnológica e defesa nacional são requisitos cumulativos.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de relação lógica (cumulativo por alternativo)."
+ },
+ {
+  "id": "da101cd-r5.4-q2",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa exclui materiais de uso pessoal e administrativo, como uniformes.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "Omissão da exceção (uso pessoal e administrativo) aplicada a uniformes."
+ },
+ {
+  "id": "da101cd-r5.4-q3",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, IV, h: justificativa de preço e fornecedor e ratificação pelo comandante da força.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.5-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, IV, j permite dispensa para cooperativas de catadores de baixa renda em áreas com coleta seletiva.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.5-q2",
+  "gabarito_cego": "E",
+  "motivo": "A lei exige equipamentos compatíveis também com normas de saúde pública.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Exclusão indevida de requisito (normas de saúde pública)."
+ },
+ {
+  "id": "da101cd-r5.5-q3",
+  "gabarito_cego": "E",
+  "motivo": "A entidade deve ser formada exclusivamente por pessoas físicas de baixa renda; microempresas descaracterizam.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de detalhe (exclusividade de pessoas físicas)."
+ },
+ {
+  "id": "da101cd-r5.6-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, IV, k admite aquisição de obra de arte de autenticidade certificada compatível com as finalidades do órgão.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.6-q2",
+  "gabarito_cego": "C",
+  "motivo": "Restauração de bens históricos é inexigibilidade (74, III, g) e também figura na dispensa (75, IV, k).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.6-q3",
+  "gabarito_cego": "E",
+  "motivo": "A dispensa exige autenticidade certificada.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Supressão do requisito de autenticidade certificada."
+ },
+ {
+  "id": "da101cd-r5.7-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, IV, l: equipamentos para interceptação (art. 3º, V da Lei 12.850) com necessidade justificada de sigilo.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.7-q2",
+  "gabarito_cego": "E",
+  "motivo": "As doenças raras são definidas pelo Ministério da Saúde, não pela Anvisa.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca do órgão definidor (Ministério da Saúde por Anvisa)."
+ },
+ {
+  "id": "da101cd-r5.7-q3",
+  "gabarito_cego": "E",
+  "motivo": "A lei não torna a dispensa privativa de órgão federal; apenas as doenças são definidas pelo Ministério da Saúde.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de conceito (atribuição privativa do órgão federal para contratar)."
+ },
+ {
+  "id": "da101cd-r5.8-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, XII abrange a aquisição dos produtos durante as etapas de absorção tecnológica.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r5.8-q2",
+  "gabarito_cego": "E",
+  "motivo": "Os produtos são elencados em ato da direção nacional do SUS, não do Conselho Nacional de Saúde.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca do órgão (direção nacional do SUS por CNS)."
+ },
+ {
+  "id": "da101cd-r5.8-q3",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, XII exige valores compatíveis com o instrumento de transferência de tecnologia.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6-q1",
+  "gabarito_cego": "E",
+  "motivo": "A exigência de entidade anterior à Lei é do inc. XVI (fundação de apoio), não do inc. IX.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Extensão indevida de requisito de um inciso a outro."
+ },
+ {
+  "id": "da101cd-r6-q2",
+  "gabarito_cego": "C",
+  "motivo": "Os incs. XV (recuperação social da pessoa presa) e XVII (cisternas) exigem entidades sem fins lucrativos.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6-q3",
+  "gabarito_cego": "C",
+  "motivo": "A reforma da sede é contratação comum do consórcio, regida pela Lei 14.133; o contrato de programa é outra hipótese (XI). Em regra há licitação.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.1-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, IX: estado (pessoa jurídica de direito público interno) pode contratar bem ou serviço de entidade da Administração criada para esse fim, a preço de mercado.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.1-q2",
+  "gabarito_cego": "E",
+  "motivo": "O inc. IX trata de bens ou serviços; não inclui obras.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "Acréscimo de objeto (obras) não previsto."
+ },
+ {
+  "id": "da101cd-r6.1-q3",
+  "gabarito_cego": "E",
+  "motivo": "O contratante deve ser pessoa jurídica de direito público interno; sociedade de economia mista não é.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca do sujeito contratante."
+ },
+ {
+  "id": "da101cd-r6.2-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, XI permite contrato de programa com ente federativo ou entidade da Administração indireta para serviços associados via consórcio ou convênio de cooperação.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.2-q2",
+  "gabarito_cego": "E",
+  "motivo": "O contrato de programa é com ente federativo ou entidade de sua Administração indireta, não com sociedade privada.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca do contratado (sociedade privada)."
+ },
+ {
+  "id": "da101cd-r6.2-q3",
+  "gabarito_cego": "C",
+  "motivo": "Consórcio público integra a Administração indireta, e os municípios podem firmar contrato de programa com ele (XI).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.3-q1",
+  "gabarito_cego": "E",
+  "motivo": "A contratação é hipótese de dispensa (art. 75, XIII), não de inexigibilidade.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de institutos (dispensa por inexigibilidade)."
+ },
+ {
+  "id": "da101cd-r6.3-q2",
+  "gabarito_cego": "C",
+  "motivo": "O profissional integra a comissão de avaliação de critérios de técnica, avaliando propostas técnicas.",
+  "ambiguidade": "leve",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.3-q3",
+  "gabarito_cego": "E",
+  "motivo": "A hipótese exige profissional técnico de notória especialização.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Supressão do requisito de notória especialização."
+ },
+ {
+  "id": "da101cd-r6.4-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, XIV exige que os serviços sejam prestados exclusivamente por pessoas com deficiência.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.4-q2",
+  "gabarito_cego": "E",
+  "motivo": "A hipótese cobre só prestação de serviços (não fornecimento de bens) e exige que sejam prestados exclusivamente por pessoas com deficiência.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "Ampliação do objeto (bens) e omissão de requisito."
+ },
+ {
+  "id": "da101cd-r6.4-q3",
+  "gabarito_cego": "C",
+  "motivo": "Sem fins lucrativos, comprovada idoneidade e preço de mercado são requisitos do inc. XIV; a assertiva não nega os demais.",
+  "ambiguidade": "leve",
+  "qualidade": "fraco",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.5-q1",
+  "gabarito_cego": "E",
+  "motivo": "O inc. XV refere-se a instituição brasileira, não estrangeira.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de detalhe (nacional ou estrangeira)."
+ },
+ {
+  "id": "da101cd-r6.5-q2",
+  "gabarito_cego": "C",
+  "motivo": "Art. 75, XV alcança instituição brasileira que também gere administrativa e financeiramente as atividades, sem fins lucrativos.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r6.5-q3",
+  "gabarito_cego": "E",
+  "motivo": "O requisito é inquestionável reputação ética e profissional, não notória especialização.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca do requisito de qualificação."
+ }
+]
