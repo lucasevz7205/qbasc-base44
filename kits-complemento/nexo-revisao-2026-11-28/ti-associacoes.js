@@ -1,3 +1,4 @@
+import { withTiConclusion } from './ti-conclusoes.js';
 import { validPuzzle } from '../../src/lib/nexo/association-puzzle.js';
 
 export function tiKitBoards(mapa, cartoes) {
@@ -24,7 +25,7 @@ export function tiKitBoards(mapa, cartoes) {
     // A ordem das posições representa a relação. A bandeja segue outra ordenação.
     pieces.sort((a, b) => a.id.localeCompare(b.id, 'pt-BR'));
     if (pieces.every((piece, index) => piece.id === slots[index].expected)) pieces.reverse();
-    const puzzle = { id, label, layout, columns, instruction, pieces, slots, reviewTogether: true };
+    const puzzle = withTiConclusion({ id, label, layout, columns, instruction, pieces, slots, reviewTogether: true });
     if (slots.length < 2 || !validPuzzle(puzzle)) throw new Error('Quadro TI inválido: ' + id);
     return { ...puzzle, topicNodeId: scope.id, requiredNodes: [...requiredNodes].map(source => nodes.get(source).node) };
   }

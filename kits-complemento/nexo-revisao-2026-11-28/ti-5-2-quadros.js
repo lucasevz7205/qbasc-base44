@@ -32,8 +32,8 @@ export const ti52Boards = {
     ['entrega', 'Recompensa ao terminar', 'r4.1', 'A entrega compensa o custo inicial.', '+6 pontos'],
     ['saldo-atalho', 'Retorno acumulado', 'c27', 'A soma do bônus e da colisão é 5 − 4.', 'Saldo +1'],
     ['saldo-rampa', 'Retorno acumulado', 'c27', 'A soma do custo e da entrega é −1 + 6.', 'Saldo +5'],
-    ['imediato', 'Comparação entre rotas', 'c26', 'Uma decisão que só olha a recompensa de entrada favorece o atalho.', 'Maior ganho imediato'],
-    ['politica', 'Comparação entre rotas', 'c26', 'A política que maximiza a soma neste jogo favorece a rampa.', 'Maior retorno para a política'],
+    ['imediato', 'Comparação entre rotas', 'c26', 'Na entrada, o atalho rende +5 e a rampa rende −1; o atalho tem o ganho inicial maior.', 'Maior ganho imediato'],
+    ['politica', 'Comparação entre rotas', 'c26', 'Depois de somar cada rota, a rampa fica com +5 (−1 + 6) contra +1 (5 − 4) do atalho. A política que maximiza o retorno prefere a rampa.', 'Maior retorno para a política'],
   ], { columns: ['Atalho', 'Rampa'] }),
   'r4.2': board('ti52-aplicacoes', 'r4.2', 'Da aplicação à decisão', 'Associe as duas aplicações e o que elas têm em comum.', [
     ['controle', 'Ações de uma máquina mudam o estado físico que a próxima ação encontra', 'c28', 'O controle usa interações sucessivas com o ambiente.', 'Robótica e controle de sistemas'],
