@@ -1,12 +1,14 @@
 import React from 'react';
 import {Icon} from '@/components/qb/core/Icon';
 import {availablePuzzleSlot,evaluatePuzzle,placePiece,validPuzzle} from '@/lib/nexo/association-puzzle';
+import {shufflePuzzlePieces} from '@/lib/nexo/association-puzzle';
 import {rotatePieces} from '@/lib/nexo/experiment-refinements';
-export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,onPracticeComplete,onReveal,boardHeader,boardFooter,pieceOrder,confirmLabel='Conferir respostas'}){
+export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,onPracticeComplete,onReveal,boardHeader,boardFooter,pieceOrder,shuffle=false,shufflePieces,confirmLabel='Conferir respostas'}){
   const [placements,setPlacements]=React.useState({});
   const [selected,setSelected]=React.useState(null);
   const [focus,setFocus]=React.useState(null);
   const [round,setRound]=React.useState(0);
+  const [tray,setTray]=React.useState(()=>shufflePieces?.(puzzle) ?? (shuffle&&puzzle?.pieces ? shufflePuzzlePieces(puzzle.pieces) : null));
   const [submitted,setSubmitted]=React.useState(false);
   if(!validPuzzle(puzzle))return <p>Atividade indisponível: vínculo de peças inválido.</p>;
   const result=evaluatePuzzle(puzzle,placements);
@@ -22,7 +24,7 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
     const check=evaluatePuzzle(puzzle,next).checks.find(c=>c.slotId===slotId);
     onFocus?.(slotId);onFeedback?.(puzzle.reviewTogether?null:check);
   };
-  const reset=()=>{setSubmitted(false);setRound(r=>r+1);setPlacements({});setSelected(null);setFocus(null);onFocus?.(null);onFeedback?.(null);onReveal?.(false);};
+  const reset=()=>{if(shufflePieces||shuffle)setTray(shufflePieces?.(puzzle) ?? shufflePuzzlePieces(puzzle.pieces));setSubmitted(false);setRound(r=>r+1);setPlacements({});setSelected(null);setFocus(null);onFocus?.(null);onFeedback?.(null);onReveal?.(false);};
   const used=new Set(Object.values(placements));
   return <div className="nexo-association" data-nexo-puzzle={puzzle.id}>
     <p>{mode==='train'?puzzle.instruction:'Selecione um encaixe para consultar a explicação correspondente.'}</p>
@@ -32,7 +34,7 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
         const check=result.checks.find(c=>c.slotId===slot.id);
         const piece=puzzle.pieces.find(p=>p.id===(mode==='explore'?slot.expected:placements[slot.id]));
         const state=reveal&&check?.filled?(check.correct?'correct':'incorrect'):'neutral';
-        return <button key={slot.id} type="button" className="nexo-puzzle-slot" data-state={state} disabled={!availablePuzzleSlot(puzzle,placements,slot.id)} aria-label={puzzle.columns?`${puzzle.columns[index%puzzle.columns.length]} · ${slot.label} · ${piece?.label||'Encaixar peça'}`:undefined} aria-pressed={focus===slot.id}
+        return <button key={slot.id} type="button" className="nexo-puzzle-slot" data-state={state} disabled={mode==='train'&&!availablePuzzleSlot(puzzle,placements,slot.id)} aria-label={puzzle.columns?`${puzzle.columns[index%puzzle.columns.length]} · ${slot.label} · ${piece?.label||'Encaixar peça'}`:undefined} aria-pressed={focus===slot.id}
           onDragOver={e=>{if(mode==='train')e.preventDefault();}} onDrop={e=>{e.preventDefault();place(slot.id,e.dataTransfer.getData('text/plain'));}}
           onClick={()=>{if(mode==='train'&&selected){place(slot.id,selected);return;}setFocus(slot.id);onFocus?.(slot.id);onFeedback?.(reveal&&check?.filled?check:null);}}>
           <small>{slot.label}</small>
@@ -44,7 +46,7 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
     {typeof boardFooter!=='function'&&boardFooter}
     {mode==='train'&&<>
       <div className="nexo-puzzle-pieces" role="group" aria-label="Peças disponíveis">
-        {(pieceOrder ?? rotatePieces(puzzle.pieces,round)).map(piece=><button key={piece.id} type="button" draggable={true} aria-pressed={selected===piece.id} className="nexo-puzzle-piece" onDragEnd={()=>setSelected(null)} onDragStart={e=>{e.dataTransfer.setData('text/plain',piece.id);setSelected(piece.id);}} onClick={()=>setSelected(selected===piece.id?null:piece.id)}><Icon name="puzzle" size={16}/>{piece.label}{used.has(piece.id)&&' · encaixada'}</button>)}
+        {(pieceOrder ?? tray ?? rotatePieces(puzzle.pieces,round)).map(piece=><button key={piece.id} type="button" draggable={true} aria-pressed={selected===piece.id} className="nexo-puzzle-piece" onDragEnd={()=>setSelected(null)} onDragStart={e=>{e.dataTransfer.setData('text/plain',piece.id);setSelected(piece.id);}} onClick={()=>setSelected(selected===piece.id?null:piece.id)}><Icon name="puzzle" size={16}/>{piece.label}{used.has(piece.id)&&' · encaixada'}</button>)}
       </div>
       {puzzle.reviewTogether&&result.total>0&&<div className="nexo-submit-puzzle">
         <button type="button" className="qb-btn qb-btn--secondary" disabled={submitted||result.status==='incomplete'}

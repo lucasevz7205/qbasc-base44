@@ -20,6 +20,8 @@ import { PILOT_BOARDS } from '@/lib/nexo/pilot-lessons';
 import { LG32_PRACTICES } from '@/lib/nexo/lg32-practices';
 import NexoPilotReadingBoard from './NexoPilotReadingBoard';
 import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
+import { useQBStudy } from '@/lib/QBStudyContext';
+import { LP2_TOPIC, lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
 import { recommendRevision } from '@/lib/nexo/revision-activities';
 import { verifiedTopicAssembly } from '@/lib/nexo/topic-assemblies';
 import NexoControlledPilot from './NexoControlledPilot';
@@ -61,8 +63,9 @@ const pilotKits = [rfKit, asrKit, cp7Kit, cp8Kit, ti53Kit, lg32Kit];
 const lgBoards = LG32_PRACTICES.map(({ modelId, board }) => [modelId, board ?? PILOT_BOARDS[modelId]]);
 const pilotSources = { ...kitVisualSources([cp7Kit,ti53Kit]), asr:getAsrBoard(asrKit), ...PILOT_BOARDS,
   ...Object.fromEntries(lgBoards) };
+const ti53Comparison = props => <NexoKitPuzzle {...props} nodeId={undefined} shuffle />;
 const pilotRenderers = { sampling:Sampling, asr:NexoAsrArchitecture, 'cp7-consulta':NexoKitPuzzle,
-  'ti53-gendisc':NexoKitPuzzle, 'cp8-influencia':NexoPilotReadingBoard,
+  'ti53-gendisc':ti53Comparison, 'cp8-influencia':NexoPilotReadingBoard,
   ...Object.fromEntries(lgBoards.map(([id]) => [id, NexoPilotReadingBoard])) };
 const pilotModels = [
   { id:'sampling', title:'Osciloscópio de amostragem' }, { id:'asr', title:'Arquitetura modular do ASR' },
@@ -70,11 +73,20 @@ const pilotModels = [
   { id:'cp8-influencia', title:PILOT_BOARDS['cp8-influencia'].title },
   ...lgBoards.map(([id, board]) => ({ id, title: board.title })),
 ];
-export default function AccountPilot({accountId,subjects,onBack}) {
+export default function AccountPilot({accountId,subjects,onBack,context}) {
   const { QB_DATA } = useRealStudy();
+  const { go, setUi } = useQBStudy();
+  const openLp2 = (view, target) => {
+    if (!target) return;
+    setUi({ studio: { open: false } });
+    go(view, target);
+  };
   const directProcurementAvailable = subjects.some(subject => subject.id === 'da' &&
     subject.topics.some(topic => topic.id === 'da-10-1'));
-  return <NexoControlledPilot key={accountId} accountId={accountId}
+  return <NexoControlledPilot key={accountId + ':' + (context?.topicId === LP2_TOPIC ? context.nodeId ?? LP2_TOPIC : '')}
+    accountId={accountId} context={context} onOpenLp2={openLp2}
+    getLp2BoardNode={node => lp2BoardNode(node, QB_DATA)}
+    getLp2Targets={node => lp2RevisionTargets(node, QB_DATA)}
     directProcurementAvailable={directProcurementAvailable}
     recommend={(task,activity)=>{
       const { subjectId, topicId, nodeId } = activity;

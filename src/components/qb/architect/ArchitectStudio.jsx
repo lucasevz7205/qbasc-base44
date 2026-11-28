@@ -27,6 +27,18 @@ const COMPACT_TOOLS = [
   { ...TOOLS[3], label: 'Sessão' },
 ];
 
+export function useAccountPilotAccess(enabled) {
+  const { user } = useAuth();
+  const access = useQuery({
+    queryKey: ['account-pilot-access', user?.id],
+    queryFn: () => canOpenAccountPilot(),
+    enabled: enabled && user?.role === 'admin',
+    retry: false,
+    staleTime: 60_000,
+  });
+  return enabled && user?.role === 'admin' && access.data === true;
+}
+
 export default function ArchitectStudio({ open = true, mode = 'modal', onClose, onExpand, subjects = [], context = {}, onContextChange, tool: toolProp, onToolChange, clockOnly = false, personal = false, style }) {
   const dock = mode === 'dock';
   const modal = mode === 'modal';
@@ -43,15 +55,8 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
   }, [open, mode]);
 
   const [toolState, setToolState] = React.useState(toolProp || 'socratico');
-  const access = useQuery({
-    queryKey: ['account-pilot-access', accountId],
-    queryFn: () => canOpenAccountPilot(),
-    enabled: open && user?.role === 'admin' && !clockOnly,
-    retry: false,
-    staleTime: 60_000,
-  });
+  const pilotAllowed = useAccountPilotAccess(open && !clockOnly);
   const baseTools = dock ? COMPACT_TOOLS : TOOLS;
-  const pilotAllowed = user?.role === 'admin' && access.data === true;
   const available = pilotAllowed ? [...baseTools.slice(0, -1), { id: 'visual-lab', label: 'Laboratório Visual', icon: 'network' }, baseTools.at(-1)] : baseTools;
   const tools = personal ? available.filter(item => item.id !== 'cornell') : available;
   const requestedTool = toolProp || toolState;
@@ -100,7 +105,7 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
         {tool === 'cornell' && <CornellNotebook topicId={topic?.id || ''} topicLabel={tLabel} subjects={subjects}
           onTopicChange={changeTopic} />}
         {pilotAllowed && tool === 'visual-lab' && <React.Suspense fallback={<p>Carregando o laboratório…</p>}>
-          <AccountPilot accountId={accountId} subjects={subjects} onBack={()=>setTool('socratico')} />
+          <AccountPilot accountId={accountId} subjects={subjects} context={{ topicId: topic?.id, nodeId: context.nodeId }} onBack={()=>setTool('socratico')} />
         </React.Suspense>}
         {tool === 'study-clock' && <StudyClock />}
       </div>

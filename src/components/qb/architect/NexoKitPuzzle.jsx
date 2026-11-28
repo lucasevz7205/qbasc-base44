@@ -11,7 +11,7 @@ function Header({stage}){
 }
 
 // Generic, source-bound association board for kits without a bespoke instrument.
-export default function NexoKitPuzzle({source,nodeId,onPredictionMode,onAssociationContext,onConceptChange,onPracticeComplete,guided}){
+export default function NexoKitPuzzle({source,nodeId,onPredictionMode,onAssociationContext,onConceptChange,onPracticeComplete,guided,shuffle=false}){
   const stages=kitPuzzleStages(source,nodeId);
   const [mode,setMode]=React.useState('explore');
   const [index,setIndex]=React.useState(stages[0]?.index??0);
@@ -34,7 +34,7 @@ export default function NexoKitPuzzle({source,nodeId,onPredictionMode,onAssociat
     {stages.length>1&&<div className="qb-seg" role="group" aria-label="Atividade" style={{flexWrap:'wrap'}}>{stages.map((s,i)=><button key={s.id} type="button" className="qb-seg__opt" aria-pressed={stage.index===s.index} onClick={()=>{if(stage.index!==s.index){setIndex(s.index);clear();}}}>{i+1} · {s.label}</button>)}</div>}
     <div className="nexo-instrument" data-nexo-live-graph>
       <div className="nexo-instrument-head"><span>{source.model.title.toUpperCase()}</span><span>{HEADS[stage.layout]}</span></div>
-      <NexoAssociationPuzzle key={mode+':'+puzzle.id} puzzle={puzzle} mode={mode} onFocus={onFocus} onFeedback={onFeedback} onPracticeComplete={onPracticeComplete} boardHeader={<Header stage={stage}/>}/>
+      <NexoAssociationPuzzle key={mode+':'+puzzle.id} puzzle={puzzle} mode={mode} onFocus={onFocus} onFeedback={onFeedback} onPracticeComplete={onPracticeComplete} shuffle={shuffle} boardHeader={<Header stage={stage}/>}/>
     </div>
     <p className="nexo-explain">Peças e encaixes reescrevem o texto do kit, sem fatos novos. No treino, selecione ou arraste a peça e escolha o encaixe; para ajustar, encaixe outra peça no lugar.</p>
   </div>;

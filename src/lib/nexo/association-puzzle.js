@@ -11,6 +11,11 @@ export function validPuzzle(p){
   const owned=p.slots.flatMap(slot=>slot.accepts??[slot.expected]);
   return [...ids,...slots].every(validId)&&new Set(ids).size===ids.length&&new Set(slots).size===slots.length&&new Set(owned).size===owned.length&&owned.every(id=>ids.includes(id))&&p.pieces.every(x=>typeof x.label==='string'&&x.label.trim())&&p.slots.every(x=>typeof x.label==='string'&&x.label.trim()&&(x.accepts||typeof x.explanation==='string'&&x.explanation.trim()));
 }
+export function shufflePuzzlePieces(pieces, random=Math.random){
+  const next=[...pieces];
+  for(let i=next.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[next[i],next[j]]=[next[j],next[i]];}
+  return next;
+}
 export function placePiece(p,placements,slotId,pieceId){
   if(!validPuzzle(p))return {...placements};
   const slot=p.slots.find(s=>s.id===slotId);
