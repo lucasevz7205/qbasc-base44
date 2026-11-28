@@ -23,7 +23,7 @@ import NexoPilotReadingBoard from './NexoPilotReadingBoard';
 import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { LP2_TOPIC, lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
-import { recommendRevision } from '@/lib/nexo/revision-activities';
+import { recommendCuratedRevision } from '@/lib/nexo/revision-activities';
 import { verifiedTopicAssembly } from '@/lib/nexo/topic-assemblies';
 import NexoControlledPilot from './NexoControlledPilot';
 import './nexo-experiments.css';
@@ -99,11 +99,11 @@ export default function AccountPilot({accountId,subjects,context}) {
         if (!subjects.some(s => s.id === subjectId && s.topics.some(t => t.id === topicId))) {
           return { status: 'review', reason: 'O tópico não está disponível no edital desta conta.' };
         }
-        const result = recommendRevision(activity, effectiveSources, task.practice);
+        const result = recommendCuratedRevision(activity, effectiveSources, task.practice);
         const orientationNode = task.practice?.nodeId ?? activity.topicNodeId ?? activity.revision.practiceNodeId ?? nodeId;
-        return { ...result, orientation: result.model
+        return { ...result, orientation: result.orientation ?? (result.model
           ? topicOrientation(QB_DATA, effectiveSources, { subjectId, topicId, nodeId: orientationNode })
-          : null,
+          : null),
         assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
       }
       const result = recommendPilotTask(task.id, effectiveSources,
