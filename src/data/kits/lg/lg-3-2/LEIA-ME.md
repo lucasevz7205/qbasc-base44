@@ -8,15 +8,15 @@ Gerado em 27/11/2026. Edital: Linguística, item 3.2. Meta no Tutory: sábado 28
 - Não usei NotebookLM, Downloads nem outro kit como fonte. Os números de página são os do rodapé dos próprios arquivos de texto.
 
 ## Arquivos
-- `mapa.json`: 7 ramos (sem folhas), cada um com explicação `e`, exemplo `ex`, armadilha `trap` e fonte `src`; 5 ligações.
-- `cartoes.json`: 21 cartões atômicos (3 por nó), com `tipo`, `fonte` e, quando há inferência ou divergência, `explicacao`.
-- `itens.json`: 21 itens C/E (10 C, 11 E), todos "inédito Claude", com mecanismo V1/F, evidência, vacina e comentário que cita a aula entre aspas.
+- `mapa.json`: 7 tópicos e 20 subramos (2 a 3 por tópico), cada nó com explicação `e`, armadilha `trap` e fonte `src`; 5 ligações. Os 7 tópicos mantêm os mesmos ids da primeira versão.
+- `cartoes.json`: 41 cartões atômicos (21 da primeira versão ligados aos tópicos + 20 novos, um por subramo), com `tipo`, `fonte` e, quando há inferência ou divergência, `explicacao`.
+- `itens.json`: 41 itens C/E (22 C, 19 E), todos "inédito Claude", com mecanismo V1/F, evidência, vacina e comentário que cita a aula entre aspas. Os 21 itens e 21 cartões da primeira versão ficam intactos (mesmos ids e `no`).
 
 ## Cobertura
-Cada um dos 7 nós tem 6 itens (3 cartões + 3 questões), acima do mínimo de 5 da regra de 26/11. Conferido por script: nenhum nó abaixo de 5.
+Pela cota de 27/11 (`mind-map-quota.js`), o tópico precisa de 1 questão e 1 flashcard e cada subramo de 1 resposta. Aqui: cada tópico tem de 10 a 12 itens na subárvore (mínimo da regra anterior, 5, atendido), e cada um dos 20 subramos tem 1 cartão e 1 questão (2 itens). Subramo individual abaixo de 5 itens é intencional, conforme a cota atual. Conferido por script.
 
 ## Conferência feita
-Script confere que cada trecho entre aspas “…” nos comentários, contextos, exemplos e cartões existe literalmente (espaços normalizados, cabeçalhos de página removidos) nas duas aulas: 52 trechos, 0 falhas. Os testes `central-kits`, `item-quality`, `flashcard-standard` e `flashcard-methodology` passam com o kit na pasta.
+Script confere que cada trecho entre aspas “…” nos comentários, contextos, exemplos e cartões existe literalmente (espaços normalizados, cabeçalhos de página removidos) nas duas aulas: 100 trechos, 0 falhas. Os testes `central-kits`, `item-quality`, `flashcard-standard` e `flashcard-methodology` passam com o kit na pasta.
 
 ## Divergências e limites (não resolvidos em silêncio)
 1. **Numeração.** O PDF da Aula 3 chama de "3.2" a Análise do Discurso; o item 3.2 do edital é "Ideia principal e detalhes de apoio". A Etapa 08 do Legislativo Facilitado lista o 3.2 como "outra etapa", que não está na pasta. Por isso este kit usa a Aula 3 (1.5 e 1.9) e a Aula 11. Se a etapa do 3.2 chegar, vale cruzar com ela.
