@@ -99,7 +99,10 @@ async function fillBoard(page, topic) {
   }
   assert.equal(await host.getByRole('list', exact('Correção dos encaixes')).count(), 0);
   await confirm.click();
-  await host.getByText(new RegExp(expected.slots.length + '/' + expected.slots.length + ' associações corretas')).waitFor();
+  const score = host.getByRole('region', exact('Resultado dos encaixes')).getByRole('status');
+  await score.waitFor();
+  assert.equal(await score.getAttribute('data-verdict'), 'correct');
+  assert.equal(await score.locator('strong').getAttribute('aria-label'), expected.slots.length + ' de ' + expected.slots.length);
   await host.getByRole('button', exact('Recomeçar')).click();
   assert.equal(await confirm.isDisabled(), true);
   assert.equal(await host.getByRole('list', exact('Correção dos encaixes')).count(), 0);
