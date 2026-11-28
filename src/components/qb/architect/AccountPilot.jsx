@@ -1,3 +1,4 @@
+import { topicOrientation } from '@/lib/nexo/topic-orientation';
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import rfKit from '@/data/kits/rf/rf-1/mapa.json';
@@ -95,11 +96,17 @@ export default function AccountPilot({accountId,subjects,context}) {
         if (!subjects.some(s => s.id === subjectId && s.topics.some(t => t.id === topicId))) {
           return { status: 'review', reason: 'O tópico não está disponível no edital desta conta.' };
         }
-        return { ...recommendRevision(activity, effectiveSources, task.practice),
-          assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
+        const result = recommendRevision(activity, effectiveSources, task.practice);
+        const orientationNode = task.practice?.nodeId ?? activity.topicNodeId ?? activity.revision.practiceNodeId ?? nodeId;
+        return { ...result, orientation: result.model
+          ? topicOrientation(QB_DATA, effectiveSources, { subjectId, topicId, nodeId: orientationNode })
+          : null,
+        assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
       }
-      return { ...recommendPilotTask(task.id, effectiveSources,
-        scopedVisualModels({subjects,...activity},pilotKits,pilotModels,PILOT_BINDINGS)),
+      const result = recommendPilotTask(task.id, effectiveSources,
+        scopedVisualModels({ subjects, ...activity }, pilotKits, pilotModels, PILOT_BINDINGS));
+      return { ...result,
+        orientation: result.model ? topicOrientation(QB_DATA, effectiveSources, { subjectId, topicId, nodeId }) : null,
         assembly: topicId === 'lg-3-2' ? verifiedTopicAssembly(topicId, nodeId, effectiveSources) : null };
     }} renderers={pilotRenderers} sources={pilotSources}/>;
 }

@@ -23,7 +23,7 @@ const browser = await chromium.launch({
   args: ['--disable-background-networking'],
 });
 const viewport = manual || process.argv.includes('--wide') ? { width: 1360, height: 980 } : { width: 360, height: 800 };
-const context = await browser.newContext({ viewport, serviceWorkers: 'block' });
+const context = await browser.newContext({ viewport, serviceWorkers: 'block', hasTouch: process.argv.includes('--orientation') });
 const admin = { id: 'nexo-ficticio', full_name: 'Pessoa Fictícia', email: 'piloto@example.invalid', role: 'admin' };
 const syllabus = [
   { id: 'lg-3-2', materia: 'lg', titulo: 'Ideia principal e detalhes de apoio' },
@@ -236,6 +236,58 @@ if (process.argv.includes('--lg-integrated')) {
   process.exit(0);
 }
 try {
+  if (process.argv.includes('--orientation') || process.argv.includes('--orientation-baseline')) {
+    const baseline = process.argv.includes('--orientation-baseline');
+    await page.goto(origin + '/tutor');
+    await openPilot();
+    const task = PILOT_TASKS.find(entry => entry.topicTitle);
+    await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption(task.id);
+    const board = page.getByRole('group', { name: 'Peças disponíveis', exact: true });
+    await isVisible(board);
+    const guide = page.getByText('Como o mapa vira treino', { exact: true });
+    const details = page.locator('.nexo-orientation');
+    const artifactDir = process.env.QBASC_QA_ARTIFACTS;
+    for (const width of [360, 390, 1360, 680]) {
+      await page.setViewportSize({ width, height: 900 });
+      await fit();
+      if (baseline) assert.equal(await guide.count(), 0);
+      if (artifactDir && width !== 680) {
+        const heading = page.getByRole('heading', { name: 'Piloto curado do NEXO', exact: true });
+        await heading.scrollIntoViewIfNeeded();
+        await page.screenshot({ path: artifactDir + '/' + (baseline ? 'antes-' : 'depois-') + width + '.png' });
+      }
+      if (baseline) continue;
+      assert.equal(await details.getAttribute('open'), null);
+      await guide.locator('..').press('Enter');
+      const diagram = page.getByRole('figure', { name: 'Núcleo e Tópico no mapa deste exercício' });
+      await isVisible(diagram);
+      const levels = await diagram.locator('li strong').allTextContents();
+      assert.deepEqual(levels, ['Núcleo', 'Tópico', 'Ramo', 'Sub-ramo']);
+      assert.equal(await diagram.locator('.nexo-orientation__arrow:visible').count(), 3);
+      assert.match(await diagram.innerText(), /não mostra os encaixes corretos/);
+      assert.match(await diagram.innerText(), /Ideia principal/iu);
+      assert.doesNotMatch(await diagram.innerText(), /Atendeu até as oito|Afirmação sustentada|Evidência que sustenta/iu);
+      assert.equal(await diagram.locator('[data-topic="true"] strong').innerText(), 'Tópico');
+      assert.ok((await guide.locator('..').boundingBox()).height >= 44);
+      assert.equal(await guide.locator('..').evaluate(el => el === document.activeElement), true);
+      await fit();
+      if (artifactDir && width !== 680) await details.screenshot({ path: artifactDir + '/diagrama-' + width + '.png' });
+      await guide.locator('..').press('Space');
+      assert.equal(await details.getAttribute('open'), null);
+      await isVisible(board);
+    }
+    if (!baseline) {
+      await page.setViewportSize({ width: 390, height: 900 });
+      await page.getByLabel('Tarefa de estudo', { exact: true }).selectOption('prever-amostragem');
+      await guide.locator('..').tap();
+      await isVisible(page.getByRole('figure', { name: 'Guia geral da hierarquia' }));
+    }
+    assert.deepEqual(unexpectedWrites, []);
+    assert.deepEqual(errors, []);
+    process.stdout.write('NEXO: ' + (baseline ? 'antes' : 'depois, teclado/toque') + ' em 360, 390, 1360 e 680 px.\n');
+    process.exitCode = 0;
+  } else {
+
   await page.clock.install({ time: new Date('2026-11-27T15:00:00Z') });
   await page.goto(origin + '/tutor?clear_access_token=true', { waitUntil: 'domcontentloaded' });
   await isVisible(button('Entrar'));
@@ -468,6 +520,7 @@ try {
   process.stdout.write('Chamadas de fundo bloqueadas: '+[...blockedBackground].join(', ')+'.\n');
   assert.deepEqual(errors, []);
   process.stdout.write('Piloto em /tutor: teclado, transferência, D+7 e Navegador em '+viewport.width+' px.\n');
+  }
 } catch (error) {
   process.stderr.write((await page.locator('body').innerText()).slice(0, 3500)+'\n'+JSON.stringify(errors)+'\n');
   throw error;

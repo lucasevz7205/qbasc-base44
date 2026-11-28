@@ -1,3 +1,4 @@
+import NexoTopicOrientation from './NexoTopicOrientation';
 import React from 'react';
 import { mechanismDetail } from '@/lib/cebraspe-v1-taxonomy';
 import { buildAnswerRecord } from '@/lib/study-store';
@@ -192,13 +193,15 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const due = dueDay(attempts?.[first?.id]);
   const navigator = attempts && pilotNavigator(attempts, accountId);
   return <section className="nexo-exp nexo-pilot" aria-label="Piloto curado do NEXO">
-    <header>
+    <header className="nexo-pilot-heading">
       <h2 ref={heading} tabIndex={-1}>Piloto curado do NEXO</h2>
-      <p>Escolha entre explorar o modelo, praticar ou julgar um item de transferência. O julgamento só é registrado ao confirmar e fica neste navegador.</p>
       {!catalogOpen && <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm"
         aria-controls={workspaceId} onClick={() => changeCatalog(true)}>Voltar ao Laboratório Visual</button>}
     </header>
-    {catalogOpen && <h3>Escolher uma atividade do Laboratório Visual</h3>}
+    {catalogOpen && <div>
+      <h3>Escolher uma atividade do Laboratório Visual</h3>
+      <p>Escolha uma atividade para explorar, praticar ou julgar um item.</p>
+    </div>}
     <div className="nexo-control">
       <label htmlFor={activitySelect}>{lp2Only ? "Tópico de Português 2" : "Tarefa de estudo"}</label>
       <select id={activitySelect} ref={activitySelectRef} className="qb-input" value={catalogOpen ? catalogChoice : currentActivity}
@@ -227,6 +230,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       <h3>{showAssembly ? task.topicTitle : model.title}</h3>
       {!showAssembly&&decision.reason&&<p>{decision.reason}</p>}
     </div>}
+    {model && <NexoTopicOrientation key={'orientation:' + task.id} orientation={decision.orientation} />}
     {model&&task.topicTitle&&<div className="qb-seg" role="group" aria-label="Atividades do Tópico">
       <button type="button" className="qb-seg__opt" aria-pressed={showAssembly}
         onClick={() => {
@@ -269,6 +273,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     <section className="nexo-instrument nexo-pilot-results" aria-label="Transferência e Navegador">
       {first && <>
       <h3>Transferência</h3>
+      <p>Ao confirmar o julgamento, a tentativa fica registrada neste navegador.</p>
       {model && task.practice && <p>Itens do ramo {revision.lesson.titulo}.</p>}
       {!model && <p>Itens de transferência indisponíveis para esta fonte.</p>}
       <div className="nexo-pilot-actions">
