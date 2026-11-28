@@ -19,3 +19,10 @@ test('mover sem botão pressionado encerra o arrasto (cursor não fica preso)', 
   assert.equal(r.drag, null);
   assert.equal(r.pan, null);
 });
+
+test('canvas desativa seleção de texto durante o arrasto', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync(new URL('../src/components/qb/mindmap/MindMapCanvas.jsx', import.meta.url), 'utf8');
+  assert.match(src, /userSelect:\s*'none'/);
+  assert.match(src, /WebkitUserSelect:\s*'none'/);
+});

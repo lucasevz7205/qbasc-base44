@@ -435,6 +435,8 @@ export default function MindMapCanvas({
         overscrollBehavior: 'contain',
         padding: 0,
         touchAction: 'none',
+        userSelect: 'none',
+        WebkitUserSelect: 'none',
         cursor: drag.current ? 'grabbing' : 'grab',
         backgroundImage:
           'radial-gradient(circle at 50% 50%,rgba(30,65,102,.55) 0%,rgba(16,28,45,0) 65%),radial-gradient(rgba(165,138,103,.16) 1px,transparent 1px)',
