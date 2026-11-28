@@ -58,6 +58,13 @@ const tutor = () => page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded'
 async function checkTopics(scope, type, surface) {
   await lab(scope).click();
   const tasks = scope.getByRole('combobox', { name: 'Tarefa de estudo', exact: true });
+  await tasks.waitFor();
+  if (!(await tasks.locator('option').evaluateAll(options => options.some(row => row.value === 'revisao:rf-1-2:r1')))) {
+    await scope.getByRole('button', { name: /^Matéria e assunto/ }).click();
+    const chooser = scope.getByRole('dialog', { name: 'Selecionar matéria e assunto' });
+    await chooser.getByRole('combobox').fill('rf 1.2');
+    await chooser.locator('[role="option"][data-topic-id="rf-1-2"]').click();
+  }
   for (const rfTopic of canonical.ramos) {
     await tasks.selectOption('revisao:rf-1-2:' + rfTopic.id);
     const headline = scope.getByRole('heading', { name: 'Montagem do Tópico', exact: true });

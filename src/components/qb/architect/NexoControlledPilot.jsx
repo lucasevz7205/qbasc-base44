@@ -158,6 +158,12 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     if (first) chooseActivity(first);
   };
 
+  React.useEffect(() => {
+    if (entryTask && entryTask !== saved.pilotTask) {
+      studioResume.write(accountId, { pilotTask: entryTask, pilotItem: null });
+    }
+  }, [accountId, entryTask, saved.pilotTask]);
+
   React.useEffect(()=>{
     const sync = () => {
       try {

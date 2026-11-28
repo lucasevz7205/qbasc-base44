@@ -23,7 +23,8 @@ import NexoPilotReadingBoard from './NexoPilotReadingBoard';
 import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { LP2_TOPIC, lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
-import { recommendCuratedRevision } from '@/lib/nexo/revision-activities';
+import { recommendCuratedRevision, revisionTaskId } from '@/lib/nexo/revision-activities';
+import { rfAsrBoardNode } from '@/lib/nexo/rf-asr-topics';
 import { verifiedTopicAssembly } from '@/lib/nexo/topic-assemblies';
 import NexoControlledPilot from './NexoControlledPilot';
 import './nexo-experiments.css';
@@ -86,8 +87,10 @@ export default function AccountPilot({accountId,subjects,context}) {
     subject.topics.some(topic => topic.id === 'da-10-1'));
   const entryKey = context?.visualLabEntry || context?.topicId === LP2_TOPIC
     ? [context.topicId, context.nodeId].filter(Boolean).join(':') : '';
+  const initialTask = context?.visualLabEntry && context.topicId === 'rf-1-2'
+    ? revisionTaskId(context.topicId, rfAsrBoardNode(context.nodeId, QB_DATA) ?? 'r1') : undefined;
   return <NexoControlledPilot key={accountId + ':' + entryKey}
-    accountId={accountId} context={context} subjects={QB_DATA.studySubjects ?? subjects}
+    accountId={accountId} context={{ ...context, initialTask }} subjects={QB_DATA.studySubjects ?? subjects}
     syllabus={QB_EDITAL.subjects} onOpenLp2={openLp2}
     getLp2BoardNode={node => lp2BoardNode(node, QB_DATA)}
     getLp2Targets={node => lp2RevisionTargets(node, QB_DATA)}

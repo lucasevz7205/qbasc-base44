@@ -3,6 +3,7 @@ import { Buffer } from 'node:buffer';
 import { URL } from 'node:url';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
+import { readFileSync } from 'node:fs';
 import process from 'node:process';
 import { LG32_PRACTICES } from '../../src/lib/nexo/lg32-practices.js';
 import { TOPIC_ASSEMBLIES } from '../../src/lib/nexo/topic-assemblies.js';
@@ -318,6 +319,89 @@ async function testCatalog() {
   assert.deepEqual(errors, []);
   process.stdout.write('Catálogo do NEXO: ordem do edital, busca sem gravação, retomada, DA e IDs legados; Treinar e Tutor em 360, 390 e 1360 px.\n');
 }
+const titleMap = prefix => JSON.parse(readFileSync(new URL('../../src/data/kits/' + prefix + '/mapa.json', import.meta.url), 'utf8')).ramos;
+const sevenRevisions = [
+  ['lg-3-2', 'lg/lg-3-2', (node) => LG32_PRACTICES.find(entry => entry.nodeId === node.id)?.id],
+  ['lp-2', 'lp/lp-2', (node) => 'revisao:lp-2:' + node.id],
+  ['pl-3-1', 'pl/pl-3-1', (node) => 'revisao:pl-3-1:' + node.id],
+  ['rf-1-2', 'rf/rf-1-2', (node) => 'revisao:rf-1-2:' + node.id],
+  ...['ti-5-2', 'ti-5-3'].map(id => [id, 'ti/' + id, node =>
+    REVISION_ACTIVITIES.find(activity => activity.topicId === id && activity.topicNodeId === node.id)?.modelId ??
+    (ALL_PILOT_ACTIVITIES.find(activity => activity.topicId === id && activity.nodeId === node.id)?.modelId === 'ti53-gendisc'
+      ? 'comparar-modelos' : undefined)]),
+  // Today's DA scope is direct procurement, not the rest of Law 14.133.
+  ['da-10-1', 'da-10-1', () => DIRECT_PROCUREMENT, new Set(['r6', 'r7'])],
+];
+
+async function verifyEveryTopic(scope, label) {
+  const result = [];
+  const modes = scope.getByRole('group', { name: 'Modo de aprendizagem', exact: true });
+  const explore = modes.getByRole('button', { name: 'Exploração livre', exact: true });
+  const train = modes.getByRole('button', { name: 'Treino de avaliação', exact: true });
+  const tray = scope.getByRole('group', { name: 'Peças disponíveis', exact: true });
+  const board = scope.getByRole('group', { name: 'Tabuleiro de associações', exact: true });
+  for (const [syllabusTopic, file, taskFor, subset] of sevenRevisions) {
+    const nodes = titleMap(file).filter(node => !subset || subset.has(node.id));
+    let completed = 0;
+    for (const node of nodes) {
+      const task = taskFor(node);
+      assert.ok(task, label + ' sem treino para ' + syllabusTopic + ' / ' + node.id + ': ' + node.t);
+      await selectTask(task, scope);
+      await isVisible(train);
+      await explore.click();
+      assert.equal(await explore.getAttribute('aria-pressed'), 'true', label + ': modo Exploração livre em ' + task);
+      assert.equal(await tray.count(), 0, label + ': bandeja apareceu em Exploração livre para ' + task);
+      await train.click();
+      assert.equal(await train.getAttribute('aria-pressed'), 'true', label + ': modo Treino de avaliação em ' + task);
+      if (task === DIRECT_PROCUREMENT) {
+        const title = node.t.replace('Contratação direta: ', '').replace(/^./, ch => ch.toUpperCase());
+        await scope.getByRole('button', { name: title, exact: true }).click();
+        await scope.getByRole('button', { name: 'Conclusão do tópico', exact: true }).click();
+      }
+      if (task === 'revisao:rf-1-2:r2') {
+        const frames = scope.getByRole('group', { name: 'Junções entre quadros', exact: true });
+        await isVisible(frames);
+        assert.ok(await frames.getByRole('button').count(), label + ': treino CTC abriu sem junções');
+      } else {
+        await isVisible(board);
+        await isVisible(tray);
+        assert.ok(await tray.getByRole('button').count(), label + ': atividade abriu sem peças em ' + task);
+        assert.ok(await board.getByRole('button').count(), label + ': atividade abriu sem encaixes em ' + task);
+      }
+      assert.equal(await scope.getByText(/Modelo e prática visual indisponíveis|vínculo de peças inválido|Montagem indisponível/).count(), 0);
+      await fit();
+      completed++;
+    }
+    if (syllabusTopic === 'lp-2') {
+      const mapLink = scope.getByRole('button', { name: 'Ver Tópico no mapa', exact: true });
+      await isVisible(mapLink);
+      assert.ok(await mapLink.evaluate(el => Boolean(el.compareDocumentPosition(
+        el.closest('.nexo-pilot-workspace').querySelector('.nexo-pilot-results')
+      ) & window.Node.DOCUMENT_POSITION_PRECEDING)));
+    }
+    result.push(syllabusTopic + ' ' + completed + '/' + nodes.length);
+    process.stdout.write(label + ' · ' + result.at(-1) + '\n');
+  }
+  assert.equal(await scope.getByRole('button', { name: 'Voltar ao Laboratório Visual', exact: true }).count(), 0);
+  assert.equal(await scope.getByText('Navegador · prévia local').count(), 0);
+  process.stdout.write(label + ': ' + result.join('; ') + '.\n');
+}
+async function testSevenIntegrated() {
+  await page.goto(origin + '/treinar', { waitUntil: 'domcontentloaded' });
+  await isVisible(page.getByRole('heading', { name: 'Treinar', exact: true }));
+  await page.getByText('Mais ferramentas', { exact: true }).click();
+  await page.getByText('Armadilhas da banca', { exact: true }).click();
+  await press(button('Abrir O Arquiteto'));
+  const studio = page.getByRole('dialog', { name: 'O Arquiteto', exact: true });
+  await press(studio.getByRole('tab', { name: 'Laboratório Visual' }));
+  await isVisible(studio.getByRole('heading', { name: 'Piloto curado do NEXO' }));
+  await verifyEveryTopic(studio, 'Treinar / ' + viewport.width + ' px');
+  await page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded' });
+  await openPilot();
+  await verifyEveryTopic(page, 'Tutor / ' + viewport.width + ' px');
+  assert.deepEqual(unexpectedWrites, []);
+  assert.deepEqual(errors, []);
+}
 if (manual) {
   await page.goto(origin + '/tutor');
   process.stdout.write('Prévia fictícia aberta em uma janela isolada. Feche a janela para encerrar.\n');
@@ -326,6 +410,11 @@ if (manual) {
     browser.once('disconnected', resolve);
   });
   await browser.close();
+  process.exit(0);
+}
+if (process.argv.includes('--seven-integrated')) {
+  try { await testSevenIntegrated(); }
+  finally { await browser.close(); }
   process.exit(0);
 }
 if (process.argv.includes('--catalog')) {
