@@ -150,7 +150,7 @@ async function checkSevenRevisions(scope=page) {
   for(const [id,kind] of rows){
     const taskId=kind==='lg' ? PILOT_TASKS.find(p=>p.modelId===id || p.id===id)?.id : id;
     await selectTask(taskId, scope);
-    if (kind==='ti') await button('Modo guiado').click();
+    if (kind==='ti') await button('Treino de avaliação').click();
     if (kind==='rf') await isVisible(scope.getByRole('heading',{name:'Montagem do Tópico',exact:true}));
     else await isVisible(scope.locator('[data-nexo-puzzle]').first());
     assert.equal(await scope.getByRole('group',{name:'Alternativas',exact:true}).count(),0);
@@ -172,7 +172,7 @@ async function checkSevenRevisions(scope=page) {
     }
   }
   await selectTask(DIRECT_PROCUREMENT, scope);
-  await button('Treino livre').click();
+  await button('Treino de avaliação').click();
   const topics=scope.getByRole('group',{name:'Tópicos de treino'});
   const names=await topics.getByRole('button').allTextContents();
   assert.equal(names.length,2);
@@ -230,8 +230,7 @@ async function testLinguistics() {
     assert.equal(await study(), initial);
   }
 
-  await press(button('Explorar e praticar'));
-  await press(button('Treino de encaixe'));
+  await press(button('Encaixe de leitura'));
   assert.equal(await page.getByRole('group', { name: 'Tabuleiro de associações' }).count(), 1);
   await press(button('Fechar'));
   await press(button('Expandir atalho do Arquiteto'));
@@ -240,7 +239,7 @@ async function testLinguistics() {
   await press(dialog.getByRole('tab', { name: 'Laboratório Visual' }));
   await selectTask('identificar-ideia-central', dialog);
   await isVisible(dialog.getByRole('heading', { name: TOPIC_ASSEMBLIES[0].topic.t, exact: true }));
-  await press(dialog.getByRole('button', { name: 'Explorar e praticar' }));
+  await press(dialog.getByRole('button', { name: 'Encaixe de leitura' }));
   await isVisible(dialog.getByText('A biblioteca decidiu facilitar', { exact: false }).first());
   assert.equal(await study(), initial);
   assert.deepEqual(unexpectedWrites, []);
@@ -273,13 +272,14 @@ async function testCatalog() {
 
   const initial = await control.inputValue();
   const resume = () => page.evaluate(() => window.localStorage.getItem('qbasc-studio-ponto:v1:["nexo-ficticio"]'));
-  await press(studio.getByRole('button', { name: 'Voltar ao Laboratório Visual', exact: true }));
   const workspace = studio.getByRole('region', { name: 'Área da atividade visual' });
-  const stored = await resume();
-  assert.equal(await workspace.isVisible(), false);
+  assert.equal(await studio.getByRole('button', { name: 'Voltar ao Laboratório Visual', exact: true }).count(), 0);
+  assert.equal(await studio.getByText('Navegador · prévia local').count(), 0);
+  await isVisible(workspace);
   for (const width of [360, 390, 1360]) {
     await page.setViewportSize({ width, height: 920 });
     await fit();
+    const stored = await resume();
     const trigger = pickerButton(studio);
     if (width === 390) await trigger.tap();
     else await press(trigger);
@@ -289,35 +289,34 @@ async function testCatalog() {
     const search = catalog.getByRole('combobox');
     await search.fill('dispensa');
     assert.deepEqual(await attr(catalog.locator('[data-topic-id]'), 'data-topic-id'), ['da-10-1']);
+    assert.equal(await control.inputValue(), initial);
+    assert.equal(await resume(), stored, 'Buscar no seletor não grava a seleção sem escolher um assunto');
     await search.press('Enter');
     assert.equal(await control.inputValue(), DIRECT_PROCUREMENT);
-    assert.equal(await workspace.isVisible(), false);
-    assert.equal(await resume(), stored, 'A navegação pelo catálogo não grava a seleção antes de Abrir');
+    await isVisible(workspace.getByRole('button', { name: 'Treino de avaliação', exact: true }));
     await selectTask(initial, studio);
     await fit();
   }
   await selectTask(DIRECT_PROCUREMENT, studio);
-  await press(studio.getByRole('button', { name: 'Abrir atividade', exact: true }));
-  await isVisible(workspace.getByRole('button', { name: 'Treino livre' }));
-  assert.equal(await workspace.evaluate(el => el === document.activeElement), true);
+  await isVisible(workspace.getByRole('button', { name: 'Treino de avaliação', exact: true }));
   await page.reload({ waitUntil: 'domcontentloaded' });
   await page.getByText('Mais ferramentas', { exact: true }).click();
   await page.getByText('Armadilhas da banca', { exact: true }).click();
   await press(button('Abrir O Arquiteto'));
   await press(studio.getByRole('tab', { name: 'Laboratório Visual' }));
-  await isVisible(workspace.getByRole('button', { name: 'Treino livre' }));
+  await isVisible(workspace.getByRole('button', { name: 'Treino de avaliação' }));
   assert.equal(await control.inputValue(), DIRECT_PROCUREMENT);
   await page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded' });
   await openPilot();
-  await isVisible(page.getByRole('region', { name: 'Área da atividade visual' }).getByRole('button', { name: 'Treino livre' }));
+  await isVisible(page.getByRole('region', { name: 'Área da atividade visual' }).getByRole('button', { name: 'Treino de avaliação' }));
   await selectTask('relacionar-blocos-asr');
   await page.reload({ waitUntil: 'domcontentloaded' });
   await openPilot();
   assert.equal(await taskControl(page).inputValue(), 'relacionar-blocos-asr');
-  await isVisible(button('Predição e correção'));
+  await isVisible(button('Treino de avaliação'));
   assert.deepEqual(unexpectedWrites, []);
   assert.deepEqual(errors, []);
-  process.stdout.write('Catálogo do NEXO: ordem do edital, busca, rascunho, retomada, DA e IDs legados; Treinar e Tutor em 360, 390 e 1360 px.\n');
+  process.stdout.write('Catálogo do NEXO: ordem do edital, busca sem gravação, retomada, DA e IDs legados; Treinar e Tutor em 360, 390 e 1360 px.\n');
 }
 if (manual) {
   await page.goto(origin + '/tutor');
@@ -412,10 +411,10 @@ try {
   const pilotStorage = () => page.evaluate(() => window.localStorage.getItem('qbasc:nexo-transfer-1:nexo-ficticio'));
   const initialStorage = await pilotStorage();
   for (const [task, modes] of [
-    ['prever-amostragem', ['Predição e correção']],
+    ['prever-amostragem', ['Treino de avaliação']],
     ['revisao:pl-3-1:r1.1', []],
     ['revisao:rf-1-2:r2.3', []],
-    ['revisao:ti-5-2:r5.1', ['Modo guiado', 'Treino livre', 'Exploração']],
+    ['revisao:ti-5-2:r5.1', ['Treino de avaliação', 'Exploração livre']],
   ]) {
     await selectTask(task);
     for (const label of ['Julgar item D+7', 'Julgar item inicial (D0)']) {
@@ -445,17 +444,11 @@ try {
   await press(button('Ver a tentativa D+7'));
   assert.equal(await button('Confirmar julgamento').count(), 0);
   await press(button('Voltar ao piloto'));
-  const workbench = page.getByRole('region', { name: 'Área da atividade visual' });
-  const activitySelect = page.getByLabel('Tarefa de estudo', { exact: true });
+  const activitySelect = taskControl(page);
   const resumedTask = await activitySelect.inputValue();
-  await press(button('Voltar ao Laboratório Visual'));
-  await isVisible(page.getByRole('heading', { name: 'Escolher uma atividade do Laboratório Visual' }));
-  assert.equal(await workbench.isVisible(), false);
-  assert.equal(await page.getByRole('heading', { name: 'Escolher uma atividade do Laboratório Visual' }).evaluate(el => el === document.activeElement), true);
+  await press(pickerButton(page));
+  await page.getByRole('dialog', { name: 'Selecionar matéria e assunto' }).getByRole('combobox').press('Escape');
   assert.equal(await page.getByRole('tab', { name: 'Laboratório Visual' }).getAttribute('aria-selected'), 'true');
-  await press(button('Abrir atividade'));
-  await isVisible(workbench);
-  assert.equal(await workbench.evaluate(el => el === document.activeElement), true);
   assert.equal(await activitySelect.inputValue(), resumedTask);
   await isVisible(button('Ver a tentativa D+7'));
   assert.deepEqual(JSON.parse(await pilotStorage()), earlyAttempt);
@@ -465,7 +458,7 @@ try {
   await evidence.focus();
   await page.keyboard.press('Enter');
   await isVisible(text('a frequência máxima representada é a metade da taxa', { exact: true }));
-  await press(button('Predição e correção'));
+  await press(button('Treino de avaliação'));
   assert.equal(await evidence.count(), 0);
   await isVisible(page.getByRole('img', { name: /Sinal de 5000 Hz/ }));
   assert.equal(await text('Frequência dobrada teórica:', { exact: false }).count(), 0);
@@ -486,10 +479,10 @@ try {
   await press(button('Confirmar julgamento'));
   await isVisible(text('Você errou. Gabarito Errado.'));
   await press(button('Voltar ao piloto'));
-  await isVisible(text(/0\/1 itens C\/E corretos/));
+  assert.ok(JSON.parse(await pilotStorage())['nexo-transfer-1:sampling:d0']);
   assert.equal(await button('Julgar item D+7').isDisabled(), false);
   await select('situar-consultas');
-  await press(button('Treino de encaixe'));
+  await press(button('Treino de avaliação'));
   await fit();
   await place('Plebiscito', /Consulta antes do ato/);
   await place('Referendo', /Consulta depois do ato/);
@@ -505,7 +498,7 @@ try {
   await isVisible(text('Você acertou. Gabarito Errado.'));
   await press(button('Voltar ao piloto'));
   await select('comparar-modelos');
-  await press(button('Treino de encaixe'));
+  await press(button('Treino de avaliação'));
   await fit();
   const matrix = KIT_PUZZLES.find(model=>model.id==='ti53-gendisc').stages.find(stage=>stage.id==='matriz');
   for (const [i,slot] of matrix.slots.entries()) {
@@ -530,14 +523,14 @@ try {
   for (const task of dailyTasks) {
     await select(task.id);
     await fit();
-    if (task.id === 'identificar-ideia-central') await press(button('Explorar e praticar'));
+    if (task.id === 'identificar-ideia-central') await press(button('Encaixe de leitura'));
     if (task.id === 'relacionar-blocos-asr') {
-      await press(button('Predição e correção'));
+      await press(button('Treino de avaliação'));
       await press(button('Transformar áudio em vetores por quadro.'));
       await press(button('Algoritmo fixo, sem treino'));
       await press(button('Verificar no modelo'));
     } else {
-      await press(button('Treino de encaixe'));
+      await press(button('Treino de avaliação'));
       if (task.id === 'distinguir-influencia') {
         await place('Um governo muda seu voto para evitar o bloqueio de suas exportações.', /Hard power/);
         await place('Um governo adota um programa cultural estrangeiro que passou a admirar.', /Soft power/);
@@ -560,7 +553,7 @@ try {
   await page.reload({ waitUntil: 'domcontentloaded' });
   await openPilot();
   await select('prever-amostragem');
-  await isVisible(text(/0\/1 itens C\/E corretos/));
+  assert.ok(JSON.parse(await pilotStorage())['nexo-transfer-1:sampling:d0']);
   assert.equal(await button('Julgar item D+7').isDisabled(), false);
   await page.clock.setSystemTime(new Date('2026-12-04T15:00:00Z'));
   await page.clock.runFor(30100);
@@ -571,7 +564,7 @@ try {
   await press(button('Confirmar julgamento'));
   await isVisible(text('Você acertou. Gabarito Certo.'));
   await press(button('Voltar ao piloto'));
-  await isVisible(text(/1\/2 itens C\/E corretos/));
+  assert.ok(JSON.parse(await pilotStorage())['nexo-transfer-1:sampling:d7']);
   await press(button('Ver a tentativa D+7'));
   assert.equal(await button('Confirmar julgamento').count(), 0);
   await press(button('Voltar ao piloto'));
@@ -595,7 +588,7 @@ try {
   await page.reload({ waitUntil: 'domcontentloaded' });
   await openPilot();
   await isVisible(text(/Modelo e prática visual indisponíveis/));
-  assert.equal(await button('Predição e correção').count(), 0);
+  assert.equal(await button('Treino de avaliação').count(), 0);
   assert.equal(await button('Ver a tentativa inicial').isDisabled(), true);
   assert.equal(await button('Ver a tentativa D+7').isDisabled(), true);
   delete rows.revisao;
@@ -611,7 +604,7 @@ try {
   }
   await press(dialog.getByRole('tab', {name:'Laboratório Visual'}));
   await checkSevenRevisions(dialog);
-  await isVisible(dialog.getByText('Navegador · prévia local'));
+  assert.equal(await dialog.getByText('Navegador · prévia local').count(), 0);
   await page.keyboard.press('Escape');
   await dialog.waitFor({ state: 'hidden' });
   fixtureUser = personal;
@@ -623,7 +616,7 @@ try {
   assert.deepEqual(unexpectedWrites, []);
   process.stdout.write('Chamadas de fundo bloqueadas: '+[...blockedBackground].join(', ')+'.\n');
   assert.deepEqual(errors, []);
-  process.stdout.write('Piloto em /tutor: teclado, transferência, D+7 e Navegador em '+viewport.width+' px.\n');
+  process.stdout.write('Piloto em /tutor: teclado, transferência, D+7 e retomada em '+viewport.width+' px.\n');
   }
 } catch (error) {
   process.stderr.write((await page.locator('body').innerText()).slice(0, 3500)+'\n'+JSON.stringify(errors)+'\n');

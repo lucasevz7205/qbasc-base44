@@ -153,10 +153,9 @@
 .nexo-training-result p,.nexo-training-result strong{font-size:16px;line-height:1.6}
 @media(max-width:480px){.nexo-transfer-form fieldset{grid-template-columns:1fr}}
 
-/* Return to the catalog without unmounting the selected activity or touching attempts. */
+/* Reuse the study selectors and keep them in one place. */
 .nexo-pilot-workspace{display:grid;gap:18px;min-width:0}
-.nexo-pilot-workspace[hidden]{display:none}
-.nexo-pilot-workspace:focus-visible,.nexo-pilot select:focus-visible{outline:2px solid var(--qb-gold-bright);outline-offset:3px}
+.nexo-pilot select:focus-visible{outline:2px solid var(--qb-gold-bright);outline-offset:3px}
 .nexo-catalog-selectors{display:flex;align-items:end;flex-wrap:wrap;gap:10px 16px;min-width:0}
 .nexo-catalog-selectors>*{flex:1 1 290px;min-width:0}
 .nexo-catalog-selectors .qb-select{width:100%;min-width:0;min-height:44px;text-overflow:ellipsis}

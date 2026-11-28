@@ -4,11 +4,7 @@ import { etapasDeTreino, tabuleiroDaContratacao, topicosDeTreino } from '../../.
 import { conclusoesDaContratacao, tabuleiroDeConclusao } from '../../../../kits-complemento/nexo-visual-da-10-1/conclusoes.js';
 import NexoAssociationPuzzle from './NexoAssociationPuzzle';
 
-const MODOS = [
-  ['consulta', 'Consulta'],
-  ['guiado', 'Modo guiado'],
-  ['livre', 'Treino livre'],
-];
+import NexoModePicker from './NexoModePicker';
 
 function MaterialDetail({ label, text, answerLabel, answer, source }) {
   return <details className="nexo-da-detail">
@@ -115,16 +111,20 @@ function TreinoDaContratacao({ modo, topico, onTopico }) {
 }
 
 export default function NexoDirectProcurement() {
-  const [modo, setModo] = React.useState('consulta');
+  const [modo, setModo] = React.useState('explore');
+  const [dicas, setDicas] = React.useState(false);
   const [topico, setTopico] = React.useState(topicosDeTreino[0]);
 
   return <section className="nexo-da-visual" aria-label="Dispensa e inexigibilidade">
-    <div className="qb-seg" role="group" aria-label="Modos da contratação direta">
-      {MODOS.map(([id, label]) => <button key={id} type="button" className="qb-seg__opt"
-        aria-pressed={modo === id} onClick={() => setModo(id)}>{label}</button>)}
+    <NexoModePicker value={modo} onChange={setModo} />
+    {modo === 'explore' && <ConsultaDaContratacao />}
+    <div hidden={modo !== 'train'}>
+      <label className="nexo-check">
+        <input type="checkbox" checked={dicas} onChange={event => setDicas(event.target.checked)} />
+        Mostrar dicas do treino
+      </label>
+      <TreinoDaContratacao modo={dicas ? 'guiado' : 'livre'} topico={topico} onTopico={setTopico} />
     </div>
-    {modo === 'consulta'
-      ? <ConsultaDaContratacao />
-      : <TreinoDaContratacao modo={modo} topico={topico} onTopico={setTopico} />}
+
   </section>;
 }
