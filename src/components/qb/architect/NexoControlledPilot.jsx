@@ -6,6 +6,10 @@ import { PILOT_TASKS } from '@/lib/nexo/pilot-recommendation';
 import { ALL_PILOT_ACTIVITIES, PILOT_VERSION, dueDay, pilotNavigator, readPilotAttempts, submitPilotAttempt } from '@/lib/nexo/controlled-pilot';
 import { REVISION_TASKS, revisionTaskId } from '@/lib/nexo/revision-activities';
 import NexoRevisionPractice, { RevisionSource } from './NexoRevisionPractice';
+import NexoDirectProcurement from './NexoDirectProcurement';
+import NexoPl31TopicPractice from './NexoPl31TopicPractice';
+
+const DIRECT_PROCUREMENT = 'visual:da-10-1:contratacao-direta';
 import NexoTopicAssembly from './NexoTopicAssembly';
 
 const TASKS = [...PILOT_TASKS, ...REVISION_TASKS];
@@ -79,7 +83,7 @@ function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBa
   </section>;
 }
 
-export default function NexoControlledPilot({ accountId, recommend, renderers, sources, onBack }) {
+export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, onBack }) {
   const key = 'qbasc:' + PILOT_VERSION + ':' + accountId;
   const saved = React.useMemo(()=>studioResume.read(accountId),[accountId]);
   const initialTask = TASKS.find(t=>t.id===saved.pilotTask) ?? TASKS[0];
@@ -92,6 +96,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   });
   const setActiveItem = item => { setActiveItemState(item); studioResume.write(accountId,{pilotItem:item?.id||null}); };
   const [prediction, setPrediction] = React.useState(false);
+  const [directProcurementOpen, setDirectProcurementOpen] = React.useState(false);
+  const showDirectProcurement = directProcurementAvailable && directProcurementOpen;
   const [revisionMode, setRevisionMode] = React.useState('explore');
   const [revisionRevealed, setRevisionRevealed] = React.useState(false);
   const [readingRevealed, setReadingRevealed] = React.useState(false);
@@ -101,7 +107,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const task = TASKS.find(entry=>entry.id===selected);
   const activity = ALL_PILOT_ACTIVITIES.find(entry=>entry.modelId===task.modelId);
   const { modelId, topicId, nodeId, items, revision } = activity;
-  const decision = recommend(task, activity);
+  const decision = showDirectProcurement ? {} : recommend(task, activity);
   const model = decision.model;
   const reference = task.reference && model ? `${decision.reference}. ${task.reference}.` : decision.reference;
   const reading = topicId === 'lg-3-2';
@@ -161,14 +167,21 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     </header>
     <div className="nexo-control">
       <label htmlFor={activitySelect}>Tarefa de estudo</label>
-      <select id={activitySelect} className="qb-input" value={selected} onChange={event=>selectActivity(event.target.value)}>
+      <select id={activitySelect} className="qb-input" value={showDirectProcurement ? DIRECT_PROCUREMENT : selected}
+        onChange={event => {
+          const next = event.target.value;
+          setDirectProcurementOpen(next === DIRECT_PROCUREMENT);
+          if (next !== DIRECT_PROCUREMENT) selectActivity(next);
+        }}>
         {TASKS.filter(entry=>!entry.group).map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>)}
         {TASK_GROUPS.map(group=><optgroup key={group} label={group}>
           {TASKS.filter(entry=>entry.group===group).map(entry=>
             <option key={entry.id} value={entry.id}>{entry.topicTitle ? `${entry.topicTitle} · ${entry.title}` : entry.title}</option>)}
         </optgroup>)}
+        {directProcurementAvailable && <option value={DIRECT_PROCUREMENT}>DA 10.1 · Dispensa e inexigibilidade</option>}
       </select>
     </div>
+    {showDirectProcurement ? <NexoDirectProcurement /> : <>
     {model && <div aria-live="polite">
       <h3>{showAssembly ? task.topicTitle : model.title}</h3>
       {!showAssembly&&decision.reason&&<p>{decision.reason}</p>}
@@ -184,7 +197,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       <button type="button" className="qb-seg__opt" aria-pressed={!showAssembly}
         onClick={() => setAssemblyMode(false)}>Explorar e praticar</button>
     </div>}
-    {model&&showAssembly ? decision.assembly
+    {model && task.practice ? <NexoPl31TopicPractice key={task.id} topic={task.practice} />
+    : model&&showAssembly ? decision.assembly
       ? <NexoTopicAssembly key={task.id} assembly={decision.assembly} />
       : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
     : model&&(revision||Renderer)?<div className="nexo-exp-workbench">
@@ -211,6 +225,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     {storageError&&<p role="alert">{storageError}</p>}
     <section className="nexo-instrument nexo-pilot-results" aria-label="Transferência e Navegador">
       <h3>Transferência</h3>
+      {model && task.practice && <p>Itens do ramo {revision.lesson.titulo}.</p>}
       {!model && <p>Itens de transferência indisponíveis para esta fonte.</p>}
       <div className="nexo-pilot-actions">
         <button type="button" className="qb-btn qb-btn--primary" disabled={!model||!attempts||Boolean(storageError)}
@@ -228,5 +243,6 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
         return signal&&<li key={id}>{entry.label} · {signal.correct}/{signal.total} itens C/E corretos</li>;
       })}</ul>:<p>Aguardando o primeiro julgamento C/E.</p>}
     </section>
+    </>}
   </section>;
 }

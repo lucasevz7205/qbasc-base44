@@ -1,0 +1,14 @@
+.da-visual { display: grid; gap: 16px; }
+.da-rotas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 10px; }
+.da-rotas button { display: grid; gap: 4px; align-content: start; }
+.da-rotas small { font-weight: 700; }
+.da-casos { display: grid; gap: 8px; }
+.da-casos button { width: 100%; }
+.da-fontes { display: grid; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.da-acervo { display: grid; gap: 10px; }
+.da-acervo details { padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; }
+.da-acervo summary { cursor: pointer; min-height: 30px; }
+.da-acervo p { white-space: pre-line; }
+.da-acervo details[open] > p, .da-acervo details[open] > details { margin-top: 10px; }
+.da-seta { color: var(--gold); }
+.da-seta[aria-pressed=true] { color: #151b23; }

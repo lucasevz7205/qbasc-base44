@@ -72,7 +72,10 @@ const pilotModels = [
 ];
 export default function AccountPilot({accountId,subjects,onBack}) {
   const { QB_DATA } = useRealStudy();
+  const directProcurementAvailable = subjects.some(subject => subject.id === 'da' &&
+    subject.topics.some(topic => topic.id === 'da-10-1'));
   return <NexoControlledPilot key={accountId} accountId={accountId}
+    directProcurementAvailable={directProcurementAvailable}
     recommend={(task,activity)=>{
       const { subjectId, topicId, nodeId } = activity;
       const effectiveSources = getEffectiveSources(QB_DATA, subjectId, topicId);
@@ -80,7 +83,7 @@ export default function AccountPilot({accountId,subjects,onBack}) {
         if (!subjects.some(s => s.id === subjectId && s.topics.some(t => t.id === topicId))) {
           return { status: 'review', reason: 'O tópico não está disponível no edital desta conta.' };
         }
-        return { ...recommendRevision(activity, effectiveSources),
+        return { ...recommendRevision(activity, effectiveSources, task.practice),
           assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
       }
       return { ...recommendPilotTask(task.id, effectiveSources,

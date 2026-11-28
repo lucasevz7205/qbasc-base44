@@ -100,3 +100,31 @@ test('o piloto usa o nó efetivo exato e separa o progresso entre IDs de mapa ig
   const progress = pilotNavigator(attempts, 'conta-teste');
   assert.deepEqual(progress.nodes.map(node => node.nodeId).sort(), repeated.map(activity => activity.progressNodeId).sort());
 });
+
+test('os tabuleiros dos dois Tópicos mudam de desfecho com o segundo dado do caso', async () => {
+  const { PL31_TOPICS, pl31SequencePuzzle } = await import('../src/lib/nexo/pl31-topic-practices.js');
+  const { evaluatePuzzle, validPuzzle } = await import('../src/lib/nexo/association-puzzle.js');
+  const [general, solemn] = PL31_TOPICS;
+  assert.deepEqual(PL31_TOPICS.map(topic => topic.nodeId), ['r1', 'r2']);
+
+  for (const [first, second] of [
+    [pl31SequencePuzzle(general, general.initial), pl31SequencePuzzle(general, { camara: 'sim', senado: 'nao' })],
+    ...['inauguracao', 'posse', 'recepcao'].map(tipo => [
+      pl31SequencePuzzle(solemn, { tipo, variante: 'sim' }),
+      pl31SequencePuzzle(solemn, { tipo, variante: 'nao' }),
+    ]),
+  ]) {
+    assert.ok(validPuzzle(first) && validPuzzle(second));
+    assert.equal(first.slots.length, second.slots.length);
+    assert.deepEqual(first.pieces, second.pieces);
+    const placement = Object.fromEntries(first.slots.map(slot => [slot.id, slot.expected]));
+    assert.equal(evaluatePuzzle(first, placement).status, 'correct');
+    assert.equal(evaluatePuzzle(second, placement).status, 'incorrect');
+    assert.equal(evaluatePuzzle(second, placement).correctCount, second.slots.length - 1);
+  }
+  assert.equal(pl31SequencePuzzle(general, { camara: 'nao', senado: 'sim' }).slots.at(-1).expected, 'rejeitar');
+  assert.equal(pl31SequencePuzzle(general, { camara: 'nao', senado: 'nao' }).slots.at(-1).expected, 'rejeitar');
+  for (const topic of PL31_TOPICS) {
+    assert.deepEqual(new Set(Object.values(topic.pieces).map(([id]) => id)), new Set(topic.lessons.map(lesson => lesson.id)));
+  }
+});
