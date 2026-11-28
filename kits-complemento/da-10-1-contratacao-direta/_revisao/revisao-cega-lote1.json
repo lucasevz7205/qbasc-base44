@@ -1,0 +1,338 @@
+[
+ {
+  "id": "da101cd-r1-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 72 exige razão da escolha, justificativa de preço e demais documentos para dispensa e inexigibilidade.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r1-q2",
+  "gabarito_cego": "E",
+  "motivo": "Contratação direta divide-se em inexigibilidade e dispensa; dispensa é o gênero (dispensável + dispensada), não o contrário.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "Inversão da relação gênero/espécie"
+ },
+ {
+  "id": "da101cd-r1-q3",
+  "gabarito_cego": "E",
+  "motivo": "A licitação é a regra; a contratação direta é exceção.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "Inversão regra/exceção (pegadinha óbvia)"
+ },
+ {
+  "id": "da101cd-r1.1-q1",
+  "gabarito_cego": "E",
+  "motivo": "Fornecedor único gera inexigibilidade (inviabilidade de competição), não dispensa discricionária.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de conceito: inexigibilidade por dispensável"
+ },
+ {
+  "id": "da101cd-r1.1-q2",
+  "gabarito_cego": "C",
+  "motivo": "Art. 74 'em especial': rol exemplificativo; inviabilidade real basta.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r1.1-q3",
+  "gabarito_cego": "C",
+  "motivo": "Licitação dispensada (art. 76) é rol legal em que a licitação não deve ser feita, com critérios variados (objeto, pessoas, valor).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r1.2-q1",
+  "gabarito_cego": "E",
+  "motivo": "Divulgação é em sítio eletrônico oficial (art. 72, parágrafo único), não diário oficial impresso.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca do meio de divulgação"
+ },
+ {
+  "id": "da101cd-r1.2-q2",
+  "gabarito_cego": "C",
+  "motivo": "Art. 72, II e IV: estimativa de despesa e compatibilidade orçamentária.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r1.2-q3",
+  "gabarito_cego": "C",
+  "motivo": "Art. 72, V e VI: habilitação e qualificação mínima e razão da escolha.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r1.3-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 73: ressarcimento sem prejuízo de outras sanções legais.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "Texto quase literal da lei"
+ },
+ {
+  "id": "da101cd-r1.3-q2",
+  "gabarito_cego": "E",
+  "motivo": "Art. 73: contratado e agente respondem solidariamente, não subsidiariamente.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca solidária por subsidiária"
+ },
+ {
+  "id": "da101cd-r1.3-q3",
+  "gabarito_cego": "C",
+  "motivo": "Art. 73 abrange dolo, fraude ou erro grosseiro; erro grosseiro sem dolo basta.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r2-q1",
+  "gabarito_cego": "C",
+  "motivo": "Dispensável é discricionária; inexigibilidade decorre de inviabilidade de competição.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "Definição de manual"
+ },
+ {
+  "id": "da101cd-r2-q2",
+  "gabarito_cego": "C",
+  "motivo": "Art. 74, I, II e III preveem fornecedor exclusivo, profissional do setor artístico consagrado e serviço técnico de notória especialização.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "Rol listado sem armadilha"
+ },
+ {
+  "id": "da101cd-r2-q3",
+  "gabarito_cego": "E",
+  "motivo": "Credenciamento pressupõe vários interessados aptos; fornecedor exclusivo pressupõe um só.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de relação lógica: aproxima-se em vez de distingue-se"
+ },
+ {
+  "id": "da101cd-r2.1-q1",
+  "gabarito_cego": "E",
+  "motivo": "Art. 74 'em especial': rol exemplificativo, não restrito.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Exemplificativo trocado por taxativo"
+ },
+ {
+  "id": "da101cd-r2.1-q2",
+  "gabarito_cego": "C",
+  "motivo": "Inviabilidade de competição gera inexigibilidade (art. 74 caput).",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "Definição de manual"
+ },
+ {
+  "id": "da101cd-r2.1-q3",
+  "gabarito_cego": "E",
+  "motivo": "São cinco as hipóteses expressas: faltou a aquisição ou locação de imóvel (inc. V).",
+  "ambiguidade": "grave",
+  "qualidade": "ok",
+  "alteracao": "Número e omissão do inc. V; 'entre' pode ser lido como parcial"
+ },
+ {
+  "id": "da101cd-r2.2-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 74, I e §1º: contrato de exclusividade comprova a inviabilidade.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r2.2-q2",
+  "gabarito_cego": "E",
+  "motivo": "Proposta única não caracteriza fornecedor exclusivo; há vários fornecedores no mercado.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Confusão entre licitante único e fornecedor exclusivo"
+ },
+ {
+  "id": "da101cd-r2.2-q3",
+  "gabarito_cego": "E",
+  "motivo": "Art. 74, §1º veda preferência por marca específica.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Omissão da vedação de marca"
+ },
+ {
+  "id": "da101cd-r2.3-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 74, §2º aceita exclusividade permanente e contínua em Estado específico; empresário cobre o Estado contratante (Nordeste inclui-o).",
+  "ambiguidade": "grave",
+  "qualidade": "ok",
+  "alteracao": "Risco: leitura de que região não é 'Estado específico'"
+ },
+ {
+  "id": "da101cd-r2.3-q2",
+  "gabarito_cego": "E",
+  "motivo": "Contratar artista consagrado é inexigibilidade, não dispensa discricionária.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de inexigibilidade por dispensável"
+ },
+ {
+  "id": "da101cd-r2.3-q3",
+  "gabarito_cego": "E",
+  "motivo": "§2º afasta a inexigibilidade se a exclusividade for restrita a evento ou local específico.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Inclusão indevida de 'evento determinado'"
+ },
+ {
+  "id": "da101cd-r2.4-q1",
+  "gabarito_cego": "C",
+  "motivo": "Reproduz em síntese o conceito do art. 74, §3º.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "Definição legal de manual"
+ },
+ {
+  "id": "da101cd-r2.4-q2",
+  "gabarito_cego": "E",
+  "motivo": "Art. 74, III veda inexigibilidade para serviços de publicidade e divulgação.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Ignora exceção de publicidade"
+ },
+ {
+  "id": "da101cd-r2.4-q3",
+  "gabarito_cego": "E",
+  "motivo": "Exige-se cumulativamente serviço do rol e notória especialização.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Cumulativo trocado por alternativo"
+ },
+ {
+  "id": "da101cd-r2.5-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 37 da Lei: técnica e preço preferencial e melhor técnica também admitida para serviços intelectuais (dispositivo fora da base).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r2.5-q2",
+  "gabarito_cego": "E",
+  "motivo": "Pregão é vedado para serviços técnicos especializados de natureza intelectual (art. 29, parágrafo único); concurso serve a trabalho técnico/artístico.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "Inclusão de pregão e discricionariedade; base fora do texto fornecido"
+ },
+ {
+  "id": "da101cd-r2.5-q3",
+  "gabarito_cego": "C",
+  "motivo": "Inexigibilidade exige notória especialização além do rol; sem ela, licita-se.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r2.6-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 74, §4º veda subcontratação de empresas no inc. III.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "Texto quase literal"
+ },
+ {
+  "id": "da101cd-r2.6-q2",
+  "gabarito_cego": "E",
+  "motivo": "A vedação do §4º vale só para o inc. III, não para fornecedor exclusivo.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Extensão da vedação a outro inciso"
+ },
+ {
+  "id": "da101cd-r2.6-q3",
+  "gabarito_cego": "C",
+  "motivo": "Treinamento é alínea f do inc. III; §4º veda outros profissionais.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "fraco",
+  "alteracao": "Entrega a resposta ao repetir a regra"
+ },
+ {
+  "id": "da101cd-r2.7-q1",
+  "gabarito_cego": "C",
+  "motivo": "Credenciamento admite todos os que cumpram requisitos, sem disputa, com escolha do usuário (art. 79).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "Dispositivo fora da base"
+ },
+ {
+  "id": "da101cd-r2.7-q2",
+  "gabarito_cego": "E",
+  "motivo": "Credenciamento é inexigibilidade (art. 74, IV), não dispensa.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de inexigibilidade por dispensável"
+ },
+ {
+  "id": "da101cd-r2.7-q3",
+  "gabarito_cego": "C",
+  "motivo": "Credenciamento é procedimento auxiliar (art. 78) com chamamento público e lista de aptos.",
+  "ambiguidade": "leve",
+  "qualidade": "fraco",
+  "alteracao": "Definição de manual; fora da base"
+ },
+ {
+  "id": "da101cd-r2.8-q1",
+  "gabarito_cego": "C",
+  "motivo": "Art. 74, V e §5º, I exigem avaliação prévia do bem, estado e adaptações.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r2.8-q2",
+  "gabarito_cego": "E",
+  "motivo": "§5º, II exige certificação de inexistência de imóveis públicos vagos, não particulares.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de públicos por particulares"
+ },
+ {
+  "id": "da101cd-r2.8-q3",
+  "gabarito_cego": "E",
+  "motivo": "Dois imóveis atendem igualmente; falta singularidade e há competição viável (§5º, III).",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": "Ignora requisito de singularidade do imóvel"
+ },
+ {
+  "id": "da101cd-r3-q1",
+  "gabarito_cego": "C",
+  "motivo": "Dispensa dispensa o certame, mas exige processo de contratação direta (art. 72) e respeito aos princípios.",
+  "ambiguidade": "leve",
+  "qualidade": "ok",
+  "alteracao": ""
+ },
+ {
+  "id": "da101cd-r3-q2",
+  "gabarito_cego": "E",
+  "motivo": "Baixo valor é hipótese de dispensa (art. 75, I e II), não de inexigibilidade.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": "Troca de dispensa por inexigibilidade"
+ },
+ {
+  "id": "da101cd-r3-q3",
+  "gabarito_cego": "C",
+  "motivo": "Limite de compras (R$ 50 mil) é duplicado para agência executiva (§2º): R$ 100 mil; R$ 70 mil está abaixo.",
+  "ambiguidade": "nenhuma",
+  "qualidade": "ok",
+  "alteracao": ""
+ }
+]

@@ -346,10 +346,16 @@
           "n": "100 mil / 50 mil (valores da lei)",
           "t": "Em razão do valor",
           "x": {
-            "e": "Inciso I: obras, serviços de engenharia e manutenção de veículos, abaixo de R$ 100 mil na lei (R$ 130.984,20 em 2026). Inciso II: compras e outros serviços, abaixo de R$ 50 mil na lei (R$ 65.492,11 em 2026).",
-            "ex": "Valores atualizados pelo Decreto 12.807/2025 para 2026.",
+            "e": "Inciso I: obras e serviços de engenharia ou serviços de manutenção de veículos automotores, abaixo de R$ 100 mil na Lei. Inciso II: outros serviços e compras, abaixo de R$ 50 mil na Lei. Valores atualizados pelo Decreto 12.807/2025, conforme a aula: R$ 130.984,20 e R$ 65.492,11.",
+            "ex": "Valores atualizados pelo Decreto 12.807/2025, conforme a Aula 8 do Estratégia.",
             "trap": "A banca costuma cobrar o valor da lei; leia se o item fala em valor atualizado."
-          }
+          },
+          "originalAnterior": {
+            "e": "Inciso I: obras, serviços de engenharia e manutenção de veículos, abaixo de R$ 100 mil na lei (R$ 130.984,20 em 2026). Inciso II: compras e outros serviços, abaixo de R$ 50 mil na lei (R$ 65.492,11 em 2026).",
+            "t": "Em razão do valor",
+            "ex": "Valores atualizados pelo Decreto 12.807/2025 para 2026."
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         },
         {
           "id": "r7.2",
@@ -366,17 +372,27 @@
           "n": "< 1 ano · mesmas condições",
           "t": "Licitação deserta ou fracassada",
           "x": {
-            "e": "Deserta: ninguém apareceu. Fracassada: não houve proposta válida. Cabe dispensa se a licitação foi feita há menos de 1 ano e mantidas as condições do edital."
-          }
+            "e": "Art. 75, III: cabe dispensa para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 ano, quando nela (a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas, ou (b) as propostas consignaram preços manifestamente superiores aos de mercado ou incompatíveis com os fixados por órgãos oficiais. A aula registra que a inabilitação de todos os licitantes não consta expressamente do inciso."
+          },
+          "originalAnterior": {
+            "e": "Deserta: ninguém apareceu. Fracassada: não houve proposta válida. Cabe dispensa se a licitação foi feita há menos de 1 ano e mantidas as condições do edital.",
+            "t": "Licitação deserta ou fracassada"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         },
         {
           "id": "r7.4",
           "n": "1 ano · sem prorrogação",
           "t": "Emergência ou calamidade",
           "x": {
-            "e": "Para evitar prejuízo ou descontinuidade de serviço público. Só as parcelas concluíveis em até 1 ano; vedada prorrogação e vedada recontratação da mesma empresa para a mesma emergência.",
+            "e": "Art. 75, VIII: emergência ou calamidade pública, com urgência que possa causar prejuízo ou comprometer a continuidade de serviços ou a segurança, só para os bens necessários e para as parcelas de obras e serviços que possam ser concluídas em até 1 ano, contado da ocorrência da emergência ou da calamidade. Vedadas a prorrogação dos contratos e a recontratação de empresa já contratada com base no inciso. Tese do STF na ADI 6890 (aula): a vedação incide na recontratação pela mesma situação emergencial que extrapole 1 ano; a aula diverge sobre a prorrogação (p. 42 x p. 44), e prevalece a letra da Lei.",
             "src": "Lei 14.133/2021, art. 75, VIII"
-          }
+          },
+          "originalAnterior": {
+            "e": "Para evitar prejuízo ou descontinuidade de serviço público. Só as parcelas concluíveis em até 1 ano; vedada prorrogação e vedada recontratação da mesma empresa para a mesma emergência.",
+            "t": "Emergência ou calamidade"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         },
         {
           "id": "r7.5",
@@ -391,16 +407,26 @@
           "n": "a lei manda não licitar",
           "t": "Licitação dispensada (art. 76)",
           "x": {
-            "e": "Alienação de bens. Imóveis: dação em pagamento, doação ou venda a órgão público, permuta, regularização fundiária. Móveis: doação para interesse social, permuta entre órgãos, venda de ações em bolsa. Exige justificativa e avaliação prévia."
-          }
+            "e": "Art. 76, I e II: alienação de bens, subordinada a interesse público justificado e a avaliação prévia. Imóveis: em regra autorização legislativa e leilão, dispensada a licitação em casos como dação em pagamento, doação a outro órgão ou entidade, permuta, investidura, venda a outro órgão e regularização fundiária de interesse social. Móveis: doação para fins de interesse social, permuta entre órgãos, venda de ações em bolsa, entre outros."
+          },
+          "originalAnterior": {
+            "e": "Alienação de bens. Imóveis: dação em pagamento, doação ou venda a órgão público, permuta, regularização fundiária. Móveis: doação para interesse social, permuta entre órgãos, venda de ações em bolsa. Exige justificativa e avaliação prévia.",
+            "t": "Licitação dispensada (art. 76)"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         },
         {
           "id": "r7.7",
           "n": "processo instruído, não informal",
           "t": "Formalidades (art. 72)",
           "x": {
-            "e": "Toda contratação direta é instruída com: DFD e, se for o caso, ETP, análise de riscos, TR ou projeto; estimativa de despesa; parecer jurídico e técnico; prova de recursos orçamentários; comprovação da habilitação; razão da escolha do contratado; justificativa de preço; autorização da autoridade; divulgação em sítio oficial (PNCP)."
-          }
+            "e": "O processo de contratação direta é instruído com (art. 72): documento de formalização de demanda e, se for o caso, ETP, análise de riscos, TR ou projeto; estimativa de despesa; parecer jurídico e pareceres técnicos, se for o caso; demonstração de compatibilidade orçamentária; comprovação da habilitação; razão da escolha do contratado; justificativa de preço; autorização da autoridade. O ato que autoriza a contratação direta ou o extrato do contrato é divulgado e mantido à disposição do público em sítio eletrônico oficial."
+          },
+          "originalAnterior": {
+            "e": "Toda contratação direta é instruída com: DFD e, se for o caso, ETP, análise de riscos, TR ou projeto; estimativa de despesa; parecer jurídico e técnico; prova de recursos orçamentários; comprovação da habilitação; razão da escolha do contratado; justificativa de preço; autorização da autoridade; divulgação em sítio oficial (PNCP).",
+            "t": "Formalidades (art. 72)"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         }
       ],
       "id": "r7",
@@ -854,9 +880,14 @@
                 56
               ],
               "x": {
-                "e": "Art. 72 exige um conjunto de documentos; art. 73 prevê a responsabilidade solidária. O processo é instruído com documento de formalização de demanda (sempre) e, se for o caso, ETP, análise de riscos, TR e projetos; estimativa de despesa; parecer jurídico e pareceres técnicos; compatibilidade orçamentária; comprovação de habilitação; razão da escolha do contratado; justificativa de preço; e autorização da autoridade. Razão da escolha e justificativa de preço são obrigatórias, e três documentos isolados não bastam. Na contratação direta indevida com dolo, fraude ou erro grosseiro, o contratado e o agente público respondem solidariamente pelo dano ao erário (art. 73)."
+                "e": "Art. 72 exige um conjunto de documentos; art. 73 prevê a responsabilidade solidária. O processo é instruído com documento de formalização de demanda (sempre) e, se for o caso, ETP, análise de riscos, TR e projetos; estimativa de despesa; parecer jurídico e pareceres técnicos; compatibilidade orçamentária; comprovação de habilitação; razão da escolha do contratado; justificativa de preço; e autorização da autoridade. Todos os incisos do art. 72 compõem o processo; só ETP, análise de riscos, TR ou projeto e pareceres técnicos dependem do caso. Na contratação direta indevida com dolo, fraude ou erro grosseiro, o contratado e o agente público respondem solidariamente pelo dano ao erário (art. 73)."
               },
-              "f": []
+              "f": [],
+              "originalAnterior": {
+                "e": "Art. 72 exige um conjunto de documentos; art. 73 prevê a responsabilidade solidária. O processo é instruído com documento de formalização de demanda (sempre) e, se for o caso, ETP, análise de riscos, TR e projetos; estimativa de despesa; parecer jurídico e pareceres técnicos; compatibilidade orçamentária; comprovação de habilitação; razão da escolha do contratado; justificativa de preço; e autorização da autoridade. Razão da escolha e justificativa de preço são obrigatórias, e três documentos isolados não bastam. Na contratação direta indevida com dolo, fraude ou erro grosseiro, o contratado e o agente público respondem solidariamente pelo dano ao erário (art. 73).",
+                "t": "Instrução do processo e responsabilidade solidária"
+              },
+              "reformuladoLote": "conferencia-lei-2026-11-28"
             },
             {
               "id": "kit-20261121t103807-2845-r5.2.2",
@@ -867,9 +898,14 @@
                 61
               ],
               "x": {
-                "e": "Art. 74: a competição é impossível; mnemônico EANCI. As hipóteses são: fornecedor exclusivo, artista consagrado, serviços técnicos especializados com notória especialização, credenciamento e imóvel singular (art. 74, I a V). Publicidade e divulgação nunca são contratadas por inexigibilidade, nem com notória especialização, e seguem a Lei 12.232/2010, com licitação. Notória especialização (art. 74, § 3º) é o conceito no campo da especialidade, decorrente de desempenho anterior, estudos, experiência, equipe técnica e outros requisitos, que permite inferir que o trabalho é essencial e reconhecidamente adequado ao objeto. Notória especialização aparece também no art. 75, XIII, como dispensa, quando o profissional compõe a comissão que avalia propostas técnicas."
+                "e": "Art. 74: a competição é impossível; mnemônico EANCI. As hipóteses são: fornecedor exclusivo, artista consagrado, serviços técnicos especializados com notória especialização, credenciamento e imóvel singular (art. 74, I a V). A Lei veda a inexigibilidade para serviços de publicidade e divulgação (art. 74, III), mesmo com notória especialização; a contratação de agências de propaganda é regida pela Lei 12.232/2010 (Aula 7). Notória especialização (art. 74, § 3º) é o conceito no campo da especialidade, decorrente de desempenho anterior, estudos, experiência, equipe técnica e outros requisitos, que permite inferir que o trabalho é essencial e reconhecidamente adequado ao objeto. Notória especialização aparece também no art. 75, XIII, como dispensa, quando o profissional compõe a comissão que avalia propostas técnicas."
               },
-              "f": []
+              "f": [],
+              "originalAnterior": {
+                "e": "Art. 74: a competição é impossível; mnemônico EANCI. As hipóteses são: fornecedor exclusivo, artista consagrado, serviços técnicos especializados com notória especialização, credenciamento e imóvel singular (art. 74, I a V). Publicidade e divulgação nunca são contratadas por inexigibilidade, nem com notória especialização, e seguem a Lei 12.232/2010, com licitação. Notória especialização (art. 74, § 3º) é o conceito no campo da especialidade, decorrente de desempenho anterior, estudos, experiência, equipe técnica e outros requisitos, que permite inferir que o trabalho é essencial e reconhecidamente adequado ao objeto. Notória especialização aparece também no art. 75, XIII, como dispensa, quando o profissional compõe a comissão que avalia propostas técnicas.",
+                "t": "Inexigibilidade e notória especialização"
+              },
+              "reformuladoLote": "conferencia-lei-2026-11-28"
             },
             {
               "id": "kit-20261121t103807-2845-r5.2.3",
@@ -880,9 +916,14 @@
                 65
               ],
               "x": {
-                "e": "Art. 75, VIII: por até 1 ano, sem prorrogação nem recontratação da mesma empresa. A emergência ou calamidade pública autoriza a dispensa, mas o processo continua formal: a lei manda observar os valores de mercado, adotar as providências para concluir o processo licitatório e apurar a responsabilidade de quem deu causa à emergência, se ela for fabricada por falta de planejamento (art. 75, § 6º). O contrato dura no máximo 1 ano, vedadas a prorrogação e a recontratação da mesma empresa. Outras hipóteses de dispensa: guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem (VII); medicamentos para doenças raras definidas pelo Ministério da Saúde (IV, m)."
+                "e": "Art. 75, VIII: emergência ou calamidade pública, só para os bens necessários e para as parcelas de obras e serviços concluíveis em até 1 ano, contado da ocorrência da emergência ou da calamidade, vedadas a prorrogação dos contratos e a recontratação de empresa já contratada com base no inciso. O processo continua formal: a lei manda observar os valores de mercado, adotar as providências para concluir o processo licitatório e apurar a responsabilidade de quem deu causa à situação emergencial (art. 75, § 6º). Outras hipóteses de dispensa: guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem (VII); medicamentos para doenças raras definidas pelo Ministério da Saúde (IV, m)."
               },
-              "f": []
+              "f": [],
+              "originalAnterior": {
+                "e": "Art. 75, VIII: por até 1 ano, sem prorrogação nem recontratação da mesma empresa. A emergência ou calamidade pública autoriza a dispensa, mas o processo continua formal: a lei manda observar os valores de mercado, adotar as providências para concluir o processo licitatório e apurar a responsabilidade de quem deu causa à emergência, se ela for fabricada por falta de planejamento (art. 75, § 6º). O contrato dura no máximo 1 ano, vedadas a prorrogação e a recontratação da mesma empresa. Outras hipóteses de dispensa: guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem (VII); medicamentos para doenças raras definidas pelo Ministério da Saúde (IV, m).",
+                "t": "Dispensa por emergência"
+              },
+              "reformuladoLote": "conferencia-lei-2026-11-28"
             }
           ]
         }
@@ -1158,7 +1199,7 @@
       "origem": "inédito Claude",
       "refs": [],
       "x": {
-        "e": "Dispensa de licitação em razão do valor, nas hipóteses do art. 75, I (obras e serviços de engenharia) e II (outros serviços e compras). Valor vigente: verificar em decreto atualizado. Detalhes nos filhos r5.2.4.1 a r5.2.4.3."
+        "e": "Dispensa de licitação em razão do valor, nas hipóteses do art. 75, I (obras e serviços de engenharia ou serviços de manutenção de veículos automotores) e II (outros serviços e compras). Valores da Lei: R$ 100 mil e R$ 50 mil; atualizados pelo Decreto 12.807/2025, conforme a aula. Detalhes nos filhos r5.2.4.1 a r5.2.4.3."
       },
       "f": [
         {
@@ -1167,10 +1208,15 @@
           "origem": "inédito Claude",
           "refs": [],
           "x": {
-            "e": "Inciso I: obras e serviços de engenharia. Inciso II: outros serviços e compras (art. 75). Valor vigente: verificar em decreto atualizado.",
+            "e": "Inciso I: obras e serviços de engenharia ou serviços de manutenção de veículos automotores (R$ 100 mil na Lei). Inciso II: outros serviços e compras (R$ 50 mil na Lei). Os valores são duplicados para consórcio público e agências executivas (§ 2º).",
             "d": "Inciso I (engenharia) x inciso II (demais serviços e compras): limites distintos, sempre conforme o decreto vigente. Trocar um pelo outro é pegadinha provável."
           },
-          "f": []
+          "f": [],
+          "originalAnterior": {
+            "e": "Inciso I: obras e serviços de engenharia. Inciso II: outros serviços e compras (art. 75). Valor vigente: verificar em decreto atualizado.",
+            "t": "Hipóteses por valor"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         },
         {
           "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.2",
@@ -1178,9 +1224,14 @@
           "origem": "inédito Claude",
           "refs": [],
           "x": {
-            "e": "A contratação por valor deve ser divulgada previamente em meio eletrônico, no Portal Nacional de Contratações Públicas (PNCP), pelo prazo mínimo previsto no art. 75, § 3º. Número de dias: verificar no texto da lei."
+            "e": "Art. 75, § 3º: as contratações dos incisos I e II serão preferencialmente precedidas de divulgação de aviso em sítio eletrônico oficial, pelo prazo mínimo de 3 dias úteis, com a especificação do objeto e a manifestação de interesse em obter propostas adicionais, devendo ser selecionada a proposta mais vantajosa. O PNCP aparece no § 4º, para o extrato do cartão de pagamento."
           },
-          "f": []
+          "f": [],
+          "originalAnterior": {
+            "e": "A contratação por valor deve ser divulgada previamente em meio eletrônico, no Portal Nacional de Contratações Públicas (PNCP), pelo prazo mínimo previsto no art. 75, § 3º. Número de dias: verificar no texto da lei.",
+            "t": "Aviso mínimo de divulgação"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         },
         {
           "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.3",
@@ -1188,11 +1239,21 @@
           "origem": "inédito Claude",
           "refs": [],
           "x": {
-            "e": "O art. 75, § 1º trata da soma das despesas para verificar o limite de valor (verificar o texto). A regra impede dividir a contratação em partes para caber na faixa de dispensa por valor."
+            "e": "Art. 75, § 1º: para aferir os limites dos incisos I e II, observam-se o somatório despendido no exercício financeiro pela respectiva unidade gestora e o somatório da despesa com objetos de mesma natureza (mesmo ramo de atividade). Dividir a contratação em partes não afasta o limite. O § 7º afasta o § 1º nas contratações de até R$ 8 mil de manutenção de veículos de propriedade do órgão, incluído o fornecimento de peças."
           },
-          "f": []
+          "f": [],
+          "originalAnterior": {
+            "e": "O art. 75, § 1º trata da soma das despesas para verificar o limite de valor (verificar o texto). A regra impede dividir a contratação em partes para caber na faixa de dispensa por valor.",
+            "t": "Fracionamento da despesa"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         }
-      ]
+      ],
+      "originalAnterior": {
+        "e": "Dispensa de licitação em razão do valor, nas hipóteses do art. 75, I (obras e serviços de engenharia) e II (outros serviços e compras). Valor vigente: verificar em decreto atualizado. Detalhes nos filhos r5.2.4.1 a r5.2.4.3.",
+        "t": "Dispensa por valor (art. 75, I e II)"
+      },
+      "reformuladoLote": "conferencia-lei-2026-11-28"
     },
     {
       "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3",
@@ -1200,7 +1261,7 @@
       "origem": "inédito Claude",
       "refs": [],
       "x": {
-        "e": "Três categorias de contratação sem disputa, com fundamentos diferentes. Art. 72 (processo de contratação direta, comum às hipóteses de inexigibilidade e dispensa; ver r5.2.1). Art. 73 (responsabilidade solidária). Art. 74 (inexigível). Art. 75 (dispensável). Art. 76: verificar (ver pendências)."
+        "e": "Três categorias de contratação sem disputa, com fundamentos diferentes. Art. 72 (processo de contratação direta, comum às hipóteses de inexigibilidade e dispensa; ver r5.2.1). Art. 73 (responsabilidade solidária). Art. 74 (inexigibilidade). Art. 75 (dispensa ou licitação dispensável). Art. 76 (licitação dispensada, nas alienações de bens)."
       },
       "f": [
         {
@@ -1226,15 +1287,25 @@
         },
         {
           "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3.3",
-          "t": "Dispensada (dispositivo a verificar)",
+          "t": "Dispensada (art. 76)",
           "origem": "inédito Claude",
           "refs": [],
           "x": {
-            "e": "Termo que aparece no material do projeto (pesquisa pré-kit, trecho 69, apostila de licitações parte 2, p. 68) para casos previstos em lei sem exigência de licitação. Não há cópia da Lei 14.133 nesta revisão para confirmar o dispositivo. Pela minha leitura, o art. 76 trata de alienação de bens, e não de classificação de contratação direta. Verificar antes de atribuir o termo a esse artigo."
+            "e": "Casos em que a própria Lei dispensa a licitação: o art. 76 trata da alienação de bens da Administração (imóveis, inciso I; móveis, inciso II) e diz \"dispensada a realização de licitação nos casos de\". Na classificação da aula, é a licitação dispensada, em que a Lei determina que não se realize o certame."
           },
-          "f": []
+          "f": [],
+          "originalAnterior": {
+            "e": "Termo que aparece no material do projeto (pesquisa pré-kit, trecho 69, apostila de licitações parte 2, p. 68) para casos previstos em lei sem exigência de licitação. Não há cópia da Lei 14.133 nesta revisão para confirmar o dispositivo. Pela minha leitura, o art. 76 trata de alienação de bens, e não de classificação de contratação direta. Verificar antes de atribuir o termo a esse artigo.",
+            "t": "Dispensada (dispositivo a verificar)"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
         }
-      ]
+      ],
+      "originalAnterior": {
+        "e": "Três categorias de contratação sem disputa, com fundamentos diferentes. Art. 72 (processo de contratação direta, comum às hipóteses de inexigibilidade e dispensa; ver r5.2.1). Art. 73 (responsabilidade solidária). Art. 74 (inexigível). Art. 75 (dispensável). Art. 76: verificar (ver pendências).",
+        "t": "Classificação: inexigível, dispensável e dispensada"
+      },
+      "reformuladoLote": "conferencia-lei-2026-11-28"
     },
     {
       "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6",

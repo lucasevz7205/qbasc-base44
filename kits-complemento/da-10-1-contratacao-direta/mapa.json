@@ -1,0 +1,699 @@
+{
+ "topico": "da-10-1",
+ "materia": "da",
+ "centro": "Contratação direta: inexigibilidade, dispensa e licitação dispensada (Lei 14.133/2021, arts. 72 a 76)",
+ "aula": "Aula 08 (10.1), Licitação Pública: dispensa e inexigibilidade de licitação",
+ "fonte": "Estratégia Concursos, Direito Administrativo e Administração Pública para a Câmara dos Deputados, Prof. Herbert Almeida, aula 8 (10.1), documento atualizado em 06/10/2026, pp. 3 a 76 (seções 8.1 e 8.2). Confronto adicional com o texto da Lei 14.133/2021 no Planalto.",
+ "topicosEdital": [
+  "da-10-1"
+ ],
+ "ramos": [
+  {
+   "id": "da101cd-r1",
+   "t": "Contratação direta: espécies e processo",
+   "n": "Inexigibilidade, dispensável e dispensada; arts. 72 e 73",
+   "topico": "da-10-1",
+   "x": {
+    "e": "Contratar sem licitação é exceção e tem três espécies: inexigibilidade (competição inviável), licitação dispensável (a lei autoriza não licitar) e licitação dispensada (a lei proíbe licitar). Mesmo sem licitação, há processo de contratação direta, com documentos e responsabilização.",
+    "src": "Aula 08, p. 5",
+    "cit": "os casos excepcionais em que a licitação não é realizada são chamados de contratação direta",
+    "trap": "Tratar contratação direta como ausência de processo ou como sinônimo só de dispensa."
+   },
+   "f": [
+    {
+     "id": "da101cd-r1.1",
+     "t": "Três espécies e seus traços",
+     "n": "Conceito, rol e natureza do ato",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Inexigibilidade: competição inviável, rol exemplificativo. Dispensável (art. 75): a lei autoriza e a autoridade decide, rol taxativo. Dispensada (art. 76): a lei determina que não se licite, decisão vinculada, só alienação de bens.",
+      "src": "Aula 08, p. 6",
+      "cit": "O rol dos casos de dispensa de licitação, qualquer que seja a espécie, é taxativo",
+      "trap": "Dizer que o rol de inexigibilidade é taxativo, ou que a dispensável é decisão vinculada."
+     }
+    },
+    {
+     "id": "da101cd-r1.2",
+     "t": "Processo de contratação direta (art. 72)",
+     "n": "Documentos exigidos e divulgação",
+     "topico": "da-10-1",
+     "x": {
+      "e": "O processo é instruído com oito documentos: formalização de demanda (e, se for o caso, ETP, análise de riscos, termo de referência, projeto básico ou executivo), estimativa de despesa, pareceres, compatibilidade orçamentária, habilitação do contratado, razão da escolha, justificativa de preço e autorização da autoridade. O ato de autorização ou o extrato do contrato é divulgado em sítio eletrônico oficial.",
+      "src": "Aula 08, p. 9",
+      "cit": "deverá ser instruído com os seguintes documentos (art. 72)",
+      "trap": "Achar que a contratação direta dispensa processo administrativo; ela só dispensa a licitação."
+     }
+    },
+    {
+     "id": "da101cd-r1.3",
+     "t": "Responsabilidade por contratação direta indevida (art. 73)",
+     "n": "Dolo, fraude ou erro grosseiro: solidariedade",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Se a contratação direta indevida ocorrer com dolo, fraude ou erro grosseiro, o contratado e o agente público responsável respondem solidariamente pelo dano ao erário, sem prejuízo de outras sanções.",
+      "src": "Aula 08, p. 11",
+      "cit": "o contratado e o agente público responsável responderão solidariamente pelo dano causado ao erário",
+      "trap": "Responsabilizar só o agente público, ou exigir apenas culpa leve para a solidariedade."
+     }
+    }
+   ]
+  },
+  {
+   "id": "da101cd-r2",
+   "t": "Inexigibilidade de licitação (art. 74)",
+   "n": "Competição inviável; cinco hipóteses expressas",
+   "topico": "da-10-1",
+   "x": {
+    "e": "A licitação é um procedimento competitivo: se competir é inviável, ela é inexigível. O art. 74 traz exemplos (por isso o rol é exemplificativo): fornecedor exclusivo, artista consagrado, serviço técnico especializado com notória especialização, credenciamento e imóvel singular.",
+    "src": "Aula 08, p. 13",
+    "cit": "Se não há competição, não há licitação",
+    "trap": "Tratar as cinco hipóteses do art. 74 como lista fechada."
+   },
+   "f": [
+    {
+     "id": "da101cd-r2.1",
+     "t": "Conceito e rol exemplificativo",
+     "n": "Expressão \"em especial\"",
+     "topico": "da-10-1",
+     "x": {
+      "e": "O art. 74 diz que a licitação é inexigível quando inviável a competição, \"em especial\" nos casos listados. A expressão mostra que a lista é exemplificativa: outras situações de competição inviável também geram inexigibilidade, mas as provas focam nas cinco da lei.",
+      "src": "Aula 08, p. 13",
+      "cit": "essa lista é meramente exemplificativa",
+      "trap": "Afirmar que só as hipóteses do art. 74 permitem inexigibilidade."
+     }
+    },
+    {
+     "id": "da101cd-r2.2",
+     "t": "Fornecedor exclusivo (art. 74, I e § 1º)",
+     "n": "Atestado de exclusividade; vedada a preferência por marca",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Cabe quando só um produtor, empresa ou representante comercial exclusivo fornece o objeto. A Administração prova a inviabilidade com atestado ou contrato de exclusividade, declaração do fabricante ou outro documento idôneo. É vedada a preferência por marca específica: se outras marcas atendem, há competição.",
+      "src": "Aula 08, p. 14",
+      "cit": "Se há apenas um fornecedor para o produto, não há como promover uma competição",
+      "trap": "Confundir um único interessado que compareceu à licitação com fornecedor exclusivo, ou admitir exclusividade de marca quando há marcas equivalentes."
+     }
+    },
+    {
+     "id": "da101cd-r2.3",
+     "t": "Profissional do setor artístico (art. 74, II e § 2º)",
+     "n": "Consagrado; empresário exclusivo permanente e contínuo",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Contratação de artista de qualquer setor artístico, diretamente ou por empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública. Empresário exclusivo é quem tem exclusividade permanente e contínua de representação, no País ou em Estado específico; não vale exclusividade restrita a evento ou local.",
+      "src": "Aula 08, p. 16",
+      "cit": "exclusividade permanente e contínua de representação, no País ou em Estado específico",
+      "trap": "Aceitar empresário com exclusividade só para um evento ou local específico, ou chamar o caso de dispensa."
+     }
+    },
+    {
+     "id": "da101cd-r2.4",
+     "t": "Serviços técnicos especializados e notória especialização (art. 74, III e § 3º)",
+     "n": "Natureza predominantemente intelectual; requisitos cumulativos; vedada publicidade",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Exige serviço técnico especializado de natureza predominantemente intelectual (rol das alíneas a a h) E profissional ou empresa de notória especialização: os dois requisitos são cumulativos. A inexigibilidade é vedada para serviços de publicidade e divulgação.",
+      "src": "Aula 08, p. 20",
+      "cit": "a notória especialização e o serviço se enquadrar como serviço técnico especializado de natureza predominantemente intelectual são requisitos cumulativos",
+      "trap": "Bastar o serviço ser técnico, ou admitir inexigibilidade para publicidade e divulgação."
+     },
+     "nota": "Divergência registrada: a aula (p. 19) cita a definição de notória especialização como \"art. 73, § 3º\"; no texto da Lei 14.133/2021 ela está no art. 74, § 3º. Usado art. 74, § 3º."
+    },
+    {
+     "id": "da101cd-r2.5",
+     "t": "Serviço técnico sem notória especialização",
+     "n": "Então é licitação; pregão nunca; técnica e preço preferencial",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Serviço técnico especializado de natureza intelectual sem notória especialização exige licitação. Pode-se usar melhor técnica (sem ser preferencial) ou técnica e preço com ponderação de 70% para a técnica em casos específicos (art. 37, § 2º). A Lei não lista modalidades, mas concorrência e concurso podem servir; o pregão nunca é adotado (art. 29, parágrafo único); se houver licitação, o critério de técnica e preço tem preferência (art. 36, § 1º, I).",
+      "src": "Aula 08, p. 21",
+      "cit": "a contratação de serviços técnicos especializados de natureza predominantemente intelectual nem sempre será por inexigibilidade",
+      "trap": "Concluir que todo serviço técnico intelectual é inexigível, ou admitir pregão para ele."
+     }
+    },
+    {
+     "id": "da101cd-r2.6",
+     "t": "Vedada a subcontratação (art. 74, § 4º)",
+     "n": "Só quem justificou a inexigibilidade executa",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Nas contratações por inexigibilidade do inciso III, é vedada a subcontratação de empresas ou a atuação de profissionais distintos daqueles que justificaram a inexigibilidade, porque a notória especialização é do contratado.",
+      "src": "Aula 08, p. 21",
+      "cit": "é vedada a subcontratação de empresas ou a atuação de profissionais distintos daqueles que tenham justificado a inexigibilidade",
+      "trap": "Dizer que a cláusula de subcontratação é livre na inexigibilidade por notória especialização."
+     }
+    },
+    {
+     "id": "da101cd-r2.7",
+     "t": "Credenciamento (art. 74, IV)",
+     "n": "Todos os aptos são contratados; sem disputa",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Objetos que devam ou possam ser contratados por credenciamento: a Administração define requisitos e todos os interessados que os atendem são credenciados, sem competição entre eles. É o inverso do fornecedor exclusivo (vários contratados ao mesmo tempo). É também procedimento auxiliar da licitação.",
+      "src": "Aula 08, p. 23",
+      "cit": "é inexigível a licitação para a contratação de objetos que devam ou possam ser contratados por meio de credenciamento",
+      "trap": "Imaginar disputa ou classificação entre credenciados, ou classificar credenciamento como dispensa."
+     }
+    },
+    {
+     "id": "da101cd-r2.8",
+     "t": "Imóvel singular (art. 74, V e § 5º)",
+     "n": "Instalações e localização; três requisitos; mudou em relação à Lei 8.666",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha. Exige avaliação prévia (estado, adaptações, amortização), certificação de que não há imóveis públicos vagos e disponíveis e justificativa da singularidade e da vantagem. Na lei antiga era dispensa; agora é inexigibilidade.",
+      "src": "Aula 08, p. 25",
+      "cit": "É inexigível a licitação para a aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha",
+      "trap": "Classificar o imóvel singular como dispensa (era assim na Lei 8.666/1993) ou omitir a certificação de imóveis públicos vagos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "da101cd-r3",
+   "t": "Dispensa em razão do valor (art. 75, I e II)",
+   "n": "Baixo valor: limites, aferição, aviso e pagamento",
+   "topico": "da-10-1",
+   "x": {
+    "e": "Quando o objeto é de baixo valor, licitar custa mais que contratar diretamente. O art. 75 fixa dois limites (obras, serviços de engenharia e manutenção de veículos; outros serviços e compras), a regra do somatório anual e formalidades mínimas.",
+    "src": "Aula 08, p. 31",
+    "cit": "a licitação é dispensável para objetos de baixo valor",
+    "trap": "Esquecer que os limites são valores \"inferiores a\" e que há regra de somatório."
+   },
+   "f": [
+    {
+     "id": "da101cd-r3.1",
+     "t": "Limites de valor (art. 75, I e II)",
+     "n": "Inferiores a R$ 100 mil e a R$ 50 mil (valores da Lei); consórcios e agências executivas em dobro",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Inciso I: valores inferiores a R$ 100 mil para obras, serviços de engenharia e serviços de manutenção de veículos automotores. Inciso II: inferiores a R$ 50 mil para outros serviços e compras. A Lei usa \"inferiores\": valor exato do limite não pode ser dispensado. Os limites dobram para consórcio público e para autarquia ou fundação qualificada como agência executiva (§ 2º).",
+      "src": "Aula 08, p. 32",
+      "cit": "na nova Lei, se o valor for de exatos R$ 100 mil, não será possível dispensar",
+      "trap": "Aplicar \"até\" em vez de \"inferior a\", trocar os dois grupos ou dobrar o limite sem a questão falar de consórcio ou agência executiva."
+     },
+     "nota": "Valores citados são os da literalidade da Lei; os atualizados por decreto estão em r3.5."
+    },
+    {
+     "id": "da101cd-r3.2",
+     "t": "Aferição do valor e fracionamento (§ 1º)",
+     "n": "Somatório por exercício financeiro, unidade gestora e objetos de mesma natureza",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Para aferir o limite, soma-se o que foi gasto no exercício financeiro pela unidade gestora com objetos de mesma natureza (mesmo ramo de atividade). Objetos de naturezas distintas têm limites separados; novo exercício reinicia a conta. Fracionar a despesa em várias dispensas para fugir da licitação não funciona, porque o somatório anual passa do limite.",
+      "src": "Aula 08, p. 33",
+      "cit": "em regra, estes valores são apurados por exercício financeiro, por unidade gestora e pela natureza do objeto",
+      "trap": "Aferir o valor contrato a contrato, ou somar objetos de naturezas diferentes."
+     }
+    },
+    {
+     "id": "da101cd-r3.3",
+     "t": "Exceção do § 7º: manutenção de veículos",
+     "n": "Até R$ 8 mil, sem a regra do somatório",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Não se aplica a regra do somatório (§ 1º) às contratações de até R$ 8 mil de serviços de manutenção de veículos automotores de propriedade do órgão, incluído o fornecimento de peças. Cada dispensa é analisada individualmente.",
+      "src": "Aula 08, p. 34",
+      "cit": "a regra de contabilizar o somatório anual não se aplica para as contratações de até R$ 8 mil",
+      "trap": "Estender a exceção a qualquer serviço ou a veículos que não sejam do órgão."
+     }
+    },
+    {
+     "id": "da101cd-r3.4",
+     "t": "Aviso de três dias úteis e cartão de pagamento (§§ 3º e 4º)",
+     "n": "Preferencialmente; PNCP",
+     "topico": "da-10-1",
+     "x": {
+      "e": "As dispensas dos incisos I e II são preferencialmente precedidas de aviso em sítio eletrônico oficial por no mínimo três dias úteis, com o objeto e o interesse em receber propostas adicionais, selecionando-se a mais vantajosa. O pagamento é preferencialmente por cartão de pagamento, com extrato divulgado no PNCP.",
+      "src": "Aula 08, p. 34",
+      "cit": "serão preferencialmente precedidas por divulgação em sítio eletrônico oficial, pelo prazo mínimo de três dias úteis",
+      "trap": "Tornar o aviso e o cartão obrigatórios; a lei diz \"preferencialmente\"."
+     }
+    },
+    {
+     "id": "da101cd-r3.5",
+     "t": "Valores atualizados por decreto",
+     "n": "Decreto 12.807/2025 (art. 182); literalidade x valor real",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Os valores da Lei são atualizados por decreto com base no art. 182. A aula adota a literalidade da Lei no texto e traz tabela com os valores atualizados pelo Decreto 12.807/2025 (por exemplo, R$ 130.984,20 e R$ 65.492,11 para o art. 75, I e II). Cada questão pode cobrar a literalidade ou o valor atualizado. Outros valores da tabela: R$ 10.478,74 (art. 75, § 7º) e R$ 392.952,63 (P&D em obras e serviços de engenharia).",
+      "src": "Aula 08, p. 3",
+      "cit": "os valores previstos na L14133 foram atualizados pelo Decreto",
+      "trap": "Afirmar que a Lei traz os valores atualizados ou ignorar que a banca pode ficar na literalidade."
+     },
+     "nota": "Pontos a conferir: o decreto vigente na data da prova; a aula (p. 3-4) usa o Decreto 12.807/2025."
+    }
+   ]
+  },
+  {
+   "id": "da101cd-r4",
+   "t": "Dispensa em razão da situação",
+   "n": "Licitação deserta ou fracassada, emergência, segurança, guerra e intervenção",
+   "topico": "da-10-1",
+   "x": {
+    "e": "A licitação é dispensável quando uma situação particular torna inconveniente ou impossível licitar: licitação anterior sem sucesso, emergência ou calamidade, segurança nacional, guerra e outras crises, intervenção da União no domínio econômico.",
+    "src": "Aula 08, p. 36",
+    "cit": "Em função da situação",
+    "trap": "Misturar os requisitos do inciso VIII (emergência, com limites) com os do inciso VII (crises graves, sem esses limites)."
+   },
+   "f": [
+    {
+     "id": "da101cd-r4.1",
+     "t": "Licitação deserta e fracassada (art. 75, III)",
+     "n": "Menos de um ano; mesmas condições do edital",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Deserta: ninguém apareceu. Fracassada: apareceram interessados, mas todos foram desclassificados ou inabilitados. Na Lei, é dispensável a contratação que mantenha todas as condições do edital de licitação realizada há menos de um ano em que não surgiram interessados, não houve propostas válidas ou os preços eram manifestamente superiores aos de mercado.",
+      "src": "Aula 08, p. 36",
+      "cit": "é aquela em que não compareceram interessados",
+      "trap": "Trocar deserta por fracassada ou esquecer o prazo inferior a um ano e a manutenção das condições."
+     },
+     "nota": "A aula (p. 38) registra que a inabilitação de todos os licitantes não consta expressamente do inciso III; resultado prático em aberto."
+    },
+    {
+     "id": "da101cd-r4.2",
+     "t": "Emergência ou calamidade pública (art. 75, VIII)",
+     "n": "Urgência; só o necessário; até 1 ano; sem prorrogação nem recontratação",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Exige emergência ou calamidade com urgência que possa causar prejuízo, comprometer a continuidade dos serviços ou a segurança de pessoas, obras, equipamentos e outros bens, públicos ou particulares. A dispensa vale só para os bens necessários e para parcelas de obras e serviços concluíveis em até um ano da ocorrência; a Lei veda a prorrogação e a recontratação da mesma empresa.",
+      "src": "Aula 08, p. 40",
+      "cit": "será restrita àquilo que efetivamente precisa de atendimento urgente",
+      "trap": "Dispensar a reforma de tudo por causa de uma calamidade, ou contar o prazo da assinatura do contrato."
+     }
+    },
+    {
+     "id": "da101cd-r4.3",
+     "t": "Emergência \"provocada\" (art. 75, § 6º)",
+     "n": "Continuidade do serviço; preço de mercado; providências e apuração",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Quando a emergência decorre da demora da própria Administração, a dispensa é admitida para manter a continuidade do serviço público, desde que observados os valores de mercado (art. 23), adotadas as providências para concluir a licitação e apurada a responsabilidade de quem deu causa.",
+      "src": "Aula 08, p. 43",
+      "cit": "considera-se emergencial a contratação por dispensa com objetivo de manter a continuidade do serviço público",
+      "trap": "Entender que a emergência provocada nunca permite dispensa ou que dispensa a apuração de responsabilidade."
+     }
+    },
+    {
+     "id": "da101cd-r4.4",
+     "t": "ADI 6890 (STF) sobre prorrogação e recontratação",
+     "n": "Vedação constitucional; alcance restrito à mesma emergência",
+     "topico": "da-10-1",
+     "x": {
+      "e": "O STF considerou constitucional a vedação à recontratação de empresa contratada por dispensa de emergência. A vedação incide na recontratação fundada na mesma situação que extrapole o prazo de um ano e não impede a empresa de participar de licitação substitutiva nem de ser contratada diretamente por outro fundamento legal, inclusive nova emergência. A aula (p. 42) resume que o contrato poderia ser prorrogado desde que a vigência total não passe de um ano, enquanto o art. 75, VIII veda a prorrogação.",
+      "src": "Aula 08, p. 41",
+      "cit": "É constitucional a vedação à recontratação de empresa contratada diretamente por dispensa de licitação nos casos de emergência ou calamidade pública",
+      "trap": "Ler a tese como se a empresa ficasse proibida de qualquer contrato futuro com a Administração."
+     },
+     "nota": "Divergência registrada: a aula (p. 42) resume a tese dizendo que \"o contrato pode ser prorrogado, desde que o prazo máximo de vigência não ultrapasse um ano\"; a tese transcrita (p. 41-42) não menciona prorrogação, o art. 75, VIII veda a prorrogação, e o comentário da aula à questão 4001349585 (p. 44) mantém a vedação. Não resolvido: itens usam a literalidade da Lei e a tese transcrita."
+    },
+    {
+     "id": "da101cd-r4.5",
+     "t": "Segurança nacional (art. 75, VI)",
+     "n": "Casos fixados pelo Ministro da Defesa; demanda das Forças ou de ministérios",
+     "topico": "da-10-1",
+     "x": {
+      "e": "É dispensável a contratação que possa comprometer a segurança nacional, nos casos estabelecidos pelo Ministro de Estado da Defesa, mediante demanda dos comandos das Forças Armadas ou dos demais ministérios.",
+      "src": "Aula 08, p. 45",
+      "cit": "nos casos estabelecidos pelo Ministro de Estado da Defesa, mediante demanda dos comandos das Forças Armadas ou dos demais ministérios",
+      "trap": "Dizer que os casos são fixados por lei do Congresso ou pelo Presidente da República."
+     }
+    },
+    {
+     "id": "da101cd-r4.6",
+     "t": "Guerra, estado de defesa, sítio, intervenção federal e grave perturbação da ordem (art. 75, VII)",
+     "n": "Sem as limitações do inciso VIII",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem. A lei antiga trazia só guerra e grave perturbação da ordem. Diferentemente da emergência, o legislador não condicionou prazo ou empresa, dada a gravidade.",
+      "src": "Aula 08, p. 45",
+      "cit": "além desses dois casos, temos também o estado de defesa, o estado de sítio e a intervenção federal",
+      "trap": "Aplicar a esse inciso o prazo de um ano e a vedação de recontratação do inciso VIII."
+     }
+    },
+    {
+     "id": "da101cd-r4.7",
+     "t": "Intervenção no domínio econômico (art. 75, X)",
+     "n": "Só a União; regular preços ou normalizar o abastecimento",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento. Quem intervém é a União, e as finalidades são essas duas.",
+      "src": "Aula 08, p. 47",
+      "cit": "quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento",
+      "trap": "Atribuir a hipótese também a estados e municípios ou a outras finalidades."
+     }
+    }
+   ]
+  },
+  {
+   "id": "da101cd-r5",
+   "t": "Dispensa em razão do objeto (art. 75, IV, V e XII)",
+   "n": "Garantia, acordo internacional, P&D, perecíveis, defesa, catadores, arte, sigilo, doenças raras, SUS",
+   "topico": "da-10-1",
+   "x": {
+    "e": "Aqui o objeto contratado justifica a dispensa, às vezes combinado com a pessoa ou a situação. O inciso IV traz 13 alíneas (a a m), e os incisos V e XII tratam de inovação e de tecnologia para o SUS.",
+    "src": "Aula 08, p. 47",
+    "cit": "a licitação será dispensável para contratação que tenha por objeto (art. 75, IV)",
+    "trap": "Decorar as alíneas fora do contexto: o que muda a resposta é o requisito de cada uma."
+   },
+   "f": [
+    {
+     "id": "da101cd-r5.1",
+     "t": "Peças em garantia e acordo internacional (art. 75, IV, a e b)",
+     "n": "Fornecedor original só se indispensável para a garantia; acordo aprovado pelo Congresso",
+     "topico": "da-10-1",
+     "x": {
+      "e": "a) peças e componentes de equipamentos, do fornecedor original, no período de garantia técnica, quando a exclusividade for indispensável à vigência da garantia. b) bens, serviços, alienações ou obras nos termos de acordo internacional específico aprovado pelo Congresso Nacional, quando as condições forem manifestamente vantajosas.",
+      "src": "Aula 08, p. 48",
+      "cit": "quando essa condição de exclusividade for indispensável para a vigência da garantia",
+      "trap": "Admitir a dispensa fora do período de garantia ou sem a exigência de vantagem manifesta no acordo internacional."
+     }
+    },
+    {
+     "id": "da101cd-r5.2",
+     "t": "Pesquisa e desenvolvimento, transferência de tecnologia e inovação (art. 75, IV, c e d; V)",
+     "n": "Produtos sem limite; engenharia limitada; ICT ou agência de fomento",
+     "topico": "da-10-1",
+     "x": {
+      "e": "c) produtos para pesquisa e desenvolvimento: sem limite de valor; para obras e serviços de engenharia o limite é R$ 300 mil (valor original, atualizado por decreto). d) transferência de tecnologia ou licenciamento de uso ou exploração de criação protegida, por ICT pública ou agência de fomento, desde que demonstrada vantagem. O inciso V trata de contratações para cumprir a Lei de Inovação (Lei 10.973/2004).",
+      "src": "Aula 08, p. 48",
+      "cit": "contratação de produtos (exceto obras e serviços de engenharia): não importa o valor",
+      "trap": "Aplicar o teto de R$ 300 mil a todos os produtos de P&D, ou dizer que qualquer órgão pode contratar a alínea d."
+     },
+     "nota": "Valor de R$ 300 mil é o da Lei; atualizado em R$ 392.952,63 pelo Decreto 12.807/2025 segundo a tabela da aula (p. 5). A Lei (§ 5º) manda aplicar procedimentos especiais de regulamento a obras e serviços de engenharia dessa alínea; o ponto não aparece na aula."
+    },
+    {
+     "id": "da101cd-r5.3",
+     "t": "Gêneros perecíveis (art. 75, IV, e)",
+     "n": "Hortifrutigranjeiros e pães; só no período dos processos; preço do dia",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável a contratação de hortifrutigranjeiros, pães e outros gêneros perecíveis, no período necessário para a realização dos processos licitatórios correspondentes, diretamente com base no preço do dia.",
+      "src": "Aula 08, p. 49",
+      "cit": "hipótese em que a contratação será realizada diretamente com base no preço do dia",
+      "trap": "Dizer que a dispensa vale por prazo indeterminado ou que o preço é o do último contrato."
+     }
+    },
+    {
+     "id": "da101cd-r5.4",
+     "t": "Defesa nacional e Forças Armadas (art. 75, IV, f, g, h, i)",
+     "n": "Alta complexidade + defesa; padronização logística; operações de paz; estada eventual",
+     "topico": "da-10-1",
+     "x": {
+      "e": "f) bens ou serviços produzidos ou prestados no País que envolvam, cumulativamente, alta complexidade tecnológica e defesa nacional. g) materiais de uso das Forças Armadas, exceto uso pessoal e administrativo, para manter padronização logística, com autorização do comandante da força. h) bens e serviços para contingentes militares em operações de paz no exterior, justificados quanto ao preço e à escolha e ratificados pelo comandante. i) abastecimento de efetivos militares em estada eventual de curta duração.",
+      "src": "Aula 08, p. 50",
+      "cit": "não se enquadram na dispensa de licitação os materiais de uso pessoal e administrativo",
+      "trap": "Incluir uniformes ou material de escritório na alínea g, ou trocar \"cumulativamente\" por \"alternativamente\" na alínea f."
+     }
+    },
+    {
+     "id": "da101cd-r5.5",
+     "t": "Coleta seletiva por catadores (art. 75, IV, j)",
+     "n": "Cooperativas ou associações de pessoas físicas de baixa renda",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável a coleta, o processamento e a comercialização de resíduos sólidos urbanos recicláveis ou reutilizáveis, em áreas com coleta seletiva, por associações ou cooperativas formadas exclusivamente por pessoas físicas de baixa renda reconhecidas pelo poder público como catadores, com equipamentos compatíveis com as normas técnicas, ambientais e de saúde pública.",
+      "src": "Aula 08, p. 51",
+      "cit": "Essas pessoas devem ser reconhecidas como catadores de materiais recicláveis",
+      "trap": "Admitir empresas privadas comuns ou cooperativas com pessoas jurídicas entre os associados."
+     }
+    },
+    {
+     "id": "da101cd-r5.6",
+     "t": "Obras de arte e objetos históricos (art. 75, IV, k)",
+     "n": "Aquisição ou restauração; autenticidade certificada; finalidade do órgão",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável a aquisição ou a restauração de obras de arte e objetos históricos de autenticidade certificada, desde que inerente às finalidades do órgão ou compatível com elas. A aquisição só cabe como dispensa; a restauração pode ser também inexigível (art. 74, III, g) quando há notória especialização.",
+      "src": "Aula 08, p. 52",
+      "cit": "não cabe inexigibilidade para a aquisição de obras de arte e objetos históricos",
+      "trap": "Chamar a aquisição de obra de arte de inexigibilidade ou dispensar a certificação de autenticidade."
+     }
+    },
+    {
+     "id": "da101cd-r5.7",
+     "t": "Investigação sigilosa e doenças raras (art. 75, IV, l e m)",
+     "n": "Provas da Lei 12.850 com sigilo; medicamentos de doenças definidas pelo Ministério da Saúde",
+     "topico": "da-10-1",
+     "x": {
+      "e": "l) serviços especializados ou aquisição ou locação de equipamentos para rastreamento e obtenção de provas previstas nos incisos II e V do art. 3º da Lei 12.850/2013, quando houver necessidade justificada de manter o sigilo da investigação. m) medicamentos destinados exclusivamente ao tratamento de doenças raras definidas pelo Ministério da Saúde, que pode ser adquirido por vários órgãos e entidades.",
+      "src": "Aula 08, p. 53",
+      "cit": "o Ministério da Saúde é responsável por definir as doenças raras",
+      "trap": "Dizer que só o Ministério da Saúde pode comprar os medicamentos (ele só define as doenças raras), ou esquecer que a alínea l exige necessidade justificada de sigilo da investigação."
+     }
+    },
+    {
+     "id": "da101cd-r5.8",
+     "t": "Transferência de tecnologia para o SUS (art. 75, XII)",
+     "n": "Produtos estratégicos listados pela direção nacional do SUS; valores compatíveis",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável a contratação em que houver transferência de tecnologia de produtos estratégicos para o SUS, conforme ato da direção nacional do SUS, inclusive na aquisição durante as etapas de absorção tecnológica, em valores compatíveis com o instrumento de transferência.",
+      "src": "Aula 08, p. 53",
+      "cit": "a transferência de tecnologia de produtos estratégicos para o SUS",
+      "trap": "Dispensar sem o ato da direção nacional do SUS ou fora de valores compatíveis com o instrumento."
+     }
+    }
+   ]
+  },
+  {
+   "id": "da101cd-r6",
+   "t": "Dispensa em razão da pessoa (art. 75, IX, XI, XIII a XVIII)",
+   "n": "Quem é contratado ou quem contrata define a dispensa",
+   "topico": "da-10-1",
+   "x": {
+    "e": "Nestes incisos o perfil do contratado (ou de quem contrata) é central: entidade criada para o fim, contrato de programa, comissão técnica, associação de pessoas com deficiência, instituições de pesquisa, fundação de apoio, entidades sem fins lucrativos.",
+    "src": "Aula 08, p. 55",
+    "cit": "vamos enumerar as hipóteses em que a licitação é dispensável conforme a pessoa que será contratada",
+    "trap": "Ignorar os requisitos acessórios (preço de mercado, ausência de fins lucrativos, idoneidade)."
+   },
+   "f": [
+    {
+     "id": "da101cd-r6.1",
+     "t": "Entidade da Administração criada para o fim (art. 75, IX)",
+     "n": "Contrata pessoa jurídica de direito público interno; preço de mercado",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Aquisição, por pessoa jurídica de direito público interno, de bens produzidos ou serviços prestados por órgão ou entidade da Administração criados para esse fim específico, desde que o preço seja compatível com o de mercado. Só bens e serviços; a entidade contratada pode ser, por exemplo, empresa estatal. Não há mais a exigência de ter sido criada antes da lei.",
+      "src": "Aula 08, p. 56",
+      "cit": "Esse requisito não existe mais na Nova Lei de Licitações",
+      "trap": "Exigir que a entidade tenha sido criada antes da Lei 14.133 ou aceitar a contratação de obras."
+     }
+    },
+    {
+     "id": "da101cd-r6.2",
+     "t": "Contrato de programa (art. 75, XI)",
+     "n": "Serviços públicos de forma associada; consórcio público ou convênio de cooperação",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável a celebração de contrato de programa com ente federativo ou com entidade de sua Administração indireta que envolva prestação de serviços públicos de forma associada, nos termos de contrato de consórcio público ou convênio de cooperação. As contratações do próprio consórcio seguem a Lei de Licitações.",
+      "src": "Aula 08, p. 57",
+      "cit": "não confunda o contrato de programa, que é firmado por dispensa de licitação",
+      "trap": "Estender a dispensa às compras e obras feitas pelo consórcio."
+     }
+    },
+    {
+     "id": "da101cd-r6.3",
+     "t": "Profissional da comissão de avaliação técnica (art. 75, XIII)",
+     "n": "Profissional técnico de notória especialização para compor a comissão; não é inexigibilidade",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável a contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização. Embora haja notória especialização, o caso é dispensa, não inexigibilidade do art. 74, III.",
+      "src": "Aula 08, p. 57",
+      "cit": "estamos diante de hipótese de licitação dispensável",
+      "trap": "Classificar como inexigibilidade só porque aparece a expressão notória especialização."
+     }
+    },
+    {
+     "id": "da101cd-r6.4",
+     "t": "Associação de pessoas com deficiência (art. 75, XIV)",
+     "n": "Sem fins lucrativos; idoneidade; serviços prestados só por pessoas com deficiência",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável a contratação de associação de pessoas com deficiência, sem fins lucrativos e de comprovada idoneidade, para prestação de serviços (só serviços), com preço compatível com o de mercado e serviços prestados exclusivamente por pessoas com deficiência.",
+      "src": "Aula 08, p. 57",
+      "cit": "os serviços contratados deverão ser prestados exclusivamente por pessoas com deficiência",
+      "trap": "Admitir associação com fins lucrativos, aquisição de bens ou serviços prestados também por pessoas sem deficiência."
+     }
+    },
+    {
+     "id": "da101cd-r6.5",
+     "t": "Instituição de pesquisa e recuperação social do preso (art. 75, XV)",
+     "n": "Reputação ética e profissional; sem fins lucrativos",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Dispensável a contratação de instituição brasileira cuja finalidade estatutária seja apoiar, captar e executar atividades de ensino, pesquisa, extensão, desenvolvimento institucional, científico e tecnológico e inovação (inclusive gerir essas atividades), ou de instituição dedicada à recuperação social da pessoa presa. Em ambos os casos exige-se inquestionável reputação ética e profissional e ausência de fins lucrativos.",
+      "src": "Aula 08, p. 58",
+      "cit": "inquestionável reputação ética e profissional",
+      "trap": "Dispensar o requisito de inquestionável reputação ou aceitar instituição com fins lucrativos."
+     }
+    },
+    {
+     "id": "da101cd-r6.6",
+     "t": "Fundação de apoio e produtos para a saúde (art. 75, XVI)",
+     "n": "Pessoa jurídica de direito público interno; fundação criada antes da Lei; preço de mercado",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Aquisição, por pessoa jurídica de direito público interno, de produtos estratégicos para a saúde fornecidos por produtores públicos por intermédio de fundação de apoio a ensino, pesquisa e inovação, ou em parcerias de transferência de tecnologia (inciso XII). A fundação deve ter sido criada para esse fim específico antes da entrada em vigor da Lei, e o preço deve ser compatível com o de mercado.",
+      "src": "Aula 08, p. 54",
+      "cit": "a fundação a ser contratada deverá ter sido criada para esse fim específico em data anterior à entrada em vigor desta Lei de Licitações",
+      "trap": "Esquecer que a fundação precisa ser anterior à Lei (diferente do inciso IX) ou o preço compatível."
+     },
+     "nota": "Divergência registrada: a redação do inciso XVI mudou. O texto do Planalto lista redações anteriores (\"insumos estratégicos para a saúde produzidos por fundação\", Lei 14.628/2023) e uma redação da Lei 15.471/2026 (\"produtos estratégicos para a saúde fornecidos por produtores públicos por intermédio de fundação\"), que é a que a aula reproduz. Itens evitam depender do objeto exato; conferir a redação vigente."
+    },
+    {
+     "id": "da101cd-r6.7",
+     "t": "Cisternas e Cozinha Solidária (art. 75, XVII e XVIII)",
+     "n": "Entidades privadas sem fins lucrativos; inseridos depois do texto original",
+     "topico": "da-10-1",
+     "x": {
+      "e": "XVII: entidades privadas sem fins lucrativos para implementar cisternas ou outras tecnologias sociais de acesso à água para consumo humano e produção de alimentos, em benefício de famílias rurais de baixa renda atingidas pela seca ou falta regular de água. XVIII: entidades privadas sem fins lucrativos para implementar o Programa Cozinha Solidária (alimentação gratuita, preferencialmente à população vulnerável, incluída a em situação de rua). Foram incluídos por alteração posterior da Lei.",
+      "src": "Aula 08, p. 58",
+      "cit": "implementação de cisternas ou outras tecnologias sociais de acesso à água",
+      "trap": "Aceitar entidades com fins lucrativos ou trocar os beneficiários (famílias urbanas, por exemplo)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "da101cd-r7",
+   "t": "Licitação dispensada e alienação de bens (art. 76)",
+   "n": "Decisão vinculada; só alienação",
+   "topico": "da-10-1",
+   "x": {
+    "e": "Licitação dispensada é aquela que a lei proíbe: o administrador não pode licitar. Todos os casos (art. 76, I e II) tratam de alienação de bens; mas nem toda alienação é dispensada, pois a regra é o leilão.",
+    "src": "Aula 08, p. 69",
+    "cit": "Todos os casos de licitação dispensada tratam de alienação de bens",
+    "trap": "Pensar que toda alienação dispensa licitação, ou que a dispensada é decisão discricionária."
+   },
+   "f": [
+    {
+     "id": "da101cd-r7.1",
+     "t": "Requisitos gerais da alienação",
+     "n": "Interesse público, avaliação, autorização legislativa para imóvel, leilão e maior lance",
+     "topico": "da-10-1",
+     "x": {
+      "e": "A alienação depende de interesse público justificado, avaliação e, para imóveis, autorização legislativa (em regra). Quando há licitação, a modalidade é sempre o leilão, e o critério é o maior lance, seja bem móvel ou imóvel. Bem público de uso comum e de uso especial só é alienável após desafetação. O art. 76 alcança administração direta, autarquias e fundações (estatais seguem a Lei 13.303/2016). Na venda de imóvel há direito de preferência ao licitante ocupante (art. 77).",
+      "src": "Aula 08, p. 65",
+      "cit": "a alienação de bens sempre dependerá de: (i) interesse público justificado; (ii) avaliação; e, no caso de imóvel, (iii) de autorização legislativa",
+      "trap": "Exigir autorização legislativa também para bens móveis, ou admitir outra modalidade que não o leilão."
+     }
+    },
+    {
+     "id": "da101cd-r7.2",
+     "t": "Imóveis recebidos por processo judicial ou dação (art. 76, § 1º)",
+     "n": "Sem autorização legislativa; avaliação prévia e leilão",
+     "topico": "da-10-1",
+     "x": {
+      "e": "A alienação de imóveis cuja aquisição derivou de procedimentos judiciais ou de dação em pagamento dispensa autorização legislativa e exige apenas avaliação prévia e licitação na modalidade leilão. A licitação continua exigida: o que se dispensa é a autorização do Legislativo.",
+      "src": "Aula 08, p. 67",
+      "cit": "a alienação desses bens ocorrerá por licitação, na modalidade leilão e exigirá a avaliação prévia, mas não exigirá a autorização legislativa",
+      "trap": "Dizer que esses imóveis são alienados sem licitação, ou que ainda exigem autorização legislativa."
+     }
+    },
+    {
+     "id": "da101cd-r7.3",
+     "t": "Licitação dispensada para bens imóveis (art. 76, I)",
+     "n": "Dação em pagamento, doação a órgão público, permuta, investidura, venda a órgão público e programas de habitação",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Hipóteses: dação em pagamento; doação exclusivamente a outro órgão ou entidade da Administração; permuta com diferença que não ultrapasse a metade do valor do imóvel ofertado pela União, com torna de valores; investidura; venda a outro órgão ou entidade; e regularização fundiária e habitação de interesse social (alíneas f a j).",
+      "src": "Aula 08, p. 70",
+      "cit": "A licitação é dispensada para alienação de bens imóveis nos seguintes casos (art. 76, I)",
+      "trap": "Admitir doação de imóvel a particular como dispensa regra, ou confundir a dação feita pela Administração (dispensada) com a dação recebida (§ 1º)."
+     }
+    },
+    {
+     "id": "da101cd-r7.4",
+     "t": "Doação de imóvel: reversão e encargo (art. 76, §§ 2º e 6º)",
+     "n": "Reversão ao doador; encargo exige licitação, salvo interesse público justificado",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Os imóveis doados a outro órgão ou entidade (inciso I, b) revertem ao patrimônio da pessoa jurídica doadora quando cessarem as razões da doação, vedada a alienação pelo beneficiário. A doação com encargo será licitada, e o instrumento traz encargos, prazo de cumprimento e cláusula de reversão, sob pena de nulidade; a licitação é dispensada em caso de interesse público justificado.",
+      "src": "Aula 08, pp. 72 e 75",
+      "cit": "serão revertidos ao patrimônio da pessoa jurídica doadora",
+      "trap": "Permitir ao beneficiário alienar o imóvel doado, ou dispensar o prazo e a cláusula de reversão na doação com encargo."
+     }
+    },
+    {
+     "id": "da101cd-r7.5",
+     "t": "Licitação dispensada para bens móveis (art. 76, II)",
+     "n": "Doação de interesse social, permuta entre órgãos, ações, títulos, bens produzidos pela entidade, materiais sem utilização",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Hipóteses: doação exclusivamente para fins e uso de interesse social, após avaliação socioeconômica; permuta exclusivamente entre órgãos ou entidades da Administração; venda de ações (negociáveis em bolsa); venda de títulos; venda de bens produzidos ou comercializados por entidades da Administração em virtude de suas finalidades; venda de materiais e equipamentos sem utilização previsível para outros órgãos.",
+      "src": "Aula 08, p. 74",
+      "cit": "A licitação será dispensada para a alienação de bens móveis nos seguintes casos (art. 76, II)",
+      "trap": "Exigir autorização legislativa para móveis ou permitir permuta com particulares."
+     }
+    }
+   ]
+  },
+  {
+   "id": "da101cd-r8",
+   "t": "Confusões clássicas e mudanças em relação à Lei 8.666/1993",
+   "n": "Pontos de fronteira entre as espécies",
+   "topico": "da-10-1",
+   "x": {
+    "e": "Boa parte das questões explora a fronteira entre inexigibilidade, dispensa e licitação, ou entre a lei antiga e a nova. Este ramo reúne os pares que mais se confundem.",
+    "src": "Aula 08, p. 60",
+    "cit": "Entre a antiga e a nova Lei de Licitações, tivemos algumas mudanças significativas sobre os casos de contratação direta",
+    "trap": "Responder pela memória da Lei 8.666/1993."
+   },
+   "f": [
+    {
+     "id": "da101cd-r8.1",
+     "t": "Mudanças em relação à Lei 8.666/1993",
+     "n": "Remanescente, imóvel, organizações sociais e valor \"inferior a\"",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Remanescente de contrato rescindido (art. 90, § 7º) deixou de ser dispensa: aproveita-se a licitação anterior. Imóvel singular passou de dispensa a inexigibilidade. Organizações sociais saíram da lista de dispensa (ADI 1921 exige procedimento público, objetivo e impessoal). Os limites de baixo valor agora são \"inferiores a\" e a faixa maior inclui manutenção de veículos.",
+      "src": "Aula 08, p. 60",
+      "cit": "continua existindo essa possibilidade de contratação (art. 90, § 7º), mas não se trata mais de hipótese de dispensa de licitação",
+      "trap": "Responder que remanescente de contrato rescindido e imóvel singular continuam sendo dispensa."
+     }
+    },
+    {
+     "id": "da101cd-r8.2",
+     "t": "Restauração: dispensa x inexigibilidade",
+     "n": "Autenticidade certificada x notória especialização",
+     "topico": "da-10-1",
+     "x": {
+      "e": "A restauração de obras de arte e bens históricos pode ser dispensa (art. 75, IV, k: autenticidade certificada e compatibilidade com as finalidades do órgão) ou inexigibilidade (art. 74, III, g: notória especialização). A aquisição de obra de arte só cabe como dispensa. A dica: veja qual requisito a questão menciona.",
+      "src": "Aula 08, p. 52",
+      "cit": "no caso de restauração, cabe tanto a inexigibilidade como a dispensa",
+      "trap": "Chamar a aquisição de obra de arte de inexigibilidade ou exigir notória especialização na dispensa."
+     }
+    },
+    {
+     "id": "da101cd-r8.3",
+     "t": "Notória especialização: inexigibilidade (III) x dispensa (XIII)",
+     "n": "Serviço técnico intelectual x comissão de avaliação técnica",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Serviços técnicos especializados de natureza predominantemente intelectual por profissional de notória especialização: inexigibilidade (art. 74, III). Contratação de profissional técnico de notória especialização para compor a comissão de avaliação de critérios de técnica: dispensa (art. 75, XIII).",
+      "src": "Aula 08, p. 57",
+      "cit": "esse caso não se confunde com as hipóteses de inexigibilidade de licitação",
+      "trap": "Classificar a comissão técnica como inexigibilidade, ou o parecer técnico como dispensa."
+     }
+    },
+    {
+     "id": "da101cd-r8.4",
+     "t": "Exclusivo x único interessado x credenciamento",
+     "n": "Um fornecedor no mercado x uma proposta na licitação x vários contratados",
+     "topico": "da-10-1",
+     "x": {
+      "e": "Fornecedor exclusivo: só existe um no mercado, e a licitação é inexigível. Único interessado: há vários no mercado, mas só um compareceu, e a licitação segue. Credenciamento: a Administração contrata todos os aptos, sem competição. São três situações diferentes.",
+      "src": "Aula 08, p. 14",
+      "cit": "não confunda a existência de um interessado, com a existência de um único fornecedor",
+      "trap": "Tratar licitação com um só licitante como inexigibilidade, ou credenciamento como competição."
+     }
+    }
+   ]
+  }
+ ],
+ "fontesCentral": [
+  "Estratégia, Aula 08 (10.1), pp. 3-76 (extração de texto; página = rodapé n/279)",
+  "Lei 14.133/2021, arts. 72 a 76 (Planalto, consulta em 28/11/2026)"
+ ]
+}

@@ -365,12 +365,21 @@
     "id": "da101-c14",
     "no": "r7.4",
     "tema": "Contratação direta",
-    "pergunta": "Dispensa por emergência: as parcelas devem ser concluídas em no máximo ___; a prorrogação é permitida?",
+    "pergunta": "Na dispensa por emergência (art. 75, VIII), o prazo máximo é de 1 ano para concluir as parcelas de obras e serviços. O que o inciso veda quanto aos respectivos contratos?",
     "resposta": [
-      "1 ano.",
-      "Não."
+      "A prorrogação dos contratos.",
+      "A recontratação de empresa já contratada com base no inciso."
     ],
-    "fonte": "Art. 75, VIII"
+    "fonte": "Lei 14.133/2021, art. 75, VIII (literalidade)",
+    "originalAnterior": {
+      "pergunta": "Dispensa por emergência: as parcelas devem ser concluídas em no máximo ___; a prorrogação é permitida?",
+      "resposta": [
+        "1 ano.",
+        "Não."
+      ],
+      "fonte": "Art. 75, VIII"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da101-c15",
@@ -543,16 +552,25 @@
   {
     "id": "da101-comp-c12",
     "no": "kit-20261121t103807-2845-r5.2.3",
-    "pergunta": "Responda de memória: qual é o prazo máximo do contrato firmado por dispensa emergencial?",
+    "pergunta": "Na dispensa por emergência ou calamidade (art. 75, VIII), em quanto tempo devem poder ser concluídas as parcelas de obras e serviços, e a partir de quando esse prazo é contado?",
     "resposta": [
-      "Um ano"
+      "Em até 1 ano.",
+      "Contado da data de ocorrência da emergência ou da calamidade."
     ],
-    "fonte": "Lei 14.133/2021, art. 75, VIII; PDF etapa 16, pp. 9 e 12",
+    "fonte": "Lei 14.133/2021, art. 75, VIII",
     "refs": [
       60,
       65
     ],
-    "tema": "Fase preparatória e contratação direta"
+    "tema": "Fase preparatória e contratação direta",
+    "originalAnterior": {
+      "pergunta": "Responda de memória: qual é o prazo máximo do contrato firmado por dispensa emergencial?",
+      "resposta": [
+        "Um ano"
+      ],
+      "fonte": "Lei 14.133/2021, art. 75, VIII; PDF etapa 16, pp. 9 e 12"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da-10-1-c01",
@@ -819,41 +837,69 @@
   {
     "id": "da-10-1-c27",
     "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.1",
-    "pergunta": "Qual inciso do art. 75 trata de obras e serviços de engenharia?",
+    "pergunta": "Qual inciso do art. 75 trata de obras e serviços de engenharia e também de serviços de manutenção de veículos automotores?",
     "resposta": [
-      "Inciso I"
+      "Inciso I."
     ],
     "fonte": "Lei 14.133/2021, art. 75, I",
-    "tema": "Dispensa por valor (art. 75, I e II)"
+    "tema": "Dispensa por valor (art. 75, I e II)",
+    "originalAnterior": {
+      "pergunta": "Qual inciso do art. 75 trata de obras e serviços de engenharia?",
+      "resposta": [
+        "Inciso I"
+      ],
+      "fonte": "Lei 14.133/2021, art. 75, I"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da-10-1-c28",
     "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.2",
-    "pergunta": "Em qual portal eletrônico nacional a contratação por valor deve ser divulgada previamente?",
+    "pergunta": "Nas dispensas por valor dos incisos I e II do art. 75, o aviso para obter propostas adicionais deve ser divulgado, preferencialmente, em que meio e por qual prazo mínimo?",
     "resposta": [
-      "PNCP (Portal Nacional de Contratações Públicas)"
+      "Em sítio eletrônico oficial.",
+      "Por no mínimo 3 dias úteis."
     ],
-    "fonte": "Lei 14.133/2021, art. 75, § 3º (prazo a conferir)",
-    "tema": "Dispensa por valor (art. 75, I e II)"
+    "fonte": "Lei 14.133/2021, art. 75, § 3º",
+    "tema": "Dispensa por valor (art. 75, I e II)",
+    "originalAnterior": {
+      "pergunta": "Em qual portal eletrônico nacional a contratação por valor deve ser divulgada previamente?",
+      "resposta": [
+        "PNCP (Portal Nacional de Contratações Públicas)"
+      ],
+      "fonte": "Lei 14.133/2021, art. 75, § 3º (prazo a conferir)"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da-10-1-c29",
     "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.3",
-    "pergunta": "O que a lei proíbe quando a Administração divide a despesa para caber no limite de valor?",
+    "pergunta": "Para aferir os limites de dispensa por valor dos incisos I e II do art. 75, quais dois somatórios devem ser observados?",
     "resposta": [
-      "Fracionamento da despesa"
+      "O que a unidade gestora despendeu no exercício financeiro.",
+      "A despesa com objetos de mesma natureza (mesmo ramo de atividade)."
     ],
-    "fonte": "Lei 14.133/2021, art. 75, § 1º (texto a conferir)",
-    "tema": "Dispensa por valor (art. 75, I e II)"
+    "fonte": "Lei 14.133/2021, art. 75, § 1º, I e II",
+    "tema": "Dispensa por valor (art. 75, I e II)",
+    "originalAnterior": {
+      "pergunta": "O que a lei proíbe quando a Administração divide a despesa para caber no limite de valor?",
+      "resposta": [
+        "Fracionamento da despesa"
+      ],
+      "fonte": "Lei 14.133/2021, art. 75, § 1º (texto a conferir)"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da-10-1-c30",
     "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3",
-    "pergunta": "Quais são as três categorias doutrinárias de contratação direta (sem disputa) associadas aos arts. 74 e 75 da Lei 14.133/2021?",
+    "pergunta": "Na classificação usada para a contratação direta, quais são as três categorias e em quais artigos da Lei 14.133/2021 estão previstas?",
     "resposta": [
-      "Inexigível, dispensável e dispensada (termo doutrinário a verificar na literalidade da Lei 14.133/2021)."
+      "Inexigibilidade (art. 74).",
+      "Dispensa de licitação, ou licitação dispensável (art. 75).",
+      "Licitação dispensada (art. 76)."
     ],
-    "fonte": "Lei 14.133/2021, arts. 74 e 75; termo 'dispensada' a verificar",
+    "fonte": "Lei 14.133/2021, arts. 74, 75 e 76; Estratégia, Aula 08",
     "tema": "Classificação: inexigível, dispensável e dispensada",
     "originalAnterior": {
       "pergunta": "Quais são as três categorias de contratação sem disputa estudadas neste bloco?",
@@ -861,11 +907,13 @@
         "Inexigível",
         "Dispensável",
         "Dispensada (termo a verificar)"
-      ]
+      ],
+      "fonte": "Lei 14.133/2021, arts. 74 e 75; termo 'dispensada' a verificar",
+      "reformuladoLote": "flashcards-metodologia-2026-11-23"
     },
     "tipo": "factual",
     "reformuladoEm": "2026-11-23",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da-10-1-c31",
@@ -890,12 +938,20 @@
   {
     "id": "da-10-1-c33",
     "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3.3",
-    "pergunta": "Qual termo a apostila do projeto usa para casos previstos em lei sem exigência de licitação?",
+    "pergunta": "Como se chama, na classificação da contratação direta, a hipótese em que a própria Lei determina que a alienação de bens ocorra sem licitação (art. 76)?",
     "resposta": [
-      "Licitação dispensada (termo da apostila; dispositivo a verificar)"
+      "Licitação dispensada (art. 76, I e II)."
     ],
-    "fonte": "Pesquisa pré-kit, trecho 69 (D Adm, Licitações parte 2, p. 68)",
-    "tema": "Classificação: inexigível, dispensável e dispensada"
+    "fonte": "Lei 14.133/2021, art. 76; Estratégia, Aula 08",
+    "tema": "Classificação: inexigível, dispensável e dispensada",
+    "originalAnterior": {
+      "pergunta": "Qual termo a apostila do projeto usa para casos previstos em lei sem exigência de licitação?",
+      "resposta": [
+        "Licitação dispensada (termo da apostila; dispositivo a verificar)"
+      ],
+      "fonte": "Pesquisa pré-kit, trecho 69 (D Adm, Licitações parte 2, p. 68)"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
   },
   {
     "id": "da-10-1-c34",
