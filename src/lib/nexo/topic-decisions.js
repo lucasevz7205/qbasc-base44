@@ -70,4 +70,3 @@ export function orderTopicPieces(pieces, seed) {
   }
   return ordered;
 }
-
