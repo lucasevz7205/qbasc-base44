@@ -17,6 +17,6 @@ test('a conclusão exige as duas peças e fica inválida se uma evidência for t
   assert.equal(evaluatePuzzle(board,guessed).checks.find(c=>c.slotId==='result').correct,false);
 });
 test('vínculos a si próprio e ciclos são rejeitados',()=>{
-  let invalid=structuredClone(board); invalid.slots[2].dependsOn=['a','result']; assert.equal(validPuzzle(invalid),false);
-  invalid=structuredClone(board); invalid.slots[0].dependsOn=['b','result']; assert.equal(validPuzzle(invalid),false);
+  let invalid=JSON.parse(JSON.stringify(board)); invalid.slots[2].dependsOn=['a','result']; assert.equal(validPuzzle(invalid),false);
+  invalid=JSON.parse(JSON.stringify(board)); invalid.slots[0].dependsOn=['b','result']; assert.equal(validPuzzle(invalid),false);
 });
