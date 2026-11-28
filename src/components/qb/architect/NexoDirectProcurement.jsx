@@ -80,7 +80,7 @@ function ConclusaoDaContratacao({ topicoId, guiado }) {
   return <div className="nexo-da-conclusion" role="group" aria-label="Quadro de conclusão do tópico">
     <p>{contexto}</p>
     {guiado && <p className="nexo-explain">{dica}</p>}
-    <NexoAssociationPuzzle puzzle={tabuleiroDeConclusao(topicoId)} mode="train"
+    <NexoAssociationPuzzle puzzle={tabuleiroDeConclusao(topicoId)} mode="train" shuffle
       onPracticeComplete={() => setConferida(true)}
       onFeedback={feedback => { if (!feedback) setConferida(false); }}
       boardHeader={({ result }) => conferida && result.status === 'correct' && <p role="status">Tópico concluído.</p>} />
@@ -109,7 +109,7 @@ function TreinoDaContratacao({ modo, topico, onTopico }) {
     </div>
     {tabuleiro ? <>
       {guiado && <p className="nexo-explain">{etapasDeTreino[etapa].dica}</p>}
-      <NexoAssociationPuzzle key={tabuleiro.id} puzzle={tabuleiro} mode="train" />
+      <NexoAssociationPuzzle key={tabuleiro.id} puzzle={tabuleiro} mode="train" shuffle />
     </> : <ConclusaoDaContratacao key={topico.id} topicoId={topico.id} guiado={guiado} />}
   </section>;
 }

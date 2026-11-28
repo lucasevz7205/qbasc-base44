@@ -54,7 +54,7 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
         {submitted&&<ul aria-label="Correção dos encaixes">{result.checks.map(check=><li key={check.slotId}>{check.explanation}</li>)}</ul>}
       </div>}
       {typeof boardFooter==='function'&&boardFooter({placements})}
-      <div className="nexo-puzzle-progress" aria-live="polite"><span>{reveal?`${result.correctCount}/${result.total} associações corretas${complete?' · atividade concluída':''}`:`${result.checks.filter(check=>check.filled).length}/${result.total} encaixes preenchidos`}</span><button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={reset}>Recomeçar</button></div>
+      <div className="nexo-puzzle-progress" aria-live="polite"><span>{reveal?`${result.correctCount}/${result.total} associações corretas${complete ? (puzzle.connection ? ' · aquecimento concluído' : ' · atividade concluída') : ''}`:`${result.checks.filter(check=>check.filled).length}/${result.total} encaixes preenchidos`}</span><button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={reset}>Recomeçar</button></div>
     </>}
   </div>;
 }

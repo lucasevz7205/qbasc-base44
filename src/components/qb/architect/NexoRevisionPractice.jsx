@@ -79,7 +79,7 @@ function AssociationPractice({ lesson, mode, index, onChoose, revealed, onReveal
           {board.columns.map(column => <strong key={column}>{column}</strong>)}
         </div>}
         onFeedback={check => { if (!exploring && !check) onReveal(false); }}
-        onPracticeComplete={() => onReveal(true)} />
+        onReveal={onReveal} />
     </div>
     {exploring && lesson.saidas?.length > 0 && <div className="nexo-pilot-actions">
       {lesson.saidas.map(([id, title]) => <button key={id} type="button" className="qb-btn qb-btn--secondary"

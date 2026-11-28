@@ -17,7 +17,7 @@ export default function NexoPl31TopicPractice({ topic }) {
         </select>
       </div>)}
     </div>
-    <NexoAssociationPuzzle key={JSON.stringify(scenario)} puzzle={puzzle} mode="train" />
+    <NexoAssociationPuzzle key={JSON.stringify(scenario)} puzzle={puzzle} mode="train" shuffle />
     <p><a href={topic.kit.fonteOficial + '#page=' + topic.lessons[0].pagina}
       target="_blank" rel="noopener noreferrer">{topic.reference}</a></p>
   </div>;

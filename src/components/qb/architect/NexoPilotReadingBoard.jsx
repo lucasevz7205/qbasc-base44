@@ -18,7 +18,7 @@ export default function NexoPilotReadingBoard({ source, onPredictionMode, onReve
     </div>
     {source.passage && <blockquote aria-label="Parágrafo fictício para leitura">{source.passage}</blockquote>}
     <section className="nexo-instrument">
-      <NexoAssociationPuzzle key={mode} mode={mode} onReveal={onReveal}
+      <NexoAssociationPuzzle shuffle key={mode} mode={mode} onReveal={onReveal}
         puzzle={{ layout: 'matrix', ...source, reviewTogether: true }} />
     </section>
   </div>;
