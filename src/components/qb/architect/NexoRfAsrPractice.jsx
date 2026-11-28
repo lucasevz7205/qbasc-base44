@@ -7,10 +7,10 @@ const toggle = (values, id) => values.includes(id) ? values.filter(value => valu
 const symbolName = symbol => symbol === BRANCO ? 'branco' : symbol;
 
 function AssociationBoard({ board, onConfirm }) {
-  const [pieces, setPieces] = React.useState(() => shuffleAsrPieces(board.puzzle.pieces));
-  return <NexoAssociationPuzzle puzzle={{ ...board.puzzle, pieces }} mode="train"
-    onReview={result => onConfirm(Boolean(result))}
-    onReset={() => setPieces(shuffleAsrPieces(board.puzzle.pieces))} />;
+
+  return <NexoAssociationPuzzle puzzle={board.puzzle} mode="train"
+    onReveal={onConfirm}
+    shufflePieces={puzzle => shuffleAsrPieces(puzzle.pieces)} />;
 }
 
 function CtcBoard({ board, onConfirm }) {

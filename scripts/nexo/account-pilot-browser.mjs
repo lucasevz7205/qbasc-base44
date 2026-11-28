@@ -9,6 +9,7 @@ import { TOPIC_ASSEMBLIES } from '../../src/lib/nexo/topic-assemblies.js';
 
 import { REVISION_ACTIVITIES } from '../../src/lib/nexo/revision-activities.js';
 import { PILOT_TASKS } from '../../src/lib/nexo/pilot-recommendation.js';
+import { RF_ASR_TOPICS } from '../../src/lib/nexo/rf-asr-topics.js';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.NEXO_PLAYWRIGHT || 'playwright');
@@ -105,8 +106,9 @@ async function openPilot() {
   await isVisible(page.getByRole('heading', { name: 'Piloto curado do NEXO' }));
 }
 
-async function checkSevenRevisions() {
-  const tasks=page.getByLabel('Tarefa de estudo',{exact:true});
+async function checkSevenRevisions(scope=page) {
+  const button = name=>scope.getByRole('button',{name,exact:true});
+  const tasks=scope.getByLabel('Tarefa de estudo',{exact:true});
   const rows = [
     ...LG32_PRACTICES.map(p=>[p.id ?? p.modelId, 'lg']),
     ...['r1','r2'].map(n=>['revisao:pl-3-1:'+n, 'pl']),
@@ -120,19 +122,34 @@ async function checkSevenRevisions() {
     assert.ok(present.includes(taskId), 'Missing in screen: '+kind+' '+taskId);
     await tasks.selectOption(taskId);
     if (kind==='ti') await button('Modo guiado').click();
-    if (kind==='rf') await isVisible(page.getByRole('heading',{name:'Montagem do Tópico',exact:true}));
-    else await isVisible(page.locator('[data-nexo-puzzle]').first());
-    assert.equal(await page.getByRole('group',{name:'Alternativas',exact:true}).count(),0);
-    assert.equal(await page.getByRole('radio').count(),0);
+    if (kind==='rf') await isVisible(scope.getByRole('heading',{name:'Montagem do Tópico',exact:true}));
+    else await isVisible(scope.locator('[data-nexo-puzzle]').first());
+    assert.equal(await scope.getByRole('group',{name:'Alternativas',exact:true}).count(),0);
+    assert.equal(await scope.getByRole('radio').count(),0);
+    if(id==='revisao:rf-1-2:r1') {
+      const board=RF_ASR_TOPICS.find(board=>board.id==='r1').puzzle;
+      const pieces=scope.getByRole('group',{name:'Peças disponíveis'});
+      const puzzle=scope.getByRole('group',{name:'Tabuleiro de associações'});
+      for(const slot of board.slots){
+        await pieces.getByRole('button',{name:board.pieces.find(piece=>piece.id===slot.expected).label,exact:true}).click();
+        await puzzle.getByRole('button',{name:slot.label}).click();
+      }
+      const source=scope.getByText('Fontes no mapa',{exact:true});
+      assert.equal(await source.count(),0);
+      await button('Conferir respostas').click();
+      await isVisible(source);
+      await button('Recomeçar').click();
+      assert.equal(await source.count(),0);
+    }
   }
   await tasks.selectOption('visual:da-10-1:contratacao-direta');
   await button('Treino livre').click();
-  const topics=page.getByRole('group',{name:'Tópicos de treino'});
+  const topics=scope.getByRole('group',{name:'Tópicos de treino'});
   const names=await topics.getByRole('button').allTextContents();
   assert.equal(names.length,2);
   for(const name of names){await topics.getByRole('button',{name,exact:true}).click();
     await button('Conclusão do tópico').click();
-    await isVisible(page.getByRole('group',{name:'Quadro de conclusão do tópico'}));}
+    await isVisible(scope.getByRole('group',{name:'Quadro de conclusão do tópico'}));}
   await tasks.selectOption('prever-amostragem');
   process.stdout.write('Sete revisões visíveis em '+viewport.width+' px.\n');
 }
@@ -427,7 +444,7 @@ try {
     assert.ok(Math.abs(bounds[dimension] - modalBounds[dimension]) <= 1);
   }
   await press(dialog.getByRole('tab', {name:'Laboratório Visual'}));
-  await checkSevenRevisions();
+  await checkSevenRevisions(dialog);
   await isVisible(dialog.getByText('Navegador · prévia local'));
   await page.keyboard.press('Escape');
   await dialog.waitFor({ state: 'hidden' });
