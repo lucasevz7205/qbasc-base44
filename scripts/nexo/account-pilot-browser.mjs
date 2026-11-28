@@ -10,6 +10,7 @@ import { TOPIC_ASSEMBLIES } from '../../src/lib/nexo/topic-assemblies.js';
 import { REVISION_ACTIVITIES } from '../../src/lib/nexo/revision-activities.js';
 import { PILOT_TASKS } from '../../src/lib/nexo/pilot-recommendation.js';
 import { RF_ASR_TOPICS } from '../../src/lib/nexo/rf-asr-topics.js';
+import { KIT_PUZZLES } from '../../src/lib/nexo/kit-visuals.js';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.NEXO_PLAYWRIGHT || 'playwright');
@@ -336,17 +337,12 @@ try {
   await select('comparar-modelos');
   await press(button('Treino de encaixe'));
   await fit();
-  const matrix = [
-    ['P(Y|X) · probabilidade condicional','Discriminativo · Probabilidade'],
-    ['P(X,Y) · distribuição conjunta','Generativo · Probabilidade'],
-    ['Fronteiras entre categorias','Discriminativo · O que aprende'],
-    ['A estrutura inteira dos dados','Generativo · O que aprende'],
-    ['Classificar, detectar e predizer','Discriminativo · Função'],
-    ['Produzir novas amostras','Generativo · Função'],
-    ['Regressão logística, SVM, BERT','Discriminativo · Exemplos'],
-    ['GPT, DALL·E, Stable Diffusion, GANs, VAEs','Generativo · Exemplos'],
-  ];
-  for (const [piece, label] of matrix) await place(piece, new RegExp('^'+label));
+  const matrix = KIT_PUZZLES.find(model=>model.id==='ti53-gendisc').stages.find(stage=>stage.id==='matriz');
+  for (const [i,slot] of matrix.slots.entries()) {
+    await press(page.getByRole('group',{name:'Peças disponíveis'}).getByRole('button',{name:matrix.pieces.find(piece=>piece.id===slot.expected).label,exact:true}));
+    const label=matrix.columns[i%matrix.columns.length]+' · '+slot.label+' · Encaixar peça';
+    await press(page.getByRole('group',{name:'Tabuleiro de associações'}).getByRole('button',{name:label,exact:true}));
+  }
   assert.equal(await text('Correto', { exact: true }).count(), 0);
   await press(button('Conferir respostas'));
   await isVisible(text(/8\/8 associações corretas/));
