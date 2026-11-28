@@ -30,6 +30,7 @@ const COMPACT_TOOLS = [
 export default function ArchitectStudio({ open = true, mode = 'modal', onClose, onExpand, subjects = [], context = {}, onContextChange, tool: toolProp, onToolChange, clockOnly = false, personal = false, style }) {
   const dock = mode === 'dock';
   const modal = mode === 'modal';
+  const panelId = React.useId();
   const headingRef = React.useRef(null);
   const { user } = useAuth();
   const accountId = user?.id;
@@ -75,31 +76,29 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
     onContextChange?.({ ...context, subjectId, topicId, nodeId: topicId === topic?.id ? context.nodeId : undefined });
   };
   const panel = (
-    <div data-qb-architect role={modal ? 'dialog' : 'region'} aria-modal={modal || undefined} aria-label={clockOnly ? 'Sessão de estudo' : dock ? 'O Arquiteto — chat lateral' : 'O Arquiteto — estúdio de aprendizagem ativa'} className="qb-panel qb-panel--ornate"
+    <div data-qb-architect role={modal ? 'dialog' : 'region'} aria-modal={modal || undefined} aria-labelledby={panelId + '-heading'} className="qb-panel qb-studio"
       style={{ position: 'relative', width: '100%', height: '100%', minWidth: 0, minHeight: 0, display: 'flex', flexDirection: 'column', padding: 0, overflow: 'hidden', ...style }}>
-      <header style={{ display: 'flex', alignItems: 'center', gap: dock ? 8 : 12, padding: dock ? 12 : '14px 16px 14px 20px', borderBottom: '1px solid var(--divider)', flexWrap: 'wrap' }}>
-        {!clockOnly && <Icon name="astrolabe" size={24} color="var(--qb-gold)" />}
-        {!dock && !clockOnly && <span className="qb-badge qb-badge--gold" style={{ letterSpacing: '.12em', fontWeight: 600 }}>O ARQUITETO</span>}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 2, flex: 1, minWidth: dock ? 0 : 220 }}>
-          <span ref={headingRef} tabIndex={mode === 'inline' ? undefined : -1} style={{ font: '400 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{clockOnly ? 'Sessão de estudo' : dock ? 'O Arquiteto' : 'Estúdio de aprendizagem ativa'}</span>
-          {!dock && !clockOnly && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>{context.origin ? 'Aberto a partir de ' + context.origin + ' · ' : ''}Contexto: {tLabel}</span>}
+      <header className="qb-studio__header">
+        <div className="qb-studio__title-row">
+          {!clockOnly && <Icon name="astrolabe" size={24} color="var(--qb-gold)" />}
+          <h2 ref={headingRef} id={panelId + '-heading'} tabIndex={mode === 'inline' ? undefined : -1}>
+            {clockOnly ? 'Sessão de estudo' : 'O Arquiteto'}
+          </h2>
+          {onClose && <button type="button" className="qb-btn qb-btn--secondary qb-studio__close" aria-keyshortcuts="Escape" onClick={onClose}><Icon name="x" size={16} />Fechar</button>}
         </div>
+        {!clockOnly && tool !== 'visual-lab' && tool !== 'study-clock' &&
+          <p className="qb-studio__context">{context.origin ? 'De ' + context.origin + ' · ' : ''}<strong>Assunto:</strong> {tLabel}</p>}
         {dock && onExpand && <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={onExpand}><Icon name="maximize" size={14} />Abrir estúdio completo</button>}
-        {!dock && !clockOnly && <span className="qb-badge qb-badge--gold" title={personal ? 'Tutoria socrática e avaliação Feynman com Base44' : 'Tutoria socrática, avaliação Feynman, pistas Cornell'}><Icon name="sparkles" size={13} />IA Ativa</span>}
-        {onClose && (dock
-          ? <button type="button" className="qb-iconbtn" aria-label="Fechar chat do Arquiteto" onClick={onClose}><Icon name="x" size={16} /></button>
-          : <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={onClose}><Icon name="x" size={16} />Fechar{modal ? ' (Esc)' : ''}</button>)}
-        {dock && !clockOnly && <span title={tLabel} style={{ flexBasis: '100%', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Contexto: {tLabel}</span>}
       </header>
-      {!clockOnly && <div className={dock ? 'qb-architect-dock-tools' : undefined} style={{ padding: dock ? '8px 10px 0' : '12px 16px 0' }}><Tabs label="Ferramentas do Arquiteto" items={tools} value={tool} onChange={setTool} /></div>}
-      <div style={{ padding: dock ? 10 : 16, minHeight: 0, minWidth: 0, overflowY: 'auto', flex: 1, display: 'flex', flexDirection: 'column' }}>
+      {!clockOnly && <div className="qb-studio__tools"><Tabs label="Ferramentas do Arquiteto" panelId={panelId} className="qb-tabs--studio" items={tools} value={tool} onChange={setTool} /></div>}
+      <div className="qb-studio__content" id={clockOnly ? undefined : panelId} role={clockOnly ? undefined : 'tabpanel'} tabIndex={clockOnly ? undefined : 0} aria-labelledby={clockOnly ? undefined : panelId + '-' + tool}>
         {tool === 'socratico' && <SocraticChat accountId={accountId} subjects={subjects} subjectId={subj && subj.id} topicId={topic && topic.id} onContextChange={(s, t) => onContextChange && onContextChange({ ...context, subjectId: s, topicId: t })} origin={context.origin} compact={dock} personal={personal} style={{ flex: 1, minHeight: dock ? 320 : 460 }} />}
         {tool === 'feynman' && <FeynmanLab subjects={subjects} subjectName={subj?.name} topicId={topic?.id}
           topicLabel={topic?.title || tLabel} nodeId={context.nodeId} personal={personal} onTopicChange={changeTopic}
           onNodeChange={nodeId => onContextChange?.({ ...context, subjectId: subj?.id, topicId: topic?.id, nodeId })} />}
         {tool === 'cornell' && <CornellNotebook topicId={topic?.id || ''} topicLabel={tLabel} subjects={subjects}
           onTopicChange={changeTopic} />}
-        {pilotAllowed && tool === 'visual-lab' && <React.Suspense fallback={<p>Carregando o laboratório…</p>}>
+        {pilotAllowed && tool === 'visual-lab' && <React.Suspense fallback={<p role="status">Carregando o laboratório…</p>}>
           <AccountPilot accountId={accountId} subjects={subjects} onBack={()=>setTool('socratico')} />
         </React.Suspense>}
         {tool === 'study-clock' && <StudyClock />}

@@ -21,7 +21,6 @@ export const NAV = (late = 0) => [
 ];
 
 export const TOOLS = [
-  { id: 'socratico', label: 'O Arquiteto', icon: 'astrolabe' },
   { id: 'study-clock', label: 'Sessão de estudo', icon: 'timer' },
   { id: 'cornell', label: 'Caderno Cornell', icon: 'notebook-pen' },
   { id: 'keys', label: 'Atalhos de teclado', icon: 'monitor' },
@@ -65,15 +64,14 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
       <div style={{ padding: '10px 16px 0' }}>
         <div style={{ maxWidth: 1360, margin: '0 auto' }}>
           {!ui.collapsed && (
-            <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+            <div className="qb-shell-top">
               {!compact && (
-                <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                <span className="qb-shell-brand">
                   <BrandLogo variant="mark" mark="q-sword" size={34} />
-                  <span style={{ font: '600 22px/1 var(--font-serif)', color: 'var(--qb-ivory)' }}>Quebrando a Banca</span>
+                  <span className="qb-shell-brand__name">Quebrando a Banca</span>
                 </span>
               )}
               <GlobalToolbar
-                style={{ flex: 1 }}
                 sync={ui.sync}
                 onSync={async () => {
                   setUi({ sync: 'syncing' });
@@ -91,13 +89,12 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
                 theme={ui.theme}
                 onTheme={v => setUi({ theme: v })}
                 showAdministration={isAdmin}
-                tools={isAdmin ? TOOLS : TOOLS.filter(t => ['study-clock', 'keys'].includes(t.id) || (architectAccess && t.id === 'socratico'))}
+                tools={isAdmin ? TOOLS : TOOLS.filter(t => ['study-clock', 'keys'].includes(t.id))}
                 onTool={id =>
                   id === 'keys'
                     ? setUi({ toast: { tone: 'info', title: 'Atalhos', message: 'C / E responder · Esc fechar O Arquiteto' } })
                     : setUi({ studio: { open: true, mode: 'modal', tool: id } })
                 }
-                collapsed={ui.collapsed}
                 onCollapse={() => setUi({ collapsed: !ui.collapsed })}
                 onArchitect={architectAccess ? openStudio : undefined}
               />
@@ -117,7 +114,7 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
             onExpand={() => setUi({ collapsed: false })}
             leading={compact || ui.collapsed ? <BrandLogo variant="mark" mark="q-sword" size={26} /> : null}
             trailing={
-              <button className="qb-iconbtn qb-iconbtn--round" aria-label="Perfil e sair" title="Perfil" onClick={logout}>
+              <button className="qb-iconbtn qb-iconbtn--round" aria-label="Sair da conta" title="Sair da conta" onClick={logout}>
                 <span style={{ width: 34, height: 34, borderRadius: '50%', border: '1.5px solid var(--qb-gold)', display: 'flex', alignItems: 'center', justifyContent: 'center', font: '600 13px/1 var(--font-display)', color: 'var(--qb-gold)' }}>
                   {QB_DATA.user.initials}
                 </span>

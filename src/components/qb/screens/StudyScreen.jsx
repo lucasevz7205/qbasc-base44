@@ -17,7 +17,7 @@ function SourceRecord({ source }) {
   const href = safeUrl(source.url);
   const parts = [txt(source.descricao), txt(source.conteudo), txt(source.resumo), txt(source.referenceText)].filter(Boolean);
   return (
-    <details>
+    <details className="qb-study-record">
       <summary>{source.titulo || source.tipo || 'Material de estudo'}</summary>
       {parts.map((body, index) => (
         <p key={index} style={{ whiteSpace: 'pre-wrap' }}>{body}</p>
@@ -35,7 +35,7 @@ function ReviewRecord({ item }) {
   const trap = txt(item.trap || item.pegadinha);
   const title = txt(item.k || item.titulo || item.conceito || item.q || item.pergunta) || 'Revisão';
   return (
-    <details style={{ padding: '8px 0', borderBottom: '1px solid var(--divider)' }}>
+    <details className="qb-study-record">
       <summary>{title}</summary>
       {main && <p style={{ whiteSpace: 'pre-wrap' }}>{main}</p>}
       {example && <p style={{ whiteSpace: 'pre-wrap' }}><strong>Exemplo</strong> · {example}</p>}
@@ -46,6 +46,7 @@ function ReviewRecord({ item }) {
 }
 
 export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDeckTopicId, dispatch }) {
+  const panelId = React.useId();
   const { QB_DATA, QB_EDITAL, QB_PLAN } = useRealStudy();
   const allSubjects = QB_DATA.studySubjects?.length ? QB_DATA.studySubjects : QB_EDITAL.subjects;
   const topics = allSubjects.flatMap(s => s.topics.map(t => ({ ...t, subject: s.name, subjectShort: s.short, subjectId: s.id })));
@@ -81,14 +82,16 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
   }, [topics]);
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+    <div className="qb-study-hub">
       <PageHeader
         emblema="book-open"
-        overline="Estudo · teoria, mapas e revisão"
+        description="Escolha por onde quer estudar."
         title="Estudo"
         actions={
           <Tabs
             label="Ferramentas de estudo"
+            panelId={panelId}
+            className="qb-tabs--study"
             value={tab}
             onChange={setTab}
             items={[
@@ -99,124 +102,126 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
           />
         }
       />
-      {tab === 'mapa' && <MindMapScreen {...mapProps} go={go} />}
-      {tab === 'recursos' && (
-        <>
-          <div style={{ display: 'flex', alignItems: 'stretch', gap: 8, flexWrap: 'wrap' }}>
-            <StudyTopicPicker
-              label="Tópico do edital"
-              subjects={allSubjects}
-              value={selected?.id || ''}
-              counts={resourceCounts}
-              countLabel={['recurso', 'recursos']}
-              recents={mapProps?.recents}
-              pendingReviews={mapProps?.pendingReviews}
-              onSelect={s => {
-                setResRadialOpen(false);
-                go('study', { topicId: s.topicId });
-              }}
-              style={{ flex: '1 1 360px' }}
-            />
-            <Button
-              variant={resRadialOpen ? 'primary' : 'secondary'}
-              icon="locate-fixed"
-              onClick={() => {
-                setResRadialSel({ subjectId: selected?.subjectId || null, topicId: null });
-                setResRadialOpen(o => !o);
-              }}
-              style={{ minHeight: 52 }}
-            >
-              {resRadialOpen ? 'Ver recursos atuais' : 'Menu radial'}
-            </Button>
-          </div>
-          {resRadialOpen ? (
-            <Panel variant="ornate" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-              <div>
-                <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Seleção anterior · Menu Radial</span>
-                <h2 style={{ font: 'var(--type-h2)' }}>Escolha a matéria e entre no assunto</h2>
-              </div>
-              <TrainingRadial
+      <div id={panelId} role="tabpanel" aria-labelledby={panelId + '-' + tab} tabIndex={0} className="qb-study-hub__content">
+        {tab === 'mapa' && <MindMapScreen {...mapProps} go={go} insideStudy />}
+        {tab === 'recursos' && (
+          <>
+            <div style={{ display: 'flex', alignItems: 'stretch', gap: 8, flexWrap: 'wrap' }}>
+              <StudyTopicPicker
+                label="Tópico do edital"
                 subjects={allSubjects}
-                value={resRadialSel}
-                onChange={setResRadialSel}
-                onSelectTopic={({ topicId }) => {
+                value={selected?.id || ''}
+                counts={resourceCounts}
+                countLabel={['recurso', 'recursos']}
+                recents={mapProps?.recents}
+                pendingReviews={mapProps?.pendingReviews}
+                onSelect={s => {
                   setResRadialOpen(false);
-                  go('study', { topicId });
+                  go('study', { topicId: s.topicId });
                 }}
+                style={{ flex: '1 1 360px' }}
               />
-            </Panel>
-          ) : !selected ? (
-            <EmptyState title="Escolha um tópico" description="Veja os materiais e os itens de revisão importados para o seu edital." />
-          ) : (
-            <>
-              <Panel style={{ display: 'grid', gap: 12 }}>
-                <span className="qb-overline">{selected.subject}</span>
-                <h2 style={{ font: 'var(--type-h2)' }}>{selected.num} {selected.title}</h2>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                  {selected.resources.questions > 0 && (
-                    <Button icon="target" onClick={() => go('questions', { topicId: selected.id })}>
-                      {selected.resources.questions} questões
-                    </Button>
-                  )}
-                  {selected.resources.cards > 0 && (
-                    <Button icon="layers" variant="secondary" onClick={() => go('flashcards', { topicId: selected.id })}>
-                      {selected.resources.cards} flashcards
-                    </Button>
-                  )}
-                  {selected.resources.maps.map(map => (
-                    <Button key={map.id} icon="network" variant="secondary" onClick={() => go('map', { topicId: selected.id, node: map.id })}>
-                      Mapa · {map.title}
-                    </Button>
-                  ))}
+              <Button
+                variant={resRadialOpen ? 'primary' : 'secondary'}
+                icon="locate-fixed"
+                onClick={() => {
+                  setResRadialSel({ subjectId: selected?.subjectId || null, topicId: null });
+                  setResRadialOpen(o => !o);
+                }}
+                aria-expanded={resRadialOpen}
+                style={{ minHeight: 52 }}
+              >
+                {resRadialOpen ? (selected ? 'Voltar aos recursos' : 'Fechar seletor radial') : 'Selecionar pelo radial'}
+              </Button>
+            </div>
+            {resRadialOpen ? (
+              <Panel style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+                <div>
+                  <h2 style={{ font: 'var(--type-h2)' }}>Selecionar matéria e assunto</h2>
+                </div>
+                <TrainingRadial
+                  subjects={allSubjects}
+                  value={resRadialSel}
+                  onChange={setResRadialSel}
+                  onSelectTopic={({ topicId }) => {
+                    setResRadialOpen(false);
+                    go('study', { topicId });
+                  }}
+                />
+              </Panel>
+            ) : !selected ? (
+              <EmptyState title="Escolha um tópico" description="Veja os materiais e os itens de revisão importados para o seu edital." />
+            ) : (
+              <>
+                <Panel style={{ display: 'grid', gap: 12 }}>
+                  <span className="qb-overline">{selected.subject}</span>
+                  <h2 style={{ font: 'var(--type-h2)' }}>{selected.num} {selected.title}</h2>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                    {selected.resources.questions > 0 && (
+                      <Button icon="target" onClick={() => go('questions', { topicId: selected.id })}>
+                        {selected.resources.questions} questões
+                      </Button>
+                    )}
+                    {selected.resources.cards > 0 && (
+                      <Button icon="layers" variant="secondary" onClick={() => go('flashcards', { topicId: selected.id })}>
+                        {selected.resources.cards} flashcards
+                      </Button>
+                    )}
+                    {selected.resources.maps.map(map => (
+                      <Button key={map.id} icon="network" variant="secondary" onClick={() => go('map', { topicId: selected.id, node: map.id })}>
+                        Mapa · {map.title}
+                      </Button>
+                    ))}
+                  </div>
+                </Panel>
+                {selected.resources.revision.length > 0 && (
+                  <Panel>
+                    <h3 style={{ font: 'var(--type-h2)' }}>Revisão ativa · {selected.resources.revision.length} itens</h3>
+                    {selected.resources.revision.map((item, i) => (
+                      <ReviewRecord key={i} item={item} />
+                    ))}
+                  </Panel>
+                )}
+                {selected.resources.materials.length > 0 && (
+                  <Panel>
+                    <h3 style={{ font: 'var(--type-h2)' }}>Materiais e referências</h3>
+                    {selected.resources.materials.map(source => (
+                      <SourceRecord key={source.id} source={source} />
+                    ))}
+                  </Panel>
+                )}
+                {!hasResource(selected) && <EmptyState title="Nenhum recurso vinculado a este tópico" />}
+              </>
+            )}
+          </>
+        )}
+        {tab === 'cards' && (
+          deckSubjects.length === 0 ? <EmptyState title="Nenhum baralho disponível" /> : <>
+            <StudyTopicPicker
+              label="Baralho de flashcards"
+              subjects={deckSubjects}
+              value={deckTopic?.id || ''}
+              counts={deckCounts}
+              countLabel={['flashcard', 'flashcards']}
+              onSelect={({ topicId }) => setDeckTopicId(topicId)}
+            />
+            {deckTopic ? (
+              <Panel style={{ display: 'grid', gap: 10, alignContent: 'start' }}>
+                <span className="qb-overline">{deckTopic.subject}</span>
+                <h2 style={{ font: 'var(--type-h2)' }}>{deckTopic.num} {deckTopic.title}</h2>
+                <span>{deck.length} {deck.length === 1 ? 'flashcard' : 'flashcards'} · {due} para revisar hoje</span>
+                <div>
+                  <Button icon="play" onClick={() => dispatch({ action: 'review', subjectId: deckTopic.subjectId, topicId: deckTopic.id }, 'study')}>
+                    Abrir baralho
+                  </Button>
                 </div>
               </Panel>
-              {selected.resources.revision.length > 0 && (
-                <Panel>
-                  <h3 style={{ font: 'var(--type-h2)' }}>Revisão ativa · {selected.resources.revision.length} itens</h3>
-                  {selected.resources.revision.map((item, i) => (
-                    <ReviewRecord key={i} item={item} />
-                  ))}
-                </Panel>
-              )}
-              {selected.resources.materials.length > 0 && (
-                <Panel>
-                  <h3 style={{ font: 'var(--type-h2)' }}>Materiais e referências</h3>
-                  {selected.resources.materials.map(source => (
-                    <SourceRecord key={source.id} source={source} />
-                  ))}
-                </Panel>
-              )}
-              {!hasResource(selected) && <EmptyState title="Nenhum recurso vinculado a este tópico" />}
-            </>
-          )}
-        </>
-      )}
-      {tab === 'cards' && (
-        deckSubjects.length === 0 ? <EmptyState title="Nenhum baralho disponível" /> : <>
-          <StudyTopicPicker
-            label="Baralho de flashcards"
-            subjects={deckSubjects}
-            value={deckTopic?.id || ''}
-            counts={deckCounts}
-            countLabel={['flashcard', 'flashcards']}
-            onSelect={({ topicId }) => setDeckTopicId(topicId)}
-          />
-          {deckTopic ? (
-            <Panel style={{ display: 'grid', gap: 10, alignContent: 'start' }}>
-              <span className="qb-overline">{deckTopic.subject}</span>
-              <h2 style={{ font: 'var(--type-h2)' }}>{deckTopic.num} {deckTopic.title}</h2>
-              <span>{deck.length} {deck.length === 1 ? 'flashcard' : 'flashcards'} · {due} para revisar hoje</span>
-              <div>
-                <Button icon="play" onClick={() => dispatch({ action: 'review', subjectId: deckTopic.subjectId, topicId: deckTopic.id }, 'study')}>
-                  Abrir baralho
-                </Button>
-              </div>
-            </Panel>
-          ) : (
-            <EmptyState title="Escolha uma matéria e um assunto" description="Abra o seletor para ver os baralhos da matéria escolhida." />
-          )}
-        </>
-      )}
+            ) : (
+              <EmptyState title="Escolha uma matéria e um assunto" description="Abra o seletor para ver os baralhos da matéria escolhida." />
+            )}
+          </>
+        )}
+      </div>
     </div>
   );
 }

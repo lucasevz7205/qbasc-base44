@@ -43,6 +43,7 @@ export default function MindMapView({
   go,
   radialOpen: radialOpenProp,
   setRadialOpen: setRadialOpenProp,
+  insideStudy = false,
 }) {
   const { QB_DATA: D, QB_EDITAL: E, save, importMap, isAdmin, cacheGanQuestions, saveNodeFlashcard } = useRealStudy();
   const generateGanFn = useServerFn(generateMindMapGanQuestions);
@@ -164,6 +165,8 @@ export default function MindMapView({
     setRadialOpen(true);
   };
 
+  const Heading = insideStudy ? 'h2' : 'h1';
+  const RadialHeading = insideStudy ? 'h3' : 'h2';
   const picker = (
     <div style={{ display: 'flex', alignItems: 'stretch', gap: 8, flex: '1 1 420px', maxWidth: 640, flexWrap: 'wrap' }}>
       <StudyTopicPicker
@@ -176,16 +179,15 @@ export default function MindMapView({
         onSelect={s => handleSelectTopic(s.topicId)}
         style={{ flex: '1 1 320px' }}
       />
-      <Button
-        variant={isRadialOpen ? 'primary' : 'secondary'}
-        disabled={isRadialOpen && !chosen}
+      {(!isRadialOpen || chosen) && <Button
+        variant="secondary"
+        aria-expanded={isRadialOpen}
         icon="locate-fixed"
         onClick={() => (isRadialOpen ? setRadialOpen(false) : openRadialSelector())}
-        title="Selecionar matéria e assunto pelo Menu Radial"
         style={{ minHeight: 52 }}
       >
-        {isRadialOpen && chosen ? 'Ver mapa atual' : 'Menu radial'}
-      </Button>
+        {isRadialOpen ? 'Voltar ao mapa' : 'Selecionar pelo radial'}
+      </Button>}
     </div>
   );
 
@@ -200,11 +202,11 @@ export default function MindMapView({
   const head = (
     <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: 16, flexWrap: 'wrap' }}>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 6, minWidth: 0, flex: '1 1 280px' }}>
-        <span className="qb-overline">{subj ? subj.name + ' · Mapa mental' : 'Estudo'}</span>
-        <h1 style={{ display: 'flex', alignItems: 'center', gap: 10, font: 'var(--type-h1)', fontFamily: 'var(--font-serif)', fontWeight: 600 }}>
+        {subj && <span className="qb-overline">{subj.name}</span>}
+        <Heading style={{ display: 'flex', alignItems: 'center', gap: 10, font: 'var(--type-h1)', fontFamily: 'var(--font-serif)', fontWeight: 600 }}>
           {subjectIcon && <Icon name={subjectIcon} size={24} color="var(--qb-gold)" />}
           <span>{chosen ? chosen.title : topic ? `${subj.short} ${topic.num}${topic.title ? ' · ' + topic.title : ''}` : 'Mapa mental'}</span>
-        </h1>
+        </Heading>
       </div>
       <MapImport topics={allSubjects.flatMap(s=>s.topics.map(t=>({id:t.id,label:s.name+' · '+t.title})))} maps={D.mindMaps.map(m=>({...m,active:m.id===chosen?.id}))} initial={topicId} onSave={importMap} onOpen={(tid,id)=>{handleSelectTopic(tid);setSelected(id)}}/>
       {D.mindMaps.filter(m=>m.topicId===topicId).length>1 && <label>Mapa <select value={chosen?.id} onChange={e=>{setSelected(e.target.value);setRadialOpen(false)}}>{D.mindMaps.filter(m=>m.topicId===topicId).map(m=><option key={m.id} value={m.id}>{m.title}</option>)}</select></label>}
@@ -233,18 +235,8 @@ export default function MindMapView({
     return (
       <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
         {head}
-        <Panel variant="ornate" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
-            <div>
-              <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Seleção anterior · Menu Radial</span>
-              <h2 style={{ font: 'var(--type-h2)', fontFamily: 'var(--font-serif)', fontWeight: 600 }}>Escolha a matéria e entre no assunto</h2>
-            </div>
-            {chosen && (
-              <Button variant="secondary" size="sm" icon="network" onClick={() => setRadialOpen(false)}>
-                Abrir mapa de {subj?.short} {topic?.num}
-              </Button>
-            )}
-          </div>
+        <Panel style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+          <RadialHeading style={{ font: 'var(--type-h2)' }}>Selecionar matéria e assunto</RadialHeading>
           <TrainingRadial
             subjects={allSubjects}
             value={radialSel}

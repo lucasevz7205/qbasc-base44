@@ -987,3 +987,51 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (min-width: 800px) and (min-height: 600px) {
   .qb-studio-frame { padding: 1cm; }
 }
+
+/* Study and studio navigation: the content stays quiet; gold marks selection and keyboard focus. */
+.qb-shell-top{display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap}
+.qb-shell-brand{display:flex;align-items:center;gap:10px;min-width:0}
+.qb-shell-brand__name{font:600 22px/1.2 var(--font-serif);color:var(--qb-ivory)}
+.qb-global-controls{flex:1;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px;min-width:0}
+.qb-global-controls__status{display:inline-flex;align-items:center;gap:6px;padding:0 6px;font:500 12px/1.35 var(--font-body);color:var(--text-secondary)}
+.qb-global-controls .qb-tool{min-height:44px;height:auto;max-width:100%;justify-content:center;text-align:center;white-space:normal;line-height:1.2}
+.qb-global-controls .qb-tool::after{content:none}
+.qb-global-controls .qb-tool[aria-pressed="true"]{background:var(--surface);border-color:var(--qb-gold-bright)}
+.qb-toolbar-menu.qb-menu{position:relative;min-width:min(220px,var(--radix-dropdown-menu-content-available-width));max-width:var(--radix-dropdown-menu-content-available-width);max-height:var(--radix-dropdown-menu-content-available-height);overflow-y:auto;outline:none}
+.qb-toolbar-menu .qb-menu__item{min-height:44px}
+.qb-toolbar-menu .qb-menu__item[data-highlighted]{background:var(--surface-hover);outline:2px solid var(--qb-gold-bright);outline-offset:-2px}
+.qb-toolbar-menu__label{padding:6px 12px;font:600 12px/1.3 var(--font-body);color:var(--text-secondary)}
+.qb-toolbar-menu__check{display:inline-flex;width:16px;color:var(--qb-gold-bright)}
+.qb-toolbar-menu__divider{height:1px;margin:4px 6px;background:var(--divider)}
+.qb-study-hub,.qb-study-hub__content{min-width:0;display:flex;flex-direction:column;gap:16px}
+.qb-study-record{border-bottom:1px solid var(--divider);padding:0 0 8px}
+.qb-study-record summary{min-height:44px;padding:12px 0;box-sizing:border-box;color:var(--text-primary);cursor:pointer}
+.qb-study-record summary:focus-visible{outline:2px solid var(--qb-gold-bright);outline-offset:-2px;border-radius:4px}
+.qb-study-record p{max-width:68ch;overflow-wrap:anywhere}
+.qb-studio__header{display:grid;justify-items:start;gap:8px;padding:12px 16px;border-bottom:1px solid var(--divider)}
+.qb-studio__title-row{width:100%;display:flex;align-items:center;gap:10px;min-width:0}
+.qb-studio__title-row h2{flex:1;min-width:0;font:var(--type-h2);color:var(--text-primary)}
+.qb-studio__close.qb-btn{min-height:44px;flex-shrink:0}
+.qb-studio__context{font:400 14px/1.4 var(--font-body);color:var(--text-secondary);overflow-wrap:anywhere}
+.qb-studio__tools{min-width:0;padding:8px 16px 0}
+.qb-studio__content{min-height:0;min-width:0;flex:1;display:flex;flex-direction:column;overflow-y:auto;padding:16px}
+.qb-tabs.qb-tabs--studio,.qb-tabs.qb-tabs--study{max-width:100%;min-width:0;overflow:visible;flex-wrap:wrap}
+.qb-tabs--studio .qb-tab,.qb-tabs--study .qb-tab{min-width:0;min-height:44px;line-height:1.2;color:var(--text-secondary)}
+.qb-tabs--studio .qb-tab[aria-selected="true"],.qb-tabs--study .qb-tab[aria-selected="true"]{color:var(--qb-gold-bright)}
+.qb-tabs--studio .qb-tab:focus-visible,.qb-tabs--study .qb-tab:focus-visible,
+.qb-studio__content:focus-visible,.qb-study-hub__content:focus-visible{outline:2px solid var(--qb-gold-bright);outline-offset:2px}
+.qb-studio__content:focus-visible{outline-offset:-3px}
+@media(max-width:640px){
+  .qb-shell-top{gap:8px}
+  .qb-shell-brand{gap:6px}
+  .qb-shell-brand__name{font-size:18px}
+  .qb-global-controls{flex:1 0 100%;justify-content:flex-start;gap:6px}
+  .qb-global-controls .qb-tool{font-size:13px;padding-inline:10px}
+  .qb-global-controls__status{flex:0 0 100%;padding-inline:0}
+  .qb-study-hub .nv-faixa__acoes,.qb-tabs--study{width:100%}
+  .qb-tabs.qb-tabs--study,.qb-tabs.qb-tabs--studio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .qb-tabs--studio .qb-tab,.qb-tabs--study .qb-tab{flex-direction:column;gap:4px;min-height:52px;padding:5px 3px;font-size:12px;white-space:normal;text-align:center}
+  .qb-studio__header{padding:8px 10px}
+  .qb-studio__tools{padding:8px 10px 0}
+  .qb-studio__content{padding:12px 10px}
+}

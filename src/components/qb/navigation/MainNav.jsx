@@ -19,7 +19,7 @@ export default function MainNav({ items = [], activeId, activeQuick, onNavigate,
         {leading}
         <span style={{ font: '600 15px/1 var(--font-heading)', color: 'var(--qb-gold-bright)' }}>{cur ? cur.label : ''}</span>
         <span style={{ flex: 1 }} />
-        <button className="qb-tool" onClick={onExpand} aria-label="Expandir navegação"><Icon name="chevrons-down" size={14} />Menu</button>
+        <button className="qb-tool" onClick={onExpand} aria-label="Mostrar controles"><Icon name="chevrons-down" size={14} />Mostrar controles</button>
       </nav>
     );
   }
