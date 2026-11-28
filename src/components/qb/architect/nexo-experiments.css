@@ -99,6 +99,12 @@
 .nexo-da-visual>.qb-seg,.nexo-da-training>.qb-seg{justify-self:start;flex-wrap:wrap}
 .nexo-da-training{padding:12px;border:1px solid var(--qb-bronze);border-radius:8px;background:var(--qb-midnight)}
 .nexo-da-training .nexo-association{padding:0}
+.nexo-da-board,.nexo-da-tray{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:12px;min-width:0}
+.nexo-da-class{display:grid;align-content:start;gap:10px;min-width:0;padding:8px;border:1px solid var(--qb-bronze);border-radius:8px}
+.nexo-da-class>.qb-btn{white-space:normal}
+.nexo-da-case{display:grid;align-content:start;gap:10px;min-width:0;padding:12px;border:1px solid var(--divider);border-radius:8px}
+.nexo-da-case h4,.nexo-da-case p{margin:0}
+.nexo-da-card{display:grid;align-content:start;gap:4px;white-space:normal;text-align:left}
 .nexo-da-conclusion{display:grid;gap:8px;min-width:0}
 .nexo-da-conclusion .nexo-puzzle-slot{grid-template-columns:1fr;align-content:start}
 .nexo-da-conclusion .nexo-puzzle-slot small{white-space:pre-line}
