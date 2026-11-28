@@ -5,6 +5,7 @@ import process from 'node:process';
 import { URL } from 'node:url';
 import { LG32_MAIN_IDEA_ID, lg32MainIdeaBoard } from '../../src/lib/nexo/lg32-main-idea.js';
 import { TOPIC_ASSEMBLIES } from '../../src/lib/nexo/topic-assemblies.js';
+import { LG32_PRACTICES } from '../../src/lib/nexo/lg32-practices.js';
 
 const { chromium } = createRequire(import.meta.url)(process.env.NEXO_PLAYWRIGHT || 'playwright');
 const origin = 'http://127.0.0.1:' + (process.env.NEXO_TEST_PORT || '4194');
@@ -82,6 +83,10 @@ async function mainIdea() {
   const confirm = exactButton(scope, 'Conferir conclusão');
   assert.equal(await target(scope, final.label).isDisabled(), true);
   assert.equal(await confirm.isDisabled(), true);
+  await move(scope, get(final.expected), puzzle.slots[0].label);
+  await target(scope, puzzle.slots[0].label).getByText(get(final.expected), { exact: true }).waitFor();
+  assert.equal(await target(scope, puzzle.slots[0].label).getAttribute('data-state'), 'neutral');
+  await exactButton(scope, 'Recomeçar').click();
   for (const slot of puzzle.slots.slice(0,-1)) await move(scope, get(slot.id === 'condicao' ? 'b2' : slot.expected), slot.label);
   await move(scope, get(final.expected), final.label);
   assert.equal(await scope.getByRole('region', { name: 'Resultado dos encaixes' }).count(), 0);
@@ -127,13 +132,112 @@ async function structure() {
   await confirm.click();
   await scope.getByText('Conclusão correta.', { exact: true }).waitFor();
 }
+async function scenarioRoles(expectRejection = false) {
+  const warmUpConfirm = scope => exactButton(scope, 'Conferir respostas');
+  const puzzleBoard = scope => scope.getByRole('group', { name: 'Tabuleiro de associações' });
+  const correction = scope => scope.getByRole('list', { name: 'Papéis a revisar' });
+  const assertNeutral = async scope => {
+    assert.equal(await puzzleBoard(scope).locator('[data-state="correct"],[data-state="incorrect"]').count(), 0);
+    assert.equal(await scope.getByRole('region', { name: 'Resultado dos encaixes' }).count(), 0);
+    assert.equal(await correction(scope).count(), 0);
+    assert.equal(await scope.getByRole('list', { name: 'Fontes da decisão' }).count(), 0);
+    assert.equal(await scope.getByText(/Revise a conclusão|Conclusão correta/).count(), 0);
+  };
+  for (const [index, { puzzle, decision, topic }] of TOPIC_ASSEMBLIES.entries()) {
+    if (!index) continue;
+    const taskId = LG32_PRACTICES.find(entry => entry.nodeId === topic.id).id;
+    const scope = await choose(taskId);
+    await exactButton(scope, 'Recomeçar').click();
+    await noRoleLabels(scope);
+    const condition = '1. Condição do cenário';
+    const input = '2. Dado que varia';
+    const result = '3. Resultado · ' + decision.question;
+    const confirm = exactButton(scope, 'Conferir conclusão');
+    const allPieces = tray(scope).getByRole('button');
+    const n = await allPieces.count();
+
+    const candidate = puzzle.pieces[0].label;
+    const otherRole = Object.values(decision.destinations)[0];
+    const validOutcome = decision.destinations[decision.routes.changed.a.target];
+    await exactButton(tray(scope), candidate).focus();
+    await page.keyboard.press('Enter');
+    await target(scope, condition).focus();
+    await page.keyboard.press('Enter');
+    if (expectRejection) {
+      assert.equal(await target(scope, condition).getByText('Encaixar peça', { exact: true }).count(), 1);
+      assert.equal(await allPieces.count(), n);
+      assert.equal(await exactButton(tray(scope), candidate).getAttribute('aria-pressed'), 'true');
+      process.stdout.write('Rejeição antecipada reproduzida na UI: ' + topic.t + '.\n');
+      continue;
+    }
+
+    await target(scope, condition).getByText(candidate, { exact: true }).waitFor();
+    assert.equal(await allPieces.count(), n - 1);
+    assert.equal(await exactButton(tray(scope), candidate).count(), 0);
+    assert.equal(await target(scope, result).isDisabled(), true);
+    assert.equal(await confirm.isDisabled(), true);
+    await assertNeutral(scope);
+
+    await exactButton(tray(scope), otherRole).click();
+    assert.equal(await target(scope, input).isEnabled(), true);
+    assert.equal(await target(scope, condition).isEnabled(), true);
+    await target(scope, input).click();
+    await target(scope, input).getByText(otherRole, { exact: true }).waitFor();
+    assert.equal(await allPieces.count(), n - 2);
+    assert.equal(await target(scope, result).isEnabled(), true, 'Wrong roles meet the structural prerequisite too');
+    await move(scope, decision.conditions.base, result);
+    await target(scope, result).getByText(decision.conditions.base, { exact: true }).waitFor();
+    assert.equal(await confirm.isEnabled(), true);
+    assert.equal(await allPieces.count(), n - 3);
+    await assertNeutral(scope);
+
+    await confirm.click();
+    await correction(scope).waitFor();
+    const errors = await correction(scope).getByRole('listitem').allTextContents();
+    assert.equal(errors.length, 3);
+    assert.match(errors.join(' '), /Condição do cenário.*Dado que varia.*Resultado/iu);
+    assert.equal(await scope.getByText('Conclusão correta.', { exact: true }).count(), 0);
+    await move(scope, decision.conditions.changed, condition);
+    await target(scope, result).getByText('Encaixar peça', { exact: true }).waitFor();
+    assert.equal(await target(scope, result).isEnabled(), true);
+    assert.equal(await allPieces.count(), n - 2);
+    await assertNeutral(scope);
+    assert.equal(await confirm.isDisabled(), true);
+    await move(scope, decision.inputs.a, input);
+    await move(scope, validOutcome, result);
+    await assertNeutral(scope);
+    await confirm.click();
+    await scope.getByText('Conclusão correta.', { exact: true }).waitFor();
+
+    // The warm-up uses the very same tray, including fragments belonging to the scenario.
+    const wrongForWarmup = decision.conditions.base;
+    await move(scope, wrongForWarmup, puzzle.slots[0].label);
+    await target(scope, puzzle.slots[0].label).getByText(wrongForWarmup, { exact: true }).waitFor();
+    assert.equal(await warmUpConfirm(scope).isDisabled(), true);
+    for (const slot of puzzle.slots.slice(1)) {
+      await move(scope, puzzle.pieces.find(piece => piece.id === slot.expected).label, slot.label);
+    }
+    assert.equal(await warmUpConfirm(scope).isEnabled(), true);
+    assert.equal(await puzzleBoard(scope).locator('[data-state="correct"],[data-state="incorrect"]').count(), 0);
+    await warmUpConfirm(scope).click();
+    await target(scope, puzzle.slots[0].label).getByText('Errado', { exact: true }).waitFor();
+    assert.equal(await target(scope, puzzle.slots[0].label).getAttribute('data-state'), 'incorrect');
+    process.stdout.write('Encaixe sem filtragem, erro após Conferir, ajuste e aquecimento: ' + topic.t + '.\n');
+  }
+}
+
 try {
   await page.goto(origin + '/tutor', { waitUntil: 'domcontentloaded' });
   await page.getByRole('tab', { name: 'Laboratório Visual' }).click();
-  await mainIdea();
-  await structure();
+  if (process.argv.includes('--expect-role-rejection')) {
+    await scenarioRoles(true);
+  } else {
+    await mainIdea();
+    await structure();
+    await scenarioRoles();
+    process.stdout.write('LG: Ideia principal, Estrutura e seis tabuleiros sem filtro de papel antes da conferência (390 px).\n');
+  }
   assert.deepEqual(errors, []);
-  process.stdout.write('LG Ideia principal e Estrutura: bandeja sem rótulos, combinação válida e mista, feedback e correção, a 390 px.\n');
 } catch (error) {
   process.stderr.write((await page.locator('body').innerText()).slice(0, 4500)+'\n'+JSON.stringify(errors)+'\n');
   throw error;
