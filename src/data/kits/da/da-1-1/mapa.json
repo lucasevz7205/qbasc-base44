@@ -1,0 +1,726 @@
+{
+  "topico": "da-1-1",
+  "materia": "da",
+  "centro": "⚖️ 1.1 Princípios constitucionais e doutrinários da Administração Pública",
+  "ramos": [
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r1",
+      "cor": 1,
+      "t": "Expressos e implícitos",
+      "n": "LIMPE · Lei 9.784 · implícitos também vinculam",
+      "x": {
+        "e": "[Fato] Princípios expressos estão escritos na CF ou em lei; implícitos são extraídos do sistema pela doutrina e pela jurisprudência, como supremacia do interesse público e autotutela. Os dois vinculam a Administração. [Classificação da fonte] Se um princípio é expresso ou implícito depende da norma de referência tomada.",
+        "ex": "A segurança jurídica é implícita na CF, mas expressa no art. 2º da Lei 9.784/1999 (material de Regime jurídico-administrativo).",
+        "trap": "Tomar implícito por facultativo, ou afirmar que só os princípios expressos vinculam a Administração (Etapa 02, Questão 2).",
+        "src": "Etapa 02, §2.1 e §2.7.5; Regime jurídico-administrativo (texto/D Adm), linhas 658-700 e 800-830"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r1.1",
+          "t": "LIMPE no caput do art. 37",
+          "n": "legalidade, impessoalidade, moralidade, publicidade, eficiência",
+          "x": {
+            "e": "[Fato] CF, art. 37, caput, lista cinco princípios para a administração direta e indireta de todos os Poderes e entes. [Fato] A eficiência foi incluída pela EC 19/1998.",
+            "src": "Etapa 02, §2.1 (Letra da Lei); Regime jurídico-administrativo, linhas 683-700",
+            "trap": "Tomar o rol do caput como o único rol de princípios expressos: a Lei 9.784/1999 e a Lei 14.133/2021 trazem outros."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r1.2",
+          "t": "Expressos na lei federal",
+          "n": "Lei 9.784/1999, art. 2º · Lei 14.133/2021, art. 5º",
+          "x": {
+            "e": "[Fato] Lei 9.784/1999, art. 2º (caput), lista legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência. [Fato] O material de Regime jurídico-administrativo cita a Lei 14.133/2021, art. 5º, com rol mais extenso.",
+            "src": "Etapa 02, §2.1 (quadro de critérios); Regime jurídico-administrativo, linhas 746-797",
+            "trap": "Divergência de referência: o material de Regime jurídico-administrativo diz que a igualdade é implícita na CF e expressa na Lei 14.133/2021; a Etapa 02 não trata desse ponto. Não resolvido."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r1.3",
+          "t": "Implícitos e norma de referência",
+          "n": "depende da norma citada na questão",
+          "x": {
+            "e": "[Fato] Princípios implícitos não constam taxativamente de uma norma; decorrem de elaboração doutrinária e jurisprudencial. [Classificação da fonte] Sem referência explícita na questão, a leitura pela fonte é a da CF. [Hipótese] Em questão que cita a Lei 9.784/1999 como referência, a leitura pelo art. 2º tende a prevalecer; não verificado em item real.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 800-830; Etapa 02, §2.1",
+            "trap": "Ler todo princípio implícito como inexistente no texto legal, ou todo expresso como sempre expresso em qualquer norma."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r1.4",
+          "t": "Critérios do art. 2º, parágrafo único, da Lei 9.784",
+          "n": "inciso → princípio que concretiza",
+          "x": {
+            "e": "[Fato] A Etapa 02 relaciona cada critério ao princípio que ele concretiza: I (atuação conforme a lei e o Direito) = legalidade, juridicidade; II (fins de interesse geral, vedada a renúncia de poderes ou competências, salvo autorização em lei) = finalidade e indisponibilidade do interesse público; III (objetividade no atendimento do interesse público, vedada a promoção pessoal) = impessoalidade; IV (padrões éticos de probidade, decoro e boa-fé) = moralidade; V (divulgação oficial, ressalvado o sigilo constitucional) = publicidade; VI (adequação entre meios e fins, vedado o excesso) = razoabilidade e proporcionalidade; VII (pressupostos de fato e de direito) = motivação; XIII (interpretação que melhor garanta o fim público, vedada a aplicação retroativa de nova interpretação) = segurança jurídica.",
+            "src": "Etapa 02, §2.1 (quadro dos critérios do art. 2º, parágrafo único) e Questão 3",
+            "trap": "Trocar o princípio de cada critério: a objetividade com vedação de promoção pessoal (inciso III) é impessoalidade (Questão 3, certa)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r2",
+      "cor": 2,
+      "t": "Legalidade",
+      "n": "particular × Administração · juridicidade · reserva legal",
+      "x": {
+        "e": "[Fato] O particular pode fazer tudo o que a lei não proíbe (CF, art. 5º, II); a Administração só pode fazer o que a lei permite ou determina (CF, art. 37, caput). [Fato] Hoje se fala também em juridicidade: submissão à lei e ao Direito como um todo.",
+        "ex": "Criar cargos, instituir tributos, criar autarquias e impor restrições a direitos exige lei em sentido formal (reserva legal).",
+        "trap": "Inverter a legalidade: apresentar a fórmula do particular como se fosse a da Administração (Etapa 02, Item 1 e Questão 1).",
+        "src": "Etapa 02, §2.2"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r2.1",
+          "t": "Legalidade estrita",
+          "n": "silêncio da lei = proibição de agir",
+          "x": {
+            "e": "[Fato] Para a Administração, o silêncio da lei significa proibição de agir; na falta de lei, o administrador não age (Quadro comparativo da Etapa 02).",
+            "src": "Etapa 02, §2.2 (quadro); Item 1 (gabarito)",
+            "trap": "Ler o silêncio da lei como liberdade, que é a regra para o particular."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r2.2",
+          "t": "Decreto e exceções à legalidade",
+          "n": "decreto regulamentar × autônomo · MP e estados de exceção",
+          "x": {
+            "e": "[Fato] Decreto, em regra, não inova na ordem jurídica (CF, art. 84, IV); a exceção é o decreto autônomo do art. 84, VI (organizar a administração federal sem aumento de despesa nem criação ou extinção de órgãos; extinguir funções ou cargos públicos, quando vagos). [Fato] A legalidade admite restrições excepcionais previstas na CF: medidas provisórias, estado de defesa e estado de sítio.",
+            "src": "Etapa 02, §2.2",
+            "trap": "Tratar qualquer decreto como capaz de criar direitos ou obrigações."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r3",
+      "cor": 3,
+      "t": "Impessoalidade",
+      "n": "finalidade · isonomia · vedação de promoção pessoal",
+      "x": {
+        "e": "[Fato] Segundo a Etapa 02, a impessoalidade tem três faces: finalidade pública, isonomia e vedação de promoção pessoal (esta, no art. 37, §1º). [Divergência] O material de Regime jurídico-administrativo fala em cinco sentidos; ver a folha \"Outras manifestações e sentidos da impessoalidade\". Não resolvido. [Classificação da fonte] A Etapa 02 põe a regra do §1º do art. 37 sob a impessoalidade, e a doutrina também a associa à moralidade.",
+        "ex": "Concurso público e licitação são aplicações diretas da isonomia (Etapa 02, §2.3).",
+        "trap": "Inventar princípio para a regra do §1º (ex.: 'princípio da adequação'). Ver a divergência sobre finalidade na folha 'Finalidade e desvio de poder'.",
+        "src": "Etapa 02, §2.3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r3.1",
+          "t": "Finalidade e desvio de poder",
+          "n": "fim público · desvio de poder · Lei 9.784, art. 2º, II",
+          "x": {
+            "e": "[Fato] Todo ato deve buscar o interesse público; desviar a finalidade é desvio de poder. [Divergência] A Etapa 02 põe a finalidade entre os princípios expressos da Lei 9.784/1999 (art. 2º, II) e a trata como face da impessoalidade. O material de Regime jurídico-administrativo diz que a finalidade decorre implicitamente da impessoalidade. Não resolvido. [Hipótese] Em questão que pede princípio expresso, a classificação pela Lei 9.784 é a mais provável; não verificado.",
+            "src": "Etapa 02, §2.3 e Quadro §2.1; Regime jurídico-administrativo, linhas 846-856",
+            "trap": "Divergência de classificação: finalidade como expressa (Lei 9.784, Etapa 02) × implícita, derivada da impessoalidade (Regime jurídico-administrativo)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r3.2",
+          "t": "Promoção pessoal na publicidade",
+          "n": "art. 37, §1º · nomes, símbolos e imagens",
+          "x": {
+            "e": "[Fato] A publicidade de atos, programas, obras, serviços e campanhas deve ter caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens que caracterizem promoção pessoal (CF, art. 37, §1º). [Fato] A obra é do Estado, não do prefeito (Etapa 02, Atenção).",
+            "src": "Etapa 02, §2.3 (Letra da Lei); Itens 4 e Questões 4-5",
+            "trap": "Achar que a publicidade de obra pode trazer o nome ou a imagem do agente político responsável (Questão 5 da Etapa 02)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r3.3",
+          "t": "Outras manifestações e sentidos da impessoalidade",
+          "n": "agente de fato · impedimento e suspeição · ordem cronológica · três × cinco sentidos",
+          "x": {
+            "e": "[Fato] A Etapa 02 cita como outras manifestações: impedimento e suspeição no processo administrativo (Lei 9.784/1999, arts. 18 a 21); validade dos atos do agente de fato de boa-fé perante terceiros, porque os atos são imputados ao órgão; e a ordem cronológica de pagamentos nas contratações. [Divergência] A Etapa 02 fala em três faces. O material de Regime jurídico-administrativo diz que a impessoalidade tem cinco sentidos (finalidade, validade do ato do agente de fato, isonomia, vedação de promoção pessoal, impedimento e suspeição), mas sua síntese final lista quatro e afirma que os dois últimos aspectos são consequência da finalidade e da isonomia. Não resolvido.",
+            "src": "Etapa 02, §2.3 (Outras manifestações); Regime jurídico-administrativo (texto/D Adm), linhas 1456-1700",
+            "trap": "Fechar em três (ou em cinco) o número de sentidos da impessoalidade sem checar a fonte usada pela questão."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r3.4",
+          "t": "Jurisprudência sobre isonomia e impessoalidade",
+          "n": "SUS: acomodação superior · pensão a viúvas de ex-prefeitos",
+          "x": {
+            "e": "[Fato] O material de Regime jurídico-administrativo cita o STF, RE 581488/RS (Plenário, 3/12/2015): é constitucional vedar, no SUS, a internação em acomodação superior e o atendimento diferenciado mediante pagamento da diferença. [Fato] Cita também a ADI 975/CE (7/10/2022): é inconstitucional lei municipal que concede pensão especial mensal e vitalícia a viúvas de ex-prefeitos, por violar os princípios republicano, democrático, da moralidade, da impessoalidade e da igualdade. [Hipótese] Não constam da Etapa 02; relevância em prova do Cebraspe não verificada.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 5689-5710 e 5800-5807 (1.4 Jurisprudência)",
+            "trap": "Tratar o tratamento diferenciado no SUS mediante pagamento como compatível com a isonomia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r4",
+      "cor": 4,
+      "t": "Moralidade e nepotismo",
+      "n": "ética, probidade, boa-fé · ação popular · SV 13",
+      "x": {
+        "e": "[Fato] Moralidade exige atuação ética, honestidade, lealdade e boa-fé; é jurídica, não a moral comum de cada um; ato imoral é inválido e pode ser anulado. [Divergência] A Etapa 02 nega a existência de um \"princípio da ética\" no art. 37; o material de Regime jurídico-administrativo fala em \"dever de atuação ética (princípio da probidade)\" como um dos três sentidos da moralidade (Barchet). Não resolvido. [Classificação da fonte] Ética, decoro e boa-fé são critérios da moralidade (Lei 9.784/1999, art. 2º, parágrafo único, IV); não há 'princípio da ética' no art. 37.",
+        "ex": "Qualquer cidadão pode propor ação popular contra ato lesivo à moralidade administrativa (CF, art. 5º, LXXIII).",
+        "trap": "Divergência: a Etapa 02 nega a existência de princípio da ética; o material de Regime jurídico-administrativo fala em 'dever de atuação ética (princípio da probidade)'. Não resolvido.",
+        "src": "Etapa 02, §2.4; Regime jurídico-administrativo (texto/D Adm), linha ~2050"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r4.1",
+          "t": "Súmula Vinculante 13",
+          "n": "parentes até o 3º grau · cargos de confiança",
+          "x": {
+            "e": "[Fato] A SV 13 veda a nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o 3º grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para cargo em comissão, de confiança ou função gratificada, incluindo a nomeação cruzada. [Fato] Não alcança cargo efetivo provido por concurso. [Fato] Segundo a Etapa 02, o STF em regra não aplica a SV a cargos de natureza política, salvo fraude, troca de favores ou falta evidente de qualificação. [Divergência] O material de Regime jurídico-administrativo diz que a nomeação para cargo político não afasta a SV 13 automaticamente e que a análise é caso a caso (RE 579.951, de 2008, afastava a SV para cargos políticos; Rcl 7.590 e 17.102). A Etapa 02 usa \"em regra a súmula não alcança\". Mesmo núcleo, formulações diferentes; não resolvido.",
+            "src": "Etapa 02, §2.4.1 (texto da súmula e quadro de perguntas)",
+            "trap": "Alcançar o primo (4º grau); estender a SV a cargo efetivo; esquecer a nomeação cruzada (designações recíprocas)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r4.2",
+          "t": "Fundamento e âmbito federal",
+          "n": "fundamento direto na CF · Decreto 7.203/2010",
+          "x": {
+            "e": "[Fato] A vedação decorre diretamente da CF (art. 37, caput), sem necessidade de lei. [Fato] O Decreto 7.203/2010, art. 2º, III, regulamenta o nepotismo no Executivo federal e define familiar. [Fato] A Etapa 02 associa o nepotismo à moralidade e à impessoalidade (Questão 7). [Fato] Não há regra constitucional expressa sobre nepotismo; o STF o considera vedado pelos princípios do art. 37 e editou a SV 13 (Questão 8). [Fato] O material de Regime jurídico-administrativo diz que a Lei 14.230/2021 incorporou a SV 13 à Lei 8.429/1992, art. 11, XI, e que, até então, não havia lei geral sobre o tema.",
+            "src": "Etapa 02, §2.4.1 e Gabarito das Questões 7-9; Regime jurídico-administrativo (texto/D Adm), linhas 1920-1990",
+            "trap": "Achar que a vedação depende de lei municipal, estadual ou federal para existir (Item 2)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r4.3",
+          "t": "Moralidade, ação popular e improbidade",
+          "n": "controle da moralidade · CF, art. 37, §4º · Lei 8.429/1992",
+          "x": {
+            "e": "[Fato] A Etapa 02 aponta como proteções da moralidade a ação popular (CF, art. 5º, LXXIII; isenta de custas e de sucumbência, salvo má-fé) e a improbidade administrativa (CF, art. 37, §4º; Lei 8.429/1992): imoralidade qualificada pela desonestidade e pelo dolo, que gera suspensão de direitos políticos, perda da função, indisponibilidade de bens e ressarcimento. [Fato] O material de Regime jurídico-administrativo acrescenta que o ato legal pode ser imoral (nomear cônjuge para cargo em comissão sem lei proibindo) e que a promoção pessoal e o nepotismo também são ato de improbidade (Lei 8.429/1992, art. 11, XI e XII).",
+            "src": "Etapa 02, §2.4 (Ação popular; Improbidade administrativa); Regime jurídico-administrativo (texto/D Adm), linhas 1618, 1797 e 1840-1990",
+            "trap": "Achar que ato legal nunca pode ser inválido por imoralidade, ou confundir imoralidade comum com improbidade, que exige desonestidade e dolo."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r4.4",
+          "t": "Três sentidos da moralidade (Barchet)",
+          "n": "dever de atuação ética · valores da lei · costumes administrativos",
+          "x": {
+            "e": "[Fato] O material de Regime jurídico-administrativo, citando Gustavo Barchet, divide a moralidade em três sentidos: dever de atuação ética (princípio da probidade); concretização dos valores consagrados na lei; e observância dos costumes administrativos. [Fato] Segundo o material, a imoralidade surge do conteúdo do ato, sem exigir intenção do agente. [Hipótese] Não consta da Etapa 02; a Etapa 02 nega apenas que exista \"princípio da ética\" no art. 37. A relação entre as duas formulações é a divergência registrada na folha principal da moralidade. Não resolvido.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 2040-2105",
+            "trap": "Tratar \"dever de atuação ética\" como princípio autônomo do art. 37; ver a divergência da folha principal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r5",
+      "cor": 5,
+      "t": "Publicidade",
+      "n": "divulgação oficial · transparência · sigilo como exceção",
+      "x": {
+        "e": "[Fato] Publicidade tem dois sentidos: divulgação oficial, condição de eficácia do ato que marca o início de prazos; e transparência. [Fato] A regra é a publicidade; o sigilo é exceção constitucional (CF, art. 5º, X, XXXIII e LX). [Fato] Por isso a publicidade não é absoluta.",
+        "ex": "A Lei 12.527/2011, art. 3º, I, fixa publicidade como preceito geral e sigilo como exceção.",
+        "trap": "Absolutizar a publicidade: afirmar que ela impede de forma absoluta a existência de informações sigilosas (Questão 10).",
+        "src": "Etapa 02, §2.5"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r5.1",
+          "t": "Tema 483 do STF",
+          "n": "nomes e remunerações de servidores",
+          "x": {
+            "e": "[Fato] No Tema 483 (ARE 652.777), o STF decidiu legítima a publicação dos nomes dos servidores e dos valores de vencimentos e vantagens, inclusive em sítio eletrônico. [Fato] A Etapa 02 (Na prática da Câmara) diz que o Portal da Câmara divulga gastos, contratos e remuneração dos servidores, na linha do Tema 483.",
+            "src": "Etapa 02, §2.5 (Jurisprudência), Questão 11 e 'Na prática da Câmara'",
+            "trap": "Confundir o Tema 483 (publicação legítima) com a regra de restrição motivada (folha seguinte)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r5.2",
+          "t": "Restrição motivada da publicidade",
+          "n": "motivação objetiva e específica · nulidade do genérico",
+          "x": {
+            "e": "[Fato] Ato que restringe publicidade precisa de motivação objetiva e específica; restrição genérica ao direito à informação é nula, segundo o STF (Questão 12, gabarito).",
+            "src": "Etapa 02, §2.5 e Questão 12",
+            "trap": "Admitir restrição genérica e sem fundamentação específica porque o caso envolve segurança."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r5.3",
+          "t": "Lei de Acesso à Informação e transparência",
+          "n": "art. 3º, I · transparência ativa e passiva · restrição motivada",
+          "x": {
+            "e": "[Fato] A Etapa 02 (Dica de prova) diz que a Lei 12.527/2011 concretiza a publicidade: observância da publicidade como preceito geral e do sigilo como exceção (art. 3º, I), divulgação de informações de interesse público independentemente de solicitação (transparência ativa) e restrição de acesso apenas por decisão motivada. [Fato] O material de Regime jurídico-administrativo distingue a transparência ativa (divulgação de ofício) da passiva (por solicitação) e diz que a publicação oficial é requisito de eficácia, não de validade do ato. [Fato] Ainda segundo o material, a publicação de nomes e remunerações não alcança dados meramente pessoais, como o CPF completo e o endereço do servidor.",
+            "src": "Etapa 02, §2.5 (Dica de prova); Regime jurídico-administrativo (texto/D Adm), linhas 2115-2305",
+            "trap": "Confundir publicação (eficácia do ato) com validade, ou achar que a transparência autoriza divulgar qualquer dado pessoal do servidor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r6",
+      "cor": 6,
+      "t": "Eficiência",
+      "n": "EC 19/1998 · dois aspectos · avaliação de políticas",
+      "x": {
+        "e": "[Fato] A eficiência foi incluída no caput do art. 37 pela EC 19/1998 e exige os melhores resultados com os recursos disponíveis, com qualidade, rapidez e economicidade. [Fato] Não autoriza desrespeitar a lei: convive com a legalidade, sem estar acima dela; não significa sempre o menor preço.",
+        "ex": "Na licitação, a Lei 14.133/2021 busca a proposta mais vantajosa, que considera ciclo de vida, qualidade e outros critérios (Etapa 02, §2.6).",
+        "trap": "Tomar eficiência como sempre menor preço, ou como princípio que se sobrepõe à legalidade (Item 5 e Questão 14).",
+        "src": "Etapa 02, §2.6"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r6.1",
+          "t": "Dois aspectos (Di Pietro)",
+          "n": "modo de atuar do agente · modo de organizar a Administração",
+          "x": {
+            "e": "[Fato] Aspecto 1: modo de atuação do agente (estágio probatório e avaliação de desempenho, art. 41, §1º, III). Aspecto 2: modo de organizar a Administração (contrato de desempenho, art. 37, §8º; escolas de governo, art. 39, §2º).",
+            "src": "Etapa 02, §2.6 (quadro) e Questão 13",
+            "trap": "Reduzir a eficiência ao desempenho do servidor e esquecer o aspecto organizacional."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r6.2",
+          "t": "Avaliação de políticas públicas",
+          "n": "CF, art. 37, §16 (EC 109/2021)",
+          "x": {
+            "e": "[Fato] Órgãos e entidades devem avaliar as políticas públicas, com divulgação do objeto e dos resultados, na forma da lei (CF, art. 37, §16, incluído pela EC 109/2021). [Classificação da fonte] Instrumento ligado à eficiência (Questão 14); o quadro dos dois aspectos o lista no modo de organizar a Administração.",
+            "src": "Etapa 02, §2.6 (Letra da Lei) e Questão 14",
+            "trap": "Ignorar o §16 do art. 37 ao cobrar eficiência em avaliação de políticas."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r6.3",
+          "t": "Eficiência × menor custo e demais princípios",
+          "n": "não é sempre menor preço · convive com a legalidade",
+          "x": {
+            "e": "[Fato] A Etapa 02 diz que eficiência não significa \"sempre o menor preço\" e que não se sobrepõe à legalidade. [Divergência] O material de Regime jurídico-administrativo define a eficiência como atuação com qualidade e \"o menor custo possível (desde que mantidos os padrões de qualidade)\", e uma questão comentada dá como certo \"melhores resultados e menor custo possível\". A leitura do material não contradiz a Etapa 02 se \"custo\" for lido com o padrão de qualidade, mas a formulação difere. Não resolvido. [Fato] O material também afirma que a eficiência deve ocorrer em harmonia com legalidade, impessoalidade, moralidade e publicidade (exemplo: contratar amigo sem licitar por ser mais rápido é ilegal, imoral e contra a impessoalidade).",
+            "src": "Etapa 02, §2.6 (Atenção); Regime jurídico-administrativo (texto/D Adm), linhas 2306-2380 e 2440-2480",
+            "trap": "Dar a eficiência como \"menor preço sempre\" ou como razão para dispensar legalidade ou licitação."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r7",
+      "cor": 7,
+      "t": "Razoabilidade e proporcionalidade",
+      "n": "medida certa · limite à discricionariedade",
+      "x": {
+        "e": "[Fato] Ambos limitam a discricionariedade: o ato precisa ser sensato e na medida certa. Não estão no caput do art. 37 (a razoabilidade é implícita na CF, Questão 18), mas são expressos na Lei 9.784/1999, art. 2º. [Classificação da fonte] A doutrina trata os dois juntos; quando os separa, a proporcionalidade se decompõe em três testes.",
+        "ex": "Multa desproporcional pode ser anulada pelo Judiciário por ilegalidade (Etapa 02, §2.7.1).",
+        "trap": "Confundir a ausência no caput do art. 37 com ausência em lei: são expressos na Lei 9.784/1999 (Questões 18-19).",
+        "src": "Etapa 02, §2.7.1; Regime jurídico-administrativo (texto/D Adm), linha ~3010"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r7.1",
+          "t": "Três testes da proporcionalidade",
+          "n": "adequação · necessidade · proporcionalidade em sentido estrito",
+          "x": {
+            "e": "[Fato] Adequação: o meio serve ao fim? Necessidade: havia meio menos gravoso igualmente eficaz? Proporcionalidade em sentido estrito: o benefício compensa o sacrifício? (Etapa 02, §2.7.1 e Item 8).",
+            "src": "Etapa 02, §2.7.1 e Item 8",
+            "trap": "Atribuir à razoabilidade os três testes: a Etapa 02 os põe na proporcionalidade, quando a doutrina separa os dois princípios (Item 8)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r7.2",
+          "t": "Limite ao mérito",
+          "n": "anular por desproporção · não revogar nem substituir o mérito",
+          "x": {
+            "e": "[Fato] O Judiciário pode anular ato desproporcional, por ilegalidade, mas não o revoga nem substitui o mérito pelo seu próprio juízo (Etapa 02, §2.7.1). [Fato] Razoabilidade e proporcionalidade não invadem o mérito administrativo (Regime jurídico-administrativo, linha ~3241).",
+            "src": "Etapa 02, §2.7.1; Regime jurídico-administrativo, linha ~3241",
+            "trap": "Dizer que o Judiciário revoga ato desproporcional."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r8",
+      "cor": 8,
+      "t": "Motivação",
+      "n": "fundamentos de fato e de direito · art. 50 da Lei 9.784",
+      "x": {
+        "e": "[Fato] Motivar é indicar os fundamentos de fato e de direito da decisão, o que permite o controle pelo interessado, pelos órgãos de controle e pela sociedade. Está na Lei 9.784/1999, art. 2º, parágrafo único, VII, e art. 50; a CF exige motivação das decisões administrativas dos tribunais (art. 93, X). [Classificação da fonte] Não é princípio expresso no caput do art. 37.",
+        "ex": "Ato que nega ou limita direito deve ser motivado de forma explícita, clara e congruente (Lei 9.784/1999, art. 50).",
+        "trap": "Dizer que a CF prevê motivação como princípio geral da Administração (Questão 15, errada).",
+        "src": "Etapa 02, §2.7.2; Gabarito das Questões 15-17"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r8.1",
+          "t": "Atos que exigem motivação",
+          "n": "art. 50 · motivação aliunde",
+          "x": {
+            "e": "[Fato] O art. 50 lista atos que devem ser motivados: os que neguem, limitem ou afetem direitos, imponham sanções, dispensem licitação, anulem, revoguem ou convalidem atos, entre outros. [Fato] A motivação pode remeter a pareceres anteriores (motivação aliunde, art. 50, §1º). [Fato] Em regra, atos vinculados e discricionários devem ser motivados; a falta de motivação, quando exigida, vicia o ato. [Fato] A lei não exige forma solene, apenas motivação explícita, clara e congruente (Questão 16).",
+            "src": "Etapa 02, §2.7.2 e Gabarito da Questão 17",
+            "trap": "Achar que atos vinculados dispensam motivação (Questão 17, errada)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r8.2",
+          "t": "Teoria dos motivos determinantes",
+          "n": "motivo declarado vincula · motivo falso invalida",
+          "x": {
+            "e": "[Fato] Se a Administração declara um motivo, fica vinculada a ele, mesmo que o ato dispensasse motivação; motivo falso ou inexistente invalida o ato.",
+            "src": "Etapa 02, §2.7.2 e Flashcards",
+            "trap": "Tratar o motivo declarado como irrelevante quando o ato é discricionário."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r8.3",
+          "t": "Motivação na doutrina e no art. 50 completo",
+          "n": "exceção da exoneração ad nutum · art. 50, §§ 2º e 3º",
+          "x": {
+            "e": "[Fato] O material de Regime jurídico-administrativo diz que a motivação não consta expressamente da CF, mas decorre da interpretação de diversos dispositivos constitucionais; a Etapa 02 diz que ela está na Lei 9.784/1999 e não no art. 37 como princípio geral. Nuance entre as fontes; não resolvido. [Fato] Segundo o material (Lucas Rocha Furtado), todos os atos, discricionários ou vinculados, devem ser motivados, com uma exceção: a exoneração de ocupante de cargo em comissão (ad nutum). [Fato] O art. 50 da Lei 9.784/1999 também exige motivação nos atos que decidam concurso ou seleção pública, decidam recursos, decorram de reexame de ofício ou deixem de aplicar jurisprudência firmada; admite meio mecânico para assuntos da mesma natureza (§2º) e exige que a motivação de órgãos colegiados e de decisões orais conste de ata ou termo escrito (§3º). [Fato] Súmula 674 do STJ: a fundamentação per relationem é admitida nos processos disciplinares.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 3764-3860; Etapa 02, §2.7.2",
+            "trap": "Dispensar a motivação do ato vinculado, ou aplicar a exceção da exoneração ad nutum a qualquer ato discricionário."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r9",
+      "cor": 1,
+      "t": "Autotutela",
+      "n": "anular o ilegal · revogar o inconveniente · Súmulas 346 e 473",
+      "x": {
+        "e": "[Fato] Autotutela é o poder-dever de a Administração rever os próprios atos sem recorrer ao Judiciário: anula os ilegais e revoga os inconvenientes ou inoportunos (Súmulas 346 e 473 do STF). [Classificação da fonte] Não se confunde com tutela.",
+        "ex": "A Mesa da Câmara pode anular ou revogar atos administrativos da Casa, respeitados o prazo e o contraditório (Etapa 02, 'Na prática da Câmara').",
+        "trap": "Confundir autotutela com tutela; ou achar que a autotutela é ilimitada e pode ser exercida a qualquer tempo (Itens 6 e Questões 20-21).",
+        "src": "Etapa 02, §2.7.3; Regime jurídico-administrativo (texto/D Adm), linhas 3452-3722"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r9.1",
+          "t": "Anular × revogar",
+          "n": "ilegal × inoportuno · quem pode",
+          "x": {
+            "e": "[Fato] Anular: ato ilegal; podem anular a Administração e o Judiciário; efeitos retroativos. Revogar: ato válido, mas inconveniente; só a Administração; respeita direitos adquiridos (Súmula 473).",
+            "src": "Etapa 02, §2.7.3 e quadro 'Não confunda'; Item 7 (gabarito)",
+            "trap": "Dizer que o Judiciário revoga ato administrativo (Item 7, errado)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r9.2",
+          "t": "Limites: prazo e contraditório",
+          "n": "5 anos (art. 54) · contraditório (Tema 138)",
+          "x": {
+            "e": "[Fato] O direito de anular atos que geram efeitos favoráveis ao destinatário decai em 5 anos, salvo comprovada má-fé (Lei 9.784/1999, art. 54). [Fato] Se a anulação ou revogação atingir interesses individuais, é preciso assegurar contraditório e ampla defesa antes (STF, RE 594.296, Tema 138). [Fato] O controle judicial é sempre ressalvado.",
+            "src": "Etapa 02, §2.7.3 (quadro de limites) e Questões 21-22; Regime jurídico-administrativo, linhas 3642-3654",
+            "trap": "Afirmar que a anulação pode ser feita sem contraditório porque prevalece o interesse público (Questão 22)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r9.3",
+          "t": "Autotutela não é tutela",
+          "n": "rever os próprios atos × controle sobre a indireta",
+          "x": {
+            "e": "[Fato] Tutela é o controle finalístico que a Administração direta exerce sobre as entidades da indireta, sem hierarquia. Autotutela recai sobre os próprios atos.",
+            "src": "Etapa 02, §2.7.5 e quadro 'Não confunda'; Regime jurídico-administrativo, linhas 3716-3722",
+            "trap": "Usar 'tutela' para o poder de anular ou revogar atos próprios."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r10",
+      "cor": 2,
+      "t": "Segurança jurídica e confiança",
+      "n": "irretroatividade de nova interpretação · direitos adquiridos · boa-fé",
+      "x": {
+        "e": "[Fato] A Administração estabiliza relações jurídicas: respeita direitos adquiridos, ato jurídico perfeito e coisa julgada, está sujeita ao prazo decadencial do art. 54 e não aplica retroativamente nova interpretação (Lei 9.784/1999, art. 2º, parágrafo único, XIII). [Classificação da fonte] A face subjetiva é a proteção da confiança legítima do cidadão de boa-fé.",
+        "ex": "Mudança de entendimento da Administração não alcança, em regra, as situações já constituídas sob a interpretação anterior (Lei 9.784/1999, art. 2º, XIII).",
+        "trap": "Tratar a segurança jurídica como mero prazo decadencial do art. 54.",
+        "src": "Etapa 02, §2.7.4; Regime jurídico-administrativo (texto/D Adm), linhas 4670-4740"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r10.1",
+          "t": "Proteção da confiança",
+          "n": "face subjetiva · boa-fé do cidadão",
+          "x": {
+            "e": "[Fato] A face subjetiva é a proteção da confiança legítima do cidadão de boa-fé (Glossário da Etapa 02). [Hipótese] A ligação entre a proteção da confiança e o art. 24 da LINDB (revisão de ato já completado) não está dita nas fontes lidas; é inferência do mapa original. Não verificado.",
+            "src": "Etapa 02, §2.7.4 e Glossário; Etapa 02, §2.8",
+            "trap": "Ignorar a boa-fé do cidadão como elemento da confiança legítima."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r10.2",
+          "t": "Segurança jurídica como implícita e expressa",
+          "n": "CF implícita · Lei 9.784 expressa",
+          "x": {
+            "e": "[Fato] Segundo o material de Regime jurídico-administrativo, a segurança jurídica é implícita na CF e expressa na Lei 9.784/1999 (art. 2º). [Classificação da fonte] Sem referência explícita na questão, o material adota a CF como referência.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 800-810",
+            "trap": "Tratar a segurança jurídica como sempre expressa, sem checar a norma de referência."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r10.3",
+          "t": "Aplicações da segurança jurídica e da confiança",
+          "n": "art. 54 = tempo + boa-fé · devolução de valores · atos nulos com terceiro de boa-fé",
+          "x": {
+            "e": "[Fato] O material de Regime jurídico-administrativo diz que a segurança jurídica funda a proteção ao direito adquirido, ao ato jurídico perfeito e à coisa julgada, a prescrição e a decadência e a edição de súmulas vinculantes; que a nova interpretação vale só para casos futuros; e que o art. 54 da Lei 9.784/1999 conjuga o tempo (segurança jurídica) e a boa-fé do beneficiário (proteção à confiança). [Fato] Cita o entendimento do STJ de que é incabível devolver parcelas recebidas de boa-fé quando a decisão que as fundamentou é desfeita por mudança de interpretação, e a preservação dos efeitos de ato nulo perante terceiros de boa-fé (exemplo do agente investido irregularmente). [Classificação da fonte] Para Di Pietro, na maioria dos casos proteção à confiança e boa-fé têm o mesmo significado; a proteção da confiança protege a boa-fé do administrado.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 4670-4880",
+            "trap": "Tratar a segurança jurídica como só prazo, ou exigir a devolução de valores recebidos de boa-fé por interpretação errônea depois revista."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r11",
+      "cor": 3,
+      "t": "Demais princípios doutrinários",
+      "n": "continuidade · especialidade · tutela · hierarquia · presunção",
+      "x": {
+        "e": "[Fato] Além dos expressos, a doutrina e a jurisprudência reconhecem continuidade, especialidade, tutela, hierarquia e presunção de legitimidade e veracidade. [Classificação da fonte] Supremacia e indisponibilidade do interesse público são a base do regime jurídico (Capítulo 1 da Etapa 02).",
+        "ex": "Órgãos de uma mesma pessoa jurídica estão em relação de coordenação e subordinação (hierarquia).",
+        "trap": "Tratar as classificações desses princípios como expressos na CF, sem checar a fonte.",
+        "src": "Etapa 02, §2.7.5 (quadro 'Outros princípios cobrados')"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r11.1",
+          "t": "Continuidade e mutabilidade",
+          "n": "serviço não pode parar · adaptar o regime é mutabilidade",
+          "x": {
+            "e": "[Fato] O serviço público não pode parar (a Etapa 02 cita restrições à greve de servidores, limites à exceção do contrato não cumprido pelo contratado, suplência e substituição); a interrupção só é lícita nos casos da lei (ex.: Lei 8.987/1995, art. 6º, §3º). [Fato] Adaptar o regime de execução do serviço ao interesse público é mutabilidade (ou atualidade), não continuidade. [Fato] O material de Regime jurídico-administrativo diz que o direito de greve do servidor não é proibição absoluta: exerce-se nos termos e limites de lei específica (CF, art. 37, VII).",
+            "src": "Etapa 02, §2.7.5 e Gabarito da Questão 23",
+            "trap": "Dizer que a continuidade autoriza mudar o regime de execução (Questão 23)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r11.2",
+          "t": "Especialidade, tutela e hierarquia",
+          "n": "finalidade da lei criadora · controle finalístico · subordinação",
+          "x": {
+            "e": "[Fato] Especialidade: entidades da indireta vinculadas às finalidades da lei que as criou ou autorizou (Item 10). [Fato] Tutela: controle finalístico, sem hierarquia. [Fato] Hierarquia: coordenação e subordinação entre órgãos de uma mesma pessoa jurídica, com ordens, revisão, delegação e avocação. [Fato] O material de Regime jurídico-administrativo diz que a hierarquia é típica da função administrativa, ausente nas funções jurisdicional e legislativa, e que a tutela depende de lei: a regra é a autonomia da entidade, não se presume o controle.",
+            "src": "Etapa 02, §2.7.5 e Item 10",
+            "trap": "Achar que a tutela sobre a indireta envolve hierarquia."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r11.3",
+          "t": "Presunção de legitimidade e veracidade",
+          "n": "presunção relativa",
+          "x": {
+            "e": "[Fato] Os atos se presumem legais e os fatos alegados, verdadeiros, até prova em contrário (presunção relativa). [Fato] O material de Regime jurídico-administrativo acrescenta que o ato é de execução imediata e que há inversão do ônus da prova: o particular prova a ilegalidade.",
+            "src": "Etapa 02, §2.7.5",
+            "trap": "Tratar a presunção como absoluta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r12",
+      "cor": 4,
+      "t": "LINDB (arts. 20 a 30)",
+      "n": "decidir com consequências · gestor real · responsabilidade pessoal",
+      "x": {
+        "e": "[Fato] A Lei 13.655/2018 incluiu os arts. 20 a 30 na LINDB (Decreto-Lei 4.657/1942), voltados a quem decide nas esferas administrativa, controladora e judicial.",
+        "ex": "Decidir sem considerar as consequências práticas viola o art. 20 (Questão 25).",
+        "trap": "Usar a indisponibilidade do interesse público para afastar o art. 22 (Questão 24).",
+        "src": "Etapa 02, §2.8"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r12.1",
+          "t": "Consequências e alternativas",
+          "n": "arts. 20 e 21",
+          "x": {
+            "e": "[Fato] Art. 20: não decidir só com base em valores jurídicos abstratos, sem considerar consequências práticas; a motivação demonstra necessidade e adequação, inclusive diante das alternativas. [Fato] Art. 21: a decisão que invalida ato, contrato ou processo deve indicar consequências jurídicas e administrativas e, se for o caso, as condições de regularização proporcional.",
+            "src": "Etapa 02, §2.8 (quadro) e Gabarito da Questão 25",
+            "trap": "Achar que a decisão que invalida pode omitir as consequências jurídicas e administrativas."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r12.2",
+          "t": "Dificuldades do gestor e transição",
+          "n": "arts. 22 a 24",
+          "x": {
+            "e": "[Fato] Art. 22: consideram-se os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas; na sanção, a natureza e a gravidade da infração, os danos, as agravantes, as atenuantes e os antecedentes. [Fato] Art. 23: nova interpretação sobre norma de conteúdo indeterminado que imponha novo dever deve prever regime de transição, quando indispensável. [Fato] Art. 24: a revisão de ato já completado leva em conta as orientações gerais da época; não se invalidam situações plenamente constituídas por mudança posterior de orientação.",
+            "src": "Etapa 02, §2.8 e Gabarito da Questão 24",
+            "trap": "Dizer que o art. 22 é afastado pela indisponibilidade do interesse público (Etapa 02, Atenção)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r12.3",
+          "t": "Compromisso, responsabilidade pessoal e consulta",
+          "n": "arts. 26, 28 a 30",
+          "x": {
+            "e": "[Fato] Art. 26: compromisso com os interessados para eliminar irregularidade ou incerteza, ouvido o órgão jurídico e, se for o caso, após consulta pública. [Fato] Art. 28: o agente responde pessoalmente só por dolo ou erro grosseiro em decisão ou opinião técnica. [Fato] Erro grosseiro é erro manifesto, evidente e inescusável, praticado com culpa grave; erro comum, escusável, não gera responsabilidade pessoal (Etapa 02, Atenção e Glossário). [Fato] Arts. 29 e 30: consulta pública prévia é facultativa; regulamentos, súmulas administrativas e respostas a consultas vinculam o órgão até revisão.",
+            "src": "Etapa 02, §2.8 e Item 9 (gabarito)",
+            "trap": "Achar que culpa leve gera responsabilidade pessoal do agente (Item 9, errado)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r13",
+      "cor": 1,
+      "t": "Supremacia e indisponibilidade do interesse público",
+      "n": "prerrogativas × sujeições · base do regime jurídico-administrativo",
+      "x": {
+        "e": "[Fato] A Etapa 02 (§2.7.5) lista supremacia e indisponibilidade do interesse público como base do regime jurídico-administrativo, com prerrogativas e sujeições (Capítulo 1). [Fato] O material de Regime jurídico-administrativo as trata como princípios implícitos: a supremacia traduz as prerrogativas e a indisponibilidade, as sujeições. [Classificação da fonte] O material dá a supremacia como exemplo de princípio implícito que decorre do sistema como um todo.",
+        "ex": "Desapropriação e poder de polícia aplicam a supremacia; licitar e fazer concurso aplicam a indisponibilidade.",
+        "trap": "Usar a indisponibilidade do interesse público para afastar o art. 22 da LINDB (Questão 24, errada).",
+        "src": "Etapa 02, §2.7.5 (quadro) e Questão 24; Regime jurídico-administrativo (texto/D Adm), linhas 2538-2830"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r13.1",
+          "t": "Supremacia do interesse público",
+          "n": "prerrogativas · interesse primário × secundário",
+          "x": {
+            "e": "[Fato] Havendo conflito entre interesse particular e interesse público, prevalece o último; é fundamento das prerrogativas administrativas, como desapropriação, poder de polícia, atributos do ato e cláusulas exorbitantes. [Fato] Não se invoca a supremacia quando a Administração não atua diretamente pelo interesse da coletividade, como em contrato de locação ou de seguro ou no papel de Estado-empresário. [Fato] Interesse público primário é o da coletividade; secundário, o do Estado como pessoa jurídica; só o primário justifica restrições. A restrição ao particular depende de previsão legal.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 1693-1710 e 2538-2700",
+            "trap": "Invocar a supremacia do interesse público para dispensar o contraditório (Questão 22 da Etapa 02, errada)."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r13.2",
+          "t": "Indisponibilidade do interesse público",
+          "n": "sujeições · poder-dever de agir · inalienabilidade",
+          "x": {
+            "e": "[Fato] A Administração não dispõe livremente dos bens e interesses públicos, de que é apenas gestora. Os sentidos são: sujeições administrativas (licitar, fazer concurso, alienar bens só na forma da lei), poder-dever de agir e inalienabilidade dos direitos relativos a interesses públicos. [Fato] A indisponibilidade está presente em qualquer atuação da Administração; a supremacia não, por exemplo na exploração de atividade econômica. [Fato] O material diz que o STF admite acordos e transações, atenuando a indisponibilidade quando a solução é a que melhor atende o interesse coletivo. [Fato] O material afirma que a lei é o único instrumento hábil a definir o interesse público e liga a indisponibilidade à legalidade.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 2698-2830 e 2990-3000",
+            "trap": "Dizer que a indisponibilidade impede qualquer acordo ou transação da Administração. Atenção: o material cita o mesmo precedente como \"RE nº 253.885/MG\" (linha 2813) e \"RE 252.885/MG\" (linha 2993); número não conferido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r14",
+      "cor": 2,
+      "t": "Contraditório, ampla defesa e devido processo legal",
+      "n": "CF, art. 5º, LIV e LV · Lei 9.784, art. 2º · processos punitivos e não punitivos",
+      "x": {
+        "e": "[Fato] O contraditório e a ampla defesa decorrem do art. 5º, LV, da CF e constam do art. 2º, caput, da Lei 9.784/1999; aplicam-se aos processos administrativos punitivos e aos não punitivos. [Fato] Contraditório é o direito de conhecer as alegações da parte contrária e contrapor-se; ampla defesa é o direito de alegar e provar com todos os meios válidos. [Classificação da fonte] Alguns autores os veem como subprincípios do devido processo legal (CF, art. 5º, LIV).",
+        "ex": "Anular ato que atinja interesses individuais exige contraditório e ampla defesa prévios (STF, Tema 138; Etapa 02, §2.7.3).",
+        "trap": "Trocar a legalidade pela ampla defesa ao citar o princípio de uma regra (Etapa 02, Como a Cebraspe cobra).",
+        "src": "Etapa 02, §2.1, §2.7.3 e Questão 22; Regime jurídico-administrativo (texto/D Adm), linhas 4413-4500"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r14.1",
+          "t": "Súmula Vinculante 5 e Tema 327",
+          "n": "defesa técnica no PAD · cadastro de inadimplentes",
+          "x": {
+            "e": "[Fato] O material de Regime jurídico-administrativo cita a SV 5: a falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição. [Fato] Cita também o Tema 327 do STF (RE 1.067.086): inscrever ente federado em cadastro de inadimplentes pressupõe contraditório, ampla defesa e devido processo legal, após tomada de contas especial ou, conforme o caso, após notificação e decurso do prazo. [Hipótese] Não constam da Etapa 02; incidência em prova não verificada.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 4494 e 5632-5740",
+            "trap": "Dizer que o PAD exige defesa por advogado sob pena de nulidade (contra a SV 5)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r15",
+      "cor": 3,
+      "t": "Outros princípios do material de Regime jurídico-administrativo",
+      "n": "sindicabilidade · responsividade · subsidiariedade · consensualidade · precaução",
+      "x": {
+        "e": "[Fato] O material de Regime jurídico-administrativo (conferência) trata de princípios que a Etapa 02 não traz: sindicabilidade, responsividade, subsidiariedade, consensualidade, precaução e intranscendência subjetiva das sanções. [Hipótese] Incidência em prova não verificada; ficam como cobertura do item 1.1 e não como foco da Etapa 02.",
+        "src": "Regime jurídico-administrativo (texto/D Adm), linhas 5348-5560 e 5240-5260",
+        "trap": "Tratar esses princípios como expressos na CF sem checar a norma de referência (ver a folha de implícitos e norma de referência)."
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r15.1",
+          "t": "Sindicabilidade e responsividade",
+          "n": "todo ato é controlável · prestar contas",
+          "x": {
+            "e": "[Fato] Sindicabilidade: todo ato administrativo pode ser submetido a controle, o que engloba a autotutela e o controle judicial (CF, art. 5º, XXXV). [Fato] Responsividade: o administrador presta contas e pode ser responsabilizado, ligada à indisponibilidade (não é dono da coisa pública).",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 5409-5460",
+            "trap": "Achar que atos discricionários ficam fora de qualquer controle."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r15.2",
+          "t": "Subsidiariedade e consensualidade",
+          "n": "Estado supletivo · administração consensual",
+          "x": {
+            "e": "[Fato] Subsidiariedade: o Estado exerce funções próprias e atua de forma supletiva nas questões sociais e econômicas; o material diz que sua aplicação é controversa. [Fato] Consensualidade: a Administração deve adotar, quando possível, medidas participativas no lugar de práticas coercitivas, com exemplos como termo de ajustamento de conduta, contratos de gestão, consórcios públicos, PPP, audiências e consultas públicas e mediação e arbitragem.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 5459-5560",
+            "trap": "Tomar a subsidiariedade como regra absoluta: o material diz que sua aplicação é controversa."
+          }
+        },
+        {
+          "id": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r15.3",
+          "t": "Precaução e intranscendência subjetiva",
+          "n": "evitar dano · sanção não passa da pessoa",
+          "x": {
+            "e": "[Fato] Precaução: evitar danos de difícil reparação, com inversão do ônus da prova para quem propõe projeto de risco. [Fato] Intranscendência subjetiva das sanções: o material cita a ACO 3072 (STF, 24/08/2020), que veda sancionar o Executivo estadual por pendências de órgãos autônomos, como o Ministério Público. [Hipótese] Não constam da Etapa 02; incidência em prova não verificada.",
+            "src": "Regime jurídico-administrativo (texto/D Adm), linhas 5240-5260 e 5348-5360",
+            "trap": "Estender a sanção de um órgão autônomo ao Poder Executivo estadual."
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Os princípios expressos e implícitos são o ponto de partida de cada princípio do LIMPE.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r1",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r2"
+    },
+    {
+      "rotulo": "Legalidade é o limite da atuação; impessoalidade define o fim e a isonomia.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r2",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r3"
+    },
+    {
+      "rotulo": "Impessoalidade e moralidade se somam na vedação ao nepotismo (SV 13).",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r3",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r4"
+    },
+    {
+      "rotulo": "Moralidade e publicidade: a transparência é o controle da ética administrativa.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r4",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r5"
+    },
+    {
+      "rotulo": "Publicidade e eficiência: a avaliação de políticas dá visibilidade aos resultados.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r5",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r6"
+    },
+    {
+      "rotulo": "Eficiência e proporcionalidade: ambas exigem a medida certa para o resultado.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r6",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r7"
+    },
+    {
+      "rotulo": "Razoabilidade e proporcionalidade exigem motivação do ato que as aplica.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r7",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r8"
+    },
+    {
+      "rotulo": "Motivação é o pressuposto para rever o ato pela autotutela.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r8",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r9"
+    },
+    {
+      "rotulo": "Autotutela deve respeitar a segurança jurídica: prazo, direitos adquiridos e confiança.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r9",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r10"
+    },
+    {
+      "rotulo": "Segurança jurídica fecha os princípios implícitos; os demais doutrinários (continuidade, especialidade, tutela, hierarquia, presunção) completam o rol.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r10",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r11"
+    },
+    {
+      "rotulo": "Os princípios doutrinários encontram na LINDB a regra de decisão com consequências práticas.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r11",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r12"
+    },
+    {
+      "rotulo": "Os princípios implícitos mais básicos são a supremacia e a indisponibilidade do interesse público, base do regime jurídico-administrativo.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r1",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r13"
+    },
+    {
+      "rotulo": "A indisponibilidade do interesse público se concretiza na legalidade: a Administração segue a vontade da lei.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r13",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r2"
+    },
+    {
+      "rotulo": "Contraditório e ampla defesa limitam a autotutela quando a anulação atinge interesses individuais (Tema 138).",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r14",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r9"
+    },
+    {
+      "rotulo": "A sindicabilidade engloba a autotutela e o controle judicial dos atos.",
+      "de": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r15",
+      "para": "kit-arr-da-1-1-principios-constitucionais-doutrinarios-2026-11-29-r9"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-DA-1-1-PRINCIPIOS-CONSTITUCIONAIS-DOUTRINARIOS-2026-11-29": {}
+  }
+}

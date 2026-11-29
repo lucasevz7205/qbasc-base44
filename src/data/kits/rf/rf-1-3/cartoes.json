@@ -1,0 +1,1326 @@
+[
+  {
+    "id": "rf-1-3-c001",
+    "no": "r1",
+    "tema": "Definição e Anatomia do LLM de Áudio Nativo",
+    "pergunta": "Em um LLM multimodal de áudio nativo, que etapa feita por outro sistema deixa de ser necessária antes de o áudio chegar ao modelo?",
+    "resposta": [
+      "A transcrição intermediária"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 51; resumo, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c002",
+    "no": "r1",
+    "tema": "Definição e Anatomia do LLM de Áudio Nativo",
+    "pergunta": "Quanto ao escopo, que tipo de modelo de linguagem é o decodificador de um LLM de áudio nativo?",
+    "resposta": [
+      "Um modelo de uso geral"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "É o que o separa de um modelo especializado de reconhecimento."
+  },
+  {
+    "id": "rf-1-3-c003",
+    "no": "r1",
+    "tema": "Definição e Anatomia do LLM de Áudio Nativo",
+    "pergunta": "O que ilustra um pedido como \"quem pediu a palavra pela ordem?\" feito sobre o próprio arquivo de áudio?",
+    "resposta": [
+      "Que o LLM de áudio nativo aceita pedidos em linguagem natural sobre o áudio"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c004",
+    "no": "r1.1",
+    "tema": "Três Partes do Nome",
+    "pergunta": "No termo \"multimodal\", o que a palavra \"modalidade\" designa?",
+    "resposta": [
+      "O tipo de dado (texto, áudio, imagem), não o idioma"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 51",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c005",
+    "no": "r1.1",
+    "tema": "Três Partes do Nome",
+    "pergunta": "Que parte do nome indica que o áudio entra no próprio modelo como representação numérica?",
+    "resposta": [
+      "\"De áudio nativo\""
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 51",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c006",
+    "no": "r1.1",
+    "tema": "Três Partes do Nome",
+    "pergunta": "Quais são as três partes do nome \"LLM multimodal de áudio nativo\"?",
+    "resposta": [
+      "LLM",
+      "Multimodal",
+      "De áudio nativo"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 51",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c007",
+    "no": "r1.2",
+    "tema": "Codificador, Adaptador e Decodificador",
+    "pergunta": "Quais são as três peças do desenho mais comum de um LLM de áudio?",
+    "resposta": [
+      "Codificador de áudio",
+      "Adaptador",
+      "LLM decodificador"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 51–52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c008",
+    "no": "r1.2",
+    "tema": "Codificador, Adaptador e Decodificador",
+    "pergunta": "Qual é a função do adaptador?",
+    "resposta": [
+      "Reduzir e ajustar os vetores do codificador ao espaço de entrada do LLM"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c009",
+    "no": "r1.2",
+    "tema": "Codificador, Adaptador e Decodificador",
+    "pergunta": "Como o LLM decodificador gera a resposta?",
+    "resposta": [
+      "Token a token, de forma autorregressiva, a partir dos vetores de áudio e da instrução em texto"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c010",
+    "no": "r1.2",
+    "tema": "Codificador, Adaptador e Decodificador",
+    "pergunta": "Segundo a fonte, quantos tokens vale cada segundo de áudio na API do Gemini?",
+    "resposta": [
+      "32 tokens (1.920 por minuto)"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52 (documentação do Google, ↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "Valor de fornecedor, volátil. Para o LLM, o áudio ocupa a janela de contexto como se fossem tokens."
+  },
+  {
+    "id": "rf-1-3-c011",
+    "no": "r1.3",
+    "tema": "Saída em Texto ou Fala",
+    "pergunta": "Quais são os dois tipos de saída de um LLM de áudio nativo?",
+    "resposta": [
+      "Texto (speech-to-text)",
+      "Fala (speech-to-speech)"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c012",
+    "no": "r1.3",
+    "tema": "Saída em Texto ou Fala",
+    "pergunta": "Qual tipo de saída interessa ao registro e à redação?",
+    "resposta": [
+      "A saída em texto"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c013",
+    "no": "r1.3",
+    "tema": "Saída em Texto ou Fala",
+    "pergunta": "Além da transcrição, que produtos a saída em texto pode trazer?",
+    "resposta": [
+      "Resumo",
+      "Resposta a perguntas sobre o áudio"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c014",
+    "no": "r1.4",
+    "tema": "Contraste com o Whisper",
+    "pergunta": "Para que tarefas o Whisper foi treinado?",
+    "resposta": [
+      "Transcrever",
+      "Traduzir",
+      "Identificar o idioma"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c015",
+    "no": "r1.4",
+    "tema": "Contraste com o Whisper",
+    "pergunta": "O Whisper conversa ou segue instruções livres?",
+    "resposta": [
+      "Não: é um modelo especializado"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52; pegadinha 6, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c016",
+    "no": "r1.4",
+    "tema": "Contraste com o Whisper",
+    "pergunta": "O que o Whisper tem em comum com o LLM de áudio nativo?",
+    "resposta": [
+      "Também é uma rede única que recebe o áudio diretamente"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "A diferença está no decodificador: no LLM de áudio nativo, ele é de uso geral."
+  },
+  {
+    "id": "rf-1-3-c020",
+    "no": "r2",
+    "tema": "Cascata × Áudio Nativo",
+    "pergunta": "Na arquitetura em cascata, o que o LLM recebe?",
+    "resposta": [
+      "Só o texto transcrito pelo reconhecedor"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c021",
+    "no": "r2",
+    "tema": "Cascata × Áudio Nativo",
+    "pergunta": "Que fórmula a literatura usa para resumir a cascata com resposta falada?",
+    "resposta": [
+      "ASR + LLM + TTS"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "O sintetizador de voz (TTS) fecha a fila só quando a resposta precisa ser falada."
+  },
+  {
+    "id": "rf-1-3-c022",
+    "no": "r2",
+    "tema": "Cascata × Áudio Nativo",
+    "pergunta": "Qual é a diferença central entre a cascata e o áudio nativo?",
+    "resposta": [
+      "O que o LLM recebe: texto transcrito ou representações do próprio áudio"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52; Como a Cebraspe pode cobrar, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c023",
+    "no": "r2.1",
+    "tema": "A Cascata e Seus Três Males",
+    "pergunta": "Quais são os três males da cascata (mnemônico PIE)?",
+    "resposta": [
+      "Perda de informação",
+      "Intervalo (latência)",
+      "Erro acumulado"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52; Mnemônicos, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c024",
+    "no": "r2.1",
+    "tema": "A Cascata e Seus Três Males",
+    "pergunta": "Que tipo de informação se perde com um LLM só de texto no meio da cascata?",
+    "resposta": [
+      "A informação paralinguística, como altura e timbre"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c025",
+    "no": "r2.1",
+    "tema": "A Cascata e Seus Três Males",
+    "pergunta": "Por que o LLM da cascata não corrige o erro do reconhecedor?",
+    "resposta": [
+      "Não tem o áudio para conferir; herda o erro"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c026",
+    "no": "r2.2",
+    "tema": "Lado a Lado: Cascata × Áudio Nativo",
+    "pergunta": "Quantos aspectos a tabela \"Lado a lado\" compara?",
+    "resposta": [
+      "Sete"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52–53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c027",
+    "no": "r2.2",
+    "tema": "Lado a Lado: Cascata × Áudio Nativo",
+    "pergunta": "Na linha \"Transcrição para conferir\", o que vale para a cascata e para o áudio nativo?",
+    "resposta": [
+      "Cascata: existe sempre",
+      "Áudio nativo: só existe se for pedida"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c028",
+    "no": "r2.2",
+    "tema": "Lado a Lado: Cascata × Áudio Nativo",
+    "pergunta": "Na linha \"Erros do reconhecedor\", o que vale para a cascata e para o áudio nativo?",
+    "resposta": [
+      "Cascata: propagam-se ao LLM",
+      "Áudio nativo: não há reconhecedor separado"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c029",
+    "no": "r2.2",
+    "tema": "Lado a Lado: Cascata × Áudio Nativo",
+    "pergunta": "Por que a fonte diz que a quinta linha da tabela pesa em um parlamento?",
+    "resposta": [
+      "O registro oficial é texto; se a transcrição revisada precisa existir, usá-la como entrada do LLM é o caminho natural"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 53",
+    "natureza": "classificação analítica da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "Juízo da fonte. Que a Câmara anuncia esse uso para busca e atas é fato atribuído, não verificado."
+  },
+  {
+    "id": "rf-1-3-c030",
+    "no": "r2.3",
+    "tema": "A Cascata Não Está Superada",
+    "pergunta": "Em avaliação de 2025 sobre tradução de fala, como se saíram as cascatas diante de modelos diretos e LLMs com áudio?",
+    "resposta": [
+      "Seguiram competitivas"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 53 (avaliação de 2025)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c031",
+    "no": "r2.3",
+    "tema": "A Cascata Não Está Superada",
+    "pergunta": "Um LLM usado como revisor do reconhecedor configura que arquitetura?",
+    "resposta": [
+      "Cascata: continua sendo integração por texto"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52; 1.3.6, p. 56; pegadinha 10, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c032",
+    "no": "r2.3",
+    "tema": "A Cascata Não Está Superada",
+    "pergunta": "Que duas ações o LLM revisor faz sobre a saída do ASR?",
+    "resposta": [
+      "Reordena as hipóteses",
+      "Corrige a transcrição"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c033",
+    "no": "r2.4",
+    "tema": "Vantagens da Cascata: Montar, Trocar e Auditar",
+    "pergunta": "Qual vantagem da cascata o levantamento sobre integração de LLMs e fala aponta?",
+    "resposta": [
+      "Facilidade de montar: cada peça já existe e pode ser trocada"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 52 (levantamento citado)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c034",
+    "no": "r2.4",
+    "tema": "Vantagens da Cascata: Montar, Trocar e Auditar",
+    "pergunta": "Por que a cascata é tida como mais fácil de auditar?",
+    "resposta": [
+      "Há sempre uma transcrição intermediária para conferir"
+    ],
+    "fonte": "Etapa 04 — pegadinha 3, p. 57; resumo, p. 58; flashcards, p. 61",
+    "natureza": "classificação analítica da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "\"Mais fáceis de auditar\" aparece na pegadinha 3 e no resumo; a ligação com a transcrição vem do flashcard da fonte."
+  },
+  {
+    "id": "rf-1-3-c035",
+    "no": "r2.4",
+    "tema": "Vantagens da Cascata: Montar, Trocar e Auditar",
+    "pergunta": "Na linha \"Troca de componentes\", o que vale para o áudio nativo?",
+    "resposta": [
+      "O modelo é um bloco só"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "Na cascata, a troca é simples, porque cada peça é independente."
+  },
+  {
+    "id": "rf-1-3-c036",
+    "no": "r2.4",
+    "tema": "Vantagens da Cascata: Montar, Trocar e Auditar",
+    "pergunta": "Na linha \"Montagem\", de que depende o áudio nativo?",
+    "resposta": [
+      "De modelo treinado para áudio"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "Na cascata, a montagem é fácil, com peças prontas."
+  },
+  {
+    "id": "rf-1-3-c037",
+    "no": "r3",
+    "tema": "Ganhos do Áudio Nativo",
+    "pergunta": "Que ganhos do áudio nativo o resumo da fonte lista?",
+    "resposta": [
+      "Prosódia e informação paralinguística",
+      "Latência menor",
+      "Instruções e contexto em linguagem natural",
+      "Várias tarefas no mesmo modelo e sons que não são fala"
+    ],
+    "fonte": "Etapa 04 — resumo, p. 58",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c038",
+    "no": "r3",
+    "tema": "Ganhos do Áudio Nativo",
+    "pergunta": "Em \"Em um minuto\", a fonte afirma que o áudio nativo reduz o atraso em qualquer caso?",
+    "resposta": [
+      "Não: corta etapas e pode reduzir o atraso"
+    ],
+    "fonte": "Etapa 04 — Em um minuto, p. 51",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "A fonte usa o condicional."
+  },
+  {
+    "id": "rf-1-3-c039",
+    "no": "r3",
+    "tema": "Ganhos do Áudio Nativo",
+    "pergunta": "O áudio nativo é superior à cascata em qualquer caso?",
+    "resposta": [
+      "Não: as cascatas seguem competitivas"
+    ],
+    "fonte": "Etapa 04 — 1.3.2, p. 53; pegadinha 3, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c040",
+    "no": "r3.1",
+    "tema": "Prosódia e Informação Paralinguística",
+    "pergunta": "O que é prosódia?",
+    "resposta": [
+      "A melodia da fala: entonação, ritmo, acento e pausas"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c041",
+    "no": "r3.1",
+    "tema": "Prosódia e Informação Paralinguística",
+    "pergunta": "O que se infere da informação paralinguística?",
+    "resposta": [
+      "Emoção",
+      "Ênfase",
+      "Hesitação"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c042",
+    "no": "r3.1",
+    "tema": "Prosódia e Informação Paralinguística",
+    "pergunta": "Em \"Brilhante ideia, deputado.\", o que o texto transcrito não consegue dizer?",
+    "resposta": [
+      "Se a frase é elogio ou ironia"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "A pista está na voz, que a transcrição apaga."
+  },
+  {
+    "id": "rf-1-3-c043",
+    "no": "r3.2",
+    "tema": "Latência e Instruções em Linguagem Natural",
+    "pergunta": "Segundo os autores do levantamento citado, que papel o modelo de ponta a ponta tem na latência?",
+    "resposta": [
+      "É caminho para reduzi-la de forma significativa"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53 (levantamento citado)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c044",
+    "no": "r3.2",
+    "tema": "Latência e Instruções em Linguagem Natural",
+    "pergunta": "Em que cenário o ganho de latência importa, e em qual pesa menos?",
+    "resposta": [
+      "Importa: interação ao vivo",
+      "Pesa menos: processamento posterior de sessão encerrada"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c045",
+    "no": "r3.2",
+    "tema": "Latência e Instruções em Linguagem Natural",
+    "pergunta": "Que exemplo de texto de contexto a fonte sugere informar ao modelo de transcrição?",
+    "resposta": [
+      "A pauta da reunião",
+      "Os nomes dos presentes"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53 (guia de speech to text, ↻ 5/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "A fonte cita a documentação da OpenAI para dois de seus modelos."
+  },
+  {
+    "id": "rf-1-3-c047",
+    "no": "r3.3",
+    "tema": "Várias Tarefas e Sons Não Verbais",
+    "pergunta": "Que tarefas passam a ser pedidas ao mesmo modelo no áudio nativo?",
+    "resposta": [
+      "Transcrever",
+      "Resumir",
+      "Responder a perguntas sobre o áudio"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c048",
+    "no": "r3.3",
+    "tema": "Várias Tarefas e Sons Não Verbais",
+    "pergunta": "Que exemplos de componentes não verbais a documentação do Google cita?",
+    "resposta": [
+      "Canto de pássaros",
+      "Sirenes"
+    ],
+    "fonte": "Etapa 04 — 1.3.1, p. 52; 1.3.3, p. 54 (documentação do Google)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "Capacidade afirmada pelo fornecedor, não verificada."
+  },
+  {
+    "id": "rf-1-3-c049",
+    "no": "r3.3",
+    "tema": "Várias Tarefas e Sons Não Verbais",
+    "pergunta": "Que sons não verbais as notas do registro parlamentar costumam marcar?",
+    "resposta": [
+      "Palmas",
+      "Campainha",
+      "Tumulto"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 54",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c050",
+    "no": "r3.4",
+    "tema": "Sem o Gargalo do Texto",
+    "pergunta": "Na cascata, por onde passa tudo o que o LLM sabe do áudio?",
+    "resposta": [
+      "Pela transcrição"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c051",
+    "no": "r3.4",
+    "tema": "Sem o Gargalo do Texto",
+    "pergunta": "Se o reconhecedor errou um nome, o que ocorre com o LLM da cascata?",
+    "resposta": [
+      "Herda o erro"
+    ],
+    "fonte": "Etapa 04 — 1.3.3, p. 53",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c052",
+    "no": "r3.4",
+    "tema": "Sem o Gargalo do Texto",
+    "pergunta": "Sem o gargalo do texto, o áudio nativo fica livre de erro?",
+    "resposta": [
+      "Não: o risco de alucinação permanece"
+    ],
+    "fonte": "Etapa 04 — pegadinha 4, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c053",
+    "no": "r4",
+    "tema": "Riscos e Limites",
+    "pergunta": "Quais são os seis riscos da tabela-resumo de 1.3.4?",
+    "resposta": [
+      "Alucinação",
+      "Troca de idioma",
+      "Marcação de tempo",
+      "Custo",
+      "Privacidade",
+      "Canais"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 55",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c054",
+    "no": "r4",
+    "tema": "Riscos e Limites",
+    "pergunta": "Por que o texto inventado por um LLM de áudio tende a ser mais convincente?",
+    "resposta": [
+      "O decodificador é um modelo de linguagem potente e autorregressivo: quanto melhor escreve, mais convincente o que inventa"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c055",
+    "no": "r4",
+    "tema": "Riscos e Limites",
+    "pergunta": "Que mnemônico da fonte liga o ganho do áudio nativo ao risco de alucinação?",
+    "resposta": [
+      "\"Quem ouve melhor também inventa melhor\""
+    ],
+    "fonte": "Etapa 04 — Mnemônicos, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "A mesma origem vale para a alucinação; os demais riscos têm causas próprias na tabela."
+  },
+  {
+    "id": "rf-1-3-c056",
+    "no": "r4.1",
+    "tema": "Alucinação no Registro",
+    "pergunta": "Segundo estudo citado, quando surgem alucinações em reconhecimento de fala?",
+    "resposta": [
+      "Quando o modelo privilegia padrões aprendidos em vez da fidelidade ao áudio"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (estudo citado)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c057",
+    "no": "r4.1",
+    "tema": "Alucinação no Registro",
+    "pergunta": "Que intervenções do LLM sobre a fala do orador a fonte aponta como risco no registro?",
+    "resposta": [
+      "Resumir",
+      "Completar",
+      "\"Corrigir\""
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c058",
+    "no": "r4.1",
+    "tema": "Alucinação no Registro",
+    "pergunta": "Como a fonte classifica, no registro oficial, a fala \"melhorada\" pelo LLM?",
+    "resposta": [
+      "Alteração de conteúdo"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54",
+    "natureza": "classificação analítica da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c059",
+    "no": "r4.1",
+    "tema": "Alucinação no Registro",
+    "pergunta": "O que cobre o banco de testes HalluAudio (2026), segundo a fonte?",
+    "resposta": [
+      "Fala, sons ambientes e música",
+      "Modelos abertos e proprietários"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (HalluAudio, 2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "Apresentado pelos autores como o primeiro do gênero."
+  },
+  {
+    "id": "rf-1-3-c060",
+    "no": "r4.2",
+    "tema": "Troca de Idioma",
+    "pergunta": "Como se chama o erro em que o modelo baseado em LLM troca o idioma de saída?",
+    "resposta": [
+      "Confusão de idioma (language confusion)"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (estudos citados, ↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c061",
+    "no": "r4.2",
+    "tema": "Troca de Idioma",
+    "pergunta": "Como o estudo do Google DeepMind (Kim et al., 2026) chama o fenômeno?",
+    "resposta": [
+      "Violação de aderência ao idioma"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c062",
+    "no": "r4.2",
+    "tema": "Troca de Idioma",
+    "pergunta": "Que dois exemplos de violação de aderência ao idioma a fonte dá?",
+    "resposta": [
+      "Transcrever francês com ortografia inglesa",
+      "Traduzir em vez de transcrever"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c063",
+    "no": "r4.3",
+    "tema": "Marcação de Tempo",
+    "pergunta": "Para que serve saber em que segundo cada palavra foi dita?",
+    "resposta": [
+      "Sincronizar texto e áudio",
+      "Localizar trechos",
+      "Legendar"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c064",
+    "no": "r4.3",
+    "tema": "Marcação de Tempo",
+    "pergunta": "Na API da OpenAI, qual modelo oferece marcação de tempo por palavra ou segmento?",
+    "resposta": [
+      "Só o whisper-1, não os modelos baseados em GPT-4o"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (guia de speech to text, ↻ 5/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c065",
+    "no": "r4.3",
+    "tema": "Marcação de Tempo",
+    "pergunta": "Na API do Gemini, em que formato vêm as referências de tempo?",
+    "resposta": [
+      "Minutos e segundos"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (documentação do Google, ↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c066",
+    "no": "r4.4",
+    "tema": "Custo e Janela de Contexto",
+    "pergunta": "A 32 tokens por segundo, quantos tokens de entrada ocupa uma hora de sessão?",
+    "resposta": [
+      "115.200 tokens"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "Cálculo da apostila a partir do valor do Google; quatro horas dão 460.800."
+  },
+  {
+    "id": "rf-1-3-c067",
+    "no": "r4.4",
+    "tema": "Custo e Janela de Contexto",
+    "pergunta": "Qual é a janela de contexto do Voxtral?",
+    "resposta": [
+      "32 mil tokens"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (artigo do Voxtral)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c068",
+    "no": "r4.4",
+    "tema": "Custo e Janela de Contexto",
+    "pergunta": "Que efeito tem dividir uma sessão longa em partes?",
+    "resposta": [
+      "Cria fronteiras em que o contexto se perde"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c069",
+    "no": "r4.5",
+    "tema": "Privacidade e Regra da Câmara",
+    "pergunta": "Quando o LLM de áudio é serviço em nuvem, o que segue para o fornecedor?",
+    "resposta": [
+      "A própria voz, que é dado pessoal e pode ser biométrico"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c070",
+    "no": "r4.5",
+    "tema": "Privacidade e Regra da Câmara",
+    "pergunta": "Segundo a fonte, o que determina o art. 6º da Portaria DG nº 227/2025?",
+    "resposta": [
+      "Que o uso de dados pessoais por sistemas de IA seja evitado"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "Texto da norma não lido nesta etapa."
+  },
+  {
+    "id": "rf-1-3-c071",
+    "no": "r4.5",
+    "tema": "Privacidade e Regra da Câmara",
+    "pergunta": "Segundo a fonte, o que veda o art. 8º da Portaria DG nº 227/2025?",
+    "resposta": [
+      "Submeter dados pessoais a IA em nuvem pública, mesmo anonimizados, sem autorização prévia do Gestor de Dados e do Encarregado"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54 (↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "Texto da norma não lido nesta etapa."
+  },
+  {
+    "id": "rf-1-3-c072",
+    "no": "r4.5",
+    "tema": "Privacidade e Regra da Câmara",
+    "pergunta": "Que forma de mitigar o risco de privacidade os pesos abertos oferecem, e a que custo?",
+    "resposta": [
+      "Execução em infraestrutura própria, ao custo de máquinas potentes"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 55",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c073",
+    "no": "r4.6",
+    "tema": "Canais e Tabela de Riscos",
+    "pergunta": "O que a API do Gemini faz com o áudio de vários canais?",
+    "resposta": [
+      "Reduz a resolução e funde os canais em um só"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 55 (documentação do Google, ↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c074",
+    "no": "r4.6",
+    "tema": "Canais e Tabela de Riscos",
+    "pergunta": "Que perda a fusão de canais causa ao registro?",
+    "resposta": [
+      "A separação por microfone, útil para atribuir as falas"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 55",
+    "natureza": "classificação analítica da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c075",
+    "no": "r4.6",
+    "tema": "Canais e Tabela de Riscos",
+    "pergunta": "Na tabela de riscos, por que ocorre a troca de idioma?",
+    "resposta": [
+      "O modelo multilíngue escolhe a língua de saída"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 55",
+    "natureza": "classificação analítica da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c076",
+    "no": "r4.6",
+    "tema": "Canais e Tabela de Riscos",
+    "pergunta": "Na tabela de riscos, qual é a causa e o efeito da privacidade?",
+    "resposta": [
+      "Causa: a voz segue para terceiros",
+      "Efeito: tratamento de dado pessoal fora da Casa"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 55",
+    "natureza": "classificação analítica da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c077",
+    "no": "r4.7",
+    "tema": "Portaria DG nº 227/2025: Tipos de Nuvem e Art. 19",
+    "pergunta": "Segundo a fonte, como a Portaria DG nº 227/2025 descreve a nuvem pública?",
+    "resposta": [
+      "Provedor externo e infraestrutura compartilhada, dentro ou fora do país"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 54–55 (art. 2º, XII e XIII, ↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "Texto da norma não lido; a fonte cita os dois incisos juntos."
+  },
+  {
+    "id": "rf-1-3-c078",
+    "no": "r4.7",
+    "tema": "Portaria DG nº 227/2025: Tipos de Nuvem e Art. 19",
+    "pergunta": "Segundo a fonte, como a mesma norma descreve a nuvem privada?",
+    "resposta": [
+      "Ambiente dedicado e isolado, no território nacional ou sob soberania controlada pela Câmara"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 55 (art. 2º, XII e XIII, ↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c079",
+    "no": "r4.7",
+    "tema": "Portaria DG nº 227/2025: Tipos de Nuvem e Art. 19",
+    "pergunta": "Segundo a fonte, o que veda o art. 19 da Portaria DG nº 227/2025?",
+    "resposta": [
+      "O tratamento de dados com restrição de acesso em nuvem pública"
+    ],
+    "fonte": "Etapa 04 — 1.3.4, p. 55 (↻ 10/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c080",
+    "no": "r5",
+    "tema": "Exemplos Vigentes e Prática da Câmara",
+    "pergunta": "Para a prova, o que a fonte manda guardar de cada exemplo vigente?",
+    "resposta": [
+      "A natureza (proprietário em nuvem ou pesos abertos), não o número de versão"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 55; resumo, p. 58",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c081",
+    "no": "r5",
+    "tema": "Exemplos Vigentes e Prática da Câmara",
+    "pergunta": "Para a prática, o que a fonte manda fazer com o quadro de exemplos?",
+    "resposta": [
+      "Reconferir na fonte"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 55",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c082",
+    "no": "r5",
+    "tema": "Exemplos Vigentes e Prática da Câmara",
+    "pergunta": "Qual é a natureza do Gemini e a do Voxtral no quadro?",
+    "resposta": [
+      "Gemini: proprietário, serviço em nuvem",
+      "Voxtral: pesos abertos, licença Apache 2.0"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 55",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "Quadro volátil, verificado pela fonte em 5/10/2026."
+  },
+  {
+    "id": "rf-1-3-c083",
+    "no": "r5.1",
+    "tema": "Quadro de Exemplos",
+    "pergunta": "Que duas distinções organizam o quadro de exemplos?",
+    "resposta": [
+      "Proprietário × pesos abertos",
+      "Modelo × serviço"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 55–56",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c084",
+    "no": "r5.1",
+    "tema": "Quadro de Exemplos",
+    "pergunta": "O que a presença de modelos da OpenAI no catálogo da Microsoft ilustra?",
+    "resposta": [
+      "A distinção modelo × serviço: o mesmo modelo oferecido por mais de um provedor de nuvem"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 56",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c085",
+    "no": "r5.1",
+    "tema": "Quadro de Exemplos",
+    "pergunta": "Segundo o quadro, o que caracteriza o gpt-4o-transcribe-diarize?",
+    "resposta": [
+      "Acrescenta segmentos por falante",
+      "Não aceita prompt",
+      "Também oferecido em tempo real (↻ 10/10/2026)"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 55",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "divergencia": "Ver também r3.2: o \"não aceita prompt\" diverge da frase geral de 1.3.3 sobre texto de contexto; divergência registrada, não resolvida."
+  },
+  {
+    "id": "rf-1-3-c086",
+    "no": "r5.1",
+    "tema": "Quadro de Exemplos",
+    "pergunta": "Que datas a etapa declara para o texto e para o quadro de exemplos?",
+    "resposta": [
+      "Texto: fechado e revisado em 10/10/2026",
+      "Quadro: verificado em 5/10/2026"
+    ],
+    "fonte": "Etapa 04 — capa da etapa; 1.3.5, p. 55",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "As duas datas, sozinhas, não se contradizem; o ponto inconsistente é a marca ↻ 10/10/2026 dentro do quadro.",
+    "divergencia": "Divergência interna registrada e não resolvida: quadro declarado \"verificado em 5/10/2026\" contém marca ↻ 10/10/2026 (linha do diarize); o corpo tem marcas de 5/10 e de 10/10. Hipótese: quadro possivelmente desatualizado (verificações com 50 a 55 dias em 29/11/2026); a fonte manda reconferir."
+  },
+  {
+    "id": "rf-1-3-c087",
+    "no": "r5.2",
+    "tema": "Whisper Fora do Quadro",
+    "pergunta": "Por que o Whisper não entra no quadro de exemplos?",
+    "resposta": [
+      "É modelo especializado de reconhecimento, não LLM de uso geral"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 55",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c088",
+    "no": "r5.2",
+    "tema": "Whisper Fora do Quadro",
+    "pergunta": "Na API da OpenAI, a que modelo aberto corresponde o identificador whisper-1?",
+    "resposta": [
+      "Whisper V2"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 55 (referência da biblioteca oficial)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c089",
+    "no": "r5.2",
+    "tema": "Whisper Fora do Quadro",
+    "pergunta": "Quanto ao acesso, qual é a natureza do Whisper?",
+    "resposta": [
+      "Pesos abertos"
+    ],
+    "fonte": "Etapa 04 — 1.3.5, p. 55",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c090",
+    "no": "r5.3",
+    "tema": "Prática da Câmara",
+    "pergunta": "A fonte localizou registro público de uso, pela Câmara, de LLM de áudio nativo no registro dos debates?",
+    "resposta": [
+      "Não"
+    ],
+    "fonte": "Etapa 04 — Na prática da Câmara, p. 56",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "Afirmação da fonte, não verificada nesta etapa."
+  },
+  {
+    "id": "rf-1-3-c091",
+    "no": "r5.3",
+    "tema": "Prática da Câmara",
+    "pergunta": "Segundo a apresentação do Derep na ParlAmericas (17/4/2026), que modelo de transcrição a Câmara usa?",
+    "resposta": [
+      "Whisper large-v3, modelo especializado"
+    ],
+    "fonte": "Etapa 04 — Na prática da Câmara, p. 56 (↻ 5/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c092",
+    "no": "r5.3",
+    "tema": "Prática da Câmara",
+    "pergunta": "Que usos de LLM a Câmara anunciou, segundo a mesma apresentação?",
+    "resposta": [
+      "Busca com RAG sobre o acervo de discursos",
+      "Geração automática de atas"
+    ],
+    "fonte": "Etapa 04 — Na prática da Câmara, p. 56 (↻ 5/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude",
+    "explicacao": "A busca parte de texto."
+  },
+  {
+    "id": "rf-1-3-c093",
+    "no": "r5.3",
+    "tema": "Prática da Câmara",
+    "pergunta": "Como a fonte classifica o arranjo conhecido: ASR, revisão humana e LLM sobre o texto?",
+    "resposta": [
+      "Cascata com uma pessoa no meio"
+    ],
+    "fonte": "Etapa 04 — Na prática da Câmara, p. 56",
+    "natureza": "classificação analítica da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c094",
+    "no": "r5.3",
+    "tema": "Prática da Câmara",
+    "pergunta": "O que o programa Ulysses oferece aos servidores da Câmara, segundo a fonte?",
+    "resposta": [
+      "Acesso a modelos comerciais de IA generativa"
+    ],
+    "fonte": "Etapa 04 — Na prática da Câmara, p. 56 (Mobile Time, ↻ 5/10/2026)",
+    "natureza": "fato atribuído pela fonte (citado, não verificado)",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c095",
+    "no": "r6",
+    "tema": "Não Confunda e Cobrança Provável",
+    "pergunta": "Qual incidência a ficha do capítulo estima para o tema 1.3?",
+    "resposta": [
+      "Média"
+    ],
+    "fonte": "Etapa 04 — ficha do capítulo, p. 51",
+    "natureza": "hipótese da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "Estimativa da fonte, não fato."
+  },
+  {
+    "id": "rf-1-3-c096",
+    "no": "r6",
+    "tema": "Não Confunda e Cobrança Provável",
+    "pergunta": "Segundo a fonte, por que tipo de contraste a cobrança é provável?",
+    "resposta": [
+      "Entre as duas arquiteturas: cascata e áudio nativo"
+    ],
+    "fonte": "Etapa 04 — ficha do capítulo, p. 51; Como a Cebraspe pode cobrar, p. 57",
+    "natureza": "hipótese da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c097",
+    "no": "r6",
+    "tema": "Não Confunda e Cobrança Provável",
+    "pergunta": "Segundo a fonte, a banca tende a cobrar nome e versão de produto?",
+    "resposta": [
+      "Dificilmente"
+    ],
+    "fonte": "Etapa 04 — Como a Cebraspe pode cobrar, p. 57",
+    "natureza": "hipótese da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c098",
+    "no": "r6.1",
+    "tema": "Pares que se Confundem",
+    "pergunta": "No par token de texto × token de áudio, o que é cada um?",
+    "resposta": [
+      "Token de texto: pedaço de palavra",
+      "Token de áudio: fatia de áudio representada para o modelo"
+    ],
+    "fonte": "Etapa 04 — 1.3.6, p. 56",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c099",
+    "no": "r6.1",
+    "tema": "Pares que se Confundem",
+    "pergunta": "No par transcrever × compreender, o que é cada um?",
+    "resposta": [
+      "Transcrever: registrar o que foi dito",
+      "Compreender: responder sobre o que foi dito, resumir, classificar"
+    ],
+    "fonte": "Etapa 04 — 1.3.6, p. 56",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c100",
+    "no": "r6.1",
+    "tema": "Pares que se Confundem",
+    "pergunta": "No par proprietário × pesos abertos, o que é cada um?",
+    "resposta": [
+      "Proprietário: acesso só pelo serviço do fornecedor",
+      "Pesos abertos: pesos publicados, executáveis em máquina própria"
+    ],
+    "fonte": "Etapa 04 — 1.3.6, p. 56",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c101",
+    "no": "r6.1",
+    "tema": "Pares que se Confundem",
+    "pergunta": "No par modelo de ASR end-to-end × LLM de áudio nativo, o que é cada um?",
+    "resposta": [
+      "ASR end-to-end: rede especializada em transcrever, como o Whisper",
+      "LLM de áudio nativo: LLM de uso geral que também ouve e segue instruções"
+    ],
+    "fonte": "Etapa 04 — 1.3.6, p. 56",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c102",
+    "no": "r6.2",
+    "tema": "Pegadinhas da Fonte",
+    "pergunta": "Por que é falso dizer que modelo de pesos abertos só funciona pela nuvem do fornecedor?",
+    "resposta": [
+      "É o contrário: os pesos publicados podem ser executados por quem os baixar"
+    ],
+    "fonte": "Etapa 04 — pegadinha 11, p. 57; 1.3.5, p. 55",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c103",
+    "no": "r6.2",
+    "tema": "Pegadinhas da Fonte",
+    "pergunta": "Por que é falso dizer que, sem transcrição intermediária, não há tratamento de dado pessoal?",
+    "resposta": [
+      "A voz é o dado"
+    ],
+    "fonte": "Etapa 04 — pegadinha 7, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c104",
+    "no": "r6.2",
+    "tema": "Pegadinhas da Fonte",
+    "pergunta": "Por que é falso dizer que todo modelo baseado em LLM fornece marcas de tempo por palavra?",
+    "resposta": [
+      "Nem todos fornecem"
+    ],
+    "fonte": "Etapa 04 — pegadinha 8, p. 57; 1.3.4, p. 54",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c105",
+    "no": "r6.3",
+    "tema": "Hipótese de Cobrança e Mnemônicos",
+    "pergunta": "Em que quatro ângulos a fonte prevê a cobrança do contraste entre arquiteturas?",
+    "resposta": [
+      "Definição",
+      "Ganho atribuído ao lado errado",
+      "Risco negado",
+      "Vocabulário"
+    ],
+    "fonte": "Etapa 04 — Como a Cebraspe pode cobrar, p. 57",
+    "natureza": "hipótese da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c106",
+    "no": "r6.3",
+    "tema": "Hipótese de Cobrança e Mnemônicos",
+    "pergunta": "Que exemplos de \"ganho atribuído ao lado errado\" a fonte dá?",
+    "resposta": [
+      "Preservação da prosódia dada à cascata",
+      "Modularidade dada ao áudio nativo"
+    ],
+    "fonte": "Etapa 04 — Como a Cebraspe pode cobrar, p. 57",
+    "natureza": "hipótese da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c107",
+    "no": "r6.3",
+    "tema": "Hipótese de Cobrança e Mnemônicos",
+    "pergunta": "Complete o mnemônico: \"Na cascata, o LLM lê...\"",
+    "resposta": [
+      "\"...No nativo, o LLM ouve.\""
+    ],
+    "fonte": "Etapa 04 — Mnemônicos, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-3-c108",
+    "no": "r6.3",
+    "tema": "Hipótese de Cobrança e Mnemônicos",
+    "pergunta": "Que mnemônico a fonte usa para separar multimodal de multilíngue?",
+    "resposta": [
+      "\"Modal é o meio; língua é o idioma.\""
+    ],
+    "fonte": "Etapa 04 — Mnemônicos, p. 57",
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude"
+  }
+]
