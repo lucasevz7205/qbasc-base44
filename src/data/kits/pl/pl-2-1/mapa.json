@@ -1,0 +1,55 @@
+{
+ "topico": "pl-2-1",
+ "materia": "pl",
+ "centro": "📜 2.1 Regime de urgência no RICD (arts. 152 a 157)",
+ "ramos": [
+  {
+   "id": "kit-arr-pl-2-1-r1",
+   "cor": 1,
+   "t": "Conceito de urgência e requisitos indispensáveis (art. 152)",
+   "n": "dispensa de exigências, interstícios e formalidades · não dispensa: publicação/distribuição, pareceres, quorum",
+   "x": {
+    "e": "Art. 152 do RICD: urgência é a dispensa de exigências, interstícios ou formalidades regimentais para que a proposição seja de logo considerada, até sua decisão final. A dispensa não é total: permanecem (§ 1º) a publicação e distribuição da proposição principal e das acessórias, os pareceres das comissões ou de relator designado e o quorum para deliberação.",
+    "ex": "Urgência encurta o caminho, mas o parecer continua: pode ser verbal.",
+    "trap": "Dizer que a urgência dispensa os pareceres, ou listar 'discussão do Plenário' como requisito indispensável (o requerimento de urgência nem tem discussão).",
+    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
+   }
+  },
+  {
+   "id": "kit-arr-pl-2-1-r2",
+   "cor": 2,
+   "t": "Legitimados e limite de matérias (art. 154)",
+   "n": "2/3 da Mesa (matéria sua) · 1/3 dos membros ou Líderes · 2/3 da comissão de mérito · máx. duas matérias",
+   "x": {
+    "e": "Art. 154 do RICD: o requerimento de urgência pode ser apresentado por dois terços dos membros da Mesa, em matéria de sua competência; por um terço dos membros da Câmara, ou Líderes que representem esse número; ou por dois terços dos membros da comissão competente para o mérito. O requerimento não tem discussão, e, havendo duas matérias em urgência por requerimento aprovado, não se vota outro (§ 2º).",
+    "ex": "Líderes somando um terço da Casa podem pedir urgência.",
+    "trap": "Trocar 'um terço' por 'um décimo' ou por 'maioria absoluta'. Um terço é do art. 154; maioria absoluta é do art. 155.",
+    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
+   }
+  },
+  {
+   "id": "kit-arr-pl-2-1-r3",
+   "cor": 3,
+   "t": "Urgência do art. 155",
+   "n": "relevante e inadiável interesse nacional · maioria absoluta · inclusão automática na Ordem do Dia · sem o limite do art. 154 § 2º",
+   "x": {
+    "e": "Art. 155: a matéria de relevante e inadiável interesse nacional pode ser incluída automaticamente na Ordem do Dia, ainda que iniciada a sessão, a requerimento da maioria absoluta da composição da Câmara, ou de Líderes que representem esse número, aprovado pela maioria absoluta. Esse limite de duas matérias do art. 154, § 2º, não o alcança.",
+    "ex": "Matéria de interesse nacional entra na Ordem do Dia no mesmo dia por requerimento da maioria absoluta.",
+    "trap": "Trocar um terço por maioria absoluta (ou o contrário). Trocar relevante e inadiável interesse nacional por outro critério. Aplicar ao art. 155 o limite de duas matérias.",
+    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
+   }
+  },
+  {
+   "id": "kit-arr-pl-2-1-r4",
+   "cor": 4,
+   "t": "Apreciação da matéria urgente (art. 157)",
+   "n": "sessão imediata · 1º lugar na Ordem do Dia · sem parecer: prazo conjunto até 2 sessões · relator designado dá parecer verbal",
+   "x": {
+    "e": "Aprovada a urgência, a matéria entra em discussão na sessão imediata, em primeiro lugar na Ordem do Dia. Sem parecer, as comissões podem pedir prazo conjunto de até duas sessões; findo esse prazo, o Presidente designa relator, que oferece parecer verbal (art. 157, §§ 1º e 2º).",
+    "ex": "Matéria sem parecer: duas sessões de prazo, depois relator em Plenário com parecer verbal.",
+    "trap": "Falar em 'cinco sessões ordinárias' e em parecer escrito do relator e voto da comissão como etapa obrigatória prévia.",
+    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
+   }
+  }
+ ]
+}
