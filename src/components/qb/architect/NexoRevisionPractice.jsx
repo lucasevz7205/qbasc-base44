@@ -1,9 +1,9 @@
 import React from 'react';
 import NexoRfAsrPractice from './NexoRfAsrPractice';
 import NexoAssociationPuzzle from './NexoAssociationPuzzle';
+import NexoModePicker from './NexoModePicker';
 import { BRANCO, reduzirCtc } from '../../../../kits-complemento/nexo-revisao-2026-11-28/modelo.js';
 
-const MODES = [['explore', 'Exploração'], ['guided', 'Modo guiado'], ['free', 'Treino livre']];
 const STEPS = ['Quadros de entrada', 'Fundir repetidos adjacentes', 'Retirar brancos'];
 
 export function RevisionSource({ revision, reference, visible }) {
@@ -74,7 +74,7 @@ function AssociationPractice({ lesson, mode, index, onChoose, revealed, onReveal
     <div className="nexo-instrument" data-nexo-live-graph>
       <div className="nexo-instrument-head"><span>{board.label}</span></div>
       {exploring && <p className="nexo-explain">{board.instruction}</p>}
-      <NexoAssociationPuzzle key={mode + ':' + board.id} puzzle={board} shuffle mode={exploring ? 'explore' : 'train'}
+      <NexoAssociationPuzzle key={board.id} puzzle={board} shuffle mode={exploring ? 'explore' : 'train'}
         boardHeader={board.columns && <div className="nexo-matrix-columns" aria-hidden="true">
           {board.columns.map(column => <strong key={column}>{column}</strong>)}
         </div>}
@@ -93,23 +93,23 @@ function AssociationPractice({ lesson, mode, index, onChoose, revealed, onReveal
 export default function NexoRevisionPractice({ revision, mode, onMode, revealed, onReveal, onNavigate }) {
   const { lesson, kit } = revision;
   const [index, setIndex] = React.useState(0);
+  const [guided, setGuided] = React.useState(false);
   const choosePractice = value => { setIndex(value); onReveal(false); };
   if (revision.board) return <NexoRfAsrPractice board={revision.board} revealed={revealed} onReveal={onReveal} />;
   if (!lesson.boards) return <div className="nexo-training">
+    <NexoModePicker value="explore" onChange={() => { if (revision.practiceNodeId) onNavigate(revision.practiceNodeId); }} />
     <Exploration lesson={lesson} isFlow={kit.topico === 'pl-3-1'} onNavigate={onNavigate} />
-    {revision.practiceNodeId && <button type="button" className="qb-btn qb-btn--primary"
-      onClick={() => onNavigate(revision.practiceNodeId)}>Montagem do Tópico</button>}
   </div>;
   return <div className="nexo-training">
-    <div className="qb-seg" role="group" aria-label="Modo de aprendizagem">
-      {MODES.map(([value, label]) => <button key={value} type="button" className="qb-seg__opt"
-        aria-pressed={mode === value} onClick={() => {
-          if (mode === value) return;
-          choosePractice(0);
-          onMode(value);
-        }}>{label}</button>)}
-    </div>
-    <AssociationPractice lesson={lesson} mode={mode} index={index} onChoose={choosePractice}
-      revealed={revealed} onReveal={onReveal} onNavigate={onNavigate} />
+    <NexoModePicker value={mode === 'explore' ? 'explore' : 'train'} onChange={value => {
+      onReveal(false);
+      onMode(value);
+    }} />
+    {mode !== 'explore' && lesson.boards.length > 1 && <label className="nexo-check">
+      <input type="checkbox" checked={guided} onChange={event => setGuided(event.target.checked)} />
+      Mostrar próximo quadro depois de conferir
+    </label>}
+    <AssociationPractice lesson={lesson} mode={mode === 'explore' ? mode : guided ? 'guided' : 'free'}
+      index={index} onChoose={choosePractice} revealed={revealed} onReveal={onReveal} onNavigate={onNavigate} />
   </div>;
 }

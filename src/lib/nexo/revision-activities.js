@@ -1,3 +1,6 @@
+import rfCanonical from '../../data/kits/rf/rf-1-2/mapa.json' with { type: 'json' };
+import plCanonical from '../../data/kits/pl/pl-3-1/mapa.json' with { type: 'json' };
+import { generationSources } from './generation.js';
 import { rccn } from '../../../kits-complemento/nexo-revisao-2026-11-28/pl-3-1.js';
 import { fala } from '../../../kits-complemento/nexo-revisao-2026-11-28/rf-1-2.js';
 import { ti } from '../../../kits-complemento/nexo-revisao-2026-11-28/ti-5-2.js';
@@ -89,5 +92,47 @@ export function recommendRevision(activity, effectiveSources, practice) {
     status: 'recommended',
     model: { title: practice?.title ?? revision.lesson.titulo },
     reference: source.reference,
+  };
+}
+
+// Curated fallbacks use the exact checked-in map and renderer, never an unverified legacy row.
+// This is an exception for these two authored exercises only; the effective-map gate remains unchanged elsewhere.
+const curatedKits = {
+  'rf-1-2': { map: rfCanonical, topics: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6'], label: 'RF 1.2' },
+  'pl-3-1': { map: plCanonical, topics: ['r1', 'r2'], label: 'PL 3.1' },
+};
+
+export function recommendCuratedRevision(activity, effectiveSources, practice) {
+  const effective = recommendRevision(activity, effectiveSources, practice);
+  if (effective.status === 'recommended') return effective;
+  const { subjectId, topicId, nodeId, revision } = activity;
+  if (!Object.hasOwn(curatedKits, topicId)) return effective;
+  const kit = curatedKits[topicId];
+  if (kit.map.materia !== subjectId) return effective;
+  const authored =
+    topicId === 'rf-1-2' && !practice && revision.kit === fala && revision.board &&
+      RF_ASR_TOPICS.some(board => board === revision.board && board.id === nodeId) &&
+      activity.modelId === revisionTaskId(topicId, nodeId)
+    || topicId === 'pl-3-1' && revision.kit === rccn && practice &&
+      PL31_TOPICS.includes(practice) && practice.lessons[0] === revision.lesson &&
+      nodeId === practice.lessons[0].id && activity.modelId === revisionTaskId(topicId, nodeId);
+  const targetId = practice?.nodeId ?? nodeId;
+  if (!authored || !kit.topics.includes(targetId)) return effective;
+
+  const target = kit.map.ramos.find(node => node.id === targetId);
+  if (!target) return effective;
+  const path = '../../data/kits/' + subjectId + '/' + topicId + '/mapa.json';
+  const central = generationSources({ [path]: kit.map }, subjectId, topicId);
+  const mapIds = new Set([target.id, ...target.f.map(node => node.id)]);
+  const references = central.filter(source => mapIds.has(source.nodeId)).map(source => ({
+    ...source, mapNodeId: source.nodeId, central: true, referenceLevel: 'node',
+    ...(source.nodeId === targetId && { children: target.f.map(node => ({ nodeId: node.id })) }),
+  }));
+  const verified = recommendRevision(activity, references, practice);
+  if (verified.status !== 'recommended') return effective;
+  return { ...verified,
+    sourceOrigin: 'curated-kit',
+    reason: 'Treino do kit central ' + kit.label + '. O mapa salvo não foi alterado.',
+    orientation: { nucleus: kit.map.centro, topic: target.t },
   };
 }

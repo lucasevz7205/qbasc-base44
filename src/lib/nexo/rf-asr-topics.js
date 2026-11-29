@@ -193,3 +193,17 @@ export function gradeCtcPath(path, joined, removed) {
     ...reduzirCtc(path),
   };
 }
+
+const rfTopicByRawNode = new Map(mapa.ramos.flatMap(topic =>
+  [topic, ...topic.f].map(node => [node.id, topic.id])));
+
+// Resolve a stable canonical or effective map node, never by title or position.
+export function rfAsrBoardNode(nodeId, data) {
+  if (!nodeId) return null;
+  if (rfTopicByRawNode.has(nodeId)) return rfTopicByRawNode.get(nodeId);
+  const candidates = (data?.mindMaps ?? []).filter(map => map.subjectId === 'rf' && map.topicId === 'rf-1-2')
+    .flatMap(map => map.nodes.filter(node => node.id === nodeId));
+  if (candidates.length !== 1) return null;
+  const rawId = data.concepts?.[nodeId]?.nexo?.rawId;
+  return rfTopicByRawNode.get(rawId) ?? null;
+}

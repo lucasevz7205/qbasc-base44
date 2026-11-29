@@ -1,8 +1,7 @@
 import React from 'react';
 
-let uid = 0;
 export default function SelectField({ label, value, onChange, options = [], hint, hideLabel = false, style, selectStyle }) {
-  const id = React.useMemo(() => 'qb-sel-' + (++uid), []);
+  const id = React.useId();
   const render = o => o.options
     ? <optgroup key={o.label} label={o.label}>{o.options.map(render)}</optgroup>
     : <option key={o.value} value={o.value}>{o.label}</option>;

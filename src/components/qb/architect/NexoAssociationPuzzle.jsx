@@ -1,30 +1,38 @@
 import React from 'react';
 import {Icon} from '@/components/qb/core/Icon';
-import {availablePuzzleSlot,evaluatePuzzle,placePiece,validPuzzle} from '@/lib/nexo/association-puzzle';
+import {availablePuzzleSlot,evaluatePuzzle,placePiece,removePuzzlePiece,validPuzzle} from '@/lib/nexo/association-puzzle';
 import {shufflePuzzlePieces} from '@/lib/nexo/association-puzzle';
 import {rotatePieces} from '@/lib/nexo/experiment-refinements';
-export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,onPracticeComplete,onReveal,boardHeader,boardFooter,pieceOrder,shuffle=false,shufflePieces,confirmLabel='Conferir respostas'}){
+import NexoAssociationFeedback, { NexoAssociationMark } from './NexoAssociationFeedback';
+export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,onPracticeComplete,onReveal,onReviewChange,boardHeader,boardFooter,pieceOrder,shuffle=false,shufflePieces,confirmLabel='Conferir respostas'}){
   const [placements,setPlacements]=React.useState({});
   const [selected,setSelected]=React.useState(null);
   const [focus,setFocus]=React.useState(null);
   const [round,setRound]=React.useState(0);
   const [tray,setTray]=React.useState(()=>shufflePieces?.(puzzle) ?? (shuffle&&puzzle?.pieces ? shufflePuzzlePieces(puzzle.pieces) : null));
   const [submitted,setSubmitted]=React.useState(false);
+  const focusedSlotRef=React.useRef(null);
   if(!validPuzzle(puzzle))return <p>Atividade indisponível: vínculo de peças inválido.</p>;
   const result=evaluatePuzzle(puzzle,placements);
   const reveal=mode==='train'&&(!puzzle.reviewTogether||submitted);
   const complete=result.status==='correct';
-  const place=(slotId,pieceId)=>{
-    if(mode!=='train'||!puzzle.pieces.some(p=>p.id===pieceId))return;
-    const next=placePiece(puzzle,placements,slotId,pieceId);
+  const updatePlacements=(slotId,next)=>{
     if(next===placements)return;
     setSubmitted(false);
     onReveal?.(false);
+    onReviewChange?.(null);
     setPlacements(next);setSelected(null);setFocus(slotId);
     const check=evaluatePuzzle(puzzle,next).checks.find(c=>c.slotId===slotId);
     onFocus?.(slotId);onFeedback?.(puzzle.reviewTogether?null:check);
   };
-  const reset=()=>{if(shufflePieces||shuffle)setTray(shufflePieces?.(puzzle) ?? shufflePuzzlePieces(puzzle.pieces));setSubmitted(false);setRound(r=>r+1);setPlacements({});setSelected(null);setFocus(null);onFocus?.(null);onFeedback?.(null);onReveal?.(false);};
+  const place=(slotId,pieceId)=>{
+    if(mode!=='train'||!puzzle.pieces.some(p=>p.id===pieceId))return;
+    updatePlacements(slotId,placePiece(puzzle,placements,slotId,pieceId));
+  };
+  const remove=slotId=>{
+    if(mode==='train')updatePlacements(slotId,removePuzzlePiece(puzzle,placements,slotId));
+  };
+  const reset=()=>{if(shufflePieces||shuffle)setTray(shufflePieces?.(puzzle) ?? shufflePuzzlePieces(puzzle.pieces));setSubmitted(false);setRound(r=>r+1);setPlacements({});setSelected(null);setFocus(null);onFocus?.(null);onFeedback?.(null);onReveal?.(false);onReviewChange?.(null);};
   const used=new Set(Object.values(placements));
   return <div className="nexo-association" data-nexo-puzzle={puzzle.id}>
     <p>{mode==='train'?puzzle.instruction:'Selecione um encaixe para consultar a explicação correspondente.'}</p>
@@ -34,27 +42,42 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
         const check=result.checks.find(c=>c.slotId===slot.id);
         const piece=puzzle.pieces.find(p=>p.id===(mode==='explore'?slot.expected:placements[slot.id]));
         const state=reveal&&check?.filled?(check.correct?'correct':'incorrect'):'neutral';
-        return <button key={slot.id} type="button" className="nexo-puzzle-slot" data-state={state} disabled={mode==='train'&&!availablePuzzleSlot(puzzle,placements,slot.id)} aria-label={puzzle.columns?`${puzzle.columns[index%puzzle.columns.length]} · ${slot.label} · ${piece?.label||'Encaixar peça'}`:undefined} aria-pressed={focus===slot.id}
+        const verdict=state==='neutral'?'':state==='correct'?' · Certo':' · Errado';
+        return <button key={slot.id} ref={slot.id===focus?focusedSlotRef:undefined} type="button" className="nexo-puzzle-slot" data-state={state} disabled={mode==='train'&&!availablePuzzleSlot(puzzle,placements,slot.id)} aria-label={puzzle.columns?`${puzzle.columns[index%puzzle.columns.length]} · ${slot.label} · ${piece?.label||'Encaixar peça'}${verdict}`:undefined} aria-pressed={focus===slot.id}
+          onKeyDown={e=>{if(mode==='train'&&placements[slot.id]&&(e.key==='Delete'||e.key==='Backspace')){
+            e.preventDefault(); remove(slot.id);
+          }}}
           onDragOver={e=>{if(mode==='train')e.preventDefault();}} onDrop={e=>{e.preventDefault();place(slot.id,e.dataTransfer.getData('text/plain'));}}
           onClick={()=>{if(mode==='train'&&selected){place(slot.id,selected);return;}setFocus(slot.id);onFocus?.(slot.id);onFeedback?.(reveal&&check?.filled?check:null);}}>
           <small>{slot.label}</small>
           <strong>{piece?.label||'Encaixar peça'}</strong>
-          {state!=='neutral'&&<span className="nexo-puzzle-status"><Icon name={state==='correct'?'circle-check':'circle-x'} size={15}/>{state==='correct'?'Correto':'Rever encaixe'}</span>}
+          {state!=='neutral'&&<NexoAssociationMark correct={check.correct} />}
         </button>;
       })}
     </div>
+    {mode==='train'&&focus&&placements[focus]&&<div className="nexo-pilot-actions">
+      <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={()=>{
+        remove(focus);
+        // Keep keyboard focus on the slot when its remove control goes away.
+        focusedSlotRef.current?.focus();
+      }}>Retirar peça do encaixe em foco</button>
+    </div>}
     {typeof boardFooter!=='function'&&boardFooter}
     {mode==='train'&&<>
       <div className="nexo-puzzle-pieces" role="group" aria-label="Peças disponíveis">
-        {(pieceOrder ?? tray ?? rotatePieces(puzzle.pieces,round)).map(piece=><button key={piece.id} type="button" draggable={true} aria-pressed={selected===piece.id} className="nexo-puzzle-piece" onDragEnd={()=>setSelected(null)} onDragStart={e=>{e.dataTransfer.setData('text/plain',piece.id);setSelected(piece.id);}} onClick={()=>setSelected(selected===piece.id?null:piece.id)}><Icon name="puzzle" size={16}/>{piece.label}{used.has(piece.id)&&' · encaixada'}</button>)}
+        {(pieceOrder ?? tray ?? rotatePieces(puzzle.pieces,round)).filter(piece=>!used.has(piece.id)).map(piece=><button key={piece.id} type="button" draggable={true} aria-pressed={selected===piece.id} className="nexo-puzzle-piece" onDragEnd={()=>setSelected(null)} onDragStart={e=>{e.dataTransfer.setData('text/plain',piece.id);setSelected(piece.id);}} onClick={()=>setSelected(selected===piece.id?null:piece.id)}><Icon name="puzzle" size={16}/>{piece.label}</button>)}
       </div>
       {puzzle.reviewTogether&&result.total>0&&<div className="nexo-submit-puzzle">
         <button type="button" className="qb-btn qb-btn--secondary" disabled={submitted||result.status==='incomplete'}
-          onClick={()=>{setSubmitted(true);onReveal?.(true);onPracticeComplete?.();}}>{confirmLabel}</button>
-        {submitted&&<ul aria-label="Correção dos encaixes">{result.checks.map(check=><li key={check.slotId}>{check.explanation}</li>)}</ul>}
+          onClick={()=>{setSubmitted(true);onReveal?.(true);onReviewChange?.(result);onPracticeComplete?.();}}>{confirmLabel}</button>
+        {submitted&&<NexoAssociationFeedback puzzle={puzzle} result={result} />}
       </div>}
       {typeof boardFooter==='function'&&boardFooter({placements})}
-      <div className="nexo-puzzle-progress" aria-live="polite"><span>{reveal?`${result.correctCount}/${result.total} associações corretas${complete ? (puzzle.connection ? ' · aquecimento concluído' : ' · atividade concluída') : ''}`:`${result.checks.filter(check=>check.filled).length}/${result.total} encaixes preenchidos`}</span><button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={reset}>Recomeçar</button></div>
+      <div className="nexo-puzzle-progress" aria-live="polite"><span>{reveal
+        ? submitted
+          ? complete && (puzzle.connection ? 'Aquecimento concluído.' : 'Atividade concluída.')
+          : `${result.correctCount}/${result.total} associações corretas`
+        : `${result.checks.filter(check=>check.filled).length}/${result.total} encaixes preenchidos`}</span><button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={reset}>Recomeçar</button></div>
     </>}
   </div>;
 }

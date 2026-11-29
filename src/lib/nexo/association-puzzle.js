@@ -7,6 +7,7 @@ export function validPuzzle(p){
   if(p.connection&&(!Array.isArray(p.connection.inputs)||p.connection.inputs.length!==2||
     new Set([...p.connection.inputs,p.connection.output]).size!==3||
     [...p.connection.inputs,p.connection.output].some(id=>!p.slots.some(slot=>slot.id===id&&slot.accepts))))return false;
+  if(p.deferPlacementCheck!==undefined&&(p.deferPlacementCheck!==true||!p.connection||p.reviewTogether!==true))return false;
   if(p.slots.some(slot=>slot.accepts&&(!Array.isArray(slot.accepts)||slot.accepts.length<2)))return false;
   const byId=new Map(p.slots.map(slot=>[slot.id,slot]));
   if(p.slots.some(slot=>slot.dependsOn!==undefined&&(!Array.isArray(slot.dependsOn)||slot.dependsOn.length<2||
@@ -33,8 +34,18 @@ export function placePiece(p,placements,slotId,pieceId){
   const slot=p.slots.find(s=>s.id===slotId);
   if(!availablePuzzleSlot(p,placements,slotId))return placements;
   if(!slot||!p.pieces.some(x=>x.id===pieceId)||
-    (slot.accepts?!slot.accepts.includes(pieceId):p.slots.some(s=>s.accepts?.includes(pieceId))))return placements;
+    (!p.deferPlacementCheck&&
+      (slot.accepts?!slot.accepts.includes(pieceId):p.slots.some(s=>s.accepts?.includes(pieceId)))))return placements;
   const next={...Object.fromEntries(Object.entries(placements||{}).filter(([s,v])=>p.slots.some(x=>x.id===s)&&p.pieces.some(x=>x.id===v)&&v!==pieceId&&s!==slotId)),[slotId]:pieceId};
+  return clearDependentPlacements(p,placements,next);
+}
+export function removePuzzlePiece(p,placements,slotId){
+  if(!placements?.[slotId]||!validPuzzle(p)||!p.slots.some(slot=>slot.id===slotId))return placements;
+  const next={...placements};
+  delete next[slotId];
+  return clearDependentPlacements(p,placements,next);
+}
+function clearDependentPlacements(p,placements,next){
   if(p.connection?.inputs.some(id=>next[id]!==placements?.[id]))delete next[p.connection.output];
   const changed=new Set(p.slots.filter(s=>next[s.id]!==placements?.[s.id]).map(s=>s.id));
   for(let pass=0;pass<p.slots.length;pass+=1){

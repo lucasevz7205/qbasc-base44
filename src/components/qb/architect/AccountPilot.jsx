@@ -1,3 +1,4 @@
+import { topicOrientation } from '@/lib/nexo/topic-orientation';
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import rfKit from '@/data/kits/rf/rf-1/mapa.json';
@@ -22,7 +23,8 @@ import NexoPilotReadingBoard from './NexoPilotReadingBoard';
 import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { LP2_TOPIC, lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
-import { recommendRevision } from '@/lib/nexo/revision-activities';
+import { recommendCuratedRevision, revisionTaskId } from '@/lib/nexo/revision-activities';
+import { rfAsrBoardNode } from '@/lib/nexo/rf-asr-topics';
 import { verifiedTopicAssembly } from '@/lib/nexo/topic-assemblies';
 import NexoControlledPilot from './NexoControlledPilot';
 import './nexo-experiments.css';
@@ -73,8 +75,8 @@ const pilotModels = [
   { id:'cp8-influencia', title:PILOT_BOARDS['cp8-influencia'].title },
   ...lgBoards.map(([id, board]) => ({ id, title: board.title })),
 ];
-export default function AccountPilot({accountId,subjects,onBack,context}) {
-  const { QB_DATA } = useRealStudy();
+export default function AccountPilot({accountId,subjects,context}) {
+  const { QB_DATA, QB_EDITAL } = useRealStudy();
   const { go, setUi } = useQBStudy();
   const openLp2 = (view, target) => {
     if (!target) return;
@@ -83,8 +85,13 @@ export default function AccountPilot({accountId,subjects,onBack,context}) {
   };
   const directProcurementAvailable = subjects.some(subject => subject.id === 'da' &&
     subject.topics.some(topic => topic.id === 'da-10-1'));
-  return <NexoControlledPilot key={accountId + ':' + (context?.topicId === LP2_TOPIC ? context.nodeId ?? LP2_TOPIC : '')}
-    accountId={accountId} context={context} onOpenLp2={openLp2}
+  const entryKey = context?.visualLabEntry || context?.topicId === LP2_TOPIC
+    ? [context.topicId, context.nodeId].filter(Boolean).join(':') : '';
+  const initialTask = context?.visualLabEntry && context.topicId === 'rf-1-2'
+    ? revisionTaskId(context.topicId, rfAsrBoardNode(context.nodeId, QB_DATA) ?? 'r1') : undefined;
+  return <NexoControlledPilot key={accountId + ':' + entryKey}
+    accountId={accountId} context={{ ...context, initialTask }} subjects={QB_DATA.studySubjects ?? subjects}
+    syllabus={QB_EDITAL.subjects} onOpenLp2={openLp2}
     getLp2BoardNode={node => lp2BoardNode(node, QB_DATA)}
     getLp2Targets={node => lp2RevisionTargets(node, QB_DATA)}
     directProcurementAvailable={directProcurementAvailable}
@@ -95,11 +102,17 @@ export default function AccountPilot({accountId,subjects,onBack,context}) {
         if (!subjects.some(s => s.id === subjectId && s.topics.some(t => t.id === topicId))) {
           return { status: 'review', reason: 'O tópico não está disponível no edital desta conta.' };
         }
-        return { ...recommendRevision(activity, effectiveSources, task.practice),
-          assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
+        const result = recommendCuratedRevision(activity, effectiveSources, task.practice);
+        const orientationNode = task.practice?.nodeId ?? activity.topicNodeId ?? activity.revision.practiceNodeId ?? nodeId;
+        return { ...result, orientation: result.orientation ?? (result.model
+          ? topicOrientation(QB_DATA, effectiveSources, { subjectId, topicId, nodeId: orientationNode })
+          : null),
+        assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
       }
-      return { ...recommendPilotTask(task.id, effectiveSources,
-        scopedVisualModels({subjects,...activity},pilotKits,pilotModels,PILOT_BINDINGS)),
+      const result = recommendPilotTask(task.id, effectiveSources,
+        scopedVisualModels({ subjects, ...activity }, pilotKits, pilotModels, PILOT_BINDINGS));
+      return { ...result,
+        orientation: result.model ? topicOrientation(QB_DATA, effectiveSources, { subjectId, topicId, nodeId }) : null,
         assembly: topicId === 'lg-3-2' ? verifiedTopicAssembly(topicId, nodeId, effectiveSources) : null };
-    }} renderers={pilotRenderers} sources={pilotSources} onBack={onBack}/>;
+    }} renderers={pilotRenderers} sources={pilotSources}/>;
 }
