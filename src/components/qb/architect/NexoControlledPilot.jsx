@@ -1,4 +1,5 @@
 import NexoTopicOrientation from './NexoTopicOrientation';
+import NexoRotatingRevision from './NexoRotatingRevision';
 import React from 'react';
 import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
 import { SelectField } from '@/components/qb/data/SelectField';
@@ -199,7 +200,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     attempt={attempts?.[activeItem.id]} source={activeItem.fonte ?? reference} topicId={topicId} revision={revision}
     onSubmit={submit} onBack={()=>{setActiveItem(null);setPrediction(false);setRevisionRevealed(false);setReadingRevealed(false);}}/>;
 
-  const [first, followUp] = items;
+  const rotatingRevision = Boolean(revision?.lesson?.boards?.length && (topicId === 'ti-5-2' || revision.rotateScenarios));
+  const [first, followUp] = rotatingRevision ? [] : items;
   const due = dueDay(attempts?.[first?.id]);
   return <section className="nexo-exp nexo-pilot" aria-label="Piloto curado do NEXO">
     <header className="nexo-pilot-heading">
@@ -235,6 +237,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       ? <NexoTopicAssembly key={task.id} assembly={decision.assembly} />
       : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
     : model&&revision?.association ? <NexoLp2Practice key={modelId} revision={revision} reference={decision.reference} />
+    : model && rotatingRevision ? <NexoRotatingRevision key={modelId} revision={revision}
+      reference={decision.reference} rotationKey={accountId + ':' + modelId} />
     : model&&(revision||Renderer)?<div className="nexo-exp-workbench">
       <div className="nexo-exp-main">
         {revision ? <NexoRevisionPractice key={modelId} revision={revision} mode={revisionMode} onMode={setRevisionMode}
@@ -257,8 +261,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       </aside>}
     </div>:<p role="status">Modelo e prática visual indisponíveis. {decision.reason}</p>}
     {storageError&&<p role="alert">{storageError}</p>}
-    <section className="nexo-instrument nexo-pilot-results" aria-label="Transferência">
-      {first && <>
+    {first && <section className="nexo-instrument nexo-pilot-results" aria-label="Transferência">
       <h3>Transferência</h3>
       <p>Ao confirmar o julgamento, a tentativa fica registrada neste navegador.</p>
       {model && task.practice && <p>Itens do ramo {revision.lesson.titulo}.</p>}
@@ -272,8 +275,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       {model&&!attempts?.[followUp.id]&&(due
         ? <p>Data sugerida para o D+7 <time dateTime={due}>{due.split('-').reverse().join('/')}</time>. Você pode julgar o item quando quiser.</p>
         : <p>Para revisão espaçada, a sugestão é fazer o D+7 sete dias após o item inicial.</p>)}
-      </>}
-    </section>
+    </section>}
     {model&&revision?.association&&<div className="nexo-pilot-actions">
       <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.map} onClick={()=>onOpenLp2?.("map",lp2Targets?.map)}>Ver Tópico no mapa</button>
       <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.questions} onClick={()=>onOpenLp2?.("questions",lp2Targets?.questions)}>Abrir questões C/E deste Tópico</button>

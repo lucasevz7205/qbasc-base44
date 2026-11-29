@@ -8,6 +8,9 @@ import { ti53 } from '../../../kits-complemento/nexo-revisao-2026-11-28/ti-5-3.j
 import { RF_ASR_TOPICS } from './rf-asr-topics.js';
 import { LP2_REVISION_ACTIVITIES } from './lp-2-revision.js';
 import { PL31_TOPICS } from './pl31-topic-practices.js';
+import { AP83_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/ap-8-3.js';
+import { TI6_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/ti-6.js';
+import { LG2_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/lg-2.js';
 
 export const revisionTaskId = (topicId, nodeId) => 'revisao:' + topicId + ':' + nodeId;
 
@@ -17,6 +20,15 @@ const rfTopicActivities = RF_ASR_TOPICS.map(board => ({
   revision: { kit: fala, board, lesson: { titulo: board.title, referencia: board.reference, explicacao: board.explanation } },
   items: board.items,
 }));
+const withModelId = activity => ({
+  ...activity, modelId: revisionTaskId(activity.topicId, activity.nodeId),
+});
+export const NOV29_VISUAL_ACTIVITIES = [
+  ...AP83_REVISION_ACTIVITIES, ...TI6_REVISION_ACTIVITIES, ...LG2_REVISION_ACTIVITIES,
+].map(activity => withModelId({
+  ...activity, revision: { ...activity.revision, visualOnly: true, rotateScenarios: true },
+}));
+
 export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti53].flatMap(kit => kit.nos.map(lesson => ({
   subjectId: kit.materia,
   topicId: kit.topico,
@@ -26,7 +38,7 @@ export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti
   topicNodeId: lesson.boards?.[0]?.topicNodeId,
   revision: { lesson, kit, ...([rccn, fala].includes(kit) && { practiceNodeId: kit.ramos.find(topic => topic.nos.includes(lesson.id))?.id }) },
   items: [lesson.d0, lesson.d7].map(item => ({ ...item, comentario: item.explicacao })),
-}))), ...LP2_REVISION_ACTIVITIES.map(activity=>({ ...activity, modelId:revisionTaskId(activity.topicId,activity.nodeId) }))];
+}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES];
 
 const LESSON_TASKS = REVISION_ACTIVITIES.map(activity => ({
   id: activity.modelId,
