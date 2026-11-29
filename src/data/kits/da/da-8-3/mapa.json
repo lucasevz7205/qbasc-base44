@@ -1,0 +1,241 @@
+{
+  "topico": "da-8-3",
+  "materia": "da",
+  "centro": "🤝 8.3 Coprodução do bem público, participação cidadã e transparência ativa",
+  "ramos": [
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1",
+      "cor": 1,
+      "t": "Conceito e autores clássicos",
+      "n": "Ostrom · Whitaker · Brudney e England · Bovaird",
+      "x": {
+        "e": "Coprodução é a ação conjunta de agentes públicos e cidadãos na provisão de bens e serviços públicos: o cidadão contribui com recursos próprios (tempo, trabalho, informação) em vez de só receber o serviço. O ponto comum das definições é que o cidadão produz junto.",
+        "ex": "Ostrom: insumos que vêm também de pessoas de fora da organização que produz o serviço.",
+        "trap": "Tomar opinar ou fiscalizar por coproduzir.",
+        "src": "Coprodução do bem público — material de estudo (tópico 8.3), documento próprio"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1.1",
+          "t": "Ostrom e Whitaker",
+          "n": "insumos externos · solicitar, assistir, ajustar",
+          "x": {
+            "e": "Ostrom destaca a sinergia entre Estado e sociedade; Whitaker vê três formas de participação do cidadão.",
+            "src": "seção 1",
+            "trap": "Tomar opinar ou fiscalizar por coproduzir."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1.2",
+          "t": "Brudney e England e Bovaird",
+          "n": "contribuição ativa e positiva · relações regulares",
+          "x": {
+            "e": "Bovaird: relações regulares e de longo prazo, com recursos substanciais de todos.",
+            "src": "seção 1",
+            "trap": "Tomar opinar ou fiscalizar por coproduzir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2",
+      "cor": 2,
+      "t": "Coprodução × conceitos vizinhos",
+      "n": "participação · controle social · terceirização",
+      "x": {
+        "e": "A banca testa se você separa coprodução de participação cidadã (opina e decide), controle social (fiscaliza em todo o ciclo) e terceirização (empresa ou OSC executa por contrato). O critério é quem produz o serviço e com que papel. Para Salm e Menegasso, a participação é condição da coprodução.",
+        "ex": "Moradores e Defesa Civil mapeiam áreas de risco (coprodução) × empresa de limpeza contratada (terceirização).",
+        "trap": "Tratar terceirização como coprodução: nela o cidadão continua passivo.",
+        "src": "Coprodução do bem público — material de estudo (tópico 8.3), documento próprio"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2.1",
+          "t": "O critério",
+          "n": "quem produz e com que papel",
+          "x": {
+            "e": "Coprodução: produz o serviço junto com o Estado.",
+            "src": "seção 2",
+            "trap": "Tratar terceirização como coprodução: nela o cidadão continua passivo."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2.2",
+          "t": "Conceitos que se sobrepõem",
+          "n": "participação como condição",
+          "x": {
+            "e": "A coprodução pode incluir decidir e avaliar o serviço, não só executá-lo.",
+            "src": "seção 2",
+            "trap": "Tratar terceirização como coprodução: nela o cidadão continua passivo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3",
+      "cor": 3,
+      "t": "Tipologias de Brudney e England e Bovaird",
+      "n": "individual, grupal, coletiva · coprodução plena",
+      "x": {
+        "e": "Brudney e England (1983) classificam a coprodução em individual (o cidadão age sozinho), grupal (um grupo se organiza com agentes públicos) e coletiva (muitas pessoas participam e todos se beneficiam, mesmo quem não participou). Para Bovaird, a coprodução plena é aquela em que planejamento e entrega são compartilhados.",
+        "ex": "Mutirão contra o mosquito da dengue: coletiva.",
+        "trap": "Dizer que na coletiva só quem participa se beneficia.",
+        "src": "Coprodução do bem público — material de estudo (tópico 8.3), documento próprio"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3.1",
+          "t": "Brudney e England",
+          "n": "quem se beneficia e quantos participam",
+          "x": {
+            "e": "Individual, grupal, coletiva.",
+            "src": "seção 3",
+            "trap": "Dizer que na coletiva só quem participa se beneficia."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3.2",
+          "t": "Bovaird",
+          "n": "quem planeja × quem entrega",
+          "x": {
+            "e": "Da prestação tradicional à autogestão comunitária; a plena é compartilhada.",
+            "src": "seção 3",
+            "trap": "Dizer que na coletiva só quem participa se beneficia."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4",
+      "cor": 4,
+      "t": "Os quatro \"co\"",
+      "n": "co-comissionamento · codesenho · coentrega · coavaliação",
+      "x": {
+        "e": "Em qual fase o cidadão entra: co-comissionamento (decidir prioridades e o que será ofertado), codesenho (desenhar como o serviço vai funcionar), coentrega (executar junto com os profissionais) e coavaliação (avaliar e monitorar). A coprodução não é só executar.",
+        "ex": "Orçamento participativo: co-comissionamento. Observatório social: coavaliação.",
+        "trap": "Dizer que a coprodução se limita à execução.",
+        "src": "Coprodução do bem público — material de estudo (tópico 8.3), documento próprio"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4.1",
+          "t": "As quatro fases",
+          "n": "decidir, desenhar, executar, avaliar",
+          "x": {
+            "e": "Loeffler e Bovaird; Nabatchi, Sancino e Sicilia (2017).",
+            "src": "seção 3",
+            "trap": "Dizer que a coprodução se limita à execução."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4.2",
+          "t": "Fronteiras",
+          "n": "participação e controle social",
+          "x": {
+            "e": "Orçamento participativo e observatórios ficam na fronteira.",
+            "src": "seção 5",
+            "trap": "Dizer que a coprodução se limita à execução."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5",
+      "cor": 5,
+      "t": "Salm e Menegasso: modelos",
+      "n": "nominal · simbólica · funcional · representativa · mobilização",
+      "x": {
+        "e": "A expressão \"coprodução do bem público\" vem da literatura de Salm e Menegasso (UDESC). Os modelos vão do mais superficial ao mais profundo conforme o poder do cidadão: nominal (nenhum), simbólica (aparente), funcional (limitado à execução), representativa com sustentabilidade (real, compartilhado) e para mobilização comunitária (máximo).",
+        "ex": "Nominal: Estado e comunidade dividem tarefas só para o serviço ficar mais eficiente.",
+        "trap": "Dizer que toda coprodução transfere poder ao cidadão.",
+        "src": "Coprodução do bem público — material de estudo (tópico 8.3), documento próprio"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5.1",
+          "t": "Os cinco modelos",
+          "n": "do superficial ao profundo",
+          "x": {
+            "e": "O poder do cidadão cresce do nominal à mobilização.",
+            "src": "seção 4",
+            "trap": "Dizer que toda coprodução transfere poder ao cidadão."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5.2",
+          "t": "Novo Serviço Público",
+          "n": "Denhardt e Denhardt",
+          "x": {
+            "e": "O cidadão é cidadão, não cliente; o Estado serve, em vez de dirigir.",
+            "src": "seção 4",
+            "trap": "Dizer que toda coprodução transfere poder ao cidadão."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6",
+      "cor": 6,
+      "t": "Ligações com 8.1, 8.2 e transparência",
+      "n": "NGovP · NPM · redes · transparência",
+      "x": {
+        "e": "A coprodução se insere na Nova Governança Pública (8.1); a Nova Gestão Pública vê o cidadão como cliente, mas a coprodução funcional aparece nela como meio de eficiência; redes (8.2) juntam organizações e a coprodução junta o Estado e o cidadão ou usuário; a transparência é pré-condição.",
+        "ex": "Uma rede pode incluir coprodutores.",
+        "trap": "Dizer que a coprodução é típica da burocracia ortodoxa.",
+        "src": "Coprodução do bem público — material de estudo (tópico 8.3), documento próprio"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6.1",
+          "t": "Paradigmas",
+          "n": "NGovP, NPM e burocracia",
+          "x": {
+            "e": "Coprodução se associa à NGovP e ao Novo Serviço Público.",
+            "src": "seção 6 e 7",
+            "trap": "Dizer que a coprodução é típica da burocracia ortodoxa."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6.2",
+          "t": "Redes e transparência",
+          "n": "8.2 e resto do 8.3",
+          "x": {
+            "e": "Sem informação pública, o cidadão não coproduz nem controla.",
+            "src": "seção 6",
+            "trap": "Dizer que a coprodução é típica da burocracia ortodoxa."
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "O conceito exige separar coprodução de participação, controle social e terceirização.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2"
+    },
+    {
+      "rotulo": "Os tipos de Brudney e England classificam quem coproduz e quem se beneficia.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3"
+    },
+    {
+      "rotulo": "Individual, grupal e coletiva cruzam com as fases dos quatro \"co\".",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4"
+    },
+    {
+      "rotulo": "As fases e o poder do cidadão (Salm e Menegasso) completam o quadro.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5"
+    },
+    {
+      "rotulo": "Os modelos mais profundos se ligam ao Novo Serviço Público e à NGovP.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-DA-8-3-COPRODUCAO-DO-BEM-PUBLICO-2026-11-29": {}
+  }
+}

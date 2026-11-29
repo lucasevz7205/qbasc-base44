@@ -1,0 +1,173 @@
+[
+  {
+    "id": "ti-6-c01",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r1",
+    "tema": "LGPD no serviço público",
+    "tipo": "factual",
+    "pergunta": "Quais são os 10 princípios do art. 6º da LGPD, além da boa-fé?",
+    "resposta": [
+      "Finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização e prestação de contas."
+    ],
+    "fonte": "seção LGPD no serviço público"
+  },
+  {
+    "id": "ti-6-c02",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r1",
+    "tema": "LGPD no serviço público",
+    "tipo": "contraste",
+    "pergunta": "O poder público precisa de consentimento para tratar dados pessoais? O que ele deve fazer em troca?",
+    "resposta": [
+      "Não, quando executa competências legais e políticas públicas (arts. 7º, III, e 23).",
+      "Deve informar com clareza em que hipóteses trata dados e indicar um encarregado (DPO)."
+    ],
+    "fonte": "seção LGPD no serviço público"
+  },
+  {
+    "id": "ti-6-c03",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r1",
+    "tema": "LGPD no serviço público",
+    "tipo": "aplicacao",
+    "pergunta": "Dado anonimizado é dado pessoal? Quando deixa de ser anônimo?",
+    "resposta": [
+      "Em regra, não (art. 12).",
+      "Deixa de ser anônimo se a anonimização puder ser revertida com esforço razoável."
+    ],
+    "fonte": "seção LGPD no serviço público"
+  },
+  {
+    "id": "ti-6-c04",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r2",
+    "tema": "Dado pessoal sensível",
+    "tipo": "factual",
+    "pergunta": "O que é dado pessoal sensível, segundo o art. 5º, II?",
+    "resposta": [
+      "Dado sobre origem racial ou étnica, convicção religiosa, opinião política, filiação sindical ou a organização religiosa, filosófica ou política, saúde, vida sexual, dado genético ou biométrico, sempre que vinculado a uma pessoa natural."
+    ],
+    "fonte": "seção LGPD no serviço público"
+  },
+  {
+    "id": "ti-6-c05",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r2",
+    "tema": "Dado pessoal sensível",
+    "tipo": "contraste",
+    "pergunta": "Filiação sindical e impressão digital: são dados pessoais sensíveis?",
+    "resposta": [
+      "Sim: filiação a sindicato e dado biométrico estão na lista do art. 5º, II."
+    ],
+    "fonte": "seção LGPD no serviço público"
+  },
+  {
+    "id": "ti-6-c06",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r2",
+    "tema": "Dado pessoal sensível",
+    "tipo": "aplicacao",
+    "pergunta": "Opinião política e dado biométrico: sensíveis ou não?",
+    "resposta": [
+      "Sensíveis (LGPD, art. 5º, II)."
+    ],
+    "fonte": "seção Pegadinhas do Cebraspe"
+  },
+  {
+    "id": "ti-6-c07",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r3",
+    "tema": "Transparência (LAI) × proteção de dados (LGPD)",
+    "tipo": "factual",
+    "pergunta": "Qual é a regra geral da LAI?",
+    "resposta": [
+      "Publicidade como preceito geral e sigilo como exceção (art. 3º, I)."
+    ],
+    "fonte": "seção Transparência (LAI) × proteção de dados (LGPD)"
+  },
+  {
+    "id": "ti-6-c08",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r3",
+    "tema": "Transparência (LAI) × proteção de dados (LGPD)",
+    "tipo": "contraste",
+    "pergunta": "Prazos de classificação (art. 24) × informação pessoal (art. 31): como diferem?",
+    "resposta": [
+      "Art. 24: ultrassecreta 25 anos, secreta 15, reservada 5.",
+      "Art. 31: informação pessoal fica restrita por até 100 anos, independentemente de classificação."
+    ],
+    "fonte": "seção Transparência (LAI) × proteção de dados (LGPD)"
+  },
+  {
+    "id": "ti-6-c09",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r3",
+    "tema": "Transparência (LAI) × proteção de dados (LGPD)",
+    "tipo": "aplicacao",
+    "pergunta": "A remuneração de servidor público pode ser divulgada com nome e valor?",
+    "resposta": [
+      "Sim: o STF decidiu que é legítimo (Tema 483 da repercussão geral)."
+    ],
+    "fonte": "seção Transparência (LAI) × proteção de dados (LGPD)"
+  },
+  {
+    "id": "ti-6-c10",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r4",
+    "tema": "Regras da Câmara",
+    "tipo": "factual",
+    "pergunta": "Quais são os quatro atributos da informação protegidos pela POSIC (art. 1º)?",
+    "resposta": [
+      "Confidencialidade, integridade, disponibilidade e autenticidade (C, I, D, A)."
+    ],
+    "fonte": "seção Regras da Câmara"
+  },
+  {
+    "id": "ti-6-c11",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r4",
+    "tema": "Regras da Câmara",
+    "tipo": "contraste",
+    "pergunta": "CGSIC × CETIA: o que cada um faz?",
+    "resposta": [
+      "CGSIC: Comitê Gestor de Segurança da Informação e Cibernética, que delibera na POSIC.",
+      "CETIA: Comitê de Ética no Uso da IA, que emite parecer de risco."
+    ],
+    "fonte": "seção Regras da Câmara"
+  },
+  {
+    "id": "ti-6-c12",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r4",
+    "tema": "Regras da Câmara",
+    "tipo": "aplicacao",
+    "pergunta": "Quem usa IA generativa na Câmara responde pelo documento gerado?",
+    "resposta": [
+      "Sim, e deve revisá-lo antes de usar (Portaria DG 227/2025, art. 14)."
+    ],
+    "fonte": "seção Regras da Câmara"
+  },
+  {
+    "id": "ti-6-c13",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r5",
+    "tema": "Conduta do servidor no ambiente digital",
+    "tipo": "factual",
+    "pergunta": "O que diz o art. 116, VIII, da Lei 8.112 e qual é um exemplo digital?",
+    "resposta": [
+      "Dever de guardar sigilo sobre assunto da repartição.",
+      "Exemplo: não colar minuta restrita num chatbot externo nem postá-la em rede social."
+    ],
+    "fonte": "seção Conduta do servidor no ambiente digital"
+  },
+  {
+    "id": "ti-6-c14",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r5",
+    "tema": "Conduta do servidor no ambiente digital",
+    "tipo": "contraste",
+    "pergunta": "Art. 117, XVI × art. 132, IX: qual é a proibição e qual leva à demissão?",
+    "resposta": [
+      "Art. 117, XVI: usar pessoal ou recursos materiais da repartição em atividades particulares (proibição).",
+      "Art. 132, IX: revelar segredo do qual se apropriou em razão do cargo (demissão)."
+    ],
+    "fonte": "seção Conduta do servidor no ambiente digital"
+  },
+  {
+    "id": "ti-6-c15",
+    "no": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r5",
+    "tema": "Conduta do servidor no ambiente digital",
+    "tipo": "aplicacao",
+    "pergunta": "Um servidor cola uma minuta restrita num chatbot gratuito para revisar o texto. Qual dever descumpre?",
+    "resposta": [
+      "O dever de guardar sigilo sobre assunto da repartição (Lei 8.112, art. 116, VIII)."
+    ],
+    "fonte": "seção Perguntas de recuperação"
+  }
+]
