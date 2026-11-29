@@ -1,22 +1,24 @@
+import NexoTopicOrientation from './NexoTopicOrientation';
 import React from 'react';
+import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
+import { SelectField } from '@/components/qb/data/SelectField';
+import { buildNexoActivityCatalog, DIRECT_PROCUREMENT } from '@/lib/nexo/activity-catalog';
 import { mechanismDetail } from '@/lib/cebraspe-v1-taxonomy';
 import { buildAnswerRecord } from '@/lib/study-store';
 import { studioResume } from '@/lib/studio-resume';
 import { PILOT_TASKS } from '@/lib/nexo/pilot-recommendation';
-import { ALL_PILOT_ACTIVITIES, PILOT_VERSION, dueDay, pilotNavigator, readPilotAttempts, submitPilotAttempt } from '@/lib/nexo/controlled-pilot';
+import { ALL_PILOT_ACTIVITIES, PILOT_VERSION, dueDay, readPilotAttempts, submitPilotAttempt } from '@/lib/nexo/controlled-pilot';
 import { REVISION_TASKS, revisionTaskId } from '@/lib/nexo/revision-activities';
 import NexoRevisionPractice, { RevisionSource } from './NexoRevisionPractice';
-import { LP2_TOPIC, shuffleLp2Pieces } from '@/lib/nexo/lp-2-revision';
-import NexoAssociationPuzzle from './NexoAssociationPuzzle';
+import { LP2_TOPIC } from '@/lib/nexo/lp-2-revision';
+import NexoLp2Practice from './NexoLp2Practice';
 import NexoDirectProcurement from './NexoDirectProcurement';
 import NexoPl31TopicPractice from './NexoPl31TopicPractice';
-
-const DIRECT_PROCUREMENT = 'visual:da-10-1:contratacao-direta';
 import NexoTopicAssembly from './NexoTopicAssembly';
+import NexoModePicker from './NexoModePicker';
 
 const TASKS = [...PILOT_TASKS, ...REVISION_TASKS];
 const LP2_TASKS=REVISION_TASKS.filter(task=>task.id.startsWith('revisao:'+LP2_TOPIC+':'));
-const TASK_GROUPS = [...new Set(TASKS.map(task => task.group).filter(Boolean))];
 
 function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBack }) {
   const heading = React.useRef(null);
@@ -87,38 +89,50 @@ function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBa
   </section>;
 }
 
-export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, onBack, context, onOpenLp2, getLp2Targets, getLp2BoardNode }) {
+export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, context, subjects, syllabus, onOpenLp2, getLp2Targets, getLp2BoardNode }) {
   const key = 'qbasc:' + PILOT_VERSION + ':' + accountId;
   const saved = React.useMemo(()=>studioResume.read(accountId),[accountId]);
   const savedTask = TASKS.find(t=>t.id===saved.pilotTask);
   const lp2Only = context?.topicId === LP2_TOPIC;
+  const catalog = React.useMemo(() => buildNexoActivityCatalog({
+    syllabus, subjects, tasks: lp2Only ? LP2_TASKS : TASKS, activities: ALL_PILOT_ACTIVITIES,
+    directProcurementAvailable: !lp2Only && directProcurementAvailable,
+  }), [syllabus, subjects, lp2Only, directProcurementAvailable]);
+  const entryOptions = context?.visualLabEntry ? catalog.topicById.get(context.topicId)?.options : null;
+  const entryTask = entryOptions?.find(option => option.value === context.initialTask)?.value ?? entryOptions?.[0]?.value;
   const initialTask = (lp2Only ? LP2_TASKS.find(task => task.id === revisionTaskId(LP2_TOPIC,getLp2BoardNode?.(context.nodeId)))
-    ?? LP2_TASKS.find(task=>task===savedTask) ?? LP2_TASKS[0] : savedTask) ?? TASKS[0];
+    ?? LP2_TASKS.find(task=>task===savedTask) ?? LP2_TASKS[0] : TASKS.find(task => task.id === entryTask) ?? savedTask) ?? TASKS[0];
   const [selected, setSelectedState] = React.useState(initialTask.id);
   const setSelected = id => { setSelectedState(id); studioResume.write(accountId,{pilotTask:id,pilotItem:null}); };
   const [attempts, setAttempts] = React.useState(null);
   const [storageError, setStorageError] = React.useState('');
   const [activeItem, setActiveItemState] = React.useState(()=>{
-    return ALL_PILOT_ACTIVITIES.find(e=>e.modelId===initialTask.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
+    return !entryTask && ALL_PILOT_ACTIVITIES.find(e=>e.modelId===initialTask.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
   });
   const setActiveItem = item => { setActiveItemState(item); studioResume.write(accountId,{pilotItem:item?.id||null}); };
   const [prediction, setPrediction] = React.useState(false);
-  const [directProcurementOpen, setDirectProcurementOpen] = React.useState(false);
+  const [directProcurementOpen, setDirectProcurementOpen] = React.useState(
+    !lp2Only && directProcurementAvailable && (entryTask ?? saved.pilotTask) === DIRECT_PROCUREMENT);
   const showDirectProcurement = directProcurementAvailable && directProcurementOpen;
   const [revisionMode, setRevisionMode] = React.useState('explore');
   const [revisionRevealed, setRevisionRevealed] = React.useState(false);
   const [readingRevealed, setReadingRevealed] = React.useState(false);
-  const [assemblyMode, setAssemblyMode] = React.useState(Boolean(initialTask.topicTitle));
+  const [readingMode, setReadingMode] = React.useState('train');
+  const [assemblyMode, setAssemblyMode] = React.useState(true);
   const heading = React.useRef(null);
-  const activitySelect = React.useId();
+  const currentActivity = showDirectProcurement ? DIRECT_PROCUREMENT : selected;
+  const chosenTopic = catalog.topicByTask.get(currentActivity);
   const task = TASKS.find(entry=>entry.id===selected);
   const activity = ALL_PILOT_ACTIVITIES.find(entry=>entry.modelId===task.modelId);
-  const { modelId, topicId, nodeId, items, revision } = activity;
-  const decision = showDirectProcurement ? {} : recommend(task, activity);
+  const { modelId, topicId, nodeId, items = [], revision } = activity ?? {};
+  const decision = showDirectProcurement ? {} : activity
+    ? recommend(task, activity) : { reason: 'A atividade antiga não tem um vínculo publicado.' };
   const model = decision.model;
   const reference = task.reference && model ? `${decision.reference}. ${task.reference}.` : decision.reference;
   const reading = topicId === 'lg-3-2';
-  const showAssembly = assemblyMode && Boolean(task.topicTitle);
+  const readingModes = reading && Boolean(task.topicTitle);
+  const showAssembly = readingModes && readingMode === 'train' && assemblyMode;
+  const practiceNavigation = id => selectActivity(revisionTaskId(topicId,id));
   const Renderer = renderers[modelId];
   const lp2Targets = revision?.association && getLp2Targets?.(nodeId);
   const selectActivity = id => {
@@ -126,8 +140,29 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     setPrediction(false);
     setRevisionRevealed(false);
     setReadingRevealed(false);
-    setAssemblyMode(Boolean(TASKS.find(task => task.id === id).topicTitle));
+    setRevisionMode('explore');
+    setReadingMode('train');
+    setAssemblyMode(true);
   };
+
+  const chooseActivity = next => {
+    if (next === currentActivity || !catalog.topicByTask.has(next)) return;
+    setDirectProcurementOpen(next === DIRECT_PROCUREMENT);
+    if (next === DIRECT_PROCUREMENT) studioResume.write(accountId, { pilotTask: next, pilotItem: null });
+    else selectActivity(next);
+  };
+
+  const chooseTopic = ({ topicId: next }) => {
+    if (next === chosenTopic) return;
+    const first = catalog.topicById.get(next)?.options[0]?.value;
+    if (first) chooseActivity(first);
+  };
+
+  React.useEffect(() => {
+    if (entryTask && entryTask !== saved.pilotTask) {
+      studioResume.write(accountId, { pilotTask: entryTask, pilotItem: null });
+    }
+  }, [accountId, entryTask, saved.pilotTask]);
 
   React.useEffect(()=>{
     const sync = () => {
@@ -166,68 +201,51 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
 
   const [first, followUp] = items;
   const due = dueDay(attempts?.[first?.id]);
-  const navigator = attempts && pilotNavigator(attempts, accountId);
   return <section className="nexo-exp nexo-pilot" aria-label="Piloto curado do NEXO">
-    <header>
+    <header className="nexo-pilot-heading">
       <h2 ref={heading} tabIndex={-1}>Piloto curado do NEXO</h2>
-      <p>Escolha entre explorar o modelo, praticar ou julgar um item de transferência. O julgamento só é registrado ao confirmar e fica neste navegador.</p>
-      <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={onBack}>Voltar ao Laboratório Visual</button>
     </header>
-    <div className="nexo-control">
-      <label htmlFor={activitySelect}>{lp2Only ? "Tópico de Português 2" : "Tarefa de estudo"}</label>
-      <select id={activitySelect} className="qb-input" value={showDirectProcurement ? DIRECT_PROCUREMENT : selected}
-        onChange={event => {
-          const next = event.target.value;
-          setDirectProcurementOpen(next === DIRECT_PROCUREMENT);
-          if (next !== DIRECT_PROCUREMENT) selectActivity(next);
-        }}>
-        {lp2Only ? LP2_TASKS.map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>) : <>
-        {TASKS.filter(entry=>!entry.group).map(entry=><option key={entry.id} value={entry.id}>{entry.title}</option>)}
-        {TASK_GROUPS.map(group=><optgroup key={group} label={group}>
-          {TASKS.filter(entry=>entry.group===group).map(entry=>
-            <option key={entry.id} value={entry.id}>{entry.topicTitle ? `${entry.topicTitle} · ${entry.title}` : entry.title}</option>)}
-        </optgroup>)}
-        {directProcurementAvailable && <option value={DIRECT_PROCUREMENT}>DA 10.1 · Dispensa e inexigibilidade</option>}
-        </>}
-      </select>
+    <div className="nexo-catalog-selectors" role="group" aria-label="Seleção de atividade visual">
+      {!lp2Only && <StudyTopicPicker label="Matéria e assunto" subjects={catalog.subjects} value={chosenTopic}
+        onSelect={chooseTopic} placeholder="Buscar por matéria, código, assunto ou atividade" />}
+      <SelectField label={lp2Only ? 'Tópico de Português 2' : 'Tarefa de estudo'} value={currentActivity}
+        onChange={chooseActivity} options={catalog.topicById.get(chosenTopic)?.options ?? []} />
     </div>
+    <div aria-label="Área da atividade visual" role="region" className="nexo-pilot-workspace">
     {showDirectProcurement ? <NexoDirectProcurement /> : <>
-    {model&&revision?.association&&<div className="nexo-pilot-actions">
-      <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.map} onClick={()=>onOpenLp2?.("map",lp2Targets?.map)}>Ver Tópico no mapa</button>
-      <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.questions} onClick={()=>onOpenLp2?.("questions",lp2Targets?.questions)}>Abrir questões C/E deste Tópico</button>
-    </div>}
     {model && <div aria-live="polite">
       <h3>{showAssembly ? task.topicTitle : model.title}</h3>
       {!showAssembly&&decision.reason&&<p>{decision.reason}</p>}
     </div>}
-    {model&&task.topicTitle&&<div className="qb-seg" role="group" aria-label="Atividades do Tópico">
-      <button type="button" className="qb-seg__opt" aria-pressed={showAssembly}
-        onClick={() => {
-          setAssemblyMode(true);
-          setPrediction(false);
-          setRevisionRevealed(false);
-          setReadingRevealed(false);
-        }}>Montagem do Tópico</button>
-      <button type="button" className="qb-seg__opt" aria-pressed={!showAssembly}
-        onClick={() => setAssemblyMode(false)}>Explorar e praticar</button>
-    </div>}
+    {model && <NexoTopicOrientation key={'orientation:' + task.id} orientation={decision.orientation} />}
+    {model && readingModes && <>
+      <NexoModePicker value={readingMode} onChange={next => {
+        setReadingMode(next);
+        setReadingRevealed(false);
+      }} />
+      {readingMode === 'train' && <div className="qb-seg" role="group" aria-label="Atividade de avaliação">
+        <button type="button" className="qb-seg__opt" aria-pressed={showAssembly}
+          onClick={() => { setAssemblyMode(true); setReadingRevealed(false); }}>Montagem do Tópico</button>
+        <button type="button" className="qb-seg__opt" aria-pressed={!showAssembly}
+          onClick={() => { setAssemblyMode(false); setReadingRevealed(false); }}>Encaixe de leitura</button>
+      </div>}
+    </>}
     {model && task.practice ? <NexoPl31TopicPractice key={task.id} topic={task.practice} />
     : model&&showAssembly ? decision.assembly
       ? <NexoTopicAssembly key={task.id} assembly={decision.assembly} />
       : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
+    : model&&revision?.association ? <NexoLp2Practice key={modelId} revision={revision} reference={decision.reference} />
     : model&&(revision||Renderer)?<div className="nexo-exp-workbench">
       <div className="nexo-exp-main">
-        {revision?.association ? <NexoAssociationPuzzle key={modelId} puzzle={revision.association} mode="train"
-          shufflePieces={shuffleLp2Pieces} onReveal={setRevisionRevealed} />
-          : revision ? <NexoRevisionPractice key={modelId} revision={revision} mode={revisionMode} onMode={setRevisionMode}
-          revealed={revisionRevealed} onReveal={setRevisionRevealed}
-          onNavigate={id=>selectActivity(revisionTaskId(topicId,id))} />
+        {revision ? <NexoRevisionPractice key={modelId} revision={revision} mode={revisionMode} onMode={setRevisionMode}
+          revealed={revisionRevealed} onReveal={setRevisionRevealed} onNavigate={practiceNavigation} />
           : <Renderer key={modelId} nodeId={nodeId} source={sources[modelId]} sourceNode={model.source}
-            onPredictionMode={setPrediction} onReveal={reading ? setReadingRevealed : undefined} />}
+            learningMode={readingModes ? readingMode : undefined} onPredictionMode={setPrediction}
+            onReveal={reading ? setReadingRevealed : undefined} />}
       </div>
       {revision ? <RevisionSource revision={revision} reference={decision.reference}
-        visible={revision.board||revision.association ? revisionRevealed : revisionMode === 'explore' || revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
-        {reading&&!readingRevealed ? <p>Disponível após a correção.</p> : <>
+        visible={revision.board ? revisionRevealed : revisionMode === 'explore' || revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
+        {reading && readingMode === 'train' && !readingRevealed ? <p>Disponível após a correção.</p> : <>
           <strong>Fonte registrada</strong>
           <p>{reference}</p>
           {(reading||!prediction)&&<details key={selected}><summary>Evidência por etapa da tarefa</summary>
@@ -239,9 +257,10 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       </aside>}
     </div>:<p role="status">Modelo e prática visual indisponíveis. {decision.reason}</p>}
     {storageError&&<p role="alert">{storageError}</p>}
-    <section className="nexo-instrument nexo-pilot-results" aria-label="Transferência e Navegador">
+    <section className="nexo-instrument nexo-pilot-results" aria-label="Transferência">
       {first && <>
       <h3>Transferência</h3>
+      <p>Ao confirmar o julgamento, a tentativa fica registrada neste navegador.</p>
       {model && task.practice && <p>Itens do ramo {revision.lesson.titulo}.</p>}
       {!model && <p>Itens de transferência indisponíveis para esta fonte.</p>}
       <div className="nexo-pilot-actions">
@@ -254,13 +273,12 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
         ? <p>Data sugerida para o D+7 <time dateTime={due}>{due.split('-').reverse().join('/')}</time>. Você pode julgar o item quando quiser.</p>
         : <p>Para revisão espaçada, a sugestão é fazer o D+7 sete dias após o item inicial.</p>)}
       </>}
-      <h3>Navegador · prévia local</h3>
-      {navigator?.nodes.length?<ul>{ALL_PILOT_ACTIVITIES.map(entry=>{
-        const id = entry.progressNodeId ?? entry.nodeId;
-        const signal = navigator.nodes.find(node=>node.nodeId===id)?.recognition;
-        return signal&&<li key={id}>{entry.label} · {signal.correct}/{signal.total} itens C/E corretos</li>;
-      })}</ul>:<p>Aguardando o primeiro julgamento C/E.</p>}
     </section>
+    {model&&revision?.association&&<div className="nexo-pilot-actions">
+      <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.map} onClick={()=>onOpenLp2?.("map",lp2Targets?.map)}>Ver Tópico no mapa</button>
+      <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.questions} onClick={()=>onOpenLp2?.("questions",lp2Targets?.questions)}>Abrir questões C/E deste Tópico</button>
+    </div>}
     </>}
+    </div>
   </section>;
 }

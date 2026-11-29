@@ -1,5 +1,6 @@
 import React from 'react';
 import {Icon} from '@/components/qb/core/Icon';
+import NexoModePicker from './NexoModePicker';
 import {visualExercise,evaluateVisual,scenarioKey} from '@/lib/nexo/visual-training';
 const fmt=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:4});
 export default function NexoVisualTraining({kind,parameters,onPredictionMode,onRevealChange,onPracticeComplete,guided,children}){
@@ -22,10 +23,7 @@ export default function NexoVisualTraining({kind,parameters,onPredictionMode,onR
   };
   if(guided)return <div className="nexo-training-visual" data-nexo-live-graph><fieldset disabled style={{border:0,padding:0,margin:0,minWidth:0}} aria-label="Modelo com parâmetros do percurso">{children({reveal:guided.reveal,mode:'guided',result:null})}</fieldset></div>;
   return <div className="nexo-training" data-nexo-training={kind}>
-    <div className="qb-seg" role="group" aria-label="Modo de aprendizagem">
-      <button type="button" className="qb-seg__opt" aria-pressed={mode==='explore'} onClick={()=>changeMode('explore')}>Exploração livre</button>
-      <button type="button" className="qb-seg__opt" aria-pressed={mode==='predict'} onClick={()=>changeMode('predict')}>Predição e correção</button>
-    </div>
+    <NexoModePicker value={mode==='predict'?'train':'explore'} onChange={v=>changeMode(v==='train'?'predict':v)} />
     <div className="nexo-training-visual" data-nexo-live-graph>{children({reveal,mode,result:current.result})}</div>
     {mode==='predict'&&<section className="nexo-instrument nexo-training-form" aria-label="Avaliação contextual">
       <span className="qb-overline">INTERPRETE O MODELO VISUAL</span>

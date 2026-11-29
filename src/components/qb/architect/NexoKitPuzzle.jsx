@@ -1,5 +1,6 @@
 import React from 'react';
 import NexoAssociationPuzzle from './NexoAssociationPuzzle';
+import NexoModePicker from './NexoModePicker';
 import {kitPuzzleStages,kitPuzzleContext} from '@/lib/nexo/kit-visuals';
 
 const HEADS={ladder:'ESCADA · DE CIMA PARA BAIXO',timeline:'LINHA DO TEMPO · DA ESQUERDA PARA A DIREITA',pipeline:'ESTEIRA · ETAPAS EM SEQUÊNCIA',act:'LINHA DO ATO',matrix:'QUADRO DE ENCAIXE'};
@@ -30,11 +31,11 @@ export default function NexoKitPuzzle({source,nodeId,onPredictionMode,onAssociat
   const puzzle={id:source.model.id+'-'+stage.id,layout:stage.layout,instruction:stage.instruction,pieces:stage.pieces,slots:stage.slots,reviewTogether:stage.reviewTogether,columns:stage.columns};
   if(guided)return <div className="nexo-instrument" data-nexo-live-graph><div className="nexo-instrument-head"><span>{source.model.title.toUpperCase()}</span><span>{HEADS[stage.layout]}</span></div><NexoAssociationPuzzle puzzle={puzzle} mode="explore"/></div>;
   return <div className="nexo-training">
-    <div className="qb-seg" role="group" aria-label="Modo de aprendizagem">{[['explore','Exploração livre'],['train','Treino de encaixe']].map(([v,label])=><button key={v} type="button" className="qb-seg__opt" aria-pressed={mode===v} onClick={()=>{if(mode!==v){setMode(v);clear();onPredictionMode?.(v==='train');}}}>{label}</button>)}</div>
+    <NexoModePicker value={mode} onChange={v=>{setMode(v);clear();onPredictionMode?.(v==='train');}} />
     {stages.length>1&&<div className="qb-seg" role="group" aria-label="Atividade" style={{flexWrap:'wrap'}}>{stages.map((s,i)=><button key={s.id} type="button" className="qb-seg__opt" aria-pressed={stage.index===s.index} onClick={()=>{if(stage.index!==s.index){setIndex(s.index);clear();}}}>{i+1} · {s.label}</button>)}</div>}
     <div className="nexo-instrument" data-nexo-live-graph>
       <div className="nexo-instrument-head"><span>{source.model.title.toUpperCase()}</span><span>{HEADS[stage.layout]}</span></div>
-      <NexoAssociationPuzzle key={mode+':'+puzzle.id} puzzle={puzzle} mode={mode} onFocus={onFocus} onFeedback={onFeedback} onPracticeComplete={onPracticeComplete} shuffle={shuffle} boardHeader={<Header stage={stage}/>}/>
+      <NexoAssociationPuzzle key={puzzle.id} puzzle={puzzle} mode={mode} onFocus={onFocus} onFeedback={onFeedback} onPracticeComplete={onPracticeComplete} shuffle={shuffle} boardHeader={<Header stage={stage}/>}/>
     </div>
     <p className="nexo-explain">Peças e encaixes reescrevem o texto do kit, sem fatos novos. No treino, selecione ou arraste a peça e escolha o encaixe; para ajustar, encaixe outra peça no lugar.</p>
   </div>;

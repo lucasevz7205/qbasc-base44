@@ -68,23 +68,53 @@ function CtcBoard({ board, onConfirm }) {
 }
 
 export default function NexoRfAsrPractice({ board, revealed, onReveal }) {
-  return <div className="nexo-training" aria-label="Montagem do Tópico">
+  const [mode, setMode] = React.useState('train');
+  const exploring = mode === 'explore';
+  const revealBeforeGuide = React.useRef(false);
+  const showGuide = () => {
+    if (exploring) return;
+    revealBeforeGuide.current = revealed;
+    onReveal(false);
+    setMode('explore');
+  };
+  const showPractice = () => {
+    if (!exploring) return;
+    onReveal(revealBeforeGuide.current);
+    setMode('train');
+  };
+  return <section className="nexo-training" aria-label="Montagem do Tópico" data-nexo-rf-topic={board.id}>
     <h4>Montagem do Tópico</h4>
-    {board.path && <p>{board.prompt}</p>}
-    {board.path ? <CtcBoard board={board} onConfirm={onReveal} /> : <AssociationBoard board={board} onConfirm={onReveal} />}
-    {revealed && <>
-      {!board.path && <p>{board.feedback}</p>}
-      <details>
-        <summary>Fontes no mapa</summary>
-        <ul>{board.sources.map(source => <li key={source.id}>{source.title} — {source.reference}</li>)}</ul>
-      </details>
-      <details>
-      <summary>Cartões de revisão dos Ramos</summary>
-      <dl>{board.cards.map(card => <React.Fragment key={card.id}>
-        <dt>{card.pergunta}</dt>
-        <dd>{card.resposta.join(' · ')} <small>({card.fonte})</small></dd>
-      </React.Fragment>)}</dl>
-    </details>
-    </>}
-  </div>;
+    <div className="qb-seg" role="group" aria-label="Modo de aprendizagem">
+      <button type="button" className="qb-seg__opt" aria-pressed={!exploring}
+        onClick={showPractice}>Treino de avaliação</button>
+      <button type="button" className="qb-seg__opt" aria-pressed={exploring}
+        onClick={showGuide}>Exploração livre</button>
+    </div>
+    {exploring && <section aria-label="Guia do tópico RF 1.2">
+      <h5>Ramos usados no treino</h5>
+      <ul>{board.sources.map(source => <li key={source.id}>{source.title}</li>)}</ul>
+      <p>{board.path
+        ? 'No treino, trabalhe com a sequência de quadros: faça as junções e apenas depois marque os grupos a retirar.'
+        : 'No treino, selecione uma peça, encaixe-a no quadro e use as evidências para decidir o desfecho.'}</p>
+      <p>O guia não mostra a solução. A correção e os cartões ficam no treino.</p>
+    </section>}
+    <div hidden={exploring}>
+      {board.path && <p>{board.prompt}</p>}
+      {board.path ? <CtcBoard board={board} onConfirm={onReveal} /> : <AssociationBoard board={board} onConfirm={onReveal} />}
+      {revealed && <>
+        {!board.path && <p>{board.feedback}</p>}
+        <details>
+          <summary>Fontes no mapa</summary>
+          <ul>{board.sources.map(source => <li key={source.id}>{source.title} — {source.reference}</li>)}</ul>
+        </details>
+        <details>
+          <summary>Cartões de revisão dos Ramos</summary>
+          <dl>{board.cards.map(card => <React.Fragment key={card.id}>
+            <dt>{card.pergunta}</dt>
+            <dd>{card.resposta.join(' · ')} <small>({card.fonte})</small></dd>
+          </React.Fragment>)}</dl>
+        </details>
+      </>}
+    </div>
+  </section>;
 }

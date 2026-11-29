@@ -81,7 +81,7 @@ export default function StudyTopicPicker({
       subjects.forEach(s => {
         const items = s.topics
           .filter(t => {
-            const h = norm(s.name + ' ' + (s.short || '') + ' ' + t.num + ' ' + (s.short || '') + ' ' + t.num + ' ' + (t.title || ''));
+            const h = norm(s.name + ' ' + (s.short || '') + ' ' + t.num + ' ' + (s.short || '') + ' ' + t.num + ' ' + (t.title || '') + ' ' + (t.searchTerms || ''));
             return toks.every(k => h.includes(k));
           })
           .map(t => ({ kind: 'topic', s, t }));

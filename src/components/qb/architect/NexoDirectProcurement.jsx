@@ -1,14 +1,8 @@
 import React from 'react';
 import { comparacao, instrucao, materialDoNo, rotas } from '../../../../kits-complemento/nexo-visual-da-10-1/roteiro.js';
-import { etapasDeTreino, tabuleiroDaContratacao, topicosDeTreino } from '../../../../kits-complemento/nexo-visual-da-10-1/treinos.js';
-import { conclusoesDaContratacao, tabuleiroDeConclusao } from '../../../../kits-complemento/nexo-visual-da-10-1/conclusoes.js';
-import NexoAssociationPuzzle from './NexoAssociationPuzzle';
+import { classesDaContratacao, conferirClassificacoes, embaralharCasos, embaralharIndicios, fonteOficial } from '../../../../kits-complemento/nexo-visual-da-10-1/baralho-misto.js';
 
-const MODOS = [
-  ['consulta', 'Consulta'],
-  ['guiado', 'Modo guiado'],
-  ['livre', 'Treino livre'],
-];
+import NexoModePicker from './NexoModePicker';
 
 function MaterialDetail({ label, text, answerLabel, answer, source }) {
   return <details className="nexo-da-detail">
@@ -74,57 +68,159 @@ function ConsultaDaContratacao() {
   </div>;
 }
 
-function ConclusaoDaContratacao({ topicoId, guiado }) {
-  const [conferida, setConferida] = React.useState(false);
-  const { contexto, dica } = conclusoesDaContratacao[topicoId];
-  return <div className="nexo-da-conclusion" role="group" aria-label="Quadro de conclusão do tópico">
-    <p>{contexto}</p>
-    {guiado && <p className="nexo-explain">{dica}</p>}
-    <NexoAssociationPuzzle puzzle={tabuleiroDeConclusao(topicoId)} mode="train" shuffle
-      onPracticeComplete={() => setConferida(true)}
-      onFeedback={feedback => { if (!feedback) setConferida(false); }}
-      boardHeader={({ result }) => conferida && result.status === 'correct' && <p role="status">Tópico concluído.</p>} />
-  </div>;
-}
-
-function TreinoDaContratacao({ modo, topico, onTopico }) {
-  const [etapa, setEtapa] = React.useState(0);
+function TreinoDaContratacao() {
+  const [rodada, setRodada] = React.useState(() => embaralharCasos());
+  const [indicios, setIndicios] = React.useState(() => embaralharIndicios());
+  const [respostas, setRespostas] = React.useState({});
+  const [pareamentos, setPareamentos] = React.useState({});
+  const [resultado, setResultado] = React.useState(null);
+  const [selecionado, setSelecionado] = React.useState(null);
+  const [indicioSelecionado, setIndicioSelecionado] = React.useState(null);
+  const primeiroDestino = React.useRef(null);
+  const bandeja = React.useRef(null);
+  const tabuleiro = React.useRef(null);
+  const bandejaDeIndicios = React.useRef(null);
   const titleId = React.useId();
-  const tabuleiro = etapasDeTreino[etapa] && tabuleiroDaContratacao(topico, etapa);
-  const guiado = modo === 'guiado';
+  const total = rodada.length;
+  const respondidos = Object.keys(respostas).length;
+  const pareados = Object.keys(pareamentos).length;
+  const indiciosUsados = new Set(Object.values(pareamentos));
+  const acertos = resultado ? Object.values(resultado).filter(item => item.classe && item.indicio).length : 0;
+  const comClassificacao = resultado ? Object.values(resultado).filter(item => item.classe).length : 0;
+  const comIndicio = resultado ? Object.values(resultado).filter(item => item.indicio).length : 0;
+  const recomecar = () => {
+    setRodada(embaralharCasos());
+    setIndicios(embaralharIndicios());
+    setRespostas({});
+    setPareamentos({});
+    setResultado(null);
+    setSelecionado(null);
+    setIndicioSelecionado(null);
+  };
+  const encaixar = (classe, id = selecionado) => {
+    if (resultado || !id || respostas[id] || !rodada.some(caso => caso.id === id)) return;
+    setRespostas(atual => ({ ...atual, [id]: classe }));
+    setSelecionado(null);
+  };
+  const retirar = id => {
+    setRespostas(atual => {
+      const proximo = { ...atual };
+      delete proximo[id];
+      return proximo;
+    });
+    retirarIndicio(id, false);
+    setSelecionado(id);
+    bandeja.current?.focus();
+  };
+  const parear = (id, indicio = indicioSelecionado) => {
+    if (resultado || !respostas[id] || !indicio || pareamentos[id] ||
+        indiciosUsados.has(indicio) || !indicios.some(peca => peca.id === indicio)) return;
+    setPareamentos(atual => ({ ...atual, [id]: indicio }));
+    setIndicioSelecionado(null);
+    bandejaDeIndicios.current?.focus();
+  };
+  const retirarIndicio = (id, focar = true) => {
+    setPareamentos(atual => {
+      const proximo = { ...atual };
+      delete proximo[id];
+      return proximo;
+    });
+    if (focar) {
+      setIndicioSelecionado(pareamentos[id]);
+      bandejaDeIndicios.current?.focus();
+    }
+  };
 
   return <section className="nexo-da-training" aria-labelledby={titleId}>
-    <div className="qb-seg" role="group" aria-label="Tópicos de treino">
-      {topicosDeTreino.map(entry => <button key={entry.id} type="button" className="qb-seg__opt"
-        aria-pressed={entry.id === topico.id} onClick={() => { onTopico(entry); setEtapa(0); }}>
-        {materialDoNo(entry.id).titulo.replace('Contratação direta: ', '').replace(/^./, letra => letra.toUpperCase())}
+    <h3 id={titleId}>Classifique os casos de contratação direta</h3>
+    <p>Encaixe cada caso no quadro que corresponde ao seu enquadramento. Depois, pareie o indício decisivo de cada caso. Use arrastar e soltar ou selecione a peça e acione um destino.</p>
+    <div className="nexo-da-board" ref={tabuleiro} role="group" aria-label="Tabuleiro de classificação">
+      {Object.entries(classesDaContratacao).map(([classe, label], i) => <section key={classe}
+        className="nexo-da-class" role="group" aria-label={label}
+        onDragOver={event => { if (!resultado) event.preventDefault(); }}
+        onDrop={event => { event.preventDefault(); encaixar(classe, event.dataTransfer.getData('text/plain')); }}>
+        <button ref={i === 0 ? primeiroDestino : undefined} type="button" className="qb-btn qb-btn--secondary"
+          disabled={Boolean(resultado)} onClick={() => encaixar(classe)}>Encaixar em {label}</button>
+        {rodada.map((caso, indice) => respostas[caso.id] === classe && <section className="nexo-da-case" key={caso.id}
+          role="group" aria-label={`Caso ${indice + 1}`}>
+          <h4>Caso {indice + 1}</h4>
+          <p>{caso.texto}</p>
+          {pareamentos[caso.id] && <p><strong>Indício pareado:</strong> {indicios.find(peca => peca.id === pareamentos[caso.id])?.texto}</p>}
+          {!resultado && <div className="nexo-pilot-actions">
+            <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm"
+              onClick={() => retirar(caso.id)}>Retirar caso {indice + 1}</button>
+            {pareamentos[caso.id] ? <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm"
+              onClick={() => retirarIndicio(caso.id)}>Retirar indício do caso {indice + 1}</button>
+              : <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" data-indicio-destino
+                onDragOver={event => event.preventDefault()}
+                onDrop={event => {
+                  event.preventDefault();
+                  event.stopPropagation();
+                  parear(caso.id, event.dataTransfer.getData('text/plain'));
+                }}
+                onClick={() => parear(caso.id)}>Parear indício do caso {indice + 1}</button>}
+          </div>}
+          {resultado && <div className="nexo-explain" data-state={resultado[caso.id].classe && resultado[caso.id].indicio ? 'correct' : 'incorrect'}>
+            <p><strong>{resultado[caso.id].classe ? 'Enquadramento correto' : 'Enquadramento incorreto'} · {classesDaContratacao[caso.classe]}</strong></p>
+            <p>{resultado[caso.id].indicio ? 'Indício correto.' : `Indício esperado: ${indicios.find(peca => peca.caso === caso.id)?.texto}`}</p>
+            <p>{caso.artigo}. {caso.explicacao}</p>
+          </div>}
+        </section>)}
+      </section>)}
+    </div>
+    {!resultado && <div className="nexo-da-tray" ref={bandeja} tabIndex={-1} role="group" aria-label="Peças disponíveis">
+      {rodada.map((caso, indice) => !respostas[caso.id] && <button key={caso.id} type="button"
+        draggable className="nexo-puzzle-piece nexo-da-card" aria-pressed={selecionado === caso.id}
+        onDragStart={event => event.dataTransfer.setData('text/plain', caso.id)}
+        onClick={() => {
+          if (selecionado === caso.id) { setSelecionado(null); return; }
+          setSelecionado(caso.id);
+          primeiroDestino.current?.focus();
+        }}>
+        <strong>Caso {indice + 1}</strong>
+        <span>{caso.texto}</span>
       </button>)}
+      {respondidos === total && <p>Todos os cartões foram encaixados.</p>}
+    </div>}
+    {!resultado && respondidos > 0 && <div className="nexo-da-tray" ref={bandejaDeIndicios} tabIndex={-1}
+      role="group" aria-label="Indícios disponíveis">
+      {indicios.filter(peca => !indiciosUsados.has(peca.id)).map(peca => <button type="button" draggable key={peca.id}
+        className="nexo-puzzle-piece nexo-da-card" aria-pressed={indicioSelecionado === peca.id}
+        onDragStart={event => event.dataTransfer.setData('text/plain', peca.id)}
+        onClick={() => {
+          if (indicioSelecionado === peca.id) { setIndicioSelecionado(null); return; }
+          setIndicioSelecionado(peca.id);
+          tabuleiro.current?.querySelector('[data-indicio-destino]')?.focus();
+        }}>{peca.texto}</button>)}
+      {pareados === total && <p>Todos os indícios foram pareados.</p>}
+    </div>}
+    <div className="nexo-submit-puzzle">
+      <button type="button" className="qb-btn qb-btn--secondary" disabled={respondidos !== total || pareados !== total || Boolean(resultado)}
+        onClick={() => setResultado(conferirClassificacoes(rodada, respostas, pareamentos))}>Conferir respostas</button>
+      <p role="status">{resultado ? `${acertos}/${total} casos completos · ${comClassificacao}/${total} enquadramentos · ${comIndicio}/${total} indícios corretos`
+        : `${respondidos}/${total} casos classificados · ${pareados}/${total} indícios pareados`}</p>
+      <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={recomecar}>Recomeçar</button>
     </div>
-    <h3 id={titleId}>{materialDoNo(topico.id).titulo}</h3>
-    <div className="qb-seg" role="group" aria-label="Etapas do treino">
-      {etapasDeTreino.map((entry, index) => <button key={entry.id} type="button" className="qb-seg__opt"
-        aria-pressed={etapa === index} onClick={() => setEtapa(index)}>{entry.titulo}</button>)}
-      <button type="button" className="qb-seg__opt" aria-pressed={!tabuleiro}
-        onClick={() => setEtapa(etapasDeTreino.length)}>Conclusão do tópico</button>
-    </div>
-    {tabuleiro ? <>
-      {guiado && <p className="nexo-explain">{etapasDeTreino[etapa].dica}</p>}
-      <NexoAssociationPuzzle key={tabuleiro.id} puzzle={tabuleiro} mode="train" shuffle />
-    </> : <ConclusaoDaContratacao key={topico.id} topicoId={topico.id} guiado={guiado} />}
+    {resultado && <aside className="nexo-exp-context" aria-label="Síntese e fonte">
+      <h4>Síntese da classificação</h4>
+      <p>A inexigibilidade (art. 74) se funda na inviabilidade de competição. Na dispensa (art. 75),
+        a lei autoriza a contratação direta em hipóteses específicas. A dispensa não exige, como regra, fornecedor único.</p>
+      <p>O art. 72 trata da instrução do processo nos dois casos. Justificar o preço e a escolha do contratado
+        não define se a contratação é por dispensa ou inexigibilidade.</p>
+      <a href={fonteOficial} target="_blank" rel="noopener noreferrer">Lei 14.133/2021 · arts. 72, 74 e 75</a>
+    </aside>}
   </section>;
 }
 
 export default function NexoDirectProcurement() {
-  const [modo, setModo] = React.useState('consulta');
-  const [topico, setTopico] = React.useState(topicosDeTreino[0]);
+  const [modo, setModo] = React.useState('explore');
 
   return <section className="nexo-da-visual" aria-label="Dispensa e inexigibilidade">
-    <div className="qb-seg" role="group" aria-label="Modos da contratação direta">
-      {MODOS.map(([id, label]) => <button key={id} type="button" className="qb-seg__opt"
-        aria-pressed={modo === id} onClick={() => setModo(id)}>{label}</button>)}
+    <NexoModePicker value={modo} onChange={setModo} />
+    {modo === 'explore' && <ConsultaDaContratacao />}
+    <div hidden={modo !== 'train'}>
+      <TreinoDaContratacao />
     </div>
-    {modo === 'consulta'
-      ? <ConsultaDaContratacao />
-      : <TreinoDaContratacao modo={modo} topico={topico} onTopico={setTopico} />}
+
   </section>;
 }

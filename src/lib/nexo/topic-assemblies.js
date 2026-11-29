@@ -7,25 +7,25 @@ const scenarios = [
       ['r1.1', 'Afirmação sustentada', 'A biblioteca decidiu facilitar o empréstimo para quem trabalha longe.'],
       ['r1.2', 'Evidência que sustenta a afirmação', 'Atendeu até as oito da noite e instalou uma caixa de devolução junto à estação.'],
     ]],
-    ['Reconstrua os três blocos de um texto sobre a rota de ônibus aos sábados.', [
-      ['r2.1', '1º bloco', 'A prefeitura começou a testar uma rota de ônibus aos sábados.'],
-      ['r2.2', '2º bloco', 'Durante o teste, moradores de dois bairros chegaram à feira sem trocar de veículo.'],
-      ['r2.3', '3º bloco', 'Portanto, a cidade deveria manter a rota de sábado em caráter permanente.'],
+    ['Reconstrua os três blocos de um texto sobre um ônibus para o hospital aos domingos.', [
+      ['r2.1', '1º bloco', 'A prefeitura começou a testar uma rota de ônibus para o hospital aos domingos.'],
+      ['r2.2', '2º bloco', 'Durante o teste, o tempo médio de viagem até o hospital caiu em vinte minutos.'],
+      ['r2.3', '3º bloco', 'Portanto, a cidade deveria manter a ligação de domingo com o hospital.'],
     ]],
-    ['Uma estudante escreve sobre a coleta de óleo. Relacione sua escolha de frase, a posição no parágrafo e o fecho.', [
-      ['r3.1', 'Ideia que unifica os dados', 'Pontos de coleta em locais de passagem ampliaram a adesão ao descarte correto.'],
-      ['r3.2', 'Posição depois de um exemplo', 'Abra com as 18 entregas no mercado e enuncie a ideia central no período seguinte.'],
-      ['r3.3', 'Fecho que preserva a unidade', 'Retome a conveniência dos pontos. Reserve o destino do óleo para outro parágrafo.'],
+    ['Uma estudante escreve sobre uma feira de troca de livros. Relacione a frase central, a posição no parágrafo e o fecho.', [
+      ['r3.1', 'Ideia que unifica os dados', 'A feira de troca aproximou os leitores dos livros que procuravam.'],
+      ['r3.2', 'Posição depois de um exemplo', 'Comece pelo exemplo de duas vizinhas que trocaram romances e só então formule a ideia central.'],
+      ['r3.3', 'Fecho que preserva a unidade', 'Retome o acesso a livros e deixe a organização das próximas feiras para outro parágrafo.'],
     ]],
     ['Em um relatório sobre atendimento, cada evidência cumpre uma função. Ligue as três evidências à função que desempenham.', [
-      ['r4.1', 'Medir a mudança na espera', 'O tempo mediano na fila caiu de 35 para 12 minutos.'],
+      ['r4.1', 'Medir a mudança na espera', 'O tempo mediano na fila caiu de 42 para 18 minutos.'],
       ['r4.2', 'Mostrar como o acesso difere entre os locais', 'Enquanto o terminal atende por senha, o posto do bairro recebe apenas por agendamento.'],
       ['r4.3', 'Explicar por que houve menos devoluções', 'Como os campos do formulário passaram a ser obrigatórios, os pedidos já chegam completos.'],
     ]],
-    ['Três redatores abrem textos sobre o uso comunitário da escola. Ligue cada começo à estratégia que prepara a tese.', [
-      ['r5.1', 'Anunciar os aspectos a discutir', 'O uso comunitário da escola envolve dois pontos: segurança e custo.'],
-      ['r5.2', 'Convidar o leitor a refletir com uma pergunta', 'O que acontece com o bairro quando a escola fecha os portões às cinco?'],
-      ['r5.3', 'Introduzir o assunto por meio de um episódio', 'No último sábado, uma moradora chegou para a oficina e encontrou os portões fechados.'],
+    ['Três redatores abrem textos sobre as ciclovias do bairro. Ligue cada começo à estratégia que prepara a tese.', [
+      ['r5.1', 'Anunciar os aspectos a discutir', 'A expansão das ciclovias envolve dois pontos: segurança e conexão entre bairros.'],
+      ['r5.2', 'Convidar o leitor a refletir com uma pergunta', 'Como ir de bicicleta ao trabalho se a faixa exclusiva termina no meio do caminho?'],
+      ['r5.3', 'Introduzir o assunto por meio de um episódio', 'Na terça-feira, uma ciclista desmontou ao chegar ao cruzamento sem faixa demarcada.'],
     ]],
     ['Você vai responder a um item sobre a mudança de horário do posto. Organize a leitura, a marcação e a conferência da resposta.', [
       ['r6.1', 'Compreender antes de marcar', 'Leia o relato inteiro e releia para identificar o que os períodos sobre o horário, os atendimentos e a avaliação acrescentam.'],
