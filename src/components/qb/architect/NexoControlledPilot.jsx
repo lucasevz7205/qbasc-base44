@@ -200,7 +200,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     attempt={attempts?.[activeItem.id]} source={activeItem.fonte ?? reference} topicId={topicId} revision={revision}
     onSubmit={submit} onBack={()=>{setActiveItem(null);setPrediction(false);setRevisionRevealed(false);setReadingRevealed(false);}}/>;
 
-  const rotatingRevision = Boolean(revision?.lesson?.boards?.length && topicId === 'ti-5-2');
+  const rotatingRevision = Boolean(revision?.lesson?.boards?.length && (topicId === 'ti-5-2' || revision.rotateScenarios));
   const [first, followUp] = rotatingRevision ? [] : items;
   const due = dueDay(attempts?.[first?.id]);
   return <section className="nexo-exp nexo-pilot" aria-label="Piloto curado do NEXO">

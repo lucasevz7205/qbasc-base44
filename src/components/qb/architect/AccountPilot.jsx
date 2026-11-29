@@ -104,10 +104,29 @@ export default function AccountPilot({accountId,subjects,context}) {
         }
         const result = recommendCuratedRevision(activity, effectiveSources, task.practice);
         const orientationNode = task.practice?.nodeId ?? activity.topicNodeId ?? activity.revision.practiceNodeId ?? nodeId;
-        return { ...result, orientation: result.orientation ?? (result.model
+        const orientation = result.orientation ?? (result.model
           ? topicOrientation(QB_DATA, effectiveSources, { subjectId, topicId, nodeId: orientationNode })
-          : null),
-        assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
+          : null);
+        if (result.model && activity.revision.visualOnly) {
+          const ids = new Set(activity.revision.lesson.boards.flatMap(board => board.requiredNodes.map(node => node.id)));
+          const parent = effectiveSources.find(source => source.nodeId === nodeId);
+          const children = effectiveSources.filter(source => ids.has(source.nodeId));
+          const map = QB_DATA.mindMaps.find(entry => entry.topicId === topicId && entry.subjectId === subjectId);
+          const byId = new Map(map?.nodes.map(node => [node.id, node]) ?? []);
+          const underTopic = source => {
+            let id = byId.get(source.mapNodeId)?.parent;
+            for (let depth = 0; id && depth < 2; depth += 1) {
+              if (id === parent?.mapNodeId) return true;
+              id = byId.get(id)?.parent;
+            }
+            return false;
+          };
+          if (!orientation || children.length !== ids.size || !children.every(underTopic)) {
+            return { status: 'review', reason: 'Confira a posição do Tópico e dos descendentes no mapa efetivo.' };
+          }
+        }
+        return { ...result, orientation,
+          assembly: task.assemblyId ? verifiedTopicAssembly(topicId, task.assemblyId, effectiveSources) : null };
       }
       const result = recommendPilotTask(task.id, effectiveSources,
         scopedVisualModels({ subjects, ...activity }, pilotKits, pilotModels, PILOT_BINDINGS));
