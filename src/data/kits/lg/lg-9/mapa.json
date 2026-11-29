@@ -1,0 +1,55 @@
+{
+ "topico": "lg-9",
+ "materia": "lg",
+ "centro": "🧭 9 Funções da linguagem (Jakobson): fatores, predominância e registro parlamentar",
+ "ramos": [
+  {
+   "id": "kit-arr-lg-9-r1",
+   "cor": 1,
+   "t": "Fatores da comunicação × seis funções",
+   "n": "remetente→emotiva · destinatário→conativa · contexto→referencial · código→metalinguística · contato→fática · mensagem→poética",
+   "x": {
+    "e": "Para Jakobson, todo ato verbal reúne seis fatores, e a cada fator corresponde uma função: remetente (emotiva ou expressiva), destinatário (conativa ou apelativa), contexto ou referente (referencial ou denotativa), código (metalinguística), contato ou canal (fática) e mensagem (poética).",
+    "ex": "Vocativo 'Sr. Presidente' = contato com o canal = fática.",
+    "trap": "Criar funções que não existem como separadas (apelativa e injuntiva são a conativa) e esquecer referencial e poética. Também: ligar a fática ao código (é o contato) ou à exposição de fatos (é a referencial).",
+    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
+   }
+  },
+  {
+   "id": "kit-arr-lg-9-r2",
+   "cor": 2,
+   "t": "Função predominante e coexistência",
+   "n": "as funções coexistem · classifica-se pela predominante, não pela exclusiva",
+   "x": {
+    "e": "Raramente uma mensagem cumpre uma só função. As seis funções coexistem no mesmo texto, e a classificação se faz pela função predominante, e não pela exclusiva.",
+    "ex": "No discurso político predomina a conativa, mas o mesmo discurso traz vocativo (fática) e emoção (emotiva).",
+    "trap": "Tratar cada texto como se tivesse uma única função ('o discurso é conativo e nada mais'). A banca quer a ideia de predominância.",
+    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
+   }
+  },
+  {
+   "id": "kit-arr-lg-9-r3",
+   "cor": 3,
+   "t": "Funções no pronunciamento parlamentar",
+   "n": "fática: vocativo e abertura · emotiva: sentimentos · conativa: apelo · metalinguística: explicar termo regimental",
+   "x": {
+    "e": "No pronunciamento: a fática aparece no vocativo e nas fórmulas de abertura e manutenção do contato ('Sr. Presidente', 'peço a palavra'); a emotiva, na expressão de sentimentos e avaliações do orador, em primeira pessoa; a conativa, nos apelos aos colegas, com vocativo e imperativo; a metalinguística, quando o orador explica um termo regimental.",
+    "ex": "'Peço aos nobres colegas que votem a favor' = conativa. 'Estou indignado' = emotiva.",
+    "trap": "Chamar de fática a exposição de dados e fatos (isso é referencial) e inventar explicação neurocientífica para a emotiva. O que se exige é: sentimentos e avaliações do orador, em primeira pessoa.",
+    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
+   }
+  },
+  {
+   "id": "kit-arr-lg-9-r4",
+   "cor": 4,
+   "t": "Função referencial no registro e cuidado do redator",
+   "n": "registro: referencial predominante · conserva marcas emotivas e conativas · sem juízo próprio",
+   "x": {
+    "e": "No registro oficial da sessão deve predominar a função referencial, pois o texto tem o propósito de informar com fidelidade o que ocorreu. Isso não autoriza o redator a apagar as marcas emotivas ou conativas, que pertencem ao orador e integram o sentido do que foi dito. Ele as conserva, faz apenas as adaptações da passagem da fala para a escrita (hesitações, repetições sem função) e não acrescenta juízo próprio.",
+    "ex": "Retextualizar 'é... assim... eu acho, né, que' em frase limpa, mas manter o apelo 'peço a V.Exas. que votem'.",
+    "trap": "Indicar a fática como predominante no registro; ou defender 'limpar' a fala retirando a emoção do orador (conceito 1 no espelho).",
+    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
+   }
+  }
+ ]
+}
