@@ -1,0 +1,644 @@
+{
+ "topico": "rf-1-3",
+ "materia": "rf",
+ "centro": "🔊 1.3 LLMs Multimodais de Áudio Nativo",
+ "ramos": [
+  {
+   "id": "r1",
+   "cor": "azul",
+   "t": "Definição e Anatomia do LLM de Áudio Nativo",
+   "n": "LLM + multimodal + áudio nativo · três peças de entrada · saída em texto ou fala",
+   "x": {
+    "e": "Um LLM multimodal de áudio nativo é um modelo de linguagem de uso geral que recebe representações do próprio áudio, sem transcrição intermediária feita por outro sistema. A literatura usa os rótulos modelos de linguagem de fala (speech language models) e grandes modelos de áudio e linguagem (LALMs).",
+    "ex": "Pedir a um modelo, em linguagem natural, 'quem pediu a palavra pela ordem?' sobre o próprio arquivo de áudio.",
+    "trap": "Chamar de LLM de áudio nativo qualquer modelo especializado de reconhecimento, como o Whisper.",
+    "src": "Etapa 04 — 1.3.1, p. 51–52; ficha do capítulo, p. 51 [REVISÃO] Página corrigida de p. 51 para p. 51–52 (1.3.1 ocupa as duas)."
+   },
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "Três Partes do Nome",
+     "n": "LLM · multimodal · de áudio nativo",
+     "x": {
+      "e": "LLM é um grande modelo de linguagem gerador de texto, de uso geral. Multimodal significa aceitar mais de um tipo de entrada, como texto, áudio e imagem; modalidade é o tipo de dado, não o idioma. De áudio nativo significa que o áudio entra no próprio modelo como representação numérica, sem ser antes convertido em texto por outro sistema.",
+      "ex": "Um mesmo modelo que recebe áudio e imagem combina entradas de modalidades diferentes.",
+      "trap": "Ler 'multimodal' como 'multilíngue'.",
+      "src": "Etapa 04 — 1.3.1, p. 51; pegadinha 5, p. 57; 1.3.6, p. 56"
+     }
+    },
+    {
+     "id": "r1.2",
+     "t": "Codificador, Adaptador e Decodificador",
+     "n": "Desenho usual em três peças · o áudio ocupa a janela de contexto",
+     "x": {
+      "e": "O desenho mais comum tem três peças: um codificador de áudio, que transforma o som em uma sequência de vetores; um adaptador, que reduz e ajusta esses vetores ao espaço de entrada do LLM; e um LLM decodificador, que recebe os vetores de áudio junto com a instrução em texto e gera a resposta token a token, de forma autorregressiva. Para o LLM, o áudio ocupa a janela de contexto como se fossem tokens. No Voxtral, o codificador processa trechos de 30 segundos.",
+      "ex": "Pela conta da fonte, na API do Gemini um minuto de áudio vale 1.920 tokens (32 tokens por segundo).",
+      "trap": "Supor que o áudio não consome a janela de contexto.",
+      "src": "Etapa 04 — 1.3.1, p. 51–52. Fato da fonte: valor do Gemini citado da documentação do Google, marca ↻ 10/10/2026, não verificado nesta etapa. [REVISÃO] Conferido: 32 tokens/s e 1.920 tokens/min estão em 1.3.1, p. 52, com ↻ 10/10/2026. A trap vem da pegadinha 9 (p. 57). Os 30 s do codificador são do Voxtral (artigo citado, não verificado)."
+     }
+    },
+    {
+     "id": "r1.3",
+     "t": "Saída em Texto ou Fala",
+     "n": "Speech-to-text × speech-to-speech",
+     "x": {
+      "e": "Há dois tipos de saída. Texto (speech-to-text): transcrição, resumo e resposta a perguntas sobre o áudio, o que interessa ao registro e à redação. Fala (speech-to-speech): o modelo responde com voz, sem passar por texto, como nos assistentes de conversação.",
+      "ex": "Um assistente que responde em voz, sem texto intermediário obrigatório, é speech-to-speech.",
+      "trap": "Tomar a saída em texto como sinônimo de transcrição: o texto também pode ser resumo ou resposta.",
+      "src": "Etapa 04 — 1.3.1, p. 52; 1.3.6, p. 56 [REVISÃO] Página corrigida de p. 51 para p. 52 (subseção \"O que sai\"). A trap é leitura analítica a partir da lista \"transcrição, resumo, resposta a perguntas\"."
+     }
+    },
+    {
+     "id": "r1.4",
+     "t": "Contraste com o Whisper",
+     "n": "Modelo especializado × LLM de uso geral",
+     "x": {
+      "e": "O Whisper também recebe áudio diretamente, mas é um modelo especializado, treinado para transcrever, traduzir e identificar o idioma; não conversa nem segue instruções livres. O LLM de áudio nativo tem como decodificador um modelo de uso geral e aceita pedidos em linguagem natural, como 'transcreva', 'resuma' ou 'liste as votações'.",
+      "ex": "'Liste as votações' é um pedido de linguagem natural que um LLM de áudio nativo aceita; o Whisper, por ser especializado, não segue instruções livres.",
+      "trap": "Atribuir ao Whisper a condição de LLM multimodal de uso geral, capaz de responder a qualquer pergunta sobre o áudio.",
+      "src": "Etapa 04 — 1.3.1, p. 52; 1.3.5, p. 55; pegadinha 6, p. 57 [REVISÃO] Página corrigida de p. 51 para p. 52 (subseção \"Em que difere do Whisper\"). A afirmação sobre sons não verbais (Google) está em r3.3."
+     }
+    },
+    {
+     "id": "r1.5",
+     "t": "Dois Rótulos da Literatura: SLMs e LALMs",
+     "n": "Modelos de linguagem de fala × grandes modelos de áudio e linguagem",
+     "x": {
+      "e": "A literatura usa dois rótulos para a categoria. Modelos de linguagem de fala (speech language models) codificam a fala diretamente em tokens ou representações. Grandes modelos de áudio e linguagem (large audio-language models, LALMs) são LLMs acrescidos de percepção de áudio: recebem áudio, fala e texto ao mesmo tempo e usam instruções em texto para extrair informação do som.",
+      "ex": "Um LALM recebe o arquivo de áudio junto com a instrução em texto, como \"liste as votações\", e extrai do som a resposta.",
+      "trap": "Tomar um LALM por modelo especializado de reconhecimento: ele é um LLM acrescido de percepção de áudio e segue instruções em texto.",
+      "src": "Etapa 04 — 1.3.1, p. 51. Fato da fonte: definições atribuídas a levantamento sobre modelos de linguagem de fala e a estudo sobre a audição desses modelos, citados e não verificados nesta etapa. A trap é contraste analítico com r1.4 (Whisper). [REVISÃO] Nó criado nesta revisão: tópico do capítulo sem nó no mapa original."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "cor": "verde",
+   "t": "Cascata × Áudio Nativo",
+   "n": "Quem o LLM recebe · três males da cascata · tabela de contraste",
+   "x": {
+    "e": "A cascata encadeia um reconhecedor de fala, que transcreve o áudio, e um LLM que trabalha só sobre o texto; se a resposta precisar ser falada, um sintetizador fecha a fila (ASR + LLM + TTS). No áudio nativo, o modelo recebe representações do próprio áudio e não há texto intermediário obrigatório. A diferença central é o que o LLM recebe.",
+    "ex": "Áudio → ASR → texto → LLM → resposta em texto (→ síntese de voz) é a cascata; áudio → codificador e adaptador → LLM → resposta é o áudio nativo.",
+    "trap": "Dizer que, na cascata, o LLM tem acesso ao áudio para conferir a transcrição: ele só recebe o texto.",
+    "src": "Etapa 04 — 1.3.2, p. 52"
+   },
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "A Cascata e Seus Três Males",
+     "n": "Perda paralinguística · latência · erro acumulado (PIE)",
+     "x": {
+      "e": "A fonte aponta três limitações da cascata. Perda de informação: a fala carrega informação paralinguística, como altura e timbre, que se perde com um LLM só de texto no meio. Latência: as etapas rodam em sequência e os atrasos se somam. Erro acumulado: o que o ASR erra, o LLM herda, sem o áudio para conferir.",
+      "ex": "Se o reconhecedor erra um nome, o LLM que resume a sessão recebe o nome errado e não tem como checar no áudio.",
+      "trap": "Atribuir à cascata a preservação da prosódia: a transcrição guarda as palavras, não a voz.",
+      "src": "Etapa 04 — 1.3.2, p. 52; mnemônico PIE, p. 57"
+     }
+    },
+    {
+     "id": "r2.2",
+     "t": "Lado a Lado: Cascata × Áudio Nativo",
+     "n": "Sete aspectos comparados",
+     "tabela": {
+      "cab": [
+       "Aspecto",
+       "Cascata",
+       "Áudio nativo"
+      ],
+      "linhas": [
+       [
+        "O que o LLM recebe",
+        "Só o texto transcrito",
+        "Representações do próprio áudio"
+       ],
+       [
+        "Entonação, pausas, emoção, sons não verbais",
+        "Perdem-se na transcrição",
+        "Podem ser aproveitados"
+       ],
+       [
+        "Latência",
+        "Soma das etapas",
+        "Menos etapas"
+       ],
+       [
+        "Erros do reconhecedor",
+        "Propagam-se ao LLM",
+        "Não há reconhecedor separado"
+       ],
+       [
+        "Transcrição para conferir",
+        "Existe sempre",
+        "Só existe se for pedida"
+       ],
+       [
+        "Troca de componentes",
+        "Simples: cada peça é independente",
+        "O modelo é um bloco só"
+       ],
+       [
+        "Montagem",
+        "Fácil, com peças prontas",
+        "Depende de modelo treinado para áudio"
+       ]
+      ]
+     },
+     "x": {
+      "e": "A tabela compara sete aspectos. A quinta linha, transcrição para conferir, é a que pesa em um parlamento: o registro oficial é texto, e, quando a transcrição revisada precisa existir, usá-la como entrada de um LLM é o caminho natural.",
+      "ex": "Na cascata, a transcrição existe sempre; no áudio nativo, só existe se for pedida.",
+      "trap": "Inverter as colunas: o áudio nativo é o que não tem transcrição obrigatória.",
+      "src": "Etapa 04 — 1.3.2, p. 52–53 [REVISÃO] \"A quinta linha pesa em um parlamento\" e \"caminho natural\" são juízo analítico da fonte, não dado factual; \"É o que a Câmara anuncia para busca e para atas\" é fato atribuído a anúncio da Câmara (não verificado nesta etapa). Linha 5 da tabela = \"Transcrição para conferir\": conferido."
+     }
+    },
+    {
+     "id": "r2.3",
+     "t": "A Cascata Não Está Superada",
+     "n": "Competitividade · LLM revisor continua cascata",
+     "x": {
+      "e": "Uma avaliação recente em tradução de fala comparou cascatas, modelos diretos e LLMs com áudio, e as cascatas seguiram competitivas. Uma variante usa o LLM como revisor do reconhecedor, que reordena hipóteses ou corrige a transcrição: continua sendo integração por texto, portanto cascata.",
+      "ex": "Um LLM que corrige a saída de um ASR sem receber o áudio é cascata; um LLM que processa o áudio diretamente é áudio nativo.",
+      "trap": "Chamar de processamento nativo um LLM que apenas corrige a saída do ASR.",
+      "src": "Etapa 04 — 1.3.2, p. 52–53; 1.3.6, p. 56. Avaliação de 2025 citada pela fonte, não verificada nesta etapa. [REVISÃO] Acrescentadas as referências 1.3.6 (último par) e pegadinha 10, p. 57, que sustentam \"portanto cascata\". A afirmação \"cascatas seguem competitivas\" é da avaliação de 2025 citada; \"mais fáceis de auditar\" ficou no novo nó r2.4."
+     }
+    },
+    {
+     "id": "r2.4",
+     "t": "Vantagens da Cascata: Montar, Trocar e Auditar",
+     "n": "Peças prontas e trocáveis · transcrição sempre disponível",
+     "x": {
+      "e": "A vantagem da cascata é a facilidade de montar: cada peça já existe e pode ser trocada, e a troca é simples porque cada peça é independente. Há sempre uma transcrição intermediária para conferir, e a fonte afirma que as cascatas são mais fáceis de auditar. No áudio nativo, o modelo é um bloco só, depende de modelo treinado para áudio e só gera transcrição se ela for pedida.",
+      "ex": "Se o reconhecedor de uma cascata for substituído por outro, as demais peças continuam as mesmas; no áudio nativo, o modelo é um bloco só.",
+      "trap": "Atribuir a modularidade ao áudio nativo: a fonte aponta a modularidade dada ao áudio nativo como ganho atribuído ao lado errado.",
+      "src": "Etapa 04 — 1.3.2, p. 52–53 (tabela, linhas 5 a 7); pegadinha 3, p. 57; \"Como a Cebraspe pode cobrar\", p. 57; resumo, p. 58. Fato da fonte: facilidade de montar e peças trocáveis (levantamento sobre integração de LLMs e fala, citado, não verificado). \"Mais fáceis de auditar\" aparece no corpo só na pegadinha 3 e no resumo; a ligação com \"a transcrição existe sempre\" é feita no flashcard (p. 61), classificação analítica da fonte. [REVISÃO] Nó criado nesta revisão: tópico do capítulo sem nó no mapa original."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "cor": "laranja",
+   "t": "Ganhos do Áudio Nativo",
+   "n": "Prosódia · latência · contexto em linguagem natural · sons não verbais",
+   "x": {
+    "e": "O áudio nativo ganha em três frentes: preserva o que o texto apaga (prosódia e informação paralinguística), reduz etapas e pode reduzir o atraso, e aceita instruções em linguagem natural. Atende ainda várias tarefas no mesmo modelo, inclusive sons que não são fala.",
+    "ex": "Uma pausa longa antes de 'sim' pode indicar hesitação; no texto, sobra só o 'sim'.",
+    "trap": "Afirmar que o áudio nativo é sempre superior, pois as cascatas seguem competitivas.",
+    "src": "Etapa 04 — 1.3.3, p. 53–54 [REVISÃO] e: \"reduz ... atraso\" alterado para \"pode reduzir o atraso\", conforme \"Em um minuto\" da fonte, que usa o condicional."
+   },
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Prosódia e Informação Paralinguística",
+     "n": "Entonação, ritmo, acento, pausas · o que se infere da voz",
+     "x": {
+      "e": "Prosódia é a melodia da fala: entonação, ritmo, acento e pausas. Informação paralinguística é o que a voz comunica além das palavras, como altura, timbre e tom, e o que se infere deles: emoção, ênfase e hesitação. A transcrição apaga quase tudo isso. Um modelo que ouve o áudio pode, em princípio, considerar essas pistas; um modelo que só lê a transcrição, não.",
+      "ex": "'O senhor votou a favor.' e 'O senhor votou a favor?' têm as mesmas palavras; só a entonação separa a afirmação da pergunta.",
+      "trap": "Confundir prosódia com conteúdo verbal: prosódia é como se diz, não o que se diz.",
+      "src": "Etapa 04 — 1.3.3, p. 53; 1.3.6, p. 56"
+     }
+    },
+    {
+     "id": "r3.2",
+     "t": "Latência e Instruções em Linguagem Natural",
+     "n": "Menos etapas · pedidos como texto de contexto",
+     "x": {
+      "e": "Menos etapas em sequência significam menos atraso: os autores do levantamento citado pela fonte apontam o modelo de ponta a ponta como caminho para reduzir a latência de forma significativa. O ganho importa em interação ao vivo e pesa menos no processamento posterior de uma sessão já encerrada. A fonte afirma que modelos de transcrição baseados em LLM aceitam texto de contexto, como a pauta e os nomes dos presentes, e cita a documentação da OpenAI para dois de seus modelos.",
+      "ex": "Informar a pauta da reunião e os nomes dos presentes como contexto da transcrição.",
+      "trap": "Generalizar o texto de contexto a todos os modelos de transcrição: o próprio quadro do 1.3.5 diz que o gpt-4o-transcribe-diarize não aceita prompt.",
+      "src": "Etapa 04 — 1.3.3, p. 53; 1.3.5, p. 55. DIVERGÊNCIA INTERNA NÃO RESOLVIDA: 1.3.3 diz que modelos de transcrição baseados em LLM aceitam contexto; o quadro do 1.3.5 diz que o gpt-4o-transcribe-diarize não aceita prompt. Não há contradição direta (1.3.3 cita dois modelos), mas a generalização não é sustentada pelo quadro. [REVISÃO] e: acrescentada a atribuição da redução de latência aos autores do levantamento (a fonte não a afirma em voz própria). A marca ↻ 5/10/2026 está na linha do guia de speech to text. A divergência acima foi conferida contra o texto (1.3.3, p. 53) e o quadro (1.3.5, p. 55) e permanece registrada e NÃO resolvida: a frase de 1.3.3 é universal (\"Modelos de transcrição baseados em LLM aceitam um texto de contexto\"), e o quadro lista um modelo baseado em GPT-4o que não aceita prompt."
+     }
+    },
+    {
+     "id": "r3.3",
+     "t": "Várias Tarefas e Sons Não Verbais",
+     "n": "Um modelo, várias tarefas · sirenes, palmas, campainha",
+     "x": {
+      "e": "Transcrever, resumir e responder a perguntas sobre o áudio passam a ser pedidos ao mesmo modelo. Segundo a documentação do Google, o modelo também interpreta componentes não verbais, como canto de pássaros e sirenes. Para o registro parlamentar, palmas, campainha e tumulto são eventos que as notas costumam marcar (Capítulo 2.4).",
+      "ex": "Um pedido de resumo e um pedido de transcrição feitos ao mesmo modelo sobre o mesmo arquivo de sessão.",
+      "trap": "Tomar a capacidade sobre sons não verbais como fato consolidado: a afirmação vem da documentação do fornecedor.",
+      "src": "Etapa 04 — 1.3.3, p. 53–54. Fato atribuído à documentação do Google, não verificado nesta etapa."
+     }
+    },
+    {
+     "id": "r3.4",
+     "t": "Sem o Gargalo do Texto",
+     "n": "Na cascata, tudo passa pela transcrição",
+     "x": {
+      "e": "Na cascata, tudo o que o LLM sabe do áudio passa pela transcrição: se o reconhecedor errou um nome, o LLM herda o erro. No áudio nativo, não há essa passagem obrigatória.",
+      "ex": "Um nome próprio transcrito errado pelo reconhecedor chega errado ao LLM da cascata, que não tem o áudio para conferir.",
+      "trap": "Concluir que, sem o gargalo do texto, o áudio nativo não erra: o risco de alucinação permanece.",
+      "src": "Etapa 04 — 1.3.3, p. 53; pegadinha 4, p. 57 (base da trap). Repete em parte r2.1 (erro acumulado); mantido como nó próprio porque 1.3.3 tem subseção com esse título. [REVISÃO] Nó criado nesta revisão: tópico do capítulo sem nó no mapa original."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "cor": "roxo",
+   "t": "Riscos e Limites",
+   "n": "Alucinação · idioma · marcação de tempo · custo · privacidade · canais",
+   "x": {
+    "e": "O risco central, a alucinação, tem a mesma origem do ganho: o decodificador é um modelo de linguagem potente e autorregressivo, e quanto melhor escreve, mais convincente é o texto que inventa. A fonte lista seis riscos: alucinação, troca de idioma, marcação de tempo, custo, privacidade e fusão de canais, cada um com causa própria na tabela de r4.6.",
+    "ex": "Um LLM que 'melhora' a fala do orador altera o conteúdo do registro oficial.",
+    "trap": "Dizer que, por ouvir o áudio, o LLM nativo não alucina: o risco permanece.",
+    "src": "Etapa 04 — 1.3.4, p. 54–55 [REVISÃO] e: a frase \"os riscos têm a mesma origem do ganho\" valia só para a alucinação (mnemônico \"Quem ouve melhor também inventa melhor\"); a tabela de r4.6 dá causas distintas para custo, privacidade e canais. Reescrita para restringir ao risco central."
+   },
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Alucinação no Registro",
+     "n": "Texto fluente que ninguém disse · fala 'melhorada'",
+     "x": {
+      "e": "A pesquisa citada pela fonte indica que alucinações surgem quando o modelo privilegia padrões aprendidos em vez da fidelidade ao áudio, e que modelos de áudio e linguagem produzem respostas sem apoio acústico. Para o registro parlamentar, o LLM tende a entregar texto fluente e pode resumir, completar ou 'corrigir' o que o orador disse, o que é alteração de conteúdo.",
+      "ex": "Um resumo que completa uma frase que o orador não concluiu.",
+      "trap": "Afirmar que o acesso direto ao sinal sonoro elimina a alucinação: o decodificador segue gerador.",
+      "src": "Etapa 04 — 1.3.4, p. 54; mnemônico, p. 57. Estudos citados (HalluAudio, 2026, e outros) não verificados nesta etapa. [REVISÃO] Fatos da fonte: os dois primeiros estudos e o HalluAudio (2026) são citados e não verificados; o terceiro ponto (modelos correntes com desempenho inadequado em testes voltados ao tema) não está no nó, omissão menor mantida. Classificação analítica da fonte: \"para o registro oficial, isso é alteração de conteúdo\"."
+     }
+    },
+    {
+     "id": "r4.2",
+     "t": "Troca de Idioma",
+     "n": "Confusão de idioma na saída · aderência ao idioma falado",
+     "x": {
+      "e": "Modelos de reconhecimento baseados em LLM podem errar o idioma de saída, a chamada confusão de idioma (language confusion), o que compromete a fidelidade da transcrição. A fonte cita estudo do Google DeepMind (Kim et al., 2026), que chama o fenômeno de violação de aderência ao idioma: o modelo transcreve francês com ortografia inglesa, ou traduz em vez de transcrever.",
+      "ex": "Em um debate com citações em latim, espanhol ou inglês, o risco é palpável.",
+      "trap": "Tratar a troca de idioma como inofensiva porque o texto sai legível: ela compromete a fidelidade ao falado.",
+      "src": "Etapa 04 — 1.3.4, p. 54; estudo citado, ↻ 10/10/2026, não verificado nesta etapa."
+     }
+    },
+    {
+     "id": "r4.3",
+     "t": "Marcação de Tempo",
+     "n": "Nem todo modelo a fornece com precisão",
+     "x": {
+      "e": "Saber em que segundo cada palavra foi dita é necessário para sincronizar texto e áudio, localizar trechos e legendar. Segundo a fonte, na API da OpenAI a marcação por palavra ou segmento só é oferecida pelo whisper-1, e não pelos modelos baseados em GPT-4o; na API do Gemini, as referências de tempo usam minutos e segundos.",
+      "ex": "Segundo a fonte, na API da OpenAI quem precisa de marcação de tempo por palavra encontra esse recurso no whisper-1, e não nos modelos de transcrição baseados em GPT-4o.",
+      "trap": "Afirmar que todo modelo de transcrição baseado em LLM fornece marcas de tempo por palavra.",
+      "src": "Etapa 04 — 1.3.4, p. 54; ↻ 5/10/2026 e 10/10/2026. HIPÓTESE (não consta do texto teórico de 1.3.4): que esse limite pode justificar a manutenção de um sistema especializado. [REVISÃO] Página corrigida de p. 55 para p. 54. Proveniência corrigida: a frase sobre \"manutenção de um sistema especializado\" não está em 1.3.4; aparece só na assertiva do item 13 (p. 59), item inédito, e por isso não é fato da fonte teórica. O ex anterior reproduzia o cenário desse item e foi trocado por exemplo derivado do texto de 1.3.4. ↻ 5/10/2026 (whisper-1) e ↻ 10/10/2026 (Gemini) conferidos."
+     }
+    },
+    {
+     "id": "r4.4",
+     "t": "Custo e Janela de Contexto",
+     "n": "Áudio vira tokens · sessão longa precisa ser dividida",
+     "x": {
+      "e": "Áudio consome tokens. Pelo cálculo da apostila, a 32 tokens por segundo, uma hora de sessão ocupa 115.200 tokens só de entrada, e quatro horas, 460.800. O Voxtral trabalha com janela de 32 mil tokens. Sessões longas precisam ser divididas, e cada divisão cria fronteiras em que o contexto se perde.",
+      "ex": "Uma sessão de quatro horas, só de entrada, ocupa 460.800 tokens.",
+      "trap": "Dizer que o áudio não consome a janela de contexto: consome, na forma de tokens.",
+      "src": "Etapa 04 — 1.3.4, p. 54. Conta da apostila a partir do valor da documentação do Google (↻ 10/10/2026); os números conferem com 32 tokens/s. [REVISÃO] Página corrigida de p. 55 para p. 54. Marca ↻ corrigida: o valor de 32 tokens/s tem ↻ 10/10/2026 em 1.3.1 (p. 52); no parágrafo \"Custo\" de 1.3.4 não há marca ↻. A janela de 32 mil tokens do Voxtral é do artigo citado (não verificado). Contas conferidas: 32 x 3.600 = 115.200; x 4 = 460.800."
+     }
+    },
+    {
+     "id": "r4.5",
+     "t": "Privacidade e Regra da Câmara",
+     "n": "Voz é dado pessoal · nuvem × infraestrutura própria",
+     "x": {
+      "e": "Quando o LLM de áudio é serviço em nuvem, o que segue para o fornecedor é a própria voz, que é dado pessoal e pode ser biométrico (Capítulo 4.1). Na cascata com reconhecedor instalado na própria instituição, só o texto sairia de casa. Pela fonte, a Portaria DG nº 227/2025 determina evitar dados pessoais em sistemas de IA (art. 6º) e veda submeter dados pessoais a IA em nuvem pública, mesmo anonimizados, sem autorização prévia (art. 8º). Pesos abertos permitem execução em infraestrutura própria, ao custo de máquinas potentes.",
+      "ex": "Enviar gravações de audiências públicas a um LLM de áudio em nuvem de terceiro é enviar a voz ao fornecedor.",
+      "trap": "Concluir que, sem transcrição intermediária, não há tratamento de dado pessoal: a voz é o dado.",
+      "src": "Etapa 04 — 1.3.4, p. 54–55; Portaria DG nº 227/2025 citada pela fonte (↻ 10/10/2026); texto da norma não lido nesta etapa. [REVISÃO] Fato da fonte (atribuído à norma): arts. 6º e 8º. Classificação analítica da fonte: \"em uma cascata com reconhecedor instalado na própria instituição, só o texto sairia de casa\" (condicional, não dado). Os arts. 2º, XII e XIII, e 19 estão no novo nó r4.7."
+     }
+    },
+    {
+     "id": "r4.6",
+     "t": "Canais e Tabela de Riscos",
+     "n": "Fusão de canais · seis riscos, causa e efeito",
+     "tabela": {
+      "cab": [
+       "Risco",
+       "Por que ocorre",
+       "Efeito no registro"
+      ],
+      "linhas": [
+       [
+        "Alucinação",
+        "Decodificador gerador, autorregressivo",
+        "Texto que ninguém disse, ou fala 'melhorada'"
+       ],
+       [
+        "Troca de idioma",
+        "Modelo multilíngue escolhe a língua de saída",
+        "Trecho traduzido ou misturado"
+       ],
+       [
+        "Marcação de tempo",
+        "Nem todo modelo a fornece com precisão",
+        "Dificuldade de sincronizar e conferir"
+       ],
+       [
+        "Custo",
+        "Áudio vira tokens; modelos são grandes",
+        "Gasto por hora de sessão; divisão do áudio"
+       ],
+       [
+        "Privacidade",
+        "A voz segue para terceiros",
+        "Tratamento de dado pessoal fora da Casa"
+       ],
+       [
+        "Canais",
+        "Fusão em um canal",
+        "Perda de pista sobre quem falou"
+       ]
+      ]
+     },
+     "x": {
+      "e": "A API do Gemini reduz a resolução do áudio e funde vários canais em um só (documentação do Google). Perde-se a separação por microfone, útil para atribuir as falas (Capítulo 0, seção 0.1.4). A tabela resume os seis riscos com sua causa e seu efeito no registro.",
+      "ex": "Fundir os canais impede saber qual microfone captou cada fala.",
+      "trap": "Tratar a fusão de canais só como questão de qualidade sonora: ela afeta a atribuição de falas.",
+      "src": "Etapa 04 — 1.3.4, p. 55 [REVISÃO] Marca ↻ 10/10/2026 na linha do Gemini (não constava). Fato atribuído à documentação do Google: redução de resolução e fusão de canais. Classificação analítica da apostila: coluna \"Por que ocorre\" e \"Efeito no registro\" da tabela, e \"perde-se a separação por microfone, útil para atribuir as falas\"."
+     }
+    },
+    {
+     "id": "r4.7",
+     "t": "Portaria DG nº 227/2025: Tipos de Nuvem e Art. 19",
+     "n": "Nuvem pública × privada (art. 2º, XII e XIII) · dados com restrição de acesso (art. 19)",
+     "x": {
+      "e": "Segundo a fonte, a mesma norma distingue dois ambientes (art. 2º, XII e XIII). Nuvem pública é a de provedor externo e infraestrutura compartilhada, dentro ou fora do país. Nuvem privada é o ambiente dedicado e isolado, no território nacional ou sob soberania controlada pela Câmara. O art. 19 veda o tratamento de dados com restrição de acesso em nuvem pública.",
+      "ex": "Um serviço de provedor externo, em infraestrutura compartilhada, é nuvem pública pela distinção da norma, esteja o servidor dentro ou fora do país.",
+      "trap": "Supor que a vedação a nuvem pública vale só para dados pessoais: o art. 19 trata de dados com restrição de acesso.",
+      "src": "Etapa 04 — 1.3.4, p. 54–55; Portaria DG nº 227/2025 (arts. 2º, XII e XIII, e 19) citada pela fonte, ↻ 10/10/2026; texto da norma não lido nesta etapa. [REVISÃO] Nó criado nesta revisão: tópico do capítulo sem nó no mapa original."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "cor": "vermelho",
+   "t": "Exemplos Vigentes e Prática da Câmara",
+   "n": "Volátil: natureza, não número de versão · o que a Câmara faz",
+   "x": {
+    "e": "Os nomes de produtos mudam a cada trimestre. Para a prova, a fonte manda guardar a natureza de cada exemplo (proprietário em nuvem ou pesos abertos), não o número de versão. Para a prática, manda reconferir na fonte.",
+    "ex": "Gemini é proprietário e em nuvem; Voxtral tem pesos abertos.",
+    "trap": "Cobrar número de versão de produto: a fonte considera isso pouco provável.",
+    "src": "Etapa 04 — 1.3.5, p. 55; 'Como a Cebraspe pode cobrar', p. 57 (HIPÓTESE da fonte sobre a banca)"
+   },
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Quadro de Exemplos",
+     "n": "Proprietário × pesos abertos · modelo × serviço",
+     "tabela": {
+      "cab": [
+       "Exemplo",
+       "Natureza",
+       "O que a fonte informa",
+       "Fonte"
+      ],
+      "linhas": [
+       [
+        "gpt-4o-transcribe e gpt-4o-mini-transcribe (OpenAI)",
+        "Proprietário; serviço em nuvem",
+        "Modelos de transcrição baseados em GPT-4o. Aceitam prompt de contexto. Saída em JSON ou texto simples. Sem opção de granularidade de marcas de tempo",
+        "Guia de speech to text"
+       ],
+       [
+        "gpt-4o-transcribe-diarize (OpenAI)",
+        "Proprietário; serviço em nuvem",
+        "Acrescenta segmentos por falante à resposta. Não aceita prompt. Também oferecido na transcrição em tempo real (↻ 10/10/2026)",
+        "Mesmo guia; catálogo Azure AI"
+       ],
+       [
+        "Gemini (Google)",
+        "Proprietário; serviço em nuvem",
+        "Compreensão de áudio: transcreve, descreve e responde a perguntas. Cada segundo vale 32 tokens. Interpreta sons não verbais",
+        "Documentação de áudio do Gemini"
+       ],
+       [
+        "Voxtral Mini e Voxtral Small (Mistral)",
+        "Pesos abertos, licença Apache 2.0",
+        "Modelos de linguagem multimodais para fala e texto. Codificador de áudio, adaptador e decodificador LLM. Janela de 32 mil tokens",
+        "Artigo do Voxtral"
+       ]
+      ]
+     },
+     "x": {
+      "e": "O quadro lista quatro exemplos com sua natureza e o que a fonte informa. Duas distinções o organizam: proprietário × pesos abertos (acesso só pelo fornecedor ou pesos publicados) e modelo × serviço (o mesmo modelo pode ser oferecido por mais de um provedor de nuvem).",
+      "ex": "Modelos da OpenAI aparecem no catálogo da Microsoft: o mesmo modelo, oferecido por outro provedor de nuvem.",
+      "trap": "Tomar o quadro como lista fechada: a própria fonte diz que ele muda em poucos meses.",
+      "src": "Etapa 04 — 1.3.5, p. 55–56. DIVERGÊNCIA INTERNA NÃO RESOLVIDA: o texto diz 'texto fechado e revisado em 10/10/2026', mas o quadro diz 'verificado em 5/10/2026', e há marcas ↻ de 5/10 e de 10/10/2026. Hoje é 29/11/2026: as verificações têm quase dois meses. HIPÓTESE: o quadro pode estar desatualizado; a fonte pede reconferência na fonte primária. [REVISÃO] Tabela: acrescentada a coluna \"Fonte\" e a marca ↻ 10/10/2026 da linha do diarize, que o mapa tinha omitido; as quatro linhas conferem com o quadro (1.3.5, p. 55). A DIVERGÊNCIA DE DATAS acima foi conferida e permanece registrada, NÃO resolvida. Precisão: \"fechado e revisado em 10/10\" e \"quadro verificado em 5/10\" não se contradizem por si (a revisão do texto é posterior à verificação do quadro); a inconsistência efetiva é haver marcas ↻ 10/10/2026 dentro de um quadro declarado \"verificado em 5/10/2026\" (a linha do diarize, em tempo real); fora do quadro, as marcas de 1.3.1 e 1.3.4 também são de 10/10. Tabela da Câmara (r5.3) usa ↻ 5/10. Nenhuma data foi corrigida."
+     }
+    },
+    {
+     "id": "r5.2",
+     "t": "Whisper Fora do Quadro",
+     "n": "Especializado de reconhecimento, não LLM de uso geral",
+     "x": {
+      "e": "O Whisper não entra no quadro: é um modelo especializado de reconhecimento, de pesos abertos, e não um LLM de uso geral. Na API da OpenAI, o identificador whisper-1 corresponde ao modelo aberto Whisper V2, segundo a documentação do pacote oficial.",
+      "ex": "No contraste, o identificador whisper-1 aponta para o Whisper V2, modelo especializado.",
+      "trap": "Incluir o Whisper no quadro de LLMs de áudio nativo.",
+      "src": "Etapa 04 — 1.3.5, p. 55; 1.3.1, p. 52. Referência da biblioteca oficial citada pela fonte, não verificada nesta etapa. [REVISÃO] Página de 1.3.1 corrigida de p. 51 para p. 52."
+     }
+    },
+    {
+     "id": "r5.3",
+     "t": "Prática da Câmara",
+     "n": "Sem registro público de LLM de áudio nativo · cascata com revisão humana",
+     "tabela": {
+      "cab": [
+       "Tema",
+       "O que há de público",
+       "Fonte"
+      ],
+      "linhas": [
+       [
+        "Modelo de transcrição",
+        "Whisper large-v3, modelo especializado de reconhecimento, e não LLM de uso geral",
+        "Apresentação do Derep na ParlAmericas, 17/4/2026 ↻ 5/10/2026"
+       ],
+       [
+        "Usos anunciados de LLM",
+        "Busca com RAG sobre o acervo de discursos e geração automática de atas; a busca parte de texto",
+        "Mesma apresentação ↻ 5/10/2026"
+       ],
+       [
+        "LLMs na Casa",
+        "Programa Ulysses oferece aos servidores acesso a modelos comerciais de IA generativa",
+        "Mobile Time ↻ 5/10/2026"
+       ],
+       [
+        "Regra interna",
+        "Política de Governança de IA determina evitar o uso de dados pessoais por sistemas de IA",
+        "Portaria DG nº 227/2025"
+       ]
+      ]
+     },
+     "x": {
+      "e": "Não foi localizado registro público, pela Câmara, de uso de LLM de áudio nativo nos registros dos debates. O que se conhece aponta para um modelo especializado e, daqui para a frente, para cascatas sobre o texto revisado. A leitura da fonte: ASR, revisão humana e LLM sobre o texto, inclusive na busca com RAG, é uma cascata com uma pessoa no meio.",
+      "ex": "Um LLM que resume atas recebe a transcrição já revisada, não o áudio da sessão.",
+      "trap": "Afirmar que a Câmara usa LLM de áudio nativo nos registros: a fonte diz não ter localizado registro público disso.",
+      "src": "Etapa 04 — 1.3.5, p. 56 ('Na prática da Câmara'). Classificação analítica da fonte: 'cascata com uma pessoa no meio'. A ausência de registro público é afirmação da fonte, não verificada nesta etapa; usos anunciados (Derep, Ulysses) vêm de apresentação e matéria citadas, não verificadas. [REVISÃO] Conferido: tabela de 4 linhas bate com p. 56; \"cascata com uma pessoa no meio\" é classificação analítica da fonte (\"A leitura para a prova\"); data da apresentação (17/4/2026) é fato citado, não verificado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "cor": "teal",
+   "t": "Não Confunda e Cobrança Provável",
+   "n": "Pares de termos · pegadinhas · hipóteses de cobrança",
+   "x": {
+    "e": "Este ramo reúne os pares de termos que se confundem, as pegadinhas listadas pela fonte e a hipótese de cobrança da Cebraspe. A incidência estimada pela fonte é média, com cobrança provável por contraste entre duas arquiteturas.",
+    "ex": "Um item que atribui à cascata a preservação da prosódia é o contraste típico.",
+    "trap": "Tratar a hipótese de cobrança como fato: é estimativa da fonte.",
+    "src": "Etapa 04 — ficha do capítulo, p. 51; 1.3.6, p. 56; 'Como a Cebraspe pode cobrar', p. 57 [REVISÃO] \"Cobrança provável\" e \"incidência média\" são estimativas da fonte (ficha e \"Como a Cebraspe pode cobrar\"), não fato; HIPÓTESE da fonte."
+   },
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Pares que se Confundem",
+     "n": "Cascata × nativo · multimodal × multilíngue · prosódia × conteúdo",
+     "tabela": {
+      "cab": [
+       "Par",
+       "Primeiro termo",
+       "Segundo termo"
+      ],
+      "linhas": [
+       [
+        "Cascata × áudio nativo",
+        "O LLM recebe só a transcrição feita por outro sistema",
+        "O LLM recebe representações do próprio áudio"
+       ],
+       [
+        "Modelo de ASR end-to-end × LLM de áudio nativo",
+        "Rede especializada em transcrever, como o Whisper",
+        "LLM de uso geral que também ouve e segue instruções"
+       ],
+       [
+        "Multimodal × multilíngue",
+        "Vários tipos de dado: texto, áudio, imagem",
+        "Vários idiomas"
+       ],
+       [
+        "Fala para texto × fala para fala",
+        "A saída é texto",
+        "A saída é voz, sem texto intermediário obrigatório"
+       ],
+       [
+        "Prosódia × conteúdo verbal",
+        "Entonação, ritmo, acento e pausas",
+        "As palavras ditas"
+       ],
+       [
+        "Transcrever × compreender",
+        "Registrar o que foi dito",
+        "Responder sobre o que foi dito, resumir, classificar"
+       ],
+       [
+        "Token de texto × token de áudio",
+        "Pedaço de palavra",
+        "Fatia de áudio representada para o modelo"
+       ],
+       [
+        "Proprietário × pesos abertos",
+        "Acesso só pelo serviço do fornecedor",
+        "Pesos publicados, executáveis em máquina própria"
+       ],
+       [
+        "LLM como revisor do ASR × LLM de áudio nativo",
+        "Corrige ou reordena hipóteses em texto; ainda é cascata",
+        "Processa o áudio diretamente"
+       ]
+      ]
+     },
+     "x": {
+      "e": "A fonte organiza nove pares de termos que se confundem. Em cada par há um primeiro e um segundo termo, e a pegadinha costuma estar em trocar as colunas.",
+      "ex": "'Multimodal' descreve tipos de dado; 'multilíngue' descreve idiomas.",
+      "trap": "Tomar multimodal como sinônimo de multilíngue.",
+      "src": "Etapa 04 — 1.3.6, p. 56"
+     }
+    },
+    {
+     "id": "r6.2",
+     "t": "Pegadinhas da Fonte",
+     "n": "Afirmações falsas e o motivo de cada uma",
+     "x": {
+      "e": "A fonte lista onze pegadinhas. Entre elas: na cascata o LLM só recebe texto; a cascata perde a prosódia; o áudio nativo não é sempre superior; o LLM nativo continua alucinando; multimodal não é multilíngue; o Whisper não é LLM de uso geral; a voz continua sendo dado pessoal; nem todo modelo dá marcas de tempo; o áudio consome janela de contexto; corrigir o ASR com LLM é cascata; pesos abertos funcionam localmente.",
+      "ex": "Afirmar que a cascata preserva a entonação porque a transcrição é fiel.",
+      "trap": "Confundir fidelidade às palavras com preservação da prosódia.",
+      "src": "Etapa 04 — 1.3.6, p. 57 ('Pegadinhas') [REVISÃO] Conferido: onze pegadinhas, p. 57. A pegadinha 3 inclui \"mais fáceis de auditar\" (ver r2.4)."
+     }
+    },
+    {
+     "id": "r6.3",
+     "t": "Hipótese de Cobrança e Mnemônicos",
+     "n": "Contraste entre duas arquiteturas · formato provável",
+     "x": {
+      "e": "HIPÓTESE DA FONTE: a banca deve cobrar a diferença entre as duas arquiteturas, em quatro ângulos: definição (o que o LLM recebe); ganho atribuído ao lado errado; risco negado (ouvir o áudio elimina a alucinação ou dispensa cuidados com dados pessoais); vocabulário (multimodal × multilíngue, prosódia × conteúdo, Whisper como LLM de uso geral). O formato provável é a situação hipotética. Mnemônicos da fonte: 'Na cascata, o LLM lê. No nativo, o LLM ouve.'; PIE (Perda de informação, Intervalo ou latência, Erro acumulado); 'Modal é o meio; língua é o idioma. Multimodal não é multilíngue.'; e 'Quem ouve melhor também inventa melhor. O ganho e o risco têm a mesma origem.'",
+      "ex": "Situação hipotética em que um órgão escolhe entre duas soluções e o item atribui à escolhida uma consequência.",
+      "trap": "Aceitar a consequência sem conferir se ela pertence mesmo àquela arquitetura.",
+      "src": "Etapa 04 — 'Como a Cebraspe pode cobrar' e 'Mnemônicos', p. 57. Hipótese de banca da fonte, não verificada nesta etapa. [REVISÃO] e: os mnemônicos eram dois e a fonte tem quatro (p. 57); completados."
+     }
+    }
+   ]
+  }
+ ],
+ "ligacoes": [
+  {
+   "de": "r1.2",
+   "para": "r4.4",
+   "rotulo": "A entrada de áudio como tokens é a causa do custo e do limite de janela de contexto."
+  },
+  {
+   "de": "r1.4",
+   "para": "r5.2",
+   "rotulo": "O Whisper não entra no quadro porque é modelo especializado, e não LLM de uso geral."
+  },
+  {
+   "de": "r2.1",
+   "para": "r3.1",
+   "rotulo": "A cascata perde a prosódia que o áudio nativo pode aproveitar."
+  },
+  {
+   "de": "r2.3",
+   "para": "r5.3",
+   "rotulo": "A prática da Câmara, pela fonte, é cascata sobre texto revisado."
+  },
+  {
+   "de": "r3.1",
+   "para": "r4.1",
+   "rotulo": "Quem ouve melhor também inventa melhor: o ganho e o risco têm a mesma origem."
+  },
+  {
+   "de": "r4.1",
+   "para": "r6.2",
+   "rotulo": "A pegadinha 'por ouvir o áudio não alucina' nasce deste risco."
+  },
+  {
+   "de": "r4.5",
+   "para": "r5.3",
+   "rotulo": "A regra de privacidade orienta o que a Câmara pode enviar a serviços em nuvem."
+  },
+  {
+   "de": "r5.1",
+   "para": "r3.2",
+   "rotulo": "O texto de contexto não é aceito por todos os modelos do quadro: divergência interna registrada."
+  },
+  {
+   "de": "r6.1",
+   "para": "r1.1",
+   "rotulo": "Multimodal × multilíngue: a fonte aponta este par de vocabulário como pegadinha."
+  },
+  {
+   "de": "r1.5",
+   "para": "r1.4",
+   "rotulo": "Os LALMs usam instruções em texto para extrair informação do som, o que os separa do Whisper, modelo especializado."
+  },
+  {
+   "de": "r2.4",
+   "para": "r2.2",
+   "rotulo": "As linhas de troca de componentes, montagem e transcrição para conferir da tabela sustentam a vantagem da cascata."
+  },
+  {
+   "de": "r3.4",
+   "para": "r2.1",
+   "rotulo": "O gargalo do texto é a origem do erro acumulado, um dos três males da cascata."
+  },
+  {
+   "de": "r4.7",
+   "para": "r4.5",
+   "rotulo": "As definições de nuvem e o art. 19 complementam os arts. 6º e 8º da mesma Portaria."
+  }
+ ]
+}

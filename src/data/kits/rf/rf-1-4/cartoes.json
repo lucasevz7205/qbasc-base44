@@ -1,0 +1,2300 @@
+[
+  {
+    "id": "rf-1-4-c001",
+    "no": "r1",
+    "tema": "Definição e as Quatro Tarefas que o Edital Junta",
+    "pergunta": "Quantas tarefas tecnicamente distintas o subitem 1.4 do edital junta, segundo a apostila?",
+    "resposta": [
+      "Quatro: diarização, identificação de locutor, verificação de locutor e separação de fala"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 62",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c002",
+    "no": "r1",
+    "tema": "Definição e as Quatro Tarefas que o Edital Junta",
+    "pergunta": "Qual é a redação do subitem 1.4 do edital?",
+    "resposta": [
+      "\"Diarização de falantes: identificação e separação de múltiplos oradores\""
+    ],
+    "fonte": "Etapa 05 — Ficha do capítulo, p. 62",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c003",
+    "no": "r1",
+    "tema": "Definição e as Quatro Tarefas que o Edital Junta",
+    "pergunta": "Por que a redação do subitem é terreno para itens de troca de conceitos, segundo a ficha do capítulo?",
+    "resposta": [
+      "Porque reúne tarefas tecnicamente distintas"
+    ],
+    "fonte": "Etapa 05 — Ficha do capítulo, p. 62",
+    "explicacao": "A incidência \"alta\" que a ficha atribui ao subitem é estimativa do autor (H1).",
+    "classificacao": "fato da fonte",
+    "auditoria": [
+      "H1"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c004",
+    "no": "r1.1",
+    "tema": "Diarização: Quem Falou Quando",
+    "pergunta": "Que pergunta a diarização de falantes responde?",
+    "resposta": [
+      "Quem falou quando"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 62",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c005",
+    "no": "r1.1",
+    "tema": "Diarização: Quem Falou Quando",
+    "pergunta": "Que tipo de rótulo a diarização devolve?",
+    "resposta": [
+      "Rótulos anônimos (ex.: spk_0, spk_1)"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 62",
+    "explicacao": "O exemplo spk_0/spk_1 vem de documentação da AWS citada, consultada em 5/10/2026 (formato de data: ver D2).",
+    "classificacao": "fato da fonte",
+    "auditoria": [
+      "D2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c006",
+    "no": "r1.1",
+    "tema": "Diarização: Quem Falou Quando",
+    "pergunta": "A diarização exige cadastro prévio de vozes?",
+    "resposta": [
+      "Não"
+    ],
+    "fonte": "Etapa 05 — Quadro central, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c007",
+    "no": "r1.1",
+    "tema": "Diarização: Quem Falou Quando",
+    "pergunta": "O que a diarização sabe sobre a voz das 10h02 e a das 10h15?",
+    "resposta": [
+      "Só se são do mesmo falante; não sabe o nome de ninguém"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 62",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c008",
+    "no": "r1.2",
+    "tema": "Identificação de Locutor",
+    "pergunta": "O que a identificação de locutor determina?",
+    "resposta": [
+      "A identidade de uma voz desconhecida, entre falantes previamente cadastrados"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63 (documentação da Microsoft, citada)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c009",
+    "no": "r1.2",
+    "tema": "Identificação de Locutor",
+    "pergunta": "Que tipo de comparação é a identificação de locutor?",
+    "resposta": [
+      "Um para muitos"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c010",
+    "no": "r1.2",
+    "tema": "Identificação de Locutor",
+    "pergunta": "A identificação de locutor exige cadastro prévio?",
+    "resposta": [
+      "Sim, de amostras de voz"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c011",
+    "no": "r1.3",
+    "tema": "Verificação de Locutor",
+    "pergunta": "O que a verificação de locutor confirma?",
+    "resposta": [
+      "Que um falante corresponde a uma voz conhecida e cadastrada"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c012",
+    "no": "r1.3",
+    "tema": "Verificação de Locutor",
+    "pergunta": "Que tipo de comparação é a verificação de locutor?",
+    "resposta": [
+      "Um para um: a pessoa alega ser alguém e o sistema aceita ou rejeita"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c013",
+    "no": "r1.3",
+    "tema": "Verificação de Locutor",
+    "pergunta": "Qual uso típico da verificação de locutor a apostila cita?",
+    "resposta": [
+      "Biometria, como a conferência de identidade em centrais de atendimento"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c014",
+    "no": "r1.3",
+    "tema": "Verificação de Locutor",
+    "pergunta": "A verificação de locutor dispensa cadastro prévio?",
+    "resposta": [
+      "Não; exige cadastro"
+    ],
+    "fonte": "Etapa 05 — Pegadinhas, p. 70 (item 13)",
+    "explicacao": "Sem cadastro, não há com o que comparar.",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c015",
+    "no": "r1.4",
+    "tema": "Separação de Fala",
+    "pergunta": "O que a separação de fala estima?",
+    "resposta": [
+      "Os sinais de fala individuais misturados e sobrepostos em uma gravação"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63 (MERL, citado)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c016",
+    "no": "r1.4",
+    "tema": "Separação de Fala",
+    "pergunta": "Que nome tem o problema de acompanhar uma voz em meio a outras?",
+    "resposta": [
+      "Problema do coquetel"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63 (Wang e Chen, citados)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c017",
+    "no": "r1.4",
+    "tema": "Separação de Fala",
+    "pergunta": "Qual é a saída da separação de fala?",
+    "resposta": [
+      "Áudio: um sinal para cada voz"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c018",
+    "no": "r1.4",
+    "tema": "Separação de Fala",
+    "pergunta": "A separação de fala indica quem falou quando?",
+    "resposta": [
+      "Não; isola sinais sobrepostos"
+    ],
+    "fonte": "Etapa 05 — Pegadinhas, p. 70 (item 3)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c019",
+    "no": "r1.5",
+    "tema": "Sentido Amplo × Sentido Estrito no Edital",
+    "pergunta": "Em que sentido \"identificação\" e \"separação\" aparecem no subitem, segundo a apostila?",
+    "resposta": [
+      "Sentido amplo: distinguir os oradores e repartir o áudio entre eles"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c020",
+    "no": "r1.5",
+    "tema": "Sentido Amplo × Sentido Estrito no Edital",
+    "pergunta": "Em sentido estrito, o que é identificar e o que é separar?",
+    "resposta": [
+      "Identificar é dar nome; separar é isolar sinais sobrepostos"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c021",
+    "no": "r1.5",
+    "tema": "Sentido Amplo × Sentido Estrito no Edital",
+    "pergunta": "Segundo a apostila, que sentido exige um item que contrapõe os termos?",
+    "resposta": [
+      "O sentido estrito"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "explicacao": "Que o item que só repete a ideia geral \"tende a estar certo\" é previsão do autor (H2).",
+    "classificacao": "classificação analítica da apostila",
+    "auditoria": [
+      "H2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c022",
+    "no": "r1.6",
+    "tema": "Reconhecimento de Locutor: o Termo Guarda-Chuva",
+    "pergunta": "Que termo reúne identificação e verificação de locutor?",
+    "resposta": [
+      "Reconhecimento de locutor (speaker recognition)"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c023",
+    "no": "r1.6",
+    "tema": "Reconhecimento de Locutor: o Termo Guarda-Chuva",
+    "pergunta": "Que pergunta o reconhecimento de locutor responde?",
+    "resposta": [
+      "Quem está falando?"
+    ],
+    "fonte": "Etapa 05 — 1.4.1, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c024",
+    "no": "r1.6",
+    "tema": "Reconhecimento de Locutor: o Termo Guarda-Chuva",
+    "pergunta": "O que identificação e verificação têm em comum que as separa da diarização?",
+    "resposta": [
+      "Ambas exigem vozes cadastradas"
+    ],
+    "fonte": "Etapa 05 — Quadro central, p. 63; Resumo para revisão, p. 71",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c025",
+    "no": "r2",
+    "tema": "Pipeline de Diarização",
+    "pergunta": "Quantos passos tem o caminho clássico da diarização?",
+    "resposta": [
+      "Quatro principais, mais um pós-processamento (cinco ao todo)"
+    ],
+    "fonte": "Etapa 05 — Em um minuto, p. 62; 1.4.2, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c026",
+    "no": "r2",
+    "tema": "Pipeline de Diarização",
+    "pergunta": "Que três etapas as abordagens mais confiáveis encadeiam, segundo artigo citado?",
+    "resposta": [
+      "Detecção de atividade de voz, embeddings de locutor e agrupamento"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c027",
+    "no": "r2",
+    "tema": "Pipeline de Diarização",
+    "pergunta": "Que duas etapas as descrições mais completas acrescentam?",
+    "resposta": [
+      "Segmentação e pós-processamento"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 63 (revisão sobre diarização, citada)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c028",
+    "no": "r2",
+    "tema": "Pipeline de Diarização",
+    "pergunta": "Além do pipeline por agrupamento, que forma de diarizar a apostila apresenta?",
+    "resposta": [
+      "Diarização neural de ponta a ponta (EEND), com rede única"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c029",
+    "no": "r2.1",
+    "tema": "As Cinco Etapas do Pipeline por Agrupamento",
+    "pergunta": "O que faz a detecção de atividade de voz (VAD)?",
+    "resposta": [
+      "Separa trechos com fala de trechos sem fala (silêncio, ruído, música)"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c030",
+    "no": "r2.1",
+    "tema": "As Cinco Etapas do Pipeline por Agrupamento",
+    "pergunta": "O que a segmentação procura, para que cada trecho tenha um só falante?",
+    "resposta": [
+      "Os pontos de troca de falante (speaker change detection)"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c031",
+    "no": "r2.1",
+    "tema": "As Cinco Etapas do Pipeline por Agrupamento",
+    "pergunta": "O que o agrupamento faz no pipeline?",
+    "resposta": [
+      "Reúne vetores parecidos; cada grupo é um falante e recebe um rótulo"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c032",
+    "no": "r2.1",
+    "tema": "As Cinco Etapas do Pipeline por Agrupamento",
+    "pergunta": "Como se chama o refinamento das fronteiras no pós-processamento?",
+    "resposta": [
+      "Ressegmentação"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 63",
+    "explicacao": "O pós-processamento também trata a fala sobreposta.",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c033",
+    "no": "r2.1",
+    "tema": "As Cinco Etapas do Pipeline por Agrupamento",
+    "pergunta": "A detecção de atividade de voz distingue um falante do outro?",
+    "resposta": [
+      "Não; só distingue fala de não fala"
+    ],
+    "fonte": "Etapa 05 — Pegadinhas, p. 70 (item 5)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c034",
+    "no": "r2.2",
+    "tema": "Saída: Intervalos com Rótulo",
+    "pergunta": "Qual é o resultado da diarização?",
+    "resposta": [
+      "Uma lista de intervalos com rótulo (início, fim, rótulo)"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c035",
+    "no": "r2.2",
+    "tema": "Saída: Intervalos com Rótulo",
+    "pergunta": "Como se chega ao texto com falas atribuídas?",
+    "resposta": [
+      "Cruzando a saída do reconhecedor (palavras e tempos) com a da diarização (turnos)"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c036",
+    "no": "r2.2",
+    "tema": "Saída: Intervalos com Rótulo",
+    "pergunta": "Como a literatura chama o conjunto reconhecedor + diarização?",
+    "resposta": [
+      "Reconhecimento de fala com atribuição de falante"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c037",
+    "no": "r2.2",
+    "tema": "Saída: Intervalos com Rótulo",
+    "pergunta": "De que depende o cruzamento entre reconhecedor e diarização?",
+    "resposta": [
+      "De marcas de tempo confiáveis"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 64",
+    "explicacao": "A apostila remete ao Cap. 1.3, seção 1.3.4 (grafada \"1.3.41.3.4\", D1; não verificada, D6).",
+    "classificacao": "fato da fonte",
+    "auditoria": [
+      "D1",
+      "D6"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c038",
+    "no": "r2.3",
+    "tema": "Três Propriedades: Não Supervisionado, Rótulos Arbitrários, Não Transcreve",
+    "pergunta": "O agrupamento da diarização é supervisionado?",
+    "resposta": [
+      "Não; não recebe os nomes nem, em regra, o número de falantes"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 64",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c039",
+    "no": "r2.3",
+    "tema": "Três Propriedades: Não Supervisionado, Rótulos Arbitrários, Não Transcreve",
+    "pergunta": "O que significa o rótulo \"Falante 1\"?",
+    "resposta": [
+      "Apenas o primeiro grupo encontrado nesta gravação"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 64",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c040",
+    "no": "r2.3",
+    "tema": "Três Propriedades: Não Supervisionado, Rótulos Arbitrários, Não Transcreve",
+    "pergunta": "O \"falante 1\" da sessão de hoje é o \"falante 1\" de ontem?",
+    "resposta": [
+      "Não; os rótulos valem só dentro de cada gravação"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 64",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c041",
+    "no": "r2.3",
+    "tema": "Três Propriedades: Não Supervisionado, Rótulos Arbitrários, Não Transcreve",
+    "pergunta": "A diarização produz palavras?",
+    "resposta": [
+      "Não; trabalha com o tempo e com a voz"
+    ],
+    "fonte": "Etapa 05 — 1.4.2, p. 64",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c042",
+    "no": "r3",
+    "tema": "Embeddings de Locutor: i-vector e x-vector",
+    "pergunta": "O que é embedding de locutor?",
+    "resposta": [
+      "Vetor de tamanho fixo que condensa um trecho de fala e representa quem fala"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c043",
+    "no": "r3",
+    "tema": "Embeddings de Locutor: i-vector e x-vector",
+    "pergunta": "Quais são as duas gerações de embeddings de locutor?",
+    "resposta": [
+      "Estatística (i-vector) e neural (x-vector)"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c044",
+    "no": "r3",
+    "tema": "Embeddings de Locutor: i-vector e x-vector",
+    "pergunta": "Com que capítulo a apostila traça paralelo direto na evolução dos embeddings?",
+    "resposta": [
+      "Capítulo 1.1: primeiro a estatística, depois a rede neural"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c045",
+    "no": "r3.1",
+    "tema": "Embedding de Locutor: Conceito e Régua",
+    "pergunta": "O tamanho do embedding de locutor varia com a duração do trecho?",
+    "resposta": [
+      "Não; trecho de qualquer duração gera vetor de tamanho fixo"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64 (Snyder et al., citado)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c046",
+    "no": "r3.1",
+    "tema": "Embedding de Locutor: Conceito e Régua",
+    "pergunta": "Que relação se espera entre vetores de trechos do mesmo falante?",
+    "resposta": [
+      "Vetores próximos (de falantes diferentes, distantes)"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c047",
+    "no": "r3.1",
+    "tema": "Embedding de Locutor: Conceito e Régua",
+    "pergunta": "Que etapa do pipeline trabalha com a régua de proximidade entre vetores?",
+    "resposta": [
+      "O agrupamento"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c048",
+    "no": "r3.1",
+    "tema": "Embedding de Locutor: Conceito e Régua",
+    "pergunta": "Como a apostila resume a definição de embedding do Capítulo 0?",
+    "resposta": [
+      "Vetor em que semelhança vira proximidade"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "explicacao": "Remissão ao Cap. 0, seção 0.5.3 (grafada \"0.5.30.5.3\", D1), não consultado nesta etapa.",
+    "classificacao": "fato com fonte citada, não conferida",
+    "auditoria": [
+      "D1"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c049",
+    "no": "r3.2",
+    "tema": "Duas Gerações: i-vector × x-vector",
+    "pergunta": "O i-vector é de que geração: estatística ou neural?",
+    "resposta": [
+      "Estatística"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64; Mnemônicos, p. 71",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c050",
+    "no": "r3.2",
+    "tema": "Duas Gerações: i-vector × x-vector",
+    "pergunta": "Como o i-vector é obtido?",
+    "resposta": [
+      "Projeção de estatísticas de alta dimensão, de um modelo de misturas de gaussianas, em representação de baixa dimensão"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c051",
+    "no": "r3.2",
+    "tema": "Duas Gerações: i-vector × x-vector",
+    "pergunta": "Como o x-vector é obtido?",
+    "resposta": [
+      "Rede neural profunda treinada para discriminar falantes, que mapeia enunciados de duração variável em vetores de dimensão fixa"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c052",
+    "no": "r3.2",
+    "tema": "Duas Gerações: i-vector × x-vector",
+    "pergunta": "Até quando o i-vector foi base da maioria dos sistemas de reconhecimento de locutor?",
+    "resposta": [
+      "Até cerca de 2018"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c053",
+    "no": "r3.2",
+    "tema": "Duas Gerações: i-vector × x-vector",
+    "pergunta": "Quais são os \"parentes\" no ASR do i-vector e do x-vector?",
+    "resposta": [
+      "i-vector: HMM-GMM; x-vector: híbrido DNN-HMM e modelos neurais"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c054",
+    "no": "r3.2",
+    "tema": "Duas Gerações: i-vector × x-vector",
+    "pergunta": "Em que enunciados o x-vector tem desempenho superior, segundo a tabela?",
+    "resposta": [
+      "Curtos e longos"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "explicacao": "Na mesma seção a apostila diz que trechos curtos dão vetores instáveis; a tensão não é resolvida no texto (D4).",
+    "classificacao": "fato da fonte",
+    "auditoria": [
+      "D4"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c055",
+    "no": "r3.3",
+    "tema": "d-vector e Aumento de Dados no Treino",
+    "pergunta": "Que outro embedding neural a apostila cita, sem detalhar?",
+    "resposta": [
+      "O d-vector"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c056",
+    "no": "r3.3",
+    "tema": "d-vector e Aumento de Dados no Treino",
+    "pergunta": "Que técnica de treino o artigo dos x-vectors destaca?",
+    "resposta": [
+      "Aumento de dados, com ruído e reverberação adicionados"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64 (artigo dos x-vectors, citado)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c057",
+    "no": "r3.3",
+    "tema": "d-vector e Aumento de Dados no Treino",
+    "pergunta": "Com que finalidade se adicionam ruído e reverberação no treino do x-vector?",
+    "resposta": [
+      "Dar robustez ao modelo"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c058",
+    "no": "r3.4",
+    "tema": "Limites: Canal, Conteúdo e Trechos Curtos",
+    "pergunta": "Além da voz, que informações o x-vector guarda, segundo estudo citado?",
+    "resposta": [
+      "O canal e o conteúdo dito"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64 (estudo sobre x-vectors, citado)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c059",
+    "no": "r3.4",
+    "tema": "Limites: Canal, Conteúdo e Trechos Curtos",
+    "pergunta": "Que consequência prática tem o embedding captar o canal?",
+    "resposta": [
+      "A mesma pessoa em outro microfone pode parecer outra voz"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 64",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c060",
+    "no": "r3.4",
+    "tema": "Limites: Canal, Conteúdo e Trechos Curtos",
+    "pergunta": "Por que trechos curtos dão vetores instáveis?",
+    "resposta": [
+      "Trazem pouca voz para caracterizar o falante (ex.: aparte de dois segundos)"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 65",
+    "explicacao": "Tensão com o desempenho superior do x-vector em enunciados curtos, registrada em D4 e não resolvida.",
+    "classificacao": "fato da fonte",
+    "auditoria": [
+      "D4"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c061",
+    "no": "r3.4",
+    "tema": "Limites: Canal, Conteúdo e Trechos Curtos",
+    "pergunta": "O embedding de locutor é imune ao microfone e ao canal?",
+    "resposta": [
+      "Não; também capta o canal"
+    ],
+    "fonte": "Etapa 05 — Pegadinhas, p. 70 (item 9)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c062",
+    "no": "r3.5",
+    "tema": "Embedding × Impressão Vocal",
+    "pergunta": "Na diarização, os vetores de locutor precisam ser guardados?",
+    "resposta": [
+      "Não; servem para comparar trechos da mesma gravação"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c063",
+    "no": "r3.5",
+    "tema": "Embedding × Impressão Vocal",
+    "pergunta": "Quando o vetor passa a funcionar como impressão vocal (voiceprint)?",
+    "resposta": [
+      "Quando é guardado e associado ao nome de uma pessoa (identificação e verificação)"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c064",
+    "no": "r3.5",
+    "tema": "Embedding × Impressão Vocal",
+    "pergunta": "Como a voz é tratada no uso como impressão vocal?",
+    "resposta": [
+      "Como característica biométrica"
+    ],
+    "fonte": "Etapa 05 — 1.4.3, p. 65",
+    "explicacao": "As consequências de proteção de dados são remetidas ao Cap. 4.1, ausente do material (D5).",
+    "classificacao": "fato da fonte",
+    "auditoria": [
+      "D5"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c065",
+    "no": "r4",
+    "tema": "Agrupamento e Número de Falantes",
+    "pergunta": "Em regra, como o sistema estima o número de falantes?",
+    "resposta": [
+      "Pelo ponto em que para de fundir grupos"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c066",
+    "no": "r4",
+    "tema": "Agrupamento e Número de Falantes",
+    "pergunta": "O agrupamento conhece de antemão o número e a identidade dos falantes?",
+    "resposta": [
+      "Não, em regra"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65; Resumo para revisão, p. 71",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c067",
+    "no": "r4",
+    "tema": "Agrupamento e Número de Falantes",
+    "pergunta": "Como os erros no ponto de parada do agrupamento entram na métrica?",
+    "resposta": [
+      "Como confusão de falante"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65 (pyannote, citado)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c068",
+    "no": "r4.1",
+    "tema": "Algoritmos de Agrupamento",
+    "pergunta": "Quais são os algoritmos de agrupamento mais citados?",
+    "resposta": [
+      "k-means, agrupamento espectral e hierárquico aglomerativo"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c069",
+    "no": "r4.1",
+    "tema": "Algoritmos de Agrupamento",
+    "pergunta": "Como começa o agrupamento hierárquico aglomerativo?",
+    "resposta": [
+      "Cada trecho como um grupo isolado"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c070",
+    "no": "r4.1",
+    "tema": "Algoritmos de Agrupamento",
+    "pergunta": "O que acontece a cada passo do hierárquico aglomerativo?",
+    "resposta": [
+      "Os dois grupos mais parecidos se fundem"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c071",
+    "no": "r4.1",
+    "tema": "Algoritmos de Agrupamento",
+    "pergunta": "Quando o hierárquico aglomerativo para?",
+    "resposta": [
+      "Quando os grupos restantes são diferentes demais para se juntar"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c072",
+    "no": "r4.2",
+    "tema": "Número de Falantes e Dica de Serviços",
+    "pergunta": "Que dica alguns serviços de diarização aceitam?",
+    "resposta": [
+      "O número de falantes"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65 (documentação da AWS, citada)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c073",
+    "no": "r4.2",
+    "tema": "Número de Falantes e Dica de Serviços",
+    "pergunta": "Até quantas vozes por transcrição a AWS diferencia, segundo a documentação citada?",
+    "resposta": [
+      "Até 30 (no serviço médico, até 10)"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65 (AWS, consultada em 5/10/2026)",
+    "explicacao": "Data lida no formato dd/mm (D2).",
+    "classificacao": "fato com fonte citada, não conferida",
+    "auditoria": [
+      "D2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c074",
+    "no": "r4.2",
+    "tema": "Número de Falantes e Dica de Serviços",
+    "pergunta": "O limite de 30 vozes é regra geral da diarização?",
+    "resposta": [
+      "Não; é de um serviço específico (AWS)"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c075",
+    "no": "r4.2",
+    "tema": "Número de Falantes e Dica de Serviços",
+    "pergunta": "A apostila afirma que uma sessão real ultrapassa o limite de vozes da AWS?",
+    "resposta": [
+      "Não; cita o limite e as dezenas de oradores sem relacioná-los como fato"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "explicacao": "A aproximação entre os dois dados é classificação analítica, não fato verificado (D7).",
+    "classificacao": "classificação analítica da apostila",
+    "auditoria": [
+      "D7"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c076",
+    "no": "r4.3",
+    "tema": "Dois Defeitos Opostos: Grupos de Mais × Grupos de Menos",
+    "pergunta": "O que é o defeito \"grupos de mais\"?",
+    "resposta": [
+      "Uma pessoa dividida em dois rótulos"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c077",
+    "no": "r4.3",
+    "tema": "Dois Defeitos Opostos: Grupos de Mais × Grupos de Menos",
+    "pergunta": "O que é o defeito \"grupos de menos\"?",
+    "resposta": [
+      "Duas pessoas fundidas em um rótulo"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c078",
+    "no": "r4.3",
+    "tema": "Dois Defeitos Opostos: Grupos de Mais × Grupos de Menos",
+    "pergunta": "Os dois defeitos de agrupamento entram na DER como que erro?",
+    "resposta": [
+      "Confusão de falante (os dois)"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65 (pyannote, citado)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c079",
+    "no": "r4.3",
+    "tema": "Dois Defeitos Opostos: Grupos de Mais × Grupos de Menos",
+    "pergunta": "Que três traços tornam a sessão parlamentar cenário exigente?",
+    "resposta": [
+      "Dezenas de oradores",
+      "Alguns falam uma única vez, por segundos",
+      "O presidente intervém muitas vezes, em turnos curtos"
+    ],
+    "fonte": "Etapa 05 — 1.4.4, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c080",
+    "no": "r5",
+    "tema": "Fala Sobreposta",
+    "pergunta": "O que é fala sobreposta?",
+    "resposta": [
+      "Trecho em que pelo menos duas pessoas falam ao mesmo tempo"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c081",
+    "no": "r5",
+    "tema": "Fala Sobreposta",
+    "pergunta": "Que lugar a fala sobreposta ocupa entre as fontes de erro da diarização?",
+    "resposta": [
+      "É uma das principais fontes de erro"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c082",
+    "no": "r5",
+    "tema": "Fala Sobreposta",
+    "pergunta": "Que nomes a sobreposição recebe no parlamento?",
+    "resposta": [
+      "Aparte, contradita fora do microfone, tumulto"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 66",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c083",
+    "no": "r5.1",
+    "tema": "Por que o Agrupamento Simples Falha",
+    "pergunta": "Por que o agrupamento simples de x-vectors falha na fala sobreposta?",
+    "resposta": [
+      "Atribui cada trecho a um único grupo"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c084",
+    "no": "r5.1",
+    "tema": "Por que o Agrupamento Simples Falha",
+    "pergunta": "No agrupamento simples, o que acontece quando dois falam juntos?",
+    "resposta": [
+      "Um deles some da atribuição"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c085",
+    "no": "r5.1",
+    "tema": "Por que o Agrupamento Simples Falha",
+    "pergunta": "O pipeline por agrupamento atribui o trecho sobreposto a todos os que falaram?",
+    "resposta": [
+      "Não; o agrupamento simples atribui a um só"
+    ],
+    "fonte": "Etapa 05 — Pegadinhas, p. 70 (item 11)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c086",
+    "no": "r5.2",
+    "tema": "Três Linhas de Solução",
+    "pergunta": "Quais são as três linhas de solução para a fala sobreposta?",
+    "resposta": [
+      "Detectar e corrigir depois (detector + ressegmentação)",
+      "Diarização neural de ponta a ponta (EEND)",
+      "Separar antes de diarizar"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c087",
+    "no": "r5.2",
+    "tema": "Três Linhas de Solução",
+    "pergunta": "Na linha \"detectar e corrigir depois\", o que faz a ressegmentação?",
+    "resposta": [
+      "Atribui um segundo falante aos trechos marcados pelo detector de sobreposição"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c088",
+    "no": "r5.2",
+    "tema": "Três Linhas de Solução",
+    "pergunta": "O que a EEND devolve?",
+    "resposta": [
+      "Quadro a quadro, a atividade de cada falante; vários podem estar ativos ao mesmo tempo"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c089",
+    "no": "r5.2",
+    "tema": "Três Linhas de Solução",
+    "pergunta": "Para que modelos híbridos combinam a rede EEND com agrupamento?",
+    "resposta": [
+      "Lidar com sobreposição e com número arbitrário de falantes"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c090",
+    "no": "r5.2",
+    "tema": "Três Linhas de Solução",
+    "pergunta": "Em que linha de solução a separação de fala entra a serviço da diarização?",
+    "resposta": [
+      "Na terceira: separar antes de diarizar"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 65",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c091",
+    "no": "r5.3",
+    "tema": "A Transcrição Final Continua Linear",
+    "pergunta": "A transcrição final preserva a simultaneidade das falas?",
+    "resposta": [
+      "Não; o texto final é sempre linear"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 66",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c092",
+    "no": "r5.3",
+    "tema": "A Transcrição Final Continua Linear",
+    "pergunta": "Como o serviço médico de transcrição da Amazon trata falas simultâneas?",
+    "resposta": [
+      "Ordena pelo horário de início; deixam de se sobrepor na saída"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 66 (Amazon Transcribe Medical, conferida em 5/10/2026)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "auditoria": [
+      "D2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c093",
+    "no": "r5.3",
+    "tema": "A Transcrição Final Continua Linear",
+    "pergunta": "Onde aparece, no texto final, o aparte dito por cima do orador?",
+    "resposta": [
+      "Antes ou depois da frase que ele interrompeu"
+    ],
+    "fonte": "Etapa 05 — 1.4.5, p. 66",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c094",
+    "no": "r6",
+    "tema": "DER em Profundidade",
+    "pergunta": "A DER mede o erro de atribuição em quê?",
+    "resposta": [
+      "Em tempo, não em palavras"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66; Mnemônicos, p. 71",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c095",
+    "no": "r6",
+    "tema": "DER em Profundidade",
+    "pergunta": "O que interessa à seção 1.4.6, além da fórmula?",
+    "resposta": [
+      "A origem de cada erro e as regras que mudam o número"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "explicacao": "A fórmula está no Cap. 0, seção 0.6.3 (grafada \"0.6.30.6.3\", D1), não consultado nesta etapa.",
+    "classificacao": "fato da fonte",
+    "auditoria": [
+      "D1"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c096",
+    "no": "r6",
+    "tema": "DER em Profundidade",
+    "pergunta": "O mesmo sistema pode ter DER diferente em duas avaliações?",
+    "resposta": [
+      "Sim, se as regras de medição forem diferentes"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c097",
+    "no": "r6.1",
+    "tema": "Fórmula e os Três Erros",
+    "pergunta": "Qual é a fórmula da DER?",
+    "resposta": [
+      "(falso alarme + fala perdida + confusão de falante) ÷ tempo total de fala na referência"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c098",
+    "no": "r6.1",
+    "tema": "Fórmula e os Três Erros",
+    "pergunta": "O que é falso alarme e que etapa costuma causá-lo?",
+    "resposta": [
+      "Marcar fala onde não há; detecção de atividade de voz"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66 (pyannote, citado)",
+    "explicacao": "Exemplo da apostila: palmas ou campainha tratadas como fala.",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c099",
+    "no": "r6.1",
+    "tema": "Fórmula e os Três Erros",
+    "pergunta": "O que é fala perdida e que etapas costumam causá-la?",
+    "resposta": [
+      "Há fala e o sistema não marca; detecção de atividade de voz e sobreposição"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c100",
+    "no": "r6.1",
+    "tema": "Fórmula e os Três Erros",
+    "pergunta": "O que é confusão de falante e que etapas costumam causá-la?",
+    "resposta": [
+      "Fala atribuída ao falante errado; embeddings e agrupamento"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c101",
+    "no": "r6.1",
+    "tema": "Fórmula e os Três Erros",
+    "pergunta": "Quando duas pessoas falam juntas e só uma é detectada, que erro ocorre?",
+    "resposta": [
+      "Fala perdida"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66 (pyannote, citado)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c102",
+    "no": "r6.1",
+    "tema": "Fórmula e os Três Erros",
+    "pergunta": "Referência com 2.000 s de fala; 30 s de falso alarme, 70 s de fala perdida e 100 s de confusão. Qual a DER?",
+    "resposta": [
+      "10%"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66 (fórmula)",
+    "explicacao": "(30 + 70 + 100) ÷ 2.000 = 200 ÷ 2.000 = 10%. Números hipotéticos, não da apostila.",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c103",
+    "no": "r6.2",
+    "tema": "Casamento de Rótulos, Margem e Sobreposição",
+    "pergunta": "O que a avaliação faz antes de medir a confusão de falante?",
+    "resposta": [
+      "Busca a melhor correspondência entre os rótulos do sistema e os falantes da referência"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66 (medkit, citado)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c104",
+    "no": "r6.2",
+    "tema": "Casamento de Rótulos, Margem e Sobreposição",
+    "pergunta": "Chamar de \"falante 1\" quem a referência chama de \"Deputado A\" é erro?",
+    "resposta": [
+      "Não; erro é misturar os trechos de A com os de B"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c105",
+    "no": "r6.2",
+    "tema": "Casamento de Rótulos, Margem e Sobreposição",
+    "pergunta": "O que é a margem de tolerância (collar)?",
+    "resposta": [
+      "Um pequeno intervalo em torno de cada fronteira de turno que não é pontuado"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c106",
+    "no": "r6.2",
+    "tema": "Casamento de Rótulos, Margem e Sobreposição",
+    "pergunta": "Que collar a avaliação de referência de 2006 usou, segundo a apostila?",
+    "resposta": [
+      "0,25 segundo"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66 (revisão sobre diarização, citada)",
+    "explicacao": "Valor atribuído a fonte não presente no material, não conferido (D3).",
+    "classificacao": "fato com fonte citada, não conferida",
+    "auditoria": [
+      "D3"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c107",
+    "no": "r6.2",
+    "tema": "Casamento de Rótulos, Margem e Sobreposição",
+    "pergunta": "Com margem e sem sobreposição, a DER de um mesmo sistema fica maior ou menor?",
+    "resposta": [
+      "Bem menor; números só são comparáveis sob as mesmas regras"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c108",
+    "no": "r6.3",
+    "tema": "Limites da DER",
+    "pergunta": "DER baixa garante WER baixa?",
+    "resposta": [
+      "Não; a DER mede tempo, não palavras (pode haver DER baixa e WER alta, ou o inverso)"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c109",
+    "no": "r6.3",
+    "tema": "Limites da DER",
+    "pergunta": "A DER diz se o nome atribuído ao turno está certo?",
+    "resposta": [
+      "Não; isso é assunto da identificação"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 66",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c110",
+    "no": "r6.3",
+    "tema": "Limites da DER",
+    "pergunta": "A DER pode passar de 100%?",
+    "resposta": [
+      "Sim"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 67",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c111",
+    "no": "r6.3",
+    "tema": "Limites da DER",
+    "pergunta": "Que métrica alternativa calcula o erro por falante e nunca passa de 100%?",
+    "resposta": [
+      "JER (Jaccard error rate)"
+    ],
+    "fonte": "Etapa 05 — 1.4.6, p. 67 (revisão citada)",
+    "explicacao": "Fonte da JER não presente no material, não conferida.",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c112",
+    "no": "r7",
+    "tema": "Captação: Áudio Mixado × Áudio Multicanal",
+    "pergunta": "No áudio mixado, que pista o sistema tem para saber quem falou?",
+    "resposta": [
+      "Só as características da voz"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c113",
+    "no": "r7",
+    "tema": "Captação: Áudio Mixado × Áudio Multicanal",
+    "pergunta": "No áudio multicanal com um microfone por orador, que pista física surge?",
+    "resposta": [
+      "O canal de onde veio o som"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c114",
+    "no": "r7",
+    "tema": "Captação: Áudio Mixado × Áudio Multicanal",
+    "pergunta": "Que cenário de captação exige o pipeline da seção 1.4.2?",
+    "resposta": [
+      "O áudio mixado"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c115",
+    "no": "r7",
+    "tema": "Captação: Áudio Mixado × Áudio Multicanal",
+    "pergunta": "Identificação de canal e diarização são o mesmo recurso?",
+    "resposta": [
+      "Não; uma usa a origem física do som, a outra a voz"
+    ],
+    "fonte": "Etapa 05 — Pegadinhas, p. 70 (item 14)",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c116",
+    "no": "r7.1",
+    "tema": "Mixado × Multicanal e os Recursos de Nuvem",
+    "pergunta": "Na AWS, o que faz a identificação de canal?",
+    "resposta": [
+      "Transcreve cada canal de forma independente e junta as saídas em uma transcrição"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67 (API da AWS, consultada em 5/10/2026)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "auditoria": [
+      "D2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c117",
+    "no": "r7.1",
+    "tema": "Mixado × Multicanal e os Recursos de Nuvem",
+    "pergunta": "Que nome a AWS dá à diarização?",
+    "resposta": [
+      "Partição de falantes"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67 (API da AWS, citada)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c118",
+    "no": "r7.1",
+    "tema": "Mixado × Multicanal e os Recursos de Nuvem",
+    "pergunta": "Como fica a fala sobreposta no áudio mixado e no multicanal?",
+    "resposta": [
+      "Mixado: problema central; multicanal: cada voz tende a ficar em seu canal"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c119",
+    "no": "r7.1",
+    "tema": "Mixado × Multicanal e os Recursos de Nuvem",
+    "pergunta": "Como se distribui o custo no áudio mixado e no multicanal?",
+    "resposta": [
+      "Mixado: menor na captação, maior no processamento; multicanal: exige infraestrutura de captação e gravação"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c120",
+    "no": "r7.2",
+    "tema": "Três Ressalvas: Canal Não É Pessoa",
+    "pergunta": "O que ocorre se um áudio multicanal for enviado à AWS sem identificação de canal?",
+    "resposta": [
+      "É transcrito de forma contínua, sem separar a fala por canal"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67 (API da AWS, citada)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c121",
+    "no": "r7.2",
+    "tema": "Três Ressalvas: Canal Não É Pessoa",
+    "pergunta": "Que serviço a apostila cita como exemplo de fusão dos canais em um só?",
+    "resposta": [
+      "A API do Gemini"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "explicacao": "Remissão ao Cap. 1.3, seção 1.3.4 (grafada \"1.3.41.3.4\", D1), não verificada (D6).",
+    "classificacao": "fato com fonte citada, não conferida",
+    "auditoria": [
+      "D1",
+      "D6"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c122",
+    "no": "r7.2",
+    "tema": "Três Ressalvas: Canal Não É Pessoa",
+    "pergunta": "Por que \"canal não é pessoa\"?",
+    "resposta": [
+      "O canal identifica o microfone; microfone de tribuna serve a dezenas de oradores e o de bancada pode ser compartilhado"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c123",
+    "no": "r7.2",
+    "tema": "Três Ressalvas: Canal Não É Pessoa",
+    "pergunta": "O que significa dizer que os canais vazam?",
+    "resposta": [
+      "A voz de quem fala alto chega, mais fraca, ao microfone do vizinho"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c124",
+    "no": "r7.2",
+    "tema": "Três Ressalvas: Canal Não É Pessoa",
+    "pergunta": "Um microfone por orador torna a atribuição infalível?",
+    "resposta": [
+      "Não; facilita muito, mas não a torna infalível nem dispensa conferência"
+    ],
+    "fonte": "Etapa 05 — 1.4.7, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c125",
+    "no": "r8",
+    "tema": "Do Rótulo Anônimo ao Nome do Orador",
+    "pergunta": "O que o registro parlamentar precisa dizer sobre quem falou?",
+    "resposta": [
+      "Nome parlamentar, partido e estado"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c126",
+    "no": "r8",
+    "tema": "Do Rótulo Anônimo ao Nome do Orador",
+    "pergunta": "Que metade do caminho até o nome do orador a diarização entrega?",
+    "resposta": [
+      "A primeira: os turnos"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c127",
+    "no": "r8",
+    "tema": "Do Rótulo Anônimo ao Nome do Orador",
+    "pergunta": "Quais são as três fontes possíveis do nome do orador?",
+    "resposta": [
+      "Identificação automática de locutor",
+      "Metadados da sessão",
+      "Pessoa"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c128",
+    "no": "r8.1",
+    "tema": "Três Fontes do Nome",
+    "pergunta": "Como funciona a identificação automática como fonte do nome?",
+    "resposta": [
+      "Compara cada grupo de voz com impressões vocais cadastradas"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c129",
+    "no": "r8.1",
+    "tema": "Três Fontes do Nome",
+    "pergunta": "Quais são os pontos de atenção da identificação automática?",
+    "resposta": [
+      "Exige cadastro de vozes; trata característica biométrica; pode errar entre vozes parecidas"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c130",
+    "no": "r8.1",
+    "tema": "Três Fontes do Nome",
+    "pergunta": "Que metadados da sessão podem indicar o nome do orador?",
+    "resposta": [
+      "Canal do microfone, lista de inscritos, roteiro e o próprio texto (\"com a palavra o Deputado…\")"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c131",
+    "no": "r8.1",
+    "tema": "Três Fontes do Nome",
+    "pergunta": "De que dependem os metadados da sessão como fonte do nome?",
+    "resposta": [
+      "De registros confiáveis e de microfone individual"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c132",
+    "no": "r8.1",
+    "tema": "Três Fontes do Nome",
+    "pergunta": "Qual fonte do nome é a garantia final, e qual seu custo?",
+    "resposta": [
+      "A pessoa, que ouve, reconhece e atribui; custa tempo"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 67",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c133",
+    "no": "r8.2",
+    "tema": "Identificação Automática: Limites",
+    "pergunta": "Com que a identificação automática compara a amostra, segundo a Microsoft?",
+    "resposta": [
+      "Com uma lista limitada de vozes cadastradas"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 68 (Microsoft, consultada em 5/10/2026)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "auditoria": [
+      "D2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c134",
+    "no": "r8.2",
+    "tema": "Identificação Automática: Limites",
+    "pergunta": "Que tipo de resultado a identificação automática devolve?",
+    "resposta": [
+      "Candidatos com nota de semelhança: resultado probabilístico"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 68 (Microsoft, citada)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c135",
+    "no": "r8.2",
+    "tema": "Identificação Automática: Limites",
+    "pergunta": "As interfaces de identificação citadas se destinam a detectar se o áudio é ao vivo, imitação ou gravação?",
+    "resposta": [
+      "Não"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 68 (Microsoft, citada)",
+    "explicacao": "O tema (deepfakes de voz) é remetido ao Cap. 4.3, ausente do material.",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c136",
+    "no": "r8.2",
+    "tema": "Identificação Automática: Limites",
+    "pergunta": "Quando a fornecedora retirou o serviço de reconhecimento de locutor citado?",
+    "resposta": [
+      "Em 30 de setembro de 2025 (o acesso já era restrito)"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 68 (Microsoft, citada)",
+    "explicacao": "A apostila usa o dado para ilustrar a cautela em torno da biometria de voz.",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c137",
+    "no": "r8.3",
+    "tema": "Arranjo para Parlamentos: a Máquina Propõe, a Pessoa Confirma",
+    "pergunta": "O que descreve o caso de uso 022 da União Interparlamentar?",
+    "resposta": [
+      "Transcrição integrável a diarização e reconhecimento de locutor; profissionais revisam a transcrição preliminar diarizada para o registro oficial"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 68 (caso de uso UIP 022, citado)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c138",
+    "no": "r8.3",
+    "tema": "Arranjo para Parlamentos: a Máquina Propõe, a Pessoa Confirma",
+    "pergunta": "Que ordem de trabalho o capítulo sugere entre máquina e pessoa?",
+    "resposta": [
+      "A máquina propõe os turnos e, quando possível, os nomes; a pessoa confirma"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c139",
+    "no": "r8.3",
+    "tema": "Arranjo para Parlamentos: a Máquina Propõe, a Pessoa Confirma",
+    "pergunta": "No registro oficial, atribuir a um deputado o que outro disse, com as palavras certas, é que tipo de erro?",
+    "resposta": [
+      "Erro grave"
+    ],
+    "fonte": "Etapa 05 — 1.4.8, p. 68",
+    "explicacao": "A apostila remete ao Cap. 2.3, ausente do material.",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c140",
+    "no": "r9",
+    "tema": "Na Prática da Câmara",
+    "pergunta": "Quanto material público há sobre diarização na Câmara, segundo a apostila?",
+    "resposta": [
+      "Pouco"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c141",
+    "no": "r9",
+    "tema": "Na Prática da Câmara",
+    "pergunta": "Em que a atribuição das falas na Câmara continua apoiada, segundo o material público?",
+    "resposta": [
+      "Em pessoas e em roteiros"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c142",
+    "no": "r9",
+    "tema": "Na Prática da Câmara",
+    "pergunta": "Quantos pontos a apostila registra como não localizados em fonte confiável?",
+    "resposta": [
+      "Três"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c143",
+    "no": "r9.1",
+    "tema": "O Que Há de Público",
+    "pergunta": "Que modelo de transcrição aparece na apresentação do Derep na ParlAmericas?",
+    "resposta": [
+      "Whisper large-v3, modelo de reconhecimento de fala"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69 (apresentação de 17/4/2026, citada)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c144",
+    "no": "r9.1",
+    "tema": "O Que Há de Público",
+    "pergunta": "Na API da OpenAI, a que modelo cabe a marcação de falantes?",
+    "resposta": [
+      "A um modelo distinto (gpt-4o-transcribe-diarize)"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69 (guia de speech to text, citado)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c145",
+    "no": "r9.1",
+    "tema": "O Que Há de Público",
+    "pergunta": "Para que a apresentação indica o uso de roteiros e retrancas?",
+    "resposta": [
+      "Reduzir erros sistemáticos em nomes próprios"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c146",
+    "no": "r9.1",
+    "tema": "O Que Há de Público",
+    "pergunta": "Que seção a estrutura anterior do departamento incluía, segundo o Ato da Mesa nº 138/2014?",
+    "resposta": [
+      "Seção de Roteiros Taquigráficos"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69 (Ato da Mesa nº 138/2014, citado)",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c147",
+    "no": "r9.1",
+    "tema": "O Que Há de Público",
+    "pergunta": "Que papel humano a apresentação registra?",
+    "resposta": [
+      "Redação final e revisão obrigatória pelos analistas"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "classificacao": "fato com fonte citada, não conferida",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c148",
+    "no": "r9.1",
+    "tema": "O Que Há de Público",
+    "pergunta": "É confirmado que o \"problema\" citado na apresentação é a diarização?",
+    "resposta": [
+      "Não; a apostila diz \"ao que tudo indica\""
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "explicacao": "Leitura da apostila (H3). No PDF, a grafia em inglês aparece como \"diary-ification\" com quebra de linha; o mapa registra \"diarification\".",
+    "classificacao": "hipótese (estimativa do autor da apostila)",
+    "auditoria": [
+      "H3"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c149",
+    "no": "r9.2",
+    "tema": "Não Localizado em Fonte Confiável",
+    "pergunta": "Está confirmado que as sessões da Câmara são gravadas com um canal por microfone?",
+    "resposta": [
+      "Não; não localizado em fonte confiável"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c150",
+    "no": "r9.2",
+    "tema": "Não Localizado em Fonte Confiável",
+    "pergunta": "Está confirmado que a Câmara usa diarização automática em produção?",
+    "resposta": [
+      "Não; não localizado em fonte confiável"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c151",
+    "no": "r9.2",
+    "tema": "Não Localizado em Fonte Confiável",
+    "pergunta": "Há fonte confiável sobre uso de identificação de locutor por impressão vocal na Câmara?",
+    "resposta": [
+      "Não; não localizado"
+    ],
+    "fonte": "Etapa 05 — Na prática da Câmara, p. 69",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c152",
+    "no": "r10",
+    "tema": "Não Confunda",
+    "pergunta": "Quantos pares de termos a tabela \"Não confunda\" reúne?",
+    "resposta": [
+      "Treze"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c153",
+    "no": "r10",
+    "tema": "Não Confunda",
+    "pergunta": "Qual é a função da tabela \"Não confunda\" no capítulo?",
+    "resposta": [
+      "Contrapor termos próximos para evitar trocas de conceito"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c154",
+    "no": "r10",
+    "tema": "Não Confunda",
+    "pergunta": "Diarização × reconhecimento de fala: o que cada um deixa de fazer?",
+    "resposta": [
+      "Diarização não produz palavras; reconhecimento não atribui falas"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c155",
+    "no": "r10.1",
+    "tema": "Pares de Tarefas",
+    "pergunta": "Diarização × identificação de locutor: qual usa cadastro e o que cada uma devolve?",
+    "resposta": [
+      "Diarização: sem cadastro, rótulos anônimos; identificação: entre cadastrados, devolve identidade"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c156",
+    "no": "r10.1",
+    "tema": "Pares de Tarefas",
+    "pergunta": "Identificação × verificação: que tipo de comparação faz cada uma?",
+    "resposta": [
+      "Identificação: um para muitos; verificação: um para um"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c157",
+    "no": "r10.1",
+    "tema": "Pares de Tarefas",
+    "pergunta": "Diarização × separação de fala: qual é a saída de cada uma?",
+    "resposta": [
+      "Diarização: intervalos de tempo com rótulo; separação: sinais de áudio, um por voz"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c158",
+    "no": "r10.1",
+    "tema": "Pares de Tarefas",
+    "pergunta": "Detecção de atividade de voz × diarização: o que cada uma distingue?",
+    "resposta": [
+      "VAD: fala de não fala; diarização: os falantes entre si"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c159",
+    "no": "r10.1",
+    "tema": "Pares de Tarefas",
+    "pergunta": "Segmentação × agrupamento: o que faz cada etapa?",
+    "resposta": [
+      "Segmentação corta o áudio em trechos; agrupamento reúne os trechos do mesmo falante"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c160",
+    "no": "r10.1",
+    "tema": "Pares de Tarefas",
+    "pergunta": "Identificação de canal × diarização: por qual pista cada uma atribui a fala?",
+    "resposta": [
+      "Canal: origem física do som; diarização: características da voz"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c161",
+    "no": "r10.1",
+    "tema": "Pares de Tarefas",
+    "pergunta": "Troca de turno × fala sobreposta: qual a diferença?",
+    "resposta": [
+      "Troca: um para e outro começa; sobreposição: dois falam ao mesmo tempo"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c162",
+    "no": "r10.2",
+    "tema": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
+    "pergunta": "i-vector × x-vector: qual é estatístico e qual é neural?",
+    "resposta": [
+      "i-vector: estatístico (misturas de gaussianas); x-vector: neural (rede treinada para discriminar falantes)"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c163",
+    "no": "r10.2",
+    "tema": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
+    "pergunta": "Embedding de locutor × impressão vocal: em que diferem?",
+    "resposta": [
+      "Embedding: vetor para comparar trechos; impressão vocal: vetor guardado e associado a uma pessoa"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c164",
+    "no": "r10.2",
+    "tema": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
+    "pergunta": "Pipeline por agrupamento × EEND: quantos falantes por trecho?",
+    "resposta": [
+      "Pipeline: um falante por trecho, em etapas; EEND: rede única, vários falantes ativos ao mesmo tempo"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c165",
+    "no": "r10.2",
+    "tema": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
+    "pergunta": "DER × WER: o que mede cada uma?",
+    "resposta": [
+      "DER: erro de atribuição, em tempo; WER: erro de palavras"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c166",
+    "no": "r10.2",
+    "tema": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
+    "pergunta": "Falso alarme × fala perdida: qual a diferença?",
+    "resposta": [
+      "Falso alarme: fala marcada onde não havia; fala perdida: fala existente não marcada"
+    ],
+    "fonte": "Etapa 05 — 1.4.9, p. 68",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c167",
+    "no": "r10.3",
+    "tema": "Mnemônicos da Apostila",
+    "pergunta": "Qual é o mnemônico das quatro tarefas?",
+    "resposta": [
+      "Diarizar é separar turnos; identificar é dar nomes; verificar é conferir um nome; separar é desembaraçar vozes"
+    ],
+    "fonte": "Etapa 05 — Mnemônicos, p. 70",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c168",
+    "no": "r10.3",
+    "tema": "Mnemônicos da Apostila",
+    "pergunta": "O que significa a sigla VSEA?",
+    "resposta": [
+      "Voz detectada, Segmentos, Embeddings, Agrupamento"
+    ],
+    "fonte": "Etapa 05 — Mnemônicos, p. 71",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c169",
+    "no": "r10.3",
+    "tema": "Mnemônicos da Apostila",
+    "pergunta": "Que etapa do pipeline fica fora da sigla VSEA?",
+    "resposta": [
+      "O pós-processamento"
+    ],
+    "fonte": "Etapa 05 — Mnemônicos, p. 71; 1.4.2, p. 63",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c170",
+    "no": "r10.3",
+    "tema": "Mnemônicos da Apostila",
+    "pergunta": "Que mnemônico fixa a ordem e a natureza do i-vector e do x-vector?",
+    "resposta": [
+      "\"I de início, X de sucessor\""
+    ],
+    "fonte": "Etapa 05 — Mnemônicos, p. 71",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c171",
+    "no": "r10.3",
+    "tema": "Mnemônicos da Apostila",
+    "pergunta": "Que mnemônico fixa a unidade da DER?",
+    "resposta": [
+      "\"A DER conta relógio, não palavras\""
+    ],
+    "fonte": "Etapa 05 — Mnemônicos, p. 71",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c172",
+    "no": "r10.3",
+    "tema": "Mnemônicos da Apostila",
+    "pergunta": "Que mnemônico fixa que o canal identifica o microfone, não o orador?",
+    "resposta": [
+      "\"Canal não é pessoa\""
+    ],
+    "fonte": "Etapa 05 — Mnemônicos, p. 71",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c173",
+    "no": "r11",
+    "tema": "Como a Cebraspe Pode Cobrar",
+    "pergunta": "Que incidência a ficha do capítulo atribui ao subitem 1.4?",
+    "resposta": [
+      "Alta, como estimativa do autor da apostila"
+    ],
+    "fonte": "Etapa 05 — Ficha do capítulo, p. 62",
+    "explicacao": "Estimativa não verificável no material (H1).",
+    "classificacao": "hipótese (estimativa do autor da apostila)",
+    "auditoria": [
+      "H1"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c174",
+    "no": "r11",
+    "tema": "Como a Cebraspe Pode Cobrar",
+    "pergunta": "Segundo o autor da apostila, que capítulo do bloco 1 tem maior potencial de troca de conceitos?",
+    "resposta": [
+      "O 1.4 (diarização de falantes)"
+    ],
+    "fonte": "Etapa 05 — Como a Cebraspe pode cobrar, p. 69",
+    "explicacao": "Leitura do autor, sem dados no material (H1).",
+    "classificacao": "hipótese (estimativa do autor da apostila)",
+    "auditoria": [
+      "H1"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c175",
+    "no": "r11",
+    "tema": "Como a Cebraspe Pode Cobrar",
+    "pergunta": "Os ângulos de cobrança da apostila são previsão confirmada de prova?",
+    "resposta": [
+      "Não; são leitura do autor da apostila"
+    ],
+    "fonte": "Etapa 05 — Como a Cebraspe pode cobrar, p. 69",
+    "classificacao": "hipótese (estimativa do autor da apostila)",
+    "auditoria": [
+      "H1",
+      "H2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c176",
+    "no": "r11.1",
+    "tema": "Cinco Ângulos de Cobrança",
+    "pergunta": "Quais são os cinco ângulos de cobrança listados pela apostila?",
+    "resposta": [
+      "As quatro tarefas",
+      "Etapas do pipeline",
+      "Natureza do agrupamento",
+      "DER",
+      "Captação"
+    ],
+    "fonte": "Etapa 05 — Como a Cebraspe pode cobrar, p. 69",
+    "explicacao": "Lista do autor da apostila, não regra da banca (H2).",
+    "classificacao": "classificação analítica da apostila",
+    "auditoria": [
+      "H2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c177",
+    "no": "r11.1",
+    "tema": "Cinco Ângulos de Cobrança",
+    "pergunta": "Qual par de tarefas a apostila aponta como o mais provável de troca?",
+    "resposta": [
+      "Diarização e identificação de locutor"
+    ],
+    "fonte": "Etapa 05 — Como a Cebraspe pode cobrar, p. 69",
+    "explicacao": "Estimativa do autor (H2).",
+    "classificacao": "classificação analítica da apostila",
+    "auditoria": [
+      "H2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c178",
+    "no": "r11.1",
+    "tema": "Cinco Ângulos de Cobrança",
+    "pergunta": "Que palavras marcam a conclusão exagerada no ângulo da captação?",
+    "resposta": [
+      "\"Dispensa\" e \"garante\""
+    ],
+    "fonte": "Etapa 05 — Como a Cebraspe pode cobrar, p. 69",
+    "classificacao": "classificação analítica da apostila",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c179",
+    "no": "r11.1",
+    "tema": "Cinco Ângulos de Cobrança",
+    "pergunta": "Segundo a apostila, como tende a estar um item que diga que a diarização informa o nome do orador ou gera um áudio por voz?",
+    "resposta": [
+      "Errado: entra o sentido estrito"
+    ],
+    "fonte": "Etapa 05 — Como a Cebraspe pode cobrar, p. 69",
+    "explicacao": "Tendência apontada pelo autor, sem dados no material (H2).",
+    "classificacao": "hipótese (estimativa do autor da apostila)",
+    "auditoria": [
+      "H2"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c180",
+    "no": "r11.2",
+    "tema": "Biometria e Autenticação nas Provas Anteriores",
+    "pergunta": "Segundo a leitura corrente registrada na apostila, quando a voz gravada passa a ser dado biométrico?",
+    "resposta": [
+      "Quando é tratada para identificar ou autenticar alguém (impressão vocal)"
+    ],
+    "fonte": "Etapa 05 — Como já caiu em prova, gabarito, p. 70",
+    "explicacao": "A apostila liga isso ao art. 5º, II, da LGPD e o classifica como sensível; não verificado no texto da lei (D5).",
+    "classificacao": "fato com fonte citada, não conferida",
+    "auditoria": [
+      "D5"
+    ],
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c181",
+    "no": "r11.2",
+    "tema": "Biometria e Autenticação nas Provas Anteriores",
+    "pergunta": "Por quais três tipos de fator se pode autenticar a identidade?",
+    "resposta": [
+      "Algo que se sabe, que se possui ou que se é"
+    ],
+    "fonte": "Etapa 05 — Como já caiu em prova, gabarito, p. 70",
+    "explicacao": "Exemplos da apostila: senha; cartão ou aparelho; biometria (digital, face, voz).",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "rf-1-4-c182",
+    "no": "r11.2",
+    "tema": "Biometria e Autenticação nas Provas Anteriores",
+    "pergunta": "Em que categoria de autenticação entra a impressão vocal?",
+    "resposta": [
+      "Algo que se é (biometria)"
+    ],
+    "fonte": "Etapa 05 — Como já caiu em prova, gabarito, p. 70",
+    "classificacao": "fato da fonte",
+    "origem": "inédito Claude"
+  }
+]
