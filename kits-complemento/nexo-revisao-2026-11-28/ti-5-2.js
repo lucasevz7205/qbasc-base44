@@ -1,9 +1,10 @@
 import mapa from '../../src/data/kits/ti/ti-5-2/mapa.json' with { type: 'json' };
 import { vincular, item } from './modelo.js';
 import { ti52Boards } from './ti-5-2-quadros.js';
+import { ti52Scenarios } from './ti-5-2-cenarios.js';
 
 function ficha(id, explicacao, visual, d0, d7) {
-  return { id, explicacao, visual, boards: [ti52Boards[id]], d0, d7 };
+  return { id, explicacao, visual, boards: [ti52Boards[id], ...(ti52Scenarios[id] ?? [])], d0, d7 };
 }
 
 export const ti = vincular(mapa, {

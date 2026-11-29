@@ -4,7 +4,7 @@ import {availablePuzzleSlot,evaluatePuzzle,placePiece,removePuzzlePiece,validPuz
 import {shufflePuzzlePieces} from '@/lib/nexo/association-puzzle';
 import {rotatePieces} from '@/lib/nexo/experiment-refinements';
 import NexoAssociationFeedback, { NexoAssociationMark } from './NexoAssociationFeedback';
-export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,onPracticeComplete,onReveal,onReviewChange,boardHeader,boardFooter,pieceOrder,shuffle=false,shufflePieces,confirmLabel='Conferir respostas'}){
+export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,onPracticeComplete,onReveal,onReviewChange,boardHeader,boardFooter,pieceOrder,shuffle=false,shufflePieces,inlineReview=true,confirmLabel='Conferir respostas'}){
   const [placements,setPlacements]=React.useState({});
   const [selected,setSelected]=React.useState(null);
   const [focus,setFocus]=React.useState(null);
@@ -70,7 +70,7 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
       {puzzle.reviewTogether&&result.total>0&&<div className="nexo-submit-puzzle">
         <button type="button" className="qb-btn qb-btn--secondary" disabled={submitted||result.status==='incomplete'}
           onClick={()=>{setSubmitted(true);onReveal?.(true);onReviewChange?.(result);onPracticeComplete?.();}}>{confirmLabel}</button>
-        {submitted&&<NexoAssociationFeedback puzzle={puzzle} result={result} />}
+        {inlineReview&&submitted&&<NexoAssociationFeedback puzzle={puzzle} result={result} />}
       </div>}
       {typeof boardFooter==='function'&&boardFooter({placements})}
       <div className="nexo-puzzle-progress" aria-live="polite"><span>{reveal
