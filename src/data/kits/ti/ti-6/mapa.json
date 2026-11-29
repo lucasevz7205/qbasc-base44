@@ -1,0 +1,202 @@
+{
+  "topico": "ti-6",
+  "materia": "ti",
+  "centro": "⚖️ 6 Ética e responsabilidade digital no serviço público",
+  "ramos": [
+    {
+      "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r1",
+      "cor": 1,
+      "t": "LGPD no serviço público",
+      "n": "princípios · sem consentimento · encarregado · anonimização",
+      "x": {
+        "e": "A LGPD (Lei nº 13.709/2018) vale para o poder público. Para tratar dados pessoais no exercício de suas competências legais, o órgão não depende de consentimento, mas deve informar com clareza em que hipóteses trata dados e indicar um encarregado (DPO).",
+        "ex": "Executar política pública dispensa consentimento (arts. 7º, III, e 23).",
+        "trap": "Dizer que o órgão público só trata dados com consentimento.",
+        "src": "TI 6 — Ética e responsabilidade digital: complemento ao LDI (documento próprio)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r1.1",
+          "t": "Tratamento sem consentimento",
+          "n": "arts. 7º, III, e 23",
+          "x": {
+            "e": "Competências legais e políticas públicas dispensam consentimento; em troca, transparência e encarregado.",
+            "src": "seção LGPD no serviço público",
+            "trap": "Dizer que o órgão público só trata dados com consentimento."
+          }
+        },
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r1.2",
+          "t": "Princípios e anonimização",
+          "n": "10 princípios do art. 6º · art. 12",
+          "x": {
+            "e": "Necessidade limita o tratamento ao mínimo; anonimizado, em regra, não é dado pessoal.",
+            "src": "seção LGPD no serviço público",
+            "trap": "Dizer que o órgão público só trata dados com consentimento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r2",
+      "cor": 2,
+      "t": "Dado pessoal sensível",
+      "n": "art. 5º, II · lista",
+      "x": {
+        "e": "Dado pessoal sensível (art. 5º, II) é o dado sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização religiosa, filosófica ou política, saúde, vida sexual, dado genético ou biométrico, vinculado a uma pessoa natural.",
+        "ex": "Opinião política e dado biométrico são sensíveis.",
+        "trap": "Excluir da lista itens que nela constam (biométrico, genético).",
+        "src": "TI 6 — Ética e responsabilidade digital: complemento ao LDI (documento próprio)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r2.1",
+          "t": "A lista",
+          "n": "art. 5º, II",
+          "x": {
+            "e": "Origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, genético, biométrico.",
+            "src": "seção LGPD no serviço público",
+            "trap": "Excluir da lista itens que nela constam (biométrico, genético)."
+          }
+        },
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r2.2",
+          "t": "Vinculação à pessoa",
+          "n": "pessoa natural",
+          "x": {
+            "e": "O dado só é sensível quando vinculado a uma pessoa natural.",
+            "src": "seção LGPD no serviço público",
+            "trap": "Excluir da lista itens que nela constam (biométrico, genético)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r3",
+      "cor": 3,
+      "t": "Transparência (LAI) × proteção de dados (LGPD)",
+      "n": "publicidade regra · art. 31 · prazos do art. 24 · Tema 483",
+      "x": {
+        "e": "A LGPD não revogou a LAI (Lei nº 12.527/2011). A regra geral é publicidade, e o sigilo é exceção (art. 3º, I). Informação pessoal sobre intimidade, vida privada, honra e imagem tem acesso restrito por até 100 anos, independentemente de classificação (art. 31). Prazos de sigilo (art. 24): ultrassecreta 25, secreta 15, reservada 5 anos.",
+        "ex": "Remuneração de servidor é pública (STF, Tema 483).",
+        "trap": "Dizer que a LGPD tornou o sigilo regra ou que o art. 31 segue os prazos do art. 24.",
+        "src": "TI 6 — Ética e responsabilidade digital: complemento ao LDI (documento próprio)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r3.1",
+          "t": "Regra e exceção",
+          "n": "art. 3º, I",
+          "x": {
+            "e": "Publicidade é a regra; sigilo, a exceção.",
+            "src": "seção Transparência (LAI) × proteção de dados (LGPD)",
+            "trap": "Dizer que a LGPD tornou o sigilo regra ou que o art. 31 segue os prazos do art. 24."
+          }
+        },
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r3.2",
+          "t": "Pessoal e classificada",
+          "n": "art. 31 e art. 24",
+          "x": {
+            "e": "Informação pessoal: até 100 anos, fora do quadro de classificação.",
+            "src": "seção Transparência (LAI) × proteção de dados (LGPD)",
+            "trap": "Dizer que a LGPD tornou o sigilo regra ou que o art. 31 segue os prazos do art. 24."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r4",
+      "cor": 4,
+      "t": "Regras da Câmara",
+      "n": "POSIC (Ato da Mesa 231/2025) · IA (Portaria DG 227/2025)",
+      "x": {
+        "e": "O Ato da Mesa nº 231, de 22/12/2025, atualiza a POSIC e protege quatro atributos: confidencialidade, integridade, disponibilidade e autenticidade. Todos os que têm acesso respondem pela segurança, e não só a TI. A Portaria DG nº 227/2025 traz a Política de Governança de IA: quem usa IA generativa responde pelo documento e deve revisá-lo (art. 14); sistemas discriminatórios são vedados (art. 15); o parecer de risco vem do CETIA.",
+        "ex": "Colar dado pessoal em chatbot externo exige autorização prévia (arts. 7º e 8º da Portaria DG 227/2025).",
+        "trap": "Dizer que a segurança da informação é exclusiva da TI.",
+        "src": "TI 6 — Ética e responsabilidade digital: complemento ao LDI (documento próprio)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r4.1",
+          "t": "POSIC",
+          "n": "Ato da Mesa 231/2025",
+          "x": {
+            "e": "Quatro atributos (art. 1º) e cinco princípios (art. 3º); o CGSIC delibera.",
+            "src": "seção Regras da Câmara",
+            "trap": "Dizer que a segurança da informação é exclusiva da TI."
+          }
+        },
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r4.2",
+          "t": "IA na Câmara",
+          "n": "Portaria DG 227/2025",
+          "x": {
+            "e": "Princípios do art. 4º; usuário responde (art. 14); vedações (art. 15); CETIA.",
+            "src": "seção Regras da Câmara",
+            "trap": "Dizer que a segurança da informação é exclusiva da TI."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r5",
+      "cor": 5,
+      "t": "Conduta do servidor no ambiente digital",
+      "n": "Lei 8.112: arts. 116, VIII; 117, XVI; 132, IX",
+      "x": {
+        "e": "Os servidores seguem a Lei nº 8.112/1990. Art. 116, VIII (dever): guardar sigilo sobre assunto da repartição. Art. 117, XVI (proibição): usar pessoal ou recursos materiais da repartição em atividades particulares. Art. 132, IX (demissão): revelar segredo apropriado em razão do cargo. Responsabilidade digital é do usuário, não da ferramenta.",
+        "ex": "Colar minuta restrita em chatbot externo: descumpre o dever de sigilo.",
+        "trap": "Atribuir a responsabilidade à ferramenta e não ao usuário.",
+        "src": "TI 6 — Ética e responsabilidade digital: complemento ao LDI (documento próprio)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r5.1",
+          "t": "Dever, proibição e demissão",
+          "n": "arts. 116, VIII; 117, XVI; 132, IX",
+          "x": {
+            "e": "Cada dispositivo tem um exemplo digital.",
+            "src": "seção Conduta do servidor no ambiente digital",
+            "trap": "Atribuir a responsabilidade à ferramenta e não ao usuário."
+          }
+        },
+        {
+          "id": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r5.2",
+          "t": "Responsabilidade do usuário",
+          "n": "Portaria DG 227/2025, art. 14; POSIC",
+          "x": {
+            "e": "O usuário responde pelo que insere, publica e gera com IA.",
+            "src": "seção Conduta do servidor no ambiente digital",
+            "trap": "Atribuir a responsabilidade à ferramenta e não ao usuário."
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "A LGPD define dado pessoal e sensível.",
+      "de": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r1",
+      "para": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r2"
+    },
+    {
+      "rotulo": "LGPD e LAI convivem: dado pessoal tem restrição própria.",
+      "de": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r2",
+      "para": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r3"
+    },
+    {
+      "rotulo": "A POSIC repete a fórmula publicidade regra, sigilo exceção.",
+      "de": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r3",
+      "para": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r4"
+    },
+    {
+      "rotulo": "As regras da Câmara ancoram os deveres do servidor.",
+      "de": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r4",
+      "para": "kit-arr-ti-6-etica-e-responsabilidade-digital-2026-11-29-r5"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-TI-6-ETICA-E-RESPONSABILIDADE-DIGITAL-2026-11-29": {}
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "topico": "da-8-3",
+  "materia": "da",
+  "centro": "🤝 8.3 Coprodução do bem público, participação cidadã e transparência ativa",
+  "ramos": [
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1",
+      "cor": 1,
+      "t": "Coprodução do bem público",
+      "n": "Ostrom · Salm e Menegasso · Brudney e England · Whitaker · Bovaird",
+      "x": {
+        "e": "Coprodução é quando o cidadão, sozinho, em grupo ou em comunidade, contribui com tempo, trabalho, conhecimento ou recursos para produzir o serviço junto com o Estado. Ostrom (1996): insumos fornecidos por quem não pertence à organização produtora.",
+        "ex": "Banco de leite humano, Defesa Civil comunitária, mutirão escolar, coleta seletiva com cooperativas.",
+        "trap": "Tomar coprodução por participação ou controle social; achar que ela se limita à execução ou que desobriga o Estado.",
+        "src": "Administração Pública · Etapa 05 · Coprodução, participação cidadã e transparência ativa (Legislativo Facilitado)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1.1",
+          "t": "Conceito e autores",
+          "n": "Ostrom 1996 · Salm e Menegasso",
+          "x": {
+            "e": "Ostrom define coprodução; Salm e Menegasso tratam da coprodução do bem público como complemento dos modelos de administração.",
+            "src": "5.1",
+            "trap": "Tomar coprodução por participação ou controle social; achar que ela se limita à execução ou que desobriga o Estado."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1.2",
+          "t": "Tipologias",
+          "n": "Brudney e England · Whitaker · Bovaird",
+          "x": {
+            "e": "Individual, grupal, coletiva; solicitar, prestar assistência, ajustar; coplanejamento, codesenho, coentrega, coavaliação.",
+            "src": "5.1",
+            "trap": "Tomar coprodução por participação ou controle social; achar que ela se limita à execução ou que desobriga o Estado."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1.3",
+          "t": "Cuidados",
+          "n": "desigualdade · sobrecarga · responsabilização",
+          "x": {
+            "e": "Coproduzir não desobriga o Estado; participa quem tem tempo e informação.",
+            "src": "5.1",
+            "trap": "Tomar coprodução por participação ou controle social; achar que ela se limita à execução ou que desobriga o Estado."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2",
+      "cor": 2,
+      "t": "Escada de Arnstein",
+      "n": "oito degraus · três níveis · tokenismo",
+      "x": {
+        "e": "Arnstein (1969) ordena a participação em oito degraus, do mais baixo ao mais alto: não participação (manipulação, terapia), concessão mínima ou tokenismo (informação, consulta, pacificação) e poder cidadão (parceria, delegação de poder, controle cidadão).",
+        "ex": "Audiência pública que só ouve a população fica em consulta, ou seja, tokenismo.",
+        "trap": "Chamar informar ou consultar de poder cidadão.",
+        "src": "Administração Pública · Etapa 05 · Coprodução, participação cidadã e transparência ativa (Legislativo Facilitado)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2.1",
+          "t": "Não participação",
+          "n": "manipulação · terapia",
+          "x": {
+            "e": "Os dois degraus mais baixos.",
+            "src": "5.2.1",
+            "trap": "Chamar informar ou consultar de poder cidadão."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2.2",
+          "t": "Tokenismo",
+          "n": "informação · consulta · pacificação",
+          "x": {
+            "e": "O cidadão fala, mas não decide.",
+            "src": "5.2.1",
+            "trap": "Chamar informar ou consultar de poder cidadão."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2.3",
+          "t": "Poder cidadão",
+          "n": "parceria · delegação · controle cidadão",
+          "x": {
+            "e": "Os degraus em que o cidadão tem poder real de decisão.",
+            "src": "5.2.1",
+            "trap": "Chamar informar ou consultar de poder cidadão."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3",
+      "cor": 3,
+      "t": "Instrumentos de participação",
+      "n": "CF art. 1º e 37, § 3º · Lei 13.460/2017 · conselhos · orçamento participativo · ouvidorias",
+      "x": {
+        "e": "A CF prevê o poder exercido diretamente pelo povo (art. 1º, parágrafo único) e a lei sobre a participação do usuário na administração (art. 37, § 3º), regulamentada pela Lei 13.460/2017. Instrumentos: conselhos, conferências, audiências e consultas públicas, orçamento participativo, ouvidorias, iniciativa popular.",
+        "ex": "Orçamento participativo de Porto Alegre (1989), que combina assembleias e delegados.",
+        "trap": "Dizer que o orçamento participativo é só direto ou que a ouvidoria não pode propor melhorias.",
+        "src": "Administração Pública · Etapa 05 · Coprodução, participação cidadã e transparência ativa (Legislativo Facilitado)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3.1",
+          "t": "Base constitucional",
+          "n": "art. 1º, parágrafo único · art. 37, § 3º",
+          "x": {
+            "e": "Poder exercido diretamente; lei disciplina a participação do usuário.",
+            "src": "5.2",
+            "trap": "Dizer que o orçamento participativo é só direto ou que a ouvidoria não pode propor melhorias."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3.2",
+          "t": "Orçamento participativo",
+          "n": "Porto Alegre · direto e indireto",
+          "x": {
+            "e": "A população decide parte dos investimentos.",
+            "src": "5.2",
+            "trap": "Dizer que o orçamento participativo é só direto ou que a ouvidoria não pode propor melhorias."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3.3",
+          "t": "Ouvidorias",
+          "n": "reclamações, denúncias, sugestões",
+          "x": {
+            "e": "Também propõem melhorias e estimulam a participação.",
+            "src": "5.2",
+            "trap": "Dizer que o orçamento participativo é só direto ou que a ouvidoria não pode propor melhorias."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4",
+      "cor": 4,
+      "t": "Controle social e accountability",
+      "n": "vertical · horizontal · societal",
+      "x": {
+        "e": "Controle social é a fiscalização da gestão pública pela sociedade, em todas as fases da política. Accountability inclui transparência, justificação das decisões (answerability) e capacidade de sanção e correção (enforcement). Tipos: vertical (eleitor), horizontal (entre órgãos do Estado, O’Donnell) e societal (sociedade civil e imprensa).",
+        "ex": "Observatório social acompanhando gastos; TCU e CGU no controle horizontal; eleições no controle vertical.",
+        "trap": "Chamar o controle da sociedade de accountability horizontal; limitar o controle social à formulação.",
+        "src": "Administração Pública · Etapa 05 · Coprodução, participação cidadã e transparência ativa (Legislativo Facilitado)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4.1",
+          "t": "Controle social",
+          "n": "fiscalizar em todas as fases",
+          "x": {
+            "e": "Agenda, formulação, implementação, execução orçamentária e avaliação.",
+            "src": "5.3",
+            "trap": "Chamar o controle da sociedade de accountability horizontal; limitar o controle social à formulação."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4.2",
+          "t": "Accountability",
+          "n": "transparência · answerability · enforcement",
+          "x": {
+            "e": "Mais do que prestar contas.",
+            "src": "5.3",
+            "trap": "Chamar o controle da sociedade de accountability horizontal; limitar o controle social à formulação."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4.3",
+          "t": "Tipos",
+          "n": "vertical · horizontal · societal",
+          "x": {
+            "e": "Quem cobra quem.",
+            "src": "5.3",
+            "trap": "Chamar o controle da sociedade de accountability horizontal; limitar o controle social à formulação."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5",
+      "cor": 5,
+      "t": "Transparência ativa × passiva",
+      "n": "LAI art. 8º · arts. 10 e 11 · conteúdo mínimo · municípios até 10 mil",
+      "x": {
+        "e": "Transparência ativa: o órgão publica por iniciativa própria, independentemente de requerimentos, em local de fácil acesso (LAI, art. 8º), com sítio oficial na internet. Passiva: responde a pedidos (arts. 10 e 11), de imediato ou em até 20 dias, prorrogáveis por 10. Municípios até 10 mil habitantes dispensados da internet, mas obrigados à execução orçamentária em tempo real.",
+        "ex": "Portal com despesas, licitações, contratos e respostas a perguntas frequentes (ativa); pedido pelo Fala.BR (passiva).",
+        "trap": "Trocar ativa por passiva; achar que o município pequeno está dispensado de toda divulgação.",
+        "src": "Administração Pública · Etapa 05 · Coprodução, participação cidadã e transparência ativa (Legislativo Facilitado)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5.1",
+          "t": "Ativa",
+          "n": "sem pedido · art. 8º",
+          "x": {
+            "e": "Conteúdo mínimo no § 1º.",
+            "src": "5.4",
+            "trap": "Trocar ativa por passiva; achar que o município pequeno está dispensado de toda divulgação."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5.2",
+          "t": "Passiva",
+          "n": "a pedido · 20 + 10 dias",
+          "x": {
+            "e": "SIC; Fala.BR no Executivo federal.",
+            "src": "5.4",
+            "trap": "Trocar ativa por passiva; achar que o município pequeno está dispensado de toda divulgação."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5.3",
+          "t": "Exceções",
+          "n": "municípios até 10 mil · entidades privadas",
+          "x": {
+            "e": "Execução orçamentária em tempo real continua obrigatória; entidades privadas sem fins lucrativos se sujeitam à LAI quanto aos recursos públicos.",
+            "src": "5.4",
+            "trap": "Trocar ativa por passiva; achar que o município pequeno está dispensado de toda divulgação."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6",
+      "cor": 6,
+      "t": "Dados abertos, governo aberto e Câmara",
+      "n": "Decreto 8.777/2016 · Decreto 10.160/2019 · CIGA · Portal da Transparência",
+      "x": {
+        "e": "Dados abertos são dados públicos em formato aberto, legível por máquina e livre para reuso (Decreto 8.777/2016). Governo aberto reúne transparência, participação, prestação de contas e inovação (Decreto 10.160/2019; CIGA coordenado pela CGU). A transparência ativa é pré-condição da participação e do controle social e não elimina os outros canais.",
+        "ex": "A Câmara tem audiências, Comissão de Legislação Participativa, e-Democracia e Ouvidoria Parlamentar, e divulga suas despesas no próprio portal.",
+        "trap": "Achar que o Portal da Transparência do Governo Federal cobre a Câmara; achar que a divulgação proativa elimina outros canais.",
+        "src": "Administração Pública · Etapa 05 · Coprodução, participação cidadã e transparência ativa (Legislativo Facilitado)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6.1",
+          "t": "Dados abertos",
+          "n": "formato aberto · legível por máquina",
+          "x": {
+            "e": "Decreto 8.777/2016: publicidade como regra, sigilo como exceção.",
+            "src": "5.4",
+            "trap": "Achar que o Portal da Transparência do Governo Federal cobre a Câmara; achar que a divulgação proativa elimina outros canais."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6.2",
+          "t": "Governo aberto",
+          "n": "Decreto 10.160/2019 · CIGA",
+          "x": {
+            "e": "Planos de ação; OGP desde 2011.",
+            "src": "5.4",
+            "trap": "Achar que o Portal da Transparência do Governo Federal cobre a Câmara; achar que a divulgação proativa elimina outros canais."
+          }
+        },
+        {
+          "id": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6.3",
+          "t": "Na Câmara",
+          "n": "canais de participação e portal próprio",
+          "x": {
+            "e": "O Portal da Transparência do Governo Federal trata do Executivo.",
+            "src": "Na prática da Câmara",
+            "trap": "Achar que o Portal da Transparência do Governo Federal cobre a Câmara; achar que a divulgação proativa elimina outros canais."
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Coprodução produz junto; a escada mede o poder de decisão do cidadão.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r1",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2"
+    },
+    {
+      "rotulo": "Os degraus se realizam em conselhos, conferências, orçamento participativo e ouvidorias.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r2",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3"
+    },
+    {
+      "rotulo": "Participar decide ou opina; controle social fiscaliza em todas as fases.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r3",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4"
+    },
+    {
+      "rotulo": "Sem informação não há controle: a transparência ativa é pré-condição.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r4",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5"
+    },
+    {
+      "rotulo": "Dados abertos e governo aberto ampliam a transparência ativa.",
+      "de": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r5",
+      "para": "kit-arr-da-8-3-coproducao-do-bem-publico-2026-11-29-r6"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-DA-8-3-COPRODUCAO-DO-BEM-PUBLICO-2026-11-29": {}
+  }
+}
