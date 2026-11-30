@@ -10,6 +10,7 @@ import { LP2_REVISION_ACTIVITIES } from './lp-2-revision.js';
 import { PL31_SECTION_PRACTICES, PL31_TOPICS } from './pl31-topic-practices.js';
 import { AP83_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/ap-8-3.js';
 import { TI6_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/ti-6.js';
+import { DC82_ACTIVITIES } from './dc82-procedures.js';
 import { LG2_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/lg-2.js';
 
 export const revisionTaskId = (topicId, nodeId) => 'revisao:' + topicId + ':' + nodeId;
@@ -38,7 +39,7 @@ export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti
   topicNodeId: lesson.boards?.[0]?.topicNodeId,
   revision: { lesson, kit, ...([rccn, fala].includes(kit) && { practiceNodeId: kit.ramos.find(topic => topic.nos.includes(lesson.id))?.id }) },
   items: [lesson.d0, lesson.d7].map(item => ({ ...item, comentario: item.explicacao })),
-}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES];
+}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId)];
 
 const pl31Sections = new Map(PL31_SECTION_PRACTICES.map(practice => [revisionTaskId(practice.kit.topico, practice.nodeId), practice]));
 const LESSON_TASKS = REVISION_ACTIVITIES.map(activity => ({
