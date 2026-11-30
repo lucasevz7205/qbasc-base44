@@ -114,6 +114,7 @@ export function QBStudyProvider({ children }) {
   const [recentTopics, setRecentTopics] = React.useState([]);
   const [trainSel, setTrainSel] = React.useState({ subjectId: null, topicId: null });
   const [missing, setMissing] = React.useState(null);
+  const [plannedTaskId, setPlannedTaskId] = React.useState(null);
   const [backTo, setBackTo] = React.useState('dashboard');
   const [returnTo, setReturnTo] = React.useState(null);
 
@@ -299,6 +300,7 @@ export function QBStudyProvider({ children }) {
   const go = React.useCallback(
     (nextView, arg) => {
       setMissing(null);
+      if (activeView === 'plan' && arg?.plannedTaskId) setPlannedTaskId(arg.plannedTaskId);
       if (nextView === 'study' && arg?.topicId) {
         setStudyTopicId(arg.topicId);
         setStudyRadialOpen(false);
@@ -510,7 +512,7 @@ export function QBStudyProvider({ children }) {
       setTrainSel,
       missing,
       clearMissing: () => setMissing(null),
-      backTo,
+      backTo, plannedTaskId,
       returnTo,
       setReturnTo,
       mapProps,
@@ -536,7 +538,7 @@ export function QBStudyProvider({ children }) {
       studyTopicId,
       trainSel,
       missing,
-      backTo,
+      backTo, plannedTaskId,
       returnTo,
       mapProps,
       pendingByTopic,

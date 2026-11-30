@@ -18,7 +18,7 @@ import { mechanismOptionList } from '@/lib/cebraspe-v1-taxonomy';
 import { QuestionFilters } from '@/components/qb/questions/QuestionFilters';
 import { useStudyActivity, useStudyCompletion } from '@/lib/StudyClockContext';
 
-function SessionSummary({ answers, go, qs, ganBatch, scheduledReview, concept, onReturn }) {
+function SessionSummary({ answers, go, qs, ganBatch, scheduledReview, concept, onReturn, fromPlan }) {
   const [showItems, setShowItems] = React.useState(false);
   const answered = qs.filter(q => answers[q.id]?.revealed);
   const right = answered.filter(q => answers[q.id].answer === (answers[q.id].keyAtAnswer || q.key)).length;
@@ -79,12 +79,12 @@ function SessionSummary({ answers, go, qs, ganBatch, scheduledReview, concept, o
           </Button>
         )}
         {concept && <Button icon="network" onClick={onReturn}>Voltar ao conceito</Button>}
-        {!scheduledReview && (!concept || concept.cardIds.length > 0) && <Button variant={ganBatch?.originNodeId || concept ? 'secondary' : 'primary'} iconRight="arrow-right"
+        {!fromPlan && !scheduledReview && (!concept || concept.cardIds.length > 0) && <Button variant={ganBatch?.originNodeId || concept ? 'secondary' : 'primary'} iconRight="arrow-right"
           onClick={() => go('flashcards', concept ? { topicId: concept.topicId, cardIds: concept.cardIds, concept } : { topicId: ganBatch?.topicId })}>
           Seguir para flashcards
         </Button>}
         <Button variant="secondary" icon="chart-column" onClick={() => go('performance', 'diaria')}>Ver desempenho diário</Button>
-        <Button variant="secondary" icon="target" onClick={() => go('train')}>Voltar a Treinar</Button>
+        <Button variant="secondary" icon="target" onClick={fromPlan ? onReturn : () => go('train')}>{fromPlan ? 'Voltar ao planejamento' : 'Voltar a Treinar'}</Button>
       </div>
     </Panel>
   );
@@ -101,6 +101,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
   }, [session.questionIds, session.customQuestions, QB_DATA.questions]);
 
   const { idx, answers, focus, ganBatch } = session;
+  const fromPlan = backTo === 'plan';
   const scheduledReview = !!session.selection?.scheduledReview;
   const concept = session.selection?.concept;
   const origin = concept || (ganBatch?.originNodeId ? { nodeId: ganBatch.originNodeId, topicId: ganBatch.topicId } : null);
@@ -313,10 +314,10 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
           {!session.questionIds ? <p role="status">Preparando questões…</p> : !qs.length ? (
             <Panel>
               <p>{session.selection?.filter === 'wrong' ? 'Nenhuma questão errada nesta seleção.' : session.selection?.filter === 'unseen' ? 'Nenhuma questão inédita nesta seleção.' : 'Sem questões para esta seleção.'}</p>
-              <Button onClick={concept ? returnFromQuestions : () => go('train')}>{concept ? 'Voltar ao conceito' : 'Voltar a Treinar'}</Button>
+              <Button onClick={concept || fromPlan ? returnFromQuestions : () => go('train')}>{concept ? 'Voltar ao conceito' : fromPlan ? 'Voltar ao planejamento' : 'Voltar a Treinar'}</Button>
             </Panel>
           ) : done ? (
-            <SessionSummary key={session.sessionId} answers={answers} go={go} qs={qs.filter(item => answers[item.id]?.revealed || !QB_DATA.excludedQuestionIds.has(item.id))} ganBatch={ganBatch} scheduledReview={scheduledReview} concept={concept} onReturn={returnFromQuestions} />
+            <SessionSummary key={session.sessionId} answers={answers} go={go} qs={qs.filter(item => answers[item.id]?.revealed || !QB_DATA.excludedQuestionIds.has(item.id))} ganBatch={ganBatch} scheduledReview={scheduledReview} fromPlan={fromPlan} concept={concept} onReturn={returnFromQuestions} />
           ) : excluded ? (
             <Panel>
               <p>Esta questão foi excluída do banco ativo.</p>

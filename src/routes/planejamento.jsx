@@ -15,10 +15,10 @@ export const Route = createFileRoute('/planejamento')({
 });
 
 function PlanejamentoRoute() {
-  const { ui, setUi, subs, setSub, go, openArchitect, toast } = useQBStudy();
+  const { ui, setUi, subs, setSub, go, openArchitect, toast, plannedTaskId } = useQBStudy();
   return (
     <AppShell ui={ui} setUi={setUi} view="plan" quick={subs.plan} go={go} wide>
-      <PlanScreen tab={subs.plan} setTab={setSub('plan')} go={go} openArchitect={openArchitect} toast={toast} />
+      <PlanScreen initialTaskId={plannedTaskId} tab={subs.plan} setTab={setSub('plan')} go={go} openArchitect={openArchitect} toast={toast} />
     </AppShell>
   );
 }

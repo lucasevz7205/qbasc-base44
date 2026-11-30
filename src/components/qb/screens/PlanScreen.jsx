@@ -19,13 +19,13 @@ import { useRealStudy } from '@/lib/qb-real-data';
 
 const WDL = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
 
-export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, toast }) {
+export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, toast, initialTaskId }) {
   const { QB_EDITAL, QB_PLAN, QB_PERF, QB_DATA, records, save, architectAccess } = useRealStudy();
   const P = QB_PLAN, M = QB_METRICS;
   const tasks = P.tasks;
   const [offset, setOffset] = React.useState(0);
   const [selDate, setSelDate] = React.useState(P.today);
-  const [selTask, setSelTask] = React.useState(null);
+  const [selTask, setSelTask] = React.useState(initialTaskId ?? null);
   const [qty, setQty] = React.useState(3);
   const [preview, setPreview] = React.useState(null);
   const [undo, setUndo] = React.useState(null);
@@ -241,7 +241,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
                 {!!launch.actions.length && (
                   <div className="qb-plan-task-detail__actions" role="group" aria-label="Iniciar tarefa">
                     {launch.actions.map((action, index) => (
-                      <Button key={action.view} variant={index === 0 ? 'primary' : 'secondary'} icon={action.icon} onClick={() => go(action.view, action.args)}>{action.label}</Button>
+                      <Button key={action.view} variant={index === 0 ? 'primary' : 'secondary'} icon={action.icon} onClick={() => go(action.view, { ...action.args, plannedTaskId: sel.id })}>{action.label}</Button>
                     ))}
                   </div>
                 )}
