@@ -1,4 +1,4 @@
-import { dc82Orientation } from '@/lib/nexo/dc82-procedures';
+import { recommendDc82Procedure } from '@/lib/nexo/dc82-procedures';
 import { topicOrientation } from '@/lib/nexo/topic-orientation';
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
@@ -98,12 +98,7 @@ export default function AccountPilot({accountId,subjects,context}) {
     directProcurementAvailable={directProcurementAvailable}
     recommend={(task,activity)=>{
       const { subjectId, topicId, nodeId } = activity;
-      if (activity.revision?.dc82Procedure) {
-        const orientation = subjects.some(subject => subject.id === subjectId &&
-          subject.topics.some(topic => topic.id === topicId)) && dc82Orientation(QB_DATA, activity);
-        return orientation ? { model: { title: activity.label }, orientation }
-          : { status: 'review', reason: 'O Tópico de DC 8.2 precisa estar vinculado ao mapa disponível nesta conta.' };
-      }
+      if (activity.revision?.dc82Procedure) return recommendDc82Procedure(QB_DATA, subjects, activity);
       const effectiveSources = getEffectiveSources(QB_DATA, subjectId, topicId);
       if (activity.revision) {
         if (!subjects.some(s => s.id === subjectId && s.topics.some(t => t.id === topicId))) {

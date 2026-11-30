@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DC_8_2_REVISAO } from '../src/lib/kits/dc-8-2.js';
-import { DC82_ACTIVITIES, dc82Orientation } from '../src/lib/nexo/dc82-procedures.js';
+import { DC82_ACTIVITIES, dc82Orientation, recommendDc82Procedure } from '../src/lib/nexo/dc82-procedures.js';
 import { REVISION_TASKS } from '../src/lib/nexo/revision-activities.js';
 
 const procedure = id => DC82_ACTIVITIES.find(activity => activity.nodeId === id).revision.dc82Procedure;
@@ -45,6 +45,9 @@ test('convite, cerimônia, destino do enviado e fala facultativa alteram apenas 
 });
 
 test('promulgação depende da aprovação; índice distingue revogação integral e parcial', () => {
+  assert.match(effect('r5', 'vigencia', { dispositivo: 'arts-72-84' }).label, /72 a 84 estão revogados/);
+  assert.match(effect('r5', 'vigencia', { dispositivo: 'art-85-caput' }).label, /caput do art. 85 está vigente/);
+  assert.match(effect('r5', 'vigencia', { dispositivo: 'art-85-paragrafo' }).label, /parágrafo único do art. 85 está revogado/);
   assert.equal(effect('r5', 'promulgar', { segundoTurno: false }).tone, 'blocked');
   assert.match(effect('r5', 'promulgar', { segundoTurno: true }).label, /Mesas da Câmara e do Senado/);
   assert.equal(procedure('r6').archive.find(a => a.id === '86–88').status, 'Revogados');
@@ -63,4 +66,28 @@ test('orçamento respeita limite, exceção eleitoral e contingência de falta d
   assert.match(effect('r7', 'deliberacao', { votoContrario: true, eleicao: true }).label, /exceção/);
   assert.match(effect('r7', 'parecer', { parecer: false }).label, /Publicação das emendas → sessão conjunta → parecer oral/);
   assert.match(effect('r7', 'emendas', { destaque: true }).label, /fora dos grupos/);
+});
+
+test('PEC abre no Laboratório com título legado, sem inventar vínculo para mapas ambíguos ou ausentes', () => {
+  const activity = DC82_ACTIVITIES.find(item => item.nodeId === 'r5');
+  const root = { id: 'importado', label: 'MAPA armazenado no Base44' };
+  const topic = { id: 'importado::0.4', parent: root.id, label: 'Proposta de Emenda à Constituição — arts. 72–85' };
+  const map = { id: root.id, topicId: 'dc-8-2', subjectId: 'dc', nodes: [root, topic] };
+  const syllabus = [{ id: 'dc', topics: [{ id: 'dc-8-2' }] }];
+  const data = { mindMaps: [map] };
+  assert.deepEqual(recommendDc82Procedure(data, syllabus, activity).orientation, { nucleus: root.label, topic: topic.label });
+  assert.equal(recommendDc82Procedure(data, [], activity).model, undefined);
+  const conflictRange = { ...topic, label: 'Proposta de Emenda à Constituição — arts. 89–103' };
+  assert.equal(dc82Orientation({ mindMaps: [{ ...map, nodes: [root, conflictRange] }] }, activity), null);
+  const renamed = { ...topic, label: 'PEC do mapa antigo' };
+  const withRawId = { mindMaps: [{ ...map, nodes: [root, renamed] }], concepts: {
+    [topic.id]: { nexo: { rawId: 'dc82-r5' } },
+  } };
+  assert.equal(dc82Orientation(withRawId, activity).topic, renamed.label);
+  for (const mindMaps of [[], [map, map]]) {
+    const result = recommendDc82Procedure({ mindMaps }, syllabus, activity);
+    assert.equal(result.model.title, activity.label);
+    assert.equal(result.orientation, null);
+    assert.match(result.reason, /vínculo com o mapa desta conta não foi confirmado/);
+  }
 });

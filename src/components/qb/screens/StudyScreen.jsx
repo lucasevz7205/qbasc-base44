@@ -53,8 +53,8 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
   const allSubjects = QB_DATA.studySubjects?.length ? QB_DATA.studySubjects : QB_EDITAL.subjects;
   const topics = allSubjects.flatMap(s => s.topics.map(t => ({ ...t, subject: s.name, subjectShort: s.short, subjectId: s.id })));
   const selected = topics.find(t => t.id === mapProps?.studyTopicId);
-  const visualLabEntry = ['pl-3-1', 'rf-1-2', 'ti-5-2'].includes(selected?.id) ||
-    ((NOV29_VISUAL_TOPICS.has(selected?.id) || selected?.id === DC82_TOPIC) && selected.resources.maps.length > 0);
+  const visualLabEntry = ['pl-3-1', 'rf-1-2', 'ti-5-2', DC82_TOPIC].includes(selected?.id) ||
+    (NOV29_VISUAL_TOPICS.has(selected?.id) && selected.resources.maps.length > 0);
   const showNexoPractice = useAccountPilotAccess(tab === 'recursos' && (visualLabEntry || selected?.id === 'lp-2'));
   const [deckTopicId, setDeckTopicId] = React.useState(lastDeckTopicId || '');
   const [resRadialOpen, setResRadialOpen] = React.useState(false);
