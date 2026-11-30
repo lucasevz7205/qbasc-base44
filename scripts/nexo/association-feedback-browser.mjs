@@ -25,9 +25,12 @@ const { outputFiles } = await build({
         pieces: [{id:'first',label:'Mesmo texto'},{id:'second',label:'Mesmo texto'}],
         slots: [{id:'a',label:'Encaixe A',expected:'first',explanation:'Primeira peça.'},
                 {id:'b',label:'Encaixe B',expected:'second',explanation:'Segunda peça.'}] };
+      const long = { id:'long-tray', layout:'trajectory', reviewTogether:true, instruction:'Associe as fichas de teste.',
+        pieces: Array.from({length:14},(_,i)=>({id:"piece-"+i,label:"Ficha "+String(i+1).padStart(2,"0")+" para associar no tabuleiro"})),
+        slots: Array.from({length:14},(_,i)=>({id:"slot-"+i,label:"Destino "+String(i+1).padStart(2,"0"),expected:"piece-"+i,explanation:"Relação de teste."})) };
       createRoot(app).render(lp
         ? <NexoLp2Practice revision={lp.revision} reference={lp.revision.lesson.referencia} />
-        : <NexoAssociationPuzzle puzzle={app.dataset.fixture === 'duplicates' ? duplicates : stages.find(stage => stage.id === 'aplicacao')} mode="train" />
+        : <NexoAssociationPuzzle puzzle={app.dataset.fixture === 'long' ? long : app.dataset.fixture === 'duplicates' ? duplicates : stages.find(stage => stage.id === 'aplicacao')} mode="train" />
       );
     `,
     resolveDir: process.cwd(),
@@ -129,9 +132,43 @@ try {
       assert.equal(await twins.count(), 1);
       assert.match(await slot(/Encaixe B/).innerText(), /Mesmo texto/);
 
+      await mount('long');
+      const tray = page.getByRole('region', {name:'Peças para encaixar'});
+      await tray.waitFor();
+      const trayBounds = await tray.boundingBox();
+      const boardBounds = await page.getByRole('group', {name:'Tabuleiro de associações'}).boundingBox();
+      assert.ok(width === 360 ? trayBounds.y + trayBounds.height <= boardBounds.y : trayBounds.x > boardBounds.x + boardBounds.width);
+      const firstPiece = choose(/^Ficha 01/);
+      await act(firstPiece);
+      await tray.hover();
+      await page.mouse.wheel(0,500);
+      await page.waitForFunction(()=>document.querySelector('.nexo-piece-tray__scroll').scrollTop>200);
+      assert.equal(await firstPiece.getAttribute('aria-pressed'),'true');
+      assert.equal(await page.evaluate(()=>globalThis.scrollY),0);
+      await page.mouse.wheel(0,-1000);
+      await page.waitForFunction(()=>document.querySelector('.nexo-piece-tray__scroll').scrollTop===0);
+      assert.equal(await firstPiece.getAttribute('aria-pressed'),'true');
+      await tray.focus();
+      await tray.press('PageDown');
+      await page.waitForFunction(()=>document.querySelector('.nexo-piece-tray__scroll').scrollTop>0);
+      await tray.press('Home');
+      await page.waitForFunction(()=>document.querySelector('.nexo-piece-tray__scroll').scrollTop===0);
+      assert.equal(await firstPiece.getAttribute('aria-pressed'),'true');
+      await page.evaluate(()=>globalThis.scrollTo(0,340));
+      const stickyTop = (await tray.boundingBox()).y;
+      assert.ok(stickyTop>=0&&stickyTop<70, 'A bandeja permanece junto do tabuleiro ao rolar.');
+      await act(slot(/^Destino 04/));
+      assert.equal(await firstPiece.count(),0);
+      assert.match(await slot(/^Destino 04/).innerText(),/Ficha 01/);
+      await act(page.getByRole('button',{name:'Retirar peça do encaixe em foco'}));
+      await firstPiece.waitFor();
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth),true);
+      process.stdout.write('Bandeja rolável, seleção preservada e encaixe testados em ' + width + ' px.\n');
+
       const panel = page.getByRole('complementary', {name:'Fonte do experimento'});
       const attempt = panel.getByRole('list', {name:'Análise dos seus encaixes'});
       await mount('lp-2-r1');
+      assert.equal(await panel.isVisible(),false);
       const place = async (text, destination) => {
         await act(choose(text));
         await act(slot(destination));
@@ -143,6 +180,7 @@ try {
       assert.equal(await attempt.count(), 0);
       await act(check);
       assert.match(await score.innerText(), /2\/4/);
+      assert.equal(await panel.isVisible(),true);
       const manual = attempt.getByRole('listitem').filter({hasText:/^Errado Receita culinária/});
       const recipe = attempt.getByRole('listitem').filter({hasText:/^Errado Manual/});
       assert.match(await manual.innerText(), /Gênero textual: Manual/);

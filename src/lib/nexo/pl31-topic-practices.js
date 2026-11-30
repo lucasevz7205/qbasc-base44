@@ -1,6 +1,8 @@
 import mapa from '../../data/kits/pl/pl-3-1/mapa.json' with { type: 'json' };
 import { rccn } from '../../../kits-complemento/nexo-revisao-2026-11-28/pl-3-1.js';
 
+import { PL31_RCCN_SOURCE, PL31_SECTION_SCENES } from './pl31-section-scenes.js';
+
 const yesNo = [['sim', 'Sim'], ['nao', 'Não']];
 const voteResults = [['sim', 'Favorável'], ['nao', 'Contrário']];
 
@@ -77,7 +79,31 @@ export const PL31_TOPICS = mapa.ramos.map(branch => ({
   ...practices[branch.id],
 }));
 
+export const PL31_SECTION_PRACTICES = PL31_TOPICS.flatMap(topic => topic.lessons.flatMap(lesson => {
+  const scenes = PL31_SECTION_SCENES[lesson.id];
+  if (!scenes) return [];
+  return [{
+    nodeId: lesson.id, topicNodeId: topic.nodeId, title: lesson.titulo,
+    reference: lesson.referencia, topicReference: topic.reference, kit: rccn, lessons: [lesson],
+    sourceUrl: PL31_RCCN_SOURCE, scenes,
+    prompt: 'Compare as situações e encaixe a providência adequada em cada uma.',
+    controls: [{ id: 'recorte', label: 'Conjunto de situações', options: scenes.map(([title], index) => [String(index), title]) }],
+    initial: { recorte: '0' },
+  }];
+}));
+
 export function pl31SequencePuzzle(topic, scenario) {
+  if (topic.scenes) {
+    const [, cases] = topic.scenes[Number(scenario.recorte)] ?? topic.scenes[0];
+    return {
+      id: 'pl-3-1-' + topic.nodeId, layout: 'ladder', reviewTogether: true,
+      instruction: 'Toque ou arraste uma peça para cada situação. Confira todas juntas no fim.',
+      pieces: cases.map(([id, , label]) => ({ id, label })).reverse(),
+      slots: cases.map(([id, label, , explanation]) => ({
+        id: 'caso-' + id, label, expected: id, explanation,
+      })),
+    };
+  }
   const sequence = topic.sequence(scenario);
   const pieces = Object.entries(topic.pieces).map(([id, [, label]]) => ({ id: id.toLowerCase(), label }));
   return {

@@ -103,7 +103,7 @@ export default function AccountPilot({accountId,subjects,context}) {
           return { status: 'review', reason: 'O tópico não está disponível no edital desta conta.' };
         }
         const result = recommendCuratedRevision(activity, effectiveSources, task.practice);
-        const orientationNode = task.practice?.nodeId ?? activity.topicNodeId ?? activity.revision.practiceNodeId ?? nodeId;
+        const orientationNode = task.practice?.topicNodeId ?? task.practice?.nodeId ?? activity.topicNodeId ?? activity.revision.practiceNodeId ?? nodeId;
         const orientation = result.orientation ?? (result.model
           ? topicOrientation(QB_DATA, effectiveSources, { subjectId, topicId, nodeId: orientationNode })
           : null);

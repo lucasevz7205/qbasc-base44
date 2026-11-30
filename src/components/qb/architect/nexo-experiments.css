@@ -204,3 +204,26 @@
   .nexo-orientation__levels li { font-size: 15px; padding: 10px 12px; }
   .nexo-orientation__levels li[data-topic=true] { border-inline-start: 4px solid var(--qb-gold); }
 }
+
+/* Keep the piece picker within reach without scrolling away from the board. */
+.nexo-piece-workspace { display:grid; align-items:start; min-width:0; }
+.nexo-piece-workspace[data-choosing-pieces="true"] { grid-template-columns:minmax(0,1fr) minmax(220px,30%); gap:12px; }
+.nexo-piece-workspace[data-choosing-pieces="false"] > .nexo-piece-tray { grid-column:1; grid-row:2; position:static; margin-top:12px; }
+.nexo-piece-workspace__board { display:grid; align-content:start; gap:12px; min-width:0; }
+.nexo-piece-tray { grid-column:2; grid-row:1; position:sticky; top:var(--nexo-tray-offset, 8px); z-index:2; min-width:0; padding:10px; display:grid; gap:8px; border:1px solid var(--divider); border-radius:10px; background:var(--qb-navy-deep); color:var(--qb-ivory); }
+.nexo-piece-tray h4 { margin:0; font-size:14px; color:var(--qb-gold); }
+.nexo-piece-tray__scroll { max-height:min(50svh, 360px); overflow-y:auto; overscroll-behavior-y:contain; scrollbar-gutter:stable; display:grid; align-content:start; gap:12px; padding:3px 5px 3px 3px; }
+.nexo-piece-tray__scroll:focus-visible { outline:2px solid var(--qb-gold-bright); outline-offset:1px; }
+.nexo-piece-tray__subhead { color:var(--qb-moonlight); font-size:13px; }
+.nexo-piece-tray :is(.nexo-puzzle-pieces,.nexo-da-tray) { grid-template-columns:minmax(0,1fr); }
+.nexo-piece-workspace[data-choosing-pieces="true"] > .nexo-piece-workspace__board { grid-column:1; grid-row:1; }
+.nexo-exp-workbench:has(> .nexo-exp-main .nexo-piece-workspace[data-choosing-pieces="true"]) { grid-template-columns:minmax(0,1fr); grid-template-rows:auto; }
+.nexo-exp-workbench:has(> .nexo-exp-main .nexo-piece-workspace[data-choosing-pieces="true"]) > .nexo-exp-context { display:none; }
+.nexo-instrument:has(.nexo-piece-workspace[data-choosing-pieces="true"]) { overflow:clip; }
+@media (max-width:700px) {
+  .nexo-piece-workspace[data-choosing-pieces="true"] { grid-template-columns:minmax(0,1fr); }
+  .nexo-piece-workspace[data-choosing-pieces="true"] > .nexo-piece-tray { grid-column:1; grid-row:1; }
+  .nexo-piece-workspace[data-choosing-pieces="true"] > .nexo-piece-workspace__board { grid-row:2; }
+  .nexo-piece-tray__scroll { max-height:23svh; }
+  .nexo-piece-workspace[data-choosing-pieces="true"] > .nexo-piece-workspace__board button { scroll-margin-block-start:calc(23svh + 65px); }
+}

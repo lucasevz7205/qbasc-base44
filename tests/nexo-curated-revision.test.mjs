@@ -53,9 +53,9 @@ test('RF abre os seis tópicos, mantém o mapa salvo e identifica a origem canô
   assert.deepEqual(sources, before);
 });
 
-test('só os dois tabuleiros curados PL têm fallback, nunca seus Ramos avulsos', () => {
+test('os dois tabuleiros gerais PL mantêm fallback apenas quando o treino está vinculado', () => {
   const { sources } = effectiveMap(plMap, ['r1', 'r2']);
-  const tasks = REVISION_TASKS.filter(task => task.id.startsWith('revisao:pl-3-1:') && task.practice);
+  const tasks = REVISION_TASKS.filter(task => task.id.startsWith('revisao:pl-3-1:') && task.practice && !task.practice.topicNodeId);
   assert.equal(tasks.length, 2);
   for (const task of tasks) {
     const activity = REVISION_ACTIVITIES.find(a => a.modelId === task.modelId);
@@ -67,6 +67,34 @@ test('só os dois tabuleiros curados PL têm fallback, nunca seus Ramos avulsos'
     assert.equal(recommendCuratedRevision(activity, sources).status, 'review');
     assert.equal(recommendCuratedRevision(activity, sources, { ...task.practice }).status, 'review');
   }
+});
+
+test('fallback das seis seções PL mantém orientação no Tópico e não abrange itens avulsos', () => {
+  const normal = effectiveMap(plMap).sources;
+  const stale = effectiveMap(plMap, ['r1']).sources;
+  const topic = plMap.ramos[0];
+  for (const section of topic.f) {
+    const id = 'revisao:pl-3-1:' + section.id;
+    const [task] = REVISION_TASKS.filter(entry => entry.id === id);
+    const activity = REVISION_ACTIVITIES.find(entry => entry.modelId === id);
+    assert.equal(REVISION_TASKS.filter(entry => entry.id === id).length, 1);
+    assert.equal(task.practice.topicNodeId, topic.id);
+    assert.equal(recommendRevision(activity, normal, task.practice).status, 'recommended');
+    const actual = recommendCuratedRevision(activity, stale, task.practice);
+    assert.equal(actual.status, 'recommended');
+    assert.equal(actual.sourceOrigin, 'curated-kit');
+    assert.equal(actual.reference, section.x.src);
+    const fallback = recommendCuratedRevision(activity, [], task.practice);
+    assert.equal(fallback.sourceOrigin, 'curated-kit');
+    assert.equal(fallback.orientation.topic, topic.t);
+    assert.equal(fallback.model.title, section.t);
+    assert.equal(recommendCuratedRevision(activity, [], { ...task.practice }).status, 'review');
+    assert.equal(recommendCuratedRevision(activity, []).status, 'review');
+    const wrongParent = normal.map(source => source.nodeId === 'r1' ? { ...source, children: [] } : source);
+    assert.equal(recommendRevision(activity, wrongParent, task.practice).status, 'review');
+  }
+  const noBoard = REVISION_ACTIVITIES.find(entry => entry.modelId === 'revisao:pl-3-1:r2.1');
+  assert.equal(recommendCuratedRevision(noBoard, []).status, 'review');
 });
 
 test('revisão não allowlisted ou renderizador não registrado nunca troca de fonte', () => {

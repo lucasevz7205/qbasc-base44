@@ -5,7 +5,7 @@ import { URL } from 'node:url';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import process from 'node:process';
-import { PL31_TOPICS, pl31SequencePuzzle } from '../../src/lib/nexo/pl31-topic-practices.js';
+import { PL31_SECTION_PRACTICES, PL31_TOPICS, pl31SequencePuzzle } from '../../src/lib/nexo/pl31-topic-practices.js';
 import originalMap from '../../src/data/kits/pl/pl-3-1/mapa.json' with { type: 'json' };
 
 const require = createRequire(import.meta.url);
@@ -85,17 +85,17 @@ async function openTask(scope, id) {
   assert.equal(await select.inputValue(), id);
 }
 
-async function fillBoard(page, topic) {
+async function fillBoard(page, topic, scenario = topic.initial) {
   const host = page.locator('[data-nexo-puzzle="pl-3-1-' + topic.nodeId + '"]');
   await host.waitFor();
   const pieces = host.getByRole('group', exact('Peças disponíveis'));
   const board = host.getByRole('group', exact('Tabuleiro de associações'));
   const confirm = host.getByRole('button', exact('Conferir respostas'));
   assert.equal(await confirm.isDisabled(), true);
-  const expected = pl31SequencePuzzle(topic, topic.initial);
+  const expected = pl31SequencePuzzle(topic, scenario);
   for (const slot of expected.slots) {
     await pieces.getByRole('button', exact(expected.pieces.find(piece=>piece.id===slot.expected).label)).click();
-    await board.getByRole('button', { name: new RegExp('^' + slot.label + ' ') }).click();
+    await board.getByRole('button').filter({ has: page.getByText(slot.label, { exact: true }) }).click();
   }
   assert.equal(await host.getByRole('list', exact('Correção dos encaixes')).count(), 0);
   await confirm.click();
@@ -129,6 +129,16 @@ try {
         evidence.push({ via:'Laboratório Visual', stored, width, id, bloqueio:await page.getByText(/Modelo e prática visual indisponíveis/).textContent() });
       }
     }
+    for (const section of PL31_SECTION_PRACTICES) {
+      const id = 'revisao:pl-3-1:' + section.nodeId;
+      await openTask(page, id);
+      if (stored && section.nodeId === 'r1.1' && !expectFallback) continue;
+      for (const [recorte] of section.controls[0].options) {
+        await page.getByRole('combobox', exact('Conjunto de situações')).selectOption(recorte);
+        const count = await fillBoard(page, section, { recorte });
+        evidence.push({ via:'Laboratório Visual', stored, width, id, recorte, tabuleiro:count });
+      }
+    }
     await page.reload({ waitUntil:'domcontentloaded' });
     await page.getByRole('tab', exact('Laboratório Visual')).click();
     await openTask(page,'revisao:pl-3-1:r2');
@@ -157,6 +167,8 @@ try {
         await pl.locator('[data-nexo-puzzle="pl-3-1-r1"]').waitFor();
         await openTask(pl,'revisao:pl-3-1:r2');
         await pl.locator('[data-nexo-puzzle="pl-3-1-r2"]').waitFor();
+        await openTask(pl, 'revisao:pl-3-1:r1.6');
+        await pl.locator('[data-nexo-puzzle="pl-3-1-r1.6"]').waitFor();
       } else await pl.getByText(/Modelo e prática visual indisponíveis/).waitFor();
     } else {
       assert.equal(await shortcut.count(),0);
