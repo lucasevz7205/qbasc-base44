@@ -87,8 +87,17 @@ const procedures = {
     ],
   },
   r5: {
-    initial: { segundoTurno: false },
+    initial: { dispositivo: 'arts-72-84', segundoTurno: false },
     steps: [
+      step('vigencia', 'Delimitar os arts. 72 a 85', 'Arts. 72 a 85', ({ dispositivo }) => {
+        if (dispositivo === 'art-85-caput') return result('O caput do art. 85 está vigente', 'O caput rege a promulgação depois da aprovação em segundo turno. A tramitação constitucional da PEC é tratada pelo art. 60 da Constituição.');
+        if (dispositivo === 'art-85-paragrafo') return result('O parágrafo único do art. 85 está revogado', 'A revogação do parágrafo único não alcança o caput, que conserva a regra da promulgação.', 'blocked');
+        return result('Os arts. 72 a 84 estão revogados', 'Esses artigos não fornecem etapas vigentes para a tramitação. O art. 85, caput, regula a promulgação.', 'blocked');
+      }, [{ id: 'dispositivo', label: 'Dispositivo do recorte', kind: 'situation', options: [
+        ['arts-72-84', 'Arts. 72 a 84'],
+        ['art-85-caput', 'Art. 85, caput'],
+        ['art-85-paragrafo', 'Art. 85, parágrafo único'],
+      ] }]),
       step('segundo-turno', 'Verificar a aprovação', 'Art. 85, caput', ({ segundoTurno }) => segundoTurno
         ? result('A promulgação está habilitada', 'O cenário já tem aprovação em segundo turno. O art. 85 passa a reger o ato seguinte.')
         : result('A promulgação ainda está bloqueada', 'A aprovação em segundo turno é a condição do art. 85. Os arts. 72 a 84 não fornecem um procedimento vigente para essa fase.', 'blocked'),
@@ -158,14 +167,39 @@ export const DC82_ACTIVITIES = map.ramos.map(branch => {
   };
 });
 
+const cleanHeading = value => String(value ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const articleRange = value => cleanHeading(value).match(/\barts?\.?\s*(\d+)\s*(?:a|[-–—])\s*(\d+)/)?.slice(1).join('-');
+const topicHeading = value => cleanHeading(value)
+  .replace(/^r[1-8]\s*[·.:–—-]\s*/, '')
+  .replace(/^cap\.\s*i{2,3}\s*,\s*secao\s+[iv]+\s*[:–—-]\s*/, '')
+  .replace(/\barts?\.?\s*\d+\s*(?:a|[-–—])\s*\d+/g, '')
+  .replace(/[^a-z0-9]+/g, ' ').trim();
+
 export function dc82Orientation(data, activity) {
   if (!activity || activity.subjectId !== 'dc' || activity.topicId !== DC82_TOPIC) return null;
+  const expectedRange = articleRange(activity.mapLabel);
+  const expectedHeading = topicHeading(activity.mapLabel);
   const matches = (data.mindMaps ?? []).flatMap(entry => {
     if (entry.subjectId !== 'dc' || entry.topicId !== DC82_TOPIC) return [];
     const root = entry.nodes.find(node => node.id === entry.id && !node.parent);
     if (!root) return [];
-    return entry.nodes.filter(node => node.parent === root.id && node.label === activity.mapLabel)
-      .map(node => ({ nucleus: root.label, topic: node.label }));
+    return entry.nodes.filter(node => {
+      if (node.parent !== root.id) return false;
+      const raw = cleanHeading(data.concepts?.[node.id]?.nexo?.rawId || node.label)
+        .match(/^(?:(?:dc82|dc-8-2)[-:_])?(r[1-8])(?:$|\s*[·.:–—-])/)?.[1];
+      const range = articleRange(node.label);
+      if ((raw && raw !== activity.nodeId) || (range && expectedRange && range !== expectedRange)) return false;
+      return raw === activity.nodeId || topicHeading(node.label) === expectedHeading;
+    }).map(node => ({ nucleus: root.label, topic: node.label }));
   });
   return matches.length === 1 ? matches[0] : null;
+}
+
+export function recommendDc82Procedure(data, subjects, activity) {
+  const available = activity.subjectId === 'dc' && activity.topicId === DC82_TOPIC &&
+    subjects.some(subject => subject.id === 'dc' && subject.topics.some(topic => topic.id === DC82_TOPIC));
+  if (!available) return { status: 'review', reason: 'DC 8.2 não está disponível no edital desta conta.' };
+  const orientation = dc82Orientation(data, activity);
+  const reason = orientation ? undefined : 'Percurso do kit de DC 8.2, com base no RCCN. O vínculo com o mapa desta conta não foi confirmado.';
+  return { model: { title: activity.label }, orientation, reason };
 }
