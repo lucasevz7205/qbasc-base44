@@ -132,6 +132,32 @@ async function run(width) {
           await expectText(comparison, /16 unidades.*16 unidades.*A saída ficou igual/);
         }
       } else if (variant === 'groups') {
+        if (item.projection) {
+          await use('A e B seguem separados');
+          await use('Alturas de A e B diferem por 6');
+          assert.equal(await comparison.filter({ visible: true }).count(), 0);
+          await use('Conferir previsão de A e B');
+          assert.match(await data(), /previsão foi diferente.*a rever/);
+          await use('A e B se ligam');
+          await use('Larguras de A e B diferem por 2');
+          await use('Conferir previsão de A e B');
+          assert.match(await data(), /previsão bateu.*Nova tentativa.*a rever/);
+          const visibleEffect = comparison.filter({ visible: true });
+          await expectText(visibleEffect, /A · B · C.*A \+ B · C/s);
+          if (captures && width === 390) await visibleEffect.screenshot({ path: join(captures, 'TI52-projecao-avaliacao.png') });
+          await explore();
+          await toggleLive('Olhar só a largura', 'Repor altura');
+          await expectText(comparison.filter({ visible: true }), /Os grupos ficaram iguais/);
+          await use('Repor altura');
+          await bench.getByRole('slider', exact('Distância para ligar peças')).press('ArrowRight');
+          await use('Olhar só a largura');
+          await expectText(comparison.filter({ visible: true }), /A \+ B · C \+ D · E.*A \+ B \+ C \+ D \+ E/s);
+          if (captures && width === 390) await comparison.filter({ visible: true }).screenshot({ path: join(captures, 'TI52-projecao-distancia-3.png') });
+          await train();
+          assert.match(await data(), /previsão bateu.*Nova tentativa.*a rever/);
+          console.log(width + ' px · r3.2 · limiar, projeção, primeira tentativa e repetição verificados');
+          continue;
+        }
         const outlier = bench.getByRole('group', exact('Peça que deve ficar isolada'));
         const count = bench.getByRole('spinbutton', exact('Quantidade prevista de grupos'));
         await click(outlier.getByRole('button', exact('A')));

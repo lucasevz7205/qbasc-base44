@@ -175,6 +175,40 @@ function LabeledBench({ kitchen, exploring }) {
   </>;
 }
 
+const projectionRows = [{ id: 'A', x: 1, y: 2 }, { id: 'B', x: 3, y: 8 }, { id: 'C', x: 7, y: 8 }];
+
+function ProjectionDecision() {
+  const [pair, setPair] = React.useState(null);
+  const [measure, setMeasure] = React.useState(null);
+  const judgment = useJudgment();
+  const before = unlabeledGroups(projectionRows, ['x', 'y'], 2);
+  const after = unlabeledGroups(projectionRows, ['x'], 2);
+  const pairAfter = after.some(group => group.includes('A') && group.includes('B'));
+  const correct = pair === pairAfter && measure === 'largura';
+  const describe = (caption, groups, evidence) => ({ caption, value: groups.map(group => group.join(' + ')).join(' · '), evidence });
+  return <div className="ti52-response">
+    <p><strong>Seu objetivo</strong> Preveja o que acontece com A e B ao tirar a altura. A distância máxima para ligar peças é 2, incluindo o próprio limite.</p>
+    <p className="ti52-data">Largura e altura · A (1, 2) · B (3, 8) · C (7, 8)</p>
+    <div className="ti52-controls" role="group" aria-label="Previsão para A e B">
+      <LiftButton active={pair === true} onClick={() => { setPair(true); judgment.clear(); }}>A e B se ligam</LiftButton>
+      <LiftButton active={pair === false} onClick={() => { setPair(false); judgment.clear(); }}>A e B seguem separados</LiftButton>
+    </div>
+    <div className="ti52-controls" role="group" aria-label="Medida que explica a decisão">
+      <LiftButton active={measure === 'largura'} onClick={() => { setMeasure('largura'); judgment.clear(); }}>Larguras de A e B diferem por 2</LiftButton>
+      <LiftButton active={measure === 'altura'} onClick={() => { setMeasure('altura'); judgment.clear(); }}>Alturas de A e B diferem por 6</LiftButton>
+    </div>
+    <button type="button" className="qb-btn qb-btn--primary qb-btn--sm" disabled={judgment.visible || pair === null || !measure}
+      onClick={() => judgment.record('projection', correct)}>Conferir previsão de A e B</button>
+    {judgment.visible && <>
+      <Comparison before={describe('Largura e altura', before, 'A diferença em altura mantém A e B separados.')}
+        after={describe('Só largura', after, 'A e B distam 2. C fica a 4 de B.')}
+        summary="A e B passam a formar um grupo. C continua isolada." />
+      <Attempt history={judgment.history('projection')} correct={correct}
+        evidence="Ao usar só a largura, a diferença entre A e B chega exatamente ao limite inclusivo de 2. A diferença de altura explica a separação anterior." />
+    </>}
+  </div>;
+}
+
 const groupTones = ['blue', 'amber', 'green', 'purple', ''];
 function GroupBench({ projection, kitchen, exploring }) {
   const [config, setConfig] = React.useState({ axes: ['x', 'y'], reach: 2 });
@@ -206,6 +240,8 @@ function GroupBench({ projection, kitchen, exploring }) {
 
   return <>
     <WorkedModel mechanic="groups" />
+    {projection && <div hidden={exploring}><ProjectionDecision /></div>}
+    <div hidden={projection && !exploring}>
     <p>{kitchen ? 'Imagine ingredientes com medidas conhecidas e sem classes fornecidas.' : 'As peças trazem medidas, mas nenhuma etiqueta de classe.'}</p>
     <div className="ti52-controls">
       <LiftButton active={axes.includes('y')} onClick={() => update({ axes: axes.includes('y') ? ['x'] : ['x', 'y'] })}>
@@ -246,6 +282,7 @@ function GroupBench({ projection, kitchen, exploring }) {
       {PARCELS.map(row => <Chip key={row.id} x={posX(row)} y={posY(row)} id={row.id}
         tone={shown ? groupTones[groupFor(row.id)] : ''} probe={marked === row.id || (shown && changed.includes(row.id))} />)}
     </Rail>
+    </div>
     {projection && <p>Retirar a altura é uma projeção simples. No pré-treino de linguagem, prever tokens do próprio texto é autossupervisão, uma tarefa diferente de agrupar.</p>}
   </>;
 }
