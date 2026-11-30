@@ -1,7 +1,7 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 
-export default function NexoTopicOrientation({ orientation }) {
+export default function NexoTopicOrientation({ orientation, guidance }) {
   const titleId = React.useId();
   const levels = [
     { label: 'Núcleo', text: orientation?.nucleus || 'Tema central do mapa' },
@@ -28,7 +28,7 @@ export default function NexoTopicOrientation({ orientation }) {
           </li>
         ))}
       </ol>
-      <p>Na montagem, os Ramos e Sub-ramos fornecem as peças que ajudam a entender o Tópico. Você decide como encaixá-las no exercício; este guia não mostra os encaixes corretos.</p>
+      <p>{guidance ?? 'Na montagem, os Ramos e Sub-ramos fornecem as peças que ajudam a entender o Tópico. Você decide como encaixá-las no exercício; este guia não mostra os encaixes corretos.'}</p>
     </figure>
   </details>;
 }

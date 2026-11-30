@@ -1,6 +1,7 @@
 import NexoTopicOrientation from './NexoTopicOrientation';
 import NexoRotatingRevision from './NexoRotatingRevision';
 import NexoLg2Visual from './NexoLg2Visual';
+import NexoDc82Procedure from './NexoDc82Procedure';
 import React from 'react';
 import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
 import { SelectField } from '@/components/qb/data/SelectField';
@@ -220,7 +221,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       <h3>{showAssembly ? task.topicTitle : model.title}</h3>
       {!showAssembly&&decision.reason&&<p>{decision.reason}</p>}
     </div>}
-    {model && <NexoTopicOrientation key={'orientation:' + task.id} orientation={decision.orientation} />}
+    {model && <NexoTopicOrientation key={'orientation:' + task.id} orientation={decision.orientation}
+      guidance={revision?.dc82Procedure ? 'Os Ramos e Sub-ramos detalham as condições e os atos de cada Tópico.' : undefined} />}
     {model && readingModes && <>
       <NexoModePicker value={readingMode} onChange={next => {
         setReadingMode(next);
@@ -238,6 +240,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       ? <NexoTopicAssembly key={task.id} assembly={decision.assembly} />
       : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
     : model&&revision?.association ? <NexoLp2Practice key={modelId} revision={revision} reference={decision.reference} />
+    : model && revision?.dc82Procedure ? <NexoDc82Procedure key={modelId} procedure={revision.dc82Procedure} />
     : model && rotatingRevision && topicId === 'lg-2' ? <NexoLg2Visual key={modelId} nodeId={nodeId}
       revision={revision} reference={decision.reference} rotationKey={accountId + ':' + modelId} />
     : model && rotatingRevision ? <NexoRotatingRevision key={modelId} revision={revision}

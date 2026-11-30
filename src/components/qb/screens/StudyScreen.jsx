@@ -9,6 +9,7 @@ import { StudyTopicPicker } from '@/components/qb/study/StudyTopicPicker';
 import { TrainingRadial } from '@/components/qb/navigation/TrainingRadial';
 import { useAccountPilotAccess } from '@/components/qb/architect/ArchitectStudio';
 import { useRealStudy } from '@/lib/qb-real-data';
+import { DC82_TOPIC } from '@/lib/nexo/dc82-procedures';
 import { NOV29_VISUAL_TOPICS } from '@/lib/nexo/visual-revision-topics';
 
 const txt = value => (typeof value === 'string' ? value : Array.isArray(value) ? value.map(txt).filter(Boolean).join('\n') : '');
@@ -53,7 +54,7 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
   const topics = allSubjects.flatMap(s => s.topics.map(t => ({ ...t, subject: s.name, subjectShort: s.short, subjectId: s.id })));
   const selected = topics.find(t => t.id === mapProps?.studyTopicId);
   const visualLabEntry = ['pl-3-1', 'rf-1-2', 'ti-5-2'].includes(selected?.id) ||
-    (NOV29_VISUAL_TOPICS.has(selected?.id) && selected.resources.maps.length > 0);
+    ((NOV29_VISUAL_TOPICS.has(selected?.id) || selected?.id === DC82_TOPIC) && selected.resources.maps.length > 0);
   const showNexoPractice = useAccountPilotAccess(tab === 'recursos' && (visualLabEntry || selected?.id === 'lp-2'));
   const [deckTopicId, setDeckTopicId] = React.useState(lastDeckTopicId || '');
   const [resRadialOpen, setResRadialOpen] = React.useState(false);
@@ -154,7 +155,7 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
             <EmptyState title="Escolha um tópico" description="Veja os materiais e os itens de revisão importados para o seu edital." />
           ) : (
             <>
-              <Panel style={{ display: 'grid', gap: 12 }}>
+              <Panel style={{ display: 'grid', gap: 12, ...(selected.id === DC82_TOPIC && { gridTemplateColumns: 'minmax(0, 1fr)' }) }}>
                 <span className="qb-overline">{selected.subject}</span>
                 <h2 style={{ font: 'var(--type-h2)' }}>{selected.num} {selected.title}</h2>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
@@ -173,7 +174,9 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
                     </Button>
                   )}
                   {selected.resources.maps.map(map => (
-                    <Button key={map.id} icon="network" variant="secondary" onClick={() => go('map', { topicId: selected.id, node: map.id })}>
+                    <Button key={map.id} icon="network" variant="secondary"
+                      style={selected.id === DC82_TOPIC ? { maxWidth: '100%', whiteSpace: 'normal', textAlign: 'start', overflowWrap: 'anywhere' } : undefined}
+                      onClick={() => go('map', { topicId: selected.id, node: map.id })}>
                       Mapa · {map.title}
                     </Button>
                   ))}
