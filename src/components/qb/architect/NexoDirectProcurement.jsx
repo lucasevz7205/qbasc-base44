@@ -2,6 +2,7 @@ import React from 'react';
 import { comparacao, instrucao, materialDoNo, rotas } from '../../../../kits-complemento/nexo-visual-da-10-1/roteiro.js';
 import { classesDaContratacao, conferirClassificacoes, embaralharCasos, embaralharIndicios, fonteOficial } from '../../../../kits-complemento/nexo-visual-da-10-1/baralho-misto.js';
 
+import { NexoPieceWorkspace, NexoPieceTray } from './NexoPieceWorkspace';
 import NexoModePicker from './NexoModePicker';
 
 function MaterialDetail({ label, text, answerLabel, answer, source }) {
@@ -110,14 +111,14 @@ function TreinoDaContratacao() {
     });
     retirarIndicio(id, false);
     setSelecionado(id);
-    bandeja.current?.focus();
+    bandeja.current?.focus({ preventScroll: true });
   };
   const parear = (id, indicio = indicioSelecionado) => {
     if (resultado || !respostas[id] || !indicio || pareamentos[id] ||
         indiciosUsados.has(indicio) || !indicios.some(peca => peca.id === indicio)) return;
     setPareamentos(atual => ({ ...atual, [id]: indicio }));
     setIndicioSelecionado(null);
-    bandejaDeIndicios.current?.focus();
+    bandejaDeIndicios.current?.focus({ preventScroll: true });
   };
   const retirarIndicio = (id, focar = true) => {
     setPareamentos(atual => {
@@ -127,80 +128,84 @@ function TreinoDaContratacao() {
     });
     if (focar) {
       setIndicioSelecionado(pareamentos[id]);
-      bandejaDeIndicios.current?.focus();
+      bandejaDeIndicios.current?.focus({ preventScroll: true });
     }
   };
 
   return <section className="nexo-da-training" aria-labelledby={titleId}>
     <h3 id={titleId}>Classifique os casos de contratação direta</h3>
     <p>Encaixe cada caso no quadro que corresponde ao seu enquadramento. Depois, pareie o indício decisivo de cada caso. Use arrastar e soltar ou selecione a peça e acione um destino.</p>
-    <div className="nexo-da-board" ref={tabuleiro} role="group" aria-label="Tabuleiro de classificação">
-      {Object.entries(classesDaContratacao).map(([classe, label], i) => <section key={classe}
-        className="nexo-da-class" role="group" aria-label={label}
-        onDragOver={event => { if (!resultado) event.preventDefault(); }}
-        onDrop={event => { event.preventDefault(); encaixar(classe, event.dataTransfer.getData('text/plain')); }}>
-        <button ref={i === 0 ? primeiroDestino : undefined} type="button" className="qb-btn qb-btn--secondary"
-          disabled={Boolean(resultado)} onClick={() => encaixar(classe)}>Encaixar em {label}</button>
-        {rodada.map((caso, indice) => respostas[caso.id] === classe && <section className="nexo-da-case" key={caso.id}
-          role="group" aria-label={`Caso ${indice + 1}`}>
-          <h4>Caso {indice + 1}</h4>
-          <p>{caso.texto}</p>
-          {pareamentos[caso.id] && <p><strong>Indício pareado:</strong> {indicios.find(peca => peca.id === pareamentos[caso.id])?.texto}</p>}
-          {!resultado && <div className="nexo-pilot-actions">
-            <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm"
-              onClick={() => retirar(caso.id)}>Retirar caso {indice + 1}</button>
-            {pareamentos[caso.id] ? <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm"
-              onClick={() => retirarIndicio(caso.id)}>Retirar indício do caso {indice + 1}</button>
-              : <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" data-indicio-destino
-                onDragOver={event => event.preventDefault()}
-                onDrop={event => {
-                  event.preventDefault();
-                  event.stopPropagation();
-                  parear(caso.id, event.dataTransfer.getData('text/plain'));
-                }}
-                onClick={() => parear(caso.id)}>Parear indício do caso {indice + 1}</button>}
-          </div>}
-          {resultado && <div className="nexo-explain" data-state={resultado[caso.id].classe && resultado[caso.id].indicio ? 'correct' : 'incorrect'}>
-            <p><strong>{resultado[caso.id].classe ? 'Enquadramento correto' : 'Enquadramento incorreto'} · {classesDaContratacao[caso.classe]}</strong></p>
-            <p>{resultado[caso.id].indicio ? 'Indício correto.' : `Indício esperado: ${indicios.find(peca => peca.caso === caso.id)?.texto}`}</p>
-            <p>{caso.artigo}. {caso.explicacao}</p>
-          </div>}
+    <NexoPieceWorkspace tray={!resultado && <NexoPieceTray label="Peças da contratação direta">
+      <div className="nexo-da-tray" ref={bandeja} tabIndex={-1} role="group" aria-label="Peças disponíveis">
+        {rodada.map((caso, indice) => !respostas[caso.id] && <button key={caso.id} type="button"
+          draggable className="nexo-puzzle-piece nexo-da-card" aria-pressed={selecionado === caso.id}
+          onDragStart={event => event.dataTransfer.setData('text/plain', caso.id)}
+          onClick={() => {
+            if (selecionado === caso.id) { setSelecionado(null); return; }
+            setSelecionado(caso.id);
+            primeiroDestino.current?.focus();
+          }}>
+          <strong>Caso {indice + 1}</strong>
+          <span>{caso.texto}</span>
+        </button>)}
+        {respondidos === total && <p>Todos os cartões foram encaixados.</p>}
+      </div>
+      {respondidos > 0 && <div className="nexo-da-tray" ref={bandejaDeIndicios} tabIndex={-1}
+        role="group" aria-label="Indícios disponíveis">
+        <strong className="nexo-piece-tray__subhead">Indícios disponíveis</strong>
+        {indicios.filter(peca => !indiciosUsados.has(peca.id)).map(peca => <button type="button" draggable key={peca.id}
+          className="nexo-puzzle-piece nexo-da-card" aria-pressed={indicioSelecionado === peca.id}
+          onDragStart={event => event.dataTransfer.setData('text/plain', peca.id)}
+          onClick={() => {
+            if (indicioSelecionado === peca.id) { setIndicioSelecionado(null); return; }
+            setIndicioSelecionado(peca.id);
+            tabuleiro.current?.querySelector('[data-indicio-destino]')?.focus();
+          }}>{peca.texto}</button>)}
+        {pareados === total && <p>Todos os indícios foram pareados.</p>}
+      </div>}
+    </NexoPieceTray>}>
+      <div className="nexo-da-board" ref={tabuleiro} role="group" aria-label="Tabuleiro de classificação">
+        {Object.entries(classesDaContratacao).map(([classe, label], i) => <section key={classe}
+          className="nexo-da-class" role="group" aria-label={label}
+          onDragOver={event => { if (!resultado) event.preventDefault(); }}
+          onDrop={event => { event.preventDefault(); encaixar(classe, event.dataTransfer.getData('text/plain')); }}>
+          <button ref={i === 0 ? primeiroDestino : undefined} type="button" className="qb-btn qb-btn--secondary"
+            disabled={Boolean(resultado)} onClick={() => encaixar(classe)}>Encaixar em {label}</button>
+          {rodada.map((caso, indice) => respostas[caso.id] === classe && <section className="nexo-da-case" key={caso.id}
+            role="group" aria-label={`Caso ${indice + 1}`}>
+            <h4>Caso {indice + 1}</h4>
+            <p>{caso.texto}</p>
+            {pareamentos[caso.id] && <p><strong>Indício pareado:</strong> {indicios.find(peca => peca.id === pareamentos[caso.id])?.texto}</p>}
+            {!resultado && <div className="nexo-pilot-actions">
+              <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm"
+                onClick={() => retirar(caso.id)}>Retirar caso {indice + 1}</button>
+              {pareamentos[caso.id] ? <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm"
+                onClick={() => retirarIndicio(caso.id)}>Retirar indício do caso {indice + 1}</button>
+                : <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" data-indicio-destino
+                  onDragOver={event => event.preventDefault()}
+                  onDrop={event => {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    parear(caso.id, event.dataTransfer.getData('text/plain'));
+                  }}
+                  onClick={() => parear(caso.id)}>Parear indício do caso {indice + 1}</button>}
+            </div>}
+            {resultado && <div className="nexo-explain" data-state={resultado[caso.id].classe && resultado[caso.id].indicio ? 'correct' : 'incorrect'}>
+              <p><strong>{resultado[caso.id].classe ? 'Enquadramento correto' : 'Enquadramento incorreto'} · {classesDaContratacao[caso.classe]}</strong></p>
+              <p>{resultado[caso.id].indicio ? 'Indício correto.' : `Indício esperado: ${indicios.find(peca => peca.caso === caso.id)?.texto}`}</p>
+              <p>{caso.artigo}. {caso.explicacao}</p>
+            </div>}
+          </section>)}
         </section>)}
-      </section>)}
-    </div>
-    {!resultado && <div className="nexo-da-tray" ref={bandeja} tabIndex={-1} role="group" aria-label="Peças disponíveis">
-      {rodada.map((caso, indice) => !respostas[caso.id] && <button key={caso.id} type="button"
-        draggable className="nexo-puzzle-piece nexo-da-card" aria-pressed={selecionado === caso.id}
-        onDragStart={event => event.dataTransfer.setData('text/plain', caso.id)}
-        onClick={() => {
-          if (selecionado === caso.id) { setSelecionado(null); return; }
-          setSelecionado(caso.id);
-          primeiroDestino.current?.focus();
-        }}>
-        <strong>Caso {indice + 1}</strong>
-        <span>{caso.texto}</span>
-      </button>)}
-      {respondidos === total && <p>Todos os cartões foram encaixados.</p>}
-    </div>}
-    {!resultado && respondidos > 0 && <div className="nexo-da-tray" ref={bandejaDeIndicios} tabIndex={-1}
-      role="group" aria-label="Indícios disponíveis">
-      {indicios.filter(peca => !indiciosUsados.has(peca.id)).map(peca => <button type="button" draggable key={peca.id}
-        className="nexo-puzzle-piece nexo-da-card" aria-pressed={indicioSelecionado === peca.id}
-        onDragStart={event => event.dataTransfer.setData('text/plain', peca.id)}
-        onClick={() => {
-          if (indicioSelecionado === peca.id) { setIndicioSelecionado(null); return; }
-          setIndicioSelecionado(peca.id);
-          tabuleiro.current?.querySelector('[data-indicio-destino]')?.focus();
-        }}>{peca.texto}</button>)}
-      {pareados === total && <p>Todos os indícios foram pareados.</p>}
-    </div>}
-    <div className="nexo-submit-puzzle">
-      <button type="button" className="qb-btn qb-btn--secondary" disabled={respondidos !== total || pareados !== total || Boolean(resultado)}
-        onClick={() => setResultado(conferirClassificacoes(rodada, respostas, pareamentos))}>Conferir respostas</button>
-      <p role="status">{resultado ? `${acertos}/${total} casos completos · ${comClassificacao}/${total} enquadramentos · ${comIndicio}/${total} indícios corretos`
-        : `${respondidos}/${total} casos classificados · ${pareados}/${total} indícios pareados`}</p>
-      <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={recomecar}>Recomeçar</button>
-    </div>
+      </div>
+      <div className="nexo-submit-puzzle">
+        <button type="button" className="qb-btn qb-btn--secondary" disabled={respondidos !== total || pareados !== total || Boolean(resultado)}
+          onClick={() => setResultado(conferirClassificacoes(rodada, respostas, pareamentos))}>Conferir respostas</button>
+        <p role="status">{resultado ? `${acertos}/${total} casos completos · ${comClassificacao}/${total} enquadramentos · ${comIndicio}/${total} indícios corretos`
+          : `${respondidos}/${total} casos classificados · ${pareados}/${total} indícios pareados`}</p>
+        <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={recomecar}>Recomeçar</button>
+      </div>
+    </NexoPieceWorkspace>
     {resultado && <aside className="nexo-exp-context" aria-label="Síntese e fonte">
       <h4>Síntese da classificação</h4>
       <p>A inexigibilidade (art. 74) se funda na inviabilidade de competição. Na dispensa (art. 75),
