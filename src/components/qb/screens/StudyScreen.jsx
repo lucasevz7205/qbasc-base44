@@ -175,7 +175,7 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
                   )}
                   {selected.resources.maps.map(map => (
                     <Button key={map.id} icon="network" variant="secondary"
-                      style={selected.id === DC82_TOPIC ? { maxWidth: '100%', whiteSpace: 'normal', textAlign: 'start', overflowWrap: 'anywhere' } : undefined}
+                      style={selected.id === DC82_TOPIC || selected.id === 'ti-6' ? { maxWidth: '100%', whiteSpace: 'normal', textAlign: 'start', overflowWrap: 'anywhere' } : undefined}
                       onClick={() => go('map', { topicId: selected.id, node: map.id })}>
                       Mapa · {map.title}
                     </Button>
