@@ -7,7 +7,7 @@ import { ti } from '../../../kits-complemento/nexo-revisao-2026-11-28/ti-5-2.js'
 import { ti53 } from '../../../kits-complemento/nexo-revisao-2026-11-28/ti-5-3.js';
 import { RF_ASR_TOPICS } from './rf-asr-topics.js';
 import { LP2_REVISION_ACTIVITIES } from './lp-2-revision.js';
-import { PL31_TOPICS } from './pl31-topic-practices.js';
+import { PL31_SECTION_PRACTICES, PL31_TOPICS } from './pl31-topic-practices.js';
 import { AP83_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/ap-8-3.js';
 import { TI6_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/ti-6.js';
 import { LG2_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/lg-2.js';
@@ -40,11 +40,13 @@ export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti
   items: [lesson.d0, lesson.d7].map(item => ({ ...item, comentario: item.explicacao })),
 }))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES];
 
+const pl31Sections = new Map(PL31_SECTION_PRACTICES.map(practice => [revisionTaskId(practice.kit.topico, practice.nodeId), practice]));
 const LESSON_TASKS = REVISION_ACTIVITIES.map(activity => ({
   id: activity.modelId,
   modelId: activity.modelId,
   title: activity.label,
   group: activity.revision.kit.titulo,
+  ...(pl31Sections.has(activity.modelId) && { practice: pl31Sections.get(activity.modelId) }),
 }));
 
 const PL31_TOPIC_TASKS = PL31_TOPICS.map(practice => ({
@@ -93,7 +95,7 @@ export function recommendRevision(activity, effectiveSources, practice) {
       return rows.length === 1 && entry.central && entry.referenceLevel === 'node' &&
         entry.reference === reference ? entry : null;
     };
-    const parent = hasReviewedSource(practice.nodeId, practice.reference);
+    const parent = hasReviewedSource(practice.topicNodeId ?? practice.nodeId, practice.topicReference ?? practice.reference);
     const children = practice.lessons.map(lesson => hasReviewedSource(lesson.id, lesson.referencia));
     if (!parent || !children.every(child => child &&
         parent.children?.some(link => link.nodeId === child.mapNodeId))) {
@@ -108,10 +110,10 @@ export function recommendRevision(activity, effectiveSources, practice) {
 }
 
 // Curated fallbacks use the exact checked-in map and renderer, never an unverified legacy row.
-// This is an exception for these two authored exercises only; the effective-map gate remains unchanged elsewhere.
+// These exceptions require an exact authored board and canonical map; the effective-map gate remains unchanged elsewhere.
 const curatedKits = {
   'rf-1-2': { map: rfCanonical, topics: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6'], label: 'RF 1.2' },
-  'pl-3-1': { map: plCanonical, topics: ['r1', 'r2'], label: 'PL 3.1' },
+  'pl-3-1': { map: plCanonical, topics: ['r1', 'r2', ...PL31_SECTION_PRACTICES.map(practice => practice.nodeId)], label: 'PL 3.1' },
 };
 
 export function recommendCuratedRevision(activity, effectiveSources, practice) {
@@ -126,19 +128,19 @@ export function recommendCuratedRevision(activity, effectiveSources, practice) {
       RF_ASR_TOPICS.some(board => board === revision.board && board.id === nodeId) &&
       activity.modelId === revisionTaskId(topicId, nodeId)
     || topicId === 'pl-3-1' && revision.kit === rccn && practice &&
-      PL31_TOPICS.includes(practice) && practice.lessons[0] === revision.lesson &&
+      (PL31_TOPICS.includes(practice) || PL31_SECTION_PRACTICES.includes(practice)) && practice.lessons[0] === revision.lesson &&
       nodeId === practice.lessons[0].id && activity.modelId === revisionTaskId(topicId, nodeId);
   const targetId = practice?.nodeId ?? nodeId;
   if (!authored || !kit.topics.includes(targetId)) return effective;
 
-  const target = kit.map.ramos.find(node => node.id === targetId);
+  const target = kit.map.ramos.find(node => node.id === (practice?.topicNodeId ?? targetId));
   if (!target) return effective;
   const path = '../../data/kits/' + subjectId + '/' + topicId + '/mapa.json';
   const central = generationSources({ [path]: kit.map }, subjectId, topicId);
   const mapIds = new Set([target.id, ...target.f.map(node => node.id)]);
   const references = central.filter(source => mapIds.has(source.nodeId)).map(source => ({
     ...source, mapNodeId: source.nodeId, central: true, referenceLevel: 'node',
-    ...(source.nodeId === targetId && { children: target.f.map(node => ({ nodeId: node.id })) }),
+    ...(source.nodeId === target.id && { children: target.f.map(node => ({ nodeId: node.id })) }),
   }));
   const verified = recommendRevision(activity, references, practice);
   if (verified.status !== 'recommended') return effective;

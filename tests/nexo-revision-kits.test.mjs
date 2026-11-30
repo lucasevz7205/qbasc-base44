@@ -124,6 +124,31 @@ test('os tabuleiros dos dois Tópicos mudam de desfecho com o segundo dado do ca
   }
 });
 
+test('as seis seções de Sessões em Geral têm dois tabuleiros independentes e correção por caso', async () => {
+  const { PL31_SECTION_PRACTICES, pl31SequencePuzzle } = await import('../src/lib/nexo/pl31-topic-practices.js');
+  const { evaluatePuzzle, validPuzzle } = await import('../src/lib/nexo/association-puzzle.js');
+  assert.deepEqual(PL31_SECTION_PRACTICES.map(section => section.nodeId), ['r1.1', 'r1.2', 'r1.3', 'r1.4', 'r1.5', 'r1.6']);
+  for (const section of PL31_SECTION_PRACTICES) {
+    assert.equal(section.topicNodeId, 'r1');
+    assert.equal(section.controls[0].options.length, 2);
+    const boards = section.controls[0].options.map(([recorte]) => pl31SequencePuzzle(section, { recorte }));
+    assert.notDeepEqual(boards[0].slots, boards[1].slots);
+    for (const board of boards) {
+      assert.equal(board.reviewTogether, true);
+      assert.ok(validPuzzle(board));
+      assert.ok(board.slots.length >= 4);
+      assert.ok(board.slots.every(slot => /^Arts?\. /.test(slot.explanation)));
+      assert.notDeepEqual(board.pieces.map(piece => piece.id), board.slots.map(slot => slot.expected));
+      const correct = Object.fromEntries(board.slots.map(slot => [slot.id, slot.expected]));
+      const [first, second] = board.slots;
+      assert.equal(evaluatePuzzle(board, {}).status, 'incomplete');
+      assert.equal(evaluatePuzzle(board, correct).status, 'correct');
+      const incorrect = { ...correct, [first.id]: second.expected, [second.id]: first.expected };
+      assert.equal(evaluatePuzzle(board, incorrect).correctCount, board.slots.length - 2);
+    }
+  }
+});
+
 test('TI usa os onze Tópicos como origem das peças e corrige o tabuleiro completo', () => {
   for (const kit of [ti, ti53]) {
     const path = '../src/data/kits/' + kit.materia + '/' + kit.topico + '/';
