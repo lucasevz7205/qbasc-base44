@@ -14,12 +14,13 @@ import { PLAN_SETTINGS_ID, advanceCycle, planSettings, taskRecord } from '@/lib/
 import { Button } from '@/components/qb/core/Button';
 import { EmptyState } from '@/components/qb/data/EmptyState';
 import { QB_METRICS } from '@/lib/qb-data';
+import { plannedTaskLaunch } from '@/lib/planned-task-launch';
 import { useRealStudy } from '@/lib/qb-real-data';
 
 const WDL = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
 
 export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, toast }) {
-  const { QB_EDITAL, QB_PLAN, QB_PERF, save } = useRealStudy();
+  const { QB_EDITAL, QB_PLAN, QB_PERF, QB_DATA, records, save, architectAccess } = useRealStudy();
   const P = QB_PLAN, M = QB_METRICS;
   const tasks = P.tasks;
   const [offset, setOffset] = React.useState(0);
@@ -134,6 +135,14 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const todayTasks = tasks.filter(t => t.date === P.today);
   const tDone = todayTasks.filter(t => t.status === 'done').length;
   const sel = selTask && tasks.find(t => t.id === selTask);
+  const launch = plannedTaskLaunch(sel, {
+    subjects: QB_EDITAL.subjects,
+    questions: QB_DATA.questionBank,
+    flashcards: QB_DATA.flashcards,
+    reviews: QB_DATA.reviews,
+    rounds: records.rodadas,
+    today: P.today,
+  });
 
   const reschedule = (
     <RescheduleActions dayLabel={dl(selDate)} quantity={qty} onQuantity={setQty} counts={{ late: late.filter(t => !t.auto).length, day: dayMovable.length, week: weekPending.length + late.filter(t => !t.auto).length }}
@@ -158,7 +167,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
           <WeeklyPlanEditor days={days} date={editorDate} onDayChange={setSelDate} formatDay={dl}
             editable={tasks.filter(task => task.date === editorDate && movable(task))}
             archived={P.archivedTasks.filter(task => task.date === editorDate)}
-            subjects={[...new Set(QB_EDITAL.subjects.map(subject => subject.name))]}
+            subjects={QB_EDITAL.subjects}
             busy={saving} onSave={saveActivity} onArchive={archiveActivity} />
           <HorasPorDia hours={draft.hours} onChange={hours => setDraft(value => ({ ...value, hours }))} />
           <Button variant="secondary" icon="check" disabled={saving} onClick={async () => { if (await saveSettings({ ...savedSettings, hours: draft.hours })) toast?.({ tone: 'success', title: 'Horas salvas' }); }}>Salvar horas</Button>
@@ -211,7 +220,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         </Panel>
       )}
       {tab === 'hoje' && P.mode === 'weekly' && (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,420px),1fr))', gap: 16, alignItems: 'start' }}>
+        <div className="qb-plan-today">
           <Panel style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}><h2 style={{ font: 'var(--type-h2)', flex: 1 }}>Hoje · {dl(P.today)}</h2><span style={{ font: '400 13px/1 var(--font-mono)', color: 'var(--text-muted)' }}>{Math.round(todayTasks.reduce((a, t) => a + t.minutes, 0) / 6) / 10} h planejadas · {P.hours[new Date(P.today+'T12:00:00Z').getUTCDay()] || '—'} h disponíveis</span></div>
             {todayTasks.map(t => <TaskCard key={t.id} task={t} selected={t.id === selTask} preview={previews[t.id]} onClick={() => setSelTask(t.id)} />)}
@@ -223,14 +232,22 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
           </Panel>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
             {sel ? (
-              <Panel variant="ornate" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              <Panel className="qb-plan-task-detail">
                 <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Tarefa selecionada</span>
                 <h3 style={{ font: '400 22px/1.25 var(--font-heading)' }}>{sel.topicNum ? sel.topicNum + ' · ' : ''}{sel.title}</h3>
                 <span style={{ font: '400 14px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>{sel.subject} · {sel.minutes} min · {dl(sel.date)}{sel.auto ? ' · revisão automática' : ''}</span>
-                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                  <Button icon="play" onClick={() => go(sel.type === 'questoes' || sel.type === 'revisao' ? 'questions' : sel.type === 'flashcards' ? 'flashcards' : sel.type === 'simulado' ? 'simulado' : 'study')}>Iniciar</Button>
-                  <Button variant="secondary" icon="check" disabled={saving || sel.status === 'done'} onClick={async () => { if(await updateTasks([[sel,{status:'concluida',concluidaEm:new Date().toISOString()}]]))toast?.({tone:'success',title:'Tarefa concluída'}); }}>Marcar concluída</Button>
-                  <Button variant="ghost" icon="astrolabe" onClick={() => openArchitect && openArchitect({ subjectId: sel.subjectId, origin: 'tarefa de ' + dl(sel.date) })}>O Arquiteto</Button>
+                {launch.match && <p className="qb-plan-task-detail__scope"><strong>Assunto:</strong> {[launch.match.topic.num, launch.match.topic.title].filter(Boolean).join(' · ')}</p>}
+                {launch.message && <p className="qb-plan-task-detail__scope" role="status">{launch.message}</p>}
+                {!!launch.actions.length && (
+                  <div className="qb-plan-task-detail__actions" role="group" aria-label="Iniciar tarefa">
+                    {launch.actions.map((action, index) => (
+                      <Button key={action.view} variant={index === 0 ? 'primary' : 'secondary'} icon={action.icon} onClick={() => go(action.view, action.args)}>{action.label}</Button>
+                    ))}
+                  </div>
+                )}
+                <div className="qb-plan-task-detail__manage">
+                  <Button variant="ghost" icon="check" disabled={saving || sel.status === 'done'} onClick={async () => { if(await updateTasks([[sel,{status:'concluida',concluidaEm:new Date().toISOString()}]]))toast?.({tone:'success',title:'Tarefa concluída'}); }}>Marcar concluída</Button>
+                  {architectAccess && launch.match && <Button variant="ghost" icon="astrolabe" onClick={() => openArchitect?.({ subjectId: launch.match.subject.id, topicId: launch.match.topic.id, origin: 'tarefa de ' + dl(sel.date) })}>O Arquiteto</Button>}
                 </div>
               </Panel>
             ) : <EmptyState icon="calendar" title="Selecione uma tarefa" description="Veja detalhes, inicie a atividade ou abra O Arquiteto no contexto dela." />}

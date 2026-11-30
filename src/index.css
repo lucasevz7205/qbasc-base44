@@ -987,3 +987,28 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (min-width: 800px) and (min-height: 600px) {
   .qb-studio-frame { padding: 1cm; }
 }
+
+/* Planned study: type + exact topic first, management visually separated. */
+.qb-plan-today{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;align-items:start;min-width:0}
+.qb-plan-task-detail{display:flex;flex-direction:column;gap:12px;min-width:0;overflow-wrap:anywhere}
+.qb-plan-task-detail__scope,.qb-train__scope{color:var(--text-secondary);font:400 14px/1.4 var(--font-body);overflow-wrap:anywhere}
+.qb-plan-task-detail__actions,.qb-plan-task-detail__manage{display:flex;flex-wrap:wrap;gap:8px}
+.qb-plan-task-detail__manage{border-top:1px solid var(--divider);padding-top:8px}
+.qb-plan-task-detail__actions .qb-btn,.qb-plan-task-detail__manage .qb-btn,.qb-train__review .qb-btn{min-height:44px;height:auto;max-width:100%;padding-block:8px;white-space:normal;text-align:center}
+.qb-train__main{display:grid;grid-template-columns:minmax(0,3fr) minmax(280px,2fr);grid-template-areas:"practice review" "practice extras";grid-template-rows:auto 1fr}
+.qb-train__radial{grid-area:practice}
+.qb-train__review{grid-area:review;display:grid;gap:8px;border-color:var(--qb-bronze);scroll-margin-top:105px;min-width:0}
+.qb-train__review:focus-visible{outline:2px solid var(--qb-gold-bright);outline-offset:3px}
+.qb-train__side{grid-area:extras}
+.qb-train__review .qb-train__row{flex-wrap:wrap;gap:8px 12px}
+.qb-train__review .qb-train__rowtext{flex-wrap:wrap}
+.qb-train__practice-header,.qb-train__practice-filter{display:grid;gap:8px;justify-items:start}
+.qb-train__practice-header{padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--divider)}
+.qb-train__practice-filter .qb-seg__opt{height:auto;min-height:44px}
+@media(max-width:900px){
+  .qb-train__main{grid-template-columns:minmax(0,1fr);grid-template-areas:"review" "practice" "extras";grid-template-rows:auto}
+}
+@media(max-width:540px){
+  .qb-plan-task-detail__actions .qb-btn{flex:1 1 100%;justify-content:center}
+  .qb-train__review .qb-train__row .qb-btn{width:100%;justify-content:center}
+}

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Button } from '@/components/qb/core/Button';
+import { findPlannedTopic } from '@/lib/planned-task-launch';
 import { TASK_TYPES } from '@/components/qb/planning/TaskCard';
 
 const field = { display: 'grid', gap: 5, minWidth: 0 };
@@ -41,6 +42,8 @@ function TaskForm({ task, date, days, formatDay, subjects, busy, onSave, onArchi
   const [confirmArchive, setConfirmArchive] = React.useState(false);
   const [title, setTitle] = React.useState(task?.title || '');
   const [subject, setSubject] = React.useState(task?.subject || '');
+  const [topicId, setTopicId] = React.useState(() => findPlannedTopic(task, subjects)?.topic.id || '');
+  const subjectTopics = subjects.find(item => item.name === subject)?.topics || [];
   const [type, setType] = React.useState(task?.type || 'estudo');
   const [activityDate, setActivityDate] = React.useState(task?.date || date);
   const [minutes, setMinutes] = React.useState(task?.minutes ?? '');
@@ -48,15 +51,22 @@ function TaskForm({ task, date, days, formatDay, subjects, busy, onSave, onArchi
   const subjectListId = React.useId();
   return <form style={{ display: 'grid', gap: 12 }} onSubmit={event => {
     event.preventDefault();
-    if (title.trim()) void onSave({ titulo: title.trim(), materia: subject.trim(), tipo: type, data: activityDate, minutos: Number(minutes), horario: time });
+    const linked = subjectTopics.some(topic => topic.id === topicId) ? topicId : null;
+    if (title.trim()) void onSave({ titulo: title.trim(), materia: subject.trim(), tipo: type, data: activityDate, minutos: Number(minutes), horario: time, topicId: linked, topico: linked });
   }}>
     <fieldset disabled={busy} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 210px), 1fr))', gap: 12, minInlineSize: 0, padding: 0, border: 0 }}>
       <label style={field}>Título
         <input className="qb-input" value={title} onChange={event => setTitle(event.target.value)} required maxLength={280} />
       </label>
       <label style={field}>Matéria
-        <input className="qb-input" list={subjectListId} value={subject} onChange={event => setSubject(event.target.value)} maxLength={140} />
-        <datalist id={subjectListId}>{subjects.map(name => <option key={name} value={name} />)}</datalist>
+        <input className="qb-input" list={subjectListId} value={subject} onChange={event => { setSubject(event.target.value); setTopicId(''); }} maxLength={140} />
+        <datalist id={subjectListId}>{subjects.map(item => <option key={item.id} value={item.name} />)}</datalist>
+      </label>
+      <label style={field}>Assunto do edital
+        <select className="qb-select" value={topicId} onChange={event => setTopicId(event.target.value)} disabled={!subjectTopics.length}>
+          <option value="">Selecione uma matéria e um assunto</option>
+          {subjectTopics.map(topic => <option key={topic.id} value={topic.id}>{[topic.num, topic.title].filter(Boolean).join(' · ')}</option>)}
+        </select>
       </label>
       <label style={field}>Tipo
         <select className="qb-select" value={type} onChange={event => setType(event.target.value)}>
