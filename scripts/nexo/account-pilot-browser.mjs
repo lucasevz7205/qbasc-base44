@@ -403,9 +403,10 @@ async function verifyEveryTopic(scope, label) {
     if (syllabusTopic === 'lp-2') {
       const mapLink = scope.getByRole('button', { name: 'Ver Tópico no mapa', exact: true });
       await isVisible(mapLink);
-      assert.ok(await mapLink.evaluate(el => Boolean(el.compareDocumentPosition(
-        el.closest('.nexo-pilot-workspace').querySelector('.nexo-pilot-results')
-      ) & window.Node.DOCUMENT_POSITION_PRECEDING)));
+      assert.ok(await mapLink.evaluate(el => {
+        const activity = el.closest('.nexo-pilot-workspace').querySelector('.nexo-association');
+        return Boolean(activity && (el.compareDocumentPosition(activity) & window.Node.DOCUMENT_POSITION_PRECEDING));
+      }), 'Map shortcut follows the exercise, even when transfer items are not configured');
     }
     result.push(syllabusTopic + ' ' + completed + '/' + nodes.length);
     process.stdout.write(label + ' · ' + result.at(-1) + '\n');
