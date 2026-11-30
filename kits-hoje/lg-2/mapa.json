@@ -1,0 +1,143 @@
+{
+ "topico": "categorias-semanticas",
+ "materia": "lg-2",
+ "centro": "Linguística 2 · Categorias semânticas",
+ "ramos": [
+  {
+   "id": "g1",
+   "t": "Gênero",
+   "subramos": [
+    {
+     "id": "g1",
+     "t": "Gênero gramatical × sexo"
+    },
+    {
+     "id": "g2",
+     "t": "Comum de dois gêneros × sobrecomum"
+    },
+    {
+     "id": "g3",
+     "t": "Vossa Excelência e concordância"
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "t": "Número",
+   "subramos": [
+    {
+     "id": "n1",
+     "t": "Plural sem quantidade (vencimentos, anais)"
+    },
+    {
+     "id": "n2",
+     "t": "Singular genérico e coletivo"
+    },
+    {
+     "id": "n3",
+     "t": "Forma × referência"
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "t": "Pessoa",
+   "subramos": [
+    {
+     "id": "p1",
+     "t": "Nós inclusivo × exclusivo"
+    },
+    {
+     "id": "p2",
+     "t": "Benveniste: pessoas e não pessoa"
+    },
+    {
+     "id": "p3",
+     "t": "Pessoa na concordância × sentido"
+    }
+   ]
+  },
+  {
+   "id": "t",
+   "t": "Tempo",
+   "subramos": [
+    {
+     "id": "t1",
+     "t": "Tempo verbal × tempo cronológico"
+    },
+    {
+     "id": "t2",
+     "t": "Reichenbach e valores dos tempos"
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "t": "Modo e modalidade",
+   "subramos": [
+    {
+     "id": "m1",
+     "t": "Modo × modalidade"
+    },
+    {
+     "id": "m2",
+     "t": "Modalidade epistêmica × deôntica"
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "t": "Aspecto",
+   "subramos": [
+    {
+     "id": "a1",
+     "t": "Perfectivo × imperfectivo"
+    },
+    {
+     "id": "a2",
+     "t": "Falou/falava: aspecto × tempo"
+    },
+    {
+     "id": "a3",
+     "t": "Perífrases e tem realizado"
+    }
+   ]
+  },
+  {
+   "id": "pa",
+   "t": "Papéis semânticos",
+   "subramos": [
+    {
+     "id": "pa1",
+     "t": "Papel semântico × função sintática"
+    },
+    {
+     "id": "pa2",
+     "t": "Agente × causa"
+    },
+    {
+     "id": "pa3",
+     "t": "Grade temática e adjuntos"
+    }
+   ]
+  },
+  {
+   "id": "v",
+   "t": "Voz e nominalização",
+   "subramos": [
+    {
+     "id": "v1",
+     "t": "Ativa × passiva"
+    },
+    {
+     "id": "v2",
+     "t": "De + nome: complemento × adjunto"
+    },
+    {
+     "id": "v3",
+     "t": "Agente apagado e a crítica do relator"
+    }
+   ]
+  }
+ ]
+}
