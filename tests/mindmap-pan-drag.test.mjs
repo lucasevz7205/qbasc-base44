@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { URL } from 'node:url';
 import assert from 'node:assert/strict';
 import { startDrag, moveDrag } from '../src/components/qb/mindmap/pan-drag.js';
 
