@@ -1,0 +1,142 @@
+[
+ {
+  "id": "da-1-1-q001",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas relevantes; reproduz literalmente a fonte (implícitos valem tanto quanto expressos).",
+  "score": 92,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q002",
+  "gabarito_cego": "E",
+  "falhas": "Sem falhas relevantes; a fonte diz que implícitos valem tanto quanto os expressos e a autotutela é poder-dever.",
+  "score": 92,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q003",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas; texto do art. 37 e mnemônico da fonte confirmam administração direta e indireta, todos os Poderes e entes, inclusive estatais.",
+  "score": 92,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q004",
+  "gabarito_cego": "E",
+  "falhas": "Sem falhas; a fonte diz que a eficiência foi incluída pela EC 19/1998, logo não constava do texto originário.",
+  "score": 90,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q005",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas; fonte afirma que são expressos no art. 2º da Lei 9.784 e não estão no caput do art. 37.",
+  "score": 93,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q006",
+  "gabarito_cego": "E",
+  "falhas": "Sem falhas; a fonte diz que o art. 2º amplia a lista do LIMPE.",
+  "score": 92,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q007",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas, mas a fonte não diz 'taxativamente'; o advérbio é leve extrapolação, sem alterar o sentido (extraídos do sistema pela doutrina e jurisprudência).",
+  "score": 82,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q008",
+  "gabarito_cego": "E",
+  "falhas": "Sem falhas; a fonte diz que princípios servem de parâmetro para controlar os atos da Administração; 'apenas' e 'não podem' tornam o erro claro.",
+  "score": 90,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q009",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas; reproduz a seção sobre juridicidade (lei formal, Constituição, princípios, Direito como um todo).",
+  "score": 93,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q010",
+  "gabarito_cego": "E",
+  "falhas": "Sem falhas; a fonte diz que o silêncio da lei é proibição de agir para a Administração.",
+  "score": 93,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q011",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas; confere com o quadro de fundamentos (art. 5º, II e art. 37, caput).",
+  "score": 93,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q012",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas de conteúdo; o rótulo 'decreto' no enunciado não corresponde à assertiva (que trata de MP, defesa e sítio), mas não induz erro.",
+  "score": 84,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q013",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas; a fonte liga o art. 37, §1º à impessoalidade e diz que o ato é do órgão, não do agente.",
+  "score": 92,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q014",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas; a fonte define desvio de finalidade como desvio de poder; assertiva é quase literal.",
+  "score": 90,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q015",
+  "gabarito_cego": "E",
+  "falhas": "Dupla leitura: o §1º veda nomes que caracterizem promoção pessoal, não todo nome, e a assertiva 'pode trazer o nome do gestor, desde que informativa' pode ser lida como certa; a fonte só sustenta E pela vedação de nomes que caracterizem promoção pessoal, e atribui ao §1º uma permissão que ele não dá.",
+  "score": 58,
+  "veredito": "REFINAR"
+ },
+ {
+  "id": "da-1-1-q016",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas; a fonte lista a validade dos atos do agente de fato de boa-fé perante terceiros como manifestação da impessoalidade, com imputação ao órgão.",
+  "score": 90,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q017",
+  "gabarito_cego": "E",
+  "falhas": "Sem falhas; a fonte lista impedimento e suspeição como manifestação da impessoalidade, não como exceção.",
+  "score": 91,
+  "veredito": "APROVADA"
+ },
+ {
+  "id": "da-1-1-q018",
+  "gabarito_cego": "E",
+  "falhas": "Não julgável pela fonte: RE 581488/RS não consta de da11.txt (nem SUS/diferença de classe); gabarito dependeria de jurisprudência externa.",
+  "score": 10,
+  "veredito": "REJEITADA"
+ },
+ {
+  "id": "da-1-1-q019",
+  "gabarito_cego": "C",
+  "falhas": "Não julgável pela fonte: ADI 975/CE e pensão a viúvas de ex-prefeitos não constam de da11.txt; gabarito dependeria de jurisprudência externa.",
+  "score": 10,
+  "veredito": "REJEITADA"
+ },
+ {
+  "id": "da-1-1-q020",
+  "gabarito_cego": "C",
+  "falhas": "Sem falhas; a fonte diz que a moralidade é jurídica, não é a moral comum, e o ato imoral é inválido e pode ser anulado.",
+  "score": 93,
+  "veredito": "APROVADA"
+ }
+]
