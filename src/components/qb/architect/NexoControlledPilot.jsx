@@ -3,6 +3,7 @@ import NexoRotatingRevision from './NexoRotatingRevision';
 import NexoLg2Visual from './NexoLg2Visual';
 import NexoDc82Procedure from './NexoDc82Procedure';
 import NexoTi6Bench from './NexoTi6Bench';
+import NexoTi52Visual from './NexoTi52Visual';
 import React from 'react';
 import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
 import { SelectField } from '@/components/qb/data/SelectField';
@@ -245,6 +246,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     : model && rotatingRevision && topicId === 'ti-6' ? <NexoTi6Bench key={modelId} nodeId={nodeId}
       revision={revision} reference={decision.reference} rotationKey={accountId + ':' + modelId} />
     : model && rotatingRevision && topicId === 'lg-2' ? <NexoLg2Visual key={modelId} nodeId={nodeId}
+      revision={revision} reference={decision.reference} rotationKey={accountId + ':' + modelId} />
+    : model && rotatingRevision && topicId === 'ti-5-2' ? <NexoTi52Visual key={modelId} nodeId={nodeId}
       revision={revision} reference={decision.reference} rotationKey={accountId + ':' + modelId} />
     : model && rotatingRevision ? <NexoRotatingRevision key={modelId} revision={revision}
       reference={decision.reference} rotationKey={accountId + ':' + modelId} />

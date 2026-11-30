@@ -155,7 +155,7 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
             <EmptyState title="Escolha um tópico" description="Veja os materiais e os itens de revisão importados para o seu edital." />
           ) : (
             <>
-              <Panel style={{ display: 'grid', gap: 12, ...(selected.id === DC82_TOPIC && { gridTemplateColumns: 'minmax(0, 1fr)' }) }}>
+              <Panel style={{ display: 'grid', gap: 12, ...((selected.id === DC82_TOPIC || selected.id === 'ti-5-2') && { gridTemplateColumns: 'minmax(0, 1fr)' }) }}>
                 <span className="qb-overline">{selected.subject}</span>
                 <h2 style={{ font: 'var(--type-h2)' }}>{selected.num} {selected.title}</h2>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
@@ -175,7 +175,7 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
                   )}
                   {selected.resources.maps.map(map => (
                     <Button key={map.id} icon="network" variant="secondary"
-                      style={selected.id === DC82_TOPIC || selected.id === 'ti-6' ? { maxWidth: '100%', whiteSpace: 'normal', textAlign: 'start', overflowWrap: 'anywhere' } : undefined}
+                      style={selected.id === DC82_TOPIC || selected.id === 'ti-6' || selected.id === 'ti-5-2' ? { maxWidth: '100%', whiteSpace: 'normal', textAlign: 'start', overflowWrap: 'anywhere' } : undefined}
                       onClick={() => go('map', { topicId: selected.id, node: map.id })}>
                       Mapa · {map.title}
                     </Button>
