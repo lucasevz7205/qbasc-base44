@@ -2,7 +2,7 @@
  {
   "id": "lg-2-q01",
   "no": "q1",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Gênero gramatical × sexo",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -18,12 +18,13 @@
   "trechoDecisivo": "o feminino é a forma marcada (-a) e o masculino, a não marcada.",
   "correcaoMinima": "Trocar a atribuição das marcas: o masculino seria a forma marcada e o feminino, a não marcada, o que inverte a descrição de Mattoso Câmara Jr. (F4).",
   "veredictoDiscriminador": "REFINAR",
-  "scoreDiscriminador": 60
+  "scoreDiscriminador": 60,
+  "leaf": "g1"
  },
  {
   "id": "lg-2-q02",
   "no": "q2",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Comum de dois gêneros × sobrecomum",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -39,12 +40,13 @@
   "trechoDecisivo": "Sobrecomum: o artigo não muda e o nome vale para qualquer sexo (a testemunha).",
   "correcaoMinima": "Em \"Ele foi a principal testemunha\", testemunha é sobrecomum, porque o artigo não varia e o nome vale para qualquer sexo, e não comum de dois gêneros (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 95
+  "scoreDiscriminador": 95,
+  "leaf": "g2"
  },
  {
   "id": "lg-2-q03",
   "no": "q3",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Vossa Excelência e concordância",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -60,12 +62,13 @@
   "trechoDecisivo": "O adjetivo concorda com o sexo da pessoa, não com o gênero gramatical de \"Excelência\".",
   "correcaoMinima": "Para uma Deputada, escreve-se \"Vossa Excelência está atarefada\", porque o adjetivo concorda com o sexo da pessoa, e não com o gênero gramatical de \"Excelência\" (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 95
+  "scoreDiscriminador": 95,
+  "leaf": "g3"
  },
  {
   "id": "lg-2-q04",
   "no": "q4",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Singular genérico e coletivo",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -81,12 +84,13 @@
   "trechoDecisivo": "De qualquer deputado. É o singular genérico com artigo definido, padrão do texto normativo.",
   "correcaoMinima": "Trocar o conceito: o singular com artigo definido designa um deputado em particular, e não a classe inteira (F3).",
   "veredictoDiscriminador": "REFINAR",
-  "scoreDiscriminador": 70
+  "scoreDiscriminador": 70,
+  "leaf": "n2"
  },
  {
   "id": "lg-2-q05",
   "no": "q5",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Plural sem quantidade (vencimentos, anais)",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -102,12 +106,13 @@
   "trechoDecisivo": "Tratar a troca singular/plural como mero ajuste de concordância e esquecer que muda a referência.",
   "correcaoMinima": "Em reescritura de texto oficial, passar \"os vencimentos do servidor\" para \"o vencimento do servidor\" não é mero ajuste de concordância, pois muda a referência e altera o sentido (F10).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 90
+  "scoreDiscriminador": 90,
+  "leaf": "n1"
  },
  {
   "id": "lg-2-q06",
   "no": "q6",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Forma × referência",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -123,12 +128,13 @@
   "trechoDecisivo": "O determinante pesa tanto quanto o número na referência.",
   "correcaoMinima": "A forma do nome é a mesma, mas a referência muda, pois o determinante pesa tanto quanto o número na referência (F6).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 92
+  "scoreDiscriminador": 92,
+  "leaf": "n3"
  },
  {
   "id": "lg-2-q07",
   "no": "q7",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Pessoa na concordância × sentido",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -144,12 +150,13 @@
   "trechoDecisivo": "Concordância: terceira pessoa. Sentido: segunda pessoa, o ouvinte designado.",
   "correcaoMinima": "Em \"Vossa Excelência tem a palavra\", a forma é de terceira pessoa na concordância e de primeira no sentido, pois designa quem fala (F4).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 93
+  "scoreDiscriminador": 93,
+  "leaf": "p3"
  },
  {
   "id": "lg-2-q08",
   "no": "q8",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Benveniste: pessoas e não pessoa",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -165,12 +172,13 @@
   "trechoDecisivo": "Para Benveniste, só eu e tu são pessoas; ele é a não pessoa.",
   "correcaoMinima": "Para Benveniste, só eu e tu são pessoas, e ele é a não pessoa, e não uma terceira pessoa equivalente às outras (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 95
+  "scoreDiscriminador": 95,
+  "leaf": "p2"
  },
  {
   "id": "lg-2-q09",
   "no": "q9",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Nós inclusivo × exclusivo",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -186,12 +194,13 @@
   "trechoDecisivo": "Pergunte se o ouvinte está dentro do grupo. Inclusivo: eu + você(s). Exclusivo: eu + ele(s), sem o ouvinte.",
   "correcaoMinima": "Em \"Nós, da bancada, não fomos consultados\", o \"nós\" é exclusivo, pois exclui o ouvinte do grupo (eu + ele(s), sem o ouvinte) (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 78
+  "scoreDiscriminador": 78,
+  "leaf": "p1"
  },
  {
   "id": "lg-2-q10",
   "no": "q10",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Tempo verbal × tempo cronológico",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -207,12 +216,13 @@
   "trechoDecisivo": "\"A sessão começa amanhã\" tem forma de presente e fato futuro.",
   "correcaoMinima": "Em \"A sessão começa amanhã às 9 horas\", a forma verbal está no passado (\"começou\"), e o fato é futuro (F4).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 96
+  "scoreDiscriminador": 96,
+  "leaf": "t1"
  },
  {
   "id": "lg-2-q12",
   "no": "q12",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Reichenbach e valores dos tempos",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -228,12 +238,13 @@
   "trechoDecisivo": "Não comprometimento: quem escreve não garante o fato. Repassa informação de outra fonte e se afasta dela.",
   "correcaoMinima": "Em \"O relator teria aceitado a emenda\", o futuro do pretérito indica que o autor não garante o fato, apenas repassa a informação de outra fonte (F7).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 95
+  "scoreDiscriminador": 95,
+  "leaf": "t2"
  },
  {
   "id": "lg-2-q13",
   "no": "q13",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Modalidade epistêmica × deôntica",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -249,12 +260,13 @@
   "trechoDecisivo": "Modalidade é a atitude do falante e tem vários meios de expressão: modos e tempos, verbos modais, advérbios e predicados cristalizados.",
   "correcaoMinima": "A modalidade é a expressão da atitude do falante em relação ao que diz e pode ser expressa apenas pelo modo verbal, sem advérbios, verbos modais nem predicados cristalizados (F2).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 90
+  "scoreDiscriminador": 90,
+  "leaf": "m2"
  },
  {
   "id": "lg-2-q14",
   "no": "q14",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Modo × modalidade",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -270,12 +282,13 @@
   "trechoDecisivo": "Modalidade é a atitude do falante e tem vários meios de expressão: modos e tempos, verbos modais, advérbios e predicados cristalizados.",
   "correcaoMinima": "O modo verbal é um dos meios de exprimir a modalidade, ao lado de verbos modais, advérbios e predicados cristalizados, e não é o único (F2).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 94
+  "scoreDiscriminador": 94,
+  "leaf": "m1"
  },
  {
   "id": "lg-2-q16",
   "no": "q16",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Falou/falava: aspecto × tempo",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -291,12 +304,13 @@
   "trechoDecisivo": "Falou e falava são ambos passado; a diferença é de aspecto.",
   "correcaoMinima": "Falou e falava situam o fato no passado, e a diferença entre as duas formas é de tempo, e não de aspecto (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 96
+  "scoreDiscriminador": 96,
+  "leaf": "a2"
  },
  {
   "id": "lg-2-q17",
   "no": "q17",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Perfectivo × imperfectivo",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -312,12 +326,13 @@
   "trechoDecisivo": "Aspecto não localiza a situação no tempo: mostra como ela é vista por dentro, como um todo (perfectivo) ou em seu desenrolar (imperfectivo).",
   "correcaoMinima": "O perfectivo indica que a situação é vista como um todo, e o imperfectivo, em seu desenrolar, sem dizer se foi breve ou longa (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 95
+  "scoreDiscriminador": 95,
+  "leaf": "a1"
  },
  {
   "id": "lg-2-q18",
   "no": "q18",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Perífrases e tem realizado",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -333,12 +348,13 @@
   "trechoDecisivo": "ou tratar tem realizado como se fosse realizou.",
   "correcaoMinima": "Em reescritura, substituir \"tem realizado\" por \"realizou\" altera o sentido, porque tem realizado indica continuidade que vem do passado até o presente (F10).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 94
+  "scoreDiscriminador": 94,
+  "leaf": "a3"
  },
  {
   "id": "lg-2-q19",
   "no": "q19",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Papel semântico × função sintática",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -354,12 +370,13 @@
   "trechoDecisivo": "O sujeito pode ser agente, paciente, experienciador, causa ou instrumento.",
   "correcaoMinima": "Em \"A chave abriu o arquivo\", \"A chave\" é sujeito e desempenha o papel semântico de agente, pois age com controle e intenção (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 80
+  "scoreDiscriminador": 80,
+  "leaf": "pa1"
  },
  {
   "id": "lg-2-q20",
   "no": "q20",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Agente × causa",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -375,12 +392,13 @@
   "trechoDecisivo": "Agente age com controle e intenção. Causa desencadeia sem intenção",
   "correcaoMinima": "Em \"A chuva atrasou a sessão\", \"a chuva\" é sujeito e desempenha o papel semântico de causa, pois desencadeia sem intenção (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 92
+  "scoreDiscriminador": 92,
+  "leaf": "pa2"
  },
  {
   "id": "lg-2-q21",
   "no": "q21",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Grade temática e adjuntos",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -396,12 +414,13 @@
   "trechoDecisivo": "Cada verbo traz uma grade de papéis, e adjuntos não são argumentos.",
   "correcaoMinima": "Os termos \"ontem\" e \"por ofício\" são argumentos exigidos pelo verbo \"enviar\", e não adjuntos (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 90
+  "scoreDiscriminador": 90,
+  "leaf": "pa3"
  },
  {
   "id": "lg-2-q22",
   "no": "q22",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Ativa × passiva",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -417,12 +436,13 @@
   "trechoDecisivo": "Na passagem da voz ativa para a passiva, as funções mudam e os papéis ficam.",
   "correcaoMinima": "Na passagem para a passiva, os papéis mudam e as funções ficam: em \"O projeto foi aprovado pelo Plenário\", o Plenário passa a ser paciente e o projeto, agente (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 94
+  "scoreDiscriminador": 94,
+  "leaf": "v1"
  },
  {
   "id": "lg-2-q23",
   "no": "q23",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "De + nome: complemento × adjunto",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -438,12 +458,13 @@
   "trechoDecisivo": "O termo com de que representa o paciente é complemento nominal; o que representa o agente é adjunto adnominal.",
   "correcaoMinima": "Em \"a leitura da ata\", \"da ata\" representa o paciente, pois a ata é lida, e é complemento nominal, e não adjunto adnominal (F3).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 95
+  "scoreDiscriminador": 95,
+  "leaf": "v2"
  },
  {
   "id": "lg-2-q24",
   "no": "q24",
-  "tema": "Categorias semânticas (Linguística 2)",
+  "tema": "Agente apagado e a crítica do relator",
   "bloco": "Categorias semânticas",
   "contexto": "Kit de revisão 29/11, Linguística 2 · Categorias semânticas.",
   "comando": "Julgue o item a seguir, a respeito das categorias semânticas da Linguística.",
@@ -459,6 +480,7 @@
   "trechoDecisivo": "De + nome, depois de nominalização, pode ser agente ou paciente.",
   "correcaoMinima": "Em \"a crítica do relator\", \"do relator\" representa sempre o agente, quem criticou, de modo que a expressão não é ambígua (F2).",
   "veredictoDiscriminador": "APROVADA",
-  "scoreDiscriminador": 90
+  "scoreDiscriminador": 90,
+  "leaf": "v3"
  }
 ]
