@@ -1,0 +1,121 @@
+.nexo-lg2-visual, .nexo-lg2-experiment {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.nexo-lg2-visual > button { justify-self: start; }
+
+.nexo-lg2-experiment {
+  border: 1px solid var(--divider);
+  border-radius: 12px;
+  padding: clamp(12px, 2vw, 24px);
+  background: var(--qb-midnight);
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+
+.nexo-lg2-header, .nexo-lg2-work, .nexo-lg2-comparison {
+  display: grid;
+  gap: 16px;
+  align-items: start;
+}
+
+.nexo-lg2-header {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.nexo-lg2-experiment h4, .nexo-lg2-experiment h5 { margin: 0; }
+.nexo-lg2-header h4 { font: var(--type-h2); }
+
+.nexo-lg2-branch, .nexo-lg2-edit {
+  color: var(--qb-gold);
+  font-weight: 600;
+}
+
+.nexo-lg2-work { grid-template-columns: minmax(0, 1fr) minmax(210px, 30%); }
+
+.nexo-lg2-reading, .nexo-lg2-actions, .nexo-lg2-versions, .nexo-lg2-results, .nexo-lg2-review {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  min-width: 0;
+}
+
+.nexo-lg2-actions, .nexo-lg2-review {
+  border: 1px solid var(--divider);
+  border-radius: 9px;
+  padding: 12px;
+}
+
+.nexo-lg2-passage {
+  background: #f4ecdc;
+  color: #252b2e;
+  border-radius: 8px;
+  padding: clamp(8px, 2vw, 20px);
+  line-height: 1.75;
+}
+
+.nexo-lg2-fragment {
+  appearance: none;
+  display: inline-block;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 3px 7px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  font: 1.12rem/1.45 Georgia, serif;
+  text-align: start;
+  text-decoration: underline dotted #826d56;
+  text-underline-offset: 4px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.nexo-lg2-fragment[data-changed] { text-decoration: underline solid #815535; }
+.nexo-lg2-fragment:hover { background: #e9dfcb; }
+.nexo-lg2-fragment[aria-pressed="true"] { background: #ffe09a; border-color: #704d21; }
+.nexo-lg2-fragment[data-state="correct"] { background: #d8ebd5; border-color: #357445; }
+.nexo-lg2-fragment[data-state="missing"] { border-color: #805517; border-style: dashed; }
+.nexo-lg2-fragment[data-state="extra"] { background: #f4dad4; border-color: #9b3938; }
+.nexo-lg2-fragment:focus-visible { outline: 3px solid #315786; outline-offset: 1px; }
+.nexo-lg2-fragment[aria-disabled="true"] { cursor: default; }
+
+.nexo-lg2-versions .qb-btn[aria-pressed="true"] {
+  border-color: var(--qb-gold);
+  background: var(--qb-steel-blue);
+}
+
+/* Keep the name of a rewritten fragment available to assistive technology. */
+.nexo-lg2-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.nexo-lg2-reading .nexo-lg2-legend { font-size: .84rem; }
+.nexo-lg2-results { scroll-margin-block-start: 12px; }
+.nexo-lg2-results:focus-visible { outline: 2px solid var(--qb-gold); outline-offset: 3px; }
+
+.nexo-lg2-comparison { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.nexo-lg2-review ul { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; }
+.nexo-lg2-review li { border-inline-start: 3px solid var(--qb-gold); padding-inline-start: 10px; }
+
+.nexo-lg2-review li[data-state="correct"] { border-color: var(--state-correct); }
+.nexo-lg2-review li[data-state="extra"] { border-color: var(--state-incorrect); }
+.nexo-lg2-review li q { display: block; font-weight: 600; }
+
+@container (max-width: 610px) {
+  .nexo-lg2-work, .nexo-lg2-comparison { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container (max-width: 350px) {
+  .nexo-lg2-header { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .nexo-lg2-header button { justify-self: start; }
+}

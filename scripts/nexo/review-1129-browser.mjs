@@ -92,6 +92,7 @@ try {
         assert.equal(await train(scope).count(), 0);
         continue;
       }
+      if (map === lg) await scope.getByRole('button', { name: 'Ver treino anterior', exact: true }).click();
       await scope.getByRole('region', { name: 'Guia de exploração' }).waitFor();
       assert.equal(await available(scope).count(), 0);
       await train(scope).click();
