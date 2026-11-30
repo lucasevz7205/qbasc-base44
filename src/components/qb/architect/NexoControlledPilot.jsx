@@ -1,5 +1,6 @@
 import NexoTopicOrientation from './NexoTopicOrientation';
 import NexoRotatingRevision from './NexoRotatingRevision';
+import NexoLg2Visual from './NexoLg2Visual';
 import React from 'react';
 import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
 import { SelectField } from '@/components/qb/data/SelectField';
@@ -237,6 +238,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       ? <NexoTopicAssembly key={task.id} assembly={decision.assembly} />
       : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
     : model&&revision?.association ? <NexoLp2Practice key={modelId} revision={revision} reference={decision.reference} />
+    : model && rotatingRevision && topicId === 'lg-2' ? <NexoLg2Visual key={modelId} nodeId={nodeId}
+      revision={revision} reference={decision.reference} rotationKey={accountId + ':' + modelId} />
     : model && rotatingRevision ? <NexoRotatingRevision key={modelId} revision={revision}
       reference={decision.reference} rotationKey={accountId + ':' + modelId} />
     : model&&(revision||Renderer)?<div className="nexo-exp-workbench">
