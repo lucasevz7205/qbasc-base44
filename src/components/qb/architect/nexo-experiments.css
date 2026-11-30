@@ -190,3 +190,17 @@
   .nexo-orientation__levels{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
   .nexo-orientation__arrow{left:auto;right:-21px;bottom:calc(50% - 8px);transform:none}
 }
+
+/* Keep the diagram readable without browser zoom and preserve special board layouts. */
+@media (max-width: 560px) {
+  .nexo-association { padding: 8px 0; }
+  .nexo-puzzle-board { gap: 8px; }
+  .nexo-puzzle-board.nexo-puzzle-pipeline { gap: 8px; }
+  .nexo-puzzle-board:not(.nexo-puzzle-matrix):not(.nexo-puzzle-axes):not(.nexo-puzzle-act) { grid-template-columns: minmax(0,1fr); }
+  .nexo-puzzle-pieces { grid-template-columns: minmax(0,1fr); }
+  .nexo-puzzle-piece, .nexo-association .qb-btn { min-height: 44px; height: auto; }
+  .nexo-puzzle-piece { font-size: 16px; line-height: 1.4; }
+  .nexo-puzzle-slot small { font-size: 14px; line-height: 1.35; }
+  .nexo-orientation__levels li { font-size: 15px; padding: 10px 12px; }
+  .nexo-orientation__levels li[data-topic=true] { border-inline-start: 4px solid var(--qb-gold); }
+}

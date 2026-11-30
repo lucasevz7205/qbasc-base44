@@ -1019,4 +1019,3 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .qb-train__practice-filter .qb-seg__opt:focus-visible{outline:2px solid var(--qb-gold-bright);outline-offset:3px}
 .qb-train__review .qb-train__row + .qb-train__row{border-top:1px solid var(--divider)}
 .qb-plan-task-detail__scope,.qb-train__scope{line-height:1.55}
-
