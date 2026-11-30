@@ -1,0 +1,167 @@
+[
+ {
+  "id": "ti-6-c01",
+  "no": "c1",
+  "pergunta": "Quais são os 10 princípios do art. 6º da LGPD, além da boa-fé?",
+  "resposta": [
+   "Finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização e prestação de contas."
+  ],
+  "fonte": "seção LGPD no serviço público",
+  "leaf": "pr",
+  "tema": "Princípios e anonimização"
+ },
+ {
+  "id": "ti-6-c02",
+  "no": "c2",
+  "pergunta": "O poder público precisa de consentimento para tratar dados pessoais? O que ele deve fazer em troca?",
+  "resposta": [
+   "Não, quando executa competências legais e políticas públicas (arts. 7º, III, e 23). Deve informar com clareza em que hipóteses trata dados e indicar um encarregado (DPO)."
+  ],
+  "fonte": "seção LGPD no serviço público",
+  "leaf": "tc",
+  "tema": "Tratamento sem consentimento"
+ },
+ {
+  "id": "ti-6-c03",
+  "no": "c3",
+  "pergunta": "Dado anonimizado é dado pessoal? Quando deixa de ser anônimo?",
+  "resposta": [
+   "Em regra, não (art. 12). Deixa de ser anônimo se a anonimização puder ser revertida com esforço razoável."
+  ],
+  "fonte": "seção LGPD no serviço público",
+  "leaf": "pr",
+  "tema": "Princípios e anonimização"
+ },
+ {
+  "id": "ti-6-c04",
+  "no": "c4",
+  "pergunta": "O que é dado pessoal sensível, segundo o art. 5º, II?",
+  "resposta": [
+   "Dado sobre origem racial ou étnica, convicção religiosa, opinião política, filiação sindical ou a organização religiosa, filosófica ou política, saúde, vida sexual, dado genético ou biométrico, sempre que vinculado a uma pessoa natural."
+  ],
+  "fonte": "seção LGPD no serviço público",
+  "leaf": "sl",
+  "tema": "A lista"
+ },
+ {
+  "id": "ti-6-c05",
+  "no": "c5",
+  "pergunta": "Filiação sindical e impressão digital: são dados pessoais sensíveis?",
+  "resposta": [
+   "Sim: filiação a sindicato e dado biométrico estão na lista do art. 5º, II."
+  ],
+  "fonte": "seção LGPD no serviço público",
+  "leaf": "sl",
+  "tema": "A lista"
+ },
+ {
+  "id": "ti-6-c06",
+  "no": "c6",
+  "pergunta": "Opinião política e dado biométrico: sensíveis ou não?",
+  "resposta": [
+   "Sensíveis (LGPD, art. 5º, II)."
+  ],
+  "fonte": "seção Pegadinhas do Cebraspe",
+  "leaf": "sl",
+  "tema": "A lista"
+ },
+ {
+  "id": "ti-6-c07",
+  "no": "c7",
+  "pergunta": "Qual é a regra geral da LAI?",
+  "resposta": [
+   "Publicidade como preceito geral e sigilo como exceção (art. 3º, I). (seção Transparência (LAI) × proteção de dados (LGPD))"
+  ],
+  "fonte": "",
+  "leaf": "rg",
+  "tema": "Regra e exceção"
+ },
+ {
+  "id": "ti-6-c08",
+  "no": "c8",
+  "pergunta": "Prazos de classificação (art. 24) × informação pessoal (art. 31): como diferem?",
+  "resposta": [
+   "Art. 24: ultrassecreta 25 anos, secreta 15, reservada 5. Art. 31: informação pessoal fica restrita por até 100 anos, independentemente de classificação. (seção Transparência (LAI) × proteção de dados (LGPD))"
+  ],
+  "fonte": "",
+  "leaf": "pc",
+  "tema": "Pessoal e classificada"
+ },
+ {
+  "id": "ti-6-c09",
+  "no": "c9",
+  "pergunta": "A remuneração de servidor público pode ser divulgada com nome e valor?",
+  "resposta": [
+   "Sim: o STF decidiu que é legítimo (ARE 652777). (seção Transparência (LAI) × proteção de dados (LGPD))"
+  ],
+  "fonte": "",
+  "leaf": "rg",
+  "tema": "Regra e exceção"
+ },
+ {
+  "id": "ti-6-c10",
+  "no": "c10",
+  "pergunta": "Quais são os quatro atributos da informação protegidos pela POSIC (art. 1º)?",
+  "resposta": [
+   "Confidencialidade, integridade, disponibilidade e autenticidade (C, I, D, A)."
+  ],
+  "fonte": "seção Regras da Câmara",
+  "leaf": "po",
+  "tema": "POSIC"
+ },
+ {
+  "id": "ti-6-c11",
+  "no": "c11",
+  "pergunta": "CGSIC × CETIA: o que cada um faz?",
+  "resposta": [
+   "CGSIC: Comitê Gestor de Segurança da Informação e Cibernética, que delibera na POSIC. CETIA: Comitê de Ética no Uso da IA, que emite parecer de risco."
+  ],
+  "fonte": "seção Regras da Câmara",
+  "leaf": "ia",
+  "tema": "IA na Câmara"
+ },
+ {
+  "id": "ti-6-c12",
+  "no": "c12",
+  "pergunta": "Quem usa IA generativa na Câmara responde pelo documento gerado?",
+  "resposta": [
+   "Sim, e deve revisá-lo antes de usar (Portaria DG 227/2025, art. 14)."
+  ],
+  "fonte": "seção Regras da Câmara",
+  "leaf": "ia",
+  "tema": "IA na Câmara"
+ },
+ {
+  "id": "ti-6-c13",
+  "no": "c13",
+  "pergunta": "O que diz o art. 116, VIII, da Lei 8.112 e qual é um exemplo digital?",
+  "resposta": [
+   "Dever de guardar sigilo sobre assunto da repartição. Exemplo: não colar minuta restrita num chatbot externo nem postá-la em rede social."
+  ],
+  "fonte": "seção Conduta do servidor no ambiente digital",
+  "leaf": "dv",
+  "tema": "Dever, proibição e demissão"
+ },
+ {
+  "id": "ti-6-c14",
+  "no": "c14",
+  "pergunta": "Art. 117, XVI × art. 132, IX: qual é a proibição e qual leva à demissão?",
+  "resposta": [
+   "Art. 117, XVI: usar pessoal ou recursos materiais da repartição em atividades particulares (proibição). Art. 132, IX: revelar segredo do qual se apropriou em razão do cargo (demissão)."
+  ],
+  "fonte": "seção Conduta do servidor no ambiente digital",
+  "leaf": "dv",
+  "tema": "Dever, proibição e demissão"
+ },
+ {
+  "id": "ti-6-c15",
+  "no": "c15",
+  "pergunta": "Um servidor cola uma minuta restrita num chatbot gratuito para revisar o texto. Qual dever descumpre?",
+  "resposta": [
+   "O dever de guardar sigilo sobre assunto da repartição (Lei 8.112, art. 116, VIII)."
+  ],
+  "fonte": "seção Perguntas de recuperação",
+  "leaf": "dv",
+  "tema": "Dever, proibição e demissão"
+ }
+]

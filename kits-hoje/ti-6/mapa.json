@@ -1,0 +1,77 @@
+{
+ "topico": "etica-responsabilidade-digital",
+ "materia": "ti-6",
+ "centro": "Tecnologia da Informação 6 · Ética e responsabilidade digital",
+ "ramos": [
+  {
+   "id": "r1",
+   "t": "LGPD no serviço público",
+   "subramos": [
+    {
+     "id": "pr",
+     "t": "Princípios e anonimização"
+    },
+    {
+     "id": "tc",
+     "t": "Tratamento sem consentimento"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "t": "Dado pessoal sensível",
+   "subramos": [
+    {
+     "id": "sl",
+     "t": "A lista"
+    },
+    {
+     "id": "vp",
+     "t": "Vinculação à pessoa"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "t": "Transparência (LAI) × proteção de dados",
+   "subramos": [
+    {
+     "id": "rg",
+     "t": "Regra e exceção"
+    },
+    {
+     "id": "pc",
+     "t": "Pessoal e classificada"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "t": "Regras da Câmara",
+   "subramos": [
+    {
+     "id": "po",
+     "t": "POSIC"
+    },
+    {
+     "id": "ia",
+     "t": "IA na Câmara"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "t": "Conduta do servidor no ambiente digital",
+   "subramos": [
+    {
+     "id": "dv",
+     "t": "Dever, proibição e demissão"
+    },
+    {
+     "id": "ru",
+     "t": "Responsabilidade do usuário"
+    }
+   ]
+  }
+ ]
+}
