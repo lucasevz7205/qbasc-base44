@@ -93,7 +93,7 @@ try {
 
   const readsBeforeReturn = studyReads;
   await page.clock.fastForward(65_000);
-  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+  await page.evaluate(() => document.dispatchEvent(new window.Event('visibilitychange')));
   await page.getByRole('button', { name: 'Voltar', exact: true }).click();
   await page.waitForURL(origin + '/planejamento');
   await visible(page.getByRole('group', { name: 'Iniciar tarefa' }).getByRole('button', { name: /Fazer/ }));
