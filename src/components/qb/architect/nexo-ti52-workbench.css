@@ -1,0 +1,85 @@
+.nexo-ti52-area {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  min-width: 0;
+}
+.nexo-ti52-workbench {
+  --ti-metal: light-dark(#d7dfe9, #26364d);
+  --ti-window: light-dark(#f2f6fb, #111a2b);
+  --ti-depth: light-dark(#9baabe, #0b1222);
+  --ti-shine: light-dark(#fbfcfc, #607695);
+  --ti-ink: light-dark(#15213a, #f0f3fa);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 720px;
+  min-width: 0;
+  padding: clamp(13px, 3vw, 24px);
+  border: 1px solid var(--line, #43516b);
+  border-radius: 14px;
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  background: var(--surface-raised, transparent);
+}
+.nexo-ti52-workbench :is(h4, p) { margin: 0; }
+.nexo-ti52-workbench header span {
+  font: var(--type-caption, 600 0.82rem/1.4 system-ui);
+  color: var(--text-secondary, inherit);
+}
+.nexo-ti52-workbench :is(button, input, summary):focus-visible {
+  outline: 2px solid var(--accent, #1280ad);
+  outline-offset: 3px;
+}
+.nexo-ti52-workbench .ti52-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+}
+.nexo-ti52-workbench .ti52-controls button { min-height: 44px; }
+.nexo-ti52-workbench [aria-pressed='true'] {
+  border-color: var(--accent, currentColor);
+  box-shadow: inset 0 0 0 1px var(--accent, currentColor);
+}
+.nexo-ti52-workbench input[type='range'] { max-width: 100%; vertical-align: middle; }
+.nexo-ti52-workbench .ti52-number { display: grid; gap: 4px; }
+.nexo-ti52-workbench .ti52-number input {
+  padding: 8px;
+  width: 8ch;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+}
+.nexo-ti52-workbench .ti52-readout {
+  border-inline-start: 3px solid var(--accent, currentColor);
+  padding: 8px 12px;
+  width: 100%;
+}
+.nexo-ti52-workbench .ti52-source { max-width: 100%; }
+.nexo-ti52-rail {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  color: var(--ti-ink, #f0f3fa);
+}
+.nexo-ti52-rail text { fill: currentColor; font: 700 11px/1 system-ui, sans-serif; }
+.ti52-chip text { fill: #142137; }
+.ti52-metal { fill: var(--ti-metal, #26364d); }
+.ti52-window { fill: var(--ti-window, #111a2b); }
+.ti52-depth { fill: var(--ti-depth, #0b1222); }
+.ti52-shine, .ti52-pointer, .ti52-grid, .ti52-track, .ti52-track-center { fill: none; }
+.ti52-shine { stroke: var(--ti-shine, #607695); }
+.ti52-grid { stroke: var(--ti-shine, #607695); opacity: .55; stroke-dasharray: 2 3; }
+.ti52-pointer { stroke: var(--ti-ink, #f0f3fa); stroke-width: 2; }
+.ti52-link, .ti52-track-center { stroke-dasharray: 4 3; }
+.ti52-track { stroke: var(--ti-metal, #26364d); stroke-width: 12; stroke-linejoin: round; }
+.ti52-track-center { stroke: var(--ti-shine, #607695); }
+.ti52-chip-face { fill: #cad6e5; }
+.ti52-chip.blue .ti52-chip-face { fill: #85bbf5; }
+.ti52-chip.amber .ti52-chip-face { fill: #f6c571; }
+.ti52-chip.green .ti52-chip-face { fill: #8ad5b6; }
+.ti52-chip.purple .ti52-chip-face { fill: #c4b0f4; }
