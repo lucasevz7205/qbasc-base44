@@ -42,6 +42,7 @@ const rows = {
 };
 const answer = (route, json) => route.fulfill({ status: 200, json });
 const writes = [];
+let studyReads = 0;
 const errors = [];
 const browser = await chromium.launch({
   ...(process.env.NEXO_CHROMIUM ? { executablePath: process.env.NEXO_CHROMIUM } : { channel: 'msedge' }),
@@ -61,6 +62,7 @@ try {
     if (/\/api\/(apps|app-logs)\/|\/_serverFn\//.test(url.pathname)) {
       if (url.pathname.endsWith('/entities/User/me') || url.pathname.endsWith('/auth/me')) return answer(route, user);
       if (url.pathname.endsWith('/entities/ClaudeDocument')) {
+        studyReads++;
         const query = JSON.parse(url.searchParams.get('q') || '{}');
         return answer(route, (rows[query.collection] || []).map(row => ({ legacy_id: row.id, payload_json: JSON.stringify(row) })));
       }
@@ -89,7 +91,14 @@ try {
   assert.deepEqual(writes, [], 'Abrir não grava resposta, rodada, histórico nem tarefa');
   log('Início da tarefa abriu somente o item vinculado, sem gravação');
 
-  await page.goto(origin + '/planejamento');
+  const readsBeforeReturn = studyReads;
+  await page.clock.fastForward(65_000);
+  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+  await page.getByRole('button', { name: 'Voltar', exact: true }).click();
+  await page.waitForURL(origin + '/planejamento');
+  await visible(page.getByRole('group', { name: 'Iniciar tarefa' }).getByRole('button', { name: /Fazer/ }));
+  assert.equal(studyReads, readsBeforeReturn, 'Retorno e troca de visibilidade não repetem a carga do progresso');
+
   await page.getByRole('button', { name: /^Revisão: Revisão fictícia ainda sem vínculo/ }).click();
   await visible(page.getByText(/Vincule um assunto do edital/));
   assert.equal(await page.getByRole('group', { name: 'Iniciar tarefa' }).count(), 0);

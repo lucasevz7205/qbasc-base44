@@ -23,6 +23,7 @@ async function loadRealData() {
         break;
       } catch (error) {
         lastError = error;
+        if (Number(error?.status ?? error?.response?.status) === 429) break;
         if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 500 * (attempt + 1)));
       }
     }
@@ -70,6 +71,8 @@ export function RealStudyGate({children}) {
     enabled: !!user && typeof window !== 'undefined',
     staleTime: 60000,
     refetchInterval: admin ? false : 60000,
+    // The admin query pages through every collection; window focus should not start a full reload.
+    refetchOnWindowFocus: !admin,
     retry: false,
   });
   const refresh=React.useCallback(async()=>{const result=await query.refetch();if(result.error)throw result.error;},[query.refetch]);
@@ -115,7 +118,7 @@ export function RealStudyGate({children}) {
   if(auth.authError?.type==='user_not_registered')return <Gate title="Esta conta não tem acesso ao QBAsc" action={<Button onClick={auth.navigateToLogin}>Entrar com outra conta</Button>}/>;
   if(auth.authError)return <Gate title="Falha ao verificar sua conta" detail="Recarregue para iniciar outra verificação ou volte à tela de entrada." action={<><Button onClick={()=>window.location.reload()}>Tentar novamente</Button><Button variant="secondary" onClick={auth.navigateToLogin}>Ir para o login</Button></>}/>;
   if(!user)return <Gate title="Quebrando a Banca" detail="Entre com sua conta para acessar o ambiente de estudo." action={<Button onClick={auth.navigateToLogin}>Entrar</Button>}/>;
-  if(query.isError)return <Gate title="Não foi possível carregar seu progresso" detail={query.error?.message || 'Falha ao consultar os dados. Seus registros permanecem preservados.'} action={<Button disabled={query.isFetching} onClick={()=>query.refetch()}>{query.isFetching ? 'Consultando…' : 'Tentar novamente'}</Button>}/>;
+  if(query.isError && !model)return <Gate title="Não foi possível carregar seu progresso" detail={query.error?.message || 'Falha ao consultar os dados. Seus registros permanecem preservados.'} action={<Button disabled={query.isFetching} onClick={()=>query.refetch()}>{query.isFetching ? 'Consultando…' : 'Tentar novamente'}</Button>}/>;
   if (!admin && profile && profile.status !== 'active') {
     const suspended = profile.status === 'suspended';
     return <Gate title={suspended ? 'Acesso suspenso' : 'Aguardando ativação'}

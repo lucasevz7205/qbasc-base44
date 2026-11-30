@@ -1012,3 +1012,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .qb-plan-task-detail__actions .qb-btn{flex:1 1 100%;justify-content:center}
   .qb-train__review .qb-train__row .qb-btn{width:100%;justify-content:center}
 }
+
+/* Review surfaces share the same hierarchy as the rest of the study app. */
+.qb-plan-task-detail__actions .qb-btn:focus-visible,
+.qb-train__review .qb-btn:focus-visible,
+.qb-train__practice-filter .qb-seg__opt:focus-visible{outline:2px solid var(--qb-gold-bright);outline-offset:3px}
+.qb-train__review .qb-train__row + .qb-train__row{border-top:1px solid var(--divider)}
+.qb-plan-task-detail__scope,.qb-train__scope{line-height:1.55}
+
