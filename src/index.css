@@ -993,8 +993,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .qb-day.qb-plan-drop-target { border-color: var(--qb-gold-bright); background: rgba(242,199,110,.10); }
 .qb-plan-task-wrap { position: relative; min-width: 0; }
 .qb-plan-task-wrap > .qb-task { width: 100%; }
-.qb-plan-task-wrap:has([data-rfd-drag-handle-draggable-id]) > .qb-task > span:first-child { padding-inline-end: 34px; }
-.qb-plan-task-grip { position: absolute; inset-block-start: 1px; inset-inline-end: 1px; min-width: 36px; min-height: 36px; display: grid; place-items: center; border-radius: 8px; color: var(--qb-gold); cursor: grab; }
+.qb-plan-task-wrap--movable { --qb-plan-grip-height: 30px; }
+.qb-plan-task-wrap--movable > .qb-task { padding-block-start: var(--qb-plan-grip-height); }
+.qb-plan-task-grip { position: absolute; z-index: 1; inset-block-start: 1px; inset-inline: 0; margin-inline: auto; width: 68px; height: var(--qb-plan-grip-height); display: grid; place-items: center; border-radius: 8px; color: var(--qb-gold); cursor: grab; }
+.qb-plan-task-grip__bar { width: 44px; height: 6px; border-radius: 999px; background: currentColor; pointer-events: none; }
+.qb-plan-task-grip:hover, .qb-plan-task-wrap[data-dragging] > .qb-plan-task-grip { color: var(--qb-gold-bright); }
 .qb-plan-task-grip:focus-visible { outline: none; box-shadow: var(--ring-focus); }
-.qb-plan-task-grip:not([data-rfd-drag-handle-draggable-id]) { display: none; }
 .qb-plan-task-wrap[data-dragging] > .qb-plan-task-grip { cursor: grabbing; }
+@media (any-pointer: coarse) { .qb-plan-task-wrap--movable { --qb-plan-grip-height: 44px; } }
+body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
+
+/* Blur a sibling layer, not the drag preview’s ancestor: fixed positions remain viewport-relative. */
+.qb-panel.qb-plan-calendar-glass { position: relative; isolation: isolate; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.qb-plan-calendar-glass::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; -webkit-backdrop-filter: var(--blur-glass); backdrop-filter: var(--blur-glass); pointer-events: none; }

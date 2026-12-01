@@ -270,7 +270,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           {reschedule}
           {taskDetails}
-          <Panel variant="glass" className="qb-plan-glass" padding={14}>
+          <Panel variant="glass" className="qb-plan-glass qb-plan-calendar-glass" padding={14}>
             <WeekCalendar days={days} today={P.today} selectedDate={selDate} onSelectDay={d => { setSelDate(d); setPreview(null); }} selectedTaskId={selTask} onSelectTask={pickTask} previews={previews} onMove={moveTask} busy={saving || !!preview} formatDay={dl}
               weekLabel={M.fmtDate(start) + ' a ' + M.fmtDate(end) + (offset === 0 ? ' · semana atual' : '')} onPrevWeek={() => setOffset(o => Math.max(-1, o - 1))} onNextWeek={() => setOffset(o => Math.min(1, o + 1))} onToday={() => setOffset(0)} isCurrentWeek={offset === 0} />
           </Panel>
