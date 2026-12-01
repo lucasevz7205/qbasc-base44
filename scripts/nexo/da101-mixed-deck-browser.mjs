@@ -62,6 +62,7 @@ try {
     const abrir = page.getByRole('button', exact('Abrir atividade'));
     if (await abrir.isVisible()) await abrir.click();
     await page.getByRole('button', exact('Treino de avaliação')).click();
+    await page.getByText('Treino complementar · baralho de encaixe', { exact: true }).click();
     const board = page.getByRole('group', exact('Tabuleiro de classificação'));
     await board.waitFor();
     const cards = board.getByRole('group', { name: /^Caso \d+$/ });
