@@ -99,7 +99,7 @@ test('Treinar disponibiliza laboratório e acervo sem sobrescrever questão ou p
   const screen=textOf('src/components/qb/screens/TrainScreen.jsx');
   const lab=textOf('src/components/qb/study/PegadinhasLab.jsx');
   const archive=textOf('src/components/qb/study/AcervoPegadinhasV1.jsx');
-  const tutor=textOf('src/lib/server-fns.js');
+  const tutor=textOf('src/lib/server/architect.server.js');
   assert.match(screen, /<PegadinhasLab/);
   assert.match(screen, /<AcervoPegadinhasV1/);
   assert.match(lab, /mechanismPractice/);

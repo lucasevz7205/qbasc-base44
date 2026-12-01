@@ -2,14 +2,7 @@ import { analiseErros, janelaDe, MIN_RESPOSTAS_TOPICO, navegadorTopicos, wilson 
 import { DATA_PROVA, ORIGEM_NAVEGADOR } from './navegador-planner.js';
 import { distinctRoundQuestions, pickQuestionRound } from './study-session-rules.js';
 
-import { DC82_TOPIC } from './nexo/dc82-procedures.js';
-import { NOV29_VISUAL_TOPICS } from './nexo/visual-revision-topics.js';
-
-const NEXO_DIRETO = ['pl-3-1', 'rf-1-2', 'rf-1-3', 'da-10-1', 'ti-5-2', DC82_TOPIC];
-export function topicosComNexoNavegador(podeNexo, mindMaps) {
-  return podeNexo ? [...NEXO_DIRETO, 'lp-2', ...(mindMaps || [])
-    .filter(m => NOV29_VISUAL_TOPICS.has(m.topicId)).map(m => m.topicId)] : [];
-}
+export { availableNexoShortcutTopics as topicosComNexoNavegador } from './nexo/visual-revision-topics.js';
 
 const DIA_MS = 86400000;
 const asList = value => Array.isArray(value) ? value : [];

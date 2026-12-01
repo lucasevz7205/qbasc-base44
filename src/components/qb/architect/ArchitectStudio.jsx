@@ -1,6 +1,5 @@
 import React from 'react';
-import { useQuery } from '@tanstack/react-query';
-import { canOpenAccountPilot } from '@/lib/account-pilot-access';
+import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 
 const AccountPilot = React.lazy(() => import('./AccountPilot'));
 import { Icon } from '@/components/qb/core/Icon';
@@ -26,18 +25,6 @@ const COMPACT_TOOLS = [
   { ...TOOLS[2], label: 'Cornell' },
   { ...TOOLS[3], label: 'Sessão' },
 ];
-
-export function useAccountPilotAccess(enabled) {
-  const { user } = useAuth();
-  const access = useQuery({
-    queryKey: ['account-pilot-access', user?.id],
-    queryFn: () => canOpenAccountPilot(),
-    enabled: enabled && user?.role === 'admin',
-    retry: false,
-    staleTime: 60_000,
-  });
-  return enabled && user?.role === 'admin' && access.data === true;
-}
 
 export default function ArchitectStudio({ open = true, mode = 'modal', onClose, onExpand, subjects = [], context = {}, onContextChange, tool: toolProp, onToolChange, clockOnly = false, personal = false, navCompanion = false, hasNavShortcut = false, style }) {
   const dock = mode === 'dock';

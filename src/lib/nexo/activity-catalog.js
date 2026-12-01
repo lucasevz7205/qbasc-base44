@@ -1,6 +1,8 @@
-export const DIRECT_PROCUREMENT = 'visual:da-10-1:contratacao-direta';
+import { DIRECT_PROCUREMENT_TOPIC } from './visual-revision-topics.js';
 
-const BINDING_DA = { subjectId: 'da', topicId: 'da-10-1' };
+export const DIRECT_PROCUREMENT = 'visual:' + DIRECT_PROCUREMENT_TOPIC + ':contratacao-direta';
+
+const BINDING_DA = { subjectId: 'da', topicId: DIRECT_PROCUREMENT_TOPIC };
 const DIRECT_TASK = { id: DIRECT_PROCUREMENT, title: 'Dispensa e inexigibilidade' };
 
 const codeOf = (subjectId, topicId) => topicId.startsWith(subjectId + '-')

@@ -6,13 +6,13 @@ import { Button } from '@/components/qb/core/Button';
 import { EmptyState } from '@/components/qb/data/EmptyState';
 import { QuestionFilters } from '@/components/qb/questions/QuestionFilters';
 import { SelectField } from '@/components/qb/data/SelectField';
-import { reviewFocusSubjects } from '@/lib/spaced-review-insights';
 import { TrainingRadial } from '@/components/qb/navigation/TrainingRadial';
 import PegadinhasLab from '@/components/qb/study/PegadinhasLab';
 import AcervoPegadinhasV1 from '@/components/qb/study/AcervoPegadinhasV1';
 import ErrorNotebook from '@/components/qb/study/ErrorNotebook';
 import { useRealStudy } from '@/lib/qb-real-data';
-import { reviewDay, scheduledReviewQueues } from '@/lib/spaced-review';
+import { reviewDay } from '@/lib/spaced-review';
+import { buildDailyReviewQueue } from '@/lib/daily-review-queue';
 import { questionTrainingProgress } from '@/lib/study-session-rules';
 import { buildErrorNotebook } from '@/lib/error-notebook';
 import { errorTrainingPool, pickErrorTrainingRound, ERROR_TRAINING_LIMIT } from '@/lib/error-training';
@@ -64,10 +64,7 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
   const { pendingByTopic, resolveIntent, missing, clearMissing } = ctx;
   const [filter, setFilter] = React.useState('all');
   const today = reviewDay(new Date());
-  const reviews = React.useMemo(() => scheduledReviewQueues({
-    questions: QB_DATA.questionBank, flashcards: QB_DATA.flashcards, reviews: QB_DATA.reviews, rounds: records.rodadas,
-    today, focusSubjectIds: reviewFocusSubjects(records, QB_DATA.questionBank, today),
-  }), [QB_DATA.questionBank, QB_DATA.flashcards, QB_DATA.reviews, records, today]);
+  const reviews = React.useMemo(() => buildDailyReviewQueue(QB_DATA, records, today), [QB_DATA, records, today]);
   const [errorSubjectId, setErrorSubjectId] = React.useState('');
   const [errorTopicId, setErrorTopicId] = React.useState('');
   const reviewRef = React.useRef(null);

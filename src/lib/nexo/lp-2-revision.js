@@ -1,6 +1,8 @@
 import map from '../../data/kits/lp/lp-2/mapa.json' with { type: 'json' };
 
-export const LP2_TOPIC = 'lp-2';
+import { LP2_TOPIC } from './visual-revision-topics.js';
+
+export { LP2_TOPIC };
 const nodeId = suffix => 'kit-arr-lp-2-reconhecimento-de-tipos-e-generos-textua-2026-11-22-' + suffix;
 
 const boards = {
