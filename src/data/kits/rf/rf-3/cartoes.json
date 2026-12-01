@@ -243,5 +243,52 @@
     "fonte": "Etapa 21, p. 273",
     "explicacao": "Citação da apresentação do Derep feita pela apostila (p. 273); não conferida no texto primário.",
     "tema": "Modelos de IA multilíngues e especializados em português"
+  },
+  {
+    "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c23",
+    "no": "kit-arr-rf-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-r1.3",
+    "pergunta": "A íntegra registra «não rejeitou», mas o resumo diz «rejeitou». Em qual etapa ocorreu a mudança de sentido?",
+    "resposta": [
+      "Na sumarização."
+    ],
+    "explicacao": "A conferência do texto de origem não substitui a revisão da saída gerada: a afirmação pode mudar mesmo quando a transcrição está correta.",
+    "fonte": "Câmara dos Deputados, Portaria-DG nº 227/2025, art. 14",
+    "tema": "Aplicações de IA em parlamentos"
+  },
+  {
+    "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c24",
+    "no": "kit-arr-rf-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-r1.2",
+    "pergunta": "As duas transcrições têm as mesmas palavras, mas uma atribui o trecho a outra pessoa. O que conferir além da WER?",
+    "resposta": [
+      "O vínculo entre a fala e o orador."
+    ],
+    "explicacao": "Se o cálculo não incluir rótulos, a taxa de erro de palavras não detecta a atribuição trocada; compare o trecho com a fonte de identificação.",
+    "fonte": "Câmara dos Deputados na UIP, caso de uso 022, Cenário e Métricas",
+    "tema": "Aplicações de IA em parlamentos"
+  },
+  {
+    "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c25",
+    "no": "kit-arr-rf-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-r1.5",
+    "pergunta": "Um discurso foi encontrado pelo texto integral, mas o campo «orador» está vazio. O que falta para corrigir o cadastro?",
+    "resposta": [
+      "Confirmar a autoria na fonte.",
+      "Preencher o metadado de orador."
+    ],
+    "explicacao": "A consulta foi suficiente para localizar esse pronunciamento, não para corrigir seu registro no catálogo.",
+    "fonte": "Câmara dos Deputados, Como Pesquisar Discursos",
+    "tema": "Aplicações de IA em parlamentos"
+  },
+  {
+    "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c26",
+    "no": "kit-arr-rf-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-r1.6",
+    "pergunta": "A íntegra foi corrigida, mas a busca e o sumário usam cópias independentes. Como reparar as saídas afetadas?",
+    "resposta": [
+      "Rastrear os derivados da versão antiga.",
+      "Retificar o sumário e atualizar o índice.",
+      "Conferir o resultado da busca."
+    ],
+    "explicacao": "A mudança da íntegra não chega a produtos que mantenham cópias próprias sem sincronização.",
+    "fonte": "Câmara dos Deputados, Entenda como é feito o registro do discurso parlamentar",
+    "tema": "Aplicações de IA em parlamentos"
   }
 ]
