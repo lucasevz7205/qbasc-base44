@@ -2,6 +2,7 @@ import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import { IconButton } from '@/components/qb/core/IconButton';
 import { startDrag, moveDrag } from './pan-drag.js';
+import { clampMapZoom, getMapCamera, getTouchPair, projectPinch, readTouch } from './pinch-zoom.js';
 import { describePending } from '@/lib/mind-map-pending';
 
 const MASTERY = {
@@ -160,11 +161,25 @@ export default function MindMapCanvas({
   const [pan, setPan] = React.useState({ x: 0, y: 0 });
   const [box, setBox] = React.useState({ w: 860, h: height });
   const drag = React.useRef(null);
+  const fingers = React.useRef(new Map());
+  const touchPan = React.useRef(null);
+  const pinch = React.useRef(null);
+  const suppressTap = React.useRef(false);
+  const [touching, setTouching] = React.useState(false);
   const endDrag = () => {
     drag.current = null;
   };
   const wrapRef = React.useRef(null);
   const prevRootRef = React.useRef(tree.root);
+
+  React.useEffect(() => {
+    fingers.current.clear();
+    touchPan.current = null;
+    pinch.current = null;
+    suppressTap.current = false;
+    drag.current = null;
+    setTouching(false);
+  }, [tree.root, view, isMaximized]);
 
   // Keep a single unified canvas space: when switching to another assunto/mapa, reset smoothly in place
   React.useEffect(() => {
@@ -198,9 +213,9 @@ export default function MindMapCanvas({
     });
   }, [selectedId, tree]);
 
-  // Spacing between topics scales proportionally with zoom so zooming in also breathes out the layout
-  const zoomSpread = React.useMemo(() => Math.pow(Math.max(0.5, userZoom), 0.35), [userZoom]);
-  const pos = React.useMemo(() => layout(tree, expanded, zoomSpread), [tree, expanded, zoomSpread]);
+  // Calculate the unscaled layout once; zoom spreads the same positions radially.
+  const basePos = React.useMemo(() => layout(tree, expanded), [tree, expanded]);
+
 
   React.useEffect(() => {
     if (!wrapRef.current || typeof ResizeObserver === 'undefined') return;
@@ -227,35 +242,25 @@ export default function MindMapCanvas({
     }
     return true;
   };
-  const visible = nodes.filter((n) => isVisible(n.id) && pos[n.id]);
-  const bb = visible.reduce(
+  const visible = nodes.filter((n) => isVisible(n.id) && basePos[n.id]);
+  const bounds = visible.reduce(
     (b, n) => {
-      const p = pos[n.id];
+      const p = basePos[n.id];
       return {
-        x0: Math.min(b.x0, p.x - 135),
-        x1: Math.max(b.x1, p.x + 135),
-        y0: Math.min(b.y0, p.y - 42),
-        y1: Math.max(b.y1, p.y + 42),
+        x0: Math.min(b.x0, p.x),
+        x1: Math.max(b.x1, p.x),
+        y0: Math.min(b.y0, p.y),
+        y1: Math.max(b.y1, p.y),
       };
     },
-    { x0: -180, x1: 180, y0: -120, y1: 120 },
+    { x0: 0, x1: 0, y0: 0, y1: 0 },
   );
+  const cameraAt = (value) => getMapCamera(value, bounds, box);
+  const { spread, zoom, off } = cameraAt(userZoom);
+  const pos = Object.fromEntries(Object.entries(basePos).map(([id, p]) =>
+    [id, { x: p.x * spread, y: p.y * spread, depth: p.depth }],
+  ));
 
-  const baseSpanX = (bb.x1 - bb.x0 || 1) / zoomSpread;
-  const baseSpanY = (bb.y1 - bb.y0 || 1) / zoomSpread;
-  const fit = Math.max(
-    0.34,
-    Math.min(
-      1.05,
-      (box.w - 88) / Math.max(baseSpanX, 360),
-      (box.h - 120) / Math.max(baseSpanY, 280),
-    ),
-  );
-  const zoom = fit * userZoom;
-  const off = {
-    x: (-(bb.x0 + bb.x1) / 2) * zoom,
-    y: (-(bb.y0 + bb.y1) / 2) * zoom + 4,
-  };
 
   const related = (id) =>
     !focusPath ||
@@ -307,7 +312,7 @@ export default function MindMapCanvas({
 
   const adjustZoom = React.useCallback((delta) => {
     setUserZoom((prev) => {
-      const next = Math.max(0.45, Math.min(2.6, Math.round((prev + delta) * 100) / 100));
+      const next = clampMapZoom(Math.round((prev + delta) * 100) / 100);
       const ratio = next / prev;
       setPan((p) => ({ x: p.x * ratio, y: p.y * ratio }));
       return next;
@@ -327,6 +332,118 @@ export default function MindMapCanvas({
     canvas.addEventListener('wheel', onWheel, { passive: false });
     return () => canvas.removeEventListener('wheel', onWheel);
   }, [view, adjustZoom]);
+
+  const beginPinch = (rect, currentPan, currentZoom) => {
+    const pair = getTouchPair(fingers.current, rect);
+    if (!pair) return;
+    pinch.current = {
+      pair,
+      rect,
+      pan: currentPan,
+      userZoom: currentZoom,
+      camera: cameraAt(currentZoom),
+    };
+    touchPan.current = null;
+  };
+
+  const onPointerDown = (e) => {
+    const button = e.target.closest('button');
+    if (e.pointerType !== 'touch') {
+      if (fingers.current.size) return;
+      suppressTap.current = false;
+      if (button) return;
+      const d = startDrag(e, pan);
+      if (!d) return;
+      drag.current = { ...d, id: e.pointerId };
+      e.currentTarget.setPointerCapture(e.pointerId);
+      return;
+    }
+
+    // Controls stay tappable. Map nodes can be the starting point of a gesture.
+    if (button && !button.classList.contains('qb-mm__node')) {
+      if (!fingers.current.size) suppressTap.current = false;
+      return;
+    }
+    const points = fingers.current;
+    const point = readTouch(e);
+    points.set(e.pointerId, point);
+    if (points.size === 1) {
+      suppressTap.current = false;
+      touchPan.current = { point, pan, started: !button };
+      if (!button) e.currentTarget.setPointerCapture(e.pointerId);
+    } else if (points.size === 2) {
+      suppressTap.current = true;
+      drag.current = null;
+      for (const id of points.keys()) e.currentTarget.setPointerCapture(id);
+      beginPinch(e.currentTarget.getBoundingClientRect(), pan, userZoom);
+    } else {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    }
+    setTouching(true);
+  };
+
+  const onPointerMove = (e) => {
+    if (e.pointerType !== 'touch') {
+      if (drag.current?.id !== e.pointerId) return;
+      const r = moveDrag(drag.current, e);
+      drag.current = r.drag;
+      if (r.pan) setPan(r.pan);
+      return;
+    }
+
+    const points = fingers.current;
+    if (!points.has(e.pointerId)) return;
+    const point = readTouch(e);
+    points.set(e.pointerId, point);
+    if (points.size >= 2) {
+      const start = pinch.current;
+      const pair = start && getTouchPair(points, start.rect);
+      if (!pair) {
+        beginPinch(e.currentTarget.getBoundingClientRect(), pan, userZoom);
+        return;
+      }
+      const next = projectPinch(start, pair, cameraAt);
+      setUserZoom(next.userZoom);
+      setPan(next.pan);
+      return;
+    }
+
+    const gesture = touchPan.current;
+    if (!gesture) return;
+    const dx = point.x - gesture.point.x;
+    const dy = point.y - gesture.point.y;
+    if (!gesture.started && Math.hypot(dx, dy) < 6) return;
+    if (!gesture.started) {
+      gesture.started = true;
+      e.currentTarget.setPointerCapture(e.pointerId);
+    }
+    if (Math.hypot(dx, dy) >= 6) suppressTap.current = true;
+    setPan({ x: gesture.pan.x + dx, y: gesture.pan.y + dy });
+  };
+
+  const endPointer = (e) => {
+    // Touch nodes receive implicit capture first. Ignore its bubbled loss when
+    // we transfer capture to the canvas to start a pinch or drag.
+    if (e.type === 'lostpointercapture' && e.target !== e.currentTarget) return;
+    if (e.pointerType !== 'touch') {
+      if (drag.current?.id === e.pointerId) endDrag();
+      return;
+    }
+    const points = fingers.current;
+    if (!points.delete(e.pointerId)) return;
+    if (points.size >= 2) {
+      if (pinch.current?.pair.ids.includes(e.pointerId)) {
+        beginPinch(e.currentTarget.getBoundingClientRect(), pan, userZoom);
+      }
+    } else {
+      pinch.current = null;
+      touchPan.current = points.size
+        ? { point: points.values().next().value, pan, started: true }
+        : null;
+    }
+    if (!points.size) setTouching(false);
+  };
+
 
   const toolbar = (
     <div style={{ position: 'absolute', top: 12, right: 12, display: 'flex', gap: 8, alignItems: 'center', zIndex: 2 }}>
@@ -444,21 +561,17 @@ export default function MindMapCanvas({
         backgroundPosition: `0 0,${pan.x + off.x}px ${pan.y + off.y}px`,
         ...style,
       }}
-      onPointerDown={(e) => {
-        if (e.target.closest('button')) return;
-        const d = startDrag(e, pan);
-        if (!d) return;
-        drag.current = d;
-        e.currentTarget.setPointerCapture(e.pointerId);
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={endPointer}
+      onPointerCancel={endPointer}
+      onLostPointerCapture={endPointer}
+      onClickCapture={(e) => {
+        if (suppressTap.current && e.detail > 0) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
       }}
-      onPointerMove={(e) => {
-        const r = moveDrag(drag.current, e);
-        drag.current = r.drag;
-        if (r.pan) setPan(r.pan);
-      }}
-      onPointerUp={endDrag}
-      onPointerCancel={endDrag}
-      onLostPointerCapture={endDrag}
       onContextMenu={endDrag}
     >
       {toolbar}
@@ -502,7 +615,7 @@ export default function MindMapCanvas({
           left: '50%',
           top: '50%',
           transform: `translate(${pan.x + off.x}px,${pan.y + off.y}px) scale(${zoom})`,
-          transition: drag.current ? 'none' : 'transform var(--dur-slow) var(--ease-standard)',
+          transition: drag.current || touching ? 'none' : 'transform var(--dur-slow) var(--ease-standard)',
         }}
       >
         <svg width="1" height="1" style={{ position: 'absolute', overflow: 'visible' }} aria-hidden="true">
