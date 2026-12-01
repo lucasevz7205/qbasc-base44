@@ -19,8 +19,9 @@ import { QB_METRICS } from '@/lib/qb-data';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { certaintyAccuracy, groupResponsesByTopic } from '@/lib/daily-question-performance';
 import { buildPerformanceNodes, calendarBuckets, recurringTopicErrors } from '@/lib/performance-v4';
-import { reviewDay, scheduledReviewQueues } from '@/lib/spaced-review';
-import { reviewFocusSubjects, spacedReviewPerformance, spacedReviewCardPerformance } from '@/lib/spaced-review-insights';
+import { reviewDay } from '@/lib/spaced-review';
+import { buildDailyReviewQueue } from '@/lib/daily-review-queue';
+import { spacedReviewPerformance, spacedReviewCardPerformance } from '@/lib/spaced-review-insights';
 
 function DailyQuestionLinks({ responses, data, edital, activeIds, go, title = 'Questões do dia' }) {
   const [open, setOpen] = React.useState(false);
@@ -114,7 +115,7 @@ function Daily({ go }) {
     const day = P.addDays(date, index - 6);
     return { date: day, attempts: filter(PF.attemptsByDay[day] || []) };
   });
-  const extraPriorities = priorityItems(priorityDays, QB_DATA, QB_EDITAL.subjects, records, subjectId, topicId, go);
+  const extraPriorities = priorityItems(priorityDays, QB_DATA, QB_EDITAL.subjects, records, today, go);
   const series = PF.days.filter(day => day.date <= date).slice(-14).map(x => { const s = M.dayStats(scoped(x)); return { ...s, label: M.fmtDate(x.date), x: M.fmtDate(x.date), y: s.accuracy, n: s.valid, vol: s.n }; });
   const tiers = QB_EDITAL.subjects.flatMap(s => s.topics).filter(t => t.correct + t.wrong >= 20 && t.correct / (t.correct + t.wrong) < 0.6).length;
   const prev = PF.days.map(scoped).findLast(day => day.date < date && day.correct + day.wrong);
@@ -143,7 +144,7 @@ function Daily({ go }) {
   );
 }
 
-function priorityItems(days, data, subjects, records, subjectId, topicId, go) {
+function priorityItems(days, data, subjects, records, today, go) {
   const topics = new Map(subjects.flatMap(subject => subject.topics.map(topic => [topic.id, topic])));
   const active = new Set(data.questionBank.map(q => q.id));
   const errors = recurringTopicErrors(days, new Map(data.questions.map(q => [q.id, q]))).slice(0, 3).map(group => {
@@ -153,12 +154,7 @@ function priorityItems(days, data, subjects, records, subjectId, topicId, go) {
       reason: group.errors + ' erros em ' + group.dates.size + ' dias.',
       action: ids.length ? { label: 'Treinar erros', run: () => go('questions', { questionIds: ids, filter: 'all' }) } : null };
   });
-  const today = reviewDay(new Date());
-  const queue = scheduledReviewQueues({
-    focusSubjectIds: reviewFocusSubjects(records, data.questionBank, today),
-    questions: data.questionBank, flashcards: data.flashcards, reviews: data.reviews, rounds: records?.rodadas,
-    today,
-  });
+  const queue = buildDailyReviewQueue(data, records, today);
   for (const [type, label, open] of [
     ['questions', 'Questões', ids => go('questions', { questionIds: ids, filter: 'all', scheduledReview: true })],
     ['flashcards', 'Flashcards', ids => go('flashcards', { cardIds: ids, scheduledReview: true })],
@@ -263,7 +259,7 @@ function Historic({ go }) {
   const matchingBuckets = buckets.length === previousBuckets.length && buckets.every((rows, index) => rows.length === previousBuckets[index].length);
   const previousPoints = matchingBuckets ? previousBuckets.map(toPoint) : null;
   const tasks = P.tasks.filter(task => task.date >= start && task.date <= end);
-  const extraPriorities = priorityItems(days, D, E.subjects, records, subjectId, topicId, go);
+  const extraPriorities = priorityItems(days, D, E.subjects, records, today, go);
   const cards = days.reduce((count, day) => count + (PF.cardsByDay[day.date] || 0), 0);
   const wrongIds = [...new Set(responses.filter(row => row.result === 'wrong' && activeIds.has(row.qid)).map(row => row.qid))];
   const sim = S.history.filter(h => h.correct != null).reduce((a, h) => ({ c: a.c + h.correct, v: a.v + h.correct + h.wrong }), { c: 0, v: 0 });
