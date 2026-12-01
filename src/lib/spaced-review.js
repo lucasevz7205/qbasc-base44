@@ -1,5 +1,5 @@
 export const REVIEW_INTERVALS = [1, 3, 7, 15, 30];
-export const DAILY_REVIEW_LIMIT = 50;
+export const DAILY_REVIEW_LIMIT = 80;
 export const DAILY_SUBJECT_REVIEW_LIMIT = 10;
 export const LEGACY_EXAM_DATE = '2027-01-17';
 
@@ -70,24 +70,13 @@ function interleaveTopics(rows) {
   return order;
 }
 
-// Intercala tópicos dentro de cada matéria. As matérias saem em blocos, na ordem em que aparecem na fila.
-function interleave(rows) {
-  const subjects = new Map();
-  for (const row of rows) {
-    const subject = row.subject || '';
-    if (!subjects.has(subject)) subjects.set(subject, []);
-    subjects.get(subject).push(row);
-  }
-  return [...subjects.values()].flatMap(interleaveTopics);
-}
-
-function selectQuestions(rows, reviewed, questions, focusSubjectIds) {
+function selectReviewItems(rows, reviewed, items, focusSubjectIds) {
   const reviewedBySubject = new Map();
   const counted = new Set();
-  for (const question of questions) {
-    if (!reviewed.has(question.id) || counted.has(question.id)) continue;
-    counted.add(question.id);
-    const subject = question.subjectId || '';
+  for (const item of items) {
+    if (!reviewed.has(item.id) || counted.has(item.id)) continue;
+    counted.add(item.id);
+    const subject = item.subjectId || '';
     reviewedBySubject.set(subject, (reviewedBySubject.get(subject) || 0) + 1);
   }
   const subjects = new Map();
@@ -99,12 +88,19 @@ function selectQuestions(rows, reviewed, questions, focusSubjectIds) {
   const groups = [...subjects].map(([subject, bucket]) => ({
     ids: interleaveTopics(bucket).slice(0, Math.max(0, DAILY_SUBJECT_REVIEW_LIMIT - (reviewedBySubject.get(subject) || 0))),
     weight: focusSubjectIds.has(subject) ? 2 : 1,
+    alreadySeen: (reviewedBySubject.get(subject) || 0) > 0,
     picked: 0,
     emitted: 0,
-  })).sort((a, b) => b.weight - a.weight);
+  })).filter(group => group.ids.length).sort((a, b) => Number(a.alreadySeen) - Number(b.alreadySeen) || b.weight - a.weight);
   const limit = Math.max(0, DAILY_REVIEW_LIMIT - reviewed.size);
-  let size = 0;
-  // First divide the available slots by weight, then interleave the result.
+  // Start the queue with one item from each eligible subject before any repeats.
+  const firstPass = groups.slice(0, limit);
+  const ids = firstPass.map(group => {
+    group.picked = group.emitted = 1;
+    return group.ids[0];
+  });
+  let size = ids.length;
+  // Allocate the remaining slots by weight, keeping the per-subject cap.
   while (size < limit) {
     const next = groups.reduce((best, group) => (
       group.picked < group.ids.length && (!best || group.picked * best.weight < best.picked * group.weight)
@@ -114,8 +110,7 @@ function selectQuestions(rows, reviewed, questions, focusSubjectIds) {
     next.picked++;
     size++;
   }
-  const ids = [];
-  let previous = null;
+  let previous = firstPass.at(-1);
   while (ids.length < size) {
     const remaining = groups.filter(g => g.emitted < g.picked);
     const alternatives = remaining.filter(g => g !== previous);
@@ -149,21 +144,23 @@ export function scheduledReviewQueues({ questions, flashcards, reviews, rounds =
     }
   }
 
-  let reviewedCards = 0;
-  for (const review of Object.values(reviews)) {
-    reviewedCards += history(review).filter(item => item.rev && reviewDay(item.em) === today).length;
-  }
+  const reviewedCards = new Set(Object.entries(reviews)
+    .filter(([, review]) => history(review).some(item => item.rev && reviewDay(item.em) === today))
+    .map(([id]) => id));
   const cardRows = [];
+  const listedCards = new Set();
   for (const card of flashcards) {
-    if ((topicId && card.topicId !== topicId) || (cardTopicIds && !cardTopicIds.has(card.topicId))) continue;
+    if (reviewedCards.has(card.id) || listedCards.has(card.id) || (subjectId && card.subjectId !== subjectId) ||
+      (topicId && card.topicId !== topicId) || (cardTopicIds && !cardTopicIds.has(card.topicId))) continue;
     const review = reviews[card.id];
-    if (flashcardIsDue(review, today)) cardRows.push({ id: card.id, date: reviewDay(review.prox) || '', group: card.topicId, subject: card.subjectId, priority: flashcardLevel(review) });
+    if (flashcardIsDue(review, today)) {
+      cardRows.push({ id: card.id, date: reviewDay(review.prox) || '', group: card.topicId, subject: card.subjectId || '', priority: flashcardLevel(review) });
+      listedCards.add(card.id);
+    }
   }
 
-  const pick = (rows, alreadyDone) => {
-    rows.sort((a, b) => a.priority - b.priority || a.date.localeCompare(b.date));
-    const eligible = rows.slice(0, Math.max(0, DAILY_REVIEW_LIMIT - alreadyDone));
-    return { ids: interleave(eligible), due: rows.length, postponed: rows.length - eligible.length };
+  return {
+    questions: selectReviewItems(questionRows.filter(row => !reviewedQuestions.has(row.id)), reviewedQuestions, questions, focusSubjectIds),
+    flashcards: selectReviewItems(cardRows, reviewedCards, flashcards, focusSubjectIds),
   };
-  return { questions: selectQuestions(questionRows.filter(row => !reviewedQuestions.has(row.id)), reviewedQuestions, questions, focusSubjectIds), flashcards: pick(cardRows, reviewedCards) };
 }

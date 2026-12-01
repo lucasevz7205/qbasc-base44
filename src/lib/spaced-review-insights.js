@@ -52,3 +52,21 @@ export function spacedReviewPerformance({ questions, rounds, today, days = 7 }) 
   }
   return { ...total, attempts: total.correct + total.wrong + total.blank, distinct: distinct.size, bySubject };
 }
+
+export function spacedReviewCardPerformance(reviews, today, days = 7) {
+  const counts = { errei: 0, dificil: 0, bom: 0, facil: 0 };
+  const start = moveReviewDay(today, 1 - days);
+  let distinct = 0;
+  for (const review of Object.values(reviews)) {
+    let hasRating = false;
+    for (const item of list(review?.hist)) {
+      if (item?.revisaoEspacada !== true || !Object.hasOwn(counts, item.v)) continue;
+      const date = reviewDay(item.em);
+      if (!date || date < start || date > today) continue;
+      counts[item.v]++;
+      hasRating = true;
+    }
+    if (hasRating) distinct++;
+  }
+  return { ...counts, distinct, attempts: Object.values(counts).reduce((a, b) => a + b, 0) };
+}
