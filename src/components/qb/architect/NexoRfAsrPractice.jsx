@@ -1,26 +1,24 @@
 import React from 'react';
-import NexoAssociationPuzzle from './NexoAssociationPuzzle';
+import NexoRf12Bench, { Rf12CtcDisplay, Rf12Example } from './NexoRf12Bench';
+import { RF12_BENCH } from '@/lib/nexo/rf12-anatomy';
 import { BRANCO } from '../../../../kits-complemento/nexo-revisao-2026-11-28/modelo.js';
-import { gradeCtcPath, groupCtcFrames, shuffleAsrPieces } from '@/lib/nexo/rf-asr-topics';
+import { gradeCtcPath, groupCtcFrames } from '@/lib/nexo/rf-asr-topics';
 
 const toggle = (values, id) => values.includes(id) ? values.filter(value => value !== id) : [...values, id];
 const symbolName = symbol => symbol === BRANCO ? 'branco' : symbol;
-
-function AssociationBoard({ board, onConfirm }) {
-
-  return <NexoAssociationPuzzle puzzle={board.puzzle} mode="train"
-    onReveal={onConfirm}
-    shufflePieces={puzzle => shuffleAsrPieces(puzzle.pieces)} />;
-}
 
 function CtcBoard({ board, onConfirm }) {
   const [joined, setJoined] = React.useState([]);
   const [removed, setRemoved] = React.useState([]);
   const [stage, setStage] = React.useState('merge');
-  const { path } = board;
+  const [sample, setSample] = React.useState(0);
+  const path = sample === 0 ? board.path : ['L', 'L', BRANCO, 'L', 'U', 'U', BRANCO];
   const groups = groupCtcFrames(path, joined);
   const result = stage === 'confirmed' && gradeCtcPath(path, joined, removed);
   return <>
+    <Rf12CtcDisplay input={path}
+      groups={groups.map(group => group.labels.join('')).join(' | ')}
+      output={stage === 'merge' ? null : groups.filter(group => !removed.includes(group.start)).map(group => group.labels[0]).join('')} />
     <ol className="nexo-revision-symbols" aria-label="Caminho CTC por quadro">
       {path.map((symbol, index) => <li key={index} aria-label={`Quadro ${index + 1}: ${symbolName(symbol)}`}>
         <small>{index + 1}</small> {symbol}
@@ -51,11 +49,12 @@ function CtcBoard({ board, onConfirm }) {
           }}>Conferir montagem</button>
         </>}
         {result && <button type="button" className="qb-btn qb-btn--secondary" onClick={() => {
+          setSample(previous => 1 - previous);
           setJoined([]);
           setRemoved([]);
           setStage('merge');
           onConfirm(false);
-        }}>Recomeçar</button>}
+        }}>Treinar outro caminho</button>}
       </div>
     </>}
     {result && <div className="nexo-training-result" role="status">
@@ -68,6 +67,8 @@ function CtcBoard({ board, onConfirm }) {
 }
 
 export default function NexoRfAsrPractice({ board, revealed, onReveal }) {
+  const panel = RF12_BENCH[board.id];
+  const [labStep, setLabStep] = React.useState(0);
   const [mode, setMode] = React.useState('train');
   const exploring = mode === 'explore';
   const revealBeforeGuide = React.useRef(false);
@@ -83,7 +84,9 @@ export default function NexoRfAsrPractice({ board, revealed, onReveal }) {
     setMode('train');
   };
   return <section className="nexo-training" aria-label="Montagem do Tópico" data-nexo-rf-topic={board.id}>
-    <h4>Montagem do Tópico</h4>
+    <h4>Bancada de reconhecimento de fala</h4>
+    <p><strong>O que este treino avalia:</strong> {panel.skill}</p>
+    <Rf12Example panel={panel} />
     <div className="qb-seg" role="group" aria-label="Modo de aprendizagem">
       <button type="button" className="qb-seg__opt" aria-pressed={!exploring}
         onClick={showPractice}>Treino de avaliação</button>
@@ -93,16 +96,21 @@ export default function NexoRfAsrPractice({ board, revealed, onReveal }) {
     {exploring && <section aria-label="Guia do tópico RF 1.2">
       <h5>Ramos usados no treino</h5>
       <ul>{board.sources.map(source => <li key={source.id}>{source.title}</li>)}</ul>
-      <p>{board.path
-        ? 'No treino, trabalhe com a sequência de quadros: faça as junções e apenas depois marque os grupos a retirar.'
-        : 'No treino, selecione uma peça, encaixe-a no quadro e use as evidências para decidir o desfecho.'}</p>
-      <p>O guia não mostra a solução. A correção e os cartões ficam no treino.</p>
+      {board.path ? <>
+        <Rf12CtcDisplay input={['A', 'A', BRANCO, 'A']}
+          groups={labStep >= 1 ? 'A | ' + BRANCO + ' | A' : ''}
+          output={labStep === 2 ? 'AA' : null} />
+        <div className="nexo-pilot-actions" role="group" aria-label="Demonstrar CTC">
+          {['Quadros', 'Fundir adjacentes', 'Retirar brancos'].map((label, i) =>
+            <button key={label} type="button" className="qb-btn qb-btn--secondary"
+              aria-pressed={labStep === i} onClick={() => setLabStep(i)}>{label}</button>)}
+        </div>
+      </> : <p>Use o exemplo da bancada para observar o resultado de referência antes de resolver o caso inédito.</p>}
     </section>}
     <div hidden={exploring}>
-      {board.path && <p>{board.prompt}</p>}
-      {board.path ? <CtcBoard board={board} onConfirm={onReveal} /> : <AssociationBoard board={board} onConfirm={onReveal} />}
+      {board.path && <p>{panel.task}</p>}
+      {board.path ? <CtcBoard board={board} onConfirm={onReveal} /> : <NexoRf12Bench panel={panel} onReveal={onReveal} />}
       {revealed && <>
-        {!board.path && <p>{board.feedback}</p>}
         <details>
           <summary>Fontes no mapa</summary>
           <ul>{board.sources.map(source => <li key={source.id}>{source.title} — {source.reference}</li>)}</ul>

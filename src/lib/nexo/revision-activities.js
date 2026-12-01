@@ -5,6 +5,7 @@ import { rccn } from '../../../kits-complemento/nexo-revisao-2026-11-28/pl-3-1.j
 import { fala } from '../../../kits-complemento/nexo-revisao-2026-11-28/rf-1-2.js';
 import { ti } from '../../../kits-complemento/nexo-revisao-2026-11-28/ti-5-2.js';
 import { ti53 } from '../../../kits-complemento/nexo-revisao-2026-11-28/ti-5-3.js';
+import { RF13_VISUAL_ACTIVITIES } from './rf13-visual-companion.js';
 import { RF_ASR_TOPICS } from './rf-asr-topics.js';
 import { LP2_REVISION_ACTIVITIES } from './lp-2-revision.js';
 import { PL31_SECTION_PRACTICES, PL31_TOPICS } from './pl31-topic-practices.js';
@@ -39,7 +40,7 @@ export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti
   topicNodeId: lesson.boards?.[0]?.topicNodeId,
   revision: { lesson, kit, ...([rccn, fala].includes(kit) && { practiceNodeId: kit.ramos.find(topic => topic.nos.includes(lesson.id))?.id }) },
   items: [lesson.d0, lesson.d7].map(item => ({ ...item, comentario: item.explicacao })),
-}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId)];
+}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId)];
 
 const pl31Sections = new Map(PL31_SECTION_PRACTICES.map(practice => [revisionTaskId(practice.kit.topico, practice.nodeId), practice]));
 const LESSON_TASKS = REVISION_ACTIVITIES.map(activity => ({

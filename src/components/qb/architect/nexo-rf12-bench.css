@@ -1,0 +1,17 @@
+.rf12-bench{margin:.75rem 0;padding:clamp(.65rem,3vw,1.1rem);border:1px solid var(--qb-steel-blue);border-radius:.9rem;background:color-mix(in srgb,var(--qb-steel-blue) 13%,transparent)}
+.rf12-bench svg{width:100%;max-height:13rem;display:block}
+.rf12-dark{fill:var(--qb-bg-deep,#0e1a29);stroke:var(--qb-steel-blue,#46617b);stroke-width:1}
+.rf12-mid{fill:color-mix(in srgb,var(--qb-steel-blue) 56%,#172839);stroke:var(--qb-steel-blue);stroke-width:1}
+.rf12-face{fill:color-mix(in srgb,var(--qb-steel-blue) 42%,#152638);stroke:var(--qb-steel-blue);stroke-width:1}
+.rf12-detail{fill:var(--qb-ivory-muted,#b7c5d2);opacity:.65}
+.rf12-edge{fill:none;stroke:var(--qb-ivory-muted,#b7c5d2);stroke-width:1;opacity:.58}
+.rf12-signal{fill:none;stroke:var(--qb-steel-blue);stroke-width:1.6;transition:stroke .22s ease}
+.rf12-signal--active{stroke:var(--qb-gold-bright,#eecc82)}
+.rf12-bench figcaption,.rf12-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.55rem}
+.rf12-bench figcaption div{min-width:0;border:1px solid var(--qb-steel-blue);border-radius:.45rem;padding:.45rem}
+.rf12-bench small,.rf12-bench strong,.rf12-controls label,.rf12-controls select{display:block}
+.rf12-bench strong{overflow-wrap:anywhere}
+.rf12-controls{margin:.75rem 0}
+.rf12-controls select{width:100%;min-height:44px;margin-top:.3rem;border:1px solid var(--qb-steel-blue);border-radius:.4rem;padding:.35rem;background:var(--qb-bg-deep,#0e1a29);color:var(--qb-ivory,#e8e8e8)}
+@media(prefers-reduced-motion:reduce){.rf12-signal{transition:none}}
+

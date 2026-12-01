@@ -260,7 +260,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
             onReveal={reading ? setReadingRevealed : undefined} />}
       </div>
       {revision ? <RevisionSource revision={revision} reference={decision.reference}
-        visible={revision.board ? revisionRevealed : revisionMode === 'explore' || revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
+        visible={revision.board || revision.rf13Visual ? revisionRevealed : revisionMode === 'explore' || revisionRevealed} /> : <aside className="nexo-exp-context" aria-label="Fonte do experimento">
         {reading && readingMode === 'train' && !readingRevealed ? <p>Disponível após a correção.</p> : <>
           <strong>Fonte registrada</strong>
           <p>{reference}</p>

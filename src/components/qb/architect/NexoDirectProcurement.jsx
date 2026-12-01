@@ -3,6 +3,7 @@ import { comparacao, instrucao, materialDoNo, rotas } from '../../../../kits-com
 import { classesDaContratacao, conferirClassificacoes, embaralharCasos, embaralharIndicios, fonteOficial } from '../../../../kits-complemento/nexo-visual-da-10-1/baralho-misto.js';
 
 import { NexoPieceWorkspace, NexoPieceTray } from './NexoPieceWorkspace';
+import NexoDa101Anatomy from './NexoDa101Anatomy';
 import NexoModePicker from './NexoModePicker';
 
 function MaterialDetail({ label, text, answerLabel, answer, source }) {
@@ -224,7 +225,11 @@ export default function NexoDirectProcurement() {
     <NexoModePicker value={modo} onChange={setModo} />
     {modo === 'explore' && <ConsultaDaContratacao />}
     <div hidden={modo !== 'train'}>
-      <TreinoDaContratacao />
+      <NexoDa101Anatomy />
+      <details className="nexo-da-detail">
+        <summary>Treino complementar · baralho de encaixe</summary>
+        <TreinoDaContratacao />
+      </details>
     </div>
 
   </section>;

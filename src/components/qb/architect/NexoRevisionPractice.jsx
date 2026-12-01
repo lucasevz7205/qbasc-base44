@@ -1,4 +1,5 @@
 import React from 'react';
+import NexoRf13Visual from './NexoRf13Visual';
 import NexoRfAsrPractice from './NexoRfAsrPractice';
 import NexoAssociationPuzzle from './NexoAssociationPuzzle';
 import NexoModePicker from './NexoModePicker';
@@ -95,6 +96,7 @@ export default function NexoRevisionPractice({ revision, mode, onMode, revealed,
   const [index, setIndex] = React.useState(0);
   const [guided, setGuided] = React.useState(false);
   const choosePractice = value => { setIndex(value); onReveal(false); };
+  if (revision.rf13Visual) return <NexoRf13Visual visual={revision.rf13Visual} onReveal={onReveal} />;
   if (revision.board) return <NexoRfAsrPractice board={revision.board} revealed={revealed} onReveal={onReveal} />;
   if (!lesson.boards) return <div className="nexo-training">
     <NexoModePicker value="explore" onChange={() => { if (revision.practiceNodeId) onNavigate(revision.practiceNodeId); }} />
