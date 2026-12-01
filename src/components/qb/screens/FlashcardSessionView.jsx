@@ -60,7 +60,7 @@ export default function FlashcardSessionView({ cards, setCards, go, backTo }) {
     lock.current=true;setSaving(true);setError('');
     const { level: nextLevel, days: interval, date } = option;
     try{
-      await save('cartoes_aval',card.id,{...prev,k:card.id,atualizadoEm:at,nivel:nextLevel,intervalo:interval,prox:date,ult:r,hist:[...(Array.isArray(prev.hist)?prev.hist:[]),{em:at,v:r,int:interval,rev:flashcardWasRated(prev)}]});
+      await save('cartoes_aval',card.id,{...prev,k:card.id,atualizadoEm:at,nivel:nextLevel,intervalo:interval,prox:date,ult:r,hist:[...(Array.isArray(prev.hist)?prev.hist:[]),{em:at,v:r,int:interval,rev:flashcardWasRated(prev),...(cards.scheduledReview ? { revisaoEspacada: true } : {})}]});
       recordCompletion();
       setSuggestion(null);
       setCards(c => c.sessionId === cards.sessionId ? enterRepescagem(advanceFlashcardSession(c, deck.map(item => item.id), r, option.repeat), deck.length) : c);

@@ -6,8 +6,7 @@ import { Button } from '@/components/qb/core/Button';
 import { EmptyState } from '@/components/qb/data/EmptyState';
 import { QuestionFilters } from '@/components/qb/questions/QuestionFilters';
 import { SelectField } from '@/components/qb/data/SelectField';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { reviewFocusSubjects, spacedReviewPerformance } from '@/lib/spaced-review-insights';
+import { reviewFocusSubjects } from '@/lib/spaced-review-insights';
 import { TrainingRadial } from '@/components/qb/navigation/TrainingRadial';
 import PegadinhasLab from '@/components/qb/study/PegadinhasLab';
 import AcervoPegadinhasV1 from '@/components/qb/study/AcervoPegadinhasV1';
@@ -64,14 +63,11 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
   const dispatch = dispatchProp || ctx.dispatch;
   const { pendingByTopic, resolveIntent, missing, clearMissing } = ctx;
   const [filter, setFilter] = React.useState('all');
-  const [reviewView, setReviewView] = React.useState('fila');
-  const [reviewSubjectId, setReviewSubjectId] = React.useState('');
-  const [reviewTopicId, setReviewTopicId] = React.useState('');
   const today = reviewDay(new Date());
-  const focusSubjectIds = React.useMemo(() => reviewFocusSubjects(records, QB_DATA.questionBank, today), [records, QB_DATA.questionBank, today]);
-  const reviewPerformance = React.useMemo(() => reviewView === 'desempenho' ? spacedReviewPerformance({
-    questions: QB_DATA.questionBank, rounds: records.rodadas, today,
-  }) : null, [reviewView, QB_DATA.questionBank, records.rodadas, today]);
+  const reviews = React.useMemo(() => scheduledReviewQueues({
+    questions: QB_DATA.questionBank, flashcards: QB_DATA.flashcards, reviews: QB_DATA.reviews, rounds: records.rodadas,
+    today, focusSubjectIds: reviewFocusSubjects(records, QB_DATA.questionBank, today),
+  }), [QB_DATA.questionBank, QB_DATA.flashcards, QB_DATA.reviews, records, today]);
   const [errorSubjectId, setErrorSubjectId] = React.useState('');
   const [errorTopicId, setErrorTopicId] = React.useState('');
   const reviewRef = React.useRef(null);
@@ -118,16 +114,6 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
   const subject = E.subjects.find(item => item.id === sel.subjectId);
   const topic = subject?.topics.find(item => item.id === sel.topicId);
   const stats = questionTrainingProgress(QB_DATA.questionBank, { subjectId: subject?.id, topicId: topic?.id });
-  const reviews = scheduledReviewQueues({
-    questions: QB_DATA.questionBank, flashcards: QB_DATA.flashcards, reviews: QB_DATA.reviews, rounds: records.rodadas,
-    today, subjectId: subject?.id, topicId: topic?.id, focusSubjectIds,
-    cardTopicIds: subject ? new Set(subject.topics.map(item => item.id)) : null,
-  });
-  const reviewSubject = E.subjects.find(item => item.id === reviewSubjectId);
-  const reviewQuestions = reviewSubjectId === (subject?.id || '') && reviewTopicId === (topic?.id || '') ? reviews.questions : scheduledReviewQueues({
-    questions: QB_DATA.questionBank, flashcards: [], reviews: {}, rounds: records.rodadas,
-    today, subjectId: reviewSubjectId || undefined, topicId: reviewTopicId || undefined, focusSubjectIds,
-  }).questions;
   const scopeLabel = topic ? [topic.num, topic.title].filter(Boolean).join(' · ') : subject?.name || 'Todas as matérias';
   const correct = stats.valid - stats.errors;
   const accuracy = stats.valid ? correct / stats.valid : null;
@@ -178,9 +164,6 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
             onAction={i => {
               if (i.action === 'errors') { startErrorTraining(i.subjectId, i.topicId); return; }
               if (i.action === 'review' && (reviews.questions.due || reviews.flashcards.due)) {
-                setReviewSubjectId(i.subjectId || '');
-                setReviewTopicId(i.topicId || '');
-                setReviewView('fila');
                 openAndScroll(reviewRef);
               } else dispatch(i.action === 'train' || (i.action === 'flashcards' && filter === 'unseen') ? { ...i, filter } : i, 'train');
             }}
@@ -190,60 +173,20 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
         <aside className="qb-train__side">
           <Panel ref={reviewRef} id="qb-scheduled-review" className="qb-train__card">
             <h2 className="nv-title qb-train__h">Revisão espaçada</h2>
-            <Tabs value={reviewView} onValueChange={setReviewView}>
-              <TabsList aria-label="Revisão espaçada" className="w-full">
-                <TabsTrigger value="fila" className="flex-1">Fila</TabsTrigger>
-                <TabsTrigger value="desempenho" className="flex-1">Desempenho</TabsTrigger>
-              </TabsList>
-              <TabsContent value="fila">
-                <details className="qb-train-fold qb-train-fold--nested">
-                  <summary>Filtrar questões</summary>
-                  <div className="qb-train__fields qb-train-fold__body">
-                    <SelectField label="Matéria" value={reviewSubjectId}
-                      options={[{ value: '', label: 'Todas' }, ...E.subjects.map(s => ({ value: s.id, label: s.name }))]}
-                      onChange={value => { setReviewSubjectId(value); setReviewTopicId(''); }} />
-                    {reviewSubject && <SelectField label="Assunto" value={reviewTopicId}
-                      options={[{ value: '', label: 'Todos' }, ...reviewSubject.topics.map(t => ({ value: t.id, label: [t.num, t.title].filter(Boolean).join(' · ') }))]}
-                      onChange={setReviewTopicId} />}
-                  </div>
-                </details>
-                {[
-                  ['Questões', 'target', reviewQuestions, () => go('questions', { filter: 'all', questionIds: reviewQuestions.ids, scheduledReview: true })],
-                  ['Flashcards', 'layers', reviews.flashcards, () => go('flashcards', { topicId: topic?.id, cardIds: reviews.flashcards.ids, scheduledReview: true })],
-                ].map(([label, icon, queue, start]) => (
-                  <div key={label} className="qb-train__row">
-                    <span className="qb-train__rowtext">
-                      <span className="qb-train__num">{queue.ids.length}</span>
-                      <span>{label}</span>
-                      {queue.postponed > 0 && <small>{queue.postponed} no limite diário</small>}
-                    </span>
-                    <Button size="sm" variant="secondary" icon={icon} disabled={!queue.ids.length} onClick={start}>Revisar</Button>
-                  </div>
-                ))}
-              </TabsContent>
-              <TabsContent value="desempenho">
-                <p className="text-sm text-muted-foreground">Questões da Revisão Espaçada · últimos 7 dias</p>
-                {reviewPerformance?.attempts ? <>
-                  <StatCard compact label="Questões revisadas" value={reviewPerformance.distinct} detail={reviewPerformance.attempts + ' tentativas'} />
-                  <div className="grid grid-cols-2 gap-2 my-2">
-                    <StatCard compact label="Acertos" value={reviewPerformance.correct} tone="correct" />
-                    <StatCard compact label="Erros" value={reviewPerformance.wrong} tone="incorrect" />
-                  </div>
-                  {reviewPerformance.blank > 0 && <p className="text-sm text-muted-foreground">{reviewPerformance.blank} em branco</p>}
-                  <ul className="qb-train__list">
-                    {[...reviewPerformance.bySubject].map(([id, stats]) => {
-                      const n = stats.correct + stats.wrong;
-                      const name = E.subjects.find(s => s.id === id)?.name || 'Matéria não identificada';
-                      return <li key={id} className="qb-train__row">
-                        <span className="qb-train__rowtext"><span>{name}</span><small>{n + stats.blank} tentativas{n < 5 ? ' · Amostra pequena' : ''}</small></span>
-                        <span className="qb-train__num">{n ? Math.round(100 * stats.correct / n) + '%' : '—'}</span>
-                      </li>;
-                    })}
-                  </ul>
-                </> : <EmptyState tone="empty" icon="target" title="Nenhuma questão revisada"
-                  description="As respostas dadas na Revisão Espaçada aparecem aqui. Treinos comuns e flashcards não entram neste painel." />}
-              </TabsContent>
-            </Tabs>
+            <small style={{ color: 'var(--text-muted)' }}>Fila automática: matérias e assuntos intercalados.</small>
+            {[
+              ['Questões', 'target', reviews.questions, () => go('questions', { filter: 'all', questionIds: reviews.questions.ids, scheduledReview: true })],
+              ['Flashcards', 'layers', reviews.flashcards, () => go('flashcards', { cardIds: reviews.flashcards.ids, scheduledReview: true })],
+            ].map(([label, icon, queue, start]) => (
+              <div key={label} className="qb-train__row">
+                <span className="qb-train__rowtext">
+                  <span className="qb-train__num">{queue.ids.length}</span>
+                  <span>{label}</span>
+                  {queue.postponed > 0 && <small>{queue.postponed} ficaram para depois</small>}
+                </span>
+                <Button size="sm" variant="secondary" icon={icon} disabled={!queue.ids.length} onClick={start}>Revisar</Button>
+              </div>
+            ))}
           </Panel>
 
           <Panel className="qb-train__card">

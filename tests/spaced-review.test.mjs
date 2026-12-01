@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { registerHooks } from 'node:module';
-import { reviewFocusSubjects, spacedReviewPerformance } from '../src/lib/spaced-review-insights.js';
+import { reviewFocusSubjects, spacedReviewPerformance, spacedReviewCardPerformance } from '../src/lib/spaced-review-insights.js';
 import { flashcardOptions } from '../src/lib/study-session-rules.js';
 import { advanceFlashcardSession, enterRepescagem } from '../src/lib/flashcard-review.js';
 import { flashcardIsDue, questionReviewDate, reviewDay, scheduleReview, scheduledReviewQueues } from '../src/lib/spaced-review.js';
@@ -113,7 +113,7 @@ test('fila limita revisões do dia, prioriza atrasos e erros, intercala tópicos
   const result = scheduledReviewQueues(data);
   assert.deepEqual(result.questions.ids, ['a', 'c', 'b']);
   assert.deepEqual(result.flashcards.ids, ['x', 'y']);
-  const rounds = [{ modo: 'revisao', inicio: today, itens: Array.from({ length: 49 }, (_, i) => ({ qid: 'p' + i })) }];
+  const rounds = [{ modo: 'revisao', inicio: today, itens: Array.from({ length: 79 }, (_, i) => ({ qid: 'p' + i })) }];
   const limited = scheduledReviewQueues({ ...data, rounds });
   assert.deepEqual(limited.questions, { ids: ['a'], due: 3, postponed: 2 });
   assert.deepEqual(scheduledReviewQueues({ ...data, topicId: 'da-2' }).flashcards.ids, []);
@@ -141,7 +141,7 @@ test('fila limita revisões do dia, prioriza atrasos e erros, intercala tópicos
     today,
   });
   assert.deepEqual(multi.questions.ids, ['da1a', 'cp1a', 'da2a', 'cp2a', 'da1b']);
-  assert.deepEqual(multi.flashcards.ids, ['fc-da1a', 'fc-da2', 'fc-da1b', 'fc-cp1']);
+  assert.deepEqual(multi.flashcards.ids, ['fc-da1a', 'fc-cp1', 'fc-da2', 'fc-da1b']);
 });
 
 const due = (id, subjectId, topicId, response = {}) => ({
@@ -151,7 +151,7 @@ const due = (id, subjectId, topicId, response = {}) => ({
 test('prioriza Pareto nas vagas, intercala materias e assuntos e nao espalha itens fora do recorte', () => {
   const questions = ['da', 'cp', 'ti'].flatMap(subject =>
     Array.from({ length: 12 }, (_, i) => due(subject + i, subject, subject + '-' + (i % 3))));
-  const rounds = [{ modo: 'revisao-qbasc', fim: today, itens: Array.from({ length: 38 }, (_, i) => ({ qid: 'old-' + i })) }];
+  const rounds = [{ modo: 'revisao-qbasc', fim: today, itens: Array.from({ length: 68 }, (_, i) => ({ qid: 'old-' + i })) }];
   const base = { questions, rounds, today, flashcards: [], reviews: {} };
   const counts = ids => Object.fromEntries(['da', 'cp', 'ti'].map(key => [key, ids.filter(id => id.startsWith(key)).length]));
   const selected = scheduledReviewQueues({ ...base, focusSubjectIds: new Set(['ti']) }).questions.ids;
@@ -198,4 +198,46 @@ test('foco vem dos erros registrados na janela semanal que termina ontem', () =>
     { qid: 'c', hist: [{ m: 'E', em: '2026-11-07T14:00:00Z', ok: false }] },
   ] };
   assert.deepEqual(reviewFocusSubjects(records, questions, today), new Set(['da']));
+});
+
+test('questões e cartões reservam a primeira passagem para todas as matérias elegíveis', () => {
+  const subjects = ['da', 'cp', 'ti', 'lg', 'rf'];
+  const questions = subjects.flatMap(s => Array.from({ length: 14 }, (_, i) => due(s + i, s, s + '-' + i % 3)));
+  const flashcards = questions.map(q => ({ ...q, id: 'fc-' + q.id }));
+  const reviews = Object.fromEntries(flashcards.map(c => [c.id, { ult: 'bom', prox: previousDay }]));
+  const rounds = [{ modo: 'revisao-qbasc', fim: today,
+    itens: Array.from({ length: 74 }, (_, i) => ({ qid: 'old-' + i })) }];
+  for (let i = 0; i < 74; i++) reviews['fc-old-' + i] = { hist: [{ em: today, rev: true }] };
+  const result = scheduledReviewQueues({ questions, flashcards, reviews, rounds, today, focusSubjectIds: new Set(['ti']) });
+  for (const [name, prefix] of [['questions', ''], ['flashcards', 'fc-']]) {
+    const ids = result[name].ids.map(id => id.slice(prefix.length, prefix.length + 2));
+    assert.deepEqual(new Set(ids.slice(0, 5)), new Set(subjects));
+    assert.equal(ids.length, 6);
+    assert.equal(ids.filter(id => id === 'ti').length, 2);
+  }
+});
+
+test('a cota de 80 e o teto de 10 por matéria também valem para flashcards e deduplicam reapresentações', () => {
+  const flashcards = Array.from({ length: 120 }, (_, i) => ({ id: 'fc-' + i, subjectId: 's' + i % 10, topicId: 't' + i }));
+  const reviews = Object.fromEntries(flashcards.map(c => [c.id, { ult: 'bom', prox: previousDay }]));
+  reviews['fc-0'].hist = Array.from({ length: 7 }, () => ({ em: today, rev: true }));
+  const ids = scheduledReviewQueues({ questions: [], flashcards: [...flashcards, flashcards[1]], reviews, today }).flashcards.ids;
+  assert.equal(ids.length, 79);
+  assert.equal(ids.includes('fc-0'), false);
+  const counts = Array.from({ length: 10 }, (_, i) => ids.filter(id => Number(id.slice(3)) % 10 === i).length);
+  assert.ok(counts.every((n,i) => n + Number(i === 0) <= 10));
+  assert.equal(new Set(ids).size, ids.length);
+});
+
+test('no Desempenho não confunde repetições de cartões fora da fila com as avaliações da Revisão Espaçada', () => {
+  const reviews = {
+    card: { hist: [
+      { em: today, v: 'errei', rev: true, revisaoEspacada: true },
+      { em: today, v: 'bom', rev: true, revisaoEspacada: true },
+      { em: today, v: 'facil', rev: true },
+    ] },
+    prior: { hist: [{ em: '2026-11-07', v: 'facil', revisaoEspacada: true }] },
+  };
+  assert.deepEqual(spacedReviewCardPerformance(reviews, today),
+    { distinct: 1, attempts: 2, errei: 1, dificil: 0, bom: 1, facil: 0 });
 });

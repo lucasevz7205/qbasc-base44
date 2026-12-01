@@ -20,7 +20,7 @@ import { useRealStudy } from '@/lib/qb-real-data';
 import { certaintyAccuracy, groupResponsesByTopic } from '@/lib/daily-question-performance';
 import { buildPerformanceNodes, calendarBuckets, recurringTopicErrors } from '@/lib/performance-v4';
 import { reviewDay, scheduledReviewQueues } from '@/lib/spaced-review';
-import { reviewFocusSubjects } from '@/lib/spaced-review-insights';
+import { reviewFocusSubjects, spacedReviewPerformance, spacedReviewCardPerformance } from '@/lib/spaced-review-insights';
 
 function DailyQuestionLinks({ responses, data, edital, activeIds, go, title = 'Questões do dia' }) {
   const [open, setOpen] = React.useState(false);
@@ -153,13 +153,11 @@ function priorityItems(days, data, subjects, records, subjectId, topicId, go) {
       reason: group.errors + ' erros em ' + group.dates.size + ' dias.',
       action: ids.length ? { label: 'Treinar erros', run: () => go('questions', { questionIds: ids, filter: 'all' }) } : null };
   });
-  const subject = subjects.find(item => item.id === subjectId);
   const today = reviewDay(new Date());
   const queue = scheduledReviewQueues({
     focusSubjectIds: reviewFocusSubjects(records, data.questionBank, today),
     questions: data.questionBank, flashcards: data.flashcards, reviews: data.reviews, rounds: records?.rodadas,
-    today, subjectId: subjectId === 'all' ? undefined : subjectId, topicId: topicId === 'all' ? undefined : topicId,
-    cardTopicIds: subjectId === 'all' ? null : new Set(subject?.topics.map(topic => topic.id) || []),
+    today,
   });
   for (const [type, label, open] of [
     ['questions', 'Questões', ids => go('questions', { questionIds: ids, filter: 'all', scheduledReview: true })],
@@ -321,6 +319,53 @@ function Historic({ go }) {
   );
 }
 
+function SpacedReviewPerformancePanel() {
+  const { QB_DATA, QB_EDITAL, records } = useRealStudy();
+  const today = reviewDay(new Date());
+  const data = spacedReviewPerformance({ questions: QB_DATA.questionBank, rounds: records.rodadas, today });
+  const cards = spacedReviewCardPerformance(QB_DATA.reviews, today);
+  return (
+    <div role="tabpanel" aria-label="Revisão Espaçada" style={{ display: 'grid', gap: 16 }}>
+      <Panel style={{ display: 'grid', gap: 12 }}>
+        <h2 className="qb-overline">Questões da Revisão Espaçada · últimos 7 dias</h2>
+        {!data.attempts ? <EmptyState compact title="Nenhuma questão revisada" description="Treinos comuns não entram nesta análise." /> : <>
+          <div className="qb-performance-v4-panes">
+            <PerformanceMetricCard compact label="Questões distintas" icon="target" value={data.distinct} />
+            <PerformanceMetricCard compact label="Tentativas" icon="repeat" value={data.attempts} />
+            <PerformanceMetricCard compact label="Acertos" icon="circle-check" tone="correct" value={data.correct} />
+            <PerformanceMetricCard compact label="Erros" icon="circle-x" tone="incorrect" value={data.wrong} />
+            <PerformanceMetricCard compact label="Em branco" icon="circle-dashed" value={data.blank} />
+          </div>
+          <div style={{ overflowX: 'auto' }}><table className="qb-table">
+            <thead><tr><th scope="col">Matéria</th><th scope="col">Tentativas</th><th scope="col">Acerto</th></tr></thead>
+            <tbody>{[...data.bySubject].map(([id, stats]) => {
+              const n = stats.correct + stats.wrong;
+              return <tr key={id}>
+                <th scope="row">{QB_EDITAL.subjects.find(s => s.id === id)?.name || 'Matéria não identificada'}</th>
+                <td>{n + stats.blank}</td>
+                <td>{n ? Math.round(100 * stats.correct / n) + '%' : '—'}{n < 5 ? ' · Amostra pequena' : ''}</td>
+              </tr>;
+            })}</tbody>
+          </table></div>
+        </>}
+      </Panel>
+      <Panel style={{ display: 'grid', gap: 12 }}>
+        <h2 className="qb-overline">Flashcards da Revisão Espaçada · últimos 7 dias</h2>
+        {!cards.attempts ? <EmptyState compact title="Nenhum flashcard registrado nesta fila"
+          description="Só contam as avaliações feitas na fila automática a partir desta atualização." /> :
+          <div className="qb-performance-v4-panes">
+            <PerformanceMetricCard compact label="Cartões distintos" icon="layers" value={cards.distinct} />
+            <PerformanceMetricCard compact label="Avaliações" icon="repeat" value={cards.attempts} />
+            <PerformanceMetricCard compact label="Errei" icon="circle-x" value={cards.errei} />
+            <PerformanceMetricCard compact label="Difícil" icon="triangle-alert" value={cards.dificil} />
+            <PerformanceMetricCard compact label="Bom" icon="circle-check" value={cards.bom} />
+            <PerformanceMetricCard compact label="Fácil" icon="check" value={cards.facil} />
+          </div>}
+      </Panel>
+    </div>
+  );
+}
+
 const METHOD = [
   ['target', 'Taxa de acertos', 'acertos ÷ (acertos + erros). Itens em branco não entram no denominador. Sempre exibida com as respostas válidas que a sustentam.'],
   ['circle-dashed', 'Itens em branco', 'Contados no volume (itens julgados) e mostrados à parte. Valem 0 na nota líquida.'],
@@ -335,11 +380,12 @@ const METHOD = [
 export default function PerformanceScreen({ tab = 'diaria', setTab, go }) {
   return (
     <div className="qb-performance" style={{ display: 'flex', flexDirection: 'column', gap: 16, minWidth: 0 }}>
-      <PageHeader emblema="chart-column" overline="Análise do estudo" title="Desempenho" description={tab === 'metodo' ? 'Fórmulas e regras de cálculo de cada indicador.' : 'Respostas de treino registradas no período analisado.'}
-        actions={<Tabs label="Análises" value={tab} onChange={setTab} items={[{ id: 'diaria', label: 'Análise diária', icon: 'calendar' }, { id: 'historica', label: 'Análise histórica', icon: 'activity' }, { id: 'navegador', label: 'Navegador', icon: 'compass' }, { id: 'metodo', label: 'Método', icon: 'scale' }]} />} />
+      <PageHeader emblema="chart-column" overline="Análise do estudo" title="Desempenho" description={tab === 'revisao' ? 'Resultados da fila automática, separados do restante do treino.' : tab === 'metodo' ? 'Fórmulas e regras de cálculo de cada indicador.' : 'Respostas de treino registradas no período analisado.'}
+        actions={<Tabs label="Análises" value={tab} onChange={setTab} items={[{ id: 'diaria', label: 'Análise diária', icon: 'calendar' }, { id: 'historica', label: 'Análise histórica', icon: 'activity' }, { id: 'revisao', label: 'Revisão Espaçada', icon: 'repeat' }, { id: 'navegador', label: 'Navegador', icon: 'compass' }, { id: 'metodo', label: 'Método', icon: 'scale' }]} />} />
       
       {tab === 'diaria' && <Daily go={go} />}
       {tab === 'historica' && <Historic go={go} />}
+      {tab === 'revisao' && <SpacedReviewPerformancePanel />}
       {tab === 'navegador' && <NavegadorPanel />}
       {tab === 'metodo' && (
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,340px),1fr))', gap: 12 }}>
