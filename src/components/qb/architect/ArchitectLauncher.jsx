@@ -5,7 +5,11 @@ import { clampLauncherPosition, defaultLauncherPosition, LAUNCHER_STORAGE_KEY } 
 function viewport() { return { width: window.innerWidth, height: window.innerHeight }; }
 function launcherSize(node) { return { width: node?.offsetWidth || 190, height: node?.offsetHeight || 52 }; }
 
-export default function ArchitectLauncher({ onOpen, hidden }) {
+export default function ArchitectLauncher({
+  onOpen, hidden, label = 'O Arquiteto', target = 'do Arquiteto', storageKey = LAUNCHER_STORAGE_KEY,
+  defaultPosition = defaultLauncherPosition, constrain = clampLauncherPosition, avoidSelector, emblem, actionRef,
+  className = '', zIndex = 60,
+}) {
   const containerRef = React.useRef(null);
   const dragRef = React.useRef(null);
   const suppressToggleClick = React.useRef(false);
@@ -16,34 +20,41 @@ export default function ArchitectLauncher({ onOpen, hidden }) {
   React.useEffect(() => {
     let fromStorage = null;
     try {
-      const saved = localStorage.getItem(LAUNCHER_STORAGE_KEY);
+      const saved = localStorage.getItem(storageKey);
       if (saved) fromStorage = JSON.parse(saved);
     } catch { /* fallback para posição padrão à esquerda */ }
     const size = launcherSize(containerRef.current);
-    const place = fromStorage ? clampLauncherPosition(fromStorage, viewport(), size) : defaultLauncherPosition(viewport(), size);
+    const place = fromStorage ? constrain(fromStorage, viewport(), size) : defaultPosition(viewport(), size);
     setPosition(place);
     const onResize = () => {
       if (containerRef.current?.hidden) return;
       setPosition(current => {
-        const next = clampLauncherPosition(current || place, viewport(), launcherSize(containerRef.current));
+        const next = constrain(current || place, viewport(), launcherSize(containerRef.current));
         return current?.x === next.x && current?.y === next.y ? current : next;
       });
     };
     const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(onResize);
     if (containerRef.current) observer?.observe(containerRef.current);
+    const other = avoidSelector ? document.querySelector(avoidSelector) : null;
+    const mutations = other ? new MutationObserver(onResize) : null;
+    if (other) {
+      observer?.observe(other);
+      mutations?.observe(other, { attributes: true, attributeFilter: ['style', 'hidden'] });
+    }
     window.addEventListener('resize', onResize);
     return () => {
       observer?.disconnect();
+      mutations?.disconnect();
       window.removeEventListener('resize', onResize);
     };
-  }, []);
+  }, [avoidSelector, constrain, defaultPosition, storageKey]);
 
   const persist = pos => {
-    try { localStorage.setItem(LAUNCHER_STORAGE_KEY, JSON.stringify(pos)); }
+    try { localStorage.setItem(storageKey, JSON.stringify(pos)); }
     catch { /* mantém posição na sessão */ }
   };
   const move = next => {
-    const clamped = clampLauncherPosition(next, viewport(), launcherSize(containerRef.current));
+    const clamped = constrain(next, viewport(), launcherSize(containerRef.current));
     setPosition(clamped);
     return clamped;
   };
@@ -74,7 +85,7 @@ export default function ArchitectLauncher({ onOpen, hidden }) {
   const keyboardMove = e => {
     if (e.key === 'Home') {
       e.preventDefault();
-      const next = defaultLauncherPosition(viewport(), launcherSize(containerRef.current));
+      const next = defaultPosition(viewport(), launcherSize(containerRef.current));
       setPosition(next); persist(next); return;
     }
     const changes = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
@@ -88,14 +99,14 @@ export default function ArchitectLauncher({ onOpen, hidden }) {
   };
 
   return (
-    <div ref={containerRef} hidden={hidden} className="qb-architect-launcher" data-expanded={expanded}
-      style={{ position: 'fixed', left: position?.x ?? 16, top: position?.y ?? '55vh', zIndex: 60,
+    <div ref={containerRef} hidden={hidden} className={`qb-architect-launcher ${className}`} data-expanded={expanded}
+      style={{ position: 'fixed', left: position?.x ?? 16, top: position?.y ?? '55vh', zIndex,
         display: hidden ? 'none' : 'flex', alignItems: 'stretch', isolation: 'isolate',
         borderRadius: 999, boxShadow: 'var(--shadow-raised)', border: '1px solid rgba(208,179,134,.6)',
         background: 'var(--qb-navy)', maxWidth: 'calc(100vw - 24px)' }}>
       <div id={controlsId} className="qb-architect-launcher__controls">
       <button type="button" className="qb-iconbtn"
-        aria-label="Arrastar atalho do Arquiteto para outra posição"
+        aria-label={`Arrastar atalho ${target} para outra posição`}
         title="Arraste para mover. Use as setas do teclado; Home restaura a posição."
         onPointerDown={startDrag} onPointerMove={duringDrag} onPointerUp={endDrag} onPointerCancel={endDrag}
         onKeyDown={keyboardMove}
@@ -103,15 +114,15 @@ export default function ArchitectLauncher({ onOpen, hidden }) {
           borderRadius: '999px 0 0 999px', color: 'var(--qb-gold)' }}>
         <Icon name="grip-vertical" size={18} />
       </button>
-      <button type="button" className="qb-btn qb-btn--primary"
+      <button ref={actionRef} type="button" className="qb-btn qb-btn--primary"
         style={{ borderRadius: '0 999px 999px 0', minHeight: 48, boxShadow: 'none', padding: '0 15px 0 10px', whiteSpace: 'nowrap' }}
         onClick={onOpen}>
-        <Icon name="astrolabe" size={24} />O Arquiteto
+        {emblem || <Icon name="astrolabe" size={24} />}{label}
       </button>
       </div>
       <button type="button" className="qb-iconbtn qb-architect-launcher__toggle"
         aria-expanded={expanded} aria-controls={controlsId}
-        aria-label={expanded ? 'Recolher atalho do Arquiteto' : 'Expandir atalho do Arquiteto'}
+        aria-label={`${expanded ? 'Recolher' : 'Expandir'} atalho ${target}`}
         title="Toque para expandir ou recolher. Arraste para mover."
         onPointerDown={startDrag} onPointerMove={duringDrag} onPointerUp={endDrag}
         onPointerCancel={endDrag} onLostPointerCapture={endDrag} onKeyDown={keyboardMove}
@@ -120,7 +131,7 @@ export default function ArchitectLauncher({ onOpen, hidden }) {
           if (event.detail !== 0 && suppressToggleClick.current) return;
           setExpanded(value => !value);
         }}>
-        <Icon name={expanded ? 'chevron-left' : 'astrolabe'} size={expanded ? 20 : 24} />
+        {!expanded && emblem ? emblem : <Icon name={expanded ? 'chevron-left' : 'astrolabe'} size={expanded ? 20 : 24} />}
       </button>
     </div>
   );

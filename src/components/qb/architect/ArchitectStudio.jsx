@@ -39,7 +39,7 @@ export function useAccountPilotAccess(enabled) {
   return enabled && user?.role === 'admin' && access.data === true;
 }
 
-export default function ArchitectStudio({ open = true, mode = 'modal', onClose, onExpand, subjects = [], context = {}, onContextChange, tool: toolProp, onToolChange, clockOnly = false, personal = false, style }) {
+export default function ArchitectStudio({ open = true, mode = 'modal', onClose, onExpand, subjects = [], context = {}, onContextChange, tool: toolProp, onToolChange, clockOnly = false, personal = false, navCompanion = false, style }) {
   const dock = mode === 'dock';
   const modal = mode === 'modal';
   const headingRef = React.useRef(null);
@@ -65,7 +65,7 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
   const setTool = t => { setToolState(t); onToolChange && onToolChange(t); };
   React.useEffect(() => {
     if (!open || mode === 'inline') return;
-    const k = e => { if (e.key === 'Escape' && !document.querySelector('[role=alertdialog]')) onClose && onClose(); };
+    const k = e => { if (e.key === 'Escape' && !e.defaultPrevented && !document.querySelector('[role=alertdialog]')) onClose && onClose(); };
     window.addEventListener('keydown', k);
     return () => window.removeEventListener('keydown', k);
   }, [open, mode, onClose]);
@@ -80,7 +80,7 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
     onContextChange?.({ ...context, subjectId, topicId, nodeId: topicId === topic?.id ? context.nodeId : undefined });
   };
   const panel = (
-    <div data-qb-architect role={modal ? 'dialog' : 'region'} aria-modal={modal || undefined} aria-label={clockOnly ? 'Sessão de estudo' : dock ? 'O Arquiteto — chat lateral' : 'O Arquiteto — estúdio de aprendizagem ativa'} className="qb-panel qb-panel--ornate"
+    <div data-qb-architect role={modal ? 'dialog' : 'region'} aria-modal={(modal && !navCompanion) || undefined} aria-label={clockOnly ? 'Sessão de estudo' : dock ? 'O Arquiteto — chat lateral' : 'O Arquiteto — estúdio de aprendizagem ativa'} className="qb-panel qb-panel--ornate"
       style={{ position: 'relative', width: '100%', height: '100%', minWidth: 0, minHeight: 0, display: 'flex', flexDirection: 'column', padding: 0, overflow: 'hidden', ...style }}>
       <header style={{ display: 'flex', alignItems: 'center', gap: dock ? 8 : 12, padding: dock ? 12 : '14px 16px 14px 20px', borderBottom: '1px solid var(--divider)', flexWrap: 'wrap' }}>
         {!clockOnly && <Icon name="astrolabe" size={24} color="var(--qb-gold)" />}
@@ -115,7 +115,7 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
   );
   if (mode === 'inline') return panel;
   return (
-    <div className={modal ? 'qb-studio-frame' : undefined} style={dock
+    <div data-qb-navegador-companion={navCompanion ? (modal ? 'modal' : 'dock') : undefined} className={modal ? 'qb-studio-frame' : undefined} style={dock
       ? { position: 'fixed', top: 8, right: 8, bottom: 8, zIndex: 70, width: 'min(440px, calc(100% - 16px))' }
       : { position: 'fixed', inset: 0, zIndex: 70, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
       {modal && <div onClick={onClose} aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'rgba(8,10,15,.72)', backdropFilter: 'blur(6px)' }} />}

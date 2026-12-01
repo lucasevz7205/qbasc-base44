@@ -1,0 +1,95 @@
+import assert from 'node:assert/strict';
+import { Buffer } from 'node:buffer';
+import { createRequire } from 'node:module';
+import process from 'node:process';
+import { URL } from 'node:url';
+
+const { chromium } = createRequire(import.meta.url)(process.env.NEXO_PLAYWRIGHT || 'playwright');
+const origin = 'http://127.0.0.1:' + (process.env.NV_TEST_PORT || '4239');
+const browser = await chromium.launch({
+  ...(process.env.NEXO_CHROMIUM ? { executablePath: process.env.NEXO_CHROMIUM } : { channel: 'msedge' }),
+  headless: true,
+  args: ['--disable-background-networking', '--disable-component-update'],
+});
+const account = { id: 'nv-ficticio', full_name: 'Pessoa Fictícia', email: 'nv@example.invalid', role: 'admin' };
+const edital = [{ id: 'ti-6', materia: 'Tecnologia da Informação', sigla: 'ti', num: '6', titulo: 'Ética digital' }];
+
+async function fixture(width, user = account) {
+  const mobile = width < 500;
+  const context = await browser.newContext({
+    viewport: { width, height: 870 }, hasTouch: mobile, isMobile: mobile, reducedMotion: 'reduce', serviceWorkers: 'block',
+  });
+  await context.route('**/*', async route => {
+    const req = route.request();
+    const url = new URL(req.url());
+    if (url.origin !== origin || req.method() !== 'GET') return route.abort();
+    const handler = url.pathname.startsWith('/_serverFn/')
+      ? Buffer.from(url.pathname.slice('/_serverFn/'.length), 'base64url').toString('utf8') : '';
+    const json = body => route.fulfill({ status: 200, json: body });
+    if (handler.includes('canOpenAccountPilot_')) return json({ result: false });
+    if (/\/api\/(apps|app-logs)\/|\/_serverFn\//.test(url.pathname)) {
+      if (url.pathname.endsWith('/entities/User/me') || url.pathname.endsWith('/auth/me')) return json(user);
+      if (url.pathname.endsWith('/entities/ClaudeDocument')) {
+        const { collection } = JSON.parse(url.searchParams.get('q') || '{}');
+        return json((collection === 'edital' ? edital : []).map(data => ({ legacy_id: data.id, payload_json: JSON.stringify(data) })));
+      }
+      return route.abort();
+    }
+    return route.continue();
+  });
+  await context.addInitScript(() => globalThis.localStorage.setItem('base44_access_token', 'nv-fixture-only'));
+  const page = await context.newPage();
+  page.setDefaultTimeout(12000);
+  return { context, page, click: target => mobile ? target.tap() : target.click() };
+}
+try {
+  for (const width of [390, 1360]) {
+    const { context, page, click } = await fixture(width);
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    const expand = page.getByRole('button', { name: 'Expandir atalho do Navegador' });
+    const nv = page.getByRole('button', { name: 'O Navegador', exact: true });
+    const navPane = page.getByRole('dialog', { name: 'O Navegador' });
+    for (const path of ['/planejamento', '/desempenho', '/estudo', '/treinar', '/questoes', '/flashcards', '/tutor']) {
+      await page.goto(origin + path, { waitUntil: 'domcontentloaded', timeout: 90000 });
+      await expand.waitFor();
+      assert.equal(await expand.locator('svg circle').count(), 3);
+    }
+    await click(expand);
+    assert.equal(await page.getByRole('button', { name: 'Recolher atalho do Navegador' }).getAttribute('aria-expanded'), 'true');
+    await click(nv);
+    await navPane.waitFor();
+    assert.ok((await navPane.boundingBox()).x <= 10, 'painel abre à esquerda');
+    const inline = page.locator('main[data-qb-theme] [data-qb-architect]');
+    if (width < 500) assert.equal(await inline.isVisible(), false);
+    else assert.ok((await inline.boundingBox()).x > (await navPane.boundingBox()).width);
+    await page.keyboard.press('Escape');
+    await navPane.waitFor({ state: 'hidden' });
+    assert.equal(await inline.isVisible(), true);
+    await page.waitForFunction(() => globalThis.document.activeElement?.textContent?.trim() === 'O Navegador');
+    await page.goto(origin + '/planejamento', { waitUntil: 'domcontentloaded', timeout: 90000 });
+    await click(page.getByRole('button', { name: 'Expandir atalho do Arquiteto' }));
+    await click(page.getByRole('button', { name: 'O Arquiteto', exact: true }));
+    const arch = page.locator('[data-qb-architect]');
+    await arch.waitFor();
+    await click(expand);
+    await click(nv);
+    await navPane.waitFor();
+    if (width < 500) assert.equal(await arch.isVisible(), false);
+    else assert.ok((await arch.boundingBox()).x > (await navPane.boundingBox()).width);
+    await page.keyboard.press('Escape');
+    await navPane.waitFor({ state: 'hidden' });
+    assert.equal(await arch.isVisible(), true, 'Escape fecha somente o Navegador');
+    assert.deepEqual(errors, []);
+    console.log('OK: launcher e painel no app, inline e ao lado do Arquiteto, ' + width + ' px');
+    await context.close();
+  }
+  const { context, page } = await fixture(390, { ...account, id: 'nv-normal', role: 'user' });
+  await page.goto(origin + '/planejamento', { waitUntil: 'domcontentloaded', timeout: 90000 });
+  await page.getByRole('main').waitFor();
+  assert.equal(await page.getByRole('button', { name: 'Expandir atalho do Navegador' }).count(), 0);
+  await context.close();
+  console.log('OK: acesso do Navegador permanece restrito ao administrador');
+} finally {
+  await browser.close();
+}

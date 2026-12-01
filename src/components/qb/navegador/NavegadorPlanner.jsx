@@ -1,5 +1,6 @@
 import React from 'react';
 import { useServerFn } from '@tanstack/react-start';
+import { ArchitectLauncher } from '@/components/qb/architect/ArchitectLauncher';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { useRealStudy } from '@/lib/qb-real-data';
@@ -10,13 +11,12 @@ import {
 } from '@/lib/navegador-planner';
 import { HorasPorDia } from '@/components/qb/planning/HorasPorDia';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
-import { clampLauncherPosition } from '@/lib/architect-launcher-position';
+import { posicaoAtalhoNavegador, posicaoInicialNavegador } from '@/lib/navegador-launcher-position';
+import './navegador-launcher.css';
 
 const POS_KEY = 'qbasc-navegador-planner-position-v1';
 const HIST_KEY = 'qbasc-navegador-planner-history:v1:';
 const SUGESTOES = ['Definir minhas horas de estudo', 'Ver metas atrasadas', 'Analisar minha semana', 'Onde estou errando mais?', 'Quais revisões pontuais você agendaria?'];
-const SIZE = 56;
-const viewport = () => ({ width: window.innerWidth, height: window.innerHeight });
 const dataBR = iso => iso.split('-').reverse().join('/');
 
 function lerHistorico(account) {
@@ -26,43 +26,24 @@ function gravarHistorico(account, msgs) {
   try { localStorage.setItem(HIST_KEY + account, JSON.stringify(msgs.slice(-30))); } catch { /* sem armazenamento local */ }
 }
 
-function Bolinha({ onOpen }) {
-  const [pos, setPos] = React.useState(null);
-  const drag = React.useRef(null);
-  const moved = React.useRef(false);
-  const put = p => setPos(clampLauncherPosition(p, viewport(), { width: SIZE, height: SIZE }));
-  React.useEffect(() => {
-    let saved = null;
-    try { saved = JSON.parse(localStorage.getItem(POS_KEY)); } catch { /* posição padrão */ }
-    put(saved || { x: 16, y: viewport().height - SIZE - 24 });
-    const onResize = () => setPos(p => p && clampLauncherPosition(p, viewport(), { width: SIZE, height: SIZE }));
-    window.addEventListener('resize', onResize);
-    return () => window.removeEventListener('resize', onResize);
-  }, []);
-  const move = e => {
-    const d = drag.current;
-    if (!d || e.pointerId !== d.id) return;
-    const dx = e.clientX - d.x, dy = e.clientY - d.y;
-    if (!moved.current && Math.hypot(dx, dy) < 6) return;
-    moved.current = true;
-    put({ x: d.px + dx, y: d.py + dy });
-  };
-  const end = e => {
-    if (!drag.current || e.pointerId !== drag.current.id) return;
-    drag.current = null;
-    if (moved.current) { try { setPos(p => { localStorage.setItem(POS_KEY, JSON.stringify(p)); return p; }); } catch { /* ignora */ } }
-  };
-  return (
-    <button type="button" aria-label="Abrir o Navegador, assistente de planejamento" title="Navegador · arraste para mover"
-      onPointerDown={e => { if (e.button !== 0 && e.pointerType === 'mouse') return; moved.current = false; drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, px: pos?.x ?? 16, py: pos?.y ?? 0 }; e.currentTarget.setPointerCapture?.(e.pointerId); }}
-      onPointerMove={move} onPointerUp={end} onPointerCancel={end}
-      onClick={() => { if (!moved.current) onOpen(); }}
-      style={{ position: 'fixed', left: pos?.x ?? 16, top: pos?.y ?? undefined, bottom: pos ? undefined : 24, zIndex: 60, width: SIZE, height: SIZE,
-        borderRadius: '50%', border: '1.5px solid rgba(208,179,134,.7)', background: 'var(--qb-navy)', color: 'var(--qb-gold)',
-        boxShadow: 'var(--shadow-raised)', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'grab', touchAction: 'none' }}>
-      <Icon name="compass" size={28} />
-    </button>
-  );
+const ARCHITECT_LAUNCHER = '.qb-architect-launcher:not(.qb-navegador-launcher)';
+function clampNavegador(position, viewport, size) {
+  const architect = document.querySelector(ARCHITECT_LAUNCHER)?.getBoundingClientRect();
+  return posicaoAtalhoNavegador(position, viewport, size, architect);
+}
+function defaultNavegador(viewport, size) {
+  return clampNavegador(posicaoInicialNavegador(viewport, size), viewport, size);
+}
+
+function Bussola({ size = 28 }) {
+  return <svg width={size} height={size} viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false">
+    <circle cx="16" cy="16" r="13.25" stroke="currentColor" strokeWidth="1.5" />
+    <circle cx="16" cy="16" r="10" stroke="currentColor" strokeWidth=".6" opacity=".55" />
+    <path d="M16 3.5v4m0 17v4M3.5 16h4m17 0h4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+    <path d="m22.9 8.5-4.1 10.3-5.6-5.6 9.7-4.7Z" fill="currentColor" />
+    <path d="m18.8 18.8-9.7 4.7 4.1-10.3 5.6 5.6Z" stroke="currentColor" strokeWidth="1.25" strokeLinejoin="round" />
+    <circle cx="16" cy="16" r="1.35" fill="var(--qb-navy)" stroke="currentColor" strokeWidth=".75" />
+  </svg>;
 }
 
 function CartaoProposta({ grupo, onConfirmar, onIgnorar, onDesfazer, busy }) {
@@ -150,6 +131,8 @@ function CartaoHoras({ grupo, busy, onSalvar, onCancelar }) {
 }
 
 function Painel({ onClose }) {
+  const titleRef = React.useRef(null);
+  const titleId = React.useId();
   const top = useTopoLivre();
   const { records, QB_DATA, QB_PLAN, QB_EDITAL, accountId, save } = useRealStudy();
   const ask = useServerFn(askNavegadorPlanner);
@@ -164,10 +147,15 @@ function Painel({ onClose }) {
 
   React.useEffect(() => { gravarHistorico(accountId, msgs.map(({ role, text, grupo, atrasadas, horas }) => ({ role, text, grupo, atrasadas, horas }))); fim.current?.scrollIntoView?.({ block: 'end' }); }, [msgs, accountId]);
   React.useEffect(() => {
-    const k = e => { if (e.key === 'Escape') onClose(); };
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
+    const k = e => {
+      if (e.key !== 'Escape' || e.defaultPrevented || document.querySelector('[role=alertdialog]')) return;
+      e.preventDefault();
+      onClose();
+    };
+    window.addEventListener('keydown', k, true);
+    return () => window.removeEventListener('keydown', k, true);
   }, [onClose]);
+  React.useEffect(() => { titleRef.current?.focus({ preventScroll: true }); }, []);
 
   const contexto = () => {
     const payload = navegadorExport(records, QB_DATA.questions, today);
@@ -270,11 +258,11 @@ function Painel({ onClose }) {
 
   return (
     <div role="dialog" aria-label="O Navegador — planejamento em conversa" data-qb-navegador-planner className="qb-panel qb-panel--ornate"
-      style={{ position: 'fixed', top, left: 8, bottom: 8, zIndex: 70, width: 'min(440px, calc(100% - 16px))', display: 'flex', flexDirection: 'column', padding: 0, overflow: 'hidden' }}>
+      style={{ top }}>
       <header style={{ display: 'flex', alignItems: 'center', gap: 8, padding: 12, borderBottom: '1px solid var(--divider)' }}>
-        <Icon name="compass" size={24} color="var(--qb-gold)" />
+        <span className="qb-navegador-emblem"><Bussola /></span>
         <div style={{ flex: 1, minWidth: 0 }}>
-          <div style={{ font: '400 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>O Navegador</div>
+          <div ref={titleRef} id={titleId} tabIndex={-1} style={{ font: '400 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>O Navegador</div>
           <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Planejamento em conversa · propõe, você confirma</div>
         </div>
         <button type="button" className="qb-iconbtn" aria-label="Fechar o Navegador" onClick={onClose}><Icon name="x" size={16} /></button>
@@ -311,13 +299,31 @@ function Painel({ onClose }) {
   );
 }
 
-const VIEWS = new Set(['plan', 'performance']);
-
-/** Bolinha com bússola e painel à esquerda. Só na conta administradora e nas telas de Planejamento e Desempenho. */
-export function NavegadorPlannerLayer({ view }) {
+/** O launcher acompanha as telas autenticadas, inclusive o chat do Arquiteto. */
+export function NavegadorPlannerLayer({ open, setOpen }) {
   const { isAdmin } = useRealStudy();
-  const [open, setOpen] = React.useState(false);
-  if (!isAdmin || !VIEWS.has(view)) return null;
-  return open ? <Painel onClose={() => setOpen(false)} /> : <Bolinha onOpen={() => setOpen(true)} />;
+  const actionRef = React.useRef(null);
+  const close = React.useCallback(() => {
+    setOpen(false);
+    window.requestAnimationFrame(() => actionRef.current?.focus({ preventScroll: true }));
+  }, [setOpen]);
+  if (!isAdmin) return null;
+  return <>
+    <ArchitectLauncher
+      hidden={open}
+      className="qb-navegador-launcher"
+      label="O Navegador"
+      target="do Navegador"
+      storageKey={POS_KEY}
+      defaultPosition={defaultNavegador}
+      constrain={clampNavegador}
+      avoidSelector={ARCHITECT_LAUNCHER}
+      emblem={<Bussola />}
+      actionRef={actionRef}
+      zIndex={78}
+      onOpen={() => setOpen(true)}
+    />
+    {open && <Painel onClose={close} />}
+  </>;
 }
 export default NavegadorPlannerLayer;
