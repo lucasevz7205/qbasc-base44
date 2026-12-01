@@ -15,3 +15,9 @@
 .rf12-controls select{width:100%;min-height:44px;margin-top:.3rem;border:1px solid var(--qb-steel-blue);border-radius:.4rem;padding:.35rem;background:var(--qb-bg-deep,#0e1a29);color:var(--qb-ivory,#e8e8e8)}
 @media(prefers-reduced-motion:reduce){.rf12-signal{transition:none}}
 
+
+.rf12-worked-example{display:grid;gap:.65rem;line-height:1.55;margin-top:.6rem;color:var(--qb-ivory,#e8e8e8)}
+.rf12-worked-example p,.rf12-worked-example ol{margin:0}
+.rf12-worked-example ol{list-style:decimal;padding-inline-start:1.55rem}
+.rf12-worked-example li+li{margin-top:.4rem}
+.rf12-example-note{font-size:.875rem;color:var(--qb-ivory-muted,#b7c5d2)}
