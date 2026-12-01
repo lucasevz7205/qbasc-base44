@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { Buffer } from 'node:buffer';
 import { createRequire } from 'node:module';
 import process from 'node:process';
 import { URL } from 'node:url';
@@ -25,7 +26,8 @@ await context.route('**/*', async route => {
   if (url.origin !== origin) return route.abort();
   const send = json => route.fulfill({ status: 200, json });
   if (url.pathname.startsWith('/_serverFn/')) {
-    llm += Number(request.method() === 'POST');
+    const handler = Buffer.from(url.pathname.slice('/_serverFn/'.length), 'base64url').toString('utf8');
+    llm += Number(request.method() === 'POST' && handler.includes('askNavegadorPlanner'));
     return route.abort();
   }
   if (/\/api\/(apps|app-logs)\//.test(url.pathname)) {

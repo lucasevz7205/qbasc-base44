@@ -130,7 +130,7 @@ export function calcularPrioridadesNavegador({
       // If all actionable work is already on the schedule, still show the current recommendation;
       // the planner below will preserve the existing work instead of adding duplicates.
       if (!persistente && suficiente && !(emFoco && e >= 2 && taxaErro >= .2)) continue;
-      if ((!suficiente || !acaoRevisao) && !lista.length) continue;
+      if ((!persistente || !acaoRevisao) && !lista.length) continue;
       // Wilson avoids mistaking heavy training or 2/2 errors for confirmed weakness.
       const score = suficiente ? 100 + 60 * baixoRisco + 16 * taxaErro + 4 * Number(emFoco)
         + 3 * Math.min(3, certeza) + 4 * Math.max(0, variacao ?? 0) + (incidencia ? 6 * incidencia.itens / incidencia.total : 0)

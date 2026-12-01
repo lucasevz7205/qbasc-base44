@@ -105,3 +105,7 @@ test('a new proposal never reuses the id of an archived task', () => {
   assert.notEqual(novo.propostas[0].id, old.id);
   assert.deepEqual([novo.propostas[0].data, novo.propostas[0].etapa], [old.data, old.etapa]);
 });
+test('reinforcement without untouched questions does not promise non-existent training', () => {
+  const result = calcularPrioridadesNavegador({ ...input, questions: [], mindMaps: [{ topicId: 'volume' }], topicId: 'volume' });
+  assert.deepEqual(result, []);
+});
