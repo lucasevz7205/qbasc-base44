@@ -32,8 +32,14 @@ function Machine({ active, labels, positions = [] }) {
 export function Rf12Example({ panel }) {
   return <details className="nexo-revision-example" open>
     <summary>Exemplo resolvido</summary>
-    <Machine active={[true, true, true]} labels={[[ 'Leitura da bancada', panel.example[0] ]]} />
-    <p>{panel.example[1]}</p>
+    <div className="rf12-worked-example">
+      <p><strong>Situação:</strong> {panel.example.input}</p>
+      <ol aria-label="Passo a passo do exemplo">
+        {panel.example.steps.map(step => <li key={step}>{step}</li>)}
+      </ol>
+      <p><strong>Por que funciona:</strong> {panel.example.why}</p>
+      <p className="rf12-example-note">Este exemplo não conta na avaliação. A prática abaixo usa outro caso.</p>
+    </div>
   </details>;
 }
 export function Rf12CtcDisplay({ input, groups, output }) {
