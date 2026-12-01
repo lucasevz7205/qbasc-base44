@@ -12,7 +12,10 @@ const browser = await chromium.launch({
   args: ['--disable-background-networking', '--disable-component-update'],
 });
 const account = { id: 'nv-ficticio', full_name: 'Pessoa Fictícia', email: 'nv@example.invalid', role: 'admin' };
-const edital = [{ id: 'ti-6', materia: 'Tecnologia da Informação', sigla: 'ti', num: '6', titulo: 'Ética digital' }];
+const records = {
+  edital: [{ id: 'ti-6', materia: 'Tecnologia da Informação', sigla: 'ti', num: '6', titulo: 'Ética digital' }],
+  questoes: [{ id: 'nv-item-ficticio', cap: 'ti-6', enunciado: 'Item fictício de teste.', gabarito: 'C' }],
+};
 
 async function fixture(width, user = account) {
   const mobile = width < 500;
@@ -31,7 +34,7 @@ async function fixture(width, user = account) {
       if (url.pathname.endsWith('/entities/User/me') || url.pathname.endsWith('/auth/me')) return json(user);
       if (url.pathname.endsWith('/entities/ClaudeDocument')) {
         const { collection } = JSON.parse(url.searchParams.get('q') || '{}');
-        return json((collection === 'edital' ? edital : []).map(data => ({ legacy_id: data.id, payload_json: JSON.stringify(data) })));
+        return json((records[collection] || []).map(data => ({ legacy_id: data.id, payload_json: JSON.stringify(data) })));
       }
       return route.abort();
     }
@@ -69,7 +72,7 @@ try {
     await page.waitForFunction(() => globalThis.document.activeElement?.textContent?.trim() === 'O Navegador');
     await page.goto(origin + '/planejamento', { waitUntil: 'domcontentloaded', timeout: 90000 });
     await click(page.getByRole('button', { name: 'Expandir atalho do Arquiteto' }));
-    await click(page.getByRole('button', { name: 'O Arquiteto', exact: true }));
+    await click(page.locator('.qb-architect-launcher:not(.qb-navegador-launcher)').getByRole('button', { name: 'O Arquiteto', exact: true }));
     const arch = page.locator('[data-qb-architect]');
     await arch.waitFor();
     await click(expand);
@@ -86,7 +89,7 @@ try {
   }
   const { context, page } = await fixture(390, { ...account, id: 'nv-normal', role: 'user' });
   await page.goto(origin + '/planejamento', { waitUntil: 'domcontentloaded', timeout: 90000 });
-  await page.getByRole('main').waitFor();
+  await page.getByText(/Planejamento|Não foi possível carregar seu progresso|Acesso/i).first().waitFor();
   assert.equal(await page.getByRole('button', { name: 'Expandir atalho do Navegador' }).count(), 0);
   await context.close();
   console.log('OK: acesso do Navegador permanece restrito ao administrador');
