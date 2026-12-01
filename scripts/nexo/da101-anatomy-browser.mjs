@@ -95,6 +95,16 @@ try {
       await confirm.click();
       await assessing.getByText(i === 0 ? 'Enquadramento incorreto' : 'Enquadramento correto', { exact: true }).waitFor();
       await assessing.getByText(i === 1 ? 'Indício incorreto' : 'Indício correto', { exact: true }).waitFor();
+      const verdicts = assessing.locator('.nexo-da101-veredito');
+      assert.deepEqual(await verdicts.evaluateAll(rows => rows.map(row => row.dataset.veredito)), [
+        i === 0 ? 'errado' : 'certo', i === 1 ? 'errado' : 'certo',
+      ]);
+      const colors = await verdicts.locator('.nexo-da101-veredito__selo').evaluateAll(
+        badges => badges.map(badge => globalThis.getComputedStyle(badge).backgroundColor),
+      );
+      assert.deepEqual(colors, [i === 0 ? 'rgb(169, 46, 58)' : 'rgb(33, 105, 78)',
+        i === 1 ? 'rgb(169, 46, 58)' : 'rgb(33, 105, 78)']);
+      assert.equal(await verdicts.getByText('Resposta certa:', { exact: true }).count(), i < 2 ? 1 : 0);
       await assessing.getByText(scenario.artigo + '.', { exact: true }).waitFor();
       assert.notEqual(await moving.getAttribute('style'), initial);
       await assessing.getByRole('button', { name: i === casos.length - 1 ? /Ver resultado da rodada/ : /Próximo processo/ }).click();

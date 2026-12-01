@@ -34,7 +34,30 @@
 .nexo-da101-options .qb-btn { max-inline-size: 100%; white-space: normal; text-align: start; }
 .nexo-da101-options .qb-btn[aria-pressed="true"] { border-color: var(--da101-accent); box-shadow: inset 0 -2px var(--da101-accent); }
 .nexo-da101-feedback { margin-block: .65rem; }
-.nexo-da101-feedback p > svg { display: inline; vertical-align: text-bottom; margin-inline-end: .4rem; }
+.nexo-da101-feedback h4 { margin: 0 0 .65rem; }
+.nexo-da101-vereditos { list-style: none; padding: 0; margin: 0; display: grid; gap: .55rem; }
+.nexo-da101-veredito {
+  --da101-veredito: var(--qb-crimson, #a92e3a);
+  border: 1px solid color-mix(in srgb, var(--da101-veredito) 72%, transparent);
+  border-inline-start: .3rem solid var(--da101-veredito);
+  border-radius: .55rem;
+  padding: .6rem .72rem;
+  background: color-mix(in srgb, var(--da101-veredito) 13%, transparent);
+  overflow-wrap: anywhere;
+}
+.nexo-da101-veredito[data-veredito="certo"] { --da101-veredito: #21694e; }
+.nexo-da101-veredito__selo {
+  display: inline-flex;
+  align-items: center;
+  gap: .42rem;
+  padding: .3rem .56rem;
+  border-radius: .4rem;
+  background: var(--da101-veredito);
+  color: #fff;
+}
+.nexo-da101-veredito__selo svg { flex: none; }
+.nexo-da101-veredito p:last-child { margin-block-end: 0; }
+.nexo-da101 .nexo-da101-fundamento { margin-block: .72rem 0; }
 .nexo-da101-source { font-size: .875rem; }
 @media (prefers-reduced-motion: reduce) {
   .nexo-da101-paper { transition: none; }

@@ -65,6 +65,18 @@ function Opcoes({ itens, atual, onChange, rotulo, disabled = false }) {
   </div>;
 }
 
+function FeedbackLinha({ label, correto, resposta, esperado }) {
+  const StatusIcon = correto ? CircleCheck : CircleX;
+  return <li className="nexo-da101-veredito" data-veredito={correto ? 'certo' : 'errado'}>
+    <strong className="nexo-da101-veredito__selo">
+      <StatusIcon size={17} aria-hidden="true" />
+      {label} {correto ? 'correto' : 'incorreto'}
+    </strong>
+    <p><strong>{correto ? 'Resposta:' : 'Você marcou:'}</strong> {resposta}</p>
+    {!correto && <p><strong>Resposta certa:</strong> {esperado}</p>}
+  </li>;
+}
+
 function ModelosResolvidos() {
   const [modelo, trocarModelo] = React.useState(0);
   const [escolha, trocarEscolha] = React.useState(0);
@@ -153,12 +165,13 @@ export default function NexoDa101Anatomy() {
       <Opcoes itens={caso.indicios.map((fato, i) => [i, fato])} atual={indicio} onChange={setIndicio} rotulo="Fato decisivo escolhido" disabled={Boolean(resultado)} />
       {!resultado ? <button type="button" className="qb-btn qb-btn--primary" disabled={classe === null || indicio === null}
         onClick={conferir}>Conferir encaminhamento</button> : <>
-        <div className="nexo-da101-feedback" role="status" data-acerto={resultado.destino && resultado.indicio}>
-          <p>{resultado.destino ? <CircleCheck size={17} aria-hidden="true" /> : <CircleX size={17} aria-hidden="true" />}
-            <strong>{resultado.destino ? 'Enquadramento correto' : 'Enquadramento incorreto'}</strong>. Você marcou {destinos[classe]}; os fatos apontam para {destinos[caso.classe]}.</p>
-          <p>{resultado.indicio ? <CircleCheck size={17} aria-hidden="true" /> : <CircleX size={17} aria-hidden="true" />}
-            <strong>{resultado.indicio ? 'Indício correto' : 'Indício incorreto'}</strong>. Fato decisivo: {caso.indicios[caso.chave]}.</p>
-          <p><strong>{caso.artigo}.</strong> {caso.porque}</p>
+        <div className="nexo-da101-feedback" role="status">
+          <h4>Correção do processo</h4>
+          <ul className="nexo-da101-vereditos">
+            <FeedbackLinha label="Enquadramento" correto={resultado.destino} resposta={destinos[classe]} esperado={destinos[caso.classe]} />
+            <FeedbackLinha label="Indício" correto={resultado.indicio} resposta={caso.indicios[indicio]} esperado={caso.indicios[caso.chave]} />
+          </ul>
+          <p className="nexo-da101-fundamento"><strong>{caso.artigo}.</strong> {caso.porque}</p>
         </div>
         <button type="button" className="qb-btn qb-btn--primary" onClick={avancar}>
           {indice === rodada.length - 1 ? 'Ver resultado da rodada' : 'Próximo processo'} <ChevronRight size={16} aria-hidden="true" />
