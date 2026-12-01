@@ -26,12 +26,15 @@ function useAnchoredMouseSensor(api) {
 
 const CALENDAR_SENSORS = [useAnchoredMouseSensor, useKeyboardSensor, useTouchSensor];
 
-function CalendarTask({ task, selected, preview, onClick, item, dragging }) {
+function CalendarTask({ task, selected, preview, onClick, item, dragging, showHandle }) {
   const handle = item.dragHandleProps;
   return <div ref={item.innerRef} {...item.draggableProps}
-    className={'qb-plan-task-wrap' + (handle ? ' qb-plan-task-wrap--movable' : '')} data-dragging={dragging.isDragging || undefined}>
-    {handle && <span {...handle} className="qb-plan-task-grip" aria-label={'Mover meta: ' + task.title}
-      title="Arrastar para mudar o dia"><span className="qb-plan-task-grip__bar" aria-hidden="true" /></span>}
+    className={'qb-plan-task-wrap' + (showHandle ? ' qb-plan-task-wrap--movable' : '')} data-dragging={dragging.isDragging || undefined}>
+    {showHandle && <span {...handle} className="qb-plan-task-grip" aria-label={handle ? 'Mover meta: ' + task.title : undefined}
+      data-unavailable={!handle || undefined} aria-hidden={!handle || undefined}
+      title={handle ? 'Arrastar para mudar o dia' : 'Finalize o ajuste atual para mover esta meta'}>
+      <span className="qb-plan-task-grip__bar" aria-hidden="true" />
+    </span>}
     <TaskCard task={task} compact selected={selected} preview={preview} onClick={onClick} />
   </div>;
 }
@@ -46,7 +49,7 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
         <Button variant="ghost" size="sm" iconRight="chevron-right" onClick={onNextWeek} aria-label="Próxima semana">Próxima</Button>
         {!isCurrentWeek && <Button variant="secondary" size="sm" icon="calendar" onClick={onToday}>Semana atual</Button>}
       </div>
-      <small style={{ color: 'var(--text-secondary)' }}>Segure a alça e arraste a meta para outro dia, ou selecione a meta e use “Mudar dia”.</small>
+      <small style={{ color: 'var(--text-secondary)' }}>Segure a alça e arraste a meta para outro dia, ou selecione a meta e use “Mudar dia”. Metas concluídas e revisões automáticas não se movem.</small>
       <DragDropContext enableDefaultSensors={false} sensors={CALENDAR_SENSORS} dragHandleUsageInstructions="Use espaço para pegar ou soltar a meta, setas para mover e Escape para cancelar."
         onDragStart={(_, { announce }) => announce('Meta selecionada para mover.')}
         onDragUpdate={({ destination }, { announce }) => {
@@ -82,7 +85,7 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
                     const canDrag = !!onMove && movablePlanTask(t);
                     return <Draggable key={t.id} draggableId={t.id} index={index} isDragDisabled={!canDrag || busy}>
                       {(item, dragging) => <CalendarTask task={t} selected={t.id === selectedTaskId} preview={previews[t.id]}
-                        item={item} dragging={dragging} onClick={() => onSelectTask?.(t)} />}
+                        item={item} dragging={dragging} showHandle={canDrag} onClick={() => onSelectTask?.(t)} />}
                     </Draggable>;
                   })}
                   {provided.placeholder}
