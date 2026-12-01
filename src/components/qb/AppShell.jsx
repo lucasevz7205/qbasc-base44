@@ -1,13 +1,9 @@
-import React from 'react';
+import { useOpenStudio } from '@/components/qb/architect/useOpenStudio';
 import { GlobalToolbar } from '@/components/qb/navigation/GlobalToolbar';
 import { MainNav } from '@/components/qb/navigation/MainNav';
 import { Button } from '@/components/qb/core/Button';
 import { BrandLogo } from '@/components/qb/brand/BrandLogo';
-import { ArchitectLauncher } from '@/components/qb/architect/ArchitectLauncher';
-import { ArchitectStudio } from '@/components/qb/architect/ArchitectStudio';
-import { ToastStack } from '@/components/qb/feedback/ToastStack';
 import { useRealStudy } from '@/lib/qb-real-data';
-import { studioResume } from '@/lib/studio-resume';
 import { NavegadorAviso } from '@/components/qb/performance/NavegadorAviso';
 
 export const NAV = (late = 0) => [
@@ -34,23 +30,6 @@ function Backdrop() {
       <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg,rgba(10,30,52,.55) 0%,rgba(10,30,52,.88) 280px,rgba(10,30,52,.94) 100%)' }} />
     </div>
   );
-}
-
-const RESUMABLE_TOOLS = ['socratico', 'feynman', 'cornell', 'visual-lab', 'study-clock'];
-
-// Abre o estúdio no ponto em que foi deixado (aba e tópico), guardado só neste navegador.
-function useOpenStudio(ui, setUi) {
-  const { QB_EDITAL, accountId } = useRealStudy();
-  return React.useCallback(() => {
-    const saved = studioResume.read(accountId);
-    const tool = RESUMABLE_TOOLS.includes(saved.tool) ? saved.tool : 'socratico';
-    const ctxUsed = ui.ctx?.topicId || ui.ctx?.subjectId;
-    const subject = QB_EDITAL.subjects.find(s => s.id === saved.subjectId);
-    const topic = subject?.topics.find(t => t.id === saved.topicId);
-    const patch = { studio: { open: true, mode: 'modal', tool } };
-    if (!ctxUsed && topic) patch.ctx = { subjectId: subject.id, topicId: topic.id, nodeId: saved.nodeId || undefined };
-    setUi(patch);
-  }, [accountId, QB_EDITAL, ui.ctx, setUi]);
 }
 
 export default function AppShell({ ui, setUi, view, quick, go, mapReturn, children, wide }) {
@@ -132,38 +111,6 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
       <NavegadorAviso go={go} />
       <main style={{ flex: 1, width: '100%', maxWidth: isWide ? 1360 : 1280, margin: '0 auto', padding: '20px 16px 96px' }}>{children}</main>
     </div>
-  );
-}
-
-export function ArchitectLayer({ ui, setUi, studioPage, navCompanion }) {
-  const { QB_EDITAL, isAdmin, architectAccess, accountId } = useRealStudy();
-  const openStudio = useOpenStudio(ui, setUi);
-  const E = QB_EDITAL;
-  const ctx = ui.ctx || {};
-  const mode = !architectAccess && ui.studio.mode !== 'modal' ? 'dock' : 'modal';
-  return (
-    <>
-      {architectAccess && <ArchitectLauncher
-        hidden={ui.studio.open || studioPage}
-        onOpen={openStudio}
-      />}
-      {(architectAccess || ui.studio.tool === 'study-clock') && <ArchitectStudio
-        open={ui.studio.open}
-        navCompanion={navCompanion}
-        hasNavShortcut={isAdmin}
-        mode={mode}
-        clockOnly={!architectAccess}
-        personal={!isAdmin}
-        tool={ui.studio.tool || 'socratico'}
-        onToolChange={tool => { studioResume.write(accountId, { tool }); setUi({ studio: { open: true, mode, tool } }); }}
-        onExpand={() => setUi({ studio: { open: true, mode: 'modal', tool: ui.studio.tool || 'socratico' } })}
-        onClose={() => setUi({ studio: { open: false } })}
-        subjects={E.subjects}
-        context={ctx}
-        onContextChange={c => { studioResume.write(accountId, { subjectId: c?.subjectId, topicId: c?.topicId, nodeId: c?.nodeId }); setUi({ ctx: c }); }}
-      />}
-      <ToastStack toasts={ui.toasts} onDismiss={id => setUi({ toasts: ui.toasts.filter(x => x.id !== id) })} />
-    </>
   );
 }
 

@@ -2,6 +2,7 @@ import { HeadContent, Outlet, Scripts, createRootRoute, useLocation } from "@tan
 import { DefaultCatchBoundary } from "@/components/DefaultCatchBoundary";
 import { NotFound } from "@/components/NotFound";
 import { Toaster } from "@/components/ui/sonner";
+import { QBStudyPanels } from "@/components/qb/QBStudyPanels";
 import { AuthProvider } from "@/lib/AuthContext";
 import { isAuthPage } from "@/lib/authReturnTo";
 import { RealStudyGate } from "@/lib/qb-real-data";
@@ -38,6 +39,7 @@ function RootComponent() {
         <RealStudyGate>
           <QBStudyProvider>
             <Outlet />
+            <QBStudyPanels />
           </QBStudyProvider>
         </RealStudyGate>
       )}
