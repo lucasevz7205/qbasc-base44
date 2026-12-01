@@ -77,18 +77,20 @@ test("Cornell usa dados na nuvem, preservando original local", () => {
 });
 test("Cornell Gemini não usa InvokeLLM Base44", () => {
   const src = readFileSync(new URL("../src/lib/server-fns.js", import.meta.url), "utf8");
-  const from = src.indexOf("export const generateCornellCues");
-  const to = src.indexOf("const ExtractMaterialSchema", from);
-  const fn = src.slice(from, to);
+  const impl = readFileSync(new URL("../src/lib/server/cornell.server.js", import.meta.url), "utf8");
+  const providers = readFileSync(new URL("../src/lib/server/study-ai.server.js", import.meta.url), "utf8");
+  const from = impl.indexOf("export const generateCornellCuesImpl");
+  const to = impl.indexOf("export const assessCornellNotebookImpl", from);
+  const fn = impl.slice(from, to);
   assert.ok(from >= 0 && to > from);
-  assert.match(fn, /\.middleware\(\[requireUser\]\)/);
+  assert.match(src, /export const generateCornellCues = createServerFn\(\{ method: "POST" \}\)\s+\.middleware\(\[requireUser\]\)\s+\.validator\(CornellInputSchema\)\s+\.handler\(async args => generateCornellCuesImpl\(args\)\)/);
   assert.match(fn, /context\.user\?\.role !== "admin"/);
   assert.match(fn, /invokeArchitectGemini/);
   assert.match(fn, /task: "cornell-cues"/);
   assert.match(fn, /parseCornellGemini/);
   assert.match(fn, /apiKey: architectKey\(\)/);
-  assert.match(src, /const architectKey = .*namedArchitectKey\(\)/);
-  assert.match(src, /const namedArchitectKey = .*secrets\.get\("Arquiteto"\)/);
+  assert.match(providers, /const architectKey = .*namedArchitectKey\(\)/);
+  assert.match(providers, /const namedArchitectKey = .*secrets\.get\("Arquiteto"\)/);
   assert.doesNotMatch(fn, /Core\.InvokeLLM/);
 });
 test("atalho abre chat e aceita arrastar com mouse, toque e teclado", () => {

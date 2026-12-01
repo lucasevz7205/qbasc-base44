@@ -83,11 +83,8 @@ test("curadoria não altera coleções originais nem cálculo do histórico", ()
 });
 test("curadoria consulta a Base44 após autorização e não grava a proposta", () => {
   const service = readFileSync(new URL("../src/lib/server-fns.js", import.meta.url), "utf8");
-  const start = service.indexOf("export const proposeEditorialRevision");
-  const end = service.indexOf("const FlashcardCorrectionSchema", start);
-  const fn = service.slice(start, end);
-  assert.ok(start > 0 && end > start);
-  assert.match(fn, /\.middleware\(\[requireUser\]\)/);
+  const fn = readFileSync(new URL("../src/lib/server/editorial.server.js", import.meta.url), "utf8");
+  assert.match(service, /export const proposeEditorialRevision = createServerFn\(\{ method: "POST" \}\)\s+\.middleware\(\[requireUser\]\)\s+\.validator\(EditorialSuggestionSchema\)\s+\.handler\(async args => proposeEditorialRevisionImpl\(args\)\)/);
   assert.match(fn, /context\.user\.role !== "admin"/);
   assert.match(fn, /personal && data\.kind !== "question"/);
   assert.match(fn, /preparePersonalQuestionEditorial\(context, data\.content\.id\)/);

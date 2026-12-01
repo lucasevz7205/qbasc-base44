@@ -97,30 +97,33 @@ test("Gemini: aborta requisição demorada", async () => {
 
 test("QBAsc mantém modos pedagógicos, acesso restrito e opção Gemini", () => {
   const source = readFileSync(new URL("../src/lib/server-fns.js", import.meta.url), "utf8");
+  const arch = readFileSync(new URL("../src/lib/server/architect.server.js", import.meta.url), "utf8");
+  const providers = readFileSync(new URL("../src/lib/server/study-ai.server.js", import.meta.url), "utf8");
   for (const mode of ["socratico", "feynman", "banca", "oral", "retencao", "armadilhas", "analogia"]) {
-    assert.ok(source.includes('"' + mode + '"') || source.includes(mode + ':'), "Modo ausente: " + mode);
+    assert.ok(source.includes('"' + mode + '"') || arch.includes(mode + ':'), "Modo ausente: " + mode);
   }
   assert.match(source, /askArchitectTutor = createServerFn/);
   assert.match(source, /\.middleware\(\[requireUser\]\)/);
-  assert.match(source, /context\.user\?\.role !== "admin"/);
-  assert.match(source, /secrets\.get\("QB_TUTOR_PROVIDER"\) === "gemini"/);
-  assert.match(source, /secrets\.get\("Arquiteto"\)/);
-  assert.match(source, /secrets\.get\("ARQUITETO"\)/);
-  assert.match(source, /return invokeArchitectGemini/);
-  assert.match(source, /invokeBase44StudyAI\(context, prompt\)/);
+  assert.match(arch, /context\.user\?\.role !== "admin"/);
+  assert.match(arch, /secrets\.get\("QB_TUTOR_PROVIDER"\) === "gemini"/);
+  assert.match(providers, /secrets\.get\("Arquiteto"\)/);
+  assert.match(providers, /secrets\.get\("ARQUITETO"\)/);
+  assert.match(arch, /return invokeArchitectGemini/);
+  assert.match(arch, /invokeBase44StudyAI\(context, prompt\)/);
 });
 test("Correção do flashcard usa Gemini sem alterar SRS nem registros", () => {
   const source = readFileSync(new URL("../src/lib/server-fns.js", import.meta.url), "utf8");
-  const start = source.indexOf("export const correctFlashcardWithArchitect");
-  const end = source.indexOf("const FeynmanInputSchema", start);
-  const block = source.slice(start, end);
-  assert.ok(start > 0 && end > start);
-  assert.match(block, /\.middleware\(\[requireUser\]\)/);
+  const arch = readFileSync(new URL("../src/lib/server/architect.server.js", import.meta.url), "utf8");
+  const providers = readFileSync(new URL("../src/lib/server/study-ai.server.js", import.meta.url), "utf8");
+  const start = arch.indexOf("export const correctFlashcardWithArchitectImpl");
+  const block = arch.slice(start);
+  assert.ok(start > 0);
+  assert.match(source, /export const correctFlashcardWithArchitect = createServerFn\(\{ method: "POST" \}\)\s+\.middleware\(\[requireUser\]\)\s+\.validator\(FlashcardCorrectionSchema\)\s+\.handler\(async args => correctFlashcardWithArchitectImpl\(args\)\)/);
   assert.match(block, /context\.user\?\.role !== "admin"/);
   assert.match(block, /invokeArchitectGemini/);
   assert.match(block, /task: "flashcard-correction"/);
   assert.match(block, /apiKey: architectKey\(\)/);
-  assert.match(source, /const namedArchitectKey = .*secrets\.get\("Arquiteto"\)/);
+  assert.match(providers, /const namedArchitectKey = .*secrets\.get\("Arquiteto"\)/);
   assert.match(block, /data\.front/);
   assert.match(block, /data\.back/);
   assert.match(block, /data\.basis/);
@@ -151,7 +154,8 @@ test("Chat explicita provedor antes de gastar créditos", () => {
   assert.match(tutor, /Base44 · créditos/);
   assert.match(tutor, /provider: personal \? "base44" : provider/);
   assert.match(service, /getArchitectProviderStatus/);
-  assert.match(service, /geminiConfigured: canUseGemini && Boolean/);
+  const arch = readFileSync(new URL("../src/lib/server/architect.server.js", import.meta.url), "utf8");
+  assert.match(arch, /geminiConfigured: canUseGemini && Boolean/);
 });
 
 test("Gemini solicita JSON com o esquema e reúne as partes sem inserir uma quebra na resposta", async () => {
