@@ -25,6 +25,7 @@ import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { LP2_TOPIC, lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
 import { recommendCuratedRevision, revisionTaskId } from '@/lib/nexo/revision-activities';
+import { recommendRf13Visual, rf13VisualTopic } from '@/lib/nexo/rf13-visual-companion';
 import { rfAsrBoardNode } from '@/lib/nexo/rf-asr-topics';
 import { verifiedTopicAssembly } from '@/lib/nexo/topic-assemblies';
 import NexoControlledPilot from './NexoControlledPilot';
@@ -89,7 +90,9 @@ export default function AccountPilot({accountId,subjects,context}) {
   const entryKey = context?.visualLabEntry || context?.topicId === LP2_TOPIC
     ? [context.topicId, context.nodeId].filter(Boolean).join(':') : '';
   const initialTask = context?.visualLabEntry && context.topicId === 'rf-1-2'
-    ? revisionTaskId(context.topicId, rfAsrBoardNode(context.nodeId, QB_DATA) ?? 'r1') : undefined;
+    ? revisionTaskId(context.topicId, rfAsrBoardNode(context.nodeId, QB_DATA) ?? 'r1')
+    : context?.visualLabEntry && context.topicId === 'rf-1-3'
+      ? revisionTaskId(context.topicId, rf13VisualTopic(context.nodeId, QB_DATA)) : undefined;
   return <NexoControlledPilot key={accountId + ':' + entryKey}
     accountId={accountId} context={{ ...context, initialTask }} subjects={QB_DATA.studySubjects ?? subjects}
     syllabus={QB_EDITAL.subjects} onOpenLp2={openLp2}
@@ -100,6 +103,7 @@ export default function AccountPilot({accountId,subjects,context}) {
       const { subjectId, topicId, nodeId } = activity;
       if (activity.revision?.dc82Procedure) return recommendDc82Procedure(QB_DATA, subjects, activity);
       const effectiveSources = getEffectiveSources(QB_DATA, subjectId, topicId);
+      if (activity.revision?.rf13Visual) return recommendRf13Visual(activity, subjects, effectiveSources);
       if (activity.revision) {
         if (!subjects.some(s => s.id === subjectId && s.topics.some(t => t.id === topicId))) {
           return { status: 'review', reason: 'O tópico não está disponível no edital desta conta.' };

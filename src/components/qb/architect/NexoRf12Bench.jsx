@@ -2,7 +2,7 @@ import React from 'react';
 import { gradeRf12 } from '@/lib/nexo/rf12-anatomy';
 import './nexo-rf12-bench.css';
 
-function Machine({ active, labels }) {
+function Machine({ active, labels, positions = [] }) {
   const coordinates = [58, 191, 324];
   return <figure className="rf12-bench">
     <svg viewBox="0 0 462 144" aria-hidden="true">
@@ -17,10 +17,10 @@ function Machine({ active, labels }) {
         <path className="rf12-face" d="M0 17H68V75H0Z"/>
         <rect className="rf12-dark" x="9" y="27" width="50" height="22" rx="3"/>
         <path className={active[i] ? 'rf12-signal rf12-signal--active' : 'rf12-signal'}
-          d="M14 41H20L25 32 31 43 37 37 43 42H54"/>
+          d={positions[i] === 1 ? "M14 41H23L27 39 31 34 38 42 44 33 48 40H54" : "M14 41H20L25 32 31 43 37 37 43 42H54"}/>
         {[5, 63].map(sx => [22, 70].map(sy => <circle key={sx + ':' + sy} className="rf12-detail" cx={sx} cy={sy} r="1.4"/>))}
         <circle className="rf12-dark" cx="24" cy="61" r="6"/>
-        <path className="rf12-edge" d={active[i] ? 'M24 61l3-4' : 'M24 61l-4 1'}/>
+        <path className="rf12-edge" d={positions[i] === 1 ? 'M24 61l4 2' : active[i] ? 'M24 61l3-4' : 'M24 61l-4 1'}/>
         {[38, 44, 50, 56].map(dx => <rect key={dx} className="rf12-detail" x={dx} y="59" width="2" height="5" rx="1"/>)}
         <path className="rf12-edge" d="M74 25l11-8m-11 15 11-8m-11 15 11-8m-11 15 11-8"/>
       </g>)}
@@ -50,7 +50,7 @@ export default function NexoRf12Bench({ panel, onReveal }) {
   const check = gradeRf12(panel, choices);
   return <>
     <p>{panel.task}</p>
-    <Machine active={panel.controls.map((_, i) => choices[i] !== undefined)} labels={
+    <Machine positions={choices} active={panel.controls.map((_, i) => choices[i] !== undefined)} labels={
       panel.controls.map(([label, options], i) => [label, choices[i] === undefined ? 'Não configurado' : options[choices[i]]])
     }/>
     <div className="rf12-controls">{panel.controls.map(([label, options], index) =>
