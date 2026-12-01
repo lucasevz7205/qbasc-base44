@@ -11,6 +11,7 @@ import { CycleConfigurator } from '@/components/qb/planning/CycleConfigurator';
 import { HorasPorDia } from '@/components/qb/planning/HorasPorDia';
 import { WeeklyPlanEditor } from '@/components/qb/planning/WeeklyPlanEditor';
 import { PLAN_SETTINGS_ID, advanceCycle, planSettings, taskRecord } from '@/lib/plan-settings';
+import { movablePlanTask, planTaskTarget } from '@/lib/plan-task-target';
 import { Button } from '@/components/qb/core/Button';
 import { EmptyState } from '@/components/qb/data/EmptyState';
 import { QB_METRICS } from '@/lib/qb-data';
@@ -19,7 +20,7 @@ import { useRealStudy } from '@/lib/qb-real-data';
 const WDL = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
 
 export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, toast }) {
-  const { QB_EDITAL, QB_PLAN, QB_PERF, save } = useRealStudy();
+  const { QB_DATA, QB_EDITAL, QB_PLAN, QB_PERF, save } = useRealStudy();
   const P = QB_PLAN, M = QB_METRICS;
   const tasks = P.tasks;
   const [offset, setOffset] = React.useState(0);
@@ -28,6 +29,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const [qty, setQty] = React.useState(3);
   const [preview, setPreview] = React.useState(null);
   const [undo, setUndo] = React.useState(null);
+  const [moveDate, setMoveDate] = React.useState('');
   const [editor, setEditor] = React.useState(null);
   const [draft, setDraft] = React.useState(null);
   const editorHeading = React.useRef(null);
@@ -37,7 +39,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const dl = iso => { const d = new Date(iso + 'T12:00:00Z'); return WDL[d.getUTCDay()] + ' ' + M.fmtDate(iso); };
   const start = P.weekStart(offset), end = P.addDays(start, 6);
   const days = Array.from({ length: 7 }, (_, i) => { const date = P.addDays(start, i); const ts = tasks.filter(t => t.date === date); return { date, weekday: P.weekday[i], dayNum: +date.slice(8), tasks: ts, autoReviews: ts.filter(t => t.auto).length }; });
-  const movable = t => t.status !== 'done' && !t.auto;
+  const movable = movablePlanTask;
   const editorDate = selDate >= start && selDate <= end ? selDate : start;
   const nextBlock = P.cycle.find(block => block.subjectId === P.currentSubjectId);
   const savedSettings = planSettings(P);
@@ -125,6 +127,16 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
     });
     if (await updateTasks(changes)) setUndo(null);
   };
+  const moveTask = async (id, to, from) => {
+    const task = tasks.find(t => t.id === id);
+    if (!movable(task) || task.date !== from || task.date === to || !days.some(d => d.date === to)) return;
+    if (!await updateTasks([[task, { data: to }]])) return;
+    const msg = 'Meta movida para ' + dl(to) + '.';
+    setUndo({ affected: [task], dates: new Map([[id, to]]), msg });
+    setSelDate(to); setSelTask(id); setMoveDate(''); setPreview(null);
+    toast?.({ tone: 'success', title: 'Meta reagendada', message: msg });
+  };
+  const pickTask = task => { setSelTask(task.id); setSelDate(task.date); setMoveDate(''); };
   const previews = preview ? Object.fromEntries(preview.changes.map(c => [c.id, '→ ' + c.to])) : {};
 
   const today = QB_PERF.days[QB_PERF.days.length - 1];
@@ -134,10 +146,36 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const todayTasks = tasks.filter(t => t.date === P.today);
   const tDone = todayTasks.filter(t => t.status === 'done').length;
   const sel = selTask && tasks.find(t => t.id === selTask);
+  const selectedTopicId = planTaskTarget(sel, QB_DATA.studySubjects?.length ? QB_DATA.studySubjects : QB_EDITAL.subjects);
+  const selectedMap = selectedTopicId && QB_DATA.mindMaps.find(m => m.topicId === selectedTopicId);
 
   const reschedule = (
     <RescheduleActions dayLabel={dl(selDate)} quantity={qty} onQuantity={setQty} counts={{ late: late.filter(t => !t.auto).length, day: dayMovable.length, week: weekPending.length + late.filter(t => !t.auto).length }}
-      preview={preview} onPreview={compute} onConfirm={apply} onCancel={() => setPreview(null)} lastApplied={undo && undo.msg} onUndo={restore} />
+      glass={tab === 'semana'} preview={preview} onPreview={compute} onConfirm={apply} onCancel={() => setPreview(null)} lastApplied={undo && undo.msg} onUndo={restore} />
+  );
+
+  const taskDetails = sel && (tab !== 'semana' || days.some(d => d.date === sel.date)) && (
+    <Panel className={tab === 'semana' ? 'qb-plan-glass' : ''} variant={tab === 'semana' ? 'glass' : 'ornate'} style={{ display: 'grid', gap: 12 }} aria-label="Tarefa selecionada">
+      <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Tarefa selecionada</span>
+      <h3 style={{ font: '400 22px/1.25 var(--font-heading)' }}>{sel.topicNum ? sel.topicNum + ' · ' : ''}{sel.title}</h3>
+      <span style={{ font: '400 14px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>{sel.subject} · {sel.minutes} min · {dl(sel.date)}{sel.auto ? ' · revisão automática' : ''}</span>
+      <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+        <Button icon="play" disabled={!selectedTopicId} onClick={() => go('map', { topicId: selectedTopicId, node: selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } })}>Iniciar</Button>
+        <Button variant="secondary" icon="check" disabled={saving || sel.status === 'done'} onClick={async () => { if (await updateTasks([[sel, { status: 'concluida', concluidaEm: new Date().toISOString() }]])) toast?.({ tone: 'success', title: 'Tarefa concluída' }); }}>Marcar concluída</Button>
+        <Button variant="ghost" icon="astrolabe" onClick={() => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date) })}>O Arquiteto</Button>
+      </div>
+      {!selectedTopicId && <small style={{ color: 'var(--text-secondary)' }}>Não encontrei um assunto vinculado a esta meta. Ajuste a matéria e o título no cronograma para abrir o mapa certo.</small>}
+      {selectedTopicId && !selectedMap && <small style={{ color: 'var(--text-secondary)' }}>Este assunto ainda não tem um mapa vinculado.</small>}
+      {tab === 'semana' && movable(sel) && <form onSubmit={e => { e.preventDefault(); void moveTask(sel.id, moveDate, sel.date); }} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'end', gap: 8 }}>
+        <label style={{ display: 'grid', gap: 4 }}>Mudar dia
+          <select className="qb-select" value={moveDate} onChange={e => setMoveDate(e.target.value)} disabled={saving || !!preview}>
+            <option value="">Selecione o novo dia</option>
+            {days.filter(d => d.date !== sel.date).map(d => <option key={d.date} value={d.date}>{dl(d.date)}</option>)}
+          </select>
+        </label>
+        <Button size="sm" type="submit" disabled={!moveDate || saving || !!preview} icon="calendar-clock">Salvar novo dia</Button>
+      </form>}
+    </Panel>
   );
 
   return (
@@ -214,26 +252,15 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,420px),1fr))', gap: 16, alignItems: 'start' }}>
           <Panel style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}><h2 style={{ font: 'var(--type-h2)', flex: 1 }}>Hoje · {dl(P.today)}</h2><span style={{ font: '400 13px/1 var(--font-mono)', color: 'var(--text-muted)' }}>{Math.round(todayTasks.reduce((a, t) => a + t.minutes, 0) / 6) / 10} h planejadas · {P.hours[new Date(P.today+'T12:00:00Z').getUTCDay()] || '—'} h disponíveis</span></div>
-            {todayTasks.map(t => <TaskCard key={t.id} task={t} selected={t.id === selTask} preview={previews[t.id]} onClick={() => setSelTask(t.id)} />)}
+            {todayTasks.map(t => <TaskCard key={t.id} task={t} selected={t.id === selTask} preview={previews[t.id]} onClick={() => pickTask(t)} />)}
             {late.length > 0 && <>
               <span className="qb-overline" style={{ color: 'var(--state-incorrect)', marginTop: 8 }}>Atrasadas · {late.length}</span>
-              {late.slice(0, 3).map(t => <TaskCard key={t.id} task={t} selected={t.id === selTask} preview={previews[t.id]} onClick={() => setSelTask(t.id)} />)}
+              {late.slice(0, 3).map(t => <TaskCard key={t.id} task={t} selected={t.id === selTask} preview={previews[t.id]} onClick={() => pickTask(t)} />)}
               {late.length > 3 && <span style={{ font: '400 13px/1 var(--font-body)', color: 'var(--text-muted)' }}>+ {late.length - 3} atrasadas — veja a semana</span>}
             </>}
           </Panel>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-            {sel ? (
-              <Panel variant="ornate" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-                <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Tarefa selecionada</span>
-                <h3 style={{ font: '400 22px/1.25 var(--font-heading)' }}>{sel.topicNum ? sel.topicNum + ' · ' : ''}{sel.title}</h3>
-                <span style={{ font: '400 14px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>{sel.subject} · {sel.minutes} min · {dl(sel.date)}{sel.auto ? ' · revisão automática' : ''}</span>
-                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                  <Button icon="play" onClick={() => go(sel.type === 'questoes' || sel.type === 'revisao' ? 'questions' : sel.type === 'flashcards' ? 'flashcards' : sel.type === 'simulado' ? 'simulado' : 'study')}>Iniciar</Button>
-                  <Button variant="secondary" icon="check" disabled={saving || sel.status === 'done'} onClick={async () => { if(await updateTasks([[sel,{status:'concluida',concluidaEm:new Date().toISOString()}]]))toast?.({tone:'success',title:'Tarefa concluída'}); }}>Marcar concluída</Button>
-                  <Button variant="ghost" icon="astrolabe" onClick={() => openArchitect && openArchitect({ subjectId: sel.subjectId, origin: 'tarefa de ' + dl(sel.date) })}>O Arquiteto</Button>
-                </div>
-              </Panel>
-            ) : <EmptyState icon="calendar" title="Selecione uma tarefa" description="Veja detalhes, inicie a atividade ou abra O Arquiteto no contexto dela." />}
+            {taskDetails || <EmptyState icon="calendar" title="Selecione uma tarefa" description="Veja detalhes, inicie a atividade ou abra O Arquiteto no contexto dela." />}
             {reschedule}
           </div>
         </div>
@@ -242,8 +269,9 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
       {tab === 'semana' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           {reschedule}
-          <Panel padding={14}>
-            <WeekCalendar days={days} today={P.today} selectedDate={selDate} onSelectDay={d => { setSelDate(d); setPreview(null); }} selectedTaskId={selTask} onSelectTask={t => { setSelTask(t.id); setSelDate(t.date); }} previews={previews}
+          {taskDetails}
+          <Panel variant="glass" className="qb-plan-glass" padding={14}>
+            <WeekCalendar days={days} today={P.today} selectedDate={selDate} onSelectDay={d => { setSelDate(d); setPreview(null); }} selectedTaskId={selTask} onSelectTask={pickTask} previews={previews} onMove={moveTask} busy={saving || !!preview} formatDay={dl}
               weekLabel={M.fmtDate(start) + ' a ' + M.fmtDate(end) + (offset === 0 ? ' · semana atual' : '')} onPrevWeek={() => setOffset(o => Math.max(-1, o - 1))} onNextWeek={() => setOffset(o => Math.min(1, o + 1))} onToday={() => setOffset(0)} isCurrentWeek={offset === 0} />
           </Panel>
           <span style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}> Carga da semana: {Math.round(days.reduce((a, d) => a + d.tasks.reduce((x, t) => x + t.minutes, 0), 0) / 60)} h planejadas · {Math.round(days.reduce((a, d) => a + d.tasks.filter(t => t.status === 'done').reduce((x, t) => x + t.minutes, 0), 0) / 60)} h realizadas · {P.hours.reduce((a, b) => a + b, 0)} h disponíveis.</span>

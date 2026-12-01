@@ -987,3 +987,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (min-width: 800px) and (min-height: 600px) {
   .qb-studio-frame { padding: 1cm; }
 }
+
+/* The calendar uses the glass material without dimming the text or task cards. */
+.qb-panel.qb-plan-glass { background: color-mix(in srgb, var(--surface) 74%, var(--surface-glass)); }
+.qb-day.qb-plan-drop-target { border-color: var(--qb-gold-bright); background: rgba(242,199,110,.10); }
+.qb-plan-task-wrap { position: relative; min-width: 0; }
+.qb-plan-task-wrap > .qb-task { width: 100%; }
+.qb-plan-task-wrap:has([data-rfd-drag-handle-draggable-id]) > .qb-task > span:first-child { padding-inline-end: 34px; }
+.qb-plan-task-grip { position: absolute; inset-block-start: 1px; inset-inline-end: 1px; min-width: 36px; min-height: 36px; display: grid; place-items: center; border-radius: 8px; color: var(--qb-gold); cursor: grab; }
+.qb-plan-task-grip:focus-visible { outline: none; box-shadow: var(--ring-focus); }
+.qb-plan-task-grip:not([data-rfd-drag-handle-draggable-id]) { display: none; }
+.qb-plan-task-wrap[data-dragging] > .qb-plan-task-grip { cursor: grabbing; }
