@@ -184,7 +184,7 @@ export const askNavegadorPlanner = createServerFn({ method: "POST" })
         prompt, responseJsonSchema: PLANNER_SCHEMA, maxOutputTokens: 2500, timeoutMs: 60000,
       }).then(r => r.reply),
     });
-    return { ...lerRespostaPlanner(result.reply), provider: result.provider, usouBackup: result.usouBackup };
+    return { ...lerRespostaPlanner(result.reply, { somenteExplicacao: Array.isArray(data.resumo.prioridadesCalculadas) }), provider: result.provider, usouBackup: result.usouBackup };
   });
 
 /**

@@ -3,12 +3,9 @@ import { Button } from '@/components/qb/core/Button';
 import { useAccountPilotAccess } from '@/components/qb/architect/ArchitectStudio';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { useQBStudy } from '@/lib/QBStudyContext';
-import { DC82_TOPIC } from '@/lib/nexo/dc82-procedures';
-import { NOV29_VISUAL_TOPICS } from '@/lib/nexo/visual-revision-topics';
 import { dataBR } from '@/lib/navegador-visual';
-import { calcularPrioridadesNavegador, montarPlanoNavegador, registroMetaPrioridade } from '@/lib/navegador-prioridades';
+import { calcularPrioridadesNavegador, montarPlanoNavegador, registroMetaPrioridade, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
 
-const NEXO_DIRETO = ['pl-3-1', 'rf-1-2', 'rf-1-3', 'da-10-1', 'ti-5-2', DC82_TOPIC];
 const percent = n => n === null ? '—' : Math.round(100 * n) + '%';
 const nomes = { recuperacao: 'Revisar e aferir', reforco: 'Praticar', diagnostico: 'Diagnosticar' };
 const etapas = { exercicio: 'exercício', revisao: 'revisão', resumo: 'resumo', afericao: 'aferição' };
@@ -35,8 +32,7 @@ export default function NavegadorPrioridades({ respostas, subjectId, topicId, on
   const { go, dispatch, openArchitect } = useQBStudy();
   const podeNexo = useAccountPilotAccess(true);
   const { tasks, archivedTasks, hours, today } = QB_PLAN;
-  const nexoTopics = React.useMemo(() => podeNexo ? [...NEXO_DIRETO, 'lp-2', ...QB_DATA.mindMaps
-    .filter(m => NOV29_VISUAL_TOPICS.has(m.topicId)).map(m => m.topicId)] : [], [podeNexo, QB_DATA.mindMaps]);
+  const nexoTopics = React.useMemo(() => topicosComNexoNavegador(podeNexo, QB_DATA.mindMaps), [podeNexo, QB_DATA.mindMaps]);
   const prioridades = React.useMemo(() => calcularPrioridadesNavegador({ respostas, records, questions: QB_DATA.questionBank,
     mindMaps: QB_DATA.mindMaps, subjects: QB_EDITAL.subjects, today, tasks, subjectId, topicId, nexoTopics,
   }), [respostas, records, QB_DATA.questionBank, QB_DATA.mindMaps, QB_EDITAL.subjects, today, tasks, subjectId, topicId, nexoTopics]);

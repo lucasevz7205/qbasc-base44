@@ -552,7 +552,8 @@ export function QBStudyProvider({ children }) {
       <StudyClockProvider key={accountId} accountId={accountId} onOpen={openClock}>
         {children}
         {activeView !== 'welcome' && <ArchitectLayer studioPage={activeView === 'tutor'} ui={layerUi} setUi={setUi} navCompanion={navChatOpen && isAdmin} />}
-        {activeView !== 'welcome' && <NavegadorPlannerLayer open={navChatOpen} setOpen={setNavChatOpen} />}
+        {activeView !== 'welcome' && <NavegadorPlannerLayer open={navChatOpen} setOpen={setNavChatOpen}
+          onOpenPrioridades={() => go('performance', 'navegador')} />}
       </StudyClockProvider>
     </QBStudyContext.Provider>
   );

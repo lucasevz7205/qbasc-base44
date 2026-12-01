@@ -62,7 +62,9 @@ try {
     assert.equal(await page.getByRole('button', { name: 'Recolher atalho do Navegador' }).getAttribute('aria-expanded'), 'true');
     await click(nv);
     await navPane.waitFor();
-    assert.ok((await navPane.boundingBox()).x <= 10, 'painel abre à esquerda');
+    const paneBounds = await navPane.boundingBox();
+    assert.ok(paneBounds.x <= 10 && paneBounds.width <= 440 && paneBounds.y < 350, 'painel abre fixo à esquerda');
+    assert.equal(await navPane.evaluate(el => globalThis.getComputedStyle(el).position), 'fixed');
     const inline = page.locator('main[data-qb-theme] [data-qb-architect]');
     if (width < 500) assert.equal(await inline.isVisible(), false);
     else assert.ok((await inline.boundingBox()).x > (await navPane.boundingBox()).width);
@@ -70,6 +72,11 @@ try {
     await navPane.waitFor({ state: 'hidden' });
     assert.equal(await inline.isVisible(), true);
     await page.waitForFunction(() => globalThis.document.activeElement?.textContent?.trim() === 'O Navegador');
+    await click(nv);
+    await click(navPane.getByRole('button', { name: 'Onde estou errando mais?' }));
+    await navPane.getByText('O chat não conseguiu responder agora.', { exact: false }).waitFor();
+    await click(navPane.getByRole('button', { name: 'O que estudar agora' }));
+    await page.getByRole('heading', { name: 'O que estudar agora' }).waitFor();
     await page.goto(origin + '/planejamento', { waitUntil: 'domcontentloaded', timeout: 90000 });
     await click(page.getByRole('button', { name: 'Expandir atalho do Arquiteto' }));
     await click(page.locator('.qb-architect-launcher:not(.qb-navegador-launcher)').getByRole('button', { name: 'O Arquiteto', exact: true }));

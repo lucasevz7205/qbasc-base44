@@ -150,6 +150,7 @@ export function ArchitectLayer({ ui, setUi, studioPage, navCompanion }) {
       {(architectAccess || ui.studio.tool === 'study-clock') && <ArchitectStudio
         open={ui.studio.open}
         navCompanion={navCompanion}
+        hasNavShortcut={isAdmin}
         mode={mode}
         clockOnly={!architectAccess}
         personal={!isAdmin}

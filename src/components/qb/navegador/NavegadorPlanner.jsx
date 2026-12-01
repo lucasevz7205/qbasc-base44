@@ -1,13 +1,15 @@
 import React from 'react';
 import { useServerFn } from '@tanstack/react-start';
 import { ArchitectLauncher } from '@/components/qb/architect/ArchitectLauncher';
+import { useAccountPilotAccess } from '@/components/qb/architect/ArchitectStudio';
+import { calcularPrioridadesNavegador, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { askNavegadorPlanner } from '@/lib/server-fns';
 import { analiseErros, navegadorExport, navegadorTopicos } from '@/lib/navegador';
 import {
-  MAX_REVISOES_SEMANA, atrasadasParaConfirmar, pedidoDeAtrasadas, podeAlterarTarefa, registroConcluida, prefixoSemana, resumoParaPlanner, revisaoRecord, validarPropostas,
+  atrasadasParaConfirmar, pedidoDeAtrasadas, podeAlterarTarefa, registroConcluida, resumoParaPlanner,
 } from '@/lib/navegador-planner';
 import { HorasPorDia } from '@/components/qb/planning/HorasPorDia';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
@@ -16,7 +18,7 @@ import './navegador-launcher.css';
 
 const POS_KEY = 'qbasc-navegador-planner-position-v1';
 const HIST_KEY = 'qbasc-navegador-planner-history:v1:';
-const SUGESTOES = ['Definir minhas horas de estudo', 'Ver metas atrasadas', 'Analisar minha semana', 'Onde estou errando mais?', 'Quais revisões pontuais você agendaria?'];
+const SUGESTOES = ['Definir minhas horas de estudo', 'Ver metas atrasadas', 'Analisar minha semana', 'Onde estou errando mais?', 'Por que devo priorizar esses assuntos?'];
 const dataBR = iso => iso.split('-').reverse().join('/');
 
 function lerHistorico(account) {
@@ -46,7 +48,7 @@ function Bussola({ size = 28 }) {
   </svg>;
 }
 
-function CartaoProposta({ grupo, onConfirmar, onIgnorar, onDesfazer, busy }) {
+function CartaoProposta({ grupo, onDesfazer, busy }) {
   const { validas, descartadas, estado } = grupo;
   return (
     <div style={{ border: '1px solid var(--divider)', borderRadius: 12, padding: 12, display: 'grid', gap: 8, background: 'var(--surface-2, transparent)' }}>
@@ -62,10 +64,6 @@ function CartaoProposta({ grupo, onConfirmar, onIgnorar, onDesfazer, busy }) {
       ))}
       {descartadas.length > 0 && <div style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}>
         Descartadas pelas regras: {descartadas.map(d => d.motivo).join('; ')}.
-      </div>}
-      {estado === 'pendente' && validas.length > 0 && <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-        <Button size="sm" icon="check" disabled={busy} onClick={onConfirmar}>Confirmar e agendar</Button>
-        <Button size="sm" variant="secondary" disabled={busy} onClick={onIgnorar}>Ignorar</Button>
       </div>}
       {estado === 'confirmada' && <Button size="sm" variant="secondary" icon="undo-2" disabled={busy} onClick={onDesfazer}>Desfazer</Button>}
       {estado === 'ignorada' && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Ignorada.</span>}
@@ -130,21 +128,19 @@ function CartaoHoras({ grupo, busy, onSalvar, onCancelar }) {
   );
 }
 
-function Painel({ onClose }) {
+function Painel({ onClose, onOpenPrioridades }) {
   const titleRef = React.useRef(null);
   const titleId = React.useId();
   const top = useTopoLivre();
   const { records, QB_DATA, QB_PLAN, QB_EDITAL, accountId, save } = useRealStudy();
   const ask = useServerFn(askNavegadorPlanner);
+  const podeNexo = useAccountPilotAccess(true);
   const [msgs, setMsgs] = React.useState(() => lerHistorico(accountId));
   const [texto, setTexto] = React.useState('');
   const [busy, setBusy] = React.useState(false);
   const [erro, setErro] = React.useState('');
   const fim = React.useRef(null);
   const today = QB_PLAN.today;
-  const existentes = React.useMemo(() => new Set((records?.planejamento || []).map(r => r.id)), [records]);
-  const jaNaSemana = React.useMemo(() => QB_PLAN.tasks.filter(t => t.id.startsWith(prefixoSemana(today))).length, [QB_PLAN.tasks, today]);
-
   React.useEffect(() => { gravarHistorico(accountId, msgs.map(({ role, text, grupo, atrasadas, horas }) => ({ role, text, grupo, atrasadas, horas }))); fim.current?.scrollIntoView?.({ block: 'end' }); }, [msgs, accountId]);
   React.useEffect(() => {
     const k = e => {
@@ -162,7 +158,14 @@ function Painel({ onClose }) {
     const topicos = navegadorTopicos(payload.respostas, today);
     const erros = analiseErros(payload.respostas, today);
     const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours });
-    return resumo;
+    const prioridadesCalculadas = calcularPrioridadesNavegador({
+      respostas: payload.respostas, records, questions: QB_DATA.questionBank, mindMaps: QB_DATA.mindMaps,
+      subjects: QB_EDITAL.subjects, today, tasks: QB_PLAN.tasks,
+      nexoTopics: topicosComNexoNavegador(podeNexo, QB_DATA.mindMaps),
+    }).map(({ topicId, titulo, materia, motivo, evidencias, acao, medicao }) => ({
+      topicId, titulo, materia, motivo, evidencias, medicao, acao: acao.tipo,
+    }));
+    return { ...resumo, prioridadesCalculadas };
   };
 
   const enviar = async mensagem => {
@@ -171,7 +174,6 @@ function Painel({ onClose }) {
     setErro(''); setBusy(true); setTexto('');
     const anteriores = msgs;
     setMsgs([...anteriores, { role: 'user', text: t }]);
-    const semHoras = !(QB_PLAN.hours || []).some(h => h > 0);
     if (/\bhoras?\b/i.test(t) && /(defin|configur|escolh|mud|ajust|alter|quant|dispon)/i.test(t)) {
       setMsgs(m => [...m, { role: 'tutor', text: 'Escolha as horas de estudo de cada dia. Só salvo quando você clicar em Salvar horas.', horas: { hours: Array.from({ length: 7 }, (_, i) => Number(QB_PLAN.hours?.[i]) || 0), estado: 'pendente' } }]);
       setBusy(false);
@@ -183,15 +185,18 @@ function Painel({ onClose }) {
       setBusy(false);
       return;
     }
+    let resumo;
     try {
-      const resumo = contexto();
+      resumo = contexto();
       const r = await ask({ data: { resumo, userMessage: t, history: anteriores.slice(-10).map(m => ({ role: m.role, text: m.text })) } });
-      const { validas, descartadas } = validarPropostas(r.propostas, { today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, tasks: QB_PLAN.tasks, existentes, jaNaSemana });
-      const grupo = r.propostas.length ? { validas, descartadas, estado: 'pendente' } : undefined;
-      setMsgs(m => [...m, { role: 'tutor', text: r.resposta || 'Sem resposta.', grupo },
-        ...(semHoras && r.propostas.length ? [{ role: 'tutor', text: 'Seu plano não tem horas de estudo definidas, então nenhuma revisão cabe em nenhum dia. Defina abaixo.', horas: { hours: [0, 0, 0, 0, 0, 0, 0], estado: 'pendente' } }] : [])]);
-    } catch (e) {
-      setErro(e?.message || 'Não foi possível falar com o Navegador agora.');
+      setMsgs(m => [...m, { role: 'tutor', text: r.resposta || 'Não veio resposta. O painel de prioridades continua disponível.' }]);
+    } catch {
+      const linhas = resumo?.prioridadesCalculadas.map(({ materia, titulo, motivo }) => `${materia}: ${titulo}. ${motivo}`);
+      const texto = ['O chat não conseguiu responder agora.',
+        ...(linhas?.length ? linhas : []),
+        'Em “O que estudar agora”, o painel de prioridades e a montagem do plano funcionam sem o chat.',
+      ].join('\n\n');
+      setMsgs(m => [...m, { role: 'tutor', text: texto }]);
     } finally { setBusy(false); }
   };
 
@@ -229,19 +234,6 @@ function Painel({ onClose }) {
     } catch { setErro('Não foi possível desfazer agora.'); }
     finally { setBusy(false); }
   };
-  const confirmar = async i => {
-    const grupo = msgs[i].grupo;
-    setBusy(true); setErro('');
-    try {
-      const ts = new Date().toISOString();
-      for (const p of grupo.validas) {
-        if (existentes.has(p.id)) continue; // nunca sobrescreve
-        await save('planejamento', p.id, revisaoRecord(p, today, ts));
-      }
-      mudar(i, 'confirmada');
-    } catch { setErro('Não foi possível salvar no Base44. Nada foi marcado como agendado; tente novamente.'); }
-    finally { setBusy(false); }
-  };
   const desfazer = async i => {
     const grupo = msgs[i].grupo;
     setBusy(true); setErro('');
@@ -257,19 +249,19 @@ function Painel({ onClose }) {
   };
 
   return (
-    <div role="dialog" aria-label="O Navegador — planejamento em conversa" data-qb-navegador-planner className="qb-panel qb-panel--ornate"
+    <div role="dialog" aria-label="O Navegador — planejamento em conversa" data-qb-navegador-planner className="qb-panel qb-panel--ornate qb-navegador-planner"
       style={{ top }}>
       <header style={{ display: 'flex', alignItems: 'center', gap: 8, padding: 12, borderBottom: '1px solid var(--divider)' }}>
         <span className="qb-navegador-emblem"><Bussola /></span>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div ref={titleRef} id={titleId} tabIndex={-1} style={{ font: '400 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>O Navegador</div>
-          <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Planejamento em conversa · propõe, você confirma</div>
+          <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Desempenho e prioridades de estudo</div>
         </div>
         <button type="button" className="qb-iconbtn" aria-label="Fechar o Navegador" onClick={onClose}><Icon name="x" size={16} /></button>
       </header>
       <div style={{ flex: 1, minHeight: 0, overflowY: 'auto', padding: 12, display: 'grid', gap: 10, alignContent: 'start' }} aria-live="polite">
         {!msgs.length && <p style={{ margin: 0, font: '400 13px/1.5 var(--font-body)', color: 'var(--text-secondary)' }}>
-          Eu leio a análise semanal (erros, Pareto, recuperação e mitigação) e proponho até {MAX_REVISOES_SEMANA} revisões pontuais por semana. Nada é agendado sem a sua confirmação, e eu só mexo no que eu mesmo criei.
+          Eu explico por que um assunto aparece como prioridade e como acompanhar sua evolução. Você não precisa conversar comigo para montar ou iniciar um plano.
         </p>}
         {msgs.map((m, i) => (
           <div key={i} style={{ display: 'grid', gap: 8, justifyItems: m.role === 'user' ? 'end' : 'start' }}>
@@ -278,7 +270,7 @@ function Painel({ onClose }) {
               border: m.role === 'user' ? 'none' : '1px solid var(--divider)' }}>{m.text}</div>
             {m.horas && <CartaoHoras grupo={m.horas} busy={busy} onSalvar={h => salvarHoras(i, h)} onCancelar={() => setMsgs(x => x.map((y, j) => (j === i ? { ...y, horas: { ...y.horas, estado: 'cancelada' } } : y)))} />}
             {m.atrasadas && <CartaoAtrasadas grupo={m.atrasadas} busy={busy} onConfirmar={() => concluirAtrasadas(i)} onCancelar={() => mudarAtrasadas(i, 'cancelada')} onDesfazer={() => desfazerAtrasadas(i)} />}
-            {m.grupo && <CartaoProposta grupo={m.grupo} busy={busy} onConfirmar={() => confirmar(i)} onIgnorar={() => mudar(i, 'ignorada')} onDesfazer={() => desfazer(i)} />}
+            {m.grupo && <CartaoProposta grupo={m.grupo} busy={busy} onDesfazer={() => desfazer(i)} />}
           </div>
         ))}
         {busy && <span style={{ font: '400 13px/1 var(--font-body)', color: 'var(--text-muted)' }}>Analisando…</span>}
@@ -287,6 +279,7 @@ function Painel({ onClose }) {
       </div>
       <div style={{ padding: 10, borderTop: '1px solid var(--divider)', display: 'grid', gap: 8 }}>
         <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+          <button type="button" className="qb-btn qb-btn--primary qb-btn--sm" onClick={onOpenPrioridades}>O que estudar agora</button>
           {SUGESTOES.map(s => <button key={s} type="button" className="qb-btn qb-btn--secondary qb-btn--sm" disabled={busy} onClick={() => enviar(s)}>{s}</button>)}
         </div>
         <form onSubmit={e => { e.preventDefault(); enviar(texto); }} style={{ display: 'flex', gap: 8 }}>
@@ -300,7 +293,7 @@ function Painel({ onClose }) {
 }
 
 /** O launcher acompanha as telas autenticadas, inclusive o chat do Arquiteto. */
-export function NavegadorPlannerLayer({ open, setOpen }) {
+export function NavegadorPlannerLayer({ open, setOpen, onOpenPrioridades }) {
   const { isAdmin } = useRealStudy();
   const actionRef = React.useRef(null);
   const close = React.useCallback(() => {
@@ -323,7 +316,7 @@ export function NavegadorPlannerLayer({ open, setOpen }) {
       zIndex={78}
       onOpen={() => setOpen(true)}
     />
-    {open && <Painel onClose={close} />}
+    {open && <Painel onClose={close} onOpenPrioridades={() => { setOpen(false); onOpenPrioridades(); }} />}
   </>;
 }
 export default NavegadorPlannerLayer;
