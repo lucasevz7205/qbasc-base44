@@ -1,2 +1,39 @@
-// These routes are opt-ins to the visual lab; source availability is checked at runtime.
-export const NOV29_VISUAL_TOPICS = new Set(['da-8-3', 'ti-6', 'lg-2']);
+export const LP2_TOPIC = 'lp-2';
+export const DC82_TOPIC = 'dc-8-2';
+export const DIRECT_PROCUREMENT_TOPIC = 'da-10-1';
+
+const contextual = Object.freeze({ visualLabEntry: true, requiresMap: false });
+const mapped = Object.freeze({ visualLabEntry: true, requiresMap: true });
+const legacyLp2 = Object.freeze({ visualLabEntry: false, requiresMap: false });
+
+// External shortcuts are an explicit rollout, not the full Studio catalog.
+// A shortcut never replaces the account check or the renderer's source checks.
+const shortcuts = new Map([
+  ['pl-3-1', contextual],
+  ['rf-1-2', contextual],
+  ['rf-1-3', contextual],
+  [DIRECT_PROCUREMENT_TOPIC, contextual],
+  ['ti-5-2', contextual],
+  [DC82_TOPIC, contextual],
+  [LP2_TOPIC, legacyLp2],
+  ['da-8-3', mapped],
+  ['ti-6', mapped],
+  ['lg-2', mapped],
+]);
+
+const withoutMap = [...shortcuts].filter(([, entry]) => !entry.requiresMap).map(([topicId]) => topicId);
+// Kept as a derived export for the Nov. 29 catalog invariant.
+export const NOV29_VISUAL_TOPICS = new Set([...shortcuts]
+  .filter(([, entry]) => entry.requiresMap).map(([topicId]) => topicId));
+
+export function nexoShortcutFor(topicId, hasMap) {
+  const entry = shortcuts.get(topicId);
+  return entry && (!entry.requiresMap || hasMap) ? entry : null;
+}
+
+export function availableNexoShortcutTopics(allowed, mindMaps) {
+  if (!allowed) return [];
+  return [...withoutMap, ...(mindMaps || [])
+    .map(map => map.topicId)
+    .filter(topicId => shortcuts.get(topicId)?.requiresMap)];
+}

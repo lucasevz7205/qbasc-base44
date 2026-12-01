@@ -1,6 +1,8 @@
 import { DC_8_2_REVISAO } from '../kits/dc-8-2.js';
 
-export const DC82_TOPIC = 'dc-8-2';
+import { DC82_TOPIC } from './visual-revision-topics.js';
+
+export { DC82_TOPIC };
 export const DC82_SOURCE = 'https://www.congressonacional.leg.br/documents/59501/95383161/Regimento.pdf/933b504d-a653-4df5-9329-d4f38c42f64f';
 
 const messageLimit = 48;

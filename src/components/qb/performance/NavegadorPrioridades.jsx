@@ -4,6 +4,7 @@ import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { dataBR } from '@/lib/navegador-visual';
+import { nexoShortcutFor } from '@/lib/nexo/visual-revision-topics';
 import { calcularPrioridadesNavegador, montarPlanoNavegador, registroMetaPrioridade, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
 
 const percent = n => n === null ? '—' : Math.round(100 * n) + '%';
@@ -47,8 +48,10 @@ export default function NavegadorPrioridades({ respostas, subjectId, topicId, on
 
   const iniciar = p => {
     const { tipo, subjectId, topicId, questionIds } = p.acao;
-    if (tipo === 'nexo') openArchitect({ subjectId, topicId, origin: 'Navegador', visualLabEntry: topicId !== 'lp-2' }, 'visual-lab');
-    else if (tipo === 'mapa') dispatch({ action: 'mindmap', subjectId, topicId }, 'performance');
+    if (tipo === 'nexo') {
+      const shortcut = nexoShortcutFor(topicId, QB_DATA.mindMaps.some(map => map.topicId === topicId));
+      if (podeNexo && shortcut) openArchitect({ subjectId, topicId, origin: 'Navegador', visualLabEntry: shortcut.visualLabEntry }, 'visual-lab');
+    } else if (tipo === 'mapa') dispatch({ action: 'mindmap', subjectId, topicId }, 'performance');
     else go('questions', { subjectId, topicId, questionIds, filter: 'unseen' });
   };
 

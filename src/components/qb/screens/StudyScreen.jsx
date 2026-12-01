@@ -9,8 +9,7 @@ import { StudyTopicPicker } from '@/components/qb/study/StudyTopicPicker';
 import { TrainingRadial } from '@/components/qb/navigation/TrainingRadial';
 import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 import { useRealStudy } from '@/lib/qb-real-data';
-import { DC82_TOPIC } from '@/lib/nexo/dc82-procedures';
-import { NOV29_VISUAL_TOPICS } from '@/lib/nexo/visual-revision-topics';
+import { DC82_TOPIC, nexoShortcutFor } from '@/lib/nexo/visual-revision-topics';
 
 const txt = value => (typeof value === 'string' ? value : Array.isArray(value) ? value.map(txt).filter(Boolean).join('\n') : '');
 const safeUrl = value => (typeof value === 'string' && /^https?:\/\//i.test(value) ? value : undefined);
@@ -53,9 +52,8 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
   const allSubjects = QB_DATA.studySubjects?.length ? QB_DATA.studySubjects : QB_EDITAL.subjects;
   const topics = allSubjects.flatMap(s => s.topics.map(t => ({ ...t, subject: s.name, subjectShort: s.short, subjectId: s.id })));
   const selected = topics.find(t => t.id === mapProps?.studyTopicId);
-  const visualLabEntry = ['pl-3-1', 'rf-1-2', 'rf-1-3', 'da-10-1', 'ti-5-2', DC82_TOPIC].includes(selected?.id) ||
-    (NOV29_VISUAL_TOPICS.has(selected?.id) && selected.resources.maps.length > 0);
-  const showNexoPractice = useAccountPilotAccess(tab === 'recursos' && (visualLabEntry || selected?.id === 'lp-2'));
+  const nexoShortcut = nexoShortcutFor(selected?.id, Boolean(selected?.resources?.maps?.length));
+  const showNexoPractice = useAccountPilotAccess(tab === 'recursos' && Boolean(nexoShortcut));
   const [deckTopicId, setDeckTopicId] = React.useState(lastDeckTopicId || '');
   const [resRadialOpen, setResRadialOpen] = React.useState(false);
   const [resRadialSel, setResRadialSel] = React.useState({ subjectId: selected?.subjectId || null, topicId: null });
@@ -165,7 +163,7 @@ export default function StudyScreen({ tab = 'mapa', setTab, go, mapProps, lastDe
                     </Button>
                   )}
                   {showNexoPractice && <Button icon="network" variant="secondary"
-                    onClick={() => openArchitect({ subjectId: selected.subjectId, topicId: selected.id, origin: 'Materiais e revisão', ...(visualLabEntry && { visualLabEntry }) }, 'visual-lab')}>
+                    onClick={() => openArchitect({ subjectId: selected.subjectId, topicId: selected.id, origin: 'Materiais e revisão', ...(nexoShortcut.visualLabEntry && { visualLabEntry: true }) }, 'visual-lab')}>
                     Prática visual NEXO
                   </Button>}
                   {selected.resources.cards > 0 && (

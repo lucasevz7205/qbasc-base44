@@ -23,7 +23,8 @@ import { LG32_PRACTICES } from '@/lib/nexo/lg32-practices';
 import NexoPilotReadingBoard from './NexoPilotReadingBoard';
 import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
 import { useQBStudy } from '@/lib/QBStudyContext';
-import { LP2_TOPIC, lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
+import { lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
+import { DIRECT_PROCUREMENT_TOPIC, LP2_TOPIC } from '@/lib/nexo/visual-revision-topics';
 import { recommendCuratedRevision, revisionTaskId } from '@/lib/nexo/revision-activities';
 import { recommendRf13Visual, rf13VisualTopic } from '@/lib/nexo/rf13-visual-companion';
 import { rfAsrBoardNode } from '@/lib/nexo/rf-asr-topics';
@@ -86,7 +87,7 @@ export default function AccountPilot({accountId,subjects,context}) {
     go(view, target);
   };
   const directProcurementAvailable = subjects.some(subject => subject.id === 'da' &&
-    subject.topics.some(topic => topic.id === 'da-10-1'));
+    subject.topics.some(topic => topic.id === DIRECT_PROCUREMENT_TOPIC));
   const entryKey = context?.visualLabEntry || context?.topicId === LP2_TOPIC
     ? [context.topicId, context.nodeId].filter(Boolean).join(':') : '';
   const initialTask = context?.visualLabEntry && context.topicId === 'rf-1-2'
