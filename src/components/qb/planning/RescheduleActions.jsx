@@ -2,7 +2,7 @@ import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 
-export default function RescheduleActions({ dayLabel, quantity = 3, onQuantity, counts = {}, preview, onPreview, onConfirm, onCancel, lastApplied, onUndo, style }) {
+export default function RescheduleActions({ dayLabel, quantity = 3, onQuantity, counts = {}, preview, onPreview, onConfirm, onCancel, lastApplied, onUndo, style, glass = false }) {
   const acts = [
     ['pull', 'arrow-down-to-line', 'Puxar próximas ' + quantity + ' para ' + dayLabel],
     ['spread', 'split', 'Distribuir próximas ' + quantity + ' na semana'],
@@ -11,7 +11,7 @@ export default function RescheduleActions({ dayLabel, quantity = 3, onQuantity, 
     ['redistribute', 'refresh-cw', 'Redistribuir pendências da semana (' + (counts.week || 0) + ')', !counts.week],
   ];
   return (
-    <section aria-label="Ajustes do cronograma" className="qb-panel" style={{ padding: 18, display: 'flex', flexDirection: 'column', gap: 14, ...style }}>
+    <section aria-label="Ajustes do cronograma" className={glass ? 'qb-panel qb-panel--glass qb-plan-glass' : 'qb-panel'} style={{ padding: 18, display: 'flex', flexDirection: 'column', gap: 14, ...style }}>
       <div style={{ display: 'flex', alignItems: 'flex-start', gap: 12, flexWrap: 'wrap' }}>
         <div style={{ flex: '1 1 320px', display: 'flex', flexDirection: 'column', gap: 4 }}>
           <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Autonomia da rotina</span>
