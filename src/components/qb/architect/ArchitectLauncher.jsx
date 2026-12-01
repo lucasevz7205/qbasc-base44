@@ -7,7 +7,7 @@ function launcherSize(node) { return { width: node?.offsetWidth || 190, height: 
 
 export default function ArchitectLauncher({
   onOpen, hidden, label = 'O Arquiteto', target = 'do Arquiteto', storageKey = LAUNCHER_STORAGE_KEY,
-  defaultPosition = defaultLauncherPosition, constrain = clampLauncherPosition, avoidSelector, emblem, actionRef,
+  defaultPosition, constrain = clampLauncherPosition, avoidSelector, emblem, actionRef,
   className = '', zIndex = 60,
 }) {
   const containerRef = React.useRef(null);
@@ -24,7 +24,8 @@ export default function ArchitectLauncher({
       if (saved) fromStorage = JSON.parse(saved);
     } catch { /* fallback para posição padrão à esquerda */ }
     const size = launcherSize(containerRef.current);
-    const place = fromStorage ? constrain(fromStorage, viewport(), size) : defaultPosition(viewport(), size);
+    const place = fromStorage ? constrain(fromStorage, viewport(), size)
+      : defaultPosition ? defaultPosition(viewport(), size) : defaultLauncherPosition(viewport(), size);
     setPosition(place);
     const onResize = () => {
       if (containerRef.current?.hidden) return;
@@ -85,7 +86,7 @@ export default function ArchitectLauncher({
   const keyboardMove = e => {
     if (e.key === 'Home') {
       e.preventDefault();
-      const next = defaultPosition(viewport(), launcherSize(containerRef.current));
+      const next = (defaultPosition || defaultLauncherPosition)(viewport(), launcherSize(containerRef.current));
       setPosition(next); persist(next); return;
     }
     const changes = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
