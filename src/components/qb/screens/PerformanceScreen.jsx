@@ -20,6 +20,7 @@ import { useRealStudy } from '@/lib/qb-real-data';
 import { certaintyAccuracy, groupResponsesByTopic } from '@/lib/daily-question-performance';
 import { buildPerformanceNodes, calendarBuckets, recurringTopicErrors } from '@/lib/performance-v4';
 import { reviewDay, scheduledReviewQueues } from '@/lib/spaced-review';
+import { reviewFocusSubjects } from '@/lib/spaced-review-insights';
 
 function DailyQuestionLinks({ responses, data, edital, activeIds, go, title = 'Questões do dia' }) {
   const [open, setOpen] = React.useState(false);
@@ -153,9 +154,11 @@ function priorityItems(days, data, subjects, records, subjectId, topicId, go) {
       action: ids.length ? { label: 'Treinar erros', run: () => go('questions', { questionIds: ids, filter: 'all' }) } : null };
   });
   const subject = subjects.find(item => item.id === subjectId);
+  const today = reviewDay(new Date());
   const queue = scheduledReviewQueues({
+    focusSubjectIds: reviewFocusSubjects(records, data.questionBank, today),
     questions: data.questionBank, flashcards: data.flashcards, reviews: data.reviews, rounds: records?.rodadas,
-    today: reviewDay(new Date()), subjectId: subjectId === 'all' ? undefined : subjectId, topicId: topicId === 'all' ? undefined : topicId,
+    today, subjectId: subjectId === 'all' ? undefined : subjectId, topicId: topicId === 'all' ? undefined : topicId,
     cardTopicIds: subjectId === 'all' ? null : new Set(subject?.topics.map(topic => topic.id) || []),
   });
   for (const [type, label, open] of [

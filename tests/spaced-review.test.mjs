@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { registerHooks } from 'node:module';
+import { reviewFocusSubjects, spacedReviewPerformance } from '../src/lib/spaced-review-insights.js';
 import { flashcardOptions } from '../src/lib/study-session-rules.js';
 import { advanceFlashcardSession, enterRepescagem } from '../src/lib/flashcard-review.js';
 import { flashcardIsDue, questionReviewDate, reviewDay, scheduleReview, scheduledReviewQueues } from '../src/lib/spaced-review.js';
@@ -139,6 +140,62 @@ test('fila limita revisões do dia, prioriza atrasos e erros, intercala tópicos
     },
     today,
   });
-  assert.deepEqual(multi.questions.ids, ['da1a', 'da2a', 'da1b', 'cp1a', 'cp2a']);
+  assert.deepEqual(multi.questions.ids, ['da1a', 'cp1a', 'da2a', 'cp2a', 'da1b']);
   assert.deepEqual(multi.flashcards.ids, ['fc-da1a', 'fc-da2', 'fc-da1b', 'fc-cp1']);
+});
+
+const due = (id, subjectId, topicId, response = {}) => ({
+  id, subjectId, topicId, key: 'C', response: { tentativas: 1, proxRevisao: today, ...response },
+});
+
+test('prioriza Pareto nas vagas, intercala materias e assuntos e nao espalha itens fora do recorte', () => {
+  const questions = ['da', 'cp', 'ti'].flatMap(subject =>
+    Array.from({ length: 12 }, (_, i) => due(subject + i, subject, subject + '-' + (i % 3))));
+  const rounds = [{ modo: 'revisao-qbasc', fim: today, itens: Array.from({ length: 38 }, (_, i) => ({ qid: 'old-' + i })) }];
+  const base = { questions, rounds, today, flashcards: [], reviews: {} };
+  const counts = ids => Object.fromEntries(['da', 'cp', 'ti'].map(key => [key, ids.filter(id => id.startsWith(key)).length]));
+  const selected = scheduledReviewQueues({ ...base, focusSubjectIds: new Set(['ti']) }).questions.ids;
+  assert.deepEqual(counts(selected), { da: 3, cp: 3, ti: 6 });
+  assert.deepEqual(counts(scheduledReviewQueues(base).questions.ids), { da: 4, cp: 4, ti: 4 });
+  assert.ok(selected.every((id, i) => !i || id.slice(0, 2) !== selected[i - 1].slice(0, 2)));
+  assert.deepEqual(selected.filter(id => id.startsWith('ti')).slice(0, 3), ['ti0', 'ti1', 'ti2']);
+  assert.deepEqual(scheduledReviewQueues({ ...base, subjectId: 'cp', topicId: 'cp-1' }).questions.ids, ['cp1', 'cp4', 'cp7', 'cp10']);
+});
+
+test('limites por materia e total contam itens distintos ja revistos mesmo com filtro', () => {
+  const questions = Array.from({ length: 20 }, (_, i) => due('da' + i, 'da', i < 9 ? 'first' : 'second',
+    i === 0 ? { hist: [{ em: today, rev: true }] } : {}));
+  const rounds = [{ modo: 'revisao-qbasc', inicio: previousDay, fim: today,
+    itens: [...questions.slice(0, 9).map(q => ({ qid: q.id, em: today })), { qid: 'da0', em: today }, { qid: 'da9', em: previousDay }] }];
+  const result = scheduledReviewQueues({ questions: [...questions, questions[0], questions[9]], rounds, today, flashcards: [], reviews: {}, topicId: 'second' });
+  assert.deepEqual(result.questions, { ids: ['da9'], due: 11, postponed: 10 });
+});
+
+test('aba Desempenho conta exclusivamente revisao espacada e deduplica tentativa e rodada', () => {
+  const em = '2026-11-15T15:00:00Z';
+  const q = due('da-one', 'da', 'a', { hist: [
+    { em, m: 'C', ok: true, sessionId: '1', rev: true },
+    { em: '2026-11-14T15:00:00Z', m: 'E', ok: false },
+    { em: '2026-11-15T16:00:00Z', m: 'E', ok: false, rev: true },
+    { em: '2026-11-01T15:00:00Z', m: 'C', ok: true, rev: true },
+  ] });
+  const rounds = [
+    { id: 'qbasc-1', modo: 'revisao-qbasc', fim: em, itens: [{ qid: q.id, marcada: 'C', gabarito: 'C', em }] },
+    { modo: 'revisao-qbasc', fim: em, itens: [{ qid: 'cp-two', marcada: 'B' }] },
+    { modo: 'treino-erros-qbasc', fim: em, itens: [{ qid: q.id, marcada: 'C', gabarito: 'C', em }] },
+    { modo: 'revisao', fim: em, certos: 5, itens: [] },
+  ];
+  const result = spacedReviewPerformance({ questions: [q, due('cp-two', 'cp', 'b')], rounds, today });
+  assert.deepEqual(result, { correct: 1, wrong: 1, blank: 1, attempts: 3, distinct: 2,
+    bySubject: new Map([['da', { correct: 1, wrong: 1, blank: 0 }], ['cp', { correct: 0, wrong: 0, blank: 1 }]]) });
+});
+
+test('foco vem dos erros registrados na janela semanal que termina ontem', () => {
+  const questions = [due('a', 'da', 'da-1'), due('b', 'cp', 'cp-1'), due('c', 'ti', 'ti-1')];
+  const records = { respostas: [
+    { qid: 'a', hist: [{ m: 'E', em: '2026-11-14T14:00:00Z', ok: false }] },
+    { qid: 'b', hist: [{ m: 'E', em: '2026-11-15T14:00:00Z', ok: false }] },
+    { qid: 'c', hist: [{ m: 'E', em: '2026-11-07T14:00:00Z', ok: false }] },
+  ] };
+  assert.deepEqual(reviewFocusSubjects(records, questions, today), new Set(['da']));
 });
