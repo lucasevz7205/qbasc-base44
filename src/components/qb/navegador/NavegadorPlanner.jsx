@@ -1,7 +1,7 @@
 import React from 'react';
 import { useServerFn } from '@tanstack/react-start';
 import { ArchitectLauncher } from '@/components/qb/architect/ArchitectLauncher';
-import { useAccountPilotAccess } from '@/components/qb/architect/ArchitectStudio';
+import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 import { calcularPrioridadesNavegador, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';

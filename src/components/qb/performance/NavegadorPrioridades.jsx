@@ -1,6 +1,6 @@
 import React from 'react';
 import { Button } from '@/components/qb/core/Button';
-import { useAccountPilotAccess } from '@/components/qb/architect/ArchitectStudio';
+import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { dataBR } from '@/lib/navegador-visual';

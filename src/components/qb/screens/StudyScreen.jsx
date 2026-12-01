@@ -7,7 +7,7 @@ import { EmptyState } from '@/components/qb/data/EmptyState';
 import { MindMapScreen } from '@/components/qb/screens/MindMapView';
 import { StudyTopicPicker } from '@/components/qb/study/StudyTopicPicker';
 import { TrainingRadial } from '@/components/qb/navigation/TrainingRadial';
-import { useAccountPilotAccess } from '@/components/qb/architect/ArchitectStudio';
+import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { DC82_TOPIC } from '@/lib/nexo/dc82-procedures';
 import { NOV29_VISUAL_TOPICS } from '@/lib/nexo/visual-revision-topics';
