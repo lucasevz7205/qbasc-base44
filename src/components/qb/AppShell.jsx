@@ -135,7 +135,7 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
   );
 }
 
-export function ArchitectLayer({ ui, setUi, studioPage }) {
+export function ArchitectLayer({ ui, setUi, studioPage, navCompanion }) {
   const { QB_EDITAL, isAdmin, architectAccess, accountId } = useRealStudy();
   const openStudio = useOpenStudio(ui, setUi);
   const E = QB_EDITAL;
@@ -149,6 +149,8 @@ export function ArchitectLayer({ ui, setUi, studioPage }) {
       />}
       {(architectAccess || ui.studio.tool === 'study-clock') && <ArchitectStudio
         open={ui.studio.open}
+        navCompanion={navCompanion}
+        hasNavShortcut={isAdmin}
         mode={mode}
         clockOnly={!architectAccess}
         personal={!isAdmin}

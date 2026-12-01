@@ -10,8 +10,9 @@ import { navegadorCartoes } from '@/lib/navegador-cartoes';
 import NavegadorCartoes from '@/components/qb/performance/NavegadorCartoes';
 import { contarSinais, dataBR, diaMes, pontosTendencia, tomDoIntervalo } from '@/lib/navegador-visual';
 import { NavCartaoAcao, NavCartaoMateria, NavForma, NavTendencia, SELOS } from '@/components/qb/navegador';
+import NavegadorPrioridades from '@/components/qb/performance/NavegadorPrioridades';
 import NavegadorConferencia from '@/components/qb/performance/NavegadorConferencia';
-import { NavegadorRelatorio, NavListaAssuntos, NavResumoNumeros, pct, periodoNumeros, prioridadesDe, tituloRelatorio } from '@/components/qb/performance/NavegadorRelatorio';
+import { NavegadorRelatorio, NavListaAssuntos, NavResumoNumeros, pct, periodoNumeros, tituloRelatorio } from '@/components/qb/performance/NavegadorRelatorio';
 import { marcarVisto, useNavegadorRelatorios } from '@/components/qb/performance/useNavegadorRelatorios';
 
 const ABAS = [
@@ -88,11 +89,9 @@ export default function NavegadorPanel() {
   }, [navegadorScope]);
 
   const topicIds = new Set(subject?.topics.map(t => t.id) || []);
-  const topicosEscopo = subject ? analise.topicos.filter(t => topicIds.has(t.topico)) : analise.topicos;
   const materiaEscopo = subject ? materias.find(m => m.id === subject.id) : null;
   const materiasShown = subject ? materias.filter(m => m.id === subject.id) : materias;
   const focoTopico = navegadorScope?.topicId ? analise.topicos.find(t => t.topico === navegadorScope.topicId) : null;
-  const prioridades = prioridadesDe(topicosEscopo.filter(t => t.topico !== focoTopico?.topico), focoTopico ? 2 : 3);
   const aberto = relatorios.find(r => r.id === relatorioId) || relatorios[0];
   const nomeMateria = id => donoDe.get(id)?.short || donoDe.get(id)?.name;
 
@@ -158,6 +157,8 @@ export default function NavegadorPanel() {
 
     <div role="tabpanel" aria-label={ABAS.find(a => a.id === aba).label} className="nv-stack" style={{ gap: 16 }}>
       {aba === 'resumo' && <>
+        <NavegadorPrioridades respostas={payload.respostas} subjectId={subject?.id} topicId={navegadorScope?.topicId}
+          onVerTodos={analise.topicos.length > 0 ? () => { setFiltroSinal('todos'); setAba('assuntos'); } : undefined} />
         {!!erros.pareto.length && !subject && <section className="nv-stack" aria-label="Erros e recuperação" style={{ gap: 10 }}>
           <h3 className="nv-title nv-title--sm">Erros da semana (Pareto)</h3>
           <p className="nv-note">Todas as tentativas da semana recente. {erros.foco.length} de {erros.pareto.length} assuntos concentram 80% dos {erros.totalErros} erros.</p>
@@ -190,15 +191,6 @@ export default function NavegadorPanel() {
           {focoTopico
             ? <div className="nv-acoes"><NavCartaoAcao stats={focoTopico} titulo={titles.get(focoTopico.topico) || focoTopico.topico} destaque="Assunto escolhido" /></div>
             : <EmptyState compact tone="empty" title={(titles.get(navegadorScope.topicId) || 'Este assunto') + ' ainda não tem primeiras tentativas no período'} description="Resolva questões novas deste assunto e volte aqui." />}
-        </section>}
-        {!!analise.geral.n && <section className="nv-stack" aria-labelledby="nv-faca-agora">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 8, flexWrap: 'wrap' }}>
-            <h3 id="nv-faca-agora" className="nv-title">Faça agora</h3>
-            {topicosEscopo.length > prioridades.length && <button type="button" className="qb-linkbtn nv-btnlink" onClick={() => { setFiltroSinal('todos'); setAba('assuntos'); }}>Ver todos os assuntos</button>}
-          </div>
-          {prioridades.length
-            ? <div className="nv-acoes">{prioridades.map(t => <NavCartaoAcao key={t.topico} stats={t} titulo={titles.get(t.topico) || t.topico} subtitulo={subject ? undefined : nomeMateria(t.topico)} />)}</div>
-            : <EmptyState compact tone="empty" icon="circle-check" title="Nada urgente" description="Nenhum assunto com ponto fraco ou erro com certeza na janela." />}
         </section>}
         {!subject && !!analise.geral.n && <details className="nv-janela">
           <summary><Icon name="calendar-days" size={16} />Detalhes da janela: semanas e confiança<Icon name="chevron-down" size={16} className="nv-janela__seta" style={{ marginLeft: 'auto' }} /></summary>

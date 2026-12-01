@@ -129,3 +129,17 @@ test('se os dois falham, o erro descreve ambos', async () => {
   );
   assert.equal(MODELO_BACKUP_PADRAO, 'gemini-flash-latest');
 });
+
+
+test('quando o aplicativo calcula as prioridades, chat explica e descarta propostas do modelo', () => {
+  const prompt = plannerPrompt({
+    resumo: { prioridadesCalculadas: [{ topicId: 'da-2', motivo: 'evidência fictícia' }] },
+    userMessage: 'Agende isto em outra data.',
+  });
+  assert.match(prompt, /fonte de verdade/);
+  assert.match(prompt, /O chat não monta datas ou metas/);
+  assert.match(prompt, /da-2/);
+  assert.deepEqual(lerRespostaPlanner({ resposta: 'Acesse o painel.', propostas: [p()] }, { somenteExplicacao: true }), {
+    resposta: 'Acesse o painel.', propostas: [],
+  });
+});

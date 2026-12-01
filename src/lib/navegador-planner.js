@@ -61,7 +61,9 @@ export function plannerPrompt({ resumo, history = [], userMessage }) {
     'Seja preciso e direto, em português (pt-BR), no máximo 3 parágrafos curtos ou tópicos. Separe fato dos dados, inferência e hipótese. Nunca invente números, fontes, artigos ou assuntos: use só os dados abaixo.',
     `Só trate um assunto como fraco se ele tiver ao menos ${MIN_RESPOSTAS_TOPICO} respostas válidas; com menos, diga que a amostra é insuficiente. Confiança e chute exigem ${MIN_RESPOSTAS_CONFIANCA} respostas.`,
     'Faça no máximo uma pergunta por vez. Pule saudações quando já houver histórico.',
-    `Você pode propor revisões em "propostas" (no máximo ${MAX_REVISOES_SEMANA}, de ${MIN_MINUTOS} a ${MAX_MINUTOS} minutos, datas futuras AAAA-MM-DD antes de ${DATA_PROVA}, topicId exatamente como aparece nos dados). Elas só valem depois que o estudante confirmar. Só proponha quando houver sinal nos dados ou o estudante pedir; caso contrário devolva "propostas": [].`,
+    Array.isArray(resumo.prioridadesCalculadas)
+      ? 'As prioridades em prioridadesCalculadas foram calculadas pelo aplicativo e são a fonte de verdade. Explique quais são os dados e por que a próxima ação ajuda. Se o array vier vazio, diga que não há recomendação acionável com os dados disponíveis, sem inventar uma. O chat não monta datas ou metas: direcione pedidos de agenda para “O que estudar agora”. Devolva sempre propostas: [].'
+      : `Você pode propor revisões em "propostas" (no máximo ${MAX_REVISOES_SEMANA}, de ${MIN_MINUTOS} a ${MAX_MINUTOS} minutos, datas futuras AAAA-MM-DD antes de ${DATA_PROVA}, topicId exatamente como aparece nos dados). Elas só valem depois que o estudante confirmar. Só proponha quando houver sinal nos dados ou o estudante pedir; caso contrário devolva "propostas": [].`,
     'Você não altera respostas, status do edital, flashcards, revisão espaçada nem tarefas do estudante, e não registra nada no Tutory.',
     'Responda SOMENTE em JSON no formato {"resposta": string, "propostas": [{"topicId","data","minutos","motivo"}]}.',
     `Dados calculados do estudante:\n${JSON.stringify(resumo)}`,
@@ -71,11 +73,11 @@ export function plannerPrompt({ resumo, history = [], userMessage }) {
 }
 
 /** Lê a resposta bruta da IA; nunca lança. */
-export function lerRespostaPlanner(reply) {
+export function lerRespostaPlanner(reply, { somenteExplicacao = false } = {}) {
   let obj;
   try { obj = typeof reply === 'string' ? JSON.parse(reply.replace(/^```(?:json)?\s*|\s*```$/g, '')) : reply; } catch { obj = null; }
   if (!obj || typeof obj !== 'object') return { resposta: typeof reply === 'string' ? reply.slice(0, 2000) : '', propostas: [] };
-  return { resposta: typeof obj.resposta === 'string' ? obj.resposta.slice(0, 3000) : '', propostas: Array.isArray(obj.propostas) ? obj.propostas : [] };
+  return { resposta: typeof obj.resposta === 'string' ? obj.resposta.slice(0, 3000) : '', propostas: !somenteExplicacao && Array.isArray(obj.propostas) ? obj.propostas : [] };
 }
 
 export const prefixoSemana = today => 'qbasc-nav-' + referenciaDe(today) + '-';

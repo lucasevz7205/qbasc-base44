@@ -81,12 +81,13 @@ function startQuestionRound(bank, selection = {}) {
 }
 
 export function QBStudyProvider({ children }) {
-  const { QB_DATA, QB_EDITAL, QB_PLAN, architectAccess, accountId } = useRealStudy();
+  const { QB_DATA, QB_EDITAL, QB_PLAN, architectAccess, accountId, isAdmin } = useRealStudy();
   const navigate = useNavigate();
   const location = useLocation();
 
   const [subs, setSubs] = React.useState(SUBS);
   const [navegadorScope, setNavegadorScope] = React.useState(null);
+  const [navChatOpen, setNavChatOpen] = React.useState(false);
   const [ui, setUiState] = React.useState({
     bg: 'dynamic',
     theme: 'dark',
@@ -550,8 +551,9 @@ export function QBStudyProvider({ children }) {
     <QBStudyContext.Provider value={value}>
       <StudyClockProvider key={accountId} accountId={accountId} onOpen={openClock}>
         {children}
-        {activeView !== 'welcome' && <ArchitectLayer studioPage={activeView === 'tutor'} ui={layerUi} setUi={setUi} />}
-        {activeView !== 'welcome' && <NavegadorPlannerLayer view={activeView} />}
+        {activeView !== 'welcome' && <ArchitectLayer studioPage={activeView === 'tutor'} ui={layerUi} setUi={setUi} navCompanion={navChatOpen && isAdmin} />}
+        {activeView !== 'welcome' && <NavegadorPlannerLayer open={navChatOpen} setOpen={setNavChatOpen}
+          onOpenPrioridades={() => go('performance', 'navegador')} />}
       </StudyClockProvider>
     </QBStudyContext.Provider>
   );

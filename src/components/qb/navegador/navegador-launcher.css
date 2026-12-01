@@ -1,0 +1,34 @@
+.qb-navegador-emblem {
+  display: inline-flex;
+  flex: 0 0 auto;
+  color: var(--qb-gold);
+}
+.qb-panel.qb-navegador-planner {
+  position: fixed;
+  left: 8px;
+  bottom: max(8px, env(safe-area-inset-bottom));
+  z-index: 79;
+  width: min(440px, calc(100% - 16px));
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+@media (min-width: 960px) {
+  [data-qb-navegador-companion="modal"],
+  body:has([data-qb-navegador-planner]) main.qb-studio-frame:has(> [data-qb-architect]) {
+    justify-content: flex-end !important;
+    padding-left: 464px !important;
+  }
+
+  [data-qb-navegador-companion="modal"] > [aria-hidden="true"] {
+    display: none;
+  }
+}
+@media (max-width: 959px) {
+  [data-qb-navegador-companion],
+  body:has([data-qb-navegador-planner]) main.qb-studio-frame > [data-qb-architect] {
+    visibility: hidden;
+  }
+}
