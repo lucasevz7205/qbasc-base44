@@ -1,10 +1,40 @@
 import React from 'react';
-import { DragDropContext, Draggable, Droppable } from '@hello-pangea/dnd';
-import { GripVertical } from 'lucide-react';
+import { DragDropContext, Draggable, Droppable, useKeyboardSensor, useMouseSensor, useTouchSensor } from '@hello-pangea/dnd';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { TaskCard } from '@/components/qb/planning/TaskCard';
 import { movablePlanTask } from '@/lib/plan-task-target';
+
+// Preserve the pressed pixel rather than offsetting the preview by the mouse drag threshold.
+function useAnchoredMouseSensor(api) {
+  const anchoredApi = React.useMemo(() => ({
+    ...api,
+    tryGetLock(id, stop, options) {
+      const actions = api.tryGetLock(id, stop, options);
+      const event = options?.sourceEvent;
+      if (!actions || !event) return actions;
+      const pressed = { x: event.clientX, y: event.clientY };
+      return { ...actions, fluidLift(point) {
+        const drag = actions.fluidLift(pressed);
+        drag.move(point);
+        return drag;
+      } };
+    },
+  }), [api]);
+  useMouseSensor(anchoredApi);
+}
+
+const CALENDAR_SENSORS = [useAnchoredMouseSensor, useKeyboardSensor, useTouchSensor];
+
+function CalendarTask({ task, selected, preview, onClick, item, dragging }) {
+  const handle = item.dragHandleProps;
+  return <div ref={item.innerRef} {...item.draggableProps}
+    className={'qb-plan-task-wrap' + (handle ? ' qb-plan-task-wrap--movable' : '')} data-dragging={dragging.isDragging || undefined}>
+    {handle && <span {...handle} className="qb-plan-task-grip" aria-label={'Mover meta: ' + task.title}
+      title="Arrastar para mudar o dia"><span className="qb-plan-task-grip__bar" aria-hidden="true" /></span>}
+    <TaskCard task={task} compact selected={selected} preview={preview} onClick={onClick} />
+  </div>;
+}
 
 export default function WeekCalendar({ days = [], today, selectedDate, onSelectDay, selectedTaskId, onSelectTask, previews = {}, maxVisible = 4, weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek = true, style, onMove, busy = false, formatDay }) {
   const [openDays, setOpenDays] = React.useState([]);
@@ -17,7 +47,7 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
         {!isCurrentWeek && <Button variant="secondary" size="sm" icon="calendar" onClick={onToday}>Semana atual</Button>}
       </div>
       <small style={{ color: 'var(--text-secondary)' }}>Segure a alça e arraste a meta para outro dia, ou selecione a meta e use “Mudar dia”.</small>
-      <DragDropContext dragHandleUsageInstructions="Use espaço para pegar ou soltar a meta, setas para mover e Escape para cancelar."
+      <DragDropContext enableDefaultSensors={false} sensors={CALENDAR_SENSORS} dragHandleUsageInstructions="Use espaço para pegar ou soltar a meta, setas para mover e Escape para cancelar."
         onDragStart={(_, { announce }) => announce('Meta selecionada para mover.')}
         onDragUpdate={({ destination }, { announce }) => {
           if (destination) announce('Destino: ' + (formatDay?.(destination.droppableId) || destination.droppableId));
@@ -51,10 +81,8 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
                   {vis.map((t, index) => {
                     const canDrag = !!onMove && movablePlanTask(t);
                     return <Draggable key={t.id} draggableId={t.id} index={index} isDragDisabled={!canDrag || busy}>
-                      {(item, dragging) => <div ref={item.innerRef} {...item.draggableProps} className="qb-plan-task-wrap" data-dragging={dragging.isDragging || undefined}>
-                        <TaskCard task={t} compact selected={t.id === selectedTaskId} preview={previews[t.id]} onClick={() => onSelectTask?.(t)} />
-                        {canDrag && <span {...item.dragHandleProps} className="qb-plan-task-grip" aria-label={'Mover meta: ' + t.title} title="Arrastar para mudar o dia"><GripVertical size={16} aria-hidden="true" /></span>}
-                      </div>}
+                      {(item, dragging) => <CalendarTask task={t} selected={t.id === selectedTaskId} preview={previews[t.id]}
+                        item={item} dragging={dragging} onClick={() => onSelectTask?.(t)} />}
                     </Draggable>;
                   })}
                   {provided.placeholder}
