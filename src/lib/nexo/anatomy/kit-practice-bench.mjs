@@ -30,7 +30,7 @@ function moldura(larguraBase, profundidade, alturaMax, width, height, cena = nul
   for (const x of [-meiaL, meiaL]) for (const y of [-meiaP - fundo, meiaP]) pontos.push([x, y, 0], [x, y, alto]);
   const p = fitProjection(pontos, width, height, { pad: 18, headroom: 10 });
   const placa = solidSvg(slabOf({ x: -meiaL, y: -meiaP - fundo, w: largura, d: profundidade + fundo, r: 6 }, 0, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' });
-  const base = placa + (cena ? cena.svg(p, { largura, meiaP }) : '');
+  const base = placa + (cena ? cena.svg(p, { largura, meiaP, indicadores: cena.indicadores ?? [] }) : '');
   return { p, base };
 }
 
@@ -195,12 +195,24 @@ function painel(bancada, width, height, cena) {
   return { p, corpo: [base, ...textos, porProfundidade(pecas), ...ponteiros] };
 }
 
+// Indicadores que a cena do assunto mostra: o mesmo estado que a correção usa.
+// `aceso`: saída ligada (simular) ou decisão certa depois de corrigir. `ok === false`: decisão errada.
+export function indicadoresDe(bancada) {
+  if (bancada.tipo === 'painel') return bancada.saidas.map(saida => ({ label: saida.label, aceso: saida.acesa, ok: null }));
+  if (bancada.tipo === 'trilho') return bancada.posicoes.map(pos => ({ label: pos.posicao + '. ' + pos.label, aceso: pos.ok === true, ok: pos.ok }));
+  const blocos = [...bancada.destinos.flatMap(dst => dst.blocos), ...bancada.soltos.map(solto => ({ ...solto, ok: null }))];
+  return blocos.sort((a, b) => a.id.localeCompare(b.id)).map(bloco => ({ label: bloco.label, aceso: bloco.ok === true, ok: bloco.ok }));
+}
+
 // Tons da correção na bancada (o kit Anatomy acende arestas em branco; aqui certo = verde, errado = carmesim).
 export const KIT_BENCH_CSS = '.kit-bench .kit-bench--ok>.iso-edge{stroke:var(--anatomy-green)}'
   + '.kit-bench .kit-bench--erro>.iso-edge{stroke:var(--anatomy-red)}'
   + '.kit-bench .kit-bench--ok>.iso-top{fill:color-mix(in srgb,var(--anatomy-green) 22%,var(--anatomy-lit-top))}'
   + '.kit-bench .kit-bench--erro>.iso-top{fill:color-mix(in srgb,var(--anatomy-red) 22%,var(--anatomy-top))}'
-  + '.kit-bench .kit-bench-lampada--on>.iso-top{fill:color-mix(in srgb,var(--anatomy-green) 35%,var(--anatomy-lit-top))}';
+  + '.kit-bench .kit-bench-lampada--on>.iso-top{fill:color-mix(in srgb,var(--anatomy-green) 35%,var(--anatomy-lit-top))}'
+  + '.kit-bench .kit-cena--on>.iso-top{fill:color-mix(in srgb,var(--anatomy-green) 45%,var(--anatomy-lit-top))}'
+  + '.kit-bench .kit-cena--on>.iso-edge{stroke:var(--anatomy-green)}'
+  + '.kit-bench .kit-cena--erro>.iso-edge{stroke:var(--anatomy-red)}';
 
 const DESENHOS = { bandejas, balanca, pares, trilho, painel };
 
@@ -212,7 +224,8 @@ const DESENHOS = { bandejas, balanca, pares, trilho, painel };
 export function kitPracticeBench(bancada, { width = 520, height = 320, label, standalone = false, tema = null } = {}) {
   const desenhar = DESENHOS[bancada?.tipo];
   if (!desenhar) throw new Error('bancada desconhecida: ' + bancada?.tipo);
-  const { corpo } = desenhar(bancada, width, height, cenaDe(tema));
+  const cena = cenaDe(tema);
+  const { corpo } = desenhar(bancada, width, height, cena && { ...cena, indicadores: indicadoresDe(bancada) });
   const estilo = standalone ? '<style>' + KIT_BENCH_CSS + '</style>' : '';
   return figureSvg({ width, height, label: label ?? descreverBancada(bancada), body: estilo + corpo.join(''), standalone, className: 'kit-bench' });
 }

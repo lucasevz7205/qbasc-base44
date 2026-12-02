@@ -9,6 +9,7 @@ import {
 } from './iso-kit.mjs';
 
 const Z0 = 5; // topo da base (H_BASE da bancada)
+const curto = (texto, max) => (texto.length > max ? texto.slice(0, max - 1) + '…' : texto);
 
 // Painel fino colado a uma face voltada ao observador (+y), sem rotular o gabarito.
 function painel(p, { x, y, w, z, h, tom = 'mid', d = 0.7, className }) {
@@ -22,7 +23,7 @@ const word = {
   fundo: 22,
   larguraMin: 164,
   altura: 52,
-  svg(p, { largura, meiaP }) {
+  svg(p, { largura, meiaP, indicadores = [] }) {
     const W = Math.max(largura - 14, 150);
     const x0 = -W / 2;
     const y = -meiaP - 12; // face de trás da janela
@@ -59,8 +60,20 @@ const word = {
     const yt = yf + 1.3;
     svg += lineSvg(segment([-L / 2 + 8, yt, Z0 + 19.4], [L / 2 - 30, yt, Z0 + 19.4], p), { tone: 'hi' });
     svg += lineSvg(segment([-L / 2 + 8, yt, Z0 + 18.6], [L / 2 - 30, yt, Z0 + 18.6], p), { tone: 'hi' });
-    [14.4, 11.6, 8.8, 6.0].forEach((z, i) => {
-      svg += lineSvg(segment([-L / 2 + 8, yt, Z0 + z], [L / 2 - 8 - (i === 3 ? 22 : 0), yt, Z0 + z], p), { tone: 'mid' });
+    // Lista de verificação do documento: uma linha por saída ou decisão do modelo da prática.
+    // A caixa acende só quando o modelo diz que acende (simular) ou que a decisão está certa.
+    // Sem indicadores (figura sem estado), a página mostra linhas de texto comuns.
+    if (!indicadores.length) {
+      [14.4, 11.6, 8.8, 6.0].forEach((z, i) => {
+        svg += lineSvg(segment([-L / 2 + 8, yt, Z0 + z], [L / 2 - 8 - (i === 3 ? 22 : 0), yt, Z0 + z], p), { tone: 'mid' });
+      });
+      return svg;
+    }
+    indicadores.slice(0, 5).forEach((item, i) => {
+      const z = Z0 + 15.2 - i * 3.1;
+      const classe = item.aceso ? 'kit-cena-caixa kit-cena--on' : item.ok === false ? 'kit-cena-caixa kit-cena--erro' : 'kit-cena-caixa';
+      svg += painel(p, { x: -L / 2 + 5, y: yf + 1.2, w: 2.4, z: z - 0.4, h: 2.2, tom: item.aceso ? 'hi' : 'lo', d: 0.6, className: classe });
+      svg += faceTextSvg(sideMatrix([-L / 2 + 9.6, yf + 1.5], z + 0.2, p, 'left'), curto(item.label, 52), { size: 1.9, tone: item.aceso ? 'hi' : 'mid' });
     });
     return svg;
   },

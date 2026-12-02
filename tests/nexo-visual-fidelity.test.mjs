@@ -71,3 +71,25 @@ test('as figuras do RF 1.5 a 1.7 mostram microfone, onda sonora e legenda', () =
     for (const pratica of kit.practices) assert.ok(cenaNoSvg(desenho(pratica, { modo: 'treino' }), fidelityOf(topicId).cena), pratica.title);
   }
 });
+
+// A cena do Word mostra o mesmo estado que a correção usa: caixa acesa só quando o modelo acende.
+test('a lista de verificação do documento Word acende como as saídas da simulação', () => {
+  const simulacoes = TI11_PRACTICES.filter(pratica => pratica.treino.mecanica === 'simular');
+  assert.ok(simulacoes.length >= 2);
+  const acesas = svg => (svg.match(/kit-cena--on/g) || []).length;
+  for (const pratica of simulacoes) {
+    const modelo = pratica.treino;
+    const certa = Object.fromEntries(modelo.controles.map(controle => [controle.id, controle.expected]));
+    assert.equal(acesas(ti11Bench(modelo, respostaInicial(modelo))), 0, pratica.title + ': nada aceso no início');
+    assert.equal(acesas(ti11Bench(modelo, certa)), modelo.saidas.filter(saida => saida.acende(certa)).length, pratica.title);
+  }
+});
+
+test('a decisão errada aparece vermelha na cena e não acende', () => {
+  const pratica = TI11_PRACTICES.find(item => item.treino.mecanica === 'associar');
+  const modelo = pratica.treino;
+  const errada = Object.fromEntries(modelo.itens.map(item => [item.id, modelo.alvos[(modelo.alvos.findIndex(alvo => alvo.value === item.expected) + 1) % modelo.alvos.length].value]));
+  const svg = ti11Bench(modelo, errada, { corrigido: true });
+  assert.match(svg, /kit-cena--erro/);
+  assert.doesNotMatch(svg, /kit-cena--on/);
+});

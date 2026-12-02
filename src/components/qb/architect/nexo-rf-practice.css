@@ -438,3 +438,12 @@
   background: var(--qb-gold);
   color: var(--qb-navy-deep);
 }
+
+/* Regra geral do Laboratório Visual: a figura é menor e os comandos aparecem junto, na mesma tela. */
+.rf-practice { container-type: inline-size; }
+.rf-bancada svg { max-height: 40vh; }
+@container (min-width: 720px) {
+  .rf-bloco { grid-template-columns: minmax(0, 1.1fr) minmax(260px, 1fr); column-gap: 1.25rem; row-gap: 0; align-items: start; }
+  .rf-bloco > * { grid-column: 2; margin-bottom: .85rem; }
+  .rf-bloco > .rf-bancada { grid-column: 1; grid-row: 1 / span 24; position: sticky; top: .75rem; }
+}
