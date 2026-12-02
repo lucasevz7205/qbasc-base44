@@ -1,0 +1,230 @@
+// Bancada isométrica comum das práticas por Tópico (CP 9, CP 10, TI 1.1).
+// Recebe o modelo da bancada (modeloDaBancada, do motor de correção) e desenha um
+// objeto físico para cada mecânica:
+//   bandejas (classificar) · balança (comparar) · postes e fios (associar)
+//   trilho (ordenar) · painel de botões e lâmpadas (simular)
+// Um bloco só acende quando a correção o marca como certo; uma lâmpada da simulação
+// só acende quando a saída do modelo está acesa. Função pura: mesmo modelo → mesmo SVG.
+
+import {
+  cylinder, depthOf, faceTextSvg, figureSvg, fitProjection, lineOnTop, lineSvg, segment,
+  slabOf, solidSvg, topMatrix,
+} from './iso-kit.mjs';
+
+const H_BASE = 5;
+const curto = (texto, max = 16) => (texto.length > max ? texto.slice(0, max - 1) + '…' : texto);
+
+// Tom da aresta conforme a correção: verde (certo), vermelho (errado) ou neutro.
+const tomDe = ok => (ok === true ? 'green' : ok === false ? 'red' : 'hi');
+const classeDe = (base, ok) => base + (ok === true ? ' kit-bench--ok' : ok === false ? ' kit-bench--erro' : '');
+
+function moldura(largura, profundidade, alturaMax, width, height) {
+  const meiaL = largura / 2;
+  const meiaP = profundidade / 2;
+  const pontos = [];
+  for (const x of [-meiaL, meiaL]) for (const y of [-meiaP, meiaP]) pontos.push([x, y, 0], [x, y, alturaMax]);
+  const p = fitProjection(pontos, width, height, { pad: 18, headroom: 10 });
+  const base = solidSvg(slabOf({ x: -meiaL, y: -meiaP, w: largura, d: profundidade, r: 6 }, 0, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' });
+  return { p, base };
+}
+
+const porProfundidade = pecas => pecas.sort((a, b) => a.depth - b.depth).map(peca => peca.svg).join('');
+
+function bloco(cx, cy, z, p, { ok, w = 18, d = 10, h = 4, className = 'kit-bench-bloco' } = {}) {
+  return {
+    depth: depthOf([cx, cy, z], p),
+    svg: solidSvg(slabOf({ x: cx - w / 2, y: cy - d / 2, w, d, r: 1.5 }, z, h, p, 6, 0.3), {
+      tone: tomDe(ok), crease: 'faint', lit: ok === true, className: classeDe(className, ok),
+    }),
+  };
+}
+
+function rotulo(texto, x, y, p, tamanho = 3.4) {
+  return faceTextSvg(topMatrix([x, y], H_BASE + 0.05, p), curto(texto), { size: tamanho, tone: 'mid', anchor: 'middle' });
+}
+
+// ---------- classificar ----------
+function bandejas(bancada, width, height) {
+  const n = bancada.destinos.length;
+  const passo = 44;
+  const largura = Math.max(n * passo + 16, 120);
+  const { p, base } = moldura(largura, 96, 40, width, height);
+  const pecas = [];
+  const textos = [];
+  bancada.destinos.forEach((destino, i) => {
+    const cx = -((n - 1) * passo) / 2 + i * passo;
+    const bandeja = solidSvg(slabOf({ x: cx - 19, y: -30, w: 38, d: 30, r: 3 }, H_BASE, 3, p, 8, 0.4), { tone: 'mid', crease: 'faint', className: 'kit-bench-bandeja' });
+    // A bandeja e sua pilha formam uma peça: a pilha é sempre desenhada por cima.
+    const pilha = destino.blocos.map((b, k) => bloco(cx, -15, H_BASE + 3 + k * 4.6, p, { ok: b.ok }).svg);
+    pecas.push({ depth: depthOf([cx, -12, H_BASE], p), svg: bandeja + pilha.join('') });
+    textos.push(rotulo(destino.label, cx, 6 + (i % 2) * 7, p, n > 3 ? 3 : 3.4));
+  });
+  soltosNaFrente(bancada.soltos, largura, p, pecas);
+  return { p, corpo: [base, ...textos, porProfundidade(pecas)] };
+}
+
+function soltosNaFrente(soltos, largura, p, pecas) {
+  const n = soltos.length;
+  if (!n) return;
+  const passo = Math.min(22, (largura - 20) / n);
+  soltos.forEach((_, i) => {
+    const cx = -((n - 1) * passo) / 2 + i * passo;
+    pecas.push(bloco(cx, 32, H_BASE, p, { ok: null, w: Math.min(16, passo - 3), d: 8, h: 3, className: 'kit-bench-solto' }));
+  });
+}
+
+// ---------- comparar ----------
+function balanca(bancada, width, height) {
+  const { p, base } = moldura(150, 96, 60, width, height);
+  const [esq, dir] = bancada.destinos;
+  const inclinacao = Math.max(-8, Math.min(8, (dir.blocos.length - esq.blocos.length) * 3));
+  const zPrato = { [esq.value]: 26 + inclinacao, [dir.value]: 26 - inclinacao };
+  const xPrato = { [esq.value]: -42, [dir.value]: 42 };
+  const pecas = [];
+  pecas.push({ depth: depthOf([0, -10, 0], p), svg: solidSvg(cylinder(0, -10, 4, H_BASE, 36, p, 24, 0.3), { tone: 'hi', crease: 'faint', className: 'kit-bench-coluna' }) });
+  const linhas = [lineSvg(segment([-42, -10, zPrato[esq.value] + 14], [42, -10, zPrato[dir.value] + 14], p), { tone: 'hi' })];
+  const textos = [];
+  for (const lado of [esq, dir]) {
+    const x = xPrato[lado.value];
+    const z = zPrato[lado.value];
+    linhas.push(lineSvg(segment([x, -10, z + 2], [x, -10, z + 14], p), { tone: 'mid' }));
+    const prato = solidSvg(cylinder(x, -10, 18, z, 2, p, 40, 0.3), { tone: 'mid', crease: 'faint', className: 'kit-bench-prato' });
+    const pilha = lado.blocos.map((b, k) => bloco(x, -10, z + 2 + k * 4.6, p, { ok: b.ok }).svg);
+    pecas.push({ depth: depthOf([x, -10, z], p), svg: prato + pilha.join('') });
+    textos.push(rotulo(lado.label, x, 22, p, 4));
+  }
+  soltosNaFrente(bancada.soltos, 150, p, pecas);
+  return { p, corpo: [base, ...textos, porProfundidade(pecas), ...linhas] };
+}
+
+// ---------- associar ----------
+function pares(bancada, width, height) {
+  const destinos = bancada.destinos;
+  const n = destinos.length;
+  const passo = 30;
+  const largura = Math.max(n * passo + 20, 120);
+  const { p, base } = moldura(largura, 104, 24, width, height);
+  const xDe = i => -((n - 1) * passo) / 2 + i * passo;
+  const itens = [...bancada.soltos.map(s => ({ ...s, alvo: null, ok: null })),
+    ...destinos.flatMap(dst => dst.blocos.map(b => ({ ...b, alvo: dst.value })))];
+  // Os postes de itens mantêm a ordem do modelo, não a do momento da ligação.
+  itens.sort((a, b) => a.id.localeCompare(b.id));
+  const pecas = [];
+  const fios = [];
+  const textos = [];
+  destinos.forEach((dst, i) => {
+    pecas.push({ depth: depthOf([xDe(i), 26, H_BASE], p), svg: solidSvg(cylinder(xDe(i), 26, 5, H_BASE, 10, p, 24, 0.3), { tone: 'mid', crease: 'faint', className: 'kit-bench-alvo' }) });
+    textos.push(rotulo(dst.label, xDe(i), 36 + (i % 2) * 8, p, 3));
+  });
+  const mItens = itens.length;
+  itens.forEach((item, i) => {
+    const x = -((mItens - 1) * passo) / 2 + i * passo;
+    pecas.push({
+      depth: depthOf([x, -26, H_BASE], p),
+      svg: solidSvg(cylinder(x, -26, 5, H_BASE, 10, p, 24, 0.3), {
+        tone: tomDe(item.ok), crease: 'faint', lit: item.ok === true, className: classeDe('kit-bench-item', item.ok),
+      }),
+    });
+    if (item.alvo) {
+      const j = destinos.findIndex(dst => dst.value === item.alvo);
+      fios.push(lineSvg(lineOnTop([x, -26], [xDe(j), 26], H_BASE + 10, p), { tone: tomDe(item.ok) }));
+    }
+  });
+  return { p, corpo: [base, ...textos, porProfundidade(pecas), ...fios] };
+}
+
+// ---------- ordenar ----------
+function trilho(bancada, width, height) {
+  const n = bancada.posicoes.length;
+  const passo = 32;
+  const largura = Math.max(n * passo + 20, 120);
+  const { p, base } = moldura(largura, 70, 20, width, height);
+  const pecas = [];
+  const trilhoSvg = solidSvg(slabOf({ x: -largura / 2 + 8, y: -6, w: largura - 16, d: 12, r: 3 }, H_BASE, 2, p, 8, 0.3), { tone: 'mid', crease: 'faint', className: 'kit-bench-trilho' });
+  const textos = [];
+  bancada.posicoes.forEach((pos, i) => {
+    const cx = -((n - 1) * passo) / 2 + i * passo;
+    pecas.push(bloco(cx, 0, H_BASE + 2, p, { ok: pos.ok, w: 24, d: 14, h: 6 }));
+    textos.push(rotulo(String(pos.posicao), cx, 18, p, 4));
+  });
+  return { p, corpo: [base, trilhoSvg, ...textos, porProfundidade(pecas)] };
+}
+
+// ---------- simular ----------
+function painel(bancada, width, height) {
+  const nc = bancada.controles.length;
+  const ns = bancada.saidas.length;
+  const passoC = 34;
+  const passoS = 30;
+  const largura = Math.max(nc * passoC, ns * passoS, 100) + 24;
+  const { p, base } = moldura(largura, 100, 20, width, height);
+  const pecas = [];
+  const ponteiros = [];
+  const textos = [];
+  bancada.controles.forEach((ctl, i) => {
+    const cx = -((nc - 1) * passoC) / 2 + i * passoC;
+    const cy = -18;
+    pecas.push({
+      depth: depthOf([cx, cy, H_BASE], p),
+      svg: solidSvg(cylinder(cx, cy, 10, H_BASE, 6, p, 32, 0.5), { tone: tomDe(ctl.ok), crease: 'faint', className: classeDe('kit-bench-botao', ctl.ok) }),
+    });
+    if (ctl.indice >= 0) {
+      const passoAng = ctl.total > 1 ? 120 / (ctl.total - 1) : 0;
+      const ang = ((-60 + ctl.indice * passoAng) - 90) * Math.PI / 180;
+      ponteiros.push(lineSvg(lineOnTop([cx, cy], [cx + Math.cos(ang) * 8, cy + Math.sin(ang) * 8], H_BASE + 6.2, p), { tone: 'hi' }));
+    }
+    textos.push(rotulo(ctl.label, cx, -4 + (i % 2) * 6, p, 3));
+  });
+  bancada.saidas.forEach((saida, i) => {
+    const cx = -((ns - 1) * passoS) / 2 + i * passoS;
+    pecas.push({
+      depth: depthOf([cx, 22, H_BASE], p),
+      svg: solidSvg(cylinder(cx, 22, 5, H_BASE, 3, p, 24, 0.3), {
+        tone: saida.acesa ? 'hi' : 'lo', crease: 'faint', lit: saida.acesa,
+        className: saida.acesa ? 'kit-bench-lampada kit-bench-lampada--on' : 'kit-bench-lampada',
+      }),
+    });
+    textos.push(rotulo(saida.label, cx, 32 + (i % 2) * 7, p, 2.8));
+  });
+  return { p, corpo: [base, ...textos, porProfundidade(pecas), ...ponteiros] };
+}
+
+// Tons da correção na bancada (o kit Anatomy acende arestas em branco; aqui certo = verde, errado = carmesim).
+export const KIT_BENCH_CSS = '.kit-bench .kit-bench--ok>.iso-edge{stroke:var(--anatomy-green)}'
+  + '.kit-bench .kit-bench--erro>.iso-edge{stroke:var(--anatomy-red)}'
+  + '.kit-bench .kit-bench--ok>.iso-top{fill:color-mix(in srgb,var(--anatomy-green) 22%,var(--anatomy-lit-top))}'
+  + '.kit-bench .kit-bench--erro>.iso-top{fill:color-mix(in srgb,var(--anatomy-red) 22%,var(--anatomy-top))}'
+  + '.kit-bench .kit-bench-lampada--on>.iso-top{fill:color-mix(in srgb,var(--anatomy-green) 35%,var(--anatomy-lit-top))}';
+
+const DESENHOS = { bandejas, balanca, pares, trilho, painel };
+
+/**
+ * @param {object} bancada  saída de modeloDaBancada
+ * @param {{ width?: number, height?: number, label?: string, standalone?: boolean }} [opcoes]
+ * @returns {string} SVG completo
+ */
+export function kitPracticeBench(bancada, { width = 520, height = 320, label, standalone = false } = {}) {
+  const desenhar = DESENHOS[bancada?.tipo];
+  if (!desenhar) throw new Error('bancada desconhecida: ' + bancada?.tipo);
+  const { corpo } = desenhar(bancada, width, height);
+  const estilo = standalone ? '<style>' + KIT_BENCH_CSS + '</style>' : '';
+  return figureSvg({ width, height, label: label ?? descreverBancada(bancada), body: estilo + corpo.join(''), standalone, className: 'kit-bench' });
+}
+
+// Descrição textual da bancada, usada como rótulo acessível.
+export function descreverBancada(bancada) {
+  if (bancada.tipo === 'trilho') return 'Trilho com ' + bancada.posicoes.length + ' etapas: ' + bancada.posicoes.map(pos => pos.posicao + '. ' + pos.label).join('; ');
+  if (bancada.tipo === 'painel') {
+    const acesas = bancada.saidas.filter(s => s.acesa).map(s => s.label);
+    return 'Painel com ' + bancada.controles.length + ' controles; lâmpadas acesas: ' + (acesas.length ? acesas.join(', ') : 'nenhuma');
+  }
+  const nome = { bandejas: 'Bandejas', balanca: 'Balança', pares: 'Postes ligados' }[bancada.tipo];
+  return nome + ': ' + bancada.destinos.map(dst => dst.label + ' (' + dst.blocos.length + ')').join(', ') + (bancada.soltos.length ? '; ' + bancada.soltos.length + ' sem lugar' : '');
+}
+
+// Elementos acesos esperados para um modelo, para conferência de testes.
+export function acesosEsperados(bancada) {
+  if (bancada.tipo === 'painel') return bancada.saidas.filter(s => s.acesa).length;
+  if (bancada.tipo === 'trilho') return bancada.posicoes.filter(pos => pos.ok === true).length;
+  return bancada.destinos.reduce((total, dst) => total + dst.blocos.filter(b => b.ok === true).length, 0);
+}
