@@ -22,4 +22,9 @@ export default [
       "no-unused-vars": ["warn", { argsIgnorePattern: "^_", varsIgnorePattern: "^_" }],
     },
   },
+  {
+    // Node expõe structuredClone como global; o teste central-kits usa-o em um .mjs.
+    files: ["tests/central-kits.test.mjs"],
+    languageOptions: { globals: { structuredClone: "readonly" } },
+  },
 ];
