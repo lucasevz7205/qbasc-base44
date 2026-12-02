@@ -258,26 +258,6 @@
           }
         },
         {
-          "id": "kit-arr-rf-1-reconhecimento-de-fala-e-transcricao-de-2026-11-22-r4.3",
-          "t": "Pontuação Automática, Capitalização e Normalização Inversa (1.5)",
-          "n": "Saída crua é minúscula/sem pontuação · ITN: 'cinquenta reais' → 'R$ 50' · Limpa remove disfluências",
-          "x": {
-            "e": "O núcleo clássico do ASR entrega palavras em minúsculas, sem pontuação e com números por extenso. O pós-processamento envolve: pontuação automática (classificação tipo BERT somada a pistas prosódicas, ou direta em modelos E2E como Whisper), capitalização/truecasing (maiúsculas em nomes próprios, siglas e cargos como 'Senhor Presidente') e normalização inversa de texto — ITN (converte forma falada em escrita padronizada, ex.: 'artigo quinto' → 'art. 5º', caminho inverso à normalização do TTS). Na edição, a transcrição literal (verbatim) preserva disfluências ('éé', repetições), enquanto a transcrição limpa as remove, aproximando-se das notas taquigráficas.",
-            "trap": "Inverter a direção da ITN (dizer que ela transforma 'R$ 50' em 'cinquenta reais', tarefa que pertence ao TTS), ou confundir transcrição literal com transcrição limpa.",
-            "src": "Etapa 02 — seção 1.1.1 (p. 25); Aula Bloco 1, p. 28-32"
-          }
-        },
-        {
-          "id": "kit-arr-rf-1-reconhecimento-de-fala-e-transcricao-de-2026-11-22-r4.4",
-          "t": "Desafios do Português Brasileiro e Escada de Adaptação (1.6)",
-          "n": "Desigualdade de dados no treino · Escada: lista de frases → prompt → ML personalizado → fine-tuning",
-          "x": {
-            "e": "O português brasileiro sofre com menor proporção de dados no treino (cerca de 2/3 do Whisper original eram em inglês; bases em PT-BR incluem CORAA e Common Voice), grande diversidade de sotaques regionais, homófonos ('sessão/cessão/seção') e, no ambiente parlamentar, vocabulário regimental, sobrenomes de deputados, siglas, reverberação e apartes. A escada de adaptação ao domínio vai do mais barato ao mais custoso: (1) lista de frases/reforço (biasing), (2) prompts de contexto (como no Whisper), (3) modelo de linguagem personalizado (usa só acervo de texto, como notas taquigráficas), e (4) ajuste fino acústico (exige pares áudio+texto), apoiados por pós-correção por LLM.",
-            "trap": "Afirmar que um acervo apenas de notas taquigráficas antigas (sem áudio) serve para fazer ajuste fino acústico (ele serve para modelo de linguagem personalizado).",
-            "src": "Aula Bloco 1, p. 33-39; Etapa 02 — Na prática da Câmara (p. 32)"
-          }
-        },
-        {
           "id": "kit-arr-rf-1-reconhecimento-de-fala-e-transcricao-de-2026-11-22-r4.5",
           "t": "Streaming vs. Lote, Ferramentas/APIs e Revisão Humana (1.7–1.8)",
           "n": "Parciais mudam; finais são fixos · Câmara usa Whisper large-v3 no Escriba com revisão obrigatória",
@@ -406,11 +386,6 @@
       "rotulo": "O decodificador autorregressivo gera fluência ao prever o próximo token, mas favorece alucinações em trechos de silêncio ou ruído.",
       "de": "kit-arr-rf-1-reconhecimento-de-fala-e-transcricao-de-2026-11-22-r2.4",
       "para": "kit-arr-rf-1-reconhecimento-de-fala-e-transcricao-de-2026-11-22-r3.4"
-    },
-    {
-      "rotulo": "Palavras fora do vocabulário (OOV), sobretudo nomes de deputados e siglas regimentais, exigem subpalavras e a escada de adaptação do domínio.",
-      "de": "kit-arr-rf-1-reconhecimento-de-fala-e-transcricao-de-2026-11-22-r3.1",
-      "para": "kit-arr-rf-1-reconhecimento-de-fala-e-transcricao-de-2026-11-22-r4.4"
     },
     {
       "rotulo": "Na fórmula da WER, frases inteiras alucinadas contam como inserções (I) e podem fazer a taxa ultrapassar 100%.",

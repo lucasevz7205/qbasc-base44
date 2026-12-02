@@ -1,0 +1,356 @@
+[
+  {
+    "id": "ti-1-4-c01",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1",
+    "pergunta": "Quais dois aspectos do acesso são definidos ao configurar um link de compartilhamento?",
+    "resposta": [
+      "Escopo do link",
+      "Nível de permissão"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento.",
+    "tema": "Compartilhamento e permissões"
+  },
+  {
+    "id": "ti-1-4-c02",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1",
+    "pergunta": "O que pode restringir as opções de compartilhamento oferecidas pela mesma organização?",
+    "resposta": [
+      "A conta usada",
+      "A política da organização"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento.",
+    "tema": "Compartilhamento e permissões"
+  },
+  {
+    "id": "ti-1-4-c03",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1",
+    "pergunta": "Qual configuração precisa mudar para que um destinatário passe da leitura à edição?",
+    "resposta": [
+      "Nível de permissão"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento.",
+    "tema": "Compartilhamento e permissões"
+  },
+  {
+    "id": "ti-1-4-c04",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.1",
+    "pergunta": "O que o escopo de um link de compartilhamento determina?",
+    "resposta": [
+      "Quem pode usar o link"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento.",
+    "tema": "Compartilhamento e permissões"
+  },
+  {
+    "id": "ti-1-4-c05",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.1.1",
+    "pergunta": "Qual opção limita o uso do link aos destinatários escolhidos por quem compartilha?",
+    "resposta": [
+      "Pessoas específicas"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento.",
+    "tema": "Compartilhamento e permissões"
+  },
+  {
+    "id": "ti-1-4-c06",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.2",
+    "pergunta": "O que o nível de permissão determina para quem recebe acesso ao conteúdo?",
+    "resposta": [
+      "As ações autorizadas"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento.",
+    "tema": "Compartilhamento e permissões"
+  },
+  {
+    "id": "ti-1-4-c07",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.2.1",
+    "pergunta": "Qual ação exige uma permissão adicional quando o destinatário só tem acesso de leitura?",
+    "resposta": [
+      "Editar o conteúdo"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento.",
+    "tema": "Compartilhamento e permissões"
+  },
+  {
+    "id": "ti-1-4-c08",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.3",
+    "pergunta": "Por que as opções de compartilhamento podem variar de um ambiente para outro?",
+    "resposta": [
+      "Conta",
+      "Política da organização"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento.",
+    "tema": "Compartilhamento e permissões"
+  },
+  {
+    "id": "ti-1-4-c09",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2",
+    "pergunta": "Em que estado um arquivo precisa ser baixado pela rede para abrir?",
+    "resposta": [
+      "Somente online"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Arquivos Sob Demanda"
+  },
+  {
+    "id": "ti-1-4-c10",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2",
+    "pergunta": "Onde deve estar o conteúdo do arquivo para que ele possa ser aberto durante uma queda de conexão?",
+    "resposta": [
+      "No dispositivo"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Arquivos Sob Demanda"
+  },
+  {
+    "id": "ti-1-4-c11",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.1",
+    "pergunta": "De que o dispositivo precisa para abrir um arquivo que ainda está somente online?",
+    "resposta": [
+      "Conexão de rede"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Arquivos Sob Demanda"
+  },
+  {
+    "id": "ti-1-4-c12",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.1.1",
+    "pergunta": "Que operação traz para o dispositivo os dados de um arquivo que está somente online?",
+    "resposta": [
+      "Download"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Arquivos Sob Demanda"
+  },
+  {
+    "id": "ti-1-4-c13",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.2",
+    "pergunta": "Qual é o efeito de conservar os dados do arquivo no dispositivo quando a rede fica indisponível?",
+    "resposta": [
+      "O arquivo pode ser aberto"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Arquivos Sob Demanda"
+  },
+  {
+    "id": "ti-1-4-c14",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.2.1",
+    "pergunta": "Qual opção conserva o arquivo baixado para consulta durante uma viagem sem internet?",
+    "resposta": [
+      "Manter sempre no dispositivo"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Arquivos Sob Demanda"
+  },
+  {
+    "id": "ti-1-4-c15",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.2.2",
+    "pergunta": "Que efeito manter um arquivo sempre no dispositivo tem sobre o armazenamento do computador?",
+    "resposta": [
+      "Ocupa espaço local"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Arquivos Sob Demanda"
+  },
+  {
+    "id": "ti-1-4-c16",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3",
+    "pergunta": "Qual operação é indicada para recuperar espaço ocupado no dispositivo por um arquivo do OneDrive?",
+    "resposta": [
+      "Liberar espaço"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Sincronização e espaço local"
+  },
+  {
+    "id": "ti-1-4-c17",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3",
+    "pergunta": "Qual ação na pasta sincronizada pode remover o arquivo também da nuvem?",
+    "resposta": [
+      "Excluir o arquivo"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Sincronização e espaço local"
+  },
+  {
+    "id": "ti-1-4-c18",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3.1",
+    "pergunta": "Que efeito pode ocorrer no OneDrive quando alguém apaga um arquivo da pasta sincronizada do computador?",
+    "resposta": [
+      "Exclusão do arquivo na nuvem"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Sincronização e espaço local"
+  },
+  {
+    "id": "ti-1-4-c19",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3.2",
+    "pergunta": "Sobre qual armazenamento atua a opção Liberar espaço?",
+    "resposta": [
+      "O armazenamento do dispositivo"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Sincronização e espaço local"
+  },
+  {
+    "id": "ti-1-4-c20",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3.2.1",
+    "pergunta": "Ao remover um arquivo da pasta sincronizada, onde mais essa remoção pode ter efeito?",
+    "resposta": [
+      "No OneDrive"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Sincronização e espaço local"
+  },
+  {
+    "id": "ti-1-4-c21",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4",
+    "pergunta": "Qual recurso permite recuperar a redação anterior de um documento que continua na pasta?",
+    "resposta": [
+      "Histórico de versões"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões.",
+    "tema": "Recuperação de arquivos e versões"
+  },
+  {
+    "id": "ti-1-4-c22",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4",
+    "pergunta": "Qual recurso deve ser consultado para recuperar um arquivo que foi excluído?",
+    "resposta": [
+      "Lixeira"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões e lixeira.",
+    "tema": "Recuperação de arquivos e versões"
+  },
+  {
+    "id": "ti-1-4-c23",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4",
+    "pergunta": "O que deve ser verificado para saber qual limite de recuperação pela lixeira se aplica?",
+    "resposta": [
+      "A conta usada"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões e lixeira.",
+    "tema": "Recuperação de arquivos e versões"
+  },
+  {
+    "id": "ti-1-4-c24",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4.1",
+    "pergunta": "O que pode ser recuperado pelo histórico de versões depois que alguém sobrescreve um documento?",
+    "resposta": [
+      "O conteúdo anterior do documento"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões.",
+    "tema": "Recuperação de arquivos e versões"
+  },
+  {
+    "id": "ti-1-4-c25",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4.2",
+    "pergunta": "Em que situação a lixeira do OneDrive pode restaurar um arquivo?",
+    "resposta": [
+      "Após a exclusão, enquanto estiver disponível na lixeira"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões e lixeira.",
+    "tema": "Recuperação de arquivos e versões"
+  },
+  {
+    "id": "ti-1-4-c26",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4.3",
+    "pergunta": "Que fator deve ser consultado antes de aplicar à lixeira um prazo de recuperação observado em outro ambiente?",
+    "resposta": [
+      "Os limites da conta"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões e lixeira.",
+    "tema": "Recuperação de arquivos e versões"
+  },
+  {
+    "id": "ti-1-4-c27",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5",
+    "pergunta": "Como se chama a edição em conjunto do mesmo arquivo compartilhado?",
+    "resposta": [
+      "Coautoria"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões.",
+    "tema": "Coautoria e salvamento"
+  },
+  {
+    "id": "ti-1-4-c28",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5",
+    "pergunta": "Qual processo pode levar à nuvem a exclusão de um arquivo feita na pasta vinculada do computador?",
+    "resposta": [
+      "Sincronização"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Coautoria e salvamento"
+  },
+  {
+    "id": "ti-1-4-c29",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.1",
+    "pergunta": "Sobre qual arquivo recaem as alterações dos participantes na coautoria?",
+    "resposta": [
+      "O mesmo arquivo compartilhado"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões.",
+    "tema": "Coautoria e salvamento"
+  },
+  {
+    "id": "ti-1-4-c30",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.1.1",
+    "pergunta": "Além do local em que foi salvo, o que precisa ser verificado no próprio arquivo antes de usá-lo em coautoria?",
+    "resposta": [
+      "Compatibilidade com edição compartilhada"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões.",
+    "tema": "Coautoria e salvamento"
+  },
+  {
+    "id": "ti-1-4-c31",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.1.2",
+    "pergunta": "Em quais dois locais o arquivo pode ficar salvo para edição compartilhada?",
+    "resposta": [
+      "OneDrive",
+      "SharePoint"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões.",
+    "tema": "Coautoria e salvamento"
+  },
+  {
+    "id": "ti-1-4-c32",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.1.3",
+    "pergunta": "Que nível de acesso permite a um participante alterar o arquivo compartilhado?",
+    "resposta": [
+      "Permissão de edição"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões.",
+    "tema": "Coautoria e salvamento"
+  },
+  {
+    "id": "ti-1-4-c33",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.2",
+    "pergunta": "Qual permissão continua necessária para alterar um arquivo compartilhado que já está sincronizado?",
+    "resposta": [
+      "Permissão de edição"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões.",
+    "tema": "Coautoria e salvamento"
+  },
+  {
+    "id": "ti-1-4-c34",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.2.1",
+    "pergunta": "Como se chama o recurso de salvamento automático no Microsoft 365?",
+    "resposta": [
+      "AutoSave"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões.",
+    "tema": "Coautoria e salvamento"
+  },
+  {
+    "id": "ti-1-4-c35",
+    "no": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.2.2",
+    "pergunta": "Que mudança feita na pasta do computador pode atingir o arquivo no OneDrive pela sincronização?",
+    "resposta": [
+      "A exclusão do arquivo"
+    ],
+    "fonte": "OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda.",
+    "tema": "Coautoria e salvamento"
+  }
+]

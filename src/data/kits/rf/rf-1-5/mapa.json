@@ -1,0 +1,483 @@
+{
+  "topico": "rf-1-5",
+  "materia": "rf",
+  "centro": "Pontuação automática e capitalização em transcrições",
+  "ramos": [
+    {
+      "id": "r1",
+      "t": "Saída crua e pontuação",
+      "refs": [
+        32,
+        60,
+        86,
+        87,
+        88
+      ],
+      "x": {
+        "e": "O reconhecimento automático de fala, ou ASR, transforma áudio em uma sequência de palavras. A saída crua dos reconhecedores clássicos costuma vir em minúsculas, sem pontuação e com números por extenso. A formatação aplica convenções da escrita, como sinais, maiúsculas e representações numéricas.",
+        "ex": "Na aula, «senhor presidente peço a palavra pela ordem» aparece, depois de formatado, como «Senhor Presidente, peço a palavra pela ordem.»",
+        "trap": "Acertar as palavras ainda pode deixar o trecho difícil de ler em uma ata.",
+        "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–32 e 55."
+      },
+      "f": [
+        {
+          "id": "r1.1",
+          "t": "Saída do reconhecedor clássico",
+          "refs": [
+            32,
+            60,
+            86
+          ],
+          "x": {
+            "e": "A saída crua é o texto antes da formatação. Os reconhecedores clássicos eram treinados para devolver as palavras pronunciadas. Por isso, um número dito em voz alta pode aparecer escrito por extenso, mesmo quando a versão final usaria algarismos.",
+            "ex": "A Etapa 06 conserva «número doze» no exemplo antes da normalização.",
+            "trap": "A grafia «nº 12» já incorpora normalização de texto.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29, 32 e 55. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3."
+          }
+        },
+        {
+          "id": "r1.2",
+          "t": "Inserção de sinais",
+          "refs": [
+            32,
+            33,
+            87,
+            88
+          ],
+          "x": {
+            "e": "A pontuação automática decide onde acrescentar sinais à sequência já reconhecida, preservando as palavras e sua ordem. Uma vírgula pode separar um chamamento do restante da frase. O ponto pode encerrar uma sentença e a interrogação pode marcar uma pergunta.",
+            "ex": "Em «Senhor Presidente, peço a palavra pela ordem.», a vírgula separa o chamamento e o ponto encerra o pedido.",
+            "trap": "Converter «doze por cento» em «12%» é normalização de texto.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–30. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5."
+          },
+          "f": [
+            {
+              "id": "r1.2.1",
+              "t": "Restauração na fala lida",
+              "n": "Na distinção feita por alguns autores, a restauração procura recuperar a pontuação de um texto lido em voz alta.",
+              "refs": [
+                87,
+                88
+              ],
+              "x": {
+                "e": "Na acepção usada por alguns autores, restauração é a tentativa de reconstruir os sinais que já estavam no texto escrito antes de ele ser lido em voz alta.",
+                "ex": "Na leitura de um pronunciamento escrito, o roteiro fornece a pontuação original que o sistema tenta reconstituir.",
+                "trap": "A apostila atribui essa distinção terminológica a alguns autores e também emprega restauração no sentido amplo de inserir sinais.",
+                "src": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 2–3 e 5."
+              }
+            },
+            {
+              "id": "r1.2.2",
+              "t": "Predição na fala espontânea",
+              "n": "Na mesma distinção, a predição atribui sinais a uma fala espontânea, para a qual não havia pontuação original.",
+              "refs": [
+                87,
+                88
+              ],
+              "x": {
+                "e": "Predição é a escolha dos sinais a partir de uma fala espontânea. Nesse caso, o sistema infere como pontuar uma fala produzida sem um texto-base pontuado.",
+                "ex": "A apostila inclui boa parte do debate parlamentar nessa situação.",
+                "trap": "Um orador que improvisa pode fazer pausas sem que exista um roteiro com sinais a recuperar.",
+                "src": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3 e 5."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "t": "Pistas e arranjos de pontuação",
+      "refs": [
+        33,
+        60,
+        67,
+        68,
+        89,
+        90,
+        91
+      ],
+      "x": {
+        "e": "O sistema pode inferir a pontuação pelas palavras reconhecidas, pela maneira como foram pronunciadas ou pela combinação dessas pistas. No arranjo clássico, um segundo modelo acrescenta sinais depois do reconhecimento. No arranjo integrado, o próprio reconhecedor gera a transcrição pontuada.",
+        "ex": "A aula apresenta a classificação em etapa posterior com modelos do tipo BERT e a saída pontuada diretamente pelo Whisper.",
+        "trap": "A necessidade de uma etapa separada depende do arranjo adotado.",
+        "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–30 e 55. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3 e 5."
+      },
+      "f": [
+        {
+          "id": "r2.1",
+          "t": "Pistas para decidir sinais",
+          "refs": [
+            33,
+            89,
+            90
+          ],
+          "x": {
+            "e": "As pistas lexicais vêm das palavras e de sua ordem. As prosódicas vêm de características da fala, como pausas e entonação. Combinar as duas ajuda sobretudo a distinguir afirmações de perguntas, embora aumente a complexidade de construir o sistema.",
+            "ex": "«Quem vem?» pode ser uma pergunta sem subida de tom. A palavra «quem» oferece uma pista lexical.",
+            "trap": "Uma pergunta pode terminar sem entonação ascendente.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–30. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3."
+          },
+          "f": [
+            {
+              "id": "r2.1.1",
+              "t": "Pistas das palavras reconhecidas",
+              "n": "As palavras e sua ordem ajudam a decidir onde pontuar. Erros de reconhecimento podem comprometer essas pistas.",
+              "refs": [
+                33,
+                89,
+                90
+              ],
+              "x": {
+                "e": "Uma pista lexical é um indício dado pelas palavras reconhecidas e pela posição delas na frase. Se o reconhecedor transcreve incorretamente uma palavra interrogativa, o modelo de pontuação pode perder o indício de que se trata de uma pergunta.",
+                "ex": "«Por que» no início da frase sugere que ela pode terminar com interrogação.",
+                "trap": "Um modelo aplicado depois do reconhecimento continua sujeito a erros no texto que recebe.",
+                "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 30. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3 e 6."
+              }
+            },
+            {
+              "id": "r2.1.2",
+              "t": "Pistas prosódicas do áudio",
+              "n": "Pausas, entonação, alongamento de sílabas, velocidade da fala e energia da voz podem orientar a pontuação.",
+              "refs": [
+                33,
+                89,
+                90
+              ],
+              "x": {
+                "e": "A prosódia reúne características da maneira de falar, como silêncios, subidas e quedas de tom, alongamento de sílabas, velocidade e energia da voz. Uma pausa com queda de tom pode sugerir fim de sentença. A pausa também pode ocorrer por hesitação ou respiração.",
+                "ex": "A apostila descreve um parlamentar que para no meio da frase para procurar uma palavra, com a ideia ainda em andamento.",
+                "trap": "Pontuar automaticamente toda pausa pode interromper uma sentença pela metade.",
+                "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–30. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3."
+              }
+            }
+          ]
+        },
+        {
+          "id": "r2.2",
+          "t": "Arranjos para gerar pontuação",
+          "refs": [
+            60,
+            67,
+            68,
+            91
+          ],
+          "x": {
+            "e": "No arranjo em duas etapas, primeiro se reconhecem as palavras e depois outro modelo insere sinais. No arranjo integrado, a pontuação já faz parte do texto gerado pelo reconhecedor. Alguns serviços comerciais também oferecem ao usuário a opção de ativar ou desativar a pontuação automática.",
+            "ex": "O Whisper produz transcrição já pontuada na saída do próprio reconhecedor.",
+            "trap": "A opção oferecida ao usuário, por si só, é insuficiente para identificar a arquitetura interna do serviço.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–30 e 55. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5."
+          },
+          "f": [
+            {
+              "id": "r2.2.1",
+              "t": "Classificação em etapa posterior",
+              "n": "Um segundo modelo classifica o que vem após cada palavra. Modelos da família BERT usam o contexto dos dois lados da palavra.",
+              "refs": [
+                33,
+                60,
+                68,
+                91
+              ],
+              "x": {
+                "e": "A aula apresenta a pontuação como classificação de tokens, unidades do texto. Para cada palavra da sequência, o modelo escolhe uma classe, como ausência de sinal, vírgula, ponto ou interrogação. Modelos pré-treinados da família BERT usam o contexto anterior e posterior à palavra.",
+                "ex": "Um «por que» no início da frase pode ajudar o modelo a escolher a interrogação depois da última palavra.",
+                "trap": "A ausência de sinal também é uma classe possível.",
+                "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–30 e 32."
+              }
+            },
+            {
+              "id": "r2.2.2",
+              "t": "Formatação integrada no Whisper",
+              "n": "O Whisper foi treinado com transcrições já pontuadas e capitalizadas e gera formatação na própria saída.",
+              "refs": [
+                51,
+                67,
+                68,
+                91
+              ],
+              "x": {
+                "e": "O Whisper é um reconhecedor de ponta a ponta. Ele recebe áudio e gera texto diretamente. O treinamento com transcrições que já continham pontuação e maiúsculas permite que essas marcas apareçam na mesma saída em que o modelo gera as palavras.",
+                "ex": "A apostila cita um estudo que avaliou a pontuação do Whisper em histórias de vida faladas espontaneamente no acervo do Museu da Pessoa.",
+                "trap": "No exemplo do Whisper, o próprio reconhecedor já fornece a saída pontuada e capitalizada.",
+                "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 12 e 30. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "t": "Capitalização e normalização inversa",
+      "refs": [
+        34,
+        35,
+        37,
+        60,
+        87,
+        88,
+        97
+      ],
+      "x": {
+        "e": "A capitalização define quais letras devem aparecer em maiúsculas ou minúsculas. A normalização inversa de texto converte uma expressão falada em sua grafia convencional, usando, conforme o caso, algarismos, abreviações ou símbolos.",
+        "ex": "A grafia «Senhor Presidente» exemplifica a capitalização. A transformação de «doze por cento» em «12%» exemplifica a normalização inversa.",
+        "trap": "Trocar palavras por uma representação numérica é uma decisão de normalização.",
+        "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 30–31. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5–6."
+      },
+      "f": [
+        {
+          "id": "r3.1",
+          "t": "Decisões de capitalização",
+          "refs": [
+            34,
+            60,
+            67,
+            68,
+            87,
+            88
+          ],
+          "x": {
+            "e": "Truecasing é o ajuste da caixa, ou seja, de maiúsculas e minúsculas, conforme a posição da palavra e o que ela designa. Um classificador pode escolher entre tudo em minúsculas, inicial maiúscula ou tudo em maiúsculas. Um modelo de ponta a ponta pode gerar diretamente as letras na caixa adequada.",
+            "ex": "A aula usa «Brasília» como nome próprio com inicial maiúscula e «TCU» como sigla em maiúsculas.",
+            "trap": "Uniformizar toda a transcrição em minúsculas elimina distinções que o truecasing procura recuperar.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 30–31. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 6."
+          },
+          "f": [
+            {
+              "id": "r3.1.1",
+              "t": "Posição e tipo de expressão",
+              "n": "A capitalização abrange início de sentença, nomes próprios e siglas. A aula também exemplifica instituições e fórmulas de tratamento.",
+              "refs": [
+                34,
+                60,
+                87,
+                88
+              ],
+              "x": {
+                "e": "Uma inicial maiúscula pode marcar o começo de uma sentença ou integrar a grafia de um nome próprio. A aula inclui nomes de instituições e fórmulas de tratamento, expressões usadas para se dirigir a alguém. Algumas siglas, como STF, aparecem inteiramente em maiúsculas.",
+                "ex": "A aula cita «Maria», «Câmara dos Deputados», «Vossa Excelência» e «STF».",
+                "trap": "A posição inicial da sentença é apenas um dos critérios para usar maiúsculas.",
+                "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 30. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3 e 5."
+              }
+            },
+            {
+              "id": "r3.1.2",
+              "t": "Caixa conforme o contexto",
+              "n": "O contexto orienta o uso da caixa. A capitalização também pode afetar a extração automática de nomes de instituições.",
+              "refs": [
+                35
+              ],
+              "x": {
+                "e": "As palavras vizinhas ajudam a decidir se um termo tem uso comum ou faz parte do nome de uma entidade. Um sistema de extração automática de nomes de instituições pode usar a capitalização como indício e deixar passar uma instituição escrita em minúsculas.",
+                "ex": "A aula contrapõe «banco da praça» a «Banco Central do Brasil» e cita «senado federal» em minúsculas como exemplo de grafia que pode prejudicar a extração.",
+                "trap": "A palavra «banco» pode exigir caixas diferentes conforme o contexto.",
+                "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 31."
+              }
+            }
+          ]
+        },
+        {
+          "id": "r3.2",
+          "t": "Normalização inversa de texto",
+          "refs": [
+            35,
+            37,
+            60,
+            97
+          ],
+          "x": {
+            "e": "A normalização inversa de texto, ou ITN, leva a forma falada à escrita padronizada. Ela aplica, por exemplo, convenções de datas, moedas, porcentagens e referências legais. Na síntese de fala, ou TTS, a normalização faz o caminho da forma escrita para a forma falada.",
+            "ex": "A ITN transforma «doze por cento» em «12%». O TTS lê «R$ 50» como «cinquenta reais».",
+            "trap": "A leitura em voz alta de algarismos e símbolos corresponde à direção da normalização no TTS.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 31–32, 55 e 68. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5."
+          }
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "t": "Efeitos sobre texto e sentido",
+      "refs": [
+        32,
+        33,
+        93
+      ],
+      "x": {
+        "e": "A pontuação organiza a sequência de palavras, torna a leitura mais fácil e ajuda a reconhecer onde termina uma ideia. Com as mesmas palavras na mesma ordem, uma vírgula pode mudar o alcance de uma negação e inverter a orientação dada. Os limites entre sentenças também importam para o processamento posterior do texto.",
+        "ex": "A aula contrasta «Não, espere.» com «Não espere.». O primeiro enunciado pede que se espere. O segundo pede que se prossiga sem esperar.",
+        "trap": "Uma transcrição com todas as palavras corretas ainda pode inverter o sentido da fala.",
+        "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3, 5–6."
+      },
+      "f": [
+        {
+          "id": "r4.1",
+          "t": "Legibilidade e fronteiras do texto",
+          "refs": [
+            28,
+            32,
+            59,
+            93
+          ],
+          "x": {
+            "e": "A segmentação em sentenças decide onde cada sentença termina. Um ponto final pode explicitar esse limite. A segmentação de falantes delimita trechos do áudio conforme a mudança de orador. A diarização associa esses intervalos a rótulos de falantes e responde quem falou quando.",
+            "ex": "No exemplo da aula, o ponto separa o pedido de palavra da observação sobre a pauta. Na questão do tribunal, a diarização devolve intervalos identificados por rótulos de voz.",
+            "trap": "Um mesmo orador pode continuar falando depois do fim de uma sentença.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 28–29. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3 e 5."
+          }
+        },
+        {
+          "id": "r4.2",
+          "t": "Sentido com palavras idênticas",
+          "refs": [
+            33,
+            93
+          ],
+          "x": {
+            "e": "Em «Não, espere.», a vírgula isola a palavra «não» e «espere» funciona como uma ordem afirmativa. Em «Não espere.», o «não» modifica diretamente o verbo e torna a ordem negativa.",
+            "ex": "O par da aula conserva as palavras «não» e «espere» na mesma ordem, com orientações opostas.",
+            "trap": "Uma vírgula pode mudar a ação solicitada mesmo quando nenhuma palavra é alterada.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 29. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 6."
+          }
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "t": "Avaliação da formatação",
+      "refs": [
+        36,
+        94,
+        95
+      ],
+      "x": {
+        "e": "A taxa de erro de palavras, ou WER, compara a transcrição automática com um texto de referência. Se a avaliação retira a pontuação e uniformiza a caixa antes de comparar, as diferenças nessas marcas ficam fora da conta. Métricas de classificação por sinal avaliam diretamente a pontuação.",
+        "ex": "Se a única diferença entre transcrição e referência é uma vírgula omitida, essa diferença pode contar em uma WER formatada e desaparece da comparação quando os sinais são removidos.",
+        "trap": "Duas WERs para a mesma transcrição podem divergir por causa do preparo dos textos.",
+        "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 32. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5–6."
+      },
+      "f": [
+        {
+          "id": "r5.1",
+          "t": "WER normalizada e formatada",
+          "refs": [
+            36,
+            94,
+            95
+          ],
+          "x": {
+            "e": "Na WER normalizada descrita no material, removem-se os sinais e uniformizam-se as letras em minúsculas na transcrição e na referência. Algumas avaliações usam também uma WER formatada, que contabiliza diferenças de pontuação e de maiúsculas. A apostila registra que a base de cálculo da WER média de 25% divulgada pela Câmara ficou sem confirmação.",
+            "ex": "A apostila deixa em aberto se os 25% foram calculados sobre texto bruto ou normalizado.",
+            "trap": "O percentual divulgado, isoladamente, é insuficiente para saber se a avaliação contou diferenças de pontuação e de caixa.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 32. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5–6."
+          }
+        },
+        {
+          "id": "r5.2",
+          "t": "Métricas por sinal",
+          "refs": [
+            36
+          ],
+          "x": {
+            "e": "Para cada tipo de sinal, a precisão indica que proporção das inserções feitas pelo sistema estava correta. A revocação indica que proporção dos sinais esperados foi recuperada. O F1 combina precisão e revocação em uma medida que equilibra as duas.",
+            "ex": "Com vírgulas, a precisão parte das vírgulas inseridas pelo sistema. A revocação parte das vírgulas esperadas na referência.",
+            "trap": "Acertar quase todas as vírgulas inseridas pode coexistir com a omissão de muitas vírgulas esperadas.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 32, seção «Como avaliar a formatação»."
+          },
+          "f": [
+            {
+              "id": "r5.2.1",
+              "t": "Precisão das inserções",
+              "n": "A precisão mede a proporção de inserções corretas entre os sinais inseridos pelo sistema.",
+              "refs": [
+                36
+              ],
+              "x": {
+                "e": "Para um tipo de sinal, a precisão divide o número de inserções corretas pelo total de inserções desse tipo produzidas pelo sistema. Uma vírgula colocada em posição indevida aumenta o total de inserções sem aumentar o número de acertos.",
+                "ex": "A aula pergunta «das vírgulas que o sistema colocou, quantas estavam certas?».",
+                "trap": "O denominador da precisão é o total inserido pelo sistema.",
+                "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 32, seção «Como avaliar a formatação»."
+              }
+            },
+            {
+              "id": "r5.2.2",
+              "t": "Revocação dos sinais esperados",
+              "n": "A revocação mede a proporção de sinais esperados que o sistema inseriu corretamente.",
+              "refs": [
+                36
+              ],
+              "x": {
+                "e": "Para um tipo de sinal, a revocação divide o número de inserções corretas pelo total de sinais daquele tipo esperados no texto de referência. Uma vírgula esperada e omitida fica fora dos acertos, mas continua no total da referência.",
+                "ex": "A aula pergunta «das vírgulas que deveriam existir, quantas o sistema colocou?».",
+                "trap": "O denominador da revocação é o total esperado na referência.",
+                "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 32, seção «Como avaliar a formatação»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "t": "Transcrição na Câmara dos Deputados",
+      "refs": [
+        36,
+        53,
+        98,
+        99
+      ],
+      "x": {
+        "e": "A apostila registra que a Câmara usa o Whisper large-v3 para gerar uma proposta de transcrição já pontuada e capitalizada. Os analistas de registro e redação fazem a revisão obrigatória e decidem a forma final. A aula aproxima a edição das notas taquigráficas parlamentares da transcrição limpa pela remoção de vícios da oralidade com preservação do conteúdo e do estilo.",
+        "ex": "A apostila atribui as informações sobre o modelo em uso e a revisão à apresentação do Derep na ParlAmericas de 17/4/2026.",
+        "trap": "A saída automática, mesmo já pontuada e capitalizada, é uma proposta submetida à revisão.",
+        "src": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5, seção «Na prática da Câmara». 1. Reconhecimento de Fala e Transcri.pdf, p. 32."
+      },
+      "f": [
+        {
+          "id": "r6.1",
+          "t": "Saída e falhas relatadas",
+          "refs": [
+            51,
+            98,
+            99
+          ],
+          "x": {
+            "e": "O Whisper large-v3 entrega uma transcrição com sinais e maiúsculas. O relato de uso lista alterações indesejadas no texto, contrações e repetições, entre outros problemas. Contrações encurtam ou fundem formas. Repetições fazem palavras ou trechos reaparecerem.",
+            "ex": "A tabela «Na prática da Câmara» lista repetições entre os problemas relatados.",
+            "trap": "Um texto bem formatado ainda pode conter divergências em relação à fala.",
+            "src": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5, seção «Na prática da Câmara»."
+          }
+        },
+        {
+          "id": "r6.2",
+          "t": "Revisão da redação oficial",
+          "refs": [
+            98,
+            99
+          ],
+          "x": {
+            "e": "Os analistas de registro e redação revisam obrigatoriamente a proposta automática e decidem a forma final do registro. A apostila informa que ficaram sem confirmação em fonte confiável as regras internas do departamento para sinais e maiúsculas.",
+            "ex": "A tabela da apostila atribui aos analistas a decisão sobre a redação final.",
+            "trap": "A grafia gerada pelo modelo é insuficiente para estabelecer uma regra interna do departamento.",
+            "src": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5, seção «Na prática da Câmara»."
+          }
+        },
+        {
+          "id": "r6.3",
+          "t": "Transcrição literal e limpa",
+          "refs": [
+            36,
+            53
+          ],
+          "x": {
+            "e": "A transcrição literal, ou verbatim, registra disfluências como hesitações, repetições, autocorreções e frases interrompidas. A transcrição limpa remove essas marcas e preserva o conteúdo. A edição das notas taquigráficas se aproxima da versão limpa ao eliminar vícios da oralidade e preservar o conteúdo e o estilo do orador.",
+            "ex": "A aula cita «éé», «hum» e «o o projeto» como exemplos de marcas registradas na transcrição literal.",
+            "trap": "A limpeza da oralidade preserva o conteúdo do pronunciamento.",
+            "src": "1. Reconhecimento de Fala e Transcri.pdf, p. 31–32, seção «Disfluências: transcrição literal ou transcrição limpa?»."
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": []
+}

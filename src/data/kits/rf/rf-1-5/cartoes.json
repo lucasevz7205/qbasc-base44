@@ -1,0 +1,375 @@
+[
+  {
+    "id": "rf-1-c16",
+    "no": "r3.2",
+    "tema": "Pontuação, ITN e Disfluências",
+    "pergunta": "Qual é a função da normalização inversa de texto (ITN) no pós-processamento e o que diferencia transcrição literal de transcrição limpa?",
+    "resposta": [
+      "ITN: converte a forma falada ('cinquenta reais', 'artigo quinto') para a escrita padronizada ('R$ 50', 'art. 5º')",
+      "Transcrição literal (verbatim): mantém hesitações e repetições",
+      "Transcrição limpa: remove disfluências sem alterar o conteúdo (próxima às notas taquigráficas)"
+    ],
+    "fonte": "Aula Bloco 1 (p. 31-32)",
+    "arquivadoPorDivisao": true,
+    "substituidoPor": [
+      "rf-1-c16-a",
+      "rf-1-c16-b"
+    ],
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "rf-1-c16-a",
+    "no": "r3.2",
+    "tema": "Pontuação, ITN e Disfluências",
+    "tipo": "factual",
+    "pergunta": "Qual é a função da normalização inversa de texto (ITN) no pós-processamento de ASR?",
+    "resposta": [
+      "Converter a forma falada (“cinquenta reais”, “artigo quinto”) para a escrita padronizada (“R$ 50”, “art. 5º”)."
+    ],
+    "fonte": "Aula Bloco 1 (p. 31-32)",
+    "derivedFrom": "rf-1-c16",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "rf-1-c16-b",
+    "no": "r6.3",
+    "tema": "Pontuação, ITN e Disfluências",
+    "tipo": "contraste",
+    "pergunta": "Qual é a diferença entre transcrição literal (verbatim) e transcrição limpa?",
+    "resposta": [
+      "Literal mantém hesitações e repetições; limpa remove disfluências sem alterar o conteúdo (mais próxima às notas taquigráficas)."
+    ],
+    "fonte": "Aula Bloco 1 (p. 31-32)",
+    "derivedFrom": "rf-1-c16",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "rf-1-5-c01",
+    "no": "r1",
+    "pergunta": "Quais são as três características de formatação da saída crua do reconhecedor clássico?",
+    "resposta": [
+      "Minúsculas",
+      "Sem pontuação",
+      "Números por extenso"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 29 e 32."
+  },
+  {
+    "id": "rf-1-5-c02",
+    "no": "r1",
+    "pergunta": "O que se preserva quando a formatação se limita a acrescentar sinais e ajustar maiúsculas?",
+    "resposta": [
+      "A sequência de palavras"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5."
+  },
+  {
+    "id": "rf-1-5-c03",
+    "no": "r1.1",
+    "pergunta": "Como os números costumam aparecer na saída crua do reconhecedor clássico?",
+    "resposta": [
+      "Por extenso"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 29 e 32."
+  },
+  {
+    "id": "rf-1-5-c04",
+    "no": "r1.2",
+    "pergunta": "Que operação transforma «você vem» em «você vem?» preservando as palavras e a caixa das letras?",
+    "resposta": [
+      "Pontuação automática"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–30."
+  },
+  {
+    "id": "rf-1-5-c05",
+    "no": "r1.2.1",
+    "pergunta": "Em que tipo de gravação existe pontuação original a recuperar?",
+    "resposta": [
+      "Leitura em voz alta de texto pontuado"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3."
+  },
+  {
+    "id": "rf-1-5-c06",
+    "no": "r1.2.2",
+    "pergunta": "Como alguns autores chamam a atribuição de sinais à fala espontânea?",
+    "resposta": [
+      "Predição de pontuação"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3 e 5."
+  },
+  {
+    "id": "rf-1-5-c07",
+    "no": "r2",
+    "pergunta": "Quais são as duas fontes de pistas que um sistema pode combinar para pontuar?",
+    "resposta": [
+      "Palavras reconhecidas e sua ordem",
+      "Prosódia do áudio"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3."
+  },
+  {
+    "id": "rf-1-5-c08",
+    "no": "r2",
+    "pergunta": "Que componente gera os sinais quando a pontuação está integrada à saída da transcrição?",
+    "resposta": [
+      "O próprio reconhecedor"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5."
+  },
+  {
+    "id": "rf-1-5-c09",
+    "no": "r2.1",
+    "pergunta": "Entre quais tipos de enunciado a combinação de texto e prosódia ajuda especialmente a distinguir?",
+    "resposta": [
+      "Afirmação e pergunta"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 30."
+  },
+  {
+    "id": "rf-1-5-c10",
+    "no": "r2.1.1",
+    "pergunta": "Que falha anterior à pontuação pode comprometer as pistas lexicais?",
+    "resposta": [
+      "Erro no reconhecimento das palavras"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3 e 6."
+  },
+  {
+    "id": "rf-1-5-c11",
+    "no": "r2.1.2",
+    "pergunta": "Que tipo de pausa ocorre quando o orador interrompe a frase para procurar a próxima palavra?",
+    "resposta": [
+      "Pausa de hesitação"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3."
+  },
+  {
+    "id": "rf-1-5-c12",
+    "no": "r2.2",
+    "pergunta": "Que recurso alguns serviços comerciais permitem ligar ou desligar para controlar se o texto sai com sinais gráficos?",
+    "resposta": [
+      "Pontuação automática"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 30."
+  },
+  {
+    "id": "rf-1-5-c13",
+    "no": "r2.2.1",
+    "pergunta": "Que decisão o classificador de pontuação toma após cada palavra?",
+    "resposta": [
+      "Qual sinal inserir, se houver"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 29–30."
+  },
+  {
+    "id": "rf-1-5-c14",
+    "no": "r2.2.2",
+    "pergunta": "Que marcas já estavam nas transcrições usadas para treinar o Whisper a gerar texto formatado?",
+    "resposta": [
+      "Pontuação e maiúsculas"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 30."
+  },
+  {
+    "id": "rf-1-5-c15",
+    "no": "r3",
+    "pergunta": "Como se chama a operação que define a caixa das letras numa transcrição?",
+    "resposta": [
+      "Capitalização (truecasing)"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 30."
+  },
+  {
+    "id": "rf-1-5-c16",
+    "no": "r3",
+    "pergunta": "Em que direção a normalização de texto opera na síntese de voz?",
+    "resposta": [
+      "Da forma escrita para a falada"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 31 e 55."
+  },
+  {
+    "id": "rf-1-5-c17",
+    "no": "r3.1",
+    "pergunta": "Quais são as três classes de caixa que a aula exemplifica para um classificador de palavras?",
+    "resposta": [
+      "Tudo em minúsculas",
+      "Inicial maiúscula",
+      "Tudo em maiúsculas"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 31."
+  },
+  {
+    "id": "rf-1-5-c18",
+    "no": "r3.1.1",
+    "pergunta": "Em que posição da sentença o truecasing aplica uma regra mecânica de capitalização?",
+    "resposta": [
+      "No início da sentença"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 30. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3."
+  },
+  {
+    "id": "rf-1-5-c19",
+    "no": "r3.1.2",
+    "pergunta": "Que tarefa automatizada pode falhar quando «senado federal» aparece inteiramente em minúsculas numa ata?",
+    "resposta": [
+      "Extração de nomes de instituições"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 31."
+  },
+  {
+    "id": "rf-1-5-c20",
+    "no": "r3.2",
+    "pergunta": "Que operação converte «doze por cento» na grafia «12%»?",
+    "resposta": [
+      "Normalização inversa de texto (ITN)"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5–6. 1. Reconhecimento de Fala e Transcri.pdf, p. 31."
+  },
+  {
+    "id": "rf-1-5-c21",
+    "no": "r4",
+    "pergunta": "Qual efeito a pontuação produz sobre a leitura ao deixar claros os limites entre ideias?",
+    "resposta": [
+      "Maior legibilidade"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 29. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 6."
+  },
+  {
+    "id": "rf-1-5-c22",
+    "no": "r4",
+    "pergunta": "Que efeito semântico uma mudança de pontuação pode ter sobre uma ordem, mesmo com as palavras na mesma sequência?",
+    "resposta": [
+      "Inverter o sentido da ordem"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 29. Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 6."
+  },
+  {
+    "id": "rf-1-5-c23",
+    "no": "r4.1",
+    "pergunta": "Que tarefa determina onde cada unidade frasal termina no texto?",
+    "resposta": [
+      "Segmentação em sentenças"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 3 e 5."
+  },
+  {
+    "id": "rf-1-5-c24",
+    "no": "r4.2",
+    "pergunta": "Que orientação resulta quando se retira a vírgula de «Não, espere.»?",
+    "resposta": [
+      "Prosseguir sem esperar"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 29."
+  },
+  {
+    "id": "rf-1-5-c25",
+    "no": "r5",
+    "pergunta": "Qual versão da taxa de erro de palavras ignora diferenças de pontuação e de caixa?",
+    "resposta": [
+      "WER normalizada"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5–6."
+  },
+  {
+    "id": "rf-1-5-c26",
+    "no": "r5",
+    "pergunta": "Que tratamento dos textos pode explicar duas WERs diferentes para a mesma transcrição automática e a mesma referência?",
+    "resposta": [
+      "Normalização antes da comparação"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5–6."
+  },
+  {
+    "id": "rf-1-5-c27",
+    "no": "r5.1",
+    "pergunta": "Qual versão da taxa de erro de palavras contabiliza diferenças de pontuação e de caixa?",
+    "resposta": [
+      "WER formatada"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 32."
+  },
+  {
+    "id": "rf-1-5-c28",
+    "no": "r5.2",
+    "pergunta": "Qual métrica combina precisão e revocação para cada tipo de sinal?",
+    "resposta": [
+      "F1"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 32."
+  },
+  {
+    "id": "rf-1-5-c29",
+    "no": "r5.2.1",
+    "pergunta": "Qual é o denominador da precisão na avaliação das vírgulas?",
+    "resposta": [
+      "Total de vírgulas inseridas pelo sistema"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 32."
+  },
+  {
+    "id": "rf-1-5-c30",
+    "no": "r5.2.2",
+    "pergunta": "Qual é o denominador da revocação na avaliação das vírgulas?",
+    "resposta": [
+      "Total de vírgulas na referência"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 32."
+  },
+  {
+    "id": "rf-1-5-c31",
+    "no": "r6",
+    "pergunta": "Qual versão do reconhecedor a apostila registra como usada na Câmara dos Deputados?",
+    "resposta": [
+      "Whisper large-v3"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5 (p. 79 da apostila)."
+  },
+  {
+    "id": "rf-1-5-c32",
+    "no": "r6",
+    "pergunta": "Quem decide a forma final do registro oficial na Câmara dos Deputados?",
+    "resposta": [
+      "Analistas de registro e redação"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5 (p. 79 da apostila)."
+  },
+  {
+    "id": "rf-1-5-c33",
+    "no": "r6",
+    "pergunta": "De que estilo de transcrição a aula aproxima a edição das notas taquigráficas parlamentares?",
+    "resposta": [
+      "Transcrição limpa"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 32."
+  },
+  {
+    "id": "rf-1-5-c34",
+    "no": "r6.1",
+    "pergunta": "Que tipo de falha relatada na Câmara pode fazer duas formas aparecerem fundidas na saída automática?",
+    "resposta": [
+      "Contração"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5 (p. 79 da apostila)."
+  },
+  {
+    "id": "rf-1-5-c35",
+    "no": "r6.2",
+    "pergunta": "Que etapa obrigatória separa a proposta automática da redação final na Câmara?",
+    "resposta": [
+      "Revisão humana"
+    ],
+    "fonte": "Etapa 06 · 1.5 Pontuação automática e capitalização.pdf, p. 5 (p. 79 da apostila)."
+  },
+  {
+    "id": "rf-1-5-c36",
+    "no": "r6.3",
+    "pergunta": "Que estilo de transcrição conserva hesitações, repetições e autocorreções do orador?",
+    "resposta": [
+      "Transcrição literal (verbatim)"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, p. 32."
+  }
+]
