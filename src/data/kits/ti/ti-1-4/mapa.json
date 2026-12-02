@@ -1,0 +1,428 @@
+{
+  "topico": "ti-1-4",
+  "materia": "ti",
+  "centro": "MSOffice 365 (OneDrive)",
+  "ramos": [
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1",
+      "t": "Compartilhamento e permissões",
+      "refs": [
+        1
+      ],
+      "x": {
+        "e": "Ao compartilhar pelo OneDrive, o escopo define quem pode usar o link. O nível de permissão define quais ações o acesso concedido autoriza. As opções disponíveis dependem da conta e da política da organização.",
+        "ex": "Um link para pessoas específicas com permissão de visualização permite a consulta pelos destinatários selecionados.",
+        "trap": "Para saber se um destinatário pode alterar o arquivo, verifique a permissão que o link concede.",
+        "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.1",
+          "t": "Escopo do link",
+          "refs": [
+            1
+          ],
+          "x": {
+            "e": "O escopo do link delimita quem pode acessar o conteúdo por aquele endereço. Ele se aplica também quando alguém encaminha o endereço a outra pessoa.",
+            "ex": "Em um link para pessoas específicas, o acesso por aquele endereço fica restrito aos destinatários definidos.",
+            "trap": "Ao receber um endereço encaminhado, confira se o escopo do link inclui o novo destinatário.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.1.1",
+              "t": "Link para pessoas específicas",
+              "n": "O link fica restrito aos destinatários definidos",
+              "refs": [
+                1
+              ],
+              "x": {
+                "e": "Na opção Pessoas específicas, quem compartilha define quais destinatários podem usar o link. O encaminhamento do endereço mantém essa restrição.",
+                "ex": "Se Ana foi a única destinatária definida, a restrição continua valendo quando ela encaminha o endereço a Bruno.",
+                "trap": "A regra se refere ao acesso concedido por aquele link.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.2",
+          "t": "Nível de permissão",
+          "refs": [
+            1
+          ],
+          "x": {
+            "e": "O nível de permissão determina o que o destinatário pode fazer com o acesso concedido. Visualização autoriza a consulta. Para alterar o conteúdo, é necessário acesso de edição.",
+            "ex": "Um destinatário que recebe apenas acesso de leitura pode abrir o arquivo para consultar seu conteúdo.",
+            "trap": "A abertura do arquivo confirma acesso ao conteúdo. A capacidade de alterá-lo depende de permissão de edição.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.2.1",
+              "t": "Permissão de visualização",
+              "n": "O acesso de visualização autoriza somente a consulta",
+              "refs": [
+                1
+              ],
+              "x": {
+                "e": "A permissão de visualização permite ler o conteúdo do arquivo. A autorização para gravar alterações depende de uma permissão de edição.",
+                "ex": "Quem recebeu apenas visualização pode ler um documento compartilhado.",
+                "trap": "Confira a permissão associada ao acesso antes de concluir que o destinatário pode gravar mudanças.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r1.3",
+          "t": "Opções de compartilhamento disponíveis",
+          "refs": [
+            1
+          ],
+          "x": {
+            "e": "A conta usada e a política da organização condicionam as opções de compartilhamento disponíveis. A política reúne as regras que a organização aplica ao compartilhamento.",
+            "ex": "Uma organização pode restringir as opções de link disponíveis para uma conta.",
+            "trap": "Antes de aplicar ao ambiente da questão uma opção vista em outra conta, verifique a política aplicável.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2",
+      "t": "Arquivos Sob Demanda",
+      "refs": [
+        1
+      ],
+      "x": {
+        "e": "Em Arquivos Sob Demanda, o acesso a um arquivo somente online depende da rede até que seu conteúdo seja baixado. Manter um arquivo sempre no dispositivo ocupa espaço local e permite abri-lo sem conexão.",
+        "ex": "Antes de trabalhar sem conexão, o usuário pode marcar o arquivo para permanecer no dispositivo e aguardar o download.",
+        "trap": "A disponibilidade sem conexão depende de o conteúdo já estar no dispositivo.",
+        "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.1",
+          "t": "Arquivo somente online",
+          "refs": [
+            1
+          ],
+          "x": {
+            "e": "Somente online é o estado em que o conteúdo ainda precisa ser obtido pela rede. Para abrir o arquivo nesse estado, o dispositivo precisa baixar seus dados.",
+            "ex": "Um arquivo somente online precisa de conexão quando o usuário tenta abri-lo antes do download.",
+            "trap": "Ao avaliar o acesso sem rede, verifique se o conteúdo já foi baixado.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.1.1",
+              "t": "Download do conteúdo",
+              "n": "O download traz os dados do OneDrive para o dispositivo",
+              "refs": [
+                1
+              ],
+              "x": {
+                "e": "Baixar o conteúdo significa transferir os dados do arquivo pela rede para o dispositivo. A abertura sem conexão passa a ser possível enquanto esses dados estiverem no armazenamento local.",
+                "ex": "Um arquivo baixado pode ser aberto após a queda da rede enquanto seu conteúdo estiver no dispositivo.",
+                "trap": "Para abrir um arquivo somente online após perder a conexão, o download já precisa estar concluído.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.2",
+          "t": "Disponibilidade sem conexão",
+          "refs": [
+            1
+          ],
+          "x": {
+            "e": "Disponibilidade sem conexão significa poder abrir o arquivo usando os dados que já estão no dispositivo. Manter sempre no dispositivo é a opção que conserva o conteúdo local para esse uso.",
+            "ex": "Um arquivo marcado para permanecer no dispositivo pode ser aberto durante uma interrupção da rede depois de baixado.",
+            "trap": "Em um arquivo que ainda precisa ser baixado, a abertura depende da rede.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.2.1",
+              "t": "Arquivo sempre no dispositivo",
+              "n": "Manter sempre no dispositivo conserva o conteúdo para acesso offline",
+              "refs": [
+                1
+              ],
+              "x": {
+                "e": "A opção de manter sempre no dispositivo conserva os dados do arquivo no armazenamento local. Depois do download, esses dados permitem abrir o arquivo sem conexão.",
+                "ex": "O usuário pode marcar um arquivo para permanecer no computador antes de trabalhar em um local sem rede.",
+                "trap": "Se o arquivo estiver somente online no momento da marcação, aguarde a conclusão do download.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r2.2.2",
+              "t": "Uso de armazenamento local",
+              "n": "Manter o conteúdo sempre no dispositivo ocupa espaço local",
+              "refs": [
+                1
+              ],
+              "x": {
+                "e": "Os dados mantidos no dispositivo ocupam uma parte do armazenamento local. Esses são os dados disponíveis para abrir o arquivo quando falta conexão.",
+                "ex": "Um arquivo marcado para permanecer sempre no computador passa a ocupar espaço local quando seu conteúdo é baixado.",
+                "trap": "Considere o espaço do dispositivo ao decidir quais arquivos manter para acesso sem conexão.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Sincronização e Arquivos Sob Demanda."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3",
+      "t": "Sincronização e espaço local",
+      "refs": [
+        1,
+        2
+      ],
+      "x": {
+        "e": "A exclusão de um arquivo sincronizado pode ser aplicada também ao local vinculado na nuvem. Liberar espaço local é uma operação distinta, voltada ao armazenamento do dispositivo.",
+        "ex": "Se o objetivo é recuperar espaço no computador, a operação correspondente é Liberar espaço.",
+        "trap": "Se a ação escolhida for excluir um arquivo sincronizado, considere que a exclusão pode chegar à nuvem.",
+        "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3.1",
+          "t": "Exclusão de arquivo sincronizado",
+          "refs": [
+            1,
+            2
+          ],
+          "x": {
+            "e": "Propagar a exclusão significa aplicar também no OneDrive a remoção feita na pasta vinculada do computador. Esse efeito pode ocorrer quando o arquivo excluído está sincronizado.",
+            "ex": "Ao excluir um arquivo da pasta sincronizada do computador, o usuário pode removê-lo também do OneDrive.",
+            "trap": "A pasta em que a exclusão ocorre pode estar vinculada ao OneDrive.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda."
+          }
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3.2",
+          "t": "Liberação de espaço",
+          "refs": [
+            1,
+            2
+          ],
+          "x": {
+            "e": "Liberar espaço local atua sobre o armazenamento do dispositivo. O termo local identifica o espaço que o arquivo ocupa no computador.",
+            "ex": "Para recuperar espaço ocupado no computador por um arquivo do OneDrive, a operação mencionada é Liberar espaço.",
+            "trap": "Identifique se a questão descreve liberação de espaço local ou exclusão do arquivo sincronizado.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r3.2.1",
+              "t": "Diferença entre liberar espaço e excluir",
+              "n": "Liberar espaço trata do dispositivo e a exclusão pode atingir o OneDrive",
+              "refs": [
+                1,
+                2
+              ],
+              "x": {
+                "e": "Liberar espaço local se refere ao espaço ocupado no dispositivo. O risco de propagar a exclusão está associado à ação de excluir um arquivo sincronizado.",
+                "ex": "Recuperar espaço no disco é o objetivo da liberação de espaço. Remover um arquivo da pasta vinculada pode levar à exclusão na nuvem.",
+                "trap": "Para avaliar a propagação da exclusão, identifique a operação realizada.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4",
+      "t": "Recuperação de arquivos e versões",
+      "refs": [
+        2
+      ],
+      "x": {
+        "e": "O histórico de versões recupera conteúdo anterior de um arquivo. A lixeira permite restaurar um arquivo excluído, dentro dos limites da conta.",
+        "ex": "Se uma revisão sobrescreveu um parágrafo, procure no histórico uma versão anterior que contenha o trecho.",
+        "trap": "Primeiro identifique se foi alterado o conteúdo ou se o arquivo inteiro foi excluído.",
+        "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões e lixeira."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4.1",
+          "t": "Histórico de versões",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "Uma versão é um estado anterior do conteúdo do arquivo. Quando houver uma versão anterior disponível, o histórico permite recuperá-la.",
+            "ex": "Depois de sobrescrever a redação de um parágrafo, o usuário pode procurar a versão anterior do documento.",
+            "trap": "A remoção de um parágrafo dentro do documento é uma mudança no conteúdo do arquivo.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões."
+          }
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4.2",
+          "t": "Lixeira de arquivos",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "A lixeira permite trazer de volta um arquivo excluído que ainda está disponível para restauração. A recuperação está sujeita aos limites da conta.",
+            "ex": "Se uma planilha inteira foi excluída e ainda está disponível na lixeira, ela pode ser restaurada por esse recurso.",
+            "trap": "Restaurar o arquivo inteiro excluído é a operação associada à lixeira.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões e lixeira."
+          }
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r4.3",
+          "t": "Limites da conta na lixeira",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "Os limites da conta condicionam a recuperação de um arquivo excluído pela lixeira. Para saber se a restauração ainda é possível, é preciso considerar os limites aplicáveis à conta.",
+            "ex": "Antes de usar um prazo de recuperação observado em outra conta, o usuário precisa verificar a regra aplicável à sua.",
+            "trap": "Trate o prazo como dependente da conta quando a questão abordar a lixeira de forma geral.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Histórico de versões e lixeira."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5",
+      "t": "Coautoria e salvamento",
+      "refs": [
+        1,
+        2
+      ],
+      "x": {
+        "e": "Na coautoria, os participantes editam um arquivo compartilhado. A base é um arquivo compatível salvo no OneDrive ou no SharePoint e acesso de edição para os participantes. AutoSave é ligado ao salvamento e a sincronização pode propagar uma exclusão.",
+        "ex": "Um documento compatível do Word, salvo no SharePoint e compartilhado com acesso de edição, atende às condições básicas descritas para a coautoria.",
+        "trap": "O local de armazenamento atende a uma das condições. Verifique também a compatibilidade do arquivo e o acesso de edição.",
+        "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões, e refs. 1–2, Sincronização e Arquivos Sob Demanda."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.1",
+          "t": "Edição compartilhada do arquivo",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "Edição compartilhada significa trabalhar sobre o mesmo arquivo. As condições básicas descritas são compatibilidade do arquivo, armazenamento no OneDrive ou no SharePoint e acesso de edição para quem participa.",
+            "ex": "Ana e Bruno podem trabalhar no mesmo documento compatível, salvo no OneDrive, quando ambos têm acesso de edição.",
+            "trap": "A coautoria tem como referência o documento compartilhado entre os participantes.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.1.1",
+              "t": "Compatibilidade do arquivo",
+              "n": "O próprio arquivo precisa admitir edição compartilhada",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "Um arquivo compatível admite a edição compartilhada pelos participantes. A compatibilidade é uma condição do arquivo e deve ser verificada junto com o local de armazenamento e a permissão.",
+                "ex": "Ao preparar um documento no OneDrive para a coautoria, verifique se o arquivo admite edição compartilhada.",
+                "trap": "A presença do arquivo no OneDrive confirma onde ele está salvo. A compatibilidade é uma condição própria do arquivo.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.1.2",
+              "t": "Local de armazenamento",
+              "n": "O arquivo compatível pode ser salvo no OneDrive ou no SharePoint",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "OneDrive e SharePoint são os dois locais de armazenamento indicados para o arquivo usado na edição compartilhada. Cada um atende à condição de local.",
+                "ex": "Um documento compatível do Word pode ficar salvo no SharePoint para edição compartilhada.",
+                "trap": "Inclua o SharePoint ao identificar os locais de armazenamento previstos para coautoria.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.1.3",
+              "t": "Autorização para editar",
+              "n": "Os participantes precisam de acesso de edição",
+              "refs": [
+                1,
+                2
+              ],
+              "x": {
+                "e": "A autorização para participar da edição compartilhada é o acesso de edição. Quem recebeu apenas visualização precisa receber acesso de edição para alterar o arquivo.",
+                "ex": "Uma pessoa que recebeu um link somente para leitura precisa de acesso de edição antes de contribuir com alterações no documento.",
+                "trap": "Confira se o acesso recebido permite alterar o conteúdo do arquivo.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 1, Compartilhamento, e ref. 2, Coautoria e permissões."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.2",
+          "t": "AutoSave e sincronização",
+          "refs": [
+            1,
+            2
+          ],
+          "x": {
+            "e": "AutoSave se refere ao salvamento automático. Um efeito possível da sincronização é aplicar no OneDrive a exclusão feita na pasta vinculada. A autorização para editar o arquivo compartilhado depende do acesso concedido.",
+            "ex": "A exclusão de um arquivo sincronizado no computador pode chegar ao OneDrive por sincronização.",
+            "trap": "Para decidir se alguém pode contribuir com alterações, verifique sua permissão de edição.",
+            "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões, e refs. 1–2, Sincronização e Arquivos Sob Demanda."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.2.1",
+              "t": "Salvamento automático",
+              "n": "AutoSave é o nome associado ao salvamento automático",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "AutoSave significa salvamento automático. Na edição compartilhada, a autorização para alterar o documento é determinada pela permissão de edição do participante.",
+                "ex": "Se um participante perguntar se pode alterar o documento, consulte sua permissão de edição.",
+                "trap": "Associe AutoSave ao salvamento e acesso de edição à autorização.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, ref. 2, Coautoria e permissões."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2-r5.2.2",
+              "t": "Propagação da exclusão",
+              "n": "A sincronização pode propagar uma exclusão para o OneDrive",
+              "refs": [
+                1,
+                2
+              ],
+              "x": {
+                "e": "Se um arquivo for excluído da pasta sincronizada no computador, a sincronização pode aplicar essa exclusão também ao arquivo na nuvem. Esse é o efeito documentado de propagação.",
+                "ex": "Uma exclusão na pasta sincronizada pode remover o arquivo armazenado no OneDrive.",
+                "trap": "A propagação da exclusão pode ocorrer em um arquivo sincronizado usado por uma só pessoa.",
+                "src": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md, refs. 1–2, Sincronização e Arquivos Sob Demanda."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-TI-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-2": {
+      "1": {
+        "arquivo": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md",
+        "secao": "texto",
+        "sha256": "4e7d98a3613fcda88932b27df59085683343dba2a9dd6eb6df4bcd7b33907b48"
+      },
+      "2": {
+        "arquivo": "TI e Dados/OneDrive - Referências oficiais Microsoft 365.md",
+        "secao": "texto",
+        "sha256": "4e7d98a3613fcda88932b27df59085683343dba2a9dd6eb6df4bcd7b33907b48"
+      }
+    }
+  }
+}
