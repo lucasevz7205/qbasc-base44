@@ -57,3 +57,12 @@
   .kitp-controle-nome, .kitp-comparar .kitp-ficha { grid-column: 1 / -1; }
   .kitp-ordem li { grid-template-columns: auto 1fr; }
 }
+
+/* Regra geral do Laboratório Visual: a figura é menor e os comandos aparecem junto, na mesma tela. */
+.kitp-practice { container-type: inline-size; }
+.kitp-bancada svg { max-height: 40vh; }
+@container (min-width: 720px) {
+  .kitp-bloco { grid-template-columns: minmax(0, 1.1fr) minmax(260px, 1fr); column-gap: 1.25rem; row-gap: 0; align-items: start; }
+  .kitp-bloco > * { grid-column: 2; margin-bottom: .85rem; }
+  .kitp-bloco > .kitp-bancada { grid-column: 1; grid-row: 1 / span 24; position: sticky; top: .75rem; }
+}
