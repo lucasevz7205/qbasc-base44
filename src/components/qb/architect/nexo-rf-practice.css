@@ -447,3 +447,28 @@
   .rf-bloco > * { grid-column: 2; margin-bottom: .85rem; }
   .rf-bloco > .rf-bancada { grid-column: 1; grid-row: 1 / span 24; position: sticky; top: .75rem; }
 }
+
+/* Associação visual: ligado fica tachado e esmaecido; escolhido e parceiro em destaque. */
+.rf-assoc.is-feito .rf-assoc-texto {
+  text-decoration: line-through;
+  text-decoration-thickness: .12em;
+  opacity: .6;
+}
+
+.rf-assoc.is-feito .rf-botao {
+  border-style: dashed;
+}
+
+.rf-assoc.is-parceiro .rf-botao,
+.rf-assoc.is-recente .rf-botao {
+  border-color: var(--qb-gold);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--qb-gold) 45%, transparent);
+}
+
+.rf-assoc.is-feito .rf-par strong {
+  color: var(--qb-gold);
+}
+
+.rf-assoc.is-feito .rf-botao[aria-pressed="true"] .rf-assoc-texto {
+  opacity: 1;
+}
