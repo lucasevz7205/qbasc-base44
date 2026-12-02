@@ -31,10 +31,10 @@ function ponteiroDoSeletor(cx, cy, angulo, p) {
 }
 
 // Regra de verossimilhança: ao fundo da bancada fica a cena de fala (microfone, onda e legenda).
-function base(p, cena) {
+function base(p, cena, legenda) {
   const fundo = cena.fundo;
   const plano = { x: MUNDO.x0, y: MUNDO.y0 - fundo, w: MUNDO.x1 - MUNDO.x0, d: MUNDO.y1 - MUNDO.y0 + fundo, r: 6 };
-  return solidSvg(slabOf(plano, Z_BASE, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' }) + cena.svg(p, { largura: MUNDO.x1 - MUNDO.x0, meiaP: -MUNDO.y0 });
+  return solidSvg(slabOf(plano, Z_BASE, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' }) + cena.svg(p, { largura: MUNDO.x1 - MUNDO.x0, meiaP: -MUNDO.y0, legenda });
 }
 
 // Seletores (simular e comparar): um por decisão, na posição da opção escolhida.
@@ -136,7 +136,7 @@ function trilho(cena, p) {
  * @param {{ width?: number, height?: number, label?: string }} [opcoes]
  * @returns {string} SVG completo, com o rótulo de acessibilidade informado
  */
-export function benchRf(cena, { width = 520, height = 300, label = 'Bancada de prática' } = {}) {
+export function benchRf(cena, { width = 520, height = 300, label = 'Bancada de prática', legenda = null } = {}) {
   const cenaFala = CENAS.fala;
   const yFundo = MUNDO.y0 - cenaFala.fundo;
   const pontos = [
@@ -144,7 +144,7 @@ export function benchRf(cena, { width = 520, height = 300, label = 'Bancada de p
     [MUNDO.x0, yFundo, cenaFala.altura], [MUNDO.x1, yFundo, cenaFala.altura], [MUNDO.x1, MUNDO.y1, MUNDO.zTopo],
   ];
   const p = fitProjection(pontos, width, height, { pad: 22, headroom: 14 });
-  const corpo = [base(p, cenaFala)];
+  const corpo = [base(p, cenaFala, legenda)];
   const luzes = cena.luzes ?? [];
   if (cena.mecanica === 'simular' || cena.mecanica === 'comparar') corpo.push(seletores(cena, p));
   if (cena.mecanica === 'classificar') corpo.push(caixas(cena, p));
