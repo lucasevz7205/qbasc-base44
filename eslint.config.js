@@ -1,4 +1,5 @@
 import pluginJs from "@eslint/js";
+import pluginReact from "eslint-plugin-react";
 import pluginReactHooks from "eslint-plugin-react-hooks";
 import globals from "globals";
 
@@ -13,8 +14,10 @@ export default [
       globals: { ...globals.browser, ...globals.node },
       parserOptions: { ecmaVersion: "latest", sourceType: "module", ecmaFeatures: { jsx: true } },
     },
-    plugins: { "react-hooks": pluginReactHooks },
+    plugins: { react: pluginReact, "react-hooks": pluginReactHooks },
     rules: {
+      "react/jsx-uses-vars": "error",
+      "react/jsx-uses-react": "error",
       "react-hooks/rules-of-hooks": "error",
       "no-unused-vars": ["warn", { argsIgnorePattern: "^_", varsIgnorePattern: "^_" }],
     },
