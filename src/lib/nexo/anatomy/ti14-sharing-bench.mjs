@@ -56,8 +56,9 @@ function posicaoLampada(indice, total, linha) {
  * @returns {string} SVG completo, pronto para inserir em um contêiner
  */
 export function ti14SharingBench({ escopo, permissao }, pessoas, { width = 520, height = 340, label } = {}) {
-  if (!ESCOPOS.includes(escopo)) throw new Error('escopo inválido: ' + escopo);
-  if (!PERMISSOES.includes(permissao)) throw new Error('permissão inválida: ' + permissao);
+  // Estado sem escolha (null): seletores sem detente marcado e lâmpadas apagadas.
+  if (escopo !== null && !ESCOPOS.includes(escopo)) throw new Error('escopo inválido: ' + escopo);
+  if (permissao !== null && !PERMISSOES.includes(permissao)) throw new Error('permissão inválida: ' + permissao);
 
   // Oito cantos da caixa da bancada: o enquadramento precisa de todos os extremos.
   const pontosMundo = [];
@@ -82,12 +83,12 @@ export function ti14SharingBench({ escopo, permissao }, pessoas, { width = 520, 
 
   // Seletores: escopo à esquerda, permissão à direita. Ordem: do fundo para a frente.
   const seletores = [
-    { centro: KNOB_ESCOPO, angulos: ANGULO_ESCOPO, indice: ESCOPOS.indexOf(escopo) },
-    { centro: KNOB_PERMISSAO, angulos: ANGULO_PERMISSAO, indice: PERMISSOES.indexOf(permissao) },
+    { centro: KNOB_ESCOPO, angulos: ANGULO_ESCOPO, indice: escopo === null ? -1 : ESCOPOS.indexOf(escopo) },
+    { centro: KNOB_PERMISSAO, angulos: ANGULO_PERMISSAO, indice: permissao === null ? -1 : PERMISSOES.indexOf(permissao) },
   ];
   for (const s of seletores) {
     corpo.push(solidSvg(cylinder(s.centro.cx, s.centro.cy, RAIO_KNOB, Z_TOPO, ALTURA_KNOB, p, 32, 0.5), { tone: 'hi', crease: 'faint' }));
-    corpo.push(ponteiro(s.centro, s.angulos[s.indice], p));
+    if (s.indice >= 0) corpo.push(ponteiro(s.centro, s.angulos[s.indice], p));
   }
 
   // Lâmpadas: uma coluna por pessoa, linha de "abre" e linha de "edita".
@@ -109,7 +110,7 @@ export function ti14SharingBench({ escopo, permissao }, pessoas, { width = 520, 
     }));
   }
 
-  const rotulo = label ?? `Bancada de compartilhamento: escopo ${escopo}, permissão ${permissao}`;
+  const rotulo = label ?? `Bancada de compartilhamento: escopo ${escopo ?? 'sem escolha'}, permissão ${permissao ?? 'sem escolha'}`;
   return figureSvg({ width, height, label: rotulo, body: corpo.join('') });
 }
 
