@@ -10,7 +10,7 @@ import { kitPracticeBench } from './kit-practice-bench.mjs';
  */
 export function cp10Bench(modelo, resposta, { corrigido = false, ...opcoes } = {}) {
   const bancada = modeloDaBancada(modelo, resposta, { corrigido });
-  return kitPracticeBench(bancada, opcoes);
+  return kitPracticeBench(bancada, { tema: 'brasil', ...opcoes });
 }
 
 export const CP10_BENCH_LABEL = 'Bancada CP 10';

@@ -10,6 +10,7 @@ import {
   cylinder, depthOf, faceTextSvg, figureSvg, fitProjection, lineOnTop, lineSvg, segment,
   slabOf, solidSvg, topMatrix,
 } from './iso-kit.mjs';
+import { cenaDe } from './kit-cenas.mjs';
 
 const H_BASE = 5;
 const curto = (texto, max = 16) => (texto.length > max ? texto.slice(0, max - 1) + '…' : texto);
@@ -18,13 +19,18 @@ const curto = (texto, max = 16) => (texto.length > max ? texto.slice(0, max - 1)
 const tomDe = ok => (ok === true ? 'green' : ok === false ? 'red' : 'hi');
 const classeDe = (base, ok) => base + (ok === true ? ' kit-bench--ok' : ok === false ? ' kit-bench--erro' : '');
 
-function moldura(largura, profundidade, alturaMax, width, height) {
+// `cena` (opcional): objetos reais do assunto ao fundo da bancada (ver kit-cenas.mjs).
+function moldura(larguraBase, profundidade, alturaMax, width, height, cena = null) {
+  const largura = Math.max(larguraBase, cena?.larguraMin ?? 0);
   const meiaL = largura / 2;
   const meiaP = profundidade / 2;
+  const fundo = cena?.fundo ?? 0;
+  const alto = Math.max(alturaMax, cena?.altura ?? 0);
   const pontos = [];
-  for (const x of [-meiaL, meiaL]) for (const y of [-meiaP, meiaP]) pontos.push([x, y, 0], [x, y, alturaMax]);
+  for (const x of [-meiaL, meiaL]) for (const y of [-meiaP - fundo, meiaP]) pontos.push([x, y, 0], [x, y, alto]);
   const p = fitProjection(pontos, width, height, { pad: 18, headroom: 10 });
-  const base = solidSvg(slabOf({ x: -meiaL, y: -meiaP, w: largura, d: profundidade, r: 6 }, 0, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' });
+  const placa = solidSvg(slabOf({ x: -meiaL, y: -meiaP - fundo, w: largura, d: profundidade + fundo, r: 6 }, 0, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' });
+  const base = placa + (cena ? cena.svg(p, { largura, meiaP }) : '');
   return { p, base };
 }
 
@@ -44,11 +50,11 @@ function rotulo(texto, x, y, p, tamanho = 3.4) {
 }
 
 // ---------- classificar ----------
-function bandejas(bancada, width, height) {
+function bandejas(bancada, width, height, cena) {
   const n = bancada.destinos.length;
   const passo = 44;
   const largura = Math.max(n * passo + 16, 120);
-  const { p, base } = moldura(largura, 96, 40, width, height);
+  const { p, base } = moldura(largura, 96, 40, width, height, cena);
   const pecas = [];
   const textos = [];
   bancada.destinos.forEach((destino, i) => {
@@ -74,8 +80,8 @@ function soltosNaFrente(soltos, largura, p, pecas) {
 }
 
 // ---------- comparar ----------
-function balanca(bancada, width, height) {
-  const { p, base } = moldura(150, 96, 60, width, height);
+function balanca(bancada, width, height, cena) {
+  const { p, base } = moldura(150, 96, 60, width, height, cena);
   const [esq, dir] = bancada.destinos;
   const inclinacao = Math.max(-8, Math.min(8, (dir.blocos.length - esq.blocos.length) * 3));
   const zPrato = { [esq.value]: 26 + inclinacao, [dir.value]: 26 - inclinacao };
@@ -98,12 +104,12 @@ function balanca(bancada, width, height) {
 }
 
 // ---------- associar ----------
-function pares(bancada, width, height) {
+function pares(bancada, width, height, cena) {
   const destinos = bancada.destinos;
   const n = destinos.length;
   const passo = 30;
   const largura = Math.max(n * passo + 20, 120);
-  const { p, base } = moldura(largura, 104, 24, width, height);
+  const { p, base } = moldura(largura, 104, 24, width, height, cena);
   const xDe = i => -((n - 1) * passo) / 2 + i * passo;
   const itens = [...bancada.soltos.map(s => ({ ...s, alvo: null, ok: null })),
     ...destinos.flatMap(dst => dst.blocos.map(b => ({ ...b, alvo: dst.value })))];
@@ -134,11 +140,11 @@ function pares(bancada, width, height) {
 }
 
 // ---------- ordenar ----------
-function trilho(bancada, width, height) {
+function trilho(bancada, width, height, cena) {
   const n = bancada.posicoes.length;
   const passo = 32;
   const largura = Math.max(n * passo + 20, 120);
-  const { p, base } = moldura(largura, 70, 20, width, height);
+  const { p, base } = moldura(largura, 70, 20, width, height, cena);
   const pecas = [];
   const trilhoSvg = solidSvg(slabOf({ x: -largura / 2 + 8, y: -6, w: largura - 16, d: 12, r: 3 }, H_BASE, 2, p, 8, 0.3), { tone: 'mid', crease: 'faint', className: 'kit-bench-trilho' });
   const textos = [];
@@ -151,13 +157,13 @@ function trilho(bancada, width, height) {
 }
 
 // ---------- simular ----------
-function painel(bancada, width, height) {
+function painel(bancada, width, height, cena) {
   const nc = bancada.controles.length;
   const ns = bancada.saidas.length;
   const passoC = 34;
   const passoS = 30;
   const largura = Math.max(nc * passoC, ns * passoS, 100) + 24;
-  const { p, base } = moldura(largura, 100, 20, width, height);
+  const { p, base } = moldura(largura, 100, 20, width, height, cena);
   const pecas = [];
   const ponteiros = [];
   const textos = [];
@@ -203,10 +209,10 @@ const DESENHOS = { bandejas, balanca, pares, trilho, painel };
  * @param {{ width?: number, height?: number, label?: string, standalone?: boolean }} [opcoes]
  * @returns {string} SVG completo
  */
-export function kitPracticeBench(bancada, { width = 520, height = 320, label, standalone = false } = {}) {
+export function kitPracticeBench(bancada, { width = 520, height = 320, label, standalone = false, tema = null } = {}) {
   const desenhar = DESENHOS[bancada?.tipo];
   if (!desenhar) throw new Error('bancada desconhecida: ' + bancada?.tipo);
-  const { corpo } = desenhar(bancada, width, height);
+  const { corpo } = desenhar(bancada, width, height, cenaDe(tema));
   const estilo = standalone ? '<style>' + KIT_BENCH_CSS + '</style>' : '';
   return figureSvg({ width, height, label: label ?? descreverBancada(bancada), body: estilo + corpo.join(''), standalone, className: 'kit-bench' });
 }
