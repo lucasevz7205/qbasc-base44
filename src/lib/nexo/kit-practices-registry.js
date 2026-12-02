@@ -1,0 +1,31 @@
+// Registro das práticas visuais por Tópico de CP 9, CP 10 e TI 1.1, em módulo próprio.
+// Ainda NÃO está ligado a revision-activities.js, visual-revision-topics.js nem a
+// NexoControlledPilot.jsx (arquivos fora do escopo desta entrega). Ver PENDING_REGISTRATION.
+import { CP9_TOPIC_ID, cp9Activities, recommendCp9Practice } from './cp9-practices.js';
+import { CP10_TOPIC_ID, cp10Activities, recommendCp10Practice } from './cp10-practices.js';
+import { TI11_TOPIC_ID, ti11Activities, recommendTi11Practice } from './ti11-practices.js';
+
+export const KIT_PRACTICE_KITS = Object.freeze([
+  { topicId: CP9_TOPIC_ID, activities: cp9Activities, recommend: recommendCp9Practice, component: 'NexoCp9Practice' },
+  { topicId: CP10_TOPIC_ID, activities: cp10Activities, recommend: recommendCp10Practice, component: 'NexoCp10Practice' },
+  { topicId: TI11_TOPIC_ID, activities: ti11Activities, recommend: recommendTi11Practice, component: 'NexoTi11Practice' },
+]);
+
+export const kitPracticeActivities = () => KIT_PRACTICE_KITS.flatMap(kit => kit.activities());
+
+// Despacha a atividade ao validador canônico do seu kit.
+export function recommendKitPractice(activity) {
+  const kit = KIT_PRACTICE_KITS.find(item => item.topicId === activity?.topicId);
+  if (!kit || !activity?.revision?.kitPractice) return { status: 'review', reason: 'Prática visual sem kit registrado.' };
+  return kit.recommend(activity);
+}
+
+export const kitPracticeComponentFor = topicId => KIT_PRACTICE_KITS.find(kit => kit.topicId === topicId)?.component ?? null;
+
+// O que falta para as práticas aparecerem no app (fora do escopo desta entrega).
+export const PENDING_REGISTRATION = Object.freeze([
+  'src/lib/nexo/revision-activities.js: somar kitPracticeActivities() a REVISION_ACTIVITIES e, no portão curado, enviar activity.revision.kitPractice a recommendKitPractice (antes do ramo de anatomyPractice).',
+  'src/lib/nexo/visual-revision-topics.js: criar atalhos NEXO para cp-9, cp-10 e ti-1-1 (requiresMap: false), mantendo ti-1-1 restrito ao admin.',
+  'src/components/qb/architect/NexoControlledPilot.jsx: renderizar NexoCp9Practice, NexoCp10Practice ou NexoTi11Practice quando revision.kitPractice existir, conforme kitPracticeComponentFor(topicId).',
+  'src/lib/qb-real-model.js: nenhuma mudança; ti-1-1 continua studyOnly (admin-only).',
+]);

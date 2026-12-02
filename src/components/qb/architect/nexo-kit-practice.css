@@ -1,0 +1,59 @@
+/* Práticas visuais por Tópico (CP 9, CP 10, TI 1.1). Certo = pátina (verde), errado = carmesim. */
+.kitp-practice { display: grid; gap: 1rem; min-width: 0; padding: clamp(.75rem, 2.2vw, 1.25rem); border: 1px solid var(--qb-steel-blue); border-radius: 14px; background: var(--qb-navy-deep); color: var(--qb-ivory); }
+.kitp-practice h3 { margin: .15rem 0 .25rem; font-size: clamp(1.1rem, 2.6vw, 1.4rem); color: var(--qb-ivory); }
+.kitp-etiqueta { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--qb-gold); }
+.kitp-objetivo, .kitp-caso { margin: 0; line-height: 1.55; color: var(--qb-parchment); }
+.kitp-fonte, .kitp-gabarito, .kitp-instrucao { margin: 0; font-size: .85rem; color: var(--qb-ivory-muted); }
+.kitp-bloco { display: grid; gap: .85rem; min-width: 0; }
+.kitp-passos { flex-wrap: wrap; }
+.kitp-bancada { min-width: 0; padding: .5rem; border-radius: 10px; background: #0b0b0b; }
+.kitp-bancada svg { display: block; width: 100%; height: auto; }
+.kitp-leitura { display: grid; gap: .5rem; margin: 0; }
+.kitp-leitura div { display: grid; gap: .15rem; padding: .6rem .75rem; border-left: 3px solid var(--qb-gold); border-radius: 6px; background: var(--qb-navy-raised); }
+.kitp-leitura dt { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--qb-gold); }
+.kitp-leitura dd { margin: 0; line-height: 1.5; }
+.kitp-resumo { margin: 0; padding: .7rem .85rem; border-radius: 8px; background: var(--qb-navy-raised); line-height: 1.5; }
+.kitp-navegacao { display: flex; flex-wrap: wrap; gap: .5rem; }
+.kitp-botao { min-height: 44px; padding: .5rem .9rem; border: 1px solid var(--qb-steel-blue); border-radius: 8px; background: var(--qb-navy-raised); color: var(--qb-ivory); font: inherit; cursor: pointer; }
+.kitp-botao:hover:not(:disabled) { background: var(--qb-navy-hover); }
+.kitp-botao:disabled { opacity: .45; cursor: not-allowed; }
+.kitp-botao[aria-pressed="true"] { border-color: var(--qb-gold); color: var(--qb-gold); }
+.kitp-botao--primario { border-color: var(--qb-gold); background: var(--qb-gold); color: var(--qb-navy-deep); font-weight: 600; }
+.kitp-practice button:focus-visible { outline: 3px solid var(--qb-gold-bright); outline-offset: 2px; }
+.kitp-controles { display: grid; gap: .5rem; }
+.kitp-controle { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: .5rem; padding: .4rem .6rem; border: 1px solid var(--qb-steel-blue); border-radius: 8px; background: var(--qb-navy-raised); }
+.kitp-controle-estado { color: var(--qb-gold); font-weight: 600; }
+.kitp-lampadas { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin: 0; padding: 0; list-style: none; font-size: .9rem; color: var(--qb-ivory-muted); }
+.kitp-lampadas li { display: inline-flex; align-items: center; gap: .4rem; }
+.kitp-lampadas li.is-on { color: var(--qb-ivory); }
+.kitp-lampada { width: .8rem; height: .8rem; border: 1px solid var(--qb-steel-blue); border-radius: 50%; background: var(--qb-navy-deep); }
+.is-on .kitp-lampada { background: var(--qb-patina); }
+.kitp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.kitp-ordem, .kitp-comparar, .kitp-fichas, .kitp-destino ul, .kitp-resultados { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.kitp-ordem li { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: .4rem; padding: .4rem .5rem; border: 1px solid var(--qb-steel-blue); border-radius: 8px; background: var(--qb-navy-raised); }
+.kitp-ordem-posicao { display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--qb-gold); color: var(--qb-navy-deep); font-weight: 700; }
+.kitp-comparar li { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .4rem; }
+.kitp-ficha { padding: .5rem .7rem; border: 1px solid var(--qb-steel-blue); border-radius: 8px; background: var(--qb-navy-raised); color: var(--qb-ivory); font: inherit; line-height: 1.4; text-align: left; }
+.kitp-ficha--botao, .kitp-ficha--colocada { width: 100%; min-height: 44px; cursor: pointer; }
+.kitp-ficha--botao[aria-pressed="true"] { border-color: var(--qb-gold); box-shadow: 0 0 0 2px var(--qb-gold); }
+.kitp-ficha--colocada { border-style: dashed; font-size: .9rem; }
+.kitp-vazio { color: var(--qb-ivory-muted); font-size: .9rem; }
+.kitp-distribuir { display: grid; gap: .6rem; }
+.kitp-destinos { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .6rem; }
+.kitp-destino { display: grid; align-content: start; gap: .4rem; padding: .5rem; border: 1px solid var(--qb-steel-blue); border-radius: 10px; }
+.kitp-destino-alvo { width: 100%; font-weight: 600; }
+.kitp-alerta { margin: 0; color: var(--qb-ember); }
+.kitp-placar { margin: 0; }
+.kitp-item { display: grid; gap: .3rem; padding: .7rem .85rem; border-left: 4px solid; border-radius: 8px; background: var(--qb-navy-raised); }
+.kitp-item.is-ok { border-color: var(--qb-patina); }
+.kitp-item.is-erro { border-color: var(--qb-crimson); }
+.kitp-item p { margin: 0; line-height: 1.5; }
+.kitp-item-titulo { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.kitp-icone { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; font-weight: 700; }
+.is-ok .kitp-icone { background: var(--qb-patina); color: var(--qb-navy-deep); }
+.is-erro .kitp-icone { background: var(--qb-crimson); color: var(--qb-ivory); }
+@media (max-width: 520px) {
+  .kitp-controle, .kitp-comparar li { grid-template-columns: 1fr 1fr; }
+  .kitp-controle-nome, .kitp-comparar .kitp-ficha { grid-column: 1 / -1; }
+  .kitp-ordem li { grid-template-columns: auto 1fr; }
+}

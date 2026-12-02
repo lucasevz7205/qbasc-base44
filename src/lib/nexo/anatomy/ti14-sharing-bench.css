@@ -1,0 +1,11 @@
+/* Bancada TI 1.4 · lâmpadas de acesso. Verde-patina = a pessoa abre/edita.
+   Seletores com mais especificidade que as regras de data-lit do kit. */
+.iso-solid.ti14-lampada--on[data-lit] > .iso-top {
+  fill: var(--qb-patina, #7CC4A4);
+}
+.iso-solid.ti14-lampada--on[data-lit] > .iso-shade {
+  fill: #4d8a71;
+}
+.iso-solid.ti14-lampada--on[data-lit] > .iso-edge {
+  stroke: var(--qb-patina, #7CC4A4);
+}

@@ -4,6 +4,7 @@ import NexoLg2Visual from './NexoLg2Visual';
 import NexoDc82Procedure from './NexoDc82Procedure';
 import NexoTi6Bench from './NexoTi6Bench';
 import NexoTi52Visual from './NexoTi52Visual';
+import NexoTi14Practice from './NexoTi14Practice';
 import React from 'react';
 import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
 import { SelectField } from '@/components/qb/data/SelectField';
@@ -243,6 +244,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
     : model&&revision?.association ? <NexoLp2Practice key={modelId} revision={revision} reference={decision.reference} />
     : model && revision?.dc82Procedure ? <NexoDc82Procedure key={modelId} procedure={revision.dc82Procedure} />
+    : model && revision?.anatomyPractice ? <NexoTi14Practice key={modelId} practice={revision.anatomyPractice}
+      reference={decision.reference} />
     : model && rotatingRevision && topicId === 'ti-6' ? <NexoTi6Bench key={modelId} nodeId={nodeId}
       revision={revision} reference={decision.reference} rotationKey={accountId + ':' + modelId} />
     : model && rotatingRevision && topicId === 'lg-2' ? <NexoLg2Visual key={modelId} nodeId={nodeId}

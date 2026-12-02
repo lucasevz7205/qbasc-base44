@@ -13,6 +13,7 @@ import { AP83_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao
 import { TI6_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/ti-6.js';
 import { DC82_ACTIVITIES } from './dc82-procedures.js';
 import { LG2_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/lg-2.js';
+import { ti14Activities, recommendTi14Practice } from './ti14-practices.js';
 
 export const revisionTaskId = (topicId, nodeId) => 'revisao:' + topicId + ':' + nodeId;
 
@@ -40,7 +41,7 @@ export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti
   topicNodeId: lesson.boards?.[0]?.topicNodeId,
   revision: { lesson, kit, ...([rccn, fala].includes(kit) && { practiceNodeId: kit.ramos.find(topic => topic.nos.includes(lesson.id))?.id }) },
   items: [lesson.d0, lesson.d7].map(item => ({ ...item, comentario: item.explicacao })),
-}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId)];
+}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId), ...ti14Activities()];
 
 const pl31Sections = new Map(PL31_SECTION_PRACTICES.map(practice => [revisionTaskId(practice.kit.topico, practice.nodeId), practice]));
 const LESSON_TASKS = REVISION_ACTIVITIES.map(activity => ({
@@ -119,6 +120,8 @@ const curatedKits = {
 };
 
 export function recommendCuratedRevision(activity, effectiveSources, practice) {
+  // Práticas com gabarito próprio (TI 1.4) são validadas contra o kit canônico, sem o mapa efetivo.
+  if (activity.revision?.anatomyPractice) return recommendTi14Practice(activity);
   const effective = recommendRevision(activity, effectiveSources, practice);
   if (effective.status === 'recommended') return effective;
   const { subjectId, topicId, nodeId, revision } = activity;

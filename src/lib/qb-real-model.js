@@ -69,19 +69,23 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   // O edital legado reúne Office em TI 1. Abra Word como assunto de estudo
   // sem substituir o agrupador, alterar a cobertura oficial ou gravar dados.
   const parentOffice = topics['ti-1'];
-  const word = centralKits.revisions.find(kit => kit.topico === 'ti-1-1' && kit.mapa);
-  if (user?.role === 'admin' && parentOffice?.subjectId === 'ti' &&
-      word && !topics[word.topico]) {
-    const t = {
-      id: word.topico, subjectId: 'ti', num: '1.1', title: word.mapa.centro,
-      parentTopicId: parentOffice.id, studyOnly: true, known: true,
-      status: 'not-started', foraEdital: false, ...zero(),
-      resources: { questions: 0, maps: [], cards: 0, revision: [], materials: [] },
-    };
-    topics[t.id] = t;
-    progress[t.id] = { manual: null, tutory: null, answered: 0, latestCorrect: 0, errorsNotebook: 0, retained: 0 };
-    const list = subjects.ti.topics;
-    list.splice(list.indexOf(parentOffice) + 1, 0, t);
+  // TI 1.4 (OneDrive) é recorte do Controle de Estudo, como TI 1.1 (Word): só para admin, sem tocar no edital.
+  const officeStudyKits = ['ti-1-1', 'ti-1-4']
+    .map(id => centralKits.revisions.find(kit => kit.topico === id && kit.mapa))
+    .filter(kit => kit && !topics[kit.topico]);
+  if (user?.role === 'admin' && parentOffice?.subjectId === 'ti') {
+    officeStudyKits.forEach((word, index) => {
+      const t = {
+        id: word.topico, subjectId: 'ti', num: word.topico === 'ti-1-1' ? '1.1' : '1.4', title: word.mapa.centro,
+        parentTopicId: parentOffice.id, studyOnly: true, known: true,
+        status: 'not-started', foraEdital: false, ...zero(),
+        resources: { questions: 0, maps: [], cards: 0, revision: [], materials: [] },
+      };
+      topics[t.id] = t;
+      progress[t.id] = { manual: null, tutory: null, answered: 0, latestCorrect: 0, errorsNotebook: 0, retained: 0 };
+      const list = subjects.ti.topics;
+      list.splice(list.indexOf(parentOffice) + 1 + index, 0, t);
+    });
   }
 
   const rawQuestions = Object.fromEntries(source('questoes').map(q=>[q.id,q]));
