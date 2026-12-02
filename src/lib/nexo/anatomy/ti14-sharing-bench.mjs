@@ -1,52 +1,34 @@
-// Bancada isométrica do TI 1.4 · Compartilhamento e permissões.
-// Objeto: um painel de acesso com dois seletores (escopo e permissão) e uma
-// fileira de lâmpadas, uma coluna por pessoa. Cada lâmpada acende exatamente
-// quando o modelo de acesso (acessoDoLink) diz que a pessoa abre ou edita.
+// Bancada isométrica do TI 1.4 · Compartilhamento e permissões, como a janela de compartilhamento
+// do OneDrive: barra do link, dois seletores em segmentos (escopo e permissão) e uma lista de
+// pessoas, cada uma com duas lâmpadas (abre, edita). Cada lâmpada acende exatamente quando o
+// modelo de acesso (acessoDoLink) diz que a pessoa abre ou edita.
 // Função pura: mesmo estado → mesmo SVG.
 
 import {
-  cylinder, depthOf, dotsSvg, figureSvg, fitProjection, lineOnTop, lineSvg, pointsAt,
-  slabOf, solidSvg,
+  cylinder, depthOf, figureSvg, lineOnTop, lineSvg, slabOf, solidSvg,
 } from './iso-kit.mjs';
+import { BASE_TOPO, ON, OFF, base, projecao } from './onedrive-parts.mjs';
 
 const ESCOPOS = ['especificas', 'organizacao', 'qualquer'];
 const PERMISSOES = ['ver', 'editar'];
 
-// Detentes em graus, medidos no plano do painel.
-const ANGULO_ESCOPO = [-60, 0, 60];
-const ANGULO_PERMISSAO = [-35, 35];
+const Z_JANELA = BASE_TOPO;
+const H_JANELA = 3;
+const Z_TOPO = Z_JANELA + H_JANELA;
 
-const BASE = { x: -70, y: -50, w: 140, d: 100, r: 6 };
-const PAINEL = { x: -60, y: -40, w: 120, d: 80, r: 4 };
-const Z_BASE = 0;
-const H_BASE = 6;
-const Z_PAINEL = H_BASE;
-const H_PAINEL = 3;
-const Z_TOPO = Z_PAINEL + H_PAINEL;
-const RAIO_KNOB = 11;
-const ALTURA_KNOB = 7;
-const RAIO_DETENTE = 16;
-const KNOB_ESCOPO = { cx: -30, cy: 0 };
-const KNOB_PERMISSAO = { cx: 30, cy: 0 };
-const Z_LAMPADA = Z_TOPO;
-
-function detente(centro, angulo) {
-  const rad = (angulo * Math.PI) / 180;
-  return [centro.cx + Math.cos(rad) * RAIO_DETENTE, centro.cy + Math.sin(rad) * RAIO_DETENTE];
-}
-
-function ponteiro(centro, angulo, p) {
-  const rad = (angulo * Math.PI) / 180;
-  const ponta = [centro.cx + Math.cos(rad) * (RAIO_KNOB - 2), centro.cy + Math.sin(rad) * (RAIO_KNOB - 2)];
-  return lineSvg(lineOnTop([centro.cx, centro.cy], ponta, Z_TOPO + ALTURA_KNOB + 0.2, p), { tone: 'hi' });
-}
-
-// Posição de cada pessoa na fileira (colunas iguais, centradas no painel).
-function posicaoLampada(indice, total, linha) {
-  const passo = 96 / Math.max(total - 1, 1);
-  const x = -48 + indice * passo;
-  const y = linha === 'abre' ? 24 : 36;
-  return [x, y];
+// Seletor em segmentos: trilho com N vagas e um bloco levantado sobre a vaga escolhida.
+function seletor({ x, y, largura, opcoes, indice }, p) {
+  let svg = solidSvg(slabOf({ x, y, w: largura, d: 9, r: 4 }, Z_TOPO, 1.2, p, 8, 0.2), { tone: 'mid', crease: 'faint' });
+  const passo = largura / opcoes;
+  for (let i = 1; i < opcoes; i += 1) {
+    svg += lineSvg(lineOnTop([x + i * passo, y + 2], [x + i * passo, y + 7], Z_TOPO + 1.2, p), { tone: 'faint' });
+  }
+  if (indice >= 0) {
+    svg += solidSvg(slabOf({ x: x + indice * passo + 1.2, y: y + 1, w: passo - 2.4, d: 7, r: 3 }, Z_TOPO + 1.2, 3, p, 8, 0.3), {
+      tone: 'hi', crease: 'faint',
+    });
+  }
+  return svg;
 }
 
 /**
@@ -56,58 +38,42 @@ function posicaoLampada(indice, total, linha) {
  * @returns {string} SVG completo, pronto para inserir em um contêiner
  */
 export function ti14SharingBench({ escopo, permissao }, pessoas, { width = 520, height = 340, label } = {}) {
-  // Estado sem escolha (null): seletores sem detente marcado e lâmpadas apagadas.
+  // Estado sem escolha (null): seletores sem bloco levantado e lâmpadas apagadas.
   if (escopo !== null && !ESCOPOS.includes(escopo)) throw new Error('escopo inválido: ' + escopo);
   if (permissao !== null && !PERMISSOES.includes(permissao)) throw new Error('permissão inválida: ' + permissao);
 
-  // Oito cantos da caixa da bancada: o enquadramento precisa de todos os extremos.
-  const pontosMundo = [];
-  for (const x of [BASE.x, BASE.x + BASE.w]) {
-    for (const y of [BASE.y, BASE.y + BASE.d]) {
-      pontosMundo.push([x, y, Z_BASE], [x, y, Z_TOPO + ALTURA_KNOB]);
+  const p = projecao(width, height, 24);
+  const corpo = [base(p)];
+
+  // Janela de compartilhamento.
+  corpo.push(solidSvg(slabOf({ x: -70, y: -46, w: 140, d: 92, r: 4 }, Z_JANELA, H_JANELA, p, 8, 0.4), { tone: 'hi', crease: 'faint' }));
+
+  // Barra do link: trilho comprido com o texto do endereço.
+  corpo.push(solidSvg(slabOf({ x: -62, y: -40, w: 124, d: 9, r: 3 }, Z_TOPO, 1.2, p, 8, 0.2), { tone: 'mid', crease: 'faint' }));
+  corpo.push(lineSvg(lineOnTop([-56, -35.5], [-14, -35.5], Z_TOPO + 1.2, p), { tone: 'mid' }));
+
+  // Seletores: escopo (três segmentos) e permissão (dois segmentos).
+  corpo.push(seletor({ x: -62, y: -24, largura: 78, opcoes: 3, indice: escopo === null ? -1 : ESCOPOS.indexOf(escopo) }, p));
+  corpo.push(seletor({ x: 24, y: -24, largura: 38, opcoes: 2, indice: permissao === null ? -1 : PERMISSOES.indexOf(permissao) }, p));
+
+  // Pessoas: uma linha por pessoa, avatar à esquerda, lâmpadas "abre" e "edita" à direita.
+  const total = Math.max(pessoas.length, 1);
+  const passo = Math.min(10, 52 / total);
+  const linhas = pessoas.map((pessoa, i) => {
+    const y = -6 + i * passo;
+    return { pessoa, y, depth: depthOf([0, y, Z_TOPO], p) };
+  }).sort((a, b) => a.depth - b.depth);
+  for (const linha of linhas) {
+    const { pessoa, y } = linha;
+    corpo.push(solidSvg(slabOf({ x: -62, y: y - 3.4, w: 124, d: 6.8, r: 2 }, Z_TOPO, 1, p, 8, 0.2), { tone: 'lo', crease: 'faint' }));
+    corpo.push(solidSvg(cylinder(-56, y, 2.6, Z_TOPO + 1, 1.6, p, 16, 0.2), { tone: 'mid', crease: 'faint' }));
+    corpo.push(lineSvg(lineOnTop([-48, y], [-20, y], Z_TOPO + 1, p), { tone: 'lo' }));
+    for (const [coluna, x] of [['abre', 22], ['edita', 46]]) {
+      const aceso = Boolean(pessoa[coluna]);
+      corpo.push(solidSvg(cylinder(x, y, 2.8, Z_TOPO + 1, 2.4, p, 20, 0.3), {
+        tone: aceso ? 'hi' : 'lo', crease: 'faint', lit: aceso, className: aceso ? ON : OFF,
+      }));
     }
-  }
-  const p = fitProjection(pontosMundo, width, height, { pad: 22, headroom: 14 });
-
-  const corpo = [];
-
-  // Base e painel.
-  corpo.push(solidSvg(slabOf(BASE, Z_BASE, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' }));
-  corpo.push(solidSvg(slabOf(PAINEL, Z_PAINEL, H_PAINEL, p, 8, 0.4), { tone: 'hi', crease: 'faint' }));
-
-  // Escala de detentes sobre o painel.
-  const detentesEscopo = ANGULO_ESCOPO.map(a => detente(KNOB_ESCOPO, a));
-  const detentesPermissao = ANGULO_PERMISSAO.map((a) => detente(KNOB_PERMISSAO, a));
-  const detentes3d = [...detentesEscopo, ...detentesPermissao].map(([x, y]) => [x, y, Z_TOPO]);
-  corpo.push(dotsSvg(pointsAt(detentes3d, p), { size: 0.7, tone: 'mid' }));
-
-  // Seletores: escopo à esquerda, permissão à direita. Ordem: do fundo para a frente.
-  const seletores = [
-    { centro: KNOB_ESCOPO, angulos: ANGULO_ESCOPO, indice: escopo === null ? -1 : ESCOPOS.indexOf(escopo) },
-    { centro: KNOB_PERMISSAO, angulos: ANGULO_PERMISSAO, indice: permissao === null ? -1 : PERMISSOES.indexOf(permissao) },
-  ];
-  for (const s of seletores) {
-    corpo.push(solidSvg(cylinder(s.centro.cx, s.centro.cy, RAIO_KNOB, Z_TOPO, ALTURA_KNOB, p, 32, 0.5), { tone: 'hi', crease: 'faint' }));
-    if (s.indice >= 0) corpo.push(ponteiro(s.centro, s.angulos[s.indice], p));
-  }
-
-  // Lâmpadas: uma coluna por pessoa, linha de "abre" e linha de "edita".
-  const lampadas = [];
-  pessoas.forEach((pessoa, i) => {
-    for (const linha of ['abre', 'edita']) {
-      const [x, y] = posicaoLampada(i, pessoas.length, linha);
-      const aceso = Boolean(pessoa[linha]);
-      lampadas.push({ x, y, aceso, linha, id: pessoa.id, depth: depthOf([x, y, Z_LAMPADA], p) });
-    }
-  });
-  lampadas.sort((a, b) => a.depth - b.depth);
-  for (const l of lampadas) {
-    corpo.push(solidSvg(cylinder(l.x, l.y, 3.6, Z_LAMPADA, 2.6, p, 24, 0.3), {
-      tone: l.aceso ? 'hi' : 'lo',
-      crease: 'faint',
-      lit: l.aceso,
-      className: l.aceso ? 'ti14-lampada ti14-lampada--on' : 'ti14-lampada',
-    }));
   }
 
   const rotulo = label ?? `Bancada de compartilhamento: escopo ${escopo ?? 'sem escolha'}, permissão ${permissao ?? 'sem escolha'}`;
