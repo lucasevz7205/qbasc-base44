@@ -206,7 +206,6 @@ function Treinar({ practice, bench }) {
     </div>}
 
     {mecanica === 'associar' && <div className="rf-controles">
-      <p className="rf-legenda-caixas">Escolha um item à esquerda e, depois, um à direita.</p>
       <Pares decisoes={treino.decisoes} ligacoes={respostas} selecionado={pendente}
         onSelecionar={setPendente} onLigar={ligarPar} />
     </div>}

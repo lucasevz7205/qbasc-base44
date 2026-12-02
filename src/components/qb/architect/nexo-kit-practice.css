@@ -61,6 +61,13 @@
 /* Regra geral do Laboratório Visual: a figura é menor e os comandos aparecem junto, na mesma tela. */
 .kitp-practice { container-type: inline-size; }
 .kitp-bancada svg { max-height: 40vh; }
+/* Tela estreita: a figura fica presa no topo, baixa, e as opções rolam por baixo dela. Assim o
+   cenário continua à vista enquanto se decide. */
+@container (max-width: 719.98px) {
+  .kitp-bloco > .kitp-bancada { position: sticky; top: var(--qb-sticky-top, .25rem); z-index: 2; padding: .25rem; box-shadow: 0 8px 14px -8px rgb(0 0 0 / .7); }
+  .kitp-bloco > .kitp-bancada svg { max-height: 27vh; }
+  .kitp-bloco { gap: .55rem; }
+}
 @container (min-width: 720px) {
   .kitp-bloco { grid-template-columns: minmax(0, 1.1fr) minmax(260px, 1fr); column-gap: 1.25rem; row-gap: 0; align-items: start; }
   .kitp-bloco > * { grid-column: 2; margin-bottom: .85rem; }
