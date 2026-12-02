@@ -66,6 +66,24 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   const pointLists = Object.fromEntries(source('pontos').map(p=>[p.topico||p.id,arr(p.itens)]));
   const answers = Object.fromEntries(source('respostas').map(r=>[r.qid??r.id,r]));
   const centralKits = loadCentralKits(centralKitModules);
+  // O edital legado reúne Office em TI 1. Abra Word como assunto de estudo
+  // sem substituir o agrupador, alterar a cobertura oficial ou gravar dados.
+  const parentOffice = topics['ti-1'];
+  const word = centralKits.revisions.find(kit => kit.topico === 'ti-1-1' && kit.mapa);
+  if (user?.role === 'admin' && parentOffice?.subjectId === 'ti' &&
+      word && !topics[word.topico]) {
+    const t = {
+      id: word.topico, subjectId: 'ti', num: '1.1', title: word.mapa.centro,
+      parentTopicId: parentOffice.id, studyOnly: true, known: true,
+      status: 'not-started', foraEdital: false, ...zero(),
+      resources: { questions: 0, maps: [], cards: 0, revision: [], materials: [] },
+    };
+    topics[t.id] = t;
+    progress[t.id] = { manual: null, tutory: null, answered: 0, latestCorrect: 0, errorsNotebook: 0, retained: 0 };
+    const list = subjects.ti.topics;
+    list.splice(list.indexOf(parentOffice) + 1, 0, t);
+  }
+
   const rawQuestions = Object.fromEntries(source('questoes').map(q=>[q.id,q]));
   for (const q of centralKits.questions) {
     if (q?.id && !rawQuestions[q.id] && (user?.role === 'admin' || topics[q.topico ?? q.topicId])) {
@@ -290,5 +308,5 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   const displayName=user?.full_name||user?.name||'Conta administradora';
   const displaySubjects=Object.values(subjects);
   const QB_DATA={user:{name:displayName,initials:displayName.split(/\s+/).slice(0,2).map(s=>s[0]).join('')},exam,questions:curated.questions,flashcards:cleanCards,questionBank:activeQuestions,excludedQuestionIds,mapNodes,mindMaps,concepts,studySubjects:displaySubjects,roots,masteryText:{},answers,reviews};
-  return {QB_DATA,QB_EDITAL:{subjects:displaySubjects.map(s=>({...s,topics:s.topics.filter(t=>!t.foraEdital)})).filter(s=>s.topics.length),groupTitles:{},blocks},QB_PLAN:{today,weekday,weekStart,addDays:shift,weeks,tasks,archivedTasks,...settings},QB_PERF:{attemptsByDay,days:Object.values(dates).sort((a,b)=>a.date.localeCompare(b.date)),today:{flashcards:cardsByDay[today]??0,rounds:roundsByDay[today]??0},cardsByDay,roundsByDay,review:{...review,n:review.correct+review.wrong+review.blank}},QB_SIM:{profile:exam,next:{date:next?.date||'',label:next?next.date.split('-').reverse().join('/'):'Sem data agendada'},objective:{items:examBlocks.flatMap(b=>b.subjects).reduce((n,s)=>n+s.planned,0),minutes:num(config.obj?.min)},discursive:{minutes:num(config.disc?.min),minLines:20,maxLines:50},scoring:{correct:1,wrong:-1,blank:0},blocks:examBlocks,items:examItems,history},records};
+  return {QB_DATA,QB_EDITAL:{subjects:displaySubjects.map(s=>({...s,topics:s.topics.filter(t=>!t.foraEdital&&!t.studyOnly)})).filter(s=>s.topics.length),groupTitles:{},blocks},QB_PLAN:{today,weekday,weekStart,addDays:shift,weeks,tasks,archivedTasks,...settings},QB_PERF:{attemptsByDay,days:Object.values(dates).sort((a,b)=>a.date.localeCompare(b.date)),today:{flashcards:cardsByDay[today]??0,rounds:roundsByDay[today]??0},cardsByDay,roundsByDay,review:{...review,n:review.correct+review.wrong+review.blank}},QB_SIM:{profile:exam,next:{date:next?.date||'',label:next?next.date.split('-').reverse().join('/'):'Sem data agendada'},objective:{items:examBlocks.flatMap(b=>b.subjects).reduce((n,s)=>n+s.planned,0),minutes:num(config.obj?.min)},discursive:{minutes:num(config.disc?.min),minLines:20,maxLines:50},scoring:{correct:1,wrong:-1,blank:0},blocks:examBlocks,items:examItems,history},records};
 }

@@ -158,3 +158,29 @@ test('RF 1.5 e RF 1.6 são assuntos distintos e mantêm as respostas e os cartõ
   assert.equal(QB_DATA.questionBank.filter(q => q.topicId === 'rf-1').length, 20);
   assert.ok(QB_DATA.questionBank.some(q => q.id === 'rf-1-q17' && q.topicId === 'rf-1'));
 });
+
+test('TI 1.1 aparece em Estudo mesmo se o edital só contém o agrupador TI 1', () => {
+  const centralKitModules = readKitModulesFromDisk();
+  const parent = { id: 'ti-1', sigla: 'TI', materia: 'Tecnologia da Informação', num: '1', titulo: 'Microsoft 365', status: 'revisando' };
+  const question = { id: 'legacy-office', cap: 'TI-1', topico: 'ti-1', enunciado: 'Questão do agrupador.', gabarito: 'C' };
+  const existing = { edital: [parent], questoes: [question], respostas: [{ qid: question.id, acertos: 1 }] };
+  const before = structuredClone(existing);
+  const run = (role, records = existing, modules = centralKitModules) =>
+    adaptStudy(records, { role }, new Date('2026-12-02T12:00:00Z'), { centralKitModules: modules });
+  const { QB_DATA, QB_EDITAL } = run('admin');
+  const [ti, word] = QB_DATA.studySubjects.find(s => s.id === 'ti').topics;
+  assert.deepEqual([ti.id, ti.status, ti.correct], ['ti-1', 'reviewing', 1]);
+  assert.deepEqual([word.id, word.num, word.parentTopicId], ['ti-1-1', '1.1', 'ti-1']);
+  assert.match(word.title, /Word/);
+  assert.equal(word.resources.cards, 32);
+  assert.equal(word.resources.questions, 36);
+  assert.equal(QB_DATA.mindMaps.find(m => m.topicId === word.id).nodes.length, 31);
+  assert.equal(QB_DATA.questionBank.find(q => q.id === question.id).topicId, ti.id);
+  assert.deepEqual(QB_EDITAL.subjects.find(s => s.id === 'ti').topics.map(t => t.id), ['ti-1']);
+  assert.deepEqual(existing, before);
+  assert.ok(!run('user').QB_DATA.studySubjects[0].topics.some(t => t.id === word.id));
+  assert.equal(run('admin', existing, {}).QB_DATA.studySubjects[0].topics.length, 1);
+  const explicit = { ...parent, id: word.id, num: '1.1', titulo: 'Word oficial' };
+  const declared = run('admin', { edital: [parent, explicit] });
+  assert.deepEqual(declared.QB_EDITAL.subjects[0].topics.filter(t => t.id === word.id).map(t => t.title), ['Word oficial']);
+});
