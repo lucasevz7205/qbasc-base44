@@ -112,40 +112,53 @@ function Comparar({ modelo, resposta, setResposta }) {
   </ul>;
 }
 
-// Classificar e associar: toque numa ficha, depois no destino. Tocar uma ficha colocada a devolve.
+// Classificar e associar: toque numa ficha, depois no destino. Toda ficha continua na lista: a já
+// colocada fica tachada, com o destino ao lado, e pode ser desfeita ou movida. Enquanto uma ficha
+// colocada está escolhida, o destino dela fica realçado.
 function Distribuir({ modelo, resposta, setResposta }) {
   const [selecionado, setSelecionado] = React.useState(null);
   const destinos = destinosDo(modelo);
   const siglas = siglasDo(modelo);
   const associar = modelo.mecanica === 'associar';
-  const soltos = modelo.itens.filter(item => resposta[item.id] == null);
+  const rotuloDe = new Map(destinos.map(dst => [dst.value, dst.label]));
+  const faltam = modelo.itens.filter(item => resposta[item.id] == null).length;
+  const parceiro = selecionado ? resposta[selecionado] ?? null : null;
   const colocar = valor => {
     if (!selecionado) return;
     setResposta(responder(modelo, resposta, selecionado, valor));
     setSelecionado(null);
   };
+  const desfazer = id => {
+    setResposta(responder(modelo, resposta, id, null));
+    if (selecionado === id) setSelecionado(null);
+  };
   return <div className="kitp-distribuir">
     <p className="kitp-instrucao">{associar ? 'Toque numa tese e depois no nome que a completa.' : 'Toque numa ficha e depois na bandeja.'}</p>
-    <ul className="kitp-fichas" aria-label="Fichas sem lugar">
-      {soltos.map(item => <li key={item.id}>
-        <button type="button" className="kitp-ficha kitp-ficha--botao" aria-pressed={selecionado === item.id}
-          onClick={() => setSelecionado(selecionado === item.id ? null : item.id)}><Sigla letra={siglas.get(item.id)} />{item.label}</button>
-      </li>)}
-      {!soltos.length && <li className="kitp-vazio">Todas as fichas foram colocadas.</li>}
+    <ul className="kitp-fichas" aria-label="Fichas">
+      {modelo.itens.map(item => {
+        const destino = resposta[item.id] ?? null;
+        const feito = destino != null;
+        return <li key={item.id} className={'kitp-linha' + (feito ? ' is-feito' : '')}>
+          <button type="button" className="kitp-ficha kitp-ficha--botao" aria-pressed={selecionado === item.id}
+            onClick={() => setSelecionado(selecionado === item.id ? null : item.id)}>
+            <Sigla letra={siglas.get(item.id)} /><span className="kitp-ficha-texto">{item.label}</span>
+            {feito && <span className="kitp-ficha-destino"><span aria-hidden="true">↳ </span><span className="kitp-sr">colocada em </span>{rotuloDe.get(destino)}</span>}
+          </button>
+          {feito && <button type="button" className="kitp-botao kitp-desfazer" onClick={() => desfazer(item.id)}
+            aria-label={'Devolver "' + item.label + '"'}>Desfazer</button>}
+        </li>;
+      })}
     </ul>
-    <div className={'kitp-destinos' + (associar ? ' kitp-destinos--pares' : '')}>
+    <p className="kitp-instrucao" role="status">{faltam ? (faltam === 1 ? 'Falta 1 ficha.' : 'Faltam ' + faltam + ' fichas.') : 'Todas as fichas foram colocadas.'}</p>
+    <div className={'kitp-destinos' + (associar ? ' kitp-destinos--pares' : '')} role="group" aria-label={associar ? 'Nomes' : 'Bandejas'}>
       {destinos.map(dst => {
         const dentro = modelo.itens.filter(item => resposta[item.id] === dst.value);
-        return <section key={dst.value} className="kitp-destino">
-          <button type="button" className="kitp-botao kitp-destino-alvo" disabled={!selecionado}
-            onClick={() => colocar(dst.value)}>{dst.label}</button>
-          <ul>
-            {dentro.map(item => <li key={item.id}>
-              <button type="button" className="kitp-ficha kitp-ficha--colocada" onClick={() => setResposta(responder(modelo, resposta, item.id, null))}
-                aria-label={'Devolver "' + item.label + '"'}><Sigla letra={siglas.get(item.id)} />{item.label}</button>
-            </li>)}
-          </ul>
-        </section>;
+        const classe = 'kitp-botao kitp-destino-alvo' + (parceiro === dst.value ? ' is-parceiro' : '') + (associar && dentro.length ? ' is-feito' : '');
+        return <button key={dst.value} type="button" className={classe} disabled={!selecionado} onClick={() => colocar(dst.value)}
+          aria-label={dst.label + (dentro.length ? ', com ' + dentro.map(item => 'ficha ' + siglas.get(item.id)).join(', ') : ', sem ficha')}>
+          <span className="kitp-destino-nome">{dst.label}</span>
+          {dentro.length > 0 && <span className="kitp-destino-fichas" aria-hidden="true">{dentro.map(item => <Sigla key={item.id} letra={siglas.get(item.id)} />)}</span>}
+        </button>;
       })}
     </div>
   </div>;

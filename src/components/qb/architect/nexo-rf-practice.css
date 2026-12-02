@@ -308,7 +308,7 @@
   border: 1px solid var(--qb-steel-blue);
   border-radius: 10px;
   background: var(--qb-navy-deep);
-  padding: .5rem;
+  padding: .3rem;
 }
 
 .rf-bancada svg {
@@ -441,12 +441,12 @@
 
 /* Regra geral do Laboratório Visual: a figura é menor e os comandos aparecem junto, na mesma tela. */
 .rf-practice { container-type: inline-size; }
-.rf-bancada svg { max-height: 40vh; }
+.rf-bancada svg { max-height: 58vh; margin-inline: auto; }
 /* Tela estreita: a figura fica presa no topo, baixa, e as opções rolam por baixo dela. Assim o
    cenário continua à vista enquanto se decide. */
 @container (max-width: 719.98px) {
   .rf-bloco > .rf-bancada { position: sticky; top: var(--qb-sticky-top, .25rem); z-index: 2; padding: .25rem; box-shadow: 0 8px 14px -8px rgb(0 0 0 / .7); }
-  .rf-bloco > .rf-bancada svg { max-height: 27vh; }
+  .rf-bloco > .rf-bancada svg { max-height: 32vh; }
   .rf-bloco { gap: .55rem; }
 }
 @container (min-width: 720px) {
