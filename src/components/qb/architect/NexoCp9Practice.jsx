@@ -1,4 +1,3 @@
-import React from 'react';
 import { cp9Bench } from '@/lib/nexo/anatomy/cp9-bench.mjs';
 import NexoKitPractice from './NexoKitPractice';
 
