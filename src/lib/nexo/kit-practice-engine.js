@@ -126,8 +126,19 @@ export function corrigir(modelo, resposta) {
 // ---------- Modelo da bancada (o mesmo que corrige) ----------
 
 // `corrigido` liga as marcas de certo e errado; antes disso a bancada só mostra o estado.
+// Letra estável de cada ficha ou etapa: liga o bloco da figura à linha da lista de opções.
+// Em ordenar a letra segue a ordem inicial, porque a ordem das etapas no modelo é o gabarito.
+const LETRAS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+export function siglasDo(modelo) {
+  const ids = modelo.mecanica === 'ordenar'
+    ? modelo.ordemInicial ?? modelo.etapas.map(etapa => etapa.id)
+    : (modelo.itens ?? []).map(item => item.id);
+  return new Map(ids.map((id, i) => [id, LETRAS[i] ?? String(i + 1)]));
+}
+
 export function modeloDaBancada(modelo, resposta, { corrigido = false } = {}) {
   const correcao = corrigir(modelo, resposta);
+  const siglas = siglasDo(modelo);
   const marca = id => {
     if (!corrigido) return null;
     return correcao.items.find(item => item.id === id)?.ok ?? null;
@@ -137,7 +148,7 @@ export function modeloDaBancada(modelo, resposta, { corrigido = false } = {}) {
     return {
       tipo: 'trilho',
       posicoes: (resposta ?? []).map((id, p) => ({
-        id, label: porId.get(id)?.label ?? id, posicao: p + 1,
+        id, label: porId.get(id)?.label ?? id, posicao: p + 1, sigla: siglas.get(id),
         ok: corrigido ? correcao.items[p].ok : null,
       })),
       correcao,
@@ -165,9 +176,9 @@ export function modeloDaBancada(modelo, resposta, { corrigido = false } = {}) {
       value: destino.value,
       label: destino.label,
       blocos: modelo.itens.filter(item => resposta?.[item.id] === destino.value)
-        .map(item => ({ id: item.id, label: item.label, ok: marca(item.id) })),
+        .map(item => ({ id: item.id, label: item.label, sigla: siglas.get(item.id), ok: marca(item.id) })),
     })),
-    soltos: modelo.itens.filter(item => resposta?.[item.id] == null).map(item => ({ id: item.id, label: item.label })),
+    soltos: modelo.itens.filter(item => resposta?.[item.id] == null).map(item => ({ id: item.id, label: item.label, sigla: siglas.get(item.id) })),
     correcao,
   };
 }

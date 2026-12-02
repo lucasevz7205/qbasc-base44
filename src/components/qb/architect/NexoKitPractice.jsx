@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  corrigir, destinosDo, girar, mover, respostaInicial, responder, saidasDa,
+  corrigir, destinosDo, girar, mover, respostaInicial, responder, saidasDa, siglasDo,
 } from '@/lib/nexo/kit-practice-engine';
 import './nexo-kit-practice.css';
 
@@ -22,6 +22,9 @@ function Lampadas({ modelo, resposta }) {
     </li>)}
   </ul>;
 }
+
+// A mesma letra aparece no bloco da figura e na linha da lista.
+const Sigla = ({ letra }) => (letra ? <span className="kitp-sigla" aria-hidden="true">{letra}</span> : null);
 
 function Resultado({ item }) {
   return <li className={'kitp-item ' + (item.ok ? 'is-ok' : 'is-erro')}>
@@ -84,10 +87,11 @@ function Simular({ modelo, resposta, setResposta }) {
 
 function Ordenar({ modelo, resposta, setResposta }) {
   const porId = new Map(modelo.etapas.map(e => [e.id, e]));
+  const siglas = siglasDo(modelo);
   return <ol className="kitp-ordem" aria-label="Ordem das etapas">
     {resposta.map((id, i) => <li key={id}>
       <span className="kitp-ordem-posicao">{i + 1}</span>
-      <span>{porId.get(id).label}</span>
+      <span><Sigla letra={siglas.get(id)} />{porId.get(id).label}</span>
       <button type="button" className="kitp-botao" onClick={() => setResposta(mover(resposta, i, -1))} disabled={i === 0} aria-label={'Subir "' + porId.get(id).label + '"'}>↑</button>
       <button type="button" className="kitp-botao" onClick={() => setResposta(mover(resposta, i, 1))} disabled={i === resposta.length - 1} aria-label={'Descer "' + porId.get(id).label + '"'}>↓</button>
     </li>)}
@@ -96,11 +100,12 @@ function Ordenar({ modelo, resposta, setResposta }) {
 
 function Comparar({ modelo, resposta, setResposta }) {
   const [esq, dir] = modelo.lados;
+  const siglas = siglasDo(modelo);
   return <ul className="kitp-comparar" aria-label={'Fichas entre ' + esq.label + ' e ' + dir.label}>
     {modelo.itens.map(item => <li key={item.id}>
       <button type="button" className="kitp-botao" aria-pressed={resposta[item.id] === esq.value}
         onClick={() => setResposta(responder(modelo, resposta, item.id, esq.value))}>← {esq.label}</button>
-      <span className="kitp-ficha">{item.label}</span>
+      <span className="kitp-ficha"><Sigla letra={siglas.get(item.id)} />{item.label}</span>
       <button type="button" className="kitp-botao" aria-pressed={resposta[item.id] === dir.value}
         onClick={() => setResposta(responder(modelo, resposta, item.id, dir.value))}>{dir.label} →</button>
     </li>)}
@@ -111,6 +116,7 @@ function Comparar({ modelo, resposta, setResposta }) {
 function Distribuir({ modelo, resposta, setResposta }) {
   const [selecionado, setSelecionado] = React.useState(null);
   const destinos = destinosDo(modelo);
+  const siglas = siglasDo(modelo);
   const associar = modelo.mecanica === 'associar';
   const soltos = modelo.itens.filter(item => resposta[item.id] == null);
   const colocar = valor => {
@@ -123,7 +129,7 @@ function Distribuir({ modelo, resposta, setResposta }) {
     <ul className="kitp-fichas" aria-label="Fichas sem lugar">
       {soltos.map(item => <li key={item.id}>
         <button type="button" className="kitp-ficha kitp-ficha--botao" aria-pressed={selecionado === item.id}
-          onClick={() => setSelecionado(selecionado === item.id ? null : item.id)}>{item.label}</button>
+          onClick={() => setSelecionado(selecionado === item.id ? null : item.id)}><Sigla letra={siglas.get(item.id)} />{item.label}</button>
       </li>)}
       {!soltos.length && <li className="kitp-vazio">Todas as fichas foram colocadas.</li>}
     </ul>
@@ -136,7 +142,7 @@ function Distribuir({ modelo, resposta, setResposta }) {
           <ul>
             {dentro.map(item => <li key={item.id}>
               <button type="button" className="kitp-ficha kitp-ficha--colocada" onClick={() => setResposta(responder(modelo, resposta, item.id, null))}
-                aria-label={'Devolver "' + item.label + '"'}>{item.label}</button>
+                aria-label={'Devolver "' + item.label + '"'}><Sigla letra={siglas.get(item.id)} />{item.label}</button>
             </li>)}
           </ul>
         </section>;
