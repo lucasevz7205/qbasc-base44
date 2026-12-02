@@ -128,3 +128,33 @@ test('central-kits usa import.meta.glob para empacotar src/data/kits no Vite', (
   const src = fs.readFileSync(new URL('../src/lib/kits/central-kits.js', import.meta.url), 'utf8');
   assert.match(src, /import\.meta\.glob\(['"]\.\.\/\.\.\/data\/kits\/\*\*\/\{mapa,cartoes,itens\}\.json['"]/);
 });
+
+test('RF 1.5 e RF 1.6 são assuntos distintos e mantêm as respostas e os cartões legados', () => {
+  const centralKitModules = readKitModulesFromDisk();
+  const ids = ['rf-1', 'rf-1-5', 'rf-1-6'];
+  const edital = ids.map((id, ordem) => ({
+    id, sigla: 'RF', materia: 'Reconhecimento de fala', ordem, materiaOrdem: 1, caps: [id],
+    num: ['1', '1.5', '1.6'][ordem], titulo: ['Reconhecimento de fala', 'Pontuação e capitalização', 'ASR em português brasileiro'][ordem],
+  }));
+  const respostas = ['rf-1-q15', 'rf-1-q16'].map(qid => ({
+    qid, acertos: 1, erros: 0, brancos: 0, tentativas: 1, ultimaMarcada: 'E', gabaritoUsado: 'E',
+  }));
+  const { QB_DATA, QB_EDITAL } = adaptStudy({ edital, respostas }, { role: 'user' }, new Date('2026-12-02T12:00:00Z'), { centralKitModules });
+  const counters = QB_EDITAL.subjects.flatMap(s => s.topics);
+  const cardOwner = id => QB_DATA.flashcards.filter(c => c.id === id).map(c => c.topicId);
+  for (const [topic, legacyQuestion, legacyCard, cards, questions] of [
+    ['rf-1-5', 'rf-1-q15', 'rf-1-c16-a', 38, 34],
+    ['rf-1-6', 'rf-1-q16', 'rf-1-c17-a', 40, 44],
+  ]) {
+    const map = QB_DATA.mindMaps.find(m => m.topicId === topic);
+    const bank = QB_DATA.questionBank.filter(q => q.topicId === topic);
+    assert.equal(map.nodes.filter(n => n.parent === map.id).length, 6);
+    assert.equal(bank.length, questions);
+    assert.equal(QB_DATA.flashcards.filter(c => c.topicId === topic).length, cards);
+    assert.equal(bank.find(q => q.id === legacyQuestion).response.ultimaMarcada, 'E');
+    assert.deepEqual(cardOwner(legacyCard), [topic]);
+    assert.equal(counters.find(t => t.id === topic).correct, 1);
+  }
+  assert.equal(QB_DATA.questionBank.filter(q => q.topicId === 'rf-1').length, 20);
+  assert.ok(QB_DATA.questionBank.some(q => q.id === 'rf-1-q17' && q.topicId === 'rf-1'));
+});

@@ -1,0 +1,395 @@
+[
+  {
+    "id": "rf-1-c17",
+    "no": "r4.2",
+    "tema": "Adaptação ao Português Parlamentar",
+    "pergunta": "Qual é a ordem dos quatro degraus da escada de adaptação ao domínio parlamentar e qual degrau aproveita apenas acervos de notas taquigráficas sem áudio?",
+    "resposta": [
+      "Escada: (1) lista de frases/biasing → (2) prompt → (3) modelo de linguagem personalizado → (4) ajuste fino acústico",
+      "Acervo apenas textual (sem áudio): usado no 3º degrau (modelo de linguagem personalizado)"
+    ],
+    "fonte": "Aula Bloco 1 (p. 37-39)",
+    "arquivadoPorDivisao": true,
+    "substituidoPor": [
+      "rf-1-c17-a",
+      "rf-1-c17-b"
+    ],
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "rf-1-c17-a",
+    "no": "r4.2",
+    "tema": "Adaptação ao Português Parlamentar",
+    "tipo": "lacuna",
+    "pergunta": "Na escada de adaptação ao domínio parlamentar — (1) lista de frases/biasing → (2) prompt → (3) ___ → (4) ajuste fino acústico — qual degrau ocupa a 3ª posição?",
+    "resposta": [
+      "Modelo de linguagem personalizado."
+    ],
+    "fonte": "Aula Bloco 1 (p. 37-39)",
+    "derivedFrom": "rf-1-c17",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "rf-1-c17-b",
+    "no": "r4.2",
+    "tema": "Adaptação ao Português Parlamentar",
+    "tipo": "aplicacao",
+    "pergunta": "Na escada de adaptação de ASR ao domínio parlamentar, qual degrau aproveita apenas acervos textuais de notas taquigráficas sem áudio?",
+    "resposta": [
+      "O 3º degrau: modelo de linguagem personalizado."
+    ],
+    "fonte": "Aula Bloco 1 (p. 37-39)",
+    "derivedFrom": "rf-1-c17",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "rf-1-6-c01",
+    "no": "r1",
+    "pergunta": "Que relação entre a fala a transcrever e os dados de treino favorece o reconhecimento?",
+    "resposta": [
+      "Maior semelhança entre eles"
+    ],
+    "fonte": "Etapa 07, p. 2, § 1.6.1."
+  },
+  {
+    "id": "rf-1-6-c02",
+    "no": "r1.1",
+    "pergunta": "Quais bases a apostila cita como exemplos de corpora em português brasileiro?",
+    "resposta": [
+      "CORAA",
+      "Common Voice",
+      "Multilingual LibriSpeech"
+    ],
+    "fonte": "Borges, p. 38."
+  },
+  {
+    "id": "rf-1-6-c03",
+    "no": "r1.1.1",
+    "pergunta": "Que estilo de fala, formulado na hora pelo orador, estava presente em um dos conjuntos comparados no experimento do CORAA?",
+    "resposta": [
+      "Fala espontânea"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3."
+  },
+  {
+    "id": "rf-1-6-c04",
+    "no": "r1.1.2",
+    "pergunta": "Que fração aproximada das horas do treinamento original do Whisper era de áudio em inglês?",
+    "resposta": [
+      "Dois terços"
+    ],
+    "fonte": "Borges, p. 33."
+  },
+  {
+    "id": "rf-1-6-c05",
+    "no": "r1.1.3",
+    "pergunta": "Como se chama a estratégia de treino do Whisper com grandes volumes de áudio acompanhados de transcrições imperfeitas?",
+    "resposta": [
+      "Supervisão fraca"
+    ],
+    "fonte": "Borges, p. 15, excerto #11."
+  },
+  {
+    "id": "rf-1-6-c06",
+    "no": "r2",
+    "pergunta": "Que característica dos oradores da Câmara exige que o reconhecedor lide com diferentes padrões de pronúncia?",
+    "resposta": [
+      "Diversidade regional"
+    ],
+    "fonte": "Etapa 07, p. 2."
+  },
+  {
+    "id": "rf-1-6-c07",
+    "no": "r2.1",
+    "pergunta": "Quais grupos de falantes tendem a ter mais erros quando sua presença nos dados de treino é pequena?",
+    "resposta": [
+      "Os sub-representados no treino"
+    ],
+    "fonte": "Etapa 07, p. 6, «De onde vem a desigualdade»."
+  },
+  {
+    "id": "rf-1-6-c08",
+    "no": "r2.1.1",
+    "pergunta": "De quais unidades da Federação vêm os deputados reunidos na Câmara, segundo o material?",
+    "resposta": [
+      "De todas"
+    ],
+    "fonte": "Etapa 07, p. 2, «Em um minuto»."
+  },
+  {
+    "id": "rf-1-6-c09",
+    "no": "r2.1.2",
+    "pergunta": "Que dados permitem ajustar o reconhecedor à acústica e aos sotaques do plenário?",
+    "resposta": [
+      "Pares de áudio e transcrição do próprio plenário"
+    ],
+    "fonte": "Borges, p. 38."
+  },
+  {
+    "id": "rf-1-6-c10",
+    "no": "r3",
+    "pergunta": "Que característica do ritmo de um discurso lido costuma facilitar a transcrição automática?",
+    "resposta": [
+      "Regularidade"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3."
+  },
+  {
+    "id": "rf-1-6-c11",
+    "no": "r3",
+    "pergunta": "Como se chama o fenômeno que ocorre quando um parlamentar faz um aparte sem que o orador interrompa a fala?",
+    "resposta": [
+      "Sobreposição de falas"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3. Borges, p. 36."
+  },
+  {
+    "id": "rf-1-6-c12",
+    "no": "r3.1",
+    "pergunta": "Em que ordem ficam os estilos de fala, do menos ao mais difícil para o reconhecedor, segundo o quadro da apostila?",
+    "resposta": [
+      "Fala lida",
+      "Fala preparada",
+      "Fala espontânea"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3."
+  },
+  {
+    "id": "rf-1-6-c13",
+    "no": "r3.1.1",
+    "pergunta": "Como se chama a interrupção do fluxo da fala marcada por sons de hesitação como «é…» ou «ahn»?",
+    "resposta": [
+      "Pausa preenchida"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3."
+  },
+  {
+    "id": "rf-1-6-c14",
+    "no": "r3.1.2",
+    "pergunta": "Qual foi a WER no conjunto com fala espontânea no experimento do CORAA citado na apostila?",
+    "resposta": [
+      "24,18%"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3, experimento de Candido Junior et al."
+  },
+  {
+    "id": "rf-1-6-c15",
+    "no": "r3.2",
+    "pergunta": "Que duas tarefas de transcrição são prejudicadas quando as vozes se misturam em um debate?",
+    "resposta": [
+      "Reconhecimento das palavras",
+      "Diarização"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3. Borges, p. 36."
+  },
+  {
+    "id": "rf-1-6-c16",
+    "no": "r3.2.1",
+    "pergunta": "Que erro pode fazer com que um aparte apareça na transcrição como parte da fala do orador principal?",
+    "resposta": [
+      "Atribuição ao orador errado"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3. Borges, pp. 4 e 36, excerto #3."
+  },
+  {
+    "id": "rf-1-6-c17",
+    "no": "r3.2.2",
+    "pergunta": "Como pode ficar a frase no áudio se o microfone for cortado antes de o orador terminar?",
+    "resposta": [
+      "Incompleta"
+    ],
+    "fonte": "Borges, p. 36."
+  },
+  {
+    "id": "rf-1-6-c18",
+    "no": "r4",
+    "pergunta": "O que determina quais termos técnicos tendem a aparecer em uma audiência pública?",
+    "resposta": [
+      "O assunto em pauta"
+    ],
+    "fonte": "Etapa 07, pp. 2 e 4, § 1.6.4."
+  },
+  {
+    "id": "rf-1-6-c19",
+    "no": "r4",
+    "pergunta": "Por que termos muito especializados tendem a receber baixa probabilidade em um modelo de linguagem genérico?",
+    "resposta": [
+      "Baixa frequência nos dados gerais"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.4. Borges, p. 35."
+  },
+  {
+    "id": "rf-1-6-c20",
+    "no": "r4.1",
+    "pergunta": "Que tipo de palavra um reconhecedor tende a escolher no lugar de um termo técnico raro quando o áudio admite mais de uma hipótese?",
+    "resposta": [
+      "Palavra comum de som parecido"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.4. Borges, p. 35."
+  },
+  {
+    "id": "rf-1-6-c21",
+    "no": "r4.1.1",
+    "pergunta": "Em que condição uma palavra é classificada como OOV em um reconhecedor clássico?",
+    "resposta": [
+      "Ausência do léxico de pronúncia"
+    ],
+    "fonte": "Borges, p. 7, excerto #5."
+  },
+  {
+    "id": "rf-1-6-c22",
+    "no": "r4.1.2",
+    "pergunta": "Que falha coexistiu com uma WER geral aceitável no estudo de reuniões de comissões do Parlamento Europeu?",
+    "resposta": [
+      "Baixo reconhecimento de termos e nomes do domínio"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.4, estudo de de Vos e Verberne (2020)."
+  },
+  {
+    "id": "rf-1-6-c23",
+    "no": "r4.2",
+    "pergunta": "Que tipo de dado alimenta a personalização do modelo de linguagem descrita na apostila?",
+    "resposta": [
+      "Textos do domínio"
+    ],
+    "fonte": "Borges, p. 38."
+  },
+  {
+    "id": "rf-1-6-c24",
+    "no": "r4.2.1",
+    "pergunta": "Em que informação o modelo de linguagem se apoia para escolher a grafia de uma palavra que soa igual a outra?",
+    "resposta": [
+      "Contexto da frase"
+    ],
+    "fonte": "Borges, pp. 4 e 35, excerto #3."
+  },
+  {
+    "id": "rf-1-6-c25",
+    "no": "r5",
+    "pergunta": "Qual família do vocabulário parlamentar a apostila aponta como a mais sensível para a fidelidade do registro?",
+    "resposta": [
+      "Nomes próprios"
+    ],
+    "fonte": "Etapa 07, p. 5, § 1.6.5."
+  },
+  {
+    "id": "rf-1-6-c26",
+    "no": "r5.1",
+    "pergunta": "Em quantas famílias o quadro da apostila organiza o vocabulário próprio da Casa?",
+    "resposta": [
+      "Cinco"
+    ],
+    "fonte": "Etapa 07, p. 5, § 1.6.5, quadro das cinco famílias."
+  },
+  {
+    "id": "rf-1-6-c27",
+    "no": "r5.1.1",
+    "pergunta": "Por que a lista de nomes de parlamentares precisa ser atualizada na passagem de uma legislatura para outra?",
+    "resposta": [
+      "Mudança na composição da Casa"
+    ],
+    "fonte": "Etapa 07, p. 5, § 1.6.5, «Nomes próprios»."
+  },
+  {
+    "id": "rf-1-6-c28",
+    "no": "r5.1.2",
+    "pergunta": "De quais duas formas uma sigla pode ser pronunciada?",
+    "resposta": [
+      "Letra por letra",
+      "Como uma palavra"
+    ],
+    "fonte": "Etapa 07, p. 5, § 1.6.5, «Siglas»."
+  },
+  {
+    "id": "rf-1-6-c29",
+    "no": "r5.1.3",
+    "pergunta": "Que recurso ajuda a preservar expressões fixas como «questão de ordem» e «pela ordem» no texto?",
+    "resposta": [
+      "Glossário regimental"
+    ],
+    "fonte": "Etapa 07, p. 5, § 1.6.5, «Jargão regimental»."
+  },
+  {
+    "id": "rf-1-6-c30",
+    "no": "r5.1.4",
+    "pergunta": "Qual é a forma escrita padronizada de «PEC quarenta e cinco de dois mil e dezenove»?",
+    "resposta": [
+      "PEC 45/2019"
+    ],
+    "fonte": "Borges, p. 36."
+  },
+  {
+    "id": "rf-1-6-c31",
+    "no": "r5.1.5",
+    "pergunta": "Que alteração o modelo pode fazer indevidamente na expressão latina «data venia» ao transcrever uma frase em português?",
+    "resposta": [
+      "Aportuguesar a grafia"
+    ],
+    "fonte": "Etapa 07, p. 5, § 1.6.5, «Latinismos e estrangeirismos»."
+  },
+  {
+    "id": "rf-1-6-c32",
+    "no": "r6",
+    "pergunta": "Qual indicador pode esconder diferenças de desempenho quando resume todos os oradores em um único valor?",
+    "resposta": [
+      "WER geral"
+    ],
+    "fonte": "Etapa 07, pp. 5–6, § 1.6.6."
+  },
+  {
+    "id": "rf-1-6-c33",
+    "no": "r6",
+    "pergunta": "Que etapa continua indispensável para validar transcrições automáticas destinadas a registros oficiais?",
+    "resposta": [
+      "Revisão humana"
+    ],
+    "fonte": "Borges, p. 38."
+  },
+  {
+    "id": "rf-1-6-c34",
+    "no": "r6.1",
+    "pergunta": "Por quais três critérios a apostila recomenda separar os resultados de WER para investigar disparidades?",
+    "resposta": [
+      "Região",
+      "Gênero",
+      "Tipo de sessão"
+    ],
+    "fonte": "Etapa 07, p. 6, «Respostas»."
+  },
+  {
+    "id": "rf-1-6-c35",
+    "no": "r6.1.1",
+    "pergunta": "Que fator ligado à obtenção do áudio deve ser examinado antes de atribuir às vozes dos oradores a disparidade de erro?",
+    "resposta": [
+      "Condições de gravação"
+    ],
+    "fonte": "Etapa 07, p. 6, «De onde vem a desigualdade»."
+  },
+  {
+    "id": "rf-1-6-c36",
+    "no": "r6.1.2",
+    "pergunta": "Qual pode ser a consequência, na busca, de uma grafia incorreta no nome do orador no texto final?",
+    "resposta": [
+      "A fala pode deixar de ser encontrada"
+    ],
+    "fonte": "Etapa 07, p. 6, «Consequências em um parlamento»."
+  },
+  {
+    "id": "rf-1-6-c37",
+    "no": "r6.2",
+    "pergunta": "Que tratamento prévio do texto deve seguir as mesmas regras para que as taxas de erro dos sistemas sejam comparáveis?",
+    "resposta": [
+      "Normalização do texto"
+    ],
+    "fonte": "Borges, pp. 10 e 38, excerto #7."
+  },
+  {
+    "id": "rf-1-6-c38",
+    "no": "r6.2.1",
+    "pergunta": "Qual faixa de WER foi divulgada pela Câmara para diferentes contextos de transcrição?",
+    "resposta": [
+      "De 8% a 50%"
+    ],
+    "fonte": "Etapa 07, p. 4, § 1.6.3."
+  }
+]

@@ -1,0 +1,458 @@
+{
+  "topico": "rf-1-6",
+  "materia": "rf",
+  "centro": "Desafios do ASR em Português Brasileiro: sotaques, vocabulário técnico e parlamentar",
+  "ramos": [
+    {
+      "id": "r1",
+      "t": "Português brasileiro e dados",
+      "refs": [
+        3,
+        7
+      ],
+      "x": {
+        "e": "O reconhecimento automático de fala (ASR) converte fala em texto. O reconhecedor tende a acertar mais quando a fala que recebe se parece com a dos exemplos usados no treino. Por isso, o desempenho em um conjunto de gravações indica como o sistema lidou com aquele conjunto.",
+        "ex": "Uma sessão parlamentar pode alternar discurso lido e debate improvisado, dois estilos com dificuldades diferentes para o reconhecedor.",
+        "trap": "Tomar o desempenho em fala lida como previsão suficiente do desempenho em debates.",
+        "src": "Etapa 07, pp. 2 e 4. Borges, p. 10, excerto #7, e p. 38."
+      },
+      "f": [
+        {
+          "id": "r1.1",
+          "t": "Corpora em português brasileiro",
+          "refs": [
+            8
+          ],
+          "x": {
+            "e": "Um corpus de fala é uma coleção organizada de gravações. Quando o áudio vem acompanhado da transcrição, cada par relaciona o que foi ouvido ao texto correspondente. A apostila cita CORAA, Common Voice e Multilingual LibriSpeech como bases em português brasileiro.",
+            "ex": "Em um conjunto de teste, uma transcrição revisada serve de referência para conferir o texto produzido a partir da gravação.",
+            "trap": "Inferir, pelo idioma em que uma base é catalogada, que ela representa as condições acústicas e os estilos de fala de um plenário.",
+            "src": "Borges, pp. 11–12 e 38, excerto #8."
+          },
+          "f": [
+            {
+              "id": "r1.1.1",
+              "t": "Fala espontânea no experimento do CORAA",
+              "n": "O experimento do CORAA incluiu um conjunto com fala espontânea.",
+              "x": {
+                "e": "Na fala espontânea, o orador formula a mensagem enquanto fala. O conjunto com esse estilo no experimento do CORAA permite observar o desempenho do reconhecedor diante de uma fala que pode incluir hesitações e reformulações.",
+                "ex": "Uma questão de ordem levantada na hora exemplifica fala espontânea em ambiente parlamentar.",
+                "trap": "Tomar a presença de fala espontânea no conjunto avaliado como descrição de todo o corpus.",
+                "src": "Etapa 07, p. 4, § 1.6.3."
+              }
+            },
+            {
+              "id": "r1.1.2",
+              "t": "Distribuição dos idiomas no treino original do Whisper",
+              "n": "Das 680 mil horas de treinamento, cerca de 438 mil eram de inglês e em torno de 8,5 mil eram de português.",
+              "x": {
+                "e": "O inglês representou aproximadamente dois terços das 680 mil horas do treino original. A maior exposição a exemplos em inglês ajuda a explicar a vantagem do modelo nesse idioma. A cifra de 8,5 mil horas foi informada para o português.",
+                "ex": "O material usa 438 mil horas de inglês e 8,5 mil de português para ilustrar a diferença de exposição no treino original.",
+                "trap": "Atribuir as 8,5 mil horas especificamente ao português brasileiro.",
+                "src": "Borges, p. 33, «O peso dos dados»."
+              }
+            },
+            {
+              "id": "r1.1.3",
+              "t": "Supervisão fraca no Whisper",
+              "n": "O treino original usou áudio da internet acompanhado de transcrições imperfeitas.",
+              "refs": [
+                11
+              ],
+              "x": {
+                "e": "Na supervisão fraca em larga escala, as transcrições acompanham o áudio, mas podem conter erros. No Whisper original, a escala e a diversidade dos exemplos foram usadas para compensar a qualidade desigual dessas transcrições.",
+                "ex": "O artigo didático descreve o acervo original do Whisper como áudio da internet com transcrições imperfeitas em vários idiomas.",
+                "trap": "Confundir esse método com o pré-treinamento autossupervisionado do wav2vec 2.0, que usa áudio sem transcrição nessa etapa.",
+                "src": "Borges, p. 15, excerto #11."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "t": "Sotaques e variação regional",
+      "x": {
+        "e": "O sotaque se manifesta na forma como os falantes pronunciam as palavras. A Câmara reúne deputados de todas as unidades da Federação. Um reconhecedor exposto a poucas variedades de fala no treino pode cometer mais erros com oradores cuja pronúncia apareceu pouco nesses dados.",
+        "ex": "Uma mesma sessão pode reunir pronunciamentos de deputados de várias regiões.",
+        "trap": "Supor que o desempenho com um grupo de falantes se repita em todos os grupos da Câmara.",
+        "src": "Etapa 07, pp. 2 e 6."
+      },
+      "f": [
+        {
+          "id": "r2.1",
+          "t": "Representatividade regional no treino",
+          "x": {
+            "e": "A representatividade regional depende da presença, nos dados de treino, das variedades de fala que o sistema encontrará em uso. Falantes pouco representados tendem a ser transcritos com mais erros. Diversificar os dados e adaptar o modelo são medidas citadas para reduzir essa desigualdade.",
+            "ex": "Ao preparar dados para adaptação ao plenário, reunir gravações de oradores de diferentes regiões amplia a variedade de pronúncias.",
+            "trap": "Usar apenas a quantidade de horas como medida da diversidade regional do treino.",
+            "src": "Etapa 07, pp. 2 e 6, «De onde vem a desigualdade» e «Respostas». Borges, p. 38."
+          },
+          "f": [
+            {
+              "id": "r2.1.1",
+              "t": "Diversidade de pronúncias na Câmara",
+              "n": "Os deputados representam todas as unidades da Federação, o que reúne diferentes pronúncias no ambiente parlamentar.",
+              "x": {
+                "e": "A diversidade regional aparece no próprio áudio das sessões. Como os deputados vêm de todas as unidades da Federação, o reconhecedor precisa lidar com variedades de pronúncia além das que predominam nos seus dados de treino.",
+                "ex": "Uma sessão com oradores de várias regiões expõe o sistema a diferentes pronúncias na mesma tarefa de transcrição.",
+                "trap": "Generalizar para toda a Câmara os resultados medidos com oradores de uma única região.",
+                "src": "Etapa 07, p. 2, «Em um minuto»."
+              }
+            },
+            {
+              "id": "r2.1.2",
+              "t": "Ajuste fino com fala do ambiente",
+              "n": "O ajuste fino com pares de áudio e transcrição do ambiente adapta o modelo à acústica e aos sotaques dos oradores.",
+              "refs": [
+                8
+              ],
+              "x": {
+                "e": "Ajuste fino é o treino adicional de um modelo já treinado. Na adaptação acústica descrita, o áudio do próprio ambiente mostra as características da gravação e das vozes, e a transcrição correspondente fornece o texto esperado.",
+                "ex": "Usar gravações de sessões acompanhadas das respectivas notas taquigráficas revisadas.",
+                "trap": "Tratar os textos de um regimento, por si sós, como exemplos da acústica do plenário.",
+                "src": "Etapa 07, p. 6, «Respostas». Borges, pp. 11 e 38, excerto #8."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "t": "Estilos de fala e acústica",
+      "refs": [
+        2,
+        3
+      ],
+      "x": {
+        "e": "O plenário alterna discursos lidos, exposições preparadas e intervenções formuladas na hora. O estilo muda a regularidade da fala. Quando oradores falam ao mesmo tempo, a mistura das vozes no áudio cria outra dificuldade, tanto para reconhecer palavras quanto para atribuí-las ao orador.",
+        "ex": "Um deputado pode ler um discurso na tribuna e receber um aparte antes de terminar a frase.",
+        "trap": "Atribuir todos os erros do debate ao improviso e deixar de examinar a mistura das vozes.",
+        "src": "Etapa 07, p. 4, § 1.6.3. Borges, pp. 3–4, excertos #2 e #3, e p. 36."
+      },
+      "f": [
+        {
+          "id": "r3.1",
+          "t": "Dificuldade dos estilos de fala",
+          "x": {
+            "e": "A fala lida segue um texto pronto e costuma apresentar frases completas e ritmo regular. A fala preparada segue um plano ou anotações e tem dificuldade intermediária. A fala espontânea se forma durante a própria intervenção e tende a ser a mais difícil de reconhecer.",
+            "ex": "Discurso escrito lido na tribuna, exposição de relator com anotações e questão de ordem levantada na hora.",
+            "trap": "Classificar como espontânea uma exposição planejada só porque o orador fala sem ler um texto pronto.",
+            "src": "Etapa 07, p. 4, § 1.6.3, «Três estilos na mesma sessão»."
+          },
+          "f": [
+            {
+              "id": "r3.1.1",
+              "t": "Disfluências e formas reduzidas",
+              "n": "A fala espontânea pode incluir hesitações, pausas preenchidas, repetições, palavras truncadas e frases abandonadas.",
+              "x": {
+                "e": "Disfluências interrompem o fluxo da fala. Uma pausa preenchida ocorre quando o orador produz um som como «ahn» enquanto formula a frase. Formas reduzidas, como «pra» e «tá», são maneiras encurtadas de pronunciar palavras. O objetivo da transcrição orienta o tratamento das hesitações e repetições.",
+                "ex": "A transcrição literal mantém hesitações e repetições, e a transcrição limpa as remove.",
+                "trap": "Aplicar o padrão de transcrição limpa a um registro que exige transcrição literal.",
+                "src": "Etapa 07, p. 4, § 1.6.3. Borges, pp. 35 e 56."
+              }
+            },
+            {
+              "id": "r3.1.2",
+              "t": "Resultados do experimento do CORAA",
+              "n": "Candido Junior et al. registraram WER de 24,18% no conjunto com fala espontânea e de 20,08% no conjunto de fala lida, com o mesmo modelo.",
+              "refs": [
+                7
+              ],
+              "x": {
+                "e": "A taxa de erro de palavras (WER) soma substituições, omissões e inserções e divide o total pelo número de palavras da referência. No experimento citado, o mesmo reconhecedor teve taxa maior no conjunto com fala espontânea. Os valores descrevem os dois conjuntos avaliados.",
+                "ex": "O modelo obteve 24,18% no conjunto com fala espontânea e 20,08% no de fala lida.",
+                "trap": "Atribuir toda a diferença entre as taxas ao estilo de fala com base apenas nessa comparação.",
+                "src": "Etapa 07, p. 4, § 1.6.3, experimento de Candido Junior et al. Borges, p. 10, excerto #7."
+              }
+            }
+          ]
+        },
+        {
+          "id": "r3.2",
+          "t": "Vozes simultâneas e captação",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "Há sobreposição quando duas ou mais pessoas falam ao mesmo tempo. Se as vozes se misturam no áudio, partes de uma fala podem encobrir as da outra. Isso prejudica o reconhecimento das palavras e a diarização, que marca quem falou em que momento.",
+            "ex": "Um aparte pode encobrir palavras do discurso principal enquanto as duas vozes são registradas na mesma gravação.",
+            "trap": "Contar apenas erros de atribuição ao avaliar o impacto da fala sobreposta.",
+            "src": "Etapa 07, p. 4, § 1.6.3. Borges, p. 4, excerto #3, e p. 36."
+          },
+          "f": [
+            {
+              "id": "r3.2.1",
+              "t": "Diarização em trechos sobrepostos",
+              "n": "A mistura de vozes dificulta atribuir cada trecho ao orador.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Diarizar é marcar os intervalos de fala de cada participante. Quando um aparte e o discurso principal coincidem, separar os participantes ao longo do tempo fica mais difícil, mesmo que algumas palavras sejam reconhecidas corretamente.",
+                "ex": "A palavra dita por quem pediu o aparte pode ser associada ao orador que já estava com a palavra.",
+                "trap": "Usar o acerto no texto como prova de que cada trecho foi atribuído ao participante certo.",
+                "src": "Etapa 07, p. 4, § 1.6.3. Borges, pp. 4–5, excerto #3, e p. 36."
+              }
+            },
+            {
+              "id": "r3.2.2",
+              "t": "Interferências e falhas na captação",
+              "n": "O plenário tem reverberação e ruídos, e o corte de microfone pode interromper o registro de uma frase.",
+              "x": {
+                "e": "A reverberação prolonga o som por reflexões no ambiente. Aplausos, vaias e conversas paralelas acrescentam sons à gravação. Microfones abertos podem captar vozes alheias ao registro, e o corte do microfone pode deixar a frase incompleta no áudio.",
+                "ex": "Uma frase pode ficar interrompida na gravação quando o microfone é cortado no meio da intervenção.",
+                "trap": "Interpretar toda frase incompleta na gravação como uma hesitação do orador.",
+                "src": "Borges, p. 36, «Condições acústicas»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "t": "Vocabulário técnico e contexto",
+      "x": {
+        "e": "O vocabulário técnico reúne termos especializados que mudam conforme o assunto da pauta legislativa. Como esses termos aparecem pouco nos dados gerais, o reconhecedor pode preferir palavras comuns de som parecido. O contexto da pauta e textos da área ajudam a favorecer as expressões esperadas.",
+        "ex": "Uma reunião sobre vacinas e outra sobre matriz energética trazem conjuntos diferentes de termos.",
+        "trap": "Usar o mesmo vocabulário de referência para pautas com termos especializados distintos.",
+        "src": "Etapa 07, pp. 2 e 4, § 1.6.4. Borges, pp. 35 e 38."
+      },
+      "f": [
+        {
+          "id": "r4.1",
+          "t": "Raridade e substituição lexical",
+          "refs": [
+            5
+          ],
+          "x": {
+            "e": "O modelo de linguagem estima quais palavras ou sequências são mais prováveis. Diante de hipóteses de som parecido, a baixa frequência de um termo especializado nos dados gerais pode fazer com que o sistema escreva uma palavra mais comum.",
+            "ex": "«Siafi» pode sair como «Safira».",
+            "trap": "Atribuir toda troca de termos técnicos à qualidade da gravação.",
+            "src": "Etapa 07, p. 4, § 1.6.4. Borges, pp. 7 e 35, excerto #5."
+          },
+          "f": [
+            {
+              "id": "r4.1.1",
+              "t": "Palavras fora do léxico",
+              "n": "No ASR clássico, uma palavra fora do vocabulário está ausente do léxico de pronúncia.",
+              "refs": [
+                5
+              ],
+              "x": {
+                "e": "O léxico de pronúncia é o dicionário que associa palavras à sua composição sonora. Uma palavra fora dele é chamada OOV, do inglês out of vocabulary, e o reconhecedor clássico fica sem essa palavra entre suas opções. Um termo raro que consta do léxico ainda pode ser escolhido, embora possa ter baixa probabilidade.",
+                "ex": "O léxico informa ao sistema como se pronuncia «táxi».",
+                "trap": "Identificar um termo como OOV apenas porque ele apareceu pouco no treino.",
+                "src": "Borges, pp. 7 e 35, excerto #5. Etapa 07, p. 4, § 1.6.4."
+              }
+            },
+            {
+              "id": "r4.1.2",
+              "t": "Erros ocultos na WER geral",
+              "n": "No estudo de de Vos e Verberne, uma WER aceitável coexistiu com o baixo reconhecimento de termos e nomes específicos do domínio.",
+              "refs": [
+                7
+              ],
+              "x": {
+                "e": "A WER reúne os erros de todas as palavras do teste. Em reuniões de comissões do Parlamento Europeu, de Vos e Verberne (2020) observaram que um sistema pronto para uso obteve WER aceitável, mas reconheceu mal nomes e termos específicos da área. Os autores consideraram a transcrição insuficiente para o fim pretendido.",
+                "ex": "O texto pode acertar muitas palavras comuns e ainda perder os nomes e conceitos decisivos para entender a discussão.",
+                "trap": "Usar uma WER aceitável como garantia de que o vocabulário decisivo para a tarefa foi bem reconhecido.",
+                "src": "Etapa 07, p. 4, § 1.6.4, estudo de de Vos e Verberne (2020). Borges, p. 10, excerto #7."
+              }
+            }
+          ]
+        },
+        {
+          "id": "r4.2",
+          "t": "Adaptação ao vocabulário do domínio",
+          "refs": [
+            5
+          ],
+          "x": {
+            "e": "O domínio é a área de uso do sistema, como a atividade legislativa. Textos do domínio permitem personalizar o modelo de linguagem para favorecer sequências típicas da área. Na pós-correção, um modelo de linguagem de grande porte (LLM) revisa a transcrição já gerada usando um glossário e o contexto da sessão.",
+            "ex": "Notas taquigráficas antigas, regimentos e projetos de lei podem fornecer textos para personalizar o modelo de linguagem.",
+            "trap": "Exigir áudio transcrito para a personalização textual do modelo de linguagem descrita na apostila.",
+            "src": "Borges, pp. 7 e 38, excerto #5."
+          },
+          "f": [
+            {
+              "id": "r4.2.1",
+              "t": "Grafia de palavras homófonas",
+              "n": "Homófonas têm a mesma pronúncia e grafias diferentes. O modelo de linguagem usa o contexto para escolher a forma adequada.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "«Sessão», «seção» e «cessão» soam iguais, mas designam respectivamente uma reunião, uma divisão e o ato de ceder. O modelo de linguagem compara as hipóteses com as palavras ao redor para selecionar a grafia adequada ao sentido.",
+                "ex": "«Cassar um mandato» emprega o verbo que significa anulá-lo.",
+                "trap": "Esperar que uma gravação mais nítida resolva sozinha a grafia de palavras com o mesmo som.",
+                "src": "Borges, pp. 4 e 35, excerto #3."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "t": "Vocabulário próprio da Casa",
+      "refs": [
+        7
+      ],
+      "x": {
+        "e": "O funcionamento da Câmara traz vocabulário recorrente, como nomes de parlamentares, siglas, fórmulas regimentais e referências normativas. Nomes próprios são o ponto mais sensível para a fidelidade do registro. Uma troca no nome de um deputado conta na WER da mesma forma que uma troca em uma palavra comum.",
+        "ex": "Errar o nome de um deputado e errar uma preposição podem contar, cada um, como uma substituição, embora tenham consequências diferentes.",
+        "trap": "Interpretar o peso numérico de um erro na WER como medida da sua gravidade para o registro oficial.",
+        "src": "Etapa 07, p. 5, § 1.6.5. Borges, pp. 10 e 36, excerto #7."
+      },
+      "f": [
+        {
+          "id": "r5.1",
+          "t": "Cinco famílias do vocabulário parlamentar",
+          "x": {
+            "e": "O quadro distingue cinco famílias. Nomes próprios identificam pessoas ou lugares. Siglas abreviam nomes ou expressões. Jargão regimental é o conjunto de fórmulas do rito da Casa. Números e remissões indicam valores ou referências normativas. Latinismos e estrangeirismos trazem formas de outros idiomas para a fala em português.",
+            "ex": "«Luís», «CCJC», «requerimento de urgência», «PEC 45/2019» e «data venia» exemplificam as cinco famílias, nessa ordem.",
+            "trap": "Aplicar apenas regras de formatação a nomes próprios que exigem conferir a grafia da pessoa citada.",
+            "src": "Etapa 07, p. 5, § 1.6.5, quadro das cinco famílias. Borges, p. 36."
+          },
+          "f": [
+            {
+              "id": "r5.1.1",
+              "t": "Grafia e atualização de nomes",
+              "n": "Nomes podem ser raros nos dados, apresentar grafias concorrentes e mudar de uma legislatura para outra na lista de parlamentares.",
+              "x": {
+                "e": "A pronúncia pode admitir mais de uma grafia, e a grafia correta depende da pessoa citada. A lista de parlamentares precisa acompanhar as mudanças entre legislaturas. Para tratar erros sistemáticos em nomes, o material cita roteiros, retrancas e listas lexicais da Câmara.",
+                "ex": "«Luiz» e «Luís» ilustram grafias concorrentes.",
+                "trap": "Escolher sempre a grafia mais frequente, sem conferir a pessoa citada.",
+                "src": "Etapa 07, p. 5, § 1.6.5, «Nomes próprios»."
+              }
+            },
+            {
+              "id": "r5.1.2",
+              "t": "Pronúncia e grafia de siglas",
+              "n": "As siglas podem ser soletradas ou lidas como palavras.",
+              "x": {
+                "e": "A forma falada de uma sigla varia. Quando o orador diz as letras separadamente, o reconhecedor pode registrá-las como uma sequência de sons escritos. Quando a sigla é lida como uma palavra, a saída também pode trazer uma palavra comum. A normalização ajuda a recuperar a grafia convencional.",
+                "ex": "«TCU» pode sair como «te cê u».",
+                "trap": "Presumir que toda sigla seja soletrada na fala ou que sempre apareça com grafia convencional na saída.",
+                "src": "Etapa 07, p. 5, § 1.6.5, «Siglas». Borges, p. 35."
+              }
+            },
+            {
+              "id": "r5.1.3",
+              "t": "Expressões do rito regimental",
+              "n": "Fórmulas como «questão de ordem» e «pela ordem» integram o jargão regimental e têm sentidos técnicos próprios.",
+              "x": {
+                "e": "O jargão regimental é o conjunto de expressões usadas nos procedimentos da Casa. Fórmulas parecidas podem ter sentidos diferentes. Um glossário regimental relaciona essas formas ao vocabulário próprio da sessão e ajuda o revisor a preservá-las no texto.",
+                "ex": "«Questão de ordem», «pela ordem», «destaque» e «verificação de votação» aparecem como exemplos no quadro.",
+                "trap": "Tratar fórmulas regimentais parecidas como intercambiáveis durante a revisão.",
+                "src": "Etapa 07, p. 5, § 1.6.5, «Jargão regimental». Borges, p. 36."
+              }
+            },
+            {
+              "id": "r5.1.4",
+              "t": "Números e remissões normativas",
+              "n": "O ASR precisa reconhecer os números corretamente, e a ITN converte a forma falada em escrita padronizada.",
+              "x": {
+                "e": "Uma remissão normativa indica uma referência como artigo, parágrafo ou inciso. A normalização inversa de texto (ITN) converte uma expressão reconhecida na forma falada para o formato escrito. A conferência dos algarismos importa porque um único dígito pode indicar outra norma.",
+                "ex": "«PEC quarenta e cinco de dois mil e dezenove» vira «PEC 45/2019».",
+                "trap": "Inverter o sentido da ITN ou tratar a troca de 155 por 165 como diferença apenas de formato.",
+                "src": "Etapa 07, p. 5, § 1.6.5, «Números e remissões normativas». Borges, pp. 33, 36 e 56."
+              }
+            },
+            {
+              "id": "r5.1.5",
+              "t": "Latinismos e estrangeirismos",
+              "n": "Termos vindos de outros idiomas podem ter a grafia alterada na transcrição.",
+              "x": {
+                "e": "Latinismos são expressões vindas do latim. O quadro inclui também termos de outros idiomas usados em frases em português. Um modelo multilíngue escolhe o idioma da saída e pode modificar a grafia dessas expressões. Listas de termos e revisão ajudam a preservar a forma esperada.",
+                "ex": "«Data venia» pode sair aportuguesado ou irreconhecível. «Compliance» é outro exemplo citado no quadro.",
+                "trap": "Presumir que a capacidade de operar em vários idiomas garanta a grafia correta de toda expressão estrangeira.",
+                "src": "Etapa 07, p. 5, § 1.6.5, «Latinismos e estrangeirismos»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "t": "Desempenho desigual e avaliação",
+      "refs": [
+        7
+      ],
+      "x": {
+        "e": "A taxa de erro de palavras (WER) mede erros em relação ao número de palavras da referência. A taxa geral pode esconder que alguns grupos de falantes ou tipos de sessão concentram mais erros. A avaliação por grupo expõe essas diferenças, e a revisão humana continua indispensável em registros oficiais.",
+        "ex": "Calcular a WER separadamente por região pode revelar disparidades encobertas pela taxa geral.",
+        "trap": "Usar uma única WER geral para estimar a qualidade da transcrição de cada grupo.",
+        "src": "Etapa 07, pp. 5–6, § 1.6.6. Borges, pp. 10 e 38, excerto #7."
+      },
+      "f": [
+        {
+          "id": "r6.1",
+          "t": "Viés entre grupos de falantes",
+          "x": {
+            "e": "Há desigualdade de desempenho quando o reconhecedor comete sistematicamente mais erros com certos grupos de falantes. Uma WER agrupada pode ocultar esse padrão. Medir por região, gênero e tipo de sessão permite observar em quais recortes os erros se concentram.",
+            "ex": "Separar os resultados por gênero é uma forma de verificar se há disparidade nesse recorte.",
+            "trap": "Inferir, apenas pelo resultado geral, qual grupo foi pior transcrito.",
+            "src": "Etapa 07, pp. 5–6, § 1.6.6 e «Respostas»."
+          },
+          "f": [
+            {
+              "id": "r6.1.1",
+              "t": "Treino desbalanceado e condições de gravação",
+              "n": "Grupos pouco representados no treino tendem a ser transcritos pior, e diferenças de gravação podem explicar parte da disparidade observada.",
+              "x": {
+                "e": "A sub-representação ocorre quando um grupo fornece poucos exemplos ao treino. Ao comparar grupos, é preciso examinar também as condições de gravação, porque diferenças no equipamento ou no áudio podem influenciar a taxa de erro observada.",
+                "ex": "A apostila cita um estudo norte-americano em que parte da disparidade podia vir das condições de gravação dos conjuntos.",
+                "trap": "Atribuir toda disparidade à voz dos oradores sem examinar como as gravações foram obtidas.",
+                "src": "Etapa 07, p. 6, «De onde vem a desigualdade»."
+              }
+            },
+            {
+              "id": "r6.1.2",
+              "t": "Fidelidade, isonomia e busca",
+              "n": "Erros concentrados aumentam o trabalho de revisão e podem afetar o registro oficial e sua recuperação por busca.",
+              "x": {
+                "e": "Fidelidade é a correspondência do registro com o que foi dito. A isonomia exige que todos os parlamentares tenham igual direito a um registro fiel. Quando os erros se concentram nas falas de alguns oradores, essas falas exigem mais revisão. Um erro que passa para o texto final também pode afetar a indexação, que alimenta a busca.",
+                "ex": "Uma busca pela grafia correta de um nome pode deixar de encontrar uma fala registrada com grafia errada.",
+                "trap": "Considerar apenas o esforço de revisão e ignorar a perda de acesso ao registro pela busca.",
+                "src": "Etapa 07, p. 6, «Consequências em um parlamento»."
+              }
+            }
+          ]
+        },
+        {
+          "id": "r6.2",
+          "t": "Teste representativo do plenário",
+          "refs": [
+            7
+          ],
+          "x": {
+            "e": "Um teste representativo reúne oradores variados, sessões tranquilas e tumultuadas e vocabulário técnico. As transcrições revisadas servem de referência. Para comparar sistemas, aplica-se a mesma normalização do texto antes de calcular a WER. A avaliação também acompanha erros em palavras-chave, como nomes e números.",
+            "ex": "Padronizar o tratamento de maiúsculas, pontuação e números e avaliar todos os sistemas com os mesmos áudios e referências.",
+            "trap": "Comparar diretamente taxas publicadas por fornecedores que usaram bases de teste ou regras de normalização diferentes.",
+            "src": "Etapa 07, p. 6, «Respostas». Borges, pp. 10, 38 e 56, excerto #7."
+          },
+          "f": [
+            {
+              "id": "r6.2.1",
+              "t": "Faixa de WER divulgada pela Câmara",
+              "n": "A WER divulgada variou de 8% a 50% conforme o contexto de transcrição.",
+              "x": {
+                "e": "A faixa vai da menor à maior taxa citada no trecho. Entre os fatores associados à variação, o material menciona o tipo de órgão, a fase da sessão ou reunião e as audiências públicas.",
+                "ex": "O texto cita a fase da reunião como um dos fatores de variação.",
+                "trap": "Interpretar a faixa como uma média ou como uma medição separada por sotaque.",
+                "src": "Etapa 07, p. 4, § 1.6.3."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ligacoes": []
+}
