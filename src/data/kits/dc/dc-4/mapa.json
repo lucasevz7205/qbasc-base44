@@ -115,9 +115,379 @@
           "f": []
         }
       ]
+    },
+    {
+      "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r5",
+      "t": "Natureza jurídica das parcelas",
+      "refs": [
+        3
+      ],
+      "x": {
+        "e": "A natureza jurídica da verba depende da finalidade revelada pelas condições em que é paga. Nas ADIs 6.329 e 6.364, as parcelas retribuíam o exercício do cargo e independiam de despesa efetiva. Por isso, tinham natureza remuneratória.",
+        "ex": "Nos dois processos, o pagamento mensal era automático e decorria do exercício do cargo.",
+        "trap": "Tomar o nome dado pela lei como critério suficiente para classificar a parcela.",
+        "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r5.1",
+          "t": "Condições do pagamento",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "O recorte descreve em conjunto a frequência mensal, o pagamento automático, o exercício do cargo como causa do pagamento e a ausência de vínculo com despesa efetiva. Esses elementos caracterizam as parcelas examinadas.",
+            "ex": "O agente recebia a parcela pelo exercício do cargo ainda que nada tivesse desembolsado.",
+            "trap": "Inferir a natureza da verba apenas da frequência com que ela é paga.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r5.1.1",
+              "t": "Periodicidade mensal",
+              "n": "O pagamento das parcelas examinadas se repetia mês a mês.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Periodicidade indica o intervalo entre pagamentos. Nas ADIs 6.329 e 6.364, esse intervalo era mensal. O recorte registra a frequência junto com o automatismo e a ausência de vínculo com despesa efetiva.",
+                "ex": "A parcela integrava a rotina mensal de pagamentos do agente.",
+                "trap": "Usar a periodicidade como critério único de classificação.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            },
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r5.1.2",
+              "t": "Fato gerador da parcela",
+              "n": "O exercício do cargo dava origem ao pagamento das parcelas examinadas.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Fato gerador é a circunstância que dá origem ao pagamento. No caso, essa circunstância era o exercício do cargo. A realização de um gasto pelo agente era dispensável para receber a parcela.",
+                "ex": "O agente que exercia o cargo recebia a parcela mesmo sem despesa efetiva.",
+                "trap": "Confundir a atividade que dá direito à parcela com a despesa que justificaria um ressarcimento.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r5.2",
+          "t": "Efeito da denominação legal",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "A denominação legal é o nome que a lei atribui à verba. Nas ADIs 6.329 e 6.364, chamar as parcelas de indenização deixou intacta sua natureza remuneratória, evidenciada pelas condições em que eram pagas.",
+            "ex": "A lei chamava de indenizatória uma parcela devida pelo exercício do cargo.",
+            "trap": "Concluir que basta mudar a denominação legal para mudar a natureza do pagamento.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r5.2.1",
+              "t": "Rótulo indenizatório no caso",
+              "n": "A lei apresentou como indenizatórias as parcelas pagas pelo exercício do cargo.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "O rótulo indenizatório era a classificação adotada pela lei. Essa classificação formal incidia sobre parcelas pagas sem vínculo com despesa efetiva, circunstância que explica por que o rótulo foi insuficiente no julgamento.",
+                "ex": "A lei atribuía caráter indenizatório ao pagamento automático.",
+                "trap": "Confundir a classificação adotada pela lei com a natureza reconhecida no julgamento.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r6",
+      "t": "Condições do ressarcimento",
+      "refs": [
+        3
+      ],
+      "x": {
+        "e": "Ressarcir é recompor uma despesa efetivamente realizada em razão da função pública. O recorte também relaciona o ressarcimento ao emprego de critérios objetivos e à existência de controle.",
+        "ex": "Um pagamento automático decorrente do cargo, desvinculado de gasto efetivo, carece da despesa que justificaria um ressarcimento.",
+        "trap": "Tratar uma parcela desvinculada de despesa efetiva como reembolso.",
+        "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r6.1",
+          "t": "Despesa vinculada à função",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "A despesa apta a justificar ressarcimento reúne duas condições. O gasto deve ter ocorrido e deve decorrer do exercício da função. A primeira condição diz respeito à existência do gasto e a segunda, à sua causa.",
+            "ex": "Um gasto estritamente pessoal pode ter ocorrido sem apresentar vínculo funcional.",
+            "trap": "Tomar a ocorrência do gasto como prova suficiente de seu vínculo com a função.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r6.1.1",
+              "t": "Realização efetiva da despesa",
+              "n": "O ressarcimento pressupõe gasto efetivamente realizado.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Despesa efetiva é o gasto que ocorreu. É esse desembolso que o ressarcimento recompõe. A previsão de um gasto, por si só, é insuficiente para caracterizar o pagamento como ressarcimento.",
+                "ex": "Uma despesa apenas estimada carece de desembolso efetivo.",
+                "trap": "Equiparar gasto presumido a gasto realizado.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            },
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r6.1.2",
+              "t": "Nexo funcional da despesa",
+              "n": "O gasto deve decorrer do exercício da função.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Nexo funcional é a relação entre a despesa e a atividade pública do agente. Ainda que o desembolso tenha ocorrido, seu ressarcimento exige que a função tenha dado causa ao gasto.",
+                "ex": "Uma despesa feita por motivo estritamente pessoal carece de nexo funcional.",
+                "trap": "Presumir nexo funcional só porque quem realizou o gasto ocupa cargo público.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r6.2",
+          "t": "Critérios e controle do ressarcimento",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "Os critérios objetivos fornecem parâmetros para avaliar se a despesa pode ser ressarcida. O controle serve para verificar a observância das condições do ressarcimento, entre elas o vínculo funcional.",
+            "ex": "O nexo com a função é uma condição relevante na verificação da despesa.",
+            "trap": "Tratar a definição de critérios como suficiente para dispensar o controle.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r6.2.1",
+              "t": "Critérios objetivos de concessão",
+              "n": "O ressarcimento deve seguir critérios objetivos.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Critérios objetivos são parâmetros verificáveis que orientam a concessão do ressarcimento. Eles permitem avaliar a despesa à luz das condições aplicáveis ao reembolso.",
+                "ex": "A relação da despesa com a função pode ser avaliada com base em fatos verificáveis.",
+                "trap": "Confundir a aplicação de parâmetros objetivos com a concessão automática da verba.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            },
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r6.2.2",
+              "t": "Função do controle",
+              "n": "O controle verifica a observância das condições do ressarcimento.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Controle é a verificação de que o reembolso atende às condições aplicáveis. O recorte associa esse controle à adoção de critérios objetivos e à exigência de nexo funcional.",
+                "ex": "A existência de um gasto efetivo é uma das condições a considerar no controle.",
+                "trap": "Presumir que verificar a ocorrência do desembolso basta para verificar todas as condições do ressarcimento.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r7",
+      "t": "Teto remuneratório e subsídio",
+      "refs": [
+        3
+      ],
+      "x": {
+        "e": "A natureza remuneratória das parcelas examinadas produz dois efeitos no recorte. Seus valores entram no cálculo do teto e, quando acrescidos ao subsídio, representam remuneração adicional sujeita à regra constitucional da parcela única.",
+        "ex": "Uma verba automática paga pelo cargo deve ser examinada segundo sua natureza remuneratória, ainda que tenha sido chamada de indenização.",
+        "trap": "Usar a denominação legal para afastar simultaneamente o teto e a regra da parcela única.",
+        "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3, com remissão à CF, arts. 37, XI e § 11, e 39, § 4º"
+      },
+      "f": [
+        {
+          "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r7.1",
+          "t": "Cômputo no teto",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "Computar uma parcela no teto é incluir seu valor na soma comparada com o limite constitucional. No caso das ADIs 6.329 e 6.364, a natureza remuneratória das parcelas fundamenta sua inclusão nessa soma.",
+            "ex": "O valor pago automaticamente pelo exercício do cargo integra a soma sujeita ao teto.",
+            "trap": "Decidir a inclusão das parcelas julgadas com base apenas no nome atribuído pela lei.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3, com remissão à CF, art. 37, XI e § 11"
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r7.1.1",
+              "t": "Inclusão da parcela remuneratória",
+              "n": "O valor das parcelas remuneratórias examinadas entra no cômputo do teto.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "As parcelas pagas pelo exercício do cargo e desvinculadas de despesa efetiva integram a remuneração examinada no caso. Seu valor compõe a soma comparada com o limite constitucional.",
+                "ex": "A parcela mensal discutida no caso é somada aos valores sujeitos ao teto.",
+                "trap": "Considerar a parcela excluída do teto só porque é paga separadamente.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3, com remissão à CF, art. 37, XI"
+              }
+            },
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r7.1.2",
+              "t": "Rótulo de indenização e exclusão do teto",
+              "n": "A denominação indenizatória foi insuficiente para afastar o cômputo das parcelas no teto.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "A questão no caso era se o caráter indenizatório atribuído pela lei poderia justificar a exclusão da soma sujeita ao teto. As condições reais do pagamento revelavam remuneração pelo cargo, de modo que o rótulo foi insuficiente para afastar o cômputo.",
+                "ex": "O nome de indenização na lei deixa intacto o cômputo das parcelas julgadas.",
+                "trap": "Ler a referência ao art. 37, § 11, como exclusão baseada exclusivamente no nome da verba.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3, com remissão à CF, art. 37, XI e § 11"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r7.2",
+          "t": "Acréscimo remuneratório ao subsídio",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "No regime de subsídio, uma parcela paga à parte pelo exercício do cargo, nas condições descritas no caso, acrescenta remuneração. A natureza da verba é o que permite examiná-la à luz da regra constitucional da parcela única.",
+            "ex": "Uma parcela automática sem vínculo com gasto efetivo soma remuneração ao subsídio quando paga em acréscimo a ele.",
+            "trap": "Tratar como ressarcimento um pagamento adicional que retribui o exercício do cargo.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3, com remissão à CF, art. 39, § 4º"
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r7.2.1",
+              "t": "Parcela única do subsídio",
+              "n": "O subsídio é fixado em parcela única.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Parcela única é a forma constitucional de fixação do subsídio. Essa regra é o parâmetro para examinar o adicional que, pelas condições efetivas de pagamento descritas no caso, constitui remuneração pelo cargo.",
+                "ex": "A verba remuneratória paga à parte é examinada como acréscimo ao subsídio.",
+                "trap": "Supor que uma denominação indenizatória dispense o exame da parcela adicional.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3, com remissão à CF, art. 39, § 4º"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r8",
+      "t": "Efeito da EC 135/2024 no caso",
+      "refs": [
+        3
+      ],
+      "x": {
+        "e": "O recorte registra a análise da EC 135/2024 nas ADIs 6.329 e 6.364. A emenda deixou subsistir a invalidade das parcelas discutidas nesses processos.",
+        "ex": "A mudança constitucional de 2024 deixou intacto o resultado quanto às parcelas julgadas.",
+        "trap": "Presumir que a mudança constitucional tornou válidas as parcelas examinadas.",
+        "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r8.1",
+          "t": "Convalidação e validade das parcelas",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "Convalidar significa sanar uma invalidade. Nas duas ADIs, o STF concluiu que a EC 135/2024 deixou subsistir a invalidade das parcelas examinadas.",
+            "ex": "A emenda superveniente deixou intacta a invalidade dos pagamentos discutidos no caso.",
+            "trap": "Deduzir a convalidação da mera edição de uma emenda posterior.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r8.1.1",
+              "t": "Emenda analisada quanto à convalidação",
+              "n": "A alteração constitucional referida pelo recorte é a EC 135/2024.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "A EC 135/2024 é a alteração constitucional cuja repercussão sobre a validade das parcelas o recorte registra. A conclusão das ADIs 6.329 e 6.364 foi pela ausência de convalidação.",
+                "ex": "A referência à EC 135/2024 no DC 4 acompanha a análise das parcelas pagas pelo exercício do cargo.",
+                "trap": "Associar a análise da validade das parcelas a outra emenda discutida no informativo.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r8.2",
+          "t": "Objeto da conclusão sobre a emenda",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "A expressão “parcelas desse caso” identifica os pagamentos examinados nas ADIs 6.329 e 6.364. Eram parcelas pagas pelo exercício do cargo, com frequência mensal e de forma automática, sem vínculo com despesa efetiva.",
+            "ex": "O recorte vincula a conclusão sobre a emenda às parcelas que acabara de descrever.",
+            "trap": "Estender diretamente o desfecho do caso a toda verba denominada indenização.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-4-administracao-publica-disposicoes-gerais-2026-12-01-r8.2.1",
+              "t": "Origem das parcelas examinadas",
+              "n": "As parcelas submetidas à análise de convalidação eram pagas pelo exercício do cargo.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "O exercício do cargo dava causa aos pagamentos cuja validade foi examinada após a emenda. Essa origem, associada à ausência de despesa efetiva, identifica as parcelas remuneratórias referidas na conclusão sobre a EC 135/2024.",
+                "ex": "O agente recebia a verba pelo cargo mesmo quando não havia realizado qualquer despesa.",
+                "trap": "Identificar as parcelas discutidas como reembolsos de despesas funcionais efetivas.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, DC 4, trecho 3"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "fontesCentral": {
-    "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22": {}
+    "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22": {},
+    "KIT-ARR-DC-4-administracao-publica-disposicoes-gerais-2026-12-01": {
+      "1": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "2": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "3": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "4": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      }
+    }
   }
 }
