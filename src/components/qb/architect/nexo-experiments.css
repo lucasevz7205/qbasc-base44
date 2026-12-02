@@ -231,3 +231,15 @@
    A figura tem altura máxima de meia tela; em telas largas, comandos e figura dividem a linha. */
 .nexo-instrument>svg{width:100%;height:auto;max-height:46vh}
 @media (min-width:900px){.nexo-pilot .nexo-exp-workbench{grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);align-items:start}.nexo-pilot .nexo-exp-main{position:sticky;top:12px}}
+
+/* Bateria por ramo de nível 2: um caso por nó inferior e cenários */
+.nexo-battery{display:grid;gap:14px;min-width:0}
+.nexo-battery-summary{margin:0;color:var(--qb-ivory-muted)}
+.nexo-battery-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.nexo-battery-nav .qb-btn{min-width:44px}
+.nexo-battery-nav .qb-btn[aria-current=step]{border-color:var(--qb-gold-bright);background:var(--qb-steel-blue)}
+.nexo-battery-nav .qb-btn[data-state=ok]{border-color:var(--qb-gold)}
+.nexo-battery-nav .qb-btn[data-state=erro]{border-color:var(--qb-ember)}
+.nexo-battery-heading{margin:0;font:500 16px/1.4 var(--font-body);color:var(--qb-gold)}
+.nexo-battery-source{color:var(--qb-ivory-muted)}
+.nexo-battery code{font-family:var(--font-mono);font-size:14px}
