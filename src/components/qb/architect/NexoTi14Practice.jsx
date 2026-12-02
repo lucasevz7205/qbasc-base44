@@ -4,6 +4,7 @@ import {
   gradeDecisions, gradeOrder, LINK_PEOPLE,
 } from '@/lib/nexo/ti14-practices';
 import { ti14SharingBench } from '@/lib/nexo/anatomy/ti14-sharing-bench.mjs';
+import { ti14FilesBench, ti14OrderBench, ti14ResourcesBench, ti14SyncBench } from '@/lib/nexo/anatomy/ti14-bancadas.mjs';
 import '@/lib/nexo/anatomy/iso.css';
 import '@/lib/nexo/anatomy/ti14-sharing-bench.css';
 import './nexo-ti14-practice.css';
@@ -15,29 +16,6 @@ const ROTULO_RECURSO = { historico: 'Histórico de versões', lixeira: 'Lixeira'
 
 // ---------- Instrumentos (SVG). O estado desenhado vem do mesmo modelo que corrige. ----------
 
-function Lamp({ x, y, on, label }) {
-  return <g>
-    <circle cx={x} cy={y} r="6" fill={on ? 'var(--qb-patina)' : 'var(--qb-navy-deep)'} stroke="var(--qb-steel-blue)" strokeWidth="2" />
-    <text x={x + 13} y={y + 4} className="ti14-svg-text">{label}</text>
-  </g>;
-}
-
-function Knob({ cx, cy, index }) {
-  const angulos = [-60, 0, 60];
-  const ang = angulos[Math.max(0, index)] ?? -60;
-  const rad = (ang - 90) * Math.PI / 180;
-  const ticks = Array.from({ length: 24 }, (_, i) => {
-    const a = i * 15 * Math.PI / 180;
-    return <line key={i} x1={cx + 30 * Math.cos(a)} y1={cy + 30 * Math.sin(a)} x2={cx + 34 * Math.cos(a)} y2={cy + 34 * Math.sin(a)} stroke="var(--qb-steel-blue)" strokeWidth="1.5" />;
-  });
-  return <g>
-    {ticks}
-    <circle cx={cx} cy={cy} r="27" fill="var(--qb-navy-raised)" stroke="var(--qb-steel-blue)" strokeWidth="2" />
-    <line x1={cx} y1={cy} x2={cx + 20 * Math.cos(rad)} y2={cy + 20 * Math.sin(rad)} stroke="var(--qb-gold)" strokeWidth="4" strokeLinecap="round" />
-    {[-60, 0, 60].map((d, i) => <text key={d} x={cx + 46 * Math.cos((d - 90) * Math.PI / 180)} y={cy + 46 * Math.sin((d - 90) * Math.PI / 180) + 4} className="ti14-svg-small" textAnchor="middle">{i + 1}</text>)}
-  </g>;
-}
-
 // Bancada isométrica (kit Anatomy). Sem escolha, seletores sem detente e lâmpadas apagadas.
 function BancadaAcesso({ escopo, permissao }) {
   const pessoas = escopo
@@ -47,83 +25,26 @@ function BancadaAcesso({ escopo, permissao }) {
   return <div className="iso ti14-iso" dangerouslySetInnerHTML={{ __html: svg }} />;
 }
 
+// Bancadas isométricas (kit Anatomy) de r2 a r5. Cada uma usa o mesmo estado que a correção.
+function IsoBancada({ svg }) {
+  return <div className="iso ti14-iso" dangerouslySetInnerHTML={{ __html: svg }} />;
+}
+
 function BancadaArquivos({ arquivos, rede }) {
-  return <svg viewBox="0 0 520 250" aria-hidden="true" focusable="false" className="ti14-svg">
-    <rect x="6" y="6" width="508" height="238" rx="10" fill="var(--qb-navy-deep)" stroke="var(--qb-steel-blue)" />
-    <text x="24" y="30" className="ti14-svg-title">REDE</text>
-    <rect x="24" y="40" width="70" height="30" rx="15" fill={rede ? 'var(--qb-patina)' : 'var(--qb-navy-raised)'} stroke="var(--qb-steel-blue)" />
-    <text x="59" y="60" textAnchor="middle" className="ti14-svg-small" fill={rede ? 'var(--qb-navy-deep)' : undefined}>{rede ? 'ligada' : 'desligada'}</text>
-    {arquivos.map((arq, i) => {
-      const y = 92 + i * 50;
-      return <g key={arq.id}>
-        <rect x="130" y={y} width="370" height="40" rx="6" fill="var(--qb-navy-raised)" stroke="var(--qb-steel-blue)" strokeWidth="2" />
-        <rect x="290" y={y + 12} width="60" height="16" rx="3" fill="var(--qb-steel-blue)" />
-        <text x="142" y={y + 25} className="ti14-svg-text">{arq.nome}</text>
-        <Lamp x={356} y={y + 20} on={arquivoAbreSemRede(arq.estado) || rede} label={arquivoAbreSemRede(arq.estado) || rede ? 'abre' : 'não abre'} />
-        <Lamp x={440} y={y + 20} on={arquivoOcupaEspaco(arq.estado)} label={arquivoOcupaEspaco(arq.estado) ? 'ocupa' : 'nuvem'} />
-      </g>;
-    })}
-  </svg>;
+  return <IsoBancada svg={ti14FilesBench({ arquivos, rede })} />;
 }
 
 function BancadaSincronizacao({ arquivos }) {
-  return <svg viewBox="0 0 520 250" aria-hidden="true" focusable="false" className="ti14-svg">
-    <rect x="6" y="6" width="508" height="238" rx="10" fill="var(--qb-navy-deep)" stroke="var(--qb-steel-blue)" />
-    <text x="60" y="30" className="ti14-svg-title">COMPUTADOR</text>
-    <text x="350" y="30" className="ti14-svg-title">ONEDRIVE</text>
-    <line x1="200" y1="28" x2="330" y2="28" stroke="var(--qb-steel-blue)" strokeWidth="3" strokeDasharray="6 4" />
-    {arquivos.map((arq, i) => {
-      const efeito = arq.acao ? efeitoDaAcao(arq.acao) : { local: true, nuvem: true };
-      const y = 60 + i * 84;
-      return <g key={arq.id}>
-        <rect x="30" y={y} width="170" height="60" rx="6" fill={efeito.local ? 'var(--qb-navy-raised)' : 'none'} stroke="var(--qb-steel-blue)" strokeWidth="2" strokeDasharray={efeito.local ? undefined : '5 4'} />
-        <text x="44" y={y + 26} className="ti14-svg-text">{arq.nome}</text>
-        <text x="44" y={y + 44} className="ti14-svg-small">{efeito.local ? 'no computador' : 'fora do computador'}</text>
-        <line x1="200" y1={y + 30} x2="320" y2={y + 30} stroke="var(--qb-steel-blue)" strokeWidth="2" />
-        <rect x="320" y={y} width="170" height="60" rx="6" fill={efeito.nuvem ? 'var(--qb-navy-raised)' : 'none'} stroke="var(--qb-steel-blue)" strokeWidth="2" strokeDasharray={efeito.nuvem ? undefined : '5 4'} />
-        <text x="334" y={y + 26} className="ti14-svg-text">{arq.nome}</text>
-        <text x="334" y={y + 44} className="ti14-svg-small">{efeito.nuvem ? 'na nuvem' : 'excluído na nuvem'}</text>
-      </g>;
-    })}
-  </svg>;
+  return <IsoBancada svg={ti14SyncBench({ arquivos })} />;
 }
 
 function BancadaRecursos({ escolhas }) {
-  const bins = ['historico', 'lixeira', 'limites'];
-  return <svg viewBox="0 0 520 250" aria-hidden="true" focusable="false" className="ti14-svg">
-    <rect x="6" y="6" width="508" height="238" rx="10" fill="var(--qb-navy-deep)" stroke="var(--qb-steel-blue)" />
-    {bins.map((bin, i) => {
-      const x = 30 + i * 165;
-      const dentro = Object.entries(escolhas).filter(([, valor]) => valor === bin).map(([situacao]) => situacao);
-      return <g key={bin}>
-        <path d={`M${x} 60 h140 l-12 150 h-116 Z`} fill="var(--qb-navy-raised)" stroke="var(--qb-steel-blue)" strokeWidth="2" />
-        <text x={x + 70} y="48" textAnchor="middle" className="ti14-svg-text">{ROTULO_RECURSO[bin]}</text>
-        {dentro.map((situacao, k) => <g key={situacao}>
-          <rect x={x + 26} y={96 + k * 40} width="88" height="30" rx="4" fill="var(--qb-gold)" />
-          <text x={x + 70} y={116 + k * 40} textAnchor="middle" className="ti14-svg-small" fill="var(--qb-navy-deep)">{situacao.replace('situacao', 'Caso ').replace('exemplo', 'Exemplo')}</text>
-        </g>)}
-      </g>;
-    })}
-  </svg>;
+  return <IsoBancada svg={ti14ResourcesBench({ escolhas })} />;
 }
 
 function BancadaOrdem({ ordem, ativas = ordem.length }) {
-  return <svg viewBox="0 0 520 250" aria-hidden="true" focusable="false" className="ti14-svg">
-    <rect x="6" y="6" width="508" height="238" rx="10" fill="var(--qb-navy-deep)" stroke="var(--qb-steel-blue)" />
-    <rect x="30" y="110" width="460" height="22" rx="11" fill="var(--qb-navy-raised)" stroke="var(--qb-steel-blue)" strokeWidth="2" />
-    {ordem.map((id, i) => {
-      const x = 56 + i * 112;
-      const acesa = i < ativas;
-      return <g key={id + i}>
-        <rect x={x} y="60" width="92" height="46" rx="6" fill={acesa ? 'var(--qb-gold)' : 'var(--qb-navy-raised)'} stroke="var(--qb-steel-blue)" strokeWidth="2" />
-        <text x={x + 46} y="88" textAnchor="middle" className="ti14-svg-small" fill={acesa ? 'var(--qb-navy-deep)' : undefined}>{ROTULO_ETAPA[id] ?? id}</text>
-        <text x={x + 46} y="150" textAnchor="middle" className="ti14-svg-small">Posição {i + 1}</text>
-      </g>;
-    })}
-  </svg>;
+  return <IsoBancada svg={ti14OrderBench({ ordem, ativas })} />;
 }
-
-// ---------- Blocos de interface ----------
 
 function Opcoes({ legenda, nome, opcoes, valor, onChange, disabled }) {
   return <fieldset className="ti14-opcoes" disabled={disabled}>
