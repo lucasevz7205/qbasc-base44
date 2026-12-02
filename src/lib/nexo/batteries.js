@@ -11,6 +11,12 @@ import { mechanismForKey } from '../cebraspe-v1-taxonomy.js';
 import { questionQualityProblems } from '../item-quality.js';
 import rf15Mapa from '../../data/kits/rf/rf-1-5/mapa.json' with { type: 'json' };
 import rf15Bateria from '../../data/kits/rf/rf-1-5/bateria.json' with { type: 'json' };
+import rf16Mapa from '../../data/kits/rf/rf-1-6/mapa.json' with { type: 'json' };
+import rf16Bateria from '../../data/kits/rf/rf-1-6/bateria.json' with { type: 'json' };
+import rf17Mapa from '../../data/kits/rf/rf-1-7/mapa.json' with { type: 'json' };
+import rf17Bateria from '../../data/kits/rf/rf-1-7/bateria.json' with { type: 'json' };
+import ti11Mapa from '../../data/kits/ti/ti-1-1/mapa.json' with { type: 'json' };
+import ti11Bateria from '../../data/kits/ti/ti-1-1/bateria.json' with { type: 'json' };
 
 export const BATTERY_VERSION = 'nexo-bateria-1';
 export const batteryStorageKey = accountId => 'qbasc:' + BATTERY_VERSION + ':' + accountId;
@@ -18,6 +24,9 @@ export const batteryStorageKey = accountId => 'qbasc:' + BATTERY_VERSION + ':' +
 // Kits com bateria publicada. Cada entrada liga o mapa canônico ao seu arquivo de casos.
 export const BATTERY_KITS = Object.freeze([
   { subjectId: 'rf', rotulo: 'RF 1.5', mapa: rf15Mapa, bateria: rf15Bateria },
+  { subjectId: 'rf', rotulo: 'RF 1.6', mapa: rf16Mapa, bateria: rf16Bateria },
+  { subjectId: 'rf', rotulo: 'RF 1.7', mapa: rf17Mapa, bateria: rf17Bateria },
+  { subjectId: 'ti', rotulo: 'TI 1.1', mapa: ti11Mapa, bateria: ti11Bateria },
 ]);
 
 // ---------- Hierarquia do mapa ----------
