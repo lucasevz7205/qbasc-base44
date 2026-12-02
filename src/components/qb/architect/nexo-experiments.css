@@ -227,3 +227,7 @@
   .nexo-piece-tray__scroll { max-height:23svh; }
   .nexo-piece-workspace[data-choosing-pieces="true"] > .nexo-piece-workspace__board button { scroll-margin-block-start:calc(23svh + 65px); }
 }
+/* Regra geral do laboratório visual: a figura e os comandos aparecem juntos na mesma tela.
+   A figura tem altura máxima de meia tela; em telas largas, comandos e figura dividem a linha. */
+.nexo-instrument>svg{width:100%;height:auto;max-height:46vh}
+@media (min-width:900px){.nexo-pilot .nexo-exp-workbench{grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);align-items:start}.nexo-pilot .nexo-exp-main{position:sticky;top:12px}}
