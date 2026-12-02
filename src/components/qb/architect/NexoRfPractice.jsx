@@ -43,6 +43,47 @@ function Opcoes({ legenda, opcoes, valor, onChange }) {
   </fieldset>;
 }
 
+// Associação visual: o item escolhido fica em destaque junto do parceiro atual; o que já foi
+// relacionado aparece tachado e esmaecido, com o par dito ao lado. Serve ao Treinar (clicável) e
+// ao Explorar (somente leitura, destacando o par feito no passo). Não revela gabarito: só mostra
+// as ligações que o próprio aluno fez (ou que o exemplo resolvido já fez).
+function Pares({ decisoes, ligacoes, selecionado, onSelecionar, onLigar, recente = null, somenteLeitura = false }) {
+  const opcoes = decisoes[0].options;
+  const rotuloDe = (d, valor) => d.options.find(o => o.value === valor)?.label;
+  const parceiroDe = selecionado ? ligacoes[selecionado] : null;
+  const ligadasDireita = new Set(Object.values(ligacoes).filter(Boolean));
+  return <div className="rf-pares">
+    <ul className="rf-lista" aria-label="Itens à esquerda">
+      {decisoes.map(d => {
+        const valor = ligacoes[d.id];
+        const feito = Boolean(valor);
+        const classes = ['rf-assoc', feito ? 'is-feito' : '', recente === d.id ? 'is-recente' : ''].filter(Boolean).join(' ');
+        return <li key={d.id} className={classes}>
+          <button type="button" className="rf-botao rf-botao--bloco" aria-pressed={selecionado === d.id}
+            disabled={somenteLeitura} onClick={() => onSelecionar(selecionado === d.id ? null : d.id)}>
+            <span className="rf-assoc-texto">{d.label}</span>
+          </button>
+          <span className="rf-par">{feito ? <>↳ <strong>{rotuloDe(d, valor)}</strong></> : 'Sem ligação'}</span>
+        </li>;
+      })}
+    </ul>
+    <ul className="rf-lista" aria-label="Itens à direita">
+      {opcoes.map(o => {
+        const feito = ligadasDireita.has(o.value);
+        const parceiro = parceiroDe === o.value;
+        const classes = ['rf-assoc', feito ? 'is-feito' : '', parceiro ? 'is-parceiro' : ''].filter(Boolean).join(' ');
+        return <li key={o.value} className={classes}>
+          <button type="button" className="rf-botao rf-botao--bloco" disabled={somenteLeitura || !selecionado}
+            onClick={() => onLigar(selecionado, o.value)}>
+            <span className="rf-assoc-texto">{o.label}</span>
+          </button>
+          {parceiro && <span className="rf-par">↰ ligado ao item escolhido</span>}
+        </li>;
+      })}
+    </ul>
+  </div>;
+}
+
 function Resultado({ item }) {
   return <li className={'rf-item ' + (item.ok ? 'is-ok' : 'is-erro')}>
     <p className="rf-item-titulo">
@@ -70,6 +111,8 @@ function Explorar({ practice, bench }) {
         aria-pressed={n === indice} onClick={() => setIndice(n)}>{n + 1}. {item.titulo}</button>)}
     </div>
     <Bancada svg={bench(practice, { modo: 'exemplo', ajustes: passo.ajustes, ativas: passo.ativas, label: 'Exemplo, passo ' + (indice + 1) + ': ' + passo.efeito })} luzes={cena.luzes} />
+    {practice.mecanica === 'associar' && <Pares decisoes={exemplo.decisoes} ligacoes={passo.ajustes ?? {}} somenteLeitura
+      recente={Object.keys(passo.ajustes ?? {}).find(id => !(passos[indice - 1]?.ajustes ?? {})[id]) ?? null} />}
     <dl className="rf-leitura" aria-live="polite">
       <div><dt>Ação</dt><dd>{passo.acao}</dd></div>
       <div><dt>Efeito visível</dt><dd>{passo.efeito}</dd></div>
@@ -164,21 +207,8 @@ function Treinar({ practice, bench }) {
 
     {mecanica === 'associar' && <div className="rf-controles">
       <p className="rf-legenda-caixas">Escolha um item à esquerda e, depois, um à direita.</p>
-      <div className="rf-pares">
-        <ul className="rf-lista" aria-label="Itens à esquerda">
-          {treino.decisoes.map(d => <li key={d.id}>
-            <button type="button" className="rf-botao rf-botao--bloco" aria-pressed={pendente === d.id}
-              onClick={() => setPendente(d.id)}>{d.label}</button>
-            <span className="rf-par">{respostas[d.id] ? 'Ligado a: ' + d.options.find(o => o.value === respostas[d.id]).label : 'Sem ligação'}</span>
-          </li>)}
-        </ul>
-        <ul className="rf-lista" aria-label="Itens à direita">
-          {treino.decisoes[0].options.map(o => <li key={o.value}>
-            <button type="button" className="rf-botao rf-botao--bloco" disabled={!pendente}
-              onClick={() => ligarPar(pendente, o.value)}>{o.label}</button>
-          </li>)}
-        </ul>
-      </div>
+      <Pares decisoes={treino.decisoes} ligacoes={respostas} selecionado={pendente}
+        onSelecionar={setPendente} onLigar={ligarPar} />
     </div>}
 
     {ehOrdem && <ol className="rf-ordem" aria-label="Ordem das etapas">

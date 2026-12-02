@@ -11,8 +11,6 @@ import {
 const Z0 = 5; // topo da base (H_BASE da bancada)
 const curto = (texto, max) => (texto.length > max ? texto.slice(0, max - 1) + '…' : texto);
 
-// Corta o texto para caber na tela de legenda.
-const curto = (texto, max) => (texto.length > max ? texto.slice(0, max - 1) + '…' : texto);
 
 // Painel fino colado a uma face voltada ao observador (+y), sem rotular o gabarito.
 function painel(p, { x, y, w, z, h, tom = 'mid', d = 0.7, className }) {
