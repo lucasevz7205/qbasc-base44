@@ -1,4 +1,3 @@
-import React from 'react';
 import { ti11Bench } from '@/lib/nexo/anatomy/ti11-bench.mjs';
 import NexoKitPractice from './NexoKitPractice';
 
