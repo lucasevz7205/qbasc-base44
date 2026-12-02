@@ -68,9 +68,326 @@
           "f": []
         }
       ]
+    },
+    {
+      "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r6",
+      "t": "Iniciativa de PEC e matéria estatutária",
+      "refs": [
+        1,
+        2
+      ],
+      "x": {
+        "e": "A reserva de iniciativa atribui a um órgão ou autoridade a apresentação de projetos de lei sobre certas matérias. A reserva prevista para leis ordinárias e complementares tem aplicação própria nesses processos. Na ADI 7.751, o STF identificou um esvaziamento concreto de sua iniciativa sobre o Estatuto da Magistratura pela EC 134/2024.",
+        "ex": "A EC 134/2024 disciplinou a escolha dos dirigentes dos tribunais, tema já tratado pela Lei Orgânica da Magistratura Nacional.",
+        "trap": "Transpor automaticamente para uma PEC a reserva de iniciativa prevista para um projeto de lei.",
+        "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trechos 1 e 2, ADI 7.751."
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r6.1",
+          "t": "Alcance da reserva de iniciativa",
+          "refs": [
+            1,
+            2
+          ],
+          "x": {
+            "e": "A reserva de iniciativa indica quem pode apresentar um projeto sobre matéria reservada nos processos de elaboração de leis ordinárias e complementares. Sua incidência nesses processos dispensa qualquer transposição automática à iniciativa de proposta de emenda à Constituição.",
+            "ex": "Na ADI 7.751, o STF apontou o esvaziamento da iniciativa estatutária provocado pela EC 134/2024.",
+            "trap": "Considerar a origem parlamentar suficiente para invalidar qualquer PEC sobre matéria sujeita a iniciativa reservada em projeto de lei.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trechos 1 e 2, ADI 7.751."
+          }
+        },
+        {
+          "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r6.2",
+          "t": "Matéria do Estatuto da Magistratura",
+          "refs": [
+            1,
+            2
+          ],
+          "x": {
+            "e": "O tema estatutário discutido na ADI 7.751 era a escolha dos dirigentes dos tribunais. Ao disciplinar esse tema em nível constitucional, a EC 134/2024 esvaziou a iniciativa do STF para propor a legislação estatutária correspondente.",
+            "ex": "O art. 102 da LOMAN já tratava da escolha dos dirigentes.",
+            "trap": "Confundir a iniciativa para propor a disciplina estatutária com a eleição dos dirigentes em cada tribunal.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trechos 1 e 2, ADI 7.751. CF, art. 93. LOMAN, art. 102."
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r6.2.1",
+              "t": "Titular da iniciativa estatutária",
+              "n": "Compete ao STF apresentar o projeto de lei complementar sobre o Estatuto da Magistratura.",
+              "refs": [
+                1,
+                2
+              ],
+              "x": {
+                "e": "A iniciativa estatutária é a competência para apresentar o projeto de lei complementar sobre o Estatuto da Magistratura. O art. 93 da Constituição a atribui ao Supremo Tribunal Federal.",
+                "ex": "A apresentação do projeto de lei complementar que disciplina matéria do Estatuto cabe ao STF.",
+                "trap": "Atribuir a iniciativa do projeto estatutário a cada tribunal.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trechos 1 e 2, ADI 7.751. CF, art. 93."
+              }
+            },
+            {
+              "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r6.2.2",
+              "t": "Disciplina anterior na LOMAN",
+              "n": "A Lei Orgânica da Magistratura Nacional já tratava da escolha dos dirigentes dos tribunais.",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "A LOMAN é a Lei Orgânica da Magistratura Nacional. Seu art. 102 já tratava da escolha dos dirigentes dos tribunais antes da EC 134/2024.",
+                "ex": "O recorte cita o art. 102 da LOMAN ao identificar a escolha da direção como matéria estatutária.",
+                "trap": "Atribuir à EC 134/2024 a primeira disciplina sobre a escolha dos dirigentes dos tribunais.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADI 7.751. LOMAN, art. 102."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7",
+      "t": "Autogoverno judicial e reforma constitucional",
+      "refs": [
+        1,
+        2
+      ],
+      "x": {
+        "e": "A eleição dos próprios dirigentes integra o autogoverno dos tribunais. Na ADI 7.751, o STF considerou que a interferência da EC 134/2024 nessa competência violou a separação dos Poderes, que é um limite material à reforma constitucional.",
+        "ex": "A escolha da direção foi examinada à luz da competência dos tribunais para eleger seus órgãos diretivos e da cláusula pétrea da separação dos Poderes.",
+        "trap": "Pressupor que o cumprimento do rito de aprovação da PEC assegura a validade de seu conteúdo.",
+        "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trechos 1 e 2, ADI 7.751. CF, arts. 96, I, a, e 60, § 4º, III."
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.1",
+          "t": "Autogoverno e separação dos Poderes",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "Autogoverno judicial é a capacidade de os tribunais tomarem decisões sobre sua própria organização. A Constituição inclui nessa capacidade a eleição dos órgãos diretivos. Na ADI 7.751, a interferência nessa escolha configurou violação à separação dos Poderes.",
+            "ex": "A eleição da direção é uma decisão que a Constituição atribui ao próprio tribunal.",
+            "trap": "Tratar a eleição da direção do tribunal como uma decisão administrativa sem proteção constitucional.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADI 7.751. CF, arts. 96, I, a, e 60, § 4º, III."
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.1.1",
+              "t": "Escolha da direção dos tribunais",
+              "n": "Cada tribunal elege seus órgãos diretivos.",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "Órgãos diretivos são os responsáveis pela direção institucional do tribunal. A competência para elegê-los pertence ao próprio tribunal, conforme o art. 96, I, a, da Constituição.",
+                "ex": "A cada tribunal cabe eleger quem exerce sua direção.",
+                "trap": "Atribuir ao STF a escolha da direção dos demais tribunais em virtude de sua iniciativa estatutária.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADI 7.751. CF, art. 96, I, a."
+              }
+            },
+            {
+              "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.1.2",
+              "t": "Limite material à reforma",
+              "n": "A Constituição veda a deliberação de PEC tendente a abolir a separação dos Poderes.",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "A separação dos Poderes é cláusula pétrea. A Constituição veda deliberar sobre PEC tendente a aboli-la. Esse limite é material porque recai sobre o conteúdo da proposta.",
+                "ex": "Na ADI 7.751, o STF identificou violação à separação dos Poderes na interferência sobre a escolha da direção dos tribunais.",
+                "trap": "Exigir que a PEC declare expressamente a extinção de um Poder para que incida a cláusula pétrea.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADI 7.751. CF, art. 60, § 4º, III."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.2",
+          "t": "Julgamento da EC 134/2024",
+          "refs": [
+            1,
+            2
+          ],
+          "x": {
+            "e": "Na ADI 7.751, o STF declarou a EC 134/2024 formal e materialmente inconstitucional. O esvaziamento da iniciativa estatutária diz respeito à competência para iniciar a legislação. A violação à separação dos Poderes diz respeito à interferência que o conteúdo da emenda produziu no autogoverno dos tribunais.",
+            "ex": "A interferência na escolha dos dirigentes fundamentou o vício material.",
+            "trap": "Reduzir o julgamento à origem parlamentar da proposta.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trechos 1 e 2, ADI 7.751."
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.2.1",
+              "t": "Inconstitucionalidade formal e material",
+              "n": "O STF declarou a EC 134/2024 formal e materialmente inconstitucional.",
+              "refs": [
+                1,
+                2
+              ],
+              "x": {
+                "e": "O vício formal decorreu do esvaziamento da iniciativa estatutária do STF. O vício material decorreu da interferência no autogoverno dos tribunais, que violou a separação dos Poderes.",
+                "ex": "O problema de iniciativa incide sobre a competência do STF para propor a legislação sobre o Estatuto da Magistratura.",
+                "trap": "Atribuir o vício formal à separação dos Poderes e o vício material apenas à iniciativa estatutária.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trechos 1 e 2, ADI 7.751. CF, arts. 93, 96, I, a, e 60, § 4º, III."
+              }
+            },
+            {
+              "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.2.2",
+              "t": "Alcance do precedente para outras PECs",
+              "n": "O recorte vincula a conclusão da ADI 7.751 à interferência produzida pela EC 134/2024.",
+              "refs": [
+                1,
+                2
+              ],
+              "x": {
+                "e": "O julgamento incidiu sobre uma emenda que esvaziou a iniciativa estatutária do STF e atingiu o autogoverno dos tribunais. A ressalva do recorte impede estender essa conclusão a toda PEC parlamentar relativa ao Judiciário.",
+                "ex": "A matéria da emenda julgada era a escolha dos dirigentes dos tribunais.",
+                "trap": "Transformar a decisão em proibição geral de PEC parlamentar sobre o Judiciário.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trechos 1 e 2, ADI 7.751."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r8",
+      "t": "Pertinência temática e despesa",
+      "refs": [
+        2
+      ],
+      "x": {
+        "e": "A emenda parlamentar é uma alteração apresentada por parlamentar ao texto de um projeto. Nas ADIs 6.329 e 6.364, as alterações examinadas careciam de pertinência temática com o projeto e aumentavam a despesa.",
+        "ex": "A falta de vínculo com o objeto do projeto e o acréscimo de despesa foram dois problemas identificados nas emendas do caso.",
+        "trap": "Usar a afinidade temática como prova de que a emenda respeitou os limites de despesa.",
+        "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADIs 6.329 e 6.364."
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r8.1",
+          "t": "Relação com o projeto",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "Pertinência temática é o vínculo entre a matéria introduzida pela emenda parlamentar e o objeto do projeto. As emendas examinadas nas ADIs 6.329 e 6.364 careciam desse vínculo.",
+            "ex": "O objeto do projeto é a referência para verificar a relação temática da matéria acrescentada.",
+            "trap": "Presumir pertinência temática apenas porque a emenda e o projeto mencionam o mesmo órgão.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADIs 6.329 e 6.364."
+          }
+        },
+        {
+          "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r8.2",
+          "t": "Efeito sobre a despesa",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "O aumento de despesa foi o efeito financeiro das emendas parlamentares examinadas nas ADIs 6.329 e 6.364. Esse efeito integra o exame da formação da norma ao lado da pertinência temática e da autonomia do TCE.",
+            "ex": "O recorte registra que as emendas examinadas aumentaram a despesa.",
+            "trap": "Inferir a existência de aumento de despesa apenas da falta de pertinência temática.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADIs 6.329 e 6.364."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r9",
+      "t": "Autonomia do Tribunal de Contas",
+      "refs": [
+        2,
+        3
+      ],
+      "x": {
+        "e": "TCE é o Tribunal de Contas do Estado. Nas ADIs 6.329 e 6.364, as emendas parlamentares afrontaram a autonomia desse órgão. O recorte aponta essa afronta ao lado da falta de pertinência temática e do aumento de despesa.",
+        "ex": "A autonomia atingida no exame dessas emendas foi a do Tribunal de Contas estadual.",
+        "trap": "Limitar o exame das emendas ao vínculo temático e ao aumento de despesa.",
+        "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADIs 6.329 e 6.364."
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r9.1",
+          "t": "Autonomia institucional atingida",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "A afronta à autonomia foi um problema institucional identificado nas alterações parlamentares. O órgão cuja autonomia foi atingida nas ADIs 6.329 e 6.364 foi o Tribunal de Contas estadual.",
+            "ex": "O recorte enumera a afronta à autonomia do TCE separadamente dos problemas temático e financeiro.",
+            "trap": "Atribuir a ofensa institucional desse caso ao autogoverno dos tribunais judiciais, que foi examinado na ADI 7.751.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADIs 6.329 e 6.364."
+          }
+        },
+        {
+          "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r9.2",
+          "t": "Controle da formação da norma",
+          "refs": [
+            2,
+            3
+          ],
+          "x": {
+            "e": "Em PL 1, o exame das ADIs 6.329 e 6.364 incide sobre as alterações introduzidas por emendas parlamentares durante a tramitação. A natureza jurídica das parcelas pagas é abordada em DC 4, com vínculo a DA 3.1.",
+            "ex": "A afronta à autonomia do TCE integra a análise das emendas parlamentares.",
+            "trap": "Deduzir a regularidade das emendas parlamentares a partir da classificação das parcelas pagas.",
+            "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1 e DC 4, trechos 2 e 3, ADIs 6.329 e 6.364."
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r9.2.1",
+              "t": "Ato legislativo sob controle",
+              "n": "O exame procedimental incidiu sobre emendas parlamentares a projeto de lei.",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "O ato examinado foi a alteração parlamentar ao projeto durante sua tramitação. O recorte identifica falta de pertinência temática, aumento de despesa e afronta à autonomia do TCE.",
+                "ex": "A pertinência temática foi examinada em relação ao objeto do projeto.",
+                "trap": "Confundir a emenda parlamentar a projeto de lei desse caso com a emenda constitucional examinada na ADI 7.751.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1, trecho 2, ADIs 6.329 e 6.364."
+              }
+            },
+            {
+              "id": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r9.2.2",
+              "t": "Remissão ao exame remuneratório",
+              "n": "A classificação das parcelas pagas pelo exercício do cargo integra DC 4, com vínculo a DA 3.1.",
+              "refs": [
+                2,
+                3
+              ],
+              "x": {
+                "e": "A natureza jurídica das parcelas é a classificação dos pagamentos discutidos no julgamento. O recorte encaminha essa questão para DC 4 e DA 3.1 e situa em PL 1 a análise da introdução das regras por emendas parlamentares.",
+                "ex": "A controvérsia remuneratória envolveu parcelas pagas pelo exercício do cargo.",
+                "trap": "Tratar a classificação de uma parcela como critério de pertinência temática da emenda.",
+                "src": "STF 1238 - Recorte ARR e fontes primarias.md, PL 1 e DC 4, trechos 2 e 3, ADIs 6.329 e 6.364."
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "fontesCentral": {
-    "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22": {}
+    "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22": {},
+    "KIT-ARR-PL-1-procedimento-legislativo-2026-12-01": {
+      "1": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "2": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "3": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "4": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      }
+    }
   }
 }
