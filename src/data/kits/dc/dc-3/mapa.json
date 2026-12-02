@@ -1,0 +1,260 @@
+{
+  "topico": "dc-3",
+  "materia": "dc",
+  "centro": "Organização do Estado e intervenção federal",
+  "ramos": [
+    {
+      "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r1",
+      "t": "Organização político-administrativa do Estado",
+      "refs": [
+        2,
+        3
+      ],
+      "x": {
+        "e": "O recorte trata de duas questões de organização do Estado. A integração microrregional reúne municípios para uma função de interesse comum. A repartição legislativa identifica a competência aplicável conforme a matéria regulada.",
+        "ex": "A ADI 7.899 trata de microrregião. A ADI 4.188 e a ADPF 1.341 ilustram o contraste em matéria processual.",
+        "trap": "Transpor o enquadramento de direito processual para os procedimentos em matéria processual.",
+        "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, trechos #2 e #3."
+      },
+      "f": [
+        {
+          "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r1.1",
+          "t": "Integração e autonomia municipal",
+          "refs": [
+            2,
+            4
+          ],
+          "x": {
+            "e": "A integração compulsória permite incluir municípios em uma microrregião por lei complementar estadual. Na gestão da função de interesse comum, o poder de decidir deve permanecer distribuído entre os entes, sem concentração em um só.",
+            "ex": "A ADI 7.899 é o caso que o recorte associa à microrregião e à autonomia municipal.",
+            "trap": "Tomar a inclusão compulsória como autorização para concentrar as decisões.",
+            "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, ADI 7.899, trechos #2 e #4."
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r1.1.1",
+              "t": "Integração compulsória por lei complementar",
+              "n": "Lei complementar estadual pode integrar compulsoriamente municípios em microrregião para função de interesse comum.",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "A integração é compulsória quando o ingresso do município decorre da lei complementar estadual, sem depender de adesão voluntária. O agrupamento deve atender a uma função de interesse comum.",
+                "ex": "A ADI 7.899 vincula a instituição da microrregião à lei complementar estadual prevista no art. 25, § 3º, da Constituição.",
+                "trap": "Exigir a adesão voluntária dos municípios ou trocar a lei complementar por lei ordinária.",
+                "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADI 7.899, trecho #2."
+              }
+            },
+            {
+              "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r1.1.2",
+              "t": "Limite à concentração decisória",
+              "n": "A gestão microrregional deve evitar a concentração do poder decisório em um único ente.",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "Poder decisório é o poder de definir o resultado das decisões da microrregião. O arranjo de gestão deve impedir que esse poder fique concentrado em um ente.",
+                "ex": "A ADI 7.899 enuncia esse limite no contexto da integração compulsória.",
+                "trap": "Confundir o poder de instituir a microrregião com o poder de concentrar suas decisões.",
+                "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADI 7.899, trecho #2."
+              }
+            },
+            {
+              "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r1.1.3",
+              "t": "Alcance dos percentuais paraenses",
+              "n": "A reprodução dos percentuais de votação do Pará não é exigência geral.",
+              "refs": [
+                2
+              ],
+              "x": {
+                "e": "Os percentuais indicam o peso dos votos no arranjo paraense. O limite geral é evitar a concentração do poder decisório em um ente. Outros arranjos podem satisfazer esse limite sem reproduzir os percentuais do Pará.",
+                "ex": "O recorte associa os percentuais ao modelo paraense examinado na ADI 7.899.",
+                "trap": "Exigir os mesmos pesos de voto em toda microrregião.",
+                "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADI 7.899, trecho #2."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r1.2",
+          "t": "Repartição de competências legislativas",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "O enquadramento indica a qual regra constitucional de competência legislativa pertence a matéria. O recorte situa o direito processual na competência privativa da União e os procedimentos em matéria processual na competência concorrente.",
+            "ex": "O recorte classifica a ADPF 1.341 como direito processual e a ADI 4.188 como procedimentos em matéria processual.",
+            "trap": "Trocar o enquadramento das duas matérias.",
+            "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, trecho #3, com remissões aos arts. 22, I, e 24, XI, da CF."
+          },
+          "f": [
+            {
+              "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r1.2.1",
+              "t": "Legislação sobre direito processual",
+              "n": "A Constituição atribui à União competência legislativa privativa sobre direito processual.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Direito processual é a categoria usada no recorte para enquadrar a matéria da ADPF 1.341. A referência ao art. 22, I, identifica a União como titular da competência legislativa privativa nessa matéria.",
+                "ex": "ADPF 1.341.",
+                "trap": "Enquadrar direito processual na competência concorrente sobre procedimentos.",
+                "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADPF 1.341, trecho #3."
+              }
+            },
+            {
+              "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r1.2.2",
+              "t": "Procedimentos em matéria processual",
+              "n": "Procedimentos em matéria processual integram a competência legislativa concorrente.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Procedimentos em matéria processual é a categoria usada no recorte para enquadrar a matéria da ADI 4.188. A referência ao art. 24, XI, situa essa categoria no regime de competência legislativa concorrente.",
+                "ex": "ADI 4.188.",
+                "trap": "Estender a competência privativa sobre direito processual aos procedimentos em matéria processual.",
+                "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADI 4.188, trecho #3."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r2",
+      "t": "União e competência legislativa privativa",
+      "refs": [
+        3
+      ],
+      "x": {
+        "e": "O recorte identifica a União como titular da competência legislativa privativa sobre direito processual. A atribuição indica a quem a Constituição reserva o poder de legislar sobre essa matéria.",
+        "ex": "A matéria da ADPF 1.341 foi enquadrada como direito processual.",
+        "trap": "Estender a atribuição privativa a toda matéria ligada ao processo.",
+        "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADPF 1.341 e remissão ao art. 22, I, da CF, trecho #3."
+      },
+      "f": [
+        {
+          "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r2.1",
+          "t": "Competência legislativa sobre direito processual",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "A competência legislativa é o poder de editar leis sobre determinada matéria. Para direito processual, o dispositivo constitucional citado no recorte atribui esse poder privativamente à União.",
+            "ex": "ADPF 1.341.",
+            "trap": "Aplicar ao direito processual o regime concorrente dos procedimentos em matéria processual.",
+            "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADPF 1.341, trecho #3."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r3",
+      "t": "Estados e competências estaduais",
+      "refs": [
+        2,
+        3
+      ],
+      "x": {
+        "e": "O estado pode instituir microrregião por lei complementar para uma função de interesse comum. No contraste legislativo do recorte, os procedimentos em matéria processual situam-se na competência concorrente.",
+        "ex": "A ADI 7.899 trata da integração microrregional. A ADI 4.188 trata de procedimentos em matéria processual.",
+        "trap": "Deduzir da instituição estadual da microrregião autorização para o estado concentrar o poder decisório.",
+        "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, trechos #2 e #3."
+      },
+      "f": [
+        {
+          "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r3.1",
+          "t": "Função de interesse comum",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "A função de interesse comum é a atividade que justifica a integração por interessar ao conjunto de municípios agrupados. A lei complementar estadual pode reunir compulsoriamente os municípios para essa finalidade.",
+            "ex": "A finalidade da integração é parte do enunciado do recorte sobre a ADI 7.899.",
+            "trap": "Aplicar a regra de integração a matéria de interesse exclusivamente local.",
+            "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADI 7.899, trecho #2."
+          }
+        },
+        {
+          "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r3.2",
+          "t": "Competência legislativa concorrente",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "No contraste apresentado, o campo concorrente é o dos procedimentos em matéria processual. Essa classificação orienta o enquadramento da atuação legislativa estadual na matéria.",
+            "ex": "O recorte associa a ADI 4.188 ao art. 24, XI, da Constituição.",
+            "trap": "Usar o enquadramento da ADI 4.188 para abranger direito processual.",
+            "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADI 4.188, trecho #3."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r4",
+      "t": "Municípios e autonomia na gestão microrregional",
+      "refs": [
+        2,
+        4
+      ],
+      "x": {
+        "e": "A autonomia municipal aparece no recorte no contexto da gestão microrregional. A inclusão pode ser compulsória e o arranjo deve impedir a concentração das decisões em um único ente.",
+        "ex": "A ADI 7.899 é listada sob microrregião e autonomia municipal.",
+        "trap": "Transformar os percentuais do Pará em requisito geral de proteção da autonomia municipal.",
+        "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, ADI 7.899, trechos #2 e #4."
+      },
+      "f": [
+        {
+          "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r4.1",
+          "t": "Limite decisório na gestão associada",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "Na gestão associada, os entes administram conjuntamente a função de interesse comum. Mesmo com ingresso compulsório dos municípios, o poder de decidir deve permanecer sem concentração em um só ente.",
+            "ex": "A ADI 7.899 combina a possibilidade de integração compulsória com a vedação à concentração decisória.",
+            "trap": "Usar a obrigatoriedade da integração para justificar concentração decisória.",
+            "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADI 7.899, trecho #2."
+          }
+        },
+        {
+          "id": "kit-arr-dc-3-organizacao-do-estado-organizacao-politi-2026-12-01-r4.2",
+          "t": "Alcance dos percentuais de votação",
+          "refs": [
+            2
+          ],
+          "x": {
+            "e": "Os percentuais de votação expressam os pesos dos votos no desenho examinado. O recorte restringe a exigência geral à vedação da concentração decisória e afasta a obrigação de reproduzir os pesos do Pará.",
+            "ex": "Percentuais de votação do modelo paraense examinado na ADI 7.899.",
+            "trap": "Converter os percentuais do caso paraense em percentuais obrigatórios para os demais estados.",
+            "src": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md, seção DC 3, ADI 7.899, trecho #2."
+          }
+        }
+      ]
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-DC-3-organizacao-do-estado-organizacao-politi-2026-12-01": {
+      "1": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "2": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "3": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      },
+      "4": {
+        "arquivo": "Jurisprudências/STF 1238 - Recorte ARR e fontes primarias.md",
+        "secao": "texto",
+        "sha256": "21b0e0812493269db10707285e4975dec8e94c6d6c7e06e0b6b40f735193f8ca"
+      }
+    }
+  }
+}

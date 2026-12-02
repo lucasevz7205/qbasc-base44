@@ -1,0 +1,1018 @@
+{
+  "topico": "ti-1-1",
+  "materia": "ti",
+  "centro": "Microsoft Word (Microsoft 365)",
+  "ramos": [
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r1",
+      "t": "Word, interface e arquivos",
+      "refs": [
+        9,
+        10,
+        12,
+        14
+      ],
+      "x": {
+        "e": "A Faixa de Opções distribui comandos em guias e grupos temáticos. A guia Arquivo dá acesso às operações sobre o documento. No Backstage, o usuário pode criar e salvar arquivos e inspecionar metadados, que são informações associadas ao documento.",
+        "ex": "O enunciado reproduzido na p. 34 cita título, assunto, palavras-chave e comentários como exemplos de metadados.",
+        "trap": "A personalização da Faixa de Opções tem uma exceção para a guia Arquivo.",
+        "src": "11. MSOffice 365 (Word).pdf, pp. 11, 22–23 e 34."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r1.1",
+          "t": "Processamento de texto",
+          "refs": [
+            3
+          ],
+          "x": {
+            "e": "Um processador de texto permite editar caracteres e trabalhar na apresentação e na estrutura do documento. O Word se enquadra nessa categoria porque oferece formatação de fontes e parágrafos, estilos e elementos como imagens e sumários.",
+            "ex": "No Word, é possível formatar parágrafos e inserir imagens no mesmo documento.",
+            "trap": "A aula classifica o Word tanto como editor quanto como processador de texto.",
+            "src": "11. MSOffice 365 (Word).pdf, pp. 5–7, comentário do professor e Contexto Histórico."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r1.1.1",
+              "t": "Texto simples no Bloco de Notas",
+              "n": "O Bloco de Notas do Windows é um exemplo de editor simples com poucas possibilidades de formatação.",
+              "refs": [
+                3
+              ],
+              "x": {
+                "e": "Texto simples consiste em caracteres que podem ser escritos e editados com pouca ou nenhuma formatação visual. O Bloco de Notas serve a tarefas que pedem esse tipo de edição.",
+                "ex": "A aula cita a escrita de código de programação.",
+                "trap": "O recurso de edição de caracteres está presente tanto em editores simples quanto em processadores de texto.",
+                "src": "11. MSOffice 365 (Word).pdf, pp. 6–7."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r1.2",
+          "t": "Gerenciamento de arquivos",
+          "refs": [
+            14
+          ],
+          "x": {
+            "e": "O Backstage dá acesso à gravação e à lista de versões salvas automaticamente. Quando habilitada, a AutoRecuperação guarda versões durante a edição no intervalo que o usuário seleciona e pode ajudar a recuperar o trabalho após um fechamento sem salvar.",
+            "ex": "Ao reabrir um documento fechado acidentalmente, o usuário pode restaurar a última versão mantida automaticamente.",
+            "trap": "A gravação periódica para recuperação depende da habilitação do recurso.",
+            "src": "11. MSOffice 365 (Word).pdf, pp. 11 e 40."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r1.2.1",
+              "t": "Salvar e Salvar Como",
+              "n": "Na configuração em português tratada pela aula, Ctrl + B salva alterações em documento existente e F12 abre Salvar Como.",
+              "refs": [
+                14
+              ],
+              "x": {
+                "e": "Salvar registra as modificações no documento em uso. Salvar Como abre a escolha de destino e, conforme o destino, de formato para a gravação.",
+                "ex": "Salvar Como permite escolher um local no computador ou gravar no OneDrive.",
+                "trap": "Para Salvar, a aula identifica Ctrl + B na configuração em português.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 40."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r1.2.2",
+              "t": "Intercâmbio de texto formatado",
+              "n": "O RTF é a opção indicada pela aula para intercâmbio de documentos de texto formatados.",
+              "refs": [
+                14
+              ],
+              "x": {
+                "e": "Intercâmbio é a transferência do documento para uso em outro programa. A questão comentada indica o RTF quando o texto transferido precisa conservar formatação.",
+                "ex": "Na questão comentada, o requisito de texto formatado determina a escolha de RTF.",
+                "trap": "A indicação de TXT deixa de atender ao requisito de formatação na questão.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 40."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r2",
+      "t": "Formatação de texto e objetos",
+      "refs": [
+        9
+      ],
+      "x": {
+        "e": "O Word permite ajustar a apresentação de texto e imagens. Os ajustes de texto incluem formatação dos caracteres e efeitos visuais. Para objetos como fotos e diagramas, o Word oferece guias que auxiliam o alinhamento com o texto.",
+        "ex": "O Word 2013 fornece guias de alinhamento para gráficos, fotos e diagramas.",
+        "trap": "As guias dinâmicas aparecem ao trabalhar com objetos. A Faixa de Opções organiza comandos em guias e grupos da interface.",
+        "src": "11. MSOffice 365 (Word).pdf, pp. 7–8, 14 e 22."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r2.1",
+          "t": "Recursos de formatação",
+          "refs": [
+            9
+          ],
+          "x": {
+            "e": "A aparência do texto pode ser ajustada por recursos tipográficos das fontes. Ao mover ou redimensionar um objeto, as guias de alinhamento ajudam a posicioná-lo. O Pincel de Formatação fica no grupo Área de Transferência da guia Página Inicial.",
+            "ex": "Uma fonte OpenType pode oferecer variações no desenho dos caracteres e opções de ligaduras.",
+            "trap": "O Pincel de Formatação fica na Área de Transferência.",
+            "src": "11. MSOffice 365 (Word).pdf, pp. 8, 14 e 22."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r2.1.1",
+              "t": "Tipografia OpenType",
+              "n": "O Word 2010 oferece ajustes tipográficos como ligaduras e conjuntos estilísticos para fontes OpenType.",
+              "x": {
+                "e": "Ligaduras combinam visualmente caracteres em um desenho tipográfico. Conjuntos estilísticos oferecem variações no desenho dos caracteres de uma fonte.",
+                "ex": "A aula mostra o mesmo texto antes e depois da aplicação de ligaduras.",
+                "trap": "A seção apresenta ligaduras como recurso tipográfico da fonte.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 8. 4. MS-Word.pdf, p. 8."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r2.1.2",
+              "t": "Alinhamento de objetos",
+              "n": "No Word 2013, guias dinâmicas facilitam o alinhamento de objetos com o texto.",
+              "x": {
+                "e": "As guias dinâmicas são referências visuais exibidas durante o ajuste de objetos, como gráficos, fotos e diagramas. Elas ajudam a observar a posição do objeto em relação ao texto enquanto se trabalha no documento.",
+                "ex": "Ao mover uma foto, o usuário pode acompanhar a visualização dinâmica de sua posição.",
+                "trap": "A novidade descrita trata do posicionamento de objetos em relação ao texto.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 14."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r2.1.3",
+              "t": "Pincel de Formatação",
+              "n": "O Pincel de Formatação fica em Página Inicial > Área de Transferência.",
+              "refs": [
+                9
+              ],
+              "x": {
+                "e": "Página Inicial é a guia da Faixa de Opções em que aparece a Área de Transferência. O grupo reúne o Pincel de Formatação e comandos como Copiar, Recortar e Colar.",
+                "ex": "O Pincel e o comando Colar ficam no mesmo grupo.",
+                "trap": "A localização do Pincel deve ser identificada pelo grupo Área de Transferência.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 22."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r3",
+      "t": "Inserção e elementos da página",
+      "refs": [
+        6,
+        7,
+        8
+      ],
+      "x": {
+        "e": "O Word permite incorporar elementos visuais e matemáticos ao documento. Diagramas e capturas ilustram o conteúdo, vídeos online podem ser vistos no arquivo e equações representam fórmulas. Cabeçalhos e rodapés são áreas próprias da página.",
+        "ex": "O leitor pode assistir a um vídeo online diretamente no Word.",
+        "trap": "A reprodução no documento, descrita na aula, refere-se a vídeo online inserido no Word.",
+        "src": "11. MSOffice 365 (Word).pdf, pp. 7, 9–10, 12 e 14–17."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r3.1",
+          "t": "Objetos e elementos de página",
+          "refs": [
+            7,
+            8
+          ],
+          "x": {
+            "e": "Os objetos inseridos podem servir de ilustração ou registrar uma fórmula. Uma captura incorpora uma imagem da tela. Na entrada de equações, a guia Inserir oferece o caminho para a escrita matemática à mão.",
+            "ex": "No Word 2016, o caminho para a escrita manuscrita é Inserir → Equação → Equação à Tinta.",
+            "trap": "A entrada manuscrita pode ser usada com mouse em dispositivo sem tela sensível ao toque.",
+            "src": "11. MSOffice 365 (Word).pdf, pp. 7, 9–10 e 15–17."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r3.1.1",
+              "t": "Ilustrações e vídeos",
+              "n": "O Word oferece diagramas SmartArt com imagens, gráficos SVG, modelos 3D giráveis até 360° e reprodução de vídeos online no documento.",
+              "refs": [
+                6,
+                8
+              ],
+              "x": {
+                "e": "Um layout de imagem SmartArt distribui fotografias ou outras imagens em formas de um diagrama e oferece legendas. SVG é um formato gráfico vetorial escalável. Um modelo 3D pode ser girado até uma volta completa, e um vídeo online incorporado pode ser assistido no próprio Word.",
+                "ex": "Cada forma de um layout de imagem SmartArt pode receber uma fotografia e um texto descritivo.",
+                "trap": "O giro de até 360° é o recurso descrito para modelos 3D.",
+                "src": "11. MSOffice 365 (Word).pdf, pp. 9, 12, 14 e 17."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r3.1.2",
+              "t": "Equações matemáticas",
+              "n": "Equação à Tinta converte a escrita matemática feita à mão em texto. O Word 2019 aceita sintaxe LaTeX para criar e editar equações.",
+              "refs": [
+                7,
+                8
+              ],
+              "x": {
+                "e": "A escrita à tinta aceita dedo ou caneta de toque em dispositivo sensível ao toque e mouse em dispositivo sem esse recurso. LaTeX é uma sintaxe textual para representar expressões matemáticas. A aula orienta selecioná-la na guia Equações.",
+                "ex": "Em um computador sem tela sensível ao toque, o usuário pode desenhar a fórmula com o mouse.",
+                "trap": "O mouse é uma opção prevista para a entrada manuscrita.",
+                "src": "11. MSOffice 365 (Word).pdf, pp. 15–17."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r3.1.3",
+              "t": "Capturas de tela",
+              "n": "O Word 2010 permite inserir capturas de tela no documento.",
+              "x": {
+                "e": "Uma captura de tela transforma o que está visível na tela em uma imagem que pode ser incorporada ao documento como ilustração.",
+                "ex": "Uma captura pode registrar a aparência de uma janela ilustrada no documento.",
+                "trap": "A captura é inserida como ilustração.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 10."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r3.1.4",
+              "t": "Cabeçalho e rodapé",
+              "n": "Cabeçalho e rodapé são elementos das áreas superior e inferior da página.",
+              "x": {
+                "e": "O cabeçalho é a área superior da página e o rodapé é a área inferior. A aula cita ambos entre os recursos funcionais do Word 2010.",
+                "ex": "A aula agrupa cabeçalhos e rodapés com tabelas e conjuntos de estilos entre os recursos do Word.",
+                "trap": "A posição na página distingue cabeçalho e rodapé.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 7."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r4",
+      "t": "Exibição, estrutura e navegação",
+      "refs": [
+        6,
+        8,
+        11
+      ],
+      "x": {
+        "e": "Os modos de exibição determinam como o Word apresenta o documento na tela. O Painel de Navegação ajuda a percorrer o conteúdo usando títulos, pesquisa ou miniaturas de páginas. A organização por níveis permite trabalhar com a hierarquia dos títulos.",
+        "ex": "O Layout de Impressão mostra o documento como ficará no papel.",
+        "trap": "A barra de status oferece três botões de modo de exibição no cenário da aula. A guia Exibir contém também Estrutura de Tópicos e Rascunho.",
+        "src": "11. MSOffice 365 (Word).pdf, pp. 8–9, 12, 17 e 28."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r4.1",
+          "t": "Modos de exibição",
+          "refs": [
+            6,
+            11
+          ],
+          "x": {
+            "e": "Modo de Leitura amplia o espaço disponível para ler. Layout de Impressão mostra como o documento ficará impresso e Layout da Web o apresenta como uma página da internet. Estrutura de Tópicos e Rascunho aparecem na guia Exibir.",
+            "ex": "A barra de status mostra os botões de Leitura, Layout de Impressão e Layout da Web.",
+            "trap": "A lista de botões da barra de status é menor que a lista de modos descritos na aula.",
+            "src": "11. MSOffice 365 (Word).pdf, pp. 12 e 28."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r4.1.1",
+              "t": "Modo de Leitura",
+              "n": "O Modo de Leitura descrito para o Word 2013 retira ferramentas de edição da tela e mantém ferramentas de consulta.",
+              "refs": [
+                6
+              ],
+              "x": {
+                "e": "O modo organiza o conteúdo em colunas para facilitar a leitura. Recursos de consulta, como definição, tradução e pesquisa na Web, continuam acessíveis.",
+                "ex": "O leitor pode traduzir um trecho nesse modo.",
+                "trap": "O modo preserva ferramentas de consulta mesmo com a interface de edição recolhida.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 12. 4. MS-Word.pdf, p. 12."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r4.2",
+          "t": "Estrutura e navegação interna",
+          "refs": [
+            8
+          ],
+          "x": {
+            "e": "O Word 2010 permite deslocar-se por títulos e miniaturas de páginas, pesquisar no documento e reorganizar seções pelo Painel de Navegação. O Word 2019 oferece também o movimento de páginas Lado a Lado.",
+            "ex": "A pesquisa incremental exibe resultados conforme o usuário digita.",
+            "trap": "As miniaturas levam a páginas e os títulos levam às partes correspondentes da estrutura.",
+            "src": "11. MSOffice 365 (Word).pdf, pp. 8–9 e 17."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r4.2.1",
+              "t": "Navegação Lado a Lado",
+              "n": "O Word 2019 permite percorrer páginas lado a lado como em um livro.",
+              "refs": [
+                8
+              ],
+              "x": {
+                "e": "Nesse modo, o movimento entre páginas é horizontal. O usuário pode usar o dedo em tela sensível ao toque ou recorrer à barra de rolagem horizontal ou à roda do mouse em um dispositivo sem toque.",
+                "ex": "A barra de rolagem horizontal permite percorrer páginas em um computador sem tela sensível ao toque.",
+                "trap": "A navegação Lado a Lado aceita mais de um meio de controle.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 17."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r4.2.2",
+              "t": "Hierarquia de títulos",
+              "n": "O Word 2010 permite recolher níveis da estrutura de tópicos e promover ou rebaixar títulos.",
+              "x": {
+                "e": "Um título aninhado está subordinado a um título de nível superior. Recolher um nível oculta os títulos subordinados na visualização da estrutura. Promover ou rebaixar muda o nível hierárquico do título.",
+                "ex": "A aula descreve a mudança de nível de um título junto com os títulos aninhados nele.",
+                "trap": "Recolher um nível muda o que fica visível na estrutura. Promover ou rebaixar muda a hierarquia.",
+                "src": "11. MSOffice 365 (Word).pdf, pp. 8–9."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r4.2.3",
+              "t": "Painel de Navegação",
+              "n": "O Painel de Navegação permite chegar a um título ou a uma página clicando na entrada correspondente.",
+              "x": {
+                "e": "A lista de títulos apresenta a estrutura do documento. As miniaturas são representações reduzidas das páginas. Clicar em uma entrada leva o usuário ao ponto correspondente.",
+                "ex": "Clicar em um título na estrutura leva à parte do documento identificada por ele.",
+                "trap": "O painel também permite arrastar títulos para reorganizar seções. O clique serve ao deslocamento.",
+                "src": "11. MSOffice 365 (Word).pdf, pp. 8–9."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r5",
+      "t": "Revisão, comentários e tabelas",
+      "x": {
+        "e": "O Word oferece recursos para conferir a grafia, visualizar alterações controladas e comentar trechos do documento. Tabelas também podem receber informações textuais complementares.",
+        "ex": "A Marcação Simples conserva indicadores nos locais das alterações controladas.",
+        "trap": "Marcação Simples é um modo de exibição de revisão.",
+        "src": "11. MSOffice 365 (Word).pdf, pp. 8 e 13."
+      },
+      "f": [
+        {
+          "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r5.1",
+          "t": "Ferramentas de revisão e descrição",
+          "x": {
+            "e": "A verificação ortográfica examina a grafia. A Marcação Simples mostra onde houve alterações controladas. Respostas a comentários permitem discutir um trecho, e o texto alternativo oferece informações adicionais sobre tabelas.",
+            "ex": "O usuário pode responder a um comentário ao lado do texto relevante.",
+            "trap": "Concluir um comentário altera sua apresentação. A conversa continua disponível para consulta.",
+            "src": "11. MSOffice 365 (Word).pdf, pp. 8 e 13."
+          },
+          "f": [
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r5.1.1",
+              "t": "Marcação Simples",
+              "n": "A Marcação Simples do Word 2013 mantém indicadores onde houve alterações controladas.",
+              "x": {
+                "e": "Marcação Simples é um modo de exibição que simplifica a visualização de revisão. Os indicadores continuam assinalando os pontos em que o Word registrou alterações controladas.",
+                "ex": "Um ponto editado continua identificável pelo indicador.",
+                "trap": "A visualização simplificada preserva os sinais que localizam alterações.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 13."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r5.1.2",
+              "t": "Verificação ortográfica",
+              "n": "No Word 2010, a verificação ortográfica permanece disponível após a aplicação de efeitos artísticos ao texto.",
+              "x": {
+                "e": "A verificação ortográfica examina a grafia das palavras. Os efeitos artísticos alteram a aparência do texto, que continua disponível para essa verificação.",
+                "ex": "A aula ilustra a aplicação de efeito de sombra.",
+                "trap": "A presença de efeitos artísticos é compatível com a conferência da grafia.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 8."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r5.1.3",
+              "t": "Texto alternativo em tabelas",
+              "n": "O Word 2010 permite associar título e resumo a uma tabela como texto alternativo.",
+              "x": {
+                "e": "O texto alternativo acrescenta informações sobre a tabela. Na aula, o título identifica a tabela e o resumo permite oferecer uma descrição adicional ao leitor.",
+                "ex": "Uma tabela pode receber um título e uma breve descrição do que apresenta.",
+                "trap": "A novidade documentada trata de informações adicionadas à tabela.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 8. 4. MS-Word.pdf, p. 8."
+              }
+            },
+            {
+              "id": "kit-arr-ti-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01-r5.1.4",
+              "t": "Comentários em revisão",
+              "n": "O Word 2013 permite responder a comentários e marcá-los como concluídos, preservando a conversa.",
+              "x": {
+                "e": "As respostas mantêm a discussão ao lado do texto relevante. Quando o assunto é resolvido, o comentário pode ser marcado como concluído. Ele fica esmaecido, e a conversa permanece disponível.",
+                "ex": "Um comentário resolvido pode ser consultado novamente depois de marcado como concluído.",
+                "trap": "A aparência esmaecida sinaliza a conclusão do comentário.",
+                "src": "11. MSOffice 365 (Word).pdf, p. 13."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-TI-1-msoffice-365-word-excel-powerpoint-e-one-2026-12-01": {
+      "1": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.1",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "2": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.2",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "3": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.6",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "4": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.7",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "5": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.11",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "6": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.12",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "7": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.15",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "8": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.17",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "9": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.22",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "10": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.23",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "11": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.28",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "12": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.34",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "13": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.35",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "14": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.40",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "15": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.42",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "16": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.45",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "17": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.51",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "18": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.54",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "19": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.56",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "20": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.62",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "21": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.65",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "22": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.68",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "23": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.73",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "24": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.79",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "25": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.79",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "26": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.84",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "27": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.90",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "28": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.91",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "29": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.95",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "30": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.101",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "31": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.107",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "32": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.107",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "33": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.112",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "34": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.114",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "35": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.118",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "36": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.123",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "37": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.129",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "38": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.133",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "39": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.135",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "40": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.140",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "41": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.146",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "42": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.148",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "43": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.151",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "44": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.157",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "45": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.162",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "46": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.166",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "47": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.168",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "48": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.174",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "49": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.179",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "50": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.180",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "51": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.185",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "52": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.185",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "53": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.190",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "54": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.190",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "55": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.196",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "56": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.197",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "57": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.202",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "58": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.204",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "59": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.207",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "60": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.210",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "61": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.213",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "62": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.218",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "63": {
+        "arquivo": "TI e Dados/11. MSOffice 365 (Word).pdf",
+        "secao": "p.224",
+        "sha256": "e0ea7685b923a5388729f3e8e900830ef3689f79b621e1b52979d8ba0336c24f"
+      },
+      "64": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.1",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "65": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.6",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "66": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.9",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "67": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.12",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "68": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.15",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "69": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.19",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "70": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.24",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "71": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.29",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "72": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.35",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "73": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.39",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "74": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.46",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "75": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.52",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "76": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.57",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "77": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.63",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "78": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.68",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "79": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.74",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "80": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.80",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "81": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.85",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "82": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.91",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "83": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.99",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "84": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.104",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "85": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.109",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "86": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.114",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "87": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.119",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "88": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.125",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "89": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.132",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "90": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.139",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "91": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.144",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "92": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.151",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "93": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.157",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "94": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.163",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "95": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.170",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "96": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.175",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "97": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.182",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "98": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.186",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "99": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.192",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "100": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.196",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "101": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.200",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "102": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.206",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "103": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.210",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "104": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.214",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "105": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.218",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "106": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.223",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "107": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.227",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "108": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.232",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "109": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.236",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "110": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.241",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "111": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.246",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "112": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.250",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "113": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.256",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "114": {
+        "arquivo": "pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/4. MS-Word.pdf",
+        "secao": "p.260",
+        "sha256": "65987df68db902eef5d2e07165e768d3d439b6944c26d1db84562f3fc5372620"
+      },
+      "115": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.1",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "116": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.15",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "117": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.30",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "118": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.44",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "119": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.52",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "120": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.57",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      }
+    }
+  }
+}
