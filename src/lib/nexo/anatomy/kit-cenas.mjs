@@ -10,6 +10,9 @@ import {
 
 const Z0 = 5; // topo da base (H_BASE da bancada)
 
+// Corta o texto para caber na tela de legenda.
+const curto = (texto, max) => (texto.length > max ? texto.slice(0, max - 1) + '…' : texto);
+
 // Painel fino colado a uma face voltada ao observador (+y), sem rotular o gabarito.
 function painel(p, { x, y, w, z, h, tom = 'mid', d = 0.7, className }) {
   return solidSvg(slabOf({ x, y, w, d, r: 0.3 }, z, h, p, 4, 0.1), { tone: tom, crease: 'faint', className });
@@ -139,7 +142,7 @@ const fala = {
   fundo: 30,
   larguraMin: 220,
   altura: 44,
-  svg(p, { meiaP }) {
+  svg(p, { meiaP, legenda = null }) {
     const y = -meiaP - 14;
     let svg = '';
     // Microfone de mesa: base, haste, cápsula e grade.
@@ -157,6 +160,13 @@ const fala = {
     const x0 = 14;
     svg += laje(p, { x: x0, y: y - 2, w: 92, d: 2.6, z: Z0 + 2, h: 34, tom: 'mid' });
     svg += painel(p, { x: x0 + 3, y: y + 0.6, w: 86, z: Z0 + 5, h: 28, tom: 'lo', d: 0.8 });
+    if (legenda?.length) {
+      // Legenda do Tópico: o texto da prática, como o estado escolhido o transforma.
+      legenda.slice(0, 6).forEach((linha, i) => {
+        svg += faceTextSvg(sideMatrix([x0 + 5, y + 1.6], Z0 + 29.6 - i * 4.6, p, 'left'), curto(linha.texto, 60), { size: 2.3, tone: linha.tom });
+      });
+      return svg;
+    }
     [[26, 70], [21, 80], [16, 58], [11, 74]].forEach(([z, comprimento], i) => {
       svg += lineSvg(segment([x0 + 8, y + 1.5, Z0 + 5 + z], [x0 + 8 + comprimento, y + 1.5, Z0 + 5 + z], p), { tone: i === 3 ? 'mid' : 'hi' });
     });
