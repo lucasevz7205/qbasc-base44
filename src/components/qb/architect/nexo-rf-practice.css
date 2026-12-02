@@ -1,0 +1,440 @@
+.rf-practice {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+  padding: clamp(.75rem, 2.2vw, 1.25rem);
+  border: 1px solid var(--qb-steel-blue);
+  border-radius: 14px;
+  background: var(--qb-navy-deep);
+  color: var(--qb-ivory);
+}
+
+.rf-cabecalho h3 {
+  margin: .15rem 0 .25rem;
+  font-size: clamp(1.1rem, 2.6vw, 1.4rem);
+  color: var(--qb-ivory);
+}
+
+.rf-etiqueta {
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--qb-gold);
+}
+
+.rf-fonte,
+.rf-gabarito,
+.rf-consequencia {
+  font-size: .85rem;
+  color: var(--qb-ivory-muted);
+}
+
+.rf-modos,
+.rf-passos {
+  flex-wrap: wrap;
+}
+
+.rf-bloco {
+  display: grid;
+  gap: .85rem;
+  min-width: 0;
+}
+
+.rf-caso {
+  margin: 0;
+  line-height: 1.55;
+  color: var(--qb-parchment);
+}
+
+.rf-instrumento {
+  min-width: 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.rf-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.rf-svg-title {
+  font-size: 11px;
+  letter-spacing: .08em;
+  fill: var(--qb-gold);
+}
+
+.rf-svg-text {
+  font-size: 12px;
+  fill: var(--qb-moonlight);
+}
+
+.rf-svg-small {
+  font-size: 10.5px;
+  fill: var(--qb-ivory-muted);
+}
+
+.rf-leitura {
+  display: grid;
+  gap: .5rem;
+  margin: 0;
+}
+
+.rf-leitura div {
+  display: grid;
+  gap: .15rem;
+  padding: .6rem .75rem;
+  border-left: 3px solid var(--qb-gold);
+  background: var(--qb-navy-raised);
+  border-radius: 6px;
+}
+
+.rf-leitura dt {
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--qb-gold);
+}
+
+.rf-leitura dd {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.rf-resumo {
+  margin: 0;
+  padding: .7rem .85rem;
+  border-radius: 8px;
+  background: var(--qb-navy-raised);
+  line-height: 1.5;
+}
+
+.rf-navegacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.rf-botao {
+  min-height: 44px;
+  padding: .5rem .9rem;
+  border: 1px solid var(--qb-steel-blue);
+  border-radius: 8px;
+  background: var(--qb-navy-raised);
+  color: var(--qb-ivory);
+  font: inherit;
+  cursor: pointer;
+}
+
+.rf-botao:hover:not(:disabled) {
+  background: var(--qb-navy-hover);
+}
+
+.rf-botao:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.rf-botao--primario {
+  border-color: var(--qb-gold);
+  background: var(--qb-gold);
+  color: var(--qb-navy-deep);
+  font-weight: 600;
+}
+
+.rf-botao:focus-visible,
+.rf-opcao input:focus-visible,
+.rf-practice .qb-seg__opt:focus-visible {
+  outline: 3px solid var(--qb-gold-bright);
+  outline-offset: 2px;
+}
+
+.rf-controles {
+  display: grid;
+  gap: .75rem;
+}
+
+.rf-opcoes {
+  display: grid;
+  gap: .35rem;
+  min-width: 0;
+  margin: 0;
+  padding: .6rem .75rem;
+  border: 1px solid var(--qb-steel-blue);
+  border-radius: 8px;
+}
+
+.rf-opcoes legend {
+  padding: 0 .3rem;
+  font-size: .9rem;
+  color: var(--qb-gold);
+}
+
+.rf-opcao {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.rf-opcao input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--qb-gold);
+}
+
+.rf-rede {
+  padding: .6rem .75rem;
+  border: 1px dashed var(--qb-steel-blue);
+  border-radius: 8px;
+}
+
+.rf-alerta {
+  margin: 0;
+  color: var(--qb-ember);
+}
+
+.rf-placar {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.rf-resultados {
+  display: grid;
+  gap: .6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rf-item {
+  display: grid;
+  gap: .3rem;
+  padding: .7rem .85rem;
+  border-left: 4px solid;
+  border-radius: 8px;
+  background: var(--qb-navy-raised);
+}
+
+.rf-item.is-ok {
+  border-color: var(--qb-patina);
+}
+
+.rf-item.is-erro {
+  border-color: var(--qb-crimson);
+}
+
+.rf-item p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.rf-item-titulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem;
+}
+
+.rf-icone {
+  display: inline-grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  font-weight: 700;
+  color: var(--qb-navy-deep);
+}
+
+.is-ok .rf-icone {
+  background: var(--qb-patina);
+}
+
+.is-erro .rf-icone {
+  background: var(--qb-crimson);
+  color: var(--qb-ivory);
+}
+
+.rf-ordem {
+  display: grid;
+  gap: .4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rf-ordem li {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  gap: .4rem;
+  padding: .4rem .5rem;
+  border: 1px solid var(--qb-steel-blue);
+  border-radius: 8px;
+  background: var(--qb-navy-raised);
+}
+
+.rf-ordem-posicao {
+  display: inline-grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  background: var(--qb-gold);
+  color: var(--qb-navy-deep);
+  font-weight: 700;
+}
+
+.rf-ordem .rf-botao {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+@media (max-width: 520px) {
+  .rf-ordem li {
+    grid-template-columns: auto 1fr;
+  }
+
+  .rf-ordem .rf-botao {
+    grid-column: span 1;
+  }
+}
+
+/* Bancada isométrica (anatomy/iso.css). Lâmpada e etapa acesas em verde-patina e dourado. */
+.rf-bancada {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--qb-steel-blue);
+  border-radius: 10px;
+  background: var(--qb-navy-deep);
+  padding: .5rem;
+}
+
+.rf-bancada svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.iso-solid.rf-lampada--on[data-lit] > .iso-top {
+  fill: var(--qb-patina, #7CC4A4);
+}
+
+.iso-solid.rf-lampada--on[data-lit] > .iso-shade {
+  fill: #4d8a71;
+}
+
+.iso-solid.rf-etapa--on[data-lit] > .iso-top {
+  fill: var(--qb-gold);
+}
+
+.iso-solid.rf-etapa--on[data-lit] > .iso-shade {
+  fill: #a8862f;
+}
+
+.rf-luzes {
+  display: grid;
+  gap: .35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: .9rem;
+}
+
+.rf-luz {
+  display: inline-block;
+  width: .7rem;
+  height: .7rem;
+  margin-right: .4rem;
+  border-radius: 50%;
+  border: 1px solid var(--qb-steel-blue);
+  background: var(--qb-navy-deep);
+}
+
+.rf-luzes li.is-on .rf-luz {
+  background: var(--qb-patina);
+}
+
+.rf-seletor,
+.rf-linha,
+.rf-controles {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.rf-seletor legend {
+  margin-bottom: .4rem;
+  font-weight: 600;
+}
+
+.rf-notches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+.rf-controles {
+  display: grid;
+  gap: .9rem;
+}
+
+.rf-linha {
+  display: grid;
+  gap: .4rem;
+}
+
+.rf-linha-texto,
+.rf-legenda-caixas,
+.rf-instrucao {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.rf-instrucao {
+  color: var(--qb-ivory-muted);
+  font-size: .9rem;
+}
+
+.rf-lista {
+  display: grid;
+  gap: .6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rf-pares {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .rf-pares {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.rf-par {
+  display: block;
+  margin-top: .25rem;
+  color: var(--qb-ivory-muted);
+  font-size: .85rem;
+}
+
+.rf-botao--bloco {
+  width: 100%;
+  text-align: left;
+  white-space: normal;
+}
+
+.rf-ordem-texto {
+  flex: 1;
+}
+
+.rf-botao[aria-pressed="true"] {
+  border-color: var(--qb-gold);
+  background: var(--qb-gold);
+  color: var(--qb-navy-deep);
+}
