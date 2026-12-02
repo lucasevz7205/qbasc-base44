@@ -1,6 +1,6 @@
 // Registro das práticas visuais por Tópico de CP 9, CP 10 e TI 1.1, em módulo próprio.
-// Ainda NÃO está ligado a revision-activities.js, visual-revision-topics.js nem a
-// NexoControlledPilot.jsx (arquivos fora do escopo desta entrega). Ver PENDING_REGISTRATION.
+// A ligação ao app foi feita em revision-activities.js, visual-revision-topics.js e
+// NexoControlledPilot.jsx (PR #93). PENDING_REGISTRATION guarda o histórico do que faltava.
 import { CP9_TOPIC_ID, cp9Activities, recommendCp9Practice } from './cp9-practices.js';
 import { CP10_TOPIC_ID, cp10Activities, recommendCp10Practice } from './cp10-practices.js';
 import { TI11_TOPIC_ID, ti11Activities, recommendTi11Practice } from './ti11-practices.js';
