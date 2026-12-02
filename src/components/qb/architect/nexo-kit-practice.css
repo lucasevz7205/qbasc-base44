@@ -73,3 +73,6 @@
   .kitp-bloco > * { grid-column: 2; margin-bottom: .85rem; }
   .kitp-bloco > .kitp-bancada { grid-column: 1; grid-row: 1 / span 24; position: sticky; top: .75rem; }
 }
+
+/* Letra da ficha: a mesma do bloco na figura. */
+.kitp-sigla { display: inline-grid; place-items: center; min-width: 1.45rem; height: 1.45rem; margin-right: .45rem; border: 1px solid var(--qb-gold); border-radius: 4px; color: var(--qb-gold); font-size: .8rem; font-weight: 700; line-height: 1; vertical-align: text-bottom; }

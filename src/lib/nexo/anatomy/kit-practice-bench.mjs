@@ -8,7 +8,7 @@
 
 import {
   cylinder, depthOf, faceTextSvg, figureSvg, fitProjection, lineOnTop, lineSvg, segment,
-  slabOf, solidSvg, topMatrix,
+  sideMatrix, slabOf, solidSvg, topMatrix,
 } from './iso-kit.mjs';
 import { cenaDe } from './kit-cenas.mjs';
 
@@ -36,17 +36,44 @@ function moldura(larguraBase, profundidade, alturaMax, width, height, cena = nul
 
 const porProfundidade = pecas => pecas.sort((a, b) => a.depth - b.depth).map(peca => peca.svg).join('');
 
-function bloco(cx, cy, z, p, { ok, w = 18, d = 10, h = 4, className = 'kit-bench-bloco' } = {}) {
+// Letra da ficha: a mesma que a lista de opções mostra. `frente`: na face voltada ao observador
+// (blocos empilhados, cujo topo fica coberto); senão, no topo da peça.
+const comClasse = texto => texto.replace('class="iso-face-text"', 'class="iso-face-text kit-bench-sigla"');
+const siglaNoTopo = (sigla, x, y, z, p, tamanho) => (sigla
+  ? comClasse(faceTextSvg(topMatrix([x, y + tamanho * 0.36], z + 0.05, p), sigla, { size: tamanho, tone: 'hi', anchor: 'middle' })) : '');
+const siglaNaFrente = (sigla, x, y, z, p, tamanho) => (sigla
+  ? comClasse(faceTextSvg(sideMatrix([x, y + 0.08], z, p, 'left'), sigla, { size: tamanho, tone: 'hi', anchor: 'middle' })) : '');
+
+function bloco(cx, cy, z, p, { ok, w = 18, d = 10, h = 4, className = 'kit-bench-bloco', sigla = null, frente = false } = {}) {
+  const corpoLetra = Math.min(3.2, h - 0.6);
+  const letra = frente
+    ? siglaNaFrente(sigla, cx, cy + d / 2, z + (h - corpoLetra * 0.72) / 2, p, corpoLetra)
+    : siglaNoTopo(sigla, cx, cy, z + h, p, Math.min(d - 3, 6));
   return {
     depth: depthOf([cx, cy, z], p),
     svg: solidSvg(slabOf({ x: cx - w / 2, y: cy - d / 2, w, d, r: 1.5 }, z, h, p, 6, 0.3), {
       tone: tomDe(ok), crease: 'faint', lit: ok === true, className: classeDe(className, ok),
-    }),
+    }) + letra,
   };
 }
 
-function rotulo(texto, x, y, p, tamanho = 3.4) {
-  return faceTextSvg(topMatrix([x, y], H_BASE + 0.05, p), curto(texto), { size: tamanho, tone: 'mid', anchor: 'middle' });
+function rotulo(texto, x, y, p, tamanho = 3.4, tom = 'mid') {
+  return faceTextSvg(topMatrix([x, y], H_BASE + 0.05, p), curto(texto, tom === 'hi' ? 22 : 16), { size: tamanho, tone: tom, anchor: 'middle' });
+}
+
+// Fichas colocadas num destino: lado a lado, em grade, para a letra de cada uma ficar à vista.
+// Só passam a uma segunda camada quando a grade enche.
+function grade(blocos, cx, cy, z, p, { colunas, linhas, w, d, passoX, passoY }) {
+  const porCamada = colunas * linhas;
+  return blocos.map((b, k) => {
+    const camada = Math.floor(k / porCamada);
+    const col = (k % porCamada) % colunas;
+    const lin = Math.floor((k % porCamada) / colunas);
+    const x = cx + (col - (colunas - 1) / 2) * passoX;
+    const usadas = Math.min(linhas, Math.ceil(Math.min(blocos.length - camada * porCamada, porCamada) / colunas));
+    const y = cy + (lin - (usadas - 1) / 2) * passoY;
+    return { camada, ...bloco(x, y, z + camada * 4.6, p, { ok: b.ok, w, d, h: 4, sigla: b.sigla }) };
+  }).sort((a, b) => a.camada - b.camada || a.depth - b.depth).map(peca => peca.svg).join('');
 }
 
 // ---------- classificar ----------
@@ -61,9 +88,9 @@ function bandejas(bancada, width, height, cena) {
     const cx = -((n - 1) * passo) / 2 + i * passo;
     const bandeja = solidSvg(slabOf({ x: cx - 19, y: -30, w: 38, d: 30, r: 3 }, H_BASE, 3, p, 8, 0.4), { tone: 'mid', crease: 'faint', className: 'kit-bench-bandeja' });
     // A bandeja e sua pilha formam uma peça: a pilha é sempre desenhada por cima.
-    const pilha = destino.blocos.map((b, k) => bloco(cx, -15, H_BASE + 3 + k * 4.6, p, { ok: b.ok }).svg);
-    pecas.push({ depth: depthOf([cx, -12, H_BASE], p), svg: bandeja + pilha.join('') });
-    textos.push(rotulo(destino.label, cx, 6 + (i % 2) * 7, p, n > 3 ? 3 : 3.4));
+    const pilha = grade(destino.blocos, cx, -15, H_BASE + 3, p, { colunas: 2, linhas: 3, w: 15, d: 8, passoX: 17, passoY: 9.4 });
+    pecas.push({ depth: depthOf([cx, -12, H_BASE], p), svg: bandeja + pilha });
+    textos.push(rotulo(destino.label, cx, 6 + (i % 2) * 7, p, n > 3 ? 3.4 : 4, 'hi'));
   });
   soltosNaFrente(bancada.soltos, largura, p, pecas);
   return { p, corpo: [base, ...textos, porProfundidade(pecas)] };
@@ -73,9 +100,9 @@ function soltosNaFrente(soltos, largura, p, pecas) {
   const n = soltos.length;
   if (!n) return;
   const passo = Math.min(22, (largura - 20) / n);
-  soltos.forEach((_, i) => {
+  soltos.forEach((solto, i) => {
     const cx = -((n - 1) * passo) / 2 + i * passo;
-    pecas.push(bloco(cx, 32, H_BASE, p, { ok: null, w: Math.min(16, passo - 3), d: 8, h: 3, className: 'kit-bench-solto' }));
+    pecas.push(bloco(cx, 32, H_BASE, p, { ok: null, w: Math.min(16, passo - 3), d: 8, h: 3, className: 'kit-bench-solto', sigla: solto.sigla }));
   });
 }
 
@@ -95,9 +122,9 @@ function balanca(bancada, width, height, cena) {
     const z = zPrato[lado.value];
     linhas.push(lineSvg(segment([x, -10, z + 2], [x, -10, z + 14], p), { tone: 'mid' }));
     const prato = solidSvg(cylinder(x, -10, 18, z, 2, p, 40, 0.3), { tone: 'mid', crease: 'faint', className: 'kit-bench-prato' });
-    const pilha = lado.blocos.map((b, k) => bloco(x, -10, z + 2 + k * 4.6, p, { ok: b.ok }).svg);
-    pecas.push({ depth: depthOf([x, -10, z], p), svg: prato + pilha.join('') });
-    textos.push(rotulo(lado.label, x, 22, p, 4));
+    const pilha = grade(lado.blocos, x, -10, z + 2, p, { colunas: 2, linhas: 2, w: 13, d: 8, passoX: 14.6, passoY: 9.6 });
+    pecas.push({ depth: depthOf([x, -10, z], p), svg: prato + pilha });
+    textos.push(rotulo(lado.label, x, 22, p, 4.4, 'hi'));
   }
   soltosNaFrente(bancada.soltos, 150, p, pecas);
   return { p, corpo: [base, ...textos, porProfundidade(pecas), ...linhas] };
@@ -120,7 +147,7 @@ function pares(bancada, width, height, cena) {
   const textos = [];
   destinos.forEach((dst, i) => {
     pecas.push({ depth: depthOf([xDe(i), 26, H_BASE], p), svg: solidSvg(cylinder(xDe(i), 26, 5, H_BASE, 10, p, 24, 0.3), { tone: 'mid', crease: 'faint', className: 'kit-bench-alvo' }) });
-    textos.push(rotulo(dst.label, xDe(i), 36 + (i % 2) * 8, p, 3));
+    textos.push(rotulo(dst.label, xDe(i), 36 + (i % 2) * 8, p, 3.4, 'hi'));
   });
   const mItens = itens.length;
   itens.forEach((item, i) => {
@@ -129,7 +156,7 @@ function pares(bancada, width, height, cena) {
       depth: depthOf([x, -26, H_BASE], p),
       svg: solidSvg(cylinder(x, -26, 5, H_BASE, 10, p, 24, 0.3), {
         tone: tomDe(item.ok), crease: 'faint', lit: item.ok === true, className: classeDe('kit-bench-item', item.ok),
-      }),
+      }) + siglaNoTopo(item.sigla, x, -26, H_BASE + 10, p, 5),
     });
     if (item.alvo) {
       const j = destinos.findIndex(dst => dst.value === item.alvo);
@@ -150,7 +177,7 @@ function trilho(bancada, width, height, cena) {
   const textos = [];
   bancada.posicoes.forEach((pos, i) => {
     const cx = -((n - 1) * passo) / 2 + i * passo;
-    pecas.push(bloco(cx, 0, H_BASE + 2, p, { ok: pos.ok, w: 24, d: 14, h: 6 }));
+    pecas.push(bloco(cx, 0, H_BASE + 2, p, { ok: pos.ok, w: 24, d: 14, h: 6, sigla: pos.sigla }));
     textos.push(rotulo(String(pos.posicao), cx, 18, p, 4));
   });
   return { p, corpo: [base, trilhoSvg, ...textos, porProfundidade(pecas)] };
@@ -212,7 +239,8 @@ export const KIT_BENCH_CSS = '.kit-bench .kit-bench--ok>.iso-edge{stroke:var(--a
   + '.kit-bench .kit-bench-lampada--on>.iso-top{fill:color-mix(in srgb,var(--anatomy-green) 35%,var(--anatomy-lit-top))}'
   + '.kit-bench .kit-cena--on>.iso-top{fill:color-mix(in srgb,var(--anatomy-green) 45%,var(--anatomy-lit-top))}'
   + '.kit-bench .kit-cena--on>.iso-edge{stroke:var(--anatomy-green)}'
-  + '.kit-bench .kit-cena--erro>.iso-edge{stroke:var(--anatomy-red)}';
+  + '.kit-bench .kit-cena--erro>.iso-edge{stroke:var(--anatomy-red)}'
+  + '.kit-bench .kit-bench-sigla{font-weight:700;paint-order:stroke;stroke:var(--anatomy-paper);stroke-width:.9px;stroke-linejoin:round}';
 
 const DESENHOS = { bandejas, balanca, pares, trilho, painel };
 
