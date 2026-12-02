@@ -90,9 +90,9 @@ function r5(modo, _ajustes, ativas = 0) {
 }
 
 // r6 · Transcrição na Câmara: proposta automática, revisão dos analistas e estilo da edição.
-const TEXTO_BRUTO = 'Senhor Presidente, pro, pro projeto, é, nós vamos votar hoje.';
-const TEXTO_REVISADO = 'Senhor Presidente, para o projeto, é, nós vamos votar hoje.';
-const TEXTO_LIMPO = 'Senhor Presidente, para o projeto, nós vamos votar hoje.';
+const TEXTO_BRUTO = 'Senhor Presidente, pro, pro projeto, é, vamos votar hoje.';
+const TEXTO_REVISADO = 'Senhor Presidente, para o projeto, é, vamos votar hoje.';
+const TEXTO_LIMPO = 'Senhor Presidente, para o projeto, vamos votar hoje.';
 function r6(modo, ajustes) {
   if (modo === 'exemplo') {
     const revisada = ajustes.fluxo === 'revisada';

@@ -174,7 +174,7 @@ function Treinar({ practice, bench }) {
   const cena = ehOrdem
     ? cenaDe(treino, mecanica, { ordem, ativas: resultado ? resultado.correct : 0 })
     : cenaDe(treino, mecanica, { ajustes: respostas });
-  const svg = bench(practice, { modo: 'treino', ajustes: respostas, ativas: ehOrdem ? (resultado ? resultado.correct : 0) : undefined, label: 'Bancada do caso: ' + practice.title });
+  const svg = bench(practice, { modo: 'treino', ajustes: respostas, ordem: ehOrdem ? ordem : undefined, ativas: ehOrdem ? (resultado ? resultado.correct : 0) : undefined, label: 'Bancada do caso: ' + practice.title });
 
   const itensDeResultado = resultado ? resultado.items.map(item => ({
     ...item,
