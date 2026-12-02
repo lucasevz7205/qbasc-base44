@@ -17,6 +17,8 @@ import rf17Mapa from '../../data/kits/rf/rf-1-7/mapa.json' with { type: 'json' }
 import rf17Bateria from '../../data/kits/rf/rf-1-7/bateria.json' with { type: 'json' };
 import ti11Mapa from '../../data/kits/ti/ti-1-1/mapa.json' with { type: 'json' };
 import ti11Bateria from '../../data/kits/ti/ti-1-1/bateria.json' with { type: 'json' };
+import cp10Mapa from '../../data/kits/cp/cp-10/mapa.json' with { type: 'json' };
+import cp10Bateria from '../../data/kits/cp/cp-10/bateria.json' with { type: 'json' };
 
 export const BATTERY_VERSION = 'nexo-bateria-1';
 export const batteryStorageKey = accountId => 'qbasc:' + BATTERY_VERSION + ':' + accountId;
@@ -27,6 +29,7 @@ export const BATTERY_KITS = Object.freeze([
   { subjectId: 'rf', rotulo: 'RF 1.6', mapa: rf16Mapa, bateria: rf16Bateria },
   { subjectId: 'rf', rotulo: 'RF 1.7', mapa: rf17Mapa, bateria: rf17Bateria },
   { subjectId: 'ti', rotulo: 'TI 1.1', mapa: ti11Mapa, bateria: ti11Bateria },
+  { subjectId: 'cp', rotulo: 'CP 10', mapa: cp10Mapa, bateria: cp10Bateria },
 ]);
 
 // ---------- Hierarquia do mapa ----------
