@@ -2,7 +2,6 @@
 // Cada Tópico direto (r1 a r6) tem exemplo resolvido, treino com caso inédito e correção por decisão.
 // Mecânicas: classificar (decisões por caso) e ordenar (sequência do processo).
 // Os cartões citados são do próprio Tópico; o validador recusa citação fora dele.
-// Pendência: o `nodeId` do app usa o id canônico do kit, que não está no repositório. Confirmar antes do registro.
 
 import rfMapa from '../../data/kits/rf/rf-1-5/mapa.json' with { type: 'json' };
 import rfCartoes from '../../data/kits/rf/rf-1-5/cartoes.json' with { type: 'json' };
