@@ -5,6 +5,7 @@
 import {
   cylinder, dotsSvg, figureSvg, fitProjection, lineOnTop, lineSvg, pointsAt, slabOf, solidSvg,
 } from './iso-kit.mjs';
+import { CENAS } from './kit-cenas.mjs';
 
 const MUNDO = { x0: -110, x1: 110, y0: -70, y1: 70, zTopo: 22 };
 const Z_BASE = 0;
@@ -29,9 +30,11 @@ function ponteiroDoSeletor(cx, cy, angulo, p) {
   return lineSvg(lineOnTop([cx, cy], ponta, Z_TAMPO + ALTURA_SELETOR + 0.2, p), { tone: 'hi' });
 }
 
-function base(p) {
-  const plano = { x: MUNDO.x0, y: MUNDO.y0, w: MUNDO.x1 - MUNDO.x0, d: MUNDO.y1 - MUNDO.y0, r: 6 };
-  return solidSvg(slabOf(plano, Z_BASE, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' });
+// Regra de verossimilhança: ao fundo da bancada fica a cena de fala (microfone, onda e legenda).
+function base(p, cena) {
+  const fundo = cena.fundo;
+  const plano = { x: MUNDO.x0, y: MUNDO.y0 - fundo, w: MUNDO.x1 - MUNDO.x0, d: MUNDO.y1 - MUNDO.y0 + fundo, r: 6 };
+  return solidSvg(slabOf(plano, Z_BASE, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' }) + cena.svg(p, { largura: MUNDO.x1 - MUNDO.x0, meiaP: -MUNDO.y0 });
 }
 
 // Seletores (simular e comparar): um por decisão, na posição da opção escolhida.
@@ -134,12 +137,14 @@ function trilho(cena, p) {
  * @returns {string} SVG completo, com o rótulo de acessibilidade informado
  */
 export function benchRf(cena, { width = 520, height = 300, label = 'Bancada de prática' } = {}) {
+  const cenaFala = CENAS.fala;
+  const yFundo = MUNDO.y0 - cenaFala.fundo;
   const pontos = [
-    [MUNDO.x0, MUNDO.y0, Z_BASE], [MUNDO.x1, MUNDO.y0, Z_BASE], [MUNDO.x0, MUNDO.y1, Z_BASE], [MUNDO.x1, MUNDO.y1, Z_BASE],
-    [MUNDO.x0, MUNDO.y0, MUNDO.zTopo], [MUNDO.x1, MUNDO.y1, MUNDO.zTopo],
+    [MUNDO.x0, yFundo, Z_BASE], [MUNDO.x1, yFundo, Z_BASE], [MUNDO.x0, MUNDO.y1, Z_BASE], [MUNDO.x1, MUNDO.y1, Z_BASE],
+    [MUNDO.x0, yFundo, cenaFala.altura], [MUNDO.x1, yFundo, cenaFala.altura], [MUNDO.x1, MUNDO.y1, MUNDO.zTopo],
   ];
   const p = fitProjection(pontos, width, height, { pad: 22, headroom: 14 });
-  const corpo = [base(p)];
+  const corpo = [base(p, cenaFala)];
   const luzes = cena.luzes ?? [];
   if (cena.mecanica === 'simular' || cena.mecanica === 'comparar') corpo.push(seletores(cena, p));
   if (cena.mecanica === 'classificar') corpo.push(caixas(cena, p));

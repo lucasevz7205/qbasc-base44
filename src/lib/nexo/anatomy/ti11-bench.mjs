@@ -10,7 +10,7 @@ import { kitPracticeBench } from './kit-practice-bench.mjs';
  */
 export function ti11Bench(modelo, resposta, { corrigido = false, ...opcoes } = {}) {
   const bancada = modeloDaBancada(modelo, resposta, { corrigido });
-  return kitPracticeBench(bancada, opcoes);
+  return kitPracticeBench(bancada, { tema: 'word', ...opcoes });
 }
 
 export const TI11_BENCH_LABEL = 'Bancada TI 1.1';
