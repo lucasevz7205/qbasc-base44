@@ -6,7 +6,7 @@
 .kitp-fonte, .kitp-gabarito, .kitp-instrucao { margin: 0; font-size: .85rem; color: var(--qb-ivory-muted); }
 .kitp-bloco { display: grid; gap: .85rem; min-width: 0; }
 .kitp-passos { flex-wrap: wrap; }
-.kitp-bancada { min-width: 0; padding: .5rem; border-radius: 10px; background: #0b0b0b; }
+.kitp-bancada { min-width: 0; padding: .3rem; border-radius: 10px; background: #0b0b0b; }
 .kitp-bancada svg { display: block; width: 100%; height: auto; }
 .kitp-leitura { display: grid; gap: .5rem; margin: 0; }
 .kitp-leitura div { display: grid; gap: .15rem; padding: .6rem .75rem; border-left: 3px solid var(--qb-gold); border-radius: 6px; background: var(--qb-navy-raised); }
@@ -39,9 +39,8 @@
 .kitp-ficha--colocada { border-style: dashed; font-size: .9rem; }
 .kitp-vazio { color: var(--qb-ivory-muted); font-size: .9rem; }
 .kitp-distribuir { display: grid; gap: .6rem; }
-.kitp-destinos { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .6rem; }
-.kitp-destino { display: grid; align-content: start; gap: .4rem; padding: .5rem; border: 1px solid var(--qb-steel-blue); border-radius: 10px; }
-.kitp-destino-alvo { width: 100%; font-weight: 600; }
+.kitp-destinos { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .45rem; }
+.kitp-destino-alvo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .35rem; width: 100%; font-weight: 600; text-align: left; }
 .kitp-alerta { margin: 0; color: var(--qb-ember); }
 .kitp-placar { margin: 0; }
 .kitp-item { display: grid; gap: .3rem; padding: .7rem .85rem; border-left: 4px solid; border-radius: 8px; background: var(--qb-navy-raised); }
@@ -60,12 +59,12 @@
 
 /* Regra geral do Laboratório Visual: a figura é menor e os comandos aparecem junto, na mesma tela. */
 .kitp-practice { container-type: inline-size; }
-.kitp-bancada svg { max-height: 40vh; }
+.kitp-bancada svg { max-height: 58vh; margin-inline: auto; }
 /* Tela estreita: a figura fica presa no topo, baixa, e as opções rolam por baixo dela. Assim o
    cenário continua à vista enquanto se decide. */
 @container (max-width: 719.98px) {
   .kitp-bloco > .kitp-bancada { position: sticky; top: var(--qb-sticky-top, .25rem); z-index: 2; padding: .25rem; box-shadow: 0 8px 14px -8px rgb(0 0 0 / .7); }
-  .kitp-bloco > .kitp-bancada svg { max-height: 27vh; }
+  .kitp-bloco > .kitp-bancada svg { max-height: 32vh; }
   .kitp-bloco { gap: .55rem; }
 }
 @container (min-width: 720px) {
@@ -76,3 +75,18 @@
 
 /* Letra da ficha: a mesma do bloco na figura. */
 .kitp-sigla { display: inline-grid; place-items: center; min-width: 1.45rem; height: 1.45rem; margin-right: .45rem; border: 1px solid var(--qb-gold); border-radius: 4px; color: var(--qb-gold); font-size: .8rem; font-weight: 700; line-height: 1; vertical-align: text-bottom; }
+
+/* Associação à vista: a ficha já colocada fica tachada, com o destino ao lado; o destino mostra
+   as letras das fichas que recebeu. Escolher uma ficha colocada realça o destino dela. */
+.kitp-linha { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .35rem; align-items: stretch; }
+.kitp-linha .kitp-ficha--botao { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: .1rem 0; }
+.kitp-linha.is-feito .kitp-ficha--botao { border-style: dashed; background: transparent; }
+.kitp-linha.is-feito .kitp-ficha-texto { color: var(--qb-ivory-muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.kitp-linha.is-feito .kitp-sigla { opacity: .7; }
+.kitp-ficha-destino { grid-column: 2; justify-self: end; color: var(--qb-gold); font-size: .85rem; font-weight: 600; white-space: nowrap; }
+.kitp-desfazer { min-width: 44px; padding-inline: .6rem; font-size: .85rem; }
+.kitp-destino-fichas { display: inline-flex; flex-wrap: wrap; gap: .2rem; }
+.kitp-destino-fichas .kitp-sigla { margin-right: 0; }
+.kitp-destino-alvo:disabled { opacity: .75; }
+.kitp-destino-alvo.is-feito .kitp-destino-nome { color: var(--qb-ivory-muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.kitp-destino-alvo.is-parceiro { border-color: var(--qb-gold); box-shadow: 0 0 0 2px var(--qb-gold); opacity: 1; }

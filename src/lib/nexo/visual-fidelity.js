@@ -22,35 +22,36 @@ export const VISUAL_FIDELITY = Object.freeze({
     objetosReais: ['pasta do OneDrive', 'arquivo', 'nuvem', 'marca de disponível', 'lixeira', 'histórico de versões',
       'barra de espaço', 'janela de compartilhamento com link e pessoas'],
   }),
-  'rf-1-5': kit(FIDELITY.PARCIAL, {
+  // A figura inteira é a estação de transcrição; a legenda no monitor mostra a saída crua, a pontuação
+  // e a capitalização conforme as decisões (rf15-legenda.mjs).
+  'rf-1-5': kit(FIDELITY.TEMATICA, {
     cena: 'fala',
-    objetosReais: ['microfone','onda sonora','tela de legenda com texto transcrito'],
-    pendencia: "Os controles ainda são seletores e lâmpadas. Mostrar a saída crua, a pontuação inferida e a capitalização no próprio texto da legenda.",
+    objetosReais: ['microfone', 'onda sonora', 'monitor com a legenda transcrita, que muda com as decisões', 'luzes de estado da mesa'],
   }),
   'rf-1-6': kit(FIDELITY.PARCIAL, {
     cena: 'fala',
     objetosReais: ['microfone','onda sonora','tela de legenda com texto transcrito'],
-    pendencia: "Os controles ainda são seletores e lâmpadas. Desenhar sotaques, estilos de fala e vocabulário da Casa como objetos da cena.",
+    pendencia: "A estação e a legenda já são do assunto, mas sotaque, estilo de fala e vocabulário da Casa só aparecem como texto na legenda. Desenhá-los como objetos da cena.",
   }),
   'rf-1-7': kit(FIDELITY.PARCIAL, {
     cena: 'fala',
     objetosReais: ['microfone','onda sonora','tela de legenda com texto transcrito'],
-    pendencia: "Os controles ainda são seletores e lâmpadas. Mostrar resultado parcial e final na legenda e a latência como atraso visível da onda ao texto.",
+    pendencia: "A estação e a legenda já são do assunto, mas a latência só aparece como texto. Mostrá-la como atraso visível entre a onda sonora e o texto da legenda.",
   }),
   'cp-9': kit(FIDELITY.PARCIAL, {
     cena: 'estado',
     objetosReais: ['povo (pessoas)','poder soberano (palácio com colunata)','território (mapa com fronteira e bandeira)'],
-    pendencia: "Bandejas, balança e postes ainda são abstratos. Fazer cada item da prática virar peça da cena (povo, poder, território).",
+    pendencia: "Os nomes já ficam em plaquinhas legíveis e cada ficha tem sua letra, mas bandejas, balança e postes ainda são abstratos. Fazer cada item da prática virar peça da cena (povo, poder, território).",
   }),
   'cp-10': kit(FIDELITY.PARCIAL, {
     cena: 'brasil',
     objetosReais: ['Congresso Nacional','urna eleitoral','mastro com bandeira'],
-    pendencia: "Bandejas e trilho ainda são abstratos. Fazer cada marco histórico virar peça da cena.",
+    pendencia: "Os nomes já ficam em plaquinhas legíveis e cada ficha tem sua letra, mas bandejas e trilho ainda são abstratos. Fazer cada marco histórico virar peça da cena.",
   }),
   'ti-1-1': kit(FIDELITY.PARCIAL, {
     cena: 'word',
     objetosReais: ['janela do Word','guias da faixa de opções','faixa de opções com grupos','régua','página com texto'],
-    pendencia: "Os controles ainda são botões e lâmpadas. Acender a guia, o comando ou o efeito no próprio documento.",
+    pendencia: "A lista de verificação do documento já acende com as saídas, mas os controles ainda são botões. Acender a guia, o comando ou o efeito no próprio documento.",
   }),
 });
 
