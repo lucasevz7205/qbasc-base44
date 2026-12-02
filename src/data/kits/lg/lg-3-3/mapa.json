@@ -1,0 +1,1205 @@
+{
+  "topico": "lg-3-3",
+  "materia": "lg",
+  "centro": "Relações de comparação, relações de causa e efeito e de contraste",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r1",
+      "t": "Relações lógicas e coesão sequencial",
+      "n": "Ligação de sentido explícita ou inferida entre ideias e progressão textual",
+      "refs": [
+        44,
+        77,
+        78,
+        81
+      ],
+      "x": {
+        "e": "Bloco que apresenta o funcionamento geral da coesão sequencial: como uma proposição se articula à seguinte para garantir a coerência local e a progressão textual. Toda relação lógica (comparação, causa, contraste e suas vizinhas) nasce no sentido entre as ideias; os conectores e demais recursos gramaticais apenas tornam explícito esse vínculo ou orientam a força argumentativa do enunciado.",
+        "ex": "Em 'Faltou energia. A sessão foi suspensa.' (causa inferida) e 'A sessão foi suspensa porque faltou energia.' (causa explícita), o nexo lógico é o mesmo.",
+        "trap": "Supor que períodos sem conjunção não mantêm relação lógica entre si, ou trocar um conector por outro de família diferente achando que basta preservar a correção gramatical.",
+        "src": "Etapa 10 · Cap. 3.3, p. 2–4; 5. Coesão e coerência textual. Relaç.txt, p. 9–10, 25"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r1.1",
+          "t": "Conexão explícita × justaposição implícita",
+          "n": "A relação existe no sentido; o conector a mostra e, sem ele, o leitor a infere",
+          "refs": [
+            77,
+            79,
+            97,
+            99
+          ],
+          "x": {
+            "e": "Na conexão explícita, uma conjunção, preposição ou locução assinala na superfície da frase o vínculo semântico entre as orações; na justaposição, os períodos ou orações vêm lado a lado sem conectivo, apenas separados por pontuação, cabendo ao leitor inferir o nexo pelo contexto. Por isso, a banca pode cobrar a relação lógica entre frases justapostas, e nenhum conector pode ser substituído por outro de relação diversa sem alterar o sentido original.",
+            "ex": "'Faltou energia. A sessão continuou.' (contraste inferido por justaposição) × 'Faltou energia, mas a sessão continuou.' (contraste explícito).",
+            "trap": "Trocar 'Ao contrário' (oposição) por 'Por isso' (consequência/conclusão): a frase segue gramaticalmente correta, porém o sentido se inverte (Cebraspe, BNB 2022).",
+            "src": "Etapa 10 · Cap. 3.3, p. 3–4, 15, 18, 20, 22"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r1.2",
+          "t": "Oito recursos marcadores da relação",
+          "n": "Conjunção, preposição, advérbio, verbo, substantivo, dois-pontos, forma nominal e justaposição",
+          "x": {
+            "e": "As relações lógicas não dependem exclusivamente de conjunções ou locuções conjuntivas ('porque', 'já que', 'uma vez que'): também são marcadas por preposições e locuções prepositivas ('por', 'devido a', 'em virtude de'), advérbios e locuções adverbiais ('por isso', 'consequentemente'), verbos ('causar', 'provocar', 'resultar de', 'dever-se a'), substantivos ('a causa', 'o motivo', 'o efeito', 'o resultado'), pontuação com dois-pontos, formas nominais do verbo (gerúndio ou particípio) e justaposição sem conectivo.",
+            "ex": "'A sessão foi suspensa: faltou energia.' (dois-pontos) e 'Faltando energia, a sessão foi suspensa.' (gerúndio) marcam causa sem conjunção.",
+            "trap": "Restringir a busca da relação semântica às conjunções e ignorar verbos ('provocar', 'decorrer de', 'dever-se a'), dois-pontos, formas nominais (gerúndio e particípio) ou adjetivo/aposto ('O relator, doente, não compareceu').",
+            "src": "Etapa 10 · Cap. 3.3, p. 3, 7"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r1.3",
+          "t": "Coesão sequencial e mapa das relações",
+          "n": "Operadores argumentativos articulam a progressão do texto nas treze relações mapeadas",
+          "refs": [
+            44,
+            54,
+            81,
+            106
+          ],
+          "x": {
+            "e": "Na linguística textual (Ingedore Koch), a coesão sequencial por conexão faz o texto avançar articulando relações lógico-semânticas e relações discursivas ou argumentativas por meio de operadores argumentativos (conjunções, advérbios e palavras denotativas que evidenciam a orientação do enunciado). Ao lado das três famílias destacadas no edital, a tradição gramatical distribui esses nexos em treze relações: adição, comparação, conformidade, proporção, causa, consequência, conclusão, explicação, finalidade, condição, oposição, concessão e tempo.",
+            "ex": "No MRPR (item 3.4), empregar conjunção para ligar orações, períodos ou parágrafos é diretriz expressa de coesão; em 'Mas não fica apenas nisso' (SEE-PE 2023), o operador promove adição com gradação.",
+            "trap": "Classificar 'Mas não fica apenas nisso' como causa e consequência (é adição com gradação, SEE-PE 2023) ou 'Em suma' como explicação (é síntese/conclusão, TRF-6 2025).",
+            "src": "Etapa 10 · Cap. 3.3, p. 3–4, 10, 13, 20–22; 5. Coesão e coerência textual. Relaç.txt, p. 9–10, 24–27; 3. Leitura. Compreensão literal, Ide.txt, p. 37–38"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r2",
+      "t": "Relações de comparação e valores de como",
+      "n": "Aproximação por propriedade e marca, elipse no 2º termo e valores de como",
+      "refs": [
+        77,
+        83,
+        84,
+        107
+      ],
+      "x": {
+        "e": "Bloco dedicado às construções que aproximam dois termos a partir de uma propriedade e ao funcionamento da conjunção 'como', recorrente em provas do Cebraspe. Abrange as quatro peças da comparação, os tipos comparativos e suas fronteiras, o cuidado com a elipse no segundo termo e a distinção entre os valores de 'como' e da locução aditiva 'bem como'.",
+        "ex": "'A sessão de hoje foi mais longa que a de ontem' (comparação de superioridade) × 'Como não havia quórum, a sessão foi encerrada' ('como' causal, sem comparação).",
+        "trap": "Ler automaticamente todo 'como' como comparativo ou aceitar paráfrases que trocam os termos comparados, a base ou a marca da comparação.",
+        "src": "Etapa 10 · Cap. 3.3, p. 2, 4–5, 12, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r2.1",
+          "t": "Quatro peças e tipos de comparação",
+          "n": "Primeiro termo, segundo termo, base e marca; graus e aproximações semânticas",
+          "refs": [
+            77,
+            83,
+            94,
+            107
+          ],
+          "x": {
+            "e": "Toda comparação articula quatro peças: o primeiro termo, o segundo termo, a base (a propriedade que se compara) e a marca comparativa. Conforme a marca empregada, a aproximação expressa igualdade, superioridade, inferioridade, semelhança/analogia ou comparação hipotética, tocando na fronteira a proporção ('à medida que', 'quanto mais... mais') e o paralelo contrastivo ('enquanto', 'ao passo que', 'já').",
+            "ex": "Em 'A sessão de hoje foi mais longa que a de ontem': 1º termo = 'a sessão de hoje'; 2º termo = 'a [sessão] de ontem'; base = duração ('longa'); marca = 'mais... que'.",
+            "trap": "Misturar bases distintas de um mesmo texto (ex.: menos reuniões × reuniões mais longas × mesmo número de pareceres) ou inverter o 1º e o 2º termos na paráfrase.",
+            "src": "Etapa 10 · Cap. 3.3, p. 4–5, 12–13, 18–19"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r2.1.1",
+              "t": "Igualdade, superioridade e inferioridade",
+              "n": "tão... quanto; mais... (do) que e maior, melhor, menor, pior, superior, inferior; menos... (do) que",
+              "refs": [
+                77,
+                83,
+                94,
+                104
+              ],
+              "x": {
+                "e": "Os três tipos quantitativos aproximam os termos quanto à intensidade da base: igualdade ('tão... quanto/como', 'tanto... quanto', 'tanto como', 'o mesmo que'), superioridade ('mais... (do) que') e inferioridade ('menos... (do) que'). Além de 'maior', 'melhor' e 'superior a', também 'menor', 'pior' e 'inferior' classificam-se gramaticalmente como comparativos de superioridade, e não de inferioridade.",
+                "ex": "'A emenda é tão extensa quanto o projeto' (igualdade); 'O Plenário votou mais matérias do que no ano anterior' (superioridade); 'Houve menos apartes do que o habitual' (inferioridade).",
+                "trap": "Parafrasear igualdade ('tantas chamadas quanto no ano anterior') como superioridade ('mais chamadas do que em 2024'), ou classificar 'menor', 'pior' e 'inferior' como comparativos de inferioridade.",
+                "src": "Etapa 10 · Cap. 3.3, p. 4–5, 12, 14, 17, 19; 5. Coesão e coerência textual. Relaç.txt, p. 26"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r2.1.2",
+              "t": "Semelhança, hipotética e metáfora",
+              "n": "assim como e da mesma forma (analogia); como se + subjuntivo; metáfora dispensa marca",
+              "refs": [
+                77,
+                83,
+                84,
+                107,
+                111
+              ],
+              "x": {
+                "e": "A comparação por semelhança ou analogia aproxima fatos ou seres paralelos ('como', 'assim como', 'tal como', 'tal qual', 'à semelhança de', 'do mesmo modo que', 'da mesma forma'). A comparação hipotética emprega 'como se' seguido de verbo no subjuntivo ('Falava como se já houvesse acordo'). Já a metáfora identifica diretamente os dois termos sem marca comparativa explícita ('era', em vez de 'parecia' ou 'estava como').",
+                "ex": "'Da mesma forma, flora e fauna estão em perigo' (analogia, TRF-6 2025); 'O plenário estava como um mercado' (comparação) × 'O plenário era um mercado' (metáfora).",
+                "trap": "Dizer que 'ele pensava, como eu' transmite proporcionalidade (é igualdade/semelhança, MJSP 2022), ou confundir metáfora sem marca explícita com comparação.",
+                "src": "Etapa 10 · Cap. 3.3, p. 5–6, 12, 21–23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r2.2",
+          "t": "Elipse verbal e comparação indevida",
+          "n": "Verbo omitido no 2º termo gera ambiguidade; MRPR 11.5 condena omissão que gere comparação indevida",
+          "refs": [
+            84
+          ],
+          "x": {
+            "e": "No segundo termo da comparação, é frequente omitir por elipse o verbo já expresso na primeira oração. Essa omissão exige dois cuidados: primeiro, gera ambiguidade quando o segundo termo admite leitura tanto como sujeito quanto como complemento do verbo omitido, corrigindo-se pela reposição do que falta; segundo, o MRPR (item 11.5, 'Erros de comparação') condena a omissão de 'o/a de' que gera comparação indevida entre elementos de natureza distinta (como 'salário' diretamente com 'médico').",
+            "ex": "'O relator critica o governo mais do que a oposição' (duas leituras: critica a oposição × a oposição o critica); 'O salário de um professor é mais baixo do que o de um médico' (MRPR 11.5).",
+            "trap": "Omitir 'o de' em 'O salário de um professor é mais baixo do que um médico', incorrendo na comparação indevida apontada pelo MRPR 11.5.",
+            "src": "Etapa 10 · Cap. 3.3, p. 5"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r2.3",
+          "t": "Valores de como e locução bem como",
+          "n": "Funções conjuntivas de como e emprego aditivo da locução bem como",
+          "refs": [
+            54,
+            77,
+            94,
+            99,
+            111
+          ],
+          "x": {
+            "e": "Sub-ramo que distingue os valores assumidos pela conjunção 'como' conforme a posição sintática e o teste de substituição, separando-os da locução 'bem como'. Como o Cebraspe explora a forma idêntica do vocábulo para sugerir comparação onde há causa, conformidade, oração substantiva ou adição, a leitura exige testar a equivalência em cada contexto.",
+            "ex": "'O suplente votou como o titular' (comparação) × 'Como não havia quórum, a sessão foi encerrada' (causa) × 'evidenciar seus pontos de vista, intenções, bem como valores' (adição).",
+            "trap": "Tomar a presença gráfica de 'como' ou 'bem como' como prova automática de relação comparativa, sem aplicar o teste de substituição no período.",
+            "src": "Etapa 10 · Cap. 3.3, p. 5, 12, 14–15; 5. Coesão e coerência textual. Relaç.txt, p. 26; 3. Leitura. Compreensão literal, Ide.txt, p. 90"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r2.3.1",
+              "t": "Como comparativo, causal, conformativo e integrante",
+              "n": "do mesmo modo que (compara); já que anteposto (causa); conforme (conforma); integrante",
+              "refs": [
+                54,
+                77,
+                94,
+                99,
+                111
+              ],
+              "x": {
+                "e": "A conjunção 'como' apresenta três valores adverbiais principais e um substantivo: é comparativa quando se troca por 'do mesmo modo que' (ou 'assim como'); é causal quando vem antes da oração principal, com verbo no indicativo, e se troca por 'já que'; é conformativa quando indica acordo com fonte ou norma e se troca por 'conforme' (ou 'segundo'); e atua como conjunção integrante ao introduzir oração subordinada substantiva (ao lado de 'que' e 'se').",
+                "ex": "'O suplente votou como o titular' (comparativo); 'Como chovia, adiou-se' (causal); 'A votação foi nominal, como determina o Regimento' (conformativo).",
+                "trap": "Classificar 'Como o relator estava ausente, a reunião foi suspensa' como comparação: anteposto à principal e trocável por 'já que', o 'como' é causal (Etapa 10, Item 2).",
+                "src": "Etapa 10 · Cap. 3.3, p. 2–3, 5–6, 10, 12, 14–15, 18; 5. Coesão e coerência textual. Relaç.txt, p. 26"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r2.3.2",
+              "t": "Locução bem como com valor aditivo",
+              "n": "Estabelece soma ou acréscimo entre termos coordenados, não comparação",
+              "x": {
+                "e": "Apesar de conter a palavra 'como', a locução conjuntiva coordenativa 'bem como' integra o grupo das aditivas (ao lado de 'e', 'também', 'nem', 'além disso' e 'não só... mas também'). Sua função é expressar adição (soma) entre termos, argumentos ou segmentos coordenados, sem medir graus nem aproximar elementos por semelhança.",
+                "ex": "'Evidenciar seus pontos de vista, intenções, bem como valores afetivos e sociais' (acréscimo de 'valores afetivos e sociais').",
+                "trap": "Rotular 'bem como' como conjunção subordinativa comparativa apenas pela presença do vocábulo 'como', ignorando seu valor coordenativo de adição.",
+                "src": "5. Coesão e coerência textual. Relaç.txt, p. 26; 3. Leitura. Compreensão literal, Ide.txt, p. 37, 90"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r3",
+      "t": "Relações de causa e efeito",
+      "n": "Seta causal entre dois fatos, direção dos verbos e estruturas consecutivas",
+      "refs": [
+        81,
+        85,
+        94,
+        103,
+        107,
+        110
+      ],
+      "x": {
+        "e": "Bloco que examina o vínculo em que um fato (causa) produz outro fato (efeito ou consequência). Independentemente da ordem das orações no período ou de qual ponta recebe o conectivo, a direção da seta causal não muda; por isso, a leitura segura exige responder 'o que causou o quê?', observar os verbos que invertem a ordem entre causa e efeito e respeitar a negação causal, a causa parcial e a voz de terceiros.",
+        "ex": "'A sessão foi suspensa porque faltou energia' (marca na causa) e 'Faltou energia, de modo que a sessão foi suspensa' (marca no efeito) expressam a mesma seta causal.",
+        "trap": "Inverter causa e efeito mantendo os mesmos termos do texto original, ou confundir causa parcial ('contribuiu para') e causa na voz de terceiros com causa única assumida pelo texto.",
+        "src": "Etapa 10 · Cap. 3.3, p. 6–8, 12–14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r3.1",
+          "t": "Seta causal, conectores e verbos",
+          "n": "Pergunta-chave 'o que causou o quê?'; conjunções, termos preposicionados e verbos",
+          "refs": [
+            81,
+            85,
+            94,
+            102,
+            103
+          ],
+          "x": {
+            "e": "A relação causal liga dois fatos por uma única direção de produção (causa → efeito), embora a sintaxe permita apresentar o par nas duas ordens. O nexo pode vir marcado na causa — por conjunção subordinativa ou por preposição/locução prepositiva — ou ser expresso pelo próprio verbo do período, cuja escolha define se a causa aparece antes ou depois na frase.",
+            "ex": "Em 'Na medida em que se esgotaram as possibilidades de negociação, o projeto foi integralmente vetado' (MRPR 12.2), o esgotamento é a causa e o veto é o efeito.",
+            "trap": "Afirmar que o veto integral foi apresentado como causa do esgotamento das possibilidades de negociação, invertendo a seta na paráfrase (Etapa 10, Item 9).",
+            "src": "Etapa 10 · Cap. 3.3, p. 6–8, 14, 16, 18"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r3.1.1",
+              "t": "Orações e termos preposicionados causais",
+              "n": "porque, já que, visto que, uma vez que, na medida em que (+ indicativo); devido a, graças a",
+              "refs": [
+                81,
+                85,
+                102,
+                103
+              ],
+              "x": {
+                "e": "As orações subordinadas causais são introduzidas por 'porque', 'já que', 'visto que', 'uma vez que', 'porquanto', 'que', 'pois que', 'como' (anteposto) e 'na medida em que', construídas com verbo no modo indicativo. Quando a causa vem em termo nominal, usam-se preposições e locuções prepositivas: 'por', 'devido a', 'em virtude de', 'em razão de', 'por causa de', 'provocado por' e 'graças a' (esta costuma supor efeito favorável).",
+                "ex": "'Uma vez que preserva o alcance do meio virtual' ≡ 'já que preserva o alcance do meio virtual' (indicativo, Item 20); 'em virtude da falta de energia' (termo causal).",
+                "trap": "Ignorar que 'graças a' costuma pressupor efeito favorável, ou confundir a locução causal 'na medida em que' (= pelo fato de que, uma vez que) com a proporcional 'à medida que' (MRPR 12.2).",
+                "src": "Etapa 10 · Cap. 3.3, p. 6, 16, 18–19; 5. Coesão e coerência textual. Relaç.txt, p. 26"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r3.1.2",
+              "t": "Verbos de causa e verbos de efeito",
+              "n": "causar/provocar/levar a/acarretar (causa antes) × decorrer de/resultar de/dever-se a (causa depois)",
+              "x": {
+                "e": "Sem conjunção, verbos expressam causalidade dispondo os termos em sentidos opostos na frase: nos verbos de causa ('causar', 'provocar', 'levar a', 'acarretar'), o termo que vem antes (X) é a causa e o que vem depois (Y) é o efeito; nos verbos de efeito ('decorrer de', 'resultar de', 'dever-se a'), o termo que vem antes (X) é o efeito e o complemento preposicionado que vem depois (Y) é a causa.",
+                "ex": "'A falta de energia provocou a suspensão' (causa antes) ≡ 'A suspensão decorreu da falta de energia' (causa depois).",
+                "trap": "Trocar 'causou'/'provocou'/'levou a' por 'decorreu de'/'resultou de' mantendo os termos na mesma ordem, o que inverte a seta causal.",
+                "src": "Etapa 10 · Cap. 3.3, p. 3, 7–8, 14, 25; 3. Leitura. Compreensão literal, Ide.txt, p. 37"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r3.2",
+          "t": "Consequência e estruturas consecutivas",
+          "n": "Fato resultante marcado por de modo que, advérbios anafóricos e tão/tanto/tal... que",
+          "refs": [
+            54,
+            81,
+            85,
+            107,
+            110
+          ],
+          "x": {
+            "e": "Quando a marca recai sobre o fato que resulta da causa, tem-se relação de consequência (efeito). Ela se expressa por locuções conjuntivas consecutivas ('de modo que', 'de forma que', 'de sorte que', 'de tal forma que'), por correlações intensivas subordinadas — em que 'tão', 'tanto', 'tal' ou 'tamanho' anuncia a oração consecutiva introduzida por 'que' — ou por advérbios e locuções que retomam a causa por anáfora ('por isso', 'por essa razão', 'em consequência', 'daí').",
+            "ex": "'Lidamos com tantas combinações desse tipo, que já se fala de uma nova categoria de estresse' (oração subordinada adverbial consecutiva em 'tantas... que', Cebraspe, Câmara 2014).",
+            "trap": "Classificar o 'que' de 'tantas... que' ou 'tão... que' como pronome relativo ou conjunção integrante em vez de conjunção consecutiva, ou trocar 'por isso' por conector de causa ou contraste.",
+            "src": "Etapa 10 · Cap. 3.3, p. 6–8, 21–22; 5. Coesão e coerência textual. Relaç.txt, p. 26, 53–54"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r3.3",
+          "t": "Causa negada, parcial e discurso alheio",
+          "n": "Contribuiu ≠ foi a causa; negação causal informa; causa atribuída a terceiros não é do autor",
+          "refs": [
+            94,
+            98,
+            102,
+            104
+          ],
+          "x": {
+            "e": "Três cuidados de leitura evitam extrapolações causais em prova: (1) causa negada ('não se deveu a X, mas a Y'; 'não resultou de X, e sim de Y') é informação explícita do texto e descarta X como motivo; (2) causa parcial ('contribuiu para', 'um dos fatores') indica apenas uma das causas, não a causa única; (3) causa situada na voz de terceiros ('Alguns membros... avaliam..., já que...'; 'Há quem defenda..., pois...') pertence a quem foi citado, e o texto não a assume.",
+            "ex": "'A melhora não resultou de aumento da equipe, e sim da adoção de respostas-padrão' (causa negada × causa afirmada); 'O atraso contribuiu para a rejeição' (uma das causas).",
+            "trap": "Converter 'contribuiu para' em 'foi a causa de', apontar como motivo justamente a causa negada pelo texto (Item 12) ou atribuir ao autor uma razão restrita à voz de terceiros.",
+            "src": "Etapa 10 · Cap. 3.3, p. 8, 12–14, 17–19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r4",
+      "t": "Distinções fronteiriças da causalidade",
+      "n": "Separação entre causa real e explicação, condição, finalidade, tempo e conclusão",
+      "refs": [
+        86,
+        93,
+        94,
+        104
+      ],
+      "x": {
+        "e": "Bloco que separa a causa propriamente dita de cinco relações vizinhas com que a banca a confunde: explicação, condição, finalidade, tempo e conclusão. A distinção apoia-se em critérios objetivos: fato produtor versus justificativa do dizer, fato dado versus fato suposto, motivo existente (indicativo) versus objetivo a alcançar (subjuntivo), posição da conjunção 'pois' e ausência de vínculo causal na simples sucessão no tempo.",
+        "ex": "Causa ('caiu porque não havia quórum'), explicação ('não havia quórum, pois o painel marcava 200'), finalidade ('prorrogada para que terminasse'), condição ('se não houver') e tempo ('depois que falou').",
+        "trap": "Aceitar a troca de conector causal por condicional, final ou temporal, ou inferir causalidade onde o texto só informa sucessão cronológica.",
+        "src": "Etapa 10 · Cap. 3.3, p. 7–8, 11"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r4.1",
+          "t": "Causa × explicação e duplo valor de pois",
+          "n": "Fato produtor × justificativa do dizer; pois antes do verbo (explica) × entre vírgulas (conclui)",
+          "refs": [
+            86,
+            93,
+            94,
+            102,
+            104,
+            114
+          ],
+          "x": {
+            "e": "A causa é o fato que produz outro fato; a explicação é a razão ou evidência em que o falante se apoia para justificar o ato de dizer, típica após ordem ou suposição (embora 'porque' e 'pois' sirvam às duas na gramática normativa). Já a conjunção 'pois' muda de valor conforme a posição: antes do verbo e depois de vírgula, indica explicação ou causa; depois do verbo e entre vírgulas, indica conclusão (= 'portanto').",
+            "ex": "'Não havia quórum, pois o painel marcava duzentos presentes' (explicação: o painel é a evidência, não a causa); 'Era mister, pois, levar o projeto às últimas consequências' (conclusão = portanto, MRPR 11.9, d).",
+            "trap": "Afirmar que o 'pois' posposto entre vírgulas ('parece, pois, a solução') tem o mesmo valor explicativo/causal do 'pois' anteposto ao verbo (Etapa 10, Item 17).",
+            "src": "Etapa 10 · Cap. 3.3, p. 7, 11–12, 14, 17–19"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r4.2",
+          "t": "Causa × condição",
+          "n": "Fato dado como real (já que) × hipótese suposta de que algo depende (se, caso)",
+          "refs": [
+            86,
+            93
+          ],
+          "x": {
+            "e": "Causa e condição distinguem-se pelo estatuto do fato antecedente: na causa ('porque', 'já que', 'visto que', 'uma vez que'), o antecedente é apresentado como fato dado; na condição ('se', 'caso', 'desde que', 'a menos que', 'salvo se', 'exceto se', 'contanto que'), trata-se de causa apenas suposta, isto é, uma hipótese de que outro fato depende.",
+            "ex": "'Já que não havia quórum, a sessão caiu' (causa: fato dado) × 'Se não houver quórum, a sessão cairá' (condição: hipótese).",
+            "trap": "Substituir 'uma vez que' ou 'já que' por 'se' ou 'caso', convertendo um fato dado pelo texto em simples hipótese condicional.",
+            "src": "Etapa 10 · Cap. 3.3, p. 3, 7, 11; 5. Coesão e coerência textual. Relaç.txt, p. 26"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r4.3",
+          "t": "Causa × finalidade",
+          "n": "Motivo já existente (porque + indicativo) × efeito pretendido (para que + subjuntivo)",
+          "refs": [
+            86,
+            93,
+            114
+          ],
+          "x": {
+            "e": "A causa aponta o motivo já existente que produz o evento e constrói-se em oração com verbo no modo indicativo ('porque', 'já que', 'visto que'). A finalidade aponta o objetivo ou efeito que se quer obter — algo que ainda não existe quando se age —, construindo-se com verbo no subjuntivo ('para que', 'a fim de que') ou com expressões como 'para' e 'com vistas a'.",
+            "ex": "'A sessão caiu porque não havia quórum' (causa existente, indicativo) × 'A sessão foi prorrogada para que a votação terminasse' (finalidade pretendida, subjuntivo).",
+            "trap": "Confundir o motivo prévio que levou à ação (causa) com o objetivo a alcançar por meio dela (finalidade).",
+            "src": "Etapa 10 · Cap. 3.3, p. 3, 7, 11, 24; 3. Leitura. Compreensão literal, Ide.txt, p. 38"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r4.4",
+          "t": "Causa × tempo e consequência × conclusão",
+          "n": "Sucessão cronológica (depois que) não é causa; consequência liga fatos × conclusão liga juízo",
+          "refs": [
+            86,
+            93
+          ],
+          "x": {
+            "e": "Dois pares exigem separação precisa: primeiro, expressões temporais ('depois que', 'após', 'quando') marcam apenas localização ou sucessão no tempo, sem afirmar vínculo causal ('vir depois não é vir por causa'). Segundo, a consequência liga fatos ('tão... que', 'de modo que'), enquanto a conclusão liga uma afirmação às razões que a sustentam, exprimindo um juízo decorrente ('portanto', 'logo', 'por conseguinte'), embora na prática de prova a troca de 'por isso' por 'portanto' costume manter o sentido.",
+            "ex": "'Depois que o líder falou, a sessão caiu' (só tempo, sem causa); 'Choveu tanto que o acesso foi bloqueado' (consequência entre fatos) × 'O acesso está bloqueado; portanto, a sessão não começará no horário' (conclusão).",
+            "trap": "Reescrever 'caiu depois da mudança de sala' como 'caiu por causa da mudança de sala', acrescentando uma relação de causa que o original não afirma (Etapa 10, Item 4).",
+            "src": "Etapa 10 · Cap. 3.3, p. 7–8, 11, 14, 16, 18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r5",
+      "t": "Relações de contraste: oposição e concessão",
+      "n": "Ideias em direções opostas, orientação argumentativa, conectores e modos verbais",
+      "refs": [
+        88,
+        89,
+        90,
+        91,
+        93,
+        109,
+        110,
+        112
+      ],
+      "x": {
+        "e": "Bloco central sobre o contraste, relação estabelecida quando duas ideias apontam para conclusões diferentes ou quando a segunda contraria o que a primeira fazia esperar. Reúne a distinção sintática e argumentativa entre oposição (coordenação adversativa) e concessão (subordinação concessiva), os dois tipos de 'mas' segundo Anscombre e Ducrot e as demais construções contrastivas.",
+        "ex": "Diante de 'O projeto é caro' (leva a rejeitar) e 'O projeto é necessário' (leva a aprovar), a escolha entre 'mas' e 'embora' define a estrutura e qual ideia prevalece.",
+        "trap": "Supor que períodos com os mesmos fatos têm o mesmo sentido mesmo quando invertem a ideia prevalecente, ou classificar 'embora' como conjunção adversativa.",
+        "src": "Etapa 10 · Cap. 3.3, p. 8–11, 20, 22"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r5.1",
+          "t": "Oposição (adversativa) × concessão",
+          "n": "Posição do conector, ideia prevalecente, modo verbal e formas preposicionadas",
+          "refs": [
+            88,
+            90,
+            91,
+            93,
+            99,
+            100,
+            109,
+            110,
+            112,
+            113
+          ],
+          "x": {
+            "e": "Oposição e concessão marcam contraste, mas organizam as ideias de modo inverso: na oposição (coordenação adversativa, com verbo no indicativo), o conector fica na ideia que prevalece; na concessão (subordinação concessiva, com verbo no subjuntivo ou com infinitivo/substantivo após locução prepositiva), o conector fica na ideia que cede — um obstáculo real que não impede o fato principal —, prevalecendo a outra oração.",
+            "ex": "'O projeto é caro, mas é necessário' (oposição, indicativo) ≡ 'Embora seja caro, o projeto é necessário' (concessão, subjuntivo): em ambas prevalece 'é necessário'.",
+            "trap": "Dizer que a concessão nega o fato concedido (ela o admite como real, apenas indica que não impediu a principal) ou afirmar que 'mas' e 'embora' são ambas adversativas (PC-DF 2025, Q3).",
+            "src": "Etapa 10 · Cap. 3.3, p. 8–11, 13, 20, 22–24"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r5.1.1",
+              "t": "Orientação argumentativa e ideia prevalecente",
+              "n": "A, mas B ≡ Embora A, B (prevalece B); inverter para Embora B, A inverte a conclusão",
+              "refs": [
+                88,
+                99,
+                100,
+                112,
+                113
+              ],
+              "x": {
+                "e": "Na análise argumentativa, importa identificar qual oração conduz a conclusão do período ('MAS manda; EMBORA cede'): no 'mas', prevalece a ideia que vem depois dele; no 'embora', prevalece a da outra oração (a principal). Assim, 'A, mas B' e 'Embora A, B' preservam a mesma orientação argumentativa (prevalece B); já 'Embora B, A' ou 'B, mas A', apesar de afirmarem os mesmos fatos, invertem a hierarquia e levam à conclusão contrária.",
+                "ex": "'A proposta é oportuna, mas tem custo elevado' (prevalece o custo → cautela/rejeição) ≠ 'Embora tenha custo elevado, a proposta é oportuna' (prevalece a oportunidade → aprovação).",
+                "trap": "Julgar equivalentes 'Embora o prazo fosse curto, o parecer foi entregue' e 'Embora o parecer tenha sido entregue, o prazo era curto' apenas porque afirmam os mesmos fatos (Etapa 10, Item 3 e Questão Discursiva).",
+                "src": "Etapa 10 · Cap. 3.3, p. 8, 11, 15–16, 18, 23–24"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r5.1.2",
+              "t": "Conectores, subjuntivo e locuções concessivas",
+              "n": "embora, conquanto, posto que, por mais que (+ subjuntivo); apesar de, a despeito de (+ infinitivo/nome)",
+              "refs": [
+                88,
+                90,
+                91,
+                109,
+                110,
+                113
+              ],
+              "x": {
+                "e": "As conjunções e locuções conjuntivas concessivas — 'embora', 'conquanto', 'ainda que', 'mesmo que', 'se bem que', 'posto que' e 'por mais que' — pedem verbo no modo subjuntivo. Já as locuções prepositivas concessivas — 'apesar de', 'a despeito de' e 'não obstante' — constroem-se com substantivo ('apesar da chuva') ou verbo no infinitivo ('apesar de o prazo ser curto'), conservando o sentido concessivo.",
+                "ex": "'Embora os linguistas reconheçam' ≡ 'Conquanto os linguistas reconheçam' (PC-DF 2025, Q1); 'A despeito dos costumes patriarcais' ≡ 'Apesar dos costumes patriarcais' (MJSP 2022, Q6).",
+                "trap": "Manter o verbo no indicativo depois de 'embora' (*'embora é oportuna') ou omitir a preposição 'de' ao substituir 'a despeito de' por 'apesar de'.",
+                "src": "Etapa 10 · Cap. 3.3, p. 8–10, 14, 19–20, 22, 24–25"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r5.2",
+          "t": "Operador mas segundo Ducrot",
+          "n": "Mas de argumentação (prevalece o 2º) × mas de refutação (pós-negação = e sim)",
+          "refs": [
+            89,
+            93,
+            104,
+            108,
+            111
+          ],
+          "x": {
+            "e": "Para Oswald Ducrot e Jean-Claude Anscombre (1977, 'Deux mais en français?'), o 'mas' é o operador argumentativo por excelência e divide-se em dois tipos: o 'mas' de argumentação contrapõe dois argumentos que orientam para conclusões opostas, fazendo prevalecer o segundo; o 'mas' de refutação vem sempre depois de negação ('não X, mas Y'), corrige o termo negado pondo outro no lugar e pode ser trocado por 'e sim'.",
+            "ex": "'O texto é longo, mas é claro' ('mas' de argumentação: não aceita 'e sim') × 'O texto não é longo, mas conciso' / 'não resultou de aumento da equipe, e sim [mas] da adoção de respostas-padrão' ('mas' de refutação, Item 14).",
+            "trap": "Tentar substituir o 'mas' de argumentação por 'e sim', ou deixar de reconhecer que em 'X, não Y' a inserção de 'mas' ('X, mas não Y') explicita o contraste mantendo a correção e a coerência (SEDUC-AL 2021, Q11).",
+            "src": "Etapa 10 · Cap. 3.3, p. 9–11, 17–19, 21, 23, 25"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r5.3",
+          "t": "Paralelo contrastivo, não obstante e implícito",
+          "n": "ao passo que, enquanto, não obstante (adversativo/concessivo), e adversativo e justaposição",
+          "refs": [
+            83,
+            89,
+            90,
+            91,
+            105,
+            109
+          ],
+          "x": {
+            "e": "Além de 'mas' e 'embora', o contraste realiza-se por paralelo contrastivo entre dois sujeitos ou segmentos em situações opostas ('ao passo que', 'enquanto', 'já', 'por outro lado', 'em contrapartida'); pela locução 'não obstante', que funciona como adversativo ('Não obstante, a sessão prosseguiu') e como concessivo antes de nome ou infinitivo ('Não obstante a chuva, a sessão prosseguiu'); pelo 'e' com valor adversativo no sentido; e pela justaposição com ponto e vírgula em estruturas paralelas.",
+            "ex": "'No primeiro caso, porque as ferramentas de IA podem ser úteis, ao passo que, no segundo, tememos...' (contraste, PC-DF 2025, Q2); 'Prometeu vir e não apareceu' ('e' adversativo); 'Uns aplaudiram; outros se calaram' (justaposição).",
+            "trap": "Classificar 'ao passo que' ou 'enquanto' apenas como temporais ou proporcionais quando o contexto opõe dois sujeitos ou situações contrárias.",
+            "src": "Etapa 10 · Cap. 3.3, p. 5, 9, 11, 19–20, 22"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r6",
+      "t": "Reescritura, padrão oficial e armadilhas",
+      "n": "Troca válida de conectores, prescrições do MRPR e armadilhas clássicas do Cebraspe",
+      "refs": [
+        80,
+        90,
+        92,
+        96,
+        97,
+        98,
+        108,
+        109,
+        113
+      ],
+      "x": {
+        "e": "Bloco operacional voltado aos itens de reescritura ('mantém a correção gramatical e o sentido'), às prescrições da redação oficial (MRPR, RICD e LC nº 95/1998) e às catorze pegadinhas mapeadas para o Cebraspe. Articula sintaxe, pontuação, sujeito preposicionado de infinitivo, modo verbal e hierarquia argumentativa nas provas objetiva e discursiva.",
+        "ex": "No voto do Relator (RICD, art. 129, II), na contradita em questão de ordem (art. 95, § 6º) e nas exceções expressas nos parágrafos legais (LC 95/1998, art. 11, III, c), causa e contraste estruturam o texto legislativo.",
+        "trap": "Conferir apenas o sentido e esquecer o modo verbal e a pontuação na reescritura (ou vice-versa), ou usar conectores desaconselhados pelo MRPR na redação oficial e discursiva.",
+        "src": "Etapa 10 · Cap. 3.3, p. 9–10, 13–14, 23–24"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r6.1",
+          "t": "Reescritura, sintaxe e trocas inválidas",
+          "n": "Manter sentido e modo verbal; entretanto × conquanto; vírgulas (11.9, d); não contrair de + o",
+          "refs": [
+            82,
+            90,
+            96,
+            104,
+            106,
+            108,
+            109,
+            112,
+            113
+          ],
+          "x": {
+            "e": "Reescrever mantendo sentido e correção exige quatro cuidados: (1) conservar a relação e a ideia que prevalece, ajustando o verbo (indicativo com adversativa ↔ subjuntivo com 'embora' ↔ infinitivo com 'apesar de'); (2) respeitar a sintaxe do período: adversativos ('entretanto', 'porém') abrem período independente, enquanto concessivas ('conquanto', 'embora') introduzem oração subordinada que precisa de principal; (3) colocar entre vírgulas conjunções coordenativas intercaladas ou pospostas ('porém', 'contudo', 'pois' conclusivo — MRPR 11.9, d; 'mas' fica sempre no início); (4) não contrair preposição com artigo pertencente ao sujeito de um infinitivo (MRPR 11.2).",
+            "ex": "'O prazo era curto, mas a comissão concluiu o relatório' ≡ 'Apesar de o prazo ser curto, a comissão concluiu o relatório' (sem contrair 'de + o') ≡ 'O prazo era curto; a comissão, contudo, concluiu o relatório'.",
+            "trap": "Substituir 'Entretanto,' na abertura de período independente por 'Conquanto,' (deixa a subordinada sem oração principal, Inoversasul 2025, Q10) ou grafar *'Apesar do prazo ser curto'.",
+            "src": "Etapa 10 · Cap. 3.3, p. 9–10, 13, 21–22"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r6.2",
+          "t": "Prescrições do MRPR sobre conectores",
+          "n": "À medida que (proporção) × na medida em que (causa); posto que concessivo; enquanto sem que",
+          "refs": [
+            80,
+            85,
+            90,
+            92,
+            96,
+            100
+          ],
+          "x": {
+            "e": "O Manual de Redação da Presidência da República (3ª ed., 2018, item 12.2) estabelece três regras cobradas na Câmara: (1) 'à medida que' é locução proporcional ('à proporção que, ao passo que, conforme'), enquanto 'na medida em que' é locução causal ('pelo fato de que, uma vez que'), devendo-se evitar os cruzamentos 'à medida em que' e 'na medida que'; (2) 'posto que' é conjunção concessiva (sinônimo de 'embora'), sendo o uso causal desaconselhado na linguagem formal; (3) 'enquanto' equivale a 'ao passo que', 'à medida que', devendo-se evitar 'enquanto que'.",
+            "ex": "'Os preços deveriam diminuir à medida que [= conforme] diminui a procura' (proporção, Item 8); 'Vivia modestamente, posto que [= embora] tivesse muito dinheiro' (concessão, MRPR 12.2).",
+            "trap": "Trocar o cruzamento 'À medida em que' por 'Na medida em que' em contexto de variação conjunta (perde a proporção — Etapa 10, Item 5) ou interpretar 'posto que' como motivo causal (Item 10).",
+            "src": "Etapa 10 · Cap. 3.3, p. 5–6, 9–11, 13, 16, 18–19"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30-r6.3",
+          "t": "Armadilhas clássicas do Cebraspe e discursiva",
+          "n": "Inversão causal, causa única, sucessão ≠ causa, comparação trocada, pois posposto e embora → porque",
+          "refs": [
+            94,
+            97,
+            98,
+            103,
+            104,
+            113
+          ],
+          "x": {
+            "e": "Síntese das distorções recorrentes em itens C/E e na discursiva: na compreensão, a banca inverte a seta causal, transforma causa parcial ('contribuiu para') em causa única, lê sucessão no tempo ('após') como causa e troca igualdade por superioridade ou inverte os termos comparados; na reescritura, troca 'embora' por 'porque' (segue gramatical no indicativo, mas inverte o sentido) ou 'porém' por 'portanto'. Na discursiva (subitens 9.8.4 e 9.8.5.1), conector errado quebra a coerência (pesa em NC), e manter indicativo após 'embora' entra em NE na fórmula NQ = NC − 3 × NE ÷ TL.",
+            "ex": "Trocar 'Embora a tecnologia aproxime, ela também exclui' por 'Porque a tecnologia aproxima, ela também exclui' mantém a gramática no indicativo, mas faz a aproximação virar causa da exclusão (Etapa 10, Item 18).",
+            "trap": "Na questão discursiva sobre contraste, responder em tópicos, emitir opinião sobre o mérito da proposta ou esquecer de levar a ideia prevalecente para a oração principal ao reescrever 'mas' com 'embora'.",
+            "src": "Etapa 10 · Cap. 3.3, p. 8, 12–14, 17–19, 23–24"
+          }
+        }
+      ]
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-3.3-relacoes-de-comparacao-relacoes-de-causa-2026-11-30": {
+      "1": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.1",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "2": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.4",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "3": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.7",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "4": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.10",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "5": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.13",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "6": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.16",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "7": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.19",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "8": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.22",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "9": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.25",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "10": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.29",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "11": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.33",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "12": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.35",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "13": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.38",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "14": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.41",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "15": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.44",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "16": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.47",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "17": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.53",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "18": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.57",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "19": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.61",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "20": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.64",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "21": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.66",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "22": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.70",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "23": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.72",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "24": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.75",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "25": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.77",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "26": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.79",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "27": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.82",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "28": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.84",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "29": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.86",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "30": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.88",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "31": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.90",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "32": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.92",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "33": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.95",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "34": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.97",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "35": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.99",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "36": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.102",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "37": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.104",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "38": {
+        "arquivo": "Linguística/3. Leitura. Compreensão literal, Ide.pdf",
+        "secao": "p.106",
+        "sha256": "cf527ad445237ae728b6d03e34e1e09ca3afaf6b5ad9380e29b2f5602892fee2"
+      },
+      "39": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.1",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "40": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.3",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "41": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.5",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "42": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.7",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "43": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.8",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "44": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.10",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "45": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.11",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "46": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.14",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "47": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.15",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "48": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.18",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "49": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.19",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "50": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.20",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "51": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.21",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "52": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.23",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "53": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.25",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "54": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.26",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "55": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.28",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "56": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.30",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "57": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.32",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "58": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.34",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "59": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.35",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "60": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.37",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "61": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.39",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "62": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.40",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "63": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.43",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "64": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.44",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "65": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.46",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "66": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.47",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "67": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.51",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "68": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.52",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "69": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.55",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "70": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.56",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "71": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.58",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "72": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.60",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "73": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.62",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "74": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.64",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "75": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.66",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "76": {
+        "arquivo": "Linguística/5. Coesão e coerência textual. Relaç.pdf",
+        "secao": "p.67",
+        "sha256": "9b25bfb923ba308a23215e24758dfa7e3574bcdcc4391b6e19767cfdbef8598a"
+      },
+      "77": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.1",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "78": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.2",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "79": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.2",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "80": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.2",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "81": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.3",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "82": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.4",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "83": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.5",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "84": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.5",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "85": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.6",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "86": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.7",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "87": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.7",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "88": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.8",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "89": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.9",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "90": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.9",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "91": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.10",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "92": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.10",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "93": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.11",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "94": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.12",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "95": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.12",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "96": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.13",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "97": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.14",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "98": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.14",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "99": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.15",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "100": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.16",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "101": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.17",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "102": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.18",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "103": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.18",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "104": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.19",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "105": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.20",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "106": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.20",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "107": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.21",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "108": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.21",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "109": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.22",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "110": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.22",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "111": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.23",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "112": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.23",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "113": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.24",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "114": {
+        "arquivo": "Linguística/Etapa 10 · Cap. 3.3 · Relações de comparação, de causa e efeito e de contraste — Linguística, Câmara 2026.pdf",
+        "secao": "p.24",
+        "sha256": "b5f39203d13ec634bc4cf847e24fdccf343347a7e3f89795d5c4dcc65cc122aa"
+      },
+      "115": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.1",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "116": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.15",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "117": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.30",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "118": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.44",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "119": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.57",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "120": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.64",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      }
+    }
+  }
+}
