@@ -1,0 +1,365 @@
+[
+  {
+    "id": "rf-1-7-c01",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1",
+    "pergunta": "Em que momento o áudio é enviado ao reconhecedor no processamento em lote?",
+    "resposta": [
+      "Depois de gravado"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trechos #5–#6.",
+    "tema": "Modos de processamento"
+  },
+  {
+    "id": "rf-1-7-c02",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1",
+    "pergunta": "Como deve ser o atraso da transcrição em tempo real?",
+    "resposta": [
+      "Pequeno e previsível"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trechos #7–#8.",
+    "tema": "Modos de processamento"
+  },
+  {
+    "id": "rf-1-7-c03",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1.1",
+    "pergunta": "Quando o reconhecedor devolve a transcrição de um arquivo processado em lote?",
+    "resposta": [
+      "Ao final do processamento"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trechos #5–#6.",
+    "tema": "Modos de processamento"
+  },
+  {
+    "id": "rf-1-7-c04",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1.1.1",
+    "pergunta": "Quando começa o processamento de cada trecho no quase tempo real?",
+    "resposta": [
+      "Logo após a gravação do trecho"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #8.",
+    "tema": "Modos de processamento"
+  },
+  {
+    "id": "rf-1-7-c05",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1.2",
+    "pergunta": "Qual arquitetura de ponta a ponta é mais associada ao streaming no material?",
+    "resposta": [
+      "RNN-T"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, pp. 14–15.",
+    "tema": "Modos de processamento"
+  },
+  {
+    "id": "rf-1-7-c06",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2",
+    "pergunta": "Que informação nova pode levar o reconhecedor a rever palavras já exibidas?",
+    "resposta": [
+      "O contexto do áudio seguinte"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trechos #8–#9.",
+    "tema": "Resultados parciais e finais"
+  },
+  {
+    "id": "rf-1-7-c07",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2",
+    "pergunta": "Que unidade a estabilização da AWS pode fixar antes de finalizar o segmento?",
+    "resposta": [
+      "Uma palavra"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #11.",
+    "tema": "Resultados parciais e finais"
+  },
+  {
+    "id": "rf-1-7-c08",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.1",
+    "pergunta": "Qual tipo de resultado o reconhecedor pode rever antes de fechar o segmento?",
+    "resposta": [
+      "Resultado parcial"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #8.",
+    "tema": "Resultados parciais e finais"
+  },
+  {
+    "id": "rf-1-7-c09",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.1.1",
+    "pergunta": "Quais eventos podem delimitar um segmento natural de fala no Amazon Transcribe?",
+    "resposta": [
+      "Pausa",
+      "Troca de falante"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #9.",
+    "tema": "Resultados parciais e finais"
+  },
+  {
+    "id": "rf-1-7-c10",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.2",
+    "pergunta": "Que dificuldade de leitura os recursos de estabilidade procuram reduzir?",
+    "resposta": [
+      "Mudanças sucessivas no texto exibido"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 3–4, trechos #9–#11.",
+    "tema": "Resultados parciais e finais"
+  },
+  {
+    "id": "rf-1-7-c11",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.2.1",
+    "pergunta": "Que probabilidade o indicador de estabilidade do Google estima para um resultado intermediário?",
+    "resposta": [
+      "Chance de o texto permanecer igual"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #11.",
+    "tema": "Resultados parciais e finais"
+  },
+  {
+    "id": "rf-1-7-c12",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.2.2",
+    "pergunta": "Qual é o possível custo de estabilizar antecipadamente os resultados parciais na AWS?",
+    "resposta": [
+      "Menor precisão"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #11, e p. 5, «O compromisso».",
+    "tema": "Resultados parciais e finais"
+  },
+  {
+    "id": "rf-1-7-c13",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3",
+    "pergunta": "Que ponto do áudio o endpointing procura identificar?",
+    "resposta": [
+      "O quadro em que a fala termina"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trechos #11–#12.",
+    "tema": "Detecção de fim de fala"
+  },
+  {
+    "id": "rf-1-7-c14",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3",
+    "pergunta": "O que o endpointer delimita sucessivamente no áudio contínuo de uma sessão parlamentar?",
+    "resposta": [
+      "Segmentos de fala"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, § 1.7.3, «Na sessão parlamentar».",
+    "tema": "Detecção de fim de fala"
+  },
+  {
+    "id": "rf-1-7-c15",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3.1",
+    "pergunta": "O que o método simples de endpointing espera após detectar fala?",
+    "resposta": [
+      "Um intervalo fixo de silêncio"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #12.",
+    "tema": "Detecção de fim de fala"
+  },
+  {
+    "id": "rf-1-7-c16",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3.2",
+    "pergunta": "Quais são os dois erros de fechamento que o endpointer pode cometer?",
+    "resposta": [
+      "Fim precoce",
+      "Fim tardio"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #12.",
+    "tema": "Detecção de fim de fala"
+  },
+  {
+    "id": "rf-1-7-c17",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3.2.1",
+    "pergunta": "O que pode acontecer com a frase se o endpointer fechar o segmento durante uma hesitação?",
+    "resposta": [
+      "A frase pode ser cortada"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #12.",
+    "tema": "Detecção de fim de fala"
+  },
+  {
+    "id": "rf-1-7-c18",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3.2.2",
+    "pergunta": "Qual é o efeito do fechamento tardio sobre a latência?",
+    "resposta": [
+      "Aumenta"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #12.",
+    "tema": "Detecção de fim de fala"
+  },
+  {
+    "id": "rf-1-7-c19",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4",
+    "pergunta": "Quais tempos o estudo citado soma ao fim de cada fala?",
+    "resposta": [
+      "Atraso do endpointer",
+      "Tempo de finalização"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «De que é feita a latência».",
+    "tema": "Latência e precisão"
+  },
+  {
+    "id": "rf-1-7-c20",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4",
+    "pergunta": "Mantidos os demais componentes, que efeito blocos de áudio menores têm sobre a latência?",
+    "resposta": [
+      "Diminui"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «O compromisso».",
+    "tema": "Latência e precisão"
+  },
+  {
+    "id": "rf-1-7-c21",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4.1",
+    "pergunta": "Na decomposição da latência, qual componente corresponde ao processamento dos últimos quadros recebidos?",
+    "resposta": [
+      "Tempo de finalização"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «De que é feita a latência».",
+    "tema": "Latência e precisão"
+  },
+  {
+    "id": "rf-1-7-c22",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4.1.1",
+    "pergunta": "Qual é o maior RTF que permite ao processamento acompanhar o ritmo de chegada do áudio?",
+    "resposta": [
+      "1"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «De que é feita a latência».",
+    "tema": "Latência e precisão"
+  },
+  {
+    "id": "rf-1-7-c23",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4.2",
+    "pergunta": "Qual é o efeito esperado de aguardar mais contexto futuro sobre a taxa de erro de palavras?",
+    "resposta": [
+      "Diminuição"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «O compromisso».",
+    "tema": "Latência e precisão"
+  },
+  {
+    "id": "rf-1-7-c24",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4.2.1",
+    "pergunta": "O que o segundo modelo faz com o áudio em um fluxo de transcrição em dois passos?",
+    "resposta": [
+      "Reprocessa com mais contexto"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «A saída em dois passos».",
+    "tema": "Latência e precisão"
+  },
+  {
+    "id": "rf-1-7-c25",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r5",
+    "pergunta": "Que dados o cliente continua enviando enquanto recebe a transcrição em streaming?",
+    "resposta": [
+      "Blocos de áudio"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trecho #6, e p. 5, «De que é feita a latência».",
+    "tema": "Troca de dados em streaming"
+  },
+  {
+    "id": "rf-1-7-c26",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r5.1",
+    "pergunta": "De que forma o texto é entregue ao cliente durante o streaming?",
+    "resposta": [
+      "Em incrementos"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trecho #6.",
+    "tema": "Troca de dados em streaming"
+  },
+  {
+    "id": "rf-1-7-c27",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r5.1.1",
+    "pergunta": "Quando o serviço da AWS pode começar a devolver texto em streaming?",
+    "resposta": [
+      "Assim que o áudio começa a chegar"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trecho #6.",
+    "tema": "Troca de dados em streaming"
+  },
+  {
+    "id": "rf-1-7-c28",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r5.1.2",
+    "pergunta": "Com que estado o Google marca uma hipótese intermediária?",
+    "resposta": [
+      "Não final"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #9.",
+    "tema": "Troca de dados em streaming"
+  },
+  {
+    "id": "rf-1-7-c29",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6",
+    "pergunta": "Que aplicação típica do streaming ajuda o público a acompanhar uma sessão por escrito enquanto ela ocorre?",
+    "resposta": [
+      "Legendagem ao vivo"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 2–3, trechos #5 e #7.",
+    "tema": "Legendagem e registro parlamentar"
+  },
+  {
+    "id": "rf-1-7-c30",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6",
+    "pergunta": "Qual técnica é apresentada como referência humana de velocidade na transcrição em tempo real?",
+    "resposta": [
+      "Estenotipia"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trecho #5.",
+    "tema": "Legendagem e registro parlamentar"
+  },
+  {
+    "id": "rf-1-7-c31",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6",
+    "pergunta": "Qual regime de transcrição o material associa ao fluxo descrito pela Câmara?",
+    "resposta": [
+      "Quase tempo real"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #8.",
+    "tema": "Legendagem e registro parlamentar"
+  },
+  {
+    "id": "rf-1-7-c32",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.1",
+    "pergunta": "Qual finalidade atende a legenda ao vivo ao oferecer ao público uma forma escrita de acompanhar as falas?",
+    "resposta": [
+      "Acessibilidade"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trecho #5.",
+    "tema": "Legendagem e registro parlamentar"
+  },
+  {
+    "id": "rf-1-7-c33",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.1.1",
+    "pergunta": "Qual característica dos resultados intermediários a interface pode usar para reduzir as trocas de palavras na legenda?",
+    "resposta": [
+      "Estabilidade"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 3–4, trechos #9–#11.",
+    "tema": "Legendagem e registro parlamentar"
+  },
+  {
+    "id": "rf-1-7-c34",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.2",
+    "pergunta": "Em que aspecto do desempenho a apostila usa a estenotipia como referência?",
+    "resposta": [
+      "Velocidade de transcrição"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trechos #3 e #5.",
+    "tema": "Legendagem e registro parlamentar"
+  },
+  {
+    "id": "rf-1-7-c35",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.2.1",
+    "pergunta": "Quem produz o texto a partir da fala no reconhecimento automático?",
+    "resposta": [
+      "O sistema computacional"
+    ],
+    "fonte": "1. Reconhecimento de Fala e Transcri.pdf, pp. 3 e 10.",
+    "tema": "Legendagem e registro parlamentar"
+  },
+  {
+    "id": "rf-1-7-c36",
+    "no": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.3",
+    "pergunta": "Como os trechos já gravados são processados no fluxo de transcrição descrito para a Câmara?",
+    "resposta": [
+      "Em lote"
+    ],
+    "fonte": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #8.",
+    "tema": "Legendagem e registro parlamentar"
+  }
+]

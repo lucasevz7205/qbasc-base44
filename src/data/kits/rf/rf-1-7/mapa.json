@@ -1,0 +1,1074 @@
+{
+  "topico": "rf-1-7",
+  "materia": "rf",
+  "centro": "Transcrição em tempo real",
+  "ramos": [
+    {
+      "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1",
+      "t": "Modos de processamento",
+      "refs": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "x": {
+        "e": "No lote, o sistema recebe áudio já gravado e entrega o texto ao concluir o processamento. No streaming, recebe áudio durante a fala e devolve texto em incrementos. No quase tempo real, cada trecho curto é processado como um lote logo após sua gravação.",
+        "ex": "Uma legenda ao vivo pode usar streaming. Uma gravação para o acervo pode ser transcrita em lote.",
+        "trap": "Classificar o modo pela rapidez da entrega. O momento em que o áudio é enviado também distingue os modos.",
+        "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 2–3, trechos #5–#8."
+      },
+      "f": [
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1.1",
+          "t": "Processamento em lote",
+          "refs": [
+            5,
+            6,
+            7
+          ],
+          "x": {
+            "e": "O arquivo é enviado depois de gravado e o texto é devolvido ao final. O áudio gravado oferece contexto anterior e posterior à palavra. O Whisper usa janelas internas de 30 segundos e percorre várias janelas quando o áudio é mais longo.",
+            "ex": "No reconhecimento síncrono do Google citado na aula, o resultado chega depois do envio de todo o áudio.",
+            "trap": "Tomar os 30 segundos como duração máxima do arquivo.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 2–3, trechos #5–#7. 1. Reconhecimento de Fala e Transcri.pdf, p. 16."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1.1.1",
+              "t": "Quase tempo real",
+              "n": "Cada trecho curto é processado em lote logo depois da gravação. O texto chega em minutos, sem resultados parciais.",
+              "refs": [
+                8
+              ],
+              "x": {
+                "e": "A unidade de envio é um trecho curto já gravado. Cada trecho é processado logo após sua gravação e tem a transcrição devolvida em minutos. O material associa esse arranjo ao fluxo descrito pela Câmara.",
+                "ex": "O sistema devolve o texto do trecho após processá-lo por inteiro.",
+                "trap": "Tomar a divisão em trechos como evidência de emissão de hipóteses parciais.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #8."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r1.2",
+          "t": "Streaming de áudio",
+          "refs": [
+            6,
+            7,
+            8
+          ],
+          "x": {
+            "e": "No streaming, o reconhecedor recebe áudio em blocos durante a fala e devolve texto progressivamente, com atraso pequeno e previsível. O RNN-T, transdutor de rede neural recorrente, combina informação acústica com o histórico dos tokens já emitidos e consegue começar antes de ouvir a frase inteira.",
+            "ex": "O material cita um reconhecedor RNN-T do Gboard que roda inteiramente no telefone.",
+            "trap": "Interpretar tempo real como atraso zero.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 2–3, trechos #6–#8, e p. 5, «De que é feita a latência». 1. Reconhecimento de Fala e Transcri.pdf, p. 14."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2",
+      "t": "Resultados parciais e finais",
+      "refs": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "x": {
+        "e": "O resultado parcial é uma hipótese provisória que pode ser revista conforme chega mais áudio. O resultado final encerra a transcrição de um segmento e permanece fixo no fluxo do reconhecedor.",
+        "ex": "Na abertura de sessão do material, aparece «a cessão está» antes do resultado final «A sessão está aberta.»",
+        "trap": "Concatenar hipóteses sucessivas como se cada uma trouxesse apenas palavras novas.",
+        "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 3–4, trechos #8–#11."
+      },
+      "f": [
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.1",
+          "t": "Hipóteses e fechamento",
+          "refs": [
+            8,
+            9
+          ],
+          "x": {
+            "e": "A hipótese parcial usa o áudio disponível e pode ser corrigida pelo contexto que chega depois. Ao fechar o trecho, o reconhecedor emite a versão final daquele segmento.",
+            "ex": "No exemplo da abertura, o reconhecedor volta a escrever «sessão» depois de receber mais contexto.",
+            "trap": "Interpretar «final» como garantia de que todas as palavras foram reconhecidas corretamente.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trechos #8–#9."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.1.1",
+              "t": "Segmento natural na AWS",
+              "n": "O resultado final é emitido por segmento natural de fala, delimitado por pausa ou troca de falante.",
+              "refs": [
+                9
+              ],
+              "x": {
+                "e": "Na AWS, um segmento natural é um trecho contínuo de fala delimitado por pausa ou por mudança de falante. O resultado final se refere a esse trecho.",
+                "ex": "A entrada de outro falante pode delimitar o segmento anterior.",
+                "trap": "Tomar o resultado final de um segmento como o encerramento da sessão inteira.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #9."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.2",
+          "t": "Estabilidade dos resultados parciais",
+          "refs": [
+            9,
+            10,
+            11
+          ],
+          "x": {
+            "e": "Mudanças repetidas no texto atrapalham a leitura. O Google estima se a hipótese intermediária vai permanecer igual, e a interface pode usar essa estimativa para selecionar o que exibe. A AWS pode fixar determinadas palavras antes de fechar o segmento.",
+            "ex": "Uma interface pode mostrar apenas os resultados intermediários de alta estabilidade.",
+            "trap": "Atribuir a fixação de palavras ao indicador de estabilidade do Google.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 3–4, trechos #9–#11."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.2.1",
+              "t": "Indicador de estabilidade do Google",
+              "n": "O indicador estima a chance de um resultado intermediário permanecer igual.",
+              "refs": [
+                11
+              ],
+              "x": {
+                "e": "O Google informa para cada hipótese intermediária a chance estimada de o texto permanecer igual. A interface pode usar o valor para decidir se já exibe a hipótese.",
+                "ex": "A interface pode adiar a exibição de um trecho de baixa estabilidade.",
+                "trap": "Interpretar alta estabilidade como alta probabilidade de a palavra estar correta.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #11."
+              }
+            },
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r2.2.2",
+              "t": "Estabilização na AWS",
+              "n": "Palavras marcadas como estáveis ficam fixas antes do fechamento do segmento. O texto chega mais rápido e a precisão pode cair.",
+              "refs": [
+                11
+              ],
+              "x": {
+                "e": "A AWS pode marcar palavras de um resultado parcial como estáveis. A palavra marcada fica fixa mesmo enquanto o restante do segmento segue em aberto. Isso pode antecipar a entrega e reduzir a precisão.",
+                "ex": "Uma palavra pode ficar fixa enquanto a hipótese sobre as palavras seguintes ainda muda.",
+                "trap": "Tratar a marcação de uma palavra como fechamento do segmento inteiro.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #11, e p. 5, «O compromisso»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3",
+      "t": "Detecção de fim de fala",
+      "refs": [
+        11,
+        12,
+        13
+      ],
+      "x": {
+        "e": "Endpointing é a identificação do quadro de áudio em que termina um enunciado. Essa decisão permite transformar uma hipótese parcial em resultado final. Em uma sessão parlamentar com áudio contínuo, o sistema decide onde fechar cada segmento.",
+        "ex": "Em um assistente de voz, a decisão pode encerrar a captação de um comando. Em plenário, pode fechar o trecho em curso enquanto a sessão continua.",
+        "trap": "Tomar o encerramento de um segmento pelo fim da transmissão.",
+        "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, § 1.7.3, trechos #11–#13 e excerto da página."
+      },
+      "f": [
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3.1",
+          "t": "Critérios de detecção",
+          "refs": [
+            12,
+            13
+          ],
+          "x": {
+            "e": "O método simples detecta atividade de voz e declara o fim quando vem um intervalo fixo de silêncio. Como uma hesitação também produz silêncio, esse critério pode fechar o segmento cedo demais. Métodos mais elaborados acrescentam sinais como ritmo, entonação e duração das vogais.",
+            "ex": "Uma pausa para respirar pode atingir o limite fixo antes do fim da frase.",
+            "trap": "Atribuir ao detector de atividade de voz a capacidade de distinguir pausas de hesitação de pausas finais apenas pelo silêncio.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trechos #12–#13."
+          }
+        },
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3.2",
+          "t": "Erros de fechamento",
+          "refs": [
+            12
+          ],
+          "x": {
+            "e": "O fechamento precoce finaliza um trecho quando a pessoa ainda tem algo a dizer. O fechamento tardio demora a confirmar o encerramento de uma fala que já acabou.",
+            "ex": "A primeira falha pode partir a frase. A segunda prolonga a espera pelo resultado final.",
+            "trap": "Inverter os efeitos dos dois erros.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #12."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3.2.1",
+              "t": "Fim precoce",
+              "n": "O sistema pode cortar a frase ao fechar o segmento durante uma pausa de hesitação ou respiração.",
+              "refs": [
+                12
+              ],
+              "x": {
+                "e": "O fim é precoce quando o reconhecedor interpreta uma pausa interna como encerramento e finaliza o segmento antes de o falante concluir o enunciado.",
+                "ex": "O orador respira no meio da frase, e a continuação acaba em outro segmento.",
+                "trap": "Tomar o fechamento mais rápido como sinal de uma decisão mais precisa.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #12, e p. 5, «O compromisso»."
+              }
+            },
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r3.2.2",
+              "t": "Fim tardio",
+              "n": "O sistema demora a confirmar o encerramento da fala e aumenta a latência.",
+              "refs": [
+                12
+              ],
+              "x": {
+                "e": "O fim é tardio quando a fala já acabou e o sistema continua aguardando para fechar o segmento. Essa espera aumenta o tempo até a entrega do resultado final.",
+                "ex": "O orador conclui a fala, mas o texto ainda permanece como hipótese parcial.",
+                "trap": "Atribuir toda a demora ao processamento das palavras e ignorar a confirmação do fim da fala.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #12, e p. 5, «De que é feita a latência»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4",
+      "t": "Latência e precisão",
+      "refs": [
+        5,
+        7,
+        11,
+        12
+      ],
+      "x": {
+        "e": "Latência é a espera pela transcrição. O tamanho dos blocos, o contexto futuro, a velocidade de processamento, a detecção do fim, a finalização e a rede afetam essa espera. Aguardar mais contexto tende a melhorar o acerto e aumentar o atraso.",
+        "ex": "Um endpointer mais agressivo pode antecipar o resultado e cortar uma fala ainda em curso.",
+        "trap": "Usar somente o fator de tempo real para estimar a espera de quem lê a legenda.",
+        "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #7, e p. 5, § 1.7.4."
+      },
+      "f": [
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4.1",
+          "t": "Componentes da latência",
+          "refs": [
+            7,
+            12
+          ],
+          "x": {
+            "e": "A espera inclui preencher o bloco de áudio, aguardar contexto futuro, processar a entrada, confirmar o fim da fala, processar os últimos quadros e transportar áudio e texto pela rede. Quadros são pequenas janelas em que o sinal de áudio é analisado.",
+            "ex": "O estudo citado soma o tempo para confirmar o encerramento ao tempo para processar os últimos quadros, ao fim de cada fala.",
+            "trap": "Confundir o atraso da decisão de encerramento com o tempo de processamento dos últimos quadros.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «De que é feita a latência». 1. Reconhecimento de Fala e Transcri.pdf, p. 5."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4.1.1",
+              "t": "Fator de tempo real",
+              "n": "RTF é o tempo de processamento dividido pela duração do áudio. O processamento acompanha a entrada com RTF de até 1.",
+              "refs": [
+                7
+              ],
+              "x": {
+                "e": "O RTF mede a velocidade do processamento em relação à duração do áudio. Quando supera 1, o processamento demora mais que o próprio áudio. Mesmo com RTF de até 1, a rede e o fechamento ainda podem contribuir para a latência.",
+                "ex": "RTF de 0,5 significa processar uma hora de áudio em meia hora.",
+                "trap": "Interpretar RTF de 0,5 como meio segundo de atraso.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «De que é feita a latência». 1. Reconhecimento de Fala e Transcri.pdf, p. 10."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4.2",
+          "t": "Compromisso entre atraso e acerto",
+          "refs": [
+            5,
+            11,
+            12
+          ],
+          "x": {
+            "e": "Esperar por contexto posterior pode esclarecer uma palavra e aumentar a latência. Blocos menores reduzem a latência e tendem a reduzir a precisão. Estabilizar resultados parciais mais cedo também reduz a latência e pode reduzir a precisão. Fechar o segmento de modo mais agressivo diminui a espera e aumenta o risco de cortar a fala.",
+            "ex": "Uma legenda ao vivo precisa chegar rapidamente. Um texto preparado para registro pode ser reprocessado com mais contexto.",
+            "trap": "Tratar a queda de precisão como inevitável quando se estabilizam resultados parciais mais cedo.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 4, trecho #11, e p. 5, «O compromisso» e «A saída em dois passos»."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r4.2.1",
+              "t": "Processamento em dois passos",
+              "n": "Um modelo de streaming atende o tempo real. Depois, outro modelo reprocessa o áudio com mais contexto.",
+              "x": {
+                "e": "O primeiro passo produz texto enquanto chega o áudio para atender ao uso ao vivo. O segundo passo usa o áudio já disponível e mais contexto para reavaliar o reconhecimento.",
+                "ex": "A aula descreve um transdutor em streaming seguido de reavaliação em uma segunda passagem.",
+                "trap": "Confundir a segunda passagem com a atualização de uma hipótese parcial na primeira.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 5, «A saída em dois passos»."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r5",
+      "t": "Troca de dados em streaming",
+      "refs": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "x": {
+        "e": "O cliente envia áudio enquanto a fala é produzida, e o serviço devolve resultados enquanto continua recebendo a entrada. A entrega incremental permite que o texto comece a aparecer durante a fala.",
+        "ex": "Enquanto recebe novos blocos, o serviço pode devolver hipóteses sobre o trecho já ouvido.",
+        "trap": "Supor que o serviço só pode responder depois do último bloco.",
+        "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 2–3, trechos #5–#6 e #8–#9."
+      },
+      "f": [
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r5.1",
+          "t": "Circulação de áudio e texto",
+          "refs": [
+            5,
+            6,
+            8
+          ],
+          "x": {
+            "e": "O cliente é o programa que envia o áudio. O serviço de reconhecimento recebe a entrada e devolve trechos de texto. Os dois fluxos ocorrem durante a fala.",
+            "ex": "O programa pode receber texto sobre uma parte do enunciado enquanto envia o áudio da parte seguinte.",
+            "trap": "Aplicar ao streaming a ordem de envio completo e resposta posterior típica do lote.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 2–3, trechos #5–#6 e #8."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r5.1.1",
+              "t": "Início da entrega na AWS",
+              "n": "A documentação citada da AWS descreve o início da devolução do texto enquanto o áudio ainda chega.",
+              "refs": [
+                6
+              ],
+              "x": {
+                "e": "No serviço da AWS citado pela aula, o reconhecedor começa a devolver resultados durante o envio do áudio. A chegada incremental do texto caracteriza a operação em streaming.",
+                "ex": "O cliente pode receber a primeira hipótese enquanto continua enviando o áudio.",
+                "trap": "Esperar o envio do áudio completo para receber a primeira resposta de streaming.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trecho #6."
+              }
+            },
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r5.1.2",
+              "t": "Resultados intermediários no Google",
+              "n": "O Google sinaliza suas hipóteses intermediárias como não finais.",
+              "refs": [
+                9
+              ],
+              "x": {
+                "e": "O serviço do Google sinaliza se a hipótese devolvida ainda é intermediária. Essa marca informa que o texto está em aberto e pode mudar à medida que chega mais áudio.",
+                "ex": "O cliente pode identificar um resultado provisório pelo estado indicado na resposta.",
+                "trap": "Tomar a chegada do resultado ao cliente como sinal de que o texto já foi fechado.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trecho #9."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6",
+      "t": "Legendagem e registro parlamentar",
+      "refs": [
+        5,
+        7,
+        8
+      ],
+      "x": {
+        "e": "A legenda ao vivo acompanha a transmissão como recurso de acessibilidade. O lote é usado para produzir textos de registro posterior. Para seu fluxo de transcrição, a Câmara descreve um arranjo em quase tempo real, com trechos gravados processados em lote.",
+        "ex": "Uma transmissão pode apresentar texto enquanto a fala acontece, e o registro pode ser preparado depois.",
+        "trap": "Usar a descrição do fluxo de registro da Câmara para identificar o método de legendagem da TV Câmara.",
+        "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 2–3, trechos #5, #7 e #8, e p. 5, «A saída em dois passos»."
+      },
+      "f": [
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.1",
+          "t": "Legendagem ao vivo e acessibilidade",
+          "refs": [
+            5,
+            7
+          ],
+          "x": {
+            "e": "A legenda ao vivo oferece uma forma de acompanhar por escrito a fala de uma transmissão. A entrega do texto com pouco atraso permite ao público lê-lo enquanto acompanha a sessão.",
+            "ex": "O espectador pode acompanhar por texto as falas durante a transmissão.",
+            "trap": "Tratar a legenda ao vivo como um texto destinado apenas à consulta posterior.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 2–3, trechos #5, #7 e #8."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.1.1",
+              "t": "Leitura da legenda durante a fala",
+              "n": "A exibição de resultados intermediários pode antecipar a legenda, mas trocas frequentes de palavras dificultam a leitura.",
+              "refs": [
+                9,
+                10,
+                11
+              ],
+              "x": {
+                "e": "Se a interface exibe hipóteses antes do fechamento, o público recebe texto mais cedo e pode ver palavras mudarem. Selecionar hipóteses de alta estabilidade é uma forma documentada de reduzir essas mudanças.",
+                "ex": "A hipótese «a cessão está» pode ser substituída por «a sessão está aberta».",
+                "trap": "Exibir hipóteses parciais como versões definitivas de cada trecho.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, pp. 3–4, trechos #9–#11."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.2",
+          "t": "Estenotipia como referência humana",
+          "refs": [
+            5
+          ],
+          "x": {
+            "e": "A apostila apresenta a estenotipia como referência humana de velocidade na transcrição em tempo real. O parâmetro é a capacidade de acompanhar o ritmo da fala.",
+            "ex": "A referência de velocidade se aplica à produção de texto para legendagem ao vivo.",
+            "trap": "Interpretar a referência de velocidade como um índice de acerto.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trechos #3 e #5."
+          },
+          "f": [
+            {
+              "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.2.1",
+              "t": "Estenotipia e reconhecimento automático",
+              "n": "A estenotipia é a referência humana. No reconhecimento automático, o computador transforma fala em texto.",
+              "refs": [
+                5,
+                6
+              ],
+              "x": {
+                "e": "A referência da estenotipia é o desempenho humano de quem acompanha a fala. No reconhecimento automático em streaming, um sistema computacional recebe o áudio e produz texto progressivamente.",
+                "ex": "O curso apresenta a estenotipia como referência humana e o streaming como um modo de operação do reconhecedor.",
+                "trap": "Classificar estenotipia como modelo de reconhecimento automático de fala.",
+                "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 2, trechos #5–#6. 1. Reconhecimento de Fala e Transcri.pdf, pp. 3 e 10."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-rf-1.7-transcricao-em-tempo-real-2026-12-01-r6.3",
+          "t": "Transcrição para registro na Câmara",
+          "refs": [
+            7,
+            8
+          ],
+          "x": {
+            "e": "O fluxo descrito para a Câmara divide o áudio em trechos curtos e processa cada trecho em lote logo após gravá-lo. A transcrição sai em minutos, sem hipóteses parciais. O material apresenta o registro posterior como um uso típico do lote.",
+            "ex": "A saída disponível para o registro é o texto produzido ao fim do processamento de cada trecho.",
+            "trap": "Classificar a transcrição como streaming só porque ela começa logo após a gravação de cada trecho.",
+            "src": "Etapa 08 · 1.7 Transcrição em tempo real.pdf, p. 3, trechos #7–#8."
+          }
+        }
+      ]
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-RF-1.7-transcricao-em-tempo-real-2026-12-01": {
+      "1": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.1",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "2": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.1",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "3": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.2",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "4": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.2",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "5": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.2",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "6": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.2",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "7": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.3",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "8": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.3",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "9": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.3",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "10": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.3",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "11": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.4",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "12": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.4",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "13": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.4",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "14": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.4",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "15": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.5",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "16": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.5",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "17": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.5",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "18": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.5",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "19": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.6",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "20": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.6",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "21": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.6",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "22": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.6",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "23": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.6",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "24": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.7",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "25": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.7",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "26": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.7",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "27": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.7",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "28": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.8",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "29": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.8",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "30": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.8",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "31": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.8",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "32": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.9",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "33": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.9",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "34": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.9",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "35": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.9",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "36": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.10",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "37": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.10",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "38": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.10",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "39": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.11",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "40": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.11",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "41": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.11",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "42": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.11",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "43": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.12",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "44": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.12",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "45": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.12",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "46": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.12",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "47": {
+        "arquivo": "Reconhecimento de fala/Etapa 08 · 1.7 Transcrição em tempo real.pdf",
+        "secao": "p.13",
+        "sha256": "7e7f131f51618e677a5ebe00754a4338b830aa7684f288d8fc112900ac3843f3"
+      },
+      "48": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.1",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "49": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.3",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "50": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.3",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "51": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.4",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "52": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.5",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "53": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.6",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "54": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.7",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "55": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.8",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "56": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.10",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "57": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.11",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "58": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.12",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "59": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.13",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "60": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.14",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "61": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.15",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "62": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.16",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "63": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.17",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "64": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.18",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "65": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.19",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "66": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.20",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "67": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.21",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "68": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.22",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "69": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.24",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "70": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.25",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "71": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.26",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "72": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.27",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "73": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.29",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "74": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.30",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "75": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.31",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "76": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.32",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "77": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.33",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "78": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.34",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "79": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.35",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "80": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.36",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "81": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.37",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "82": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.38",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "83": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.39",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "84": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.40",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "85": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.40",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "86": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.41",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "87": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.42",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "88": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.43",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "89": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.44",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "90": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.45",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "91": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.46",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "92": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.47",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "93": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.48",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "94": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.50",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "95": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.53",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "96": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.54",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "97": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.56",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "98": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.57",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "99": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.58",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "100": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.60",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "101": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.61",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "102": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.63",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "103": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.64",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "104": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.65",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "105": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.67",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "106": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.68",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "107": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.68",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "108": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.69",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "109": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.70",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "110": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.71",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "111": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.72",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "112": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.73",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "113": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.74",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "114": {
+        "arquivo": "Reconhecimento de fala/1. Reconhecimento de Fala e Transcri.pdf",
+        "secao": "p.75",
+        "sha256": "a25335b9a1492f373ee8563d3b36ee45ed285687a3b04bf6190a6d4496e45246"
+      },
+      "115": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.1",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "116": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.15",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "117": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.30",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "118": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.44",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "119": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.57",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      },
+      "120": {
+        "arquivo": "Edital camara.pdf",
+        "secao": "p.65",
+        "sha256": "1564d6ccacdb20b5b16ad77fa2ccfc667efb925f83ab4d9b75150ade8745039e"
+      }
+    }
+  }
+}
