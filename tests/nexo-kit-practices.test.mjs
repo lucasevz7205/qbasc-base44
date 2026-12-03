@@ -175,7 +175,7 @@ test('the bench model uses the grading: marks appear only after checking', () =>
 
 test('registry dispatches each kit and lists the pending registration', () => {
   const activities = kitPracticeActivities();
-  assert.equal(activities.length, 24);
+  assert.equal(activities.length, 30); // 24 de CP 9, CP 10 e TI 1.1 + 6 do LG 3.7
   for (const a of activities) assert.equal(recommendKitPractice(a).status, 'recommended', a.label);
   // O validador do TI 1.4 não aceita estas práticas: o despachante atual precisa ser ajustado.
   assert.equal(recommendTi14Practice(activities[0]).status, 'review');
