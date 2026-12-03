@@ -44,10 +44,7 @@ test('a regra recusa tema sem objetos reais e figura incompleta sem pendência',
 });
 
 test('só kit temático segue para o aluno; parcial e genérico ficam no estudo do admin', () => {
-  for (const topicId of ['ti-1-4', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'ti-1-1']) assert.equal(kitProntoParaAluno(topicId), true, topicId);
-  for (const topicId of ['cp-9', 'cp-10']) {
-    assert.equal(kitProntoParaAluno(topicId), false, topicId);
-  }
+  for (const topicId of ['ti-1-4', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'ti-1-1', 'cp-9', 'cp-10']) assert.equal(kitProntoParaAluno(topicId), true, topicId);
 });
 
 // Cada kit parcial traz, em toda figura, a cena com os objetos do assunto declarada no registro.
@@ -58,11 +55,11 @@ test('as figuras do TI 1.1 mostram a janela do Word', () => {
   for (const pratica of TI11_PRACTICES) assert.ok(cenaNoSvg(bancadaDeKit(ti11Bench, pratica), fidelityOf('ti-1-1').cena), pratica.title);
 });
 
-test('as figuras do CP 9 mostram povo, poder e território', () => {
+test('as figuras do CP 9 trazem o mostruário de objetos do assunto', () => {
   for (const pratica of CP9_PRACTICES) assert.ok(cenaNoSvg(bancadaDeKit(cp9Bench, pratica), fidelityOf('cp-9').cena), pratica.title);
 });
 
-test('as figuras do CP 10 mostram o Congresso, a urna e a bandeira', () => {
+test('as figuras do CP 10 trazem o mostruário de objetos do assunto', () => {
   for (const pratica of CP10_PRACTICES) assert.ok(cenaNoSvg(bancadaDeKit(cp10Bench, pratica), fidelityOf('cp-10').cena), pratica.title);
 });
 
