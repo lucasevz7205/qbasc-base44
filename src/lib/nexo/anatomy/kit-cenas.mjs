@@ -5,8 +5,9 @@
 // (pontos [x, altura] das peças altas, para o enquadramento justo) e `svg(p, ctx)`.
 // A cena não recebe gabarito. Função pura: mesmo contexto → mesmo SVG.
 
+import { FAIXA_N } from './rf-faixas.mjs';
 import {
-  cylinder, faceTextSvg, groupSvg, lineSvg, planOutline, segment, sideMatrix, slabOf, solidSvg,
+  cylinder, faceTextSvg, groupSvg, lineSvg, planOutline, segment, sideMatrix, slabOf, solidSvg, topMatrix,
 } from './iso-kit.mjs';
 
 const Z0 = 5; // topo da base (H_BASE da bancada)
@@ -257,11 +258,51 @@ const brasil = {
 export const ESTACAO = Object.freeze({ x0: -112, x1: 112, y0: -40, y1: 40, altura: 82 });
 export const MONITOR = Object.freeze({ x: -106, y: -30, w: 212, z: Z0 + 4, h: 72 });
 export const MICROFONE = Object.freeze({ x: -98, y: 22, altura: 31.2 });
+// Faixas da mesa (rf-faixas.mjs): em cada uma, a fileira de trás é a voz (barras) e a da frente é o
+// texto devolvido, deslocado à direita pelo atraso. Várias faixas ficam uma atrás da outra.
+const FAIXA = Object.freeze({ x0: -78, passo: 4, y0: 14, passoY: 14, recuoTexto: 4, alturaMax: 6.4 });
+const TOM_DO_TEXTO = { hi: 'hi', mid: 'mid', lo: 'lo', erro: 'mid' };
+function faixasDaMesa(p, faixas) {
+  let svg = '';
+  const n = faixas.length;
+  faixas.forEach((faixa, k) => {
+    const y = FAIXA.y0 - FAIXA.passoY * (n - 1 - k);
+    for (let i = 0; i < FAIXA_N; i += 1) {
+      const x = FAIXA.x0 + i * FAIXA.passo;
+      const amplitude = faixa.voz[i];
+      svg += laje(p, { x, y, w: 3, d: 3, z: Z0, h: amplitude > 0 ? 0.8 + amplitude * FAIXA.alturaMax : 0.5, tom: amplitude >= 0.5 ? 'hi' : amplitude > 0.12 ? 'mid' : 'lo' });
+    }
+    for (let i = 0; i < FAIXA_N; i += 1) {
+      const tom = faixa.texto[i];
+      const x = FAIXA.x0 + i * FAIXA.passo;
+      svg += laje(p, {
+        x, y: y + FAIXA.recuoTexto, w: 3, d: 3, z: Z0, h: tom === 'erro' ? 3.6 : tom ? 1.6 : 0.5,
+        tom: tom ? TOM_DO_TEXTO[tom] : 'lo', className: tom === 'erro' ? 'rf-faixa-erro' : undefined,
+      });
+    }
+    // Cortes: o ponto em que o reconhecedor fechou o segmento, atravessando a faixa.
+    for (const corte of faixa.cortes ?? []) svg += laje(p, { x: FAIXA.x0 + corte * FAIXA.passo + 1.2, y: y - 1.5, w: 0.7, d: 9, z: Z0, h: 12, tom: 'hi' });
+    if (faixa.rotulo) svg += faceTextSvg(topMatrix([FAIXA.x0 - 5, y + 5.4], Z0 + 0.05, p), faixa.rotulo, { size: 6, tone: 'hi', anchor: 'middle' });
+  });
+  return svg;
+}
+
+// Livro de consulta (glossário regimental, léxico de pronúncia): fica à direita; as linhas acesas
+// mostram quantas entradas já foram usadas.
+function livroDaMesa(p, { rotulo, linhas = 0 }) {
+  let svg = laje(p, { x: 62, y: 2, w: 40, d: 24, z: Z0, h: 2.4, tom: 'mid' });
+  svg += laje(p, { x: 64, y: 4, w: 17, d: 20, z: Z0 + 2.4, h: 0.8, tom: 'hi' });
+  svg += laje(p, { x: 83, y: 4, w: 17, d: 20, z: Z0 + 2.4, h: 0.8, tom: 'hi' });
+  for (let i = 0; i < 4; i += 1) svg += laje(p, { x: 66, y: 6 + i * 4.4, w: 13, d: 0.8, z: Z0 + 3.2, h: 0.3, tom: i < linhas ? 'hi' : 'lo' });
+  svg += faceTextSvg(topMatrix([91.5, 14.6], Z0 + 3.25, p), rotulo, { size: 3.6, tone: 'mid', anchor: 'middle' });
+  return svg;
+}
+
 const fala = {
   fundo: 0,
   larguraMin: ESTACAO.x1 - ESTACAO.x0,
   altura: ESTACAO.altura,
-  svg(p, { legenda = null } = {}) {
+  svg(p, { legenda = null, objetos = null } = {}) {
     const { x, y, w, z, h } = MONITOR;
     let svg = '';
     // Monitor: pé, moldura e tela.
@@ -292,11 +333,15 @@ const fala = {
     svg += coluna(p, mx, my, Z0 + 20, 9, 3.4, 'hi');
     svg += coluna(p, mx, my, Z0 + 29, 2.2, 3.7, 'mid');
     for (let g = 0; g < 3; g += 1) svg += lineSvg(segment([mx - 3.4, my, Z0 + 22 + g * 2.6], [mx + 3.4, my, Z0 + 22 + g * 2.6], p), { tone: 'lo' });
-    // Onda sonora: do microfone em direção ao monitor, mais alta no meio da frase.
-    for (let i = 0; i < 12; i += 1) {
-      const altura = 2.5 + 9 * Math.abs(Math.sin(i * 0.72)) * (0.55 + 0.45 * Math.sin(i * 0.31 + 0.4));
-      svg += laje(p, { x: -84 + i * 4.6, y: 8, w: 3, d: 3, z: Z0, h: altura, tom: i % 5 === 2 ? 'hi' : 'mid' });
+    if (objetos?.faixas?.length) svg += faixasDaMesa(p, objetos.faixas);
+    else {
+      // Onda sonora: do microfone em direção ao monitor, mais alta no meio da frase.
+      for (let i = 0; i < 12; i += 1) {
+        const altura = 2.5 + 9 * Math.abs(Math.sin(i * 0.72)) * (0.55 + 0.45 * Math.sin(i * 0.31 + 0.4));
+        svg += laje(p, { x: -84 + i * 4.6, y: 8, w: 3, d: 3, z: Z0, h: altura, tom: i % 5 === 2 ? 'hi' : 'mid' });
+      }
     }
+    if (objetos?.livro) svg += livroDaMesa(p, objetos.livro);
     return svg;
   },
 };

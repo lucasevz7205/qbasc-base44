@@ -333,6 +333,14 @@
   fill: #a8862f;
 }
 
+.iso-solid.rf-faixa-erro > .iso-top {
+  fill: #c4566a;
+}
+
+.iso-solid.rf-faixa-erro > .iso-shade {
+  fill: #8e3547;
+}
+
 .rf-luzes {
   display: grid;
   gap: .35rem;

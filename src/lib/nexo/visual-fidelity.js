@@ -28,15 +28,18 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'fala',
     objetosReais: ['microfone', 'onda sonora', 'monitor com a legenda transcrita, que muda com as decisões', 'luzes de estado da mesa'],
   }),
-  'rf-1-6': kit(FIDELITY.PARCIAL, {
+  // As faixas da mesa (rf-faixas.mjs) mostram a voz e o texto devolvido: o estilo de fala muda a onda
+  // (regular, planejada, hesitante), o sotaque e a taxa por grupo mudam os erros no texto, e o livro
+  // de consulta (glossário, léxico) fica à mão no vocabulário.
+  'rf-1-6': kit(FIDELITY.TEMATICA, {
     cena: 'fala',
-    objetosReais: ['microfone','onda sonora','tela de legenda com texto transcrito'],
-    pendencia: "A estação e a legenda já são do assunto, mas sotaque, estilo de fala e vocabulário da Casa só aparecem como texto na legenda. Desenhá-los como objetos da cena.",
+    objetosReais: ['microfone','onda sonora com a assinatura do estilo de fala','texto devolvido, com os erros por grupo','livro de glossário e léxico','tela de legenda com texto transcrito'],
   }),
-  'rf-1-7': kit(FIDELITY.PARCIAL, {
+  // A latência é o atraso visível entre a faixa de voz e a faixa de texto; hipóteses parciais e
+  // finais, cortes de segmento e blocos mudam o texto devolvido (rf-faixas.mjs).
+  'rf-1-7': kit(FIDELITY.TEMATICA, {
     cena: 'fala',
-    objetosReais: ['microfone','onda sonora','tela de legenda com texto transcrito'],
-    pendencia: "A estação e a legenda já são do assunto, mas a latência só aparece como texto. Mostrá-la como atraso visível entre a onda sonora e o texto da legenda.",
+    objetosReais: ['microfone','onda sonora','texto devolvido com atraso visível','cortes de segmento','tela de legenda com texto transcrito'],
   }),
   'cp-9': kit(FIDELITY.PARCIAL, {
     cena: 'estado',

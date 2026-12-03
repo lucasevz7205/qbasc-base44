@@ -44,19 +44,20 @@ function etapas(cena, p) {
 /**
  * @param {object} cena  saída de cenaDe(bloco, mecanica, …)
  * A altura da figura sai do próprio desenho (enquadramento justo); só a largura é escolhida.
- * @param {{ width?: number, label?: string, legenda?: Array<{texto: string, tom: string}> }} [opcoes]
+ * `objetos` traz as faixas de voz e texto e o livro de consulta (rf-faixas.mjs).
+ * @param {{ width?: number, label?: string, legenda?: Array<{texto: string, tom: string}>, objetos?: object }} [opcoes]
  * @returns {string} SVG completo, com o rótulo de acessibilidade informado
  */
-export function benchRf(cena, { width = 520, label = 'Bancada de prática', legenda = null } = {}) {
+export function benchRf(cena, { width = 520, label = 'Bancada de prática', legenda = null, objetos = null } = {}) {
   const { x0, x1, y0, y1 } = ESTACAO;
   const pontos = [];
   for (const x of [x0, x1]) for (const y of [y0, y1]) pontos.push([x, y, Z_BASE]);
   // Peças altas: o monitor, ao fundo, e o microfone, na frente.
   const topo = MONITOR.z + MONITOR.h;
   pontos.push([MONITOR.x, MONITOR.y - 2, topo], [MONITOR.x + MONITOR.w, MONITOR.y - 2, topo], [MICROFONE.x - 4, MICROFONE.y, H_BASE + MICROFONE.altura]);
-  const { p, height } = enquadrarJusto(pontos, width, { margem: 6, azimuth: 68, elevation: 24 });
+  const { p, height } = enquadrarJusto(pontos, width, { margem: 6, azimuth: 68, elevation: 32 });
   const mesa = solidSvg(slabOf({ x: x0, y: y0, w: x1 - x0, d: y1 - y0, r: 6 }, Z_BASE, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' });
-  const corpo = [mesa, CENAS.fala.svg(p, { legenda })];
+  const corpo = [mesa, CENAS.fala.svg(p, { legenda, objetos })];
   const luzes = cena.luzes ?? [];
   if (cena.mecanica === 'ordenar') corpo.push(etapas(cena, p));
   if (luzes.length) corpo.push(lampadas(luzes, p));
