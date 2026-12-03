@@ -1,0 +1,466 @@
+{
+ "origem": "Extrato estrutural do kit KIT-ARR-LG-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03 (mapa-revisado.json e cartoes.json da entrega da Central): só ids, títulos e fonte de cada cartão. O kit segue em aprovação e não foi importado para src/data/kits.",
+ "mapa": {
+  "topico": "lg-3-8",
+  "materia": "lg",
+  "centro": "Organização retórica: generalização, exemplificação, descrição, definição, especificação",
+  "ramos": [
+   {
+    "id": "r1",
+    "t": "Organização retórica e Teoria da Estrutura Retórica",
+    "f": [
+     {
+      "id": "r1.1",
+      "t": "Retórica aqui não é persuasão"
+     },
+     {
+      "id": "r1.2",
+      "t": "Princípios da RST"
+     },
+     {
+      "id": "r1.3",
+      "t": "Núcleo × satélite e relações multinucleares"
+     },
+     {
+      "id": "r1.4",
+      "t": "Elaboração e seus seis pares"
+     },
+     {
+      "id": "r1.5",
+      "t": "Hierarquia relativa e direção geral↔particular"
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "t": "Generalização × especificação",
+    "f": [
+     {
+      "id": "r2.1",
+      "t": "Generalização: afirmar sobre a classe",
+      "f": [
+       {
+        "id": "r2.1.1",
+        "t": "Quatro marcas da generalização"
+       },
+       {
+        "id": "r2.1.2",
+        "t": "Graus: sem ressalva × com ressalva"
+       },
+       {
+        "id": "r2.1.3",
+        "t": "Generalização × ideia principal × hiperônimo"
+       }
+      ]
+     },
+     {
+      "id": "r2.2",
+      "t": "Especificação: tornar preciso o amplo",
+      "f": [
+       {
+        "id": "r2.2.1",
+        "t": "Dois modos: restringir × discriminar"
+       },
+       {
+        "id": "r2.2.2",
+        "t": "Marcas e número anunciado"
+       },
+       {
+        "id": "r2.2.3",
+        "t": "Especificação × reformulação"
+       }
+      ]
+     },
+     {
+      "id": "r2.3",
+      "t": "Ordem lógica da lei (LC nº 95/1998)"
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "t": "Exemplificação, definição e descrição",
+    "f": [
+     {
+      "id": "r3.1",
+      "t": "Exemplificação: caso que ilustra o geral",
+      "f": [
+       {
+        "id": "r3.1.1",
+        "t": "Marcas da exemplificação"
+       },
+       {
+        "id": "r3.1.2",
+        "t": "Três propriedades do exemplo"
+       },
+       {
+        "id": "r3.1.3",
+        "t": "Exemplo × evidência × argumento de autoridade"
+       }
+      ]
+     },
+     {
+      "id": "r3.2",
+      "t": "Definição: delimitar o sentido do termo",
+      "f": [
+       {
+        "id": "r3.2.1",
+        "t": "Três peças: termo, gênero próximo, diferença"
+       },
+       {
+        "id": "r3.2.2",
+        "t": "Marcas e cadeia de definições"
+       },
+       {
+        "id": "r3.2.3",
+        "t": "Lexicográfica, enciclopédica e terminológica"
+       },
+       {
+        "id": "r3.2.4",
+        "t": "Qualidades da boa definição"
+       }
+      ]
+     },
+     {
+      "id": "r3.3",
+      "t": "Descrição: dizer como algo é",
+      "f": [
+       {
+        "id": "r3.3.1",
+        "t": "Operações da sequência descritiva (Adam)"
+       },
+       {
+        "id": "r3.3.2",
+        "t": "Fragmentação × qualificação"
+       },
+       {
+        "id": "r3.3.3",
+        "t": "Sequência sem ordem fixa e quadro estático"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "t": "Testes para discriminar as funções",
+    "f": [
+     {
+      "id": "r4.1",
+      "t": "Teste da troca: exemplo × especificação"
+     },
+     {
+      "id": "r4.2",
+      "t": "Teste da inversão: definição × generalização"
+     },
+     {
+      "id": "r4.3",
+      "t": "Definição × descrição"
+     },
+     {
+      "id": "r4.4",
+      "t": "Descrição × narração e descrição × prescrição"
+     },
+     {
+      "id": "r4.5",
+      "t": "Marcadores polissêmicos e alvo da relação"
+     }
+    ]
+   },
+   {
+    "id": "r5",
+    "t": "Organização retórica na Câmara e na prova",
+    "f": [
+     {
+      "id": "r5.1",
+      "t": "RICD e manuais da Câmara"
+     },
+     {
+      "id": "r5.2",
+      "t": "Mapear o parágrafo em quatro passos"
+     },
+     {
+      "id": "r5.3",
+      "t": "Molde da resposta discursiva"
+     },
+     {
+      "id": "r5.4",
+      "t": "Como o Cebraspe cobra o tópico"
+     }
+    ]
+   }
+  ]
+ },
+ "cartoes": [
+  {
+   "id": "lg-3-8-c01",
+   "no": "r1.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 2, 4, 11"
+  },
+  {
+   "id": "lg-3-8-c02",
+   "no": "r1.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 3"
+  },
+  {
+   "id": "lg-3-8-c03",
+   "no": "r1.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 3, 11"
+  },
+  {
+   "id": "lg-3-8-c04",
+   "no": "r1.4",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 4"
+  },
+  {
+   "id": "lg-3-8-c05",
+   "no": "r1.4",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 4, 11"
+  },
+  {
+   "id": "lg-3-8-c06",
+   "no": "r1.5",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 6"
+  },
+  {
+   "id": "lg-3-8-c07",
+   "no": "r1.5",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 4"
+  },
+  {
+   "id": "lg-3-8-c08",
+   "no": "r2.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 5"
+  },
+  {
+   "id": "lg-3-8-c09",
+   "no": "r2.1.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 5"
+  },
+  {
+   "id": "lg-3-8-c10",
+   "no": "r2.1.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 5, 14"
+  },
+  {
+   "id": "lg-3-8-c11",
+   "no": "r2.1.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 5, 11; 5. Coesão e coerência textual (aula), p. 22–23"
+  },
+  {
+   "id": "lg-3-8-c12",
+   "no": "r2.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 5"
+  },
+  {
+   "id": "lg-3-8-c13",
+   "no": "r2.2.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 5"
+  },
+  {
+   "id": "lg-3-8-c14",
+   "no": "r2.2.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 6, 14"
+  },
+  {
+   "id": "lg-3-8-c15",
+   "no": "r2.2.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 14"
+  },
+  {
+   "id": "lg-3-8-c16",
+   "no": "r2.2.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 5, 11, 14"
+  },
+  {
+   "id": "lg-3-8-c17",
+   "no": "r2.3",
+   "fonte": "LC nº 95/1998, art. 11, III, c (conforme Etapa 15 · Cap. 3.8, p. 5, 13)"
+  },
+  {
+   "id": "lg-3-8-c18",
+   "no": "r2.3",
+   "fonte": "LC nº 95/1998, art. 11, III, d (conforme Etapa 15 · Cap. 3.8, p. 5, 13)"
+  },
+  {
+   "id": "lg-3-8-c19",
+   "no": "r3.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 6"
+  },
+  {
+   "id": "lg-3-8-c20",
+   "no": "r3.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 10, 11"
+  },
+  {
+   "id": "lg-3-8-c21",
+   "no": "r3.1.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 6, 11, 14"
+  },
+  {
+   "id": "lg-3-8-c22",
+   "no": "r3.1.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 6"
+  },
+  {
+   "id": "lg-3-8-c23",
+   "no": "r3.1.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 5, 6, 14"
+  },
+  {
+   "id": "lg-3-8-c24",
+   "no": "r3.1.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 6–7, 11, 21, 23"
+  },
+  {
+   "id": "lg-3-8-c25",
+   "no": "r3.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 7"
+  },
+  {
+   "id": "lg-3-8-c26",
+   "no": "r3.2.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 7, 15"
+  },
+  {
+   "id": "lg-3-8-c27",
+   "no": "r3.2.1",
+   "fonte": "RICD, art. 100, caput (conforme Etapa 15 · Cap. 3.8, p. 7)"
+  },
+  {
+   "id": "lg-3-8-c28",
+   "no": "r3.2.2",
+   "fonte": "RICD, arts. 100 e 126 (conforme Etapa 15 · Cap. 3.8, p. 7–8)"
+  },
+  {
+   "id": "lg-3-8-c29",
+   "no": "r3.2.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 8"
+  },
+  {
+   "id": "lg-3-8-c30",
+   "no": "r3.2.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 8, 9"
+  },
+  {
+   "id": "lg-3-8-c31",
+   "no": "r3.2.4",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 8"
+  },
+  {
+   "id": "lg-3-8-c32",
+   "no": "r3.2.4",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 8"
+  },
+  {
+   "id": "lg-3-8-c33",
+   "no": "r3.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 8"
+  },
+  {
+   "id": "lg-3-8-c34",
+   "no": "r3.3.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 8"
+  },
+  {
+   "id": "lg-3-8-c35",
+   "no": "r3.3.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 9"
+  },
+  {
+   "id": "lg-3-8-c36",
+   "no": "r3.3.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 8, 11"
+  },
+  {
+   "id": "lg-3-8-c37",
+   "no": "r3.3.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 9"
+  },
+  {
+   "id": "lg-3-8-c38",
+   "no": "r3.3.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 9"
+  },
+  {
+   "id": "lg-3-8-c39",
+   "no": "r4.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 6"
+  },
+  {
+   "id": "lg-3-8-c40",
+   "no": "r4.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 6"
+  },
+  {
+   "id": "lg-3-8-c41",
+   "no": "r4.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 12"
+  },
+  {
+   "id": "lg-3-8-c42",
+   "no": "r4.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 8, 11, 15"
+  },
+  {
+   "id": "lg-3-8-c43",
+   "no": "r4.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 9, 15"
+  },
+  {
+   "id": "lg-3-8-c44",
+   "no": "r4.4",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 11, 14"
+  },
+  {
+   "id": "lg-3-8-c45",
+   "no": "r4.4",
+   "fonte": "RICD, art. 100, § 2º (conforme Etapa 15 · Cap. 3.8, p. 8, 19)"
+  },
+  {
+   "id": "lg-3-8-c46",
+   "no": "r4.5",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 14"
+  },
+  {
+   "id": "lg-3-8-c47",
+   "no": "r4.5",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 14, 15"
+  },
+  {
+   "id": "lg-3-8-c48",
+   "no": "r5.1",
+   "fonte": "Manual da Câmara (conforme Etapa 15 · Cap. 3.8, p. 13)"
+  },
+  {
+   "id": "lg-3-8-c49",
+   "no": "r5.1",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 19 (gabarito do item inédito 13)"
+  },
+  {
+   "id": "lg-3-8-c50",
+   "no": "r5.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 12"
+  },
+  {
+   "id": "lg-3-8-c51",
+   "no": "r5.2",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 12"
+  },
+  {
+   "id": "lg-3-8-c52",
+   "no": "r5.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 12–13"
+  },
+  {
+   "id": "lg-3-8-c53",
+   "no": "r5.3",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 13"
+  },
+  {
+   "id": "lg-3-8-c54",
+   "no": "r5.4",
+   "fonte": "Etapa 15 · Cap. 3.8, p. 14"
+  }
+ ]
+}

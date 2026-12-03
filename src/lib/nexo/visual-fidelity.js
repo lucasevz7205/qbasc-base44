@@ -85,6 +85,14 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'word',
     objetosReais: ['janela do Word','guias da faixa de opções, a aberta acende','faixa de opções com grupos','régua','página com o objeto do assunto (arquivo, foto, vídeo, título, caixa Salvar como)','Painel de Navegação e páginas lado a lado'],
   }),
+  // LG 3.8 (anatomy/lg38-bench.mjs): a figura é a folha com os períodos do próprio caso; a etiqueta de
+  // função sai da margem de cada período conforme a decisão e só ganha ✓ ou ✕ depois de conferir.
+  'lg-3-8': kit(FIDELITY.TEMATICA, {
+    cena: 'paragrafo',
+    objetosReais: ['folha com o parágrafo em análise, um período por linha', 'letra de cada período, a mesma da lista de comandos',
+      'etiqueta de função na margem do período (núcleo, satélite, generaliza, restringe, discrimina, exemplifica, define, descreve, lista aberta ou fechada)',
+      'posição de cada período no molde da resposta discursiva', 'marca de certo ou errado na etiqueta depois de conferir'],
+  }),
 });
 
 export function fidelityOf(topicId) {
