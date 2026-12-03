@@ -291,12 +291,26 @@
   min-height: 44px;
 }
 
-@media (max-width: 520px) {
-  .ti14-ordem li {
-    grid-template-columns: auto 1fr;
-  }
-
-  .ti14-ordem .ti14-botao {
-    grid-column: span 1;
-  }
+/* Regra geral do Laboratório Visual: a figura fica condensada e divide a tela com os comandos e a
+   correção. Quem decide vê o cenário mudar sem rolar a página. */
+.ti14-practice { container-type: inline-size; }
+.ti14-instrumento { background: var(--qb-navy-deep); }
+.ti14-instrumento svg { display: block; width: 100%; height: auto; max-height: 44vh; margin-inline: auto; }
+/* Tela estreita: a figura fica presa no topo, baixa, e as opções rolam por baixo dela. */
+@container (max-width: 719.98px) {
+  .ti14-bloco > .ti14-instrumento { position: sticky; top: var(--qb-sticky-top, .25rem); z-index: 2; padding: .25rem; box-shadow: 0 8px 14px -8px rgb(0 0 0 / .7); }
+  .ti14-bloco > .ti14-instrumento svg { max-height: 27vh; }
+  .ti14-bloco { gap: .55rem; }
+  /* As setas continuam na mesma linha do texto: a lista de etapas não dobra de altura. */
+  .ti14-ordem li { gap: .3rem; padding: .3rem .4rem; }
+}
+/* Tela larga: figura à esquerda, parada; caso, comandos e correção à direita. */
+@container (min-width: 720px) {
+  .ti14-bloco { grid-template-columns: minmax(0, 1.15fr) minmax(260px, 1fr); column-gap: 1.25rem; row-gap: 0; align-items: start; }
+  .ti14-bloco > * { grid-column: 2; margin-bottom: .75rem; }
+  .ti14-bloco > .ti14-instrumento { grid-column: 1; grid-row: 1 / span 24; position: sticky; top: .75rem; margin-bottom: 0; }
+  .ti14-controles { gap: .5rem; }
+  /* As opções de cada decisão ficam lado a lado: a coluna de comandos cabe na altura da figura. */
+  .ti14-opcoes { display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding: .2rem .65rem .3rem; }
+  .ti14-rede { padding: .2rem .65rem; }
 }
