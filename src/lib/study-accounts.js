@@ -347,6 +347,26 @@ export const loadPersonalStudy = createServerFn({ method: 'POST' })
     return { profile, records };
   });
 
+// Grava o perfil com o nome e o concurso informados no cadastro. Só cria: uma conta que já tem perfil
+// (inclusive o status que a administração definiu) nunca é alterada por aqui.
+export const saveSignupProfile = createServerFn({ method: 'POST' })
+  .middleware([requireUser])
+  .validator(z.object({ name: z.string().trim().max(120), exam: z.string().trim().max(160) }).strict())
+  .handler(async ({ context, data }) => {
+    const { user } = context;
+    if (user.role !== 'user') return { created: false };
+    const id = accountId.parse(user.id);
+    const entities = context.getBase44().asServiceRole.entities;
+    const created = await write(entities, ACCOUNT_COLLECTION, id, {
+      name: data.name || user.full_name || user.name || 'Candidato',
+      email: user.email || '',
+      status: 'pending',
+      exam: data.exam,
+      requestedAt: new Date().toISOString(),
+    }, true);
+    return { created: Boolean(created) };
+  });
+
 export const writePersonalStudy = createServerFn({ method: 'POST' })
   .middleware([requireUser])
   .validator(z.object({ collection: z.enum(PERSONAL_WRITE), id: documentId, value: document }).strict())
