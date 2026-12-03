@@ -27,5 +27,5 @@ export const PENDING_REGISTRATION = Object.freeze([
   'src/lib/nexo/revision-activities.js: somar kitPracticeActivities() a REVISION_ACTIVITIES e, no portão curado, enviar activity.revision.kitPractice a recommendKitPractice (antes do ramo de anatomyPractice).',
   'src/lib/nexo/visual-revision-topics.js: criar atalhos NEXO para cp-9, cp-10 e ti-1-1 (requiresMap: false), mantendo ti-1-1 restrito ao admin.',
   'src/components/qb/architect/NexoControlledPilot.jsx: renderizar NexoCp9Practice, NexoCp10Practice ou NexoTi11Practice quando revision.kitPractice existir, conforme kitPracticeComponentFor(topicId).',
-  'src/lib/qb-real-model.js: nenhuma mudança; ti-1-1 continua studyOnly (admin-only).',
+  'src/lib/qb-real-model.js: ti-1-1 entra no Treinar (deixa de ser studyOnly), ainda só para admin.',
 ]);

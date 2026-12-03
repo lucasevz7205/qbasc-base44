@@ -69,7 +69,9 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   // O edital legado reúne Office em TI 1. Abra Word como assunto de estudo
   // sem substituir o agrupador, alterar a cobertura oficial ou gravar dados.
   const parentOffice = topics['ti-1'];
-  // TI 1.4 (OneDrive) é recorte do Controle de Estudo, como TI 1.1 (Word): só para admin, sem tocar no edital.
+  // TI 1.1 (Word) é item oficial do edital (Tutory 1.1): entra no Treinar com caminho próprio.
+  // TI 1.4 (OneDrive) segue como recorte de estudo, fora do Treinar. Os dois só para admin, sem tocar no edital.
+  const officeTreinarKits = new Set(['ti-1-1']);
   const officeStudyKits = ['ti-1-1', 'ti-1-4']
     .map(id => centralKits.revisions.find(kit => kit.topico === id && kit.mapa))
     .filter(kit => kit && !topics[kit.topico]);
@@ -77,7 +79,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     officeStudyKits.forEach((word, index) => {
       const t = {
         id: word.topico, subjectId: 'ti', num: word.topico === 'ti-1-1' ? '1.1' : '1.4', title: word.mapa.centro,
-        parentTopicId: parentOffice.id, studyOnly: true, known: true,
+        parentTopicId: parentOffice.id, studyOnly: !officeTreinarKits.has(word.topico), known: true,
         status: 'not-started', foraEdital: false, ...zero(),
         resources: { questions: 0, maps: [], cards: 0, revision: [], materials: [] },
       };
