@@ -18,6 +18,7 @@ function CtcBoard({ board, onConfirm }) {
   return <>
     <Rf12CtcDisplay input={path}
       groups={groups.map(group => group.labels.join('')).join(' | ')}
+      removed={groups.flatMap((group, i) => removed.includes(group.start) ? [i] : [])}
       output={stage === 'merge' ? null : groups.filter(group => !removed.includes(group.start)).map(group => group.labels[0]).join('')} />
     <ol className="nexo-revision-symbols" aria-label="Caminho CTC por quadro">
       {path.map((symbol, index) => <li key={index} aria-label={`Quadro ${index + 1}: ${symbolName(symbol)}`}>
@@ -99,7 +100,7 @@ export default function NexoRfAsrPractice({ board, revealed, onReveal }) {
       {board.path ? <>
         <Rf12CtcDisplay input={['A', 'A', BRANCO, 'A']}
           groups={labStep >= 1 ? 'A | ' + BRANCO + ' | A' : ''}
-          output={labStep === 2 ? 'AA' : null} />
+          removed={[1]} output={labStep === 2 ? 'AA' : null} />
         <div className="nexo-pilot-actions" role="group" aria-label="Demonstrar CTC">
           {['Quadros', 'Fundir adjacentes', 'Retirar brancos'].map((label, i) =>
             <button key={label} type="button" className="qb-btn qb-btn--secondary"

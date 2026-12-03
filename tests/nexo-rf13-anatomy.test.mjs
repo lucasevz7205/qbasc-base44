@@ -47,3 +47,37 @@ test('curated RF 1.3 gets a recommendation even when the saved source is not an 
   assert.equal(recommendRf13Visual(entry, [], []).status, 'review');
   assert.equal(recommendRf13Visual({ ...entry, revision: {} }, subjects, []).status, 'review');
 });
+
+// Verossimilhança: a figura mostra objetos do assunto, sai do mesmo modelo e não entrega o gabarito.
+const { rf13Figura, contarNoSvg, CENA_MODELOS } = await import('../src/lib/nexo/anatomy/rf-modelos-figura.mjs');
+const { fidelityOf } = await import('../src/lib/nexo/visual-fidelity.js');
+
+test('RF 1.3: a figura traz a gravação de origem e uma peça própria para cada opção', () => {
+  assert.equal(fidelityOf('rf-1-3').cena, CENA_MODELOS);
+  for (const { revision: { rf13Visual: { example, practice } } } of RF13_VISUAL_ACTIVITIES) {
+    for (const exercise of [example, practice]) {
+      const vazia = rf13Figura(exercise, [null, null]);
+      assert.match(vazia, /data-cena="modelos"/);
+      assert.match(vazia, /data-peca="mic"/);
+      assert.equal(contarNoSvg(vazia, 'rfm-est--vazia'), 2);
+      exercise.controls.forEach((control, i) => {
+        assert.ok(control.options.every(option => option.peca), control.label + ': opção sem peça');
+        const [a, b] = [0, 1].map(j => rf13Figura(exercise, i ? [null, j] : [j, null]));
+        assert.notEqual(a, b, control.label + ': as duas opções desenham objetos diferentes');
+      });
+    }
+    assert.notEqual(rf13Figura(example, example.correct).replace(/aria-label="[^"]*"/, ''), rf13Figura(practice, practice.correct).replace(/aria-label="[^"]*"/, ''));
+  }
+});
+
+test('RF 1.3: acerto e erro só entram na figura com o resultado da conferência', () => {
+  for (const { revision: { rf13Visual: { practice } } } of RF13_VISUAL_ACTIVITIES) {
+    const errada = practice.correct.map(value => 1 - value);
+    for (const selecao of [practice.correct, errada]) {
+      const antes = rf13Figura(practice, selecao);
+      assert.equal(contarNoSvg(antes, 'rfm-est--ok') + contarNoSvg(antes, 'rfm-est--erro'), 0);
+    }
+    assert.equal(contarNoSvg(rf13Figura(practice, practice.correct, routeRf13(practice, practice.correct)), 'rfm-est--ok'), 2);
+    assert.equal(contarNoSvg(rf13Figura(practice, errada, routeRf13(practice, errada)), 'rfm-est--erro'), 2);
+  }
+});

@@ -20,7 +20,8 @@ import { rf15Bench } from '../src/lib/nexo/anatomy/rf15-bench.mjs';
 import { rf16Bench } from '../src/lib/nexo/anatomy/rf16-bench.mjs';
 import { rf17Bench } from '../src/lib/nexo/anatomy/rf17-bench.mjs';
 
-const PRATICAS = ['anatomyPractice', 'kitPractice'];
+// `board` é a prática do RF 1.2 e `rf13Visual`, a do RF 1.3.
+const PRATICAS = ['anatomyPractice', 'kitPractice', 'board', 'rf13Visual'];
 
 test('o registro de verossimilhança é bem formado', () => {
   assert.deepEqual(validateFidelity(), []);
@@ -46,7 +47,7 @@ test('a regra recusa tema sem objetos reais e figura incompleta sem pendência',
 });
 
 test('só kit temático segue para o aluno; parcial e genérico ficam no estudo do admin', () => {
-  for (const topicId of ['ti-1-4', 'rf-1', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'ti-1-1', 'cp-9', 'cp-10']) assert.equal(kitProntoParaAluno(topicId), true, topicId);
+  for (const topicId of ['ti-1-4', 'rf-1', 'rf-1-2', 'rf-1-3', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'ti-1-1', 'cp-9', 'cp-10']) assert.equal(kitProntoParaAluno(topicId), true, topicId);
 });
 
 // Cada kit parcial traz, em toda figura, a cena com os objetos do assunto declarada no registro.
