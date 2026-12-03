@@ -159,7 +159,7 @@ test('RF 1.5 e RF 1.6 são assuntos distintos e mantêm as respostas e os cartõ
   assert.ok(QB_DATA.questionBank.some(q => q.id === 'rf-1-q17' && q.topicId === 'rf-1'));
 });
 
-test('TI 1.1 aparece em Estudo mesmo se o edital só contém o agrupador TI 1', () => {
+test('TI 1.1 aparece em Estudo e no Treinar mesmo se o edital só contém o agrupador TI 1', () => {
   const centralKitModules = readKitModulesFromDisk();
   const parent = { id: 'ti-1', sigla: 'TI', materia: 'Tecnologia da Informação', num: '1', titulo: 'Microsoft 365', status: 'revisando' };
   const question = { id: 'legacy-office', cap: 'TI-1', topico: 'ti-1', enunciado: 'Questão do agrupador.', gabarito: 'C' };
@@ -176,7 +176,7 @@ test('TI 1.1 aparece em Estudo mesmo se o edital só contém o agrupador TI 1', 
   assert.equal(word.resources.questions, 36);
   assert.equal(QB_DATA.mindMaps.find(m => m.topicId === word.id).nodes.length, 31);
   assert.equal(QB_DATA.questionBank.find(q => q.id === question.id).topicId, ti.id);
-  assert.deepEqual(QB_EDITAL.subjects.find(s => s.id === 'ti').topics.map(t => t.id), ['ti-1']);
+  assert.deepEqual(QB_EDITAL.subjects.find(s => s.id === 'ti').topics.map(t => t.id), ['ti-1', 'ti-1-1']);
   assert.deepEqual(existing, before);
   assert.ok(!run('user').QB_DATA.studySubjects[0].topics.some(t => t.id === word.id));
   assert.equal(run('admin', existing, {}).QB_DATA.studySubjects[0].topics.length, 1);

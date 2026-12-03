@@ -1,5 +1,5 @@
 // Práticas visuais NEXO do TI 1.1 (Microsoft Word, Microsoft 365).
-// O TI 1.1 é admin-only (`studyOnly` em qb-real-model.js); este módulo não altera esse registro.
+// O TI 1.1 é admin-only e aparece no Treinar (qb-real-model.js); este módulo não altera esse registro.
 // Uma prática por Tópico direto do Núcleo, com citações restritas ao próprio Tópico.
 import ti11Mapa from '../../data/kits/ti/ti-1-1/mapa.json' with { type: 'json' };
 import ti11Cartoes from '../../data/kits/ti/ti-1-1/cartoes.json' with { type: 'json' };
