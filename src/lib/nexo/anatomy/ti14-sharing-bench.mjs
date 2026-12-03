@@ -1,86 +1,97 @@
-// Bancada isométrica do TI 1.4 · Compartilhamento e permissões, como a janela de compartilhamento
-// do OneDrive: barra do link, dois seletores em segmentos (escopo e permissão) e uma lista de
-// pessoas, cada uma com duas lâmpadas (abre, edita). Cada lâmpada acende exatamente quando o
+// Bancada do TI 1.4 · Compartilhamento e permissões, desenhada como a caixa Compartilhar do OneDrive:
+// configurações do link (para quem o link funciona), permissão (editar ou visualizar), botão Copiar link
+// e a lista de pessoas, cada uma com dois selos (abre, edita). Cada selo acende exatamente quando o
 // modelo de acesso (acessoDoLink) diz que a pessoa abre ou edita.
 // Função pura: mesmo estado → mesmo SVG.
 
-import {
-  cylinder, depthOf, figureSvg, lineOnTop, lineSvg, slabOf, solidSvg,
-} from './iso-kit.mjs';
-import { BASE_TOPO, ON, OFF, base, projecao } from './onedrive-parts.mjs';
+import { figureSvg } from './iso-kit.mjs';
+import { LINK_PEOPLE } from '../ti14-practices.js';
+import { C, ICONES, OFF, ON, P, R, T, janela, monitor } from './onedrive-parts.mjs';
 
 const ESCOPOS = ['especificas', 'organizacao', 'qualquer'];
 const PERMISSOES = ['ver', 'editar'];
+// Rótulos iguais aos das opções da prática (fonte do kit). A interface da Microsoft pode usar outros nomes.
+const ROTULO_ESCOPO = { especificas: 'Pessoas específicas', organizacao: 'Pessoas da organização', qualquer: 'Qualquer pessoa com o link' };
+const ROTULO_PERMISSAO = { editar: 'Editar', ver: 'Visualizar' };
+const CADASTRO = new Map(LINK_PEOPLE.map(pessoa => [pessoa.id, pessoa]));
 
-const Z_JANELA = BASE_TOPO;
-const H_JANELA = 3;
-const Z_TOPO = Z_JANELA + H_JANELA;
+const W = 142;
+const D = 94;
 
-// Seletor em segmentos: trilho com N vagas e um bloco levantado sobre a vaga escolhida.
-function seletor({ x, y, largura, opcoes, indice }, p) {
-  let svg = solidSvg(slabOf({ x, y, w: largura, d: 9, r: 4 }, Z_TOPO, 1.2, p, 8, 0.2), { tone: 'mid', crease: 'faint' });
-  const passo = largura / opcoes;
-  for (let i = 1; i < opcoes; i += 1) {
-    svg += lineSvg(lineOnTop([x + i * passo, y + 2], [x + i * passo, y + 7], Z_TOPO + 1.2, p), { tone: 'faint' });
-  }
-  if (indice >= 0) {
-    svg += solidSvg(slabOf({ x: x + indice * passo + 1.2, y: y + 1, w: passo - 2.4, d: 7, r: 3 }, Z_TOPO + 1.2, 3, p, 8, 0.3), {
-      tone: 'hi', crease: 'faint',
-    });
-  }
-  return svg;
+// Opção de escolha única: botão de rádio, rótulo e realce na linha escolhida.
+function opcao(x, y, largura, rotulo, escolhida, marca) {
+  return (escolhida ? R(x, y, largura, 7, 'od-escolhida', 1.2) : '')
+    + C(x + 4, y + 3.5, 1.9, escolhida ? 'od-radio od-radio--on' : 'od-radio')
+    + (escolhida ? C(x + 4, y + 3.5, 0.9, 'od-ponto-ativo') : '')
+    + (marca ? ICONES[marca](x + 8, y + 1.1, 0.48) : '')
+    + T(x + (marca ? 14.4 : 8.4), y + 4.8, rotulo, { cls: escolhida ? 'od-t' : 'od-t od-suave', size: 3.2 });
+}
+
+// Selo de acesso de uma pessoa: aceso com visto, ou apagado com traço.
+function selo(x, y, aceso) {
+  return aceso
+    ? `<g class="od-selo ${ON}" data-lit="">${C(x, y, 2.9, 'od-ok-cheio')}${P(`M${x - 1.5} ${y + 0.1}l1.1 1.1 1.9-2.2`, 'od-ok-visto')}</g>`
+    : `<g class="od-selo ${OFF}">${C(x, y, 2.9, 'od-pendente')}${P(`M${x - 1.3} ${y}h2.6`, 'od-traco')}</g>`;
+}
+
+function etiquetaDe(x, y, texto, cls) {
+  const largura = texto.length * 1.5 + 3;
+  return { svg: R(x, y - 2.9, largura, 4.2, cls, 1) + T(x + largura / 2, y + 0.2, texto, { cls: 'od-t od-mini', size: 2.5, anchor: 'middle' }), largura };
 }
 
 /**
- * @param {{ escopo: string, permissao: string }} estado
- * @param {Array<{ id: string, abre: boolean, edita: boolean }>} pessoas  saída de acessoDoLink
+ * @param {{ escopo: string|null, permissao: string|null }} estado
+ * @param {Array<{ id: string, nome?: string, abre: boolean, edita: boolean }>} pessoas  saída de acessoDoLink
  * @param {{ width?: number, height?: number, label?: string }} [opcoes]
  * @returns {string} SVG completo, pronto para inserir em um contêiner
  */
 export function ti14SharingBench({ escopo, permissao }, pessoas, { width = 520, height = 340, label } = {}) {
-  // Estado sem escolha (null): seletores sem bloco levantado e lâmpadas apagadas.
+  // Estado sem escolha (null): nenhuma opção marcada e selos apagados.
   if (escopo !== null && !ESCOPOS.includes(escopo)) throw new Error('escopo inválido: ' + escopo);
   if (permissao !== null && !PERMISSOES.includes(permissao)) throw new Error('permissão inválida: ' + permissao);
 
-  const p = projecao(width, height, 24);
-  const corpo = [base(p)];
+  const { pecas, tela, w: larguraTela } = monitor(width, height, { w: 158, h: D + 10 });
+  let ui = '';
 
-  // Janela de compartilhamento.
-  corpo.push(solidSvg(slabOf({ x: -70, y: -46, w: 140, d: 92, r: 4 }, Z_JANELA, H_JANELA, p, 8, 0.4), { tone: 'hi', crease: 'faint' }));
+  // Configurações do link: para quem o link funciona.
+  ui += T(4, 12.6, 'Para quem o link funciona', { cls: 'od-t od-rotulo', size: 2.9 });
+  ESCOPOS.forEach((valor, i) => { ui += opcao(3, 14.6 + i * 7.6, 70, ROTULO_ESCOPO[valor], escopo === valor); });
 
-  // Barra do link: trilho comprido com o texto do endereço.
-  corpo.push(solidSvg(slabOf({ x: -62, y: -40, w: 124, d: 9, r: 3 }, Z_TOPO, 1.2, p, 8, 0.2), { tone: 'mid', crease: 'faint' }));
-  corpo.push(lineSvg(lineOnTop([-56, -35.5], [-14, -35.5], Z_TOPO + 1.2, p), { tone: 'mid' }));
+  // Permissão do link e botão Copiar link.
+  ui += T(80, 12.6, 'O que a pessoa pode fazer', { cls: 'od-t od-rotulo', size: 2.9 });
+  ui += opcao(79, 14.6, 58, ROTULO_PERMISSAO.editar, permissao === 'editar', 'lapis');
+  ui += opcao(79, 22.2, 58, ROTULO_PERMISSAO.ver, permissao === 'ver', 'olho');
+  ui += R(79, 30.6, 58, 6.4, 'od-botao', 1.4) + T(108, 35, 'Copiar link', { cls: 'od-t od-botao-texto', size: 3.1, anchor: 'middle' });
 
-  // Seletores: escopo (três segmentos) e permissão (dois segmentos).
-  corpo.push(seletor({ x: -62, y: -24, largura: 78, opcoes: 3, indice: escopo === null ? -1 : ESCOPOS.indexOf(escopo) }, p));
-  corpo.push(seletor({ x: 24, y: -24, largura: 38, opcoes: 2, indice: permissao === null ? -1 : PERMISSOES.indexOf(permissao) }, p));
-
-  // Pessoas: uma linha por pessoa, avatar à esquerda, lâmpadas "abre" e "edita" à direita.
-  const total = Math.max(pessoas.length, 1);
-  const passo = Math.min(10, 52 / total);
-  const linhas = pessoas.map((pessoa, i) => {
-    const y = -6 + i * passo;
-    return { pessoa, y, depth: depthOf([0, y, Z_TOPO], p) };
-  }).sort((a, b) => a.depth - b.depth);
-  for (const linha of linhas) {
-    const { pessoa, y } = linha;
-    corpo.push(solidSvg(slabOf({ x: -62, y: y - 3.4, w: 124, d: 6.8, r: 2 }, Z_TOPO, 1, p, 8, 0.2), { tone: 'lo', crease: 'faint' }));
-    corpo.push(solidSvg(cylinder(-56, y, 2.6, Z_TOPO + 1, 1.6, p, 16, 0.2), { tone: 'mid', crease: 'faint' }));
-    corpo.push(lineSvg(lineOnTop([-48, y], [-20, y], Z_TOPO + 1, p), { tone: 'lo' }));
-    for (const [coluna, x] of [['abre', 22], ['edita', 46]]) {
-      const aceso = Boolean(pessoa[coluna]);
-      corpo.push(solidSvg(cylinder(x, y, 2.8, Z_TOPO + 1, 2.4, p, 20, 0.3), {
-        tone: aceso ? 'hi' : 'lo', crease: 'faint', lit: aceso, className: aceso ? ON : OFF,
-      }));
+  // Lista de pessoas: quem abre e quem edita com esta configuração.
+  ui += P(`M3 40.4h${W - 6}`, 'od-divisoria');
+  ui += T(4, 45.6, 'Quem tenta usar o link', { cls: 'od-t od-rotulo', size: 2.9 });
+  ui += T(113, 45.6, 'Abre', { cls: 'od-t od-rotulo', size: 2.9, anchor: 'middle' });
+  ui += T(130, 45.6, 'Edita', { cls: 'od-t od-rotulo', size: 2.9, anchor: 'middle' });
+  const passo = Math.min(9.2, (D - 48) / Math.max(pessoas.length, 1));
+  pessoas.forEach((pessoa, i) => {
+    const y = 47.4 + i * passo;
+    const meio = y + passo / 2;
+    const cadastro = CADASTRO.get(pessoa.id) ?? {};
+    const nome = pessoa.nome ?? cadastro.nome ?? pessoa.id;
+    if (i) ui += P(`M3 ${y}h${W - 6}`, 'od-divisoria od-divisoria--fina');
+    ui += ICONES.pessoa(4, meio - 3.2, 0.64) + T(12.6, meio + 1.2, nome, { size: 3.2 });
+    let x = 14 + nome.length * 1.78;
+    for (const [mostra, texto, cls] of [[cadastro.listada, 'Destinatário', 'od-tag od-tag--lista'], [cadastro.externa, 'Externo', 'od-tag od-tag--externo']]) {
+      if (!mostra) continue;
+      const tag = etiquetaDe(x, meio + 0.9, texto, cls);
+      ui += tag.svg;
+      x += tag.largura + 1.6;
     }
-  }
+    ui += selo(113, meio, Boolean(pessoa.abre)) + selo(130, meio, Boolean(pessoa.edita));
+  });
 
+  const caixa = janela({ x: (larguraTela - W) / 2, y: 1.8, w: W, d: D, titulo: 'Compartilhar “Orçamento.xlsx”', icone: 'nuvem' }, ui);
   const rotulo = label ?? `Bancada de compartilhamento: escopo ${escopo ?? 'sem escolha'}, permissão ${permissao ?? 'sem escolha'}`;
-  return figureSvg({ width, height, label: rotulo, body: corpo.join('') });
+  return figureSvg({ width, height, label: rotulo, body: pecas + tela(caixa) });
 }
 
-// Lâmpadas acesas por configuração, para conferência de testes.
+// Selos acesos por configuração, para conferência de testes.
 export function lampadasAcesas(pessoas) {
   return pessoas.reduce((total, pessoa) => total + Number(Boolean(pessoa.abre)) + Number(Boolean(pessoa.edita)), 0);
 }

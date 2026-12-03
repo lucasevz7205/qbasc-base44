@@ -16,7 +16,7 @@ const ROTULO_RECURSO = { historico: 'Histórico de versões', lixeira: 'Lixeira'
 
 // ---------- Instrumentos (SVG). O estado desenhado vem do mesmo modelo que corrige. ----------
 
-// Bancada isométrica (kit Anatomy). Sem escolha, seletores sem detente e lâmpadas apagadas.
+// Monitor com a caixa Compartilhar (kit Anatomy). Sem escolha, nenhuma opção marcada e selos apagados.
 function BancadaAcesso({ escopo, permissao }) {
   const pessoas = escopo
     ? acessoDoLink({ escopo, permissao: permissao ?? 'ver' })
@@ -25,7 +25,7 @@ function BancadaAcesso({ escopo, permissao }) {
   return <div className="iso ti14-iso" dangerouslySetInnerHTML={{ __html: svg }} />;
 }
 
-// Bancadas isométricas (kit Anatomy) de r2 a r5. Cada uma usa o mesmo estado que a correção.
+// Monitores (kit Anatomy) de r2 a r5, com as telas do OneDrive. Cada um usa o mesmo estado que a correção.
 function IsoBancada({ svg }) {
   return <div className="iso ti14-iso" dangerouslySetInnerHTML={{ __html: svg }} />;
 }
@@ -130,7 +130,7 @@ function Treinar({ practice }) {
   const ehOrdem = practice.mecanica === 'ordem';
   const [respostas, setRespostas] = React.useState({});
   const [ordem, setOrdem] = React.useState(treino.ordemInicial ?? []);
-  const [rede, setRede] = React.useState(false);
+  const [semRede, setSemRede] = React.useState(false);
   const [resultado, setResultado] = React.useState(null);
   const [incompleto, setIncompleto] = React.useState(false);
 
@@ -172,7 +172,7 @@ function Treinar({ practice }) {
   return <div className="ti14-bloco">
     <p className="ti14-caso">{treino.caso}</p>
     <div className="ti14-instrumento" role="img" aria-label={'Instrumento do treino: ' + (ehOrdem ? 'ordem das etapas' : 'decisões do caso')}>
-      {ehOrdem ? <BancadaOrdem ordem={ordem} ativas={0} /> : renderInstrumento(practice, null, practice.mecanica === 'arquivos' ? { ...respostas, rede } : respostas)}
+      {ehOrdem ? <BancadaOrdem ordem={ordem} ativas={0} /> : renderInstrumento(practice, null, practice.mecanica === 'arquivos' ? { ...respostas, rede: !semRede } : respostas)}
     </div>
 
     {!ehOrdem && <div className="ti14-controles">
@@ -186,7 +186,7 @@ function Treinar({ practice }) {
         legenda={d.label} nome={'arq-' + d.id} opcoes={d.options}
         valor={respostas[d.id]} onChange={v => definir(d.id, v)} />)}
       {practice.mecanica === 'arquivos' && <label className="ti14-opcao ti14-rede">
-        <input type="checkbox" checked={rede} onChange={e => setRede(e.target.checked)} />
+        <input type="checkbox" checked={semRede} onChange={e => setSemRede(e.target.checked)} />
         <span>Testar sem rede: mostra quais arquivos abririam</span>
       </label>}
       {practice.mecanica === 'sincronizacao' && treino.decisoes.map(d => <Opcoes key={d.id}
