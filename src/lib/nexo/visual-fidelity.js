@@ -28,6 +28,16 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'fala',
     objetosReais: ['microfone', 'onda sonora', 'monitor com a legenda transcrita, que muda com as decisões', 'luzes de estado da mesa'],
   }),
+  // RF 1 (pipeline no tempo): a estação inteira; na frente, o trilho com o objeto real de cada etapa
+  // (rf1-trilho.mjs), que acende no exemplo e fica verde ou vermelho depois de verificar; a tela
+  // lista as etapas na ordem que está na mesa.
+  'rf-1': kit(FIDELITY.TEMATICA, {
+    cena: 'fala',
+    objetosReais: ['microfone', 'pinos de amostra e régua de níveis (amostragem e quantização)', 'arquivo de áudio', 'janelas sobre a onda, espectrograma e filtros Mel',
+      'pacotes de áudio, chip do codificador e tokens', 'tela com hipótese parcial, corte de segmento e resultado final',
+      'vetores de voz, grupos, régua de fronteiras, turnos A/B e crachá do orador', 'teclas de pontuação, maiúsculas e «5º»',
+      'fones do revisor, folha com borracha e livro do registro', 'tela de legenda com as etapas na ordem da mesa'],
+  }),
   // As faixas da mesa (rf-faixas.mjs) mostram a voz e o texto devolvido: o estilo de fala muda a onda
   // (regular, planejada, hesitante), o sotaque e a taxa por grupo mudam os erros no texto, e o livro
   // de consulta (glossário, léxico) fica à mão no vocabulário.

@@ -81,10 +81,19 @@ function r4(modo, ajustes) {
   });
 }
 
-// r5 · Avaliação da formatação. Exemplo: a sigla ganha forma a cada etapa. Treino: o par medido.
+// r5 · Avaliação da formatação. Exemplo: a WER normalizada de uma frase, etapa por etapa (o par perde
+// os sinais e a caixa no preparo; depois vêm o alinhamento, a contagem e a divisão). Treino: o par medido.
 function r5(modo, _ajustes, ativas = 0) {
   if (modo === 'exemplo') {
-    return ['te cê u', 'T C U', 'TCU'].map((texto, i) => L((i + 1) + ' · ' + texto, i < ativas ? 'hi' : 'lo'));
+    const tom = etapa => (ativas >= etapa ? 'hi' : 'lo');
+    const preparado = ativas >= 1;
+    return [
+      L('ref: ' + (preparado ? 'sim o tcu votou o parecer' : 'Sim, o TCU votou o parecer.'), preparado ? 'hi' : 'mid'),
+      L('hip: ' + (preparado ? 'sim o tcu votou parecer' : 'Sim o TCU votou parecer.'), preparado ? 'hi' : 'mid'),
+      L('alinhado: votou [o] parecer', tom(2)),
+      L('S 0 · D 1 · I 0', tom(3)),
+      L('WER = 1 ÷ 6 ≈ 17%', tom(4)),
+    ];
   }
   return [L('referência:  Não, espere.', 'mid'), L('transcrição: Não espere', 'hi'), L('vírgula omitida · ponto final omitido', 'mid')];
 }

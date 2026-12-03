@@ -8,12 +8,14 @@ import { respostaInicial } from '../src/lib/nexo/kit-practice-engine.js';
 import { TI11_PRACTICES } from '../src/lib/nexo/ti11-practices.js';
 import { CP9_PRACTICES } from '../src/lib/nexo/cp9-practices.js';
 import { CP10_PRACTICES } from '../src/lib/nexo/cp10-practices.js';
+import { RF1 } from '../src/lib/nexo/rf1-pipeline.js';
 import { RF15 } from '../src/lib/nexo/rf15-practices.js';
 import { RF16 } from '../src/lib/nexo/rf16-practices.js';
 import { RF17 } from '../src/lib/nexo/rf17-practices.js';
 import { ti11Bench } from '../src/lib/nexo/anatomy/ti11-bench.mjs';
 import { cp9Bench } from '../src/lib/nexo/anatomy/cp9-bench.mjs';
 import { cp10Bench } from '../src/lib/nexo/anatomy/cp10-bench.mjs';
+import { rf1Bench } from '../src/lib/nexo/anatomy/rf1-bench.mjs';
 import { rf15Bench } from '../src/lib/nexo/anatomy/rf15-bench.mjs';
 import { rf16Bench } from '../src/lib/nexo/anatomy/rf16-bench.mjs';
 import { rf17Bench } from '../src/lib/nexo/anatomy/rf17-bench.mjs';
@@ -44,7 +46,7 @@ test('a regra recusa tema sem objetos reais e figura incompleta sem pendência',
 });
 
 test('só kit temático segue para o aluno; parcial e genérico ficam no estudo do admin', () => {
-  for (const topicId of ['ti-1-4', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'ti-1-1', 'cp-9', 'cp-10']) assert.equal(kitProntoParaAluno(topicId), true, topicId);
+  for (const topicId of ['ti-1-4', 'rf-1', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'ti-1-1', 'cp-9', 'cp-10']) assert.equal(kitProntoParaAluno(topicId), true, topicId);
 });
 
 // Cada kit parcial traz, em toda figura, a cena com os objetos do assunto declarada no registro.
@@ -63,8 +65,8 @@ test('as figuras do CP 10 trazem o mostruário de objetos do assunto', () => {
   for (const pratica of CP10_PRACTICES) assert.ok(cenaNoSvg(bancadaDeKit(cp10Bench, pratica), fidelityOf('cp-10').cena), pratica.title);
 });
 
-test('as figuras do RF 1.5 a 1.7 mostram microfone, onda sonora e legenda', () => {
-  for (const [topicId, kit, desenho] of [['rf-1-5', RF15, rf15Bench], ['rf-1-6', RF16, rf16Bench], ['rf-1-7', RF17, rf17Bench]]) {
+test('as figuras do RF 1 e do RF 1.5 a 1.7 mostram a estação de transcrição', () => {
+  for (const [topicId, kit, desenho] of [['rf-1', RF1, rf1Bench], ['rf-1-5', RF15, rf15Bench], ['rf-1-6', RF16, rf16Bench], ['rf-1-7', RF17, rf17Bench]]) {
     for (const pratica of kit.practices) assert.ok(cenaNoSvg(desenho(pratica, { modo: 'treino' }), fidelityOf(topicId).cena), pratica.title);
   }
 });

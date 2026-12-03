@@ -302,7 +302,9 @@ const fala = {
   fundo: 0,
   larguraMin: ESTACAO.x1 - ESTACAO.x0,
   altura: ESTACAO.altura,
-  svg(p, { legenda = null, objetos = null } = {}) {
+  // `linhasMax`: quantas linhas da legenda cabem na tela (o RF 1 lista até 7 etapas).
+  // `objetos.semOnda`: a frente da mesa fica livre para outra peça (o trilho do RF 1).
+  svg(p, { legenda = null, objetos = null, linhasMax = 6 } = {}) {
     const { x, y, w, z, h } = MONITOR;
     let svg = '';
     // Monitor: pé, moldura e tela.
@@ -313,7 +315,7 @@ const fala = {
     if (legenda?.length) {
       // Legenda do Tópico: o texto da prática, como o estado escolhido o transforma.
       // O corpo da letra cresce quando há poucas linhas ou linhas curtas: enche a tela sem cortar.
-      const linhas = legenda.slice(0, 6).map(linha => ({ ...linha, texto: curto(linha.texto, 60) }));
+      const linhas = legenda.slice(0, linhasMax).map(linha => ({ ...linha, texto: curto(linha.texto, 60) }));
       const maior = Math.max(...linhas.map(linha => linha.texto.length), 24);
       const corpo = Math.min(8, (w - 16) / (maior * 0.64), (h - 10) / (linhas.length * 1.9));
       const passo = corpo * 1.9;
@@ -334,7 +336,7 @@ const fala = {
     svg += coluna(p, mx, my, Z0 + 29, 2.2, 3.7, 'mid');
     for (let g = 0; g < 3; g += 1) svg += lineSvg(segment([mx - 3.4, my, Z0 + 22 + g * 2.6], [mx + 3.4, my, Z0 + 22 + g * 2.6], p), { tone: 'lo' });
     if (objetos?.faixas?.length) svg += faixasDaMesa(p, objetos.faixas);
-    else {
+    else if (!objetos?.semOnda) {
       // Onda sonora: do microfone em direção ao monitor, mais alta no meio da frase.
       for (let i = 0; i < 12; i += 1) {
         const altura = 2.5 + 9 * Math.abs(Math.sin(i * 0.72)) * (0.55 + 0.45 * Math.sin(i * 0.31 + 0.4));
