@@ -989,15 +989,20 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 
 /* The calendar uses the glass material without dimming the text or task cards. */
-.qb-panel.qb-plan-glass { background: color-mix(in srgb, var(--surface) 74%, var(--surface-glass)); }
+.qb-panel.qb-plan-glass { background: var(--surface-glass); }
 .qb-day.qb-plan-drop-target { border-color: var(--qb-gold-bright); background: rgba(242,199,110,.10); }
 .qb-plan-task-wrap { position: relative; min-width: 0; }
 .qb-plan-task-wrap > .qb-task { width: 100%; }
+.qb-plan-calendar-glass .qb-task { background: color-mix(in srgb, var(--surface-sunken) 68%, transparent); }
+.qb-plan-calendar-glass .qb-task:hover { background: color-mix(in srgb, var(--surface-hover) 84%, transparent); }
+[data-qb-theme="contrast"] .qb-panel.qb-plan-glass,
+[data-qb-theme="contrast"] .qb-plan-calendar-glass .qb-task { background: var(--surface); }
 .qb-plan-task-wrap--movable { --qb-plan-grip-height: 30px; }
 .qb-plan-task-wrap--movable > .qb-task { padding-block-start: var(--qb-plan-grip-height); }
 .qb-plan-task-grip { position: absolute; z-index: 1; inset-block-start: 1px; inset-inline: 0; margin-inline: auto; width: 68px; height: var(--qb-plan-grip-height); display: grid; place-items: center; border-radius: 8px; color: var(--qb-gold); cursor: grab; }
-.qb-plan-task-grip__bar { width: 44px; height: 6px; border-radius: 999px; background: currentColor; pointer-events: none; }
-.qb-plan-task-grip:hover, .qb-plan-task-wrap[data-dragging] > .qb-plan-task-grip { color: var(--qb-gold-bright); }
+.qb-plan-task-grip__bar { width: 48px; height: 7px; border-radius: 999px; background: currentColor; pointer-events: none; }
+.qb-plan-task-grip:not([data-unavailable]):hover, .qb-plan-task-wrap[data-dragging] > .qb-plan-task-grip { color: var(--qb-gold-bright); }
+.qb-plan-task-grip[data-unavailable] { color: var(--text-muted); cursor: not-allowed; }
 .qb-plan-task-grip:focus-visible { outline: none; box-shadow: var(--ring-focus); }
 .qb-plan-task-wrap[data-dragging] > .qb-plan-task-grip { cursor: grabbing; }
 @media (any-pointer: coarse) { .qb-plan-task-wrap--movable { --qb-plan-grip-height: 44px; } }
