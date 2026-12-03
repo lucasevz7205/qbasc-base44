@@ -1,11 +1,69 @@
-/* Bancada TI 1.4 · lâmpadas de acesso. Verde-patina = a pessoa abre/edita.
-   Seletores com mais especificidade que as regras de data-lit do kit. */
-.iso-solid.ti14-lampada--on[data-lit] > .iso-top {
-  fill: var(--qb-patina, #7CC4A4);
+/* Bancadas do TI 1.4 · monitor com a área de trabalho do Windows e as janelas do OneDrive.
+   Cores do assunto: nuvem azul (somente online), verde (sempre no dispositivo, acesso concedido),
+   amarelo de pasta e os selos dos aplicativos. Verde-patina = peça ativa no modelo. */
+.ti14-iso {
+  --od-janela: #1f2125;
+  --od-barra: #2c2f35;
+  --od-cabecalho: #25282d;
+  --od-linha: #3d4148;
+  --od-texto: #eef0f2;
+  --od-suave: #a4a9b1;
+  --od-azul: #57a9f0;
+  --od-verde: var(--qb-patina, #7CC4A4);
+  --od-pasta: #e7b84c;
 }
-.iso-solid.ti14-lampada--on[data-lit] > .iso-shade {
-  fill: #4d8a71;
-}
-.iso-solid.ti14-lampada--on[data-lit] > .iso-edge {
-  stroke: var(--qb-patina, #7CC4A4);
-}
+
+
+.od rect, .od text { vector-effect: non-scaling-stroke; }
+.od .od-t { fill: var(--od-texto); stroke: none; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; font-weight: 500; }
+.od .od-titulo { font-weight: 600; }
+.od .od-suave { fill: var(--od-suave); font-weight: 400; }
+.od .od-rotulo { fill: var(--od-suave); font-weight: 600; letter-spacing: .02em; }
+.od .od-mini { fill: var(--od-texto); font-weight: 600; }
+.od .od-riscado { fill: var(--od-suave); text-decoration: line-through; }
+.od .od-selo-letra { fill: #fff; font-weight: 700; }
+.od .od-numero--on { fill: #10241b; font-weight: 700; }
+.od .od-botao-texto { fill: #0c1c2c; font-weight: 600; }
+
+.od .od-papel { fill: #14263d; stroke: none; }
+.od .od-tarefas { fill: #1b1e23; stroke: none; }
+.od .od-inicio { fill: var(--od-azul); stroke: none; }
+.od .od-janela { fill: var(--od-janela); stroke: #4a4f58; stroke-width: 1px; }
+/* Janela ativa no modelo: moldura verde grossa (não depende só da cor: ganha também o visto). */
+.od .od-janela--on { stroke: var(--od-verde); stroke-width: 2.6px; fill: color-mix(in srgb, var(--od-verde) 9%, var(--od-janela)); }
+.od .od-barra { fill: var(--od-barra); stroke: none; }
+.od .od-cabecalho { fill: var(--od-cabecalho); stroke: none; }
+.od .od-escolhida { fill: color-mix(in srgb, var(--od-azul) 22%, var(--od-janela)); stroke: var(--od-azul); stroke-width: 1px; }
+.od .od-botao { fill: var(--od-azul); stroke: none; }
+.od .od-botao-vazado { fill: none; stroke: var(--od-suave); stroke-width: 1px; }
+.od .od-vaga { fill: none; stroke: var(--od-suave); stroke-width: 1px; stroke-dasharray: 3 3; }
+.od .od-divisoria { fill: none; stroke: var(--od-linha); stroke-width: 1px; }
+.od .od-divisoria--fina { stroke-width: .7px; }
+
+.od .od-traco { fill: none; stroke: var(--od-suave); stroke-width: 1.1px; stroke-linecap: round; stroke-linejoin: round; }
+.od .od-traco-forte { fill: none; stroke: var(--od-texto); stroke-width: 1.2px; stroke-linecap: round; stroke-linejoin: round; }
+.od .od-linha-ativa { fill: none; stroke: var(--od-verde); stroke-width: 1.6px; stroke-linecap: round; stroke-linejoin: round; }
+.od .od-ponto { fill: var(--od-suave); stroke: none; }
+.od .od-ponto-ativo { fill: var(--od-verde); stroke: none; }
+.od-escolhida ~ .od-ponto-ativo, .od .od-radio--on + .od-ponto-ativo { fill: var(--od-azul); }
+.od .od-radio { fill: none; stroke: var(--od-suave); stroke-width: 1.1px; }
+.od .od-radio--on { stroke: var(--od-azul); stroke-width: 1.4px; }
+
+.od .od-folha { fill: #f3f4f6; stroke: #c9ccd2; stroke-width: .6px; stroke-linejoin: round; }
+.od .od-word { fill: #2b6fd0; stroke: none; }
+.od .od-excel { fill: #1f9d5c; stroke: none; }
+.od .od-pdf { fill: #d2493f; stroke: none; }
+.od .od-pasta { fill: var(--od-pasta); stroke: none; }
+.od .od-apagado { opacity: .45; }
+.od .od-nuvem { fill: none; stroke: var(--od-azul); stroke-width: 1.5px; stroke-linejoin: round; }
+.od .od-ok-cheio { fill: var(--od-verde); stroke: none; }
+.od .od-ok-visto { fill: none; stroke: #10241b; stroke-width: 1.6px; stroke-linecap: round; stroke-linejoin: round; }
+.od .od-pendente { fill: none; stroke: var(--od-suave); stroke-width: 1px; stroke-dasharray: 2 2; }
+.od .od-avatar { fill: #3a4656; stroke: none; }
+.od .od-avatar-traco { fill: none; stroke: #dfe5ee; stroke-width: 1.1px; stroke-linecap: round; }
+.od .od-tag { fill: none; stroke-width: .9px; }
+.od .od-tag--lista { stroke: var(--od-azul); }
+.od .od-tag--externo { stroke: var(--qb-gold, #d9b25f); }
+.od .od-disco { fill: #14161a; stroke: var(--od-linha); stroke-width: 1px; }
+.od .od-disco-base { fill: var(--od-azul); stroke: none; opacity: .75; }
+.od .od-disco-arquivo { fill: var(--od-verde); stroke: none; }

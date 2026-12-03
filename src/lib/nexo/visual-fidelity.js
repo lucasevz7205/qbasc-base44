@@ -20,7 +20,8 @@ const kit = (status, detalhe) => Object.freeze({ status, ...detalhe });
 export const VISUAL_FIDELITY = Object.freeze({
   'ti-1-4': kit(FIDELITY.TEMATICA, {
     objetosReais: ['pasta do OneDrive', 'arquivo', 'nuvem', 'marca de disponível', 'lixeira', 'histórico de versões',
-      'barra de espaço', 'janela de compartilhamento com link e pessoas'],
+      'disco local', 'janela de compartilhamento com link e pessoas', 'monitor com a área de trabalho do Windows',
+      'Explorador de Arquivos com a coluna Status', 'barra de tarefas com a rede', 'conta e prazo da lixeira'],
   }),
   // A figura inteira é a estação de transcrição; a legenda no monitor mostra a saída crua, a pontuação
   // e a capitalização conforme as decisões (rf15-legenda.mjs).
