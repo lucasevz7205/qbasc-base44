@@ -176,7 +176,12 @@ test('TI 1.1 aparece em Estudo e no Treinar mesmo se o edital só contém o agru
   assert.equal(word.resources.questions, 36);
   assert.equal(QB_DATA.mindMaps.find(m => m.topicId === word.id).nodes.length, 31);
   assert.equal(QB_DATA.questionBank.find(q => q.id === question.id).topicId, ti.id);
-  assert.deepEqual(QB_EDITAL.subjects.find(s => s.id === 'ti').topics.map(t => t.id), ['ti-1', 'ti-1-1']);
+  assert.deepEqual(QB_EDITAL.subjects.find(s => s.id === 'ti').topics.map(t => t.id), ['ti-1', 'ti-1-1', 'ti-1-3']);
+  const [, , ppt] = QB_DATA.studySubjects.find(s => s.id === 'ti').topics;
+  assert.deepEqual([ppt.id, ppt.num, ppt.parentTopicId, ppt.studyOnly], ['ti-1-3', '1.3', 'ti-1', false]);
+  assert.match(ppt.title, /PowerPoint/);
+  assert.equal(ppt.resources.cards, 97);
+  assert.equal(ppt.resources.questions, 84);
   assert.deepEqual(existing, before);
   assert.ok(!run('user').QB_DATA.studySubjects[0].topics.some(t => t.id === word.id));
   assert.equal(run('admin', existing, {}).QB_DATA.studySubjects[0].topics.length, 1);
