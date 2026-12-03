@@ -6,7 +6,8 @@ import { base44 } from '@/api/base44Client';
 import { listClaudeCollection } from '@/lib/study-store';
 import { adaptStudy } from '@/lib/qb-real-model';
 import { canUseArchitect, canReformulateQuestions } from '@/lib/account-boundary';
-import { importPersonalMap, approvePersonalQuestionEditorial, loadPersonalStudy, savePersonalNodeFlashcard, writePersonalStudy } from '@/lib/study-accounts';
+import { importPersonalMap, approvePersonalQuestionEditorial, loadPersonalStudy, savePersonalNodeFlashcard, saveSignupProfile, writePersonalStudy } from '@/lib/study-accounts';
+import { clearSignupDetails, takeSignupDetails } from '@/lib/signup-details';
 import { Button } from '@/components/qb/core/Button';
 
 const RealStudyContext = React.createContext(null);
@@ -30,6 +31,16 @@ async function loadRealData() {
   }
   if (!results.edital.length || !results.questoes.length) throw new Error('O edital ou o banco de questões da migração não está disponível.');
   return results;
+}
+
+// Nome e concurso do cadastro entram no perfil antes do primeiro carregamento, que cria o perfil padrão.
+// Uma falha aqui não bloqueia o acesso: a administração ajusta o perfil depois.
+async function applySignupDetails() {
+  const storage = window.sessionStorage;
+  const details = takeSignupDetails(storage);
+  if (!details) return;
+  clearSignupDetails(storage);
+  try { await saveSignupProfile({ data: details }); } catch { /* perfil padrão criado a seguir */ }
 }
 
 async function persist(collection, id, data) {
@@ -66,7 +77,11 @@ export function RealStudyGate({children}) {
   const queryKey = React.useMemo(() => ['qbasc-study', user?.id, admin], [user?.id, admin]);
   const query = useQuery({
     queryKey,
-    queryFn: async () => admin ? { profile: null, records: await loadRealData() } : loadPersonalStudy(),
+    queryFn: async () => {
+      if (admin) return { profile: null, records: await loadRealData() };
+      await applySignupDetails();
+      return loadPersonalStudy();
+    },
     enabled: !!user && typeof window !== 'undefined',
     staleTime: 60000,
     refetchInterval: admin ? false : 60000,
@@ -114,7 +129,7 @@ export function RealStudyGate({children}) {
   if(auth.isLoadingAuth)return <Gate title="Verificando acesso ao QBAsc…" detail="Se a verificação não avançar, abra a tela de entrada." action={<a href="/login">Abrir tela de entrada</a>}/>;
   if(auth.authError?.type==='user_not_registered')return <Gate title="Esta conta não tem acesso ao QBAsc" action={<Button onClick={auth.navigateToLogin}>Entrar com outra conta</Button>}/>;
   if(auth.authError)return <Gate title="Falha ao verificar sua conta" detail="Recarregue para iniciar outra verificação ou volte à tela de entrada." action={<><Button onClick={()=>window.location.reload()}>Tentar novamente</Button><Button variant="secondary" onClick={auth.navigateToLogin}>Ir para o login</Button></>}/>;
-  if(!user)return <Gate title="Quebrando a Banca" detail="Entre com sua conta para acessar o ambiente de estudo." action={<Button onClick={auth.navigateToLogin}>Entrar</Button>}/>;
+  if(!user)return <Gate title="Quebrando a Banca" detail="Entre com sua conta para acessar o ambiente de estudo." action={<><Button onClick={auth.navigateToLogin}>Entrar</Button><Button variant="secondary" onClick={()=>window.location.assign('/register')}>Criar conta</Button></>}/>;
   if(query.isError)return <Gate title="Não foi possível carregar seu progresso" detail={query.error?.message || 'Falha ao consultar os dados. Seus registros permanecem preservados.'} action={<Button disabled={query.isFetching} onClick={()=>query.refetch()}>{query.isFetching ? 'Consultando…' : 'Tentar novamente'}</Button>}/>;
   if (!admin && profile && profile.status !== 'active') {
     const suspended = profile.status === 'suspended';
