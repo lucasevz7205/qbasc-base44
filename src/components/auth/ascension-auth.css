@@ -32,6 +32,9 @@
 .qb-auth-ascension__card .border-border {border-color:#A58A67}
 .qb-auth-ascension__card .bg-card {background:#0A1E34}
 .qb-auth-ascension__card [role=alert] {background:#542B34;color:#FFF0E4}
+.qb-auth-ascension__card [data-input-otp-container] > div > div {
+  border-color:#A58A67; background:#173653; color:#F1E8D5; width:44px; height:48px; font-size:18px;
+}
 .qb-auth-ascension__visibility {
   position:absolute;inset-block:0;inset-inline-end:0;width:44px;display:grid;place-items:center;border-radius:8px;color:#D0B386;
 }
