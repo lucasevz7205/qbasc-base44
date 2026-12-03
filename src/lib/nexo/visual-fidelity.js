@@ -85,6 +85,14 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'word',
     objetosReais: ['janela do Word','guias da faixa de opções, a aberta acende','faixa de opções com grupos','régua','página com o objeto do assunto (arquivo, foto, vídeo, título, caixa Salvar como)','Painel de Navegação e páginas lado a lado'],
   }),
+  // A figura é uma galé de composição (anatomy/lg35-bench.mjs): cada palavra do caso em tipos móveis,
+  // cortada, acentuada, desmontada ou ligada ao par conforme a decisão do aluno.
+  'lg-3-5': kit(FIDELITY.TEMATICA, {
+    cena: 'palavra',
+    objetosReais: ['palavra em tipos móveis, como chegou', 'palavra cortada em sílabas (ditongo e tritongo juntos, hiato separado)',
+      'palavra escrita com ou sem acento gráfico', 'palavra desmontada em morfemas, com a peça em destaque',
+      'par de palavras ligado pelo sinal da relação (igual, parecido, raiz, oposição, inclusão)', 'processo de formação e o corte da palavra depois de conferir'],
+  }),
 });
 
 export function fidelityOf(topicId) {

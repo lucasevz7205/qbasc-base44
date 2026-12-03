@@ -47,7 +47,7 @@ test('a regra recusa tema sem objetos reais e figura incompleta sem pendência',
 });
 
 test('só kit temático segue para o aluno; parcial e genérico ficam no estudo do admin', () => {
-  for (const topicId of ['ti-1-4', 'rf-1', 'rf-1-2', 'rf-1-3', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'ti-1-1', 'cp-9', 'cp-10']) assert.equal(kitProntoParaAluno(topicId), true, topicId);
+  for (const topicId of ['ti-1-4', 'rf-1', 'rf-1-2', 'rf-1-3', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'ti-1-1', 'cp-9', 'cp-10', 'lg-3-5']) assert.equal(kitProntoParaAluno(topicId), true, topicId);
 });
 
 // Cada kit parcial traz, em toda figura, a cena com os objetos do assunto declarada no registro.
