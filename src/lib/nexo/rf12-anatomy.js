@@ -56,3 +56,78 @@ export function gradeRf12(panel, choices) {
   return { marks, score: marks.filter(Boolean).length };
 }
 
+
+// Peças da figura (anatomy/rf-modelos-figura.mjs). `figura[i][j]` é o objeto que a opção j do
+// controle i põe na bancada; `exemploFigura` são as peças do exemplo resolvido, que é outro caso.
+// Nenhuma peça diz se a opção está certa: a marca de acerto vem de gradeRf12, depois de conferir.
+const A4 = ['A', 'A', '∅', 'A'];
+const FIGURAS = {
+  r1: {
+    figura: [
+      [['espectro', { q: 18 }], ['pagina', { rotulo: 'transcrição pronta' }]],
+      [['modulos', { juntos: false }], ['modulos', { juntos: true }]],
+      [['alinhamento', { q: 18, s: 4, um: false }], ['alinhamento', { q: 18, s: 4, um: true }]],
+    ],
+    exemploFigura: [
+      ['Entrada', ['espectro', { q: 12 }]],
+      ['Treino', ['modulos', { juntos: true }]],
+      ['Relação', ['alinhamento', { q: 12, s: 3, um: false }]],
+    ],
+  },
+  r2: {
+    figura: [],
+    exemploFigura: [
+      ['Quadros da gravação', ['fita', { quadros: A4 }]],
+      ['Unir repetições vizinhas', ['fita', { quadros: A4, grupos: [2, 1, 1] }]],
+      ['Retirar os brancos', ['fita', { quadros: A4, grupos: [2, 1, 1], retirados: [1], saida: 'AA' }]],
+    ],
+  },
+  r3: {
+    figura: [
+      [['ponteiro', { q: 7 }], ['ponteiro', { q: 8 }]],
+      [['fichas', { v: ['m', 'e', 's', 'a'], rotulo: 'histórico de símbolos' }], ['fichas', { v: ['m', 'e', 's', 'a', '∅'], rotulo: 'histórico de símbolos' }]],
+      [['tela', { texto: '', nota: 'legenda só no fim do áudio' }], ['tela', { texto: 'mesa', nota: 'legenda parcial' }]],
+    ],
+    exemploFigura: [
+      ['Quadro do codificador', ['ponteiro', { q: 3 }]],
+      ['Histórico da rede de predição', ['fichas', { v: ['a'], rotulo: 'símbolo acrescentado' }]],
+      ['Entrega', ['tela', { texto: 'a', nota: 'legenda parcial' }]],
+    ],
+  },
+  r4: {
+    figura: [
+      [['espectro', { q: 12, ruido: true }], ['pagina', { rotulo: 'nome sugerido pelo texto' }]],
+      [['onda', { tipo: 'ruido' }], ['fichas', { v: ['projeto'], rotulo: 'prefixo já gerado' }]],
+      [['tela', { texto: 'projeto + nome', nota: 'nome publicado' }], ['tela', { texto: 'projeto [?]', nota: 'nome para conferir' }]],
+    ],
+    exemploFigura: [
+      ['Canal do codificador', ['espectro', { q: 12, ruido: true }]],
+      ['Canal do decodificador', ['fichas', { v: ['pauta'], rotulo: 'prefixo confirmado' }]],
+      ['Registro', ['tela', { texto: 'pauta [?]', nota: 'continuação para conferir' }]],
+    ],
+  },
+  r5: {
+    figura: [
+      [['rota', { destino: 'treino em pares' }], ['rota', { destino: 'pré-treino wav2vec 2.0' }]],
+      [['rota', { comTexto: true, destino: 'supervisão fraca' }], ['rota', { riscado: true, destino: 'treino sem texto' }]],
+      [['bloco', { partes: ['conv'] }], ['bloco', { partes: ['conv', 'atenção'] }]],
+    ],
+    exemploFigura: [
+      ['Gravações sem rótulo', ['rota', { destino: 'pré-treino wav2vec 2.0' }]],
+      ['Depois, para ASR', ['rota', { comTexto: true, destino: 'ajuste fino' }]],
+    ],
+  },
+  r6: {
+    figura: [
+      [['portao', {}], ['pagina', { rotulo: 'texto de saída maior', linhas: 7 }]],
+      [['pagina', { rotulo: 'só revisão gramatical' }], ['fones', {}]],
+      [['tela', { texto: 'encerrada a reunião', nota: 'frase publicada' }], ['tela', { texto: '[frase retida]', nota: 'sem publicar' }]],
+    ],
+    exemploFigura: [
+      ['Intervalo da gravação', ['onda', { tipo: 'pausa' }]],
+      ['Antes de decodificar', ['portao', {}]],
+      ['Depois de decodificar', ['fones', {}]],
+    ],
+  },
+};
+for (const [id, figuras] of Object.entries(FIGURAS)) Object.assign(RF12_BENCH[id], figuras);

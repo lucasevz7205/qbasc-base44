@@ -18,6 +18,20 @@ const kit = (status, detalhe) => Object.freeze({ status, ...detalhe });
 // `objetosReais`: o que o aluno reconhece do assunto em cada figura.
 // `pendencia`: o que falta para a figura ser verossímil (só para kits genéricos).
 export const VISUAL_FIDELITY = Object.freeze({
+  // RF 1.2 e RF 1.3 (anatomy/rf-modelos-figura.mjs): cada estação mostra o objeto que a decisão põe
+  // na bancada; a marca de acerto ou erro só entra depois de conferir.
+  'rf-1-2': kit(FIDELITY.TEMATICA, {
+    cena: 'modelos',
+    objetosReais: ['espectrograma log-Mel, uma coluna por quadro', 'quadros ligados a símbolos (alinhamento)', 'módulos com perda separada ou conjunta',
+      'fita CTC com colchetes de grupo, branco riscado e texto montado', 'régua de quadros do codificador com ponteiro', 'fichas do histórico de símbolos',
+      'tela de legenda parcial ou retida', 'acervo de som com ou sem legendas e o destino do treino', 'codificador com convolução e autoatenção',
+      'portão de detecção de voz', 'fones de cotejo com o áudio'],
+  }),
+  'rf-1-3': kit(FIDELITY.TEMATICA, {
+    cena: 'modelos',
+    objetosReais: ['microfone e gravação de origem', 'onda sonora', 'vetores do som codificado', 'folha de transcrição ou ata', 'módulo ASR e módulo LLM com o que devolvem',
+      'fones de conferência por escuta', 'tela do registro', 'fichas de idioma e de modalidade'],
+  }),
   'ti-1-4': kit(FIDELITY.TEMATICA, {
     objetosReais: ['pasta do OneDrive', 'arquivo', 'nuvem', 'marca de disponível', 'lixeira', 'histórico de versões',
       'barra de espaço', 'janela de compartilhamento com link e pessoas'],
