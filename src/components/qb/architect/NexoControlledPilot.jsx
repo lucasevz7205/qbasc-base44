@@ -29,8 +29,12 @@ import NexoDirectProcurement from './NexoDirectProcurement';
 import NexoPl31TopicPractice from './NexoPl31TopicPractice';
 import NexoTopicAssembly from './NexoTopicAssembly';
 import NexoModePicker from './NexoModePicker';
+import NexoBattery from './NexoBattery';
+import { BATTERY_ACTIVITIES, BATTERY_TASKS, recommendBattery } from '@/lib/nexo/batteries';
 
-const TASKS = [...PILOT_TASKS, ...REVISION_TASKS];
+// As baterias entram depois das tarefas existentes; nenhum id anterior muda.
+const TASKS = [...PILOT_TASKS, ...REVISION_TASKS, ...BATTERY_TASKS];
+const ACTIVITIES = [...ALL_PILOT_ACTIVITIES, ...BATTERY_ACTIVITIES];
 const LP2_TASKS=REVISION_TASKS.filter(task=>task.id.startsWith('revisao:'+LP2_TOPIC+':'));
 
 function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBack }) {
@@ -108,7 +112,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const savedTask = TASKS.find(t=>t.id===saved.pilotTask);
   const lp2Only = context?.topicId === LP2_TOPIC;
   const catalog = React.useMemo(() => buildNexoActivityCatalog({
-    syllabus, subjects, tasks: lp2Only ? LP2_TASKS : TASKS, activities: ALL_PILOT_ACTIVITIES,
+    syllabus, subjects, tasks: lp2Only ? LP2_TASKS : TASKS, activities: ACTIVITIES,
     directProcurementAvailable: !lp2Only && directProcurementAvailable,
   }), [syllabus, subjects, lp2Only, directProcurementAvailable]);
   const entryOptions = context?.visualLabEntry ? catalog.topicById.get(context.topicId)?.options : null;
@@ -136,9 +140,9 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const currentActivity = showDirectProcurement ? DIRECT_PROCUREMENT : selected;
   const chosenTopic = catalog.topicByTask.get(currentActivity);
   const task = TASKS.find(entry=>entry.id===selected);
-  const activity = ALL_PILOT_ACTIVITIES.find(entry=>entry.modelId===task.modelId);
-  const { modelId, topicId, nodeId, items = [], revision } = activity ?? {};
-  const decision = showDirectProcurement ? {} : activity
+  const activity = ACTIVITIES.find(entry=>entry.modelId===task.modelId);
+  const { modelId, topicId, nodeId, items = [], revision, battery } = activity ?? {};
+  const decision = showDirectProcurement ? {} : battery ? recommendBattery(activity, subjects) : activity
     ? recommend(task, activity) : { reason: 'A atividade antiga não tem um vínculo publicado.' };
   const model = decision.model;
   const reference = task.reference && model ? `${decision.reference}. ${task.reference}.` : decision.reference;
@@ -245,7 +249,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
           onClick={() => { setAssemblyMode(false); setReadingRevealed(false); }}>Encaixe de leitura</button>
       </div>}
     </>}
-    {model && task.practice ? <NexoPl31TopicPractice key={task.id} topic={task.practice} />
+    {model && battery ? <NexoBattery key={modelId + ':' + accountId} battery={battery} accountId={accountId} />
+    : model && task.practice ? <NexoPl31TopicPractice key={task.id} topic={task.practice} />
     : model&&showAssembly ? decision.assembly
       ? <NexoTopicAssembly key={task.id} assembly={decision.assembly} />
       : <p role="status">Montagem indisponível. Confira os vínculos das peças no mapa efetivo.</p>
