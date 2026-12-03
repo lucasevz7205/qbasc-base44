@@ -41,15 +41,17 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'fala',
     objetosReais: ['microfone','onda sonora','texto devolvido com atraso visível','cortes de segmento','tela de legenda com texto transcrito'],
   }),
-  'cp-9': kit(FIDELITY.PARCIAL, {
+  // Cada destino, etapa ou saída da prática é um objeto do assunto no mostruário do fundo da bancada
+  // (anatomy/kit-emblemas.mjs): povo, palácio, mapa, cetro, selo, castelo, lanças, escudo, balança…
+  // O objeto fica verde ao acertar e vermelho ao errar; em ordenar, acompanha a sua etapa.
+  'cp-9': kit(FIDELITY.TEMATICA, {
     cena: 'estado',
-    objetosReais: ['povo (pessoas)','poder soberano (palácio com colunata)','território (mapa com fronteira e bandeira)'],
-    pendencia: "Os nomes já ficam em plaquinhas legíveis e cada ficha tem sua letra, mas bandejas, balança e postes ainda são abstratos. Fazer cada item da prática virar peça da cena (povo, poder, território).",
+    objetosReais: ['povo (pessoas)','poder soberano (palácio com colunata)','território (mapa com fronteira e bandeira)','soberania (cetro)','legitimidade (selo)','castelo, lanças, escudo, balança, livro e pergaminho nos demais Tópicos'],
   }),
-  'cp-10': kit(FIDELITY.PARCIAL, {
+  // Idem para o CP 10: urna, coroa, congresso, palanque, tanque, ponte, diploma, mesa e livro.
+  'cp-10': kit(FIDELITY.TEMATICA, {
     cena: 'brasil',
-    objetosReais: ['Congresso Nacional','urna eleitoral','mastro com bandeira'],
-    pendencia: "Os nomes já ficam em plaquinhas legíveis e cada ficha tem sua letra, mas bandejas e trilho ainda são abstratos. Fazer cada marco histórico virar peça da cena.",
+    objetosReais: ['Congresso Nacional','urna eleitoral','bandeira','coroa do Império','palanque do comício','tanque do regime militar','diploma recusado e ponte do apoio mútuo'],
   }),
   // A janela do Word reage ao estado: a guia aberta acende, o Modo de Leitura tira as ferramentas,
   // o Painel de Navegação e a página lado a lado aparecem, e a página mostra o arquivo, a foto,

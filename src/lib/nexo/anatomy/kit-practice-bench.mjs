@@ -16,6 +16,7 @@ import {
 } from './iso-kit.mjs';
 import { enquadrarJusto } from './enquadrar.mjs';
 import { cenaDe } from './kit-cenas.mjs';
+import { cenaDeEmblemas, emblemasDaBancada } from './kit-emblemas.mjs';
 
 const H_BASE = 5;
 // Câmera quase de frente: o eixo dos nomes fica perto da horizontal.
@@ -34,7 +35,7 @@ const classeDe = (base, ok) => base + (ok === true ? ' kit-bench--ok' : ok === f
 // Base da bancada, de yTras (onde começa a cena, ao fundo) a yFrente. `alturaMax`: peça mais alta
 // da mecânica. `cena` (opcional): objetos reais do assunto ao fundo (ver kit-cenas.mjs).
 // O enquadramento é justo: a largura é a da figura e a altura sai dos pontos extremos do desenho.
-function moldura({ largura: larguraBase, yTras, yFrente, alturaMax, width, cena = null }) {
+function moldura({ largura: larguraBase, yTras, yFrente, alturaMax, width, cena = null, xs = [] }) {
   const largura = Math.max(larguraBase, cena?.larguraMin ?? 0);
   const meiaL = largura / 2;
   const fundo = cena?.fundo ?? 0;
@@ -44,12 +45,12 @@ function moldura({ largura: larguraBase, yTras, yFrente, alturaMax, width, cena 
     for (const y of [yTras, yFrente]) pontos.push([x, y, H_BASE + alturaMax]);
   }
   // Peças altas da cena: só elas contam para a altura, não a largura inteira do fundo.
-  for (const [x, z] of cena?.altos?.(largura) ?? (cena ? [[-meiaL, cena.altura], [meiaL, cena.altura]] : [])) {
+  for (const [x, z] of cena?.altos?.(largura, xs) ?? (cena ? [[-meiaL, cena.altura], [meiaL, cena.altura]] : [])) {
     pontos.push([x, yTras - fundo, H_BASE + z], [x, yTras, H_BASE + z]);
   }
   const { p, height } = enquadrarJusto(pontos, width, { margem: MARGEM, azimuth: AZIMUTE, elevation: ELEVACAO });
   const placaBase = solidSvg(slabOf({ x: -meiaL, y: yTras - fundo, w: largura, d: yFrente - yTras + fundo, r: 6 }, 0, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' });
-  const base = placaBase + (cena ? cena.svg(p, { largura, meiaP: -yTras, indicadores: cena.indicadores ?? [], estado: cena.estado ?? {} }) : '');
+  const base = placaBase + (cena ? cena.svg(p, { largura, meiaP: -yTras, indicadores: cena.indicadores ?? [], estado: cena.estado ?? {}, xs }) : '');
   return { p, base, height, largura };
 }
 
@@ -204,7 +205,8 @@ function bandejas(bancada, width, cena) {
   const plano = planejarPlacas(bancada.destinos.map(destino => destino.label), passo, largura / 2);
   const filas = fileirasDe(plano, -4, 3);
   const ySoltos = filas.ultima + 11;
-  const { p, base, height } = moldura({ largura, yTras: -40, yFrente: ySoltos + 9, alturaMax: Math.max(14, plano.altura), width, cena });
+  const xsDestinos = bancada.destinos.map((_, i) => -((n - 1) * passo) / 2 + i * passo);
+  const { p, base, height } = moldura({ largura, yTras: -40, yFrente: ySoltos + 9, alturaMax: Math.max(14, plano.altura), width, cena, xs: xsDestinos });
   const pecas = [];
   bancada.destinos.forEach((destino, i) => {
     const cx = -((n - 1) * passo) / 2 + i * passo;
@@ -225,7 +227,7 @@ function balanca(bancada, width, cena) {
   const plano = medirPlacas([esq.label, dir.label], 76, { corpoMax: 7.6 });
   const yPlaca = 12;
   const ySoltos = yPlaca + 11;
-  const { p, base, height } = moldura({ largura, yTras: -32, yFrente: ySoltos + 9, alturaMax: 52, width, cena });
+  const { p, base, height } = moldura({ largura, yTras: -32, yFrente: ySoltos + 9, alturaMax: 52, width, cena, xs: [-42, 42] });
   const inclinacao = Math.max(-8, Math.min(8, (dir.blocos.length - esq.blocos.length) * 3));
   const zPrato = { [esq.value]: 26 + inclinacao, [dir.value]: 26 - inclinacao };
   const xPrato = { [esq.value]: -42, [dir.value]: 42 };
@@ -257,7 +259,7 @@ function pares(bancada, width, cena) {
   const filas = fileirasDe(plano, -21, 3);
   const recuo = Math.max(0, 8 - filas.ys[0]);
   const yDe = i => filas.yDe(i) + recuo;
-  const { p, base, height } = moldura({ largura, yTras: -36, yFrente: filas.ultima + recuo + 5, alturaMax: Math.max(12, plano.altura + 2), width, cena });
+  const { p, base, height } = moldura({ largura, yTras: -36, yFrente: filas.ultima + recuo + 5, alturaMax: Math.max(12, plano.altura + 2), width, cena, xs: plano.xs });
   const xDe = i => plano.xs[i];
   const itens = [...bancada.soltos.map(s => ({ ...s, alvo: null, ok: null })),
     ...destinos.flatMap(dst => dst.blocos.map(b => ({ ...b, alvo: dst.value })))];
@@ -293,7 +295,7 @@ function trilho(bancada, width, cena) {
   const n = bancada.posicoes.length;
   const largura = larguraCom(Math.max(n * 32 + 20, 120), cena);
   const passo = Math.min((largura - 20) / n, 44);
-  const { p, base, height } = moldura({ largura, yTras: -16, yFrente: 26, alturaMax: 10, width, cena });
+  const { p, base, height } = moldura({ largura, yTras: -16, yFrente: 26, alturaMax: 10, width, cena, xs: bancada.posicoes.map((_, i) => -((n - 1) * passo) / 2 + i * passo) });
   const pecas = [];
   const comprimento = n * passo + 4;
   const trilhoSvg = solidSvg(slabOf({ x: -comprimento / 2, y: -7, w: comprimento, d: 14, r: 3 }, H_BASE, 2, p, 8, 0.3), { tone: 'mid', crease: 'faint', className: 'kit-bench-trilho' });
@@ -323,7 +325,7 @@ function painel(bancada, width, cena) {
   const yBotao = -24;
   const filasC = fileirasDe(planoC, yBotao + 10, 2);
   const filasS = fileirasDe({ ...planoS, altura: planoS.altura + H_LAMPADA }, filasC.ultima, 1);
-  const { p, base, height } = moldura({ largura, yTras: -38, yFrente: filasS.ultima + 5, alturaMax: Math.max(planoC.altura, planoS.altura + H_LAMPADA), width, cena });
+  const { p, base, height } = moldura({ largura, yTras: -38, yFrente: filasS.ultima + 5, alturaMax: Math.max(planoC.altura, planoS.altura + H_LAMPADA), width, cena, xs: planoS.xs });
   const pecas = [];
   bancada.controles.forEach((ctl, i) => {
     const cx = -((nc - 1) * passoC) / 2 + i * passoC;
@@ -386,7 +388,9 @@ const DESENHOS = { bandejas, balanca, pares, trilho, painel };
 export function kitPracticeBench(bancada, { width = 520, label, standalone = false, tema = null } = {}) {
   const desenhar = DESENHOS[bancada?.tipo];
   if (!desenhar) throw new Error('bancada desconhecida: ' + bancada?.tipo);
-  const cena = cenaDe(tema);
+  // CP 9 e CP 10: o fundo é um mostruário de objetos do assunto, um por destino, etapa ou saída.
+  const emblemas = emblemasDaBancada(bancada, tema);
+  const cena = emblemas ? cenaDeEmblemas(emblemas, tema) : cenaDe(tema);
   const { corpo, height } = desenhar(bancada, width, cena && { ...cena, indicadores: indicadoresDe(bancada), estado: estadoDe(bancada) });
   const estilo = standalone ? '<style>' + KIT_BENCH_CSS + '</style>' : '';
   return figureSvg({ width, height, label: label ?? descreverBancada(bancada), body: estilo + corpo.join(''), standalone, className: 'kit-bench' });
