@@ -487,3 +487,12 @@
 .rf-assoc.is-feito .rf-botao[aria-pressed="true"] .rf-assoc-texto {
   opacity: 1;
 }
+
+/* RF 1 · trilho do pipeline: estação acesa no exemplo (dourado), certa (verde) ou errada (carmesim)
+   depois de verificar. A forma e o texto da correção também dizem o resultado: a cor não é a única pista. */
+.iso-solid.rf-trilho--aceso > .iso-top { fill: var(--qb-gold); }
+.iso-solid.rf-trilho--aceso > .iso-shade { fill: #a8862f; }
+.iso-solid.rf-trilho--ok > .iso-top { fill: var(--qb-patina, #7CC4A4); }
+.iso-solid.rf-trilho--ok > .iso-shade { fill: #4d8a71; }
+.iso-solid.rf-trilho--erro > .iso-top { fill: #c4566a; }
+.iso-solid.rf-trilho--erro > .iso-shade { fill: #8e3547; }

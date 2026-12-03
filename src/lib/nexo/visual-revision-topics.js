@@ -15,6 +15,7 @@ const shortcuts = new Map([
   [DIRECT_PROCUREMENT_TOPIC, contextual],
   ['ti-1-4', contextual],
   ['ti-1-1', contextual],
+  ['rf-1', contextual],
   ['rf-1-5', contextual],
   ['rf-1-6', contextual],
   ['rf-1-7', contextual],

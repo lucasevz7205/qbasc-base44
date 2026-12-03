@@ -3,7 +3,7 @@ import { cenaDe, gradeDecisions, gradeOrder } from '@/lib/nexo/rf-practices-core
 import '@/lib/nexo/anatomy/iso.css';
 import './nexo-rf-practice.css';
 
-// Prática visual NEXO de um Tópico do RF 1.5, 1.6 ou 1.7. A bancada recebe a mesma cena que a
+// Prática visual NEXO de um Tópico do RF 1 (pipeline), 1.5, 1.6 ou 1.7. A bancada recebe a mesma cena que a
 // correção usa; o kit (bench) define o instrumento de cada kit. Sem gabarito antecipado: a correção
 // só aparece depois de "Verificar", com ícone e motivo para cada decisão.
 
@@ -174,7 +174,9 @@ function Treinar({ practice, bench }) {
   const cena = ehOrdem
     ? cenaDe(treino, mecanica, { ordem, ativas: resultado ? resultado.correct : 0 })
     : cenaDe(treino, mecanica, { ajustes: respostas });
-  const svg = bench(practice, { modo: 'treino', ajustes: respostas, ordem: ehOrdem ? ordem : undefined, ativas: ehOrdem ? (resultado ? resultado.correct : 0) : undefined, label: 'Bancada do caso: ' + practice.title });
+  // `correcao`: o acerto de cada posição, só depois de verificar (bancadas que o usam, como a do RF 1).
+  const svg = bench(practice, { modo: 'treino', ajustes: respostas, ordem: ehOrdem ? ordem : undefined, ativas: ehOrdem ? (resultado ? resultado.correct : 0) : undefined,
+    correcao: ehOrdem && resultado ? resultado.items.map(item => item.ok) : undefined, label: 'Bancada do caso: ' + practice.title });
 
   const itensDeResultado = resultado ? resultado.items.map(item => ({
     ...item,
