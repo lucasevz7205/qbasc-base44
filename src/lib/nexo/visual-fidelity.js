@@ -48,10 +48,12 @@ export const VISUAL_FIDELITY = Object.freeze({
     objetosReais: ['Congresso Nacional','urna eleitoral','mastro com bandeira'],
     pendencia: "Os nomes já ficam em plaquinhas legíveis e cada ficha tem sua letra, mas bandejas e trilho ainda são abstratos. Fazer cada marco histórico virar peça da cena.",
   }),
-  'ti-1-1': kit(FIDELITY.PARCIAL, {
+  // A janela do Word reage ao estado: a guia aberta acende, o Modo de Leitura tira as ferramentas,
+  // o Painel de Navegação e a página lado a lado aparecem, e a página mostra o arquivo, a foto,
+  // o vídeo, o título ou a caixa Salvar como conforme as escolhas (kit-cenas.mjs).
+  'ti-1-1': kit(FIDELITY.TEMATICA, {
     cena: 'word',
-    objetosReais: ['janela do Word','guias da faixa de opções','faixa de opções com grupos','régua','página com texto'],
-    pendencia: "A lista de verificação do documento já acende com as saídas, mas os controles ainda são botões. Acender a guia, o comando ou o efeito no próprio documento.",
+    objetosReais: ['janela do Word','guias da faixa de opções, a aberta acende','faixa de opções com grupos','régua','página com o objeto do assunto (arquivo, foto, vídeo, título, caixa Salvar como)','Painel de Navegação e páginas lado a lado'],
   }),
 });
 

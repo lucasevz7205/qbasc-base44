@@ -49,7 +49,7 @@ function moldura({ largura: larguraBase, yTras, yFrente, alturaMax, width, cena 
   }
   const { p, height } = enquadrarJusto(pontos, width, { margem: MARGEM, azimuth: AZIMUTE, elevation: ELEVACAO });
   const placaBase = solidSvg(slabOf({ x: -meiaL, y: yTras - fundo, w: largura, d: yFrente - yTras + fundo, r: 6 }, 0, H_BASE, p, 8, 0.6), { tone: 'hi', crease: 'faint' });
-  const base = placaBase + (cena ? cena.svg(p, { largura, meiaP: -yTras, indicadores: cena.indicadores ?? [] }) : '');
+  const base = placaBase + (cena ? cena.svg(p, { largura, meiaP: -yTras, indicadores: cena.indicadores ?? [], estado: cena.estado ?? {} }) : '');
   return { p, base, height, largura };
 }
 
@@ -349,6 +349,11 @@ function painel(bancada, width, cena) {
   return { height, corpo: [base, porProfundidade(pecas)] };
 }
 
+// Estado atual dos controles (id → valor), para a cena mostrar o efeito de cada escolha no documento.
+export function estadoDe(bancada) {
+  return bancada.tipo === 'painel' ? Object.fromEntries(bancada.controles.map(controle => [controle.id, controle.valor])) : {};
+}
+
 // Indicadores que a cena do assunto mostra: o mesmo estado que a correção usa.
 // `aceso`: saída ligada (simular) ou decisão certa depois de corrigir. `ok === false`: decisão errada.
 export function indicadoresDe(bancada) {
@@ -382,7 +387,7 @@ export function kitPracticeBench(bancada, { width = 520, label, standalone = fal
   const desenhar = DESENHOS[bancada?.tipo];
   if (!desenhar) throw new Error('bancada desconhecida: ' + bancada?.tipo);
   const cena = cenaDe(tema);
-  const { corpo, height } = desenhar(bancada, width, cena && { ...cena, indicadores: indicadoresDe(bancada) });
+  const { corpo, height } = desenhar(bancada, width, cena && { ...cena, indicadores: indicadoresDe(bancada), estado: estadoDe(bancada) });
   const estilo = standalone ? '<style>' + KIT_BENCH_CSS + '</style>' : '';
   return figureSvg({ width, height, label: label ?? descreverBancada(bancada), body: estilo + corpo.join(''), standalone, className: 'kit-bench' });
 }

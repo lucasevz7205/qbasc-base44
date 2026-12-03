@@ -161,6 +161,7 @@ export function modeloDaBancada(modelo, resposta, { corrigido = false } = {}) {
         id: controle.id,
         label: controle.label,
         indice: controle.estados.findIndex(e => e.value === resposta?.[controle.id]),
+        valor: resposta?.[controle.id] ?? null,
         total: controle.estados.length,
         estadoLabel: controle.estados.find(e => e.value === resposta?.[controle.id])?.label ?? null,
         ok: marca(controle.id),
