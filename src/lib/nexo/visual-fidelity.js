@@ -85,6 +85,16 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'word',
     objetosReais: ['janela do Word','guias da faixa de opções, a aberta acende','faixa de opções com grupos','régua','página com o objeto do assunto (arquivo, foto, vídeo, título, caixa Salvar como)','Painel de Navegação e páginas lado a lado'],
   }),
+  // A janela do PowerPoint no monitor muda com a resposta: número cortado do slide oculto, espaços
+  // reservados, tema, Backstage e caixa Salvar como, monitores do público e do orador, fita de slides,
+  // modos da guia Exibir e logomarca do Slide Mestre. As fichas pousam no lugar real da janela (ti13-bench.mjs).
+  'ti-1-3': kit(FIDELITY.TEMATICA, {
+    cena: 'powerpoint',
+    objetosReais: ['janela do PowerPoint com a Barra de Ferramentas de Acesso Rápido', 'guias e Faixa de Opções com grupos e comandos', 'Painel de Slides com miniaturas numeradas e slide oculto',
+      'slide com espaços reservados, tema e logomarca', 'Painel de Anotações e Barra de Status', 'Backstage da guia Arquivo e caixa Salvar como',
+      'vão entre miniaturas (transição) e objetos do slide (animação)', 'monitores do público e do orador, com próximo slide, anotações e cronômetro',
+      'fita de slides com o ponto de início e a apresentação personalizada', 'modos Normal, Estrutura de Tópicos, Classificação de Slides, Anotações e Leitura'],
+  }),
 });
 
 export function fidelityOf(topicId) {
