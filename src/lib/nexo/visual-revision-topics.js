@@ -21,6 +21,7 @@ const shortcuts = new Map([
   ['rf-1-7', contextual],
   ['cp-9', contextual],
   ['cp-10', contextual],
+  ['pl-2-1', contextual],
   ['ti-5-2', contextual],
   [DC82_TOPIC, contextual],
   [LP2_TOPIC, legacyLp2],

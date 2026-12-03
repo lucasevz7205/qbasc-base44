@@ -21,6 +21,7 @@ import { rf17Activities, recommendRf17Practice } from './rf17-practices.js';
 import { cp9Activities, recommendCp9Practice } from './cp9-practices.js';
 import { cp10Activities, recommendCp10Practice } from './cp10-practices.js';
 import { ti11Activities, recommendTi11Practice } from './ti11-practices.js';
+import { pl21Activities, recommendPl21Practice } from './pl21-comissoes-practice.js';
 
 export const revisionTaskId = (topicId, nodeId) => 'revisao:' + topicId + ':' + nodeId;
 
@@ -48,7 +49,7 @@ export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti
   topicNodeId: lesson.boards?.[0]?.topicNodeId,
   revision: { lesson, kit, ...([rccn, fala].includes(kit) && { practiceNodeId: kit.ramos.find(topic => topic.nos.includes(lesson.id))?.id }) },
   items: [lesson.d0, lesson.d7].map(item => ({ ...item, comentario: item.explicacao })),
-}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId), ...ti14Activities(), ...rf1Activities(), ...rf15Activities(), ...rf16Activities(), ...rf17Activities(), ...cp9Activities(), ...cp10Activities(), ...ti11Activities()];
+}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId), ...ti14Activities(), ...rf1Activities(), ...rf15Activities(), ...rf16Activities(), ...rf17Activities(), ...cp9Activities(), ...cp10Activities(), ...ti11Activities(), ...pl21Activities()];
 
 const pl31Sections = new Map(PL31_SECTION_PRACTICES.map(practice => [revisionTaskId(practice.kit.topico, practice.nodeId), practice]));
 const LESSON_TASKS = REVISION_ACTIVITIES.map(activity => ({
@@ -129,7 +130,7 @@ const curatedKits = {
 // Práticas com gabarito próprio são validadas contra o kit canônico do próprio Tópico, sem o mapa efetivo.
 // `anatomyPractice` (TI 1.4, RF 1, RF 1.5 a 1.7) e `kitPractice` (CP 9, CP 10, TI 1.1) têm validadores distintos.
 const ANATOMY_VALIDATORS = { 'ti-1-4': recommendTi14Practice, 'rf-1': recommendRf1Practice, 'rf-1-5': recommendRf15Practice, 'rf-1-6': recommendRf16Practice, 'rf-1-7': recommendRf17Practice };
-const KIT_VALIDATORS = { 'cp-9': recommendCp9Practice, 'cp-10': recommendCp10Practice, 'ti-1-1': recommendTi11Practice };
+const KIT_VALIDATORS = { 'cp-9': recommendCp9Practice, 'cp-10': recommendCp10Practice, 'ti-1-1': recommendTi11Practice, 'pl-2-1': recommendPl21Practice };
 const semValidador = () => ({ status: 'review', reason: 'Prática visual sem validador para este Tópico.' });
 
 export function recommendCuratedRevision(activity, effectiveSources, practice) {
