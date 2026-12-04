@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { Buffer } from 'node:buffer';
 import test from 'node:test';
 import { build } from 'esbuild';
-import { FEYNMAN_SCOPE_LIMITS, feynmanMapGroups } from '../src/lib/feynman-scope.js';
+import { FEYNMAN_SCOPE_LIMITS, FEYNMAN_SUBJECT_GUIDES, feynmanMapGroups } from '../src/lib/feynman-scope.js';
 
 test('lista os nós de todos os mapas do assunto com seus caminhos', () => {
   const maps = [
@@ -55,8 +55,13 @@ test('avaliações por nó recebem o recorte e a referência sem excluir o forma
   });
   const { evaluateFeynmanExplanation } = await import('data:text/javascript;base64,' + Buffer.from(bundle.outputFiles[0].contents).toString('base64'));
   const prompts = [];
-  const context = { user: { role: 'admin' }, getBase44: () => ({
-    asServiceRole: { integrations: { Core: { InvokeLLM: async ({ prompt }) => {
+  const rows = [];
+  const entities = { FeynmanAttempt: {
+    filter: async (query, _sort, limit = 50) => rows.filter(row => Object.entries(query).every(([key, value]) => row[key] === value)).slice(0, limit),
+    create: async row => { rows.push(row); return row; },
+  } };
+  const context = { user: { id: 'u1', role: 'admin' }, getBase44: () => ({
+    asServiceRole: { entities, integrations: { Core: { InvokeLLM: async ({ prompt }) => {
       prompts.push(prompt);
       return {
         clarityScore: 85, modelAnswer: "Imagine duas regras para o mesmo jogo.",
@@ -67,24 +72,54 @@ test('avaliações por nó recebem o recorte e a referência sem excluir o forma
       };
     } } } },
   }) };
-  const data = { topicLabel: 'Poderes e relações entre poderes', explanation: 'O controle compara a lei com o parâmetro constitucional.' };
-  const node = { label: 'Controle de constitucionalidade', path: ['Poderes', 'Judiciário', 'Controle de constitucionalidade'], summary: 'Exame de compatibilidade com a Constituição.' };
+  const data = { topicId: 'cp-4', topicLabel: 'Poderes e relações entre poderes', explanation: 'O controle compara a lei com o parâmetro constitucional.' };
+  const node = { id: 'n1', label: 'Controle de constitucionalidade', path: ['Poderes', 'Judiciário', 'Controle de constitucionalidade'], summary: 'Exame de compatibilidade com a Constituição.' };
 
-  const result = await evaluateFeynmanExplanation({ context, data: { ...data, subjectLabel: 'Ciência política', node } });
-  assert.equal(result.clarityScore, 85);
-  assert.equal(result.modelAnswer, "Imagine duas regras para o mesmo jogo.");
-  assert.match(prompts[0], /modelAnswer/);
+  // 1ª avaliação do recorte: sem resposta-modelo, e o prompt não a pede.
+  const first = await evaluateFeynmanExplanation({ context, data: { ...data, subjectLabel: 'Ciência política', node } });
+  assert.equal(first.clarityScore, 85);
+  assert.equal(first.modelAnswer, null);
+  assert.equal(first.modelAnswerLocked, true);
+  assert.equal(first.attemptNo, 1);
+  assert.deepEqual(first.quota, { used: 1, limit: 20 });
+  assert.doesNotMatch(prompts[0], /- modelAnswer:/);
   assert.ok(prompts[0].includes(JSON.stringify({ materia: 'Ciência política', assunto: data.topicLabel, no: node })));
   assert.match(prompts[0], /Avalie o nó escolhido, sem exigir cobertura de outros ramos/);
-  await evaluateFeynmanExplanation({ context, data });
-  assert.ok(prompts[1].includes(JSON.stringify({ assunto: data.topicLabel })));
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].attempt_no, 1);
+  assert.equal(rows[0].node_id, 'n1');
+  assert.equal(rows[0].model_answer_revealed, false);
+
+  // 2ª avaliação do mesmo recorte: libera a resposta-modelo.
+  const second = await evaluateFeynmanExplanation({ context, data: { ...data, subjectLabel: 'Ciência política', node } });
+  assert.equal(second.modelAnswer, "Imagine duas regras para o mesmo jogo.");
+  assert.equal(second.modelAnswerLocked, false);
+  assert.equal(second.attemptNo, 2);
+  assert.match(prompts[1], /- modelAnswer:/);
+  assert.equal(rows[1].model_answer_revealed, true);
+
+  // Outro recorte (sem nó) volta a ser a 1ª tentativa.
+  const other = await evaluateFeynmanExplanation({ context, data });
+  assert.equal(other.attemptNo, 1);
+  assert.ok(prompts[2].includes(JSON.stringify({ assunto: data.topicLabel })));
   await assert.rejects(evaluateFeynmanExplanation({ context, data: { ...data, node: { ...node, summary: 'x'.repeat(FEYNMAN_SCOPE_LIMITS.summary + 1) } } }));
   await assert.rejects(evaluateFeynmanExplanation({ context: {}, data }), /Sessão obrigatória/);
-  assert.match(prompts[1], /colega de estudo iniciante/);
+  assert.match(prompts[2], /colega de estudo iniciante/);
   for (const [audience, expected] of [['child', 'criança curiosa de 10 anos'], ['exam', 'banca avaliadora Cebraspe']]) {
     await evaluateFeynmanExplanation({ context, data: { ...data, audience } });
     assert.ok(prompts.at(-1).includes(expected));
   }
   await assert.rejects(evaluateFeynmanExplanation({ context, data: { ...data, audience: 'outro' } }));
-  assert.equal(prompts.length, 4);
+  assert.equal(prompts.length, 5);
+
+  // Cota diária: a 21ª avaliação do dia é recusada antes de chamar a IA.
+  const day = rows[0].day;
+  while (rows.filter(row => row.day === day).length < 20) rows.push({ owner_id: 'u1', day, scope_key: 'x' });
+  await assert.rejects(evaluateFeynmanExplanation({ context, data }), /avaliações de hoje/);
+  assert.equal(prompts.length, 5);
+});
+
+test('orientação por matéria só vale para ids conhecidos', () => {
+  assert.ok(Object.hasOwn(FEYNMAN_SUBJECT_GUIDES, 'da'));
+  assert.equal(Object.hasOwn(FEYNMAN_SUBJECT_GUIDES, 'constructor'), false);
 });
