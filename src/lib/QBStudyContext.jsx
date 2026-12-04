@@ -5,7 +5,9 @@ import { distinctRoundQuestions, pickQuestionRound } from '@/lib/study-session-r
 import { filterFlashcardDeck } from '@/lib/flashcard-review';
 import { StudyClockProvider } from '@/lib/StudyClockContext';
 
-const KEY = 'qb-uikit-v2';
+import { STUDY_PREFS_KEY, STUDY_THEME_VERSION, resolveStudyTheme } from '@/lib/qb-study-theme';
+
+const KEY = STUDY_PREFS_KEY;
 const SUBS = { plan: 'hoje', edital: 'lista', study: 'mapa', performance: 'diaria' };
 
 export const QB_VIEW_LABEL = {
@@ -87,7 +89,7 @@ export function QBStudyProvider({ children }) {
   const [navegadorScope, setNavegadorScope] = React.useState(null);
   const [ui, setUiState] = React.useState({
     bg: 'dynamic',
-    theme: 'dark',
+    theme: resolveStudyTheme(undefined, STUDY_THEME_VERSION),
     focus: false,
     collapsed: false,
     sync: 'ok',
@@ -124,7 +126,7 @@ export function QBStudyProvider({ children }) {
     try {
       const saved = JSON.parse(localStorage.getItem(KEY)) || {};
       if (saved.subs) setSubs(s => ({ ...s, ...saved.subs }));
-      if (saved.prefs) setUiState(u => ({ ...u, ...saved.prefs }));
+      if (saved.prefs) setUiState(u => ({ ...u, ...saved.prefs, theme: resolveStudyTheme(saved.prefs, STUDY_THEME_VERSION) }));
     } catch {
       // ignore
     }
@@ -144,7 +146,7 @@ export function QBStudyProvider({ children }) {
         JSON.stringify({
           view: activeView,
           subs,
-          prefs: { bg: ui.bg, theme: ui.theme, focus: ui.focus },
+          prefs: { bg: ui.bg, theme: ui.theme, themeVersion: STUDY_THEME_VERSION, focus: ui.focus },
         }),
       );
     } catch {

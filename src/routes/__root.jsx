@@ -8,6 +8,7 @@ import { AuthProvider } from "@/lib/AuthContext";
 import { isAuthPage } from "@/lib/authReturnTo";
 import { RealStudyGate } from "@/lib/qb-real-data";
 import { QBStudyProvider } from "@/lib/QBStudyContext";
+import { STUDY_PREFS_KEY, STUDY_THEME_VERSION, createStudyThemeBoot, resolveStudyTheme } from "@/lib/qb-study-theme";
 import { Base44Scripts } from "base44:document";
 import appCss from "@/index.css?url";
 
@@ -34,7 +35,7 @@ export const Route = createRootRoute({
 
 // Tema salvo em localStorage ("qb-uikit-v2"), aplicado no <html> antes da primeira pintura para
 // não piscar escuro. As telas de entrada têm cores próprias e ficam sempre no tema escuro.
-const THEME_BOOT = "try{var p=location.pathname.replace(/\\/+$/,'')||'/';if(!/^\\/(boas-vindas|login|register|forgot-password|reset-password|mfa)$/.test(p)){var s=JSON.parse(localStorage.getItem('qb-uikit-v2'))||{};if(s.prefs&&s.prefs.theme)document.documentElement.setAttribute('data-qb-theme',s.prefs.theme)}}catch(e){}";
+const THEME_BOOT = createStudyThemeBoot();
 
 function RootComponent() {
   const pathname = useLocation({ select: location => location.pathname });
@@ -45,12 +46,13 @@ function RootComponent() {
       return;
     }
     if (root.hasAttribute('data-qb-theme')) return;
+    let prefs;
     try {
-      const theme = JSON.parse(localStorage.getItem('qb-uikit-v2'))?.prefs?.theme;
-      if (theme) root.setAttribute('data-qb-theme', theme);
+      prefs = JSON.parse(localStorage.getItem(STUDY_PREFS_KEY))?.prefs;
     } catch {
-      // ignore
+      // Use the default even when storage is unavailable.
     }
+    root.setAttribute('data-qb-theme', resolveStudyTheme(prefs, STUDY_THEME_VERSION));
   }, [pathname]);
   return (
     <AuthProvider>
