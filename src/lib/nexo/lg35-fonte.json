@@ -1,0 +1,937 @@
+{
+ "origem": "Central · KIT-ARR-LG-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03 · mapa-revisado.json e cartoes.json (esqueleto: ids e títulos dos nós; id, nó e fonte dos cartões)",
+ "topico": "lg-3-5",
+ "materia": "lg",
+ "centro": "A palavra: grupos vocálicos, estrutura, formação e relações de forma e de sentido",
+ "ramos": [
+  {
+   "id": "r1",
+   "t": "Grupos vocálicos (encontros vocálicos)",
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "Vogal × semivogal"
+    },
+    {
+     "id": "r1.2",
+     "t": "Os três encontros vocálicos",
+     "f": [
+      {
+       "id": "r1.2.1",
+       "t": "Ditongo: mesma sílaba"
+      },
+      {
+       "id": "r1.2.2",
+       "t": "Tritongo: duas semivogais"
+      },
+      {
+       "id": "r1.2.3",
+       "t": "Hiato: sílabas diferentes"
+      }
+     ]
+    },
+    {
+     "id": "r1.3",
+     "t": "Tipos de ditongo",
+     "f": [
+      {
+       "id": "r1.3.1",
+       "t": "Crescente × decrescente e estabilidade"
+      },
+      {
+       "id": "r1.3.2",
+       "t": "Oral × nasal; nasal sem til"
+      }
+     ]
+    },
+    {
+     "id": "r1.4",
+     "t": "Letra não é som",
+     "f": [
+      {
+       "id": "r1.4.1",
+       "t": "Dígrafo qu/gu × ditongo"
+      },
+      {
+       "id": "r1.4.2",
+       "t": "Monotongação na fala"
+      }
+     ]
+    },
+    {
+     "id": "r1.5",
+     "t": "Divisão silábica e translineação"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "t": "Do encontro vocálico ao acento gráfico",
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "Oxítona com ditongo aberto acentua"
+    },
+    {
+     "id": "r2.2",
+     "t": "Paroxítona com ei/oi tônico: sem acento"
+    },
+    {
+     "id": "r2.3",
+     "t": "i e u tônicos em hiato (Base X)",
+     "f": [
+      {
+       "id": "r2.3.1",
+       "t": "Regra geral: acento no hiato"
+      },
+      {
+       "id": "r2.3.2",
+       "t": "Exceção: nh, l, m, n, r, z"
+      },
+      {
+       "id": "r2.3.3",
+       "t": "Depois de ditongo: paroxítona × oxítona"
+      }
+     ]
+    },
+    {
+     "id": "r2.4",
+     "t": "Hiatos -eem e -oo sem circunflexo"
+    },
+    {
+     "id": "r2.5",
+     "t": "Paroxítona terminada em ditongo crescente"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "t": "Estrutura da palavra: morfemas",
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Morfema e desmontagem da palavra",
+     "f": [
+      {
+       "id": "r3.1.1",
+       "t": "Desmontagem de deslealdades"
+      },
+      {
+       "id": "r3.1.2",
+       "t": "Deduzir o sentido pela estrutura"
+      }
+     ]
+    },
+    {
+     "id": "r3.2",
+     "t": "Raiz × radical"
+    },
+    {
+     "id": "r3.3",
+     "t": "Afixos × desinências",
+     "f": [
+      {
+       "id": "r3.3.1",
+       "t": "Prefixo × sufixo"
+      },
+      {
+       "id": "r3.3.2",
+       "t": "Desinências nominais e verbais"
+      },
+      {
+       "id": "r3.3.3",
+       "t": "Afixo cria, desinência flexiona"
+      }
+     ]
+    },
+    {
+     "id": "r3.4",
+     "t": "Vogal temática, tema e ligação",
+     "f": [
+      {
+       "id": "r3.4.1",
+       "t": "Vogal temática e tema"
+      },
+      {
+       "id": "r3.4.2",
+       "t": "Vogal ou consoante de ligação"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "t": "Formação de palavras",
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Derivação × composição"
+    },
+    {
+     "id": "r4.2",
+     "t": "Tipos de derivação",
+     "f": [
+      {
+       "id": "r4.2.1",
+       "t": "Prefixal e sufixal"
+      },
+      {
+       "id": "r4.2.2",
+       "t": "Parassintética e o teste"
+      },
+      {
+       "id": "r4.2.3",
+       "t": "Derivação regressiva"
+      },
+      {
+       "id": "r4.2.4",
+       "t": "Imprópria (conversão)"
+      }
+     ]
+    },
+    {
+     "id": "r4.3",
+     "t": "Tipos de composição",
+     "f": [
+      {
+       "id": "r4.3.1",
+       "t": "Justaposição × aglutinação"
+      },
+      {
+       "id": "r4.3.2",
+       "t": "Recomposição e falsos prefixos"
+      }
+     ]
+    },
+    {
+     "id": "r4.4",
+     "t": "Outros processos de formação",
+     "f": [
+      {
+       "id": "r4.4.1",
+       "t": "Processos não concatenativos"
+      },
+      {
+       "id": "r4.4.2",
+       "t": "Hibridismo, onomatopeia e empréstimo"
+      }
+     ]
+    },
+    {
+     "id": "r4.5",
+     "t": "Prefixo e hífen (MRPR 9.1.2)",
+     "f": [
+      {
+       "id": "r4.5.1",
+       "t": "Casos com hífen"
+      },
+      {
+       "id": "r4.5.2",
+       "t": "Casos sem hífen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "t": "Relações de forma: homônimas, parônimas, cognatas",
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Homonímia: forma coincidente",
+     "f": [
+      {
+       "id": "r5.1.1",
+       "t": "Homógrafas de pronúncia igual (homônimas perfeitas)"
+      },
+      {
+       "id": "r5.1.2",
+       "t": "Homógrafas de pronúncia diferente"
+      },
+      {
+       "id": "r5.1.3",
+       "t": "Homófonas de grafia diferente"
+      }
+     ]
+    },
+    {
+     "id": "r5.2",
+     "t": "Paronímia: forma semelhante",
+     "f": [
+      {
+       "id": "r5.2.1",
+       "t": "Pares do MRPR no trabalho legislativo"
+      },
+      {
+       "id": "r5.2.2",
+       "t": "Paronomásia: uso estilístico"
+      }
+     ]
+    },
+    {
+     "id": "r5.3",
+     "t": "Cognatas: mesma raiz",
+     "f": [
+      {
+       "id": "r5.3.1",
+       "t": "Família de palavras"
+      },
+      {
+       "id": "r5.3.2",
+       "t": "Cognatos e falsos cognatos"
+      }
+     ]
+    },
+    {
+     "id": "r5.4",
+     "t": "Contrastes que a banca troca",
+     "f": [
+      {
+       "id": "r5.4.1",
+       "t": "Homônimo × parônimo"
+      },
+      {
+       "id": "r5.4.2",
+       "t": "Cognato × parônimo"
+      },
+      {
+       "id": "r5.4.3",
+       "t": "Homonímia × polissemia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "t": "Relações de sentido entre palavras",
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Sinonímia: equivalência no contexto",
+     "f": [
+      {
+       "id": "r6.1.1",
+       "t": "Definição e critérios"
+      },
+      {
+       "id": "r6.1.2",
+       "t": "Sinonímia perfeita é rara"
+      },
+      {
+       "id": "r6.1.3",
+       "t": "Teste da substituição na frase"
+      },
+      {
+       "id": "r6.1.4",
+       "t": "Sinonímia na lei (LC 95/1998)"
+      }
+     ]
+    },
+    {
+     "id": "r6.2",
+     "t": "Antonímia: oposição de sentido",
+     "f": [
+      {
+       "id": "r6.2.1",
+       "t": "Antônimos complementares"
+      },
+      {
+       "id": "r6.2.2",
+       "t": "Antônimos graduais"
+      },
+      {
+       "id": "r6.2.3",
+       "t": "Antônimos recíprocos"
+      }
+     ]
+    },
+    {
+     "id": "r6.3",
+     "t": "Hiperonímia × hiponímia",
+     "f": [
+      {
+       "id": "r6.3.1",
+       "t": "Hiperônimo geral × hipônimo específico"
+      },
+      {
+       "id": "r6.3.2",
+       "t": "Assimetria, transitividade e co-hipônimos"
+      },
+      {
+       "id": "r6.3.3",
+       "t": "Hiperônimo na coesão"
+      },
+      {
+       "id": "r6.3.4",
+       "t": "Sinônimo × hiperônimo"
+      }
+     ]
+    },
+    {
+     "id": "r6.4",
+     "t": "Campo semântico",
+     "f": [
+      {
+       "id": "r6.4.1",
+       "t": "Definição e nomenclatura"
+      },
+      {
+       "id": "r6.4.2",
+       "t": "Campo semântico × família × sinonímia"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "lg-3-5-c01",
+   "no": "r1.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3"
+  },
+  {
+   "id": "lg-3-5-c02",
+   "no": "r1.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3"
+  },
+  {
+   "id": "lg-3-5-c03",
+   "no": "r1.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3"
+  },
+  {
+   "id": "lg-3-5-c04",
+   "no": "r1.2.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3"
+  },
+  {
+   "id": "lg-3-5-c05",
+   "no": "r1.2.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3"
+  },
+  {
+   "id": "lg-3-5-c07",
+   "no": "r1.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3–4"
+  },
+  {
+   "id": "lg-3-5-c08",
+   "no": "r1.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3–4"
+  },
+  {
+   "id": "lg-3-5-c09",
+   "no": "r1.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4"
+  },
+  {
+   "id": "lg-3-5-c10",
+   "no": "r1.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4, 15"
+  },
+  {
+   "id": "lg-3-5-c11",
+   "no": "r1.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4"
+  },
+  {
+   "id": "lg-3-5-c12",
+   "no": "r1.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3–4"
+  },
+  {
+   "id": "lg-3-5-c13",
+   "no": "r1.4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3–4, 15"
+  },
+  {
+   "id": "lg-3-5-c14",
+   "no": "r1.4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 3–4"
+  },
+  {
+   "id": "lg-3-5-c15",
+   "no": "r1.4.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4"
+  },
+  {
+   "id": "lg-3-5-c16",
+   "no": "r1.5",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4–5"
+  },
+  {
+   "id": "lg-3-5-c17",
+   "no": "r1.5",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4–5"
+  },
+  {
+   "id": "lg-3-5-c18",
+   "no": "r2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4, 12"
+  },
+  {
+   "id": "lg-3-5-c19",
+   "no": "r2.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4, 12–13, 15"
+  },
+  {
+   "id": "lg-3-5-c20",
+   "no": "r2.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4"
+  },
+  {
+   "id": "lg-3-5-c21",
+   "no": "r2.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4, 13, 18, 20"
+  },
+  {
+   "id": "lg-3-5-c22",
+   "no": "r2.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4, 12, 15"
+  },
+  {
+   "id": "lg-3-5-c23",
+   "no": "r2.3.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4, 25"
+  },
+  {
+   "id": "lg-3-5-c24",
+   "no": "r2.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4, 25"
+  },
+  {
+   "id": "lg-3-5-c25",
+   "no": "r2.5",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 4, 15, 23"
+  },
+  {
+   "id": "lg-3-5-c26",
+   "no": "r3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 5"
+  },
+  {
+   "id": "lg-3-5-c27",
+   "no": "r3.1.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 5"
+  },
+  {
+   "id": "lg-3-5-c28",
+   "no": "r3.1.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 14"
+  },
+  {
+   "id": "lg-3-5-c29",
+   "no": "r3.1.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 14, 16"
+  },
+  {
+   "id": "lg-3-5-c30",
+   "no": "r3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 5–6, 12"
+  },
+  {
+   "id": "lg-3-5-c31",
+   "no": "r3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 5–6"
+  },
+  {
+   "id": "lg-3-5-c32",
+   "no": "r3.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 5–6, 12, 15"
+  },
+  {
+   "id": "lg-3-5-c33",
+   "no": "r3.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 5–6"
+  },
+  {
+   "id": "lg-3-5-c34",
+   "no": "r3.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c35",
+   "no": "r3.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c36",
+   "no": "r3.3.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6, 15"
+  },
+  {
+   "id": "lg-3-5-c37",
+   "no": "r3.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c38",
+   "no": "r3.4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c39",
+   "no": "r3.4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c40",
+   "no": "r3.4.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c41",
+   "no": "r4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6–7, 12"
+  },
+  {
+   "id": "lg-3-5-c42",
+   "no": "r4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7, 23"
+  },
+  {
+   "id": "lg-3-5-c43",
+   "no": "r4.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6–7"
+  },
+  {
+   "id": "lg-3-5-c44",
+   "no": "r4.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6, 23"
+  },
+  {
+   "id": "lg-3-5-c45",
+   "no": "r4.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c46",
+   "no": "r4.2.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c47",
+   "no": "r4.2.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6, 15"
+  },
+  {
+   "id": "lg-3-5-c48",
+   "no": "r4.2.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6–7"
+  },
+  {
+   "id": "lg-3-5-c49",
+   "no": "r4.2.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6, 23"
+  },
+  {
+   "id": "lg-3-5-c50",
+   "no": "r4.2.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6, 23"
+  },
+  {
+   "id": "lg-3-5-c51",
+   "no": "r4.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6, 12"
+  },
+  {
+   "id": "lg-3-5-c52",
+   "no": "r4.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6, 12"
+  },
+  {
+   "id": "lg-3-5-c53",
+   "no": "r4.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6"
+  },
+  {
+   "id": "lg-3-5-c54",
+   "no": "r4.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 6, 12"
+  },
+  {
+   "id": "lg-3-5-c55",
+   "no": "r4.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7"
+  },
+  {
+   "id": "lg-3-5-c56",
+   "no": "r4.4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7"
+  },
+  {
+   "id": "lg-3-5-c57",
+   "no": "r4.4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7"
+  },
+  {
+   "id": "lg-3-5-c58",
+   "no": "r4.4.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7"
+  },
+  {
+   "id": "lg-3-5-c59",
+   "no": "r4.4.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7; 6. Palavras homônimas, parônimas e cognatas (aula complementar), p. 17"
+  },
+  {
+   "id": "lg-3-5-c60",
+   "no": "r4.5",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7, 19–20"
+  },
+  {
+   "id": "lg-3-5-c61",
+   "no": "r4.5.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7"
+  },
+  {
+   "id": "lg-3-5-c62",
+   "no": "r4.5.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7"
+  },
+  {
+   "id": "lg-3-5-c63",
+   "no": "r4.5.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7, 15"
+  },
+  {
+   "id": "lg-3-5-c64",
+   "no": "r4.5.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 7"
+  },
+  {
+   "id": "lg-3-5-c65",
+   "no": "r5.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 8"
+  },
+  {
+   "id": "lg-3-5-c66",
+   "no": "r5.1.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 8, 18"
+  },
+  {
+   "id": "lg-3-5-c67",
+   "no": "r5.1.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 8, 18, 20"
+  },
+  {
+   "id": "lg-3-5-c68",
+   "no": "r5.1.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 8, 15"
+  },
+  {
+   "id": "lg-3-5-c69",
+   "no": "r5.1.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 8"
+  },
+  {
+   "id": "lg-3-5-c70",
+   "no": "r5.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 8"
+  },
+  {
+   "id": "lg-3-5-c71",
+   "no": "r5.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9, 16"
+  },
+  {
+   "id": "lg-3-5-c72",
+   "no": "r5.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9, 15"
+  },
+  {
+   "id": "lg-3-5-c73",
+   "no": "r5.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9"
+  },
+  {
+   "id": "lg-3-5-c74",
+   "no": "r5.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9"
+  },
+  {
+   "id": "lg-3-5-c75",
+   "no": "r5.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9"
+  },
+  {
+   "id": "lg-3-5-c76",
+   "no": "r5.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9"
+  },
+  {
+   "id": "lg-3-5-c77",
+   "no": "r5.2.2",
+   "fonte": "6. Palavras homônimas, parônimas e cognatas (aula complementar), p. 17"
+  },
+  {
+   "id": "lg-3-5-c78",
+   "no": "r5.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9"
+  },
+  {
+   "id": "lg-3-5-c79",
+   "no": "r5.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9"
+  },
+  {
+   "id": "lg-3-5-c80",
+   "no": "r5.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9"
+  },
+  {
+   "id": "lg-3-5-c81",
+   "no": "r5.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9, 16"
+  },
+  {
+   "id": "lg-3-5-c82",
+   "no": "r5.4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 12, 15, 18, 20"
+  },
+  {
+   "id": "lg-3-5-c83",
+   "no": "r5.4.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9, 13"
+  },
+  {
+   "id": "lg-3-5-c84",
+   "no": "r5.4.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9, 12–14, 16"
+  },
+  {
+   "id": "lg-3-5-c85",
+   "no": "r5.4.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9, 12; 6. Palavras homônimas, parônimas e cognatas (aula complementar), p. 49"
+  },
+  {
+   "id": "lg-3-5-c86",
+   "no": "r6.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9–10, 14"
+  },
+  {
+   "id": "lg-3-5-c87",
+   "no": "r6.1.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9; 5. Coesão e coerência textual (aula complementar), p. 23"
+  },
+  {
+   "id": "lg-3-5-c88",
+   "no": "r6.1.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9–10"
+  },
+  {
+   "id": "lg-3-5-c89",
+   "no": "r6.1.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9–10"
+  },
+  {
+   "id": "lg-3-5-c90",
+   "no": "r6.1.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 9–10"
+  },
+  {
+   "id": "lg-3-5-c91",
+   "no": "r6.1.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 14–15"
+  },
+  {
+   "id": "lg-3-5-c92",
+   "no": "r6.1.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 14"
+  },
+  {
+   "id": "lg-3-5-c93",
+   "no": "r6.1.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 11, 14, 16"
+  },
+  {
+   "id": "lg-3-5-c94",
+   "no": "r6.1.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 11"
+  },
+  {
+   "id": "lg-3-5-c95",
+   "no": "r6.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10"
+  },
+  {
+   "id": "lg-3-5-c96",
+   "no": "r6.2.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10"
+  },
+  {
+   "id": "lg-3-5-c97",
+   "no": "r6.2.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10, 13"
+  },
+  {
+   "id": "lg-3-5-c98",
+   "no": "r6.2.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10"
+  },
+  {
+   "id": "lg-3-5-c99",
+   "no": "r6.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10, 13"
+  },
+  {
+   "id": "lg-3-5-c100",
+   "no": "r6.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10, 17"
+  },
+  {
+   "id": "lg-3-5-c101",
+   "no": "r6.3.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10; 5. Coesão e coerência textual (aula complementar), p. 23"
+  },
+  {
+   "id": "lg-3-5-c102",
+   "no": "r6.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10"
+  },
+  {
+   "id": "lg-3-5-c103",
+   "no": "r6.3.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10"
+  },
+  {
+   "id": "lg-3-5-c104",
+   "no": "r6.3.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10, 13; 5. Coesão e coerência textual (aula complementar), p. 23"
+  },
+  {
+   "id": "lg-3-5-c105",
+   "no": "r6.3.3",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10, 13, 15"
+  },
+  {
+   "id": "lg-3-5-c106",
+   "no": "r6.3.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 13"
+  },
+  {
+   "id": "lg-3-5-c107",
+   "no": "r6.4",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10"
+  },
+  {
+   "id": "lg-3-5-c108",
+   "no": "r6.4.1",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10"
+  },
+  {
+   "id": "lg-3-5-c109",
+   "no": "r6.4.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 16"
+  },
+  {
+   "id": "lg-3-5-c110",
+   "no": "r6.4.2",
+   "fonte": "Etapa 12 · Cap. 3.5, p. 10, 23"
+  }
+ ]
+}

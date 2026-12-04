@@ -14,13 +14,19 @@ import { TI6_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-
 import { DC82_ACTIVITIES } from './dc82-procedures.js';
 import { LG2_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/lg-2.js';
 import { ti14Activities, recommendTi14Practice } from './ti14-practices.js';
+import { lg34Activities, recommendLg34Practice } from './lg34-practices.js';
 import { rf1Activities, recommendRf1Practice } from './rf1-pipeline.js';
 import { rf15Activities, recommendRf15Practice } from './rf15-practices.js';
 import { rf16Activities, recommendRf16Practice } from './rf16-practices.js';
 import { rf17Activities, recommendRf17Practice } from './rf17-practices.js';
 import { cp9Activities, recommendCp9Practice } from './cp9-practices.js';
+import { lg37Activities, recommendLg37Practice } from './lg37-practices.js';
 import { cp10Activities, recommendCp10Practice } from './cp10-practices.js';
 import { ti11Activities, recommendTi11Practice } from './ti11-practices.js';
+import { lg35Activities, recommendLg35Practice } from './lg35-practices.js';
+import { lg36Activities, recommendLg36Practice } from './lg36-practices.js';
+import { lg38Activities, recommendLg38Practice } from './lg38-practices.js';
+import { pl21Activities, recommendPl21Practice } from './pl21-comissoes-practice.js';
 import { ti13Activities, recommendTi13Practice } from './ti13-practices.js';
 
 export const revisionTaskId = (topicId, nodeId) => 'revisao:' + topicId + ':' + nodeId;
@@ -49,7 +55,7 @@ export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti
   topicNodeId: lesson.boards?.[0]?.topicNodeId,
   revision: { lesson, kit, ...([rccn, fala].includes(kit) && { practiceNodeId: kit.ramos.find(topic => topic.nos.includes(lesson.id))?.id }) },
   items: [lesson.d0, lesson.d7].map(item => ({ ...item, comentario: item.explicacao })),
-}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId), ...ti14Activities(), ...rf1Activities(), ...rf15Activities(), ...rf16Activities(), ...rf17Activities(), ...cp9Activities(), ...cp10Activities(), ...ti11Activities(), ...ti13Activities()];
+}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId), ...ti14Activities(), ...rf1Activities(), ...rf15Activities(), ...rf16Activities(), ...rf17Activities(), ...cp9Activities(), ...cp10Activities(), ...ti11Activities(), ...lg34Activities(), ...lg35Activities(), ...lg36Activities(), ...lg37Activities(), ...lg38Activities(), ...pl21Activities(), ...ti13Activities()];
 
 const pl31Sections = new Map(PL31_SECTION_PRACTICES.map(practice => [revisionTaskId(practice.kit.topico, practice.nodeId), practice]));
 const LESSON_TASKS = REVISION_ACTIVITIES.map(activity => ({
@@ -128,9 +134,9 @@ const curatedKits = {
 };
 
 // Práticas com gabarito próprio são validadas contra o kit canônico do próprio Tópico, sem o mapa efetivo.
-// `anatomyPractice` (TI 1.4, RF 1, RF 1.5 a 1.7) e `kitPractice` (CP 9, CP 10, TI 1.1, TI 1.3) têm validadores distintos.
-const ANATOMY_VALIDATORS = { 'ti-1-4': recommendTi14Practice, 'rf-1': recommendRf1Practice, 'rf-1-5': recommendRf15Practice, 'rf-1-6': recommendRf16Practice, 'rf-1-7': recommendRf17Practice };
-const KIT_VALIDATORS = { 'cp-9': recommendCp9Practice, 'cp-10': recommendCp10Practice, 'ti-1-1': recommendTi11Practice, 'ti-1-3': recommendTi13Practice };
+// `anatomyPractice` (TI 1.4, RF 1, RF 1.5 a 1.7, LG 3.4) e `kitPractice` (CP 9, CP 10, TI 1.1, TI 1.3, LG 3.5 a 3.8, PL 2.1) têm validadores distintos.
+const ANATOMY_VALIDATORS = { 'ti-1-4': recommendTi14Practice, 'rf-1': recommendRf1Practice, 'rf-1-5': recommendRf15Practice, 'rf-1-6': recommendRf16Practice, 'rf-1-7': recommendRf17Practice, 'lg-3-4': recommendLg34Practice };
+const KIT_VALIDATORS = { 'cp-9': recommendCp9Practice, 'cp-10': recommendCp10Practice, 'ti-1-1': recommendTi11Practice, 'lg-3-5': recommendLg35Practice, 'lg-3-6': recommendLg36Practice, 'lg-3-7': recommendLg37Practice, 'lg-3-8': recommendLg38Practice, 'pl-2-1': recommendPl21Practice, 'ti-1-3': recommendTi13Practice };
 const semValidador = () => ({ status: 'review', reason: 'Prática visual sem validador para este Tópico.' });
 
 export function recommendCuratedRevision(activity, effectiveSources, practice) {

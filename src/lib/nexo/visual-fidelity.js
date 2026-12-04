@@ -37,6 +37,15 @@ export const VISUAL_FIDELITY = Object.freeze({
       'disco local', 'janela de compartilhamento com link e pessoas', 'monitor com a área de trabalho do Windows',
       'Explorador de Arquivos com a coluna Status', 'barra de tarefas com a rede', 'conta e prazo da lixeira'],
   }),
+  // A figura é a folha do próprio texto (anatomy/lg34-folha.mjs): formas de retomada numeradas, trechos de
+  // apoio e o fio que liga cada forma ao apoio escolhido. O fio vai para trás, para a frente ou sai da
+  // folha; a lacuna da elipse é um colchete vazio; o encaixe mostra a forma escolhida. ✓ e ✕ só depois de conferir.
+  'lg-3-4': kit(FIDELITY.TEMATICA, {
+    cena: 'folha',
+    objetosReais: ['folha com o texto (ofício, ata, notícia, artigo de lei)', 'formas de retomada numeradas (pronome, demonstrativo, expressão definida)',
+      'trechos de apoio (antecedente nominal, oração inteira, âncora)', 'fio da forma ao apoio, para trás, para a frente ou para fora da folha',
+      'colchete da lacuna (elipse)', 'encaixe com a forma escolhida (mesma palavra, sinônimo, pronome, sigla, relativo)', 'margem da situação de quem escreve (exófora)'],
+  }),
   // A figura inteira é a estação de transcrição; a legenda no monitor mostra a saída crua, a pontuação
   // e a capitalização conforme as decisões (rf15-legenda.mjs).
   'rf-1-5': kit(FIDELITY.TEMATICA, {
@@ -78,12 +87,54 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'brasil',
     objetosReais: ['Congresso Nacional','urna eleitoral','bandeira','coroa do Império','palanque do comício','tanque do regime militar','diploma recusado e ponte do apoio mútuo'],
   }),
+  // LG 3.7 (seleção de inferência): cada destino, alvo ou saída é um objeto do assunto no mostruário
+  // (kit-emblemas.mjs, tema `inferencia`); neutro antes de corrigir, verde ou carmesim depois; na
+  // validação (r5), âncora, ponte, balança e selo acendem pelo mesmo modelo que corrige.
+  'lg-3-7': kit(FIDELITY.TEMATICA, {
+    cena: 'inferencia',
+    objetosReais: ['folha do texto com o trecho grifado', 'leitor com o balão do que supõe', 'ponte do saber partilhado', 'âncora presa ao trecho de apoio',
+      'balança que compara a força do item com a do texto', 'selo de conclusão autorizada', 'medidores de força (necessária, provável, apenas possível)',
+      'escada dos cinco horizontes de compreensão', 'folha com tira acrescentada (extrapolação), folha cortada (redução) e folha riscada (contradição)'],
+  }),
+  // PL 2.1 (Comissões, RICD arts. 25 a 64): a sala de reunião de uma Comissão vista de cima
+  // (anatomy/pl21-comissao-figura.mjs). Cada número que o aluno ajusta muda uma peça: o painel de
+  // presença na Casa, as cadeiras ocupadas, as sessões contornadas e preenchidas, as fichas de prazo.
+  'pl-2-1': kit(FIDELITY.TEMATICA, {
+    cena: 'comissao',
+    objetosReais: ['painel de presença na Casa', 'mesa da Presidência com o Relator', 'bancada em ferradura, uma cadeira por membro',
+      'calendário de sessões com o prazo da Comissão e a parte do Relator', 'avulso com o carimbo do regime de tramitação',
+      'fichas de vista, avocação e recurso ao Plenário'],
+  }),
   // A janela do Word reage ao estado: a guia aberta acende, o Modo de Leitura tira as ferramentas,
   // o Painel de Navegação e a página lado a lado aparecem, e a página mostra o arquivo, a foto,
   // o vídeo, o título ou a caixa Salvar como conforme as escolhas (kit-cenas.mjs).
   'ti-1-1': kit(FIDELITY.TEMATICA, {
     cena: 'word',
     objetosReais: ['janela do Word','guias da faixa de opções, a aberta acende','faixa de opções com grupos','régua','página com o objeto do assunto (arquivo, foto, vídeo, título, caixa Salvar como)','Painel de Navegação e páginas lado a lado'],
+  }),
+  // A figura é uma galé de composição (anatomy/lg35-bench.mjs): cada palavra do caso em tipos móveis,
+  // cortada, acentuada, desmontada ou ligada ao par conforme a decisão do aluno.
+  'lg-3-5': kit(FIDELITY.TEMATICA, {
+    cena: 'palavra',
+    objetosReais: ['palavra em tipos móveis, como chegou', 'palavra cortada em sílabas (ditongo e tritongo juntos, hiato separado)',
+      'palavra escrita com ou sem acento gráfico', 'palavra desmontada em morfemas, com a peça em destaque',
+      'par de palavras ligado pelo sinal da relação (igual, parecido, raiz, oposição, inclusão)', 'processo de formação e o corte da palavra depois de conferir'],
+  }),
+  // A figura é a folha do texto em leitura (anatomy/lg36-bench.mjs): o aluno carimba cada enunciado na
+  // margem; o carimbo é neutro antes de conferir e ganha ✓ ou ✕ depois, quando o grifo marca a palavra
+  // que aciona a leitura ("voltou a", "até", "retrocesso").
+  'lg-3-6': kit(FIDELITY.TEMATICA, {
+    cena: 'leitura',
+    objetosReais: ['folha com o trecho em leitura (frase, diálogo, tiras do parecer)', 'enunciados com letra', 'carimbo de margem com a leitura dada a cada enunciado',
+      'carimbos disponíveis (propósito, ato de fala, camada do sentido, limite do implícito, fato ou opinião, parte do parecer)', 'grifo na palavra que aciona a leitura', 'margem da folha'],
+  }),
+  // LG 3.8 (anatomy/lg38-bench.mjs): a figura é a folha com os períodos do próprio caso; a etiqueta de
+  // função sai da margem de cada período conforme a decisão e só ganha ✓ ou ✕ depois de conferir.
+  'lg-3-8': kit(FIDELITY.TEMATICA, {
+    cena: 'paragrafo',
+    objetosReais: ['folha com o parágrafo em análise, um período por linha', 'letra de cada período, a mesma da lista de comandos',
+      'etiqueta de função na margem do período (núcleo, satélite, generaliza, restringe, discrimina, exemplifica, define, descreve, lista aberta ou fechada)',
+      'posição de cada período no molde da resposta discursiva', 'marca de certo ou errado na etiqueta depois de conferir'],
   }),
   // A janela do PowerPoint no monitor muda com a resposta: número cortado do slide oculto, espaços
   // reservados, tema, Backstage e caixa Salvar como, monitores do público e do orador, fita de slides,

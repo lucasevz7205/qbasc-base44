@@ -116,7 +116,49 @@ const DESENHOS = {
   // Mesa de reunião: tampo redondo e cadeiras.
   mesa: f => f.coluna(0, 0, SOCO, 5, 1.4) + f.coluna(0, 0, SOCO + 5, 1.4, 6.4, f.A)
     + [[-9, 0], [-5.5, -4.8], [5.5, -4.8], [9, 0], [5.5, 4.8], [-5.5, 4.8]].map(([x, y]) => f.coluna(x, y, SOCO, 4, 1.6, 'lo')).join(''),
+  // ---------- LG 3.7 · seleção de inferência: o texto, o leitor e os instrumentos de validação ----------
+  // Folha do texto em pé no suporte, com as linhas e um trecho grifado.
+  folha: f => folhaBase(f, 19) + f.laje(-5, 0.5, 6.5, 0.5, SOCO + 9.6, 2, f.A),
+  // Leitor: a pessoa e o balão do que ela pensa.
+  leitor: f => f.coluna(-6, 0, SOCO, 9, 2.8) + f.coluna(-6, 0, SOCO + 9, 4.2, 2.1, 'hi')
+    + f.coluna(-1.6, 0, SOCO + 13.4, 1, 0.7, f.A) + f.coluna(0.4, 0, SOCO + 15, 1.2, 1, f.A) + f.laje(2, -1.2, 11, 2.4, SOCO + 16.4, 6.4, f.A),
+  // Âncora: argola, haste, travessa e os dois braços presos ao soco.
+  ancora: f => f.laje(-8.5, -0.9, 17, 1.8, SOCO + 1.4, 2.2, f.A) + f.laje(-8.5, -0.9, 2.2, 1.8, SOCO + 3.6, 4.4, f.A) + f.laje(6.3, -0.9, 2.2, 1.8, SOCO + 3.6, 4.4, f.A)
+    + f.coluna(0, 0, SOCO + 3.6, 13, 0.9) + f.laje(-4, -0.6, 8, 1.2, SOCO + 14, 1.3) + f.coluna(0, 0, SOCO + 16.6, 1.6, 2.1, f.A),
+  // Medidores de força: uma, duas ou três marcas cheias.
+  medidor1: f => medidor(f, 1),
+  medidor2: f => medidor(f, 2),
+  medidor3: f => medidor(f, 3),
+  // Escada dos horizontes de compreensão: cinco degraus, um deles em destaque.
+  degrau1: f => escada(f, 1),
+  degrau2: f => escada(f, 2),
+  degrau3: f => escada(f, 3),
+  degrau4: f => escada(f, 4),
+  degrau5: f => escada(f, 5),
+  // Folha com uma tira acrescentada à margem: a conclusão diz mais que o texto.
+  folha_mais: f => folhaBase(f, 19) + f.laje(7.2, -0.5, 5.4, 1, SOCO + 5, 9, f.A),
+  // Folha cortada: o tracejado marca a parte do texto que ficou de fora.
+  folha_menos: f => folhaBase(f, 9) + f.laje(-7, -0.5, 14, 1, SOCO + 10.2, 0.9, f.A)
+    + f.linha([-7, 0, SOCO + 11.1], [-7, 0, SOCO + 20.2], f.A, { dashed: true }) + f.linha([-7, 0, SOCO + 20.2], [7, 0, SOCO + 20.2], f.A, { dashed: true }) + f.linha([7, 0, SOCO + 20.2], [7, 0, SOCO + 11.1], f.A, { dashed: true }),
+  // Folha riscada: a conclusão bate de frente com o texto.
+  folha_riscada: f => folhaBase(f, 19) + f.linha([-5.6, 0.6, SOCO + 18.6], [5.6, 0.6, SOCO + 3], f.A) + f.linha([5.6, 0.6, SOCO + 18.6], [-5.6, 0.6, SOCO + 3], f.A),
 };
+
+// Folha em pé (altura h acima do suporte) com linhas de texto na face da frente.
+function folhaBase(f, h) {
+  const linhas = Math.max(2, Math.floor((h - 3) / 2.6));
+  return f.laje(-8.5, -2.2, 17, 4.4, SOCO, 1.2, 'lo') + f.laje(-7, -0.5, 14, 1, SOCO + 1.2, h, 'hi')
+    + Array.from({ length: linhas }, (_, i) => f.linha([-5, 0.6, SOCO + h - 1 - i * 2.6], [i === linhas - 1 ? 1 : 5, 0.6, SOCO + h - 1 - i * 2.6], 'lo')).join('');
+}
+// Medidor de coluna com três marcas; as `n` de baixo ficam cheias.
+function medidor(f, n) {
+  return f.laje(-6, -3.4, 12, 6.8, SOCO, 1.6, 'lo') + f.laje(-5.4, -1.4, 1.2, 2.8, SOCO + 1.6, 18.6)
+    + [0, 1, 2].map(i => f.laje(-3.2, -2.2, 7.6, 4.4, SOCO + 1.6 + i * 6.2, 5.2, i < n ? f.A : 'lo')).join('');
+}
+// Escada de cinco degraus ao longo de x; o degrau `n` é o destaque.
+function escada(f, n) {
+  return [0, 1, 2, 3, 4].map(i => f.laje(-13 + i * 5.2, -4.5, 5.2, 9, SOCO, 3.4 * (i + 1), i === n - 1 ? f.A : 'mid')).join('');
+}
 
 export const EMBLEMAS = Object.freeze(Object.keys(DESENHOS));
 
@@ -197,7 +239,17 @@ const BRASIL = {
   ai2: 'cadeado', ai5: 'tanque', reforma: 'urna', anc: 'congresso', republica46: 'palanque', regime: 'tanque', redemocratizacao: 'urna',
 };
 
-export const EMBLEMAS_POR_TEMA = Object.freeze({ estado: Object.freeze(ESTADO), brasil: Object.freeze(BRASIL) });
+// LG 3.7: a chave é o destino, o alvo ou a saída; a folha é o texto, a ponte é o saber partilhado,
+// a balança compara a força do item com a do texto e o selo é a conclusão autorizada.
+const INFERENCIA = {
+  texto: 'folha', leitor: 'leitor', partilhado: 'ponte',
+  necessaria: 'medidor3', provavel: 'medidor2', possivel: 'medidor1',
+  falta: 'degrau1', minimo: 'degrau2', maximo: 'degrau3', problematico: 'degrau4', indevido: 'degrau5',
+  ancora: 'ancora', ponte: 'ponte', forca: 'balanca', autorizada: 'selo',
+  extrapolacao: 'folha_mais', reducao: 'folha_menos', contradicao: 'folha_riscada',
+};
+
+export const EMBLEMAS_POR_TEMA = Object.freeze({ estado: Object.freeze(ESTADO), brasil: Object.freeze(BRASIL), inferencia: Object.freeze(INFERENCIA) });
 
 export const emblemaDe = (tema, chave) => EMBLEMAS_POR_TEMA[tema]?.[chave] ?? 'pergaminho';
 

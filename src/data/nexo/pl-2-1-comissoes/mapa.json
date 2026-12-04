@@ -1,0 +1,818 @@
+{
+ "extrato": "Esqueleto do mapa revisado do kit (ids, títulos e dispositivos), sem as explicações. Fonte: entrega da Central, mapa-revisado.json.",
+ "topico": "pl-2-1",
+ "materia": "pl",
+ "kit": "KIT-ARR-PL-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03",
+ "capitulo_codigo": "ricd-pl-2-1-arts-25-64",
+ "centro": "Comissões da Câmara (RICD, arts. 25 a 64)",
+ "ramos": [
+  {
+   "id": "r1",
+   "t": "Composição das Comissões Permanentes",
+   "refs": [
+    "RICD, art. 25",
+    "RICD, art. 26",
+    "RICD, art. 27",
+    "RICD, art. 28"
+   ],
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "Número de membros por comissão",
+     "refs": [
+      "RICD, art. 25, caput e §§ 1º a 3º"
+     ],
+     "f": [
+      {
+       "id": "r1.1.1",
+       "t": "Fixação por ato da Mesa",
+       "refs": [
+        "RICD, art. 25, caput",
+        "RICD, art. 25, § 1º"
+       ]
+      },
+      {
+       "id": "r1.1.2",
+       "t": "Limites individual e total de vagas",
+       "refs": [
+        "RICD, art. 25, § 2º",
+        "RICD, art. 25, § 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1.2",
+     "t": "Distribuição de vagas e titularidade",
+     "refs": [
+      "RICD, art. 26, caput e §§ 1º a 4º"
+     ],
+     "f": [
+      {
+       "id": "r1.2.1",
+       "t": "Distribuição fixa durante a legislatura",
+       "refs": [
+        "RICD, art. 26, caput",
+        "RICD, art. 26, § 1º",
+        "RICD, art. 26, § 4º"
+       ]
+      },
+      {
+       "id": "r1.2.2",
+       "t": "Uma só comissão como titular",
+       "refs": [
+        "RICD, art. 26, § 2º"
+       ]
+      },
+      {
+       "id": "r1.2.3",
+       "t": "Garantia de ao menos uma titularidade",
+       "refs": [
+        "RICD, art. 26, § 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1.3",
+     "t": "Proporcionalidade e quociente partidário",
+     "refs": [
+      "RICD, art. 27, caput e §§ 1º a 3º"
+     ],
+     "f": [
+      {
+       "id": "r1.3.1",
+       "t": "Quociente partidário",
+       "refs": [
+        "RICD, art. 27, caput"
+       ]
+      },
+      {
+       "id": "r1.3.2",
+       "t": "Sobras pelas maiores frações",
+       "refs": [
+        "RICD, art. 27, § 1º"
+       ]
+      },
+      {
+       "id": "r1.3.3",
+       "t": "Opção de quem ficou sem lugar",
+       "refs": [
+        "RICD, art. 27, § 2º, incs. I a VI",
+        "RICD, art. 27, § 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1.4",
+     "t": "Indicação nominal pelos Líderes",
+     "refs": [
+      "RICD, art. 28, caput",
+      "RICD, art. 28, §§ 1º e 2º"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "t": "Subcomissões, Turmas e campos temáticos",
+   "refs": [
+    "RICD, art. 29",
+    "RICD, art. 30",
+    "RICD, art. 31",
+    "RICD, art. 32"
+   ],
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "Subcomissões permanentes e especiais",
+     "refs": [
+      "RICD, art. 29, caput, incs. I e II, §§ 1º a 3º"
+     ],
+     "f": [
+      {
+       "id": "r2.1.1",
+       "t": "Quem propõe cada subcomissão",
+       "refs": [
+        "RICD, art. 29, inc. I",
+        "RICD, art. 29, inc. II"
+       ]
+      },
+      {
+       "id": "r2.1.2",
+       "t": "Limite de 3 + 3 e composição",
+       "refs": [
+        "RICD, art. 29, § 1º",
+        "RICD, art. 29, § 2º",
+        "RICD, art. 29, § 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r2.2",
+     "t": "Divisão em duas Turmas",
+     "refs": [
+      "RICD, art. 30, caput e §§ 1º a 3º"
+     ],
+     "f": [
+      {
+       "id": "r2.2.1",
+       "t": "Condição e formato das Turmas",
+       "refs": [
+        "RICD, art. 30, caput"
+       ]
+      },
+      {
+       "id": "r2.2.2",
+       "t": "Presidência, suplência e quórum",
+       "refs": [
+        "RICD, art. 30, § 1º",
+        "RICD, art. 30, § 2º",
+        "RICD, art. 30, § 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r2.3",
+     "t": "Fracionários concluem por relatório",
+     "refs": [
+      "RICD, art. 31",
+      "RICD, art. 29, caput",
+      "RICD, art. 56, caput"
+     ]
+    },
+    {
+     "id": "r2.4",
+     "t": "Campos temáticos das 30 permanentes",
+     "refs": [
+      "RICD, art. 32, incs. I a XXX",
+      "RICD, art. 32, parágrafo único"
+     ],
+     "f": [
+      {
+       "id": "r2.4.1",
+       "t": "CCJC: juridicidade, PEC e redação final",
+       "refs": [
+        "RICD, art. 32, inc. IV, alíneas a, b, c, e, q"
+       ]
+      },
+      {
+       "id": "r2.4.2",
+       "t": "CFT: adequação orçamentária e tributos",
+       "refs": [
+        "RICD, art. 32, inc. X, alíneas g, h, i, j"
+       ]
+      },
+      {
+       "id": "r2.4.3",
+       "t": "CFFC: contas do Presidente e PAFC",
+       "refs": [
+        "RICD, art. 32, inc. XI, alíneas a, d, e, f, g, h"
+       ]
+      },
+      {
+       "id": "r2.4.4",
+       "t": "CLP: sugestões da sociedade civil",
+       "refs": [
+        "RICD, art. 32, inc. XII, alíneas a e b"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "t": "Comissões Temporárias",
+   "refs": [
+    "RICD, art. 33",
+    "RICD, art. 34",
+    "RICD, art. 35",
+    "RICD, art. 36",
+    "RICD, art. 37",
+    "RICD, art. 38"
+   ],
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Espécies e regras comuns",
+     "refs": [
+      "RICD, art. 33, caput e §§ 1º a 3º"
+     ],
+     "f": [
+      {
+       "id": "r3.1.1",
+       "t": "Três espécies de temporárias",
+       "refs": [
+        "RICD, art. 33, incs. I a III"
+       ]
+      },
+      {
+       "id": "r3.1.2",
+       "t": "Composição, 48 horas e rodízio",
+       "refs": [
+        "RICD, art. 33, § 1º",
+        "RICD, art. 33, § 2º",
+        "RICD, art. 33, § 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r3.2",
+     "t": "Comissões Especiais",
+     "refs": [
+      "RICD, art. 34, incs. I e II, § 2º"
+     ],
+     "f": [
+      {
+       "id": "r3.2.1",
+       "t": "Hipóteses de Comissão Especial",
+       "refs": [
+        "RICD, art. 34, inc. I",
+        "RICD, art. 34, inc. II"
+       ]
+      },
+      {
+       "id": "r3.2.2",
+       "t": "Admissibilidade e mérito na Especial",
+       "refs": [
+        "RICD, art. 34, § 2º",
+        "RICD, art. 54, inc. III",
+        "RICD, art. 53, inc. IV"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r3.3",
+     "t": "CPI: criação e funcionamento",
+     "refs": [
+      "RICD, art. 35, caput e §§ 1º a 6º"
+     ],
+     "f": [
+      {
+       "id": "r3.3.1",
+       "t": "Requisitos: um terço e fato determinado",
+       "refs": [
+        "RICD, art. 35, caput",
+        "RICD, art. 35, § 1º"
+       ]
+      },
+      {
+       "id": "r3.3.2",
+       "t": "Requerimento: publicação ou devolução",
+       "refs": [
+        "RICD, art. 35, § 2º",
+        "RICD, art. 35, § 5º",
+        "RICD, art. 35, § 6º"
+       ]
+      },
+      {
+       "id": "r3.3.3",
+       "t": "Prazo de 120 dias",
+       "refs": [
+        "RICD, art. 35, § 3º"
+       ]
+      },
+      {
+       "id": "r3.3.4",
+       "t": "Limite de cinco CPIs simultâneas",
+       "refs": [
+        "RICD, art. 35, § 4º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r3.4",
+     "t": "CPI: poderes e relatório final",
+     "refs": [
+      "RICD, art. 36",
+      "RICD, art. 37"
+     ],
+     "f": [
+      {
+       "id": "r3.4.1",
+       "t": "Poderes instrutórios da CPI",
+       "refs": [
+        "RICD, art. 36, incs. I a VI"
+       ]
+      },
+      {
+       "id": "r3.4.2",
+       "t": "CPP como norma subsidiária",
+       "refs": [
+        "RICD, art. 36, parágrafo único"
+       ]
+      },
+      {
+       "id": "r3.4.3",
+       "t": "Destinos e prazos do relatório",
+       "refs": [
+        "RICD, art. 37, incs. I a V",
+        "RICD, art. 37, parágrafo único"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r3.5",
+     "t": "Comissões Externas",
+     "refs": [
+      "RICD, art. 38, caput",
+      "RICD, art. 38, parágrafo único"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "t": "Direção, impedimentos e vagas",
+   "refs": [
+    "RICD, arts. 39 a 45"
+   ],
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Eleição da Presidência",
+     "refs": [
+      "RICD, art. 39, caput e §§ 1º a 5º"
+     ],
+     "f": [
+      {
+       "id": "r4.1.1",
+       "t": "Presidente, três Vices, sem reeleição",
+       "refs": [
+        "RICD, art. 39, caput"
+       ]
+      },
+      {
+       "id": "r4.1.2",
+       "t": "Instalação e ordem dos Vices",
+       "refs": [
+        "RICD, art. 39, § 1º",
+        "RICD, art. 39, § 2º, incs. I e II",
+        "RICD, art. 39, § 3º"
+       ]
+      },
+      {
+       "id": "r4.1.3",
+       "t": "Quem preside a eleição",
+       "refs": [
+        "RICD, art. 39, § 4º",
+        "RICD, art. 39, § 5º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r4.2",
+     "t": "Substituição e vacância da Presidência",
+     "refs": [
+      "RICD, art. 40, caput",
+      "RICD, art. 40, § 1º",
+      "RICD, art. 40, § 2º"
+     ]
+    },
+    {
+     "id": "r4.3",
+     "t": "Atribuições do Presidente da Comissão",
+     "refs": [
+      "RICD, art. 41, incs. I a XXIV, §§ 1º e 2º",
+      "RICD, art. 42"
+     ],
+     "f": [
+      {
+       "id": "r4.3.1",
+       "t": "Condução dos trabalhos e suspensão",
+       "refs": [
+        "RICD, art. 41, incs. II, VI, XI, XV, XVII, XXIV",
+        "RICD, art. 42, caput e parágrafo único"
+       ]
+      },
+      {
+       "id": "r4.3.2",
+       "t": "Presidente pode relatar e vota",
+       "refs": [
+        "RICD, art. 41, § 1º",
+        "RICD, art. 56, § 2º"
+       ]
+      },
+      {
+       "id": "r4.3.3",
+       "t": "Poder de manter a ordem",
+       "refs": [
+        "RICD, art. 41, § 2º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r4.4",
+     "t": "Impedimentos e ausências",
+     "refs": [
+      "RICD, art. 43",
+      "RICD, art. 44"
+     ],
+     "f": [
+      {
+       "id": "r4.4.1",
+       "t": "Autor ou Relator não preside",
+       "refs": [
+        "RICD, art. 43, caput e parágrafo único"
+       ]
+      },
+      {
+       "id": "r4.4.2",
+       "t": "Substituição do membro faltoso",
+       "refs": [
+        "RICD, art. 44, caput e §§ 1º a 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r4.5",
+     "t": "Vagas nas comissões",
+     "refs": [
+      "RICD, art. 45, caput e §§ 1º a 3º"
+     ],
+     "f": [
+      {
+       "id": "r4.5.1",
+       "t": "Causas e perda por faltas",
+       "refs": [
+        "RICD, art. 45, caput",
+        "RICD, art. 45, § 1º"
+       ]
+      },
+      {
+       "id": "r4.5.2",
+       "t": "Retorno vedado e preenchimento",
+       "refs": [
+        "RICD, art. 45, § 2º",
+        "RICD, art. 45, § 3º"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "t": "Reuniões, trabalhos e prazos",
+   "refs": [
+    "RICD, arts. 46 a 52"
+   ],
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Calendário e convocação das reuniões",
+     "refs": [
+      "RICD, art. 46",
+      "RICD, art. 47"
+     ],
+     "f": [
+      {
+       "id": "r5.1.1",
+       "t": "Terça a quinta, a partir das 9h",
+       "refs": [
+        "RICD, art. 46, caput",
+        "RICD, art. 46, § 1º",
+        "RICD, art. 46, § 3º"
+       ]
+      },
+      {
+       "id": "r5.1.2",
+       "t": "Reuniões extraordinárias",
+       "refs": [
+        "RICD, art. 46, § 4º",
+        "RICD, art. 46, § 5º",
+        "RICD, art. 46, § 6º"
+       ]
+      },
+      {
+       "id": "r5.1.3",
+       "t": "Terças e quartas para votar",
+       "refs": [
+        "RICD, art. 46, § 7º",
+        "RICD, art. 47, caput e parágrafo único"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r5.2",
+     "t": "Publicidade das reuniões",
+     "refs": [
+      "RICD, art. 48, caput e §§ 1º a 6º"
+     ],
+     "f": [
+      {
+       "id": "r5.2.1",
+       "t": "Públicas, reservadas e secretas",
+       "refs": [
+        "RICD, art. 48, caput",
+        "RICD, art. 48, § 1º",
+        "RICD, art. 48, § 2º, incs. I e II"
+       ]
+      },
+      {
+       "id": "r5.2.2",
+       "t": "Rito da reunião secreta",
+       "refs": [
+        "RICD, art. 48, §§ 3º a 6º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r5.3",
+     "t": "Ordem dos trabalhos",
+     "refs": [
+      "RICD, art. 49",
+      "RICD, art. 50",
+      "RICD, art. 51"
+     ],
+     "f": [
+      {
+       "id": "r5.3.1",
+       "t": "Reunião conjunta de comissões",
+       "refs": [
+        "RICD, art. 49, caput",
+        "RICD, art. 49, § 1º, incs. I e II",
+        "RICD, art. 49, § 2º"
+       ]
+      },
+      {
+       "id": "r5.3.2",
+       "t": "Quórum de abertura e participação",
+       "refs": [
+        "RICD, art. 50, caput",
+        "RICD, art. 50, § 2º",
+        "RICD, art. 50, § 3º"
+       ]
+      },
+      {
+       "id": "r5.3.3",
+       "t": "Sequência ata, expediente, Ordem do Dia",
+       "refs": [
+        "RICD, art. 50, incs. I a III",
+        "RICD, art. 50, § 1º",
+        "RICD, art. 51"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r5.4",
+     "t": "Prazos das comissões",
+     "refs": [
+      "RICD, art. 52, incs. I a IV, §§ 1º a 6º"
+     ],
+     "f": [
+      {
+       "id": "r5.4.1",
+       "t": "Prazos de 5, 10 e 40 sessões",
+       "refs": [
+        "RICD, art. 52, incs. I a IV"
+       ]
+      },
+      {
+       "id": "r5.4.2",
+       "t": "Prazo do Relator e avocação",
+       "refs": [
+        "RICD, art. 52, § 1º",
+        "RICD, art. 52, § 2º",
+        "RICD, art. 52, § 3º"
+       ]
+      },
+      {
+       "id": "r5.4.3",
+       "t": "Destravar matéria sem parecer",
+       "refs": [
+        "RICD, art. 52, § 4º",
+        "RICD, art. 52, § 5º",
+        "RICD, art. 52, § 6º"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "t": "Apreciação, parecer, fiscalização e apoio",
+   "refs": [
+    "RICD, arts. 53 a 64"
+   ],
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Ordem de apreciação e parecer terminativo",
+     "refs": [
+      "RICD, art. 53",
+      "RICD, art. 54",
+      "RICD, art. 55"
+     ],
+     "f": [
+      {
+       "id": "r6.1.1",
+       "t": "Sequência: mérito, CFT, CCJC",
+       "refs": [
+        "RICD, art. 53, incs. I a IV"
+       ]
+      },
+      {
+       "id": "r6.1.2",
+       "t": "Parecer terminativo: três hipóteses",
+       "refs": [
+        "RICD, art. 54, incs. I a III"
+       ]
+      },
+      {
+       "id": "r6.1.3",
+       "t": "Parecer fora da competência",
+       "refs": [
+        "RICD, art. 55, caput e parágrafo único"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r6.2",
+     "t": "Deliberação e construção do parecer",
+     "refs": [
+      "RICD, art. 56",
+      "RICD, art. 57"
+     ],
+     "f": [
+      {
+       "id": "r6.2.1",
+       "t": "Quórum de deliberação e empate",
+       "refs": [
+        "RICD, art. 56, caput",
+        "RICD, art. 56, § 1º",
+        "RICD, art. 56, § 2º"
+       ]
+      },
+      {
+       "id": "r6.2.2",
+       "t": "O que a comissão pode fazer",
+       "refs": [
+        "RICD, art. 57, incs. I a V"
+       ]
+      },
+      {
+       "id": "r6.2.3",
+       "t": "Discussão, votação e parecer vencedor",
+       "refs": [
+        "RICD, art. 57, incs. VI, VII, IX, IX-A, X a XV"
+       ]
+      },
+      {
+       "id": "r6.2.4",
+       "t": "Vista, papéis retidos e questão de ordem",
+       "refs": [
+        "RICD, art. 57, incs. XVI, XVIII a XXI"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r6.3",
+     "t": "Apreciação conclusiva e recurso",
+     "refs": [
+      "RICD, art. 58",
+      "RICD, art. 59"
+     ],
+     "f": [
+      {
+       "id": "r6.3.1",
+       "t": "Recurso de um décimo em 5 sessões",
+       "refs": [
+        "RICD, art. 58, caput",
+        "RICD, art. 58, § 1º",
+        "RICD, art. 58, § 2º",
+        "RICD, art. 58, § 3º"
+       ]
+      },
+      {
+       "id": "r6.3.2",
+       "t": "Destino após o prazo recursal",
+       "refs": [
+        "RICD, art. 58, § 4º",
+        "RICD, art. 58, § 5º",
+        "RICD, art. 59"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r6.4",
+     "t": "Fiscalização e controle",
+     "refs": [
+      "RICD, art. 60",
+      "RICD, art. 61",
+      "RICD, art. 61-A"
+     ],
+     "f": [
+      {
+       "id": "r6.4.1",
+       "t": "Atos sujeitos à fiscalização",
+       "refs": [
+        "RICD, art. 60, incs. I a IV"
+       ]
+      },
+      {
+       "id": "r6.4.2",
+       "t": "Rito da proposta de fiscalização",
+       "refs": [
+        "RICD, art. 61, incs. I a IV",
+        "RICD, art. 61, §§ 1º a 4º"
+       ]
+      },
+      {
+       "id": "r6.4.3",
+       "t": "PAFC e RAFC da CFFC",
+       "refs": [
+        "RICD, art. 61-A, caput, §§ 1º e 2º",
+        "RICD, art. 32, inc. XI, alíneas g e h"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r6.5",
+     "t": "Secretaria, atas e assessoramento",
+     "refs": [
+      "RICD, art. 62",
+      "RICD, art. 63",
+      "RICD, art. 64"
+     ],
+     "f": [
+      {
+       "id": "r6.5.1",
+       "t": "Secretaria e ata das reuniões",
+       "refs": [
+        "RICD, art. 62, parágrafo único, incs. I a X",
+        "RICD, art. 63, parágrafo único, incs. I a V"
+       ]
+      },
+      {
+       "id": "r6.5.2",
+       "t": "Assessoramento técnico-legislativo",
+       "refs": [
+        "RICD, art. 64"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
