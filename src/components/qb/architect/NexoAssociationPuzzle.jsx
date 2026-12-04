@@ -1,7 +1,7 @@
 import React from 'react';
 import {Icon} from '@/components/qb/core/Icon';
 import {availablePuzzleSlot,evaluatePuzzle,placePiece,removePuzzlePiece,validPuzzle} from '@/lib/nexo/association-puzzle';
-import {shufflePuzzlePieces} from '@/lib/nexo/association-puzzle';
+import {shufflePuzzlePieces,ensureTrayOrder} from '@/lib/nexo/association-puzzle';
 import {rotatePieces} from '@/lib/nexo/experiment-refinements';
 import { NexoPieceWorkspace, NexoPieceTray } from './NexoPieceWorkspace';
 import NexoAssociationFeedback, { NexoAssociationMark } from './NexoAssociationFeedback';
@@ -35,7 +35,8 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
   };
   const reset=()=>{if(shufflePieces||shuffle)setTray(shufflePieces?.(puzzle) ?? shufflePuzzlePieces(puzzle.pieces));setSubmitted(false);setRound(r=>r+1);setPlacements({});setSelected(null);setFocus(null);onFocus?.(null);onFeedback?.(null);onReveal?.(false);onReviewChange?.(null);};
   const used=new Set(Object.values(placements));
-  const pieces=(pieceOrder ?? tray ?? rotatePieces(puzzle.pieces,round)).filter(piece=>!used.has(piece.id));
+  const trayOrder=React.useMemo(()=>ensureTrayOrder(puzzle,pieceOrder ?? tray ?? rotatePieces(puzzle.pieces,round)),[puzzle,pieceOrder,tray,round]);
+  const pieces=trayOrder.filter(piece=>!used.has(piece.id));
   const choosing=mode==='train'&&!submitted;
   return <div className="nexo-association" data-nexo-puzzle={puzzle.id}>
     <p>{mode==='train'?puzzle.instruction:'Selecione um encaixe para consultar a explicação correspondente.'}</p>

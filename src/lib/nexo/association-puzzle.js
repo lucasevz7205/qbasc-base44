@@ -29,6 +29,38 @@ export function shufflePuzzlePieces(pieces, random=Math.random){
   for(let i=next.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[next[i],next[j]]=[next[j],next[i]];}
   return next;
 }
+// Ordem da bandeja (regra de 04/12/2026): a peça certa de cada encaixe não pode seguir a ordem dos encaixes.
+// Posição de cada encaixe na bandeja: pos[i] = índice, em `order`, da peça esperada pelo encaixe i.
+export function expectedTrayPositions(p,order){
+  if(!p||!Array.isArray(p.slots)||!Array.isArray(order)||p.slots.some(s=>s.accepts||s.expected===undefined))return null;
+  const ids=order.map(x=>x.id);
+  const pos=p.slots.map(s=>ids.indexOf(s.expected));
+  return pos.some(x=>x<0)?null:pos;
+}
+export function trayOrderIssue(p,order){
+  const pos=expectedTrayPositions(p,order);
+  if(!pos)return null;
+  const n=pos.length,fixed=pos.filter((x,i)=>x===i).length;
+  if(n<2)return null;
+  if(fixed===n)return 'identidade';
+  if(n===2)return null;
+  if(n===3)return fixed>1?'pares na posição natural':null;
+  if(fixed>1)return 'pares na posição natural';
+  if(pos.every((x,i)=>x===(i+1)%n)||pos.every((x,i)=>x===(i-1+n)%n))return 'ciclo';
+  if(pos.every((x,i)=>x===n-1-i))return 'inverso';
+  return null;
+}
+function seededRandom(seed){let s=seed>>>0||1;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296;};}
+// Devolve `order` se já cumprir a regra; senão tenta rotações e, depois, embaralhamentos com semente fixa (estável entre renderizações).
+export function ensureTrayOrder(p,order){
+  if(!Array.isArray(order)||!trayOrderIssue(p,order))return order;
+  for(let k=1;k<order.length;k+=1){const r=[...order.slice(k),...order.slice(0,k)];if(!trayOrderIssue(p,r))return r;}
+  const seed=[...String(p?.id??'')+order.map(x=>x.id).join('|')].reduce((a,c)=>(Math.imul(a,31)+c.charCodeAt(0))>>>0,7);
+  const rnd=seededRandom(seed);
+  for(let i=0;i<500;i+=1){const r=shufflePuzzlePieces(order,rnd);if(!trayOrderIssue(p,r))return r;}
+  return order;
+}
+
 export function placePiece(p,placements,slotId,pieceId){
   if(!validPuzzle(p))return {...placements};
   const slot=p.slots.find(s=>s.id===slotId);
