@@ -102,3 +102,25 @@
 .pl21-f-peca.is-erro .pl21-f-painel, .pl21-f-peca.is-erro .pl21-f-ficha { stroke: var(--qb-crimson, #b3263a); stroke-width: 2.2; stroke-dasharray: 5 3; }
 .pl21-f-peca.is-ok .pl21-f-cadeira.is-ocupada { fill: var(--qb-patina, #4f9d83); }
 .pl21-f-peca.is-erro .pl21-f-cadeira.is-ocupada { fill: var(--qb-crimson, #b3263a); }
+
+/* ---------- Figura do Plenário (arts. 95 a 200): tribuna, cronômetro, réguas de sessões, pauta ---------- */
+.pl21-f-tribuna path, .pl21-f-tribuna rect { fill: #3a2b18; stroke: var(--qb-gold, #d9b25f); stroke-width: 1.2; }
+.pl21-f-tribuna circle { fill: #24324a; stroke: var(--qb-ivory, #f3ecdc); stroke-width: 1.2; }
+.pl21-f-relogio { fill: #0b1220; stroke: var(--qb-ivory, #f3ecdc); stroke-width: 2; }
+.pl21-f-relogio-botao { fill: #24324a; stroke: var(--qb-ivory, #f3ecdc); stroke-width: 1.2; }
+.pl21-f-relogio-ticks { fill: none; stroke: #54688a; stroke-width: 1.4; }
+.pl21-f-relogio-eixo { fill: var(--qb-ivory, #f3ecdc); }
+.pl21-f-setor { fill: var(--qb-gold, #d9b25f); }
+.pl21-f-rotulo--regua { font-size: 12px; }
+.pl21-f-numero--regua { font-size: 16px; }
+.pl21-f-tique { fill: #16233a; stroke: #3b4f6b; stroke-width: .8; }
+.pl21-f-tique.is-cheio { fill: var(--qb-gold, #d9b25f); stroke: var(--qb-ivory, #f3ecdc); }
+.pl21-f-pauta-linhas { fill: none; stroke: #54688a; stroke-width: 1.6; stroke-linecap: round; }
+.pl21-f-peca.is-ok .pl21-f-relogio { stroke: var(--qb-patina, #4f9d83); }
+.pl21-f-peca.is-erro .pl21-f-relogio { stroke: var(--qb-crimson, #b3263a); stroke-dasharray: 5 3; }
+.pl21-f-peca.is-ok .pl21-f-setor, .pl21-f-peca.is-ok .pl21-f-tique.is-cheio { fill: var(--qb-patina, #4f9d83); }
+.pl21-f-peca.is-erro .pl21-f-setor, .pl21-f-peca.is-erro .pl21-f-tique.is-cheio { fill: var(--qb-crimson, #b3263a); }
+/* Tela estreita: números de três dígitos (presença, assinaturas) cabem inteiros no campo. */
+@container (max-width: 719.98px) {
+  .pl21-regulador input { padding: 0; font-size: 1rem; }
+}

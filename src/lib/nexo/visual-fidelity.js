@@ -99,8 +99,14 @@ export const VISUAL_FIDELITY = Object.freeze({
   // PL 2.1 (Comissões, RICD arts. 25 a 64): a sala de reunião de uma Comissão vista de cima
   // (anatomy/pl21-comissao-figura.mjs). Cada número que o aluno ajusta muda uma peça: o painel de
   // presença na Casa, as cadeiras ocupadas, as sessões contornadas e preenchidas, as fichas de prazo.
+  // A segunda prática do Tópico (arts. 95 a 200) é o Plenário visto de cima
+  // (anatomy/pl21-plenario-figura.mjs, cena `plenario`, objetos em `objetosDoPlenario`).
   'pl-2-1': kit(FIDELITY.TEMATICA, {
     cena: 'comissao',
+    cenas: ['comissao', 'plenario'],
+    objetosDoPlenario: ['painel eletrônico de presença', 'Mesa e hemiciclo com os assentos ocupados', 'tribuna com microfone e cronômetro do orador',
+      'réguas de sessões do interstício, do adiamento, do parecer às emendas e da redação final', 'avulso com o carimbo do regime de tramitação',
+      'folha do requerimento de urgência com as assinaturas', 'folha da Ordem do Dia'],
     objetosReais: ['painel de presença na Casa', 'mesa da Presidência com o Relator', 'bancada em ferradura, uma cadeira por membro',
       'calendário de sessões com o prazo da Comissão e a parte do Relator', 'avulso com o carimbo do regime de tramitação',
       'fichas de vista, avocação e recurso ao Plenário'],

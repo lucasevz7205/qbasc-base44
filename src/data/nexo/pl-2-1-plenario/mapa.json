@@ -1,0 +1,1328 @@
+{
+ "extrato": "Esqueleto do mapa revisado do kit (ids, títulos e dispositivos), sem as explicações. Fonte: entrega da Central, mapa-revisado.json.",
+ "topico": "pl-2-1",
+ "materia": "pl",
+ "kit": "KIT-ARR-PL-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04",
+ "capitulo_codigo": "ricd-pl-2-1-arts-95-200",
+ "centro": "RICD, arts. 95 a 200 (questão de ordem, ata, proposições, apreciação, regimes de tramitação, destaque, discussão, votação e redação final)",
+ "ramos": [
+  {
+   "id": "r1",
+   "t": "Questão de ordem e reclamação",
+   "n": "Dúvida sobre o RICD, 3 minutos, recurso sem efeito suspensivo",
+   "refs": [
+    "RICD, art. 95, caput e §§ 1º a 10",
+    "RICD, art. 96, caput e §§ 1º a 3º"
+   ],
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "Conceito e limites da questão de ordem",
+     "n": "Interpretação do RICD; na Ordem do Dia, só a matéria em pauta",
+     "refs": [
+      "RICD, art. 95, caput",
+      "RICD, art. 95, §§ 1º, 4º e 5º"
+     ]
+    },
+    {
+     "id": "r1.2",
+     "t": "Tempo e número de falas",
+     "n": "3 minutos, uma vez; na votação, uma vez o Relator e outra um Deputado",
+     "refs": [
+      "RICD, art. 95, §§ 2º e 3º"
+     ]
+    },
+    {
+     "id": "r1.3",
+     "t": "Decisão e recurso da questão de ordem",
+     "n": "Presidente decide; crítica só na sessão seguinte; recurso ao Plenário",
+     "refs": [
+      "RICD, art. 95, §§ 6º a 10"
+     ],
+     "f": [
+      {
+       "id": "r1.3.1",
+       "t": "Recurso sem efeito suspensivo",
+       "n": "Ao Plenário; CCJC em até 3 sessões; votado na sessão seguinte",
+       "refs": [
+        "RICD, art. 95, § 8º"
+       ]
+      },
+      {
+       "id": "r1.3.2",
+       "t": "Efeito suspensivo por um terço",
+       "n": "Apoio de 1/3 dos presentes para o Plenário decidir de imediato",
+       "refs": [
+        "RICD, art. 95, § 9º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r1.4",
+     "t": "Reclamação regimental",
+     "n": "Qualquer fase; no Plenário, só observância regimental ou serviços",
+     "refs": [
+      "RICD, art. 96, caput e §§ 1º a 3º"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "t": "Ata e publicidade dos trabalhos",
+   "n": "Sinopse, Diário, revisão em 5 sessões, documentos reservados",
+   "refs": [
+    "RICD, arts. 97 a 99"
+   ],
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "Ata, Anais e última sessão",
+     "n": "Lista nominal de presença; última sessão aprovada com qualquer número",
+     "refs": [
+      "RICD, art. 97, caput e §§ 1º a 3º"
+     ]
+    },
+    {
+     "id": "r2.2",
+     "t": "Publicação e revisão de discursos",
+     "n": "Correção só na Errata; revisão em 5 sessões; nada contra o decoro",
+     "refs": [
+      "RICD, art. 98, caput e §§ 1º, 2º, 6º e 7º"
+     ]
+    },
+    {
+     "id": "r2.3",
+     "t": "Documentos, informações e sigilo",
+     "n": "Documento não lido só indicado; reservado vai em invólucro lacrado",
+     "refs": [
+      "RICD, art. 98, §§ 3º a 5º"
+     ]
+    },
+    {
+     "id": "r2.4",
+     "t": "Divulgação pela Voz do Brasil",
+     "n": "Atividades e pronunciamentos em termos regimentais",
+     "refs": [
+      "RICD, art. 99"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "t": "Proposições: disposições gerais",
+   "n": "8 espécies, meio digital, autoria, retirada, arquivamento",
+   "refs": [
+    "RICD, arts. 100 a 107"
+   ],
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Conceito, espécies e pertinência",
+     "n": "Matéria sujeita à deliberação; 8 espécies; nada estranho à ementa",
+     "refs": [
+      "RICD, art. 100, caput e §§ 1º a 3º"
+     ]
+    },
+    {
+     "id": "r3.2",
+     "t": "Meio digital, autoria e fundamentação",
+     "n": "Todos os signatários são Autores; assinaturas necessárias não mudam",
+     "refs": [
+      "RICD, art. 101, caput e §§ 1º e 2º",
+      "RICD, art. 102, caput e §§ 1º a 4º",
+      "RICD, art. 103"
+     ]
+    },
+    {
+     "id": "r3.3",
+     "t": "Retirada de proposição",
+     "n": "Autor pede ao Presidente; com parecer favorável, só o Plenário",
+     "refs": [
+      "RICD, art. 104, caput e §§ 1º a 5º"
+     ],
+     "f": [
+      {
+       "id": "r3.3.1",
+       "t": "Parecer favorável leva ao Plenário",
+       "n": "Com ao menos um parecer favorável, só o Plenário decide",
+       "refs": [
+        "RICD, art. 104, § 1º"
+       ]
+      },
+      {
+       "id": "r3.3.2",
+       "t": "Retirada coletiva e de colegiado",
+       "n": "Metade mais um dos subscritores; Comissão ou Mesa com aval do colegiado",
+       "refs": [
+        "RICD, art. 104, §§ 2º e 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r3.4",
+     "t": "Arquivamento ao fim da legislatura",
+     "n": "Arquiva tudo em tramitação, salvo as exceções da RCD 33/2022",
+     "refs": [
+      "RICD, art. 105, caput, incs. IV, VI a X, e § 2º"
+     ],
+     "f": [
+      {
+       "id": "r3.4.1",
+       "t": "Exceções fixas ao arquivamento",
+       "n": "Popular, códigos, tratados e radiodifusão, contas do PR, revisadas pelo Senado",
+       "refs": [
+        "RICD, art. 105, incs. IV, VII, VIII, IX e X"
+       ]
+      },
+      {
+       "id": "r3.4.2",
+       "t": "Limite de três legislaturas completas",
+       "n": "Espécies do art. 59 da CF ficam até 3 legislaturas completas",
+       "refs": [
+        "RICD, art. 105, inc. VI"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r3.5",
+     "t": "Reconstituição e publicação",
+     "n": "Mesa reconstitui processo extraviado; publicação assinala turnos e pareceres",
+     "refs": [
+      "RICD, art. 106",
+      "RICD, art. 107, incs. I a VII e §§ 1º e 2º"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "t": "Projetos e indicações",
+   "n": "Lei, decreto legislativo, resolução; iniciativa; indicação",
+   "refs": [
+    "RICD, arts. 108 a 113"
+   ],
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Espécies e finalidades dos projetos",
+     "n": "PL ordinária ou complementar, PDL, PR e PEC",
+     "refs": [
+      "RICD, art. 108",
+      "RICD, art. 109, caput e incs. I a III"
+     ],
+     "f": [
+      {
+       "id": "r4.1.1",
+       "t": "Lei com sanção, decreto sem sanção",
+       "n": "Decreto legislativo: competência exclusiva do Legislativo",
+       "refs": [
+        "RICD, art. 109, incs. I e II"
+       ]
+      },
+      {
+       "id": "r4.1.2",
+       "t": "Resolução: matéria privativa da Câmara",
+       "n": "Eficácia de lei ordinária; casos concretos das alíneas a a g",
+       "refs": [
+        "RICD, art. 109, inc. III, alíneas a a g"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r4.2",
+     "t": "Iniciativa dos projetos",
+     "n": "8 incisos de legitimados para lei (o inc. II reúne Comissão e Mesa); PDL e PR por qualquer Deputado ou Comissão",
+     "refs": [
+      "RICD, art. 109, §§ 1º, incs. I a VIII, e 2º"
+     ]
+    },
+    {
+     "id": "r4.3",
+     "t": "Reapresentação de projeto rejeitado",
+     "n": "Mesma sessão legislativa só por maioria absoluta",
+     "refs": [
+      "RICD, art. 110"
+     ]
+    },
+    {
+     "id": "r4.4",
+     "t": "Forma e instrução dos projetos",
+     "n": "Artigos numerados, ementa, uma só matéria, transcrição do que citam",
+     "refs": [
+      "RICD, art. 111, caput e §§ 2º e 3º",
+      "RICD, art. 112"
+     ]
+    },
+    {
+     "id": "r4.5",
+     "t": "Indicação a outro Poder ou Comissão",
+     "n": "Sugere a outro Poder ou a Comissão; parecer em 20 sessões",
+     "refs": [
+      "RICD, art. 113, incs. I e II e §§ 1º e 2º, incs. I a V"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "t": "Requerimentos e quem os decide",
+   "n": "Presidente, Presidente ouvida a Mesa, Plenário",
+   "refs": [
+    "RICD, arts. 114 a 117"
+   ],
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Despacho apenas do Presidente",
+     "n": "Verbais ou escritos, despacho imediato; consulta ao Plenário, a pedido do Autor, sem discussão",
+     "refs": [
+      "RICD, art. 114, incs. I a V e VII a XVII, e parágrafo único"
+     ]
+    },
+    {
+     "id": "r5.2",
+     "t": "Despacho do Presidente ouvida a Mesa",
+     "n": "Escritos, 5 sessões; informação a Ministro e inserção nos Anais",
+     "refs": [
+      "RICD, art. 115, incs. I e II e parágrafo único"
+     ]
+    },
+    {
+     "id": "r5.3",
+     "t": "Pedido de informação a Ministro",
+     "n": "Crime de responsabilidade: recusa, 30 dias ou informação falsa",
+     "refs": [
+      "RICD, art. 116, caput, incs. I a IV e §§ 1º e 2º"
+     ]
+    },
+    {
+     "id": "r5.4",
+     "t": "Deliberação do Plenário",
+     "n": "Escritos; urgência, prioridade, preferência, destaque, adiamento",
+     "refs": [
+      "RICD, art. 117, caput e incs. I a XII e XIV a XIX"
+     ],
+     "f": [
+      {
+       "id": "r5.4.1",
+       "t": "Sem discussão, 1 contra 1",
+       "n": "Encaminhamento por 1 favorável e 1 contrário, 3 minutos",
+       "refs": [
+        "RICD, art. 117, § 1º"
+       ]
+      },
+      {
+       "id": "r5.4.2",
+       "t": "Votos de pesar e de louvor",
+       "n": "Pesar só para autoridades listadas; louvor internacional só da CREDN",
+       "refs": [
+        "RICD, art. 117, §§ 2º a 4º"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "t": "Emendas às proposições",
+   "n": "5 espécies, subemenda, prazos, quóruns 1/10 e 1/5, limites",
+   "refs": [
+    "RICD, arts. 118 a 125"
+   ],
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Conceito e espécies de emenda",
+     "n": "Acessória de PEC, PL, PLP, PDL ou PR; supressiva a aditiva",
+     "refs": [
+      "RICD, art. 118, caput e §§ 1º, 2º, 5º e 6º"
+     ],
+     "f": [
+      {
+       "id": "r6.1.1",
+       "t": "Emenda aglutinativa",
+       "n": "Fusão de emendas, ou delas com o texto",
+       "refs": [
+        "RICD, art. 118, § 3º"
+       ]
+      },
+      {
+       "id": "r6.1.2",
+       "t": "Emenda substitutiva e substitutivo",
+       "n": "Sucedânea de parte; substitutivo altera o conjunto",
+       "refs": [
+        "RICD, art. 118, § 4º"
+       ]
+      },
+      {
+       "id": "r6.1.3",
+       "t": "Subemenda em Comissão",
+       "n": "Em Comissão, a outra emenda; supressiva, substitutiva ou aditiva",
+       "refs": [
+        "RICD, art. 118, § 7º"
+       ]
+      },
+      {
+       "id": "r6.1.4",
+       "t": "Emenda de redação",
+       "n": "Modificativa que sana vício de linguagem, técnica ou lapso",
+       "refs": [
+        "RICD, art. 118, § 8º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r6.2",
+     "t": "Emendas em Comissão",
+     "n": "Conclusivo: a partir do Relator, 5 sessões; ao substitutivo, só membros",
+     "refs": [
+      "RICD, art. 119, caput, incs. I e II e §§ 1º a 4º"
+     ]
+    },
+    {
+     "id": "r6.3",
+     "t": "Emendas de Plenário",
+     "n": "Quem emenda depende da fase: livre, 1/10 ou 1/5",
+     "refs": [
+      "RICD, art. 120, incs. I a III e §§ 1º a 5º"
+     ],
+     "f": [
+      {
+       "id": "r6.3.1",
+       "t": "Fase inicial: qualquer Deputado",
+       "n": "Preliminar, turno único ou 1º turno; na preliminar, só saneadora",
+       "refs": [
+        "RICD, art. 120, inc. I e § 1º"
+       ]
+      },
+      {
+       "id": "r6.3.2",
+       "t": "Segundo turno e redação final: 1/10",
+       "n": "Comissão por maioria absoluta ou 1/10 da Casa ou Líderes",
+       "refs": [
+        "RICD, art. 120, incs. II e III e §§ 2º e 3º"
+       ]
+      },
+      {
+       "id": "r6.3.3",
+       "t": "Matéria urgente: 1/5",
+       "n": "Comissão ou 1/5 da Câmara ou Líderes, até o início da votação",
+       "refs": [
+        "RICD, art. 120, § 4º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r6.4",
+     "t": "Processamento e emenda aglutinativa",
+     "n": "Distribuição às Comissões; aglutinativa por Líderes da maioria absoluta",
+     "refs": [
+      "RICD, art. 121, caput e parágrafo único",
+      "RICD, art. 122, caput e § 2º",
+      "RICD, art. 123"
+     ]
+    },
+    {
+     "id": "r6.5",
+     "t": "Aumento de despesa e recusa",
+     "n": "Vedado na iniciativa exclusiva do PR e na organização administrativa",
+     "refs": [
+      "RICD, art. 124, incs. I e II",
+      "RICD, art. 125"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "t": "Pareceres e decisão sobre a proposição",
+   "n": "Parecer escrito em 3 partes; quem decide; recurso contra o conclusivo",
+   "refs": [
+    "RICD, arts. 126 a 136"
+   ],
+   "f": [
+    {
+     "id": "r7.1",
+     "t": "Parecer: conceito e obrigatoriedade",
+     "n": "Um por proposição, salvo apensadas; sem parecer escrito, não se vota",
+     "refs": [
+      "RICD, art. 126, caput e parágrafo único",
+      "RICD, art. 127",
+      "RICD, art. 128, caput e parágrafo único"
+     ]
+    },
+    {
+     "id": "r7.2",
+     "t": "Estrutura, remessa e devolução",
+     "n": "Relatório, voto do Relator e parecer da Comissão",
+     "refs": [
+      "RICD, art. 129, incs. I a III e §§ 1º e 2º",
+      "RICD, art. 130, caput e parágrafo único"
+     ]
+    },
+    {
+     "id": "r7.3",
+     "t": "Curso próprio e órgão que decide",
+     "n": "Presidente (114), Mesa (115), Comissões (24, II), Plenário",
+     "refs": [
+      "RICD, art. 131",
+      "RICD, art. 132, caput, incs. I a IV e § 1º"
+     ]
+    },
+    {
+     "id": "r7.4",
+     "t": "Recurso contra apreciação conclusiva",
+     "n": "1/10 da Casa, 5 sessões do anúncio, provido pelo Plenário",
+     "refs": [
+      "RICD, art. 132, § 2º"
+     ]
+    },
+    {
+     "id": "r7.5",
+     "t": "Pareceres contrários e Ordem do Dia",
+     "n": "Contrária no mérito em todas: rejeitada e arquivada",
+     "refs": [
+      "RICD, art. 133, caput e parágrafo único",
+      "RICD, arts. 134 e 135",
+      "RICD, art. 136, caput"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "t": "Recebimento, distribuição e apensação",
+   "n": "Devolução ao Autor, 2 sessões para distribuir, até 4 Comissões de mérito",
+   "refs": [
+    "RICD, arts. 137 a 143"
+   ],
+   "f": [
+    {
+     "id": "r8.1",
+     "t": "Recebimento e devolução ao Autor",
+     "n": "Não formalizada, alheia, evidentemente inconstitucional ou antirregimental",
+     "refs": [
+      "RICD, art. 137, caput e §§ 1º a 3º"
+     ]
+    },
+    {
+     "id": "r8.2",
+     "t": "Numeração das proposições",
+     "n": "Séries anuais; emendas por turno e natureza; 'Substitutivo'",
+     "refs": [
+      "RICD, art. 138, incs. I a IV e §§ 1º a 4º"
+     ]
+    },
+    {
+     "id": "r8.3",
+     "t": "Distribuição às Comissões",
+     "n": "Despacho do Presidente em 2 sessões; dependência e apensação",
+     "refs": [
+      "RICD, art. 139, caput e incs. I a VI"
+     ],
+     "f": [
+      {
+       "id": "r8.3.1",
+       "t": "Mérito, CFT e CCJC obrigatória",
+       "n": "CCJC sempre; CFT se houver aspecto financeiro ou orçamentário",
+       "refs": [
+        "RICD, art. 139, inc. II, alíneas a a d"
+       ]
+      },
+      {
+       "id": "r8.3.2",
+       "t": "Máximo de quatro Comissões de mérito",
+       "n": "Acima disso, Comissão Especial (art. 34, II)",
+       "refs": [
+        "RICD, art. 139, inc. V"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r8.4",
+     "t": "Audiência de Comissão e conflito",
+     "n": "Recurso em 5 sessões; conflito decidido em 2 sessões",
+     "refs": [
+      "RICD, art. 140, incs. I a III",
+      "RICD, art. 141"
+     ]
+    },
+    {
+     "id": "r8.5",
+     "t": "Tramitação conjunta",
+     "n": "Antes da Ordem do Dia; precede a mais antiga; regime especial se estende",
+     "refs": [
+      "RICD, art. 142, caput, incs. I e II e parágrafo único",
+      "RICD, art. 143, incs. I a III e parágrafo único"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "t": "Apreciação preliminar, turnos e interstício",
+   "n": "Recurso contra terminativo; turno único é a regra; 2 sessões",
+   "refs": [
+    "RICD, arts. 144 a 150"
+   ],
+   "f": [
+    {
+     "id": "r9.1",
+     "t": "Apreciação preliminar",
+     "n": "Só constitucionalidade e juridicidade ou adequação financeira",
+     "refs": [
+      "RICD, arts. 144 a 147"
+     ],
+     "f": [
+      {
+       "id": "r9.1.1",
+       "t": "Cabimento e objeto da preliminar",
+       "n": "Recurso provido contra parecer terminativo (art. 54)",
+       "refs": [
+        "RICD, art. 144, caput e parágrafo único",
+        "RICD, art. 145, caput"
+       ]
+      },
+      {
+       "id": "r9.1.2",
+       "t": "Emenda saneadora",
+       "n": "Votada primeiro; rejeitada a proposição, arquivo definitivo",
+       "refs": [
+        "RICD, art. 145, §§ 1º a 3º",
+        "RICD, art. 146"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r9.2",
+     "t": "Turnos de apreciação",
+     "n": "Turno único, salvo PEC, PLP e casos expressos",
+     "refs": [
+      "RICD, arts. 148 e 149"
+     ],
+     "f": [
+      {
+       "id": "r9.2.1",
+       "t": "Turno único como regra",
+       "n": "Exceções: PEC, projetos de lei complementar e casos expressos",
+       "refs": [
+        "RICD, art. 148"
+       ]
+      },
+      {
+       "id": "r9.2.2",
+       "t": "Turno sem discussão ou sem votação",
+       "n": "Requerimentos do 117 sem discussão; 2º turno e redação final sem votação",
+       "refs": [
+        "RICD, art. 149, incs. I a III"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r9.3",
+     "t": "Interstício entre as fases",
+     "n": "2 sessões, salvo urgência; dispensa por 1/10 ou acordo",
+     "refs": [
+      "RICD, art. 150, incs. I e II e parágrafo único"
+     ],
+     "f": [
+      {
+       "id": "r9.3.1",
+       "t": "Duas sessões entre as fases",
+       "n": "Avulsos de pareceres → discussão; aprovação sem emendas → turno seguinte",
+       "refs": [
+        "RICD, art. 150, caput e incs. I e II"
+       ]
+      },
+      {
+       "id": "r9.3.2",
+       "t": "Dispensa de interstício",
+       "n": "Agenda mensal; 1/10 ou acordo de Lideranças; avulsos 4 horas antes",
+       "refs": [
+        "RICD, art. 150, parágrafo único"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "t": "Regimes de tramitação: urgência, prioridade, preferência",
+   "n": "Urgente, prioridade, ordinária; requisitos e efeitos da urgência",
+   "refs": [
+    "RICD, arts. 151 a 160"
+   ],
+   "f": [
+    {
+     "id": "r10.1",
+     "t": "Os três regimes",
+     "n": "Urgentes, com prioridade e ordinárias (residual)",
+     "refs": [
+      "RICD, art. 151, incs. I a III"
+     ],
+     "f": [
+      {
+       "id": "r10.1.1",
+       "t": "Urgentes pela natureza",
+       "n": "Guerra, sítio, intervenção, ausência do PR, tratados, urgência do PR",
+       "refs": [
+        "RICD, art. 151, inc. I, alíneas a a o"
+       ]
+      },
+      {
+       "id": "r10.1.2",
+       "t": "Tramitação com prioridade",
+       "n": "Projetos de Poderes, MP, Mesa, Comissão, Senado, cidadãos; regulamentação da CF",
+       "refs": [
+        "RICD, art. 151, inc. II, alíneas a e b, itens 1 a 4"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r10.2",
+     "t": "Conceito de urgência",
+     "n": "Dispensa exigências, salvo publicação, pareceres e quórum",
+     "refs": [
+      "RICD, art. 152, caput e §§ 1º e 2º"
+     ],
+     "f": [
+      {
+       "id": "r10.2.1",
+       "t": "O que a urgência dispensa",
+       "n": "Exigências, interstícios e formalidades, até a decisão final",
+       "refs": [
+        "RICD, art. 152, caput e § 2º"
+       ]
+      },
+      {
+       "id": "r10.2.2",
+       "t": "Requisitos que não se dispensam",
+       "n": "Publicação e avulsos; pareceres ou Relator; quórum",
+       "refs": [
+        "RICD, art. 152, § 1º, incs. I a III"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r10.3",
+     "t": "Requerimento de urgência",
+     "n": "Hipóteses do 153; legitimados do 154; retirada pelo art. 104",
+     "refs": [
+      "RICD, art. 153, incs. I a IV",
+      "RICD, art. 154",
+      "RICD, art. 156"
+     ],
+     "f": [
+      {
+       "id": "r10.3.1",
+       "t": "Quem apresenta o requerimento",
+       "n": "2/3 da Mesa; 1/3 da Câmara ou Líderes; 2/3 da Comissão de mérito",
+       "refs": [
+        "RICD, art. 154, incs. I a III"
+       ]
+      },
+      {
+       "id": "r10.3.2",
+       "t": "Encaminhamento: 5 minutos improrrogáveis",
+       "n": "Sem discussão; Autor e um contrário (Líder, Relator ou Deputado)",
+       "refs": [
+        "RICD, art. 154, § 1º"
+       ]
+      },
+      {
+       "id": "r10.3.3",
+       "t": "Limite de duas urgências",
+       "n": "Com 2 matérias urgentes por requerimento, não se vota outro",
+       "refs": [
+        "RICD, art. 154, § 2º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r10.4",
+     "t": "Urgência do art. 155",
+     "n": "Relevante e inadiável interesse nacional; maioria absoluta",
+     "refs": [
+      "RICD, art. 155, caput e parágrafo único"
+     ],
+     "f": [
+      {
+       "id": "r10.4.1",
+       "t": "Requisitos e inclusão automática",
+       "n": "Requer e aprova a maioria absoluta; ainda que iniciada a sessão",
+       "refs": [
+        "RICD, art. 155, caput"
+       ]
+      },
+      {
+       "id": "r10.4.2",
+       "t": "Efeitos sobre requerimentos protelatórios",
+       "n": "Sem retirada de pauta na sessão; adiamento de discussão prejudicado",
+       "refs": [
+        "RICD, art. 155, parágrafo único, incs. I e II"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r10.5",
+     "t": "Apreciação da matéria urgente",
+     "n": "Sessão imediata, 1º lugar; 2 sessões para parecer; 3 minutos",
+     "refs": [
+      "RICD, art. 157, caput e §§ 1º a 6º"
+     ],
+     "f": [
+      {
+       "id": "r10.5.1",
+       "t": "Prazo para parecer e Relator de Plenário",
+       "n": "Prazo conjunto até 2 sessões; depois, com ou sem parecer",
+       "refs": [
+        "RICD, art. 157, caput e §§ 1º e 2º"
+       ]
+      },
+      {
+       "id": "r10.5.2",
+       "t": "Debate: 3 minutos e 12 oradores",
+       "n": "Autor, Relator e inscritos; encerramento por maioria absoluta",
+       "refs": [
+        "RICD, art. 157, §§ 3º e 3º-A"
+       ]
+      },
+      {
+       "id": "r10.5.3",
+       "t": "Emendas e diligência na urgência",
+       "n": "Parecer em 1 sessão; diligência não dilata; 10 minutos de interstício",
+       "refs": [
+        "RICD, art. 157, §§ 4º a 6º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r10.6",
+     "t": "Prioridade e preferência",
+     "n": "Prioridade: sessão seguinte após as urgentes; preferência: primazia",
+     "refs": [
+      "RICD, art. 158",
+      "RICD, art. 159",
+      "RICD, art. 160"
+     ],
+     "f": [
+      {
+       "id": "r10.6.1",
+       "t": "Requisitos e proponentes da prioridade",
+       "n": "Numerada, publicada, avulsos 1 sessão antes; Autor com 1/10",
+       "refs": [
+        "RICD, art. 158, caput e §§ 1º e 2º"
+       ]
+      },
+      {
+       "id": "r10.6.2",
+       "t": "Ordem de preferência entre regimes",
+       "n": "Urgência > prioridade > ordinária; guerra primeiro entre as urgentes",
+       "refs": [
+        "RICD, art. 159, caput e §§ 1º a 3º"
+       ]
+      },
+      {
+       "id": "r10.6.3",
+       "t": "Precedência entre requerimentos",
+       "n": "Adiamento votado antes da proposição; mais de 5 preferências, consulta",
+       "refs": [
+        "RICD, art. 159, § 4º, incs. I a IV",
+        "RICD, art. 160, caput e §§ 1º a 4º"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "t": "Destaque e prejudicialidade",
+   "n": "Destaque é prerrogativa de bancada; o que fica prejudicado",
+   "refs": [
+    "RICD, arts. 161 a 164"
+   ],
+   "f": [
+    {
+     "id": "r11.1",
+     "t": "Finalidades do destaque",
+     "n": "Votação em separado, de emenda, projeto autônomo, preferência sobre outro",
+     "refs": [
+      "RICD, art. 161, caput, incs. I a IV, e § 3º"
+     ]
+    },
+    {
+     "id": "r11.2",
+     "t": "Quem pode destacar",
+     "n": "Bancada proporcional; individual com unanimidade dos Líderes",
+     "refs": [
+      "RICD, art. 161, §§ 1º, 2º e 4º"
+     ],
+     "f": [
+      {
+       "id": "r11.2.1",
+       "t": "Destaques por tamanho da bancada",
+       "n": "5-24: 1; 25-49: 2; 50-74: 3; 75 ou mais: 4",
+       "refs": [
+        "RICD, art. 161, § 2º, incs. I a IV"
+       ]
+      },
+      {
+       "id": "r11.2.2",
+       "t": "Destaque individual",
+       "n": "Só vai a voto com aquiescência unânime dos Líderes, por escrito",
+       "refs": [
+        "RICD, art. 161, § 4º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r11.3",
+     "t": "Normas de processamento do destaque",
+     "n": "Até o anúncio da votação; principal primeiro, destacada depois",
+     "refs": [
+      "RICD, art. 162, incs. I a XIV"
+     ],
+     "f": [
+      {
+       "id": "r11.3.1",
+       "t": "Vedações ao destaque",
+       "n": "Sem mudar grupo, sem inverter sentido, sem projeto do Senado",
+       "refs": [
+        "RICD, art. 162, incs. III, IV, V e IX"
+       ]
+      },
+      {
+       "id": "r11.3.2",
+       "t": "Ordem de votação e projeto em separado",
+       "n": "Principal antes da destacada; projeto em separado antes da principal",
+       "refs": [
+        "RICD, art. 162, incs. VI, VII, X e XI"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r11.4",
+     "t": "Hipóteses de prejudicialidade",
+     "n": "Idêntico já decidido, semelhante a inconstitucional, substitutivo aprovado",
+     "refs": [
+      "RICD, art. 163, incs. I a IX"
+     ],
+     "f": [
+      {
+       "id": "r11.4.1",
+       "t": "Projetos, apensos e substitutivo",
+       "n": "Idêntico na mesma sessão legislativa; semelhante a inconstitucional",
+       "refs": [
+        "RICD, art. 163, incs. I a V"
+       ]
+      },
+      {
+       "id": "r11.4.2",
+       "t": "Emendas e requerimentos prejudicados",
+       "n": "Emenda idêntica ou contrária; requerimento igual ou oposto; adiamento",
+       "refs": [
+        "RICD, art. 163, incs. VI a IX"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r11.5",
+     "t": "Declaração de prejudicialidade e recurso",
+     "n": "Presidente declara; recurso do Autor em 5 sessões, ouvida a CCJC",
+     "refs": [
+      "RICD, art. 164, caput, incs. I e II, e §§ 1º a 4º"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "t": "Discussão em Plenário",
+   "n": "Debate em Plenário; 5 minutos; adiamento 1-3-5; encerramento 5/100",
+   "refs": [
+    "RICD, arts. 165 a 179"
+   ],
+   "f": [
+    {
+     "id": "r12.1",
+     "t": "Disposições gerais da discussão",
+     "n": "Conjunto da proposição; reabertura; dispensa por Líder",
+     "refs": [
+      "RICD, art. 165, caput e § 1º",
+      "RICD, art. 166",
+      "RICD, art. 167, caput e parágrafo único"
+     ],
+     "f": [
+      {
+       "id": "r12.1.1",
+       "t": "Limite de sessões na Ordem do Dia",
+       "n": "4 sessões (único ou 1º turno), 2 no 2º turno; salvo códigos",
+       "refs": [
+        "RICD, art. 168, caput e §§ 1º e 2º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r12.2",
+     "t": "Inscrição e ordem dos oradores",
+     "n": "Inscrição prévia, alternância; iniciativa popular vira Comissão Geral",
+     "refs": [
+      "RICD, arts. 169 e 170",
+      "RICD, art. 171, caput e §§ 1º a 3º",
+      "RICD, art. 173"
+     ],
+     "f": [
+      {
+       "id": "r12.2.1",
+       "t": "Ordem da palavra simultânea",
+       "n": "Autor, Relator, voto em separado, emenda, contrário, favorável",
+       "refs": [
+        "RICD, art. 172, caput, incs. I a VI, e §§ 1º a 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r12.3",
+     "t": "Uso da palavra e aparte",
+     "n": "Uma vez, 5 minutos; aparte com permissão e de pé",
+     "refs": [
+      "RICD, arts. 174 a 176"
+     ],
+     "f": [
+      {
+       "id": "r12.3.1",
+       "t": "Tempo, prorrogação e vedações",
+       "n": "5 min uma vez; Autor e Relator duas; prorroga até a metade",
+       "refs": [
+        "RICD, art. 174, caput e §§ 1º, 2º, 4º e 5º",
+        "RICD, art. 175, incs. I a V"
+       ]
+      },
+      {
+       "id": "r12.3.2",
+       "t": "Aparte ao orador",
+       "n": "Breve e oportuno; vedado ao Presidente, a parecer oral, no encaminhamento",
+       "refs": [
+        "RICD, art. 176, caput e §§ 1º a 5º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r12.4",
+     "t": "Adiamento da discussão",
+     "n": "Líder, Autor ou Relator; 1, 3 ou 5 sessões conforme o regime",
+     "refs": [
+      "RICD, art. 177, caput, incs. I a III e §§ 1º e 3º"
+     ],
+     "f": [
+      {
+       "id": "r12.4.1",
+       "t": "Prazos de adiamento por regime",
+       "n": "Urgente 1 sessão; prioridade 3; ordinária e PEC 5",
+       "refs": [
+        "RICD, art. 177, incs. I a III"
+       ]
+      },
+      {
+       "id": "r12.4.2",
+       "t": "Urgência e novo adiamento",
+       "n": "Na urgente, assinatura de 1/10; repetir só por erro de publicação",
+       "refs": [
+        "RICD, art. 177, §§ 1º e 3º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r12.5",
+     "t": "Encerramento e proposição emendada",
+     "n": "Ausência de oradores, prazo ou requerimento; com emendas, volta às Comissões",
+     "refs": [
+      "RICD, art. 178, caput e §§ 1º, 2º e 4º",
+      "RICD, art. 179, caput e parágrafo único"
+     ],
+     "f": [
+      {
+       "id": "r12.5.1",
+       "t": "Requerimento de encerramento",
+       "n": "5/100 da Casa ou Líderes, após ao menos 12 oradores",
+       "refs": [
+        "RICD, art. 178, § 2º"
+       ]
+      },
+      {
+       "id": "r12.5.2",
+       "t": "Efeito do encerramento aprovado",
+       "n": "Impede ou prejudica adiamento de votação, salvo parecer reformulado",
+       "refs": [
+        "RICD, art. 178, § 4º"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "t": "Votação em Plenário",
+   "n": "Quórum, empate, simbólica, nominal, secreta, ordem das emendas",
+   "refs": [
+    "RICD, arts. 180 a 193"
+   ],
+   "f": [
+    {
+     "id": "r13.1",
+     "t": "Disposições gerais da votação",
+     "n": "Completa o turno; abstenção; empate; impedimento",
+     "refs": [
+      "RICD, art. 180, caput e §§ 1º a 8º",
+      "RICD, art. 181, caput e § 2º",
+      "RICD, art. 182, caput e parágrafo único"
+     ],
+     "f": [
+      {
+       "id": "r13.1.1",
+       "t": "Empate na votação",
+       "n": "Ostensiva: Presidente; secreta: nova votação; eleição: mais idoso",
+       "refs": [
+        "RICD, art. 180, §§ 3º a 5º"
+       ]
+      },
+      {
+       "id": "r13.1.2",
+       "t": "Impedimento, liberdade de voto e decoro",
+       "n": "Causa própria: voto em branco para quórum; representado não vota",
+       "refs": [
+        "RICD, art. 180, §§ 6º a 8º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r13.2",
+     "t": "Quórum de deliberação",
+     "n": "Maioria de votos, presente a maioria absoluta; PLP por maioria absoluta",
+     "refs": [
+      "RICD, art. 183, caput e §§ 1º e 2º"
+     ]
+    },
+    {
+     "id": "r13.3",
+     "t": "Modalidades e processos de votação",
+     "n": "Ostensiva (simbólica ou nominal) e secreta (eletrônica ou cédula)",
+     "refs": [
+      "RICD, art. 184, caput e parágrafo único",
+      "RICD, art. 187, caput e §§ 1º a 4º"
+     ],
+     "f": [
+      {
+       "id": "r13.3.1",
+       "t": "Simbólico e verificação de votação",
+       "n": "Regra geral; verificação com 6/100; nova em menos de 1 hora, 1/10",
+       "refs": [
+        "RICD, art. 185, caput e §§ 1º a 4º, 6º e 7º"
+       ]
+      },
+      {
+       "id": "r13.3.2",
+       "t": "Quando o processo é nominal",
+       "n": "Quórum especial, juízo do Presidente, verificação, casos expressos",
+       "refs": [
+        "RICD, art. 186, incs. I a IV e §§ 1º e 2º"
+       ]
+      },
+      {
+       "id": "r13.3.3",
+       "t": "Escrutínio secreto: hipóteses e meio",
+       "n": "Pelo sistema eletrônico; cédula só se o sistema falhar",
+       "refs": [
+        "RICD, art. 188, caput, incs. I a IV, e § 1º"
+       ]
+      },
+      {
+       "id": "r13.3.4",
+       "t": "Vedações ao escrutínio secreto",
+       "n": "Recurso de questão de ordem, lei periódica, tributos, autorização contra PR",
+       "refs": [
+        "RICD, art. 188, § 2º, incs. I a V"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r13.4",
+     "t": "Processamento da votação",
+     "n": "Em globo; emendas em grupos; substitutivo primeiro",
+     "refs": [
+      "RICD, art. 189, caput e §§ 1º, 2º e 6º",
+      "RICD, art. 190, caput, incs. I e II e parágrafo único",
+      "RICD, art. 191, caput"
+     ],
+     "f": [
+      {
+       "id": "r13.4.1",
+       "t": "Substitutivo, projeto e prejudicialidade",
+       "n": "PEC prefere à ordinária; substitutivo de Comissão primeiro",
+       "refs": [
+        "RICD, art. 191, incs. I a VII"
+       ]
+      },
+      {
+       "id": "r13.4.2",
+       "t": "Ordem das emendas e subemendas",
+       "n": "Supressivas, aglutinativas, substitutivas, modificativas, aditivas",
+       "refs": [
+        "RICD, art. 191, incs. VIII a XV"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r13.5",
+     "t": "Encaminhamento da votação",
+     "n": "3 minutos, 4 oradores; orientação de Líder 1 minuto",
+     "refs": [
+      "RICD, art. 192, caput e §§ 1º, 2º, 2º-A, 3º, 4º, 5º, 7º e 8º"
+     ]
+    },
+    {
+     "id": "r13.6",
+     "t": "Adiamento da votação",
+     "n": "1, 3 ou 5 sessões; só uma vez; urgente com 1/10",
+     "refs": [
+      "RICD, art. 193, caput, incs. I a III e §§ 1º e 3º"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "t": "Redação do vencido, redação final e autógrafos",
+   "n": "CCJC redige o vencido; prazos 10-5-1; autógrafos até a 2ª sessão",
+   "refs": [
+    "RICD, arts. 194 a 200"
+   ],
+   "f": [
+    {
+     "id": "r14.1",
+     "t": "Redação do vencido",
+     "n": "Após o 1º turno, pela CCJC; dispensada se aprovado sem emendas",
+     "refs": [
+      "RICD, art. 194, caput e parágrafo único"
+     ]
+    },
+    {
+     "id": "r14.2",
+     "t": "Redação final",
+     "n": "Comissão competente, conforme o vencido; integra o turno",
+     "refs": [
+      "RICD, art. 195, caput e §§ 1º a 4º"
+     ],
+     "f": [
+      {
+       "id": "r14.2.1",
+       "t": "Dispensa da redação final",
+       "n": "PEC e 2º turno sem modificação; substitutivo; projeto do Senado sem emendas",
+       "refs": [
+        "RICD, art. 195, §§ 2º, incs. I a III, e 3º"
+       ]
+      },
+      {
+       "id": "r14.2.2",
+       "t": "Emendas da Câmara à PEC e ao Senado",
+       "n": "Redação final limita-se às emendas, sem incorporá-las ao texto",
+       "refs": [
+        "RICD, art. 195, § 4º"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r14.3",
+     "t": "Prazos e competência da redação",
+     "n": "10 ordinária, 5 prioridade, 1 urgência e PEC",
+     "refs": [
+      "RICD, arts. 196 e 197"
+     ],
+     "f": [
+      {
+       "id": "r14.3.1",
+       "t": "Prazos por regime",
+       "n": "10 sessões, 5 sessões, 1 sessão prorrogável por outra",
+       "refs": [
+        "RICD, art. 196"
+       ]
+      },
+      {
+       "id": "r14.3.2",
+       "t": "Comissão específica redige",
+       "n": "PEC, código ou sua reforma, Regimento Interno (art. 216, § 6º)",
+       "refs": [
+        "RICD, art. 197"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r14.4",
+     "t": "Votação da redação final",
+     "n": "Após publicação e interstício; emendada, debate restrito; emendas primeiro",
+     "refs": [
+      "RICD, art. 198, caput e §§ 1º a 5º"
+     ]
+    },
+    {
+     "id": "r14.5",
+     "t": "Inexatidão e autógrafos",
+     "n": "Mesa corrige; autógrafos até a 2ª sessão; resolução em 2 sessões",
+     "refs": [
+      "RICD, arts. 199 e 200"
+     ],
+     "f": [
+      {
+       "id": "r14.5.1",
+       "t": "Correção de inexatidão",
+       "n": "Mesa corrige e comunica; sem impugnação, aceita; autógrafo do Senado volta",
+       "refs": [
+        "RICD, art. 199, caput e parágrafo único"
+       ]
+      },
+      {
+       "id": "r14.5.2",
+       "t": "Autógrafos e promulgação de resolução",
+       "n": "Até a 2ª sessão seguinte; resolução promulgada em 2 sessões",
+       "refs": [
+        "RICD, art. 200, caput e §§ 1º e 2º"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
