@@ -1,4 +1,7 @@
 export const FEYNMAN_SCOPE_LIMITS = { subject: 200, topic: 300, node: 240, path: 12, summary: 1800 };
+// Avaliações por IA por conta e por dia (data de Brasília). A resposta-modelo só aparece a partir da 2ª avaliação do mesmo recorte.
+export const FEYNMAN_DAILY_LIMIT = 20;
+export const FEYNMAN_MODEL_ANSWER_FROM_ATTEMPT = 2;
 
 export function feynmanMapGroups(maps, topicId) {
   if (!topicId) return [];
