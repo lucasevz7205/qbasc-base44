@@ -602,6 +602,11 @@ body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 [data-qb-theme="light"] .pp .pp-caixa-barra { fill: #d9dce1; }
 [data-qb-theme="light"] .pp .pp-icone, [data-qb-theme="light"] .pp .pp-pessoa { fill: #8a9099; }
 [data-qb-theme="light"] .pp .pp-visto { stroke: #fff; }
+/* .pp-neutro marca o texto claro que fica sobre superfície neutra (e não sobre o laranja). */
+[data-qb-theme="light"] .pp .pp-neutro { fill: var(--pp-texto); }
+[data-qb-theme="light"] .pp .pp-neutro-traco { stroke: var(--pp-texto); }
+[data-qb-theme="light"] .pp .pp-monitor { fill: #e9ebee; }
+[data-qb-theme="light"] .pp .pp-tinta--clara { stroke: #9aa1ab; }
 
 /* TI 1.4 · área de trabalho e janelas do OneDrive em modo claro */
 [data-qb-theme="light"] .ti14-iso {

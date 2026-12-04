@@ -69,7 +69,7 @@ function cromo({ abertas = [], titulo = 'Apresentação1 - PowerPoint', tituloX 
     const w = larg(nome, 2.6) + 2.6;
     const aberta = abertas.includes(id);
     if (id === 'arquivo') s += R(x, 6.6, w, 5.4, 'pp-arquivo', 0.5);
-    s += T(x + w / 2, 10.2, nome, { cls: id === 'arquivo' || aberta ? 'pp-claro pp-forte' : 'pp-suave', size: 2.6, anchor: 'middle' });
+    s += T(x + w / 2, 10.2, nome, { cls: id === 'arquivo' ? 'pp-claro pp-forte' : aberta ? 'pp-neutro pp-claro pp-forte' : 'pp-suave', size: 2.6, anchor: 'middle' });
     if (aberta) s += P(`M${n(x + 1)} 11.6h${n(w - 2)}`, 'pp-sublinha');
     zonas['guia:' + id] = { x, y: 6, w, h: 6, fx: x + w / 2 - 2.6, fy: 12.4 };
     x += w + 0.5;
@@ -163,7 +163,7 @@ function painelDeSlides({ total = 4, atual = 1, ocultos = [], tema = 'sem', logo
   for (let i = 1; i <= total; i += 1) {
     const y = 33 + (i - 1) * 10.8;
     const oculto = ocultos.includes(i);
-    s += T(4.4, y + 5.8, String(i), { cls: 'pp-claro', size: 2.8, anchor: 'end' });
+    s += T(4.4, y + 5.8, String(i), { cls: 'pp-neutro pp-claro', size: 2.8, anchor: 'end' });
     if (oculto) s += P(`M2 ${n(y + 6.4)}L5.2 ${n(y + 3.2)}`, 'pp-corte');
     s += G(oculto ? 'pp-oculto' : '', slide(6, y, 16, { tema, logo: logos.includes(i) }));
     if (i === atual) s += R(5.5, y - 0.5, 17, 10, 'pp-atual', 0.6);
@@ -236,9 +236,9 @@ function vistaBackstage(fig, e, zonas) {
   if (salvando) {
     const ext = e.salvarComo;
     const tipo = ext === 'potx' ? 'Modelo do PowerPoint (*.potx)' : ext === 'pptx' ? 'Apresentação do PowerPoint (*.pptx)' : '';
-    s += R(44, 10, 94, 66, 'pp-caixa', 1.2) + R(44, 10, 94, 7, 'pp-caixa-barra', 1.2) + T(47, 14.8, 'Salvar como', { cls: 'pp-claro pp-forte' })
+    s += R(44, 10, 94, 66, 'pp-caixa', 1.2) + R(44, 10, 94, 7, 'pp-caixa-barra', 1.2) + T(47, 14.8, 'Salvar como', { cls: 'pp-neutro pp-claro pp-forte' })
       + T(47, 26, 'Nome do arquivo', { cls: 'pp-suave', size: 2.6 }) + R(47, 27.6, 88, 6, 'pp-campo', 0.6) + T(49, 31.8, 'Institucional', { size: 2.9 })
-      + T(47, 41, 'Tipo', { cls: 'pp-suave', size: 2.6 }) + R(47, 42.6, 88, 6, 'pp-campo', 0.6) + T(49, 46.8, tipo, { size: 2.9 }) + P('M130.6 45l1.2 1.3 1.2-1.3', 'pp-glifo');
+      + T(47, 41, 'Tipo', { cls: 'pp-suave', size: 2.6 }) + R(47, 42.6, 88, 6, 'pp-campo', 0.6) + T(49, 46.8, tipo, { size: 2.9 }) + P('M130.6 45l1.2 1.3 1.2-1.3', 'pp-glifo pp-neutro-traco');
     if (ext) {
       s += G('pp-on', R(47, 55, 88, 15, 'pp-realce', 1) + P('M51 57.6h6l2.4 2.4v7.6H51Z', 'pp-papel') + P('M57 57.6V60h2.4', 'pp-tinta')
         + R(49.6, 62, 6.4, 4.2, ext === 'potx' ? 'pp-selo pp-selo--modelo' : 'pp-selo', 0.6) + T(52.8, 65.3, 'P', { cls: 'pp-claro pp-forte', size: 3, anchor: 'middle' })
@@ -261,7 +261,7 @@ function vistaDuasGuias(fig, e, zonas, { corrigido }) {
   [['inserir', 2, 'Guia Inserir'], ['design', 74, 'Guia Design']].forEach(([id, x, nome]) => {
     const g = zonas['guia:' + id];
     s += P(`M${n(g.x + g.w / 2)} 12V15.4H${n(x + 34)}V17`, 'pp-fio')
-      + R(x, 17, 68, 27, 'pp-faixa pp-borda', 1) + T(x + 3, 21.4, nome, { cls: 'pp-claro pp-forte', size: 2.9 });
+      + R(x, 17, 68, 27, 'pp-faixa pp-borda', 1) + T(x + 3, 21.4, nome, { cls: 'pp-neutro pp-claro pp-forte', size: 2.9 });
     GRUPOS_DUAS[id].forEach((grupo, i) => {
       const gx = x + 2 + (i % 2) * 32.4;
       const gy = 23.6 + Math.floor(i / 2) * 9.6;
@@ -280,11 +280,11 @@ function vistaPalco(fig, e, zonas) {
   let s = cromo({ abertas: [] }, zonas) + R(0, 12, 40, 72, 'pp-painel') + P('M40 12v72', 'pp-divisoria') + R(40, 12, W - 40, 72, 'pp-mesa');
   const ys = [14, 28.5, 50, 64.5];
   ys.forEach((y, i) => {
-    s += T(6.6, y + 7.6, String(i + 1), { cls: 'pp-claro', size: 2.8, anchor: 'end' }) + slide(8.5, y, 22);
+    s += T(6.6, y + 7.6, String(i + 1), { cls: 'pp-neutro pp-claro', size: 2.8, anchor: 'end' }) + slide(8.5, y, 22);
     if (i === 1) s += R(8, y - 0.5, 23, 13.4, 'pp-atual', 0.6);
   });
   // O vão entre as miniaturas 2 e 3: é ali que um slide dá lugar ao outro.
-  s += P('M3 45.5h34', 'pp-vao') + P('M1.2 43.4l1.6 2.1-1.6 2.1', 'pp-glifo');
+  s += P('M3 45.5h34', 'pp-vao') + P('M1.2 43.4l1.6 2.1-1.6 2.1', 'pp-glifo pp-neutro-traco');
   zonas.entre = { x: 2, y: 41.4, w: 37, h: 8, fx: 4.6, fy: 42.9 };
   const sx = 56;
   const sy = 15;
@@ -303,7 +303,7 @@ function vistaPalco(fig, e, zonas) {
 function visaoDoOrador(x, y, w) {
   const k = w / 62;
   return slide(x + 2 * k, y + 7 * k, 34 * k)
-    + T(x + 2 * k, y + 5 * k, '0:05:12', { cls: 'pp-claro pp-forte', size: Math.max(2.6, 3 * k) })
+    + T(x + 2 * k, y + 5 * k, '0:05:12', { cls: 'pp-neutro pp-claro pp-forte', size: Math.max(2.6, 3 * k) })
     + T(x + 39 * k, y + 5 * k, 'Próximo slide', { cls: 'pp-suave', size: Math.max(2.3, 2.5 * k) }) + slide(x + 39 * k, y + 7 * k, 21 * k)
     + T(x + 39 * k, y + 23.6 * k, 'Anotações', { cls: 'pp-suave', size: Math.max(2.3, 2.5 * k) })
     + P(`M${n(x + 39 * k)} ${n(y + 26.4 * k)}h${n(20 * k)}M${n(x + 39 * k)} ${n(y + 29.2 * k)}h${n(16 * k)}`, 'pp-tinta pp-tinta--clara');
@@ -318,9 +318,9 @@ function vistaApresentador(fig, e, zonas) {
       + (ligado ? P('M3.8 16.5l1 1 1.5-1.9', 'pp-visto') : '') + T(8.4, 17.6, 'Usar Modo de Exibição do Apresentador'))
     + T(W - 3, 17.6, 'Monitores', { cls: 'pp-suave', size: 2.4, anchor: 'end' })
     + R(0, 21, W, 63, 'pp-mesa');
-  s += T(36, 27, 'Projetor · público', { cls: 'pp-claro pp-forte', anchor: 'middle' }) + R(3, 29, 66, 39.2, 'pp-monitor', 1) + slide(4.2, 30.2, 63.6);
+  s += T(36, 27, 'Projetor · público', { cls: 'pp-neutro pp-claro pp-forte', anchor: 'middle' }) + R(3, 29, 66, 39.2, 'pp-monitor', 1) + slide(4.2, 30.2, 63.6);
   for (let i = 0; i < 6; i += 1) s += pessoa(11 + i * 10, 73);
-  s += T(108, 27, 'Notebook · orador', { cls: 'pp-claro pp-forte', anchor: 'middle' }) + R(75, 29, 66, 39.2, 'pp-monitor', 1);
+  s += T(108, 27, 'Notebook · orador', { cls: 'pp-neutro pp-claro pp-forte', anchor: 'middle' }) + R(75, 29, 66, 39.2, 'pp-monitor', 1);
   if (ligado) s += G('pp-on', R(75, 29, 66, 39.2, 'pp-realce', 1) + visaoDoOrador(77, 30, 62));
   else s += P('M100 48.6h16', 'pp-tinta pp-tinta--apagada') + T(108, 54, 'sem a visão do orador', { cls: 'pp-suave', size: 2.6, anchor: 'middle' });
   s += pessoa(108, 73);
@@ -337,23 +337,23 @@ function vistaFita(fig, e, zonas) {
   for (let i = 1; i <= 10; i += 1) {
     const x = xDe(i);
     const oculto = e.versao === 'ocultar' && i === atual;
-    s += G(oculto ? 'pp-oculto' : '', slide(x, 24, 12.4)) + T(x + 6.2, 35.4, String(i), { cls: 'pp-claro', size: 2.8, anchor: 'middle' });
+    s += G(oculto ? 'pp-oculto' : '', slide(x, 24, 12.4)) + T(x + 6.2, 35.4, String(i), { cls: 'pp-neutro pp-claro', size: 2.8, anchor: 'middle' });
     if (oculto) s += P(`M${n(x + 4.4)} 36L${n(x + 8)} 32.8`, 'pp-corte');
     if (i === atual) s += R(x - 0.5, 23.5, 13.4, 8, 'pp-atual', 0.6) + T(x + 6.2, 39.4, 'slide atual', { cls: 'pp-suave', size: 2.4, anchor: 'middle' });
     if (i === comeco) s += G('pp-on', P(`M${n(x + 4.4)} 15.4v5.2l4.4-2.6Z`, 'pp-inicio') + T(x + 10, 19, 'começa aqui', { size: 2.6 }));
   }
   zonas.fita = { x: 2, y: 13.6, w: W - 4, h: 27, bx: W - 5, by: 16.6 };
   // Versão para a diretoria.
-  s += T(4, 47.4, 'Sessão da diretoria', { cls: 'pp-claro pp-forte' });
+  s += T(4, 47.4, 'Sessão da diretoria', { cls: 'pp-neutro pp-claro pp-forte' });
   if (e.versao === 'personalizada') {
-    escolhidos.forEach((numero, j) => { s += slide(4 + j * 13.7, 50, 12.4) + T(10.2 + j * 13.7, 61.4, String(numero), { cls: 'pp-claro', size: 2.8, anchor: 'middle' }); });
+    escolhidos.forEach((numero, j) => { s += slide(4 + j * 13.7, 50, 12.4) + T(10.2 + j * 13.7, 61.4, String(numero), { cls: 'pp-neutro pp-claro', size: 2.8, anchor: 'middle' }); });
     s += T(4, 66.4, 'só os slides escolhidos; os dez seguem no arquivo', { cls: 'pp-suave', size: 2.5 });
   } else if (e.versao === 'ocultar') {
     s += T(4, 55, 'slide 7 oculto: não é mostrado na apresentação', { cls: 'pp-suave', size: 2.5 });
   } else s += R(4, 50, 66.6, 8, 'pp-vazio', 0.8);
   zonas.versao = { x: 2, y: 43.6, w: 74, h: 24.6, bx: 73, by: 46.4 };
   // Teste da visão do orador com um único monitor.
-  s += T(84, 47.4, 'Teste com um monitor', { cls: 'pp-claro pp-forte' }) + R(84, 50, 56, 31, 'pp-monitor', 1);
+  s += T(84, 47.4, 'Teste com um monitor', { cls: 'pp-neutro pp-claro pp-forte' }) + R(84, 50, 56, 31, 'pp-monitor', 1);
   if (e.ensaio === 'altf5') s += G('pp-on', R(84, 50, 56, 31, 'pp-realce', 1) + visaoDoOrador(85.4, 50.4, 53));
   else if (e.ensaio === 'ctrlf5') {
     s += C(112, 62.4, 6, 'pp-tinta pp-tinta--clara') + P('M106 62.4h12M112 56.4c-3.4 3-3.4 9 0 12M112 56.4c3.4 3 3.4 9 0 12', 'pp-tinta pp-tinta--clara')
@@ -375,7 +375,7 @@ function vistaExibir(fig, e, zonas) {
     for (let i = 1; i <= 10; i += 1) {
       const x = 5 + ((i - 1) % 5) * 18.4;
       const y = 34 + Math.floor((i - 1) / 5) * 14.6;
-      s += slide(x, y, 15.4, { logo: logoEm(i) }) + T(x + 7.7, y + 11.9, String(i), { cls: 'pp-claro', size: 2.6, anchor: 'middle' });
+      s += slide(x, y, 15.4, { logo: logoEm(i) }) + T(x + 7.7, y + 11.9, String(i), { cls: 'pp-neutro pp-claro', size: 2.6, anchor: 'middle' });
     }
     s += T(5, 66.4, 'todos os slides em miniatura', { cls: 'pp-suave', size: 2.5 });
   } else if (modo === 'anotacoes') {
@@ -387,7 +387,7 @@ function vistaExibir(fig, e, zonas) {
       s += R(0, 31, 44, 53, 'pp-painel') + P('M44 31v53', 'pp-divisoria');
       [['1', 'Abertura'], ['2', 'Resultados'], ['3', 'Metas'], ['4', 'Encerramento']].forEach(([num, tit], i) => {
         const y = 37 + i * 11.4;
-        s += T(4, y, num, { cls: 'pp-suave', size: 2.6 }) + R(7, y - 2.4, 2.6, 2.6, 'pp-papel', 0.3) + T(11.4, y, tit, { cls: 'pp-claro pp-forte' })
+        s += T(4, y, num, { cls: 'pp-suave', size: 2.6 }) + R(7, y - 2.4, 2.6, 2.6, 'pp-papel', 0.3) + T(11.4, y, tit, { cls: 'pp-neutro pp-claro pp-forte' })
           + P(`M13 ${n(y + 3.2)}h20M13 ${n(y + 6)}h15`, 'pp-tinta pp-tinta--clara');
       });
       s += comQuadro ? slide(50, 36, 46, { logo: logoEm(1) }) : slide(60, 36, 66, { logo: logoEm(1) });
@@ -402,7 +402,7 @@ function vistaExibir(fig, e, zonas) {
     // Como os efeitos são reproduzidos: dentro da janela do PowerPoint ou em tela cheia.
     const x = 100;
     const y = 60;
-    s += R(x - 1.6, y - 6.4, 44, 29.4, 'pp-mesa') + T(x, y - 2, 'Reprodução dos efeitos', { cls: 'pp-claro pp-forte', size: 2.6 }) + R(x, y, 40, 22.5, 'pp-monitor', 0.8);
+    s += R(x - 1.6, y - 6.4, 44, 29.4, 'pp-mesa') + T(x, y - 2, 'Reprodução dos efeitos', { cls: 'pp-neutro pp-claro pp-forte', size: 2.6 }) + R(x, y, 40, 22.5, 'pp-monitor', 0.8);
     if (e.reproducao === 'leitura') {
       s += G('pp-on', R(x, y, 40, 22.5, 'pp-realce', 0.8) + R(x + 1.2, y + 1.2, 37.6, 3, 'pp-titulo', 0.3) + P(`M${x + 36} ${y + 2}l1.4 1.4m0-1.4l-1.4 1.4`, 'pp-glifo')
         + slide(x + 5.6, y + 5, 28.8) + R(x + 1.2, y + 19.4, 37.6, 1.9, 'pp-status'));
@@ -441,13 +441,13 @@ function vistaM365(fig, e, zonas) {
   } else if (e.coautoria === 'copias') {
     [0, 1, 2].forEach(i => {
       const x = sx + 4 + i * 23;
-      s += P(`M${x} 77.4h7v5.2h-7ZM${x} 77.4l3.5 2.8 3.5-2.8`, 'pp-glifo') + T(x + 8.4, 81.2, `cópia ${i + 1}.pptx`, { cls: 'pp-suave', size: 2.4 });
+      s += P(`M${x} 77.4h7v5.2h-7ZM${x} 77.4l3.5 2.8 3.5-2.8`, 'pp-glifo pp-neutro-traco') + T(x + 8.4, 81.2, `cópia ${i + 1}.pptx`, { cls: 'pp-suave', size: 2.4 });
     });
   }
   zonas.equipe = { x: sx, y: sy, w: 71, h: 40, bx: sx + 67.4, by: sy + 3.6 };
   // Ritmo das novidades: um quadro de três anos, mês a mês.
   const qx = 104;
-  s += R(qx, 33, 38, 43, 'pp-faixa pp-borda', 1) + T(qx + 2.4, 38, 'Novidades', { cls: 'pp-claro pp-forte' });
+  s += R(qx, 33, 38, 43, 'pp-faixa pp-borda', 1) + T(qx + 2.4, 38, 'Novidades', { cls: 'pp-neutro pp-claro pp-forte' });
   [0, 1, 2].forEach(ano => {
     const y = 43.4 + ano * 10.4;
     s += T(qx + 2.4, y + 3.4, 'ano ' + (ano + 1), { cls: 'pp-suave', size: 2.4 });
