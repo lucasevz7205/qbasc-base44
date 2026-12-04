@@ -102,6 +102,14 @@ export const VISUAL_FIDELITY = Object.freeze({
       'palavra escrita com ou sem acento gráfico', 'palavra desmontada em morfemas, com a peça em destaque',
       'par de palavras ligado pelo sinal da relação (igual, parecido, raiz, oposição, inclusão)', 'processo de formação e o corte da palavra depois de conferir'],
   }),
+  // A figura é a folha do texto em leitura (anatomy/lg36-bench.mjs): o aluno carimba cada enunciado na
+  // margem; o carimbo é neutro antes de conferir e ganha ✓ ou ✕ depois, quando o grifo marca a palavra
+  // que aciona a leitura ("voltou a", "até", "retrocesso").
+  'lg-3-6': kit(FIDELITY.TEMATICA, {
+    cena: 'leitura',
+    objetosReais: ['folha com o trecho em leitura (frase, diálogo, tiras do parecer)', 'enunciados com letra', 'carimbo de margem com a leitura dada a cada enunciado',
+      'carimbos disponíveis (propósito, ato de fala, camada do sentido, limite do implícito, fato ou opinião, parte do parecer)', 'grifo na palavra que aciona a leitura', 'margem da folha'],
+  }),
 });
 
 export function fidelityOf(topicId) {

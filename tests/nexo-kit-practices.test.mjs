@@ -5,6 +5,7 @@ import { URL } from 'node:url';
 import { CP9_PRACTICES, cp9Activities, recommendCp9Practice } from '../src/lib/nexo/cp9-practices.js';
 import { CP10_PRACTICES, cp10Activities, recommendCp10Practice } from '../src/lib/nexo/cp10-practices.js';
 import { TI11_PRACTICES, ti11Activities, recommendTi11Practice } from '../src/lib/nexo/ti11-practices.js';
+import { LG36_PRACTICES, lg36Activities, recommendLg36Practice } from '../src/lib/nexo/lg36-practices.js';
 import {
   cartoesDoModelo, corrigir, destinosDo, girar, MECANICAS, modeloDaBancada, mover,
   problemasDoModelo, respostaInicial, responder,
@@ -17,6 +18,7 @@ const KITS = [
   { nome: 'CP 9', topico: 'cp-9', practices: CP9_PRACTICES, activities: cp9Activities, recommend: recommendCp9Practice, mapa: json('../src/data/kits/cp/cp-9/mapa.json'), cartoes: json('../src/data/kits/cp/cp-9/cartoes.json'), total: 12 },
   { nome: 'CP 10', topico: 'cp-10', practices: CP10_PRACTICES, activities: cp10Activities, recommend: recommendCp10Practice, mapa: json('../src/data/kits/cp/cp-10/mapa.json'), cartoes: json('../src/data/kits/cp/cp-10/cartoes.json'), total: 7 },
   { nome: 'TI 1.1', topico: 'ti-1-1', practices: TI11_PRACTICES, activities: ti11Activities, recommend: recommendTi11Practice, mapa: json('../src/data/kits/ti/ti-1-1/mapa.json'), cartoes: json('../src/data/kits/ti/ti-1-1/cartoes.json'), total: 5 },
+  { nome: 'LG 3.6', topico: 'lg-3-6', practices: LG36_PRACTICES, activities: lg36Activities, recommend: recommendLg36Practice, mapa: json('../src/data/nexo/lg-3-6/mapa.json'), cartoes: json('../src/data/nexo/lg-3-6/cartoes.json'), total: 6 },
 ];
 
 // Resposta perfeita e resposta toda errada para qualquer modelo.

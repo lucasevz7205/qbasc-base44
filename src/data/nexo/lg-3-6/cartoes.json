@@ -1,0 +1,457 @@
+[
+  {
+    "id": "lg-3-6-c01",
+    "no": "r1.1",
+    "pergunta": "No esquema de leitura da Etapa 13, em que nível se situa a pergunta “que conclusões o texto autoriza e quais não autoriza?”?",
+    "resposta": [
+      "Crítico (Cap. 3.7)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 2–3",
+    "explicacao": "Literal: “o que o texto diz?” (Cap. 3.1). Interpretativo: “o que dá a entender? para que foi escrito? o que é fato e o que é juízo?” (este tópico). Crítico: conclusões autorizadas (Cap. 3.7). Ressalva da fonte: a E13 (p. 3) não localizou a origem teórica dessa tripartição (“verificar”). Divergência d2, não resolvida: a A3 (p. 62) usa outra terminologia (compreender = localizar o explícito; interpretar = deduzir por pistas).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c02",
+    "no": "r1.2",
+    "pergunta": "O propósito de um texto (o seu “para quê”) se enuncia com que forma verbal, ao contrário da ideia principal, que é uma frase afirmativa?",
+    "resposta": [
+      "Verbo no infinitivo (informar, convencer, orientar)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 3, 11",
+    "explicacao": "Mnemônico da fonte: propósito é verbo; ideia é frase. Exemplo: “convencer de que…” (propósito) × “o prazo deve ser ampliado” (ideia principal). O tema só diz de que se fala.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c03",
+    "no": "r1.3",
+    "pergunta": "Qual é a pista mais forte para reconhecer o propósito (a finalidade comunicativa) de um texto?",
+    "resposta": [
+      "O gênero textual"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 2–4",
+    "explicacao": "Quem reconhece um requerimento já sabe que o texto pede algo. As demais pistas são o modo verbal, a pessoa, o léxico avaliativo e o que o texto pede ao leitor. Cuidado: o assunto não define o gênero (Questão 1, Cebraspe 2014, Câmara dos Deputados, gabarito E: crônica opinativa, não ensaio acadêmico; E13 p. 19, 22).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c04",
+    "no": "r1.3.1",
+    "pergunta": "Em que pessoa gramatical costuma estar escrito um texto cujo propósito é informar ou relatar, como a notícia e a ata?",
+    "resposta": [
+      "3ª pessoa"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 3",
+    "explicacao": "Na tabela de propósitos da E13, informar/relatar traz ainda verbos no indicativo e dados, datas e fontes (cartão lg-3-6-c37 cobra o modo verbal).",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2"
+  },
+  {
+    "id": "lg-3-6-c37",
+    "no": "r1.3.1",
+    "pergunta": "Em que modo verbal costumam estar os verbos de um texto cujo propósito é informar ou relatar, como a notícia e a ata?",
+    "resposta": [
+      "Indicativo"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 3",
+    "explicacao": "Indicativo é o modo em que o fato é apresentado como real (glosa do mapa, incremento; a E13 só lista o modo na tabela). Vizinhos: instruir/orientar usa imperativo ou infinitivo; prescrever/normatizar, presente ou futuro do presente.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c05",
+    "no": "r1.3.2",
+    "pergunta": "Que propósito realiza o texto “A aprovação do relatório é um passo importante, e o Plenário não deveria adiá-lo”?",
+    "resposta": [
+      "Convencer (persuadir)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 3",
+    "explicacao": "Marcas: léxico avaliativo (“passo importante”) e forma de dever (“não deveria”). Mesmo tema, outro propósito: “A comissão aprovou ontem o relatório por doze votos a três” só informa.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c06",
+    "no": "r1.3.3",
+    "pergunta": "Que propósito tem um texto que emprega “é vedado” e “compete”, com verbos no presente ou no futuro do presente, como a lei e o regimento?",
+    "resposta": [
+      "Prescrever (normatizar)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 3",
+    "explicacao": "Vizinhos: instruir/orientar (imperativo ou infinitivo, “evite”, “prefira”: manual, tutorial) e solicitar (“solicito”, “requeiro”: ofício, requerimento).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c07",
+    "no": "r1.3.3",
+    "pergunta": "No Manual de redação da Câmara, que diferença de grau de imposição separa as formas que dão ordem ou recomendação “Jamais usar” e “Evitar”?",
+    "resposta": [
+      "“Jamais usar”: veda sem exceção",
+      "“Evitar”: recomenda e admite exceção"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 17, 19 (Item 15, gabarito E)",
+    "explicacao": "Infinitivo com valor injuntivo é o que dá ordem ou recomendação: o texto tem propósito instrucional (Item 12, gabarito C). A exceção de “Evitar” vem registrada entre parênteses no próprio texto (Texto 3.6-C).",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2"
+  },
+  {
+    "id": "lg-3-6-c08",
+    "no": "r1.4",
+    "pergunta": "Um texto tem forma de notícia, mas seleciona fatos e adjetivos que conduzem o leitor a uma conclusão. Que propósito ele realiza de fato?",
+    "resposta": [
+      "Persuadir (convencer)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 4",
+    "explicacao": "Informa na aparência e persuade de fato: o propósito pode vir declarado (“Solicito…”; MRPR 5.1.6, I, a) ou ter de ser inferido, às vezes contra a aparência.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c09",
+    "no": "r2.1",
+    "pergunta": "Na teoria dos atos de fala de Austin, a que ato corresponde o propósito do autor, isto é, aquilo que se faz ao dizer?",
+    "resposta": [
+      "Ato ilocucionário"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 4, 10–11",
+    "explicacao": "Os três atos: locucionário (dizer), ilocucionário (fazer ao dizer) e perlocucionário (efeito alcançado). O efeito não depende só do autor: “o texto convence o leitor” confunde propósito com efeito (pegadinha 5). O título da obra de Austin está marcado “verificar” na fonte.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c10",
+    "no": "r2.2",
+    "pergunta": "Num debate, alguém diz “Quem ganha com o adiamento?”. A frase tem forma de pergunta; que ato de fala ela realiza?",
+    "resposta": [
+      "Afirmação (pergunta retórica)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 4",
+    "explicacao": "Conteúdo da afirmação: ninguém ganha com o adiamento. Ato de fala indireto (Searle): um ato realizado por meio de outro. Pegadinha 6: ler a pergunta retórica como dúvida real ou a ironia como elogio. Atribuir os atos indiretos a Austin é a pegadinha 11.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2"
+  },
+  {
+    "id": "lg-3-6-c11",
+    "no": "r2.3",
+    "pergunta": "Que nome a semiolinguística de Charaudeau dá ao propósito do texto, como componente do contrato de comunicação?",
+    "resposta": [
+      "Finalidade"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 4, 11",
+    "explicacao": "Os outros nomes: intencionalidade (linguística textual de Beaugrande e Dressler, critério de textualidade centrado no produtor) e ato ilocucionário (Austin). O item pode trocar nome e autor.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c12",
+    "no": "r3.1",
+    "pergunta": "Em “O relator deixou de comparecer às reuniões”, que camada de sentido, na teoria de Ducrot, é a informação de que ele comparecia antes?",
+    "resposta": [
+      "Pressuposto"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 2, 5–6",
+    "explicacao": "É acionado pela locução “deixou de” e vale em qualquer situação. Posto: não comparece agora. Subentendido possível: perdeu o interesse (depende da situação). Item 2 (gabarito E) chamava essa informação de subentendido.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c13",
+    "no": "r3.2",
+    "pergunta": "Que duas transformações da frase deixam o pressuposto de pé, embora alterem o que ela afirma (o posto)?",
+    "resposta": [
+      "Negação",
+      "Pergunta"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 6, 15",
+    "explicacao": "“O relator não deixou de comparecer” e “O relator deixou de comparecer?” mantêm que ele comparecia. Mnemônico da fonte: negue a frase; o que sobrar é pressuposto. Os dois testes estão marcados ◐ (parcialmente conferidos) na fonte.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "lg-3-6-c14",
+    "no": "r3.3",
+    "pergunta": "O que o leitor precisa apontar no texto para confirmar que um implícito é pressuposto?",
+    "resposta": [
+      "A palavra ou construção que o aciona (o marcador)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 2, 6–8",
+    "explicacao": "Sem essa palavra, o implícito é subentendido ou extrapolação. A lista de marcadores está marcada ◐ na fonte.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c15",
+    "no": "r3.3.1",
+    "pergunta": "Como se chamam verbos como lamentar, saber, perceber e descobrir, que dão como verdadeiro o conteúdo da oração que os completa?",
+    "resposta": [
+      "Verbos factivos"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 6, 12",
+    "explicacao": "“O autor lamenta que o prazo tenha sido reduzido” pressupõe que o prazo foi reduzido. No Texto 3.6-A, “reconhecem que o prazo ficou curto” (p. 12) pressupõe que ficou curto. A explicação “dão como verdadeiro o conteúdo da oração que os completa” é glosa do mapa (incremento): a E13 (p. 6) traz só o rótulo “verbos factivos” e o exemplo.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c16",
+    "no": "r3.3.1",
+    "pergunta": "Em “O programa continua sem avaliação externa”, o que o verbo “continuar” pressupõe sobre o passado do programa?",
+    "resposta": [
+      "Que o estado já existia antes (nunca foi avaliado)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 6, 14, 17–19 (Texto 3.6-D; Item 17, gabarito E)",
+    "explicacao": "Pegadinha 1 (pressuposto invertido): o item diz que antes havia avaliação. O verbo de permanência “continuar” dá como existente o mesmo estado anterior, e não o oposto.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "lg-3-6-c17",
+    "no": "r3.3.2",
+    "pergunta": "Em “Até a oposição votou a favor”, que duas informações o advérbio “até” pressupõe?",
+    "resposta": [
+      "Outros também votaram a favor",
+      "A oposição era a menos esperada"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 6",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "lg-3-6-c18",
+    "no": "r3.3.2",
+    "pergunta": "Em “O parecer ainda não foi lido”, que informação o advérbio “ainda” pressupõe?",
+    "resposta": [
+      "Espera-se que o parecer seja lido"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 6",
+    "explicacao": "A frase não diz que o parecer já foi lido. Divergência d3, não resolvida: a A3 (p. 37) lista “já”, “ainda” e “agora” como introdutores de pressupostos; a E13 (p. 6) não inclui “agora”.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c19",
+    "no": "r3.4",
+    "pergunta": "Para recusar o que a pergunta “Quando a comissão vai corrigir as falhas do relatório?” dá por assentado, o que é preciso fazer?",
+    "resposta": [
+      "Sair da pergunta e negar o que ela dá por assentado"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 6–7, 16, 18 (Item 6, gabarito C)",
+    "explicacao": "Quem responde só ao “quando” (por exemplo, “Na próxima semana”) aceita, sem contestar, que o relatório tem falhas (Item 6, gabarito C). A existência das falhas é pressuposta pela expressão definida “as falhas do relatório”; a recusa é “O relatório não tem falhas”.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c20",
+    "no": "r4.1",
+    "pergunta": "Diálogo: “O parecer fica pronto hoje?” — “O relator viajou ontem.” Como se chama, na teoria de Ducrot, a conclusão “não fica pronto”, que o ouvinte tira da situação sem que nenhuma palavra a obrigue?",
+    "resposta": [
+      "Subentendido"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 7",
+    "explicacao": "O subentendido pode ser desfeito (“Viajou, mas deixou o texto assinado”) e recusado pelo locutor (“Eu só disse que ele viajou”). Pegadinha 2: tratar como afirmado (“o texto afirma que…”) o que o texto só sugere.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c21",
+    "no": "r4.2",
+    "pergunta": "Pelo Princípio da Cooperação de Grice, que máxima leva o ouvinte a entender “nem todos” quando alguém diz “Alguns membros votaram”?",
+    "resposta": [
+      "Quantidade"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 7",
+    "explicacao": "As quatro máximas: quantidade, qualidade, relação e modo (conteúdo “em termos simples” marcado ◐ na fonte). Pegadinha 11: máximas atribuídas a Ducrot ou subentendido atribuído a Grice.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c22",
+    "no": "r4.3",
+    "pergunta": "Como se chama a conclusão, ainda que plausível no mundo, para a qual o leitor não consegue apontar no texto palavra nem trecho que a sustente?",
+    "resposta": [
+      "Extrapolação"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 7–8, 13",
+    "explicacao": "Mnemônico da fonte: interpretar é ler o que o texto autoriza, não o que o leitor imagina. A fronteira entre inferência autorizada e extrapolação é do Cap. 3.7.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c23",
+    "no": "r5.1",
+    "pergunta": "Qual é a pergunta-teste que identifica uma afirmação factual?",
+    "resposta": [
+      "“Como eu poderia conferir isso?”"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 8",
+    "explicacao": "Pergunta-teste da opinião: “Alguém informado poderia pensar diferente?”. Fato se confere; opinião se defende. A fonte marca a distinção como operacional (◐) e registra a objeção da Análise do Discurso (divergência teórica 3, E13 p. 11).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c24",
+    "no": "r5.2",
+    "pergunta": "Segundo a Etapa 13 (Cap. 3.6), quanto ao tipo de afirmação, como se classifica “A sessão durou dez horas”, dita de uma sessão que durou seis?",
+    "resposta": [
+      "Factual (verificável), ainda que falsa"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9",
+    "explicacao": "Na E13, “fato” designa o tipo de afirmação (verificável), não o resultado da verificação (pegadinha 10: chamar de opinião o que é verificável só porque é falso). Ressalva, divergência d1 não resolvida: a A3 (p. 65) define fato como “verdadeiro, objetivo e comprovável”, e o kit lg-3-2 (r6.2) segue a A3. Este cartão vale para a formulação da E13; se um item partir de “fato = verdadeiro”, ele segue a A3.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=1;E3=2"
+  },
+  {
+    "id": "lg-3-6-c25",
+    "no": "r5.3",
+    "pergunta": "Na tabela de marcas de opinião da Etapa 13, que três marcas exemplificam, respectivamente, “o melhor”, “o projeto será rejeitado” e “todo mundo sabe”?",
+    "resposta": [
+      "Grau valorativo",
+      "Previsão",
+      "Generalização"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9",
+    "explicacao": "Questão 10 (Cebraspe 2025, Fundação Inoversasul, gabarito C): o superlativo “a característica mais importante” marca opinião (E13 p. 22–23).",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=3"
+  },
+  {
+    "id": "lg-3-6-c26",
+    "no": "r5.4",
+    "pergunta": "Antes de classificar um juízo como opinião do autor, que pergunta é preciso fazer?",
+    "resposta": [
+      "De quem é o juízo?"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 10, 15",
+    "explicacao": "O juízo pode ser de alguém citado (opinião relatada). Roteiro das zonas de confusão: a frase se confere? há palavra avaliativa? de quem é o juízo?",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c27",
+    "no": "r5.4.1",
+    "pergunta": "Numa frase com forma de constatação, sem “acho” nem “talvez”, como “A medida é ineficaz”, que classe de palavra mantém o juízo?",
+    "resposta": [
+      "Adjetivo avaliativo"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9, 14",
+    "explicacao": "Pegadinha 7 (opinião sem “acho”). Item 10 (gabarito E): em “uma desejável padronização” (MRPR 3.5), “desejável” marca opinião, ainda que institucional (E13 p. 16, 18).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c28",
+    "no": "r5.4.2",
+    "pergunta": "Que sinais, colocados antes de um juízo, indicam que ele é de terceiro e não do autor do texto?",
+    "resposta": [
+      "“Segundo”",
+      "“Para”",
+      "“Considera que” / “afirma que”"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9, 14–15, 18 (pegadinha 8; Item 3, gabarito E)",
+    "explicacao": "Na ata, “O relator considerou a proposta inconstitucional” expressa o que o relator considerou, e não a opinião de quem redige a ata (Item 3, gabarito E). Questão 9 (Cebraspe 2026, CM Boa Vista, adaptada, gabarito E): “o Brasil é uma esculhambação” é opinião relatada, não do autor.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c29",
+    "no": "r5.4.2",
+    "pergunta": "Na ata consta: “O relator considerou a proposta inconstitucional”. Quanto ao tipo de afirmação, como se classifica o relato em si, para quem redige a ata?",
+    "resposta": [
+      "Factual (verifica-se se o relator disse isso)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9, 15",
+    "explicacao": "Dois níveis: o conteúdo (a proposta é inconstitucional) é opinião do relator; o relato de que ele o disse é fato. Mnemônico da fonte (p. 15): quem disse que alguém achou, relatou um fato.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c30",
+    "no": "r5.4.3",
+    "pergunta": "Em “A comissão realizou apenas quatro audiências no semestre”, que palavra acrescenta avaliação a um dado verificável?",
+    "resposta": [
+      "“Apenas”"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9, 16, 18 (Item 5, gabarito E)",
+    "explicacao": "O dado verificável é “quatro audiências no semestre”; “apenas” acrescenta que quatro é pouco (Item 5, gabarito E). Fato enquadrado (pegadinha 9): o mesmo vale para só, até, nem sequer e já.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2"
+  },
+  {
+    "id": "lg-3-6-c31",
+    "no": "r5.4.3",
+    "pergunta": "Que verbo introdutor da fala alheia sinaliza dúvida sobre o que foi dito, ao contrário do neutro “disse”?",
+    "resposta": [
+      "Alegou"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9, 14",
+    "explicacao": "Pegadinha 12 (verbo de dizer). Neutros: disse, afirmou, declarou. Admitiu e reconheceu: conteúdo desfavorável a quem falou. Garantiu e prometeu: compromisso a ser cobrado. Insistiu e disparou: atitude de quem falou.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c32",
+    "no": "r5.4.4",
+    "pergunta": "O que a fundamentação em dados e normas muda num juízo, como a conclusão de um parecer técnico?",
+    "resposta": [
+      "Só a força do juízo (ele continua opinião)"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9, 12–13",
+    "explicacao": "O RICD (art. 129, II) diz que o voto do Relator traz “a sua opinião sobre a conveniência da aprovação ou rejeição”.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c33",
+    "no": "r5.5",
+    "pergunta": "Um texto feito quase só de afirmações factuais pode defender uma posição por meio de quais dois recursos?",
+    "resposta": [
+      "Seleção dos fatos",
+      "Ordem em que os fatos são contados"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 9–10, 12–13",
+    "explicacao": "No Texto 3.6-A (fictício, da apostila), a maioria das frases é factual e o propósito é criticar a demora e cobrar a votação; a acusação mais forte fica subentendida.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "lg-3-6-c34",
+    "no": "r6.1",
+    "pergunta": "Segundo o RICD, em que parte do parecer escrito de comissão consta “a sua opinião sobre a conveniência da aprovação ou rejeição” da matéria?",
+    "resposta": [
+      "No voto do Relator"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 13 (RICD, art. 129, II)",
+    "explicacao": "A outra parte, o relatório (art. 129, I), é a “exposição circunstanciada da matéria em exame”: quem lê um parecer sabe onde procurar fato e onde procurar opinião.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "lg-3-6-c35",
+    "no": "r6.2",
+    "pergunta": "Diante dos comandos “infere-se” ou “depreende-se”, o que o candidato verifica, em vez de discutir se o implícito é pressuposto ou subentendido?",
+    "resposta": [
+      "Se o texto sustenta (autoriza) a informação"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 11, 14",
+    "explicacao": "Divergência teórica 4 (da própria E13): em teoria as noções são distintas, mas nos comandos de prova esses verbos cobrem qualquer informação não literal que o texto autorize.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "lg-3-6-c36",
+    "no": "r6.3",
+    "pergunta": "Entre as pegadinhas do capítulo, quais são as três que atribuem ao texto um propósito errado?",
+    "resposta": [
+      "Tomar o tema pelo propósito",
+      "Tomar o efeito pelo propósito",
+      "Tomar a forma da frase pela função"
+    ],
+    "fonte": "Etapa 13 · Cap. 3.6, p. 14",
+    "explicacao": "Pegadinhas 4, 5 e 6 do catálogo da E13 (p. 14). O agrupamento delas como “erros de propósito” é classificação analítica do mapa (r6.3); a E13 lista as doze pegadinhas sem esse agrupamento. Exemplos: dizer que o texto “informa” quando ele critica; “o texto convence” em vez de tenta convencer; ler pergunta retórica como dúvida real.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=3"
+  }
+]

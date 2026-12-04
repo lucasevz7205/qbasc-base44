@@ -1,0 +1,25 @@
+/* LG 3.6 · figura condensada no mesmo espaço dos comandos (regra do NEXO, Verossimilhança, item 4).
+   Repete o bloco de nexo-kit-practice.css com os limites da regra: em tela larga a folha fica parada
+   à esquerda com no máximo 44% da altura da janela; em tela estreita fica presa no topo, com 30%, e
+   as opções rolam por baixo. */
+.lg36-practice { container-type: inline-size; }
+.lg36-practice .kitp-bancada svg { max-height: calc(44vh - .6rem); margin-inline: auto; }
+@container (max-width: 719.98px) {
+  .lg36-practice .kitp-bloco > .kitp-bancada { position: sticky; top: var(--qb-sticky-top, .25rem); z-index: 2; padding: .25rem; box-shadow: 0 8px 14px -8px rgb(0 0 0 / .7); }
+  .lg36-practice .kitp-bloco > .kitp-bancada svg { max-height: calc(30vh - .5rem); }
+  .lg36-practice .kitp-bloco { gap: .55rem; }
+}
+@container (min-width: 720px) {
+  /* A folha tem altura limitada, então a coluna dos comandos fica com a maior parte da largura. */
+  .lg36-practice .kitp-bloco { grid-template-columns: minmax(0, .9fr) minmax(260px, 1.1fr); column-gap: 1rem; row-gap: 0; align-items: start; }
+  .lg36-practice .kitp-bloco > * { grid-column: 2; margin-bottom: .55rem; }
+  /* Com todas as fichas colocadas o botão de verificar continua na tela: o destino fica na mesma
+     linha da ficha, os carimbos cabem numa fileira e os intervalos são menores. */
+  .lg36-practice .kitp-distribuir { gap: .4rem; }
+  .lg36-practice .kitp-fichas, .lg36-practice .kitp-comparar { gap: .3rem; }
+  .lg36-practice .kitp-linha .kitp-ficha--botao { grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: .4rem; padding-block: .35rem; }
+  .lg36-practice .kitp-linha .kitp-ficha-destino { grid-column: 3; }
+  .lg36-practice .kitp-destinos { grid-template-columns: repeat(auto-fit, minmax(108px, 1fr)); }
+  .lg36-practice .kitp-destino-alvo { padding-inline: .55rem; }
+  .lg36-practice .kitp-bloco > .kitp-bancada { grid-column: 1; grid-row: 1 / span 24; position: sticky; top: .75rem; }
+}

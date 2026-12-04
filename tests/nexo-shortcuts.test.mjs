@@ -11,7 +11,7 @@ import { PILOT_TASKS } from '../src/lib/nexo/pilot-recommendation.js';
 import { REVISION_TASKS } from '../src/lib/nexo/revision-activities.js';
 
 const accountMaps = [tiMap, lgMap, apMap].map(map => ({ topicId: map.topico, subjectId: map.materia }));
-const unmappedShortcuts = ['pl-3-1', 'rf-1-2', 'rf-1-3', 'da-10-1', 'ti-1-4', 'ti-1-1', 'rf-1', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'cp-9', 'cp-10', 'lg-3-4', 'lg-3-5', 'ti-5-2', 'dc-8-2', 'lp-2'];
+const unmappedShortcuts = ['pl-3-1', 'rf-1-2', 'rf-1-3', 'da-10-1', 'ti-1-4', 'ti-1-1', 'rf-1', 'rf-1-5', 'rf-1-6', 'rf-1-7', 'cp-9', 'cp-10', 'lg-3-4', 'lg-3-5', 'lg-3-6', 'ti-5-2', 'dc-8-2', 'lp-2'];
 
 test('study entry and Navigator agree for the same effective maps; permissions and exact IDs stay in force', () => {
   const allTopics = [...unmappedShortcuts, ...accountMaps.map(map => map.topicId), 'lg-3-2', 'rf-1-7', 'ti-6:child'];
