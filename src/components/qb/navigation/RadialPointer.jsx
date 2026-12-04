@@ -30,11 +30,11 @@ export function useRadialPointer(resetKey) {
 // to: distância do centro até a ponta da régua.
 export function RadialPointer({ deg, on, hub, to }) {
   const L = to + 8;
-  const tail = hub + 22;
-  const half = x => 7 - (3.5 * x) / (to - 16);
+  const tail = hub + 30;
+  const half = x => 9 - (4.5 * x) / (to - 16);
   const ticks = [];
-  for (let x = hub + 10; x < to - 20; x += 7) ticks.push(x);
-  const arm = `M0 -7 L${to - 16} -3.5 L${to} 0 L${to - 16} 3.5 L0 7 L${-tail + 12} 4.5 L${-tail} 0 L${-tail + 12} -4.5 Z`;
+  for (let x = hub + 20; x < to - 18; x += 6) ticks.push(x);
+  const arm = `M0 -9 L${to - 16} -4.5 L${to} 0 L${to - 16} 4.5 L0 9 L${-tail + 12} 5.5 L${-tail} 0 L${-tail + 12} -5.5 Z`;
   return (
     <span
       aria-hidden="true"
@@ -48,9 +48,12 @@ export function RadialPointer({ deg, on, hub, to }) {
         {ticks.map((x, i) => (
           <line key={x} className="qb-radial__alidade-mark" x1={x} y1="0" x2={x} y2={-(half(x) - 1.2) * (i % 3 === 0 ? 1 : 0.55)} />
         ))}
-        <circle className="qb-radial__alidade-pin" r="10" />
-        <circle className="qb-radial__alidade-mark" r="6" fill="none" />
-        <circle className="qb-radial__alidade-core" r="2.6" />
+        {/* Pínulas (miras) nas duas pontas da régua */}
+        <rect className="qb-radial__alidade-vane" x={hub + 9} y="-11" width="4.5" height="22" rx="1" />
+        <rect className="qb-radial__alidade-vane" x={-hub - 13.5} y="-10" width="4.5" height="20" rx="1" />
+        <circle className="qb-radial__alidade-pin" r="13" />
+        <circle className="qb-radial__alidade-mark" r="8.5" fill="none" />
+        <circle className="qb-radial__alidade-core" r="3.4" />
       </svg>
     </span>
   );
