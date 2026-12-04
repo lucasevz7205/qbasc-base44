@@ -1,3 +1,4 @@
+import { projectStudentPreview } from './student-preview.js';
 import { readAccountOverview } from './account-overview.js';
 import {parseImport} from './map-import.js';
 import { createServerFn } from '@tanstack/react-start';
@@ -430,6 +431,30 @@ export const updateStudyAccount = createServerFn({ method: 'POST' })
     const entities = admin(context);
     const profile = await requireAccount(entities, data.id);
     return write(entities, ACCOUNT_COLLECTION, data.id, { ...profile, exam: data.exam, status: data.status });
+  });
+
+const previewRequest = z.discriminatedUnion('screen', [
+  z.object({ id: accountId, screen: z.literal('edital') }).strict(),
+  ...['questions', 'flashcards'].map(screen => z.object({
+    id: accountId, screen: z.literal(screen), topic: documentId, index: z.number().int().min(0).max(20000),
+  }).strict()),
+]);
+
+export const previewStudentScreen = createServerFn({ method: 'POST' })
+  .middleware([requireUser])
+  .validator(previewRequest)
+  .handler(async ({ context, data }) => {
+    const entities = admin(context);
+    const profile = await requireAccount(entities, data.id);
+    const users = await entities.User.filter({ id: data.id }, 'id', 2, 0, ['id', 'role']);
+    if (profile.id !== data.id || users.length !== 1 || users[0].id !== data.id || users[0].role !== 'user')
+      throw new Error('Conta de estudante indisponível.');
+    if (profile.status !== 'active') return { screen: 'blocked', suspended: profile.status === 'suspended' };
+    const keys = data.screen === 'edital' ? ['edital'] : ['edital', data.screen === 'questions' ? 'questoes' : 'revisao', 'curadoria'];
+    const records = Object.fromEntries(await Promise.all(keys.map(async key => [
+      key, await loadDocuments(entities, workspaceCollection(data.id, key)),
+    ])));
+    return projectStudentPreview({ data, profile, records, user: users[0], adaptStudy });
   });
 
 export const viewStudyAccount = createServerFn({ method: 'POST' })
