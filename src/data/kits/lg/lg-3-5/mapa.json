@@ -1,0 +1,1412 @@
+{
+  "topico": "lg-3-5",
+  "materia": "lg",
+  "centro": "A palavra: grupos vocálicos, estrutura, formação e relações de forma e de sentido",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1",
+      "cor": 1,
+      "t": "Grupos vocálicos (encontros vocálicos)",
+      "n": "Ditongo, tritongo e hiato: vogais na mesma sílaba ou em sílabas diferentes",
+      "conceito": "O edital diz 'grupos vocálicos'; a fonte lê a expressão como encontros vocálicos e mostra que a classificação depende da pronúncia, não da escrita.",
+      "refs": [
+        "E12 p.2",
+        "E12 p.3",
+        "E12 p.4"
+      ],
+      "trap": "Tomar 'grupos vocálicos' por termo da NGB ou do Acordo: o Acordo fala em 'sequências vocálicas' (E12 p.2).",
+      "x": {
+        "e": "Bloco sobre o que acontece quando duas vogais se encontram na fala: ficam na mesma sílaba (ditongo, tritongo) ou em sílabas diferentes (hiato). O edital diz 'grupos vocálicos'; a fonte lê a expressão como encontros vocálicos e avisa que a classificação depende da pronúncia, não da escrita. É o que decide a separação silábica e, no ramo seguinte, o acento gráfico. Registro de lacuna: a fonte remete ao Apêndice C ('Notas de verificação') para justificar essa leitura, mas ele não consta do texto extraído (26 páginas); a data do edital citada na p. 2 (2/10/2026) não foi conferida contra o PDF do edital.",
+        "ex": "pais (ditongo, uma sílaba) × país (hiato, pa-ís).",
+        "trap": "Tomar 'grupos vocálicos' por termo oficial: nem a nomenclatura gramatical brasileira nem o Acordo Ortográfico usam a expressão; o Acordo fala em 'sequências vocálicas'. A apostila a entende como ditongo, tritongo e hiato.",
+        "src": "Etapa 12 · Cap. 3.5, p. 2–4"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.1",
+          "t": "Vogal × semivogal",
+          "n": "i e u na margem da sílaba são semivogais; em pai, a é vogal e i semivogal",
+          "conceito": "Toda sílaba tem uma vogal no centro; i e u, quando ocupam a margem e não formam sílaba sozinhos, são semivogais.",
+          "refs": [
+            "E12 p.3"
+          ],
+          "x": {
+            "e": "Sílaba é cada impulso de voz; toda sílaba portuguesa tem uma vogal no centro (o núcleo). As vogais mais altas, i e u, podem ocupar também a margem da sílaba: nesse papel são mais fracas, não formam sílaba sozinhas e se chamam semivogais. Em pai, a é a vogal e i é a semivogal.",
+            "ex": "pai: a = vogal (núcleo); i = semivogal (margem).",
+            "src": "Etapa 12 · Cap. 3.5, p. 3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.2",
+          "t": "Os três encontros vocálicos",
+          "n": "Ditongo e tritongo na mesma sílaba; hiato em sílabas diferentes",
+          "conceito": "Os encontros se distinguem pelo número de vogais/semivogais e por ficarem ou não na mesma sílaba (par pais × país).",
+          "refs": [
+            "E12 p.3",
+            "E12 p.12"
+          ],
+          "x": {
+            "e": "Os três encontros se distinguem pelo que se junta (vogal + semivogal, semivogal + vogal + semivogal, duas vogais) e por ficarem ou não na mesma sílaba. O par pais × país resume o tema: em pais, a e i saem juntos, num só impulso (uma sílaba); em país, saem separados (pa-ís, duas sílabas). O acento gráfico avisa o leitor da diferença.",
+            "ex": "pais = ditongo; país = hiato.",
+            "src": "Etapa 12 · Cap. 3.5, p. 3, 12"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.2.1",
+              "t": "Ditongo: mesma sílaba",
+              "n": "Vogal + semivogal na mesma sílaba: meu, foi, réu, quase",
+              "conceito": "Ditongo é a combinação de vogal e semivogal numa só sílaba, pronunciadas num só impulso.",
+              "refs": [
+                "E12 p.3"
+              ],
+              "x": {
+                "e": "Ditongo é a combinação de uma vogal com uma semivogal dentro da mesma sílaba, pronunciadas num só impulso de voz. Em meu, foi e réu a semivogal vem depois da vogal; em quase (sílaba qua), o u soa e vem antes da vogal.",
+                "src": "Etapa 12 · Cap. 3.5, p. 3"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.2.2",
+              "t": "Tritongo: duas semivogais",
+              "n": "Semivogal + vogal + semivogal na mesma sílaba: quais, saguões",
+              "conceito": "Tritongo é a vogal entre duas semivogais, todas na mesma sílaba.",
+              "refs": [
+                "E12 p.3"
+              ],
+              "x": {
+                "e": "Tritongo é a vogal entre duas semivogais, as três na mesma sílaba: semivogal + vogal + semivogal. Em quais e em saguões há uma só sílaba com três sons vocálicos (incremento: segmentação dos sons, u-a-i em quais e -guões em saguões).",
+                "src": "Etapa 12 · Cap. 3.5, p. 3"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.2.3",
+              "t": "Hiato: sílabas diferentes",
+              "n": "Duas vogais em sílabas diferentes: sa-í-da, ca-a-tin-ga, lu-a",
+              "conceito": "Hiato é o encontro de duas vogais que ficam em sílabas diferentes.",
+              "refs": [
+                "E12 p.3",
+                "E12 p.17",
+                "E12 p.19"
+              ],
+              "trap": "Definir hiato como vogal + semivogal na mesma sílaba (definição de ditongo; item inédito 1, E12 p.17/19).",
+              "x": {
+                "e": "Hiato é o encontro de duas vogais que ficam em sílabas diferentes: sa-í-da, ca-a-tin-ga, lu-a. É o oposto do ditongo, em que as vogais compartilham a sílaba. Ressalva da fonte: a tabela da p. 3 traz violento como hiato, mas a p. 4 diz que sequências de semivogal + vogal (crescentes) variam com o hiato; a apostila não resolve essa fronteira.",
+                "trap": "Definir hiato como vogal + semivogal na mesma sílaba: é a definição de ditongo, e o item inédito 1 da fonte (E12 p. 17 e 19) a coloca com pai e meu. Hiato = sílabas diferentes.",
+                "src": "Etapa 12 · Cap. 3.5, p. 3, 17, 19"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.3",
+          "t": "Tipos de ditongo",
+          "n": "Pela ordem (crescente × decrescente) e pela ressonância (oral × nasal)",
+          "conceito": "O ditongo se classifica pela posição da semivogal e pela saída do ar (só boca ou também nariz).",
+          "refs": [
+            "E12 p.3",
+            "E12 p.4"
+          ],
+          "x": {
+            "e": "O ditongo se classifica por dois critérios independentes: a ordem (onde fica a semivogal: antes ou depois da vogal) e a ressonância (o ar sai só pela boca ou também pelo nariz). A prova explora dois pontos: a estabilidade dos crescentes e o ditongo nasal sem til (-am, -em).",
+            "ex": "pai = decrescente e oral; pão = decrescente e nasal (incremento: combinação dos dois critérios sobre os exemplos da tabela).",
+            "src": "Etapa 12 · Cap. 3.5, p. 3–4"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.3.1",
+              "t": "Crescente × decrescente e estabilidade",
+              "n": "Semivogal antes (quase) × depois (pai); crescentes oscilam com hiato, salvo após q/g",
+              "conceito": "No decrescente a vogal vem primeiro e o ditongo é estável; no crescente a semivogal vem primeiro e pode virar hiato (his-tó-ria / his-tó-ri-a), exceto com u depois de q ou g.",
+              "refs": [
+                "E12 p.3",
+                "E12 p.4",
+                "E12 p.12"
+              ],
+              "trap": "Divergência teórica: parte da tradição (Rocha Lima, segundo a aula da UFS) só reconhece decrescentes; o Acordo (Base VII, 2º, c) admite crescentes (E12 p.4).",
+              "x": {
+                "e": "Decrescente: a vogal vem primeiro e a semivogal depois (meu, foi, réu); é estável. Crescente: a semivogal vem primeiro (quase, lingueta); é instável, pois pode ser dito como hiato (his-tó-ria ou his-tó-ri-a). A exceção são os crescentes com u depois de q ou g, que não variam. O Acordo (Base VII, 2º, c) admite como ditongos crescentes as sequências pós-tônicas (áurea, espécie, mágoa, tênue) (incremento: glosa de “pós-tônicas”, as que vêm depois da sílaba mais forte).",
+                "ex": "his-tó-ria ou his-tó-ri-a: as duas leituras são aceitas.",
+                "trap": "Divergência teórica registrada pela fonte (p. 4), mantida sem resolução: a aula da UFS atribui a Rocha Lima só reconhecer os decrescentes como ditongos verdadeiros; o Acordo admite 'a existência de ditongos crescentes'. Em prova, série e história costumam ser dadas como ditongo crescente (◐).",
+                "src": "Etapa 12 · Cap. 3.5, p. 3–4, 12"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.3.2",
+              "t": "Oral × nasal; nasal sem til",
+              "n": "pai, seu × mãe, pão; -am e -em (amam, bem, tem) são ditongos nasais",
+              "conceito": "No ditongo nasal o ar sai também pelo nariz; o Acordo inclui as terminações -am e -em, em que o m só marca a nasalidade.",
+              "refs": [
+                "E12 p.3",
+                "E12 p.4",
+                "E12 p.15"
+              ],
+              "trap": "'Bem não tem ditongo': tem, ditongo nasal segundo o Acordo (pegadinha 5, E12 p.15).",
+              "x": {
+                "e": "Ditongo oral: o ar sai só pela boca (pai, seu). Ditongo nasal: o ar sai também pelo nariz (mãe, pão). O Acordo inclui entre os nasais as terminações -am e -em (amam, bem, tem): ali o m não representa consoante, apenas marca a nasalidade do ditongo.",
+                "trap": "'Bem não tem ditongo' (pegadinha 5, p. 15): tem, ditongo nasal segundo o Acordo; a letra m só marca a nasalidade.",
+                "src": "Etapa 12 · Cap. 3.5, p. 3–4, 15"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.4",
+          "t": "Letra não é som",
+          "n": "Encontro vocálico é fato de pronúncia, não de escrita",
+          "conceito": "Para classificar encontros vocálicos conta o que se pronuncia; a escrita pode sugerir encontro onde não há, ou esconder a redução na fala.",
+          "refs": [
+            "E12 p.3",
+            "E12 p.4"
+          ],
+          "x": {
+            "e": "Encontro vocálico é fato de pronúncia, não de escrita: contam os sons. A escrita pode sugerir encontro onde não há (quero, guerra) ou esconder a redução que se faz na fala (ouro, caixa). Para quem transcreve fala, a regra prática é ouvir a forma reduzida e escrever a ortográfica.",
+            "src": "Etapa 12 · Cap. 3.5, p. 3–4"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.4.1",
+              "t": "Dígrafo qu/gu × ditongo",
+              "n": "quero, guerra: u mudo, dígrafo × quase, lingueta: u soa, ditongo crescente",
+              "conceito": "Quando o u depois de q/g não é pronunciado, qu e gu são dígrafos (duas letras, um som) e não há encontro vocálico.",
+              "refs": [
+                "E12 p.3",
+                "E12 p.4",
+                "E12 p.12",
+                "E12 p.15"
+              ],
+              "trap": "Contar dígrafo como ditongo (pegadinha 4, E12 p.15).",
+              "x": {
+                "e": "Dígrafo são duas letras que valem um só som. Em quero e guerra, qu e gu são dígrafos porque o u não é pronunciado: não há encontro vocálico (◐). Em quase e lingueta o u é pronunciado e forma ditongo crescente.",
+                "ex": "quero (u mudo, sem encontro) × quase (u soa, ditongo crescente).",
+                "trap": "Contar dígrafo como ditongo (pegadinha 4, p. 15): só há ditongo se os dois sons são pronunciados.",
+                "src": "Etapa 12 · Cap. 3.5, p. 3–4, 12, 15"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.4.2",
+              "t": "Monotongação na fala",
+              "n": "ouro, caixa ditos sem semivogal; a escrita mantém o ditongo",
+              "conceito": "Monotongação é a redução do ditongo a vogal simples na fala; quem transcreve ouve a forma reduzida e grafa a forma ortográfica.",
+              "refs": [
+                "E12 p.4"
+              ],
+              "x": {
+                "e": "Monotongação é a redução do ditongo a vogal simples na fala; a pronúncia corrente de ouro e de caixa, sem a semivogal, é o exemplo da fonte (◐). A escrita não acompanha: grafa-se o ditongo. Para quem transcreve fala, ouve-se a forma reduzida e escreve-se a ortográfica.",
+                "src": "Etapa 12 · Cap. 3.5, p. 4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.5",
+          "t": "Divisão silábica e translineação",
+          "n": "Ditongo e tritongo não se separam (cai-xa, U-ru-guai); hiato se separa (sa-í-da)",
+          "conceito": "A classificação do encontro decide a separação silábica; na translineação, o hífen marca a separação no fim da linha (MRPR 9.1).",
+          "refs": [
+            "E12 p.4",
+            "E12 p.5",
+            "E12 p.22"
+          ],
+          "trap": "Questão Cebraspe 2025 (língua, manuais, mais: ditongos não se separam; gabarito C segundo a fonte, E12 p.22).",
+          "x": {
+            "e": "A classificação do encontro decide a separação silábica: ditongo e tritongo ficam na mesma sílaba e não se separam (cai-xa, U-ru-guai); hiato se separa (sa-í-da, pi-o-lho, mi-ú-do). Na translineação (partir a palavra no fim da linha) o hífen marca a separação das sílabas (MRPR 9.1).",
+            "trap": "Questão Cebraspe 2025 (E12 p. 22, gabarito C segundo a fonte): língua, manuais e mais seguem a regra de que ditongos não se separam. Procedência e gabarito não conferidos contra caderno oficial (registro: a fonte diz 'originais do Cebraspe ou adaptados de outras bancas').",
+            "src": "Etapa 12 · Cap. 3.5, p. 4–5, 22"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2",
+      "cor": 2,
+      "t": "Do encontro vocálico ao acento gráfico",
+      "n": "Regras do Acordo Ortográfico (Decreto 6.583/2008), Bases VIII a XI",
+      "conceito": "A ortografia registra se as vogais estão juntas ou separadas: o acento marca hiato ou ditongo aberto, e a falta dele marca ditongo em paroxítona.",
+      "refs": [
+        "E12 p.4",
+        "E12 p.12",
+        "E12 p.15",
+        "E12 p.16"
+      ],
+      "trap": "'Mesma regra' que não é a mesma: país/saída (hiato), papéis (oxítona com ditongo aberto) e tênue/espécie (paroxítona terminada em ditongo crescente) seguem regras diferentes (pegadinha 1, E12 p.15).",
+      "x": {
+        "e": "Bloco que liga o encontro vocálico ao acento gráfico, segundo o Acordo Ortográfico (Decreto 6.583/2008), Bases VIII a XI. A ideia única: a ortografia registra se as vogais estão juntas ou separadas. O acento em i/u tônico avisa hiato; o acento em éi, éu, ói de oxítona marca ditongo aberto; a falta de acento em ideia e assembleia marca ditongo ei em paroxítona. Oxítona é a palavra com a sílaba mais forte (tônica) na última; paroxítona, na penúltima (incremento: definições de apoio, não constam da fonte). Registro: as datas do período de transição do Acordo (1º/1/2009 e 31/12/2015) aparecem como conferidas na p. 12 e como 'não conferidas... verificar' na p. 15; nenhum nó depende delas.",
+        "trap": "'Mesma regra' que não é a mesma (pegadinha 1, p. 15): país e saída seguem a regra do hiato; papéis, a das oxítonas com ditongo aberto; tênue e espécie, a das paroxítonas terminadas em ditongo crescente. Itens do tipo 'acentuadas pela mesma regra' pedem conferir a regra de cada palavra.",
+        "src": "Etapa 12 · Cap. 3.5, p. 4, 12, 15–16"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.1",
+          "t": "Oxítona com ditongo aberto acentua",
+          "n": "éi, éu, ói: anéis, papéis, céu, chapéu, corrói, sóis (Base VIII)",
+          "conceito": "Nas oxítonas, os ditongos abertos éi, éu e ói levam acento agudo.",
+          "refs": [
+            "E12 p.4",
+            "E12 p.12"
+          ],
+          "x": {
+            "e": "Nas oxítonas (tônica na última sílaba), os ditongos abertos éi, éu e ói levam acento agudo (Base VIII). Aberto é o ditongo cuja vogal soa com a boca mais aberta, marcada pelo acento agudo (incremento: definição de apoio).",
+            "ex": "anéis, papéis, céu, chapéu, corrói, sóis.",
+            "src": "Etapa 12 · Cap. 3.5, p. 4, 12"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.2",
+          "t": "Paroxítona com ei/oi tônico: sem acento",
+          "n": "assembleia, ideia, heroico, jiboia, apoio (Base IX)",
+          "conceito": "Nas paroxítonas, os ditongos ei e oi da sílaba tônica não se acentuam; ideia × papéis decide pela tonicidade da palavra.",
+          "refs": [
+            "E12 p.4",
+            "E12 p.12",
+            "E12 p.13",
+            "E12 p.15",
+            "E12 p.16",
+            "E12 p.17"
+          ],
+          "trap": "Acentuar ideia, assembleia, heroico, jiboia (pegadinha 2, E12 p.15).",
+          "x": {
+            "e": "Nas paroxítonas (tônica na penúltima), os ditongos ei e oi da sílaba tônica não levam acento (Base IX). Quem decide é a tonicidade da palavra: ideia (paroxítona) fica sem acento; papéis (oxítona, éi aberto) leva. Mnemônico da fonte: 'paroxítona com ei e oi: acento foi'. A grafia antiga idéia é corrigida para ideia.",
+            "ex": "assembleia, ideia, heroico, jiboia, apoio.",
+            "trap": "Acentuar ideia, assembleia, heroico, jiboia (pegadinha 2, p. 15): paroxítona com ei ou oi tônico não se acentua.",
+            "src": "Etapa 12 · Cap. 3.5, p. 4, 12–13, 15–17"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.3",
+          "t": "i e u tônicos em hiato (Base X)",
+          "n": "Regra do acento no i/u que não forma ditongo, com exceções",
+          "conceito": "O acento no i ou no u tônico avisa que há hiato, não ditongo (lógica do par pais × país); a regra tem exceções por contexto silábico e por tonicidade.",
+          "refs": [
+            "E12 p.4",
+            "E12 p.12"
+          ],
+          "x": {
+            "e": "Base X trata do i e do u tônicos (a vogal mais forte da palavra é i ou u). A lógica é a do par pais × país: o acento diz 'aqui há hiato, não ditongo'. A regra geral acentua; há exceções por contexto silábico (nh, l, m, n, r, z) e por tonicidade da palavra (depois de ditongo, paroxítona sem acento e oxítona com acento).",
+            "src": "Etapa 12 · Cap. 3.5, p. 4, 12"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.3.1",
+              "t": "Regra geral: acento no hiato",
+              "n": "saída, país, baú",
+              "conceito": "i ou u tônicos depois de vogal com que não formam ditongo levam acento agudo.",
+              "refs": [
+                "E12 p.4",
+                "E12 p.13",
+                "E12 p.18",
+                "E12 p.20"
+              ],
+              "trap": "Dizer que o acento de país/saída marca ditongo: marca o contrário, hiato (item inédito 8, E12 p.18 e 20).",
+              "x": {
+                "e": "O i ou u tônico, depois de vogal com a qual não forma ditongo, leva acento agudo: saída, país, baú. O acento sinaliza hiato (pa-ís, sa-í-da): as duas vogais ficam em sílabas diferentes.",
+                "trap": "Dizer que o acento de país e saída marca ditongo: marca o contrário, hiato (item inédito 8, E12 p. 18 e 20).",
+                "src": "Etapa 12 · Cap. 3.5, p. 4, 13, 18, 20"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.3.2",
+              "t": "Exceção: nh, l, m, n, r, z",
+              "n": "rainha, moinho, ruim: sem acento",
+              "conceito": "O i ou u tônico seguido de nh, ou de l, m, n, r ou z na mesma sílaba, não leva acento.",
+              "refs": [
+                "E12 p.4",
+                "E12 p.12",
+                "E12 p.15"
+              ],
+              "trap": "Acentuar rainha, moinho, ruim (pegadinha 3, E12 p.15).",
+              "x": {
+                "e": "O i ou u tônico não leva acento em dois casos da regra (Base X): quando é seguido de nh (rainha, moinho) e quando forma sílaba com l, m, n, r ou z na mesma sílaba (ruim). A pegadinha 3 da fonte (p. 15) separa os dois casos: i seguido de nh, e i que forma sílaba com m. A tabela da p. 4 estende a consoante a l, n, r e z.",
+                "trap": "Acentuar rainha, moinho, ruim (pegadinha 3, p. 15). Não confundir saída com rainha (“Não confunda”, p. 12): em saída o i tônico está em hiato e leva acento; em rainha o i é seguido de nh e fica sem acento.",
+                "src": "Etapa 12 · Cap. 3.5, p. 4, 12, 15"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.3.3",
+              "t": "Depois de ditongo: paroxítona × oxítona",
+              "n": "baiuca, boiuno sem acento × Piauí, teiú, tuiuiú com acento",
+              "conceito": "Depois de ditongo, o i/u tônico não se acentua em paroxítona, mas se acentua em oxítona.",
+              "refs": [
+                "E12 p.4",
+                "E12 p.25"
+              ],
+              "x": {
+                "e": "Quando o i ou u tônico vem depois de um ditongo, o que decide é o tipo de palavra: em paroxítona não leva acento (baiuca, boiuno); em oxítona leva (Piauí, teiú, tuiuiú).",
+                "src": "Etapa 12 · Cap. 3.5, p. 4, 25"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.4",
+          "t": "Hiatos -eem e -oo sem circunflexo",
+          "n": "creem, deem, leem, veem; enjoo, povoo, voo (Base IX)",
+          "conceito": "Os hiatos -eem (verbos) e -oo deixaram de receber acento circunflexo.",
+          "refs": [
+            "E12 p.4",
+            "E12 p.25"
+          ],
+          "x": {
+            "e": "Os hiatos -eem (nos verbos: creem, deem, leem, veem) e -oo (enjoo, povoo, voo) não recebem mais acento circunflexo (Base IX). Antes do Acordo se escrevia com circunflexo (incremento: dado de apoio, fora da fonte).",
+            "src": "Etapa 12 · Cap. 3.5, p. 4, 25"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.5",
+          "t": "Paroxítona terminada em ditongo crescente",
+          "n": "língua, história, série, tênue, espécie: acentuadas (proparoxítonas aparentes, Base XI)",
+          "conceito": "Paroxítonas terminadas em ditongo crescente, seguido ou não de s, são acentuadas; o Acordo também as admite como proparoxítonas aparentes.",
+          "refs": [
+            "E12 p.4",
+            "E12 p.15",
+            "E12 p.23"
+          ],
+          "trap": "Questão Cebraspe 2025: língua e história acentuadas pela regra da paroxítona terminada em ditongo crescente (gabarito C segundo a fonte, E12 p.23). Esta regra não consta da tabela de acentuação da p.4; aparece na pegadinha 1 e no gabarito da questão 2.",
+          "x": {
+            "e": "Paroxítonas terminadas em ditongo crescente, seguido ou não de s, são acentuadas: língua, história, série, tênue, espécie. A fonte as chama de proparoxítonas aparentes (Base XI): palavras que a variação ditongo/hiato faz parecerem proparoxítonas, isto é, com a tônica na antepenúltima (incremento: explicação do termo, não dada na fonte). Registro: esta regra não consta da tabela de acentuação da p. 4; aparece só na pegadinha 1 (p. 15) e no gabarito da questão 2 (p. 23); a Base XI não foi conferida no texto do Acordo.",
+            "trap": "Questão Cebraspe 2025 (E12 p. 23, gabarito C segundo a fonte): língua e história são acentuadas pela regra das paroxítonas terminadas em ditongo crescente, seguido ou não de s. Gabarito não conferido contra caderno oficial; não confundir com a regra do hiato (país, saída).",
+            "src": "Etapa 12 · Cap. 3.5, p. 4, 15, 23"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3",
+      "cor": 3,
+      "t": "Estrutura da palavra: morfemas",
+      "n": "Raiz/radical, afixos, desinências, vogal temática, tema e elementos de ligação",
+      "conceito": "A palavra se desmonta em morfemas, pedaços com sentido ou função; conhecê-los é o modo mais rápido de deduzir o sentido de palavra desconhecida.",
+      "refs": [
+        "E12 p.5",
+        "E12 p.6",
+        "E12 p.12",
+        "E12 p.14"
+      ],
+      "x": {
+        "e": "Bloco que mostra a palavra como montagem de morfemas, os pedaços com sentido ou função: raiz/radical no centro, afixos (prefixos e sufixos) que criam palavra nova, desinências que flexionam, vogal temática, tema e elementos de ligação. Desmontar a palavra é o modo mais rápido de deduzir o sentido de palavra desconhecida; o MRPR lembra que contam a história, a estrutura (radical, prefixos, sufixos) e o contexto.",
+        "src": "Etapa 12 · Cap. 3.5, p. 5–6, 12, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.1",
+          "t": "Morfema e desmontagem da palavra",
+          "n": "des- + leal + -dade + -s; o MRPR: história, estrutura e contexto dão o sentido",
+          "conceito": "Morfema é cada pedaço da palavra com sentido ou função; desmontar a palavra permite deduzir o sentido.",
+          "refs": [
+            "E12 p.5",
+            "E12 p.14"
+          ],
+          "x": {
+            "e": "Morfema é cada pedaço da palavra que traz um sentido ou uma função. Desmontar a palavra revela o que cada pedaço contribui e permite deduzir o sentido do todo, útil diante de palavra desconhecida em prova.",
+            "src": "Etapa 12 · Cap. 3.5, p. 5, 14"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.1.1",
+              "t": "Desmontagem de deslealdades",
+              "n": "des- negação; leal núcleo; -dade forma substantivo; -s plural",
+              "conceito": "Exemplo-modelo da fonte: cada parte de deslealdades traz um sentido ou uma função própria.",
+              "refs": [
+                "E12 p.5"
+              ],
+              "x": {
+                "e": "Em deslealdades: des- traz a ideia de negação; leal é o núcleo de sentido (o mesmo de lealmente e lealdade); -dade forma substantivo a partir de adjetivo; -s marca o plural.",
+                "src": "Etapa 12 · Cap. 3.5, p. 5"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.1.2",
+              "t": "Deduzir o sentido pela estrutura",
+              "n": "intempestivo 'fora do prazo'; extrajudicial; reapreciar; coobrigação",
+              "conceito": "Prefixo + base dão a glosa da palavra desconhecida; mas nem todo in- nega (inflamar) e ante- 'anterior' não é anti- 'contra'.",
+              "refs": [
+                "E12 p.14",
+                "E12 p.16"
+              ],
+              "trap": "Falso amigo interno: in- que não nega (inflamar); ante- × anti- (MRPR; pegadinha 18, E12 p.16).",
+              "x": {
+                "e": "Prefixo + base dão a glosa (paráfrase curta) da palavra desconhecida: intempestivo = in- 'negação' + tempestivo 'no tempo devido' = 'fora do prazo'; coobrigação = co- 'junto' + obrigação; extrajudicial = extra- 'fora de' + judicial; reapreciar = re- 'de novo' + apreciar. As glosas são da apostila (◐); coobrigação é grafia do MRPR (✓). Cuidado com o falso amigo interno: nem todo in- nega (inflamar).",
+                "trap": "Tratar todo in- como negação (inflamar) e confundir ante- 'anterior' (antessala) com anti- 'contra' (antiaéreo): pegadinha 18, p. 16; advertência do MRPR.",
+                "src": "Etapa 12 · Cap. 3.5, p. 14, 16"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.2",
+          "t": "Raiz × radical",
+          "n": "Raiz histórica e irredutível (aqu-) × radical atual (agu- em água)",
+          "conceito": "Raiz é o elemento originário comum à família de palavras; radical é o núcleo de sentido na língua atual; nem sempre coincidem.",
+          "refs": [
+            "E12 p.5",
+            "E12 p.6",
+            "E12 p.12"
+          ],
+          "trap": "Divergência teórica 1 (E12 p.12): UFMG separa os termos, UFS os usa lado a lado, MRPR fala só em radical; 'raiz é história, radical é o estado atual'.",
+          "x": {
+            "e": "Raiz é o elemento originário, histórico e irredutível, comum a toda a família de palavras (reg- em regular, regra, reger). Radical é o segmento que concentra o sentido da palavra na língua atual (pedr- em pedreira). Nem sempre coincidem: em água o radical atual é agu-, e a raiz histórica aqu- reaparece em aquático. Em prova de nível geral, radical costuma bastar.",
+            "trap": "Divergência teórica 1 (E12 p. 12), sem resolução: a UFMG separa raiz e radical; a UFS usa os dois lado a lado e define raiz com Saussure; o MRPR fala só em radical. Regra prática da fonte: raiz é história, radical é o estado atual.",
+            "src": "Etapa 12 · Cap. 3.5, p. 5–6, 12"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.3",
+          "t": "Afixos × desinências",
+          "n": "Afixo cria palavra nova; desinência flexiona a mesma palavra",
+          "conceito": "A diferença entre afixo e desinência é a fronteira entre derivação (palavra nova) e flexão (mesma palavra em outra forma).",
+          "refs": [
+            "E12 p.5",
+            "E12 p.6",
+            "E12 p.12",
+            "E12 p.15"
+          ],
+          "x": {
+            "e": "Afixo e desinência são pedaços acrescentados ao radical que fazem coisas opostas: o afixo (prefixo ou sufixo) cria palavra nova (derivação); a desinência flexiona a mesma palavra (gênero, número, modo, tempo, pessoa). É a fronteira entre derivação e flexão. Mnemônico da fonte: afixo cria; desinência flexiona.",
+            "src": "Etapa 12 · Cap. 3.5, p. 5–6, 12, 15"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.3.1",
+              "t": "Prefixo × sufixo",
+              "n": "Antes do radical (anti-, sub-) × depois (-ria, -izar)",
+              "conceito": "Prefixo e sufixo são afixos que se distinguem pela posição em relação ao radical.",
+              "refs": [
+                "E12 p.5",
+                "E12 p.6"
+              ],
+              "x": {
+                "e": "Prefixo e sufixo são os dois tipos de afixo e se distinguem só pela posição em relação ao radical: o prefixo vem antes (anti- em antiaéreo, sub- em subproduto); o sufixo vem depois (-ria em rouparia, -izar em civilizar).",
+                "src": "Etapa 12 · Cap. 3.5, p. 5–6"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.3.2",
+              "t": "Desinências nominais e verbais",
+              "n": "Nominal: gênero e número (alun-a-s); verbal: modo, tempo, pessoa, número (and-a-va)",
+              "conceito": "Desinências são morfemas de flexão: as nominais marcam gênero e número; as verbais, modo, tempo, pessoa e número.",
+              "refs": [
+                "E12 p.6"
+              ],
+              "x": {
+                "e": "Desinência é o morfema de flexão, que muda a forma da palavra sem criar outra. A nominal (em substantivos e adjetivos) indica gênero e número (alun-o, alun-a, alun-a-s); a verbal indica modo, tempo, pessoa e número (and-a-va, fal-a-ra).",
+                "src": "Etapa 12 · Cap. 3.5, p. 6"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.3.3",
+              "t": "Afixo cria, desinência flexiona",
+              "n": "leal → desleal, lealdade (afixo) × leal → leais (desinência)",
+              "conceito": "O -s de leais não é sufixo: flexiona a palavra, não deriva palavra nova.",
+              "refs": [
+                "E12 p.6",
+                "E12 p.12",
+                "E12 p.15",
+                "E12 p.16"
+              ],
+              "trap": "Desinência chamada de sufixo (pegadinha 6, E12 p.15).",
+              "x": {
+                "e": "Teste: se o acréscimo forma palavra nova (leal → desleal, lealdade), é afixo; se só flexiona a mesma palavra (leal → leais), é desinência. O -s de leais é desinência de plural, não sufixo.",
+                "trap": "Chamar desinência de sufixo (pegadinha 6, p. 15): o -s de leais flexiona; não deriva.",
+                "src": "Etapa 12 · Cap. 3.5, p. 6, 12, 15–16"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.4",
+          "t": "Vogal temática, tema e ligação",
+          "n": "compr-a-r, com-e-r, sa-i-r; tema compra-; capin-z-al",
+          "conceito": "Vogal temática liga radical às desinências e, nos verbos, marca a conjugação; tema é radical + vogal temática; vogal ou consoante de ligação só facilita a pronúncia.",
+          "refs": [
+            "E12 p.6"
+          ],
+          "x": {
+            "e": "Morfemas que organizam a palavra sem trazer sentido lexical: a vogal temática liga o radical às desinências e, nos verbos, marca a conjugação; o tema é o radical somado à vogal temática; a vogal ou consoante de ligação só facilita a pronúncia.",
+            "src": "Etapa 12 · Cap. 3.5, p. 6"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.4.1",
+              "t": "Vogal temática e tema",
+              "n": "a, e, i marcam 1ª, 2ª, 3ª conjugação; tema = radical + VT",
+              "conceito": "A vogal temática indica a conjugação do verbo, e o tema é o radical já acrescido dela.",
+              "refs": [
+                "E12 p.6"
+              ],
+              "x": {
+                "e": "Nos verbos, as vogais temáticas a, e, i (compr-a-r, com-e-r, sa-i-r) marcam a conjugação do verbo (incremento: a correspondência a = 1ª, e = 2ª, i = 3ª conjugação não está na fonte, que só diz que a vogal temática marca a conjugação). Tema é o radical já acrescido da vogal temática (compra-, come-): a base sobre a qual entram as desinências.",
+                "src": "Etapa 12 · Cap. 3.5, p. 6"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.4.2",
+              "t": "Vogal ou consoante de ligação",
+              "n": "capin-z-al; desenvolv-i-mento: sem sentido próprio",
+              "conceito": "Elemento de ligação é o som inserido só para facilitar a pronúncia, sem sentido nem função gramatical.",
+              "refs": [
+                "E12 p.6"
+              ],
+              "x": {
+                "e": "Elemento de ligação é a vogal ou a consoante inserida entre morfemas só para facilitar a pronúncia, sem sentido próprio nem função gramatical: o z de capin-z-al, o i de desenvolv-i-mento.",
+                "src": "Etapa 12 · Cap. 3.5, p. 6"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4",
+      "cor": 4,
+      "t": "Formação de palavras",
+      "n": "Derivação (um radical + afixos) × composição (dois ou mais radicais) e outros processos",
+      "conceito": "Palavras novas nascem por derivação ou composição, e também por processos não concatenativos e outros; a prefixação tem reflexo no hífen.",
+      "refs": [
+        "E12 p.2",
+        "E12 p.6",
+        "E12 p.7",
+        "E12 p.12",
+        "E12 p.16"
+      ],
+      "x": {
+        "e": "Bloco dos processos de formação de palavras. Os dois grandes são a derivação (um radical + afixos) e a composição (dois ou mais radicais); completam o quadro três processos não concatenativos (truncamento, siglagem, cruzamento vocabular) e três outros processos (hibridismo, onomatopeia, empréstimo). A fonte os lista em “Outros processos” e afirma só que truncamento, siglagem e cruzamento são não concatenativos; o agrupamento dos outros três como “de origem ou imitação” é incremento/classificação analítica do mapa, não da fonte. A prefixação tem reflexo ortográfico: o hífen (MRPR 9.1.2). Mnemônico da fonte: derivação, um radical; composição, dois.",
+        "src": "Etapa 12 · Cap. 3.5, p. 2, 6–7, 12, 16"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.1",
+          "t": "Derivação × composição",
+          "n": "imoral, casinha (um radical) × guarda-chuva, mandachuva (dois radicais)",
+          "conceito": "A derivação parte de um radical e acrescenta afixos; a composição junta dois ou mais radicais.",
+          "refs": [
+            "E12 p.6",
+            "E12 p.7",
+            "E12 p.12",
+            "E12 p.16",
+            "E12 p.23"
+          ],
+          "trap": "Questão Cebraspe 2025: indeterminada e aprisionados dadas como composição (gabarito E segundo a fonte, E12 p.23). Divergência: Mattoso Câmara trata prefixação como composição; para a prova vale derivação prefixal (E12 p.7).",
+          "x": {
+            "e": "Derivação parte de um radical e lhe acrescenta afixos (imoral, casinha). Composição junta dois ou mais radicais (guarda-chuva, mandachuva). Na dúvida, conte os radicais: um só, derivação; dois, composição. Para a prova vale a classificação tradicional: prefixo é derivação prefixal.",
+            "trap": "Questão Cebraspe 2025 (E12 p. 23, gabarito E segundo a fonte): indeterminada (in- + determinada, derivação prefixal) e aprisionados (a- + prisão + -ar, parassintética, segundo o gabarito da fonte) não são composição: não há segundo radical. Gabarito não conferido contra caderno oficial. Divergência teórica 1 (p. 7), mantida: Mattoso Câmara trata a prefixação como composição, pois os prefixos vêm de preposições e advérbios latinos e gregos (vocábulos autônomos).",
+            "src": "Etapa 12 · Cap. 3.5, p. 6–7, 12, 16, 23"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.2",
+          "t": "Tipos de derivação",
+          "n": "Prefixal, sufixal, parassintética, regressiva e imprópria",
+          "conceito": "Os tipos de derivação diferem pelo afixo acrescentado (antes, depois, simultâneo), pela supressão ou pela simples mudança de classe.",
+          "refs": [
+            "E12 p.6",
+            "E12 p.7"
+          ],
+          "x": {
+            "e": "Os tipos de derivação diferem pelo que se faz com o afixo: acrescentá-lo antes (prefixal), depois (sufixal) ou os dois ao mesmo tempo (parassintética); suprimir a terminação (regressiva); ou apenas mudar a classe da palavra sem alterar a forma (imprópria).",
+            "src": "Etapa 12 · Cap. 3.5, p. 6–7"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.2.1",
+              "t": "Prefixal e sufixal",
+              "n": "imoral, repor, antiaéreo × casinha, rouparia, simplesmente, decorrência",
+              "conceito": "A posição do afixo decide o processo: antes do radical, prefixal; depois, sufixal.",
+              "refs": [
+                "E12 p.6",
+                "E12 p.23"
+              ],
+              "trap": "Questão Cebraspe 2025: consequentemente e entendimento dadas como derivação prefixal (são sufixais; gabarito E segundo a fonte, E12 p.23).",
+              "x": {
+                "e": "Prefixal: acréscimo de prefixo antes do radical (imoral, repor, antiaéreo). Sufixal: acréscimo de sufixo depois dele (casinha, rouparia, simplesmente, decorrência). A posição do afixo acrescentado decide o processo.",
+                "trap": "Questão Cebraspe 2025 (E12 p. 23, gabarito E segundo a fonte): consequentemente (consequente + -mente) e entendimento (entender + -mento) são sufixais, não prefixais. Gabarito não conferido contra caderno oficial.",
+                "src": "Etapa 12 · Cap. 3.5, p. 6, 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.2.2",
+              "t": "Parassintética e o teste",
+              "n": "desalmado, amanhecer (simultâneos) × deslealdade, infelizmente (sucessivos)",
+              "conceito": "Na parassíntese, prefixo e sufixo entram ao mesmo tempo: retirando qualquer um, não sobra palavra existente.",
+              "refs": [
+                "E12 p.6",
+                "E12 p.12",
+                "E12 p.15",
+                "E12 p.23"
+              ],
+              "trap": "Parassíntese onde há duas derivações: deslealdade e infelizmente não são parassintéticas (pegadinha 7, E12 p.15).",
+              "x": {
+                "e": "Parassíntese: prefixo e sufixo entram ao mesmo tempo (amanhecer, desalmado). Teste (◐): retire o prefixo e veja se sobra palavra existente; retire o sufixo e veja se sobra. Se nenhuma das duas existe, é parassintética: de desalmado não existem desalma nem almado. Em deslealdade existem desleal e lealdade: são dois afixos acrescentados em etapas (afixos sucessivos), derivação prefixal e sufixal.",
+                "trap": "Chamar de parassintética a palavra com duas derivações (pegadinha 7, p. 15): deslealdade e infelizmente não são parassintéticas.",
+                "src": "Etapa 12 · Cap. 3.5, p. 6, 12, 15, 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.2.3",
+              "t": "Derivação regressiva",
+              "n": "janta (de jantar), combate (de combater): substantivo tirado de verbo",
+              "conceito": "A derivação regressiva suprime a terminação da palavra de origem, em geral formando substantivo a partir de verbo.",
+              "refs": [
+                "E12 p.6",
+                "E12 p.7"
+              ],
+              "trap": "Divergência 2 (E12 p.7): portuga e cinema são regressiva para a UFMG, truncamento para Heineck e abreviação em Cunha e Cintra e Bechara.",
+              "x": {
+                "e": "Derivação regressiva suprime a terminação da palavra de origem, em geral tirando um substantivo de um verbo: janta (de jantar), combate (de combater, ◐). A palavra nova é mais curta que a de origem.",
+                "trap": "Divergência teórica 2 (E12 p. 7), mantida: a UFMG classifica portuga e cinema como regressiva; Heineck (2021) trata de truncamento, processo próprio; Cunha e Cintra e Bechara falam em abreviação. Três nomes para o mesmo fenômeno; em item de prova, a regressiva típica é a que tira substantivo de verbo.",
+                "src": "Etapa 12 · Cap. 3.5, p. 6–7"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.2.4",
+              "t": "Imprópria (conversão)",
+              "n": "o jantar, um não, o porquê: muda a classe sem mudar a forma",
+              "conceito": "Na derivação imprópria a palavra muda de classe sem receber afixo; se há afixo, não é imprópria.",
+              "refs": [
+                "E12 p.6",
+                "E12 p.23"
+              ],
+              "trap": "Questão Cebraspe 2022: movimento dado como derivação imprópria (é sufixal, mover + -mento; gabarito E segundo a fonte, E12 p.23).",
+              "x": {
+                "e": "Derivação imprópria (conversão) é a mudança de classe sem mudança de forma e sem afixo: o jantar (verbo virado substantivo), um não, o porquê (◐). Se houver afixo, não é imprópria.",
+                "trap": "Questão Cebraspe 2022 (E12 p. 23, gabarito E segundo a fonte): movimento não é imprópria, é sufixal (mover + -mento). Gabarito não conferido contra caderno oficial.",
+                "src": "Etapa 12 · Cap. 3.5, p. 6, 23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.3",
+          "t": "Tipos de composição",
+          "n": "Justaposição, aglutinação e recomposição com falsos prefixos",
+          "conceito": "Na composição os radicais podem se conservar ou se fundir; o MRPR acrescenta a recomposição com elementos não autônomos.",
+          "refs": [
+            "E12 p.6",
+            "E12 p.12"
+          ],
+          "x": {
+            "e": "Na composição o que decide o tipo é o destino dos radicais: se conservam o som (justaposição) ou se fundem (aglutinação). O MRPR acrescenta a recomposição, formada com elementos gregos e latinos não autônomos.",
+            "src": "Etapa 12 · Cap. 3.5, p. 6, 12"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.3.1",
+              "t": "Justaposição × aglutinação",
+              "n": "guarda-chuva (elementos conservados) × planalto, aguardente, fidalgo (fundidos)",
+              "conceito": "Na justaposição os elementos não perdem som; na aglutinação eles se fundem e perdem parte da forma.",
+              "refs": [
+                "E12 p.6",
+                "E12 p.12",
+                "E12 p.25"
+              ],
+              "x": {
+                "e": "Justaposição: os elementos se juntam sem perder som (guarda-chuva). Aglutinação: os elementos se fundem e deixam de ser reconhecíveis como dois (plano + alto = planalto; aguardente, fidalgo ◐).",
+                "ex": "guarda-chuva (conservados) × planalto (fundidos).",
+                "src": "Etapa 12 · Cap. 3.5, p. 6, 12, 25"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.3.2",
+              "t": "Recomposição e falsos prefixos",
+              "n": "aero-, agro-, auto-, bio-, micro-, tele- (MRPR); formas combinatórias (Gonçalves)",
+              "conceito": "Recomposição é a formação com elementos gregos e latinos não autônomos, que ficam entre radical e afixo.",
+              "refs": [
+                "E12 p.6",
+                "E12 p.12"
+              ],
+              "trap": "Confundir prefixo (des-, in-, re-) com falso prefixo (auto-, micro-, tele-) (E12 p.12).",
+              "x": {
+                "e": "Recomposição é a formação com elementos de origem grega e latina que não existem como palavra autônoma, os 'falsos prefixos' do MRPR: aero-, agro-, auto-, bio-, micro-, mini-, multi-, pseudo-, tele-. Gonçalves (2011) os chama de formas combinatórias: ficam entre o radical e o afixo.",
+                "trap": "Confundir prefixo verdadeiro (des-, in-, re-) com falso prefixo (auto-, micro-, tele-): os segundos entram na recomposição, no MRPR (E12 p. 12, 'Não confunda').",
+                "src": "Etapa 12 · Cap. 3.5, p. 6, 12"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.4",
+          "t": "Outros processos de formação",
+          "n": "Truncamento, siglagem, cruzamento; hibridismo, onomatopeia, empréstimo",
+          "conceito": "Além de derivação e composição, há processos que não encadeiam morfemas (truncamento, siglagem, cruzamento) e outros três que a fonte lista à parte (hibridismo, onomatopeia, empréstimo).",
+          "refs": [
+            "E12 p.7"
+          ],
+          "x": {
+            "e": "Processos que fogem do molde derivação/composição: três são não concatenativos (truncamento, siglagem, cruzamento vocabular) e os outros três (hibridismo, onomatopeia, empréstimo) a fonte descreve um a um: elementos de línguas diferentes, palavra que imita som, palavra vinda de outra língua. O agrupamento desses três como “de origem ou imitação” é incremento/classificação analítica do mapa, não da fonte.",
+            "src": "Etapa 12 · Cap. 3.5, p. 7"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.4.1",
+              "t": "Processos não concatenativos",
+              "n": "Truncamento (foto, refri), siglagem (INSS, Anvisa), cruzamento (mãedrasta)",
+              "conceito": "Truncamento, siglagem e cruzamento vocabular não encadeiam morfemas, ao contrário de derivação e composição.",
+              "refs": [
+                "E12 p.7"
+              ],
+              "x": {
+                "e": "Não concatenativo é o processo que não encadeia morfemas, como fazem derivação e composição. Truncamento suprime parte da palavra-base (foto, refri); siglagem combina iniciais ou partes de um nome (INSS, Anvisa); cruzamento vocabular funde duas palavras tomando parte de cada (mãedrasta, de mãe + madrasta; incremento: decomposição do exemplo).",
+                "src": "Etapa 12 · Cap. 3.5, p. 7"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.4.2",
+              "t": "Hibridismo, onomatopeia e empréstimo",
+              "n": "automóvel (grego + latim); tique-taque; e-mail",
+              "conceito": "Hibridismo junta elementos de línguas diferentes; onomatopeia imita som; empréstimo traz a palavra de outra língua.",
+              "refs": [
+                "E12 p.7",
+                "A6 p.17"
+              ],
+              "x": {
+                "e": "Hibridismo é a palavra com elementos de línguas diferentes (automóvel, grego e latim ◐). Onomatopeia é a palavra que imita som (tique-taque ◐); a aula complementar a define como o uso de palavras para imitar sons e ruídos. Empréstimo é a palavra vinda de outra língua (e-mail); o MRPR trata do uso consciente do estrangeirismo.",
+                "src": "Etapa 12 · Cap. 3.5, p. 7; 6. Palavras homônimas, parônimas e c.txt, p. 17"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.5",
+          "t": "Prefixo e hífen (MRPR 9.1.2)",
+          "n": "Hífen 'em muitos desses casos', não em todos",
+          "conceito": "A prefixação tem reflexo ortográfico: o MRPR lista os casos com hífen e as ressalvas sem hífen.",
+          "refs": [
+            "E12 p.7",
+            "E12 p.19",
+            "E12 p.20"
+          ],
+          "x": {
+            "e": "A prefixação tem reflexo na escrita: o MRPR (9.1.2) diz que, 'em muitos desses casos', o hífen é de rigor, não em todos. O texto 3.5-C da fonte lista as finalidades do hífen: preservar a acentuação própria (tônica) do prefixo, preservar sua evidência semântica e evitar pronúncia incorreta. Há casos com hífen e ressalvas sem hífen.",
+            "trap": "'Hífen obrigatório em toda palavra formada por prefixação' (item inédito 18, E12 p. 19 e 20): o MRPR diz 'em muitos desses casos'.",
+            "src": "Etapa 12 · Cap. 3.5, p. 7, 19–20"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.5.1",
+              "t": "Casos com hífen",
+              "n": "h inicial (anti-higiênico); mesma vogal (auto-observação); ex-, vice-; pós-, pré-, pró-",
+              "conceito": "Há hífen antes de h, quando o prefixo termina na vogal que inicia o segundo elemento, com ex- e vice- e com os tônicos pós-, pré-, pró-.",
+              "refs": [
+                "E12 p.7"
+              ],
+              "x": {
+                "e": "Há hífen: quando o segundo elemento começa por h (anti-higiênico, extra-humano, super-homem); quando o prefixo termina na vogal que inicia o segundo elemento (anti-ibérico, contra-almirante, auto-observação); com ex- e vice- (ex-diretor, vice-coordenador); com os prefixos tônicos acentuados pós-, pré-, pró- (pós-graduação, pré-escolar, pró-ativo), quando o segundo elemento tem vida à parte.",
+                "src": "Etapa 12 · Cap. 3.5, p. 7"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.5.2",
+              "t": "Casos sem hífen",
+              "n": "desumano, inábil (h perdido); co- aglutina: coordenar, cooperar",
+              "conceito": "Com des- e in-, se o segundo elemento perdeu o h, não há hífen; co- em geral se aglutina, mesmo antes de o.",
+              "refs": [
+                "E12 p.7",
+                "E12 p.15",
+                "E12 p.19",
+                "E12 p.20"
+              ],
+              "trap": "Hífen por analogia e 'hífen obrigatório em toda prefixação' (pegadinha 8, E12 p.15; item inédito 18, E12 p.19 e 20).",
+              "x": {
+                "e": "Duas ressalvas sem hífen: com des- e in-, quando o segundo elemento perdeu o h inicial (desumano, inábil); e co-, que em geral se aglutina, mesmo antes de o (coordenar, cooperar).",
+                "trap": "Hífen por analogia (pegadinha 8, p. 15; item inédito 18): desumano, inábil e coordenar não têm hífen; anti-higiênico e auto-observação têm.",
+                "src": "Etapa 12 · Cap. 3.5, p. 7, 15, 19–20"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5",
+      "cor": 5,
+      "t": "Relações de forma: homônimas, parônimas, cognatas",
+      "n": "Igual na pronúncia ou grafia; parecida na forma; mesma raiz",
+      "conceito": "Palavras se relacionam pela forma (som e grafia): homônimas coincidem, parônimas se parecem e cognatas compartilham a raiz; trocar uma pela outra muda o que a frase informa.",
+      "refs": [
+        "E12 p.2",
+        "E12 p.8",
+        "E12 p.9",
+        "E12 p.12",
+        "E12 p.13",
+        "E12 p.16"
+      ],
+      "trap": "Mnemônico da fonte: 'homônima é gêmea; parônima é prima; cognata é da família' (E12 p.16).",
+      "x": {
+        "e": "As palavras se relacionam pela forma (som e grafia) e pelo sentido; este ramo trata da forma. Homônimas coincidem na pronúncia ou na grafia; parônimas apenas se parecem; cognatas partilham a raiz. Trocar uma pela outra muda o que a frase informa (sessão, seção e cessão; ratificar e retificar). Mnemônico da fonte: homônima é gêmea; parônima é prima; cognata é da família.",
+        "trap": "Confundir os três conceitos (pegadinhas 9 a 11, p. 15): parônimo dado como sinônimo, homônimo dado como variante gráfica, classificação trocada (acento/assento = homófonas; descrição/discrição = parônimas).",
+        "src": "Etapa 12 · Cap. 3.5, p. 2, 8–9, 12–13, 16"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.1",
+          "t": "Homonímia: forma coincidente",
+          "n": "MRPR: sentidos diferentes com mesma grafia ou mesma pronúncia",
+          "conceito": "Homonímia é a designação geral dos casos em que palavras de sentidos diferentes têm a mesma grafia ou a mesma pronúncia.",
+          "refs": [
+            "E12 p.8",
+            "E12 p.18"
+          ],
+          "x": {
+            "e": "Homonímia é a designação geral (MRPR) para os casos em que palavras de sentidos diferentes têm a mesma grafia ou a mesma pronúncia. Divide-se em homógrafas (mesma grafia; pronúncia igual ou diferente) e homófonas (mesma pronúncia, grafia diferente). Observação do MRPR: nas homógrafas de pronúncia igual o contexto resolve; nas homófonas não, porque o redator sabe o sentido e a dúvida é de letra.",
+            "src": "Etapa 12 · Cap. 3.5, p. 8, 18"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.1.1",
+              "t": "Homógrafas de pronúncia igual (homônimas perfeitas)",
+              "n": "manga (fruta) / manga (de camisa); são (verbo, saudável, santo); quarto",
+              "conceito": "Homônimas perfeitas têm a mesma grafia e a mesma pronúncia; nelas o contexto resolve o sentido.",
+              "refs": [
+                "E12 p.8",
+                "E12 p.18",
+                "E12 p.20"
+              ],
+              "x": {
+                "e": "Homógrafas de pronúncia igual (homônimas perfeitas, termos da tabela do MRPR na p. 8) têm a mesma grafia e a mesma pronúncia, com sentidos diferentes: manga (fruta) e manga (de camisa); são (verbo), são (saudável), são (santo); quarto (aposento) e quarto (ordinal). Aqui o contexto basta para saber qual é o sentido. Não são homófonas: homófonas têm grafia diferente e pronúncia igual (r5.1.3).",
+                "src": "Etapa 12 · Cap. 3.5, p. 8, 18, 20"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.1.2",
+              "t": "Homógrafas de pronúncia diferente",
+              "n": "apelo (pedido) / apelo (verbo, e aberto); consolo / consolo",
+              "conceito": "Há homógrafas que não coincidem na pronúncia: a mesma grafia com timbre de vogal diferente.",
+              "refs": [
+                "E12 p.8",
+                "E12 p.18",
+                "E12 p.20"
+              ],
+              "trap": "Afirmar que homógrafos têm sempre a mesma pronúncia (item inédito 12, E12 p.18 e 20).",
+              "x": {
+                "e": "Há homógrafas com pronúncia diferente: a grafia é igual, mas o timbre da vogal muda. Apelo (pedido) e apelo (verbo apelar, com e aberto); consolo (alívio) e consolo (verbo consolar, com o aberto).",
+                "trap": "'Homógrafos têm sempre a mesma pronúncia' (item inédito 12, E12 p. 18 e 20): o texto do MRPR diz que 'podem coincidir ou não' na pronúncia.",
+                "src": "Etapa 12 · Cap. 3.5, p. 8, 18, 20"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.1.3",
+              "t": "Homófonas de grafia diferente",
+              "n": "acento/assento; coser/cozer; sessão/seção/cessão; o contexto não resolve, a dúvida é de letra",
+              "conceito": "Homófonas soam igual e se escrevem diferente; o redator sabe o sentido e erra a letra.",
+              "refs": [
+                "E12 p.8",
+                "E12 p.14",
+                "E12 p.15",
+                "E12 p.18",
+                "E12 p.20"
+              ],
+              "trap": "Homônimo dado como variante gráfica: sessão, seção e cessão são três palavras (pegadinha 10, E12 p.15; item inédito 9).",
+              "x": {
+                "e": "Homófonas soam igual e se escrevem diferente, com sentidos diferentes: acento/assento, coser/cozer, sessão ('reunião'), seção ('setor, subdivisão') e cessão ('ato de ceder'). O contexto não resolve a dúvida, que é de letra. Na transcrição de fala o problema é concreto: a pessoa ouve igual e precisa do contexto para escolher a grafia (E12 p. 14).",
+                "trap": "Dar homônimo como variante gráfica (pegadinha 10, p. 15; item inédito 9): sessão, seção e cessão são três palavras, e a troca muda o sentido.",
+                "src": "Etapa 12 · Cap. 3.5, p. 8, 14–15, 18, 20"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.2",
+          "t": "Paronímia: forma semelhante",
+          "n": "Palavras semelhantes, mas não idênticas, na grafia ou na pronúncia",
+          "conceito": "Parônimas são formas parecidas com sentidos diferentes; a lista do MRPR (12.1) reúne pares frequentes no trabalho legislativo.",
+          "refs": [
+            "E12 p.8",
+            "E12 p.9",
+            "E12 p.14",
+            "A6 p.17"
+          ],
+          "x": {
+            "e": "Paronímia é o fenômeno de palavras semelhantes, mas não idênticas, na grafia ou na pronúncia, com sentidos diferentes. O MRPR (12.1) traz a lista de pares frequentes no trabalho legislativo; a troca é erro de propriedade vocabular (incremento: glosa de propriedade vocabular, emprego da palavra com o sentido adequado ao contexto), que as discursivas descontam.",
+            "src": "Etapa 12 · Cap. 3.5, p. 8–9, 14; 6. Palavras homônimas, parônimas e c.txt, p. 17"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.2.1",
+              "t": "Pares do MRPR no trabalho legislativo",
+              "n": "deferir/diferir; emenda/ementa; mandado/mandato; ratificar/retificar; eminente/iminente; infligir/infringir",
+              "conceito": "Cada par tem sentidos distintos, e a troca é erro de propriedade vocabular (ex.: ratificar 'confirmar' × retificar 'corrigir').",
+              "refs": [
+                "E12 p.9",
+                "E12 p.13",
+                "E12 p.14",
+                "E12 p.15",
+                "E12 p.16",
+                "E12 p.24"
+              ],
+              "trap": "Parônimo dado como sinônimo (deferir/diferir; pegadinha 9, E12 p.15). Discursiva da fonte acrescenta desapercebido/despercebido e descriminação/discriminação (E12 p.24).",
+              "x": {
+                "e": "Cada par tem sentidos distintos: deferir 'atender, despachar favoravelmente' × diferir 'ser diferente; adiar'; emenda 'correção' × ementa 'súmula do objeto de uma lei'; mandado 'ordem escrita de autoridade' × mandato 'delegação'; ratificar 'confirmar' × retificar 'corrigir'; eminente 'elevado' × iminente 'prestes a acontecer'; infligir 'aplicar (pena)' × infringir 'transgredir'; descrição 'ato de descrever' × discrição 'reserva, prudência'; descriminar 'tirar a culpa de' × discriminar 'diferençar, separar'; tráfego 'trânsito' × tráfico 'negócio ilícito'; vultoso 'volumoso' × vultuoso 'atacado de congestão da face'. Mnemônicos da fonte: ratifica quem confirma, retifica quem corrige; defere quem dá, difere quem adia; mandato se exerce, mandado se cumpre.",
+                "trap": "Parônimo dado como sinônimo (pegadinha 9, p. 15; item inédito 5): deferir e diferir não são sinônimos. A discursiva da fonte (p. 24) acrescenta desapercebido × despercebido e descriminação × discriminação. O par vultoso × vultuoso (p. 9) é o menos óbvio da lista (incremento: o destaque): trocar um pelo outro também é erro de propriedade vocabular.",
+                "src": "Etapa 12 · Cap. 3.5, p. 9, 13–16, 24",
+                "ex": "vultoso 'volumoso' × vultuoso 'atacado de congestão da face': par da lista do MRPR (E12 p. 9), pouco lembrado; mesmo molde dos demais pares."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.2.2",
+              "t": "Paronomásia: uso estilístico",
+              "n": "Figura que explora parônimos (tributo/atributo, Vieira)",
+              "conceito": "Paronomásia é o emprego estilístico de palavras parecidas no som e de sentidos diferentes, comum em propaganda.",
+              "refs": [
+                "A6 p.17"
+              ],
+              "x": {
+                "e": "Paronomásia é uma figura de linguagem: o emprego estilístico de parônimos, palavras parecidas no som e de sentidos diferentes, muito usada em comunicação e propaganda (Vieira: tributo × atributo; 'Tomou Doril, a dor sumiu'). Entra como complemento: é a paronímia posta a serviço do estilo, fora do tema de propriedade vocabular (incremento: contraste de apoio).",
+                "src": "6. Palavras homônimas, parônimas e c.txt, p. 17"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.3",
+          "t": "Cognatas: mesma raiz",
+          "n": "Mesma raiz, mesma família; e, entre línguas, origem comum",
+          "conceito": "Cognação é parentesco de raiz; o termo também se usa na comparação entre línguas.",
+          "refs": [
+            "E12 p.9",
+            "E12 p.13"
+          ],
+          "x": {
+            "e": "Cognação é parentesco de raiz. No uso básico, cognatas são palavras da mesma família; o termo tem um segundo uso, na comparação entre línguas, para palavras que se parecem por origem comum.",
+            "src": "Etapa 12 · Cap. 3.5, p. 9, 13"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.3.1",
+              "t": "Família de palavras",
+              "n": "terra, terrinha, enterrar; ler, leitura, leitor, reler",
+              "conceito": "Cognatas são palavras da mesma família que compartilham a raiz.",
+              "refs": [
+                "E12 p.9",
+                "E12 p.17",
+                "E12 p.19"
+              ],
+              "x": {
+                "e": "Cognatas são palavras da mesma família, que compartilham a raiz: terra, terrinha, enterrar; ler, leitura, leitor, reler. O que as une é a raiz, não a identidade de som ou de grafia.",
+                "src": "Etapa 12 · Cap. 3.5, p. 9, 17, 19"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.3.2",
+              "t": "Cognatos e falsos cognatos",
+              "n": "emoção / emotion (origem comum) × parecidos com sentido diferente (Völz)",
+              "conceito": "Entre línguas, cognatos se parecem por origem comum; falsos cognatos se parecem e têm sentidos diferentes.",
+              "refs": [
+                "E12 p.9",
+                "E12 p.13"
+              ],
+              "x": {
+                "e": "Entre línguas, cognatos são palavras que se parecem por terem ligação de origem (emoção e o inglês emotion). Falsos cognatos (Völz, 2023) são palavras parecidas, de línguas diferentes, com sentidos diferentes.",
+                "src": "Etapa 12 · Cap. 3.5, p. 9, 13"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.4",
+          "t": "Contrastes que a banca troca",
+          "n": "Homônimo × parônimo × cognato; homonímia × polissemia",
+          "conceito": "Os quatro conceitos de forma se confundem em item; cada contraste tem um critério decisivo.",
+          "refs": [
+            "E12 p.9",
+            "E12 p.12",
+            "E12 p.13",
+            "E12 p.15",
+            "E12 p.16"
+          ],
+          "x": {
+            "e": "A banca troca os conceitos de forma entre si. Cada contraste tem um critério decisivo: igual × parecido (homônimo × parônimo); raiz comum × forma parecida (cognato × parônimo); palavras diferentes de mesma forma × uma só palavra com vários sentidos (homonímia × polissemia).",
+            "src": "Etapa 12 · Cap. 3.5, p. 9, 12–13, 15–16"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.4.1",
+              "t": "Homônimo × parônimo",
+              "n": "Igual (sessão, cessão) × só parecido (ratificar, retificar)",
+              "conceito": "Homônimas coincidem na pronúncia ou na grafia; parônimas apenas se parecem.",
+              "refs": [
+                "E12 p.12",
+                "E12 p.15",
+                "E12 p.18",
+                "E12 p.20"
+              ],
+              "trap": "Classificação trocada: acento/assento são homófonas; descrição/discrição, parônimas; retificar/ratificar não são homófonos (pegadinha 11; item inédito 15).",
+              "x": {
+                "e": "Homônimas coincidem na pronúncia ou na grafia (sessão, cessão); parônimas só se parecem (ratificar, retificar). Em consequência: acento e assento são homófonas; descrição e discrição são parônimas; retificar e ratificar não são homófonos.",
+                "trap": "Classificação trocada (pegadinha 11, p. 15; item inédito 15): chamar ratificar/retificar de homônimos homófonos; o par ilustra paronímia.",
+                "src": "Etapa 12 · Cap. 3.5, p. 12, 15, 18, 20"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.4.2",
+              "t": "Cognato × parônimo",
+              "n": "descrição/descrever (raiz comum) × descrição/discrição (forma parecida)",
+              "conceito": "Cognação é parentesco de raiz; paronímia é semelhança de forma que pode enganar.",
+              "refs": [
+                "E12 p.9",
+                "E12 p.13"
+              ],
+              "x": {
+                "e": "Cognação é parentesco de raiz: descrição e descrever são cognatas. Paronímia é semelhança de forma que pode enganar: descrição e discrição são parônimas. A mesma palavra (descrição) pode ser cognata de uma e parônima de outra.",
+                "src": "Etapa 12 · Cap. 3.5, p. 9, 13"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.4.3",
+              "t": "Homonímia × polissemia",
+              "n": "Palavras diferentes de mesma forma (manga) × uma palavra com vários sentidos (Plenário/plenário)",
+              "conceito": "Polissemia é uma única palavra com sentidos ligados; homonímia, palavras diferentes que coincidem na forma.",
+              "refs": [
+                "E12 p.9",
+                "E12 p.12",
+                "E12 p.13",
+                "E12 p.14",
+                "E12 p.16",
+                "A6 p.49"
+              ],
+              "trap": "Polissemia chamada de homonímia (plenário órgão × lugar; pegadinha 16). Divergência 3: Lyons julga a distinção indeterminada; o critério da ligação entre sentidos é prático (E12 p.12).",
+              "x": {
+                "e": "Polissemia é o caso de uma única palavra com dois ou mais sentidos ligados: plenário designa o órgão colegiado (Plenário, com maiúscula) e o espaço físico (plenário, com minúscula); pé da pessoa e pé da mesa. Homonímia são palavras diferentes que coincidem na forma (manga, fruta e de camisa). Critério prático (◐): se os sentidos têm ligação perceptível, polissemia; se não, homonímia. A aula complementar (A6 p. 49) apresenta a polissemia como 'uma mesma palavra com múltiplos sentidos' e dá como exemplos bala, cabeça, coluna e dama, todos com origem comum.",
+                "trap": "Polissemia chamada de homonímia (pegadinha 16, p. 16): plenário (órgão) e plenário (lugar) são sentidos ligados de uma palavra. Divergência 3 (E12 p. 12), mantida: Lyons julga a distinção indeterminada e arbitrária; os dicionários abrem verbetes separados para homônimos e um só para a polissêmica. Nova tensão (registrada, não resolvida): A6 p. 49 trata bala (projétil × doce) como polissemia pela origem comum, enquanto o critério da E12 é a ligação perceptível entre os sentidos.",
+                "src": "Etapa 12 · Cap. 3.5, p. 9, 12–14, 16; 6. Palavras homônimas, parônimas e c.txt, p. 49"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6",
+      "cor": 6,
+      "t": "Relações de sentido entre palavras",
+      "n": "Sinonímia, antonímia, hiperonímia/hiponímia e campo semântico",
+      "conceito": "Além da forma, as palavras se relacionam pelo sentido: equivalência, oposição, inclusão e pertença a uma área de sentido.",
+      "refs": [
+        "E12 p.9",
+        "E12 p.10",
+        "E12 p.13",
+        "A5 p.23",
+        "A6 p.49"
+      ],
+      "x": {
+        "e": "Além da forma, as palavras se relacionam pelo sentido: equivalência (sinonímia), oposição (antonímia), inclusão (hiperonímia e hiponímia) e pertença a uma área de sentido (campo semântico). Todas dependem do contexto, e o sinônimo se testa na frase. Na lei vale a técnica da LC 95/1998, que manda repetir a palavra para a mesma ideia.",
+        "src": "Etapa 12 · Cap. 3.5, p. 9–10, 13; 5. Coesão e coerência textual. Relaç.txt, p. 23; 6. Palavras homônimas, parônimas e c.txt, p. 49"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.1",
+          "t": "Sinonímia: equivalência no contexto",
+          "n": "Equivalência ou proximidade de sentido; só vale no contexto",
+          "conceito": "Sinonímia é relação de contexto: perfeita é rara e só vale a troca que a frase suporta; na lei, sinônimo por estilo é defeito.",
+          "refs": [
+            "E12 p.9",
+            "E12 p.10",
+            "E12 p.14",
+            "A5 p.23"
+          ],
+          "x": {
+            "e": "Sinonímia é a relação de equivalência ou proximidade de sentido. A perfeita, de palavras intercambiáveis em qualquer contexto, é rara; o que há são quase sinônimos, e só vale a troca que a frase suporta. Na lei, sinônimo por estilo é defeito (LC 95/1998).",
+            "src": "Etapa 12 · Cap. 3.5, p. 9–10, 14; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.1.1",
+              "t": "Definição e critérios",
+              "n": "Hoffmann: mesma referência + equivalência de sentido",
+              "conceito": "Para haver sinonímia, os termos devem apontar para a mesma referência e ter sentido equivalente.",
+              "refs": [
+                "E12 p.9",
+                "A5 p.23"
+              ],
+              "trap": "Questão Cebraspe 2022: denotar e demonstrar (mesmo sentido) chamados de homônimos (são sinônimos no contexto; gabarito E segundo a fonte, E12 p.23).",
+              "x": {
+                "e": "Para haver sinonímia, Hoffmann (2014) exige dois critérios: mesma referência (os termos apontam para a mesma coisa) e equivalência de sentido. A aula complementar diz o mesmo de modo simples: sinônimos são palavras que se aproximam em sentido em um determinado contexto.",
+                "trap": "Questão Cebraspe 2022 (E12 p. 23, gabarito E segundo a fonte): denotar e demonstrar têm sentido próximo no contexto, por isso são sinônimos; não são homônimos, pois a forma não coincide. Gabarito não conferido contra caderno oficial.",
+                "src": "Etapa 12 · Cap. 3.5, p. 9; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.1.2",
+              "t": "Sinonímia perfeita é rara",
+              "n": "Quase sinônimos diferem em registro, área de uso, valor afetivo, combinação",
+              "conceito": "Sinônimos intercambiáveis em qualquer contexto quase não existem (calvo/careca); os quase sinônimos diferem em registro (falecer/morrer), área (óbito/morte), afeto (casa/lar) e combinação (comprido/longo).",
+              "refs": [
+                "E12 p.9",
+                "E12 p.10",
+                "E12 p.15",
+                "E12 p.17"
+              ],
+              "trap": "'Sinônimos em qualquer contexto' pede desconfiança (pegadinha 12; divergência teórica, E12 p.10).",
+              "x": {
+                "e": "Sinônimos completos (Ullmann) ou absolutos (Lyons) são raros; Cruse os dá como difíceis de encontrar, e Ilari e Geraldi mostram que nem calvo e careca se trocam em todo contexto. Os quase sinônimos diferem em registro (falecer/morrer: nível de linguagem), área de uso (óbito, técnico, × morte), valor afetivo (casa × lar) e combinação, isto é, as palavras com que cada um se junta (comprido, de objeto, × longo, de tempo).",
+                "trap": "Divergência teórica da fonte (p. 10), mantida: os autores admitem o sinônimo perfeito em teoria e o negam na prática. Item que afirma 'sinônimos em qualquer contexto' pede desconfiança (pegadinha 12; item inédito 6); 'sinônimos no contexto' pede leitura do contexto.",
+                "src": "Etapa 12 · Cap. 3.5, p. 9–10, 15, 17"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.1.3",
+              "t": "Teste da substituição na frase",
+              "n": "reforçadas → robustecidas (mantém); suplementado ou substituído (não são sinônimos)",
+              "conceito": "A troca se testa na frase, não no dicionário; o MRPR manda manter o texto se o sinônimo o tornar ambíguo ou menos claro.",
+              "refs": [
+                "E12 p.14",
+                "E12 p.15",
+                "E12 p.23"
+              ],
+              "trap": "Substituição pede duas condições (correção e sentido): basta uma falhar (E12 p.15). 'Ou' nem sempre introduz equivalência (questão BCB 2024, E12 p.23).",
+              "x": {
+                "e": "Antes de trocar uma palavra por outra, faça o teste da substituição na frase, não no dicionário. A troca precisa de duas condições, manter a correção gramatical e manter o sentido; basta uma falhar. Reforçadas por robustecidas mantém o sentido (reforçar 'tornar mais forte'; robustecer 'fortalecer'). O MRPR recomenda buscar sinônimos para evitar repetição, mas manda deixar o texto como está se a troca o tornar ambíguo ou menos claro.",
+                "trap": "Dar como sinônimos termos que apenas aparecem ligados por 'ou' (questão Cebraspe BCB 2024, E12 p. 23, gabarito E segundo a fonte): suplementar é somar e substituir é trocar; o 'ou' liga alternativas, não introduz equivalência. Gabarito não conferido contra caderno oficial.",
+                "src": "Etapa 12 · Cap. 3.5, p. 14–15, 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.1.4",
+              "t": "Sinonímia na lei (LC 95/1998)",
+              "n": "Mesma ideia, mesmas palavras (art. 11, II, b); sentido comum, salvo assunto técnico (art. 11, I, a)",
+              "conceito": "Na técnica legislativa, repete-se a palavra para a mesma ideia e evita-se a sinonímia meramente estilística.",
+              "refs": [
+                "E12 p.2",
+                "E12 p.11",
+                "E12 p.14",
+                "E12 p.16",
+                "E12 p.26"
+              ],
+              "trap": "'A lei deve evitar repetições': o contrário (pegadinha 17, E12 p.16). A aula complementar ensina sinônimo e hiperônimo para evitar repetição em texto comum (A5 p.23): o gênero muda a regra.",
+              "x": {
+                "e": "Na técnica legislativa (LC 95/1998, art. 11), a palavra vem em seu sentido comum, salvo em norma sobre assunto técnico, em que se usa a nomenclatura da área (I, a). A mesma ideia, repetida no texto, se expressa pelas mesmas palavras, evitando a sinonímia com propósito meramente estilístico (II, b). A redação escolar ensina a variar; a técnica legislativa ensina a repetir. A aula complementar ensina o contrário para texto comum: substituir por sinônimo ou hiperônimo para evitar repetição, e chama de 'coesão recorrencial' a repetição que não é vício; o gênero do texto muda a regra.",
+                "trap": "'A lei deve evitar repetições' (pegadinha 17, p. 16): o contrário, a LC 95/1998 manda repetir a palavra para a mesma ideia. Sinônimo estilístico é o defeito, não a repetição.",
+                "src": "Etapa 12 · Cap. 3.5, p. 2, 11, 14, 16, 26; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.2",
+          "t": "Antonímia: oposição de sentido",
+          "n": "Oposição de sentido em três tipos; antônimo não é negação",
+          "conceito": "Antonímia é relação de oposição de sentido; a tradição a divide em complementares, graduais e recíprocos.",
+          "refs": [
+            "E12 p.9",
+            "E12 p.10",
+            "E12 p.13"
+          ],
+          "x": {
+            "e": "Antonímia é a relação de oposição de sentido. A tradição (◐) a divide em três tipos, conforme a lógica da oposição: complementares, graduais e recíprocos. Antonímia não é o mesmo que negação: negar um termo nem sempre leva ao oposto.",
+            "src": "Etapa 12 · Cap. 3.5, p. 9–10, 13"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.2.1",
+              "t": "Antônimos complementares",
+              "n": "presente / ausente: negar um é afirmar o outro",
+              "conceito": "Nos antônimos complementares não há meio-termo: quem não está presente está ausente.",
+              "refs": [
+                "E12 p.10"
+              ],
+              "x": {
+                "e": "Nos antônimos complementares não há meio-termo: negar um é afirmar o outro. Quem não está presente está ausente.",
+                "src": "Etapa 12 · Cap. 3.5, p. 10"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.2.2",
+              "t": "Antônimos graduais",
+              "n": "alto / baixo: há graus; 'não alto' não é necessariamente baixo",
+              "conceito": "Nos antônimos graduais existem graus intermediários, por isso negar um não equivale a afirmar o outro.",
+              "refs": [
+                "E12 p.10",
+                "E12 p.13"
+              ],
+              "trap": "Antonímia × negação: não alto não é necessariamente baixo (E12 p.13).",
+              "x": {
+                "e": "Nos antônimos graduais existem graus intermediários entre os polos (alto, médio, baixo), por isso negar um não equivale a afirmar o outro: 'não alto' não é necessariamente 'baixo'.",
+                "trap": "Antonímia × negação (E12 p. 13): baixo é antônimo de alto; não alto não é necessariamente baixo.",
+                "src": "Etapa 12 · Cap. 3.5, p. 10, 13"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.2.3",
+              "t": "Antônimos recíprocos",
+              "n": "comprar / vender: um supõe o outro, de pontos de vista inversos",
+              "conceito": "Nos recíprocos, um termo pressupõe o outro, visto do lado oposto da mesma relação.",
+              "refs": [
+                "E12 p.10"
+              ],
+              "x": {
+                "e": "Nos antônimos recíprocos um termo supõe o outro, vistos de pontos de vista inversos da mesma relação (incremento: paráfrase do exemplo, que não está na fonte): não há compra sem venda, e quem compra faz o oposto de quem vende.",
+                "src": "Etapa 12 · Cap. 3.5, p. 10"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.3",
+          "t": "Hiperonímia × hiponímia",
+          "n": "Termo geral (documento, fruta) × termo específico (ofício, pera)",
+          "conceito": "Hiperonímia e hiponímia são relações de inclusão: o hiperônimo é o guarda-chuva que cobre os hipônimos.",
+          "refs": [
+            "E12 p.10",
+            "E12 p.13",
+            "E12 p.16",
+            "A5 p.23"
+          ],
+          "x": {
+            "e": "Hiperonímia e hiponímia são relações de inclusão. O hiperônimo é o termo mais geral, superordenado (fruta, animal, documento); o hipônimo é o mais específico (pera, gato, ofício). Mnemônico da fonte: o hiperônimo é o guarda-chuva que cobre os hipônimos.",
+            "src": "Etapa 12 · Cap. 3.5, p. 10, 13, 16; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.3.1",
+              "t": "Hiperônimo geral × hipônimo específico",
+              "n": "fruta → pera; animal → gato/cão; documento → ofício",
+              "conceito": "O hiperônimo é o termo superordenado, mais geral; o hipônimo é o mais específico, contido nele.",
+              "refs": [
+                "E12 p.10",
+                "E12 p.13",
+                "E12 p.17",
+                "A5 p.23"
+              ],
+              "trap": "Hiperônimo e hipônimo invertidos (pegadinha 13; item inédito 3: 'fruta é hipônimo de pera').",
+              "x": {
+                "e": "O hiperônimo é o termo superordenado, mais geral, que contém o outro (hiper-, 'acima'; incremento: etimologia de apoio); o hipônimo é o específico, contido nele. Fruta → pera; animal → gato, cão; documento → ofício. A aula complementar fala em relação de continência: os hipônimos estão contidos no sentido amplo do hiperônimo.",
+                "trap": "Hiperônimo e hipônimo invertidos (pegadinha 13, p. 15; item inédito 3): 'fruta é hipônimo de pera' está errado, porque fruta é o geral.",
+                "src": "Etapa 12 · Cap. 3.5, p. 10, 13, 17; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.3.2",
+              "t": "Assimetria, transitividade e co-hipônimos",
+              "n": "Toda pera é fruta, não o inverso; ofício < expediente < documento; ofício, memorando, carta",
+              "conceito": "A relação é assimétrica e transitiva, lida pelo referente ou pelo sentido; hipônimos de um mesmo hiperônimo são co-hipônimos.",
+              "refs": [
+                "E12 p.10",
+                "E12 p.14"
+              ],
+              "trap": "No registro oficial, a escolha entre co-hipônimos não é livre: o RICD fala em ata de sessão da Câmara (art. 97) e de reunião da Comissão (art. 63) (E12 p.14).",
+              "x": {
+                "e": "Segundo Hoffmann (2014), a relação é assimétrica (toda pera é fruta; nem toda fruta é pera) e transitiva (ofício é hipônimo de expediente e expediente, de documento; logo ofício é hipônimo de documento). A inclusão se lê pelo referente (a classe das peras está contida na das frutas) ou pelo sentido (o sentido de pera inclui o de fruta). Hipônimos de um mesmo hiperônimo são co-hipônimos (ofício, memorando, carta, em relação a documento ◐).",
+                "trap": "No registro oficial a escolha entre co-hipônimos não é livre: o RICD fala em ata de cada sessão da Câmara (art. 97) e em ata de cada reunião da Comissão (art. 63); sessão e reunião não se trocam (E12 p. 14).",
+                "src": "Etapa 12 · Cap. 3.5, p. 10, 14"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.3.3",
+              "t": "Hiperônimo na coesão",
+              "n": "O ofício... Esse documento (MRPR 11.10.3); o inverso acrescenta informação",
+              "conceito": "Retoma-se o específico pelo geral; trocar o geral pelo específico acrescenta informação e altera o sentido.",
+              "refs": [
+                "E12 p.10",
+                "E12 p.13",
+                "E12 p.15",
+                "E12 p.23",
+                "A5 p.23"
+              ],
+              "trap": "Troca do geral pelo específico 'sem alterar o sentido' (pegadinha 14, E12 p.15). Questão TRF1 2017: gaveta de meias, lancheira, boteco como hipônimos de 'detalhe' (gabarito C segundo a fonte, E12 p.23).",
+              "x": {
+                "e": "O hiperônimo serve à coesão: retoma-se o termo específico pelo geral ('O ofício já está pronto. Esse documento trata da nomeação dos novos servidores', MRPR 11.10.3). O caminho inverso costuma falhar: o termo específico acrescenta informação que o geral não tinha. A aula complementar dá o mesmo uso em texto comum (cão → o animal; diesel e etanol → o combustível).",
+                "trap": "Trocar o geral pelo específico 'sem alterar o sentido' (pegadinha 14, p. 15): documento por ofício acrescenta informação e altera. Questão TRF1 2017 (E12 p. 23, gabarito C segundo a fonte): gaveta de meias, lancheira e boteco são hipônimos de 'detalhe'. Gabarito não conferido contra caderno oficial.",
+                "src": "Etapa 12 · Cap. 3.5, p. 10, 13, 15, 23; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.3.4",
+              "t": "Sinônimo × hiperônimo",
+              "n": "Equivalência (falecer/morrer) × inclusão (ofício/documento)",
+              "conceito": "Sinônimos se equivalem no contexto; hiperônimo e hipônimo mantêm relação de inclusão, não de equivalência.",
+              "refs": [
+                "E12 p.13"
+              ],
+              "x": {
+                "e": "Sinônimos se equivalem no contexto (falecer, morrer); hiperônimo e hipônimo mantêm relação de inclusão, não de equivalência (ofício está contido em documento). Por isso um não pode ser dado como sinônimo do outro.",
+                "src": "Etapa 12 · Cap. 3.5, p. 13"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.4",
+          "t": "Campo semântico",
+          "n": "Conjunto de palavras ligadas por uma área de sentido",
+          "conceito": "Campo semântico reúne palavras de uma mesma área de sentido; não se confunde com família de palavras nem implica sinonímia.",
+          "refs": [
+            "E12 p.2",
+            "E12 p.10",
+            "E12 p.12",
+            "A6 p.49"
+          ],
+          "x": {
+            "e": "Campo semântico é o conjunto de palavras ligadas por uma área de sentido: sessão, plenário, quórum, votação e emenda pertencem ao campo da atividade legislativa. Hoffmann (2014) fala em campo lexical: itens lexicais semanticamente relacionados, de significados interdependentes. Pertencer ao mesmo campo não exige raiz comum nem equivalência.",
+            "src": "Etapa 12 · Cap. 3.5, p. 2, 10, 12; 6. Palavras homônimas, parônimas e c.txt, p. 49"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.4.1",
+              "t": "Definição e nomenclatura",
+              "n": "sessão, plenário, quórum, votação, emenda; Henriques: campo associativo, conceitual, semântico",
+              "conceito": "Nas provas, campo semântico é área de sentido; a teoria distingue campo associativo, conceitual e semântico, e Hoffmann fala em campo lexical.",
+              "refs": [
+                "E12 p.10",
+                "E12 p.12",
+                "A6 p.49"
+              ],
+              "trap": "Divergência 2 (E12 p.12): Henriques reserva 'campo semântico' ao agrupamento morfossemântico; o uso de prova é amplo.",
+              "x": {
+                "e": "Nas provas, 'campo semântico' é usado no sentido amplo de área de sentido. Na teoria (Henriques, 2011, pela UFMG), são três noções: campo associativo (qualquer associação coerente), campo conceitual (associação de sentido, por tema) e campo semântico (associação morfossemântica, linguística). A aula complementar usa 'campo semântico' para séries como gato-felino-mamífero, chato-desagradável-mofino e encher-esvaziar.",
+                "trap": "Divergência teórica 2 (E12 p. 12), mantida: Henriques reserva 'campo semântico' ao agrupamento morfossemântico; o uso de prova é amplo. Nova (registrada, não resolvida): a aula A6 p. 49 inclui séries de hiperonímia e de antonímia no 'campo semântico', uso ainda mais amplo que o da E12.",
+                "src": "Etapa 12 · Cap. 3.5, p. 10, 12; 6. Palavras homônimas, parônimas e c.txt, p. 49"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.4.2",
+              "t": "Campo semântico × família × sinonímia",
+              "n": "terra, mar, céu (campo) × terra, terreno, enterrar (cognatas); povo e nação: mesmo campo, não sinônimos",
+              "conceito": "Pertencer ao mesmo campo não exige raiz comum nem equivalência de sentido.",
+              "refs": [
+                "E12 p.16",
+                "E12 p.23"
+              ],
+              "trap": "Campo semântico confundido com família de palavras (pegadinha 15, E12 p.16). Questão TRF1 2017: povo e nação no mesmo campo e não sinônimos (gabarito E segundo a fonte, E12 p.23).",
+              "x": {
+                "e": "Estar no mesmo campo não pede raiz comum nem equivalência. Terra, terreno, enterrar são cognatas (mesma raiz, família de palavras); terra, mar, céu são do mesmo campo semântico, com raízes diferentes. Povo e nação pertencem ao mesmo campo (coletividades humanas), mas o texto da questão não os trata como sinônimos.",
+                "trap": "Campo semântico confundido com família de palavras (pegadinha 15, p. 16). Questão TRF1 2017 (E12 p. 23, gabarito E segundo a fonte): povo e nação no mesmo campo, mas não empregados como sinônimos. Gabarito não conferido contra caderno oficial.",
+                "src": "Etapa 12 · Cap. 3.5, p. 16, 23"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "o acento no i/u tônico sinaliza o hiato",
+      "de": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.2.3",
+      "para": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.3"
+    },
+    {
+      "rotulo": "ditongo crescente final decide o acento de língua e história",
+      "de": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r1.3.1",
+      "para": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r2.5"
+    },
+    {
+      "rotulo": "afixo deriva; desinência só flexiona",
+      "de": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r3.3.3",
+      "para": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r4.1"
+    },
+    {
+      "rotulo": "família de palavras não é campo semântico",
+      "de": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.3.1",
+      "para": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.4.2"
+    },
+    {
+      "rotulo": "Plenário/plenário e sessão/reunião: escolha vocabular no registro oficial",
+      "de": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r5.4.3",
+      "para": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.3.2"
+    },
+    {
+      "rotulo": "na lei se repete a palavra; fora dela o hiperônimo retoma",
+      "de": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.1.4",
+      "para": "kit-arr-lg-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03-r6.3.3"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-3.5-grupos-vocalicos-e-estrutura-e-formacao-2026-12-03": {}
+  }
+}

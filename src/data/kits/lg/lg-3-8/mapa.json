@@ -1,0 +1,834 @@
+{
+  "topico": "lg-3-8",
+  "materia": "lg",
+  "centro": "Organização retórica: generalização, exemplificação, descrição, definição, especificação",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1",
+      "t": "Organização retórica e Teoria da Estrutura Retórica",
+      "n": "Rede de funções entre as partes do texto; núcleo, satélite e relação de elaboração",
+      "conceito": "Organização retórica é o que cada parte do texto faz em relação às outras; a RST dá o vocabulário (núcleo, satélite, elaboração) que reúne quatro dos cinco termos do edital.",
+      "refs": [
+        "E15 p.2",
+        "E15 p.3",
+        "E15 p.4",
+        "E15 p.11",
+        "E15 p.15"
+      ],
+      "x": {
+        "e": "Organização retórica é o que cada parte do texto faz em relação às outras: uma afirma, outra restringe, outra ilustra, outra define, outra descreve. A Teoria da Estrutura Retórica (RST, do inglês Rhetorical Structure Theory) dá o vocabulário: núcleo, satélite e a relação de elaboração, que abriga quatro dos cinco termos do edital (a definição fica de fora da lista clássica). A apostila marca o peso provável como alto, em itens do tipo “o segundo parágrafo exemplifica…”, “o trecho define…”.",
+        "ex": "Parágrafo-exemplo da apostila: (1) generaliza, (2) define, (3) especifica, (4) exemplifica, (5) descreve; mnemônico G-D-E-E-D.",
+        "trap": "Ler “retórica” como persuasão ou oratória (pegadinha 14) e tratar a correspondência entre os termos do edital e os pares da RST como se fosse da teoria, quando é aproximação da apostila (◐).",
+        "src": "Etapa 15 · Cap. 3.8, p. 2–4, 11, 15",
+        "div": [
+          "Data do edital: a ficha da apostila (p. 2) cita “Edital nº 1, de 2/10/2026, Cargo 11”; o CLAUDE.md do projeto fala em edital disponibilizado em 24/10/2026. Não resolvido; conferir com “Edital camara.pdf”."
+        ]
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.1",
+          "t": "Retórica aqui não é persuasão",
+          "n": "Relações funcionais entre partes (item 3.8) × arte de persuadir (item 5.3); não é figura de linguagem (item 10)",
+          "conceito": "No item 3.8, 'retórica' qualifica as relações funcionais entre partes de qualquer texto, persuasivo ou não; a apostila registra que a expressão do edital não foi localizada como termo definido em fonte aberta.",
+          "refs": [
+            "E15 p.2",
+            "E15 p.4",
+            "E15 p.11",
+            "E15 p.14"
+          ],
+          "trap": "Pegadinha 14: ler 'retórica' como persuasão ou oratória.",
+          "x": {
+            "e": "No item 3.8, “retórica” qualifica as relações funcionais entre partes de qualquer texto, persuasivo ou não; não é a arte de persuadir (oratória, item 5.3 do edital) nem figura de linguagem (item 10). Na tradição clássica retórica é persuasão; na RST é função entre partes. A apostila registra que a expressão “organização retórica”, com a lista de cinco termos, não foi localizada como termo definido em fonte aberta e, por isso, a lê no sentido da RST.",
+            "trap": "Pegadinha 14: ler “retórica” como persuasão. O par “organização retórica × retórica parlamentar” opõe relações funcionais entre partes do texto (item 3.8) à arte de persuadir (item 5.3).",
+            "src": "Etapa 15 · Cap. 3.8, p. 2, 4, 11, 14",
+            "div": [
+              "Divergência teórica registrada pela apostila (p. 4): retórica = persuasão (tradição clássica) × relações funcionais (RST); a apostila adota a segunda sem fonte que defina a expressão do edital."
+            ],
+            "lac": [
+              "Fonte de onde o edital tirou a lista de cinco termos: não localizada (apostila, p. 13)."
+            ]
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.2",
+          "t": "Princípios da RST",
+          "n": "Descreve textos (não processos); coerência = toda parte com função plausível; relação marcada ou inferida; lista aberta",
+          "conceito": "A RST descreve textos, não os processos de ler ou escrever; o texto é coerente quando cada parte tem função plausível; a relação pode vir por conectivo ou ser inferida; a lista de relações não é fechada (Mann, Thompson e Matthiessen, c. 1983).",
+          "refs": [
+            "E15 p.3",
+            "E15 p.10",
+            "E15 p.11"
+          ],
+          "x": {
+            "e": "A RST descreve textos prontos, não os processos de escrever ou de ler. O texto é coerente quando cada parte tem função plausível, sem sequências ilógicas nem lacunas; as partes ligam-se por relações retóricas, que podem vir marcadas por conectivo ou ser inferidas pelo leitor, e o conjunto forma uma hierarquia (orações com orações, blocos com blocos). A lista de relações não é fechada, razão pela qual a definição pode figurar na lista do edital. Origem: Mann, Thompson e Matthiessen, por volta de 1983, em pesquisa sobre geração automática de texto.",
+            "src": "Etapa 15 · Cap. 3.8, p. 3, 10, 11"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.3",
+          "t": "Núcleo × satélite e relações multinucleares",
+          "n": "Núcleo = parte mais essencial; satélite = apoia ou complementa; ordem livre; lista, sequência e contraste têm pesos iguais",
+          "conceito": "Na maioria das relações o núcleo é a unidade mais essencial para os objetivos do autor e o satélite a apoia, em qualquer ordem; nas multinucleares (lista, sequência, contraste) as partes pesam igual; o exemplo é satélite da afirmação que ilustra.",
+          "refs": [
+            "E15 p.3",
+            "E15 p.11",
+            "E15 p.15",
+            "E15 p.18"
+          ],
+          "trap": "Item inédito 1 da apostila: atribuir ao núcleo a definição do satélite (parte acessória).",
+          "x": {
+            "e": "Núcleo é a unidade mais essencial para os objetivos do autor; satélite é a que apoia ou complementa o núcleo, e pode vir antes ou depois dele. Nas relações multinucleares (lista, sequência e contraste) as partes têm o mesmo peso e não há núcleo único. O exemplo é satélite da afirmação que ilustra. Teste prático da apostila (◐): retire o satélite e veja se o texto continua de pé.",
+            "ex": "No parágrafo-exemplo, o período 3 (“Ele pode assumir formatos distintos…”) é o núcleo e o período 4 (“A ata, por exemplo…”) é o satélite.",
+            "trap": "Item inédito 1 da apostila (gabarito Errado): atribuir ao núcleo a definição do satélite, isto é, chamar de núcleo a parte que apoia e é acessória.",
+            "src": "Etapa 15 · Cap. 3.8, p. 3, 11, 15 (item inédito 1; gab. p. 18)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.4",
+          "t": "Elaboração e seus seis pares",
+          "n": "generalização::especificação, abstração::exemplo, conjunto::membro, todo::parte, objeto::atributo, processo::passo",
+          "conceito": "Na elaboração o satélite proporciona informações adicionais ao núcleo; os seis pares cobrem generalização/especificação, exemplificação e descrição; a definição não está na lista clássica (em Carlson e Marcu, 2001, 'definition' figura na classe da elaboração ◐).",
+          "refs": [
+            "E15 p.4",
+            "E15 p.10",
+            "E15 p.11",
+            "E15 p.15"
+          ],
+          "trap": "Correspondência com os termos do edital é aproximação da apostila (◐), não da teoria.",
+          "x": {
+            "e": "Na elaboração, o leitor reconhece que o satélite proporciona informações adicionais ao núcleo. A RST lista seis pares núcleo::satélite: generalização::especificação (do amplo ao restrito), abstração::exemplo (da ideia ao caso), conjunto::membro (do grupo ao elemento), todo::parte (do inteiro ao componente), objeto::atributo (da coisa à propriedade) e processo::passo (do procedimento à etapa, sem correspondente no edital). A definição não está na lista clássica; no manual de Carlson e Marcu (2001) “definition” figura na classe da elaboração (◐).",
+            "trap": "A coluna “termo do edital mais próximo” é aproximação da apostila (◐), não da teoria. O item inédito 2 (gabarito Certo) só pede que abstração::exemplo e generalização::especificação sejam pares da elaboração.",
+            "src": "Etapa 15 · Cap. 3.8, p. 4, 10, 11, 15 (item inédito 2; gab. p. 18)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.5",
+          "t": "Hierarquia relativa e direção geral↔particular",
+          "n": "Frase só é geral ou específica em relação à vizinha; do geral ao particular = tópico frasal primeiro",
+          "conceito": "A estrutura retórica é hierárquica: o que é satélite num nível pode ser núcleo no nível de baixo; o expositivo oscila entre geral→particular (tópico frasal e desenvolvimento) e particular→geral (conclusão no fim).",
+          "refs": [
+            "E15 p.4",
+            "E15 p.6",
+            "E15 p.12",
+            "A3 p.38"
+          ],
+          "x": {
+            "e": "Uma frase não é geral ou específica em si, mas em relação à vizinha: no exemplo da apostila, a segunda frase exemplifica a primeira e generaliza em relação à terceira. Por isso a estrutura é hierárquica: o que é satélite num nível pode ser núcleo no nível de baixo. O texto expositivo oscila entre geral→particular (tópico frasal primeiro, depois o desenvolvimento) e particular→geral (casos primeiro, afirmação ampla no fim, como resultado do que foi mostrado).",
+            "ex": "“Os documentos oficiais seguem padrões. Os expedientes de comunicação, por exemplo, têm partes fixas. O ofício traz identificação, data, endereçamento e assunto.”",
+            "src": "Etapa 15 · Cap. 3.8, p. 4, 6, 12; 3. Leitura (aula), p. 38–39 (tópico frasal e seu desenvolvimento)",
+            "div": [
+              "Divergência teórica registrada pela apostila (p. 11): quantos modos de desenvolver o parágrafo? O material da UFPB lista sete; a lista do próprio Garcia não foi conferida (◐) e as listas variam de manual para manual."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2",
+      "t": "Generalização × especificação",
+      "n": "Do amplo ao restrito: afirmar sobre a classe inteira × restringir ou discriminar o que foi dito",
+      "conceito": "Generalização e especificação são o par núcleo::satélite 'do amplo ao restrito'; o primeiro afirma sobre toda a classe, o segundo torna preciso o que foi dito de modo amplo.",
+      "refs": [
+        "E15 p.4",
+        "E15 p.5",
+        "E15 p.11",
+        "E15 p.15"
+      ],
+      "x": {
+        "e": "Generalização e especificação formam o par núcleo::satélite “do amplo ao restrito”. Generalizar é afirmar algo sobre a classe inteira; especificar é tornar preciso o que foi dito de modo amplo, restringindo o alcance ou discriminando os elementos. A apostila compara três versões da mesma informação: (a) generaliza; (b) especifica (diz quantos e quais); (c) exemplifica (cita dois e deixa a lista aberta). O bloco inclui também a ordem lógica da lei (LC nº 95/1998).",
+        "ex": "(a) “Os órgãos da Casa adotaram o novo sistema.” (b) “Três órgãos da Casa adotaram o novo sistema, a saber: a biblioteca, o arquivo e o museu.” (c) “Vários órgãos da Casa adotaram o novo sistema; é o caso da biblioteca e do arquivo.”",
+        "trap": "Ler (c) como se só a biblioteca e o arquivo tivessem adotado o sistema: é tomar exemplo por especificação (pegadinhas 1 e 2).",
+        "src": "Etapa 15 · Cap. 3.8, p. 4–5, 11, 15"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1",
+          "t": "Generalização: afirmar sobre a classe",
+          "n": "Enunciado que vale para a classe inteira, e não para um caso",
+          "conceito": "Generalizar é afirmar algo sobre uma classe inteira; costuma ocupar o tópico frasal e é desenvolvida pelo resto do parágrafo.",
+          "refs": [
+            "E15 p.5",
+            "E15 p.15"
+          ],
+          "x": {
+            "e": "Generalizar é afirmar algo sobre uma classe inteira, e não sobre um caso. A generalização costuma ocupar o tópico frasal (o período que enuncia a ideia central do parágrafo), e o resto do parágrafo a desenvolve. Reconhece-se por quatro marcas, tem graus de força e não se confunde com ideia principal nem com hiperônimo.",
+            "src": "Etapa 15 · Cap. 3.8, p. 5, 15; 3. Leitura (aula), p. 38–39"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1.1",
+              "t": "Quatro marcas da generalização",
+              "n": "Quantificador universal; expressão de regra; plural ou singular genérico; presente atemporal",
+              "conceito": "Marcas: todo, qualquer, nenhum, sempre, nunca; em geral, via de regra, ordinariamente, costuma, tende a; 'Os documentos oficiais…', 'O leitor espera…'; 'A ata registra…'.",
+              "refs": [
+                "E15 p.5",
+                "E15 p.12"
+              ],
+              "x": {
+                "e": "Quantificador universal é a palavra que abrange todos os casos (todo, qualquer, nenhum, sempre, nunca). Expressão de regra (em geral, via de regra, ordinariamente, costuma, tende a) indica tendência com possível exceção (incremento: glosa do autor do mapa; a fonte só trata os graus em “Há graus”, p. 5). Plural ou singular genérico é o substantivo que designa a classe toda, e presente atemporal é o verbo no presente sem data, que vale sempre.",
+                "ex": "“Os documentos oficiais devem ser assinados.” “O leitor espera clareza.” “A ata registra fatos e deliberações.”",
+                "src": "Etapa 15 · Cap. 3.8, p. 5, 12"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1.2",
+              "t": "Graus: sem ressalva × com ressalva",
+              "n": "todo, sempre, nunca (sem exceção) × em geral, em regra, ordinariamente, costuma (admitem exceção)",
+              "conceito": "Há graus de generalização: 'todo' e 'sempre' não admitem ressalva, 'em geral', 'ordinariamente' e 'costuma' admitem exceções ('nunca' e 'em regra' entram como extensão: incremento); a diferença decide itens de inferência (Cap. 3.7) e, na escrita, recomenda 'em regra' em vez de 'sempre' quando houver exceção.",
+              "refs": [
+                "E15 p.5",
+                "E15 p.13",
+                "E15 p.14",
+                "E15 p.18"
+              ],
+              "trap": "Pegadinha 12: generalização com ressalva lida como universal.",
+              "x": {
+                "e": "“Todo” e “sempre” generalizam sem ressalva, isto é, não admitem exceção (p. 5 e pegadinha 12, p. 14); “em geral”, “ordinariamente” e “costuma” admitem exceções (p. 5 e 14). “Nunca” consta só entre os quantificadores universais (p. 5) e “em regra” vem do item inédito 7 (p. 16; gab. p. 19), não da lista de expressões de regra da p. 5: ambos entram aqui como extensão (incremento), sem afirmação literal da fonte sobre ressalva. A diferença decide itens de inferência (Cap. 3.7) e, na escrita, recomenda “em regra” em vez de “sempre” quando houver exceção (p. 13).",
+                "trap": "Pegadinha 12: ler generalização com ressalva como universal. “Ordinariamente” e “em geral” admitem exceção; “sempre” não admite. Apoio para “em regra” (incremento): item inédito 7, em que “Em regra” atenua a generalização.",
+                "src": "Etapa 15 · Cap. 3.8, p. 5, 13, 14 (itens inéditos 7 e 16–20; gab. p. 19)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1.3",
+              "t": "Generalização × ideia principal × hiperônimo",
+              "n": "Coincidem no tópico frasal, mas não sempre; hiperônimo é relação entre palavras; generalizar também é macrorregra de resumo",
+              "conceito": "Generalização é função de um enunciado; hiperônimo (documento, órgão) é relação de continência entre palavras que a apoia no léxico; nem toda ideia principal é generalização; como macrorregra (van Dijk), substitui vários elementos por um termo que os abrange.",
+              "refs": [
+                "E15 p.5",
+                "E15 p.10",
+                "E15 p.11",
+                "A5 p.22",
+                "A5 p.23"
+              ],
+              "x": {
+                "e": "Generalização é função de um enunciado (afirmar sobre a classe). Hiperônimo é relação entre palavras: o termo mais amplo que contém outros (documento contém ofício; órgão contém biblioteca), e é nele que a generalização se apoia no léxico. Ideia principal é o que o parágrafo quer dizer: coincide com a generalização no tópico frasal, mas nem toda ideia principal é generalização, nem toda generalização é a ideia principal. Como macrorregra de resumo (van Dijk), generalizar é substituir vários elementos por um termo que os abrange.",
+                "ex": "Item real Cebraspe 2025 (Inoversasul, Q5, gabarito Errado): “estrelas” é hipônimo de “criaturas sublimes e perfeitíssimas”, mas “luz” não é a classe que reúne essas criaturas; é a qualidade que elas têm e dão.",
+                "trap": "Tomar atributo por classe (luz não é hiperônimo de “criaturas”) e confundir generalização (função do enunciado) com hiperônimo (relação entre palavras).",
+                "src": "Etapa 15 · Cap. 3.8, p. 5, 10, 11, 21, 23; 5. Coesão e coerência textual (aula), p. 22–23",
+                "div": [
+                  "Numeração de capítulos: a apostila remete hiperonímia e hiponímia ao “Cap. 3.5”, mas o kit LG-3.5 da Central trata de grupos vocálicos e estrutura e formação (a Etapa 12 da apostila traz “A palavra: grupos vocálicos, estrutura e formação, relações de forma e de sentido”). Numeração da apostila e do edital/kits pode não coincidir; não resolvido."
+                ],
+                "lac": [
+                  "As aulas complementares (A3, A5) não tratam do item 3.8 diretamente; A5 contribui só com hiperônimo e hipônimo (p. 22–23). Páginas conferidas pelo rodapé da aula; a estrutura citava p. 21–22."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2",
+          "t": "Especificação: tornar preciso o amplo",
+          "n": "Segundo termo do par generalização::especificação; restringe ou discrimina",
+          "conceito": "Especificar é tornar preciso o que foi dito de modo amplo, reduzindo o alcance ou enumerando os elementos do todo; a especificação delimita, ao contrário do exemplo, que deixa a lista aberta.",
+          "refs": [
+            "E15 p.5",
+            "E15 p.11",
+            "E15 p.15"
+          ],
+          "x": {
+            "e": "Especificar é tornar preciso o que foi dito de modo amplo, reduzindo o alcance da afirmação ou enumerando os elementos do todo. É o segundo termo do par generalização::especificação. A especificação delimita; o exemplo, ao contrário, deixa a lista aberta. A banca cobra o ponto também entre parágrafos, quando o seguinte explicita o que o anterior disse em geral.",
+            "ex": "Item real Cebraspe 2025 (PC-DF, Q9, gabarito Certo): o 4º parágrafo enuncia a diferença entre IA e mente humana de forma geral; o 5º a especifica quanto ao volume de dados e o 6º, quanto à capacidade crítica.",
+            "src": "Etapa 15 · Cap. 3.8, p. 5, 11, 15, 22–23"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2.1",
+              "t": "Dois modos: restringir × discriminar",
+              "n": "'Os expedientes, em particular os ofícios…' (restringe) × 'Em três casos, a saber: …' (discrimina)",
+              "conceito": "Restringir reduz o alcance da afirmação a uma parte da classe; discriminar enumera os elementos ou aspectos que compõem o todo (divisão em dois modos é glosa da apostila ◐).",
+              "refs": [
+                "E15 p.5",
+                "E15 p.25"
+              ],
+              "x": {
+                "e": "Restringir é reduzir o alcance da afirmação a uma parte da classe: em “Os expedientes, em particular os ofícios, seguem padrão único”, o padrão único passa a valer para os ofícios. Discriminar é enumerar os elementos ou aspectos que compõem o todo: “Em três casos, a saber: …”. A divisão em dois modos é glosa da apostila (◐).",
+                "src": "Etapa 15 · Cap. 3.8, p. 5, 25 (flashcard)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2.2",
+              "t": "Marcas e número anunciado",
+              "n": "a saber, em particular, especificamente, especialmente, sobretudo, dois-pontos, aposto, parênteses; 'três casos' anuncia lista fechada",
+              "conceito": "Marcas frequentes da especificação; quando um número anuncia a lista e ela o completa, a enumeração é fechada; os dois-pontos podem introduzir lista, explicação, consequência ou citação (pegadinha 11) e os parênteses podem trazer exemplo, explicação ou especificação (pegadinha 10); em ambos a função depende do que vem depois.",
+              "refs": [
+                "E15 p.5",
+                "E15 p.6",
+                "E15 p.14"
+              ],
+              "trap": "Pegadinhas 2, 10 e 11: especificação lida como exemplo; parênteses e dois-pontos multifuncionais.",
+              "x": {
+                "e": "Marcas frequentes: a saber, em particular, especificamente, especialmente, sobretudo, dois-pontos, aposto (incremento: glosa do autor do mapa, “termo que explica o anterior, entre vírgulas”) e parênteses. Quando um número anuncia a lista (“três casos”, “duas condições”) e ela o completa, a enumeração é fechada. Os dois-pontos podem introduzir lista, explicação, consequência ou citação (pegadinha 11); os parênteses podem trazer exemplo, explicação ou especificação (pegadinha 10). Nos dois casos a função depende do que vem depois.",
+                "ex": "Item real Cebraspe 2026 (Câmara Municipal de Boa Vista/RR, Q8, adaptado, gabarito Certo): os dois-pontos introduzem a enumeração (talento, astúcia, violência…) que especifica “aqueles traços”. Item inédito 18: “em três casos: situacional, convencional, notacional”.",
+                "trap": "Pegadinhas 2, 10 e 11: tomar especificação por exemplo (número anunciado e “a saber” indicam lista fechada) e supor que parênteses ou dois-pontos têm função única.",
+                "src": "Etapa 15 · Cap. 3.8, p. 5, 6, 14, 22–23 (itens inéditos 9 e 18; gab. p. 19)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2.3",
+              "t": "Especificação × reformulação",
+              "n": "'isto é' e 'ou seja' servem às duas; reformulação diz o mesmo com outras palavras, com peso semelhante",
+              "conceito": "A especificação acrescenta precisão; a reformulação (relação própria da RST) repete o conteúdo do núcleo em outra forma, com extensão semelhante; decide-se verificando se há informação nova.",
+              "refs": [
+                "E15 p.5",
+                "E15 p.11",
+                "E15 p.14",
+                "A5 p.26"
+              ],
+              "trap": "Pegadinha 6: tomar todo 'isto é'/'ou seja' como especificação.",
+              "x": {
+                "e": "Reformulação é outra relação da RST: o satélite repete o conteúdo do núcleo com outras palavras, em extensão (“peso”) semelhante, e o núcleo segue mais central. A especificação, ao contrário, acrescenta precisão. “Isto é” e “ou seja” servem às duas funções; para decidir, verifique se o trecho traz informação nova. A aula complementar lista “isto é” entre as conjunções explicativas, o que apoia a leitura de explicação ou reformulação.",
+                "trap": "Pegadinha 6: tomar todo “isto é” ou “ou seja” como especificação.",
+                "src": "Etapa 15 · Cap. 3.8, p. 5, 11, 14; 5. Coesão e coerência textual (aula), p. 26 (conjunções explicativas)",
+                "div": [
+                  "Páginas da aula complementar conferidas pelo rodapé: “isto é” entre as explicativas está na p. 26 (a estrutura citava p. 25)."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.3",
+          "t": "Ordem lógica da lei (LC nº 95/1998)",
+          "n": "Art. 11, III: caput com assunto único; parágrafos com complementos e exceções; incisos, alíneas e itens com discriminações e enumerações",
+          "conceito": "A LC nº 95/1998 distribui funções pelos dispositivos (✓); a leitura retórica (caput = enunciado geral; parágrafo = especificação por complemento ou restrição; inciso = especificação por discriminação) é da apostila (◐). Mnemônico: 'o caput afirma, o parágrafo ajusta, o inciso enumera'.",
+          "refs": [
+            "E15 p.5",
+            "E15 p.10",
+            "E15 p.12",
+            "E15 p.13",
+            "E15 p.15"
+          ],
+          "x": {
+            "e": "A LC nº 95/1998, art. 11, III, manda dar ordem lógica ao texto: restringir cada artigo a um único assunto ou princípio (alínea b), expressar nos parágrafos os aspectos complementares à norma do caput e as exceções (alínea c) e promover as discriminações e enumerações por incisos, alíneas e itens (alínea d). Ler isso como enunciado geral (caput), especificação por complemento ou restrição (parágrafo) e especificação por discriminação (inciso) é leitura da apostila (◐). Mnemônico: “o caput afirma, o parágrafo ajusta, o inciso enumera”.",
+            "trap": "Confundir a função dos dispositivos: caput = regra geral; parágrafo = complemento ou exceção; inciso, alínea e item = discriminação ou enumeração.",
+            "src": "Etapa 15 · Cap. 3.8, p. 5, 10, 12, 13, 15",
+            "div": [
+              "A LC nº 95/1998 prescreve a ordem lógica das leis, mas não rege o RICD; a leitura do § 1º do art. 100 do RICD como especificação do caput é por analogia (dito pela própria apostila no gabarito do item inédito 13, p. 19)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3",
+      "t": "Exemplificação, definição e descrição",
+      "n": "Ilustrar com caso × dizer o que é × dizer como é",
+      "conceito": "Três funções irmãs que a prova confunde: o exemplo é um caso entre outros; a definição diz o que um termo é, para todos os casos; a descrição diz como um objeto é, por partes e propriedades.",
+      "refs": [
+        "E15 p.6",
+        "E15 p.7",
+        "E15 p.8",
+        "E15 p.9",
+        "E15 p.15"
+      ],
+      "x": {
+        "e": "Três funções vizinhas que a prova confunde. Exemplificação ilustra com um ou mais casos e deixa a lista aberta; definição diz o que um termo é e vale para todo membro da classe; descrição diz como um objeto determinado é, por partes e propriedades. A pergunta decide: “por exemplo?” (exemplo), “o que é?” (definição), “como é?” (descrição) (incremento: síntese do autor do mapa a partir do teste da troca e do quadro definição × descrição).",
+        "trap": "Pegadinhas 1, 3 e 4: exemplo lido como lista completa, “etc.” lido como enumeração exaustiva e atribuição de propriedades a um objeto determinado lida como definição.",
+        "src": "Etapa 15 · Cap. 3.8, p. 6–9, 15"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1",
+          "t": "Exemplificação: caso que ilustra o geral",
+          "n": "Par abstração::exemplo da RST; parte dos analistas trata o exemplo como relação própria",
+          "conceito": "Exemplificar é apresentar um ou mais casos concretos de uma ideia geral; o exemplo é satélite da afirmação vizinha que ilustra, e o 'exemplo específico' é modo de desenvolver o parágrafo (UFPB/Garcia).",
+          "refs": [
+            "E15 p.6",
+            "E15 p.11",
+            "A3 p.38"
+          ],
+          "x": {
+            "e": "Exemplificar é apresentar um ou mais casos concretos de uma ideia geral; na RST corresponde ao par abstração::exemplo. O exemplo é satélite da afirmação vizinha que ilustra, e o material da UFPB (que segue Garcia) lista o exemplo específico entre os modos de desenvolver o parágrafo: narra-se um caso concreto que ilustra o tópico. Divergência teórica da apostila: na lista clássica o exemplo é um dos pares da elaboração; em Carlson e Marcu (2001) é rótulo próprio, agrupado na classe elaboração; para a prova, tratar generalização, especificação e exemplificação como funções distintas.",
+            "ex": "Item real Cebraspe 2024 (Pref. de Joinville/SC, Q6, adaptado, gabarito Certo): “Cito um caso, para exemplificar”; o caso é o plural “gols”, flexão de número de substantivo.",
+            "src": "Etapa 15 · Cap. 3.8, p. 6, 11, 21, 23; 3. Leitura (aula), p. 38–39 (exemplos entre as formas de desenvolver o tópico frasal)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1.1",
+              "t": "Marcas da exemplificação",
+              "n": "por exemplo, a exemplo de, como, tal como, tais como, é o caso de, entre outros, etc.",
+              "conceito": "Marcas que introduzem casos dentro de uma classe maior; 'etc.' e 'entre outros' sinalizam lista aberta.",
+              "refs": [
+                "E15 p.6",
+                "E15 p.12",
+                "E15 p.15"
+              ],
+              "trap": "Pegadinha 3: chamar de 'completa' ou 'exaustiva' lista com etc. ou entre outros.",
+              "x": {
+                "e": "Marcas que introduzem casos dentro de uma classe maior: por exemplo, a exemplo de, como, tal como, tais como, é o caso de, entre outros, etc. “Entre outros” e “etc.” sinalizam explicitamente lista aberta, ou seja, que há mais casos além dos citados.",
+                "ex": "Texto 3.8-C (Manual de redação da Câmara): “a exemplo dos nomes dos dias, meses, estações do ano…” ilustra a regra geral sem esgotá-la (item inédito 16, Certo).",
+                "trap": "Pegadinha 3: chamar de “completa” ou “exaustiva” a lista que traz etc. ou entre outros (item inédito 19, Errado).",
+                "src": "Etapa 15 · Cap. 3.8, p. 6, 12, 14, 15 (itens inéditos 16 e 19; gab. p. 19)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1.2",
+              "t": "Três propriedades do exemplo",
+              "n": "Aberto (não esgota a classe); dispensável para a verdade da afirmação; pode servir de prova (evidência)",
+              "conceito": "O exemplo não esgota a classe, pode ser retirado sem que a generalização caia (perde só concretude) e, quando trazido para convencer, funciona como evidência (relação da RST que aumenta a crença do leitor no núcleo).",
+              "refs": [
+                "E15 p.6",
+                "E15 p.25"
+              ],
+              "trap": "Pegadinha 1: 'é o caso de A e B' lido como 'só A e B'.",
+              "x": {
+                "e": "Três propriedades do exemplo. É aberto: não esgota a classe, pois há outros casos além dos citados. É dispensável para a verdade da afirmação: retirado, a generalização continua de pé e só perde concretude. Pode servir de prova: quando trazido para convencer o leitor, funciona como evidência, relação da RST em que entender o satélite aumenta a crença do leitor no núcleo.",
+                "ex": "“Vários órgãos adotaram o novo sistema; é o caso da biblioteca e do arquivo” não diz que só esses dois adotaram (item inédito 5, Errado).",
+                "trap": "Pegadinha 1: “é o caso de A e B” lido como “só A e B”.",
+                "src": "Etapa 15 · Cap. 3.8, p. 6, 14, 25 (flashcard; item inédito 5, gab. p. 18)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1.3",
+              "t": "Exemplo × evidência × argumento de autoridade",
+              "n": "Mesmo caso pode só ilustrar ou também provar; teoria citada (Santo Tomás em Vieira) apoia, não exemplifica",
+              "conceito": "É evidência quando o exemplo serve para o leitor acreditar na afirmação; uma classificação geral atribuída a autoridade funciona como fundamentação, não como caso particular (item Cebraspe 2025 com gabarito oficial E, segundo a apostila).",
+              "refs": [
+                "E15 p.6",
+                "E15 p.7",
+                "E15 p.11",
+                "E15 p.20",
+                "E15 p.22"
+              ],
+              "trap": "Item real Cebraspe 2025 (Vieira): chamar de exemplificação a citação de autoridade.",
+              "x": {
+                "e": "O mesmo caso pode só ilustrar ou também provar; é evidência quando serve para o leitor acreditar na afirmação. Já a classificação geral atribuída a uma autoridade (a observação de Santo Tomás, citada por Vieira: coisas imperfeitas, perfeitas e perfeitíssimas) funciona como fundamentação, não como caso particular: o caso particular, no texto, é o do ouro e da prata. Segundo a apostila, o gabarito oficial do item Cebraspe 2025 (Inoversasul, Q4) é Errado.",
+                "trap": "Item real Cebraspe 2025 (Q4): dizer que a citação de Santo Tomás “exemplifica” a tese. Distinga o exemplo, que ilustra, do argumento de autoridade, que apoia.",
+                "src": "Etapa 15 · Cap. 3.8, p. 6–7, 11, 21, 23",
+                "div": [
+                  "Q4: a apostila apresenta o gabarito Errado como “oficial”, mas o caderno e o gabarito originais não foram conferidos nesta etapa."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2",
+          "t": "Definição: delimitar o sentido do termo",
+          "n": "Diz o que o termo abrange e o que deixa de fora; vale para todo membro da classe",
+          "conceito": "Definir é delimitar o sentido de um termo de modo que se saiba o que ele abrange e o que exclui; as definições do RICD e dos manuais são terminológicas.",
+          "refs": [
+            "E15 p.7",
+            "E15 p.8",
+            "E15 p.15"
+          ],
+          "x": {
+            "e": "Definir é delimitar o sentido de um termo, de modo que se saiba o que ele abrange e o que deixa de fora; responde “o que é?” e vale para todo membro da classe. As definições do RICD e dos manuais da Câmara são terminológicas, isto é, de área técnica. O material da UFPB inclui a definição entre os modos de desenvolver o parágrafo e a qualifica como processo sobretudo didático. Sentido estrito (gênero próximo e diferença específica) e sentido largo usado pela banca convivem (incremento: inferência do autor a partir do item real Q3; ver div).",
+            "ex": "Item real Cebraspe 2025 (Inoversasul, Q3, gabarito Certo): as orações adjetivas (“que são criaturas sublimes e perfeitíssimas”) enquadram cada grupo de seres numa categoria, isto é, “definem e categorizam” os substantivos.",
+            "src": "Etapa 15 · Cap. 3.8, p. 7–8, 15, 20, 22",
+            "div": [
+              "Item real Q3 (Vieira, gabarito Certo na apostila): aceita que orações adjetivas “definem e categorizam” substantivos, uso mais frouxo de “definir” que o critério estrito da própria apostila (T-G-D e inversão, p. 8). Registrado como sentido largo usado pela banca; não usar Q3 para ensinar o teste da inversão."
+            ]
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.1",
+              "t": "Três peças: termo, gênero próximo, diferença",
+              "n": "'Proposição' + 'matéria' + 'sujeita à deliberação da Câmara' (RICD, art. 100); mnemônico T-G-D",
+              "conceito": "Em sentido restrito (Finatto, 1998), definição é indicação de gênero próximo (classe mais ampla) e diferença específica (traço que separa o termo dos demais membros da classe).",
+              "refs": [
+                "E15 p.7",
+                "E15 p.8",
+                "E15 p.15",
+                "E15 p.17"
+              ],
+              "x": {
+                "e": "Em sentido restrito (Finatto, 1998), os dicionários entendem a definição como indicação de gênero próximo (a classe mais ampla em que o termo se encaixa) e diferença específica (o traço que separa o termo dos demais membros dessa classe). Três peças: termo definido, gênero próximo e diferença; mnemônico T-G-D.",
+                "ex": "RICD, art. 100: “Proposição” (termo) + “matéria” (gênero próximo) + “sujeita à deliberação da Câmara” (diferença específica). Item real Q7 (TCE/MS, adaptado, Certo): “Tese é uma solução a um problema”.",
+                "src": "Etapa 15 · Cap. 3.8, p. 7, 8, 15, 17, 21 (item inédito 12; gab. p. 19)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.2",
+              "t": "Marcas e cadeia de definições",
+              "n": "é, consiste em, entende-se por, considera-se, denomina-se, chama-se, constitui-se de, significa; parecer → proposição → matéria",
+              "conceito": "Verbos e expressões que anunciam definição; o gênero próximo de uma definição pode ser o termo definido de outra (parecer é proposição; proposição é matéria), o que é relação de hiperonímia.",
+              "refs": [
+                "E15 p.8",
+                "E15 p.15",
+                "A5 p.22"
+              ],
+              "x": {
+                "e": "Verbos e expressões que anunciam definição: é, consiste em, entende-se por, considera-se, denomina-se, chama-se, constitui-se de, significa. Definições se encadeiam: o gênero próximo de uma definição pode ser o termo definido de outra (parecer é proposição; proposição é matéria), o que é relação de hiperonímia, isto é, de continência (o termo mais amplo contém o mais específico).",
+                "ex": "RICD, art. 126: “Parecer é a proposição com que uma Comissão se pronuncia…”; MRPR, 16.2.1: “Artigo é a unidade básica…”.",
+                "src": "Etapa 15 · Cap. 3.8, p. 8, 15; 5. Coesão e coerência textual (aula), p. 22–23 (hiperônimo e hipônimo)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.3",
+              "t": "Lexicográfica, enciclopédica e terminológica",
+              "n": "Informação sobre a palavra × sobre o referente × conhecimento formal de área técnica (Finatto, 1998)",
+              "conceito": "Tipos de definição pelo que predomina: lexicográfica (dicionário de língua), enciclopédica (enciclopédia), terminológica (glossário técnico); a autora diz que a divisão é provisória e cita Rey: a terminológica combina definição lexicográfica e descrição enciclopédica.",
+              "refs": [
+                "E15 p.8",
+                "E15 p.10",
+                "E15 p.25"
+              ],
+              "x": {
+                "e": "Tipos de definição pelo que predomina: lexicográfica (informação linguística sobre a palavra, nos dicionários de língua), enciclopédica (informação sobre o referente, a “coisa”, nas enciclopédias) e terminológica (conhecimento formal sobre a coisa ou o fenômeno numa área técnica, em dicionários terminológicos e glossários). A autora apresenta a divisão como provisória e cita Rey: a terminológica combina definição lexicográfica e descrição enciclopédica.",
+                "src": "Etapa 15 · Cap. 3.8, p. 8, 10, 25 (flashcard)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.4",
+              "t": "Qualidades da boa definição",
+              "n": "Não circular; nem ampla nem estreita demais; admite inversão ('A é B' → 'B é A')",
+              "conceito": "Lição corrente da lógica tradicional (◐): a definição não usa o próprio termo, cobre todos os casos e só eles e pode ser invertida; não se define por exemplo ('Sigla é, por exemplo, INSS').",
+              "refs": [
+                "E15 p.8",
+                "E15 p.13",
+                "E15 p.14"
+              ],
+              "trap": "Pegadinha 15: definição por exemplo.",
+              "x": {
+                "e": "Lição corrente da lógica tradicional (◐): a boa definição não é circular (não usa o termo definido para defini-lo), não é ampla nem estreita demais (cobre todos os casos e só eles) e admite inversão (se “A é B” define, “B é A” também vale). Por isso não se define por exemplo: “Sigla é, por exemplo, INSS” ilustra, não define.",
+                "trap": "Pegadinha 15: definição por exemplo (“Sigla é, por exemplo, ONU”).",
+                "src": "Etapa 15 · Cap. 3.8, p. 8, 13, 14"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3",
+          "t": "Descrição: dizer como algo é",
+          "n": "Partes, propriedades, localização e semelhanças de um objeto determinado",
+          "conceito": "Descrever é dizer de que partes algo se compõe, que propriedades tem, onde está e com que se parece; responde 'como é?'.",
+          "refs": [
+            "E15 p.8",
+            "E15 p.9",
+            "E15 p.15",
+            "A3 p.32"
+          ],
+          "x": {
+            "e": "Descrever é dizer como algo é: de que partes se compõe, que propriedades tem, onde está e com que se parece. Responde “como é?” e, em regra, trata de um ser, objeto ou cena determinados, com traços que o caracterizam mesmo que não o distingam. A análise mais usada é a de Jean-Michel Adam, resumida por Ramacciotti (2015).",
+            "ex": "“A ata da reunião de ontem tem duas páginas, está redigida em um único parágrafo e traz, ao final, três assinaturas.”",
+            "src": "Etapa 15 · Cap. 3.8, p. 8–9, 15; 3. Leitura (aula), p. 32–33 (descrição como quadro estático)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.1",
+              "t": "Operações da sequência descritiva (Adam)",
+              "n": "Tematização; aspectualização (fragmentação e qualificação); relação (contiguidade e analogia); expansão por subtematização",
+              "conceito": "Segundo Ramacciotti (2015), resumindo Adam: nomear o objeto, selecionar partes, atribuir propriedades, situá-lo no tempo/espaço, compará-lo com outro e descrever uma parte já mencionada.",
+              "refs": [
+                "E15 p.8",
+                "E15 p.9",
+                "E15 p.10",
+                "E15 p.25"
+              ],
+              "x": {
+                "e": "Operações da sequência descritiva (Adam, resumido por Ramacciotti, 2015): tematização (ancoragem) nomeia o objeto; aspectualização seleciona partes (fragmentação) e atribui propriedades (qualificação); relação situa o objeto no tempo ou no espaço (contiguidade) ou o compara com outro (analogia); expansão por subtematização toma uma parte já mencionada e a descreve por sua vez.",
+                "ex": "Sobre uma ata: “A ata da reunião de ontem…” (tematização), “…tem cabeçalho, corpo e assinaturas…” (fragmentação), “…é breve e está em parágrafo único…” (qualificação), “…lembra um relatório resumido” (analogia).",
+                "src": "Etapa 15 · Cap. 3.8, p. 8–9, 10, 25 (flashcard)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.2",
+              "t": "Fragmentação × qualificação",
+              "n": "Partes do objeto (par todo::parte) × propriedades do objeto ou das partes (par objeto::atributo)",
+              "conceito": "Dentro da aspectualização, fragmentar é escolher partes e qualificar é atribuir propriedades; a correspondência com os pares da RST é da apostila (◐).",
+              "refs": [
+                "E15 p.8",
+                "E15 p.9",
+                "E15 p.11",
+                "E15 p.16"
+              ],
+              "x": {
+                "e": "Dentro da aspectualização, fragmentar é escolher partes do objeto e qualificar é atribuir propriedades ao todo ou às partes. A apostila liga a fragmentação ao par todo::parte da RST e a qualificação ao par objeto::atributo (◐).",
+                "ex": "“cabeçalho, corpo e assinaturas” fragmenta a ata; “breve” e “em parágrafo único” a qualificam.",
+                "src": "Etapa 15 · Cap. 3.8, p. 8–9, 11, 16 (item inédito 3; gab. p. 18)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.3",
+              "t": "Sequência sem ordem fixa e quadro estático",
+              "n": "Menos estruturada que as demais; adjetivos, verbos de ligação, orações adjetivas; costuma vir dentro de outros tipos",
+              "conceito": "A sequência descritiva não segue ordem fixa (Ramacciotti/Adam); a aula complementar a caracteriza como 'quadro estático', com adjetivos, verbos de estado, orações e locuções adjetivas, e raramente pura. Na RST não há 'relação de descrição': ela se distribui pelos pares da elaboração (divergência teórica registrada).",
+              "refs": [
+                "E15 p.9",
+                "E15 p.15",
+                "A3 p.32"
+              ],
+              "x": {
+                "e": "A sequência descritiva é menos estruturada que as demais e não segue ordem fixa. A aula complementar a caracteriza como quadro estático, uma pausa no tempo, com muitos adjetivos, verbos de ligação (que indicam estado) e orações e locuções adjetivas, quase sempre dentro de outros tipos textuais (nas provas, comumente dentro de narração). Na RST não existe “relação de descrição”: o que se chama descrever aparece distribuído pelos pares da elaboração. Para a prova os dois enfoques convergem: descrever é atribuir partes e propriedades.",
+                "src": "Etapa 15 · Cap. 3.8, p. 9, 11, 15; 3. Leitura (aula), p. 32–33",
+                "div": [
+                  "Divergência teórica registrada pela apostila (p. 9): descrição é tipo textual (Adam, ao lado da narrativa, Cap. 6.1) ou relação (RST, sem “descrição” como relação própria)? O edital põe descrição em 3.8 e tipos textuais em 6.1."
+                ],
+                "lac": [
+                  "A aula complementar A3 traz a descrição como tipo textual (p. 32–33), não como função retórica do item 3.8; páginas conferidas pelo rodapé (a estrutura citava p. 32)."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4",
+      "t": "Testes para discriminar as funções",
+      "n": "Troca de marcador, inversão, 'o que é?' × 'como é?' e leitura do alvo",
+      "conceito": "Os itens da banca se decidem por testes concretos: trocar o marcador, inverter a frase, perguntar o que o trecho responde e localizar a afirmação que ele elabora.",
+      "refs": [
+        "E15 p.6",
+        "E15 p.8",
+        "E15 p.9",
+        "E15 p.11",
+        "E15 p.12",
+        "E15 p.14"
+      ],
+      "x": {
+        "e": "Os itens se decidem por testes concretos. Troque o marcador (“por exemplo” ou “a saber”); inverta a frase (só a definição admite volta); pergunte o que o trecho responde (“o que é?” ou “como é?”); e ache o alvo da relação, ou seja, o que o trecho generaliza, especifica ou exemplifica. Os testes são da apostila (◐), não de uma teoria publicada.",
+        "src": "Etapa 15 · Cap. 3.8, p. 6, 8, 9, 11, 12, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.1",
+          "t": "Teste da troca: exemplo × especificação",
+          "n": "Cabe 'por exemplo' → exemplo (lista aberta); cabe 'a saber' → especificação (lista fechada); etc. abre; número anunciado fecha",
+          "conceito": "Se o marcador aceita 'por exemplo' sem mudar o sentido, é exemplificação; se aceita 'a saber', é especificação por discriminação; a diferença corresponde a rol exemplificativo × taxativo (teste e analogia jurídica são da apostila ◐). Mnemônico: 'o exemplo abre; a especificação fecha'.",
+          "refs": [
+            "E15 p.4",
+            "E15 p.6",
+            "E15 p.12",
+            "E15 p.14",
+            "E15 p.15"
+          ],
+          "trap": "Pegadinhas 1 a 3; item de reescrita 'a substituição de como por a saber manteria o sentido'.",
+          "x": {
+            "e": "Se o marcador aceita “por exemplo” sem mudar o sentido, é exemplificação (lista aberta); se aceita “a saber”, é especificação por discriminação (lista fechada). “Etc.” ou “entre outros” no fim abre a lista; um número anunciado que a lista completa a fecha. No vocabulário jurídico corrente, a diferença é a do rol exemplificativo × rol taxativo (◐). Mnemônico: “o exemplo abre; a especificação fecha”.",
+            "ex": "Trocar “por exemplo” por “a saber” em “Na revisão, eliminam-se, por exemplo, as repetições de palavras” passaria a dizer que as repetições são o que se elimina; o sentido muda (item inédito 10, Errado).",
+            "trap": "Pegadinhas 1 a 3. Formato de reescrita projetado pela apostila (◐): “a substituição de como por a saber manteria o sentido”; o que pesa é se a troca muda lista aberta em fechada.",
+            "src": "Etapa 15 · Cap. 3.8, p. 4, 6, 12, 14, 15, 17 (item inédito 10; gab. p. 19)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.2",
+          "t": "Teste da inversão: definição × generalização",
+          "n": "'Proposição é toda matéria…' admite volta; 'Toda proposição deverá ser redigida com clareza' (§ 2º) não define",
+          "conceito": "A generalização afirma algo sobre todos os membros de uma classe; a definição diz o que a classe é; só a definição admite inversão ('definição dá meia-volta').",
+          "refs": [
+            "E15 p.8",
+            "E15 p.11",
+            "E15 p.14",
+            "E15 p.15",
+            "E15 p.25"
+          ],
+          "trap": "Pegadinha 5: generalização normativa trocada por definição.",
+          "x": {
+            "e": "A generalização afirma algo sobre todos os membros de uma classe; a definição diz o que a classe é. Só a definição admite inversão (“definição dá meia-volta”): “Proposição é toda matéria sujeita à deliberação da Câmara” volta como “toda matéria sujeita à deliberação da Câmara é proposição”, enquanto “Toda proposição deverá ser redigida com clareza” (RICD, art. 100, § 2º) impõe uma regra e não volta. O mesmo artigo traz, portanto, definição no caput e generalização normativa no § 2º.",
+            "trap": "Pegadinha 5: generalização normativa trocada por definição. “Toda proposição deve ser clara” não diz o que é proposição.",
+            "src": "Etapa 15 · Cap. 3.8, p. 8, 11, 14, 15, 25 (flashcard)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.3",
+          "t": "Definição × descrição",
+          "n": "O que é? (classe, traço distintivo, vale para todos) × Como é? (objeto determinado, partes e propriedades)",
+          "conceito": "A definição escolhe os traços que distinguem a classe e admite inversão; a descrição escolhe traços que caracterizam um objeto, mesmo que não o distingam; definição enciclopédica longa é zona de fronteira, decidida pelo conjunto do trecho.",
+          "refs": [
+            "E15 p.7",
+            "E15 p.9",
+            "E15 p.11",
+            "E15 p.14"
+          ],
+          "trap": "Pegadinha 4: atribuir propriedades a objeto determinado não é defini-lo.",
+          "x": {
+            "e": "Definição trata de uma classe, escolhe os traços que a distinguem das demais, vale para todo membro e admite inversão; responde “o que é?”. Descrição trata, em regra, de um objeto determinado, escolhe traços que o caracterizam mesmo que não o distingam, vale só para ele e não admite inversão; responde “como é?”. Há zona de fronteira: uma definição enciclopédica longa, que enumera propriedades do referente, aproxima-se da descrição; decida pelo conjunto do trecho.",
+            "ex": "“Ata é o instrumento utilizado para o registro expositivo dos fatos…” (vale para toda ata: define) × “A ata da reunião de ontem tem duas páginas…” (vale para aquela: descreve). Item real Q2 (Rousseau, Inoversasul 2025, Certo): definição do pacto seguida da enumeração de qualidades.",
+            "trap": "Pegadinha 4: atribuir propriedades a um objeto determinado não é defini-lo.",
+            "src": "Etapa 15 · Cap. 3.8, p. 7, 9, 11, 14, 20, 22"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.4",
+          "t": "Descrição × narração e descrição × prescrição",
+          "n": "Propriedades simultâneas × ações encadeadas no tempo; 'deverá ser redigida' prescreve, não descreve",
+          "conceito": "Descrever atribui propriedades; narrar encadeia ações no tempo (Cap. 6.1); enunciado com 'deverá' impõe requisitos e é generalização normativa, não descrição.",
+          "refs": [
+            "E15 p.11",
+            "E15 p.14",
+            "E15 p.17",
+            "E15 p.19"
+          ],
+          "trap": "Pegadinha 13: descrição trocada por narração.",
+          "x": {
+            "e": "A descrição atribui propriedades que coexistem (por exemplo, o texto final “é corrido, traz o nome de cada orador em destaque e indica entre parênteses as manifestações”); a narração encadeia ações no tempo (Cap. 6.1). O enunciado com “deverá” (RICD, art. 100, § 2º) impõe requisitos e é generalização normativa, não descrição, ainda que fale de características do documento.",
+            "trap": "Pegadinha 13: descrição trocada por narração. Item inédito 14 (Errado): “deverá ser redigida” prescreve, não descreve.",
+            "src": "Etapa 15 · Cap. 3.8, p. 11, 14, 17, 19 (itens inéditos 11 e 14; gab. p. 19)",
+            "div": [
+              "Item real Q1 (SLU/DF, Certo): a apostila chama de “especificação/descrição” uma sequência de ações (desparafusa, crava, arranca), que, pelo próprio quadro descrição × narração (p. 11), se aproximaria de narração ou do par processo::passo. Tensão não resolvida; o verbo do item é “detalha”."
+            ]
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.5",
+          "t": "Marcadores polissêmicos e alvo da relação",
+          "n": "como (exemplo, comparação, conformidade, causa); contraste com entretanto/contudo não exemplifica; achar o alvo",
+          "conceito": "O mesmo marcador pode cumprir funções diferentes, e um parágrafo aberto por conector de contraste opõe-se ao anterior ou o restringe; antes de classificar, pergunte o que o trecho generaliza, especifica ou exemplifica.",
+          "refs": [
+            "E15 p.14",
+            "E15 p.15",
+            "E15 p.19"
+          ],
+          "trap": "Pegadinhas 7, 8 e 9: 'como' de vários sentidos; alvo trocado; contraste lido como exemplo.",
+          "x": {
+            "e": "O mesmo marcador cumpre funções diferentes: “como” pode exemplificar (órgãos como a biblioteca), comparar (claro como água), indicar conformidade (como dispõe o art. 100) ou causa (como chovia, adiou-se). Parágrafo aberto por conector de contraste (entretanto, contudo) não exemplifica o anterior: opõe-se a ele ou o restringe. Antes de classificar, pergunte o que o trecho generaliza, especifica ou exemplifica, pois o exemplo ilustra a afirmação vizinha, que nem sempre é o tópico do parágrafo.",
+            "ex": "Item inédito 20 (Errado): “Entretanto” marca contraste; o 2º parágrafo traz os casos em que a regra do 1º não se aplica. Item real Q10 (TSE CPNU-JE 2024, Errado): o “mas” restringe só o último tipo de ficção, não se opõe à lista.",
+            "trap": "Pegadinhas 7, 8 e 9: “como” de vários sentidos, alvo trocado e contraste lido como exemplo.",
+            "src": "Etapa 15 · Cap. 3.8, p. 14, 15, 18, 19, 22–23",
+            "div": [
+              "O comentário da Q10 (p. 23) diz que o parágrafo “especifica por três exemplos de tipos”, misturando os rótulos que a apostila manda separar (especificação × exemplificação)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5",
+      "t": "Organização retórica na Câmara e na prova",
+      "n": "RICD e manuais definem, especificam e exemplificam; mapear o parágrafo; molde discursivo; formatos Cebraspe",
+      "conceito": "Os textos oficiais da Câmara seguem moldes retóricos reconhecíveis, e a mesma análise serve para ler itens, mapear parágrafos e escrever a discursiva.",
+      "refs": [
+        "E15 p.12",
+        "E15 p.13",
+        "E15 p.14",
+        "E15 p.19",
+        "E15 p.23"
+      ],
+      "x": {
+        "e": "Os textos oficiais da Câmara seguem moldes retóricos reconhecíveis: o RICD define e depois especifica, e o manual abre cada modelo de documento por definição. A mesma análise serve a três tarefas: ler itens, mapear parágrafos e escrever a discursiva. A apostila não localizou itens reais rotulados com o tópico; os formatos de cobrança são projeção (◐).",
+        "src": "Etapa 15 · Cap. 3.8, p. 12–14, 19–23"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.1",
+          "t": "RICD e manuais da Câmara",
+          "n": "Art. 100: caput define, § 1º especifica, § 2º generaliza; art. 126 define parecer; art. 63, p.ú.: ata em incisos; manual: definição + 'deve conter as seguintes partes'",
+          "conceito": "Fatos conferidos pela apostila em texto oficial: o RICD define e depois especifica; enumera em incisos; o manual da Câmara abre cada modelo por definição; o MRPR (10.6) rotula exemplos de siglas; o relatório de atividades (3.4.12) pede dados agregados, isto é, generalização. A leitura retórica de cada fato é comentário da apostila.",
+          "refs": [
+            "E15 p.8",
+            "E15 p.13",
+            "E15 p.17",
+            "E15 p.25"
+          ],
+          "trap": "§ 1º do art. 100 especifica o caput; § 2º não descreve: prescreve.",
+          "x": {
+            "e": "Fatos que a apostila conferiu em texto oficial (✓): o art. 100 do RICD define proposição no caput e indica, no § 1º, em que ela poderá consistir; o art. 126 define parecer; o art. 63, parágrafo único, enumera em cinco incisos o padrão da ata de Comissão (“de que conste o seguinte”), especificação por discriminação; o manual da Câmara abre cada um dos treze modelos de documento por definição, segue com “deve conter as seguintes partes” e termina com observações; o MRPR (item 10.6) rotula com “Exemplo” os casos de siglas; o relatório de atividades (manual, 3.4.12) pede dados agregados, isto é, generalização. A leitura retórica de cada fato é comentário da apostila.",
+            "trap": "O § 1º do art. 100 especifica o caput (por analogia); o § 2º não descreve: prescreve, generalizando.",
+            "src": "Etapa 15 · Cap. 3.8, p. 8, 13, 17, 19, 25",
+            "div": [
+              "A LC nº 95/1998 não rege o RICD; ler o § 1º como especificação é analogia (item inédito 13, gab. p. 19)."
+            ],
+            "lac": [
+              "Normas internas sobre a estrutura de sumários de discursos (subitem 2.7 do edital): não localizadas em fonte aberta (apostila, p. 13)."
+            ]
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.2",
+          "t": "Mapear o parágrafo em quatro passos",
+          "n": "Achar a afirmação mais ampla; perguntar o que cada período faz com o anterior; testar marcadores; montar o esquema",
+          "conceito": "Procedimento de leitura: localizar a generalização (tópico frasal), atribuir função a cada período, aplicar os testes de troca e montar o esquema hierárquico, notando que períodos podem ligar-se a um período intermediário, e não ao primeiro.",
+          "refs": [
+            "E15 p.12"
+          ],
+          "x": {
+            "e": "Procedimento da apostila para mapear um parágrafo, em quatro passos: (1) achar a afirmação mais ampla (a generalização, que é o tópico frasal); (2) perguntar, a cada período seguinte, o que ele faz com o anterior; (3) testar os marcadores por troca (“a saber” por “por exemplo” muda o sentido?); (4) montar o esquema hierárquico. Períodos podem ligar-se a um período intermediário, e não ao primeiro: no exemplo, os períodos 4 e 5 ligam-se ao 3.",
+            "ex": "Parágrafo do ofício: (1) generaliza; (2) define “padrão”; (3) especifica as oito partes; (4) exemplifica com o assunto, parte breve; (5) descreve o texto, parte longa, em contraste com o 4.",
+            "src": "Etapa 15 · Cap. 3.8, p. 12"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.3",
+          "t": "Molde da resposta discursiva",
+          "n": "Generalização → definição → especificação → exemplo; não definir por exemplo; ressalvar o que vale em regra; anunciar o número",
+          "conceito": "Em resposta de até 20 linhas, a sequência situa o tema, mostra domínio do conceito, dá critérios ou partes e concretiza; a discursiva-modelo pede função dos períodos com marcas, distinção especificação × exemplificação e período descritivo justificado.",
+          "refs": [
+            "E15 p.12",
+            "E15 p.13",
+            "E15 p.23",
+            "E15 p.24"
+          ],
+          "x": {
+            "e": "Em resposta de até 20 linhas, a sequência generalização, definição, especificação e exemplo costuma dar conta de um quesito conceitual: situa o tema, mostra domínio do conceito, dá critérios ou partes e concretiza. Três cuidados: não definir por exemplo, não generalizar sem ressalva o que só vale em regra (“em regra” em vez de “sempre”) e anunciar o número ao especificar. A discursiva-modelo (15 pontos) pede a função dos períodos com as marcas, a diferença entre especificação e exemplificação e um período descritivo justificado.",
+            "trap": "Erros que derrubam nota, segundo a apostila: chamar de descrição o período que define, dizer que o período que anuncia número “dá exemplos”, classificar sem apontar a marca, escrever período narrativo em vez de descritivo, esquecer a justificativa e passar de 20 linhas.",
+            "src": "Etapa 15 · Cap. 3.8, p. 12–13, 23–24"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.4",
+          "t": "Como o Cebraspe cobra o tópico",
+          "n": "Função de período, de marcador e de parágrafo; classificação do trecho; reescrita; pontuação; itens reais 2019–2026",
+          "conceito": "A apostila não localizou itens reais rotulados com o tópico e projeta formatos (◐); traz 10 itens de provas (Cebraspe 2019–2026, alguns adaptados) que cobram 'detalha', 'define', 'exemplifica', 'especifica' e dois-pontos enumerativos.",
+          "refs": [
+            "E15 p.6",
+            "E15 p.7",
+            "E15 p.9",
+            "E15 p.10",
+            "E15 p.14",
+            "E15 p.19",
+            "E15 p.20",
+            "E15 p.21",
+            "E15 p.22"
+          ],
+          "x": {
+            "e": "A apostila não localizou itens reais rotulados com este tópico e projeta (◐) os formatos prováveis: função de período, função de marcador, relação entre parágrafos, classificação do trecho, reescrita, pontuação e discursiva. Traz 10 itens de provas anteriores (Cebraspe 2019–2026, alguns adaptados de outras bancas) que cobram “detalha”, “define”, “exemplifica”, “especifica” e dois-pontos enumerativos. Gabaritos na apostila: Q1 C, Q2 C, Q3 C, Q4 E, Q5 E, Q6 C, Q7 C, Q8 C, Q9 C, Q10 E.",
+            "ex": "Enunciados típicos projetados (◐): “O terceiro período exemplifica a ideia apresentada no segundo”; “A expressão a saber introduz uma enumeração exemplificativa” (incremento: pelo teste da troca, “a saber” introduz lista fechada, não exemplificativa); “Os dois-pontos introduzem especificação”.",
+            "trap": "Os itens reais misturam usos: “define e categoriza” em sentido largo (Q3), “detalha” para sequência de ações (Q1) e “restringe” pelo “mas” (Q10). Leia o verbo do item e o alvo da relação.",
+            "src": "Etapa 15 · Cap. 3.8, p. 2, 14, 19–23",
+            "div": [
+              "Item real Q1 (SLU/DF, Certo): tensão entre especificação/descrição e narração; ver r4.4.",
+              "Item real Q3: “definir e categorizar” em sentido largo; ver r3.2.",
+              "Comentário da Q10 (p. 23) mistura “especifica” e “exemplos”; ver r4.5.",
+              "Q4: gabarito Errado “oficial” só segundo a apostila, não conferido no caderno original; ver r3.1.3."
+            ],
+            "lac": [
+              "A apostila não localizou itens reais rotulados como “organização retórica” com caderno e gabarito; os formatos de cobrança são projeção (◐)."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "generalização::especificação é um dos seis pares da elaboração",
+      "de": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.4",
+      "para": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2"
+    },
+    {
+      "rotulo": "abstração::exemplo é o par da exemplificação",
+      "de": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.4",
+      "para": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1"
+    },
+    {
+      "rotulo": "fragmentação realiza todo::parte; qualificação, objeto::atributo (◐)",
+      "de": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.2",
+      "para": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.4"
+    },
+    {
+      "rotulo": "LC 95 prescreve a ordem lógica; o RICD a exibe no art. 100 (por analogia: a LC 95 não rege o RICD)",
+      "de": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.3",
+      "para": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.1"
+    },
+    {
+      "rotulo": "número anunciado e 'a saber' fecham a lista",
+      "de": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2.2",
+      "para": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.1"
+    },
+    {
+      "rotulo": "a inversão separa definição de generalização",
+      "de": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.4",
+      "para": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.2"
+    },
+    {
+      "rotulo": "hiperonímia apoia a generalização e encadeia definições",
+      "de": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1.3",
+      "para": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.2"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03": {}
+  }
+}

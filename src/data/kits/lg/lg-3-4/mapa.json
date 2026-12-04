@@ -1,0 +1,1199 @@
+{
+  "topico": "lg-3-4",
+  "materia": "lg",
+  "centro": "Relações coesivas: referência, substituição, elipse, repetição",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1",
+      "t": "Referência: direção e formas",
+      "n": "Termo que só se interpreta por outro; anáfora, catáfora e exófora",
+      "conceito": "Referência é a relação em que um termo depende de outro para ser interpretado; o apoio pode estar antes, depois ou fora do texto.",
+      "refs": [
+        "E11 p.2",
+        "E11 p.3",
+        "E11 p.4",
+        "A5 p.10",
+        "A5 p.12",
+        "A5 p.14"
+      ],
+      "x": {
+        "e": "Bloco sobre a referência, o primeiro mecanismo do edital. Referência é a relação em que um termo só se interpreta por meio de outro: “Ele o entregou a ela ali” é gramatical, mas vazio, até se saber quem, o quê, a quem e onde. A direção do apoio (antes, depois ou fora do texto) dá o nome (anáfora, catáfora, exófora); o MRPR fixa a regra de este × esse para cada direção, e a apostila lista as formas da língua que fazem referência.",
+        "ex": "“Faltou quórum. Isso adiou a votação.”: isso só se entende pelo fato dito na frase anterior.",
+        "trap": "Tratar toda referência como coesiva: só a endofórica (apoio dentro do texto) amarra uma parte do texto a outra.",
+        "src": "Etapa 11 · Cap. 3.4, p. 2–4, 9–10, 12–13; 5. Coesão e coerência textual. Relaç.txt, p. 10, 12, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.1",
+          "t": "Definição do MRPR e três direções",
+          "n": "MRPR 3.4: termos que se relacionam a outros necessários à sua interpretação",
+          "conceito": "O MRPR define referência pela dependência interpretativa, e a direção do apoio separa anáfora, catáfora e exófora; só as endofóricas são coesivas.",
+          "refs": [
+            "E11 p.3"
+          ],
+          "x": {
+            "e": "O MRPR (item 3.4) define referência pela dependência: são os “termos que se relacionam a outros necessários à sua interpretação”. A direção do apoio separa três casos: para trás no texto (anáfora), para a frente no texto (catáfora) e para fora do texto, na situação de comunicação (exófora, ou dêixis). Anáfora e catáfora formam a referência endofórica (endo = dentro); a exofórica (exo = fora) depende de quem fala, onde e quando. Só a endófora é coesiva (distinção de Halliday e Hasan, conferida pela apostila em Al-Khalidy, 2025).",
+            "ex": "MRPR: “O Deputado evitou a instalação da CPI [...]. Ele aguardou a decisão do Plenário” (anáfora); “O TCU apontou estas irregularidades: falta de assinatura...” (catáfora); “Este Departamento solicita...” (exófora, MRPR 11.10.1).",
+            "trap": "Item que troca a direção (dá catáfora como anáfora) ou que afirma que a referência à situação também é coesiva.",
+            "src": "Etapa 11 · Cap. 3.4, p. 3, 9, 10; 5. Coesão e coerência textual. Relaç.txt, p. 10, 12"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.1.1",
+              "t": "Anáfora: apoio no já dito",
+              "n": "O Deputado evitou a CPI [...]. Ele aguardou a decisão",
+              "conceito": "Anáfora é a referência que aponta para trás, para algo já mencionado no texto.",
+              "refs": [
+                "E11 p.3",
+                "A5 p.12"
+              ],
+              "x": {
+                "e": "Anáfora é a referência cujo apoio já foi dito: o pronome ou a expressão aponta para trás, para algo mencionado antes, e o leitor volta no texto para interpretá-lo. No exemplo do MRPR, “Ele” retoma “O Deputado”; a CPI é a Comissão Parlamentar de Inquérito. Mnemônico da fonte: ANA volta.",
+                "ex": "A aula 5 (p.12): “Acordo todos os dias às 5 horas. Isso faz toda a diferença”: isso retoma a frase inteira.",
+                "src": "Etapa 11 · Cap. 3.4, p. 3, 13–14; 5. Coesão e coerência textual. Relaç.txt, p. 12"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.1.2",
+              "t": "Catáfora: apoio no que virá",
+              "n": "O TCU apontou estas irregularidades: falta de assinatura...",
+              "conceito": "Catáfora é a referência que aponta para a frente, para algo que o texto ainda vai dizer (o seguinte, estas razões:, isto:).",
+              "refs": [
+                "E11 p.3",
+                "E11 p.10",
+                "E11 p.13",
+                "A5 p.12"
+              ],
+              "trap": "Catáfora dada como anáfora: 'o seguinte' e 'isto:' avançam, não retomam (pegadinha 3; item 19 da apostila).",
+              "x": {
+                "e": "Catáfora é a referência cujo apoio ainda virá: o termo antecipa algo que o texto vai dizer em seguida, quase sempre com este(a), isto, o seguinte, estas razões: ou dois-pontos. No exemplo do MRPR, “estas irregularidades” anuncia a lista “falta de assinatura e de identificação no documento”. Mnemônico: CATA avança (a aula 5 usa a catapulta que lança para a frente). DIVERGÊNCIA registrada, não resolvida: a aula 5 (p.12) define a coesão catafórica como a que antecipa termo “que já foi mencionado anteriormente”, contradição interna, pois o exemplo (“Mentalizo isto diariamente: ser aprovado logo”) e o bizu da mesma página mostram que o apoio vem depois; o kit segue a Etapa 11 (p.3), fonte primária.",
+                "ex": "“O Diretor iniciou o discurso com esta informação: a partir de amanhã, o uso do crachá será obrigatório.” (MRPR 11.10.3).",
+                "trap": "Catáfora dada como anáfora (pegadinha 3; item 19 da apostila): “o seguinte”, “estas razões:” e “isto:” apontam para a frente. No item 19, “o seguinte” não retoma o período anterior: seu conteúdo vem depois dos dois-pontos.",
+                "src": "Etapa 11 · Cap. 3.4, p. 3, 10, 13, 17–18; 5. Coesão e coerência textual. Relaç.txt, p. 12"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.1.3",
+              "t": "Exófora (dêixis): apoio na situação",
+              "n": "Este Departamento solicita... (MRPR 11.10.1); só a endófora é coesiva",
+              "conceito": "Exófora é a referência à situação de comunicação, fora do texto; anáfora e catáfora são endofóricas e só elas amarram uma parte do texto a outra.",
+              "refs": [
+                "E11 p.3",
+                "E11 p.9",
+                "E11 p.10",
+                "A5 p.10",
+                "A5 p.22"
+              ],
+              "x": {
+                "e": "Exófora (ou dêixis) é a referência a elementos da situação de comunicação (quem fala, para quem, onde, quando), e não a algo dito no texto; o sentido só se fecha olhando o contexto de produção. Como o apoio está fora do texto, ela não amarra uma parte do texto a outra: só a endófora (anáfora e catáfora) é coesiva. No exemplo do MRPR, “Este Departamento” é o de quem escreve o documento.",
+                "ex": "A aula 5: “hoje” em jornal é a data da publicação; “amanhã”, em “Vamos almoçar amanhã”, depende de quando se lê; “aqui”, no título “INOVAÇÃO? AQUI NÃO!”, é o Brasil, local presumido de quem escreve.",
+                "trap": "Item sobre “Você” genérico: no SEE-PE 2023 (gabarito CERTO) o “Você” da fala citada equivale a “alguém” e não aponta para um interlocutor específico, logo não é dêixis a uma pessoa determinada nem tem antecedente no texto (Etapa 11, p.21).",
+                "src": "Etapa 11 · Cap. 3.4, p. 3, 9–10, 19, 21; 5. Coesão e coerência textual. Relaç.txt, p. 10–11, 22"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.2",
+          "t": "Este × esse no MRPR",
+          "n": "MRPR 11.10.3: este anuncia e designa o próprio texto; esse retoma",
+          "conceito": "Na redação oficial, o demonstrativo tem regra por direção: este para o que ainda será dito e para o próprio texto; esse para o que já foi dito.",
+          "refs": [
+            "E11 p.3",
+            "E11 p.10",
+            "E11 p.12",
+            "E11 p.13",
+            "A5 p.12"
+          ],
+          "x": {
+            "e": "O MRPR (11.10.3) dá uma regra de demonstrativos para cada direção da referência: este(a)/isto introduz o que ainda será mencionado (catáfora) e designa o próprio texto em que se escreve; esse(a)/isso retoma o que já foi mencionado (anáfora). Mnemônico da fonte: “este anuncia, esse retoma”. Em item de redação oficial, vale essa regra, ainda que a escrita corrente e o próprio MRPR (11.6) usem este para retomar.",
+            "ex": "“Encaminho a Vossa Excelência este relatório” (o que acompanha o ofício) × “Esse entendimento foi confirmado...” (o já exposto).",
+            "trap": "Julgar item de redação oficial pelo uso corrente de este (como retomada) e não pela regra do manual.",
+            "src": "Etapa 11 · Cap. 3.4, p. 3, 10, 12–13; 5. Coesão e coerência textual. Relaç.txt, p. 12–13"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.2.1",
+              "t": "Este: catáfora e o próprio texto",
+              "n": "com esta informação: ...; Esta ata estará disponível...",
+              "conceito": "Este(a)/isto introduz o que ainda será mencionado e designa o documento em que se escreve.",
+              "refs": [
+                "E11 p.3",
+                "E11 p.12"
+              ],
+              "x": {
+                "e": "Este(a) e isto têm dois usos no manual: anunciar o que vem a seguir (catáfora, como em “com esta informação:”) e designar o próprio documento em que se escreve (“Esta ata estará disponível em nosso sítio eletrônico”). Em ambos, o referente está adiante ou no próprio texto, e não em algo já dito.",
+                "ex": "“Esta ata estará disponível em nosso sítio eletrônico.” (MRPR, 11.10.3).",
+                "src": "Etapa 11 · Cap. 3.4, p. 3, 12; 5. Coesão e coerência textual. Relaç.txt, p. 13"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.2.2",
+              "t": "Esse: anáfora",
+              "n": "O ofício já está pronto. Esse documento trata da nomeação...",
+              "conceito": "Esse(a)/isso retoma o que já foi mencionado; mnemônico da fonte: 'este anuncia, esse retoma'.",
+              "refs": [
+                "E11 p.3",
+                "E11 p.13"
+              ],
+              "x": {
+                "e": "Esse(a) e isso retomam o que já foi mencionado (anáfora). O exemplo do manual: “O ofício já está pronto. Esse documento trata da nomeação dos novos servidores”: esse documento retoma o ofício citado. Mnemônico: este anuncia, esse retoma.",
+                "ex": "“O ofício já está pronto. Esse documento trata da nomeação dos novos servidores.”",
+                "src": "Etapa 11 · Cap. 3.4, p. 3, 13; 5. Coesão e coerência textual. Relaç.txt, p. 12"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.2.3",
+              "t": "Este anafórico: uso real e tradição",
+              "n": "Divergência 4: este = mais próximo, aquele = mais distante; MRPR 11.6 usa deste",
+              "conceito": "Na escrita corrente e na tradição gramatical este também retoma (o mais próximo, em par com aquele); em item de redação oficial vale a regra do MRPR, que porém usa 'deste' para o último citado em 11.6.",
+              "refs": [
+                "E11 p.3",
+                "E11 p.10"
+              ],
+              "trap": "Item de redação oficial julgado pela regra do manual, não pelo uso corrente.",
+              "x": {
+                "e": "DIVERGÊNCIA 4, registrada e não resolvida: a tradição gramatical aceita este para o termo mais próximo e aquele para o mais distante, quando se retomam dois antecedentes, e o uso real oscila; o MRPR 11.10.3 reserva este para o que será dito, mas o próprio MRPR 11.6 usa “deste” para retomar o último citado (“a exoneração deste”). Para a prova: em redação oficial, vale a regra do manual.",
+                "ex": "MRPR 11.6: “O Ministro comunicou a seu secretariado a exoneração deste”: deste = o último citado (o secretariado), mesmo com este anafórico.",
+                "trap": "Item de redação oficial julgado pela regra do manual, não pelo uso corrente; e não confundir: deste retoma o último citado, não o primeiro (pegadinha 11).",
+                "src": "Etapa 11 · Cap. 3.4, p. 3, 10, 12–13; 5. Coesão e coerência textual. Relaç.txt, p. 13"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.3",
+          "t": "Formas que fazem referência",
+          "n": "Halliday e Hasan: pessoal, demonstrativa e comparativa",
+          "conceito": "Em português, a referência se faz por pronomes, numerais, indefinidos, advérbios, comparativos e pelo artigo definido; a tripartição de Halliday e Hasan é marcada na fonte como lição corrente.",
+          "refs": [
+            "E11 p.3",
+            "E11 p.4",
+            "E11 p.9",
+            "A5 p.14",
+            "A5 p.22"
+          ],
+          "x": {
+            "e": "Em português, a referência se faz por pronomes (pessoais, possessivos, demonstrativos, relativos), numerais e indefinidos, advérbios, comparativos e pelo artigo definido (o salto de um para o). A apostila apresenta a tripartição de Halliday e Hasan (referência pessoal, demonstrativa e comparativa) marcada como ◐ (lição corrente, a verificar): é teoria de apoio, e não texto do MRPR.",
+            "ex": "“Havia duas emendas. Ambas foram rejeitadas.”; “Foi ao Senado. Lá, encontrou o relator.”; “Usou o mesmo argumento.”",
+            "trap": "Reduzir a referência aos pronomes pessoais: artigo definido, advérbios, numerais e comparativos também retomam.",
+            "src": "Etapa 11 · Cap. 3.4, p. 3–4, 9; 5. Coesão e coerência textual. Relaç.txt, p. 14, 22"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.3.1",
+              "t": "Pronomes pessoais, possessivos, demonstrativos, relativos",
+              "n": "ele, o, lhe; seu, dele; este, isso, tal; que, o qual, cujo, onde",
+              "conceito": "As quatro classes pronominais retomam ou antecipam um termo; o relativo retoma o antecedente e ao mesmo tempo abre oração adjetiva.",
+              "refs": [
+                "E11 p.3",
+                "E11 p.20",
+                "A5 p.14"
+              ],
+              "x": {
+                "e": "As quatro classes de pronomes retomam ou antecipam um termo: pessoais (ele, o, lhe), possessivos (seu, dele), demonstrativos (este, isso, tal, e o no sentido de “aquilo”) e relativos (que, o qual, cujo, onde). O relativo retoma o antecedente e, ao mesmo tempo, introduz uma oração subordinada adjetiva (a que qualifica o antecedente).",
+                "ex": "“O relator chegou. A Mesa o aguardava.”; “o projeto que foi aprovado”; Cebraspe 2024 (BCB): “o qual” retoma “um antigo sistema ‘binário’” (certo).",
+                "src": "Etapa 11 · Cap. 3.4, p. 3, 20–21; 5. Coesão e coerência textual. Relaç.txt, p. 14"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.3.2",
+              "t": "Numerais, indefinidos, advérbios e comparativos",
+              "n": "ambos, o primeiro, outro; lá, ali, assim; mesmo, igual, semelhante",
+              "conceito": "Numerais e indefinidos retomam por ordem ou quantidade; advérbios retomam lugar ou modo; comparativos ligam um termo a outro já dito por semelhança.",
+              "refs": [
+                "E11 p.3",
+                "E11 p.4",
+                "A5 p.22"
+              ],
+              "x": {
+                "e": "Três recursos menos óbvios fazem referência: numerais e indefinidos retomam por ordem ou quantidade (o primeiro, ambos, outro, todos); advérbios retomam lugar, tempo ou modo (lá, ali, então, assim); comparativos ligam um termo a outro já dito por semelhança (mesmo, igual, semelhante).",
+                "ex": "“Havia duas emendas. Ambas foram rejeitadas.” (ambas = as duas emendas).",
+                "trap": "PC-DF 2025 (gabarito ERRADO): “dois setores” (sociedade e instituições de defesa) parece retomar “as duas esferas” (soberania e políticas ambientais), mas aponta para outro par; numeral mais substantivo não prova retomada (Etapa 11, p.19 e 21).",
+                "src": "Etapa 11 · Cap. 3.4, p. 3–4, 19–21; 5. Coesão e coerência textual. Relaç.txt, p. 22"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.3.3",
+              "t": "Artigo definido: um → o",
+              "n": "Apresentou um projeto. O projeto prevê...",
+              "conceito": "A passagem do indefinido para o definido já é referência: o artigo definido manda o leitor procurar no texto algo já apresentado.",
+              "refs": [
+                "E11 p.4",
+                "A5 p.14"
+              ],
+              "x": {
+                "e": "A passagem do artigo indefinido para o definido já é referência: “um projeto” apresenta o referente; “o projeto” avisa ao leitor que deve procurar no texto algo já apresentado. Incremento do mapa, não afirmado pela apostila neste quadro: o artigo definido também pode indicar um referente que o leitor reconhece sem ele ter sido citado (ver anáfora indireta, r2.3.2).",
+                "ex": "“Apresentou um projeto. O projeto prevê...”",
+                "src": "Etapa 11 · Cap. 3.4, p. 4; 5. Coesão e coerência textual. Relaç.txt, p. 14–15"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2",
+      "t": "Antecedente e retomadas não literais",
+      "n": "Três testes C-S-S, anáfora indireta, encapsulamento e recategorização",
+      "conceito": "Achar o antecedente exige testes e atenção a retomadas que não repetem palavra alguma: referentes novos ancorados, trechos resumidos e referentes transformados.",
+      "refs": [
+        "E11 p.4",
+        "E11 p.5",
+        "E11 p.11",
+        "E11 p.13",
+        "A5 p.22",
+        "A5 p.56"
+      ],
+      "x": {
+        "e": "Bloco sobre como achar o antecedente e sobre as retomadas que não repetem palavra alguma. Três testes (concordância, substituição, sentido) confirmam o antecedente; o nome mais próximo nem sempre é o certo. Algumas retomadas apresentam um referente novo apoiado em algo dito (anáfora indireta), resumem um trecho inteiro (encapsulamento) ou transformam o referente (recategorização).",
+        "ex": "“A comissão visitou uma escola. A diretora mostrou as salas.”: a diretora não foi citada, mas o leitor a aceita porque escolas têm diretora.",
+        "trap": "Escolher o antecedente pela proximidade, ou tomar uma expressão como retomada de termo expresso quando ela resume um trecho ou apresenta referente novo.",
+        "src": "Etapa 11 · Cap. 3.4, p. 4–5, 11–13, 20; 5. Coesão e coerência textual. Relaç.txt, p. 22, 56"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.1",
+          "t": "Três testes do antecedente",
+          "n": "C-S-S: concordância, substituição, sentido",
+          "conceito": "O antecedente se confirma por concordância de gênero e número, pela troca do pronome pelo candidato e pelo que o conteúdo da frase exige.",
+          "refs": [
+            "E11 p.4",
+            "E11 p.13",
+            "E11 p.21"
+          ],
+          "x": {
+            "e": "Mnemônico C-S-S. Concordância: o pronome concorda em gênero e número com o termo retomado. Substituição: põe-se o candidato no lugar do pronome e, se a frase continua fazendo sentido no contexto, ele é o antecedente. Sentido: entre dois candidatos que concordam, vale o que o conteúdo da frase exige. Se nenhum teste decide, há ambiguidade.",
+            "ex": "SEE-PE 2023 (certo): “ela” retoma “Suelaine Carneiro”, pois concorda, é o único referente feminino singular possível e a substituição mantém o sentido (“De acordo com Suelaine...”).",
+            "src": "Etapa 11 · Cap. 3.4, p. 4, 13, 21; 5. Coesão e coerência textual. Relaç.txt, p. 14"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.1.1",
+              "t": "Concordância em gênero e número",
+              "n": "Elas não retoma o relator; cuja concorda com a coisa possuída",
+              "conceito": "O pronome concorda com o termo retomado; os quais não retoma nome singular e cuja concorda com o possuído, não com o possuidor.",
+              "refs": [
+                "E11 p.4",
+                "E11 p.13"
+              ],
+              "trap": "Concordância ignorada (pegadinha 2).",
+              "x": {
+                "e": "Primeiro teste: o pronome tem de combinar em gênero (masculino ou feminino) e número (singular ou plural) com o termo que retoma. Assim, elas não retoma “o relator”, e os quais não retoma nome singular. No relativo cujo, a concordância é com a coisa possuída (o que vem logo depois de cujo), e não com o possuidor (o antecedente).",
+                "ex": "“Elas” não retoma “o relator” (masculino singular).",
+                "trap": "Concordância ignorada (pegadinha 2): item que faz os quais retomar nome singular, ou cujo concordar com o possuidor.",
+                "src": "Etapa 11 · Cap. 3.4, p. 4, 13; 5. Coesão e coerência textual. Relaç.txt, p. 14"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.1.2",
+              "t": "Substituição pelo candidato",
+              "n": "Ponha o candidato no lugar do pronome e leia",
+              "conceito": "Se a frase continua fazendo sentido no contexto com o candidato no lugar do pronome, ele é o antecedente.",
+              "refs": [
+                "E11 p.4",
+                "E11 p.21"
+              ],
+              "x": {
+                "e": "Segundo teste: troca-se o pronome pelo candidato a antecedente e relê-se a frase; se continua com sentido no contexto, o candidato é o antecedente. É o teste que a aula usa para confirmar, por exemplo, “o qual” = “esse sistema” no item do BCB e “Sua importância” = “a importância do capital social” no item do BNB.",
+                "ex": "Cebraspe 2022 (BNB), certo: “Sua importância” = “a importância do capital social”.",
+                "src": "Etapa 11 · Cap. 3.4, p. 4, 21; 5. Coesão e coerência textual. Relaç.txt, p. 14"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.1.3",
+              "t": "Sentido decide entre candidatos",
+              "n": "recebeu a ministra, mas ela não respondeu às perguntas",
+              "conceito": "Quando dois candidatos concordam, vale o que a cena exige; se nenhum teste decide, há ambiguidade.",
+              "refs": [
+                "E11 p.4"
+              ],
+              "x": {
+                "e": "Terceiro teste: quando dois candidatos concordam em gênero e número, decide o que a cena exige. Em “A comissão recebeu a ministra, mas ela não respondeu às perguntas”, comissão e ministra são femininos singulares, mas quem responde a perguntas, nessa cena, é a convidada. Se nem o sentido decide, a frase é ambígua (ver ambiguidade de referência, r6.2).",
+                "ex": "“A comissão recebeu a ministra, mas ela não respondeu às perguntas.”",
+                "src": "Etapa 11 · Cap. 3.4, p. 4"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.2",
+          "t": "Mais próximo não é o certo",
+          "n": "leu-o retoma o requerimento, não 'um projeto'",
+          "conceito": "O antecedente nem sempre é o nome mais próximo; no Texto 3.4-A os dois -o retomam o requerimento, e no item CD 2014 'nesse ponto' não retoma o trecho vizinho.",
+          "refs": [
+            "E11 p.4",
+            "E11 p.11",
+            "E11 p.12",
+            "E11 p.13",
+            "E11 p.20"
+          ],
+          "trap": "Antecedente mais próximo (pegadinha 1); Cebraspe 2014 CD, 'nesse ponto' (gabarito E).",
+          "x": {
+            "e": "O antecedente nem sempre é o nome mais próximo. No Texto 3.4-A, os dois “-o” de “leu-o” e “submeteu-o” retomam o requerimento (ou “o documento”), e não “um projeto”, que é o masculino singular mais próximo antes de leu-o; o teste de sentido decide (lê-se e submete-se ao Plenário o requerimento de urgência). No item Cebraspe 2014 (Câmara), “nesse ponto” não retoma o trecho vizinho “pôr em uso algumas regras do parlamentarismo”, e sim a recusa de aceitar regras que lhe retirariam o poder de nomear e demitir ministros (gabarito ERRADO).",
+            "ex": "Texto 3.4-A: “O Presidente leu-o em voz alta e submeteu-o ao Plenário.”",
+            "trap": "Antecedente mais próximo (pegadinha 1): item que afirma que “o pronome retoma ‘um projeto’” está errado. Cebraspe 2014 CD, “nesse ponto” (gabarito E).",
+            "src": "Etapa 11 · Cap. 3.4, p. 4, 11–13, 20; 5. Coesão e coerência textual. Relaç.txt, p. 14"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.3",
+          "t": "Anáfora direta × indireta",
+          "n": "mesmo referente × referente novo ancorado (associativa)",
+          "conceito": "A anáfora direta mantém um referente já apresentado; a indireta apresenta um referente novo como se fosse conhecido, apoiado em algo dito ou sabido.",
+          "refs": [
+            "E11 p.4",
+            "E11 p.10",
+            "E11 p.11",
+            "E11 p.13"
+          ],
+          "x": {
+            "e": "Dois modos de retomar. Na anáfora direta (correferencial), a expressão designa o mesmo ser já introduzido (uma escola → a escola, ela). Na anáfora indireta (associativa), a expressão apresenta como conhecido um referente novo, ancorado em algo dito ou sabido (uma escola → a diretora, as salas). Definições conferidas pela apostila em Custódio Filho (2012).",
+            "ex": "“A comissão visitou uma escola. A diretora mostrou as salas.”",
+            "trap": "Em item de prova, a anáfora indireta derruba a afirmação de que “a expressão X retoma termo expresso anteriormente”.",
+            "src": "Etapa 11 · Cap. 3.4, p. 4, 10–11, 13, 16–17"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.3.1",
+              "t": "Anáfora direta (correferencial)",
+              "n": "uma escola → a escola, ela",
+              "conceito": "A expressão de retomada designa o mesmo ser já introduzido no texto.",
+              "refs": [
+                "E11 p.4"
+              ],
+              "x": {
+                "e": "Correferencial quer dizer que a expressão de retomada e o termo retomado designam o mesmo ser (incremento, glosa do mapa: co = junto, referente = o ser designado). “Uma escola → a escola, ela”: o referente é o mesmo e já foi apresentado no texto.",
+                "ex": "“Um grupo de estudantes” → “Os jovens” (item 15, certo: outro nome para o mesmo referente, com artigo definido).",
+                "src": "Etapa 11 · Cap. 3.4, p. 4, 17"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.3.2",
+              "t": "Anáfora indireta (associativa)",
+              "n": "visitou uma escola. A diretora...; A votação; A guia",
+              "conceito": "O artigo definido apresenta como conhecido um referente nunca mencionado, ancorado por associação em outro (escola → diretora); não retoma termo expresso.",
+              "refs": [
+                "E11 p.4",
+                "E11 p.11",
+                "E11 p.16",
+                "E11 p.17"
+              ],
+              "trap": "Anáfora indireta dada como retomada de termo expresso (pegadinha 4; itens 2 e 16 da apostila).",
+              "x": {
+                "e": "Associativa quer dizer que o novo referente se liga a outro por associação do conhecimento comum: o artigo definido apresenta como conhecido algo que nunca foi mencionado (a diretora, as salas), porque escolas têm diretora e salas. A expressão não retoma termo expresso; liga-se ao termo-âncora.",
+                "ex": "Texto 3.4-D: “visitou a Câmara... A guia explicou-lhes...”: nenhuma guia foi mencionada; ancora em “visitou a Câmara” (item 16, errado). Texto 3.4-A: “A votação” se apoia em “submeteu-o ao Plenário”.",
+                "trap": "Anáfora indireta dada como retomada de termo expresso (pegadinha 4; itens 2 e 16 da apostila): no item 2, “indireta” aparece definida como retomada do mesmo referente, sem entidade nova (errado).",
+                "src": "Etapa 11 · Cap. 3.4, p. 4, 11, 16–17"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.4",
+          "t": "Expressões que resumem e avaliam",
+          "n": "Encapsulamento (rotulação), rótulo avaliativo e recategorização",
+          "conceito": "Uma expressão nominal pode retomar um trecho inteiro e dar-lhe nome; o nome escolhido pode julgar o fato ou transformar o referente.",
+          "refs": [
+            "E11 p.4",
+            "E11 p.5",
+            "E11 p.12",
+            "E11 p.13",
+            "A5 p.22",
+            "A5 p.56"
+          ],
+          "x": {
+            "e": "Uma expressão nominal pode retomar um trecho inteiro e lhe dar um nome (isso, esse fato, tal medida, essa decisão). O nome escolhido pode ser neutro, classificar o que foi dito ou avaliá-lo, e quando acrescenta ou altera atributos do referente há recategorização. Por trás está a referenciação, teoria que trata os referentes como objetos construídos no próprio texto.",
+            "ex": "“O governo adiou o repasse pela terceira vez. Esse descaso revoltou os prefeitos.”: esse descaso resume o fato todo e já o julga.",
+            "trap": "Tratar isso, esse fato e tal medida como retomada de um nome: o antecedente costuma ser uma oração ou um período.",
+            "src": "Etapa 11 · Cap. 3.4, p. 4–5, 9, 12–13, 21; 5. Coesão e coerência textual. Relaç.txt, p. 22, 56"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.4.1",
+              "t": "Encapsulamento: antecedente é oração",
+              "n": "isso, esse fato, tal medida, tudo isso; 'o fez' (CD 2014)",
+              "conceito": "Encapsular é retomar um trecho (oração ou período) por expressão que o resume; o antecedente de isso/esse fato costuma ser uma oração, não um nome. A aula 5 registra também o rótulo prospectivo, que antecipa.",
+              "refs": [
+                "E11 p.4",
+                "E11 p.5",
+                "E11 p.13",
+                "E11 p.20",
+                "A5 p.22",
+                "A5 p.56"
+              ],
+              "trap": "Isso com antecedente nominal (pegadinha 5); confundir encapsulamento com retomada de um nome (Não confunda).",
+              "x": {
+                "e": "Encapsulamento (ou rotulação) é retomar um trecho (oração ou período) por uma expressão nominal que o resume, como isso, esse fato, tal medida, tudo isso. O antecedente é, portanto, um trecho, e não um nome. ◐ O termo “encapsulamento/rotulação” é lição corrente da Linguística Textual, a verificar. A aula 5 registra também o rótulo prospectivo, que antecipa, em vez de retomar (“um encontro”, Koch & Elias, 2011). TENSÃO registrada, não resolvida: no gabarito da Q9 (TRF-6 2025, p.20), o comentário diz que “isso” encapsula a aproximação do ponto de não retorno e que “menos de 20 anos” é informação nova, enquanto o item, dado CERTO, fala em retomar “o período de tempo restante”; a apostila não concilia as duas formulações.",
+                "ex": "Cebraspe 2014 (CD), certo: o pronome “o” em “nenhuma revolução ou movimento o fez” retoma a ideia do predicado anterior (“trouxe nenhuma mudança efetivamente básica...”); Cebraspe 2025 (TRF-6): “isso” retoma a ideia da oração anterior.",
+                "trap": "“Isso” com antecedente nominal (pegadinha 5); confundir encapsulamento com retomada de um nome (Não confunda). No item 18 (certo), isso retoma o fato de ninguém ter sabido responder, e não um substantivo.",
+                "src": "Etapa 11 · Cap. 3.4, p. 4–5, 13, 17, 20; 5. Coesão e coerência textual. Relaç.txt, p. 12, 22, 56"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.4.2",
+              "t": "Rótulo avaliativo revela ponto de vista",
+              "n": "esse fato (neutro) × essa decisão × esse descaso; Essa pressa",
+              "conceito": "O substantivo do rótulo pode ser neutro, classificar (decisão, medida) ou avaliar (descaso, avanço, pressa), revelando a posição de quem escreve; ponte com fato × opinião.",
+              "refs": [
+                "E11 p.4",
+                "E11 p.5",
+                "E11 p.12",
+                "E11 p.21"
+              ],
+              "x": {
+                "e": "O substantivo do rótulo pode ser neutro (esse fato), classificar (essa decisão, essa medida) ou avaliar (esse descaso, esse avanço, essa pressa); o último revela o ponto de vista de quem escreve. Liga-se à distinção entre fato e opinião (Cap. 3.6).",
+                "ex": "Texto 3.4-A: “Essa pressa” resume votação rápida e pauta no dia seguinte e os julga; o autor poderia ter dito “essa rapidez” ou “essa agilidade”.",
+                "src": "Etapa 11 · Cap. 3.4, p. 4–5, 12, 21"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.4.3",
+              "t": "Recategorização e referenciação",
+              "n": "Retomada altera o referente; Koch, Marcuschi, Cavalcante",
+              "conceito": "Há recategorização quando a retomada acrescenta ou altera atributos do referente; a referenciação trata referentes como objetos construídos no texto, não etiquetas do mundo.",
+              "refs": [
+                "E11 p.4",
+                "E11 p.5",
+                "E11 p.9"
+              ],
+              "x": {
+                "e": "Recategorização: quando a expressão de retomada acrescenta ou altera características do referente, a anáfora transforma o referente que vinha sendo construído. Referenciação é a teoria que sustenta isso: referentes são objetos construídos e transformados no texto, e não etiquetas coladas em coisas do mundo. Autores de referência no Brasil: Koch, Marcuschi e Cavalcante (orientação conferida pela apostila em Custódio Filho, 2012).",
+                "ex": "Cebraspe 2017 (TRF-1), certo: “viris representantes da ordem” retoma “militares” e, ao incorporar “ordem”, liga-os ao lema da bandeira.",
+                "src": "Etapa 11 · Cap. 3.4, p. 4–5, 9, 21"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3",
+      "t": "Substituição: um item no lugar de outro",
+      "n": "MRPR 3.4: item lexical no lugar de outro(s) ou de uma oração",
+      "conceito": "Substituir é pôr uma forma no lugar de outra ou de uma oração; o MRPR usa o termo em sentido largo, Halliday e Hasan em sentido estrito.",
+      "refs": [
+        "E11 p.5",
+        "E11 p.6",
+        "E11 p.10",
+        "E11 p.14",
+        "A5 p.14",
+        "A5 p.23",
+        "A5 p.28"
+      ],
+      "x": {
+        "e": "Bloco sobre a substituição. O MRPR (3.4) define substituição como a “colocação de um item lexical no lugar de outro(s) ou no lugar de uma oração”. Os três exemplos do manual mostram três modos (expressão equivalente, termo mais geral, forma vicária); a apostila lista seis recursos e avisa que substituir tem custo no texto normativo. O MRPR usa “substituição” em sentido largo; Halliday e Hasan (◐ lição corrente, a verificar) a reservam às formas gramaticais, com subtipos nominal, verbal e oracional.",
+        "ex": "“Os governadores decidiram acatar a decisão. Em seguida, os prefeitos fizeram o mesmo.”",
+        "trap": "Chamar de “substituição” só a troca de palavra isolada, ou tratar a troca por sinônimo como equivalente perfeito em texto normativo.",
+        "src": "Etapa 11 · Cap. 3.4, p. 5–6, 10, 14; 5. Coesão e coerência textual. Relaç.txt, p. 14, 23, 28"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.1",
+          "t": "Três exemplos do MRPR",
+          "n": "Chefe do Poder Executivo; o documento; fizeram o mesmo",
+          "conceito": "Os exemplos do manual mostram três modos: expressão equivalente para o mesmo ser, termo mais geral e forma vicária no lugar de um predicado.",
+          "refs": [
+            "E11 p.5",
+            "E11 p.15"
+          ],
+          "x": {
+            "e": "Os três exemplos do MRPR mostram que se substitui de três modos: por outra expressão que designa o mesmo ser (O Presidente → O Chefe do Poder Executivo federal); por termo de sentido mais geral (O ofício → O documento); e por forma vicária (fizeram o mesmo), que ocupa o lugar de um predicado inteiro.",
+            "ex": "Texto 3.4-B (MRPR 3.4): itens 7, 8 (certos) e 9 (errado).",
+            "src": "Etapa 11 · Cap. 3.4, p. 5, 15"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.1.1",
+              "t": "Expressão equivalente, mesmo ser",
+              "n": "O Presidente → O Chefe do Poder Executivo federal",
+              "conceito": "Outra expressão designa o mesmo ser por outro atributo.",
+              "refs": [
+                "E11 p.5",
+                "E11 p.17"
+              ],
+              "x": {
+                "e": "Expressão equivalente é outra descrição que designa o mesmo ser por outro atributo: “O Chefe do Poder Executivo federal” é o Presidente visto por sua função. Mantém o mesmo referente (item 7, certo).",
+                "ex": "“O Presidente assinou o acordo. O Chefe do Poder Executivo federal propôs reduzir as alíquotas.”",
+                "src": "Etapa 11 · Cap. 3.4, p. 5, 17"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.1.2",
+              "t": "Hiperônimo: termo mais geral",
+              "n": "O ofício → O documento",
+              "conceito": "Retoma-se por palavra de sentido mais amplo, que inclui a anterior (todo ofício é documento).",
+              "refs": [
+                "E11 p.5",
+                "E11 p.17",
+                "A5 p.23"
+              ],
+              "x": {
+                "e": "Hiperônimo é a palavra de sentido mais amplo, que inclui a anterior: todo ofício é documento, mas nem todo documento é ofício. Retomar “o ofício” por “o documento” é substituição por termo mais geral (item 8, certo).",
+                "ex": "“O ofício está pronto. O documento trata da exoneração do servidor.”; A aula 5: “cão → o animal”; “diesel e etanol → combustível”.",
+                "src": "Etapa 11 · Cap. 3.4, p. 5, 17; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.1.3",
+              "t": "Forma vicária: predicado inteiro",
+              "n": "os prefeitos fizeram o mesmo = decidiram acatar a decisão",
+              "conceito": "Verbo geral com pronome ocupa o lugar de todo o predicado anterior, não de um substantivo isolado.",
+              "refs": [
+                "E11 p.5",
+                "E11 p.17",
+                "E11 p.23"
+              ],
+              "trap": "Dizer que 'fizeram o mesmo' retoma só 'decisão' (item 9 da apostila).",
+              "x": {
+                "e": "Forma vicária é a forma que “faz as vezes” de outra: um verbo geral (fazer) mais um pronome (o mesmo) no lugar de um predicado inteiro (o verbo com seus complementos), e não de um substantivo isolado. Em “os prefeitos fizeram o mesmo”, o trecho equivale a “decidiram acatar a decisão”, abrangido pelo “no lugar de uma oração” da definição.",
+                "ex": "“Os governadores decidiram acatar a decisão. Em seguida, os prefeitos fizeram o mesmo.”",
+                "trap": "Dizer que “fizeram o mesmo” retoma só o substantivo “decisão” (item 9 da apostila, errado).",
+                "src": "Etapa 11 · Cap. 3.4, p. 5, 17, 23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.2",
+          "t": "Recursos de substituição",
+          "n": "Sinônimo, hiperônimo, expressão definida, nominalização, vicária, pró-forma",
+          "conceito": "A fonte lista seis recursos, do lexical (sinônimo, hiperônimo) ao gramatical (fazer o mesmo, sim, não, assim).",
+          "refs": [
+            "E11 p.6",
+            "A5 p.23",
+            "A5 p.28"
+          ],
+          "x": {
+            "e": "A fonte lista seis recursos de substituição, do lexical ao gramatical: sinônimo, hiperônimo, expressão definida, nominalização, forma vicária verbal e pró-forma de oração. As relações de sinonímia e de hiperonímia são estudadas no Cap. 3.5. ◐ Na classificação de Halliday e Hasan, a substituição é nominal, verbal ou oracional (lição corrente, a verificar). Incremento do mapa, não afirmado pela apostila: isso corresponderia, em linhas gerais, às formas vicárias e às pró-formas.",
+            "src": "Etapa 11 · Cap. 3.4, p. 6, 20; 5. Coesão e coerência textual. Relaç.txt, p. 23, 28"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.2.1",
+              "t": "Sinônimo, hiperônimo e expressão definida",
+              "n": "projeto → proposta; deputado → parlamentar; relator → autor do substitutivo",
+              "conceito": "Sinônimo tem sentido próximo; hiperônimo é mais geral; expressão definida é uma descrição que identifica o mesmo ser e pode acrescentar informação.",
+              "refs": [
+                "E11 p.6",
+                "E11 p.10",
+                "A5 p.23"
+              ],
+              "x": {
+                "e": "Sinônimo é palavra de sentido próximo (o projeto → a proposta). Hiperônimo é palavra mais geral, que inclui a anterior (o deputado → o parlamentar). Expressão definida é uma descrição que identifica o mesmo ser e pode acrescentar informação (o relator → o autor do substitutivo). O hipônimo é o termo mais específico, contido no hiperônimo (relação de continência, na aula 5).",
+                "ex": "“o relator → o autor do substitutivo” (substitutivo = texto que substitui integralmente o projeto original; incremento: glossário).",
+                "trap": "Confundir sinônimo (sentido próximo) com hiperônimo (sentido mais geral que inclui o primeiro), conforme Não confunda.",
+                "src": "Etapa 11 · Cap. 3.4, p. 6, 10; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.2.2",
+              "t": "Nominalização retoma o verbo",
+              "n": "aprovou o texto. A aprovação...; pedia → o pedido",
+              "conceito": "Um substantivo derivado do verbo (ou adjetivo) retoma o processo já expresso.",
+              "refs": [
+                "E11 p.6",
+                "E11 p.11",
+                "A5 p.28"
+              ],
+              "x": {
+                "e": "Nominalização é retomar um processo já expresso por um substantivo derivado do verbo (e, segundo a aula 5, também do adjetivo): “A comissão aprovou o texto. A aprovação...”. No Texto 3.4-A, “pedia urgência” é retomado por “o pedido”.",
+                "ex": "A aula 5: “Ser aprovado hoje em dia demora mais. Contudo, essa aprovação também envolve o fator dedicação.”",
+                "src": "Etapa 11 · Cap. 3.4, p. 6, 11; 5. Coesão e coerência textual. Relaç.txt, p. 28–29"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.2.3",
+              "t": "Vicária verbal e pró-forma oracional",
+              "n": "fazer o mesmo, fazê-lo; — Creio que sim (assim, sim, não)",
+              "conceito": "Fazer/fazer o mesmo/fazê-lo substituem um predicado; assim, sim e não ocupam o lugar de uma oração inteira.",
+              "refs": [
+                "E11 p.6",
+                "E11 p.20"
+              ],
+              "x": {
+                "e": "Forma vicária verbal: fazer, fazer o mesmo, fazê-lo ocupam o lugar de um predicado (o verbo e seus complementos). Pró-forma de oração: assim, sim, não ocupam o lugar de uma oração inteira, como na resposta “Creio que sim” (sim = a sessão será mantida). Pró-forma é palavra que “faz as vezes” de um segmento maior.",
+                "ex": "“O líder pediu a palavra, e o relator fez o mesmo.”; “— A sessão será mantida? — Creio que sim.”",
+                "src": "Etapa 11 · Cap. 3.4, p. 6, 20"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.3",
+          "t": "Substituir tem custo",
+          "n": "Projeto × proposta (RICD art. 100, § 1º); informativo × normativo",
+          "conceito": "Sinônimos perfeitos são raros: no processo legislativo 'proposta' é nome técnico (PEC, PFC); no texto informativo a substituição evita repetição, no normativo é desaconselhada.",
+          "refs": [
+            "E11 p.6",
+            "E11 p.12",
+            "E11 p.13"
+          ],
+          "trap": "Sinônimo dado como 'equivalente' em texto normativo (pegadinha 9).",
+          "x": {
+            "e": "Substituir tem custo porque sinônimos perfeitos são raros. Projeto e proposta se equivalem em muitos contextos, mas no processo legislativo “proposta” é o nome técnico da proposta de emenda à Constituição e da proposta de fiscalização e controle (RICD, art. 100, § 1º, segundo a apostila; não conferido no texto do Regimento nesta etapa). No texto informativo, a substituição evita a repetição e pode acrescentar informação; no normativo, é desaconselhada (LC 95/1998, art. 11, II, b).",
+            "ex": "Texto 3.4-A: projeto, matéria e texto designam a mesma coisa; em notícia é variação aceitável, em lei não seria.",
+            "trap": "Sinônimo dado como “equivalente” em texto normativo (pegadinha 9): a troca pode mudar o alcance do dispositivo (no item 4, certo, usar servidor, funcionário e agente para a mesma categoria contraria a LC 95/1998).",
+            "src": "Etapa 11 · Cap. 3.4, p. 6, 12–13, 15"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.4",
+          "t": "Referência × substituição e Divergência 1",
+          "n": "Mesmo ser × mesma forma; MRPR largo × Halliday-Hasan estrito × Koch",
+          "conceito": "Para Halliday e Hasan a referência é relação de sentido (mesmo ser) e a substituição relação gramatical (pode ser outro ser); sinônimo e hiperônimo, que o MRPR chama de substituição, eles põem na coesão lexical, e Koch, na coesão referencial.",
+          "refs": [
+            "E11 p.6",
+            "E11 p.10"
+          ],
+          "trap": "Em item sobre redação oficial vale o MRPR; em item sem fonte o erro costuma estar no antecedente, não no rótulo.",
+          "x": {
+            "e": "DIVERGÊNCIA 1, registrada e não resolvida. Para o MRPR, a troca por sinônimo ou hiperônimo é substituição. Para Halliday e Hasan, referência é relação de sentido (o pronome e o antecedente designam o mesmo ser) e substituição é relação gramatical (uma forma ocupa o lugar de outra, e o ser designado pode até ser outro); a troca por sinônimo ou termo mais geral cai na coesão lexical. Em Koch, tudo isso é coesão referencial. ◐ A tripartição e a distinção de H&H são lição corrente, a verificar.",
+            "ex": "Referência: “Li o parecer. Ele é longo.” (mesmo ser). Substituição em sentido estrito: “O relator acatou a emenda, e o revisor fez o mesmo.” (dois atos, dois sujeitos; só a forma verbal foi trocada).",
+            "trap": "Em item sobre redação oficial vale o MRPR; em item sem fonte, “substituição lexical” e “retomada por sinônimo ou hiperônimo” são descrições aceitáveis, e o erro costuma estar no antecedente apontado, não no rótulo.",
+            "src": "Etapa 11 · Cap. 3.4, p. 6, 10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4",
+      "t": "Elipse: omissão recuperável",
+      "n": "MRPR 3.4: omissão de termo recuperável pelo contexto",
+      "conceito": "Na elipse nada é posto no lugar do termo: fica uma lacuna que o contexto preenche.",
+      "refs": [
+        "E11 p.6",
+        "E11 p.7",
+        "E11 p.10",
+        "E11 p.14"
+      ],
+      "x": {
+        "e": "Bloco sobre a elipse. O MRPR (3.4) a define como a “omissão de um termo recuperável pelo contexto”: nada é posto no lugar, fica uma lacuna que o leitor preenche pelo contexto. O bloco mostra o exemplo do manual (com dupla omissão), o que se omite e como se recupera cada termo, o risco de sujeito elíptico ambíguo e o lugar da elipse frente à substituição e ao zeugma.",
+        "ex": "“O decreto regulamenta os casos gerais; a portaria, os particulares.”",
+        "trap": "Dar a elipse como substituição ou como troca por pronome (pegadinha 12; item 3): na elipse não há forma no lugar, há lacuna recuperável.",
+        "src": "Etapa 11 · Cap. 3.4, p. 6–7, 10, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.1",
+          "t": "Exemplo do decreto: dupla omissão",
+          "n": "a portaria, os particulares: falta regulamenta e casos",
+          "conceito": "No exemplo do MRPR a segunda oração omite o verbo (marcado pela vírgula) e o substantivo casos (após o artigo os).",
+          "refs": [
+            "E11 p.6",
+            "E11 p.15",
+            "E11 p.17",
+            "E11 p.23"
+          ],
+          "trap": "Dois termos omitidos, um só apontado; atribuir à vírgula a omissão de 'casos' (pegadinha 7; item 10).",
+          "x": {
+            "e": "No exemplo do MRPR, a segunda oração (“a portaria, os particulares”) omite o verbo regulamenta, como o manual explica, e também o substantivo casos (de “os particulares”). A vírgula depois de “a portaria” marca o lugar do verbo; o substantivo omitido vem logo depois do artigo os.",
+            "ex": "“O decreto regulamenta os casos gerais; a portaria, [regulamenta] os [casos] particulares.”",
+            "trap": "Dois termos omitidos, um só apontado (pegadinha 7; item 10 errado): atribuir à vírgula a omissão de “casos”, quando ela marca a do verbo.",
+            "src": "Etapa 11 · Cap. 3.4, p. 6, 15, 17, 23"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.2",
+          "t": "O que se omite e como se recupera",
+          "n": "Sujeito, verbo, substantivo, complemento, oração inteira",
+          "conceito": "Cada termo omitido se recupera por uma pista: desinência, verbo anterior marcado por vírgula, artigo e adjetivo remanescentes, complemento anterior ou pergunta.",
+          "refs": [
+            "E11 p.7",
+            "E11 p.11",
+            "E11 p.19"
+          ],
+          "x": {
+            "e": "Cada termo omitido se recupera por uma pista: a desinência do verbo (sujeito), o verbo da oração anterior (marcado pela vírgula), o artigo e o adjetivo que sobram (substantivo), o complemento da oração anterior ou a pergunta que precede (predicado ou oração inteira).",
+            "ex": "“— O parecer foi lido? — Foi [ ].”",
+            "src": "Etapa 11 · Cap. 3.4, p. 7, 11, 19"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.2.1",
+              "t": "Sujeito omitido",
+              "n": "O relator leu o voto e [ ] pediu a aprovação",
+              "conceito": "Recupera-se pelo sujeito da oração anterior e pela desinência do verbo.",
+              "refs": [
+                "E11 p.7"
+              ],
+              "x": {
+                "e": "Sujeito omitido é o que não vem escrito, mas se recupera pelo sujeito da oração anterior e pela desinência do verbo (a terminação que mostra a pessoa e o número; incremento: glossário).",
+                "ex": "“O relator leu o voto e [ ] pediu a aprovação.” (quem pediu: o relator).",
+                "src": "Etapa 11 · Cap. 3.4, p. 7"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.2.2",
+              "t": "Verbo omitido e vírgula",
+              "n": "A Câmara aprovou o projeto; o Senado, as emendas",
+              "conceito": "A vírgula marca o lugar do verbo omitido; não separa sujeito de complemento por engano.",
+              "refs": [
+                "E11 p.7",
+                "E11 p.13",
+                "E11 p.14"
+              ],
+              "trap": "Tratar a vírgula da elipse como erro (pegadinha 6).",
+              "x": {
+                "e": "Quando o verbo é omitido porque já apareceu na oração anterior, a vírgula marca o lugar dele. Em “o Senado, as emendas”, a vírgula não separa sujeito de complemento por engano: indica que ali falta “aprovou”. Sem ela, a leitura tropeça.",
+                "ex": "“A Câmara aprovou o projeto; o Senado, as emendas.”",
+                "trap": "Tratar a vírgula da elipse como erro (pegadinha 6).",
+                "src": "Etapa 11 · Cap. 3.4, p. 7, 13–14"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.2.3",
+              "t": "Substantivo e complemento omitidos",
+              "n": "as emendas aprovadas e as [ ] rejeitadas; criticou [ ]; no segundo [caso]",
+              "conceito": "Do substantivo omitido ficam o artigo e o adjetivo; o complemento omitido se recupera pelo da oração anterior.",
+              "refs": [
+                "E11 p.7",
+                "E11 p.19",
+                "E11 p.21"
+              ],
+              "x": {
+                "e": "Do substantivo omitido ficam o artigo e o adjetivo (“as [emendas] rejeitadas”); o complemento omitido se recupera pelo da oração anterior (“criticou [o texto]”). Elipse do substantivo aparece também em “no segundo [caso]”, recuperada pela expressão anterior “No primeiro caso” (PC-DF 2025, certo).",
+                "ex": "“as emendas aprovadas e as [ ] rejeitadas”; “O autor defendeu o texto; o relator criticou [ ].”",
+                "src": "Etapa 11 · Cap. 3.4, p. 7, 19, 21"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.2.4",
+              "t": "Predicado ou oração inteira",
+              "n": "— O parecer foi lido? — Foi [ ].; os da minoria, não",
+              "conceito": "Pode faltar todo o predicado ou a oração, recuperados pela pergunta ou pela oração anterior; 'os da minoria, não' tem elipse dupla.",
+              "refs": [
+                "E11 p.7",
+                "E11 p.11",
+                "E11 p.12",
+                "E11 p.17"
+              ],
+              "x": {
+                "e": "Pode faltar todo o predicado ou a oração, recuperados pela pergunta ou pela oração anterior (“— O parecer foi lido? — Foi [ ].”). “Os da minoria, não” tem elipse dupla: falta o substantivo (líderes) e falta o predicado (apoiaram o pedido), e a frase segue clara.",
+                "ex": "Texto 3.4-A: “os líderes da maioria apoiaram o pedido; os da minoria, não” = os líderes da minoria não apoiaram o pedido.",
+                "src": "Etapa 11 · Cap. 3.4, p. 7, 11–12, 17"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.3",
+          "t": "Sujeito elíptico ambíguo",
+          "n": "O relator criticou o autor e [ ] deixou o plenário",
+          "conceito": "Com dois candidatos, a leitura preferida é o sujeito da oração anterior; se a intenção for outra, o sujeito tem de aparecer (e este deixou...).",
+          "refs": [
+            "E11 p.7",
+            "E11 p.14"
+          ],
+          "x": {
+            "e": "A elipse do sujeito pode gerar ambiguidade quando há dois candidatos. Em “O relator criticou o autor e [ ] deixou o plenário”, a leitura preferida é a de que o sujeito omitido é o da oração anterior (o relator); se a intenção for outra, o sujeito tem de aparecer (“e este deixou o plenário”).",
+            "ex": "“O relator criticou o autor e [ ] deixou o plenário.”",
+            "src": "Etapa 11 · Cap. 3.4, p. 7, 14"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.4",
+          "t": "Elipse × substituição × zeugma",
+          "n": "Substituição por zero; Divergência 3: zeugma = termo já expresso",
+          "conceito": "Halliday e Hasan veem a elipse como substituição por nada; a gramática tradicional chama de zeugma a omissão de termo já expresso, mas o edital e o MRPR chamam tudo de elipse.",
+          "refs": [
+            "E11 p.7",
+            "E11 p.10",
+            "E11 p.13"
+          ],
+          "trap": "Elipse dada como substituição ou como troca por pronome (pegadinha 12; item 3); 'zeugma' só está certo se o termo omitido já apareceu.",
+          "x": {
+            "e": "Dois nomes cercam a elipse. ◐ Para Halliday e Hasan, a elipse é parente da substituição: uma “substituição por nada” (lição corrente, a verificar). DIVERGÊNCIA 3, registrada e não resolvida: a gramática tradicional chama de elipse a omissão de termo não expresso antes e de zeugma a omissão de termo já expresso; a Linguística Textual e o MRPR chamam tudo de elipse, e o exemplo do manual (“a portaria, os particulares”) seria zeugma na nomenclatura tradicional. Para o edital, tudo isso é elipse.",
+            "ex": "Elipse × substituição: põe-se algo no lugar (substituição) × não se põe nada (elipse).",
+            "trap": "Elipse dada como substituição ou como troca por pronome (pegadinha 12; item 3, errado); “zeugma” só está certo se o termo omitido já apareceu.",
+            "src": "Etapa 11 · Cap. 3.4, p. 7, 10, 13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5",
+      "t": "Repetição: retomada pela mesma palavra",
+      "n": "Fora do MRPR; coesão lexical, recorrencial; regra na lei",
+      "conceito": "Repetição é retomar o referente pela mesma palavra ou expressão; é mecanismo de coesão com funções próprias e é regra no texto normativo.",
+      "refs": [
+        "E11 p.7",
+        "E11 p.8",
+        "E11 p.10",
+        "E11 p.12",
+        "A5 p.23",
+        "A5 p.29"
+      ],
+      "x": {
+        "e": "Bloco sobre a repetição, quarto termo do edital (3.4). Repetição é retomar o referente pela mesma palavra ou expressão. É mecanismo de coesão, com funções próprias (precisão, clareza, ênfase, paralelismo, manutenção do tema), e no texto normativo é regra, pela LC nº 95/1998, art. 11, II, alínea b (as alíneas e, siglas, e g, remissões, são regras vizinhas do mesmo inciso, também sobre retomada e precisão). O MRPR não a lista entre os mecanismos (o quarto dele é a conjunção).",
+        "ex": "“A escola ensina a evitá-la. O conselho vale para parte dos textos. Em outros, repetir é a escolha certa.”",
+        "trap": "Tratar repetição como defeito de coesão: na lei, é regra (pegadinha 8).",
+        "src": "Etapa 11 · Cap. 3.4, p. 7–10, 12, 14; 5. Coesão e coerência textual. Relaç.txt, p. 23, 29"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.1",
+          "t": "Enquadramento teórico e Divergência 2",
+          "n": "MRPR não a lista (4º mecanismo: conjunção); H&H lexical; Fávero recorrencial",
+          "conceito": "O MRPR não cita a repetição entre os mecanismos; Halliday e Hasan a põem na coesão lexical (reiteração) e Fávero na coesão recorrencial; para a prova, é mecanismo de coesão.",
+          "refs": [
+            "E11 p.7",
+            "E11 p.9",
+            "E11 p.10",
+            "E11 p.12",
+            "A5 p.23"
+          ],
+          "x": {
+            "e": "DIVERGÊNCIA 2, registrada e não resolvida: o edital lista “repetição” ao lado de referência, substituição e elipse; o MRPR não a cita entre os mecanismos; Halliday e Hasan a incluem na coesão lexical (reiteração, ◐ lição corrente, a verificar, assim como “reiteração e colocação”) e Fávero a trata como coesão recorrencial (existência do tipo conferida no Cap. 3.1; conteúdo ◐). Para a prova: repetição é mecanismo de coesão.",
+            "trap": "Item que trata a repetição SEMPRE como “vício” ou “falha de coesão” está errado (Divergência 2, p. 10); a fonte só opõe retomada com função a repetição que nada acrescenta.",
+            "src": "Etapa 11 · Cap. 3.4, p. 7, 9–10, 12; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.1.1",
+              "t": "MRPR lista conjunção, não repetição",
+              "n": "Referência, substituição, elipse e conjunção (MRPR 3.4)",
+              "conceito": "Três dos quatro mecanismos do edital estão definidos no MRPR; o quarto mecanismo do manual é o uso de conjunção.",
+              "refs": [
+                "E11 p.12"
+              ],
+              "x": {
+                "e": "O MRPR (item 3.4) define três dos quatro mecanismos do edital: referência, substituição e elipse. O quarto mecanismo do manual é o uso de conjunção; a repetição não está na lista dele.",
+                "ex": "MRPR 3.4: referência (termos que se relacionam a outros necessários à sua interpretação), substituição (item lexical no lugar de outro ou de oração), elipse (omissão de termo recuperável pelo contexto).",
+                "src": "Etapa 11 · Cap. 3.4, p. 12"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.1.2",
+              "t": "Repetição não é sempre vício",
+              "n": "Repetição com função × redundância que nada acrescenta",
+              "conceito": "Item que trate a repetição sempre como vício ou falha de coesão está errado; a fonte opõe a retomada com função à repetição que nada acrescenta (redundância).",
+              "refs": [
+                "E11 p.10",
+                "E11 p.13",
+                "E11 p.14",
+                "E11 p.21",
+                "A5 p.23"
+              ],
+              "trap": "'Repetição é sempre defeito' (pegadinha 8).",
+              "x": {
+                "e": "Repetição com função (precisão, clareza, ênfase, tema) é recurso coesivo. A fonte opõe a repetição, retomada com função, à redundância, repetição que nada acrescenta (p. 10); no quadro-resumo, o risco é a monotonia, quando sem função (p. 14). A aula 5 chama o recurso de “coesão recorrencial por repetição” e diz que não é erro nem vício de linguagem.",
+                "ex": "Cebraspe 2025 (TRF-6), certo: “Tudo está conectado” reitera “Tudo está interconectado” (repetição de palavra do mesmo radical).",
+                "trap": "“Repetição é sempre defeito” (pegadinha 8): não é; na lei é regra. Não confunda repetição (retomada com função) com redundância.",
+                "src": "Etapa 11 · Cap. 3.4, p. 10, 13–14, 21; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.2",
+          "t": "Funções da repetição",
+          "n": "Precisão, clareza, ênfase, paralelismo, manutenção do tema",
+          "conceito": "Repetir pode dar precisão, desfazer pronome ambíguo, enfatizar, organizar enumerações e manter o tema; a repetição pode ser parcial.",
+          "refs": [
+            "E11 p.7",
+            "E11 p.8",
+            "E11 p.19",
+            "E11 p.20",
+            "A5 p.23"
+          ],
+          "x": {
+            "e": "A repetição pode ter cinco funções: precisão (texto normativo e técnico), clareza (quando o pronome seria ambíguo), ênfase (discurso e texto argumentativo), paralelismo (enumerações e incisos) e manutenção do tema (textos longos). Pode ser parcial: repete-se o núcleo da expressão.",
+            "src": "Etapa 11 · Cap. 3.4, p. 7–8, 19–20; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.2.1",
+              "t": "Precisão e clareza",
+              "n": "servidor do 1º ao último artigo; O relator pediu prazo",
+              "conceito": "No texto normativo e técnico, repetir garante precisão; quando o pronome seria ambíguo, repetir o nome garante clareza.",
+              "refs": [
+                "E11 p.7",
+                "E11 p.8"
+              ],
+              "x": {
+                "e": "Precisão: no texto normativo e técnico, a mesma palavra garante o mesmo sentido (a lei diz “servidor” do primeiro ao último artigo). Clareza: quando um pronome seria ambíguo, repete-se o nome para desfazer a dúvida.",
+                "ex": "“O Presidente recebeu o relator. O relator pediu prazo.”",
+                "src": "Etapa 11 · Cap. 3.4, p. 7–8"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.2.2",
+              "t": "Ênfase e paralelismo; anáfora-figura",
+              "n": "transparência nos gastos, transparência nos votos; incisos I, II, III",
+              "conceito": "Repetição enfática no início de frases seguidas é a figura chamada anáfora, outro sentido da palavra; o paralelismo repete a estrutura em enumerações.",
+              "refs": [
+                "E11 p.8",
+                "E11 p.10",
+                "A5 p.23"
+              ],
+              "trap": "Confundir anáfora (coesão, retomada) com anáfora (figura, repetição no início).",
+              "x": {
+                "e": "Ênfase: repetir palavras no início de frases seguidas dá força ao discurso. Esse mesmo recurso é uma figura de linguagem chamada anáfora (Cap. 10), outro sentido da palavra. Paralelismo: repetir a estrutura em enumerações e incisos (I, II, III) organiza a lista.",
+                "ex": "“Queremos transparência. Transparência nos gastos, transparência nos votos.”; “Compete ao órgão: I – receber...; II – analisar...; III – decidir...”",
+                "trap": "Confundir anáfora (coesão, retomada de referente) com anáfora (figura, repetição de palavra no início de frases ou versos), conforme Não confunda.",
+                "src": "Etapa 11 · Cap. 3.4, p. 8, 10; 5. Coesão e coerência textual. Relaç.txt, p. 23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.2.3",
+              "t": "Manutenção do tema e repetição parcial",
+              "n": "PLP nº 10 → o projeto; termo-chave a cada parágrafo",
+              "conceito": "Repete-se o núcleo da expressão com artigo definido, garantindo o mesmo referente; reiteração do mesmo radical também é coesão lexical (TRF6 2025).",
+              "refs": [
+                "E11 p.8",
+                "E11 p.19",
+                "E11 p.20"
+              ],
+              "x": {
+                "e": "Manutenção do tema: o termo-chave reaparece a cada parágrafo para que o leitor não perca o assunto. Repetição parcial: repete-se só o núcleo da expressão, com artigo definido, que garante que se trata do mesmo referente (Projeto de Lei Complementar nº 10 → o projeto; Comissão de Constituição e Justiça e de Cidadania → a Comissão). Reiterar o mesmo radical também é coesão lexical (TRF-6 2025).",
+                "ex": "“Tudo está interconectado” → “Tudo está conectado” (mesmo radical).",
+                "src": "Etapa 11 · Cap. 3.4, p. 8, 19–20"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.3",
+          "t": "A regra da LC nº 95/1998",
+          "n": "Art. 11, II, alíneas b, e, g: precisão na retomada",
+          "conceito": "No art. 11, II, a lei manda, para obter precisão, repetir as mesmas palavras (alínea b) e, em regras vizinhas, explicitar a sigla na primeira referência (e) e remeter a dispositivo pelo número (g).",
+          "refs": [
+            "E11 p.8",
+            "E11 p.9",
+            "E11 p.12",
+            "A5 p.29"
+          ],
+          "x": {
+            "e": "A LC nº 95/1998, art. 11, II, trata da retomada no texto normativo: para obter precisão, mandam-se repetir as mesmas palavras (alínea b), explicitar a sigla na primeira referência (alínea e) e remeter a dispositivo pelo número (alínea g). A razão é de interpretação: na lei, palavra diferente sugere coisa diferente.",
+            "ex": "Se o art. 2º fala em “servidor” e o art. 5º em “funcionário”, o intérprete perguntará se são categorias diferentes.",
+            "src": "Etapa 11 · Cap. 3.4, p. 8–9, 12; 5. Coesão e coerência textual. Relaç.txt, p. 29"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.3.1",
+              "t": "Alínea b: mesmas palavras",
+              "n": "sem sinonímia com propósito meramente estilístico",
+              "conceito": "A ideia repetida no texto se expressa pelas mesmas palavras, porque na lei palavra diferente sugere coisa diferente.",
+              "refs": [
+                "E11 p.8",
+                "E11 p.15",
+                "E11 p.22"
+              ],
+              "x": {
+                "e": "Alínea b: “expressar a idéia, quando repetida no texto, por meio das mesmas palavras, evitando o emprego de sinonímia com propósito meramente estilístico”. Sinonímia é o uso de palavras de sentido próximo; em lei, a troca “só por estilo” é vedada, porque pode sugerir outra coisa.",
+                "ex": "Item 4 (certo): usar servidor, funcionário e agente para a mesma categoria, só para evitar repetição, contraria a LC 95/1998.",
+                "trap": "Sinônimo “equivalente” em texto normativo (pegadinha 9).",
+                "src": "Etapa 11 · Cap. 3.4, p. 8, 15, 22"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.3.2",
+              "t": "Alínea e: sigla explicitada",
+              "n": "só siglas consagradas; 1ª referência com o significado",
+              "conceito": "A sigla é forma reduzida de repetição e só funciona se o leitor já viu o nome completo; a Lei nº 15.263/2025 vai na mesma direção (art. 5º, VIII).",
+              "refs": [
+                "E11 p.8",
+                "E11 p.12",
+                "A5 p.29"
+              ],
+              "x": {
+                "e": "Alínea e: usar apenas siglas consagradas pelo uso, e a primeira referência traz a explicitação do significado. A sigla é forma reduzida de repetição e só funciona se o leitor já foi apresentado ao nome completo. ↻ A apostila acrescenta que a Lei nº 15.263/2025 vai na mesma direção para textos dirigidos ao cidadão (“redigir o nome completo antes das siglas”, art. 5º, VIII); é dado da apostila, não conferido em texto oficial nesta etapa. DIVERGÊNCIA DE ENQUADRAMENTO (nova, não resolvida): a aula 5 (p.29) lista a sigla entre as “outras técnicas de coesão”, descrita como “substituição do nome de uma instituição por suas iniciais”, enquanto a Etapa 11 a trata como forma reduzida de repetição.",
+                "ex": "A aula 5: primeiro o nome por extenso com a sigla entre parênteses (Universidade Federal de Juiz de Fora (UFJF)); depois, só a sigla. “NÃO utilize primeiro a sigla!”",
+                "src": "Etapa 11 · Cap. 3.4, p. 8, 12; 5. Coesão e coerência textual. Relaç.txt, p. 29"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.3.3",
+              "t": "Alínea g: remissão expressa",
+              "n": "indicar o dispositivo, não 'anterior' ou 'seguinte'",
+              "conceito": "A remissão interna à lei se faz pelo número do dispositivo, o modo mais seguro de referência.",
+              "refs": [
+                "E11 p.8",
+                "E11 p.12"
+              ],
+              "x": {
+                "e": "Alínea g: indicar expressamente o dispositivo, e não usar “anterior” ou “seguinte”. Remissão é a referência de um dispositivo a outro da mesma lei; fazê-la pelo número é o modo mais seguro, pois “anterior” e “seguinte” são dêiticos que dependem do ponto em que se lê.",
+                "ex": "“...nos termos do art. 11” em vez de “...nos termos do artigo anterior” (exemplo construído; incremento).",
+                "src": "Etapa 11 · Cap. 3.4, p. 8, 12"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6",
+      "t": "Cadeia referencial e ambiguidade",
+      "n": "Os quatro mecanismos juntos; MRPR 11.6 e formatos de cobrança",
+      "conceito": "Os mecanismos formam cadeias que mantêm o referente; quando a cadeia se rompe por pronome com dois antecedentes há ambiguidade, que se corrige reescrevendo.",
+      "refs": [
+        "E11 p.8",
+        "E11 p.9",
+        "E11 p.11",
+        "E11 p.12",
+        "E11 p.13",
+        "E11 p.16"
+      ],
+      "x": {
+        "e": "Bloco que junta os quatro mecanismos. Ao longo do texto, o mesmo referente é retomado por repetição, referência, substituição e elipse, e esses elos formam uma cadeia referencial. Quando a cadeia se rompe por pronome com dois antecedentes possíveis, há ambiguidade, que o MRPR (11.6) manda corrigir reescrevendo. Fecham o bloco os formatos em que o Cebraspe cobra o subitem.",
+        "ex": "um projeto → o projeto → ele → o texto → [ ] foi aprovado → a medida.",
+        "trap": "Confundir ambiguidade (dois sentidos definidos e concorrentes) com vagueza (sentido impreciso).",
+        "src": "Etapa 11 · Cap. 3.4, p. 2, 8–9, 11–13, 16"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.1",
+          "t": "Cadeia referencial",
+          "n": "um projeto → o projeto → ele → o texto → [ ] foi aprovado → a medida",
+          "conceito": "Ao longo do texto o mesmo referente é retomado por repetição, referência, substituição e elipse; montar a cadeia é o exercício central do subitem.",
+          "refs": [
+            "E11 p.8",
+            "E11 p.11",
+            "E11 p.12",
+            "E11 p.14"
+          ],
+          "x": {
+            "e": "Cadeia referencial é a sequência de formas que mantêm o mesmo referente no texto. A apostila monta: um projeto → o projeto (repetição) → ele (referência) → o texto (substituição) → [ ] foi aprovado (elipse) → a medida (substituição com rótulo). Dizer a que elo cada pronome e cada expressão definida se liga é o melhor exercício do subitem.",
+            "ex": "Texto 3.4-A, cadeia 1: Um requerimento → O documento → -o → -o → o pedido.",
+            "src": "Etapa 11 · Cap. 3.4, p. 8, 11–12, 14"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.2",
+          "t": "Ambiguidade de referência (MRPR 11.6)",
+          "n": "Em geral: pronome com mais de um antecedente na 3ª pessoa",
+          "conceito": "O MRPR atribui a ambiguidade, em geral, a pronome com mais de um antecedente de terceira pessoa e traz quatro casos, cada um com reescrita que aponta de modo único.",
+          "refs": [
+            "E11 p.8",
+            "E11 p.9",
+            "E11 p.11",
+            "E11 p.16",
+            "E11 p.18"
+          ],
+          "trap": "Trocar 'em geral' por 'sempre' (item 11 da apostila); confundir ambiguidade (dois sentidos definidos) com vagueza (sentido impreciso).",
+          "x": {
+            "e": "O MRPR (11.6) afirma que a ambiguidade “decorre, em geral, da dificuldade de identificar-se a que palavra se refere um pronome que possui mais de um antecedente na terceira pessoa” e traz quatro casos (pronomes pessoais; possessivos e oblíquos; pronome relativo; oração reduzida), cada um com a frase ambígua e a reescrita clara. Padrão das soluções: trocar a forma que aponta de modo vago por uma que aponte de modo único. A aula 5 lembra que a ambiguidade é recurso estilístico em publicidade e piada, e desvio de coesão em texto dissertativo ou acadêmico.",
+            "trap": "Trocar “em geral” por “sempre” (item 11 da apostila, errado: erro de compreensão literal); confundir ambiguidade (dois sentidos definidos) com vagueza (sentido impreciso).",
+            "src": "Etapa 11 · Cap. 3.4, p. 8–9, 11, 16, 18; 5. Coesão e coerência textual. Relaç.txt, p. 29"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.2.1",
+              "t": "Pronome pessoal: própria ou deste",
+              "n": "O Ministro comunicou a seu secretariado que ele seria exonerado",
+              "conceito": "Desfaz-se pela nominalização com 'própria' (vincula ao sujeito) ou por 'deste', que retoma o último citado.",
+              "refs": [
+                "E11 p.8",
+                "E11 p.16",
+                "E11 p.18"
+              ],
+              "trap": "Deste dado como o primeiro citado (pegadinha 11; item 14).",
+              "x": {
+                "e": "Em “O Ministro comunicou a seu secretariado que ele seria exonerado”, “ele” pode ser o Ministro ou o secretariado (item 12, certo: nenhum dos três testes decide). O manual desfaz por nominalização com “própria”, que vincula a exoneração ao sujeito (“comunicou a própria exoneração”), ou por “deste”, que retoma o último citado (“a exoneração deste”).",
+                "ex": "“O Ministro comunicou a seu secretariado a exoneração deste” = o secretariado seria exonerado.",
+                "trap": "Deste dado como o primeiro citado (pegadinha 11; item 14, errado): no uso do MRPR, deste retoma o último.",
+                "src": "Etapa 11 · Cap. 3.4, p. 8, 16, 18"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.2.2",
+              "t": "Possessivos e oblíquos: seu ambíguo",
+              "n": "Seu serve ao ouvinte e ao ausente; dele só ao ausente",
+              "conceito": "Com dois possuidores de terceira pessoa, seu é ambíguo; o MRPR reescreve em dois períodos, nomeando e substituindo em vez de usar pronomes.",
+              "refs": [
+                "E11 p.9",
+                "E11 p.11",
+                "E11 p.13",
+                "E11 p.15",
+                "E11 p.21"
+              ],
+              "trap": "Seu ambíguo dado como claro (pegadinha 10; item 5 e discursiva).",
+              "x": {
+                "e": "Com dois possuidores de terceira pessoa, seu e sua são ambíguos (podem remeter a qualquer um deles). Seu serve ao ouvinte (incremento: a pessoa com quem se fala, tratada por “você”) e ao ausente (de quem se fala); dele só ao ausente. O manual reescreve em dois períodos, nomeando o Estado e substituindo o Presidente (o Chefe do Poder Executivo) em vez de usar pronomes.",
+                "ex": "Item 5 (errado): “O Presidente informou ao relator que seu parecer seria votado na quinta-feira”: seu pode ser do Presidente ou do relator; a frase pede reescrita.",
+                "trap": "Seu ambíguo dado como claro (pegadinha 10; item 5 e questão discursiva).",
+                "src": "Etapa 11 · Cap. 3.4, p. 9, 11, 13, 15, 21–22"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.2.3",
+              "t": "Pronome relativo: no qual / na qual",
+              "n": "a mesa do gabinete em que eu costumava trabalhar",
+              "conceito": "'Em que' não marca gênero; o relativo variável com gênero (no qual = gabinete; na qual = mesa) aponta um só antecedente.",
+              "refs": [
+                "E11 p.9"
+              ],
+              "x": {
+                "e": "“Em que” não marca gênero e não diz se o antecedente é “gabinete” ou “mesa”. O relativo variável com gênero resolve: “no qual” = gabinete (masculino); “na qual” = mesa (feminino). Assim, a concordância do relativo aponta um só antecedente.",
+                "ex": "“Roubaram a mesa do gabinete em que eu costumava trabalhar.” → no qual (gabinete) ou na qual (mesa).",
+                "src": "Etapa 11 · Cap. 3.4, p. 9"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.2.4",
+              "t": "Oração reduzida: explicitar sujeito",
+              "n": "Sendo indisciplinado, o Chefe advertiu → por ser este indisciplinado",
+              "conceito": "A reduzida sem sujeito expresso pode remeter a dois seres; a solução explicita o sujeito.",
+              "refs": [
+                "E11 p.9"
+              ],
+              "x": {
+                "e": "Oração reduzida é a que não traz sujeito próprio (por exemplo, “Sendo indisciplinado”): o leitor não sabe se o indisciplinado é o Chefe ou o funcionário. A solução explicita o sujeito: “O Chefe advertiu o funcionário por ser este indisciplinado”. Observação nova, não resolvida (incremento): a própria solução do manual usa “este” de modo anafórico, para o último citado (o funcionário), o mesmo padrão do “deste” de 11.6 que a Divergência 4 discute.",
+                "ex": "“Sendo indisciplinado, o Chefe advertiu o funcionário.” → “O Chefe advertiu o funcionário por ser este indisciplinado.”",
+                "src": "Etapa 11 · Cap. 3.4, p. 9"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.3",
+          "t": "Como o Cebraspe cobra",
+          "n": "'X retoma Y', 'antecipa', 'subentende-se', troca de forma, reescrita, resumo",
+          "conceito": "Os formatos prováveis são apontar antecedente, reconhecer catáfora, pedir o termo subentendido ou justificar vírgula, julgar troca de forma de retomada e reescrita que desfaz ambiguidade, e identificar trecho resumido.",
+          "refs": [
+            "E11 p.2",
+            "E11 p.13",
+            "E11 p.18",
+            "E11 p.19",
+            "E11 p.20"
+          ],
+          "x": {
+            "e": "Formatos prováveis: “X retoma Y” (aponta antecedente), “X antecipa / refere-se ao que se segue” (catáfora), “subentende-se...” (termo omitido ou vírgula da elipse), troca da forma de retomada (“substituir ‘o projeto’ por ‘ele’ manteria a clareza?”), reescrita que desfaz ambiguidade, expressão que resume trecho (“esse fato” refere-se a...) e conceito ou norma (definições do MRPR; regra da repetição na LC 95/1998). A incidência “alta” é estimativa da apostila; o edital não fixa número de itens por tópico.",
+            "src": "Etapa 11 · Cap. 3.4, p. 2, 13, 18–20"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "nenhum teste decide: há ambiguidade",
+      "de": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.1.3",
+      "para": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.2"
+    },
+    {
+      "rotulo": "MRPR usa 'deste' para o último citado",
+      "de": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r1.2.3",
+      "para": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r6.2.1"
+    },
+    {
+      "rotulo": "na lei não se substitui: repete-se",
+      "de": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.3",
+      "para": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r5.3.1"
+    },
+    {
+      "rotulo": "elipse = substituição por zero (Halliday e Hasan)",
+      "de": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r4.4",
+      "para": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.4"
+    },
+    {
+      "rotulo": "expressão definida pode acrescentar avaliação",
+      "de": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r2.4.2",
+      "para": "kit-arr-lg-3.4-relacoes-coesivas-referencia-substituica-2026-12-03-r3.2.1"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-3.4-relacoes-coesivas-referencia-substituica-2026-12-03": {}
+  }
+}
