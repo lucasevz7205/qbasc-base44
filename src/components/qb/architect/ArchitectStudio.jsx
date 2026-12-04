@@ -73,7 +73,7 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
         {!clockOnly && <Icon name="astrolabe" size={24} color="var(--qb-gold)" />}
         {!dock && !clockOnly && <span className="qb-badge qb-badge--gold" style={{ letterSpacing: '.12em', fontWeight: 600 }}>O ARQUITETO</span>}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 2, flex: 1, minWidth: dock ? 0 : 220 }}>
-          <span ref={headingRef} tabIndex={mode === 'inline' ? undefined : -1} style={{ font: '400 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{clockOnly ? 'Sessão de estudo' : dock ? 'O Arquiteto' : 'Estúdio de aprendizagem ativa'}</span>
+          <span ref={headingRef} tabIndex={mode === 'inline' ? undefined : -1} style={{ font: '600 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{clockOnly ? 'Sessão de estudo' : dock ? 'O Arquiteto' : 'Estúdio de aprendizagem ativa'}</span>
           {!dock && !clockOnly && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>{context.origin ? 'Aberto a partir de ' + context.origin + ' · ' : ''}Contexto: {tLabel}</span>}
         </div>
         {dock && onExpand && <button type="button" className="qb-btn qb-btn--secondary qb-btn--sm" onClick={onExpand}><Icon name="maximize" size={14} />Abrir estúdio completo</button>}

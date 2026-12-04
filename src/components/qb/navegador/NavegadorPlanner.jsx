@@ -254,7 +254,7 @@ function Painel({ onClose, onOpenPrioridades }) {
       <header style={{ display: 'flex', alignItems: 'center', gap: 8, padding: 12, borderBottom: '1px solid var(--divider)' }}>
         <span className="qb-navegador-emblem"><Bussola /></span>
         <div style={{ flex: 1, minWidth: 0 }}>
-          <div ref={titleRef} id={titleId} tabIndex={-1} style={{ font: '400 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>O Navegador</div>
+          <div ref={titleRef} id={titleId} tabIndex={-1} style={{ font: '600 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>O Navegador</div>
           <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Desempenho e prioridades de estudo</div>
         </div>
         <button type="button" className="qb-iconbtn" aria-label="Fechar o Navegador" onClick={onClose}><Icon name="x" size={16} /></button>

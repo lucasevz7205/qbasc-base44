@@ -46,34 +46,34 @@ function comGrifo(linha, marcas) {
 const curto = destino => (destino.curto ?? destino.label).toUpperCase();
 
 const CSS = `
-.lg36 text{font-family:Georgia,'Times New Roman',serif;fill:#1d2433}
+.lg36 text{font-family:var(--font-serif,system-ui,sans-serif);fill:#1d2433}
 .lg36 .lg36-mesa{fill:#18202e}
 .lg36 .lg36-folha{fill:#f3ecdc;stroke:#c9bd9f;stroke-width:1}
 .lg36 .lg36-dobra{fill:#d9cdb0;stroke:#c9bd9f;stroke-width:1}
 .lg36 .lg36-sombra{fill:#000;opacity:.35}
 .lg36 .lg36-pauta{stroke:#c9bd9f;stroke-width:1}
 .lg36 .lg36-margem{stroke:#c98a8a;stroke-width:1}
-.lg36 .lg36-titulo{font:700 9.5px system-ui,sans-serif;letter-spacing:.09em;fill:#6b5a35}
+.lg36 .lg36-titulo{font:700 9.5px var(--font-body,system-ui,sans-serif);letter-spacing:.09em;fill:#6b5a35}
 .lg36 .lg36-trecho{font-size:12.5px;font-style:italic}
 .lg36 .lg36-item{font-size:12.5px}
 .lg36 .lg36-marca{font-weight:700;font-style:normal;fill:#8a3d00;text-decoration:underline}
 .lg36 .lg36-letra-caixa{fill:#1d2433}
-.lg36 .lg36-letra{font:700 11px system-ui,sans-serif;fill:#f3ecdc;text-anchor:middle}
+.lg36 .lg36-letra{font:700 11px var(--font-body,system-ui,sans-serif);fill:#f3ecdc;text-anchor:middle}
 .lg36 .lg36-vaga{fill:none;stroke:#b3a584;stroke-width:1;stroke-dasharray:3 3}
 .lg36 .lg36-carimbo rect{fill:none;stroke:#7a5c1e;stroke-width:1.6}
-.lg36 .lg36-carimbo text{font:700 10.5px system-ui,sans-serif;letter-spacing:.04em;fill:#7a5c1e;text-anchor:middle}
+.lg36 .lg36-carimbo text{font:700 10.5px var(--font-body,system-ui,sans-serif);letter-spacing:.04em;fill:#7a5c1e;text-anchor:middle}
 .lg36 .lg36-carimbo--ok rect{stroke:#1f7a55}
 .lg36 .lg36-carimbo--ok text{fill:#1f7a55}
 .lg36 .lg36-carimbo--erro rect{stroke:#a3263a;stroke-dasharray:5 2}
 .lg36 .lg36-carimbo--erro text{fill:#a3263a}
 .lg36 .lg36-selo--ok circle{fill:#1f7a55}
 .lg36 .lg36-selo--erro circle{fill:#a3263a}
-.lg36 .lg36-selo text{font:700 10px system-ui,sans-serif;fill:#fff;text-anchor:middle}
+.lg36 .lg36-selo text{font:700 10px var(--font-body,system-ui,sans-serif);fill:#fff;text-anchor:middle}
 .lg36 .lg36-cabo{fill:#3a2f1c;stroke:#7a5c1e;stroke-width:1}
 .lg36 .lg36-base{fill:#243044;stroke:#c9a24a;stroke-width:1.2}
-.lg36 .lg36-base-nome{font:700 10.5px system-ui,sans-serif;letter-spacing:.03em;fill:#f3ecdc;text-anchor:middle}
+.lg36 .lg36-base-nome{font:700 10.5px var(--font-body,system-ui,sans-serif);letter-spacing:.03em;fill:#f3ecdc;text-anchor:middle}
 .lg36 .lg36-ficha rect{fill:none;stroke:#c9a24a;stroke-width:1}
-.lg36 .lg36-ficha text{font:700 9.5px system-ui,sans-serif;fill:#c9a24a;text-anchor:middle}
+.lg36 .lg36-ficha text{font:700 9.5px var(--font-body,system-ui,sans-serif);fill:#c9a24a;text-anchor:middle}
 .lg36 .lg36-ficha--ok rect{stroke:#4fc79a}.lg36 .lg36-ficha--ok text{fill:#4fc79a}
 .lg36 .lg36-ficha--erro rect{stroke:#ff8a9a;stroke-dasharray:3 2}.lg36 .lg36-ficha--erro text{fill:#ff8a9a}
 `;

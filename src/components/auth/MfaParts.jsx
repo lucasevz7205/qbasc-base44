@@ -42,7 +42,7 @@ export function MfaHeader({ title, description }) {
       <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary mb-4">
         <ShieldCheck className="w-7 h-7 text-primary-foreground" aria-hidden="true" />
       </div>
-      <h1 className="text-2xl font-bold tracking-tight text-foreground min-h-[2rem]">{title}</h1>
+      <h1 className="text-2xl font-semibold tracking-tight text-foreground min-h-[2rem]">{title}</h1>
       {description && <p className="text-muted-foreground mt-2">{description}</p>}
     </div>
   );

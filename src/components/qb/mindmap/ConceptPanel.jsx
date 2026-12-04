@@ -88,7 +88,7 @@ export default function ConceptPanel({
             </div>
             {onClose && <IconButton icon="x" label="Fechar painel" size="sm" onClick={onClose} />}
           </div>
-          <h2 style={{ font: '400 26px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{title}</h2>
+          <h2 style={{ font: '600 26px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{title}</h2>
           {mastery && (
             <div>
               <Badge tone={tone === 'progress' ? 'attention' : tone}>{mastery.text}</Badge>

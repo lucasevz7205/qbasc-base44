@@ -380,7 +380,7 @@ function CornellDocument({ topicId, topicLabel, flushRef, switching, paired, stu
       {showHistory && (
         <div className="qb-panel qb-panel--sunken" style={{ border: '1px solid rgba(208,179,134,.34)', borderRadius: 12, padding: 14, display: 'grid', gap: 10 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, justifyContent: 'space-between', flexWrap: 'wrap' }}>
-            <strong style={{ font: '500 16px/1.4 var(--font-heading)', color: 'var(--qb-ivory)' }}>Histórico Cornell</strong>
+            <strong style={{ font: '600 16px/1.4 var(--font-heading)', color: 'var(--qb-ivory)' }}>Histórico Cornell</strong>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               <Button size="sm" variant="secondary" icon="bookmark-plus" disabled={saving || !state.loaded}
                 onClick={() => saveNow(currentDraftRef.current, identity, true)}>Criar versão de segurança</Button>

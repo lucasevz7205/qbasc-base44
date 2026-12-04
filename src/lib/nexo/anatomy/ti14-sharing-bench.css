@@ -15,7 +15,7 @@
 
 
 .od rect, .od text { vector-effect: non-scaling-stroke; }
-.od .od-t { fill: var(--od-texto); stroke: none; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; font-weight: 500; }
+.od .od-t { fill: var(--od-texto); stroke: none; font-family: var(--font-body); font-weight: 500; }
 .od .od-titulo { font-weight: 600; }
 .od .od-suave { fill: var(--od-suave); font-weight: 400; }
 .od .od-rotulo { fill: var(--od-suave); font-weight: 600; letter-spacing: .02em; }

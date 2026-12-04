@@ -9,9 +9,9 @@
 .rfm-est--erro .rfm-moldura{stroke:#c4566a;stroke-width:1.8;fill:color-mix(in srgb,var(--qb-crimson,#a92e3a) 16%,transparent)}
 .rfm-numero{fill:var(--qb-gold,#d0b386)}
 .rfm-numero+.rfm-letra{fill:var(--qb-navy-deep,#0e1a29)}
-.rfm-titulo{font:600 7.8px system-ui,sans-serif;fill:var(--qb-ivory,#e8e8e8)}
-.rfm-rotulo{font:500 7.6px system-ui,sans-serif;fill:var(--qb-ivory-muted,#b7c5d2)}
-.rfm-letra{font:700 9px system-ui,sans-serif;fill:var(--qb-ivory,#e8e8e8)}
+.rfm-titulo{font:600 7.8px var(--font-body);fill:var(--qb-ivory,#e8e8e8)}
+.rfm-rotulo{font:500 7.6px var(--font-body);fill:var(--qb-ivory-muted,#b7c5d2)}
+.rfm-letra{font:700 9px var(--font-body);fill:var(--qb-ivory,#e8e8e8)}
 .rfm-letra--menor{font-size:7.6px}
 .rfm-letra--vazia{fill:var(--qb-ivory-muted,#b7c5d2);opacity:.6}
 .rfm-traco,.rfm-fio,.rfm-laco,.rfm-eixo,.rfm-onda,.rfm-chiado,.rfm-risco{fill:none;stroke-linecap:round;stroke-linejoin:round}

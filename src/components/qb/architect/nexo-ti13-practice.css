@@ -20,7 +20,7 @@
 .kitp-bancada .pp-fig { max-height: 62vh; }
 
 .pp rect, .pp path, .pp circle, .pp text { vector-effect: non-scaling-stroke; }
-.pp .pp-t { fill: var(--pp-texto); stroke: none; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; font-weight: 500; }
+.pp .pp-t { fill: var(--pp-texto); stroke: none; font-family: var(--font-body); font-weight: 500; }
 .pp .pp-claro { fill: #fff; }
 .pp .pp-suave { fill: var(--pp-suave); font-weight: 400; }
 .pp .pp-forte { font-weight: 700; }

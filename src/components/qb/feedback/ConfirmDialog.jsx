@@ -19,7 +19,7 @@ export default function ConfirmDialog({ open, title, description, confirmLabel =
         <div style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
           <span style={{ width: 36, height: 36, borderRadius: '50%', flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid ' + (tone === 'danger' ? 'var(--state-incorrect)' : 'var(--qb-gold)'), color: tone === 'danger' ? 'var(--state-incorrect)' : 'var(--qb-gold)' }}><Icon name={tone === 'danger' ? 'trash-2' : 'circle-help'} size={18} /></span>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-            <h2 id="qb-confirm-title" style={{ font: '400 22px/1.25 var(--font-heading)', color: 'var(--text-primary)' }}>{title}</h2>
+            <h2 id="qb-confirm-title" style={{ font: '600 22px/1.25 var(--font-heading)', color: 'var(--text-primary)' }}>{title}</h2>
             {description && <p style={{ font: '400 15px/1.55 var(--font-body)', color: 'var(--text-secondary)' }}>{description}</p>}
           </div>
         </div>

@@ -34,7 +34,7 @@ export default function StudySessionHeader({
         <span className="qb-overline" style={{ whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
           {subject}
         </span>
-        <span style={{ font: '400 18px/1.25 var(--font-heading)', color: 'var(--text-primary)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+        <span style={{ font: '600 18px/1.25 var(--font-heading)', color: 'var(--text-primary)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
           {topic}
         </span>
       </div>

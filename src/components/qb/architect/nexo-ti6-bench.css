@@ -42,7 +42,7 @@
 .ti6-figure figcaption strong { color: var(--ti6-signal); font-size: .85rem; }
 .ti6-figure span { color: #c1d2df; font-size: .7rem; letter-spacing: .055em; }
 .ti6-figure svg { width: 100%; display: block; height: auto; max-height: 20rem; }
-.ti6-figure svg text { fill: #d7e3eb; font: 700 10px system-ui, sans-serif; letter-spacing: .04em; }
+.ti6-figure svg text { fill: #d7e3eb; font: 700 10px var(--font-body); letter-spacing: .04em; }
 .ti6-figure svg .ti6-label { fill: #edf4f9; font-size: 13px; letter-spacing: 0; }
 .ti6-energized { stroke: var(--ti6-signal); animation: ti6-light 230ms ease-out; }
 .ti6-doc-line { stroke: #536b81; stroke-width: 1.2; }

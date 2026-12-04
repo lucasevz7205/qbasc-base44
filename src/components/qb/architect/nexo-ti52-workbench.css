@@ -24,7 +24,7 @@
 }
 .nexo-ti52-workbench :is(h4, p) { margin: 0; }
 .nexo-ti52-workbench header span {
-  font: var(--type-caption, 600 0.82rem/1.4 system-ui);
+  font: var(--type-caption, 600 0.82rem/1.4 var(--font-body));
   color: var(--text-secondary, inherit);
 }
 .nexo-ti52-workbench :is(button, input, summary):focus-visible {
@@ -66,7 +66,7 @@
   height: auto;
   color: var(--ti-ink, #f0f3fa);
 }
-.nexo-ti52-rail text { fill: currentColor; font: 700 11px/1 system-ui, sans-serif; }
+.nexo-ti52-rail text { fill: currentColor; font: 700 11px/1 var(--font-body); }
 .ti52-chip text { fill: #142137; }
 .ti52-metal { fill: var(--ti-metal, #26364d); }
 .ti52-window { fill: var(--ti-window, #111a2b); }

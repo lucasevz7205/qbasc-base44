@@ -21,7 +21,7 @@ const X_SIGLA = 12;
 const X_PALAVRA = 42;
 const PASSO = 9.7; // largura de uma letra da fonte monoespaçada a 16 px
 const MONO = "ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace";
-const SANS = "system-ui, 'Segoe UI', Arial, sans-serif";
+const SANS = "'Open Sans', system-ui, 'Segoe UI', Arial, sans-serif";
 
 const esc = texto => String(texto).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const larguraDe = texto => Math.round([...String(texto)].length * PASSO + 14);

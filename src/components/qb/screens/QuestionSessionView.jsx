@@ -288,7 +288,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
       {!focus && (
         <BrandHeader variant="compact" floating={false} onExit={returnFromQuestions}>
           <span className="qb-overline">{ganBatch ? 'Sessão GAN · Mapa Mental' : scheduledReview ? 'Revisão espaçada · Questões' : session.selection?.errorTraining ? 'Caderno de erros · 20 questões' : session.selection?.randomOrder ? 'Treino aleatório' : 'Sessão de questões'}</span>
-          <span style={{ font: '400 16px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{concept?.label || q?.chapter || 'Treinar'}</span>
+          <span style={{ font: '600 16px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{concept?.label || q?.chapter || 'Treinar'}</span>
         </BrandHeader>
       )}
       <StudySessionHeader

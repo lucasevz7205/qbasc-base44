@@ -157,7 +157,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const taskDetails = sel && (tab !== 'semana' || days.some(d => d.date === sel.date)) && (
     <Panel className={tab === 'semana' ? 'qb-plan-glass' : ''} variant={tab === 'semana' ? 'glass' : 'ornate'} style={{ display: 'grid', gap: 12 }} aria-label="Tarefa selecionada">
       <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Tarefa selecionada</span>
-      <h3 style={{ font: '400 22px/1.25 var(--font-heading)' }}>{sel.topicNum ? sel.topicNum + ' · ' : ''}{sel.title}</h3>
+      <h3 style={{ font: '600 22px/1.25 var(--font-heading)' }}>{sel.topicNum ? sel.topicNum + ' · ' : ''}{sel.title}</h3>
       <span style={{ font: '400 14px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>{sel.subject} · {sel.minutes} min · {dl(sel.date)}{sel.auto ? ' · revisão automática' : ''}</span>
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
         <Button icon="play" disabled={!selectedTopicId} onClick={() => go('map', { topicId: selectedTopicId, node: selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } })}>Iniciar</Button>

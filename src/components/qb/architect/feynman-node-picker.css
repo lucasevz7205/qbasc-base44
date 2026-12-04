@@ -42,7 +42,7 @@
 }
 .qb-feynman-picker__title {
   font: var(--type-h2);
-  font-family: Georgia, var(--font-heading);
+  font-family: var(--font-heading);
   color: var(--text-primary);
 }
 .qb-feynman-picker__command { display: flex; flex-direction: column; min-height: 0; }

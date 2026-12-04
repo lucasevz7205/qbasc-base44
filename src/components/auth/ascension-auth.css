@@ -15,7 +15,7 @@
 }
 .qb-auth-ascension__card h1 {
   display:flex; align-items:center; gap:12px; color:#F1E8D5; margin:0;
-  font:600 clamp(24px,5vw,34px)/1.15 var(--font-heading,Georgia,serif);
+  font:600 clamp(24px,5vw,34px)/1.15 var(--font-heading,'Open Sans',system-ui,sans-serif);
 }
 .qb-auth-ascension__card h1 svg {color:#D0B386}
 .qb-auth-ascension__subtitle,.qb-auth-ascension__footer {color:#D0B386; margin-block:10px 22px; font-size:14px}

@@ -30,7 +30,7 @@ export function quebrarLinhas(texto, colunas = COLUNAS, max = 3) {
 }
 
 const ESTILO = `
-.lg38-folha{font-family:ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif}
+.lg38-folha{font-family:var(--font-body,ui-sans-serif,system-ui,sans-serif)}
 .lg38-papel{fill:var(--qb-navy-raised,#12304f);stroke:var(--qb-steel-blue,#3b5d80);stroke-width:1.2}
 .lg38-dobra{fill:var(--qb-navy-deep,#0a1e34);stroke:var(--qb-steel-blue,#3b5d80);stroke-width:1.2}
 .lg38-margem{stroke:var(--qb-crimson,#a92e3a);stroke-width:1;opacity:.7}

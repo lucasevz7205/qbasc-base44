@@ -180,14 +180,14 @@ export default function TrainingRadial({
       {level === 1 && (
         <>
           <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Nível 1 · Matérias</span>
-          <span style={{ font: '400 22px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>Escolha a matéria</span>
+          <span style={{ font: '600 22px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>Escolha a matéria</span>
           <span style={stat}>{subjects.length} matérias</span>
         </>
       )}
       {level === 2 && (
         <>
           <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Nível 2 · Assuntos</span>
-          <span style={{ font: '400 19px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{subj.name}</span>
+          <span style={{ font: '600 19px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{subj.name}</span>
           <span style={stat}>
             {onSelectTopic
               ? subj.topics.length + ' assuntos disponíveis'
@@ -201,7 +201,7 @@ export default function TrainingRadial({
       {level === 3 && (
         <>
           <span style={{ font: '500 13px/1.2 var(--font-mono)', color: 'var(--qb-gold)' }}>{subj.short} {topic.num}</span>
-          <span style={{ font: topic.title ? '400 17px/1.25 var(--font-heading)' : 'italic 400 14px/1.3 var(--font-body)', color: topic.title ? 'var(--text-primary)' : 'var(--text-muted)' }}>
+          <span style={{ font: topic.title ? '600 17px/1.25 var(--font-heading)' : 'italic 400 14px/1.3 var(--font-body)', color: topic.title ? 'var(--text-primary)' : 'var(--text-muted)' }}>
             {topic.title || emptyTitle}
           </span>
           <span style={stat}>{tAcc != null ? pct(tAcc) + ' · ' + topic.correct + ' de ' + (topic.correct + topic.wrong) + ' válidas' : 'Sem respostas válidas'}</span>
