@@ -5,7 +5,7 @@ import { Button } from '@/components/qb/core/Button';
 export default function WelcomeView({ onEnter }) {
   const [email, setEmail] = React.useState('lucas@exemplo.com');
   return (
-    <div style={{ position: 'relative', minHeight: '100vh', overflow: 'hidden', isolation: 'isolate', display: 'flex', alignItems: 'center' }}>
+    <div className="qb-ink" style={{ position: 'relative', minHeight: '100vh', overflow: 'hidden', isolation: 'isolate', display: 'flex', alignItems: 'center' }}>
       <div className="qb-img qb-scene-night" aria-hidden="true" style={{ position: 'absolute', inset: 0, backgroundPosition: '65% 40%', zIndex: -2 }} />
       <div aria-hidden="true" style={{ position: 'absolute', inset: 0, zIndex: -1, background: 'linear-gradient(90deg,rgba(10,30,52,.97) 0%,rgba(10,30,52,.9) 32%,rgba(10,30,52,.4) 60%,rgba(10,30,52,.1) 100%),linear-gradient(180deg,rgba(10,30,52,0) 60%,rgba(10,30,52,.8) 100%)' }} />
       <main style={{ width: '100%', maxWidth: 1240, margin: '0 auto', padding: 'clamp(24px,5vw,64px)' }}>
