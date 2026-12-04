@@ -36,7 +36,7 @@ const clamp = n => ({ overflow: 'hidden', display: '-webkit-box', WebkitLineClam
 
 // Placar discreto do centro: as duas taxas em tom neutro, o selo de sinal do Navegador
 // (cor do tema, forma e texto) e a contagem. A cor fica só no selo.
-function Score({ correct = 0, wrong = 0, sinal, minimo }) {
+function Score({ correct = 0, wrong = 0, sinal, minimo, extra }) {
   const valid = correct + wrong;
   if (!valid) return <span style={{ font: 'italic 400 14px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Sem respostas válidas</span>;
   const acc = Math.round((correct / valid) * 100);
@@ -65,7 +65,7 @@ function Score({ correct = 0, wrong = 0, sinal, minimo }) {
       >
         <NavForma forma={selo.forma} />{selo.rotulo}
       </span>
-      <span style={{ font: '400 12px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>{valid} {valid === 1 ? 'resposta válida' : 'respostas válidas'}</span>
+      <span style={{ font: '400 12px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>{valid} {valid === 1 ? 'resposta válida' : 'respostas válidas'}{extra ? ' · ' + extra : ''}</span>
     </div>
   );
 }
@@ -244,8 +244,7 @@ export default function TrainingRadial({
           <span title={topic.title || undefined} style={{ font: topic.title ? '600 18px/1.25 var(--font-heading)' : 'italic 400 15px/1.3 var(--font-body)', color: topic.title ? 'var(--text-primary)' : 'var(--text-muted)', ...clamp(2) }}>
             {topic.title || emptyTitle}
           </span>
-          <Score correct={topic.correct} wrong={topic.wrong} minimo={MIN_RESPOSTAS_TOPICO} sinal={sinalDeContagem(topic.correct, topic.wrong, erroGeral, MIN_RESPOSTAS_TOPICO)} />
-          {tPend ? <span style={stat}>{tPend} {tPend > 1 ? 'atividades pendentes' : 'atividade pendente'}</span> : null}
+          <Score correct={topic.correct} wrong={topic.wrong} minimo={MIN_RESPOSTAS_TOPICO} sinal={sinalDeContagem(topic.correct, topic.wrong, erroGeral, MIN_RESPOSTAS_TOPICO)} extra={tPend ? tPend + (tPend > 1 ? ' pendentes' : ' pendente') : null} />
           <Button variant="ghost" size="sm" icon="arrow-left" onClick={toTopics}>Assuntos</Button>
         </>
       )}
