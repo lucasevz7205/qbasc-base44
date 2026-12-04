@@ -61,6 +61,7 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
     >
       {artifact && <div className="qb-img qb-artifact-disc" aria-hidden="true" style={{ position: 'absolute', inset: 10, borderRadius: '50%', opacity: 0.16, mixBlendMode: 'luminosity' }} />}
       {center.value != null && <Ring value={center.value} size={cs} />}
+      {mode === 'radial' && <RadialPointer deg={pointer.deg} on={pointer.on} hub={cs / 2} to={size / 2 - 64 - 36 - 6} />}
       <span style={{ position: 'relative', font: '600 12px/1.2 var(--font-body)', letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--text-muted)' }}>
         {center.overline || 'Edital'}
       </span>
