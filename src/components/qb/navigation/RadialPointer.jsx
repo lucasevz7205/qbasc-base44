@@ -1,7 +1,7 @@
 import React from 'react';
 
-// Ponteiro seletor (alidade) dos menus radiais: gira do centro até a opção sob o cursor ou em foco.
-// Os ângulos seguem a convenção dos nós: graus, 0 = direita, -90 = topo.
+// Alidade dos menus radiais: a régua do astrolábio, presa ao pino central, gira até a opção
+// sob o cursor ou em foco. Os ângulos seguem a convenção dos nós: graus, 0 = direita, -90 = topo.
 export function useRadialPointer(resetKey) {
   const [state, setState] = React.useState({ deg: -90, on: false });
   const last = React.useRef(-90);
@@ -26,20 +26,34 @@ export function useRadialPointer(resetKey) {
   return { deg: state.deg, on: state.on, bind };
 }
 
-export function RadialPointer({ deg, on, from, to }) {
+// hub: raio do disco central (dentro dele a régua fica esmaecida, para não cobrir o texto);
+// to: distância do centro até a ponta da régua.
+export function RadialPointer({ deg, on, hub, to }) {
+  const L = to + 8;
+  const tail = hub + 22;
+  const half = x => 7 - (3.5 * x) / (to - 16);
+  const ticks = [];
+  for (let x = hub + 10; x < to - 20; x += 7) ticks.push(x);
+  const arm = `M0 -7 L${to - 16} -3.5 L${to} 0 L${to - 16} 3.5 L0 7 L${-tail + 12} 4.5 L${-tail} 0 L${-tail + 12} -4.5 Z`;
   return (
     <span
       aria-hidden="true"
-      className="qb-radial__pointer"
+      className="qb-radial__alidade"
       data-on={on ? 'true' : 'false'}
-      style={{ '--ptr-angle': deg + 'deg', '--ptr-from': from + 'px', '--ptr-len': Math.max(0, to - from) + 'px' }}
-    />
+      style={{ width: 2 * L, height: 2 * L, marginLeft: -L, marginTop: -L, '--ptr-angle': deg + 'deg', '--hub-r': hub + 'px' }}
+    >
+      <svg viewBox={`${-L} ${-L} ${2 * L} ${2 * L}`} width={2 * L} height={2 * L}>
+        <path className="qb-radial__alidade-arm" d={arm} />
+        <line className="qb-radial__alidade-mark" x1={-tail + 14} y1="0" x2={to - 18} y2="0" />
+        {ticks.map((x, i) => (
+          <line key={x} className="qb-radial__alidade-mark" x1={x} y1="0" x2={x} y2={-(half(x) - 1.2) * (i % 3 === 0 ? 1 : 0.55)} />
+        ))}
+        <circle className="qb-radial__alidade-pin" r="10" />
+        <circle className="qb-radial__alidade-mark" r="6" fill="none" />
+        <circle className="qb-radial__alidade-core" r="2.6" />
+      </svg>
+    </span>
   );
-}
-
-// Escala graduada do astrolábio: traços a cada 10°, desenhados para dentro a partir do raio dado.
-export function RadialTicks({ size, radius, depth = 7 }) {
-  return <span aria-hidden="true" className="qb-radial__ticks" style={{ inset: size / 2 - radius, '--tick-depth': depth + 'px' }} />;
 }
 
 export default RadialPointer;
