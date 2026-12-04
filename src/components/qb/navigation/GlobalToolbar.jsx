@@ -124,6 +124,7 @@ export default function GlobalToolbar({
                 <>
                   <div style={cap}>Tema</div>
                   <Radio checked={theme === 'dark'} onClick={() => onTheme('dark')}>Escuro</Radio>
+                  <Radio checked={theme === 'light'} onClick={() => onTheme('light')}>Claro</Radio>
                   <Radio checked={theme === 'contrast'} onClick={() => onTheme('contrast')}>Alto contraste</Radio>
                 </>
               )}
