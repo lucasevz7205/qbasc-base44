@@ -26,7 +26,7 @@ export default function BrandHeader({ variant = 'full', items = [], activeId, on
   const showArt = w >= 900;
   const shell = {
     position: 'relative', display: 'flex', alignItems: 'center', gap: 16, overflow: 'hidden',
-    background: 'linear-gradient(180deg,#0F2640 0%,#0A1E34 100%)',
+    background: 'var(--header-bg)',
     border: floating ? '1px solid rgba(208,179,134,.45)' : 0, borderBottom: '1px solid rgba(208,179,134,.35)',
     borderRadius: floating ? 'var(--radius-card)' : 0, boxShadow: floating ? 'var(--shadow-raised)' : 'none', ...style,
   };
