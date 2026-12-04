@@ -578,6 +578,18 @@ button, input, select, textarea { font: inherit; color: inherit; }
     background: linear-gradient(90deg, rgba(10,30,52,.95), rgba(10,30,52,.76));
   }
 }
+/* Tema claro: o hero de dia fica claro (véu marfim sob o texto, cena à vista à direita). */
+[data-qb-theme="light"] .qb-hero-ascension--day { background: #EFE7D6; }
+[data-qb-theme="light"] .qb-hero-ascension--day .qb-hero-ascension__veil {
+  background: linear-gradient(90deg, rgba(248,243,232,.96) 0%, rgba(248,243,232,.9) 34%, rgba(248,243,232,.42) 58%, rgba(248,243,232,0) 80%);
+}
+[data-qb-theme="light"] .qb-hero-ascension--day .qb-hero-ascension__floor { display: none; }
+[data-qb-theme="light"] .qb-hero-ascension--day .qb-hero-ascension__title { text-shadow: 0 1px 14px rgba(248,243,232,.9) !important; }
+@media (max-width: 640px) {
+  [data-qb-theme="light"] .qb-hero-ascension--day .qb-hero-ascension__veil {
+    background: linear-gradient(90deg, rgba(248,243,232,.95), rgba(248,243,232,.82));
+  }
+}
 .qb-scene-sunset { background-image: url('/assets/scenes/citadel-sunset.png'); }
 .qb-scene-sword-ribbon { background-image: url('/assets/scenes/header-sword-ribbon.png'); }
 .qb-artifact-disc { background-image: url('/assets/artifacts/bronze-disc.jpg'); }
