@@ -205,6 +205,10 @@ function sinalDe(s, geral, minimo) {
   const erroMin = 1 - s.intervaloAcerto.high;
   return geral.taxaErro !== null && erroMin > geral.taxaErro ? 'fraco' : s.intervaloAcerto.low > LIMIAR_FORTE ? 'forte' : 'sem-sinal';
 }
+/** Mesmo critério de sinal do Navegador, aplicado a contagens já somadas de certas e erradas. */
+export function sinalDeContagem(certas, erradas, taxaErroGeral = null, minimo = MIN_RESPOSTAS_TOPICO) {
+  return sinalDe(finishStats({ C: certas, E: erradas }), { taxaErro: taxaErroGeral }, minimo);
+}
 const porRisco = (a, b) => (b.intervaloAcerto ? 1 - b.intervaloAcerto.high : 0) - (a.intervaloAcerto ? 1 - a.intervaloAcerto.high : 0)
   || b.E - a.E || String(a.topico ?? a.id).localeCompare(String(b.topico ?? b.id));
 

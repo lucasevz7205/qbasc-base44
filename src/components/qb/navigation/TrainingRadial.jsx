@@ -2,6 +2,8 @@ import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { AstrolabeFace, RadialPointer, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
+import { NavForma, SELOS } from '@/components/qb/navegador/NavSelo';
+import { LIMIAR_FORTE, MIN_RESPOSTAS_DISCIPLINA, MIN_RESPOSTAS_TOPICO, sinalDeContagem } from '@/lib/navegador';
 
 export const TRAINING_ACTIONS = [
   { id: 'train', label: 'Treinar', icon: 'target', hint: 'Questões deste assunto' },
@@ -32,38 +34,38 @@ function Ring({ value }) {
 
 const clamp = n => ({ overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: n, WebkitBoxOrient: 'vertical' });
 
-function Figure({ value, label, color, big }) {
-  return (
-    <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4 }}>
-      <span style={{ font: `700 ${big ? 34 : 28}px/1 var(--font-display)`, color, fontVariantNumeric: 'tabular-nums' }}>
-        {value}
-        <span style={{ fontSize: big ? 17 : 15, fontWeight: 600 }}>%</span>
-      </span>
-      <span style={{ font: '600 11px/1 var(--font-body)', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--text-secondary)' }}>{label}</span>
-    </span>
-  );
-}
-
-// Placar do centro: taxa de acertos e de erros lado a lado, barra de proporção e contagem.
-function Score({ correct = 0, wrong = 0, big }) {
+// Placar discreto do centro: as duas taxas em tom neutro, o selo de sinal do Navegador
+// (cor do tema, forma e texto) e a contagem. A cor fica só no selo.
+function Score({ correct = 0, wrong = 0, sinal, minimo }) {
   const valid = correct + wrong;
-  if (!valid) return <span style={{ font: 'italic 400 15px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Sem respostas válidas</span>;
+  if (!valid) return <span style={{ font: 'italic 400 14px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Sem respostas válidas</span>;
   const acc = Math.round((correct / valid) * 100);
   const err = 100 - acc;
+  const key = SELOS[sinal] ? sinal : 'insuficiente';
+  const selo = SELOS[key];
+  const tone = `var(--state-${selo.tom})`;
+  const why = {
+    forte: `Mesmo no pior caso do intervalo de confiança, o acerto fica acima de ${Math.round(LIMIAR_FORTE * 100)}%.`,
+    fraco: 'Mesmo no melhor caso do intervalo de confiança, a taxa de erros fica acima da sua média geral.',
+    'sem-sinal': 'O intervalo de confiança ainda não separa este resultado nem para forte nem para ponto fraco.',
+    insuficiente: `Menos de ${minimo} respostas válidas: ainda não dá para avaliar.`,
+  }[key];
+  const num = { font: '600 20px/1 var(--font-display)', color: 'var(--text-primary)', fontVariantNumeric: 'tabular-nums' };
+  const word = { font: '400 13px/1 var(--font-body)', color: 'var(--text-secondary)' };
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 7, width: '100%' }}>
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 16 }}>
-        <Figure value={acc} label="acertos" color="var(--state-correct)" big={big} />
-        <span aria-hidden="true" style={{ width: 1, alignSelf: 'stretch', background: 'color-mix(in srgb, var(--qb-bronze) 55%, transparent)' }} />
-        <Figure value={err} label="erros" color="var(--state-incorrect)" big={big} />
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, width: '100%' }}>
+      <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'center', gap: 5 }}>
+        <span style={num}>{acc}%</span><span style={word}>acertos</span>
+        <span aria-hidden="true" style={{ ...word, margin: '0 3px', color: 'var(--text-muted)' }}>·</span>
+        <span style={num}>{err}%</span><span style={word}>erros</span>
       </div>
-      <div aria-hidden="true" style={{ display: 'flex', gap: 2, width: '78%', height: 6, borderRadius: 999, overflow: 'hidden' }}>
-        <span style={{ width: acc + '%', background: 'var(--state-correct)' }} />
-        <span style={{ flex: 1, background: 'var(--state-incorrect)' }} />
-      </div>
-      <span style={{ font: '500 13px/1.3 var(--font-mono)', color: 'var(--text-secondary)' }}>
-        {correct} {correct === 1 ? 'certa' : 'certas'} · {wrong} {wrong === 1 ? 'errada' : 'erradas'}
+      <span
+        title={why}
+        style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 24, padding: '0 10px 0 8px', borderRadius: 999, border: `1px ${key === 'insuficiente' ? 'dashed' : 'solid'} color-mix(in srgb, ${tone} 55%, transparent)`, background: `var(--state-${selo.tom}-bg)`, color: tone, font: '600 12px/1 var(--font-body)', whiteSpace: 'nowrap' }}
+      >
+        <NavForma forma={selo.forma} />{selo.rotulo}
       </span>
+      <span style={{ font: '400 12px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>{valid} {valid === 1 ? 'resposta válida' : 'respostas válidas'}</span>
     </div>
   );
 }
@@ -215,13 +217,15 @@ export default function TrainingRadial({
   const over = { color: 'var(--qb-gold)', fontSize: 12 };
   const all = subjects.reduce((t, s) => { const r = subjRate(s); return { correct: t.correct + r.correct, wrong: t.wrong + r.wrong }; }, { correct: 0, wrong: 0 });
 
+  const erroGeral = all.correct + all.wrong ? all.wrong / (all.correct + all.wrong) : null;
+
   const center = (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, textAlign: 'center' }}>
       {level === 1 && (
         <>
           <span className="qb-overline" style={over}>Nível 1 · {subjects.length} matérias</span>
           <span style={{ font: '600 23px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>Escolha a matéria</span>
-          <Score correct={all.correct} wrong={all.wrong} big />
+          <Score correct={all.correct} wrong={all.wrong} minimo={MIN_RESPOSTAS_DISCIPLINA} sinal={sinalDeContagem(all.correct, all.wrong, null, MIN_RESPOSTAS_DISCIPLINA)} />
         </>
       )}
       {level === 2 && (
@@ -230,7 +234,7 @@ export default function TrainingRadial({
           <span title={subj.name} style={{ font: '600 22px/1.2 var(--font-heading)', color: 'var(--text-primary)', ...clamp(2) }}>{subj.name}</span>
           {onSelectTopic
             ? <span style={{ font: '400 15px/1.3 var(--font-body)', color: 'var(--text-secondary)' }}>Escolha o assunto</span>
-            : <Score correct={sAcc.correct} wrong={sAcc.wrong} big />}
+            : <Score correct={sAcc.correct} wrong={sAcc.wrong} minimo={MIN_RESPOSTAS_DISCIPLINA} sinal={sinalDeContagem(sAcc.correct, sAcc.wrong, erroGeral, MIN_RESPOSTAS_DISCIPLINA)} />}
           <Button variant="ghost" size="sm" icon="arrow-left" onClick={toSubjects}>Matérias</Button>
         </>
       )}
@@ -240,7 +244,7 @@ export default function TrainingRadial({
           <span title={topic.title || undefined} style={{ font: topic.title ? '600 18px/1.25 var(--font-heading)' : 'italic 400 15px/1.3 var(--font-body)', color: topic.title ? 'var(--text-primary)' : 'var(--text-muted)', ...clamp(2) }}>
             {topic.title || emptyTitle}
           </span>
-          <Score correct={topic.correct} wrong={topic.wrong} />
+          <Score correct={topic.correct} wrong={topic.wrong} minimo={MIN_RESPOSTAS_TOPICO} sinal={sinalDeContagem(topic.correct, topic.wrong, erroGeral, MIN_RESPOSTAS_TOPICO)} />
           {tPend ? <span style={stat}>{tPend} {tPend > 1 ? 'atividades pendentes' : 'atividade pendente'}</span> : null}
           <Button variant="ghost" size="sm" icon="arrow-left" onClick={toTopics}>Assuntos</Button>
         </>
