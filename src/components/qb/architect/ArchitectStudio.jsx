@@ -85,10 +85,11 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
       </header>
       {!clockOnly && <div className={dock ? 'qb-architect-dock-tools' : undefined} style={{ padding: dock ? '8px 10px 0' : '12px 16px 0' }}><Tabs label="Ferramentas do Arquiteto" items={tools} value={tool} onChange={setTool} /></div>}
       <div style={{ padding: dock ? 10 : 16, minHeight: 0, minWidth: 0, overflowY: 'auto', flex: 1, display: 'flex', flexDirection: 'column' }}>
-        {tool === 'socratico' && <SocraticChat accountId={accountId} subjects={subjects} subjectId={subj && subj.id} topicId={topic && topic.id} onContextChange={(s, t) => onContextChange && onContextChange({ ...context, subjectId: s, topicId: t })} origin={context.origin} compact={dock} personal={personal} style={{ flex: 1, minHeight: dock ? 320 : 460 }} />}
+        {tool === 'socratico' && <SocraticChat accountId={accountId} subjects={subjects} subjectId={subj && subj.id} topicId={topic && topic.id} onContextChange={(s, t) => onContextChange && onContextChange({ ...context, subjectId: s, topicId: t })} origin={context.origin} compact={dock} personal={personal} onOpenFeynman={() => setTool('feynman')} style={{ flex: 1, minHeight: dock ? 320 : 460 }} />}
         {tool === 'feynman' && <FeynmanLab subjects={subjects} subjectName={subj?.name} subjectId={subj?.id} topicId={topic?.id}
           topicLabel={topic?.title || tLabel} nodeId={context.nodeId} personal={personal} onTopicChange={changeTopic}
-          onNodeChange={nodeId => onContextChange?.({ ...context, subjectId: subj?.id, topicId: topic?.id, nodeId })} />}
+          onNodeChange={nodeId => onContextChange?.({ ...context, subjectId: subj?.id, topicId: topic?.id, nodeId })}
+          onScopeChange={({ subjectId, topicId, nodeId }) => { tutorHistory.rememberTopic(accountId, topicId); onContextChange?.({ ...context, subjectId, topicId, nodeId }); }} />}
         {tool === 'cornell' && <CornellNotebook topicId={topic?.id || ''} topicLabel={tLabel} subjects={subjects}
           onTopicChange={changeTopic} />}
         {pilotAllowed && tool === 'visual-lab' && <React.Suspense fallback={<p>Carregando o laboratório…</p>}>

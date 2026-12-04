@@ -6,8 +6,8 @@ import { Badge } from '@/components/qb/core/Badge';
 import { FeynmanNodePicker } from '@/components/qb/architect/FeynmanNodePicker';
 import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
 import { useRealStudy } from '@/lib/qb-real-data';
-import { FEYNMAN_AUDIENCES, FEYNMAN_SCOPE_LIMITS as scopeLimits, feynmanMapGroups } from '@/lib/feynman-scope';
-import { evaluateFeynmanExplanation } from '@/lib/server-fns';
+import { FEYNMAN_AUDIENCES, FEYNMAN_SCOPE_LIMITS as scopeLimits, FEYNMAN_SOURCE_LIMITS as sourceLimits, feynmanMapGroups } from '@/lib/feynman-scope';
+import { evaluateFeynmanExplanation, listFeynmanDue } from '@/lib/server-fns';
 import { feynmanStore } from '@/lib/feynman-store';
 
 function FeedbackItem({ ok, children }) {
@@ -19,9 +19,17 @@ function FeedbackItem({ ok, children }) {
   );
 }
 
-export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, topicLabel, nodeId, onTopicChange, onNodeChange, personal = false, style }) {
+export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, topicLabel, nodeId, onTopicChange, onNodeChange, onScopeChange, personal = false, style }) {
   const { QB_DATA, accountId } = useRealStudy();
   const evaluateFn = useServerFn(evaluateFeynmanExplanation);
+  const dueFn = React.useRef(useServerFn(listFeynmanDue));
+  const [due, setDue] = React.useState([]);
+  const mounted = React.useRef(true);
+  React.useEffect(() => () => { mounted.current = false; }, []);
+  const loadDue = React.useCallback(() => {
+    dueFn.current().then(res => { if (mounted.current) setDue(Array.isArray(res?.due) ? res.due : []); }).catch(() => { if (mounted.current) setDue([]); });
+  }, []);
+  React.useEffect(() => { loadDue(); }, [loadDue]);
   const groups = React.useMemo(() => feynmanMapGroups(QB_DATA.mindMaps, topicId), [QB_DATA.mindMaps, topicId]);
   const node = groups.flatMap(group => group.nodes).find(option => option.id === nodeId);
   const focus = node?.label || topicLabel;
@@ -42,6 +50,8 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
     return { ...current, [scopeKey]: merged };
   });
 
+  const sourceLabels = node ? (QB_DATA.concepts[node.id]?.sources || []).map(source => String(source.label).slice(0, sourceLimits.label)).slice(0, sourceLimits.count) : [];
+
   const evaluate = async () => {
     const clean = text.trim();
     if (!topicId || clean.length < 20 || lock.current) return;
@@ -61,10 +71,12 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
             path: node.path.slice(-scopeLimits.path).map(label => label.slice(0, scopeLimits.node)),
             summary: QB_DATA.concepts[node.id]?.summary?.slice(0, scopeLimits.summary),
           } }),
+          ...(node && sourceLabels.length && { sources: sourceLabels }),
           audience, explanation: clean,
         },
       });
       updateAttempt({ fb: { ...res, evaluatedText: clean } });
+      loadDue();
     } catch (err) {
       updateAttempt({ error: err?.message || 'Não foi possível avaliar sua explicação agora.' });
     } finally {
@@ -75,6 +87,25 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
 
   return (
     <div style={{ display: 'grid', gap: 16, ...style }}>
+      {due.length > 0 && (
+        <section className="qb-panel qb-panel--sunken" style={{ padding: 12, display: 'grid', gap: 8 }} aria-label="Para reexplicar hoje">
+          <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Para reexplicar hoje, de memória e sem consulta</span>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+            {due.map(item => {
+              const map = QB_DATA.mindMaps.find(m => m.topicId === item.topicId && m.nodes.some(n => n.id === item.nodeId));
+              const label = item.nodeId ? map?.nodes.find(n => n.id === item.nodeId)?.label : null;
+              const topic = subjects.flatMap(s => s.topics).find(t => t.id === item.topicId);
+              const name = label || (topic ? topic.num + (topic.title ? ' · ' + topic.title : '') : item.topicId);
+              return (
+                <button type="button" className="qb-chip" key={item.scopeKey} title={'Última tentativa em ' + item.lastDay + ' · ' + item.attempts + (item.attempts === 1 ? ' tentativa' : ' tentativas')}
+                  onClick={() => { if (FEYNMAN_AUDIENCES[item.audience]) setAudience(item.audience); onScopeChange?.({ subjectId: item.subjectId || undefined, topicId: item.topicId, nodeId: item.nodeId || undefined }); }}>
+                  <Icon name="rotate-ccw" size={14} />{name}
+                </button>
+              );
+            })}
+          </div>
+        </section>
+      )}
       <div className="qb-feynman-scope">
         <StudyTopicPicker label="Matéria e assunto" subjects={subjects} value={topicId}
           onSelect={onTopicChange} style={{ display: 'grid' }} />
@@ -124,7 +155,7 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
           </section>
           <section className="qb-panel qb-panel--sunken" style={{ padding: 16, display: 'flex', flexDirection: 'column', gap: 10 }} aria-live="polite">
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
-              <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>2 · Diagnóstico Feynman (IA)</span>
+              <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>2 · Diagnóstico da autoexplicação (IA)</span>
               {fb && typeof fb.clarityScore === 'number' && (fb.evaluatedText === undefined || fb.evaluatedText === text.trim()) && (
                 <span title="Estimativa do modelo para orientar a reescrita. Não é nota de prova.">
                   <Badge tone={fb.clarityScore >= 80 ? 'correct' : fb.clarityScore >= 60 ? 'gold' : 'attention'}>
@@ -182,6 +213,7 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
                   <section style={{ borderTop: '1px solid var(--divider)', paddingTop: 12 }}>
                     <h3 className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Resposta-modelo · {profile.label}</h3>
                     <p style={{ whiteSpace: 'pre-line', font: '400 14px/1.5 var(--font-body)', color: 'var(--text-primary)' }}>{fb.modelAnswer}</p>
+                    <small style={{ color: 'var(--text-muted)' }}>Gerada por IA sem conferência com o texto das fontes. Confirme no material antes de memorizar.</small>
                   </section>
                 ) : fb.modelAnswerLocked ? (
                   <p style={{ margin: 0, borderTop: '1px solid var(--divider)', paddingTop: 12, font: '400 13px/1.5 var(--font-body)', color: 'var(--text-secondary)' }}>

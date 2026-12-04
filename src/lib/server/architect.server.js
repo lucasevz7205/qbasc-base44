@@ -10,7 +10,7 @@ const MODE_INSTRUCTIONS = {
   socratico:
     "Modo Socrático: não entregue a resposta pronta de imediato. Conduza o aluno com 1 ou 2 perguntas incisivas que o façam evocar a regra constitucional/legal ou identificar a premissa central, validando o que ele já demonstrou saber.",
   feynman:
-    "Modo Feynman: peça ou avalie uma explicação em linguagem simples, sem jargão jurídico desnecessário, apontando eventuais lacunas conceituais e sugerindo uma analogia clara.",
+    "Modo Feynman: peça ou avalie uma explicação em linguagem simples, sem jargão desnecessário para a matéria do tópico, apontando eventuais lacunas conceituais e sugerindo uma analogia clara.",
   banca:
     "Modo Banca CEBRASPE: elabore ou analise UM item inédito C/E, indicando após o julgamento o mecanismo F1–F10 ou V1–V4 da taxonomia QB V1, o trecho decisivo, a versão correta para um item E e a vacina. Não apresente item sintético como prova real.",
   oral:
@@ -20,7 +20,7 @@ const MODE_INSTRUCTIONS = {
   armadilhas:
     "Armadilhas da Banca: explique até 3 mecanismos relevantes da taxonomia QB V1 com indícios presentes na fonte e faça UMA pergunta de cada vez. Não afirme que são os mais frequentes sem contagem verificável; diferencie mecanismos F (item E) e V (item C).",
   analogia:
-    "Analogia Feynman: explique o núcleo do tópico usando uma analogia concreta do cotidiano e, ao final, mostre exatamente até onde a analogia funciona e qual o detalhe técnico-jurídico que não pode ser esquecido na prova.",
+    "Analogia Feynman: explique o núcleo do tópico usando uma analogia concreta do cotidiano e, ao final, mostre exatamente até onde a analogia funciona e qual o detalhe técnico (regra, exceção, prazo, definição ou comando, conforme a matéria) que não pode ser esquecido na prova.",
 };
 
 export const getArchitectProviderStatusImpl = async ({ context }) => {

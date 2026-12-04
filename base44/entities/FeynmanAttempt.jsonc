@@ -1,0 +1,27 @@
+{
+  "name": "FeynmanAttempt",
+  "type": "object",
+  "properties": {
+    "owner_id": { "type": "string" },
+    "subject_id": { "type": "string" },
+    "topic_id": { "type": "string" },
+    "node_id": { "type": "string" },
+    "audience": { "type": "string" },
+    "scope_key": { "type": "string" },
+    "attempt_no": { "type": "number" },
+    "day": { "type": "string" },
+    "explanation": { "type": "string" },
+    "words": { "type": "number" },
+    "clarity_score": { "type": "number" },
+    "gaps_json": { "type": "string" },
+    "model_answer_revealed": { "type": "boolean" },
+    "recorded_at": { "type": "string" }
+  },
+  "required": ["owner_id", "topic_id", "scope_key", "attempt_no", "day", "explanation", "recorded_at"],
+  "rls": {
+    "read": { "user_condition": { "role": "admin" } },
+    "create": { "user_condition": { "role": "admin" } },
+    "update": false,
+    "delete": false
+  }
+}
