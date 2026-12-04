@@ -24,7 +24,7 @@
       "Quorum para deliberação"
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -34,10 +34,10 @@
     "tipo": "pegadinha",
     "pergunta": "'Discussão do Plenário' é um dos requisitos indispensáveis da urgência?",
     "resposta": [
-      "Não. Os três são publicação/distribuição, pareceres e quorum. O requerimento de urgência não tem discussão."
+      "Não. Os três requisitos são publicação e distribuição, pareceres e quorum. O requerimento de urgência não tem discussão, mas a matéria urgente é discutida em Plenário (art. 157)."
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -52,7 +52,7 @@
       "Dois terços dos membros da comissão competente para o mérito"
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -62,10 +62,10 @@
     "tipo": "factual",
     "pergunta": "Qual o limite de matérias em urgência simultânea por requerimento aprovado?",
     "resposta": [
-      "Duas. Havendo duas, não se vota outro requerimento (art. 154, § 2º)."
+      "Duas. Havendo duas, não se vota outro requerimento (art. 154, § 2º). O art. 155 não se submete a esse limite."
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -78,7 +78,7 @@
       "Líderes que representem um terço dos membros da Câmara (não um décimo)."
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -91,7 +91,7 @@
       "Matéria de relevante e inadiável interesse nacional; requerimento da maioria absoluta da composição da Câmara ou de Líderes que a representem, aprovado pela maioria absoluta."
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -104,7 +104,7 @@
       "Incluí-la automaticamente na Ordem do Dia, ainda que iniciada a sessão."
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -117,7 +117,7 @@
       "Não. O art. 155 o afasta."
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -130,7 +130,7 @@
       "Na sessão imediata, em primeiro lugar na Ordem do Dia."
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -140,10 +140,10 @@
     "tipo": "factual",
     "pergunta": "Se a matéria não tem parecer, qual o prazo das comissões?",
     "resposta": [
-      "Prazo conjunto de até duas sessões, a pedido das comissões."
+      "Prazo conjunto de até duas sessões, pedido pelas comissões que não se julgarem habilitadas a emiti-lo na sessão e concedido pelo Presidente (art. 157, § 1º)."
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-    "fonteVerificada": false,
+    "fonteVerificada": true,
     "origem": "inédito Claude"
   },
   {
@@ -8374,5 +8374,166 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=2;E3=1",
     "tema": "Questão de ordem e reclamação"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c390",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r2.3",
+    "pergunta": "O orador faz remissão a documento de representante de outro Poder sem lê-lo integralmente, e a Mesa não autoriza a publicação integral. O que consta da ata sobre esse documento?",
+    "resposta": [
+      "Só a sua indicação, com a declaração do objeto"
+    ],
+    "explicacao": "A publicação integral depende de autorização da Mesa, a requerimento do orador; do indeferimento cabe recurso ao Plenário, no rito do parágrafo único do art. 115.",
+    "fonte": "RICD, art. 98, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Ata e publicidade dos trabalhos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c391",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r5.4",
+    "pergunta": "Quem decide um requerimento cujo objeto não tem previsão específica no Regimento?",
+    "resposta": [
+      "O Plenário"
+    ],
+    "explicacao": "É a regra residual: além dos incisos listados, dependem de deliberação do Plenário os requerimentos \"não especificados neste Regimento\", que devem ser escritos.",
+    "fonte": "RICD, art. 117, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Requerimentos e quem os decide"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c392",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r7.5",
+    "pergunta": "Além da hipótese de recurso ao Plenário, em que caso a proposição com pareceres contrários de mérito de todas as Comissões deixa de ser arquivada por despacho do Presidente?",
+    "resposta": [
+      "Quando as deliberações das Comissões não têm eficácia conclusiva"
+    ],
+    "explicacao": "O arquivamento por despacho só alcança a matéria que as Comissões decidem conclusivamente. Se a decisão cabe ao Plenário, os pareceres contrários não bastam para arquivar a proposição.",
+    "fonte": "RICD, art. 133, caput",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "tema": "Pareceres e decisão sobre a proposição"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c393",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r8.5",
+    "pergunta": "Qual é o efeito do regime especial de tramitação de uma proposição sobre as que lhe estão apensas?",
+    "resposta": [
+      "Estende-se a elas"
+    ],
+    "explicacao": "O regime especial de tramitação de uma proposição estende-se às demais que lhe estejam apensas.",
+    "fonte": "RICD, art. 143, parágrafo único",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Recebimento, distribuição e apensação"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c394",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r10.6.2",
+    "pergunta": "Na ordem de preferência entre os projetos em regime de urgência, quais matérias ocupam o primeiro e o segundo lugares, nessa ordem?",
+    "resposta": [
+      "1º Declaração de guerra e correlatos",
+      "2º Estado de defesa, estado de sítio e intervenção federal nos Estados"
+    ],
+    "explicacao": "A escada completa: guerra; estado de defesa, sítio e intervenção federal; matéria considerada urgente; acordos internacionais; fixação dos efetivos das Forças Armadas.",
+    "fonte": "RICD, art. 159, § 2º, I e II",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=3",
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c395",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r11.3.2",
+    "pergunta": "No destaque para votação em separado, que condição a parte destacada precisa cumprir para integrar o texto?",
+    "resposta": [
+      "Ser aprovada em votação própria"
+    ],
+    "explicacao": "Votada a matéria principal sem a parte destacada, esta só volta ao texto se for aprovada. Não basta deixar de ser rejeitada: quem quer manter o trecho precisa reunir os votos para aprová-lo.",
+    "fonte": "RICD, art. 162, VI",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Destaque e prejudicialidade"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c396",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r11.5",
+    "pergunta": "Quando a prejudicialidade de emenda ou dispositivo é declarada no curso da votação, em que prazo o Autor recorre ao Plenário?",
+    "resposta": [
+      "Imediatamente"
+    ],
+    "explicacao": "Exceção à regra geral de cinco sessões contadas da publicação do despacho. Nesse caso a CCJC também dá parecer oralmente.",
+    "fonte": "RICD, art. 164, §§ 2º e 3º",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "tema": "Destaque e prejudicialidade"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c397",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r12.3.2",
+    "pergunta": "Quem decide se o autor de um aparte pode revê-lo antes da publicação?",
+    "resposta": [
+      "O orador"
+    ],
+    "explicacao": "Os apartes só se sujeitam à revisão do Autor se permitida pelo orador, que não poderá modificá-los.",
+    "fonte": "RICD, art. 176, § 5º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Discussão em Plenário"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c398",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r13.1.2",
+    "pergunta": "Em que deliberação é vedado acolher o voto do Deputado representado?",
+    "resposta": [
+      "Aplicação de sanção disciplinar por conduta atentatória ou incompatível com o decoro parlamentar"
+    ],
+    "explicacao": "Exceção à regra de que o voto do Deputado é acolhido para todos os efeitos (art. 180, § 7º).",
+    "fonte": "RICD, art. 180, § 8º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Votação em Plenário"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c399",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r13.3.1",
+    "pergunta": "Na votação do requerimento de nova verificação feito antes de decorrida uma hora da proclamação, que manifestações ficam excluídas?",
+    "resposta": [
+      "Encaminhamento de votação",
+      "Orientação de bancada"
+    ],
+    "explicacao": "O requerimento de quebra do interstício é oral e vai obrigatoriamente ao processo simbólico. É exceção à orientação de bancada admitida \"em qualquer votação\" (art. 192, § 2º).",
+    "fonte": "RICD, art. 185, § 7º",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "tema": "Votação em Plenário"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c400",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r13.4.2",
+    "pergunta": "Segundo o art. 191, XI, na votação separada de emenda com subemenda, em que casos a subemenda é votada antes da emenda?",
+    "resposta": [
+      "Se for supressiva",
+      "Se for substitutiva de artigo da emenda votada artigo por artigo"
+    ],
+    "explicacao": "Estas são as exceções do inc. XI: a regra é votar a emenda antes, com ressalva da subemenda.",
+    "fonte": "RICD, art. 191, XI, a e b",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "tema": "Votação em Plenário"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c401",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r14.1",
+    "pergunta": "Em projeto aprovado em primeiro turno sem emendas, que situações do texto ainda tornam necessária a redação do vencido?",
+    "resposta": [
+      "Vício de linguagem",
+      "Defeito",
+      "Erro manifesto a corrigir"
+    ],
+    "explicacao": "São a ressalva à dispensa da redação do vencido; a mesma ressalva aparece na dispensa da redação final (art. 195, § 2º).",
+    "fonte": "RICD, art. 194, parágrafo único",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=3",
+    "tema": "Redação do vencido, redação final e autógrafos"
   }
 ]
