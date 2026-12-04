@@ -72,7 +72,7 @@ export function EditalContent({ edital: E, preview = false, tab = 'lista', setTa
       <p style={{ font: '400 12px/1.5 var(--font-body)', color: 'var(--text-muted)' }}><Icon name="info" size={13} style={{ display: 'inline', verticalAlign: '-2px' }} /> Numeração dos tópicos conforme as referências enviadas. Títulos só aparecem quando constam nos arquivos; os demais ficam marcados como indisponíveis — importe o edital oficial para completar.</p>
 
       {tab !== 'radial' && (
-        <Panel padding={12} style={{ display: 'grid', gridTemplateColumns: preview ? 'repeat(auto-fit,minmax(min(220px,100%),1fr))' : 'minmax(220px,2fr) minmax(180px,1.4fr) minmax(160px,1fr) auto', gap: 10, alignItems: 'end' }}>
+        <Panel padding={12} className={preview ? undefined : 'qb-edital-filtros'} style={preview ? { display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(220px,100%),1fr))', gap: 10, alignItems: 'end' } : undefined}>
           <SearchField value={q} onChange={setQ} placeholder="Buscar tópico, número ou palavra" label="Buscar no edital" />
           <SelectField label="Matéria" hideLabel value={subj} onChange={setSubj} options={[{ value: 'all', label: 'Todas as matérias' }, { label: 'P1 · ' + E.blocks.P1, options: E.subjects.filter(s => s.block === 'P1').map(s => ({ value: s.id, label: s.name })) }, { label: 'P2', options: E.subjects.filter(s => s.block === 'P2').map(s => ({ value: s.id, label: s.name })) }]} />
           {!preview && <SelectField label="Status" hideLabel value={status} onChange={setStatus} options={STATUS.map(([v, l]) => ({ value: v, label: l }))} />}

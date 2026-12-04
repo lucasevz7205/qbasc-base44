@@ -4,56 +4,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Google Fonts substitutes (latin subset), self-hosted in /public/fonts/ */
-@font-face {
-  font-family: 'Cinzel';
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url('/fonts/Cinzel-normal-400-700.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url('/fonts/CormorantGaramond-italic-400.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Cormorant Garamond';
-  font-style: italic;
-  font-weight: 500;
-  font-display: swap;
-  src: url('/fonts/CormorantGaramond-italic-500.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Cormorant Garamond';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('/fonts/CormorantGaramond-normal-400.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Cormorant Garamond';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('/fonts/CormorantGaramond-normal-500.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Cormorant Garamond';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url('/fonts/CormorantGaramond-normal-600.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url('/fonts/Inter-normal-400-700.woff2') format('woff2');
-}
+/* JetBrains Mono (latin subset), self-hosted in /public/fonts/ */
 @font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
@@ -1402,3 +1353,10 @@ body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 .qb-brandheader__slot>*{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .qb-brandheader__slot>.qb-overline{flex:0 0 auto}
 @media (max-width:640px){.qb-brandheader__slot{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}.qb-brandheader__slot>*{max-width:100%}.qb-brandheader__slot>.qb-overline{flex:0 1 auto}}
+
+/* Filtros do Edital: empilhados no celular, duas colunas no tablet, uma linha no desktop */
+.qb-edital-filtros{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:end}
+.qb-edital-filtros>*{min-width:0}
+.qb-edital-filtros>.qb-check{white-space:normal}
+@media (min-width:640px){.qb-edital-filtros{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.qb-edital-filtros{grid-template-columns:minmax(220px,2fr) minmax(180px,1.4fr) minmax(160px,1fr) auto}}

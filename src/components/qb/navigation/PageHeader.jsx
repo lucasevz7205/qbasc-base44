@@ -4,7 +4,7 @@ import '@/components/qb/navegador/navegador.css';
 
 /**
  * Cabeçalho de página. Com `emblema` (nome de ícone) vira a faixa de topo do padrão do Navegador:
- * emblema, sobretítulo em Cinzel, título serifado, meta e ações à direita.
+ * emblema, sobretítulo em caixa alta, título em Open Sans, meta e ações à direita.
  * Sem `emblema`, mantém o cabeçalho simples de antes.
  */
 export default function PageHeader({ overline, title, description, actions, children, style, emblema }) {
