@@ -1,3 +1,4 @@
+import { previewSections, previewResources } from './student-preview-routes.js';
 import { projectStudentPreview } from './student-preview.js';
 import { readAccountOverview } from './account-overview.js';
 import {parseImport} from './map-import.js';
@@ -434,8 +435,8 @@ export const updateStudyAccount = createServerFn({ method: 'POST' })
   });
 
 const previewRequest = z.discriminatedUnion('screen', [
-  z.object({ id: accountId, screen: z.literal('edital') }).strict(),
-  ...['questions', 'flashcards'].map(screen => z.object({
+  ...previewSections.map(screen => z.object({ id: accountId, screen: z.literal(screen) }).strict()),
+  ...previewResources.map(screen => z.object({
     id: accountId, screen: z.literal(screen), topic: documentId, index: z.number().int().min(0).max(20000),
   }).strict()),
 ]);
@@ -450,11 +451,19 @@ export const previewStudentScreen = createServerFn({ method: 'POST' })
     if (profile.id !== data.id || users.length !== 1 || users[0].id !== data.id || users[0].role !== 'user')
       throw new Error('Conta de estudante indisponível.');
     if (profile.status !== 'active') return { screen: 'blocked', suspended: profile.status === 'suspended' };
-    const keys = data.screen === 'edital' ? ['edital'] : ['edital', data.screen === 'questions' ? 'questoes' : 'revisao', 'curadoria'];
+    const architect = canUseArchitect(users[0], profile);
+    if (data.screen === 'architect' && !architect) throw new Error('Ferramenta indisponível.');
+    const header = { screen: data.screen, exam: typeof profile.exam === 'string' ? profile.exam : '', architect };
+    if (['plan', 'simulado', 'performance', 'architect', 'clock'].includes(data.screen)) return header;
+    const keys = data.screen === 'study' ? ['edital','questoes','revisao','curadoria'] :
+      data.screen === 'train' ? ['edital','questoes','curadoria'] :
+      previewSections.includes(data.screen) ? ['edital'] :
+      data.screen === 'map' ? ['edital', 'revisao'] :
+        ['edital', data.screen === 'questions' ? 'questoes' : 'revisao', 'curadoria'];
     const records = Object.fromEntries(await Promise.all(keys.map(async key => [
       key, await loadDocuments(entities, workspaceCollection(data.id, key)),
     ])));
-    return projectStudentPreview({ data, profile, records, user: users[0], adaptStudy });
+    return { ...header, ...projectStudentPreview({ data, profile, records, user: users[0], adaptStudy }) };
   });
 
 export const viewStudyAccount = createServerFn({ method: 'POST' })

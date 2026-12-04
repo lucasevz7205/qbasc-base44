@@ -43,12 +43,7 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
   const [openDays, setOpenDays] = React.useState([]);
   return (
     <section aria-label="Calendário semanal" style={{ display: 'flex', flexDirection: 'column', gap: 12, ...style }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-        <Button variant="ghost" size="sm" icon="chevron-left" onClick={onPrevWeek} aria-label="Semana anterior">Anterior</Button>
-        <span style={{ font: '600 15px/1.2 var(--font-body)', color: 'var(--text-primary)', minWidth: 160, textAlign: 'center' }} aria-live="polite">{weekLabel}</span>
-        <Button variant="ghost" size="sm" iconRight="chevron-right" onClick={onNextWeek} aria-label="Próxima semana">Próxima</Button>
-        {!isCurrentWeek && <Button variant="secondary" size="sm" icon="calendar" onClick={onToday}>Semana atual</Button>}
-      </div>
+      <CalendarNavigation {...{ weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek }} />
       <small style={{ color: 'var(--text-secondary)' }}>Segure a alça e arraste a meta para outro dia, ou selecione a meta e use “Mudar dia”. Metas concluídas e revisões automáticas não se movem.</small>
       <DragDropContext enableDefaultSensors={false} sensors={CALENDAR_SENSORS} dragHandleUsageInstructions="Use espaço para pegar ou soltar a meta, setas para mover e Escape para cancelar."
         onDragStart={(_, { announce }) => announce('Meta selecionada para mover.')}
@@ -105,3 +100,12 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
   );
 }
 export { WeekCalendar };
+
+export function CalendarNavigation({ weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek }) {
+  return (<div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+        <Button variant="ghost" size="sm" icon="chevron-left" onClick={onPrevWeek} aria-label="Semana anterior">Anterior</Button>
+        <span style={{ font: '600 15px/1.2 var(--font-body)', color: 'var(--text-primary)', minWidth: 160, textAlign: 'center' }} aria-live="polite">{weekLabel}</span>
+        <Button variant="ghost" size="sm" iconRight="chevron-right" onClick={onNextWeek} aria-label="Próxima semana">Próxima</Button>
+        {!isCurrentWeek && <Button variant="secondary" size="sm" icon="calendar" onClick={onToday}>Semana atual</Button>}
+      </div>);
+}

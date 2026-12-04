@@ -1,3 +1,4 @@
+import { TrainingRadial } from '@/components/qb/navigation/TrainingRadial';
 import React from 'react';
 import { PageHeader } from '@/components/qb/navigation/PageHeader';
 import { Tabs } from '@/components/qb/navigation/Tabs';
@@ -61,7 +62,7 @@ export function EditalContent({ edital: E, preview = false, tab = 'lista', setTa
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       <PageHeader emblema="scroll-text" overline="Edital verticalizado" title="Edital" description={preview ? E.subjects.reduce((n,s) => n + s.topics.length, 0) + ' tópicos · ' + E.subjects.length + ' matérias' : 'Bloco → matéria → assunto → tópico, com status de estudo e taxa de acertos separados.'}
-        actions={!preview && <Tabs label="Visualização do edital" value={tab} onChange={setTab} items={[{ id: 'lista', label: 'Lista', icon: 'list' }, { id: 'calor', label: 'Mapa de calor', icon: 'grid-3x3' }, { id: 'radial', label: 'Radial', icon: 'target' }]} />} />
+        actions={<Tabs label="Visualização do edital" value={tab} onChange={setTab} items={[{ id: 'lista', label: 'Lista', icon: 'list' }, { id: 'calor', label: 'Mapa de calor', icon: 'grid-3x3' }, { id: 'radial', label: 'Radial', icon: 'target' }]} />} />
       {!preview && <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(200px,1fr))', gap: 10 }}>
         <StatCard compact label="Taxa de acertos" tone="correct" value={M.pct(tot.accuracy)} detail={tot.correct + ' de ' + tot.valid + ' respostas válidas'} note="acertos ÷ (acertos + erros)" />
         <StatCard compact label="Cobertura" value={M.pct(tot.coverage)} detail={tot.studied + ' de ' + tot.total + ' tópicos iniciados'} note="Tópico coberto = status diferente de Não iniciado" />
@@ -97,7 +98,8 @@ export function EditalContent({ edital: E, preview = false, tab = 'lista', setTa
         </div>
       )}
 
-      {tab === 'calor' && (
+      {preview && tab === 'calor' && <Panel>Taxas de acerto individuais protegidas nesta prévia.</Panel>}
+      {!preview && tab === 'calor' && (
         <Panel style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           <div style={{ display: 'flex', alignItems: 'baseline', gap: 10, flexWrap: 'wrap' }}><h2 style={{ font: 'var(--type-h2)' }}>Mapa de calor · acertos por tópico</h2><span style={{ font: '400 13px/1.4 var(--font-body)', color: 'var(--text-muted)' }}>Toque num quadrado para abrir o tópico na lista. O número é o do edital.</span></div>
           {filtered.length ? <HeatmapGrid subjects={filtered} selectedTopicId={hl} onSelect={reveal} /> : <EmptyState title="Nenhum tópico com estes filtros" />}
@@ -106,7 +108,10 @@ export function EditalContent({ edital: E, preview = false, tab = 'lista', setTa
         </Panel>
       )}
 
-      {tab === 'radial' && (
+      {preview && tab === 'radial' && <TrainingRadial subjects={E.subjects}
+        topicMeta={(subject, topic) => ({ meta: topic ? topic.num : subject.topics.length + ' assuntos', sub: 'Edital' })}
+        onSelectTopic={({ subjectId, topicId }) => reveal(subjectId, topicId)} />}
+      {!preview && tab === 'radial' && (
         <Panel style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10 }} padding="20px 16px">
           <SubjectRadial subjects={E.subjects} summary={tot} size={560} onSelectTopic={reveal} onOpenList={sid => { if (sid) setOpen(o => [...new Set([...o, sid])]); setTab && setTab('lista'); }} />
         </Panel>
