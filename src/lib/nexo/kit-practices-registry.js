@@ -4,11 +4,13 @@
 import { CP9_TOPIC_ID, cp9Activities, recommendCp9Practice } from './cp9-practices.js';
 import { CP10_TOPIC_ID, cp10Activities, recommendCp10Practice } from './cp10-practices.js';
 import { TI11_TOPIC_ID, ti11Activities, recommendTi11Practice } from './ti11-practices.js';
+import { LG36_TOPIC_ID, lg36Activities, recommendLg36Practice } from './lg36-practices.js';
 
 export const KIT_PRACTICE_KITS = Object.freeze([
   { topicId: CP9_TOPIC_ID, activities: cp9Activities, recommend: recommendCp9Practice, component: 'NexoCp9Practice' },
   { topicId: CP10_TOPIC_ID, activities: cp10Activities, recommend: recommendCp10Practice, component: 'NexoCp10Practice' },
   { topicId: TI11_TOPIC_ID, activities: ti11Activities, recommend: recommendTi11Practice, component: 'NexoTi11Practice' },
+  { topicId: LG36_TOPIC_ID, activities: lg36Activities, recommend: recommendLg36Practice, component: 'NexoLg36Practice' },
 ]);
 
 export const kitPracticeActivities = () => KIT_PRACTICE_KITS.flatMap(kit => kit.activities());

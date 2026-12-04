@@ -133,7 +133,7 @@ function Distribuir({ modelo, resposta, setResposta }) {
     if (selecionado === id) setSelecionado(null);
   };
   return <div className="kitp-distribuir">
-    <p className="kitp-instrucao">{associar ? 'Toque numa tese e depois no nome que a completa.' : 'Toque numa ficha e depois na bandeja.'}</p>
+    <p className="kitp-instrucao">{modelo.instrucao ?? (associar ? 'Toque numa tese e depois no nome que a completa.' : 'Toque numa ficha e depois na bandeja.')}</p>
     <ul className="kitp-fichas" aria-label="Fichas">
       {modelo.itens.map(item => {
         const destino = resposta[item.id] ?? null;
@@ -150,7 +150,7 @@ function Distribuir({ modelo, resposta, setResposta }) {
       })}
     </ul>
     <p className="kitp-instrucao" role="status">{faltam ? (faltam === 1 ? 'Falta 1 ficha.' : 'Faltam ' + faltam + ' fichas.') : 'Todas as fichas foram colocadas.'}</p>
-    <div className={'kitp-destinos' + (associar ? ' kitp-destinos--pares' : '')} role="group" aria-label={associar ? 'Nomes' : 'Bandejas'}>
+    <div className={'kitp-destinos' + (associar ? ' kitp-destinos--pares' : '')} role="group" aria-label={modelo.rotuloDestinos ?? (associar ? 'Nomes' : 'Bandejas')}>
       {destinos.map(dst => {
         const dentro = modelo.itens.filter(item => resposta[item.id] === dst.value);
         const classe = 'kitp-botao kitp-destino-alvo' + (parceiro === dst.value ? ' is-parceiro' : '') + (associar && dentro.length ? ' is-feito' : '');
@@ -201,9 +201,10 @@ function Treinar({ practice, bench }) {
   </div>;
 }
 
-export default function NexoKitPractice({ practice, reference, etiqueta, bench }) {
+// `className` permite a cada prática trazer a sua folha de estilo (figura condensada).
+export default function NexoKitPractice({ practice, reference, etiqueta, bench, className }) {
   const [modo, setModo] = React.useState('explorar');
-  return <section className="kitp-practice" aria-label={'Prática visual: ' + practice.title}>
+  return <section className={'kitp-practice' + (className ? ' ' + className : '')} aria-label={'Prática visual: ' + practice.title}>
     <header>
       <span className="kitp-etiqueta">{etiqueta}</span>
       <h3>{practice.title}</h3>
