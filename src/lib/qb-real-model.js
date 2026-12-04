@@ -44,7 +44,7 @@ const zero = () => ({correct:0,wrong:0,blank:0});
 const keyOf = x => String(x??'').trim().toUpperCase();
 const chapterKey = x => keyOf(x);
 export { day as studyDate };
-export function adaptStudy(records, user, now = new Date(), { examName, centralKitModules, kitAccess } = {}) {
+export function adaptStudy(records, user, now = new Date(), { examName, centralKitModules, kitAccess, previewCentralCardIds } = {}) {
   const today = day(now);
   const source = key => arr(records[key]);
   const topics = Object.create(null), subjects = Object.create(null), capTopic = Object.create(null);
@@ -66,7 +66,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   const pointLists = Object.fromEntries(source('pontos').map(p=>[p.topico||p.id,arr(p.itens)]));
   const answers = Object.fromEntries(source('respostas').map(r=>[r.qid??r.id,r]));
   const centralKits = loadCentralKits(centralKitModules);
-  const centralCards = kitAccess && new WeakSet();
+  const centralCards = (kitAccess || previewCentralCardIds) && new WeakSet();
   const centralQuestions = kitAccess && new Set(centralKits.questions);
   if (kitAccess) {
     for (const row of [...centralKits.revisions, ...centralKits.questions]) {
@@ -208,7 +208,10 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   };
   const uniqueCards=[...new Map(flashcards.map(c=>[c.id,c])).values()];
   for(const card of uniqueCards){
-    if (centralCards?.has(card)) kitAccess.set(card.topicId, true);
+    if (centralCards?.has(card)) {
+      kitAccess?.set(card.topicId, true);
+      previewCentralCardIds?.add(card.id);
+    }
     card.node=resolveNode(card.topicId, 'cartoes', card.id, card.nodeRef, card.tema, undefined, card.front);
     if(topics[card.topicId]) topics[card.topicId].resources.cards++;
   }

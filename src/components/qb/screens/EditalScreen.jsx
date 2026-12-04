@@ -17,9 +17,13 @@ import { useRealStudy } from '@/lib/qb-real-data';
 
 const STATUS = [['all', 'Todos os status'], ['not-started', 'Não iniciado'], ['studying', 'Em estudo'], ['reviewing', 'Revisando'], ['mastered', 'Dominado']];
 
-export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect, topicFocus }) {
+export default function EditalScreen(props) {
   const { QB_EDITAL } = useRealStudy();
-  const E = QB_EDITAL, M = QB_METRICS;
+  return <EditalContent edital={QB_EDITAL} {...props} />;
+}
+
+export function EditalContent({ edital: E, preview = false, tab = 'lista', setTab, go, openArchitect, topicFocus }) {
+  const M = QB_METRICS;
   const [q, setQ] = React.useState('');
   const [subj, setSubj] = React.useState('all');
   const [status, setStatus] = React.useState('all');
@@ -27,7 +31,7 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
   const focusedSubjectId = E.subjects.find(s => s.topics.some(t => t.id === topicFocus))?.id;
   const [open, setOpen] = React.useState(() => focusedSubjectId ? [focusedSubjectId] : ['da']);
   const [hl, setHl] = React.useState(() => focusedSubjectId ? topicFocus : null);
-  const tot = M.totals(E.subjects);
+  const tot = preview ? null : M.totals(E.subjects);
   const ql = q.trim().toLowerCase();
   const filtered = E.subjects.filter(s => subj === 'all' || s.id === subj).map(s => ({ ...s, topics: s.topics.filter(t => (status === 'all' || t.status === status) && (!ql || t.num.toLowerCase().startsWith(ql) || (t.title || '').toLowerCase().includes(ql) || s.name.toLowerCase().includes(ql))) })).filter(s => s.topics.length);
   React.useEffect(() => {
@@ -45,6 +49,7 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
     setHl(topicFocus);
   }, [topicFocus, focusedSubjectId]);
   const onAction = (a, t) => {
+    if (preview) return go(a, { topicId: t.id });
     const s = E.subjects.find(x => x.topics.includes(t) || x.topics.some(y => y.id === t.id));
     if (a === 'architect') return openArchitect && openArchitect({ subjectId: s.id, topicId: t.id, origin: 'edital ' + s.short + ' ' + t.num });
     if (a === 'study' && evoke) return openArchitect && openArchitect({ subjectId: s.id, topicId: t.id, origin: 'Evocar antes de ler · ' + s.short + ' ' + t.num }, 'cornell');
@@ -55,22 +60,22 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
   };
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-      <PageHeader emblema="scroll-text" overline="Edital verticalizado" title="Edital" description="Bloco → matéria → assunto → tópico, com status de estudo e taxa de acertos separados."
-        actions={<Tabs label="Visualização do edital" value={tab} onChange={setTab} items={[{ id: 'lista', label: 'Lista', icon: 'list' }, { id: 'calor', label: 'Mapa de calor', icon: 'grid-3x3' }, { id: 'radial', label: 'Radial', icon: 'target' }]} />} />
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(200px,1fr))', gap: 10 }}>
+      <PageHeader emblema="scroll-text" overline="Edital verticalizado" title="Edital" description={preview ? E.subjects.reduce((n,s) => n + s.topics.length, 0) + ' tópicos · ' + E.subjects.length + ' matérias' : 'Bloco → matéria → assunto → tópico, com status de estudo e taxa de acertos separados.'}
+        actions={!preview && <Tabs label="Visualização do edital" value={tab} onChange={setTab} items={[{ id: 'lista', label: 'Lista', icon: 'list' }, { id: 'calor', label: 'Mapa de calor', icon: 'grid-3x3' }, { id: 'radial', label: 'Radial', icon: 'target' }]} />} />
+      {!preview && <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(200px,1fr))', gap: 10 }}>
         <StatCard compact label="Taxa de acertos" tone="correct" value={M.pct(tot.accuracy)} detail={tot.correct + ' de ' + tot.valid + ' respostas válidas'} note="acertos ÷ (acertos + erros)" />
         <StatCard compact label="Cobertura" value={M.pct(tot.coverage)} detail={tot.studied + ' de ' + tot.total + ' tópicos iniciados'} note="Tópico coberto = status diferente de Não iniciado" />
         <StatCard compact label="Respostas" value={tot.answered} detail={tot.blank + ' em branco'} />
         <StatCard compact label="Matérias" value={E.subjects.length} detail={'P1: ' + E.subjects.filter(s => s.block === 'P1').length + ' · P2: ' + E.subjects.filter(s => s.block === 'P2').length} />
-      </div>
+      </div>}
       <p style={{ font: '400 12px/1.5 var(--font-body)', color: 'var(--text-muted)' }}><Icon name="info" size={13} style={{ display: 'inline', verticalAlign: '-2px' }} /> Numeração dos tópicos conforme as referências enviadas. Títulos só aparecem quando constam nos arquivos; os demais ficam marcados como indisponíveis — importe o edital oficial para completar.</p>
 
       {tab !== 'radial' && (
-        <Panel padding={12} style={{ display: 'grid', gridTemplateColumns: 'minmax(220px,2fr) minmax(180px,1.4fr) minmax(160px,1fr) auto', gap: 10, alignItems: 'end' }}>
+        <Panel padding={12} style={{ display: 'grid', gridTemplateColumns: preview ? 'repeat(auto-fit,minmax(min(220px,100%),1fr))' : 'minmax(220px,2fr) minmax(180px,1.4fr) minmax(160px,1fr) auto', gap: 10, alignItems: 'end' }}>
           <SearchField value={q} onChange={setQ} placeholder="Buscar tópico, número ou palavra" label="Buscar no edital" />
           <SelectField label="Matéria" hideLabel value={subj} onChange={setSubj} options={[{ value: 'all', label: 'Todas as matérias' }, { label: 'P1 · ' + E.blocks.P1, options: E.subjects.filter(s => s.block === 'P1').map(s => ({ value: s.id, label: s.name })) }, { label: 'P2', options: E.subjects.filter(s => s.block === 'P2').map(s => ({ value: s.id, label: s.name })) }]} />
-          <SelectField label="Status" hideLabel value={status} onChange={setStatus} options={STATUS.map(([v, l]) => ({ value: v, label: l }))} />
-          <label className="qb-check"><input type="checkbox" checked={evoke} onChange={e => setEvoke(e.target.checked)} />Evocar antes de ler</label>
+          {!preview && <SelectField label="Status" hideLabel value={status} onChange={setStatus} options={STATUS.map(([v, l]) => ({ value: v, label: l }))} />}
+          {!preview && <label className="qb-check"><input type="checkbox" checked={evoke} onChange={e => setEvoke(e.target.checked)} />Evocar antes de ler</label>}
         </Panel>
       )}
 
@@ -80,12 +85,12 @@ export default function EditalScreen({ tab = 'lista', setTab, go, openArchitect,
             <Button size="sm" variant="ghost" icon="chevrons-down" onClick={() => setOpen(filtered.map(s => s.id))}>Expandir tudo</Button>
             <Button size="sm" variant="ghost" icon="chevrons-up" onClick={() => setOpen([])}>Recolher tudo</Button>
             <span style={{ flex: 1 }} />
-            <span style={{ display: 'flex', gap: 14, flexWrap: 'wrap', font: '400 12px/1 var(--font-body)', color: 'var(--text-muted)' }}><span className="qb-overline">Status de estudo</span>{[['circle-dashed', 'Não iniciado', 'var(--status-not-started)'], ['book-open', 'Em estudo', 'var(--status-studying)'], ['repeat', 'Revisando', 'var(--status-reviewing)'], ['circle-check', 'Dominado', 'var(--status-mastered)']].map(([i, l, c]) => <span key={l} style={{ display: 'inline-flex', gap: 4, alignItems: 'center', color: c }}><Icon name={i} size={13} />{l}</span>)}</span>
+            {!preview && <span style={{ display: 'flex', gap: 14, flexWrap: 'wrap', font: '400 12px/1 var(--font-body)', color: 'var(--text-muted)' }}><span className="qb-overline">Status de estudo</span>{[['circle-dashed', 'Não iniciado', 'var(--status-not-started)'], ['book-open', 'Em estudo', 'var(--status-studying)'], ['repeat', 'Revisando', 'var(--status-reviewing)'], ['circle-check', 'Dominado', 'var(--status-mastered)']].map(([i, l, c]) => <span key={l} style={{ display: 'inline-flex', gap: 4, alignItems: 'center', color: c }}><Icon name={i} size={13} />{l}</span>)}</span>}
           </div>
           {['P1', 'P2'].map(b => filtered.some(s => s.block === b) && (
             <section key={b} style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               <h2 className="qb-overline" style={{ color: 'var(--qb-gold)', padding: '6px 2px' }}>{b} · {E.blocks[b]}</h2>
-              <EditalTree subjects={filtered.filter(s => s.block === b)} expanded={ql || status !== 'all' ? filtered.map(s => s.id) : open} onToggle={id => setOpen(o => o.includes(id) ? o.filter(x => x !== id) : [...o, id])} highlightId={hl} evokeFirst={evoke} onAction={onAction} groupTitles={E.groupTitles} />
+              <EditalTree preview={preview} subjects={filtered.filter(s => s.block === b)} expanded={ql || status !== 'all' ? filtered.map(s => s.id) : open} onToggle={id => setOpen(o => o.includes(id) ? o.filter(x => x !== id) : [...o, id])} highlightId={hl} evokeFirst={evoke} onAction={onAction} groupTitles={E.groupTitles} />
             </section>
           ))}
           {!filtered.length && <EmptyState title="Nenhum tópico encontrado" description="Ajuste a busca ou os filtros." action={<Button size="sm" variant="secondary" onClick={() => { setQ(''); setSubj('all'); setStatus('all'); }}>Limpar filtros</Button>} />}

@@ -21,13 +21,13 @@ const stubs = {
 
 const { outputFiles } = await build({
   bundle: true, write: false, platform: "node", format: "esm",
-  stdin: { contents: "export { viewStudyAccount } from './src/lib/study-accounts.js';", resolveDir: process.cwd() },
+  stdin: { contents: "export { viewStudyAccount, previewStudentScreen } from './src/lib/study-accounts.js';", resolveDir: process.cwd() },
   plugins: [{ name: "router-test-runtime", setup(builder) {
     builder.onResolve({ filter: /.*/ }, ({ path }) => Object.hasOwn(stubs, path) ? { path, namespace: "stub" } : undefined);
     builder.onLoad({ filter: /.*/, namespace: "stub" }, ({ path }) => ({ contents: stubs[path], loader: "js" }));
   } }],
 });
-const { viewStudyAccount } = await import('data:text/javascript;base64,' + Buffer.from(outputFiles[0].contents).toString('base64'));
+const { viewStudyAccount, previewStudentScreen } = await import('data:text/javascript;base64,' + Buffer.from(outputFiles[0].contents).toString('base64'));
 
 test('entrada do servidor exige sessão, função administrativa e somente o ID', async () => {
   const context = { getBase44() { assert.fail('SDK consultado antes da autorização'); } };
@@ -54,5 +54,52 @@ test('leitura real de documentos filtra conta, coleção e campos, sem operaçõ
   assert.deepEqual(result.topics.map(t => t.title), ['Tema de a']);
   assert.deepEqual(result.kits.map(k => k.id), ['dc-1']);
   assert.doesNotMatch(JSON.stringify(result), /privado|Tema de b/);
+  assert.equal(JSON.stringify(records), snapshot);
+});
+
+test('prévia valida sessão, papel, conta e assunto em cada leitura sem alterar dados', async () => {
+  const records = [
+    ...['cargo1','outro','suspensa'].map(id => ({ collection: 'qbasc-contas', legacy_id: id,
+      payload_json: JSON.stringify({ status: id === 'suspensa' ? 'suspended' : 'active', exam: 'Concurso fictício' }) })),
+    ...['cargo1','outro'].flatMap(id => [
+      { collection: 'qbasc-conta:' + id + ':edital', legacy_id: id + '-1',
+        payload_json: JSON.stringify({ titulo: 'Tema ' + id, prova: 'P1', materia: 'Matéria' }) },
+      { collection: 'qbasc-conta:' + id + ':questoes', legacy_id: 'q',
+        payload_json: JSON.stringify({ topico: id + '-1', enunciado: 'Item ' + id, gabarito: 'C', comentario: 'PRIVADO' }) },
+    ]),
+    { collection: 'qbasc-conta:cargo1:revisao', legacy_id: 'cargo1-1.cartoes',
+      payload_json: JSON.stringify({ topico: 'cargo1-1', cartoes: [{ q: 'PRIVADO', a: 'PRIVADO' }] }) },
+  ];
+  const snapshot = JSON.stringify(records);
+  const reads = [];
+  const entities = {
+    ClaudeDocument: { filter: async query => {
+      reads.push(query.collection);
+      return records.filter(row => Object.entries(query).every(([k,v]) => row[k] === v));
+    } },
+    User: { filter: async ({ id }) => [{ id, role: 'user' }] },
+  };
+  const context = { user: { role: 'admin' }, getBase44: () => ({ asServiceRole: { entities } }) };
+  const request = { id: 'cargo1', screen: 'questions', topic: 'cargo1-1', index: 0 };
+  const read = data => previewStudentScreen({ data, context });
+  const page = await read(request);
+  assert.equal(page.content.statement, 'Item cargo1');
+  assert.deepEqual(page, await read(request));
+  assert.doesNotMatch(JSON.stringify(page), /PRIVADO|outro|gabarito/);
+  assert.equal((await read({ ...request, screen: 'flashcards' })).content, null);
+  assert.equal((await read({ id: 'cargo1', screen: 'edital' })).edital.subjects[0].topics.length, 1);
+  await assert.rejects(read({ ...request, topic: 'outro-1' }));
+  await assert.rejects(read({ ...request, index: 1 }));
+  assert.ok(reads.every(key => key === 'qbasc-contas' || /^qbasc-conta:cargo1:(edital|questoes|revisao|curadoria)$/.test(key)));
+  const count = reads.length;
+  assert.deepEqual(await read({ ...request, id: 'suspensa' }), { screen: 'blocked', suspended: true });
+  assert.deepEqual(reads.slice(count), ['qbasc-contas']);
+  context.user.role = 'user';
+  await assert.rejects(read(request), /administrativo restrito/);
+  context.user = null;
+  await assert.rejects(read(request), /Sessão obrigatória/);
+  context.user = { role: 'admin' };
+  await assert.rejects(read({ ...request, id: '../outro' }), { name: 'ZodError' });
+  await assert.rejects(read({ ...request, screen: 'save' }), { name: 'ZodError' });
   assert.equal(JSON.stringify(records), snapshot);
 });

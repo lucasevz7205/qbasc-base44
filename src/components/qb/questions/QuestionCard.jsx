@@ -24,6 +24,7 @@ export default function QuestionCard({
   confidence = null,
   onConfidence,
   showConfidence = true,
+  readOnly = false,
   answerDetails,
   answerKey = null,
   correctionRef,
@@ -49,7 +50,7 @@ export default function QuestionCard({
       }
     }
     return (
-      <button key={k} className={cls} aria-pressed={!revealed && answer === k} disabled={revealed} onClick={() => onAnswer && onAnswer(k)}>
+      <button key={k} className={cls} aria-pressed={!revealed && answer === k} disabled={revealed || readOnly} onClick={() => onAnswer && onAnswer(k)}>
         <span className="qb-choice__key" style={revealed && k === answerKey ? { color: 'var(--state-correct)' } : revealed && k === answer ? { color: 'var(--state-incorrect)' } : null}>
           {k}
         </span>

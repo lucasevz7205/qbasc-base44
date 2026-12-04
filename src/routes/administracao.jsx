@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
 import { useAuth } from '@/lib/AuthContext';
 import { Button } from '@/components/qb/core/Button';
@@ -8,10 +8,14 @@ import { IMPORTABLE } from '@/lib/account-boundary';
 import FlashcardBatchPanel from '@/components/qb/study/FlashcardBatchPanel';
 import CoverageExportPanel from '@/components/qb/study/CoverageExportPanel';
 import AccountOverview from '@/components/qb/study/AccountOverview';
-import { viewStudyAccount, listStudyAccounts, updateStudyAccount, inspectStudyAccount, importStudyDocuments, previewStudyBank, importStudyBank } from '@/lib/study-accounts';
+import { StudentPreview } from '@/components/qb/study/StudentPreview';
+import { previewStudentScreen, viewStudyAccount, listStudyAccounts, updateStudyAccount, inspectStudyAccount, importStudyDocuments, previewStudyBank, importStudyBank } from '@/lib/study-accounts';
 
 export const Route = createFileRoute('/administracao')({
   ssr: false,
+  validateSearch: search => typeof search.aluno === 'string' ? {
+    aluno: search.aluno, tela: search.tela ?? 'edital', assunto: search.assunto, item: search.item ?? 0,
+  } : {},
   head: () => ({ meta: [{ title: 'Administração · Quebrando a Banca' }] }),
   component: Administration,
 });
@@ -25,10 +29,21 @@ function Administration() {
   if (auth.isLoadingAuth) return <main style={{ padding: 24 }}>Verificando acesso…</main>;
   if (!auth.user) return <main style={{ padding: 24 }}><Button onClick={auth.navigateToLogin}>Entrar</Button></main>;
   if (auth.user.role !== 'admin') return <main style={{ padding: 24 }}>Acesso administrativo restrito. <Link to="/">Voltar ao início</Link></main>;
-  return <AccountList />;
+  return <AdminContent key={auth.user.id} />;
 }
 
-function AccountList() {
+function AdminContent() {
+  const { aluno, tela, assunto, item } = Route.useSearch();
+  const navigate = Route.useNavigate();
+  const request = useMemo(() => tela === 'edital' ? { id: aluno, screen: tela } :
+    { id: aluno, screen: tela, topic: assunto, index: item }, [aluno, tela, assunto, item]);
+  const open = ({ id, screen, topic, index }) => navigate({ search: { aluno: id, tela: screen, assunto: topic, item: index } });
+  if (aluno) return <StudentPreview key={JSON.stringify(request)} request={request} read={previewStudentScreen}
+    navigate={open} close={() => navigate({ search: {} })} />;
+  return <AccountList openPreview={id => open({ id, screen: 'edital' })} />;
+}
+
+function AccountList({ openPreview }) {
   const [profiles, setProfiles] = useState([]);
   const [viewId, setViewId] = useState('');
   const [selected, setSelected] = useState('');
@@ -55,7 +70,7 @@ function AccountList() {
       {!profiles.length && <p>{loading ? 'Carregando…' : 'Após o primeiro login, o candidato aparece aqui como pendente.'}</p>}
       {profiles.map(item => <div key={item.id} style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}><Button variant={item.id === selected ? 'primary' : 'secondary'} aria-pressed={item.id === selected} onClick={() => setSelected(item.id)}>
         {item.name} {item.email ? '· ' + item.email : ''} · {STATUS[item.status] || item.status}
-      </Button><Button variant="secondary" aria-label={'Ver conta de ' + item.name} onClick={() => setViewId(item.id)}>Ver conta</Button></div>)}
+      </Button><Button variant="secondary" aria-label={'Ver conta de ' + item.name} onClick={() => setViewId(item.id)}>Ver conta</Button><Button variant="secondary" aria-label={'Ver como aluno: ' + item.name} onClick={() => openPreview(item.id)}>Ver como aluno</Button></div>)}
     </Panel>
     <FlashcardBatchPanel />
     <CoverageExportPanel />
