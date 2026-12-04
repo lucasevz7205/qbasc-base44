@@ -463,7 +463,7 @@ body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 
 /* Faixa escura dentro do tema claro (hero, boas-vindas, laboratório visual do Arquiteto):
    devolve os tokens do tema escuro para a subárvore, como a classe .qb-ink do design system. */
-[data-qb-theme="light"] :is(.qb-ink, .ti6-figure, .nexo-da101-instrument) {
+[data-qb-theme="light"] .qb-ink {
   color-scheme: dark;
   color: #F1E8D5;
 
@@ -530,7 +530,8 @@ body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 /* ===== Laboratório Visual (práticas NEXO) no tema claro =====
    A casca e os comandos usam os tokens --qb-*, que já se invertem. Aqui ficam só as cores fixas
    das figuras. Os dois instrumentos desenhados com metal escuro no próprio SVG (.ti6-figure e
-   .nexo-da101-instrument) continuam escuros e recebem os tokens escuros na regra .qb-ink acima. */
+   .nexo-da101-instrument) têm as cores escritas no JSX; no claro o desenho é invertido por filtro
+   (invert + hue-rotate mantém o matiz e troca só a luminosidade). */
 [data-qb-theme="light"] .iso {
   --anatomy-page:#f2f2ef;--anatomy-card:#fbfbfa;--anatomy-text:#57575a;--anatomy-strong:#18181a;--anatomy-muted:#8c8c90;
   --anatomy-paper:#fbfbfa;--anatomy-face:#ffffff;--anatomy-top:#ffffff;
@@ -570,9 +571,22 @@ body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 [data-qb-theme="light"] .nexo-rf13-console__controls select,
 [data-qb-theme="light"] .nexo-rf13-console__controls select option { background: var(--surface-sunken); }
 
-/* TI 6 · bancada (a figura do instrumento segue escura) */
+/* TI 6 · bancada */
 [data-qb-theme="light"] .ti6-lab { --ti6-bg: #FCF9F1; --ti6-deep: #F1EADB; --ti6-line: #8FA3BA; --ti6-text: #0A1E34; --ti6-muted: #4A5868; }
-[data-qb-theme="light"] .ti6-figure { --ti6-line: #435c73; --ti6-text: #f0f4f8; --ti6-muted: #c3d2df; color: #f0f5f9; }
+[data-qb-theme="light"] .ti6-figure { --ti6-signal-ink: #2F5480; background: radial-gradient(ellipse at 50% 25%, #FFFFFF, #E4EBF2 73%); color: #0A1E34; }
+[data-qb-theme="light"] .ti6-figure[data-result="release"] { --ti6-signal-ink: #1C7355; }
+[data-qb-theme="light"] .ti6-figure[data-result="review"] { --ti6-signal-ink: #8A5A00; }
+[data-qb-theme="light"] .ti6-figure[data-result="protect"] { --ti6-signal-ink: #A92E3A; }
+[data-qb-theme="light"] .ti6-figure > svg,
+[data-qb-theme="light"] .nexo-da101-instrument > svg { filter: invert(1) hue-rotate(180deg); }
+[data-qb-theme="light"] .ti6-figure figcaption { background: #F1EADB; }
+[data-qb-theme="light"] .ti6-figure figcaption strong { color: var(--ti6-signal-ink); }
+[data-qb-theme="light"] .ti6-figure span { color: #4A5868; }
+
+/* DA 10.1 · instrumento */
+[data-qb-theme="light"] .nexo-da101-instrument { background: linear-gradient(145deg, #FFFFFF, #E4EBF2); color: #0A1E34; border-color: #8FA3BA; }
+[data-qb-theme="light"] .nexo-da101-instrument > svg { color: #edf4fc; }
+[data-qb-theme="light"] .nexo-da101-instrument figcaption { color: var(--qb-gold); }
 [data-qb-theme="light"] .ti6-header p,
 [data-qb-theme="light"] .ti6-result .ti6-verdict,
 [data-qb-theme="light"] .ti6-sources a { color: #2F5480; }
