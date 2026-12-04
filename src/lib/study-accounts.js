@@ -1,3 +1,4 @@
+import { readAccountOverview } from './account-overview.js';
 import {parseImport} from './map-import.js';
 import { createServerFn } from '@tanstack/react-start';
 import { z } from 'zod';
@@ -419,7 +420,8 @@ export const saveStudyClockRecords = createServerFn({ method: 'POST' })
 
 export const listStudyAccounts = createServerFn({ method: 'GET' })
   .middleware([requireUser])
-  .handler(({ context }) => loadDocuments(admin(context), ACCOUNT_COLLECTION));
+  .handler(async ({ context }) => (await loadDocuments(admin(context), ACCOUNT_COLLECTION))
+    .map(({ id, name, email, exam, status }) => ({ id, name, email, exam, status })));
 
 export const updateStudyAccount = createServerFn({ method: 'POST' })
   .middleware([requireUser])
@@ -429,6 +431,11 @@ export const updateStudyAccount = createServerFn({ method: 'POST' })
     const profile = await requireAccount(entities, data.id);
     return write(entities, ACCOUNT_COLLECTION, data.id, { ...profile, exam: data.exam, status: data.status });
   });
+
+export const viewStudyAccount = createServerFn({ method: 'POST' })
+  .middleware([requireUser])
+  .validator(z.object({ id: accountId }).strict())
+  .handler(({ context, data }) => readAccountOverview(context, data.id, { account, loadDocuments, adaptStudy }));
 
 export const inspectStudyAccount = createServerFn({ method: 'GET' })
   .middleware([requireUser])

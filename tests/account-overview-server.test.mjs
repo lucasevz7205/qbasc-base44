@@ -1,0 +1,58 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import process from "node:process";
+import { Buffer } from "node:buffer";
+import { build } from "esbuild";
+
+const stubs = {
+  "@tanstack/react-start": `export const createServerFn = () => {
+    let schema, guarded;
+    return {
+      middleware(value) { guarded = Boolean(value.length); return this; },
+      validator(value) { schema = value; return this; },
+      handler(fn) { return async ({ context, data }) => {
+        if (guarded && !context.user) throw new Error('Sessão obrigatória');
+        return fn({ context, data: schema ? schema.parse(data) : data });
+      }; },
+    };
+  };`,
+  "@/lib/auth-middleware": "export const requireUser = Symbol('requireUser');",
+};
+
+const { outputFiles } = await build({
+  bundle: true, write: false, platform: "node", format: "esm",
+  stdin: { contents: "export { viewStudyAccount } from './src/lib/study-accounts.js';", resolveDir: process.cwd() },
+  plugins: [{ name: "router-test-runtime", setup(builder) {
+    builder.onResolve({ filter: /.*/ }, ({ path }) => Object.hasOwn(stubs, path) ? { path, namespace: "stub" } : undefined);
+    builder.onLoad({ filter: /.*/, namespace: "stub" }, ({ path }) => ({ contents: stubs[path], loader: "js" }));
+  } }],
+});
+const { viewStudyAccount } = await import('data:text/javascript;base64,' + Buffer.from(outputFiles[0].contents).toString('base64'));
+
+test('entrada do servidor exige sessão, função administrativa e somente o ID', async () => {
+  const context = { getBase44() { assert.fail('SDK consultado antes da autorização'); } };
+  await assert.rejects(viewStudyAccount({ context, data: { id: 'a' } }), /Sessão obrigatória/);
+  context.user = { role: 'user' };
+  await assert.rejects(viewStudyAccount({ context, data: { id: 'a' } }), /administrativo restrito/);
+  context.user.role = 'admin';
+  for (const data of [{ id: '../a' }, { id: 'a', role: 'admin' }])
+    await assert.rejects(viewStudyAccount({ context, data }), { name: 'ZodError' });
+});
+
+test('leitura real de documentos filtra conta, coleção e campos, sem operações de escrita', async () => {
+  const records = ['a', 'b'].flatMap(id => [
+    { collection: 'qbasc-contas', legacy_id: id, payload_json: JSON.stringify({ name: id, status: 'active', email: 'privado' }) },
+    { collection: 'qbasc-conta:' + id + ':edital', legacy_id: 'dc-1', payload_json: JSON.stringify({ titulo: 'Tema de ' + id, materia: 'Direito' }) },
+  ]);
+  const snapshot = JSON.stringify(records);
+  const entities = {
+    ClaudeDocument: { filter: async query => records.filter(row => Object.entries(query).every(([k,v]) => row[k] === v)) },
+    User: { filter: async ({ id }) => [{ id, role: 'user' }] },
+  };
+  const context = { user: { role: 'admin' }, getBase44: () => ({ asServiceRole: { entities } }) };
+  const result = await viewStudyAccount({ context, data: { id: 'a' } });
+  assert.deepEqual(result.topics.map(t => t.title), ['Tema de a']);
+  assert.deepEqual(result.kits.map(k => k.id), ['dc-1']);
+  assert.doesNotMatch(JSON.stringify(result), /privado|Tema de b/);
+  assert.equal(JSON.stringify(records), snapshot);
+});

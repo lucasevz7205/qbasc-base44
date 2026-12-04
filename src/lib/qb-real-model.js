@@ -44,7 +44,7 @@ const zero = () => ({correct:0,wrong:0,blank:0});
 const keyOf = x => String(x??'').trim().toUpperCase();
 const chapterKey = x => keyOf(x);
 export { day as studyDate };
-export function adaptStudy(records, user, now = new Date(), { examName, centralKitModules } = {}) {
+export function adaptStudy(records, user, now = new Date(), { examName, centralKitModules, kitAccess } = {}) {
   const today = day(now);
   const source = key => arr(records[key]);
   const topics = Object.create(null), subjects = Object.create(null), capTopic = Object.create(null);
@@ -66,19 +66,28 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   const pointLists = Object.fromEntries(source('pontos').map(p=>[p.topico||p.id,arr(p.itens)]));
   const answers = Object.fromEntries(source('respostas').map(r=>[r.qid??r.id,r]));
   const centralKits = loadCentralKits(centralKitModules);
+  const centralCards = kitAccess && new WeakSet();
+  const centralQuestions = kitAccess && new Set(centralKits.questions);
+  if (kitAccess) {
+    for (const row of [...centralKits.revisions, ...centralKits.questions]) {
+      const id = row.topico ?? row.topicId;
+      if (topics[id]) kitAccess.set(id, false);
+    }
+  }
   // O edital legado reúne Office em TI 1. Abra Word como assunto de estudo
   // sem substituir o agrupador, alterar a cobertura oficial ou gravar dados.
   const parentOffice = topics['ti-1'];
   // TI 1.1 (Word) é item oficial do edital (Tutory 1.1): entra no Treinar com caminho próprio.
   // TI 1.4 (OneDrive) segue como recorte de estudo, fora do Treinar. Os dois só para admin, sem tocar no edital.
-  const officeTreinarKits = new Set(['ti-1-1']);
-  const officeStudyKits = ['ti-1-1', 'ti-1-4']
+  const officeTreinarKits = new Set(['ti-1-1', 'ti-1-3']);
+  const officeNums = { 'ti-1-1': '1.1', 'ti-1-3': '1.3', 'ti-1-4': '1.4' };
+  const officeStudyKits = ['ti-1-1', 'ti-1-3', 'ti-1-4']
     .map(id => centralKits.revisions.find(kit => kit.topico === id && kit.mapa))
     .filter(kit => kit && !topics[kit.topico]);
   if (user?.role === 'admin' && parentOffice?.subjectId === 'ti') {
     officeStudyKits.forEach((word, index) => {
       const t = {
-        id: word.topico, subjectId: 'ti', num: word.topico === 'ti-1-1' ? '1.1' : '1.4', title: word.mapa.centro,
+        id: word.topico, subjectId: 'ti', num: officeNums[word.topico], title: word.mapa.centro,
         parentTopicId: parentOffice.id, studyOnly: !officeTreinarKits.has(word.topico), known: true,
         status: 'not-started', foraEdital: false, ...zero(),
         resources: { questions: 0, maps: [], cards: 0, revision: [], materials: [] },
@@ -119,6 +128,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     const map=d.mapa || d.root;
     const branch=mapBranches(map);
     if(hasMap(map)){
+      if (kitAccess && localRevisions.includes(d)) kitAccess.set(topicId, true);
       const existingMap = mapByTopic[topicId];
       const root = existingMap ? existingMap.id : topicId+'::'+d.id;
       const title = existingMap ? existingMap.title : (stripLeadingEmoji(str(map.centro??map.titulo??map.t))||topics[topicId]?.title||topicId);
@@ -159,7 +169,11 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     arr(d.cartoes??d.cards).forEach((c,i)=>{
       if(c?.arquivadoPorDivisao || c?.arquivadoPorDuplicacao) return;
       const front=str(c.q??c.frente??c.front??c.pergunta),back=str(c.a??c.verso??c.back??c.resposta);
-      if(front&&back)flashcards.push({id:c.id||topicId+'@'+i,topicId,subjectId:topics[topicId]?.subjectId,front,back,basis:str(c.src??c.ref??c.fonte),tema:c.tema,nodeRef:c.mapaNoId??c.no??c.node??c.mapaNo,...(c.derivedFrom?{derivedFrom:c.derivedFrom}:{})});
+      if(front&&back){
+        const card = {id:c.id||topicId+'@'+i,topicId,subjectId:topics[topicId]?.subjectId,front,back,basis:str(c.src??c.ref??c.fonte),tema:c.tema,nodeRef:c.mapaNoId??c.no??c.node??c.mapaNo,...(c.derivedFrom?{derivedFrom:c.derivedFrom}:{})};
+        flashcards.push(card);
+        if (centralCards && localRevisions.includes(d)) centralCards.add(card);
+      }
     });
   }
   for(const entry of source('revisao').filter(d=>d.kind==='markdown-map').sort((a,b)=>a.created.localeCompare(b.created)||a.id.localeCompare(b.id))){
@@ -194,6 +208,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   };
   const uniqueCards=[...new Map(flashcards.map(c=>[c.id,c])).values()];
   for(const card of uniqueCards){
+    if (centralCards?.has(card)) kitAccess.set(card.topicId, true);
     card.node=resolveNode(card.topicId, 'cartoes', card.id, card.nodeRef, card.tema, undefined, card.front);
     if(topics[card.topicId]) topics[card.topicId].resources.cards++;
   }
@@ -212,7 +227,10 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
 
     if(!['C','E'].includes(keyOf(q.gabarito))||!q.enunciado||q.statusConfronto==='divergencia_bloqueada')continue;
     if(topic){
-      if(!excludedQuestionIds.has(q.id)) topic.resources.questions++;
+      if(!excludedQuestionIds.has(q.id)) {
+        topic.resources.questions++;
+        if (centralQuestions?.has(q)) kitAccess.set(topic.id, true);
+      }
       const isTracked = !q.foraNivel&&!/^SIM/i.test(String(q.cap||''));
       if(isTracked)questionTotals[topic.id]=(questionTotals[topic.id]||0)+1;
       if(r&&isTracked){
