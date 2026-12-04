@@ -114,7 +114,7 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
             />
             <small style={{ color: 'var(--text-muted)' }}>Seu texto fica salvo só neste navegador, por assunto e nó.{personal ? ' Ao avaliar, a Base44 recebe sua explicação e o recorte selecionado.' : ''}</small>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-              <Button icon="astrolabe" loading={busy} disabled={text.trim().length < 20 || busyKey !== null} onClick={evaluate}>
+              <Button icon="astrolabe" loading={busy} disabled={text.trim().length < 20 || busyKey !== null || fb?.evaluatedText === text.trim()} onClick={evaluate}>
                 Avaliar com IA
               </Button>
               <Button variant="ghost" disabled={busy} onClick={() => updateAttempt({ text: '', fb: null, error: null })}>
@@ -125,7 +125,7 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
           <section className="qb-panel qb-panel--sunken" style={{ padding: 16, display: 'flex', flexDirection: 'column', gap: 10 }} aria-live="polite">
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
               <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>2 · Diagnóstico Feynman (IA)</span>
-              {fb && typeof fb.clarityScore === 'number' && fb.evaluatedText === text.trim() && (
+              {fb && typeof fb.clarityScore === 'number' && (fb.evaluatedText === undefined || fb.evaluatedText === text.trim()) && (
                 <span title="Estimativa do modelo para orientar a reescrita. Não é nota de prova.">
                   <Badge tone={fb.clarityScore >= 80 ? 'correct' : fb.clarityScore >= 60 ? 'gold' : 'attention'}>
                     Estimativa de clareza (IA): {Math.round(fb.clarityScore)}/100
