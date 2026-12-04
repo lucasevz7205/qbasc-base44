@@ -8,6 +8,7 @@ import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { FEYNMAN_AUDIENCES, FEYNMAN_SCOPE_LIMITS as scopeLimits, feynmanMapGroups } from '@/lib/feynman-scope';
 import { evaluateFeynmanExplanation } from '@/lib/server-fns';
+import { feynmanStore } from '@/lib/feynman-store';
 
 function FeedbackItem({ ok, children }) {
   return (
@@ -18,8 +19,8 @@ function FeedbackItem({ ok, children }) {
   );
 }
 
-export default function FeynmanLab({ subjects, subjectName, topicId, topicLabel, nodeId, onTopicChange, onNodeChange, personal = false, style }) {
-  const { QB_DATA } = useRealStudy();
+export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, topicLabel, nodeId, onTopicChange, onNodeChange, personal = false, style }) {
+  const { QB_DATA, accountId } = useRealStudy();
   const evaluateFn = useServerFn(evaluateFeynmanExplanation);
   const groups = React.useMemo(() => feynmanMapGroups(QB_DATA.mindMaps, topicId), [QB_DATA.mindMaps, topicId]);
   const node = groups.flatMap(group => group.nodes).find(option => option.id === nodeId);
@@ -31,11 +32,15 @@ export default function FeynmanLab({ subjects, subjectName, topicId, topicLabel,
   const [attempts, setAttempts] = React.useState({});
   const [busyKey, setBusyKey] = React.useState(null);
   const lock = React.useRef(false);
-  const { text = '', fb, error } = attempts[scopeKey] || {};
+  // Texto e último diagnóstico ficam neste navegador, por assunto, nó e público.
+  const stored = React.useMemo(() => feynmanStore.read(accountId, scopeKey), [accountId, scopeKey]);
+  const { text = '', fb, error } = attempts[scopeKey] || stored || {};
   const busy = busyKey === scopeKey;
-  const updateAttempt = changes => setAttempts(current => ({
-    ...current, [scopeKey]: { ...current[scopeKey], ...changes },
-  }));
+  const updateAttempt = changes => setAttempts(current => {
+    const merged = { ...(current[scopeKey] || stored), ...changes };
+    feynmanStore.write(accountId, scopeKey, merged);
+    return { ...current, [scopeKey]: merged };
+  });
 
   const evaluate = async () => {
     const clean = text.trim();
@@ -48,6 +53,7 @@ export default function FeynmanLab({ subjects, subjectName, topicId, topicLabel,
         data: {
           topicLabel: topicLabel.slice(0, scopeLimits.topic),
           subjectLabel: subjectName?.slice(0, scopeLimits.subject),
+          ...(subjectId && { subjectId: subjectId.slice(0, 60) }),
           ...(node && { node: {
             label: node.label.slice(0, scopeLimits.node),
             path: node.path.slice(-scopeLimits.path).map(label => label.slice(0, scopeLimits.node)),
@@ -104,7 +110,7 @@ export default function FeynmanLab({ subjects, subjectName, topicId, topicLabel,
               aria-label="Sua explicação"
               maxLength={5000}
             />
-            {personal && <small style={{ color: 'var(--text-muted)' }}>Ao avaliar, a Base44 recebe sua explicação e o recorte selecionado.</small>}
+            <small style={{ color: 'var(--text-muted)' }}>Seu texto fica salvo só neste navegador, por assunto e nó.{personal ? ' Ao avaliar, a Base44 recebe sua explicação e o recorte selecionado.' : ''}</small>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               <Button icon="astrolabe" loading={busy} disabled={text.trim().length < 20 || busyKey !== null} onClick={evaluate}>
                 Avaliar com IA
@@ -118,9 +124,11 @@ export default function FeynmanLab({ subjects, subjectName, topicId, topicLabel,
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
               <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>2 · Diagnóstico Feynman (IA)</span>
               {fb && typeof fb.clarityScore === 'number' && (
-                <Badge tone={fb.clarityScore >= 80 ? 'correct' : fb.clarityScore >= 60 ? 'gold' : 'attention'}>
-                  Clareza: {Math.round(fb.clarityScore)}/100
-                </Badge>
+                <span title="Estimativa do modelo para orientar a reescrita. Não é nota de prova.">
+                  <Badge tone={fb.clarityScore >= 80 ? 'correct' : fb.clarityScore >= 60 ? 'gold' : 'attention'}>
+                    Estimativa de clareza (IA): {Math.round(fb.clarityScore)}/100
+                  </Badge>
+                </span>
               )}
             </div>
             {error && (
