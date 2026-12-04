@@ -22,7 +22,7 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
   const { QB_DATA, QB_PLAN, refresh, logout, isAdmin, architectAccess } = useRealStudy();
   const openStudio = useOpenStudio(ui, setUi);
   const compact = !!ui.focus;
-  const scene = ui.bg === 'dynamic' && !ui.focus;
+  const scene = ui.bg === 'dynamic' && !ui.focus && ui.theme !== 'light';
   const isWide = wide ?? (view === 'study' || view === 'plan' || view === 'train');
   return (
     <div data-qb-theme={ui.theme} style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', position: 'relative', isolation: 'isolate' }}>
