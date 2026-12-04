@@ -29,7 +29,8 @@ export function useRadialPointer(resetKey) {
 
 // A régua (ver pointerMarkup) fica translúcida dentro do disco central, de raio `hub`;
 // `to` é o alcance da aresta de leitura a partir do centro.
-export function RadialPointer({ deg, on, hub, to }) {
+// `veil`: opacidade da régua dentro do disco central (menor onde o centro tem muito texto).
+export function RadialPointer({ deg, on, hub, to, veil = 0.62 }) {
   const L = to + 8;
   const markup = React.useMemo(() => ({ __html: pointerMarkup({ hub, to }) }), [hub, to]);
   return (
@@ -37,7 +38,7 @@ export function RadialPointer({ deg, on, hub, to }) {
       aria-hidden="true"
       className="qb-radial__alidade"
       data-on={on ? 'true' : 'false'}
-      style={{ width: 2 * L, height: 2 * L, marginLeft: -L, marginTop: -L, '--ptr-angle': deg + 'deg', '--hub-r': hub + 'px' }}
+      style={{ width: 2 * L, height: 2 * L, marginLeft: -L, marginTop: -L, '--ptr-angle': deg + 'deg', '--hub-r': hub + 'px', '--hub-a': veil }}
     >
       <svg viewBox={`${-L} ${-L} ${2 * L} ${2 * L}`} width={2 * L} height={2 * L} dangerouslySetInnerHTML={markup} />
     </span>

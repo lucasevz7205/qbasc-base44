@@ -16,7 +16,7 @@ const rate = (c, w) => (c + w ? (c / (c + w)) * 100 : null);
 const subjRate = s => {
   let c = 0, w = 0;
   s.topics.forEach(t => { c += t.correct; w += t.wrong; });
-  return { acc: rate(c, w), valid: c + w };
+  return { acc: rate(c, w), valid: c + w, correct: c, wrong: w };
 };
 const pct = v => Math.round(v) + '%';
 
@@ -27,6 +27,44 @@ function Ring({ value }) {
       <circle cx="42" cy="42" r={r} fill="none" stroke="rgba(165,138,103,.3)" strokeWidth="2" />
       {value != null && <circle cx="42" cy="42" r={r} fill="none" stroke="var(--qb-gold-bright)" strokeWidth="3" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C * (1 - value / 100)} />}
     </svg>
+  );
+}
+
+const clamp = n => ({ overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: n, WebkitBoxOrient: 'vertical' });
+
+function Figure({ value, label, color, big }) {
+  return (
+    <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4 }}>
+      <span style={{ font: `700 ${big ? 34 : 28}px/1 var(--font-display)`, color, fontVariantNumeric: 'tabular-nums' }}>
+        {value}
+        <span style={{ fontSize: big ? 17 : 15, fontWeight: 600 }}>%</span>
+      </span>
+      <span style={{ font: '600 11px/1 var(--font-body)', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--text-secondary)' }}>{label}</span>
+    </span>
+  );
+}
+
+// Placar do centro: taxa de acertos e de erros lado a lado, barra de proporção e contagem.
+function Score({ correct = 0, wrong = 0, big }) {
+  const valid = correct + wrong;
+  if (!valid) return <span style={{ font: 'italic 400 15px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Sem respostas válidas</span>;
+  const acc = Math.round((correct / valid) * 100);
+  const err = 100 - acc;
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 7, width: '100%' }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 16 }}>
+        <Figure value={acc} label="acertos" color="var(--state-correct)" big={big} />
+        <span aria-hidden="true" style={{ width: 1, alignSelf: 'stretch', background: 'color-mix(in srgb, var(--qb-bronze) 55%, transparent)' }} />
+        <Figure value={err} label="erros" color="var(--state-incorrect)" big={big} />
+      </div>
+      <div aria-hidden="true" style={{ display: 'flex', gap: 2, width: '78%', height: 6, borderRadius: 999, overflow: 'hidden' }}>
+        <span style={{ width: acc + '%', background: 'var(--state-correct)' }} />
+        <span style={{ flex: 1, background: 'var(--state-incorrect)' }} />
+      </div>
+      <span style={{ font: '500 13px/1.3 var(--font-mono)', color: 'var(--text-secondary)' }}>
+        {correct} {correct === 1 ? 'certa' : 'certas'} · {wrong} {wrong === 1 ? 'errada' : 'erradas'}
+      </span>
+    </div>
   );
 }
 
@@ -174,38 +212,36 @@ export default function TrainingRadial({
       : level === 2
         ? { 'data-subject-id': subj.id, 'data-topic-id': n.key }
         : { 'data-subject-id': n.key };
-  const stat = { font: '500 12px/1.3 var(--font-mono)', color: 'var(--text-secondary)' };
+  const stat = { font: '500 13px/1.3 var(--font-mono)', color: 'var(--text-secondary)' };
+  const over = { color: 'var(--qb-gold)', fontSize: 12 };
+  const all = subjects.reduce((t, s) => { const r = subjRate(s); return { correct: t.correct + r.correct, wrong: t.wrong + r.wrong }; }, { correct: 0, wrong: 0 });
 
   const center = (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, textAlign: 'center' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, textAlign: 'center' }}>
       {level === 1 && (
         <>
-          <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Nível 1 · Matérias</span>
-          <span style={{ font: '600 22px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>Escolha a matéria</span>
-          <span style={stat}>{subjects.length} matérias</span>
+          <span className="qb-overline" style={over}>Nível 1 · {subjects.length} matérias</span>
+          <span style={{ font: '600 23px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>Escolha a matéria</span>
+          <Score correct={all.correct} wrong={all.wrong} big />
         </>
       )}
       {level === 2 && (
         <>
-          <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Nível 2 · Assuntos</span>
-          <span style={{ font: '600 19px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{subj.name}</span>
-          <span style={stat}>
-            {onSelectTopic
-              ? subj.topics.length + ' assuntos disponíveis'
-              : sAcc.acc != null
-                ? pct(sAcc.acc) + ' de acertos · ' + sAcc.valid + ' válidas'
-                : 'Sem respostas válidas'}
-          </span>
+          <span className="qb-overline" style={over}>Nível 2 · {subj.topics.length} assuntos</span>
+          <span title={subj.name} style={{ font: '600 22px/1.2 var(--font-heading)', color: 'var(--text-primary)', ...clamp(2) }}>{subj.name}</span>
+          {onSelectTopic
+            ? <span style={{ font: '400 15px/1.3 var(--font-body)', color: 'var(--text-secondary)' }}>Escolha o assunto</span>
+            : <Score correct={sAcc.correct} wrong={sAcc.wrong} big />}
           <Button variant="ghost" size="sm" icon="arrow-left" onClick={toSubjects}>Matérias</Button>
         </>
       )}
       {level === 3 && (
         <>
-          <span style={{ font: '500 13px/1.2 var(--font-mono)', color: 'var(--qb-gold)' }}>{subj.short} {topic.num}</span>
-          <span style={{ font: topic.title ? '600 17px/1.25 var(--font-heading)' : 'italic 400 14px/1.3 var(--font-body)', color: topic.title ? 'var(--text-primary)' : 'var(--text-muted)' }}>
+          <span style={{ font: '600 14px/1.2 var(--font-mono)', color: 'var(--qb-gold)' }}>{subj.short} {topic.num}</span>
+          <span title={topic.title || undefined} style={{ font: topic.title ? '600 18px/1.25 var(--font-heading)' : 'italic 400 15px/1.3 var(--font-body)', color: topic.title ? 'var(--text-primary)' : 'var(--text-muted)', ...clamp(2) }}>
             {topic.title || emptyTitle}
           </span>
-          <span style={stat}>{tAcc != null ? pct(tAcc) + ' · ' + topic.correct + ' de ' + (topic.correct + topic.wrong) + ' válidas' : 'Sem respostas válidas'}</span>
+          <Score correct={topic.correct} wrong={topic.wrong} />
           {tPend ? <span style={stat}>{tPend} {tPend > 1 ? 'atividades pendentes' : 'atividade pendente'}</span> : null}
           <Button variant="ghost" size="sm" icon="arrow-left" onClick={toTopics}>Assuntos</Button>
         </>
@@ -256,7 +292,7 @@ export default function TrainingRadial({
             <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 8, background: 'var(--disc-bg)' }} />
             <AstrolabeFace size={size} hub={size * 0.24} band={size / 2 - 26} outer={size / 2 - 8} />
             <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.26, background: 'var(--surface-sunken)' }} />
-            <RadialPointer deg={pointer.deg} on={pointer.on} hub={size * 0.24} to={R - 42 - 6} />
+            <RadialPointer deg={pointer.deg} on={pointer.on} hub={size * 0.24} to={R - 42 - 6} veil={0.24} />
             <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)', width: size * 0.4 }}>{center}</div>
             {shown.map((n, i) => {
               const deg = -90 + (360 / shown.length) * i;

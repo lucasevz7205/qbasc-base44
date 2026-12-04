@@ -816,8 +816,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .qb-radial__alidade {
   position: absolute; left: 50%; top: 50%; pointer-events: none; opacity: .82;
   transition: opacity var(--dur-base) var(--ease-standard);
-  -webkit-mask: radial-gradient(circle at center, rgba(0, 0, 0, .62) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
-  mask: radial-gradient(circle at center, rgba(0, 0, 0, .62) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
+  -webkit-mask: radial-gradient(circle at center, rgba(0, 0, 0, var(--hub-a, .62)) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
+  mask: radial-gradient(circle at center, rgba(0, 0, 0, var(--hub-a, .62)) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
 }
 .qb-radial__alidade[data-on="true"] { opacity: 1; }
 .qb-radial__alidade svg {
