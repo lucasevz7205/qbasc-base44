@@ -80,7 +80,7 @@ export default function SubjectRadial({ subjects = [], summary, size = 520, page
   return (
     <div ref={ref} style={{ display: 'flex', flexDirection: 'column', gap: 16, alignItems: 'center', ...style }}>
       <nav aria-label={subj ? 'Assuntos de ' + subj.name : 'Matérias do edital'} style={{ position: 'relative', width: size, height: size, flexShrink: 0 }}>
-        <div aria-hidden="true" style={{ position: 'absolute', inset: 8, borderRadius: '50%', border: '1px solid rgba(208,179,134,.4)', background: 'radial-gradient(circle,#173653 0%,rgba(10,30,52,.9) 62%)' }} />
+        <div aria-hidden="true" style={{ position: 'absolute', inset: 8, borderRadius: '50%', border: '1px solid rgba(208,179,134,.4)', background: 'var(--disc-bg)' }} />
         <div aria-hidden="true" style={{ position: 'absolute', inset: 70, borderRadius: '50%', border: '1px dashed rgba(165,138,103,.3)' }} />
         <div aria-hidden="true" style={{ position: 'absolute', inset: size * 0.27, borderRadius: '50%', border: '1px solid rgba(208,179,134,.35)', background: 'var(--surface-sunken)' }} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{center}</div>
