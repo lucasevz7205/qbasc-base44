@@ -27,7 +27,7 @@ export default function DashboardView({ go, openArchitect }) {
         <Button iconRight="arrow-right" onClick={() => go('plan', 'hoje')}>Ver o plano de hoje</Button>
         <Button variant="secondary" icon="target" onClick={() => go('train')}>Treinar agora</Button>
       </HeroAscension>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}><Badge tone="neutral" icon="info">{isAdmin ? 'Versão de teste · dados importados' : 'Projeto individual'}</Badge><span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Métricas acumuladas do edital (treino). Simulados ficam separados.</span></div>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}><Badge tone="neutral" icon="info">{isAdmin ? 'Versão de teste · dados importados' : 'Projeto individual'}</Badge><span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Métricas acumuladas do edital (treino). Simulados ficam separados.</span></div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(220px,1fr))', gap: 12 }}>
         <StatCard label="Taxa de acertos" icon="target" tone="correct" value={M.pct(tot.accuracy)} detail={tot.correct + ' de ' + tot.valid + ' respostas válidas'} note="acertos ÷ (acertos + erros). Brancos fora." onClick={() => go('performance')} />
         <StatCard label="Cobertura do edital" icon="scroll-text" value={M.pct(tot.coverage)} detail={tot.studied + ' de ' + tot.total + ' tópicos com estudo iniciado'} note="Tópico coberto = status diferente de Não iniciado." onClick={() => go('edital')} />

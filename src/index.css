@@ -1394,3 +1394,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (any-pointer: coarse) { .qb-plan-task-wrap--movable { --qb-plan-grip-height: 44px; } }
 body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 
+
+/* Open Sans é mais larga: abas segmentadas cabem em telas estreitas sem rolagem lateral */
+@media (max-width:480px){.qb-tab{padding:0 12px;gap:6px}}
