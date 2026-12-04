@@ -15,7 +15,7 @@ export default function MainNav({ items = [], activeId, activeQuick, onNavigate,
   if (collapsed) {
     const cur = items.find(i => i.id === activeId);
     return (
-      <nav aria-label={label} style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '6px 8px 6px 14px', borderRadius: 999, border: '1px solid rgba(208,179,134,.5)', background: 'rgba(10,30,52,.9)', ...style }}>
+      <nav aria-label={label} style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '6px 8px 6px 14px', borderRadius: 999, border: '1px solid rgba(208,179,134,.5)', background: 'var(--surface-veil)', ...style }}>
         {leading}
         <span style={{ font: '600 15px/1 var(--font-heading)', color: 'var(--qb-gold-bright)' }}>{cur ? cur.label : ''}</span>
         <span style={{ flex: 1 }} />
