@@ -1,0 +1,1273 @@
+{
+  "topico": "ti-1-3",
+  "materia": "ti",
+  "centro": "MSOffice 365 (PowerPoint)",
+  "fonte": "material/texto/pdf-files_build_ldi_documents_zip_2c58c076df4c86fd7d0b908e6e1b16acf83d6e28/5. MS-Powerpoint.txt (aula LDI 5. MS-Powerpoint, 144 p.); refs = números de linha do .txt",
+  "ramos": [
+    {
+      "id": "r1",
+      "t": "Conceitos e Microsoft 365",
+      "cor": 1,
+      "refs": [
+        142,
+        148,
+        701,
+        740
+      ],
+      "f": [
+        {
+          "id": "r1.1",
+          "t": "Editor de apresentações do Office",
+          "n": "Integra a suíte e tem corretor ortográfico",
+          "refs": [
+            142,
+            145,
+            148,
+            151,
+            183,
+            203
+          ],
+          "x": {
+            "e": "O PowerPoint é o editor de apresentações da suíte de aplicações de escritório Microsoft Office. Editor de apresentações significa que o foco é montar slides, não planilhas nem textos corridos. Como as demais ferramentas de escritório, tem Corretor Ortográfico.",
+            "ex": "Ao digitar uma palavra errada em um slide, o corretor ortográfico a sublinha, como no Word.",
+            "trap": "Item errado típico: afirmar que o PowerPoint permite trabalhar com textos nos slides, mas não possui o Corretor Ortográfico.",
+            "src": "5. MS-Powerpoint.txt, l. 142-151 e questão com comentário em l. 183-203."
+          }
+        },
+        {
+          "id": "r1.2",
+          "t": "Microsoft 365 baseado em nuvem",
+          "n": "Atualizações mensais e coautoria em tempo real",
+          "refs": [
+            701,
+            708,
+            732,
+            740,
+            742,
+            780,
+            782,
+            562
+          ],
+          "x": {
+            "e": "O Microsoft 365 substituiu o pacote Office e é uma suíte de escritório baseada em nuvem, por isso as novidades podem chegar a qualquer momento. Segundo a fonte, desde janeiro de 2019 há atualizações mensais, e antes havia um pacote de novidades a cada três anos. Coautoria em tempo real é trabalhar com outras pessoas no mesmo documento ao mesmo tempo, com todos notificados quando o arquivo é atualizado.",
+            "ex": "Uma equipe edita a mesma apresentação no mesmo momento, sem enviar versões por e-mail.",
+            "trap": "Troca de conceito: atribuir ao Microsoft 365 um ciclo de atualização a cada três anos (era o ritmo antigo) ou dizer que ele não permite edição simultânea.",
+            "src": "5. MS-Powerpoint.txt, l. 701-784 e 562-564 (versões de área de trabalho e online)."
+          }
+        }
+      ],
+      "x": {
+        "e": "Este ramo situa o PowerPoint na suíte Microsoft Office e no Microsoft 365. O PowerPoint é o editor de apresentações; o Microsoft 365 é a suíte baseada em nuvem que substituiu o pacote Office e recebe atualizações todo mês.",
+        "ex": "Duas pessoas abrem a mesma apresentação, uma na versão de área de trabalho e outra na online, e veem as alterações uma da outra.",
+        "trap": "Troca de conceito: dizer que o PowerPoint não tem corretor ortográfico, ou que as novidades do Microsoft 365 chegam só a cada três anos.",
+        "src": "5. MS-Powerpoint.txt, l. 142-151, 701-784."
+      }
+    },
+    {
+      "id": "r2",
+      "t": "Interface gráfica",
+      "cor": 2,
+      "refs": [
+        2423,
+        2430
+      ],
+      "f": [
+        {
+          "id": "r2.1",
+          "t": "Barra de Ferramentas de Acesso Rápido",
+          "n": "Salvar, Desfazer, Refazer, Iniciar do Começo; personalizável",
+          "refs": [
+            2473,
+            2475,
+            2480,
+            2482,
+            2486,
+            2492,
+            2518,
+            2620
+          ],
+          "x": {
+            "e": "A Barra de Ferramentas de Acesso Rápido fica no canto superior esquerdo e reúne comandos de uso frequente. Por padrão traz Salvar, Desfazer, Refazer, Iniciar do Começo (F5) e Personalizar. A setinha ao lado do Refazer abre um menu suspenso para adicionar outros comandos, e eles podem valer para todas as apresentações ou para uma só.",
+            "ex": "Adicionar o botão Verificação Ortográfica à barra para acioná-lo com um clique.",
+            "trap": "Dizer que a barra é fixa e não aceita novos comandos; ela é personalizável.",
+            "src": "5. MS-Powerpoint.txt, l. 2473-2520 (versão 2013 em l. 2620)."
+          }
+        },
+        {
+          "id": "r2.2",
+          "t": "Faixa de Opções",
+          "refs": [
+            2659,
+            2670
+          ],
+          "f": [
+            {
+              "id": "r2.2.1",
+              "t": "Guias, Grupos e Comandos",
+              "n": "Guia contém grupos; grupo contém comandos; Ctrl+F1 oculta",
+              "refs": [
+                2670,
+                2674,
+                2676,
+                2678,
+                2712,
+                2718,
+                2725,
+                2731
+              ],
+              "x": {
+                "e": "Guias são compostas por Grupos, que são compostos por Botões de Ação ou Comandos. Cada guia representa uma área e reúne comandos de funcionalidades em comum. Ctrl+F1 oculta ou exibe a Faixa de Opções.",
+                "ex": "Guia Página Inicial, grupo Área de Transferência, comando Colar.",
+                "trap": "Troca de conceito: dizer que o grupo é formado por guias, ou que Ctrl+F1 abre a ajuda em vez de ocultar ou exibir a faixa.",
+                "src": "5. MS-Powerpoint.txt, l. 2670-2731."
+              }
+            },
+            {
+              "id": "r2.2.2",
+              "t": "Personalizável, menos a guia Arquivo",
+              "n": "Sem mudar tamanho de texto e ícones; vale só no programa atual",
+              "refs": [
+                2747,
+                2751,
+                2753,
+                2755,
+                2761,
+                2763,
+                2767,
+                2774
+              ],
+              "x": {
+                "e": "A Faixa de Opções é personalizável: dá para exibir ou ocultar guias, grupos e comandos, criar novas guias e grupos e importar ou exportar personalizações. Não dá para personalizar a redução da faixa nem o tamanho do texto ou dos ícones; a personalização vale só para o programa em uso, e a guia Arquivo não pode ser personalizada.",
+                "ex": "Criar uma guia própria no PowerPoint não cria essa guia no Word.",
+                "trap": "Afirmar que a personalização vale para todos os programas do Office, ou que a guia Arquivo pode ser ocultada.",
+                "src": "5. MS-Powerpoint.txt, l. 2747-2776."
+              }
+            }
+          ],
+          "x": {
+            "e": "A Faixa de Opções (Ribbon) é o conjunto de funcionalidades exibido na parte superior, agrupadas por tema para o usuário localizar ferramentas com facilidade. Tem três componentes: guias, grupos e botões de comando. A fonte marca sua incidência em prova como média.",
+            "ex": "Na guia Página Inicial, o grupo Fonte reúne os comandos de fonte.",
+            "trap": "Inverter a hierarquia, dizendo que grupos contêm guias.",
+            "src": "5. MS-Powerpoint.txt, l. 2659-2776."
+          }
+        },
+        {
+          "id": "r2.3",
+          "t": "Painel de Anotações",
+          "n": "Abaixo do slide, visível só ao orador",
+          "refs": [
+            2792,
+            2795,
+            2811,
+            2813,
+            2815,
+            2817,
+            2827,
+            2839,
+            2875
+          ],
+          "x": {
+            "e": "O Painel de Anotações é a caixa abaixo do slide onde o usuário escreve as anotações do orador. Durante a apresentação elas ficam visíveis no monitor do orador e não aparecem para o público. Serve para guardar pontos de discussão a mencionar. Também se abre pelo botão Anotações da Barra de Status.",
+            "ex": "Escrever sob o slide 40 os dados que se quer citar ao apresentá-lo.",
+            "trap": "Dizer que o público vê as anotações na tela da apresentação, ou confundir com o Painel de Slides.",
+            "src": "5. MS-Powerpoint.txt, l. 2792-2875 (questão sobre PowerPoint 2010, gabarito Painel de anotações)."
+          }
+        },
+        {
+          "id": "r2.4",
+          "t": "Painel de Slides",
+          "refs": [
+            2895,
+            2901
+          ],
+          "f": [
+            {
+              "id": "r2.4.1",
+              "t": "Miniaturas e menu de contexto",
+              "n": "Botão direito: novo, duplicar, excluir, seção, ocultar",
+              "refs": [
+                2901,
+                2904,
+                2921,
+                2923,
+                2925,
+                2927,
+                2961,
+                2997,
+                3007
+              ],
+              "x": {
+                "e": "Clicando com o botão direito sobre uma miniatura no Painel de Slides, o menu de contexto oferece criar novo slide, duplicar slides, excluir slides, adicionar seções, publicar slides e ocultar slides, entre outros. As miniaturas ficam no painel à esquerda no modo Normal. O painel pode ser mostrado, ocultado, restringido ou ampliado.",
+                "ex": "Botão direito na miniatura do slide 3 e Duplicar Slide cria uma cópia dele.",
+                "trap": "Dizer que novo slide, duplicar e excluir só existem na Faixa de Opções; o gabarito da questão cita o botão direito do mouse na miniatura.",
+                "src": "5. MS-Powerpoint.txt, l. 2901-2927, 2961-3007."
+              }
+            },
+            {
+              "id": "r2.4.2",
+              "t": "Slide oculto",
+              "n": "Numeração riscada; editável, mas não exibido",
+              "refs": [
+                2931,
+                2933,
+                2935,
+                2945,
+                2947,
+                3057,
+                3061
+              ],
+              "x": {
+                "e": "Ocultar Slide faz o slide não ser exibido durante a apresentação. No painel ele fica com a numeração cortada (riscada), mas continua podendo ser modificado no modo de edição. Slides sem a numeração cortada serão exibidos.",
+                "ex": "O slide 1 com número cortado fica fora da apresentação; o slide 2, sem corte, é exibido.",
+                "trap": "Achar que ocultar equivale a excluir: o slide oculto continua no arquivo e editável.",
+                "src": "5. MS-Powerpoint.txt, l. 2931-2947 e questão em l. 3057-3063."
+              }
+            }
+          ],
+          "x": {
+            "e": "O Painel de Slides apresenta as miniaturas dos slides, o que permite navegar entre eles, reordená-los e dividi-los em seções. A fonte marca a incidência em prova como alta. O menu de contexto e o slide oculto são os pontos que mais interessam.",
+            "ex": "Arrastar a miniatura do slide 5 para depois do slide 8 muda a ordem.",
+            "trap": "Chamar esse painel de Painel de Anotações, ou dizer que só mostra texto.",
+            "src": "5. MS-Powerpoint.txt, l. 2895-3007."
+          }
+        },
+        {
+          "id": "r2.5",
+          "t": "Barra de Status",
+          "n": "Nº do slide, Anotações, modos de exibição e zoom",
+          "refs": [
+            3083,
+            3086,
+            3089,
+            3092,
+            3095,
+            3100,
+            3103,
+            3141,
+            3169
+          ],
+          "x": {
+            "e": "A Barra de Status fica na região mais inferior da janela. À esquerda mostra o número do slide atual e a quantidade total de slides. À direita traz a opção de anotações, os modos de exibição e o zoom. Os modos de exibição de apresentação listados são quatro: Normal, Classificação de Slides, Exibição de Leitura e Apresentação de Slides. A barra também é personalizável.",
+            "ex": "Barra mostrando 'Slide 3 de 20' à esquerda e o controle de zoom à direita.",
+            "trap": "Dizer que só a barra de acesso rápido é personalizável; a questão da fonte afirma que as duas barras o são (gabarito Certo).",
+            "src": "5. MS-Powerpoint.txt, l. 3083-3169."
+          }
+        }
+      ],
+      "x": {
+        "e": "A interface gráfica é o conjunto de áreas da tela do PowerPoint: Barra de Ferramentas de Acesso Rápido, Faixa de Opções, Painel de Anotações, Painel de Slides e Barra de Status. Cada área tem uma função própria e várias são personalizáveis.",
+        "ex": "A Faixa de Opções fica no topo, o Painel de Slides à esquerda, o Painel de Anotações sob o slide e a Barra de Status na base.",
+        "trap": "Atribuir a uma área a função de outra, por exemplo chamar de Painel de Slides o local das anotações do orador.",
+        "src": "5. MS-Powerpoint.txt, l. 2423-3169. Fora do mapa: a Barra de Títulos (l. 2430-2445); a fonte usa ali o termo 'pasta de trabalho', próprio do Excel (não verificado na fonte)."
+      }
+    },
+    {
+      "id": "r3",
+      "t": "Guia Arquivo e formatos",
+      "cor": 3,
+      "refs": [
+        3224,
+        3236,
+        3492
+      ],
+      "f": [
+        {
+          "id": "r3.1",
+          "t": "Backstage e metadados",
+          "n": "O que se faz com o arquivo, não no arquivo",
+          "refs": [
+            3236,
+            3239,
+            3242,
+            3245,
+            3248,
+            3261,
+            3264,
+            3267,
+            3270
+          ],
+          "x": {
+            "e": "O Backstage é o modo de exibição da guia Arquivo, em que se gerenciam arquivos: tudo o que se faz com um arquivo, não no arquivo. Metadados são dados sobre dados e aparecem na seção Propriedades do menu Informações: tamanho, número de slides, título, autor e datas, entre outros.",
+            "ex": "Em Arquivo > Informações, ler o autor e a data de modificação da apresentação.",
+            "trap": "Dizer que o Backstage serve para formatar o conteúdo dos slides.",
+            "src": "5. MS-Powerpoint.txt, l. 3236-3270."
+          }
+        },
+        {
+          "id": "r3.2",
+          "t": "Formatos de arquivo",
+          "refs": [
+            3492,
+            3500
+          ],
+          "f": [
+            {
+              "id": "r3.2.1",
+              "t": ".pptx é o padrão",
+              "n": "Extensão padrão de uma nova apresentação",
+              "refs": [
+                3492,
+                3495,
+                3543,
+                3588,
+                3598
+              ],
+              "x": {
+                "e": "A extensão padrão de edição do PowerPoint é .pptx. É a extensão assumida ao salvar uma nova apresentação, como confirma a questão da fonte sobre o PowerPoint 2013. Extensão padrão significa a que o programa usa quando o usuário não escolhe outra.",
+                "ex": "Ao salvar uma apresentação nova sem mudar o tipo, o arquivo sai como apresentacao.pptx.",
+                "trap": "Responder .ppt, .potx ou .pdf como padrão.",
+                "src": "5. MS-Powerpoint.txt, l. 3492-3495, questão em l. 3543-3598."
+              }
+            },
+            {
+              "id": "r3.2.2",
+              "t": "Modelo em .potx ou .potm",
+              "n": "Layout predefinido para reaproveitar",
+              "refs": [
+                3289,
+                3295,
+                3298,
+                3301,
+                3495
+              ],
+              "x": {
+                "e": "Modelos são arquivos com extensão .potx ou .potm que já possuem layout predefinido, composto de elementos gráficos, estilos, macros, textos, tabelas e formulários. A extensão .potx salva um arquivo como modelo. O comando Novo (Ctrl+O) apresenta modelos pré-fabricados, ou se pode partir de Apresentação em Branco.",
+                "ex": "Um modelo institucional com logomarca e estilos reutilizado em várias apresentações.",
+                "trap": "Confundir .potx (modelo) com .pptx (apresentação padrão).",
+                "src": "5. MS-Powerpoint.txt, l. 3289-3301, 3495."
+              }
+            },
+            {
+              "id": "r3.2.3",
+              "t": "Demais formatos suportados",
+              "n": ".ppt, .ppsx, .pdf, .xps, .odp, .mp4, imagens",
+              "refs": [
+                3500,
+                3507,
+                3512,
+                3517,
+                3522,
+                3527,
+                972,
+                976
+              ],
+              "x": {
+                "e": "A fonte lista os formatos suportados, entre eles .pptx, .ppt, .pdf, .xps, .odp, .mp4 e imagens como .jpg e .png. A fonte também cita suporte ao OpenDocument Format 1.3 como novidade.",
+                "ex": "Exportar a apresentação como .pdf para distribuição, ou como .mp4 para vídeo.",
+                "trap": "Dizer que o PowerPoint não suporta PDF, OpenDocument ou vídeo.",
+                "src": "5. MS-Powerpoint.txt, l. 3500-3527, 972-978. Não verificado na fonte: o que cada extensão de apresentação de slides (.ppsx, .pps) faz ao ser aberta; a aula só as lista."
+              }
+            }
+          ],
+          "x": {
+            "e": "Este bloco reúne as extensões de arquivo do PowerPoint: a padrão (.pptx), a de modelo (.potx ou .potm) e a lista dos demais formatos suportados. Saber qual extensão corresponde a qual uso é o ponto cobrado.",
+            "ex": "Salvar como .potx grava o arquivo como modelo, e não como apresentação comum.",
+            "trap": "Trocar a extensão de modelo pela padrão de edição.",
+            "src": "5. MS-Powerpoint.txt, l. 3289-3301, 3492-3527."
+          }
+        },
+        {
+          "id": "r3.3",
+          "t": "Atalhos do Backstage",
+          "n": "Ctrl+O Novo, Ctrl+B Salvar, F12 Salvar Como, Ctrl+P Imprimir",
+          "refs": [
+            3289,
+            3380,
+            3467,
+            3483,
+            3486,
+            3614,
+            3828,
+            9126
+          ],
+          "x": {
+            "e": "Na versão em português da fonte, os atalhos do Backstage são: Novo (Ctrl+O), Salvar (Ctrl+B), Salvar Como (F12) e Imprimir (Ctrl+P). A letra P de Imprimir lembra Print, segundo a fonte. Para Abrir, a aula traz Ctrl+A (l. 3380, 3467), mas a nota 15 (l. 9126) limita esse atalho à versão 2013.",
+            "ex": "Ctrl+P abre a tela de impressão, com cópias, impressora e configurações.",
+            "trap": "Trocar os atalhos, por exemplo usar Ctrl+S para salvar (na fonte, Ctrl+S é Sublinhado e Salvar é Ctrl+B).",
+            "src": "5. MS-Powerpoint.txt, l. 3289, 3380, 3467, 3483-3486, 3614, 3828. Divergência na fonte: l. 9126 (nota 15) diz que Ctrl+A 'só funciona até a versão 2013', enquanto a aula e o gabarito de l. 3467 o dão como atalho de Abrir; não verificado na fonte para versões posteriores."
+          }
+        },
+        {
+          "id": "r3.4",
+          "t": "Imprimir, Compartilhar e Exportar",
+          "n": "Impressão configurável; OneDrive ou e-mail; PDF ou XPS",
+          "refs": [
+            3614,
+            3617,
+            3620,
+            3623,
+            3626,
+            3841,
+            3844,
+            3847
+          ],
+          "x": {
+            "e": "Imprimir (Ctrl+P) permite imprimir a apresentação inteira, slides específicos ou uma seleção, configurar cópias, escolher a impressora, o formato, a orientação, o dimensionamento e a margem, e imprimir em ambos os lados do papel ou em um. Compartilhar faz upload da apresentação no OneDrive (nuvem) ou a envia como anexo de e-mail. Exportar gera a apresentação em PDF ou XPS.",
+            "ex": "Exportar para PDF para enviar um arquivo que não pode ser editado por engano.",
+            "trap": "Trocar Compartilhar por Exportar: PDF e XPS vêm de Exportar; OneDrive e e-mail, de Compartilhar.",
+            "src": "5. MS-Powerpoint.txt, l. 3614-3626, 3841-3847."
+          }
+        }
+      ],
+      "x": {
+        "e": "A guia Arquivo abre o Backstage, o local de gerenciar o arquivo, e é nela que estão Novo, Abrir, Salvar, Imprimir, Compartilhar e Exportar. Aqui também entram a extensão padrão .pptx e os demais formatos suportados. A fonte marca a incidência da guia como média.",
+        "ex": "Arquivo > Salvar Como (F12) para gravar a apresentação em outro local, como o OneDrive ou uma pasta do computador.",
+        "trap": "Misturar o que se faz no arquivo (guia Página Inicial) com o que se faz com o arquivo (guia Arquivo).",
+        "src": "5. MS-Powerpoint.txt, l. 3224-3847."
+      }
+    },
+    {
+      "id": "r4",
+      "t": "Página Inicial e Revisão",
+      "cor": 4,
+      "refs": [
+        3908,
+        3909,
+        7155
+      ],
+      "f": [
+        {
+          "id": "r4.1",
+          "t": "Grupo Slides",
+          "refs": [
+            4094,
+            4102
+          ],
+          "f": [
+            {
+              "id": "r4.1.1",
+              "t": "Novo Slide",
+              "n": "Ctrl+M; também na guia Inserir",
+              "refs": [
+                4112,
+                4114,
+                4903,
+                8162
+              ],
+              "x": {
+                "e": "Novo Slide adiciona um slide à apresentação e tem o atalho Ctrl+M. O comando está na guia Página Inicial e também na guia Inserir.",
+                "ex": "Ctrl+M acrescenta um slide à apresentação.",
+                "trap": "Atribuir outro atalho ao Novo Slide, como Ctrl+O (que é Novo arquivo no Backstage).",
+                "src": "5. MS-Powerpoint.txt, l. 4112-4114, 4903, 8162."
+              }
+            },
+            {
+              "id": "r4.1.2",
+              "t": "Layout e Redefinir",
+              "n": "Layout muda a disposição; Redefinir volta ao padrão",
+              "refs": [
+                4119,
+                4121,
+                4126,
+                4128
+              ],
+              "x": {
+                "e": "Layout altera a disposição do slide de diversas maneiras, com opções predefinidas do Office como Slide de Título e Título e Conteúdo. Redefinir restabelece as configurações padrão de posição, tamanho e formatação dos espaços reservados dos slides. Espaço reservado é a caixa de conteúdo que o layout prevê.",
+                "ex": "Mudar um slide de Título e Conteúdo para Slide de Título altera os espaços reservados.",
+                "trap": "Dizer que Redefinir muda o layout ou o tema; ele restaura posição, tamanho e formatação dos espaços reservados.",
+                "src": "5. MS-Powerpoint.txt, l. 4119-4128."
+              }
+            }
+          ],
+          "x": {
+            "e": "O grupo Slides da guia Página Inicial reúne os comandos que criam slides, controlam sua disposição e os organizam: Novo Slide, Layout, Redefinir e Seção. Cada um muda algo diferente no slide.",
+            "ex": "Novo Slide acrescenta um slide; Layout muda como o conteúdo se organiza nele.",
+            "trap": "Confundir Layout (muda a disposição) com Redefinir (restaura o padrão).",
+            "src": "5. MS-Powerpoint.txt, l. 4094-4133."
+          }
+        },
+        {
+          "id": "r4.2",
+          "t": "Formatação de texto",
+          "refs": [
+            3914,
+            4215,
+            4389
+          ],
+          "f": [
+            {
+              "id": "r4.2.1",
+              "t": "Atalhos de Fonte e Parágrafo",
+              "n": "Ctrl+N/I/S; Ctrl+Q/E/G/J; Ctrl+Shift+> e <",
+              "refs": [
+                4235,
+                4242,
+                4251,
+                4258,
+                4274,
+                4279,
+                4284,
+                4445,
+                4452,
+                4459,
+                4466,
+                4344,
+                4368
+              ],
+              "x": {
+                "e": "Atalhos da fonte em português: Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado, Ctrl+Shift+> aumenta e Ctrl+Shift+< diminui o tamanho da fonte. Do parágrafo: Ctrl+Q alinha à esquerda, Ctrl+E centraliza, Ctrl+G alinha à direita, Ctrl+J justifica. Também existem Ctrl+Shift+F para fonte e Ctrl+Shift+P para tamanho.",
+                "ex": "Selecionar a palavra Conclusão e acionar o botão de aumentar fonte aumenta o tamanho dela (questão da fonte, Certo).",
+                "trap": "Trocar as letras: Ctrl+E é centralizar, não esquerda; Ctrl+S é sublinhado, não salvar.",
+                "src": "5. MS-Powerpoint.txt, l. 4235-4284, 4445-4468; questão de aumentar fonte em l. 4333-4368."
+              }
+            },
+            {
+              "id": "r4.2.2",
+              "t": "Pincel de Formatação",
+              "n": "Clique duplo aplica em vários lugares",
+              "refs": [
+                4014,
+                4016,
+                4018,
+                4028,
+                4036,
+                4038
+              ],
+              "x": {
+                "e": "O Pincel de Formatação permite copiar configurações de formatação de uma seleção e aplicá-las no destino. Para aplicar a formatação em vários lugares, clica-se duas vezes no Pincel. Copia formatação, não o conteúdo.",
+                "ex": "Copiar a formatação do título do slide 1 e aplicar nos títulos dos slides 2 e 3 com clique duplo.",
+                "trap": "Achar que um clique simples aplica em vários lugares (é o clique duplo) ou que o pincel copia o texto.",
+                "src": "5. MS-Powerpoint.txt, l. 4014-4040."
+              }
+            }
+          ],
+          "x": {
+            "e": "A formatação de texto fica nos grupos Fonte e Parágrafo da Página Inicial. Aqui entram os atalhos de fonte e parágrafo e o Pincel de Formatação.",
+            "ex": "Selecionar um título e aplicar negrito, centralização e novo tamanho.",
+            "trap": "Decorar atalhos do Word em inglês; na fonte são os de português.",
+            "src": "5. MS-Powerpoint.txt, l. 3914, 4215, 4389."
+          }
+        },
+        {
+          "id": "r4.3",
+          "t": "Grupo Desenho",
+          "n": "Formas, Organizar (agrupar) e Estilos Rápidos",
+          "refs": [
+            4694,
+            4699,
+            4701,
+            4703,
+            4708,
+            4710,
+            4719,
+            4733,
+            4757,
+            4796
+          ],
+          "x": {
+            "e": "O grupo Desenho da Página Inicial traz Formas, Organizar, Estilos Rápidos, Preenchimento da Forma e Efeitos da Forma. Organizar altera ordem, posição e rotação dos objetos e permite agrupá-los para serem tratados como um único objeto. Estilos Rápidos aplica uma combinação de cores, linhas e efeitos à forma ou à linha selecionada.",
+            "ex": "Agrupar três formas para movê-las juntas.",
+            "trap": "Procurar Estilos Rápidos fora do grupo Desenho; a questão da fonte o confirma em Página Inicial > Desenho (Certo).",
+            "src": "5. MS-Powerpoint.txt, l. 4694-4798."
+          }
+        },
+        {
+          "id": "r4.4",
+          "t": "Revisão sem Controlar Alterações",
+          "n": "F7 ortografia; Comparar e combinar apresentações",
+          "refs": [
+            7180,
+            7187,
+            7189,
+            7383,
+            7390,
+            7426,
+            7428,
+            7430
+          ],
+          "x": {
+            "e": "A guia Revisão tem Comparar, que compara e combina outra apresentação com a atual, e Aceitar e Rejeitar alterações. A fonte afirma que o PowerPoint não possui o recurso Controlar Alterações, diferentemente do Word. Para receber comentários de revisores, a fonte indica salvar a apresentação e postar uma segunda cópia em local compartilhado, como o OneDrive.",
+            "ex": "Comparar a versão do colega com a sua e aceitar ou rejeitar cada alteração.",
+            "trap": "Dizer que o PowerPoint tem Controlar Alterações como o Word.",
+            "src": "5. MS-Powerpoint.txt, l. 7383-7432. Ressalva: a tabela de l. 7180-7189 traz F7 (Verificar Ortografia) e Shift+F7 (Dicionário de Sinônimos) com descrições que começam por 'O Word vai...', texto copiado do Word; a tecla F7 é a da fonte, mas não verificado na fonte que a descrição seja específica do PowerPoint."
+          }
+        }
+      ],
+      "x": {
+        "e": "Reúne a guia Página Inicial, de incidência altíssima segundo a fonte, e a guia Revisão, de incidência baixíssima. Na Página Inicial ficam os grupos Slides, Fonte, Parágrafo, Desenho e outros. Na Revisão, ortografia e comparação, sem Controlar Alterações.",
+        "ex": "Página Inicial > Fonte para formatar texto; Revisão > Ortografia (F7) para checar erros.",
+        "trap": "Atribuir à guia errada um comando, por exemplo procurar Novo Slide só em Inserir (ele existe nas duas).",
+        "src": "5. MS-Powerpoint.txt, l. 3908-4800 e 7155-7432."
+      }
+    },
+    {
+      "id": "r5",
+      "t": "Inserir e Design",
+      "cor": 5,
+      "refs": [
+        4876,
+        5845
+      ],
+      "f": [
+        {
+          "id": "r5.1",
+          "t": "Guia Inserir",
+          "refs": [
+            4876,
+            4877
+          ],
+          "f": [
+            {
+              "id": "r5.1.1",
+              "t": "Ilustrações e SmartArt",
+              "n": "Formas, Ícones, Modelos 3D, SmartArt, Gráfico",
+              "refs": [
+                5176,
+                5181,
+                5186,
+                5191,
+                5196,
+                4502,
+                4504
+              ],
+              "x": {
+                "e": "O grupo Ilustrações insere Formas, Ícones, Modelos 3D, SmartArt e Gráfico. SmartArt é um elemento gráfico como diagrama ou fluxograma. O texto já existente no slide pode ser convertido em SmartArt pelo comando Converter em SmartArt, do grupo Parágrafo.",
+                "ex": "Transformar uma lista de etapas em um fluxograma SmartArt.",
+                "trap": "Dizer que o SmartArt só se cria na guia Inserir; a fonte indica também a conversão pelo grupo Parágrafo.",
+                "src": "5. MS-Powerpoint.txt, l. 5176-5196, 4502-4504. A fonte dá só o nome e uma linha de descrição do SmartArt."
+              }
+            },
+            {
+              "id": "r5.1.2",
+              "t": "Grupo Links",
+              "n": "Zoom, Link (Ctrl+K) e Ação",
+              "refs": [
+                5464,
+                5466,
+                5471,
+                5473,
+                5478,
+                5480,
+                638,
+                644
+              ],
+              "x": {
+                "e": "Zoom cria uma tabela interativa (Zoom de Resumo) ou salta para slides e seções específicos (Zoom de Slide e de Seção). Link (Ctrl+K) cria um link para páginas da Web e arquivos e pode levar a locais do próprio documento. Ação atribui ao objeto selecionado algo a ser executado quando o usuário clica ou passa o mouse sobre ele.",
+                "ex": "Ctrl+K sobre um texto para vinculá-lo a uma página da Web.",
+                "trap": "Trocar os comandos: Ação responde a clique ou a passagem do mouse; Link é o que leva a páginas, arquivos ou locais do documento.",
+                "src": "5. MS-Powerpoint.txt, l. 5464-5480, 638-646."
+              }
+            },
+            {
+              "id": "r5.1.3",
+              "t": "Grupo Texto",
+              "n": "Caixa de Texto, Cabeçalho e Rodapé, WordArt, Número do Slide",
+              "refs": [
+                5522,
+                5531,
+                5533,
+                5540,
+                5547,
+                5552,
+                5561
+              ],
+              "x": {
+                "e": "O grupo Texto insere Caixa de Texto, Cabeçalho e Rodapé, WordArt, Data e Hora, Número do Slide e Objeto. O conteúdo de cabeçalho e rodapé aparece na parte superior e inferior de cada página impressa, como nome do arquivo, data e hora. WordArt é um texto artístico em caixa de texto. Objeto é um documento ou outro arquivo inserido no slide.",
+                "ex": "Inserir o número do slide em todos os slides para facilitar a referência.",
+                "trap": "Achar que cabeçalho e rodapé aparecem só na tela; segundo a fonte, aparecem em cada página impressa.",
+                "src": "5. MS-Powerpoint.txt, l. 5522-5563."
+              }
+            },
+            {
+              "id": "r5.1.4",
+              "t": "Grupo Mídia",
+              "n": "Vídeo, Áudio e Gravação de Tela; áudio pode cobrir só parte",
+              "refs": [
+                5757,
+                5762,
+                5764,
+                5769,
+                5776,
+                5778,
+                5780,
+                5801,
+                5840,
+                493
+              ],
+              "x": {
+                "e": "O grupo Mídia insere Vídeo, Áudio e Gravação de Tela. O áudio vem do computador, de fontes online ou de gravação com microfone. A questão da fonte (Câmara, 2012) tem gabarito Errado ao dizer que a trilha sonora deve abranger toda a apresentação: é possível inserir trilha sonora em apenas uma parte dela.",
+                "ex": "Colocar uma música só nos slides 3 a 6.",
+                "trap": "Afirmar que a trilha sonora precisa cobrir toda a apresentação.",
+                "src": "5. MS-Powerpoint.txt, l. 5757-5771, 5793-5840, 493-495. Divergência na fonte: l. 5776-5782 liga vídeo 'incorporado (link)' a arquivo menor e o vinculado a arquivo maior, o que parece invertido; não verificado na fonte, por isso o mapa não afirma qual das duas opções reduz o tamanho."
+              }
+            }
+          ],
+          "x": {
+            "e": "A guia Inserir reúne grupos que acrescentam elementos ao slide: Ilustrações, Links, Texto e Mídia, entre outros. Cada grupo agrupa um tipo de objeto.",
+            "ex": "Inserir > Texto > Caixa de Texto desenha uma caixa onde se quiser.",
+            "trap": "Confundir o grupo: SmartArt está em Ilustrações; Vídeo, em Mídia.",
+            "src": "5. MS-Powerpoint.txt, l. 4876-5840."
+          }
+        },
+        {
+          "id": "r5.2",
+          "t": "Guia Design",
+          "refs": [
+            5845,
+            5846
+          ],
+          "f": [
+            {
+              "id": "r5.2.1",
+              "t": "Temas e Variantes",
+              "n": "Tema = conjunto de cores, fontes e efeitos",
+              "refs": [
+                5863,
+                5865,
+                5867,
+                5944,
+                436,
+                440
+              ],
+              "x": {
+                "e": "Tema dá ao documento um estilo instantâneo: cada tema usa um conjunto de cores, fontes e efeitos para criar uma aparência constante. Variantes personalizam a aparência do design atual, como paletas de cores diferentes. Os temas podem ser escolhidos na tela inicial ou na guia Design.",
+                "ex": "Escolher um tema e depois uma variante de cor dele.",
+                "trap": "Dizer que o tema afeta só o slide atual; ele dá aparência constante à apresentação.",
+                "src": "5. MS-Powerpoint.txt, l. 5863-5867, 5944, 436-440."
+              }
+            },
+            {
+              "id": "r5.2.2",
+              "t": "Tamanho do Slide e Tela de Fundo",
+              "n": "Grupo Personalizar; widescreen 16:9",
+              "refs": [
+                5967,
+                5972,
+                5974,
+                409,
+                411
+              ],
+              "x": {
+                "e": "No grupo Personalizar, Tamanho do Slide altera o tamanho dos slides da apresentação e Formatar Tela de Fundo ajusta a formatação do plano de fundo ou oculta elementos de design do projeto atual. O PowerPoint tem layout 16:9 (widescreen) e temas projetados para ele.",
+                "ex": "Mudar o tamanho de 4:3 para 16:9 para exibir em TV widescreen.",
+                "trap": "Procurar o tamanho do slide na guia Exibir ou Página Inicial; a fonte o coloca na guia Design.",
+                "src": "5. MS-Powerpoint.txt, l. 5967-5974, 409-413."
+              }
+            }
+          ],
+          "x": {
+            "e": "A guia Design controla a aparência geral da apresentação. Seus grupos são Temas, Variantes, Personalizar e Designer; Personalizar inclui Tamanho do Slide e Formatar Tela de Fundo.",
+            "ex": "Trocar o tema muda cores, fontes e efeitos de todos os slides.",
+            "trap": "Confundir Design (aparência geral) com Slide Mestre, que fica na guia Exibir.",
+            "src": "5. MS-Powerpoint.txt, l. 5845-6042."
+          }
+        }
+      ],
+      "x": {
+        "e": "Reúne as guias Inserir e Design, ambas de incidência média segundo a fonte. Inserir acrescenta objetos ao slide; Design controla a aparência do conjunto, com temas e tamanho.",
+        "ex": "Inserir uma imagem pela guia Inserir e mudar o tema pela guia Design.",
+        "trap": "Procurar na guia Design algo que se insere (vídeo, link) ou em Inserir algo que é aparência geral (tema).",
+        "src": "5. MS-Powerpoint.txt, l. 4876-5974."
+      }
+    },
+    {
+      "id": "r6",
+      "t": "Transições e Animações",
+      "cor": 6,
+      "refs": [
+        6159,
+        6512,
+        6566
+      ],
+      "f": [
+        {
+          "id": "r6.1",
+          "t": "Transição x Animação",
+          "n": "Entre slides x objetos dentro do slide",
+          "refs": [
+            6566,
+            6568,
+            6570,
+            6572
+          ],
+          "x": {
+            "e": "Animação é um recurso para focalizar pontos importantes, controlar o fluxo de informações e aumentar o interesse do espectador. Ocorre em objetos (texto, imagem etc.) dentro de um mesmo slide. Transição ocorre quando o usuário move de um slide para outro.",
+            "ex": "Um título que surge ao clicar é animação; o efeito ao mudar do slide 2 para o 3 é transição.",
+            "trap": "Dizer que a animação ocorre entre slides, ou que a transição atua sobre um objeto.",
+            "src": "5. MS-Powerpoint.txt, l. 6566-6572."
+          }
+        },
+        {
+          "id": "r6.2",
+          "t": "Guia Transições",
+          "refs": [
+            6159,
+            6160
+          ],
+          "f": [
+            {
+              "id": "r6.2.1",
+              "t": "Transição para este Slide",
+              "n": "Efeito entre este slide e o anterior",
+              "refs": [
+                6183,
+                6209,
+                6211,
+                6216,
+                627,
+                632
+              ],
+              "x": {
+                "e": "Transição para este Slide escolhe um efeito especial de transição entre este slide e o anterior. Opções de Efeito altera para uma variação da transição selecionada. O comando Visualizar, do grupo Visualização, reproduz a transição do slide. A fonte cita a transição Transformar do PowerPoint 2019, que ajuda a criar animações suaves.",
+                "ex": "Aplicar o efeito Desvanecer ao slide 4 e conferir em Visualizar.",
+                "trap": "Entender que a transição vale entre este slide e o seguinte; a fonte diz entre este e o anterior.",
+                "src": "5. MS-Powerpoint.txt, l. 6183-6216, 627-634. A fonte dá só o nome e uma linha de descrição da transição Transformar."
+              }
+            },
+            {
+              "id": "r6.2.2",
+              "t": "Grupo Intervalo da transição",
+              "n": "Som, Duração, Aplicar a Todos, avançar ao clicar ou após segundos",
+              "refs": [
+                6479,
+                6486,
+                6491,
+                6493,
+                6498,
+                6500,
+                6505,
+                6507
+              ],
+              "x": {
+                "e": "No grupo Intervalo da guia Transições, Som escolhe um som para tocar durante a transição, Duração especifica o tempo dela e Aplicar a Todos aplica as configurações do slide atual a toda a apresentação. Avançar Slide tem duas opções: ao Clicar com o Mouse, que espera um clique, ou após um número de segundos.",
+                "ex": "Marcar 'Após 5 segundos' faz o slide avançar sozinho depois desse tempo.",
+                "trap": "Achar que Aplicar a Todos vale só para o slide atual.",
+                "src": "5. MS-Powerpoint.txt, l. 6479-6507."
+              }
+            }
+          ],
+          "x": {
+            "e": "A guia Transições define o efeito de passagem entre slides e o intervalo da transição. Seus grupos são Visualização, Transição para este Slide e Intervalo.",
+            "ex": "Escolher um efeito na guia Transições e clicar em Visualizar.",
+            "trap": "Procurar efeitos de transição na guia Animações.",
+            "src": "5. MS-Powerpoint.txt, l. 6159-6507."
+          }
+        },
+        {
+          "id": "r6.3",
+          "t": "Guia Animações",
+          "refs": [
+            6512,
+            6513
+          ],
+          "f": [
+            {
+              "id": "r6.3.1",
+              "t": "Quatro tipos de efeito",
+              "n": "Entrada, Ênfase, Saída e Caminho da Animação",
+              "refs": [
+                6574,
+                6587,
+                6592,
+                6597,
+                6602,
+                6611,
+                6613,
+                464
+              ],
+              "x": {
+                "e": "São quatro os tipos de efeito: Entrada (os objetos surgem no slide), Saída (os objetos são excluídos), Ênfase (chama a atenção, como mudar tamanho ou cor) e Caminho da Animação (move o objeto por uma trajetória). No caminho, o objeto original fica parado e uma imagem fantasma percorre a trajetória.",
+                "ex": "Texto que surge (Entrada), muda de cor (Ênfase), percorre um círculo (Caminho) e sai (Saída).",
+                "trap": "Trocar Entrada por Ênfase ou Saída, ou esquecer o Caminho da Animação como quarto tipo.",
+                "src": "5. MS-Powerpoint.txt, l. 6574-6615, 464-466."
+              }
+            },
+            {
+              "id": "r6.3.2",
+              "t": "Adicionar Animação, Painel e Disparar",
+              "n": "Nova animação após as existentes; condição inicial especial",
+              "refs": [
+                6688,
+                6690,
+                6697,
+                6699,
+                6704,
+                6706,
+                6708
+              ],
+              "x": {
+                "e": "Adicionar Animação escolhe um efeito para os objetos selecionados, e a nova animação é aplicada após as já existentes no slide. O Painel de Animação mostra e edita a linha do tempo das animações do slide. Disparar define uma condição inicial especial, como iniciar depois de clicar em uma forma ou quando a reprodução da mídia alcançar um indicador.",
+                "ex": "Disparar uma animação ao clicar em um botão desenhado no slide.",
+                "trap": "Achar que Adicionar Animação substitui a animação existente; ela vem após as já existentes.",
+                "src": "5. MS-Powerpoint.txt, l. 6688-6710."
+              }
+            },
+            {
+              "id": "r6.3.3",
+              "t": "Pincel de Animação",
+              "n": "Alt+Shift+C; copia efeitos de animação",
+              "refs": [
+                6715,
+                6717,
+                6719,
+                6742,
+                6744,
+                6773,
+                8245
+              ],
+              "x": {
+                "e": "O Pincel de Animação (Alt+Shift+C) aplica a outros objetos o efeito de animação de um objeto: seleciona-se o objeto com a animação desejada, clica-se no Pincel e seleciona-se o outro objeto. É semelhante ao Pincel de Formatação, mas copia animação, não formatação.",
+                "ex": "Copiar o efeito de entrada de uma imagem para outras duas imagens.",
+                "trap": "Dizer que o Pincel de Animação copia a formatação do texto; quem copia formatação é o Pincel de Formatação.",
+                "src": "5. MS-Powerpoint.txt, l. 6715-6721, 6742-6775, 8245."
+              }
+            },
+            {
+              "id": "r6.3.4",
+              "t": "Intervalo da animação",
+              "n": "Iniciar ao clicar, com ou após a anterior; Duração; Atraso; Reordenar",
+              "refs": [
+                6801,
+                6803,
+                6810,
+                6815,
+                6820,
+                6822
+              ],
+              "x": {
+                "e": "No grupo Intervalo da guia Animações, Iniciar define se a animação começa com um clique do mouse, ao mesmo tempo que a anterior ou após a anterior. Duração especifica o tempo de uma animação e Atraso executa a animação após um número de segundos. Reordenar Animação (Mover Antes ou Mover Depois) executa a animação mais cedo ou mais tarde.",
+                "ex": "Iniciar 'Após a anterior' com atraso de 2 segundos encadeia dois efeitos.",
+                "trap": "Confundir este Intervalo (da animação) com o da transição, que tem Avançar Slide.",
+                "src": "5. MS-Powerpoint.txt, l. 6801-6824."
+              }
+            }
+          ],
+          "x": {
+            "e": "A guia Animações trata dos efeitos aplicados a objetos do slide: tipos de efeito, adicionar animação, painel, Pincel de Animação e intervalo. Segundo a fonte, é de incidência alta.",
+            "ex": "Selecionar uma imagem e escolher um efeito de entrada.",
+            "trap": "Procurar a animação de objetos na guia Transições.",
+            "src": "5. MS-Powerpoint.txt, l. 6512-6824."
+          }
+        }
+      ],
+      "x": {
+        "e": "Transições ocorrem na passagem de um slide para outro; animações atuam em objetos dentro de um mesmo slide. Cada uma tem a sua guia, ambas de incidência alta segundo a fonte. A confusão entre as duas é a pegadinha central do ramo.",
+        "ex": "Efeito de dissolver ao trocar de slide é transição; texto que entra pela esquerda dentro do slide é animação.",
+        "trap": "Troca de conceito entre transição e animação.",
+        "src": "5. MS-Powerpoint.txt, l. 6159-6824."
+      }
+    },
+    {
+      "id": "r7",
+      "t": "Apresentação de Slides",
+      "cor": 7,
+      "refs": [
+        6829,
+        6830
+      ],
+      "f": [
+        {
+          "id": "r7.1",
+          "t": "Iniciar a apresentação",
+          "n": "F5 do começo; Shift+F5 do slide atual; Ctrl+F5 online",
+          "refs": [
+            6856,
+            6861,
+            6863,
+            6868,
+            6870,
+            6889,
+            6897,
+            8721,
+            8733
+          ],
+          "x": {
+            "e": "F5 inicia a apresentação a partir do primeiro slide (Do Começo). Shift+F5 a inicia diretamente do slide atual. Ctrl+F5 apresenta online com o serviço de apresentação padrão. F5 também aparece como botão Iniciar do Começo na Barra de Acesso Rápido.",
+            "ex": "Estando no slide 7, Shift+F5 começa a apresentação nele.",
+            "trap": "Responder que Shift+F5 inicia do primeiro slide; ele inicia do slide atual (gabarito da questão).",
+            "src": "5. MS-Powerpoint.txt, l. 6856-6870, 6889-6897, 8721-8735."
+          }
+        },
+        {
+          "id": "r7.2",
+          "t": "Apresentação Personalizada",
+          "n": "Só os slides escolhidos, para públicos diferentes",
+          "refs": [
+            6875,
+            6877
+          ],
+          "x": {
+            "e": "Apresentação de Slides Personalizada mostra apenas os slides escolhidos. A fonte a descreve como ótima maneira de adaptar a apresentação para públicos diferentes. Os demais slides continuam no arquivo, só não são exibidos nessa versão.",
+            "ex": "Uma versão resumida para a diretoria e outra completa para a equipe técnica, no mesmo arquivo.",
+            "trap": "Confundir com Ocultar Slide, que oculta o slide atual; a personalizada seleciona um conjunto de slides.",
+            "src": "5. MS-Powerpoint.txt, l. 6875-6877. A fonte dá só uma linha de descrição."
+          }
+        },
+        {
+          "id": "r7.3",
+          "t": "Grupo Configurar",
+          "n": "Modo quiosque, Ocultar Slide, Testar Intervalos, Narrações",
+          "refs": [
+            7055,
+            7057,
+            7064,
+            7066,
+            7071,
+            7078,
+            7085,
+            7092
+          ],
+          "x": {
+            "e": "O grupo Configurar traz Configurar Apresentação de Slides (como o modo de quiosque), Ocultar Slide, Testar Intervalos (inicia em tela inteira para testar o tempo ideal de cada slide), Executar Narrações, Usar Intervalos e Mostrar Controles de Mídia. Usar Intervalos reproduz os tempos dos slides e da animação durante a apresentação.",
+            "ex": "Ensaiar com Testar Intervalos para descobrir quanto tempo cada slide leva.",
+            "trap": "Confundir Testar Intervalos (mede o tempo) com Usar Intervalos (reproduz os tempos gravados).",
+            "src": "5. MS-Powerpoint.txt, l. 7055-7094."
+          }
+        },
+        {
+          "id": "r7.4",
+          "t": "Modo de Exibição do Apresentador",
+          "n": "Público vê o slide; orador vê anotações e próximo slide; Alt+F5",
+          "refs": [
+            7131,
+            7133,
+            7135,
+            7144,
+            7146,
+            7148,
+            7150,
+            324,
+            338,
+            7122
+          ],
+          "x": {
+            "e": "O Modo de Exibição do Apresentador mostra o slide em tela inteira em um monitor e, em outro, o modo de exibição do orador, com visualização do próximo slide, anotações do orador e cronômetro. O público vê só o slide. Com um único monitor, o atalho Alt+F5 permite experimentar o modo.",
+            "ex": "Projetor com o slide para a plateia e notebook com anotações e próximo slide para o orador.",
+            "trap": "Dizer que o público também vê as anotações, ou que o modo exige sempre dois monitores (Alt+F5 permite com um).",
+            "src": "5. MS-Powerpoint.txt, l. 7122-7150, 324-340."
+          }
+        },
+        {
+          "id": "r7.5",
+          "t": "Teclas durante a apresentação",
+          "n": "Enter avança, Backspace volta, End último, Esc sai",
+          "refs": [
+            8284,
+            8289,
+            8294,
+            8299,
+            8304,
+            2951,
+            2953
+          ],
+          "x": {
+            "e": "Durante a apresentação em tela cheia, a fonte lista teclas de controle: Enter passa para o próximo slide, Backspace volta para o slide anterior, End mostra o último slide e Esc sai do modo de apresentação e volta ao modo de edição. Atalho de teclado aqui significa uma tecla que age sem usar o mouse.",
+            "ex": "Pressionar Esc no meio da apresentação volta ao modo de edição.",
+            "trap": "Trocar as teclas, por exemplo dizer que Backspace avança ou que Esc fecha o arquivo.",
+            "src": "5. MS-Powerpoint.txt, l. 8284-8304 e 2951-2953. Divergência na fonte: a tecla E é descrita como a que oculta o slide exibido, com tela preta; a conferir na documentação Microsoft antes de virar item, não verificado na fonte."
+          }
+        }
+      ],
+      "x": {
+        "e": "A guia Apresentação de Slides trata de iniciar a apresentação, escolher os slides exibidos, configurar opções e usar o Modo de Exibição do Apresentador. Há também teclas que controlam a exibição. A fonte marca a incidência como alta.",
+        "ex": "Apertar F5 para exibir do primeiro slide.",
+        "trap": "Trocar atalhos de início: F5 começa do primeiro slide; Shift+F5, do slide atual.",
+        "src": "5. MS-Powerpoint.txt, l. 6829-7150, 8284-8304."
+      }
+    },
+    {
+      "id": "r8",
+      "t": "Guia Exibir: modos e mestres",
+      "cor": 8,
+      "refs": [
+        7522,
+        7523
+      ],
+      "f": [
+        {
+          "id": "r8.1",
+          "t": "Modos de exibição",
+          "refs": [
+            7534,
+            7536,
+            3092
+          ],
+          "f": [
+            {
+              "id": "r8.1.1",
+              "t": "Normal e Estrutura de Tópicos",
+              "n": "Edição com miniaturas; tópicos colados do Word",
+              "refs": [
+                7546,
+                7548,
+                7553,
+                7555,
+                7557,
+                7559
+              ],
+              "x": {
+                "e": "O modo Normal permite editar a apresentação e navegar com miniaturas. O modo de Estrutura de Tópicos permite editar e alternar entre slides no painel Estrutura de Tópicos, e é possível criar uma apresentação inteira colando a estrutura de tópicos do Word nesse painel.",
+                "ex": "Colar no painel de tópicos a estrutura de um documento do Word para gerar os slides.",
+                "trap": "Achar que a Estrutura de Tópicos mostra miniaturas; quem navega com miniaturas é o modo Normal.",
+                "src": "5. MS-Powerpoint.txt, l. 7546-7559."
+              }
+            },
+            {
+              "id": "r8.1.2",
+              "t": "Classificação de Slides",
+              "n": "Miniaturas de todos os slides para reorganizar",
+              "refs": [
+                7564,
+                7566,
+                7596
+              ],
+              "x": {
+                "e": "Classificação de Slides exibe miniaturas de todos os slides da apresentação para facilitar a reorganização. Mostrar tudo de uma vez ajuda a ver a sequência e mover slides.",
+                "ex": "Arrastar o slide 9 para o início vendo todos ao mesmo tempo.",
+                "trap": "Confundir com a Estrutura de Tópicos, que edita pelo texto.",
+                "src": "5. MS-Powerpoint.txt, l. 7564-7566, 7596."
+              }
+            },
+            {
+              "id": "r8.1.3",
+              "t": "Modo Anotações",
+              "n": "Como fica impressa com as anotações",
+              "refs": [
+                7571,
+                7573
+              ],
+              "x": {
+                "e": "O modo Anotações permite visualizar como a apresentação ficará quando impressa com as anotações do orador. Mostra o slide junto das notas, como na página impressa. Não é o mesmo que o Painel de Anotações.",
+                "ex": "Conferir como sairá a página impressa com o slide e as anotações.",
+                "trap": "Confundir o modo Anotações (visualização da impressão) com o Painel de Anotações (onde se escreve).",
+                "src": "5. MS-Powerpoint.txt, l. 7571-7573."
+              }
+            },
+            {
+              "id": "r8.1.4",
+              "t": "Modo de Exibição de Leitura",
+              "n": "Animações e transições na janela, sem tela cheia",
+              "refs": [
+                7578,
+                7580,
+                7582,
+                6412
+              ],
+              "x": {
+                "e": "O Modo de Exibição de Leitura reproduz a apresentação na janela do PowerPoint, para ver animações e transições sem alternar para uma apresentação em tela cheia. É o modo da guia Exibir para leitura das apresentações, parecido com o modo Apresentação de Slides.",
+                "ex": "Ver as animações dentro da janela, sem abrir em tela cheia.",
+                "trap": "Dizer que o modo Leitura ocupa a tela cheia; é justamente o que ele não faz.",
+                "src": "5. MS-Powerpoint.txt, l. 7578-7582, 6412."
+              }
+            }
+          ],
+          "x": {
+            "e": "O grupo Modos de Exibição oferece formas de ver e editar a apresentação: Normal, Estrutura de Tópicos, Classificação de Slides, Anotações e Exibição de Leitura. Cada uma serve a um fim.",
+            "ex": "Alternar de Normal para Classificação de Slides para reordenar.",
+            "trap": "Trocar a função de um modo pela de outro.",
+            "src": "5. MS-Powerpoint.txt, l. 7534-7596, 3092."
+          }
+        },
+        {
+          "id": "r8.2",
+          "t": "Modos de exibição mestres",
+          "refs": [
+            7661,
+            7672
+          ],
+          "f": [
+            {
+              "id": "r8.2.1",
+              "t": "Slide Mestre",
+              "n": "Controla a aparência de todos os slides; logomarca em todos",
+              "refs": [
+                7682,
+                7684,
+                7686,
+                7688,
+                7690,
+                7718,
+                7721,
+                6447
+              ],
+              "x": {
+                "e": "O Slide Mestre controla a aparência da apresentação inteira. Armazena as informações do tema e dos layouts de slide, inclusive plano de fundo, cor, fontes, efeitos, tamanhos de espaços reservados e posicionamento. Uma forma ou logomarca inserida nele aparece automaticamente em todos os slides.",
+                "ex": "Colocar o logotipo da Câmara no mestre para ele aparecer em todos os slides.",
+                "trap": "Dizer que o logotipo inserido no Slide Mestre aparece só no primeiro slide.",
+                "src": "5. MS-Powerpoint.txt, l. 7682-7690, 7718-7724, 6447."
+              }
+            },
+            {
+              "id": "r8.2.2",
+              "t": "Folheto Mestre e Anotações Mestras",
+              "n": "Aparência da apresentação impressa",
+              "refs": [
+                7695,
+                7697,
+                7699,
+                7701,
+                7708,
+                7710
+              ],
+              "x": {
+                "e": "O Folheto Mestre personaliza a aparência da apresentação quando impressa: desenho e layout da impressão, plano de fundo e posição de cabeçalhos e rodapés, além da configuração da página. As Anotações Mestras personalizam a aparência da apresentação impressa com as anotações. Ambos tratam da impressão, não da tela.",
+                "ex": "Ajustar o folheto para sair com cabeçalho e rodapé.",
+                "trap": "Trocar a função: Slide Mestre controla os slides; Folheto e Anotações Mestras controlam a versão impressa.",
+                "src": "5. MS-Powerpoint.txt, l. 7695-7710."
+              }
+            }
+          ],
+          "x": {
+            "e": "Os Modos de Exibição Mestres são Slide Mestre, Folheto Mestre e Anotações Mestras. Eles controlam a aparência padrão da apresentação, na tela ou impressa.",
+            "ex": "Editar o mestre uma vez em vez de formatar slide por slide.",
+            "trap": "Achar que mudar um slide no modo Normal altera o mestre.",
+            "src": "5. MS-Powerpoint.txt, l. 7661-7710."
+          }
+        }
+      ],
+      "x": {
+        "e": "A guia Exibir reúne os modos de exibição (Normal, Estrutura de Tópicos, Classificação de Slides, Anotações, Leitura) e os modos de exibição mestres, entre outros grupos (Mostrar, Zoom, Cor, Janela, Macros). A fonte marca a incidência como alta. Modos de exibição mudam como se vê a apresentação; mestres controlam o padrão dela.",
+        "ex": "Exibir > Classificação de Slides para reorganizar; Exibir > Slide Mestre para colocar uma logomarca em todos os slides.",
+        "trap": "Trocar o modo pela sua função, por exemplo atribuir ao modo Leitura a tela cheia.",
+        "src": "5. MS-Powerpoint.txt, l. 7522-7710."
+      }
+    }
+  ],
+  "ligacoes": [
+    {
+      "de": "r6.2.1",
+      "para": "r6.3.1",
+      "rotulo": "Transição age na passagem entre slides; animação age nos objetos dentro do slide (linhas 6570-6572)."
+    },
+    {
+      "de": "r4.1.2",
+      "para": "r8.2.1",
+      "rotulo": "Layout escolhe a disposição de um slide; o Slide Mestre armazena tema e layouts e vale para todos (linhas 7718-7724)."
+    },
+    {
+      "de": "r3.2.1",
+      "para": "r3.2.2",
+      "rotulo": ".pptx é a extensão padrão de edição; .potx salva o arquivo como modelo (linha 3495)."
+    },
+    {
+      "de": "r8.1.4",
+      "para": "r7.4",
+      "rotulo": "Leitura reproduz na janela, sem tela cheia; Apresentador usa tela inteira e uma visão separada do orador."
+    },
+    {
+      "de": "r2.3",
+      "para": "r7.4",
+      "rotulo": "As anotações do painel aparecem só para o orador no modo Apresentador (linhas 2815, 7146)."
+    },
+    {
+      "de": "r2.3",
+      "para": "r8.1.3",
+      "rotulo": "O painel guarda as notas; o modo Anotações mostra como elas saem impressas."
+    },
+    {
+      "de": "r4.2.2",
+      "para": "r6.3.3",
+      "rotulo": "Pincel de Formatação copia formatação; Pincel de Animação copia efeitos de animação (linhas 6742-6775)."
+    },
+    {
+      "de": "r2.4.2",
+      "para": "r7.3",
+      "rotulo": "Ocultar Slide está no menu do Painel de Slides e no grupo Configurar (linhas 2935, 7064)."
+    },
+    {
+      "de": "r8.2.1",
+      "para": "r8.2.2",
+      "rotulo": "Slide Mestre controla os slides na tela; Folheto Mestre e Anotações Mestras controlam a impressão."
+    }
+  ]
+}

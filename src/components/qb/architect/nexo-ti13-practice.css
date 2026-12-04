@@ -1,0 +1,111 @@
+/* Bancada do TI 1.3 · monitor com a janela do PowerPoint (anatomy/ti13-bench.mjs).
+   Cores do assunto: laranja do PowerPoint na barra de título, na guia Arquivo e no slide atual; papel
+   claro nos slides. Verde-pátina = parte ligada pelo modelo ou decisão certa; carmesim = decisão errada.
+   Nenhum estado depende só da cor: o certo leva visto, o errado leva xis, o oculto leva o número cortado. */
+.pp-fig {
+  --pp-janela: #1f2125;
+  --pp-faixa: #2a2d33;
+  --pp-painel: #24272c;
+  --pp-mesa: #191b1f;
+  --pp-linha: #444951;
+  --pp-texto: #eef0f2;
+  --pp-suave: #a9aeb6;
+  --pp-laranja: #c8502c;
+  --pp-papel: #f3f4f6;
+  --pp-tinta: #7b818b;
+  --pp-verde: var(--qb-patina, #7cc4a4);
+  --pp-erro: var(--qb-crimson, #c8384a);
+  --pp-ouro: var(--qb-gold, #d9b25f);
+}
+.kitp-bancada .pp-fig { max-height: 62vh; }
+
+.pp rect, .pp path, .pp circle, .pp text { vector-effect: non-scaling-stroke; }
+.pp .pp-t { fill: var(--pp-texto); stroke: none; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; font-weight: 500; }
+.pp .pp-claro { fill: #fff; }
+.pp .pp-suave { fill: var(--pp-suave); font-weight: 400; }
+.pp .pp-forte { font-weight: 700; }
+.pp .pp-escuro { fill: #2a2d33; font-weight: 600; }
+.pp .pp-etiqueta { fill: var(--pp-ouro); font-weight: 700; letter-spacing: .01em; paint-order: stroke; stroke: #14161a; stroke-width: 2.4px; stroke-linejoin: round; }
+
+.pp .pp-fundo { fill: var(--pp-janela); stroke: none; }
+.pp .pp-titulo { fill: var(--pp-laranja); stroke: none; }
+.pp .pp-arquivo { fill: var(--pp-laranja); stroke: none; }
+.pp .pp-guias { fill: var(--pp-janela); stroke: none; }
+.pp .pp-faixa { fill: var(--pp-faixa); stroke: none; }
+.pp .pp-borda { stroke: var(--pp-linha); stroke-width: 1px; }
+.pp .pp-painel { fill: var(--pp-painel); stroke: none; }
+.pp .pp-mesa { fill: var(--pp-mesa); stroke: none; }
+.pp .pp-notas { fill: var(--pp-painel); stroke: none; }
+.pp .pp-status { fill: var(--pp-laranja); stroke: none; }
+.pp .pp-backstage { fill: var(--pp-laranja); stroke: none; }
+.pp .pp-menu-aberto { fill: rgb(0 0 0 / .28); stroke: none; }
+.pp .pp-volta { fill: none; stroke: #fff; stroke-width: 1px; }
+.pp .pp-divisoria { fill: none; stroke: var(--pp-linha); stroke-width: 1px; }
+.pp .pp-glifo { fill: none; stroke: #fff; stroke-width: 1px; stroke-linecap: round; stroke-linejoin: round; }
+.pp .pp-ponto { fill: #fff; stroke: none; }
+.pp .pp-sublinha { fill: none; stroke: var(--pp-laranja); stroke-width: 2.2px; stroke-linecap: round; }
+.pp .pp-fio { fill: none; stroke: var(--pp-suave); stroke-width: 1px; stroke-dasharray: 2 2; }
+.pp .pp-icone { fill: #4a5059; stroke: none; }
+.pp .pp-grupo { fill: #23262b; stroke: var(--pp-linha); stroke-width: 1px; }
+.pp .pp-bandeja { fill: none; stroke: var(--pp-suave); stroke-width: 1px; stroke-dasharray: 3 3; }
+.pp .pp-vazio { fill: none; stroke: var(--pp-linha); stroke-width: 1px; stroke-dasharray: 3 3; }
+.pp .pp-suspenso { fill: var(--pp-faixa); stroke: var(--pp-suave); stroke-width: 1px; }
+.pp .pp-amostra { stroke: none; }
+.pp .pp-amostra--tema { fill: #3f7fbf; }
+.pp .pp-amostra--variante { fill: #8d5bb5; }
+.pp .pp-amostra--outra { opacity: .5; }
+
+/* Slides: papel claro, tinta cinza, espaços reservados tracejados. */
+.pp .pp-papel { fill: var(--pp-papel); stroke: #c9ccd2; stroke-width: .6px; }
+.pp .pp-tinta { fill: none; stroke: var(--pp-tinta); stroke-width: 1.2px; stroke-linecap: round; stroke-linejoin: round; }
+.pp .pp-tinta--forte { stroke: #3a3f47; stroke-width: 1.8px; }
+.pp .pp-tinta--clara { stroke: #c7ccd4; }
+.pp .pp-tinta--apagada { stroke: var(--pp-linha); stroke-dasharray: 2 2; }
+.pp .pp-reservado { fill: #fff; stroke: #6b7280; stroke-width: 1px; stroke-dasharray: 3 2; }
+.pp .pp-objeto { fill: #e3e6ea; stroke: #6b7280; stroke-width: 1px; }
+.pp .pp-tema { stroke: none; }
+.pp .pp-tema--tema { fill: #3f7fbf; }
+.pp .pp-tema--variante { fill: #8d5bb5; }
+.pp .pp-logo { fill: var(--pp-laranja); stroke: #fff; stroke-width: .8px; }
+.pp .pp-atual { fill: none; stroke: var(--pp-laranja); stroke-width: 2px; }
+.pp .pp-oculto { opacity: .38; }
+.pp .pp-corte { fill: none; stroke: var(--pp-texto); stroke-width: 1.4px; stroke-linecap: round; }
+.pp .pp-vao { fill: none; stroke: var(--pp-suave); stroke-width: 1px; stroke-dasharray: 2 2; }
+.pp .pp-corretor { fill: none; stroke: #e5484d; stroke-width: 1.3px; stroke-linecap: round; }
+.pp .pp-monitor { fill: #0f1114; stroke: #5a606a; stroke-width: 1.4px; }
+.pp .pp-pessoa { fill: #4a5059; stroke: none; }
+.pp .pp-caixa { fill: var(--pp-faixa); stroke: var(--pp-suave); stroke-width: 1px; }
+.pp .pp-caixa-barra { fill: #3a3e46; stroke: none; }
+.pp .pp-campo { fill: #16181c; stroke: var(--pp-linha); stroke-width: 1px; }
+.pp .pp-selo { fill: var(--pp-laranja); stroke: none; }
+.pp .pp-selo--modelo { fill: #8a5a12; }
+.pp .pp-caixinha { fill: #16181c; stroke: var(--pp-suave); stroke-width: 1px; }
+.pp .pp-caixinha--on { fill: var(--pp-verde); stroke: var(--pp-verde); }
+.pp .pp-visto { fill: none; stroke: #10241b; stroke-width: 1.4px; stroke-linecap: round; stroke-linejoin: round; }
+.pp .pp-nuvem { fill: none; stroke: #fff; stroke-width: 1.2px; stroke-linejoin: round; }
+.pp .pp-avatar { stroke: #fff; stroke-width: .8px; }
+.pp .pp-avatar--0 { fill: #2f6fd0; }
+.pp .pp-avatar--1 { fill: #1f9d5c; }
+.pp .pp-avatar--2 { fill: #b0489a; }
+.pp .pp-cursor { fill: none; stroke-width: 1.4px; }
+.pp .pp-cursor--0 { stroke: #2f6fd0; }
+.pp .pp-cursor--1 { stroke: #1f9d5c; }
+.pp .pp-cursor--2 { stroke: #b0489a; }
+.pp .pp-mes { fill: #16181c; stroke: var(--pp-linha); stroke-width: .8px; }
+.pp .pp-mes--on { fill: var(--pp-verde); stroke: var(--pp-verde); }
+.pp .pp-inicio { fill: var(--pp-verde); stroke: none; }
+
+/* Parte ligada pelo modelo (o mesmo estado que a correção lê). */
+.pp .pp-realce { fill: color-mix(in srgb, var(--pp-verde) 14%, transparent); stroke: var(--pp-verde); stroke-width: 1.6px; }
+.pp .pp-destino { fill: none; stroke: var(--pp-ouro); stroke-width: 1.2px; stroke-dasharray: 3 2; }
+
+/* Fichas: a letra é a mesma da lista ao lado. */
+.pp .pp-ficha-caixa { fill: #14161a; stroke: var(--pp-ouro); stroke-width: 1.2px; }
+.pp .pp-ficha-letra { fill: var(--pp-ouro); font-weight: 700; }
+.pp .pp-ficha-marca { fill: none; stroke: #fff; stroke-width: 1.1px; stroke-linecap: round; stroke-linejoin: round; }
+.pp .pp-ficha--ok .pp-ficha-caixa { fill: #1f6b4c; stroke: var(--pp-verde); }
+.pp .pp-ficha--erro .pp-ficha-caixa { fill: #7c1f2c; stroke: var(--pp-erro); stroke-dasharray: 2 1.4; }
+.pp .pp-ficha--ok .pp-ficha-letra, .pp .pp-ficha--erro .pp-ficha-letra { fill: #fff; }
+.pp .pp-selo-correcao--ok .pp-selo-fundo { fill: #1f6b4c; stroke: var(--pp-verde); stroke-width: 1.2px; }
+.pp .pp-selo-correcao--erro .pp-selo-fundo { fill: #7c1f2c; stroke: var(--pp-erro); stroke-width: 1.2px; }
+.pp .pp-selo-traco { fill: none; stroke: #fff; stroke-width: 1.4px; stroke-linecap: round; stroke-linejoin: round; }

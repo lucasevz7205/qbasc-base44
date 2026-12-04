@@ -1,0 +1,1191 @@
+[
+  {
+    "id": "ti-1-3-c01",
+    "no": "r1",
+    "pergunta": "Qual suíte de escritório baseada em nuvem substituiu o pacote Office?",
+    "resposta": [
+      "Microsoft 365"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 701-708.",
+    "tema": "Conceitos e Microsoft 365",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c02",
+    "no": "r1",
+    "pergunta": "Que tipo de editor o PowerPoint é dentro da suíte Microsoft Office?",
+    "resposta": [
+      "Editor de apresentações"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 142-148.",
+    "tema": "Conceitos e Microsoft 365",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c03",
+    "no": "r1.1",
+    "pergunta": "Que ferramenta de checagem da escrita, comum às aplicações de escritório, o PowerPoint também possui?",
+    "resposta": [
+      "Corretor Ortográfico"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 148-151, 183-203.",
+    "tema": "Conceitos e Microsoft 365",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c04",
+    "no": "r1.2",
+    "pergunta": "Desde janeiro de 2019, com que frequência o Microsoft 365 recebe novidades?",
+    "resposta": [
+      "Mensalmente"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 732-742.",
+    "tema": "Conceitos e Microsoft 365",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c05",
+    "no": "r2",
+    "pergunta": "Que área da tela fica no canto superior esquerdo e reúne comandos de uso frequente?",
+    "resposta": [
+      "Barra de Ferramentas de Acesso Rápido"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2473-2475.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c06",
+    "no": "r2",
+    "pergunta": "Que área da tela, na parte superior, agrupa as funcionalidades por tema em guias?",
+    "resposta": [
+      "Faixa de Opções"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2659-2670.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c07",
+    "no": "r2",
+    "pergunta": "Em qual área, abaixo do slide, o usuário escreve o que pretende dizer ao apresentá-lo?",
+    "resposta": [
+      "Painel de Anotações"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2792-2811.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c08",
+    "no": "r2",
+    "pergunta": "Que área exibe as miniaturas dos slides à esquerda no modo Normal?",
+    "resposta": [
+      "Painel de Slides"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2895-2904, 2961.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c09",
+    "no": "r2",
+    "pergunta": "Em que região da janela fica a Barra de Status?",
+    "resposta": [
+      "Na região mais inferior"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3083-3086.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c10",
+    "no": "r2.1",
+    "pergunta": "Os comandos adicionados à Barra de Ferramentas de Acesso Rápido podem valer para qual abrangência?",
+    "resposta": [
+      "Todas as apresentações",
+      "Só a apresentação atual"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2492-2520.",
+    "tema": "Interface gráfica",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c11",
+    "no": "r2.2",
+    "pergunta": "Quais são os três componentes da Faixa de Opções?",
+    "resposta": [
+      "Guias",
+      "Grupos",
+      "Botões de comando"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2670-2678.",
+    "tema": "Interface gráfica",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3"
+  },
+  {
+    "id": "ti-1-3-c12",
+    "no": "r2.2.1",
+    "pergunta": "O que compõe cada grupo de uma guia da Faixa de Opções?",
+    "resposta": [
+      "Botões de ação (comandos)"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2670-2676.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c13",
+    "no": "r2.2.2",
+    "pergunta": "Uma guia criada na Faixa de Opções do PowerPoint passa a aparecer em quais outros programas do Office?",
+    "resposta": [
+      "Em nenhum: vale só no programa em uso"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2767-2774.",
+    "tema": "Interface gráfica",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "ti-1-3-c14",
+    "no": "r2.3",
+    "pergunta": "Durante a apresentação, quem vê o conteúdo do Painel de Anotações?",
+    "resposta": [
+      "Só quem apresenta, no próprio monitor"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2813-2817.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c15",
+    "no": "r2.4",
+    "pergunta": "Por suas miniaturas, o Painel de Slides permite dividir os slides em quê?",
+    "resposta": [
+      "Seções"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2895-2901.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c16",
+    "no": "r2.4.1",
+    "pergunta": "Que ação do mouse sobre uma miniatura abre as opções de duplicar, excluir e ocultar slide?",
+    "resposta": [
+      "Clique com o botão direito (menu de contexto)"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2901-2927.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c17",
+    "no": "r2.4.2",
+    "pergunta": "O slide 4 foi ocultado. O que acontece com ele na apresentação?",
+    "resposta": [
+      "Não é exibido"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2931-2947, 3057-3063.",
+    "tema": "Interface gráfica",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c97",
+    "no": "r2.4.2",
+    "pergunta": "No modo de edição, o que se pode fazer com um slide oculto?",
+    "resposta": [
+      "Modificá-lo (continua editável)"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2945-2947.",
+    "tema": "Interface gráfica",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c18",
+    "no": "r2.5",
+    "pergunta": "Que dois dados a Barra de Status mostra no lado esquerdo?",
+    "resposta": [
+      "Número do slide atual",
+      "Total de slides"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3086-3089.",
+    "tema": "Interface gráfica",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c19",
+    "no": "r3",
+    "pergunta": "Que modo de exibição a guia Arquivo abre?",
+    "resposta": [
+      "Backstage"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3236-3239.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c20",
+    "no": "r3",
+    "pergunta": "Em qual guia ficam os comandos Novo, Abrir, Salvar e Imprimir?",
+    "resposta": [
+      "Arquivo"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3224-3248.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c21",
+    "no": "r3",
+    "pergunta": "Qual comando da guia Arquivo envia a apresentação como anexo de e-mail?",
+    "resposta": [
+      "Compartilhar"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3841-3847.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c22",
+    "no": "r3",
+    "pergunta": "Qual atalho abre Salvar Como?",
+    "resposta": [
+      "F12"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3483-3486.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c23",
+    "no": "r3.1",
+    "pergunta": "Qual é a função do Backstage, segundo a fonte?",
+    "resposta": [
+      "Gerenciar o arquivo: o que se faz com ele, não nele"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3236-3245.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c24",
+    "no": "r3.2",
+    "pergunta": "Quais duas extensões identificam um modelo do PowerPoint?",
+    "resposta": [
+      ".potx",
+      ".potm"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3295-3298, 3495.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c25",
+    "no": "r3.2.1",
+    "pergunta": "Qual extensão o PowerPoint atribui por padrão a uma nova apresentação?",
+    "resposta": [
+      ".pptx"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3492-3495, 3543-3598.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c26",
+    "no": "r3.2.2",
+    "pergunta": "O que um arquivo de modelo já traz pronto para reaproveitar?",
+    "resposta": [
+      "Layout predefinido"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3295-3301.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c27",
+    "no": "r3.2.3",
+    "pergunta": "Qual formato OpenDocument, em sua versão 1.3, a fonte cita como suporte novo do PowerPoint?",
+    "resposta": [
+      "OpenDocument Format (ODF)"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 972-978.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c28",
+    "no": "r3.3",
+    "pergunta": "Qual atalho abre a impressão?",
+    "resposta": [
+      "Ctrl+P"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3614, 3828.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c29",
+    "no": "r3.4",
+    "pergunta": "Por qual comando da guia Arquivo se gera a apresentação em PDF ou XPS?",
+    "resposta": [
+      "Exportar"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3844-3847.",
+    "tema": "Guia Arquivo e formatos",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c30",
+    "no": "r4",
+    "pergunta": "Em qual guia está o grupo Fonte?",
+    "resposta": [
+      "Página Inicial"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4215.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c31",
+    "no": "r4",
+    "pergunta": "Em qual guia está o comando Comparar apresentações?",
+    "resposta": [
+      "Revisão"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7383-7390.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c32",
+    "no": "r4",
+    "pergunta": "Em quais dois grupos da Página Inicial ficam os atalhos de negrito e de alinhamento?",
+    "resposta": [
+      "Fonte",
+      "Parágrafo"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4215, 4389.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c33",
+    "no": "r4",
+    "pergunta": "Qual comando do grupo Slides altera a disposição do slide?",
+    "resposta": [
+      "Layout"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4119-4121.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c34",
+    "no": "r4.1",
+    "pergunta": "Qual comando do grupo Slides organiza os slides em seções?",
+    "resposta": [
+      "Seção"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4133.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c35",
+    "no": "r4.1.1",
+    "pergunta": "Qual atalho cria um novo slide?",
+    "resposta": [
+      "Ctrl+M"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4112-4114.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c36",
+    "no": "r4.1.2",
+    "pergunta": "O que o comando Redefinir restaura nos espaços reservados dos slides?",
+    "resposta": [
+      "Posição",
+      "Tamanho",
+      "Formatação"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4126-4128.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=3"
+  },
+  {
+    "id": "ti-1-3-c37",
+    "no": "r4.2",
+    "pergunta": "Que ferramenta copia a formatação de uma seleção para aplicá-la em outro lugar?",
+    "resposta": [
+      "Pincel de Formatação"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4014-4018.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c38",
+    "no": "r4.2.1",
+    "pergunta": "Qual atalho centraliza o parágrafo?",
+    "resposta": [
+      "Ctrl+E"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4445-4459.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c39",
+    "no": "r4.2.1",
+    "pergunta": "Na versão em português, qual atalho aplica sublinhado?",
+    "resposta": [
+      "Ctrl+S"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4284.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c40",
+    "no": "r4.2.2",
+    "pergunta": "Como se aplica o Pincel de Formatação em vários lugares seguidos?",
+    "resposta": [
+      "Clicando duas vezes no Pincel"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4036-4038.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c41",
+    "no": "r4.3",
+    "pergunta": "Qual comando do grupo Desenho permite agrupar objetos para tratá-los como um só?",
+    "resposta": [
+      "Organizar"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4703-4710.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c42",
+    "no": "r4.4",
+    "pergunta": "Que recurso de revisão do Word, segundo a fonte, falta no PowerPoint?",
+    "resposta": [
+      "Controlar Alterações"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7426-7430.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c43",
+    "no": "r4.4",
+    "pergunta": "Sem esse recurso de rastrear alterações, como a fonte indica obter comentários de revisores?",
+    "resposta": [
+      "Cópia em local compartilhado, como o OneDrive"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7426-7432.",
+    "tema": "Página Inicial e Revisão",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "ti-1-3-c44",
+    "no": "r5",
+    "pergunta": "Em qual guia se escolhe o tema da apresentação?",
+    "resposta": [
+      "Design"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5845-5867.",
+    "tema": "Inserir e Design",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c45",
+    "no": "r5",
+    "pergunta": "Em qual guia está o grupo Mídia?",
+    "resposta": [
+      "Inserir"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5757.",
+    "tema": "Inserir e Design",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c46",
+    "no": "r5.1",
+    "pergunta": "Em quais grupos da guia Inserir ficam, respectivamente, SmartArt e Vídeo?",
+    "resposta": [
+      "Ilustrações",
+      "Mídia"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5176-5196, 5757-5762.",
+    "tema": "Inserir e Design",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c47",
+    "no": "r5.1.1",
+    "pergunta": "Que elemento gráfico do grupo Ilustrações cria diagramas e fluxogramas?",
+    "resposta": [
+      "SmartArt"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5191-5196.",
+    "tema": "Inserir e Design",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c48",
+    "no": "r5.1.1",
+    "pergunta": "Fora da guia Inserir, em qual grupo da Página Inicial se transforma texto existente em diagrama?",
+    "resposta": [
+      "Parágrafo (Converter em SmartArt)"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 4502-4504.",
+    "tema": "Inserir e Design",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "ti-1-3-c49",
+    "no": "r5.1.2",
+    "pergunta": "Qual atalho insere um link?",
+    "resposta": [
+      "Ctrl+K"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5471-5473.",
+    "tema": "Inserir e Design",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c50",
+    "no": "r5.1.3",
+    "pergunta": "Onde aparece o conteúdo de cabeçalho e rodapé, segundo a fonte?",
+    "resposta": [
+      "No alto e na base de cada página impressa"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5531-5533.",
+    "tema": "Inserir e Design",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c51",
+    "no": "r5.1.4",
+    "pergunta": "Que parte da apresentação uma trilha sonora inserida pode abranger?",
+    "resposta": [
+      "Apenas uma parte dela, sem precisar cobrir toda"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5793-5840, 493-495.",
+    "tema": "Inserir e Design",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c52",
+    "no": "r5.1.4",
+    "pergunta": "De que três origens pode vir o áudio inserido?",
+    "resposta": [
+      "Computador",
+      "Fontes online",
+      "Gravação com microfone"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5764-5771.",
+    "tema": "Inserir e Design",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=2"
+  },
+  {
+    "id": "ti-1-3-c53",
+    "no": "r5.2",
+    "pergunta": "Além de Temas, Variantes e Personalizar, qual é o quarto grupo da guia Design?",
+    "resposta": [
+      "Designer"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5845-6042.",
+    "tema": "Inserir e Design",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "ti-1-3-c54",
+    "no": "r5.2.1",
+    "pergunta": "De que três elementos é formado um tema?",
+    "resposta": [
+      "Cores",
+      "Fontes",
+      "Efeitos"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5863-5867.",
+    "tema": "Inserir e Design",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3"
+  },
+  {
+    "id": "ti-1-3-c55",
+    "no": "r5.2.2",
+    "pergunta": "Em qual grupo da guia Design fica Tamanho do Slide?",
+    "resposta": [
+      "Personalizar"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 5967-5972.",
+    "tema": "Inserir e Design",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c56",
+    "no": "r6",
+    "pergunta": "Sobre o que atua a animação?",
+    "resposta": [
+      "Objetos dentro de um mesmo slide"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6570-6572.",
+    "tema": "Transições e Animações",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c57",
+    "no": "r6",
+    "pergunta": "Quando ocorre a transição?",
+    "resposta": [
+      "Na passagem de um slide para outro"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6570-6572.",
+    "tema": "Transições e Animações",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c58",
+    "no": "r6",
+    "pergunta": "Em qual guia se configura o efeito de passagem entre slides?",
+    "resposta": [
+      "Transições"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6159-6183.",
+    "tema": "Transições e Animações",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c59",
+    "no": "r6.1",
+    "pergunta": "Um título surge ao clicar, dentro do slide 2. Que recurso produz esse efeito?",
+    "resposta": [
+      "Animação"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6566-6572.",
+    "tema": "Transições e Animações",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c60",
+    "no": "r6.2",
+    "pergunta": "Quais são os três grupos da guia Transições?",
+    "resposta": [
+      "Visualização",
+      "Transição para este Slide",
+      "Intervalo"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6159-6216, 6479.",
+    "tema": "Transições e Animações",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=3"
+  },
+  {
+    "id": "ti-1-3-c61",
+    "no": "r6.2.1",
+    "pergunta": "O efeito escolhido em Transição para este Slide acontece entre este slide e qual outro?",
+    "resposta": [
+      "O anterior"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6209-6211.",
+    "tema": "Transições e Animações",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c62",
+    "no": "r6.2.2",
+    "pergunta": "Quais são as duas formas de Avançar Slide?",
+    "resposta": [
+      "Ao clicar com o mouse",
+      "Após um número de segundos"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6500-6507.",
+    "tema": "Transições e Animações",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c63",
+    "no": "r6.3",
+    "pergunta": "Em qual guia está o Pincel de Animação?",
+    "resposta": [
+      "Animações"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6715-6719.",
+    "tema": "Transições e Animações",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c64",
+    "no": "r6.3.1",
+    "pergunta": "Que tipo de efeito muda o tamanho ou a cor do objeto para chamar atenção?",
+    "resposta": [
+      "Ênfase"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6597-6602.",
+    "tema": "Transições e Animações",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c65",
+    "no": "r6.3.1",
+    "pergunta": "No Caminho da Animação, o que percorre a trajetória enquanto o objeto original fica parado?",
+    "resposta": [
+      "Uma imagem fantasma"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 464-474.",
+    "tema": "Transições e Animações",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "ti-1-3-c66",
+    "no": "r6.3.2",
+    "pergunta": "Onde entra a animação criada por Adicionar Animação em relação às já existentes no slide?",
+    "resposta": [
+      "Depois delas"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6688-6690.",
+    "tema": "Transições e Animações",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c67",
+    "no": "r6.3.3",
+    "pergunta": "O que o Pincel de Animação copia de um objeto para outro?",
+    "resposta": [
+      "O efeito de animação"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6742-6775.",
+    "tema": "Transições e Animações",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c68",
+    "no": "r6.3.4",
+    "pergunta": "Quais três opções o comando Iniciar oferece?",
+    "resposta": [
+      "Ao clicar",
+      "Com a anterior",
+      "Após a anterior"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6801-6810.",
+    "tema": "Transições e Animações",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c69",
+    "no": "r7",
+    "pergunta": "Qual tecla inicia a apresentação do primeiro slide?",
+    "resposta": [
+      "F5"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6856-6863.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c70",
+    "no": "r7",
+    "pergunta": "Que recurso exibe só os slides escolhidos de uma apresentação?",
+    "resposta": [
+      "Apresentação de Slides Personalizada"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6875-6877.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c71",
+    "no": "r7",
+    "pergunta": "Em qual grupo da guia Apresentação de Slides está Ocultar Slide?",
+    "resposta": [
+      "Configurar"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7055-7064.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c72",
+    "no": "r7",
+    "pergunta": "Que modo mostra ao orador as anotações e o próximo slide enquanto o público vê só o slide?",
+    "resposta": [
+      "Modo de Exibição do Apresentador"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7131-7148.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c73",
+    "no": "r7",
+    "pergunta": "Qual tecla encerra a apresentação e volta ao modo de edição?",
+    "resposta": [
+      "Esc"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 8289.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c74",
+    "no": "r7.1",
+    "pergunta": "Qual atalho inicia a apresentação a partir do slide atual?",
+    "resposta": [
+      "Shift+F5"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6861-6863.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c75",
+    "no": "r7.2",
+    "pergunta": "Que recurso a fonte aponta como ótima maneira de adaptar a apresentação a públicos diferentes?",
+    "resposta": [
+      "Apresentação de Slides Personalizada"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6875-6877.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c76",
+    "no": "r7.3",
+    "pergunta": "Qual comando inicia em tela inteira para medir o tempo ideal de cada slide?",
+    "resposta": [
+      "Testar Intervalos"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7071-7078.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c77",
+    "no": "r7.3",
+    "pergunta": "Qual comando reproduz, durante a apresentação, os tempos gravados dos slides e da animação?",
+    "resposta": [
+      "Usar Intervalos"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7085-7092.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "ti-1-3-c78",
+    "no": "r7.4",
+    "pergunta": "Com um único monitor, qual atalho permite experimentar o Modo de Exibição do Apresentador?",
+    "resposta": [
+      "Alt+F5"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7146-7150.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "ti-1-3-c79",
+    "no": "r7.4",
+    "pergunta": "Que recurso de tempo o orador vê no próprio monitor, no Modo de Exibição do Apresentador?",
+    "resposta": [
+      "Cronômetro"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7131-7146.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c80",
+    "no": "r7.5",
+    "pergunta": "Durante a apresentação, qual tecla volta ao slide anterior?",
+    "resposta": [
+      "Backspace"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 8304.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c81",
+    "no": "r8",
+    "pergunta": "Em qual guia estão o Slide Mestre e o modo Classificação de Slides?",
+    "resposta": [
+      "Exibir"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7522-7536, 7661.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c82",
+    "no": "r8",
+    "pergunta": "Os modos de exibição mudam como se vê a apresentação; o que os modos mestres controlam?",
+    "resposta": [
+      "A aparência padrão da apresentação"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7661-7690.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c83",
+    "no": "r8.1",
+    "pergunta": "Além do Normal, quais três modos de exibição aparecem na Barra de Status?",
+    "resposta": [
+      "Classificação de Slides",
+      "Exibição de Leitura",
+      "Apresentação de Slides"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 3092.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "ti-1-3-c84",
+    "no": "r8.1.1",
+    "pergunta": "Em que modo se gera uma apresentação inteira colando o esquema de títulos de um documento do Word?",
+    "resposta": [
+      "Estrutura de Tópicos"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7553-7559.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c85",
+    "no": "r8.1.2",
+    "pergunta": "Que modo exibe miniaturas de todos os slides para facilitar a reorganização?",
+    "resposta": [
+      "Classificação de Slides"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7564-7566.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c86",
+    "no": "r8.1.3",
+    "pergunta": "Que modo de exibição mostra como a apresentação sairá impressa com as notas do orador?",
+    "resposta": [
+      "Anotações"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7571-7573.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c87",
+    "no": "r8.1.4",
+    "pergunta": "Que modo reproduz animações e transições dentro da janela do PowerPoint?",
+    "resposta": [
+      "Modo de Exibição de Leitura"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7578-7582.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c88",
+    "no": "r8.1.4",
+    "pergunta": "O que o Modo de Exibição de Leitura dispensa para mostrar animações e transições?",
+    "resposta": [
+      "A tela cheia"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7578-7582.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c89",
+    "no": "r8.2",
+    "pergunta": "Quais são os três modos de exibição mestres?",
+    "resposta": [
+      "Slide Mestre",
+      "Folheto Mestre",
+      "Anotações Mestras"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7661-7672.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3"
+  },
+  {
+    "id": "ti-1-3-c90",
+    "no": "r8.2.1",
+    "pergunta": "Uma logomarca inserida no Slide Mestre aparece em quais slides?",
+    "resposta": [
+      "Em todos"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7718-7721.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "ti-1-3-c91",
+    "no": "r8.2.1",
+    "pergunta": "Além de cores, fontes e efeitos, que informações o Slide Mestre armazena?",
+    "resposta": [
+      "Tema e layouts de slide",
+      "Plano de fundo",
+      "Tamanho e posição dos espaços reservados"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7718-7724.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2"
+  },
+  {
+    "id": "ti-1-3-c92",
+    "no": "r8.2.2",
+    "pergunta": "Que mestre define desenho, plano de fundo e posição de cabeçalhos e rodapés da versão impressa?",
+    "resposta": [
+      "Folheto Mestre"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7695-7701.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c93",
+    "no": "r8.2.2",
+    "pergunta": "Que mestre controla a aparência da versão impressa que inclui as notas do orador?",
+    "resposta": [
+      "Anotações Mestras"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 7708-7710.",
+    "tema": "Guia Exibir: modos e mestres",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c94",
+    "no": "r2.2.2",
+    "pergunta": "Quais elementos da Faixa de Opções não têm o tamanho personalizável?",
+    "resposta": [
+      "Texto",
+      "Ícones"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2761-2763.",
+    "tema": "Interface gráfica",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c95",
+    "no": "r6.2.2",
+    "pergunta": "Que opção de Avançar Slide, no grupo Intervalo da guia Transições, faz o slide passar após um número de segundos?",
+    "resposta": [
+      "Após (número de segundos)"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 6500-6507.",
+    "tema": "Transições e Animações",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "ti-1-3-c96",
+    "no": "r7.3",
+    "pergunta": "Além do grupo Configurar, em que outro lugar se encontra o comando Ocultar Slide?",
+    "resposta": [
+      "No menu de contexto da miniatura, no Painel de Slides"
+    ],
+    "fonte": "5. MS-Powerpoint.txt, l. 2931-2935, 7064.",
+    "tema": "Apresentação de Slides",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  }
+]
