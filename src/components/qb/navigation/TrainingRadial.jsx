@@ -254,8 +254,7 @@ export default function TrainingRadial({
         <>
           <div style={{ position: 'relative', width: size, height: size, flexShrink: 0, alignSelf: 'center' }}>
             <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 8, background: 'var(--disc-bg)' }} />
-            <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 64 }} />
-            <AstrolabeFace size={size} hub={size * 0.24} band={R - 42 - 6} outer={size / 2 - 8} />
+            <AstrolabeFace size={size} hub={size * 0.24} band={size / 2 - 26} outer={size / 2 - 8} />
             <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.26, background: 'var(--surface-sunken)' }} />
             <RadialPointer deg={pointer.deg} on={pointer.on} hub={size * 0.24} to={R - 42 - 6} />
             <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)', width: size * 0.4 }}>{center}</div>

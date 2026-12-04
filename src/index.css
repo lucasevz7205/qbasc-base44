@@ -814,10 +814,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .qb-radial__ring--outer { border-width: 1px; border-color: color-mix(in srgb, var(--qb-bronze) 38%, transparent); }
 .qb-radial__ring--hub { box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--qb-gold) 22%, transparent); }
 .qb-radial__alidade {
-  position: absolute; left: 50%; top: 50%; pointer-events: none; opacity: .6;
+  position: absolute; left: 50%; top: 50%; pointer-events: none; opacity: .82;
   transition: opacity var(--dur-base) var(--ease-standard);
-  -webkit-mask: radial-gradient(circle at center, rgba(0, 0, 0, .45) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
-  mask: radial-gradient(circle at center, rgba(0, 0, 0, .45) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
+  -webkit-mask: radial-gradient(circle at center, rgba(0, 0, 0, .62) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
+  mask: radial-gradient(circle at center, rgba(0, 0, 0, .62) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
 }
 .qb-radial__alidade[data-on="true"] { opacity: 1; }
 .qb-radial__alidade svg {
@@ -833,7 +833,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .qb-radial__face { position: absolute; inset: 0; pointer-events: none; fill: none; stroke-linecap: round; }
 .qb-radial__face-limb { stroke: color-mix(in srgb, var(--qb-bronze) 70%, transparent); stroke-width: .9; }
 .qb-radial__face-num { fill: color-mix(in srgb, var(--qb-bronze) 85%, transparent); font: 600 7px/1 Georgia, 'Times New Roman', serif; text-anchor: middle; dominant-baseline: central; }
-.qb-radial__face-tympan { stroke: color-mix(in srgb, var(--qb-bronze) 36%, transparent); stroke-width: .7; }
+.qb-radial__face-tympan { stroke: color-mix(in srgb, var(--qb-bronze) 42%, transparent); stroke-width: .6; }
 .qb-radial__face-rete {
   fill: color-mix(in srgb, var(--qb-gold) 24%, var(--surface)); fill-rule: evenodd;
   stroke: color-mix(in srgb, var(--qb-bronze) 85%, transparent); stroke-width: .9; stroke-linejoin: round;
