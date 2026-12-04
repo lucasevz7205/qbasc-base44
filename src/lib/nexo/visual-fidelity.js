@@ -37,6 +37,15 @@ export const VISUAL_FIDELITY = Object.freeze({
       'disco local', 'janela de compartilhamento com link e pessoas', 'monitor com a área de trabalho do Windows',
       'Explorador de Arquivos com a coluna Status', 'barra de tarefas com a rede', 'conta e prazo da lixeira'],
   }),
+  // A figura é a folha do próprio texto (anatomy/lg34-folha.mjs): formas de retomada numeradas, trechos de
+  // apoio e o fio que liga cada forma ao apoio escolhido. O fio vai para trás, para a frente ou sai da
+  // folha; a lacuna da elipse é um colchete vazio; o encaixe mostra a forma escolhida. ✓ e ✕ só depois de conferir.
+  'lg-3-4': kit(FIDELITY.TEMATICA, {
+    cena: 'folha',
+    objetosReais: ['folha com o texto (ofício, ata, notícia, artigo de lei)', 'formas de retomada numeradas (pronome, demonstrativo, expressão definida)',
+      'trechos de apoio (antecedente nominal, oração inteira, âncora)', 'fio da forma ao apoio, para trás, para a frente ou para fora da folha',
+      'colchete da lacuna (elipse)', 'encaixe com a forma escolhida (mesma palavra, sinônimo, pronome, sigla, relativo)', 'margem da situação de quem escreve (exófora)'],
+  }),
   // A figura inteira é a estação de transcrição; a legenda no monitor mostra a saída crua, a pontuação
   // e a capitalização conforme as decisões (rf15-legenda.mjs).
   'rf-1-5': kit(FIDELITY.TEMATICA, {

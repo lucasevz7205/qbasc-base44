@@ -14,6 +14,7 @@ import { TI6_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-
 import { DC82_ACTIVITIES } from './dc82-procedures.js';
 import { LG2_REVISION_ACTIVITIES } from '../../../kits-complemento/nexo-revisao-2026-11-29/lg-2.js';
 import { ti14Activities, recommendTi14Practice } from './ti14-practices.js';
+import { lg34Activities, recommendLg34Practice } from './lg34-practices.js';
 import { rf1Activities, recommendRf1Practice } from './rf1-pipeline.js';
 import { rf15Activities, recommendRf15Practice } from './rf15-practices.js';
 import { rf16Activities, recommendRf16Practice } from './rf16-practices.js';
@@ -48,7 +49,7 @@ export const REVISION_ACTIVITIES = [...rfTopicActivities, ...[rccn, fala, ti, ti
   topicNodeId: lesson.boards?.[0]?.topicNodeId,
   revision: { lesson, kit, ...([rccn, fala].includes(kit) && { practiceNodeId: kit.ramos.find(topic => topic.nos.includes(lesson.id))?.id }) },
   items: [lesson.d0, lesson.d7].map(item => ({ ...item, comentario: item.explicacao })),
-}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId), ...ti14Activities(), ...rf1Activities(), ...rf15Activities(), ...rf16Activities(), ...rf17Activities(), ...cp9Activities(), ...cp10Activities(), ...ti11Activities()];
+}))), ...LP2_REVISION_ACTIVITIES.map(withModelId), ...NOV29_VISUAL_ACTIVITIES, ...DC82_ACTIVITIES.map(withModelId), ...RF13_VISUAL_ACTIVITIES.map(withModelId), ...ti14Activities(), ...rf1Activities(), ...rf15Activities(), ...rf16Activities(), ...rf17Activities(), ...cp9Activities(), ...cp10Activities(), ...ti11Activities(), ...lg34Activities()];
 
 const pl31Sections = new Map(PL31_SECTION_PRACTICES.map(practice => [revisionTaskId(practice.kit.topico, practice.nodeId), practice]));
 const LESSON_TASKS = REVISION_ACTIVITIES.map(activity => ({
@@ -127,8 +128,8 @@ const curatedKits = {
 };
 
 // Práticas com gabarito próprio são validadas contra o kit canônico do próprio Tópico, sem o mapa efetivo.
-// `anatomyPractice` (TI 1.4, RF 1, RF 1.5 a 1.7) e `kitPractice` (CP 9, CP 10, TI 1.1) têm validadores distintos.
-const ANATOMY_VALIDATORS = { 'ti-1-4': recommendTi14Practice, 'rf-1': recommendRf1Practice, 'rf-1-5': recommendRf15Practice, 'rf-1-6': recommendRf16Practice, 'rf-1-7': recommendRf17Practice };
+// `anatomyPractice` (TI 1.4, RF 1, RF 1.5 a 1.7, LG 3.4) e `kitPractice` (CP 9, CP 10, TI 1.1) têm validadores distintos.
+const ANATOMY_VALIDATORS = { 'ti-1-4': recommendTi14Practice, 'rf-1': recommendRf1Practice, 'rf-1-5': recommendRf15Practice, 'rf-1-6': recommendRf16Practice, 'rf-1-7': recommendRf17Practice, 'lg-3-4': recommendLg34Practice };
 const KIT_VALIDATORS = { 'cp-9': recommendCp9Practice, 'cp-10': recommendCp10Practice, 'ti-1-1': recommendTi11Practice };
 const semValidador = () => ({ status: 'review', reason: 'Prática visual sem validador para este Tópico.' });
 

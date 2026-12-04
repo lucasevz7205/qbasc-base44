@@ -1,0 +1,718 @@
+{
+ "_nota": "Índice do kit revisado (ids e títulos dos nós, id/nó/fonte dos cartões). Não é o kit: mapa e cartões completos ficam na entrega da Central até a importação.",
+ "kit": "KIT-ARR-LG-3.4-relacoes-coesivas-referencia-substituica-2026-12-03",
+ "topico": "lg-3-4",
+ "materia": "lg",
+ "centro": "Relações coesivas: referência, substituição, elipse, repetição",
+ "ramos": [
+  {
+   "id": "r1",
+   "t": "Referência: direção e formas",
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "Definição do MRPR e três direções",
+     "f": [
+      {
+       "id": "r1.1.1",
+       "t": "Anáfora: apoio no já dito"
+      },
+      {
+       "id": "r1.1.2",
+       "t": "Catáfora: apoio no que virá"
+      },
+      {
+       "id": "r1.1.3",
+       "t": "Exófora (dêixis): apoio na situação"
+      }
+     ]
+    },
+    {
+     "id": "r1.2",
+     "t": "Este × esse no MRPR",
+     "f": [
+      {
+       "id": "r1.2.1",
+       "t": "Este: catáfora e o próprio texto"
+      },
+      {
+       "id": "r1.2.2",
+       "t": "Esse: anáfora"
+      },
+      {
+       "id": "r1.2.3",
+       "t": "Este anafórico: uso real e tradição"
+      }
+     ]
+    },
+    {
+     "id": "r1.3",
+     "t": "Formas que fazem referência",
+     "f": [
+      {
+       "id": "r1.3.1",
+       "t": "Pronomes pessoais, possessivos, demonstrativos, relativos"
+      },
+      {
+       "id": "r1.3.2",
+       "t": "Numerais, indefinidos, advérbios e comparativos"
+      },
+      {
+       "id": "r1.3.3",
+       "t": "Artigo definido: um → o"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "t": "Antecedente e retomadas não literais",
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "Três testes do antecedente",
+     "f": [
+      {
+       "id": "r2.1.1",
+       "t": "Concordância em gênero e número"
+      },
+      {
+       "id": "r2.1.2",
+       "t": "Substituição pelo candidato"
+      },
+      {
+       "id": "r2.1.3",
+       "t": "Sentido decide entre candidatos"
+      }
+     ]
+    },
+    {
+     "id": "r2.2",
+     "t": "Mais próximo não é o certo"
+    },
+    {
+     "id": "r2.3",
+     "t": "Anáfora direta × indireta",
+     "f": [
+      {
+       "id": "r2.3.1",
+       "t": "Anáfora direta (correferencial)"
+      },
+      {
+       "id": "r2.3.2",
+       "t": "Anáfora indireta (associativa)"
+      }
+     ]
+    },
+    {
+     "id": "r2.4",
+     "t": "Expressões que resumem e avaliam",
+     "f": [
+      {
+       "id": "r2.4.1",
+       "t": "Encapsulamento: antecedente é oração"
+      },
+      {
+       "id": "r2.4.2",
+       "t": "Rótulo avaliativo revela ponto de vista"
+      },
+      {
+       "id": "r2.4.3",
+       "t": "Recategorização e referenciação"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "t": "Substituição: um item no lugar de outro",
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Três exemplos do MRPR",
+     "f": [
+      {
+       "id": "r3.1.1",
+       "t": "Expressão equivalente, mesmo ser"
+      },
+      {
+       "id": "r3.1.2",
+       "t": "Hiperônimo: termo mais geral"
+      },
+      {
+       "id": "r3.1.3",
+       "t": "Forma vicária: predicado inteiro"
+      }
+     ]
+    },
+    {
+     "id": "r3.2",
+     "t": "Recursos de substituição",
+     "f": [
+      {
+       "id": "r3.2.1",
+       "t": "Sinônimo, hiperônimo e expressão definida"
+      },
+      {
+       "id": "r3.2.2",
+       "t": "Nominalização retoma o verbo"
+      },
+      {
+       "id": "r3.2.3",
+       "t": "Vicária verbal e pró-forma oracional"
+      }
+     ]
+    },
+    {
+     "id": "r3.3",
+     "t": "Substituir tem custo"
+    },
+    {
+     "id": "r3.4",
+     "t": "Referência × substituição e Divergência 1"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "t": "Elipse: omissão recuperável",
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Exemplo do decreto: dupla omissão"
+    },
+    {
+     "id": "r4.2",
+     "t": "O que se omite e como se recupera",
+     "f": [
+      {
+       "id": "r4.2.1",
+       "t": "Sujeito omitido"
+      },
+      {
+       "id": "r4.2.2",
+       "t": "Verbo omitido e vírgula"
+      },
+      {
+       "id": "r4.2.3",
+       "t": "Substantivo e complemento omitidos"
+      },
+      {
+       "id": "r4.2.4",
+       "t": "Predicado ou oração inteira"
+      }
+     ]
+    },
+    {
+     "id": "r4.3",
+     "t": "Sujeito elíptico ambíguo"
+    },
+    {
+     "id": "r4.4",
+     "t": "Elipse × substituição × zeugma"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "t": "Repetição: retomada pela mesma palavra",
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Enquadramento teórico e Divergência 2",
+     "f": [
+      {
+       "id": "r5.1.1",
+       "t": "MRPR lista conjunção, não repetição"
+      },
+      {
+       "id": "r5.1.2",
+       "t": "Repetição não é sempre vício"
+      }
+     ]
+    },
+    {
+     "id": "r5.2",
+     "t": "Funções da repetição",
+     "f": [
+      {
+       "id": "r5.2.1",
+       "t": "Precisão e clareza"
+      },
+      {
+       "id": "r5.2.2",
+       "t": "Ênfase e paralelismo; anáfora-figura"
+      },
+      {
+       "id": "r5.2.3",
+       "t": "Manutenção do tema e repetição parcial"
+      }
+     ]
+    },
+    {
+     "id": "r5.3",
+     "t": "A regra da LC nº 95/1998",
+     "f": [
+      {
+       "id": "r5.3.1",
+       "t": "Alínea b: mesmas palavras"
+      },
+      {
+       "id": "r5.3.2",
+       "t": "Alínea e: sigla explicitada"
+      },
+      {
+       "id": "r5.3.3",
+       "t": "Alínea g: remissão expressa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "t": "Cadeia referencial e ambiguidade",
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Cadeia referencial"
+    },
+    {
+     "id": "r6.2",
+     "t": "Ambiguidade de referência (MRPR 11.6)",
+     "f": [
+      {
+       "id": "r6.2.1",
+       "t": "Pronome pessoal: própria ou deste"
+      },
+      {
+       "id": "r6.2.2",
+       "t": "Possessivos e oblíquos: seu ambíguo"
+      },
+      {
+       "id": "r6.2.3",
+       "t": "Pronome relativo: no qual / na qual"
+      },
+      {
+       "id": "r6.2.4",
+       "t": "Oração reduzida: explicitar sujeito"
+      }
+     ]
+    },
+    {
+     "id": "r6.3",
+     "t": "Como o Cebraspe cobra"
+    }
+   ]
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "lg-3-4-c01",
+   "no": "r1.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3 (MRPR, 3.4)"
+  },
+  {
+   "id": "lg-3-4-c02",
+   "no": "r1.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3 e 9; 5. Coesão e coerência textual, p. 10"
+  },
+  {
+   "id": "lg-3-4-c03",
+   "no": "r1.1.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3; 5. Coesão e coerência textual, p. 12"
+  },
+  {
+   "id": "lg-3-4-c04",
+   "no": "r1.1.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3 (exemplo do MRPR)"
+  },
+  {
+   "id": "lg-3-4-c05",
+   "no": "r1.1.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 16–18 (Texto 3.4-D, item 19; exemplo elaborado pela apostila)"
+  },
+  {
+   "id": "lg-3-4-c06",
+   "no": "r1.1.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3 e 9–10; 5. Coesão e coerência textual, p. 10–11"
+  },
+  {
+   "id": "lg-3-4-c07",
+   "no": "r1.1.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 19 e 21 (Cebraspe, SEE-PE 2023, gabarito CERTO)"
+  },
+  {
+   "id": "lg-3-4-c08",
+   "no": "r1.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3 (MRPR, 11.10.3)"
+  },
+  {
+   "id": "lg-3-4-c09",
+   "no": "r1.2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3 e 12 (MRPR, 11.10.3)"
+  },
+  {
+   "id": "lg-3-4-c10",
+   "no": "r1.2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3 e 13 (MRPR, 11.10.3)"
+  },
+  {
+   "id": "lg-3-4-c11",
+   "no": "r1.2.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 10 (Divergência 4)"
+  },
+  {
+   "id": "lg-3-4-c12",
+   "no": "r1.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3–4"
+  },
+  {
+   "id": "lg-3-4-c13",
+   "no": "r1.3.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3 e 21 (gabarito da Q6); 5. Coesão e coerência textual, p. 14"
+  },
+  {
+   "id": "lg-3-4-c14",
+   "no": "r1.3.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 3–4"
+  },
+  {
+   "id": "lg-3-4-c15",
+   "no": "r1.3.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4; 5. Coesão e coerência textual, p. 14–15"
+  },
+  {
+   "id": "lg-3-4-c16",
+   "no": "r2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4"
+  },
+  {
+   "id": "lg-3-4-c17",
+   "no": "r2.1.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 13 (pegadinha 2)"
+  },
+  {
+   "id": "lg-3-4-c18",
+   "no": "r2.1.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4 e 21"
+  },
+  {
+   "id": "lg-3-4-c19",
+   "no": "r2.1.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4"
+  },
+  {
+   "id": "lg-3-4-c20",
+   "no": "r2.1.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4"
+  },
+  {
+   "id": "lg-3-4-c21",
+   "no": "r2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 11–12 (Texto 3.4-A; exemplo elaborado pela apostila)"
+  },
+  {
+   "id": "lg-3-4-c22",
+   "no": "r2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4 e 13"
+  },
+  {
+   "id": "lg-3-4-c23",
+   "no": "r2.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4 e 10–11"
+  },
+  {
+   "id": "lg-3-4-c24",
+   "no": "r2.3.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4"
+  },
+  {
+   "id": "lg-3-4-c25",
+   "no": "r2.3.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 16–17 (Texto 3.4-D, item 16; exemplo elaborado pela apostila)"
+  },
+  {
+   "id": "lg-3-4-c26",
+   "no": "r2.4",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4–5"
+  },
+  {
+   "id": "lg-3-4-c27",
+   "no": "r2.4.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4–5; 5. Coesão e coerência textual, p. 22"
+  },
+  {
+   "id": "lg-3-4-c28",
+   "no": "r2.4.1",
+   "fonte": "5. Coesão e coerência textual, p. 56"
+  },
+  {
+   "id": "lg-3-4-c29",
+   "no": "r2.4.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 11–12 (Texto 3.4-A; exemplo elaborado pela apostila)"
+  },
+  {
+   "id": "lg-3-4-c30",
+   "no": "r2.4.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 4–5"
+  },
+  {
+   "id": "lg-3-4-c31",
+   "no": "r2.4.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 5 e 9"
+  },
+  {
+   "id": "lg-3-4-c32",
+   "no": "r3.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 5 (MRPR, 3.4)"
+  },
+  {
+   "id": "lg-3-4-c33",
+   "no": "r3.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 5"
+  },
+  {
+   "id": "lg-3-4-c34",
+   "no": "r3.1.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 5 e 17 (frase do MRPR, 3.4; julgamento do item 7: exemplo elaborado pela apostila)"
+  },
+  {
+   "id": "lg-3-4-c35",
+   "no": "r3.1.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 5; 5. Coesão e coerência textual, p. 23"
+  },
+  {
+   "id": "lg-3-4-c36",
+   "no": "r3.1.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 5, 17 e 23 (frase do MRPR, 3.4; julgamento do item 9: exemplo elaborado pela apostila)"
+  },
+  {
+   "id": "lg-3-4-c37",
+   "no": "r3.1.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 5–6"
+  },
+  {
+   "id": "lg-3-4-c38",
+   "no": "r3.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 9"
+  },
+  {
+   "id": "lg-3-4-c39",
+   "no": "r3.2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6"
+  },
+  {
+   "id": "lg-3-4-c40",
+   "no": "r3.2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6"
+  },
+  {
+   "id": "lg-3-4-c41",
+   "no": "r3.2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6; 5. Coesão e coerência textual, p. 28"
+  },
+  {
+   "id": "lg-3-4-c42",
+   "no": "r3.2.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6"
+  },
+  {
+   "id": "lg-3-4-c43",
+   "no": "r3.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 (LC nº 95/1998, art. 11, II, b); p. 6 e 13"
+  },
+  {
+   "id": "lg-3-4-c44",
+   "no": "r3.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6 (Regimento, art. 100, § 1º, segundo a apostila)"
+  },
+  {
+   "id": "lg-3-4-c45",
+   "no": "r3.4",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6 e 10"
+  },
+  {
+   "id": "lg-3-4-c46",
+   "no": "r3.4",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6 e 10 (Divergência 1)"
+  },
+  {
+   "id": "lg-3-4-c47",
+   "no": "r4.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6 e 17 (MRPR, 3.4; item 10)"
+  },
+  {
+   "id": "lg-3-4-c48",
+   "no": "r4.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 6 (MRPR, 3.4)"
+  },
+  {
+   "id": "lg-3-4-c49",
+   "no": "r4.2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 7"
+  },
+  {
+   "id": "lg-3-4-c50",
+   "no": "r4.2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 7 e 13–14"
+  },
+  {
+   "id": "lg-3-4-c51",
+   "no": "r4.2.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 7"
+  },
+  {
+   "id": "lg-3-4-c52",
+   "no": "r4.2.4",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 11–12 (Texto 3.4-A; exemplo elaborado pela apostila)"
+  },
+  {
+   "id": "lg-3-4-c53",
+   "no": "r4.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 7 e 14"
+  },
+  {
+   "id": "lg-3-4-c54",
+   "no": "r4.4",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 10 e 13 (pegadinha 12)"
+  },
+  {
+   "id": "lg-3-4-c55",
+   "no": "r4.4",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 7 e 10 (Divergência 3)"
+  },
+  {
+   "id": "lg-3-4-c56",
+   "no": "r5.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 7 e 10 (Divergência 2); 5. Coesão e coerência textual, p. 23"
+  },
+  {
+   "id": "lg-3-4-c57",
+   "no": "r5.1.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 12"
+  },
+  {
+   "id": "lg-3-4-c58",
+   "no": "r5.1.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 10 e 13; 5. Coesão e coerência textual, p. 23"
+  },
+  {
+   "id": "lg-3-4-c59",
+   "no": "r5.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8"
+  },
+  {
+   "id": "lg-3-4-c60",
+   "no": "r5.2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 7–8"
+  },
+  {
+   "id": "lg-3-4-c61",
+   "no": "r5.2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 7"
+  },
+  {
+   "id": "lg-3-4-c62",
+   "no": "r5.2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 e 10"
+  },
+  {
+   "id": "lg-3-4-c63",
+   "no": "r5.2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8"
+  },
+  {
+   "id": "lg-3-4-c64",
+   "no": "r5.2.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8"
+  },
+  {
+   "id": "lg-3-4-c65",
+   "no": "r5.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8"
+  },
+  {
+   "id": "lg-3-4-c66",
+   "no": "r5.3.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 (LC nº 95/1998, art. 11, II, b)"
+  },
+  {
+   "id": "lg-3-4-c67",
+   "no": "r5.3.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8–9 e 15 (LC nº 95/1998, art. 11, II, b; item 4)"
+  },
+  {
+   "id": "lg-3-4-c68",
+   "no": "r5.3.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 (LC nº 95/1998, art. 11, II, e)"
+  },
+  {
+   "id": "lg-3-4-c69",
+   "no": "r5.3.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 (LC nº 95/1998, art. 11, II, e)"
+  },
+  {
+   "id": "lg-3-4-c70",
+   "no": "r5.3.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 (LC nº 95/1998, art. 11, II, g)"
+  },
+  {
+   "id": "lg-3-4-c71",
+   "no": "r6.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8"
+  },
+  {
+   "id": "lg-3-4-c72",
+   "no": "r6.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8–9 (MRPR, 11.6)"
+  },
+  {
+   "id": "lg-3-4-c73",
+   "no": "r6.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 e 18 (MRPR, 11.6; item 11)"
+  },
+  {
+   "id": "lg-3-4-c74",
+   "no": "r6.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 11"
+  },
+  {
+   "id": "lg-3-4-c75",
+   "no": "r6.2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 (MRPR, 11.6)"
+  },
+  {
+   "id": "lg-3-4-c76",
+   "no": "r6.2.1",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 8 e 18 (MRPR, 11.6; item 14)"
+  },
+  {
+   "id": "lg-3-4-c77",
+   "no": "r6.2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 9 e 11"
+  },
+  {
+   "id": "lg-3-4-c78",
+   "no": "r6.2.2",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 13, 15 e 17 (pegadinha 10; item 5; exemplo elaborado pela apostila)"
+  },
+  {
+   "id": "lg-3-4-c79",
+   "no": "r6.2.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 9 (MRPR, 11.6)"
+  },
+  {
+   "id": "lg-3-4-c80",
+   "no": "r6.2.4",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 9 (MRPR, 11.6)"
+  },
+  {
+   "id": "lg-3-4-c82",
+   "no": "r6.3",
+   "fonte": "Etapa 11 · Cap. 3.4, p. 13"
+  }
+ ]
+}
