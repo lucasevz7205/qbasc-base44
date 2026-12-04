@@ -106,7 +106,9 @@ const FeynmanInputSchema = z.object({
   topicLabel: z.string().min(1).max(FEYNMAN_SCOPE_LIMITS.topic),
   subjectLabel: z.string().min(1).max(FEYNMAN_SCOPE_LIMITS.subject).optional(),
   subjectId: z.string().min(1).max(60).optional(),
+  topicId: z.string().min(1).max(160),
   node: z.object({
+    id: z.string().min(1).max(250),
     label: z.string().min(1).max(FEYNMAN_SCOPE_LIMITS.node),
     path: z.array(z.string().min(1).max(FEYNMAN_SCOPE_LIMITS.node)).min(1).max(FEYNMAN_SCOPE_LIMITS.path),
     summary: z.string().max(FEYNMAN_SCOPE_LIMITS.summary).optional(),
