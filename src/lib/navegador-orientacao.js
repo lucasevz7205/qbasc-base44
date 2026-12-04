@@ -30,7 +30,7 @@ export function orientacaoProva(stats) {
 const ESTUDO = {
   recuperacao: { metodo: 'flashcards', titulo: 'Estude mais pelos flashcards',
     texto: 'Os erros vêm de não lembrar a regra. Evoque de memória, confira e volte a evocar em revisão espaçada.' },
-  compreensao: { metodo: 'feynman', titulo: 'Estude mais pelo método Feynman',
+  compreensao: { metodo: 'feynman', titulo: 'Estude mais por autoexplicação (Feynman)',
     texto: 'Os erros vêm de entender a regra de forma errada. Explique com suas palavras, dê exemplo e contraexemplo e aplique em um caso novo.' },
   interferencia: { metodo: 'contraste', titulo: 'Estude por contraste',
     texto: 'Os erros vêm de confundir regras próximas. Escreva a diferença decisiva, crie um cartão de contraste e alterne as duas regras nas questões.' },

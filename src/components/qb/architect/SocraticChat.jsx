@@ -29,7 +29,7 @@ const QUICK_PROMPTS = {
   analogia: 'Me explique este tópico usando uma analogia estilo Feynman e aponte onde a analogia tem limite técnico.',
 };
 
-export default function SocraticChat({ accountId, subjects = [], subjectId, topicId, onContextChange, origin, compact = false, personal = false, style }) {
+export default function SocraticChat({ accountId, subjects = [], subjectId, topicId, onContextChange, origin, compact = false, personal = false, onOpenFeynman, style }) {
   const askTutor = useServerFn(askArchitectTutor);
   const getProviderStatus = useServerFn(getArchitectProviderStatus);
   const getTelemetry = useServerFn(getArchitectModelTelemetry);
@@ -220,6 +220,11 @@ export default function SocraticChat({ accountId, subjects = [], subjectId, topi
           <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Histórico separado por tópico{origin ? ' · aberto a partir de ' + origin : ''}</span>
         </div>
       </div>
+      {mode === 'feynman' && onOpenFeynman && (
+        <p role="note" style={{ margin: 0, font: '400 13px/1.5 var(--font-body)', color: 'var(--text-secondary)' }}>
+          Este modo conversa sobre a sua explicação. Para avaliar por nó do mapa, escolher o público e voltar ao assunto em 1, 3 e 7 dias, use o <button type="button" className="qb-chip" onClick={onOpenFeynman}>Laboratório Feynman</button>.
+        </p>
+      )}
       <div className="qb-arch-transcript" data-compact={compact} data-expanded="true">
         <div ref={listRef} role="log" aria-live="polite" aria-label="Conversa"
           className="qb-panel qb-panel--sunken qb-arch-transcript__messages">

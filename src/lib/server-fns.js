@@ -3,12 +3,12 @@ import { z } from "zod";
 import { requireUser } from "@/lib/auth-middleware";
 import { MODEL_PREFERENCES } from "@/lib/gemini-router";
 import { notebookBody, notebookNotes } from "@/lib/cornell-assessment";
-import { FEYNMAN_AUDIENCES, FEYNMAN_SCOPE_LIMITS } from "@/lib/feynman-scope";
+import { FEYNMAN_AUDIENCES, FEYNMAN_SCOPE_LIMITS, FEYNMAN_SOURCE_LIMITS } from "@/lib/feynman-scope";
 import { EditorialSuggestionSchema, GenerateFlashcardsSchema, GenerateMindMapGanSchema, PersonalMapGanSchema } from "./server/content-contracts.js";
 import { getArchitectProviderStatusImpl, getArchitectModelTelemetryImpl, askArchitectTutorImpl, correctFlashcardWithArchitectImpl } from "./server/architect.server.js";
 import { askNavegadorPlannerImpl } from "./server/navegador.server.js";
 import { proposeEditorialRevisionImpl } from "./server/editorial.server.js";
-import { evaluateFeynmanExplanationImpl } from "./server/feynman.server.js";
+import { evaluateFeynmanExplanationImpl, listFeynmanDueImpl } from "./server/feynman.server.js";
 import { generateCornellCuesImpl, assessCornellNotebookImpl } from "./server/cornell.server.js";
 import { extractMaterialTextImpl, generateFlashcardsFromMaterialImpl, generateMindMapFlashcardsImpl } from "./server/materiais.server.js";
 import { generateMindMapGanQuestionsImpl } from "./server/gan.server.js";
@@ -113,6 +113,7 @@ const FeynmanInputSchema = z.object({
     path: z.array(z.string().min(1).max(FEYNMAN_SCOPE_LIMITS.node)).min(1).max(FEYNMAN_SCOPE_LIMITS.path),
     summary: z.string().max(FEYNMAN_SCOPE_LIMITS.summary).optional(),
   }).optional(),
+  sources: z.array(z.string().min(1).max(FEYNMAN_SOURCE_LIMITS.label)).max(FEYNMAN_SOURCE_LIMITS.count).optional(),
   explanation: z.string().min(15).max(5000),
 });
 
@@ -120,6 +121,11 @@ export const evaluateFeynmanExplanation = createServerFn({ method: "POST" })
   .middleware([requireUser])
   .validator(FeynmanInputSchema)
   .handler(async args => evaluateFeynmanExplanationImpl(args));
+
+/** Recortes que o estudante já explicou e deve reexplicar de memória hoje (1, 3 e 7 dias). */
+export const listFeynmanDue = createServerFn({ method: "GET" })
+  .middleware([requireUser])
+  .handler(async args => listFeynmanDueImpl(args));
 
 const CornellInputSchema = z.object({
   topicLabel: z.string().min(1).max(300),

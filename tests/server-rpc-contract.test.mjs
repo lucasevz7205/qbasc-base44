@@ -49,6 +49,7 @@ test('fachada conserva todas as declarações, verbos, autenticação explícita
     askNavegadorPlanner: ['POST', ['requireUser'], true],
     correctFlashcardWithArchitect: ['POST', ['requireUser'], true],
     evaluateFeynmanExplanation: ['POST', ['requireUser'], true],
+    listFeynmanDue: ['GET', ['requireUser'], false],
     extractMaterialText: ['POST', [], true],
     generateCornellCues: ['POST', ['requireUser'], true],
     generateFlashcardsFromMaterial: ['POST', ['requireUser'], true],

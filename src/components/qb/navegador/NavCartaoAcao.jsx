@@ -15,7 +15,7 @@ export const ACOES_PROVA = {
 /** Método de estudo sugerido pela causa que o estudante marcou ao errar. */
 export const METODOS = {
   flashcards: { icon: 'layers', curto: 'Flashcards' },
-  feynman: { icon: 'message-circle', curto: 'Método Feynman' },
+  feynman: { icon: 'message-circle', curto: 'Autoexplicação (Feynman)' },
   contraste: { icon: 'split', curto: 'Contraste' },
   leitura: { icon: 'scan-line', curto: 'Leitura da assertiva' },
   'registrar-causa': { icon: 'notebook-pen', curto: 'Registrar a causa' },
