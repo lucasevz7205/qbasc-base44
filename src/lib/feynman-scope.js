@@ -20,6 +20,18 @@ export function feynmanMapGroups(maps, topicId) {
   });
 }
 
+// Orientação de avaliação por matéria (ids do edital). Matéria sem entrada usa só a avaliação geral.
+const GUIA_JURIDICO = 'Matéria jurídica: verifique se o estudante enuncia a regra com o sujeito, o alcance, o prazo, o quórum ou a competência quando houver, e a exceção. Aponte generalizações ("sempre", "nunca", "apenas") e trocas de conceito que tornariam um item Cebraspe errado. Cite dispositivo só se constar do resumo do nó ou da explicação; não invente artigo.';
+const GUIA_LINGUA = 'Língua portuguesa e linguística: o exemplo deve ser uma frase ou trecho concreto. Verifique se a explicação traz a regra, o efeito de sentido ou de correção que ela produz e o contraste com o caso que costuma ser confundido.';
+const GUIA_TI = 'Tecnologia da informação: verifique se o funcionamento é explicado em etapas, se os termos técnicos são definidos e se há um cenário ou comando prático. Aponte confusão entre conceitos parecidos.';
+export const FEYNMAN_SUBJECT_GUIDES = {
+  da: GUIA_JURIDICO, pl: GUIA_JURIDICO, dc: GUIA_JURIDICO,
+  lp: GUIA_LINGUA, lg: GUIA_LINGUA,
+  li: 'Língua inglesa: a explicação pode ser em português, mas o exemplo deve ser uma frase em inglês. Verifique a regra gramatical ou o recurso de leitura, o contraste com o caso confundido e como o erro aparece em itens Cebraspe.',
+  ti: GUIA_TI, rf: GUIA_TI,
+  cp: 'Ciência política: verifique a definição do conceito, o autor ou a corrente a que pertence, o contraste com a corrente vizinha e um exemplo histórico ou institucional.',
+};
+
 export const FEYNMAN_AUDIENCES = {
   child: { label: 'Criança de 10 anos', listener: 'uma criança curiosa de 10 anos', guide: 'Use palavras do dia a dia e uma comparação que a criança consiga imaginar.' },
   peer: { label: 'Colega iniciante', listener: 'um colega de estudo iniciante', guide: 'Apresente a ideia passo a passo e explique cada termo técnico na primeira vez que aparecer.' },
