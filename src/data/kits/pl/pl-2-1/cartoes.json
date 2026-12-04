@@ -1,162 +1,3380 @@
 [
- {
-  "id": "pl-2-1-r1-c01",
-  "no": "kit-arr-pl-2-1-r1",
-  "tema": "Conceito de urgência e requisitos indispensáveis (art. 152)",
-  "tipo": "conceitual",
-  "pergunta": "Segundo o art. 152 do RICD, o que é urgência?",
-  "resposta": [
-   "Dispensa de exigências, interstícios ou formalidades regimentais para que a proposição seja de logo considerada, até sua decisão final."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r1-c02",
-  "no": "kit-arr-pl-2-1-r1",
-  "tema": "Conceito de urgência e requisitos indispensáveis (art. 152)",
-  "tipo": "factual",
-  "pergunta": "Quais os três requisitos que a urgência não dispensa?",
-  "resposta": [
-   "Publicação e distribuição da proposição principal e acessórias",
-   "Pareceres das comissões ou de relator designado",
-   "Quorum para deliberação"
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r1-c03",
-  "no": "kit-arr-pl-2-1-r1",
-  "tema": "Conceito de urgência e requisitos indispensáveis (art. 152)",
-  "tipo": "pegadinha",
-  "pergunta": "'Discussão do Plenário' é um dos requisitos indispensáveis da urgência?",
-  "resposta": [
-   "Não. Os três são publicação/distribuição, pareceres e quorum. O requerimento de urgência não tem discussão."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r2-c01",
-  "no": "kit-arr-pl-2-1-r2",
-  "tema": "Legitimados e limite de matérias (art. 154)",
-  "tipo": "factual",
-  "pergunta": "Quem pode apresentar requerimento de urgência pelo art. 154? (três legitimados, com frações)",
-  "resposta": [
-   "Dois terços dos membros da Mesa, em matéria de sua competência",
-   "Um terço dos membros da Câmara, ou Líderes que representem esse número",
-   "Dois terços dos membros da comissão competente para o mérito"
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r2-c02",
-  "no": "kit-arr-pl-2-1-r2",
-  "tema": "Legitimados e limite de matérias (art. 154)",
-  "tipo": "factual",
-  "pergunta": "Qual o limite de matérias em urgência simultânea por requerimento aprovado?",
-  "resposta": [
-   "Duas. Havendo duas, não se vota outro requerimento (art. 154, § 2º)."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r2-c03",
-  "no": "kit-arr-pl-2-1-r2",
-  "tema": "Legitimados e limite de matérias (art. 154)",
-  "tipo": "pegadinha",
-  "pergunta": "Líderes podem pedir urgência pelo art. 154 com que fração da Casa?",
-  "resposta": [
-   "Líderes que representem um terço dos membros da Câmara (não um décimo)."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r3-c01",
-  "no": "kit-arr-pl-2-1-r3",
-  "tema": "Urgência do art. 155",
-  "tipo": "conceitual",
-  "pergunta": "Quando se aplica a urgência do art. 155 e quem a requer?",
-  "resposta": [
-   "Matéria de relevante e inadiável interesse nacional; requerimento da maioria absoluta da composição da Câmara ou de Líderes que a representem, aprovado pela maioria absoluta."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r3-c02",
-  "no": "kit-arr-pl-2-1-r3",
-  "tema": "Urgência do art. 155",
-  "tipo": "conceitual",
-  "pergunta": "O que o art. 155 permite fazer com a matéria?",
-  "resposta": [
-   "Incluí-la automaticamente na Ordem do Dia, ainda que iniciada a sessão."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r3-c03",
-  "no": "kit-arr-pl-2-1-r3",
-  "tema": "Urgência do art. 155",
-  "tipo": "pegadinha",
-  "pergunta": "O limite de duas matérias do art. 154, § 2º, vale para o art. 155?",
-  "resposta": [
-   "Não. O art. 155 o afasta."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r4-c01",
-  "no": "kit-arr-pl-2-1-r4",
-  "tema": "Apreciação da matéria urgente (art. 157)",
-  "tipo": "factual",
-  "pergunta": "Aprovada a urgência, quando a matéria entra em discussão?",
-  "resposta": [
-   "Na sessão imediata, em primeiro lugar na Ordem do Dia."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r4-c02",
-  "no": "kit-arr-pl-2-1-r4",
-  "tema": "Apreciação da matéria urgente (art. 157)",
-  "tipo": "factual",
-  "pergunta": "Se a matéria não tem parecer, qual o prazo das comissões?",
-  "resposta": [
-   "Prazo conjunto de até duas sessões, a pedido das comissões."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- },
- {
-  "id": "pl-2-1-r4-c03",
-  "no": "kit-arr-pl-2-1-r4",
-  "tema": "Apreciação da matéria urgente (art. 157)",
-  "tipo": "factual",
-  "pergunta": "Esgotado o prazo, quem dá o parecer e de que forma?",
-  "resposta": [
-   "O Presidente designa relator, que oferece parecer verbal (art. 157, §§ 1º e 2º)."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
-  "fonteVerificada": false,
-  "origem": "inédito Claude"
- }
+  {
+    "id": "pl-2-1-r1-c01",
+    "no": "kit-arr-pl-2-1-r1",
+    "tema": "Conceito de urgência e requisitos indispensáveis (art. 152)",
+    "tipo": "conceitual",
+    "pergunta": "Segundo o art. 152 do RICD, o que é urgência?",
+    "resposta": [
+      "Dispensa de exigências, interstícios ou formalidades regimentais para que a proposição seja de logo considerada, até sua decisão final."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r1-c02",
+    "no": "kit-arr-pl-2-1-r1",
+    "tema": "Conceito de urgência e requisitos indispensáveis (art. 152)",
+    "tipo": "factual",
+    "pergunta": "Quais os três requisitos que a urgência não dispensa?",
+    "resposta": [
+      "Publicação e distribuição da proposição principal e acessórias",
+      "Pareceres das comissões ou de relator designado",
+      "Quorum para deliberação"
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r1-c03",
+    "no": "kit-arr-pl-2-1-r1",
+    "tema": "Conceito de urgência e requisitos indispensáveis (art. 152)",
+    "tipo": "pegadinha",
+    "pergunta": "'Discussão do Plenário' é um dos requisitos indispensáveis da urgência?",
+    "resposta": [
+      "Não. Os três são publicação/distribuição, pareceres e quorum. O requerimento de urgência não tem discussão."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r2-c01",
+    "no": "kit-arr-pl-2-1-r2",
+    "tema": "Legitimados e limite de matérias (art. 154)",
+    "tipo": "factual",
+    "pergunta": "Quem pode apresentar requerimento de urgência pelo art. 154? (três legitimados, com frações)",
+    "resposta": [
+      "Dois terços dos membros da Mesa, em matéria de sua competência",
+      "Um terço dos membros da Câmara, ou Líderes que representem esse número",
+      "Dois terços dos membros da comissão competente para o mérito"
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r2-c02",
+    "no": "kit-arr-pl-2-1-r2",
+    "tema": "Legitimados e limite de matérias (art. 154)",
+    "tipo": "factual",
+    "pergunta": "Qual o limite de matérias em urgência simultânea por requerimento aprovado?",
+    "resposta": [
+      "Duas. Havendo duas, não se vota outro requerimento (art. 154, § 2º)."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r2-c03",
+    "no": "kit-arr-pl-2-1-r2",
+    "tema": "Legitimados e limite de matérias (art. 154)",
+    "tipo": "pegadinha",
+    "pergunta": "Líderes podem pedir urgência pelo art. 154 com que fração da Casa?",
+    "resposta": [
+      "Líderes que representem um terço dos membros da Câmara (não um décimo)."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r3-c01",
+    "no": "kit-arr-pl-2-1-r3",
+    "tema": "Urgência do art. 155",
+    "tipo": "conceitual",
+    "pergunta": "Quando se aplica a urgência do art. 155 e quem a requer?",
+    "resposta": [
+      "Matéria de relevante e inadiável interesse nacional; requerimento da maioria absoluta da composição da Câmara ou de Líderes que a representem, aprovado pela maioria absoluta."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r3-c02",
+    "no": "kit-arr-pl-2-1-r3",
+    "tema": "Urgência do art. 155",
+    "tipo": "conceitual",
+    "pergunta": "O que o art. 155 permite fazer com a matéria?",
+    "resposta": [
+      "Incluí-la automaticamente na Ordem do Dia, ainda que iniciada a sessão."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r3-c03",
+    "no": "kit-arr-pl-2-1-r3",
+    "tema": "Urgência do art. 155",
+    "tipo": "pegadinha",
+    "pergunta": "O limite de duas matérias do art. 154, § 2º, vale para o art. 155?",
+    "resposta": [
+      "Não. O art. 155 o afasta."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r4-c01",
+    "no": "kit-arr-pl-2-1-r4",
+    "tema": "Apreciação da matéria urgente (art. 157)",
+    "tipo": "factual",
+    "pergunta": "Aprovada a urgência, quando a matéria entra em discussão?",
+    "resposta": [
+      "Na sessão imediata, em primeiro lugar na Ordem do Dia."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r4-c02",
+    "no": "kit-arr-pl-2-1-r4",
+    "tema": "Apreciação da matéria urgente (art. 157)",
+    "tipo": "factual",
+    "pergunta": "Se a matéria não tem parecer, qual o prazo das comissões?",
+    "resposta": [
+      "Prazo conjunto de até duas sessões, a pedido das comissões."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "pl-2-1-r4-c03",
+    "no": "kit-arr-pl-2-1-r4",
+    "tema": "Apreciação da matéria urgente (art. 157)",
+    "tipo": "factual",
+    "pergunta": "Esgotado o prazo, quem dá o parecer e de que forma?",
+    "resposta": [
+      "O Presidente designa relator, que oferece parecer verbal (art. 157, §§ 1º e 2º)."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
+    "fonteVerificada": false,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c001",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1",
+    "pergunta": "Que órgão da Câmara fixa o número de membros efetivos das Comissões Permanentes?",
+    "resposta": [
+      "A Mesa"
+    ],
+    "fonte": "RICD, art. 25, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c002",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1",
+    "pergunta": "Quando o Líder não comunica no prazo os nomes de sua bancada para as Comissões Permanentes, quem faz a designação?",
+    "resposta": [
+      "O Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 28, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "explicacao": "A designação é feita “de ofício” (art. 28, § 1º).",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c003",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1",
+    "pergunta": "Antes de fixar o número de membros das Comissões Permanentes, a Mesa ouve qual colegiado?",
+    "resposta": [
+      "O Colégio de Líderes"
+    ],
+    "fonte": "RICD, art. 25, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c004",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1",
+    "pergunta": "Que princípio a fixação do tamanho das Comissões Permanentes deve permitir observar, tanto quanto possível, em face da composição da Casa?",
+    "resposta": [
+      "Proporcionalidade partidária"
+    ],
+    "fonte": "RICD, art. 25, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c005",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1",
+    "pergunta": "Os limites mínimo e máximo de membros de cada Comissão Permanente são calculados sobre qual total?",
+    "resposta": [
+      "O total de Deputados"
+    ],
+    "fonte": "RICD, art. 25, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c006",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1.1",
+    "pergunta": "Em que momento a Mesa fixa o número de membros efetivos das Comissões Permanentes?",
+    "resposta": [
+      "No início dos trabalhos de cada legislatura"
+    ],
+    "fonte": "RICD, art. 25, caput",
+    "explicacao": "Não confundir com a distribuição das vagas entre Partidos e Blocos (art. 26), organizada logo após essa fixação e mantida por toda a legislatura. O item real CD 2026 nº 97 fala em “início da primeira e da terceira sessões legislativas”, marco que não está em nenhum dos dois artigos; lê-lo como E é classificação analítica, pois o gabarito oficial dos específicos de Analista 2026 não está na pasta.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c007",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1.2",
+    "pergunta": "Qual é o limite máximo de membros de uma Comissão Permanente, em fração do total de Deputados?",
+    "resposta": [
+      "Treze centésimos"
+    ],
+    "fonte": "RICD, art. 25, § 2º",
+    "explicacao": "O número “66 membros” é cálculo da aula sobre 513 Deputados (classificação analítica); o RICD fala só em centésimos.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c008",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1.2",
+    "pergunta": "Qual é o limite mínimo de membros de uma Comissão Permanente, em fração do total de Deputados?",
+    "resposta": [
+      "Três e meio centésimos"
+    ],
+    "fonte": "RICD, art. 25, § 2º",
+    "explicacao": "O número “17 membros” é cálculo da aula sobre 513 Deputados (classificação analítica); o RICD fala só em centésimos.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c009",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1.2",
+    "pergunta": "No cálculo dos limites de membros de cada Comissão Permanente, o que se faz com a parte fracionária do resultado?",
+    "resposta": [
+      "É desprezada"
+    ],
+    "fonte": "RICD, art. 25, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c010",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1.2",
+    "pergunta": "Ao verificar que o total de vagas nas Comissões não excede a composição da Câmara, quais Deputados ficam fora da conta?",
+    "resposta": [
+      "Os membros da Mesa"
+    ],
+    "fonte": "RICD, art. 25, § 3º",
+    "explicacao": "O total de 506 vagas é cálculo da aula (513 menos 7 da Mesa), classificação analítica; o RICD só diz “não computados os membros da Mesa”.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c011",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2",
+    "pergunta": "Quantos suplentes cada Partido ou Bloco tem em cada Comissão Permanente?",
+    "resposta": [
+      "Tantos quantos os seus membros efetivos"
+    ],
+    "fonte": "RICD, art. 26, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c012",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.1",
+    "pergunta": "A distribuição das vagas das Comissões Permanentes entre Partidos e Blocos é organizada pela Mesa logo após qual ato?",
+    "resposta": [
+      "A fixação da composição numérica das Comissões"
+    ],
+    "fonte": "RICD, art. 26, caput",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c013",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.1",
+    "pergunta": "Que efeito a mudança de filiação partidária de Deputados tem sobre o número de vagas das bancadas nas Comissões?",
+    "resposta": [
+      "Nenhum: as vagas ficam inalteradas durante toda a legislatura"
+    ],
+    "fonte": "RICD, art. 26, § 4º",
+    "explicacao": "O número de vagas de cada representação é fixado pelo resultado final das eleições. A situação individual do Deputado que deixa a bancada é tratada no art. 23, parágrafo único, fora do recorte.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c014",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.2",
+    "pergunta": "Como regra, de quantas Comissões Permanentes um Deputado pode ser membro titular?",
+    "resposta": [
+      "Uma"
+    ],
+    "fonte": "RICD, art. 26, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c015",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.2",
+    "pergunta": "Se um Deputado é titular da CCJC, da CFT ou da CFFC, em que outras Comissões Permanentes ele ainda pode ser titular?",
+    "resposta": [
+      "Só nas Comissões ressalvadas no § 2º do art. 26"
+    ],
+    "fonte": "RICD, art. 26, § 2º",
+    "explicacao": "A ressalva do § 2º é lista fechada (redação da RCD 1/2023): CCJC, CFT e CFFC não estão nela. Os rótulos “16 cumulativas” e “14 não cumulativas” são da aula (classificação analítica). A competência da CLP sobre sugestões legislativas da sociedade civil (art. 32, XII, a) passou para o cartão c251.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c016",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.3",
+    "pergunta": "Que Deputado não tem assegurado o direito de integrar, como titular, pelo menos uma Comissão?",
+    "resposta": [
+      "O membro da Mesa"
+    ],
+    "fonte": "RICD, art. 26, § 3º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c017",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.3",
+    "pergunta": "Um Deputado sem legenda partidária tem assegurada a titularidade em, no mínimo, quantas Comissões?",
+    "resposta": [
+      "Pelo menos uma"
+    ],
+    "fonte": "RICD, art. 26, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c018",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3",
+    "pergunta": "Que nome recebe a parte inteira da divisão que define quantos lugares uma bancada pode disputar numa Comissão?",
+    "resposta": [
+      "Quociente partidário"
+    ],
+    "fonte": "RICD, art. 27, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c019",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.1",
+    "pergunta": "Na representação numérica das bancadas em cada Comissão, o número de membros do Partido ou Bloco é dividido pelo resultado de qual divisão?",
+    "resposta": [
+      "Membros da Câmara ÷ membros da Comissão"
+    ],
+    "fonte": "RICD, art. 27, caput",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "explicacao": "O inteiro do quociente assim obtido é o quociente partidário (art. 27, caput).",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c020",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.2",
+    "pergunta": "Aplicados os inteiros do quociente partidário, como se distribuem as vagas que sobram na Comissão?",
+    "resposta": [
+      "Pelas frações do quociente partidário, da maior para a menor"
+    ],
+    "fonte": "RICD, art. 27, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c021",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.3",
+    "pergunta": "Que prazo a Mesa dá ao Partido ou Bloco sem lugares suficientes para declarar opção por Comissão em que ainda não esteja representado?",
+    "resposta": [
+      "Quarenta e oito horas"
+    ],
+    "fonte": "RICD, art. 27, § 2º, I",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c022",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.3",
+    "pergunta": "Havendo coincidência de opções entre Partidos ou Blocos pela mesma Comissão, qual tem preferência?",
+    "resposta": [
+      "O de maior quociente partidário"
+    ],
+    "fonte": "RICD, art. 27, § 2º, II",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c023",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.3",
+    "pergunta": "Quando mais de um Deputado optante escolhe a mesma Comissão, qual deles tem preferência?",
+    "resposta": [
+      "O mais idoso, dentre os de maior número de legislaturas"
+    ],
+    "fonte": "RICD, art. 27, § 2º, VI",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c024",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.3",
+    "pergunta": "Na fase de opção, quando pode ser preenchida uma segunda vaga por opção na mesma Comissão?",
+    "resposta": [
+      "Só quando todas as outras Comissões já tiverem uma primeira vaga preenchida"
+    ],
+    "fonte": "RICD, art. 27, § 2º, IV",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c025",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.3",
+    "pergunta": "Na fase de opção por lugares nas Comissões, as opções dos Deputados sem legenda só são recebidas depois das opções de quem?",
+    "resposta": [
+      "Dos Partidos e Blocos Parlamentares"
+    ],
+    "fonte": "RICD, art. 27, § 2º, V",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c026",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.3",
+    "pergunta": "Concluídas as opções, como se ajusta o número de membros da Comissão no recálculo da proporcionalidade das demais vagas?",
+    "resposta": [
+      "Diminui-se das vagas preenchidas por opção"
+    ],
+    "fonte": "RICD, art. 27, § 3º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c027",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.4",
+    "pergunta": "Em quantas sessões os Líderes comunicam à Presidência os nomes dos titulares e suplentes de suas bancadas nas Comissões Permanentes?",
+    "resposta": [
+      "Cinco sessões"
+    ],
+    "fonte": "RICD, art. 28, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c028",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.4",
+    "pergunta": "Nas sessões legislativas seguintes à primeira da legislatura, a partir de quando corre o prazo dos Líderes para indicar os membros das Comissões?",
+    "resposta": [
+      "Do dia de início da sessão legislativa"
+    ],
+    "fonte": "RICD, art. 28, caput",
+    "explicacao": "Na 1ª sessão legislativa, o prazo corre da definição da representação numérica dos Partidos e Blocos.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c029",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.4",
+    "pergunta": "Junto com a composição nominal das Comissões, o Presidente da Câmara manda publicar a convocação para qual ato?",
+    "resposta": [
+      "Eleição dos Presidentes e Vice-Presidentes das Comissões"
+    ],
+    "fonte": "RICD, art. 28, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Composição das Comissões Permanentes"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c030",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2",
+    "pergunta": "Que poder as Subcomissões e as Turmas das Comissões Permanentes não têm?",
+    "resposta": [
+      "Poder decisório"
+    ],
+    "fonte": "RICD, art. 29, caput; art. 30, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c031",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2",
+    "pergunta": "Em que espécie de documento termina a matéria apreciada por Subcomissão ou por Turma?",
+    "resposta": [
+      "Relatório"
+    ],
+    "fonte": "RICD, art. 31",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c032",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2",
+    "pergunta": "Quantas Comissões Permanentes a Câmara tem, segundo a lista do RICD vigente?",
+    "resposta": [
+      "30"
+    ],
+    "fonte": "RICD, art. 32, incs. I a XXX (contagem dos incisos)",
+    "explicacao": "O RICD não traz esse número escrito: 30 é a contagem dos incisos I a XXX do art. 32, cada um listando uma Comissão Permanente, conferida no texto vigente. A aula também diz 30 e informa que eram 25 antes da RCD 1/2023 (classificação analítica).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c033",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2",
+    "pergunta": "O parágrafo único do art. 32 estende o campo das Comissões Permanentes à fiscalização orçamentária sem prejuízo da competência de qual comissão?",
+    "resposta": [
+      "A Comissão Mista Permanente do art. 166, § 1º, da CF (CMO)"
+    ],
+    "fonte": "RICD, art. 32, parágrafo único",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c034",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.1",
+    "pergunta": "Quais são as duas espécies de Subcomissão previstas para as Comissões da Câmara?",
+    "resposta": [
+      "Permanente",
+      "Especial"
+    ],
+    "fonte": "RICD, art. 29, I e II",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c035",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.1.1",
+    "pergunta": "Quem propõe a constituição de Subcomissão Permanente?",
+    "resposta": [
+      "A maioria dos componentes da Comissão"
+    ],
+    "fonte": "RICD, art. 29, I",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c036",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.1.1",
+    "pergunta": "Quem pode propor a criação de Subcomissão Especial?",
+    "resposta": [
+      "Qualquer membro da Comissão"
+    ],
+    "fonte": "RICD, art. 29, II",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c037",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.1.2",
+    "pergunta": "Quantas Subcomissões Especiais, no máximo, uma Comissão Permanente pode ter em funcionamento simultâneo?",
+    "resposta": [
+      "Três"
+    ],
+    "fonte": "RICD, art. 29, § 1º",
+    "explicacao": "O limite é por espécie: também até três Permanentes ao mesmo tempo.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c038",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.1.2",
+    "pergunta": "Quem fixa o número de membros de cada Subcomissão?",
+    "resposta": [
+      "O Plenário da Comissão"
+    ],
+    "fonte": "RICD, art. 29, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c039",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2",
+    "pergunta": "Em quantas Turmas uma Comissão Permanente pode ser dividida?",
+    "resposta": [
+      "Duas"
+    ],
+    "fonte": "RICD, art. 30, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c040",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2.1",
+    "pergunta": "Que condição a Comissão Permanente precisa cumprir para poder dividir-se em Turmas?",
+    "resposta": [
+      "Não ter constituído Subcomissões Permanentes"
+    ],
+    "fonte": "RICD, art. 30, caput",
+    "explicacao": "O texto só menciona Subcomissões Permanentes; não fala em Subcomissões Especiais.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c041",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2.1",
+    "pergunta": "Que membro da Comissão fica excluído da divisão em Turmas?",
+    "resposta": [
+      "O Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 30, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c042",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2.1",
+    "pergunta": "Uma Comissão Permanente criou apenas Subcomissões Especiais, sem constituir Subcomissão Permanente. Em quantas Turmas ela ainda pode ser dividida?",
+    "resposta": [
+      "Duas Turmas"
+    ],
+    "fonte": "RICD, art. 30, caput",
+    "explicacao": "Só a existência de Subcomissão Permanente impede as Turmas; o texto não menciona as Especiais.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c043",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2.2",
+    "pergunta": "Quem preside cada Turma de Comissão Permanente?",
+    "resposta": [
+      "Um Vice-Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 30, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c044",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2.2",
+    "pergunta": "Qual presença mínima a Turma precisa para discutir os assuntos que lhe forem distribuídos?",
+    "resposta": [
+      "Mais da metade dos seus membros"
+    ],
+    "fonte": "RICD, art. 30, § 3º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c045",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2.2",
+    "pergunta": "Que papel os membros de uma Turma têm em relação à outra Turma?",
+    "resposta": [
+      "Suplentes preferenciais"
+    ],
+    "fonte": "RICD, art. 30, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=1;E2=3;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c046",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.3",
+    "pergunta": "Quem delibera sobre o relatório com que se conclui a matéria apreciada por Subcomissão ou Turma?",
+    "resposta": [
+      "O Plenário da respectiva Comissão"
+    ],
+    "fonte": "RICD, art. 31",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c047",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4",
+    "pergunta": "Além dos órgãos e programas governamentais relacionados, o que mais o campo de cada Comissão Permanente abrange, segundo o parágrafo único do art. 32?",
+    "resposta": [
+      "O respectivo acompanhamento e fiscalização orçamentária"
+    ],
+    "fonte": "RICD, art. 32, parágrafo único",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "explicacao": "Além das matérias do campo temático, a área de cada Comissão abrange os órgãos e programas governamentais relacionados e o respectivo acompanhamento e fiscalização orçamentária.",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c048",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.1",
+    "pergunta": "Qual Comissão Permanente examina a admissibilidade de proposta de emenda à Constituição?",
+    "resposta": [
+      "CCJC"
+    ],
+    "fonte": "RICD, art. 32, IV, b",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c049",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.1",
+    "pergunta": "Qual Comissão Permanente faz a redação do vencido em Plenário e a redação final das proposições em geral?",
+    "resposta": [
+      "CCJC"
+    ],
+    "fonte": "RICD, art. 32, IV, q",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c050",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.2",
+    "pergunta": "Qual Comissão Permanente examina a compatibilidade com o PPA, a LDO e a LOA das proposições que aumentem ou diminuam receita ou despesa pública?",
+    "resposta": [
+      "CFT"
+    ],
+    "fonte": "RICD, art. 32, X, h",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c051",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.2",
+    "pergunta": "Qual Comissão Permanente trata da fixação da remuneração dos membros do Congresso, do Presidente da República e dos Ministros de Estado?",
+    "resposta": [
+      "CFT"
+    ],
+    "fonte": "RICD, art. 32, X, i",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c052",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.2",
+    "pergunta": "Qual Comissão Permanente cuida das normas gerais de licitação e contratação para a administração pública direta e indireta?",
+    "resposta": [
+      "CFT"
+    ],
+    "fonte": "RICD, art. 32, X, g",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c053",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.3",
+    "pergunta": "Qual Comissão Permanente faz a tomada de contas do Presidente da República na hipótese do art. 51, II, da CF?",
+    "resposta": [
+      "CFFC"
+    ],
+    "fonte": "RICD, art. 32, XI, a",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c054",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.3",
+    "pergunta": "Qual Comissão Permanente examina os relatórios de atividades do TCU?",
+    "resposta": [
+      "CFFC"
+    ],
+    "fonte": "RICD, art. 32, XI, e",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c055",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.4",
+    "pergunta": "Que tipo de entidade organizada não pode apresentar sugestão de iniciativa legislativa à Comissão de Legislação Participativa?",
+    "resposta": [
+      "Partido político"
+    ],
+    "fonte": "RICD, art. 32, XII, a",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c056",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3",
+    "pergunta": "Quem designa os membros das Comissões Temporárias?",
+    "resposta": [
+      "O Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 33, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c057",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3",
+    "pergunta": "A requerimento de um terço dos membros da Câmara, qual espécie de Comissão Temporária é instituída?",
+    "resposta": [
+      "Comissão Parlamentar de Inquérito"
+    ],
+    "fonte": "RICD, art. 35, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c058",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3",
+    "pergunta": "Que efeito a participação em Comissão Temporária tem sobre as funções do Deputado nas Comissões Permanentes?",
+    "resposta": [
+      "Nenhum prejuízo"
+    ],
+    "fonte": "RICD, art. 33, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c059",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3",
+    "pergunta": "Que espécie de Comissão Temporária dá parecer sobre proposta de emenda à Constituição?",
+    "resposta": [
+      "Comissão Especial"
+    ],
+    "fonte": "RICD, art. 34, I",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c060",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3",
+    "pergunta": "Que espécie de Comissão Temporária é instituída para cumprir missão temporária autorizada?",
+    "resposta": [
+      "Comissão Externa"
+    ],
+    "fonte": "RICD, art. 38, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c061",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.1",
+    "pergunta": "Onde se prevê o número de membros de uma Comissão Temporária?",
+    "resposta": [
+      "No ato ou requerimento de sua constituição"
+    ],
+    "fonte": "RICD, art. 33, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c062",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.1.1",
+    "pergunta": "Quais são as três espécies de Comissão Temporária da Câmara?",
+    "resposta": [
+      "Especiais",
+      "de Inquérito",
+      "Externas"
+    ],
+    "fonte": "RICD, art. 33, I a III",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c063",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.1.2",
+    "pergunta": "Sem escolha dos Líderes, quanto tempo depois de criada a Comissão Temporária o Presidente designa os membros independentemente da indicação?",
+    "resposta": [
+      "Quarenta e oito horas"
+    ],
+    "fonte": "RICD, art. 33, § 1º",
+    "explicacao": "Não confundir com as 5 sessões dos Líderes nas Comissões Permanentes (art. 28).",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c064",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.1.2",
+    "pergunta": "Que regra se observa entre as bancadas não contempladas na constituição das Comissões Temporárias?",
+    "resposta": [
+      "Rodízio"
+    ],
+    "fonte": "RICD, art. 33, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c065",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2",
+    "pergunta": "Quem pode tomar a iniciativa de constituir a Comissão Especial do art. 34, II (proposição de competência de várias Comissões de mérito)?",
+    "resposta": [
+      "O Presidente da Câmara",
+      "Líder, por requerimento",
+      "Presidente de Comissão interessada, por requerimento"
+    ],
+    "fonte": "RICD, art. 34, II",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=3",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c066",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2.1",
+    "pergunta": "Sobre quais duas espécies de proposição a Comissão Especial dá parecer independentemente do número de Comissões de mérito?",
+    "resposta": [
+      "Proposta de emenda à Constituição",
+      "Projeto de código"
+    ],
+    "fonte": "RICD, art. 34, I",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c067",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2.1",
+    "pergunta": "A partir de quantas Comissões de mérito competentes uma proposição vai a Comissão Especial?",
+    "resposta": [
+      "Mais de quatro (cinco ou mais)"
+    ],
+    "fonte": "RICD, art. 34, II",
+    "explicacao": "Redação vigente dada pela RCD 1/2023.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c068",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2.2",
+    "pergunta": "Além da admissibilidade, o que a Comissão Especial examina na proposição principal e nas emendas?",
+    "resposta": [
+      "O mérito"
+    ],
+    "fonte": "RICD, art. 34, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c069",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2.2",
+    "pergunta": "O parecer da Comissão Especial do art. 34, II é terminativo sobre quais preliminares?",
+    "resposta": [
+      "Admissibilidade jurídica (constitucionalidade ou juridicidade)",
+      "Adequação financeira ou orçamentária"
+    ],
+    "fonte": "RICD, art. 54, III; art. 53, IV",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c070",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3",
+    "pergunta": "Para apurar o quê a Câmara institui CPI?",
+    "resposta": [
+      "Fato determinado"
+    ],
+    "fonte": "RICD, art. 35, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c071",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.1",
+    "pergunta": "Que fração dos membros da Câmara precisa assinar o requerimento de CPI?",
+    "resposta": [
+      "Um terço"
+    ],
+    "fonte": "RICD, art. 35, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c072",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.1",
+    "pergunta": "A CPI tem poderes de investigação próprios de quais autoridades?",
+    "resposta": [
+      "Das autoridades judiciais"
+    ],
+    "fonte": "RICD, art. 35, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c073",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.1",
+    "pergunta": "Onde o fato determinado precisa estar devidamente caracterizado?",
+    "resposta": [
+      "No requerimento de constituição da CPI"
+    ],
+    "fonte": "RICD, art. 35, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c074",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.2",
+    "pergunta": "Se o requerimento de CPI não satisfaz os requisitos regimentais, o que o Presidente da Câmara faz com ele?",
+    "resposta": [
+      "Devolve-o ao Autor"
+    ],
+    "fonte": "RICD, art. 35, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c075",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.2",
+    "pergunta": "Contra a devolução do requerimento de CPI ao Autor, em que prazo cabe recurso ao Plenário?",
+    "resposta": [
+      "Cinco sessões"
+    ],
+    "fonte": "RICD, art. 35, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c076",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.2",
+    "pergunta": "Que Comissão é ouvida no recurso contra a devolução do requerimento de CPI?",
+    "resposta": [
+      "CCJC"
+    ],
+    "fonte": "RICD, art. 35, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c077",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.3",
+    "pergunta": "Qual é o prazo da CPI para concluir os trabalhos, antes de qualquer prorrogação?",
+    "resposta": [
+      "Cento e vinte dias"
+    ],
+    "fonte": "RICD, art. 35, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c078",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.3",
+    "pergunta": "Até quanto o prazo da CPI pode ser prorrogado?",
+    "resposta": [
+      "Até metade do prazo"
+    ],
+    "fonte": "RICD, art. 35, § 3º",
+    "explicacao": "O RICD diz “prorrogável por até metade”. Os “60 dias” e as prorrogações sucessivas até o fim da legislatura (admitidas pelo STF, segundo a aula) são classificação analítica; item que cite o RICD segue o texto literal.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c079",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.3",
+    "pergunta": "Quem delibera a prorrogação do prazo da CPI?",
+    "resposta": [
+      "O Plenário"
+    ],
+    "fonte": "RICD, art. 35, § 3º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c080",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.3",
+    "pergunta": "Durante qual período de interrupção dos trabalhos a CPI também pode funcionar?",
+    "resposta": [
+      "O recesso parlamentar"
+    ],
+    "fonte": "RICD, art. 35, § 3º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c081",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.4",
+    "pergunta": "Com quantas CPIs em funcionamento fica vedada a criação de nova CPI por simples requerimento?",
+    "resposta": [
+      "Pelo menos cinco"
+    ],
+    "fonte": "RICD, art. 35, § 4º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c082",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.4",
+    "pergunta": "Atingido o limite de CPIs simultâneas, por qual espécie de proposição ainda se pode criar nova CPI?",
+    "resposta": [
+      "Projeto de resolução, com quórum de um terço"
+    ],
+    "fonte": "RICD, art. 35, § 4º",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c083",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4",
+    "pergunta": "Como se qualifica o relatório que a CPI apresenta ao termo dos trabalhos?",
+    "resposta": [
+      "Relatório circunstanciado, com suas conclusões"
+    ],
+    "fonte": "RICD, art. 37, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c084",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.1",
+    "pergunta": "Em que caso a CPI não pode estipular prazo, sob as penas da lei, para providência ou diligência?",
+    "resposta": [
+      "Quando for da alçada de autoridade judiciária"
+    ],
+    "fonte": "RICD, art. 36, V",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c085",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.1",
+    "pergunta": "De que modo a CPI inquire testemunhas?",
+    "resposta": [
+      "Sob compromisso"
+    ],
+    "fonte": "RICD, art. 36, II",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c086",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.1",
+    "pergunta": "Quando são diversos os fatos inter-relacionados objeto do inquérito, o que a CPI pode fazer antes de terminar toda a investigação?",
+    "resposta": [
+      "Dizer em separado sobre cada fato"
+    ],
+    "fonte": "RICD, art. 36, VI",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c087",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.2",
+    "pergunta": "Que código as CPIs aplicam subsidiariamente?",
+    "resposta": [
+      "Código de Processo Penal"
+    ],
+    "fonte": "RICD, art. 36, parágrafo único",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c088",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.3",
+    "pergunta": "A quem se encaminha o relatório da CPI para promover a responsabilidade civil ou criminal?",
+    "resposta": [
+      "Ministério Público",
+      "Advocacia-Geral da União"
+    ],
+    "fonte": "RICD, art. 37, II",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c089",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.3",
+    "pergunta": "Quem faz a remessa do relatório da CPI ao Ministério Público ou AGU, ao Poder Executivo e à CMO e ao TCU?",
+    "resposta": [
+      "O Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 37, parágrafo único",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c090",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.3",
+    "pergunta": "Em quantas sessões o Presidente da Câmara faz a remessa do relatório da CPI aos destinatários externos?",
+    "resposta": [
+      "Cinco sessões"
+    ],
+    "fonte": "RICD, art. 37, parágrafo único",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c091",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.3",
+    "pergunta": "A que Comissão Permanente a CPI envia o relatório para fiscalizar as providências saneadoras do Poder Executivo?",
+    "resposta": [
+      "À que tenha maior pertinência com a matéria"
+    ],
+    "fonte": "RICD, art. 37, IV",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c092",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.3",
+    "pergunta": "Em quantas sessões a indicação oferecida pela CPI à Mesa deve ser incluída em Ordem do Dia?",
+    "resposta": [
+      "Cinco sessões"
+    ],
+    "fonte": "RICD, art. 37, I",
+    "explicacao": "A oração “que será incluída em Ordem do Dia dentro de cinco sessões” está no feminino e parece referir-se à indicação; estender o prazo aos projetos de lei, de decreto legislativo ou de resolução é leitura analítica, não texto expresso.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c093",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.5",
+    "pergunta": "Quem institui as Comissões Externas?",
+    "resposta": [
+      "O Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 38, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c094",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.5",
+    "pergunta": "Em que caso a Comissão Externa fica sujeita à deliberação do Plenário?",
+    "resposta": [
+      "Quando importar ônus para a Casa"
+    ],
+    "fonte": "RICD, art. 38, caput",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c095",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.5",
+    "pergunta": "Qual é o afastamento máximo do Parlamentar em missão autorizada exercida no País?",
+    "resposta": [
+      "Oito sessões"
+    ],
+    "fonte": "RICD, art. 38, parágrafo único",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c096",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.5",
+    "pergunta": "Qual é o afastamento máximo do Parlamentar em missão autorizada desempenhada no exterior?",
+    "resposta": [
+      "Trinta"
+    ],
+    "fonte": "RICD, art. 38, parágrafo único",
+    "explicacao": "O texto diz “oito sessões, se exercida no País, e de trinta, se desempenhada no exterior”: a unidade não é repetida. A aula lê “30 sessões” por elipse (classificação analítica; divergência registrada no mapa). Cuidado com item que diga “30 dias”.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Comissões Temporárias"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c097",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4",
+    "pergunta": "Quantos Vice-Presidentes tem cada Comissão?",
+    "resposta": [
+      "Três"
+    ],
+    "fonte": "RICD, art. 39, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c098",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4",
+    "pergunta": "Quem declara a perda do lugar do Deputado que falta às reuniões da Comissão?",
+    "resposta": [
+      "O Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 45, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c099",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4",
+    "pergunta": "Quem designa o substituto de membro cuja ausência prejudica os trabalhos da Comissão?",
+    "resposta": [
+      "O Presidente da Câmara, por indicação do Líder"
+    ],
+    "fonte": "RICD, art. 44, § 1º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c100",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4",
+    "pergunta": "Quem convoca as Comissões Permanentes para instalação e eleição da sua direção?",
+    "resposta": [
+      "O Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 39, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c101",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4",
+    "pergunta": "Na ausência de todos os Vice-Presidentes, quem substitui o Presidente de Comissão em seus impedimentos?",
+    "resposta": [
+      "O membro mais idoso, dentre os de maior número de legislaturas"
+    ],
+    "fonte": "RICD, art. 40, caput",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c102",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1",
+    "pergunta": "Por quem são eleitos o Presidente e os Vice-Presidentes de Comissão?",
+    "resposta": [
+      "Por seus pares (os membros da Comissão)"
+    ],
+    "fonte": "RICD, art. 39, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c103",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.1",
+    "pergunta": "Até quando vai o mandato do Presidente de Comissão?",
+    "resposta": [
+      "Até a posse dos novos componentes eleitos no ano subsequente"
+    ],
+    "fonte": "RICD, art. 39, caput",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c104",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.1",
+    "pergunta": "Qual vedação do art. 39, caput, recai sobre a escolha do Presidente e dos Vice-Presidentes de Comissão para o período seguinte?",
+    "resposta": [
+      "Vedada a reeleição"
+    ],
+    "fonte": "RICD, art. 39, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c105",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.2",
+    "pergunta": "Até quantas sessões depois de constituídas as Comissões Permanentes devem reunir-se para instalação e eleição?",
+    "resposta": [
+      "Até cinco sessões"
+    ],
+    "fonte": "RICD, art. 39, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c106",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.2",
+    "pergunta": "Em que ordem se aplicam os critérios para designar Primeiro, Segundo e Terceiro Vice-Presidentes?",
+    "resposta": [
+      "1º legenda partidária do Presidente",
+      "2º ordem decrescente da votação obtida"
+    ],
+    "fonte": "RICD, art. 39, § 2º, I e II",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=3",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c107",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.3",
+    "pergunta": "Na reunião de eleição de Presidente e Vice-Presidentes de uma Comissão, quem a preside quando o antigo ocupante da Presidência foi reeleito Deputado ou segue no exercício do mandato parlamentar?",
+    "resposta": [
+      "O último Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 39, § 4º",
+    "explicacao": "O “mandato” do § 4º é o mandato parlamentar (“reeleito Deputado ou ... no exercício do mandato”), e não o mandato na Presidência da Comissão. Na falta dele, preside o Deputado mais idoso, dentre os de maior número de legislaturas.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c108",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.3",
+    "pergunta": "Que membro da Comissão não pode ser eleito Presidente ou Vice-Presidente dela?",
+    "resposta": [
+      "O suplente"
+    ],
+    "fonte": "RICD, art. 39, § 5º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c109",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.3",
+    "pergunta": "Na falta do último Presidente da Comissão, quem preside a reunião de eleição?",
+    "resposta": [
+      "O Deputado mais idoso, dentre os de maior número de legislaturas"
+    ],
+    "fonte": "RICD, art. 39, § 4º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c110",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.2",
+    "pergunta": "Faltando dois meses para o término do mandato, vaga o cargo de Presidente de Comissão. Como o cargo é provido?",
+    "resposta": [
+      "Sem nova eleição: assume o Vice-Presidente, na sequência ordinal"
+    ],
+    "fonte": "RICD, art. 40, § 1º e caput",
+    "explicacao": "Nova eleição só há se faltarem três meses ou mais; com menos de três meses, aplica-se o caput (Vices em ordem e, na ausência deles, o membro mais idoso de mais legislaturas).",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c111",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.2",
+    "pergunta": "Qual é o efeito da mudança de legenda partidária sobre o cargo de Presidente ou Vice-Presidente de Comissão?",
+    "resposta": [
+      "Perda automática do cargo"
+    ],
+    "fonte": "RICD, art. 40, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c112",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.2",
+    "pergunta": "Nos impedimentos do Presidente de Comissão, quem o substitui em primeiro lugar?",
+    "resposta": [
+      "Os Vice-Presidentes, na sequência ordinal"
+    ],
+    "fonte": "RICD, art. 40, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c113",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3",
+    "pergunta": "Quem resolve as questões de ordem e reclamações suscitadas na Comissão?",
+    "resposta": [
+      "O Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 41, XVII",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c114",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.1",
+    "pergunta": "Quantas vezes e por quanto tempo, no máximo, o Presidente de Comissão pode suspender a reunião?",
+    "resposta": [
+      "Uma única vez, por até uma hora"
+    ],
+    "fonte": "RICD, art. 41, XXIV",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c115",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.1",
+    "pergunta": "Terminado o prazo de suspensão da reunião de Comissão, qual é a consequência?",
+    "resposta": [
+      "A reunião considera-se encerrada"
+    ],
+    "fonte": "RICD, art. 41, XXIV",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c116",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.1",
+    "pergunta": "Quem designa os Relatores e Relatores-substitutos na Comissão?",
+    "resposta": [
+      "O Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 41, VI",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c117",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.1",
+    "pergunta": "Segundo o art. 41, VI, que circunstância ligada ao comparecimento do Relator permite ao Presidente da Comissão avocar a matéria distribuída a ele?",
+    "resposta": [
+      "As suas faltas (as faltas do Relator)"
+    ],
+    "fonte": "RICD, art. 41, VI",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "explicacao": "O inciso diz “nas suas faltas”, lido como as faltas dos Relatores (inferência pelo contexto). Não confundir com o art. 52, § 3º: esgotado o prazo do Relator, o Presidente também pode avocar ou designar outro membro (c178 e c179).",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c118",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.1",
+    "pergunta": "Com que colegiado os Presidentes das Comissões Permanentes se reúnem, sob a presidência do Presidente da Câmara, para tratar da eficiência do trabalho legislativo?",
+    "resposta": [
+      "O Colégio de Líderes"
+    ],
+    "fonte": "RICD, art. 42, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c119",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.2",
+    "pergunta": "Em que deliberações da Comissão o Presidente dela tem direito a voto?",
+    "resposta": [
+      "Em todas"
+    ],
+    "fonte": "RICD, art. 41, § 1º",
+    "explicacao": "No empate prevalece o voto do Relator (art. 56, § 2º), não o do Presidente. O item real CD 2026 nº 121 diz que o presidente “não vota, salvo se ele for o relator e a votação resultar em empate”; lê-lo como E é classificação analítica, pois o gabarito oficial dos específicos de Analista 2026 não está na pasta.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c120",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.2",
+    "pergunta": "Além de presidir, que duas funções no exame das matérias o Presidente de Comissão pode exercer?",
+    "resposta": [
+      "Relator",
+      "Relator substituto"
+    ],
+    "fonte": "RICD, art. 41, § 1º",
+    "explicacao": "Ele não preside a reunião em que se debata ou vote matéria de que seja Relator (art. 43).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=2",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c121",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.3",
+    "pergunta": "No âmbito do colegiado, que prerrogativas do Presidente da Câmara no Plenário os Presidentes de Comissão também têm?",
+    "resposta": [
+      "As relativas à manutenção da ordem"
+    ],
+    "fonte": "RICD, art. 41, § 2º",
+    "explicacao": "§ 2º acrescido pela RCD 11/2024; a Aula 4 ainda transcreve só o “parágrafo único”. Vale o RICD vigente.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c122",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.3",
+    "pergunta": "Além dos Presidentes de Comissão, que outro presidente de colegiado tem as mesmas prerrogativas de manutenção da ordem do Presidente da Câmara?",
+    "resposta": [
+      "O Presidente do Conselho de Ética e Decoro Parlamentar"
+    ],
+    "fonte": "RICD, art. 41, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c123",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4",
+    "pergunta": "Quem não pode presidir reunião de Comissão em que se debata ou vote determinada matéria?",
+    "resposta": [
+      "O Autor da matéria",
+      "O Relator da matéria"
+    ],
+    "fonte": "RICD, art. 43, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c124",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4.1",
+    "pergunta": "Em que modalidades de relatoria o Autor de proposição fica impedido de relatá-la?",
+    "resposta": [
+      "Relator titular",
+      "Relator substituto",
+      "Relator parcial"
+    ],
+    "fonte": "RICD, art. 43, parágrafo único",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=3",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c125",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4.2",
+    "pergunta": "Quem pode requerer ao Presidente da Câmara a designação de substituto para membro faltoso de Comissão?",
+    "resposta": [
+      "O Presidente da Comissão",
+      "Qualquer Deputado"
+    ],
+    "fonte": "RICD, art. 44, § 1º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c126",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4.2",
+    "pergunta": "Em matéria urgente ou relevante, quem indica outro membro da bancada para substituir o ausente na reunião?",
+    "resposta": [
+      "O Líder, a pedido do Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 44, § 3º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c127",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4.2",
+    "pergunta": "Quando cessa a substituição de membro faltoso de Comissão?",
+    "resposta": [
+      "Quando o titular, ou o suplente preferencial, volta ao exercício"
+    ],
+    "fonte": "RICD, art. 44, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c128",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4.2",
+    "pergunta": "O membro que não puder comparecer à reunião deve comunicar o fato a quem?",
+    "resposta": [
+      "Ao Presidente da Comissão, que publica a escusa em ata"
+    ],
+    "fonte": "RICD, art. 44, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c129",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5",
+    "pergunta": "Além do término do mandato, quais são as outras três causas de vaga em Comissão?",
+    "resposta": [
+      "Renúncia",
+      "Falecimento",
+      "Perda do lugar"
+    ],
+    "fonte": "RICD, art. 45, caput",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c130",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5.1",
+    "pergunta": "A quantas reuniões ordinárias consecutivas o Deputado precisa faltar para perder automaticamente o lugar na Comissão?",
+    "resposta": [
+      "Cinco"
+    ],
+    "fonte": "RICD, art. 45, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c131",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5.1",
+    "pergunta": "Que fração das reuniões, com faltas intercaladas na sessão legislativa, leva à perda do lugar na Comissão?",
+    "resposta": [
+      "Um quarto"
+    ],
+    "fonte": "RICD, art. 45, § 1º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c132",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5.1",
+    "pergunta": "O que afasta a perda do lugar na Comissão por faltas?",
+    "resposta": [
+      "Motivo de força maior, justificado por escrito à Comissão"
+    ],
+    "fonte": "RICD, art. 45, § 1º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c133",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5.1",
+    "pergunta": "Quem comunica ao Presidente da Câmara as faltas que levam à perda do lugar na Comissão?",
+    "resposta": [
+      "O Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 45, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c134",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5.2",
+    "pergunta": "Quando pode voltar à Comissão o Deputado que perdeu o lugar nela?",
+    "resposta": [
+      "Só depois de encerrada a sessão legislativa em que perdeu o lugar"
+    ],
+    "fonte": "RICD, art. 45, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c135",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5.2",
+    "pergunta": "A vaga em Comissão é preenchida pelo Presidente da Câmara, de acordo com a indicação do Líder, no interregno de quantas sessões?",
+    "resposta": [
+      "Três sessões"
+    ],
+    "fonte": "RICD, art. 45, § 3º",
+    "explicacao": "Por indicação do Líder do Partido ou Bloco a que pertence o lugar, ou independentemente dessa comunicação se não for feita naquele prazo (art. 45, § 3º).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Direção, impedimentos e vagas"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c136",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5",
+    "pergunta": "Em que unidade de tempo se contam os prazos das Comissões para examinar as proposições e sobre elas decidir?",
+    "resposta": [
+      "Sessões"
+    ],
+    "fonte": "RICD, art. 52, caput e incs. I a III",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c137",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5",
+    "pergunta": "Qual é a regra de publicidade das reuniões de Comissão?",
+    "resposta": [
+      "São públicas, salvo deliberação em contrário"
+    ],
+    "fonte": "RICD, art. 48, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c138",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5",
+    "pergunta": "Qual é a presença mínima para iniciar os trabalhos de Comissão quando há matéria sujeita a deliberação?",
+    "resposta": [
+      "Metade dos membros"
+    ],
+    "fonte": "RICD, art. 50, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c139",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5",
+    "pergunta": "Qual é o prazo da Comissão para matéria em regime de urgência?",
+    "resposta": [
+      "Cinco sessões"
+    ],
+    "fonte": "RICD, art. 52, I",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c140",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1",
+    "pergunta": "A partir de que hora as Comissões se reúnem ordinariamente?",
+    "resposta": [
+      "Nove horas"
+    ],
+    "fonte": "RICD, art. 46, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c141",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.1",
+    "pergunta": "Em que dias da semana as Comissões se reúnem ordinariamente?",
+    "resposta": [
+      "De terça a quinta-feira"
+    ],
+    "fonte": "RICD, art. 46, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c142",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.1",
+    "pergunta": "Com que momento da sessão da Câmara ou do Congresso a reunião de Comissão, mesmo extraordinária, nunca pode coincidir?",
+    "resposta": [
+      "O horário da Ordem do Dia"
+    ],
+    "fonte": "RICD, art. 46, § 1º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c143",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.1",
+    "pergunta": "Que espécie de Comissão tem ressalvada a convocação de reuniões fora de Brasília?",
+    "resposta": [
+      "Comissão Parlamentar de Inquérito"
+    ],
+    "fonte": "RICD, art. 46, caput",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c144",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.2",
+    "pergunta": "Além da Presidência, de ofício, quem pode provocar a convocação de reunião extraordinária de Comissão?",
+    "resposta": [
+      "Um terço dos membros, por requerimento"
+    ],
+    "fonte": "RICD, art. 46, § 4º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c145",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.2",
+    "pergunta": "Além de dia, hora e local, o que deve constar do aviso de convocação de reunião extraordinária?",
+    "resposta": [
+      "O objeto da reunião"
+    ],
+    "fonte": "RICD, art. 46, § 5º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c146",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.3",
+    "pergunta": "A que se destinam exclusivamente as reuniões das Comissões Permanentes às terças e quartas-feiras?",
+    "resposta": [
+      "Discussão e votação de proposições"
+    ],
+    "fonte": "RICD, art. 46, § 7º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c147",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.3",
+    "pergunta": "Com que antecedência mínima se distribuem os avulsos da pauta da reunião seguinte de Comissão?",
+    "resposta": [
+      "Vinte e quatro horas"
+    ],
+    "fonte": "RICD, art. 47, parágrafo único",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c148",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.3",
+    "pergunta": "Quem organiza a Ordem do Dia das reuniões da Comissão Permanente?",
+    "resposta": [
+      "O Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 47, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c149",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.3",
+    "pergunta": "Em que hipótese as reuniões de terça e quarta das Comissões Permanentes podem tratar de outros assuntos além de discutir e votar proposições?",
+    "resposta": [
+      "Quando não houver matéria pendente de deliberação"
+    ],
+    "fonte": "RICD, art. 46, § 7º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c150",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2",
+    "pergunta": "Quais são os três graus de publicidade das reuniões de Comissão?",
+    "resposta": [
+      "Públicas",
+      "Reservadas",
+      "Secretas"
+    ],
+    "fonte": "RICD, art. 48, caput, §§ 1º e 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c151",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.1",
+    "pergunta": "Sobre que matérias as Comissões devem deliberar em reunião obrigatoriamente secreta?",
+    "resposta": [
+      "Declaração de guerra ou acordo sobre a paz",
+      "Passagem ou permanência de forças estrangeiras no território nacional"
+    ],
+    "fonte": "RICD, art. 48, § 2º, I e II",
+    "explicacao": "O inciso III foi revogado pela Resolução nº 57/1994.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c152",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.1",
+    "pergunta": "Na reunião reservada, além dos membros, quem pode estar presente?",
+    "resposta": [
+      "Funcionários em serviço na Comissão",
+      "Técnicos ou autoridades convidados"
+    ],
+    "fonte": "RICD, art. 48, § 1º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c153",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.1",
+    "pergunta": "A juízo de quem uma reunião de Comissão é reservada?",
+    "resposta": [
+      "Da própria Comissão"
+    ],
+    "fonte": "RICD, art. 48, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c154",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.2",
+    "pergunta": "Quem serve como Secretário e elabora a ata da reunião secreta de Comissão?",
+    "resposta": [
+      "Um membro da Comissão, designado pelo Presidente"
+    ],
+    "fonte": "RICD, art. 48, § 3º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c155",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.2",
+    "pergunta": "Quem pode assistir às reuniões secretas de Comissão?",
+    "resposta": [
+      "Deputados",
+      "Senadores"
+    ],
+    "fonte": "RICD, art. 48, § 4º",
+    "explicacao": "Ministros convocados e testemunhas participam apenas o tempo necessário.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c156",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.2",
+    "pergunta": "Para onde vai a ata da reunião secreta, em invólucro lacrado?",
+    "resposta": [
+      "Para o Arquivo da Câmara"
+    ],
+    "fonte": "RICD, art. 48, § 6º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c157",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.2",
+    "pergunta": "Nas reuniões secretas, sobre que conveniência se delibera preliminarmente quanto aos pareceres nelas assentados?",
+    "resposta": [
+      "Se serão discutidos e votados em reunião pública ou secreta"
+    ],
+    "fonte": "RICD, art. 48, § 5º",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c158",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.2",
+    "pergunta": "Por quanto tempo Ministros de Estado convocados e testemunhas participam de reunião secreta de Comissão?",
+    "resposta": [
+      "Apenas o tempo necessário"
+    ],
+    "fonte": "RICD, art. 48, § 4º",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c159",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3",
+    "pergunta": "Qual é a sequência da reunião de Comissão?",
+    "resposta": [
+      "Ata da reunião anterior",
+      "Expediente",
+      "Ordem do Dia"
+    ],
+    "fonte": "RICD, art. 50, I a III",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=1;E3=3",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=3",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c160",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.1",
+    "pergunta": "Quem dirige os trabalhos da reunião conjunta de Comissões?",
+    "resposta": [
+      "O Presidente mais idoso, dentre os de maior número de legislaturas"
+    ],
+    "fonte": "RICD, art. 49, caput",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c161",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.1",
+    "pergunta": "Quanto do prazo do Relator-Geral cabe aos Relatores-Parciais na reunião conjunta?",
+    "resposta": [
+      "Metade"
+    ],
+    "fonte": "RICD, art. 49, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c162",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.1",
+    "pergunta": "Como se decide que Comissões estudarão uma proposição em reunião conjunta?",
+    "resposta": [
+      "Por acordo dos respectivos Presidentes"
+    ],
+    "fonte": "RICD, art. 49, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c163",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.1",
+    "pergunta": "Em quais duas hipóteses o procedimento de reunião conjunta é adotado?",
+    "resposta": [
+      "Proposição distribuída à Comissão Especial do art. 34, II (matéria de mais de quatro Comissões de mérito)",
+      "Proposição aprovada com emendas por mais de uma Comissão, para harmonizar a redação final"
+    ],
+    "fonte": "RICD, art. 49, § 1º, I e II",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c164",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.2",
+    "pergunta": "Em quais duas hipóteses a Comissão pode iniciar os trabalhos com qualquer número de membros?",
+    "resposta": [
+      "Quando não houver matéria sujeita a deliberação",
+      "Quando a reunião for de conhecimento, exame ou instrução de matéria"
+    ],
+    "fonte": "RICD, art. 50, caput e III, a",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c165",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.2",
+    "pergunta": "Para o quórum de abertura dos trabalhos da Comissão, como se verifica o comparecimento dos Deputados?",
+    "resposta": [
+      "Pela presença na Casa"
+    ],
+    "fonte": "RICD, art. 50, § 2º",
+    "explicacao": "Para o quórum de votação, conta a presença no recinto da reunião.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c166",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.2",
+    "pergunta": "Para o quórum de votação na Comissão, como se verifica o comparecimento dos Deputados?",
+    "resposta": [
+      "Pela presença no recinto onde se realiza a reunião"
+    ],
+    "fonte": "RICD, art. 50, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c167",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.2",
+    "pergunta": "Como participa dos trabalhos e debates o Deputado que não é membro da Comissão?",
+    "resposta": [
+      "Sem direito a voto"
+    ],
+    "fonte": "RICD, art. 50, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c168",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.3",
+    "pergunta": "A requerimento de quem a Comissão pode alterar a ordem dos seus trabalhos?",
+    "resposta": [
+      "De qualquer de seus membros"
+    ],
+    "fonte": "RICD, art. 50, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c169",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.3",
+    "pergunta": "Por qual critério as Comissões Permanentes podem designar previamente Relatores e Relatores substitutos?",
+    "resposta": [
+      "Por assuntos"
+    ],
+    "fonte": "RICD, art. 51",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c170",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.3",
+    "pergunta": "Além de matéria em regime de urgência, prioridade ou tramitação ordinária, que dois eventos autorizam alterar a ordem dos trabalhos da Comissão?",
+    "resposta": [
+      "Comparecimento de Ministro de Estado ou de outra autoridade",
+      "Realização de audiência pública"
+    ],
+    "fonte": "RICD, art. 50, § 1º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c171",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4",
+    "pergunta": "Que parcela do prazo da Comissão o Relator tem para oferecer parecer?",
+    "resposta": [
+      "Metade"
+    ],
+    "fonte": "RICD, art. 52, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c172",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.1",
+    "pergunta": "Qual é o prazo da Comissão para matéria em regime de prioridade?",
+    "resposta": [
+      "Dez sessões"
+    ],
+    "fonte": "RICD, art. 52, II",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c173",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.1",
+    "pergunta": "Qual é o prazo da Comissão para matéria em tramitação ordinária?",
+    "resposta": [
+      "Quarenta sessões"
+    ],
+    "fonte": "RICD, art. 52, III",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c174",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.1",
+    "pergunta": "Qual é o prazo das Comissões para as emendas apresentadas no Plenário da Câmara?",
+    "resposta": [
+      "O mesmo da proposição principal, correndo em conjunto para todas as Comissões"
+    ],
+    "fonte": "RICD, art. 52, IV",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c175",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.2",
+    "pergunta": "Em que regime de tramitação o prazo do Relator não pode ser prorrogado?",
+    "resposta": [
+      "Urgência"
+    ],
+    "fonte": "RICD, art. 52, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c176",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.2",
+    "pergunta": "Quem concede a prorrogação do prazo do Relator?",
+    "resposta": [
+      "O Presidente da Comissão, a requerimento fundamentado do Relator"
+    ],
+    "fonte": "RICD, art. 52, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c177",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.2",
+    "pergunta": "Segundo o art. 52, § 2º, até quanto o Presidente da Comissão pode prorrogar o prazo do Relator, a requerimento fundamentado dele?",
+    "resposta": [
+      "Até metade dos prazos previstos neste artigo"
+    ],
+    "fonte": "RICD, art. 52, § 2º",
+    "explicacao": "Divergência não resolvida: o texto diz “até metade dos prazos previstos neste artigo” (art. 52, I a IV); a Aula 4 (p. 54-55) lê como metade do prazo do Relator e calcula 8 sessões (prioridade) e 30 (ordinária) no total. Esses totais são classificação analítica, não texto do RICD, e não são a resposta deste cartão: a resposta reproduz a redação do § 2º sem adotar nenhuma das duas leituras.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c178",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.2",
+    "pergunta": "Esgotado o prazo do Relator, o art. 52, § 3º, manda o Presidente da Comissão avocar a proposição ou designar outro membro para relatá-la, em prazo improrrogável. Quantas sessões, se a matéria está em regime de prioridade?",
+    "resposta": [
+      "Duas sessões"
+    ],
+    "fonte": "RICD, art. 52, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "explicacao": "O § 3º não diz expressamente a quem se atribui esse prazo (ao ato do Presidente ou a quem relata a proposição avocada ou redistribuída). A Aula 4 (linhas 2734-2737) lê como o prazo para elaborar o parecer depois de esgotado o do Relator (leitura da aula, classificação analítica). Divergência registrada no mapa (r5.4.2).",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c179",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.2",
+    "pergunta": "Esgotado o prazo do Relator, o art. 52, § 3º, manda o Presidente da Comissão avocar a proposição ou designar outro membro para relatá-la, em prazo improrrogável. Quantas sessões, se a matéria tramita em regime ordinário?",
+    "resposta": [
+      "Cinco sessões"
+    ],
+    "fonte": "RICD, art. 52, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "explicacao": "Mesma ressalva do c178: o § 3º não nomeia o sujeito do prazo; a Aula 4 (linhas 2734-2737) o lê como prazo para o parecer após esgotado o do Relator (classificação analítica). Par de contraste com o c178: duas sessões (prioridade) × cinco (ordinário).",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c180",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.3",
+    "pergunta": "Esgotados os prazos, a requerimento de quem a Comissão pode incluir a proposição na pauta da reunião imediata, pendente de parecer?",
+    "resposta": [
+      "Do Autor da proposição"
+    ],
+    "fonte": "RICD, art. 52, § 4º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c181",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.3",
+    "pergunta": "Que fração dos membros da Comissão pode requerer a inclusão de matéria na Ordem do Dia para apreciação imediata?",
+    "resposta": [
+      "Um terço"
+    ],
+    "fonte": "RICD, art. 52, § 5º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c182",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.3",
+    "pergunta": "Que quórum aprova o requerimento de apreciação imediata de matéria na Comissão?",
+    "resposta": [
+      "Maioria absoluta da composição plenária da Comissão"
+    ],
+    "fonte": "RICD, art. 52, § 5º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c183",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.3",
+    "pergunta": "Na apreciação imediata sem parecer, de que forma o Relator designado o profere?",
+    "resposta": [
+      "Oralmente"
+    ],
+    "fonte": "RICD, art. 52, § 5º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=1;E2=3;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c184",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.3",
+    "pergunta": "Esgotados os prazos, quem pode mandar a proposição pendente de parecer à Comissão seguinte ou ao Plenário?",
+    "resposta": [
+      "O Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 52, § 6º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c185",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6",
+    "pergunta": "Que espécie de proposição fica fora da apreciação pelas Comissões de mérito, CFT e CCJC antes do Plenário?",
+    "resposta": [
+      "Requerimentos"
+    ],
+    "fonte": "RICD, art. 53, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c186",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6",
+    "pergunta": "Que fração dos membros da Casa deve assinar o recurso contra a apreciação conclusiva das Comissões?",
+    "resposta": [
+      "Um décimo, pelo menos"
+    ],
+    "fonte": "RICD, art. 58, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c187",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6",
+    "pergunta": "Quem assina a ata lida e aprovada da reunião de Comissão?",
+    "resposta": [
+      "O Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 63, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c188",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6",
+    "pergunta": "Qual Comissão Permanente implementa, em cada sessão legislativa, o PAFC?",
+    "resposta": [
+      "Comissão de Fiscalização Financeira e Controle (CFFC)"
+    ],
+    "fonte": "RICD, art. 61-A, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c189",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6",
+    "pergunta": "Em caso de empate numa deliberação de Comissão, o voto de quem prevalece?",
+    "resposta": [
+      "O do Relator"
+    ],
+    "fonte": "RICD, art. 56, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c190",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1",
+    "pergunta": "Na sequência enumerada no art. 53, em que ordem as Comissões apreciam a proposição antes do Plenário?",
+    "resposta": [
+      "Comissões de mérito",
+      "CFT",
+      "CCJC"
+    ],
+    "fonte": "RICD, art. 53, I a III",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=3",
+    "explicacao": "A ordem decorre da enumeração dos incisos I a III do art. 53; o caput não diz “nesta ordem”.",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c191",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.1",
+    "pergunta": "Que Comissão examina a constitucionalidade, legalidade, juridicidade, regimentalidade e técnica legislativa das proposições?",
+    "resposta": [
+      "CCJC"
+    ],
+    "fonte": "RICD, art. 53, III",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c192",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.1",
+    "pergunta": "Além dos aspectos financeiro e orçamentário, o que a CFT examina, quando for o caso?",
+    "resposta": [
+      "O mérito"
+    ],
+    "fonte": "RICD, art. 53, II",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c193",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.2",
+    "pergunta": "Sobre que aspectos o parecer da CCJC é terminativo?",
+    "resposta": [
+      "Constitucionalidade",
+      "Juridicidade"
+    ],
+    "fonte": "RICD, art. 54, I",
+    "explicacao": "Não inclui legalidade, regimentalidade, técnica legislativa nem mérito.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c194",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.2",
+    "pergunta": "Sobre que aspecto o parecer da CFT é terminativo?",
+    "resposta": [
+      "Adequação financeira ou orçamentária"
+    ],
+    "fonte": "RICD, art. 54, II",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c195",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.2",
+    "pergunta": "Quais são as três Comissões cujo parecer pode ser terminativo?",
+    "resposta": [
+      "CCJC",
+      "CFT",
+      "Comissão Especial de mais de quatro Comissões de mérito"
+    ],
+    "fonte": "RICD, art. 54, I a III",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c196",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.3",
+    "pergunta": "Provida a reclamação, como se considera o parecer de Comissão sobre matéria fora da sua atribuição específica?",
+    "resposta": [
+      "Como não escrito"
+    ],
+    "fonte": "RICD, art. 55, parágrafo único",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c197",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.3",
+    "pergunta": "Até quando deve ser apresentada a reclamação contra parecer emitido fora da competência da Comissão?",
+    "resposta": [
+      "Antes da aprovação definitiva da matéria pelas Comissões ou pelo Plenário"
+    ],
+    "fonte": "RICD, art. 55, parágrafo único",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c198",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2",
+    "pergunta": "Qual órgão discute e vota o parecer e a proposição examinados pelo Relator?",
+    "resposta": [
+      "O Plenário da Comissão"
+    ],
+    "fonte": "RICD, art. 56, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c199",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.1",
+    "pergunta": "Que presença é exigida para as deliberações das Comissões?",
+    "resposta": [
+      "Maioria absoluta dos membros"
+    ],
+    "fonte": "RICD, art. 56, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c200",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.1",
+    "pergunta": "Presente o quórum, quantos votos são necessários para aprovar uma deliberação de Comissão?",
+    "resposta": [
+      "Maioria dos votos"
+    ],
+    "fonte": "RICD, art. 56, § 2º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c201",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.1",
+    "pergunta": "Que ressalva o RICD faz à regra geral de quórum e maioria das deliberações das Comissões?",
+    "resposta": [
+      "Disposição constitucional em contrário"
+    ],
+    "fonte": "RICD, art. 56, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c202",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.2",
+    "pergunta": "Que documentos a Comissão pode mandar arquivar por despacho próprio, publicado na ata?",
+    "resposta": [
+      "Papéis enviados à sua apreciação, exceto proposições"
+    ],
+    "fonte": "RICD, art. 57, V",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c203",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.2",
+    "pergunta": "Quanto ao arquivamento de matéria que aprecia, o que a Comissão pode fazer?",
+    "resposta": [
+      "Sugerir o arquivamento"
+    ],
+    "fonte": "RICD, art. 57, IV",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "explicacao": "Contraste: o inciso V permite às Comissões determinar o arquivamento de papéis enviados à sua apreciação, exceto proposições; para a matéria, o inciso IV diz “sugerir o seu arquivamento”.",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c204",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.2",
+    "pergunta": "Quando diferentes matérias estão num mesmo projeto, o que a Comissão pode fazer com elas?",
+    "resposta": [
+      "Dividi-las em proposições separadas, remetidas à Mesa"
+    ],
+    "fonte": "RICD, art. 57, III",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c205",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.2",
+    "pergunta": "Em matéria distribuída por dependência para tramitação conjunta, sobre que proposições cada Comissão se pronuncia?",
+    "resposta": [
+      "Sobre todas as apensadas"
+    ],
+    "fonte": "RICD, art. 57, I",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c206",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Por quanto tempo podem falar na discussão em Comissão o Autor, o Relator, os demais membros e o Líder?",
+    "resposta": [
+      "Quinze minutos, improrrogáveis"
+    ],
+    "fonte": "RICD, art. 57, VII",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c207",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Por quanto tempo podem falar na discussão em Comissão os Deputados que não a integram?",
+    "resposta": [
+      "Dez minutos"
+    ],
+    "fonte": "RICD, art. 57, VII",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c208",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Depois de quantos oradores se pode requerer o encerramento da discussão em Comissão?",
+    "resposta": [
+      "Dez Deputados"
+    ],
+    "fonte": "RICD, art. 57, VII",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c209",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Encerrada a discussão, de quanto tempo o Relator dispõe para réplica?",
+    "resposta": [
+      "Vinte minutos"
+    ],
+    "fonte": "RICD, art. 57, IX",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c210",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Na votação em Comissão, de quem se colhem primeiro os votos?",
+    "resposta": [
+      "Dos membros titulares presentes"
+    ],
+    "fonte": "RICD, art. 57, IX-A",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c211",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Se o voto do Relator não for adotado, quem redige o parecer vencedor?",
+    "resposta": [
+      "O Relator substituto"
+    ],
+    "fonte": "RICD, art. 57, XII",
+    "explicacao": "O parecer vencedor é redigido até a reunião ordinária seguinte.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c212",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Como se denomina o voto do Relator cujo parecer foi vencido por parecer diverso aceito pela Comissão?",
+    "resposta": [
+      "Voto em separado"
+    ],
+    "fonte": "RICD, art. 57, XIII",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c213",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Como se conta o voto “com restrições” de membro que não expressa em que consiste a divergência?",
+    "resposta": [
+      "Como integralmente favorável"
+    ],
+    "fonte": "RICD, art. 57, XV",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c214",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Como se contam, no parecer, os votos “em separado”?",
+    "resposta": [
+      "Os divergentes das conclusões: como contrários",
+      "Os não divergentes: como favoráveis"
+    ],
+    "fonte": "RICD, art. 57, XIV, b",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c215",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Na votação em Comissão, depois dos titulares presentes, de quem se colhem os votos?",
+    "resposta": [
+      "Dos suplentes dos partidos dos titulares ausentes"
+    ],
+    "fonte": "RICD, art. 57, IX-A",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c216",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+    "pergunta": "Se o Relator substituto também estiver vencido ou ausente, quem redige o parecer vencedor?",
+    "resposta": [
+      "Outro Deputado designado pelo Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 57, XII",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c217",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+    "pergunta": "Por quantas sessões se concede vista ao membro da Comissão que a pede?",
+    "resposta": [
+      "Duas sessões"
+    ],
+    "fonte": "RICD, art. 57, XVI",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c218",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+    "pergunta": "Em que regime de tramitação não se concede vista na Comissão?",
+    "resposta": [
+      "Urgência"
+    ],
+    "fonte": "RICD, art. 57, XVI",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "explicacao": "O art. 57, XVI diz que a vista é concedida “por duas sessões, se não se tratar de matéria em regime de urgência”. A leitura de que não cabe vista na urgência vem da aula (Comissões Parte 2, linhas 3715 e 5813; classificação analítica).",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c219",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+    "pergunta": "Como se concede a vista quando mais de um membro a pede simultaneamente?",
+    "resposta": [
+      "Conjunta, na própria Comissão"
+    ],
+    "fonte": "RICD, art. 57, XVI",
+    "explicacao": "Não se atendem pedidos sucessivos.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c220",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+    "pergunta": "Quem autoriza a irradiação ou gravação dos trabalhos da Comissão?",
+    "resposta": [
+      "O Presidente da Comissão"
+    ],
+    "fonte": "RICD, art. 57, XIX",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c221",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+    "pergunta": "Que prazo o Presidente da Câmara fixa, no apelo, ao membro que retém papéis da Comissão?",
+    "resposta": [
+      "Duas sessões"
+    ],
+    "fonte": "RICD, art. 57, XX, b",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c222",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+    "pergunta": "Vencido sem atendimento o prazo do apelo ao membro que retém papéis, que duas providências o Presidente da Câmara toma?",
+    "resposta": [
+      "Designa substituto na Comissão, por indicação do Líder",
+      "Manda restaurar os autos"
+    ],
+    "fonte": "RICD, art. 57, XX, c",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c223",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+    "pergunta": "Depois de resolvida conclusivamente pelo Presidente da Comissão, a quem vai, em recurso escrito, a questão de ordem sobre ação ou omissão do órgão técnico?",
+    "resposta": [
+      "Ao Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 57, XXI",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c224",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+    "pergunta": "Que efeito o recurso contra a decisão de questão de ordem na Comissão tem sobre o andamento da matéria?",
+    "resposta": [
+      "Nenhum: não suspende o andamento"
+    ],
+    "fonte": "RICD, art. 57, XXI",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c225",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3",
+    "pergunta": "Contra que tipo de apreciação das Comissões cabe o recurso previsto no art. 58, § 2º, I, da CF?",
+    "resposta": [
+      "Apreciação conclusiva"
+    ],
+    "fonte": "RICD, art. 58, caput e § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c226",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.1",
+    "pergunta": "Em quantas sessões, contadas da publicação, cabe recurso contra a apreciação conclusiva?",
+    "resposta": [
+      "Cinco sessões"
+    ],
+    "fonte": "RICD, art. 58, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c227",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.1",
+    "pergunta": "A quem se dirige o recurso contra a apreciação conclusiva das Comissões?",
+    "resposta": [
+      "Ao Presidente da Câmara"
+    ],
+    "fonte": "RICD, art. 58, § 3º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c228",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.1",
+    "pergunta": "O que o recurso contra a apreciação conclusiva deve indicar expressamente?",
+    "resposta": [
+      "O que, da matéria apreciada pelas Comissões, será objeto de deliberação do Plenário"
+    ],
+    "fonte": "RICD, art. 58, § 3º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c229",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.2",
+    "pergunta": "Passado o prazo sem recurso, ou improvido este, quais são os destinos possíveis da matéria?",
+    "resposta": [
+      "Redação final",
+      "Arquivamento"
+    ],
+    "fonte": "RICD, art. 58, § 4º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c230",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.2",
+    "pergunta": "Aprovada a redação final, em que prazo o projeto de lei segue ao Senado ou à Presidência da República?",
+    "resposta": [
+      "Setenta e duas horas"
+    ],
+    "fonte": "RICD, art. 58, § 5º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c231",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.2",
+    "pergunta": "Provido o recurso contra a apreciação conclusiva, para onde vai a proposição?",
+    "resposta": [
+      "À Mesa"
+    ],
+    "fonte": "RICD, art. 59",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c232",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4",
+    "pergunta": "A que tribunal a Comissão pode pedir providências ou informações na fiscalização e controle dos atos do Executivo?",
+    "resposta": [
+      "Tribunal de Contas da União"
+    ],
+    "fonte": "RICD, art. 61, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c233",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.1",
+    "pergunta": "Que esfera da administração o art. 60, II, inclui expressamente entre os atos de gestão administrativa do Poder Executivo sujeitos à fiscalização?",
+    "resposta": [
+      "A administração indireta"
+    ],
+    "fonte": "RICD, art. 60, II",
+    "explicacao": "“Seja qual for a autoridade que os tenha praticado.”",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c234",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.1",
+    "pergunta": "Além do Presidente e do Vice-Presidente da República e dos Ministros de Estado, que três autoridades têm atos sujeitos à fiscalização quando importarem, tipicamente, crime de responsabilidade?",
+    "resposta": [
+      "Ministros do STF",
+      "Procurador-Geral da República",
+      "Advogado-Geral da União"
+    ],
+    "fonte": "RICD, art. 60, III",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=3",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c235",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.2",
+    "pergunta": "Quem pode apresentar à Comissão proposta de fiscalização e controle?",
+    "resposta": [
+      "Qualquer membro ou Deputado"
+    ],
+    "fonte": "RICD, art. 61, I",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c236",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.2",
+    "pergunta": "Após a aprovação do relatório prévio, quem fica encarregado de implementar a proposta de fiscalização?",
+    "resposta": [
+      "O mesmo Relator"
+    ],
+    "fonte": "RICD, art. 61, III",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c237",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.2",
+    "pergunta": "Na fiscalização e controle, qual é o prazo mínimo assinado para atender convocações, informações e requisições?",
+    "resposta": [
+      "Dez dias"
+    ],
+    "fonte": "RICD, art. 61, § 2º",
+    "explicacao": "O texto diz prazos “não inferiores a dez dias”: é piso, não teto.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c238",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.2",
+    "pergunta": "O relatório final da fiscalização e controle segue, no que couber, as regras de qual outro relatório?",
+    "resposta": [
+      "O relatório da CPI"
+    ],
+    "fonte": "RICD, art. 61, IV; art. 37",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "explicacao": "O art. 61, IV remete ao art. 37 (relatório apresentado ao termo dos trabalhos, na subseção da CPI); a identificação com a CPI decorre dessa remissão.",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c239",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.3",
+    "pergunta": "Em quantas sessões, contadas da reinstalação da CFFC, o PAFC deve ser aprovado?",
+    "resposta": [
+      "Até cinco sessões"
+    ],
+    "fonte": "RICD, art. 61-A, caput",
+    "explicacao": "O art. 61-A chama o plano de “Plano Anual de Fiscalização Financeira e Controle”; o art. 32, XI, g, omite “Financeira”.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c240",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.3",
+    "pergunta": "Até quando o RAFC deve ser aprovado?",
+    "resposta": [
+      "Até o fim da sessão legislativa"
+    ],
+    "fonte": "RICD, art. 61-A, § 1º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c241",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.3",
+    "pergunta": "A quem se encaminha o RAFC?",
+    "resposta": [
+      "Tribunal de Contas da União",
+      "Órgão de controle interno do Poder Executivo"
+    ],
+    "fonte": "RICD, art. 61-A, § 2º",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c242",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5",
+    "pergunta": "A que órgão de cada Comissão cabem os serviços de apoio administrativo?",
+    "resposta": [
+      "À sua secretaria"
+    ],
+    "fonte": "RICD, art. 62, caput",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c243",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5.1",
+    "pergunta": "Até quando a secretaria entrega ao Relator o processo da proposição?",
+    "resposta": [
+      "Até o dia seguinte à distribuição"
+    ],
+    "fonte": "RICD, art. 62, parágrafo único, VI",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c244",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5.1",
+    "pergunta": "Em que dia a secretaria informa o Presidente da Comissão sobre o andamento das proposições?",
+    "resposta": [
+      "No último dia de cada mês"
+    ],
+    "fonte": "RICD, art. 62, parágrafo único, IV",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c245",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5.1",
+    "pergunta": "Onde se publica a ata de reunião de Comissão?",
+    "resposta": [
+      "No Diário da Câmara dos Deputados"
+    ],
+    "fonte": "RICD, art. 63, parágrafo único",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c246",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5.2",
+    "pergunta": "Que órgão da Câmara presta consultoria técnico-legislativa e especializada às Comissões?",
+    "resposta": [
+      "O órgão de assessoramento institucional da Câmara"
+    ],
+    "fonte": "RICD, art. 64",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c247",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5.2",
+    "pergunta": "Quem solicita ao órgão de assessoramento institucional da Câmara a assessoria técnico-legislativa ou especializada durante as reuniões da Comissão ou para instruir matérias?",
+    "resposta": [
+      "O Presidente da Comissão, por iniciativa própria ou a pedido do Relator"
+    ],
+    "fonte": "RICD, art. 41, XXIII (em conexão com o art. 64)",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "explicacao": "A atribuição de solicitar a assessoria é do Presidente da Comissão e vem do art. 41, XXIII, e não do art. 64 (nó r6.5.2), que trata do assessoramento em si; o inciso liga os dois dispositivos.",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c248",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.2",
+    "pergunta": "Provido o recurso contra a apreciação conclusiva, a proposição aguarda qual providência para ser apreciada pelo Plenário?",
+    "resposta": [
+      "Inclusão na Ordem do Dia"
+    ],
+    "fonte": "RICD, art. 59",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c249",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5.1",
+    "pergunta": "Em que momento, de preferência, se publica a ata de reunião de Comissão?",
+    "resposta": [
+      "No dia seguinte"
+    ],
+    "fonte": "RICD, art. 63, parágrafo único",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Apreciação, parecer, fiscalização e apoio"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c250",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.2",
+    "pergunta": "Além de a reunião ser pública ou secreta, que outra conveniência se delibera preliminarmente nas reuniões secretas sobre os pareceres nelas assentados?",
+    "resposta": [
+      "Se a votação será por escrutínio secreto"
+    ],
+    "fonte": "RICD, art. 48, § 5º",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Reuniões, trabalhos e prazos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-25-64-c251",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.4",
+    "pergunta": "Que Comissão Permanente recebe sugestões de iniciativa legislativa apresentadas por associações, sindicatos e outras entidades organizadas da sociedade civil?",
+    "resposta": [
+      "Comissão de Legislação Participativa"
+    ],
+    "fonte": "RICD, art. 32, XII, a",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Subcomissões, Turmas e campos temáticos"
+  }
 ]

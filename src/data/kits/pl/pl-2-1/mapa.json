@@ -1,55 +1,1612 @@
 {
- "topico": "pl-2-1",
- "materia": "pl",
- "centro": "📜 2.1 Regime de urgência no RICD (arts. 152 a 157)",
- "ramos": [
-  {
-   "id": "kit-arr-pl-2-1-r1",
-   "cor": 1,
-   "t": "Conceito de urgência e requisitos indispensáveis (art. 152)",
-   "n": "dispensa de exigências, interstícios e formalidades · não dispensa: publicação/distribuição, pareceres, quorum",
-   "x": {
-    "e": "Art. 152 do RICD: urgência é a dispensa de exigências, interstícios ou formalidades regimentais para que a proposição seja de logo considerada, até sua decisão final. A dispensa não é total: permanecem (§ 1º) a publicação e distribuição da proposição principal e das acessórias, os pareceres das comissões ou de relator designado e o quorum para deliberação.",
-    "ex": "Urgência encurta o caminho, mas o parecer continua: pode ser verbal.",
-    "trap": "Dizer que a urgência dispensa os pareceres, ou listar 'discussão do Plenário' como requisito indispensável (o requerimento de urgência nem tem discussão).",
-    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
-   }
-  },
-  {
-   "id": "kit-arr-pl-2-1-r2",
-   "cor": 2,
-   "t": "Legitimados e limite de matérias (art. 154)",
-   "n": "2/3 da Mesa (matéria sua) · 1/3 dos membros ou Líderes · 2/3 da comissão de mérito · máx. duas matérias",
-   "x": {
-    "e": "Art. 154 do RICD: o requerimento de urgência pode ser apresentado por dois terços dos membros da Mesa, em matéria de sua competência; por um terço dos membros da Câmara, ou Líderes que representem esse número; ou por dois terços dos membros da comissão competente para o mérito. O requerimento não tem discussão, e, havendo duas matérias em urgência por requerimento aprovado, não se vota outro (§ 2º).",
-    "ex": "Líderes somando um terço da Casa podem pedir urgência.",
-    "trap": "Trocar 'um terço' por 'um décimo' ou por 'maioria absoluta'. Um terço é do art. 154; maioria absoluta é do art. 155.",
-    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
-   }
-  },
-  {
-   "id": "kit-arr-pl-2-1-r3",
-   "cor": 3,
-   "t": "Urgência do art. 155",
-   "n": "relevante e inadiável interesse nacional · maioria absoluta · inclusão automática na Ordem do Dia · sem o limite do art. 154 § 2º",
-   "x": {
-    "e": "Art. 155: a matéria de relevante e inadiável interesse nacional pode ser incluída automaticamente na Ordem do Dia, ainda que iniciada a sessão, a requerimento da maioria absoluta da composição da Câmara, ou de Líderes que representem esse número, aprovado pela maioria absoluta. Esse limite de duas matérias do art. 154, § 2º, não o alcança.",
-    "ex": "Matéria de interesse nacional entra na Ordem do Dia no mesmo dia por requerimento da maioria absoluta.",
-    "trap": "Trocar um terço por maioria absoluta (ou o contrário). Trocar relevante e inadiável interesse nacional por outro critério. Aplicar ao art. 155 o limite de duas matérias.",
-    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
-   }
-  },
-  {
-   "id": "kit-arr-pl-2-1-r4",
-   "cor": 4,
-   "t": "Apreciação da matéria urgente (art. 157)",
-   "n": "sessão imediata · 1º lugar na Ordem do Dia · sem parecer: prazo conjunto até 2 sessões · relator designado dá parecer verbal",
-   "x": {
-    "e": "Aprovada a urgência, a matéria entra em discussão na sessão imediata, em primeiro lugar na Ordem do Dia. Sem parecer, as comissões podem pedir prazo conjunto de até duas sessões; findo esse prazo, o Presidente designa relator, que oferece parecer verbal (art. 157, §§ 1º e 2º).",
-    "ex": "Matéria sem parecer: duas sessões de prazo, depois relator em Plenário com parecer verbal.",
-    "trap": "Falar em 'cinco sessões ordinárias' e em parecer escrito do relator e voto da comissão como etapa obrigatória prévia.",
-    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
-   }
+  "topico": "pl-2-1",
+  "materia": "pl",
+  "centro": "📜 2.1 Regime de urgência no RICD (arts. 152 a 157)",
+  "ramos": [
+    {
+      "id": "kit-arr-pl-2-1-r1",
+      "cor": 1,
+      "t": "Conceito de urgência e requisitos indispensáveis (art. 152)",
+      "n": "dispensa de exigências, interstícios e formalidades · não dispensa: publicação/distribuição, pareceres, quorum",
+      "x": {
+        "e": "Art. 152 do RICD: urgência é a dispensa de exigências, interstícios ou formalidades regimentais para que a proposição seja de logo considerada, até sua decisão final. A dispensa não é total: permanecem (§ 1º) a publicação e distribuição da proposição principal e das acessórias, os pareceres das comissões ou de relator designado e o quorum para deliberação.",
+        "ex": "Urgência encurta o caminho, mas o parecer continua: pode ser verbal.",
+        "trap": "Dizer que a urgência dispensa os pareceres, ou listar 'discussão do Plenário' como requisito indispensável (o requerimento de urgência nem tem discussão).",
+        "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
+      }
+    },
+    {
+      "id": "kit-arr-pl-2-1-r2",
+      "cor": 2,
+      "t": "Legitimados e limite de matérias (art. 154)",
+      "n": "2/3 da Mesa (matéria sua) · 1/3 dos membros ou Líderes · 2/3 da comissão de mérito · máx. duas matérias",
+      "x": {
+        "e": "Art. 154 do RICD: o requerimento de urgência pode ser apresentado por dois terços dos membros da Mesa, em matéria de sua competência; por um terço dos membros da Câmara, ou Líderes que representem esse número; ou por dois terços dos membros da comissão competente para o mérito. O requerimento não tem discussão, e, havendo duas matérias em urgência por requerimento aprovado, não se vota outro (§ 2º).",
+        "ex": "Líderes somando um terço da Casa podem pedir urgência.",
+        "trap": "Trocar 'um terço' por 'um décimo' ou por 'maioria absoluta'. Um terço é do art. 154; maioria absoluta é do art. 155.",
+        "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
+      }
+    },
+    {
+      "id": "kit-arr-pl-2-1-r3",
+      "cor": 3,
+      "t": "Urgência do art. 155",
+      "n": "relevante e inadiável interesse nacional · maioria absoluta · inclusão automática na Ordem do Dia · sem o limite do art. 154 § 2º",
+      "x": {
+        "e": "Art. 155: a matéria de relevante e inadiável interesse nacional pode ser incluída automaticamente na Ordem do Dia, ainda que iniciada a sessão, a requerimento da maioria absoluta da composição da Câmara, ou de Líderes que representem esse número, aprovado pela maioria absoluta. Esse limite de duas matérias do art. 154, § 2º, não o alcança.",
+        "ex": "Matéria de interesse nacional entra na Ordem do Dia no mesmo dia por requerimento da maioria absoluta.",
+        "trap": "Trocar um terço por maioria absoluta (ou o contrário). Trocar relevante e inadiável interesse nacional por outro critério. Aplicar ao art. 155 o limite de duas matérias.",
+        "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
+      }
+    },
+    {
+      "id": "kit-arr-pl-2-1-r4",
+      "cor": 4,
+      "t": "Apreciação da matéria urgente (art. 157)",
+      "n": "sessão imediata · 1º lugar na Ordem do Dia · sem parecer: prazo conjunto até 2 sessões · relator designado dá parecer verbal",
+      "x": {
+        "e": "Aprovada a urgência, a matéria entra em discussão na sessão imediata, em primeiro lugar na Ordem do Dia. Sem parecer, as comissões podem pedir prazo conjunto de até duas sessões; findo esse prazo, o Presidente designa relator, que oferece parecer verbal (art. 157, §§ 1º e 2º).",
+        "ex": "Matéria sem parecer: duas sessões de prazo, depois relator em Plenário com parecer verbal.",
+        "trap": "Falar em 'cinco sessões ordinárias' e em parecer escrito do relator e voto da comissão como etapa obrigatória prévia.",
+        "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)"
+      }
+    },
+    {
+      "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1",
+      "cor": 1,
+      "t": "Composição das Comissões Permanentes",
+      "n": "Mesa fixa número e distribui vagas; quociente partidário; Líderes indicam nomes",
+      "conceito": "Como se define quantos membros cada Comissão Permanente tem, como as vagas se repartem entre partidos e blocos e como os nomes chegam à Presidência.",
+      "refs": [
+        "RICD, art. 25",
+        "RICD, art. 26",
+        "RICD, art. 27",
+        "RICD, art. 28"
+      ],
+      "srcLinhas": "RICD txt, linhas 1363-1444",
+      "x": {
+        "e": "Bloco que mostra como nasce a composição de uma Comissão Permanente, em quatro elos encadeados: a Mesa fixa quantos membros efetivos (titulares) cada uma tem (art. 25); a Mesa distribui as vagas entre Partidos e Blocos Parlamentares e a distribuição vale por toda a legislatura (art. 26); a regra do quociente partidário calcula quantos lugares cabem a cada bancada (art. 27); e os Líderes comunicam os nomes à Presidência (art. 28). Cada elo tem órgão, prazo e limite próprios, e é nessa troca de órgão, prazo ou número que a banca costuma armar a pegadinha.",
+        "trap": "Embaralhar quem faz o quê: tamanho e distribuição das vagas são da Mesa; os nomes são dos Líderes; a designação de ofício, quando o Líder se omite, é do Presidente da Câmara.",
+        "src": "RICD, arts. 25 a 28 (RICD txt, linhas 1363-1444); Aula 3 (Prof. André Alencar), complementar"
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1",
+          "t": "Número de membros por comissão",
+          "n": "Ato da Mesa, ouvido o Colégio de Líderes; entre 3,5% e 13% dos Deputados",
+          "conceito": "Quem fixa o tamanho das Comissões Permanentes, quando, e quais os limites mínimo, máximo e total.",
+          "refs": [
+            "RICD, art. 25, caput e §§ 1º a 3º"
+          ],
+          "x": {
+            "e": "O art. 25 responde a três perguntas: quem fixa o tamanho das Comissões Permanentes (a Mesa, por ato, ouvido o Colégio de Líderes), quando (no início dos trabalhos de cada legislatura) e dentro de quais limites (cada comissão tem entre 3,5/100 e 13/100 do total de Deputados, e a soma das vagas não passa da composição da Câmara sem a Mesa). “Membro efetivo” é o titular, em contraste com o suplente.",
+            "src": "RICD, art. 25, caput e §§ 1º a 3º (RICD txt, linhas 1363-1374)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1.1",
+              "t": "Fixação por ato da Mesa",
+              "n": "Ouvido o Colégio de Líderes, no início dos trabalhos de cada legislatura",
+              "conceito": "O número de membros efetivos é fixado pela Mesa, após ouvir o Colégio de Líderes, uma vez por legislatura, levando em conta a composição da Casa e a proporcionalidade.",
+              "refs": [
+                "RICD, art. 25, caput",
+                "RICD, art. 25, § 1º"
+              ],
+              "trap": "Item real CD 2026 nº 97 (Cebraspe) atribui à Mesa fixar o número 'no início da primeira e da terceira sessões legislativas'; o art. 25 diz 'no início dos trabalhos de cada legislatura'. Gabarito oficial não localizado na pasta: a leitura de que o item é E é classificação analítica.",
+              "x": {
+                "e": "A fixação é feita por “ato da Mesa” (incremento: glosa de que se trata de decisão do órgão diretor da Casa, tomada sem votação do Plenário; o RICD só diz “ato da Mesa”), depois de “ouvido” o Colégio de Líderes (consultado antes; o texto não diz que a Mesa fica obrigada a seguir a opinião deles). Vale “no início dos trabalhos de cada legislatura” (redação da Resolução nº 34/2005, em vigor desde 1º/2/2007), e o § 1º manda levar em conta a composição da Casa em face do número de Comissões, para permitir a proporcionalidade partidária. Incremento: legislatura é o período de quatro anos (CF, art. 44, parágrafo único), formado por quatro sessões legislativas anuais.",
+                "trap": "Item real CD 2026 nº 97 (Cebraspe, aplicação 08/03/2026): “Cabe à mesa da Câmara fixar, no início da primeira e da terceira sessões legislativas da legislatura, ouvido o colégio de líderes, o número de deputados por partido ou bloco parlamentar em cada comissão permanente.” O item mistura dois atos: o número de membros de cada comissão (art. 25: início dos trabalhos de cada legislatura) e a distribuição das vagas entre Partidos e Blocos (art. 26: organizada logo após a fixação e mantida durante toda a legislatura); o marco “primeira e terceira sessões legislativas” não consta de nenhum dos dois. Classificação analítica: o item se lê como E. O gabarito oficial dos específicos de Analista 2026 não está na pasta.",
+                "src": "RICD, art. 25, caput e § 1º (RICD txt, linhas 1363-1374)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.1.2",
+              "t": "Limites individual e total de vagas",
+              "n": "Máximo 13/100 e mínimo 3,5/100 dos Deputados; soma ≤ composição da Câmara sem a Mesa",
+              "conceito": "Nenhuma comissão tem mais de treze centésimos nem menos de três e meio centésimos do total de Deputados (fração desprezada), e o total de vagas não excede a composição da Câmara, sem contar os membros da Mesa.",
+              "refs": [
+                "RICD, art. 25, § 2º",
+                "RICD, art. 25, § 3º"
+              ],
+              "refsAula": [
+                "Aula 3, p. 18/124 (17 a 66 membros)",
+                "Aula 3, p. 32/124 (506 vagas)"
+              ],
+              "trap": "Trocar os percentuais, arredondar a fração para cima ou esquecer que a Mesa fica fora do total. Os números 17 a 66 membros e 506 vagas são cálculo da aula (513 Deputados), não texto do RICD.",
+              "x": {
+                "e": "“Desprezando-se a fração” quer dizer que se calcula a porcentagem sobre o total de Deputados e se descarta a parte decimal, sem arredondar para cima. O limite individual é de no máximo treze centésimos (13%) e no mínimo três e meio centésimos (3,5%) do total de Deputados (§ 2º, redação da Resolução nº 1/2015); o limite coletivo é que a soma de todas as vagas nas Comissões não exceda a composição da Câmara, “não computados os membros da Mesa” (§ 3º). Classificação analítica (aula): com 513 Deputados, isso dá de 17 a 66 membros por comissão e 506 vagas (513 menos 7 da Mesa); esses números são cálculo da aula, não texto do RICD.",
+                "trap": "Trocar os percentuais, arredondar a fração para cima ou esquecer que a Mesa fica fora do total de vagas. Os números 17 a 66 membros e 506 vagas são cálculo da aula (513 Deputados), não texto do RICD; item que os use deve dizer a premissa dos 513 (classificação analítica).",
+                "src": "RICD, art. 25, §§ 2º e 3º (RICD txt, linhas 1363-1374); Aula 3, p. 18/124 (17 a 66 membros) e p. 32/124 (506 vagas)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2",
+          "t": "Distribuição de vagas e titularidade",
+          "n": "Mesa distribui e mantém na legislatura; suplentes iguais aos efetivos; uma titularidade",
+          "conceito": "Como as vagas fixadas são repartidas entre partidos e blocos, quanto tempo valem e quantas comissões o Deputado pode integrar como titular.",
+          "refs": [
+            "RICD, art. 26, caput e §§ 1º a 4º"
+          ],
+          "x": {
+            "e": "O art. 26 trata do que acontece depois que o tamanho está fixado: a Mesa distribui as vagas entre Partidos e Blocos (caput), cada bancada ganha tantos suplentes quantos titulares (§ 1º), ninguém é titular de mais de uma Comissão Permanente salvo nas ressalvadas (§ 2º), todo Deputado fora da Mesa tem direito a pelo menos uma titularidade (§ 3º) e mudança de filiação não mexe nas vagas (§ 4º). É o ponto do RICD em que se mistura regra coletiva (bancadas) e regra individual (Deputado).",
+            "src": "RICD, art. 26, caput e §§ 1º a 4º (RICD txt, linhas 1375-1398)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.1",
+              "t": "Distribuição fixa durante a legislatura",
+              "n": "Mesa organiza logo após a fixação; troca de filiação não altera; suplentes = efetivos",
+              "conceito": "A distribuição das vagas é feita pela Mesa e mantida por toda a legislatura, pelo resultado das eleições; mudanças de filiação não a modificam; cada partido ou bloco tem tantos suplentes quantos efetivos.",
+              "refs": [
+                "RICD, art. 26, caput",
+                "RICD, art. 26, § 1º",
+                "RICD, art. 26, § 4º"
+              ],
+              "trap": "Dizer que a mudança de filiação partidária recalcula as vagas da bancada na comissão.",
+              "x": {
+                "e": "“Distribuição” é a repartição das vagas de cada comissão entre os Partidos e Blocos; a Mesa a organiza “logo após a fixação da respectiva composição numérica” e ela é “mantida durante toda a legislatura”. Pelo § 4º, a mudança de filiação partidária não altera a composição das Comissões, porque o número de vagas de cada representação é fixado pelo resultado final das eleições. “Suplente” é o membro que substitui o titular; pelo § 1º, cada Partido ou Bloco tem em cada Comissão tantos suplentes quantos titulares.",
+                "ex": "Se um Deputado deixa o partido A para o partido B no meio da legislatura, o número de vagas de A e B na comissão permanece o mesmo (art. 26, § 4º); o que muda é a situação individual dele: o art. 23, parágrafo único (fora do recorte), diz que quem se desvincula da bancada perde a vaga que ocupava em razão dela.",
+                "trap": "Dizer que a mudança de filiação partidária recalcula as vagas da bancada na comissão, ou que a distribuição é refeita a cada sessão legislativa. O art. 26 fixa pelo resultado final das eleições e mantém durante toda a legislatura (ver também o item real CD 2026 nº 97 em r1.1.1).",
+                "src": "RICD, art. 26, caput e §§ 1º e 4º (RICD txt, linhas 1375-1398); contraste: art. 23, parágrafo único (fora do recorte 25-64)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.2",
+              "t": "Uma só comissão como titular",
+              "n": "Vedada segunda titularidade, salvo as 16 comissões ressalvadas no § 2º",
+              "conceito": "O Deputado só pode ser titular de uma Comissão Permanente, exceto nas comissões listadas no art. 26, § 2º (Legislação Participativa, Segurança Pública, Cultura, Pessoas com Deficiência, Direitos Humanos, Esporte, Meio Ambiente, Relações Exteriores, Turismo, Integração Nacional, Amazônia, Comunicação, Mulher, Pessoa Idosa, Desenvolvimento Econômico, Administração e Serviço Público).",
+              "refs": [
+                "RICD, art. 26, § 2º"
+              ],
+              "refsAula": [
+                "Aula 3, p. 30/124 e 32/124 (16 cumulativas × 14 não cumulativas)"
+              ],
+              "trap": "Pôr CCJC, CFT ou CFFC na lista de ressalvas. A divisão '16 cumulativas e 14 não cumulativas' é contagem da aula (classificação analítica), o RICD só lista as ressalvadas.",
+              "x": {
+                "e": "A regra é a titularidade única: nenhum Deputado pode ser titular de mais de uma Comissão Permanente. A ressalva é uma lista fechada de 16 comissões (§ 2º, redação da Resolução nº 1/2023): Legislação Participativa; Segurança Pública e Combate ao Crime Organizado; Cultura; Defesa dos Direitos das Pessoas com Deficiência; Direitos Humanos, Minorias e Igualdade Racial; Esporte; Meio Ambiente e Desenvolvimento Sustentável; Relações Exteriores e de Defesa Nacional; Turismo; Integração Nacional e Desenvolvimento Regional; Amazônia e dos Povos Originários e Tradicionais; Comunicação; Defesa dos Direitos da Mulher; Defesa dos Direitos da Pessoa Idosa; Desenvolvimento Econômico; Administração e Serviço Público. As expressões “cumulativas” (as 16) e “não cumulativas” (as outras 14) são da aula (classificação analítica); o RICD só lista as ressalvadas.",
+                "trap": "Pôr CCJC, CFT ou CFFC na lista de ressalvas (elas não estão no § 2º). A divisão “16 cumulativas e 14 não cumulativas” é contagem da aula (30 comissões menos as 16 ressalvadas), classificação analítica; o RICD não usa esses rótulos.",
+                "src": "RICD, art. 26, § 2º (RICD txt, linhas 1375-1398); Aula 3, p. 30/124 e 32/124 (16 cumulativas × 14 não cumulativas)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.2.3",
+              "t": "Garantia de ao menos uma titularidade",
+              "n": "Assegurada a todo Deputado, salvo membro da Mesa, mesmo sem legenda",
+              "conceito": "Todo Deputado que não seja da Mesa tem direito de ser titular de pelo menos uma comissão, ainda que sem partido ou sem lugar pela proporcionalidade.",
+              "refs": [
+                "RICD, art. 26, § 3º"
+              ],
+              "x": {
+                "e": "É uma garantia individual: todo Deputado que não seja membro da Mesa tem sempre assegurado o direito de ser titular de pelo menos uma Comissão, mesmo que não tenha partido (“sem legenda partidária”) ou que seu partido não alcance vaga pelo cálculo da proporcionalidade (o que ocorre quando o quociente não chega a um lugar). A Mesa fica de fora porque seus membros não entram na conta das vagas (art. 25, § 3º).",
+                "trap": "Esquecer a exceção dos membros da Mesa, ou restringir a garantia a Deputados filiados a partido com vaga pela proporcionalidade (classificação analítica).",
+                "src": "RICD, art. 26, § 3º (RICD txt, linhas 1375-1398)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3",
+          "t": "Proporcionalidade e quociente partidário",
+          "n": "Bancada ÷ (membros da Câmara ÷ membros da comissão); sobras pelas maiores frações",
+          "conceito": "O cálculo que transforma o tamanho da bancada em lugares na comissão e as regras para quem fica sem lugar.",
+          "refs": [
+            "RICD, art. 27, caput e §§ 1º a 3º"
+          ],
+          "x": {
+            "e": "O art. 27 é a conta que transforma o tamanho da bancada em lugares na comissão: o caput dá a regra do quociente partidário (parte inteira); o § 1º reparte as sobras pelas maiores frações; o § 2º dá opção a quem ficou sem lugar suficiente e fixa as preferências; o § 3º recalcula a proporcionalidade descontando as vagas preenchidas por opção. A lógica é proporcional: quanto maior a bancada, mais lugares, com critérios de desempate e de compensação para os pequenos.",
+            "src": "RICD, art. 27, caput e §§ 1º a 3º (RICD txt, linhas 1400-1431)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.1",
+              "t": "Quociente partidário",
+              "n": "Inteiro da divisão dá os lugares a que a bancada concorre",
+              "conceito": "Divide-se o número de membros do partido ou bloco pelo quociente entre membros da Câmara e membros da comissão; a parte inteira é o quociente partidário.",
+              "refs": [
+                "RICD, art. 27, caput"
+              ],
+              "x": {
+                "e": "Divide-se o número de membros do Partido ou Bloco (aferido na forma do art. 8º, § 4º) pelo quociente entre o número de membros da Câmara e o da Comissão; a parte inteira do resultado é o “quociente partidário” e indica quantos lugares a bancada “poderá concorrer” na comissão. O divisor (membros da Câmara ÷ membros da Comissão) mede quantos Deputados “valem” um lugar.",
+                "ex": "Exemplo ilustrativo (incremento; números inventados para a conta, não do RICD): Câmara com 513 e comissão com 41 membros dão divisor de 12,51 Deputados por lugar; um bloco de 100 Deputados faz 100 ÷ 12,51 = 7,99, e o quociente partidário é 7, ficando a fração 0,99 para as sobras.",
+                "src": "RICD, art. 27, caput (RICD txt, linhas 1400-1431)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.2",
+              "t": "Sobras pelas maiores frações",
+              "n": "Vagas restantes vão às frações do quociente, da maior para a menor",
+              "conceito": "Depois de aplicados os inteiros, as vagas que sobram são distribuídas pelas frações do quociente partidário, da maior para a menor.",
+              "refs": [
+                "RICD, art. 27, § 1º"
+              ],
+              "x": {
+                "e": "“Sobras” são as vagas que restam depois de cada Partido ou Bloco receber seus lugares inteiros. Elas vão às bancadas na ordem decrescente das frações do quociente partidário, “da maior para a menor”; a fração é o que sobrou depois do inteiro (no exemplo do nó anterior, 0,99).",
+                "src": "RICD, art. 27, § 1º (RICD txt, linhas 1400-1431)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.3.3",
+              "t": "Opção de quem ficou sem lugar",
+              "n": "48 horas para optar; maior quociente prefere; depois os sem legenda; recálculo",
+              "conceito": "Partido, bloco ou Deputado sem lugar suficiente opta por comissão em que não esteja representado, com prazo de 48 horas, preferências fixadas e recálculo da proporcionalidade descontando as vagas preenchidas por opção.",
+              "refs": [
+                "RICD, art. 27, § 2º, incs. I a VI",
+                "RICD, art. 27, § 3º"
+              ],
+              "trap": "Desempate entre Deputados optantes pela mesma comissão: o mais idoso dentre os de maior número de legislaturas (não o mais votado). Segunda vaga por opção só depois de preenchida uma primeira em todas as outras.",
+              "x": {
+                "e": "Se, depois do caput e do § 1º, um Partido ou Bloco ficar sem lugares suficientes para a sua bancada, ou houver Deputado sem legenda, a Mesa dá 48 horas para declarar opção por lugar em Comissão em que ainda não esteja representado (inc. I). Havendo coincidência de opções, prefere o de maior quociente partidário (II); a vaga indicada é preenchida em primeiro lugar (III); só há segunda vaga por opção na mesma Comissão quando todas as outras já tiverem uma primeira (IV); atendidos os partidos, vêm os Deputados sem legenda (V); entre Deputados optantes pela mesma Comissão, prefere o mais idoso dentre os de maior número de legislaturas (VI). O § 3º distribui as demais vagas usando o número de membros da Comissão diminuído das vagas preenchidas por opção.",
+                "trap": "Desempate entre Deputados optantes pela mesma comissão: prefere o mais idoso dentre os de maior número de legislaturas (não o mais votado nem o mais jovem). A segunda vaga por opção só vem depois de preenchida uma primeira em todas as outras comissões. Partidos e Blocos são atendidos antes dos Deputados sem legenda (inc. V).",
+                "src": "RICD, art. 27, §§ 2º, incs. I a VI, e 3º (RICD txt, linhas 1400-1431)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.4",
+          "t": "Indicação nominal pelos Líderes",
+          "n": "5 sessões para comunicar nomes; omissão leva à designação de ofício",
+          "conceito": "Os Líderes comunicam à Presidência, em 5 sessões, os titulares e suplentes; se não o fizerem, o Presidente designa de ofício e publica a composição com a convocação para eleger Presidentes e Vices.",
+          "refs": [
+            "RICD, art. 28, caput",
+            "RICD, art. 28, §§ 1º e 2º"
+          ],
+          "trap": "O prazo de 5 sessões conta-se da definição numérica na 1ª sessão legislativa; nas demais sessões legislativas, do dia de início delas.",
+          "x": {
+            "e": "Fixada a representação numérica na 1ª sessão legislativa de cada legislatura, os Líderes têm 5 sessões para comunicar à Presidência os nomes dos titulares e suplentes de suas bancadas; nas demais sessões legislativas, o prazo conta-se do dia em que elas começam. Se o Líder não comunica no prazo, o Presidente faz a designação “de ofício” (por iniciativa própria), nos termos do art. 45, § 3º; e, junto com a composição nominal, manda publicar no Diário da Câmara e no avulso da Ordem do Dia a convocação das Comissões para elegerem Presidente e Vice-Presidentes (art. 39).",
+            "trap": "O prazo de 5 sessões conta-se da definição numérica na 1ª sessão legislativa; nas demais sessões legislativas, do dia de início delas (não da data da posse da Mesa nem em dias).",
+            "src": "RICD, art. 28, caput e §§ 1º e 2º (RICD txt, linhas 1433-1444); Aula 3, p. 48/124"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2",
+      "cor": 2,
+      "t": "Subcomissões, Turmas e campos temáticos",
+      "n": "Órgãos fracionários sem poder decisório e as áreas das 30 permanentes",
+      "conceito": "Como as Comissões Permanentes se subdividem (sem decidir em nome delas) e qual a área de cada uma no art. 32.",
+      "refs": [
+        "RICD, art. 29",
+        "RICD, art. 30",
+        "RICD, art. 31",
+        "RICD, art. 32"
+      ],
+      "srcLinhas": "RICD txt, linhas 1446-1968",
+      "x": {
+        "e": "Este bloco trata de duas coisas ligadas à organização interna das Comissões Permanentes. A primeira são os órgãos fracionários, as Subcomissões (Permanentes e Especiais) e as Turmas, que nunca decidem em nome da Comissão: o que produzem é um relatório que o Plenário da Comissão delibera (art. 31). A segunda é o art. 32, que lista as 30 Comissões Permanentes e o campo temático de cada uma, e por isso orienta para onde cada proposição é distribuída.",
+        "trap": "Atribuir poder decisório a Subcomissão ou Turma, ou tratar o relatório delas como parecer da Comissão sem a votação do Plenário da Comissão.",
+        "src": "RICD, arts. 29 a 32 (RICD txt, linhas 1446-1968)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.1",
+          "t": "Subcomissões permanentes e especiais",
+          "n": "Sem poder decisório; até 3 de cada tipo em funcionamento simultâneo",
+          "conceito": "As duas espécies de subcomissão, quem as propõe, o limite simultâneo e quem define composição e matérias.",
+          "refs": [
+            "RICD, art. 29, caput, incs. I e II, §§ 1º a 3º"
+          ],
+          "x": {
+            "e": "O art. 29 permite às Comissões Permanentes criar, “sem poder decisório”, duas espécies de Subcomissão: a Permanente (nasce de proposta da maioria dos componentes e recebe parte das matérias do campo temático) e a Especial (nasce de proposta de qualquer membro para atividade ou assunto definido no ato de criação). Há teto de 3 de cada espécie funcionando ao mesmo tempo, e o Plenário da Comissão define composição, matérias e objetivos.",
+            "src": "RICD, art. 29, caput, incs. I e II, §§ 1º a 3º (RICD txt, linhas 1449-1466); Aula 3, p. 66/124 e 69/124"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.1.1",
+              "t": "Quem propõe cada subcomissão",
+              "n": "Permanente: maioria dos membros; especial: qualquer membro",
+              "conceito": "A Subcomissão Permanente nasce de proposta da maioria dos componentes e recebe parte do campo temático; a Especial nasce de proposta de qualquer membro para atividade ou assunto definido no ato de criação.",
+              "refs": [
+                "RICD, art. 29, inc. I",
+                "RICD, art. 29, inc. II"
+              ],
+              "trap": "Inverter as iniciativas (maioria × qualquer membro) ou atribuir poder decisório à subcomissão.",
+              "x": {
+                "e": "Subcomissão Permanente: constituída “dentre os próprios componentes” da Comissão, por proposta da maioria deles, e “reservando-lhes parte das matérias” do campo temático ou da área de atuação. Subcomissão Especial: criada por proposta de qualquer membro, “para o desempenho de atividades específicas ou o trato de assuntos definidos no respectivo ato de criação”. Em ambas, o caput exclui o poder decisório (não deliberam em nome da Comissão).",
+                "trap": "Inverter as iniciativas (maioria dos componentes para a Permanente × qualquer membro para a Especial) ou atribuir poder decisório à subcomissão.",
+                "src": "RICD, art. 29, caput e incs. I e II (RICD txt, linhas 1449-1466)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.1.2",
+              "t": "Limite de 3 + 3 e composição",
+              "n": "Máx. 3 permanentes e 3 especiais simultâneas; Plenário da Comissão fixa membros",
+              "conceito": "Cada Comissão Permanente tem no máximo 3 Subcomissões Permanentes e 3 Especiais funcionando ao mesmo tempo; o Plenário da Comissão fixa os membros (com proporcionalidade), as matérias e os objetivos, e aplicam-se as regras das Comissões Permanentes no que couber.",
+              "refs": [
+                "RICD, art. 29, § 1º",
+                "RICD, art. 29, § 2º",
+                "RICD, art. 29, § 3º"
+              ],
+              "x": {
+                "e": "O § 1º proíbe que uma Comissão Permanente tenha mais de 3 Subcomissões Permanentes e mais de 3 Especiais em funcionamento simultâneo (o limite é por espécie, o que permite até 6 ao todo). Pelo § 2º, o Plenário da Comissão (a reunião dos próprios membros) fixa o número de membros de cada Subcomissão, respeitando a representação proporcional, define as matérias reservadas às Permanentes e os objetivos das Especiais; o § 3º manda aplicar, no que couber, as regras de funcionamento das Comissões Permanentes.",
+                "trap": "Ler o limite como “3 subcomissões no total” (são 3 de cada espécie) ou dar a fixação da composição ao Presidente da Câmara ou à Mesa (cabe ao Plenário da Comissão). Classificação analítica.",
+                "src": "RICD, art. 29, §§ 1º a 3º (RICD txt, linhas 1449-1466)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2",
+          "t": "Divisão em duas Turmas",
+          "n": "Duas, excluído o Presidente, só em comissão sem Subcomissão Permanente",
+          "conceito": "A divisão da comissão em duas Turmas, suas condições, quem as preside e o quórum para discutir.",
+          "refs": [
+            "RICD, art. 30, caput e §§ 1º a 3º"
+          ],
+          "refsAula": [
+            "Aula 3, p. 69/124"
+          ],
+          "x": {
+            "e": "O art. 30 oferece uma alternativa às Subcomissões: dividir a Comissão em duas Turmas, que também não têm poder decisório. A divisão só é possível na Comissão que não constituiu Subcomissões Permanentes, exclui o Presidente da Comissão, é presidida por um Vice-Presidente e as Turmas podem discutir com mais da metade de seus membros.",
+            "src": "RICD, art. 30, caput e §§ 1º a 3º (RICD txt, linhas 1468-1476); Aula 3, p. 69/124"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2.1",
+              "t": "Condição e formato das Turmas",
+              "n": "Só se não houver Subcomissões Permanentes; duas Turmas sem o Presidente",
+              "conceito": "Só a Comissão Permanente que não constituiu Subcomissões Permanentes pode dividir-se, e em duas Turmas, excluído o Presidente, ambas sem poder decisório.",
+              "refs": [
+                "RICD, art. 30, caput"
+              ],
+              "trap": "Afirmar que Subcomissão Especial impede as Turmas (o texto fala só em Subcomissões Permanentes) ou que o Presidente integra uma Turma.",
+              "x": {
+                "e": "O verbo é “poderão ser divididas”: a divisão é facultativa. A condição é negativa (a Comissão “não constituir” Subcomissões Permanentes), o número é fixo (“duas Turmas”), o Presidente da Comissão fica fora da divisão e ambas as Turmas são “sem poder decisório”.",
+                "trap": "Afirmar que a existência de Subcomissão Especial impede as Turmas (o texto fala só em Subcomissões Permanentes), que as Turmas são obrigatórias ou que o Presidente integra uma delas.",
+                "src": "RICD, art. 30, caput (RICD txt, linhas 1468-1476)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.2.2",
+              "t": "Presidência, suplência e quórum",
+              "n": "Vice-Presidente preside; membros de uma suplentes da outra; mais da metade para discutir",
+              "conceito": "Um Vice-Presidente da comissão preside a Turma (substituído pelo mais idoso dentre os de mais legislaturas); os membros de uma Turma são suplentes preferenciais da outra; a Turma discute com mais da metade dos seus membros.",
+              "refs": [
+                "RICD, art. 30, § 1º",
+                "RICD, art. 30, § 2º",
+                "RICD, art. 30, § 3º"
+              ],
+              "x": {
+                "e": "Cada Turma é presidida por um Vice-Presidente da Comissão; na falta, o substitui o membro mais idoso dentre os de maior número de legislaturas (§ 1º). “Suplentes preferenciais” significa que os membros de uma Turma são os primeiros suplentes dos da outra, respeitada a proporcionalidade partidária (§ 2º). A Turma pode “discutir” os assuntos que lhe forem distribuídos desde que esteja presente “mais da metade” dos seus membros (§ 3º); o texto fala em discutir, não em deliberar.",
+                "trap": "Trocar “mais da metade” por “metade” (a metade é o quórum de abertura das Comissões no art. 50) ou dizer que a Turma delibera e vota em nome da Comissão. Classificação analítica.",
+                "src": "RICD, art. 30, §§ 1º a 3º (RICD txt, linhas 1468-1476); Aula 3, p. 69/124"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.3",
+          "t": "Fracionários concluem por relatório",
+          "n": "Relatório de Subcomissão ou Turma vai ao Plenário da Comissão",
+          "conceito": "Subcomissões e Turmas não decidem: a matéria que apreciam termina em relatório sujeito à deliberação do Plenário da respectiva Comissão.",
+          "refs": [
+            "RICD, art. 31",
+            "RICD, art. 29, caput",
+            "RICD, art. 56, caput"
+          ],
+          "trap": "Dizer que o relatório da Turma ou Subcomissão é terminativo ou vai direto ao Plenário da Câmara.",
+          "x": {
+            "e": "O art. 31 fecha o regime dos órgãos fracionários: a matéria apreciada em Subcomissão Permanente, Subcomissão Especial ou Turma “concluirá por um relatório”, “sujeito à deliberação do Plenário da respectiva Comissão”. Isso combina com o art. 56, caput e § 1º: o Relator pode ser designado no âmbito da Subcomissão ou Turma, mas a discussão e a votação do parecer e da proposição cabem ao Plenário da Comissão.",
+            "trap": "Dizer que o relatório da Turma ou da Subcomissão é terminativo, vale como parecer da Comissão sem votação ou vai direto ao Plenário da Câmara (ele vai ao Plenário da Comissão).",
+            "src": "RICD, art. 31 (RICD txt, linhas 1478-1479); art. 56, caput e § 1º (RICD txt, linhas 2415-2422)"
+          }
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4",
+          "t": "Campos temáticos das 30 permanentes",
+          "n": "Art. 32 lista 30 comissões; campo abrange órgãos, programas e fiscalização orçamentária",
+          "conceito": "O art. 32 fixa as 30 Comissões Permanentes e seus campos temáticos, que incluem os órgãos e programas governamentais relacionados e sua fiscalização orçamentária, sem prejuízo da Comissão Mista de Orçamento (CF, art. 166, § 1º).",
+          "refs": [
+            "RICD, art. 32, incs. I a XXX",
+            "RICD, art. 32, parágrafo único"
+          ],
+          "refsAula": [
+            "Aula 3, p. 18/124 a 32/124 (25 → 30 comissões pela RCD 1/2023)"
+          ],
+          "trap": "Sobreposições literais que a banca pode explorar: nacionalidade, naturalização e regime dos estrangeiros aparecem na CCJC (inc. IV, i) e na CREDN (inc. XV, d); sistema financeiro da habitação aparece na CDU (inc. VII, a) e na CFT (inc. X, b). Classificação analítica.",
+          "x": {
+            "e": "O art. 32 (redação da Resolução nº 20/2004, alterado depois pela Resolução nº 1/2023) enumera nos incisos I a XXX as 30 Comissões Permanentes e, em alíneas, o campo temático ou área de atividade de cada uma. O parágrafo único estende cada campo aos órgãos e programas governamentais relacionados e ao respectivo acompanhamento e fiscalização orçamentária, sem prejuízo da Comissão Mista Permanente de que trata o art. 166, § 1º, da CF (a CMO). Segundo a aula, o número passou de 25 para 30 com a Resolução nº 1/2023 (classificação analítica). Limite de escopo (decisão do coordenador, a confirmar pelo Lucas): só quatro das 30 Comissões têm folha neste nó (CCJC, CFT, CFFC e CLP); as outras 26 não têm nó nem cartão.",
+            "trap": "Sobreposições literais que a banca pode explorar: nacionalidade, naturalização e regime dos estrangeiros aparecem na CCJC (inc. IV, i) e na CREDN (inc. XV, d); sistema financeiro da habitação aparece na CDU (inc. VII, a) e na CFT (inc. X, b). Classificação analítica. Cuidado também com a sigla trocada: item sobre competência de uma comissão deve ser conferido contra o inciso do art. 32 da comissão citada.",
+            "src": "RICD, art. 32, incs. I a XXX, e parágrafo único (RICD txt, linhas 1485-1968); Aula 3, p. 18/124 a 32/124"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.1",
+              "t": "CCJC: juridicidade, PEC e redação final",
+              "n": "Aspectos constitucional e jurídico, admissibilidade de PEC, redação do vencido e final",
+              "conceito": "A CCJC examina os aspectos constitucional, legal, jurídico, regimental e de técnica legislativa, a admissibilidade de PEC, consultas jurídicas e a redação do vencido e a redação final, além de matérias como direito eleitoral, civil e penal.",
+              "refs": [
+                "RICD, art. 32, inc. IV, alíneas a, b, c, e, q"
+              ],
+              "x": {
+                "e": "Competências da CCJC (inc. IV) que a banca mais cobra: o exame dos aspectos constitucional, legal, jurídico, regimental e de técnica legislativa de projetos, emendas e substitutivos (alínea a); a “admissibilidade” de PEC, isto é, se a proposta pode tramitar (b); consultas de natureza jurídica ou constitucional do Presidente da Câmara, do Plenário ou de outra Comissão e recursos previstos no Regimento (c); direito constitucional, eleitoral, civil, penal, penitenciário, processual e notarial (e); e a “redação do vencido em Plenário” e a redação final das proposições (q), etapas de redação tratadas em outro título (ver art. 196, fora do recorte).",
+                "src": "RICD, art. 32, inc. IV, alíneas a, b, c, e, q (RICD txt, linhas 1550-1576)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.2",
+              "t": "CFT: adequação orçamentária e tributos",
+              "n": "Compatibilidade com PPA, LDO e LOA; sistema tributário; remuneração de agentes políticos",
+              "conceito": "A CFT cuida de sistema financeiro, matérias orçamentárias (ressalvada a CMO), adequação financeira e orçamentária de proposições, remuneração de parlamentares, Presidente, Ministros e magistrados federais e sistema tributário.",
+              "refs": [
+                "RICD, art. 32, inc. X, alíneas g, h, i, j"
+              ],
+              "x": {
+                "e": "Competências da CFT (inc. X) mais cobradas: matérias financeiras e orçamentárias públicas, ressalvada a CMO, normas gerais de direito financeiro e de licitação e contratação para a administração direta e indireta (g); a compatibilidade ou adequação de proposições que aumentem ou diminuam receita ou despesa com o plano plurianual (PPA, que planeja vários anos), a lei de diretrizes orçamentárias (LDO, que orienta o orçamento do ano) e o orçamento anual (LOA, que é o orçamento do ano) (h); a fixação da remuneração dos membros do Congresso, do Presidente e do Vice-Presidente da República, dos Ministros de Estado e da magistratura federal (i); e o sistema tributário nacional, a repartição de receitas, as normas gerais de direito tributário e a legislação de cada tributo (j). A alínea a trata do sistema financeiro nacional, e a b, do sistema financeiro da habitação.",
+                "trap": "Atribuir à CCJC ou à CDU as normas gerais de licitação e contratação (alínea g da CFT) ou a fixação da remuneração dos agentes políticos (alínea i da CFT). Classificação analítica.",
+                "src": "RICD, art. 32, inc. X, alíneas a, b, g, h, i, j (RICD txt, linhas 1647-1672)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.3",
+              "t": "CFFC: contas do Presidente e PAFC",
+              "n": "Tomada de contas (CF, art. 51, II); relatórios do TCU; PAFC e RAFC",
+              "conceito": "A CFFC faz a tomada de contas do Presidente da República, examina representações e relatórios do TCU, requisita informações e implementa o PAFC e o RAFC.",
+              "refs": [
+                "RICD, art. 32, inc. XI, alíneas a, d, e, f, g, h"
+              ],
+              "x": {
+                "e": "Competências da CFFC (inc. XI) mais cobradas: a tomada de contas do Presidente da República, na hipótese do art. 51, II, da CF (a); as representações do Tribunal de Contas solicitando sustação de contrato impugnado ou outras providências, com elaboração do projeto de decreto legislativo em caso de parecer favorável (d); o exame dos relatórios de atividades do TCU (e); a requisição de informações, relatórios, balanços e inspeções sobre contas ou autorizações de despesas, direta ou por intermédio do TCU (f); a implementação do Plano Anual de Fiscalização e Controle, o PAFC (g); e a apresentação do Relatório Anual de Fiscalização e Controle, o RAFC (h). PAFC e RAFC são detalhados no art. 61-A.",
+                "trap": "Confundir a tomada de contas do Presidente da República (CFFC, alínea a) com o julgamento ou a aprovação das contas, que não estão no inc. XI; o RICD só atribui à CFFC a “tomada de contas” na hipótese do art. 51, II, da CF. Classificação analítica.",
+                "src": "RICD, art. 32, inc. XI, alíneas a, d, e, f, g, h (RICD txt, linhas 1673-1697); art. 61-A"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.4",
+              "t": "CLP: sugestões da sociedade civil",
+              "n": "Associações, sindicatos e entidades organizadas, exceto partidos políticos",
+              "conceito": "A Comissão de Legislação Participativa recebe sugestões de iniciativa legislativa de associações, órgãos de classe, sindicatos e entidades da sociedade civil, exceto partidos, e pareceres de entidades científicas e culturais.",
+              "refs": [
+                "RICD, art. 32, inc. XII, alíneas a e b"
+              ],
+              "trap": "Incluir partidos políticos entre os que podem apresentar sugestões à CLP.",
+              "x": {
+                "e": "A Comissão de Legislação Participativa (inc. XII) recebe “sugestões de iniciativa legislativa” (propostas de lei vindas da sociedade) apresentadas por associações e órgãos de classe, sindicatos e entidades organizadas da sociedade civil, “exceto Partidos Políticos” (alínea a), e pareceres técnicos, exposições e propostas de entidades científicas e culturais ou de qualquer das entidades da alínea a (b).",
+                "trap": "Incluir partidos políticos entre os que podem apresentar sugestões à CLP.",
+                "src": "RICD, art. 32, inc. XII, alíneas a e b (RICD txt, linhas 1698-1702)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3",
+      "cor": 3,
+      "t": "Comissões Temporárias",
+      "n": "Especiais, de Inquérito e Externas: criação, prazos e poderes",
+      "conceito": "As três espécies de Comissão Temporária, suas regras comuns de composição e o regime próprio de cada uma.",
+      "refs": [
+        "RICD, art. 33",
+        "RICD, art. 34",
+        "RICD, art. 35",
+        "RICD, art. 36",
+        "RICD, art. 37",
+        "RICD, art. 38"
+      ],
+      "srcLinhas": "RICD txt, linhas 1970-2083",
+      "x": {
+        "e": "As Comissões Temporárias são criadas para um fim e se extinguem (art. 22, II, fora do recorte). O art. 33 lista três espécies: Especiais, de Inquérito e Externas. Este bloco traz as regras comuns de composição (art. 33) e o regime de cada espécie: Especiais (art. 34), Parlamentares de Inquérito, ou CPIs (arts. 35 a 37) e Externas (art. 38).",
+        "src": "RICD, arts. 33 a 38 (RICD txt, linhas 1970-2083)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.1",
+          "t": "Espécies e regras comuns",
+          "n": "Especiais, de Inquérito e Externas; Líderes indicam em 48 horas; rodízio",
+          "conceito": "Quais são as temporárias e como se compõem.",
+          "refs": [
+            "RICD, art. 33, caput e §§ 1º a 3º"
+          ],
+          "x": {
+            "e": "O art. 33 enumera as Comissões Temporárias e dá as regras de composição comuns: o número de membros vem do ato ou requerimento de criação; o Presidente da Câmara designa os membros por indicação dos Líderes, ou sem ela se em 48 horas não houver escolha; há rodízio entre as bancadas não contempladas, e a participação não prejudica as funções do Deputado nas Permanentes.",
+            "src": "RICD, art. 33, caput, incs. I a III, e §§ 1º a 3º (RICD txt, linhas 1973-1985)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.1.1",
+              "t": "Três espécies de temporárias",
+              "n": "Especiais, de Inquérito e Externas",
+              "conceito": "O RICD enumera três Comissões Temporárias: Especiais, Parlamentares de Inquérito e Externas.",
+              "refs": [
+                "RICD, art. 33, incs. I a III"
+              ],
+              "trap": "Incluir comissão mista ou subcomissão entre as temporárias da Câmara.",
+              "x": {
+                "e": "O RICD enumera três Comissões Temporárias: I, Especiais; II, de Inquérito (as CPIs); III, Externas. A lista é fechada; subcomissão e comissão mista não figuram aqui.",
+                "trap": "Incluir comissão mista ou subcomissão entre as Comissões Temporárias da Câmara (classificação analítica).",
+                "src": "RICD, art. 33, incs. I a III (RICD txt, linhas 1973-1985)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.1.2",
+              "t": "Composição, 48 horas e rodízio",
+              "n": "Número no ato de criação; Presidente designa com ou sem indicação; rodízio de bancadas",
+              "conceito": "O número de membros vem do ato ou requerimento de criação; o Presidente designa por indicação dos Líderes ou sem ela se não houver escolha em 48 horas; há rodízio entre bancadas não contempladas, e a participação não prejudica as funções nas Permanentes.",
+              "refs": [
+                "RICD, art. 33, § 1º",
+                "RICD, art. 33, § 2º",
+                "RICD, art. 33, § 3º"
+              ],
+              "x": {
+                "e": "O número de membros de uma Comissão Temporária é o “previsto no ato ou requerimento de sua constituição”. O Presidente da Câmara os designa “por indicação dos Líderes”, ou “independentemente desta” se, em 48 horas após criada a Comissão, não se fizer a escolha. “Rodízio entre as bancadas não contempladas” significa alternar as bancadas que ficaram de fora em comissões anteriores, para que todos os Partidos ou Blocos possam fazer-se representar (§ 2º). A participação em Temporária não prejudica as funções do Deputado em Permanentes (§ 3º).",
+                "trap": "Trocar 48 horas por 5 sessões (esse é o prazo dos Líderes nas Permanentes, art. 28) ou dizer que a participação em Temporária exige afastamento da Permanente. Classificação analítica.",
+                "src": "RICD, art. 33, §§ 1º a 3º (RICD txt, linhas 1973-1985)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2",
+          "t": "Comissões Especiais",
+          "n": "PEC, projeto de código e matéria de mais de 4 comissões de mérito",
+          "conceito": "Quando se cria Comissão Especial e o que ela examina.",
+          "refs": [
+            "RICD, art. 34, incs. I e II, § 2º"
+          ],
+          "refsAula": [
+            "Aula 4, p. 23/136"
+          ],
+          "x": {
+            "e": "O art. 34 define quando se constitui Comissão Especial e o que ela examina. Ela dá parecer sobre PEC e projeto de código (inc. I) e sobre proposição de competência de mais de 4 Comissões de mérito (inc. II); nesta segunda hipótese, o § 2º lhe dá o exame de admissibilidade e de mérito da proposição principal e das emendas, e os arts. 49, 53, IV, e 54, III, completam o regime.",
+            "src": "RICD, art. 34, incs. I e II, e § 2º (RICD txt, linhas 1990-2001); Aula 4, p. 23/136"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2.1",
+              "t": "Hipóteses de Comissão Especial",
+              "n": "PEC e código; matéria de mais de 4 comissões de mérito",
+              "conceito": "A Especial dá parecer sobre PEC e projeto de código e sobre proposição de competência de mais de 4 comissões de mérito, por iniciativa do Presidente da Câmara ou a requerimento de Líder ou de Presidente de Comissão interessada.",
+              "refs": [
+                "RICD, art. 34, inc. I",
+                "RICD, art. 34, inc. II"
+              ],
+              "trap": "Escrever 'quatro ou mais' ou 'mais de três' comissões; o texto vigente (redação da RCD 1/2023) diz 'mais de 4'. Que provas anteriores a 2023 usassem outra redação é hipótese não verificada aqui.",
+              "x": {
+                "e": "A Especial é constituída para dar parecer sobre: (I) proposta de emenda à Constituição e projeto de código, casos em que sua organização e funcionamento seguem as normas dos Capítulos I e III do Título VI; e (II) proposições que versem matéria de competência de “mais de 4” Comissões que devam pronunciar-se quanto ao mérito (“Comissões de mérito” são as que examinam o conteúdo da matéria, e não só sua admissibilidade), por iniciativa do Presidente da Câmara ou a requerimento de Líder ou de Presidente de Comissão interessada. “Mais de 4” significa cinco ou mais (redação da Resolução nº 1/2023).",
+                "trap": "Escrever “quatro ou mais” ou “mais de três” comissões; o texto vigente (redação da RCD 1/2023) diz “mais de 4”. Que provas anteriores a 2023 usassem outra redação é hipótese não verificada aqui. Classificação analítica.",
+                "src": "RICD, art. 34, incs. I e II (RICD txt, linhas 1990-2001)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2.2",
+              "t": "Admissibilidade e mérito na Especial",
+              "n": "Examina principal e emendas; parecer terminativo nas duas preliminares",
+              "conceito": "A Comissão Especial examina admissibilidade e mérito da proposição principal e das emendas, observados o art. 49 e o § 1º do art. 24, e seu parecer é terminativo quanto à constitucionalidade/juridicidade e à adequação financeira.",
+              "refs": [
+                "RICD, art. 34, § 2º",
+                "RICD, art. 54, inc. III",
+                "RICD, art. 53, inc. IV"
+              ],
+              "x": {
+                "e": "O § 2º do art. 34 atribui à Especial o exame de admissibilidade e do mérito da proposição principal e das emendas, observados o art. 49 (reunião conjunta de Comissões) e o § 1º do art. 24 (fora do recorte). Pelo art. 53, IV, ela se pronuncia sobre admissibilidade jurídica e legislativa e, se for o caso, compatibilidade orçamentária, além do mérito; e o art. 54, III, torna terminativo o seu parecer “acerca de ambas as preliminares” (as duas questões prévias que, nas Permanentes, cabem à CCJC e à CFT).",
+                "ex": "Incremento (exemplo ilustrativo, não é texto do RICD): uma proposição ordinária de competência de cinco ou mais Comissões de mérito (art. 34, II) vai à Especial. Leitura analítica de art. 53, IV, e art. 54, III: a Especial examina sozinha as preliminares que, nas Permanentes, ficariam com a CCJC e a CFT (ver ligação r3.2 → r6.1). Proposta de código cai no art. 34, I, e não neste inciso.",
+                "src": "RICD, art. 34, § 2º (linhas 1999-2001); art. 53, IV (linhas 2390-2393); art. 54, III (linha 2402)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3",
+          "t": "CPI: criação e funcionamento",
+          "n": "1/3 dos membros, fato determinado, 120 dias, no máximo 5 simultâneas",
+          "conceito": "Requisitos para criar CPI, o controle do requerimento, o prazo e o limite de CPIs em funcionamento.",
+          "refs": [
+            "RICD, art. 35, caput e §§ 1º a 6º"
+          ],
+          "refsAula": [
+            "Aula 4, p. 95/136 a 99/136"
+          ],
+          "x": {
+            "e": "O art. 35 reúne tudo sobre a CPI: requisitos de criação (um terço dos membros, fato determinado, prazo certo, poderes de autoridade judicial), o destino do requerimento (publicação ou devolução com recurso), o prazo de 120 dias prorrogável por até metade, o limite de cinco CPIs simultâneas e a previsão de composição e meios no ato de criação. A aula (p. 95 a 99) traz ainda jurisprudência e prática sobre o assunto.",
+            "src": "RICD, art. 35, caput e §§ 1º a 6º (RICD txt, linhas 2006-2029); Aula 4, p. 95/136 a 99/136"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.1",
+              "t": "Requisitos: um terço e fato determinado",
+              "n": "Prazo certo; poderes de investigação próprios das autoridades judiciais",
+              "conceito": "A Câmara institui CPI a requerimento de um terço de seus membros, para apurar fato determinado (acontecimento de relevante interesse, caracterizado no requerimento) por prazo certo, com poderes de investigação próprios das autoridades judiciais.",
+              "refs": [
+                "RICD, art. 35, caput",
+                "RICD, art. 35, § 1º"
+              ],
+              "x": {
+                "e": "A Câmara “instituirá” a CPI a requerimento de um terço de seus membros, “para apuração de fato determinado e por prazo certo”. “Fato determinado” é “o acontecimento de relevante interesse para a vida pública e a ordem constitucional, legal, econômica e social do País, que estiver devidamente caracterizado no requerimento” (§ 1º). “Prazo certo” é duração definida; “poderes de investigação próprios das autoridades judiciais” são, em glosa de incremento, os poderes de instrução (por exemplo, ouvir testemunhas e requisitar documentos, que o art. 36, II, confirma para a CPI), além de outros previstos em lei e no Regimento.",
+                "trap": "Trocar um terço por maioria absoluta, ou fato determinado por “matéria de interesse público” genérica sem caracterização no requerimento. Classificação analítica.",
+                "src": "RICD, art. 35, caput e § 1º (RICD txt, linhas 2006-2029)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.2",
+              "t": "Requerimento: publicação ou devolução",
+              "n": "Recurso ao Plenário em 5 sessões, ouvida a CCJC; composição e meios no ato",
+              "conceito": "Satisfeitos os requisitos, o Presidente manda publicar; senão, devolve ao Autor, com recurso ao Plenário em cinco sessões, ouvida a CCJC; a composição numérica e os meios administrativos constam do requerimento ou ato de criação.",
+              "refs": [
+                "RICD, art. 35, § 2º",
+                "RICD, art. 35, § 5º",
+                "RICD, art. 35, § 6º"
+              ],
+              "x": {
+                "e": "Recebido o requerimento, o Presidente o manda publicar se satisfeitos os requisitos regimentais; caso contrário, devolve-o ao Autor, cabendo dessa decisão recurso ao Plenário no prazo de cinco sessões, ouvida a CCJC (§ 2º). A composição numérica consta do requerimento ou projeto de criação (§ 5º) e do ato de criação constam a provisão de meios ou recursos administrativos, as condições organizacionais e o assessoramento, cabendo à Mesa e à Administração da Casa o atendimento preferencial das providências solicitadas (§ 6º).",
+                "trap": "Dizer que a devolução é definitiva (cabe recurso ao Plenário em cinco sessões) ou que o recurso é decidido pela Mesa em vez do Plenário. Classificação analítica.",
+                "src": "RICD, art. 35, §§ 2º, 5º e 6º (RICD txt, linhas 2006-2029)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.3",
+              "t": "Prazo de 120 dias",
+              "n": "Prorrogável por até metade pelo Plenário; pode atuar no recesso",
+              "conceito": "A CPI tem 120 dias, prorrogáveis por até metade (até 60) mediante deliberação do Plenário, e pode funcionar no recesso.",
+              "refs": [
+                "RICD, art. 35, § 3º"
+              ],
+              "refsAula": [
+                "Aula 4, p. 98/136 e 99/136 (120 + 60; contagem a partir da constituição)"
+              ],
+              "trap": "Prorrogação 'por igual período' ou concedida pelo Presidente da Câmara; o texto diz 'até metade, mediante deliberação do Plenário'.",
+              "x": {
+                "e": "A CPI tem o prazo de “cento e vinte dias, prorrogável por até metade, mediante deliberação do Plenário”, e pode atuar também durante o recesso parlamentar (§ 3º). Incremento (cálculo da aula, classificação analítica): “por até metade” de 120 dias dá até 60 dias a mais, e “mediante deliberação do Plenário” exclui, por leitura, a prorrogação por ato do Presidente. Classificação analítica (aula): o prazo de 120 dias conta-se da constituição pela Presidência, e a prática, chancelada pelo STF segundo a aula, admite prorrogações sucessivas até o fim da legislatura; esses pontos vêm da aula, não do texto do § 3º.",
+                "trap": "Prorrogação “por igual período” ou concedida pelo Presidente da Câmara; o texto diz “até metade, mediante deliberação do Plenário”. Se o item seguir a prática da aula (prorrogações sucessivas), verificar se ele cita o RICD ou a jurisprudência.",
+                "src": "RICD, art. 35, § 3º (RICD txt, linhas 2006-2029); Aula 4, p. 98/136 e 99/136 (120 + 60; contagem a partir da constituição)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.3.4",
+              "t": "Limite de cinco CPIs simultâneas",
+              "n": "Nova CPI só por projeto de resolução com quórum de um terço",
+              "conceito": "Com pelo menos cinco CPIs funcionando, nova CPI só é criada por projeto de resolução com o mesmo quórum de apresentação (um terço).",
+              "refs": [
+                "RICD, art. 35, § 4º"
+              ],
+              "refsAula": [
+                "Aula 4, p. 95/136 (STF considerou constitucional o limite, segundo a aula)"
+              ],
+              "x": {
+                "e": "O § 4º impede nova CPI “enquanto estiverem funcionando pelo menos cinco na Câmara” (cinco ou mais), salvo mediante projeto de resolução com o mesmo quórum de apresentação do caput, ou seja, um terço dos membros. Segundo a aula, o STF considerou constitucional esse limite (classificação analítica).",
+                "trap": "Trocar “pelo menos cinco” por “mais de cinco”, ou exigir maioria absoluta para o projeto de resolução (o texto diz “o mesmo quorum de apresentação”). Classificação analítica.",
+                "src": "RICD, art. 35, § 4º (RICD txt, linhas 2006-2029); Aula 4, p. 95/136"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4",
+          "t": "CPI: poderes e relatório final",
+          "n": "Poderes instrutórios, CPP subsidiário e cinco destinos do relatório",
+          "conceito": "O que a CPI pode fazer durante a investigação e para onde vai o relatório circunstanciado.",
+          "refs": [
+            "RICD, art. 36",
+            "RICD, art. 37"
+          ],
+          "x": {
+            "e": "Os arts. 36 e 37 dizem o que a CPI pode fazer enquanto investiga e para onde vai o resultado. O art. 36 lista seis poderes de instrução e manda aplicar subsidiariamente o Código de Processo Penal; o art. 37 manda publicar o relatório circunstanciado e encaminhá-lo a cinco destinos.",
+            "src": "RICD, arts. 36 e 37 (RICD txt, linhas 2031-2072)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.1",
+              "t": "Poderes instrutórios da CPI",
+              "n": "Requisitar servidores, diligências, testemunhas sob compromisso, deslocar-se, fixar prazos",
+              "conceito": "A CPI pode requisitar servidores, determinar diligências, ouvir indiciados e testemunhas sob compromisso, requisitar informações, deslocar-se pelo País, estipular prazos sob as penas da lei (salvo alçada de autoridade judiciária) e relatar em separado fatos inter-relacionados.",
+              "refs": [
+                "RICD, art. 36, incs. I a VI"
+              ],
+              "trap": "Estender o poder de fixar prazo 'sob as penas da lei' a providências da alçada de autoridade judiciária.",
+              "x": {
+                "e": "A CPI pode, observada a legislação específica: requisitar funcionários (inc. I); determinar diligências, ouvir indiciados, inquirir testemunhas sob compromisso, requisitar informações e documentos, requerer a audiência de Deputados e Ministros de Estado, tomar depoimentos de autoridades e requisitar serviços de autoridades, inclusive policiais (II); incumbir membros ou funcionários de sindicâncias ou diligências, com conhecimento prévio à Mesa (III); deslocar-se pelo território nacional para investigações e audiências públicas (IV); estipular prazo para providências ou diligências “sob as penas da lei”, “exceto quando da alçada de autoridade judiciária” (V); e relatar em separado fatos inter-relacionados (VI). “Sob compromisso” é com o dever de dizer a verdade (incremento).",
+                "trap": "Estender o poder de fixar prazo “sob as penas da lei” a providências da alçada de autoridade judiciária (o inc. V as exclui).",
+                "src": "RICD, art. 36, incs. I a VI (RICD txt, linhas 2031-2051)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.2",
+              "t": "CPP como norma subsidiária",
+              "n": "Código de Processo Penal supre lacunas",
+              "conceito": "As CPIs valem-se subsidiariamente das normas do Código de Processo Penal.",
+              "refs": [
+                "RICD, art. 36, parágrafo único"
+              ],
+              "trap": "Trocar Código de Processo Penal por Código de Processo Civil.",
+              "x": {
+                "e": "“Subsidiariamente” significa que o Código de Processo Penal só é aplicado para suprir lacunas do RICD e da legislação específica.",
+                "trap": "Trocar Código de Processo Penal por Código de Processo Civil, ou tratá-lo como norma principal e não subsidiária.",
+                "src": "RICD, art. 36, parágrafo único (RICD txt, linhas 2031-2051)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.4.3",
+              "t": "Destinos e prazos do relatório",
+              "n": "Mesa, MP ou AGU, Executivo, Comissão pertinente, CMO e TCU; 5 sessões",
+              "conceito": "O relatório circunstanciado é publicado e enviado à Mesa (projeto incluído na Ordem do Dia em 5 sessões), ao MP ou AGU, ao Executivo, à Comissão Permanente de maior pertinência e à CMO e ao TCU; nas remessas II, III e V, quem remete é o Presidente da Câmara, em 5 sessões.",
+              "refs": [
+                "RICD, art. 37, incs. I a V",
+                "RICD, art. 37, parágrafo único"
+              ],
+              "trap": "Atribuir à própria CPI a remessa ao MP, ao Executivo ou ao TCU; o texto atribui ao Presidente da Câmara.",
+              "x": {
+                "e": "Ao fim dos trabalhos, a CPI apresenta “relatório circunstanciado, com suas conclusões”, publicado no Diário da Câmara e encaminhado: (I) à Mesa, para as providências de alçada dela ou do Plenário, oferecendo projeto de lei, de decreto legislativo ou de resolução, ou indicação, que será incluída em Ordem do Dia dentro de cinco sessões; (II) ao Ministério Público ou à AGU, com cópia da documentação, para a responsabilidade civil ou criminal; (III) ao Poder Executivo, para providências saneadoras de caráter disciplinar e administrativo, assinalando prazo hábil; (IV) à Comissão Permanente de maior pertinência, que fiscaliza o atendimento do inciso III; (V) à CMO e ao TCU. Nos casos II, III e V, a remessa é feita pelo Presidente da Câmara, em cinco sessões.",
+                "trap": "Atribuir à própria CPI a remessa ao MP, ao Executivo ou ao TCU; o texto atribui ao Presidente da Câmara (parágrafo único, incs. II, III e V). Observação: no inc. I, a oração “que será incluída em Ordem do Dia dentro de cinco sessões” vem no feminino, logo parece referir-se à “indicação”; estender o prazo de cinco sessões aos projetos é leitura analítica.",
+                "src": "RICD, art. 37, incs. I a V, e parágrafo único (RICD txt, linhas 2053-2072); Aula 4, p. 106/136"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.5",
+          "t": "Comissões Externas",
+          "n": "Presidente cria; Plenário só se houver ônus; 8 sessões no País, 30 no exterior",
+          "conceito": "A Comissão Externa é instituída pelo Presidente da Câmara, de ofício ou a requerimento de qualquer Deputado, para missão temporária autorizada; vai ao Plenário só quando importar ônus; a missão afasta o parlamentar por até oito sessões no País e trinta no exterior.",
+          "refs": [
+            "RICD, art. 38, caput",
+            "RICD, art. 38, parágrafo único"
+          ],
+          "refsAula": [
+            "Aula 4, p. 90/136 e 91/136"
+          ],
+          "trap": "Exigir aprovação do Plenário em toda Comissão Externa, ou ler '30 dias'. O texto diz 'oito sessões, se exercida no País, e de trinta'; a aula lê '30 sessões'.",
+          "x": {
+            "e": "O art. 38 cria a Comissão Externa, instituída pelo Presidente da Câmara, “de ofício ou a requerimento de qualquer Deputado”, para cumprir “missão temporária autorizada”; ela só vai à deliberação do Plenário quando importar ônus para a Casa. O parágrafo único define “missão autorizada” como a que implicar afastamento do Parlamentar por no máximo oito sessões, se no País, e de trinta, se no exterior, para representar a Câmara em atos a que tenha sido convidada ou a que tenha de assistir.",
+            "trap": "Exigir aprovação do Plenário em toda Comissão Externa, ou ler “30 dias”. O texto diz “oito sessões, se exercida no País, e de trinta, se desempenhada no exterior”; a aula lê “30 sessões” por elipse (classificação analítica; o RICD não repete a unidade).",
+            "src": "RICD, art. 38, caput e parágrafo único (RICD txt, linhas 2077-2083); Aula 4, p. 90/136 e 91/136"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4",
+      "cor": 4,
+      "t": "Direção, impedimentos e vagas",
+      "n": "Presidente e 3 Vices sem reeleição; quem não preside; perda do lugar por faltas",
+      "conceito": "Como se elege e substitui a direção das comissões, o que compete ao Presidente, quem fica impedido e como surgem e se preenchem as vagas.",
+      "refs": [
+        "RICD, arts. 39 a 45"
+      ],
+      "srcLinhas": "RICD txt, linhas 2085-2219",
+      "x": {
+        "e": "Este bloco cobre a direção das Comissões (art. 39: um Presidente e três Vice-Presidentes eleitos pelos pares, sem reeleição), a substituição e a vacância (art. 40), as atribuições do Presidente (arts. 41 e 42), os impedimentos e as ausências (arts. 43 e 44) e as vagas (art. 45). É onde a banca mais cobra números pequenos (1 + 3, cinco sessões, três sessões, três meses, uma hora) e a identidade de quem declara ou designa.",
+        "src": "RICD, arts. 39 a 45 (RICD txt, linhas 2085-2219)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1",
+          "t": "Eleição da Presidência",
+          "n": "1 Presidente e 3 Vices eleitos pelos pares; vedada a reeleição",
+          "conceito": "Composição, mandato, instalação e regras da eleição da direção da comissão.",
+          "refs": [
+            "RICD, art. 39, caput e §§ 1º a 5º"
+          ],
+          "x": {
+            "e": "O art. 39 dá a composição da direção (1 Presidente e 3 Vice-Presidentes), o mandato e a vedação de reeleição (caput), a convocação para instalação (§ 1º), a ordem dos Vices (§ 2º), a remissão ao art. 7º (§ 3º), quem preside a eleição (§ 4º) e a inelegibilidade do suplente (§ 5º).",
+            "src": "RICD, art. 39, caput e §§ 1º a 5º (RICD txt, linhas 2088-2104)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.1",
+              "t": "Presidente, três Vices, sem reeleição",
+              "n": "Mandato até a posse dos novos componentes eleitos no ano subsequente",
+              "conceito": "Cada comissão tem 1 Presidente e 3 Vice-Presidentes, eleitos pelos pares, com mandato até a posse dos novos componentes no ano seguinte, vedada a reeleição.",
+              "refs": [
+                "RICD, art. 39, caput"
+              ],
+              "trap": "Mandato 'de dois anos' ou 'permitida uma recondução'.",
+              "x": {
+                "e": "Cada Comissão tem 1 Presidente e 3 Vice-Presidentes, “eleitos por seus pares” (pelos próprios membros), com mandato “até a posse dos novos componentes eleitos no ano subsequente” (em regra cerca de um ano; incremento), “vedada a reeleição” (redação da Resolução nº 20/2004).",
+                "trap": "Mandato “de dois anos” ou “permitida uma recondução”; ou trocar 1 + 3 por 1 + 2 (classificação analítica).",
+                "src": "RICD, art. 39, caput (RICD txt, linhas 2088-2104)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.2",
+              "t": "Instalação e ordem dos Vices",
+              "n": "Convocação até 5 sessões após constituídas; legenda do Presidente, depois votação",
+              "conceito": "O Presidente da Câmara convoca as Permanentes para instalação e eleição até cinco sessões depois de constituídas; os Vices são ordenados pela legenda do Presidente e, depois, pela votação decrescente; aplica-se o art. 7º no que couber.",
+              "refs": [
+                "RICD, art. 39, § 1º",
+                "RICD, art. 39, § 2º, incs. I e II",
+                "RICD, art. 39, § 3º"
+              ],
+              "x": {
+                "e": "O Presidente da Câmara convoca as Permanentes para se reunirem “até cinco sessões depois de constituídas”, para instalar os trabalhos e eleger Presidente e Primeiro, Segundo e Terceiro Vice-Presidentes (§ 1º). A designação dos Vices obedece, pela ordem, a legenda partidária do Presidente (I) e a ordem decrescente da votação obtida (II) (§ 2º); aplica-se o art. 7º “no que couber” (§ 3º), que trata da eleição na Mesa.",
+                "trap": "Trocar quem convoca (é o Presidente da Câmara, não o último Presidente da Comissão) ou inverter os critérios de ordem dos Vices (primeiro a legenda do Presidente). Classificação analítica.",
+                "src": "RICD, art. 39, §§ 1º a 3º (RICD txt, linhas 2088-2104)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1.3",
+              "t": "Quem preside a eleição",
+              "n": "Último Presidente ou o mais idoso de mais legislaturas; suplente inelegível",
+              "conceito": "Preside a reunião de eleição o último Presidente, se reeleito Deputado ou ainda no mandato; na falta, o mais idoso dentre os de maior número de legislaturas; suplente não pode ser eleito Presidente nem Vice.",
+              "refs": [
+                "RICD, art. 39, § 4º",
+                "RICD, art. 39, § 5º"
+              ],
+              "x": {
+                "e": "Presidirá a reunião de eleição “o último Presidente da Comissão, se reeleito Deputado ou se continuar no exercício do mandato”; na falta, “o Deputado mais idoso, dentre os de maior número de legislaturas” (§ 4º). O § 5º veda que o membro suplente seja eleito Presidente ou Vice-Presidente: só titular pode.",
+                "trap": "Dizer que o suplente pode ser eleito Vice-Presidente ou que a reunião é presidida pelo Presidente da Câmara. Classificação analítica.",
+                "src": "RICD, art. 39, §§ 4º e 5º (RICD txt, linhas 2088-2104); Aula 3, p. 53/124"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.2",
+          "t": "Substituição e vacância da Presidência",
+          "n": "Vices em ordem; nova eleição salvo < 3 meses; troca de legenda tira o cargo",
+          "conceito": "Nos impedimentos o Presidente é substituído pelos Vices na ordem e, na falta, pelo mais idoso de mais legislaturas; vago o cargo, há nova eleição, salvo se faltarem menos de três meses; quem muda de legenda perde automaticamente o cargo.",
+          "refs": [
+            "RICD, art. 40, caput",
+            "RICD, art. 40, § 1º",
+            "RICD, art. 40, § 2º"
+          ],
+          "trap": "Inverter a regra dos três meses (menos de três meses: não há nova eleição, aplica-se a substituição do caput).",
+          "x": {
+            "e": "O art. 40 trata de três situações: impedimento do Presidente (substituído pelos Vice-Presidentes “na sequência ordinal” e, na ausência deles, pelo membro mais idoso dentre os de maior número de legislaturas), vacância do cargo de Presidente ou Vice (nova eleição, salvo se faltarem menos de três meses para o término do mandato) e mudança de legenda partidária (perda automática do cargo, com preenchimento pela regra da vacância).",
+            "trap": "Inverter a regra dos três meses: se faltarem menos de três meses para o término do mandato, não há nova eleição e o cargo é provido na forma do caput (Vices em ordem ou o mais idoso). Classificação analítica.",
+            "src": "RICD, art. 40, caput e §§ 1º e 2º (RICD txt, linhas 2106-2116); Aula 3, p. 60/124"
+          }
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3",
+          "t": "Atribuições do Presidente da Comissão",
+          "n": "Conduz, designa Relatores, concede vista, vota e mantém a ordem",
+          "conceito": "O rol do art. 41 e os §§ 1º e 2º, que tratam do voto e do poder de manter a ordem, mais a reunião com o Colégio de Líderes (art. 42).",
+          "refs": [
+            "RICD, art. 41, incs. I a XXIV, §§ 1º e 2º",
+            "RICD, art. 42"
+          ],
+          "x": {
+            "e": "O art. 41 lista as atribuições do Presidente de Comissão em 24 incisos (correspondência, convocação e condução das reuniões, ata, pauta, designação de Relatores, palavra, vista, votação, representação, questões de ordem, suspensão de reunião e outras), mais dois parágrafos: o § 1º sobre relatoria e voto e o § 2º sobre manutenção da ordem. O art. 42 prevê a reunião dos Presidentes das Permanentes com o Colégio de Líderes. Limite de escopo (decisão do coordenador, a confirmar pelo Lucas): este nó detalha só parte dos incisos do art. 41 (II, VI, XI, XV, XVII, XXIV e os §§ 1º e 2º, mais o XXIII em r6.5.2); os demais (I, III a V, VII a X, XII a XIV, XVI e XVIII a XXII) não têm folha nem cartão.",
+            "src": "RICD, art. 41, incs. I a XXIV, §§ 1º e 2º, e art. 42 (RICD txt, linhas 2118-2182)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.1",
+              "t": "Condução dos trabalhos e suspensão",
+              "n": "Designa Relatores, concede vista, resolve questões de ordem; suspende uma vez por até 1 hora",
+              "conceito": "O Presidente convoca e preside reuniões, designa Relatores, concede vista, resolve questões de ordem, representa a comissão, pode suspender a reunião uma única vez por até uma hora (depois, encerrada) e reúne-se com o Colégio de Líderes quando convier ou convocado.",
+              "refs": [
+                "RICD, art. 41, incs. II, VI, XI, XV, XVII, XXIV",
+                "RICD, art. 42, caput e parágrafo único"
+              ],
+              "trap": "Suspensão por '24 horas' ou mais de uma vez (distrator usado em questão comentada na Aula 4, p. 136).",
+              "x": {
+                "e": "Entre as atribuições do art. 41: convocar e presidir todas as reuniões e manter a ordem (II); designar Relatores e Relatores-substitutos, distribuir-lhes a matéria sujeita a parecer ou avocá-la (trazê-la para si) nas faltas deles (VI); conceder vista das proposições aos membros, nos termos do art. 57, XVI (XI); representar a Comissão perante a Mesa, outras Comissões e os Líderes (XV); resolver, de acordo com o Regimento, as questões de ordem ou reclamações suscitadas (XVII); e suspender a reunião “por uma única vez, pelo prazo máximo de uma hora, findo o qual considerar-se-á encerrada” (XXIV, Resolução nº 21/2021). O art. 42 reúne os Presidentes das Permanentes com o Colégio de Líderes quando lhes parecer conveniente ou por convocação do Presidente da Câmara, sob a presidência deste, e cada Presidente relata à sua Comissão o que resultou da reunião.",
+                "trap": "Suspensão por “24 horas”, ou por mais de uma vez, ou sem que a reunião se considere encerrada ao fim do prazo (distrator usado em questão comentada na Aula 4, p. 136). O inciso XXIV fixa “uma única vez”, “máximo de uma hora”.",
+                "src": "RICD, art. 41, incs. II, VI, XI, XV, XVII e XXIV; art. 42, caput e parágrafo único (RICD txt, linhas 2118-2182); Aula 4, p. 136/136 (questão comentada)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.2",
+              "t": "Presidente pode relatar e vota",
+              "n": "Funciona como Relator ou Relator substituto e tem voto nas deliberações",
+              "conceito": "O Presidente da comissão pode ser Relator ou Relator substituto e tem voto nas deliberações; em caso de empate prevalece o voto do Relator (art. 56, § 2º).",
+              "refs": [
+                "RICD, art. 41, § 1º",
+                "RICD, art. 56, § 2º"
+              ],
+              "trap": "Item real CD 2026 nº 121 (Cebraspe): 'seu presidente não vota, salvo se ele for o relator e a votação resultar em empate'. O art. 41, § 1º, diz que 'terá voto'. Gabarito oficial não localizado: classificar o item como E é análise.",
+              "x": {
+                "e": "O § 1º do art. 41 diz que o Presidente “poderá funcionar como Relator ou Relator substituto e terá voto nas deliberações da Comissão” (parágrafo único transformado em § 1º pela Resolução nº 11/2024, sem mudar o conteúdo). O voto do Presidente é voto comum; o desempate é regra à parte: em caso de empate, prevalece o voto do Relator (art. 56, § 2º). Ao relatar, porém, o Presidente não preside a reunião em que se debata ou vote matéria de que seja Relator (art. 43).",
+                "trap": "Item real CD 2026 nº 121 (Cebraspe): “seu presidente não vota, salvo se ele for o relator e a votação resultar em empate.” O art. 41, § 1º, diz que o Presidente “terá voto nas deliberações”; no empate, prevalece o voto do Relator (art. 56, § 2º), e não o do Presidente. Classificação analítica: o item se lê como E; o gabarito oficial dos específicos de Analista 2026 não está na pasta.",
+                "src": "RICD, art. 41, § 1º (RICD txt, linhas 2169-2171); art. 56, § 2º (RICD txt, linhas 2420-2422); Aula 4, p. 54/136"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.3",
+              "t": "Poder de manter a ordem",
+              "n": "Mesmas prerrogativas do Presidente da Câmara no Plenário (RCD 11/2024)",
+              "conceito": "Os Presidentes de Comissão e do Conselho de Ética têm, no colegiado, as mesmas prerrogativas de manutenção da ordem que o Presidente da Câmara tem nas sessões do Plenário.",
+              "refs": [
+                "RICD, art. 41, § 2º"
+              ],
+              "trap": "Divergência de fonte: a Aula 4 (p. 54/136 e 62/136) transcreve 'Parágrafo único' e não traz este § 2º; vale o RICD vigente.",
+              "x": {
+                "e": "O § 2º, acrescido pela Resolução nº 11/2024, dá aos Presidentes de Comissão e do Conselho de Ética e Decoro Parlamentar, “no âmbito do respectivo colegiado”, as mesmas prerrogativas de manutenção da ordem que o Presidente da Câmara tem nas sessões do Plenário. O § 2º não lista as prerrogativas: remete às que o Presidente da Câmara exerce nas sessões do Plenário (matéria de outro título do RICD, fora do recorte); em Comissão, ele se soma ao poder de manter a ordem e a solenidade do art. 41, II.",
+                "trap": "Divergência de fonte: a Aula 4 (p. 54/136 e 62/136) transcreve “Parágrafo único” do art. 41 e não traz este § 2º (mesmo atualizada em 09/01/2026, depois da RCD 11/2024); vale o RICD vigente. Não resolvido na aula; item atual deve seguir o § 2º.",
+                "src": "RICD, art. 41, § 2º (RICD txt, linhas 2172-2175); divergência com a Aula 4, p. 54/136 e 62/136"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4",
+          "t": "Impedimentos e ausências",
+          "n": "Autor ou Relator não preside; faltoso substituído por indicação do Líder",
+          "conceito": "Quem não pode presidir ou relatar e como se substitui membro ausente.",
+          "refs": [
+            "RICD, art. 43",
+            "RICD, art. 44"
+          ],
+          "x": {
+            "e": "Dois arts. de controle de conflito e de presença: o art. 43 impede que o Autor ou o Relator da matéria presida a reunião em que ela seja debatida ou votada e proíbe o Autor de relatar a própria proposição; o art. 44 dispõe sobre o membro que não pode comparecer e sua substituição.",
+            "src": "RICD, arts. 43 e 44 (RICD txt, linhas 2184-2202)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4.1",
+              "t": "Autor ou Relator não preside",
+              "n": "Autor não relata a própria proposição, nem como substituto ou parcial",
+              "conceito": "Nenhum Deputado preside reunião em que se debata ou vote matéria de que seja Autor ou Relator, e o Autor não pode ser Relator da sua proposição, nem substituto ou parcial.",
+              "refs": [
+                "RICD, art. 43, caput e parágrafo único"
+              ],
+              "x": {
+                "e": "Nenhum Deputado pode presidir reunião de Comissão em que se debata ou vote matéria da qual seja Autor ou Relator (caput). E o Autor de proposição não pode ser dela Relator, “ainda que substituto ou parcial” (parágrafo único): o Relator substituto (que age na falta do titular) e o Relator parcial (que relata parte da matéria dividida, art. 57, II) também são vedados.",
+                "trap": "Permitir que o Autor relate se for Relator substituto ou parcial (o parágrafo único veda também esses casos), ou dizer que o Presidente Relator deixa de votar (ele não preside a reunião, mas mantém o voto do art. 41, § 1º). Classificação analítica.",
+                "src": "RICD, art. 43, caput e parágrafo único (RICD txt, linhas 2187-2190)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.4.2",
+              "t": "Substituição do membro faltoso",
+              "n": "Presidente da Câmara designa por indicação do Líder; urgência: Líder indica",
+              "conceito": "A ausência é comunicada e registrada em ata; se as faltas prejudicarem o trabalho, o Presidente da Câmara, a requerimento do Presidente da Comissão ou de qualquer Deputado, designa substituto indicado pelo Líder, até o titular voltar; em matéria urgente ou relevante, o Líder indica substituto para a reunião.",
+              "refs": [
+                "RICD, art. 44, caput e §§ 1º a 3º"
+              ],
+              "x": {
+                "e": "O membro que não puder comparecer comunica ao Presidente da Comissão, que faz publicar em ata a escusa (caput). Se a ausência de membro efetivo ou de suplente preferencial estiver prejudicando o trabalho, o Presidente da Câmara, a requerimento do Presidente da Comissão ou de qualquer Deputado, designa substituto por indicação do Líder da bancada (§ 1º); a substituição cessa quando o titular ou o suplente preferencial volta (§ 2º). Em matéria urgente ou relevante, o Líder, a pedido do Presidente da Comissão, indica outro membro da bancada para substituir o ausente na reunião (§ 3º).",
+                "trap": "Dar ao Presidente da Comissão o poder de designar o substituto (quem designa é o Presidente da Câmara; o Presidente da Comissão só requer). Classificação analítica.",
+                "src": "RICD, art. 44, caput e §§ 1º a 3º (RICD txt, linhas 2192-2202)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5",
+          "t": "Vagas nas comissões",
+          "n": "Quatro causas; perda por faltas; preenchimento em 3 sessões",
+          "conceito": "Como a vaga surge e como é preenchida.",
+          "refs": [
+            "RICD, art. 45, caput e §§ 1º a 3º"
+          ],
+          "x": {
+            "e": "O art. 45 diz como a vaga em Comissão aparece (quatro causas: término do mandato, renúncia, falecimento e perda do lugar), quando e como se perde o lugar por faltas (§ 1º), quem não pode voltar (§ 2º) e quem preenche a vaga e em quanto tempo (§ 3º).",
+            "src": "RICD, art. 45, caput e §§ 1º a 3º (RICD txt, linhas 2207-2219)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5.1",
+              "t": "Causas e perda por faltas",
+              "n": "5 reuniões ordinárias consecutivas ou 1/4 intercaladas na sessão legislativa",
+              "conceito": "A vaga decorre de término do mandato, renúncia, falecimento ou perda do lugar; perde o lugar quem falta a cinco reuniões ordinárias consecutivas ou a um quarto delas intercaladamente, salvo força maior justificada por escrito; a perda é declarada pelo Presidente da Câmara, por comunicação do Presidente da Comissão.",
+              "refs": [
+                "RICD, art. 45, caput",
+                "RICD, art. 45, § 1º"
+              ],
+              "trap": "Atribuir a declaração da perda ao Presidente da Comissão (ele só comunica) ou trocar 'consecutivas' por 'intercaladas'.",
+              "x": {
+                "e": "Perde automaticamente o lugar o Deputado que não comparecer a cinco reuniões ordinárias consecutivas, ou a um quarto das reuniões, intercaladamente, durante a sessão legislativa, salvo motivo de força maior justificado por escrito à Comissão. A perda é declarada pelo Presidente da Câmara, em virtude de comunicação do Presidente da Comissão. “Consecutivas” são as seguidas, sem comparecimento intercalado; “intercaladamente” são as faltas somadas ao longo do ano, que juntas atingem um quarto das reuniões. O § 1º ressalva ainda o que estabelecem o art. 57, XX, c (retenção de papéis) e o art. 232.",
+                "trap": "Atribuir a declaração da perda ao Presidente da Comissão (ele só comunica) ou trocar “consecutivas” por “intercaladas” e “reuniões ordinárias” por todas as reuniões. Classificação analítica.",
+                "src": "RICD, art. 45, caput e § 1º (RICD txt, linhas 2207-2219)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.5.2",
+              "t": "Retorno vedado e preenchimento",
+              "n": "Não volta na mesma sessão legislativa; Presidente designa em 3 sessões",
+              "conceito": "Quem perde o lugar não retorna à comissão na mesma sessão legislativa; a vaga é preenchida pelo Presidente da Câmara em três sessões, por indicação do Líder ou sem ela se não houver indicação no prazo.",
+              "refs": [
+                "RICD, art. 45, § 2º",
+                "RICD, art. 45, § 3º"
+              ],
+              "x": {
+                "e": "Quem perde o lugar numa Comissão não pode retornar a ela na mesma sessão legislativa (§ 2º). A vaga é preenchida por designação do Presidente da Câmara “no interregno de três sessões”, de acordo com a indicação do Líder do Partido ou Bloco a que pertencer o lugar, ou independentemente dela se não for feita naquele prazo (§ 3º).",
+                "trap": "Trocar três sessões por cinco (cinco é o prazo dos Líderes no art. 28) ou dizer que o Deputado pode retornar após a justificativa. Classificação analítica.",
+                "src": "RICD, art. 45, §§ 2º e 3º (RICD txt, linhas 2207-2219)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5",
+      "cor": 5,
+      "t": "Reuniões, trabalhos e prazos",
+      "n": "Terça a quinta; publicidade; quórum de metade; prazos de 5, 10 e 40 sessões",
+      "conceito": "Quando e como as comissões se reúnem, em que ordem trabalham e em quantas sessões devem decidir.",
+      "refs": [
+        "RICD, arts. 46 a 52"
+      ],
+      "srcLinhas": "RICD txt, linhas 2221-2372",
+      "x": {
+        "e": "Este bloco cobre quando e como as Comissões se reúnem (arts. 46 e 47), a publicidade das reuniões (art. 48), a ordem dos trabalhos (arts. 49 a 51) e os prazos para decidir (art. 52). Quase tudo é número: dias da semana, horas, um terço, 24 horas, metade dos membros, 5/10/40 sessões, 2 e 5 sessões. A pegadinha típica é a troca de unidade (sessões × dias) ou de fração (metade × maioria absoluta × um terço).",
+        "src": "RICD, arts. 46 a 52 (RICD txt, linhas 2221-2372)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1",
+          "t": "Calendário e convocação das reuniões",
+          "n": "Terça a quinta, a partir das 9h; extraordinárias por 1/3; pauta com 24h",
+          "conceito": "Dias, horários, reuniões extraordinárias e pauta.",
+          "refs": [
+            "RICD, art. 46",
+            "RICD, art. 47"
+          ],
+          "x": {
+            "e": "O art. 46 fixa o calendário e a convocação (sede, terça a quinta, a partir das nove horas, extraordinárias por um terço) e o art. 47 trata da Ordem do Dia (pauta) e do aviso com 24 horas de antecedência.",
+            "src": "RICD, arts. 46 e 47 (RICD txt, linhas 2224-2251)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.1",
+              "t": "Terça a quinta, a partir das 9h",
+              "n": "Na sede; ressalvada CPI fora de Brasília; nunca na Ordem do Dia do Plenário",
+              "conceito": "As comissões reúnem-se na sede, de terça a quinta-feira, a partir das nove horas (ressalvadas convocações de CPI fora de Brasília), e nenhuma reunião, nem extraordinária, pode coincidir com a Ordem do Dia da Câmara ou do Congresso.",
+              "refs": [
+                "RICD, art. 46, caput",
+                "RICD, art. 46, § 1º",
+                "RICD, art. 46, § 3º"
+              ],
+              "x": {
+                "e": "As Comissões reúnem-se “na sede da Câmara, em dias e horas prefixados, ordinariamente de terça a quinta-feira, a partir das nove horas”, ressalvadas as convocações de CPI fora de Brasília (caput). Nenhuma reunião, “ainda que se trate de reunião extraordinária”, pode coincidir com o horário da Ordem do Dia da sessão ordinária ou extraordinária da Câmara ou do Congresso (§ 1º). O Diário publica em todos os números a relação das Comissões Permanentes, Especiais e de Inquérito com locais, dias e horários (§ 3º; o § 2º foi revogado pela Resolução nº 1/2023).",
+                "trap": "Estender o calendário a segunda e sexta, permitir coincidência com a Ordem do Dia nas extraordinárias ou omitir a ressalva das CPIs fora de Brasília. Classificação analítica.",
+                "src": "RICD, art. 46, caput, §§ 1º e 3º (RICD txt, linhas 2224-2244)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.2",
+              "t": "Reuniões extraordinárias",
+              "n": "Presidência convoca de ofício ou por 1/3; aviso com dia, hora, local e objeto",
+              "conceito": "A Presidência convoca reunião extraordinária de ofício ou a requerimento de um terço dos membros, com aviso antecipado e comunicação aos membros.",
+              "refs": [
+                "RICD, art. 46, § 4º",
+                "RICD, art. 46, § 5º",
+                "RICD, art. 46, § 6º"
+              ],
+              "x": {
+                "e": "As reuniões extraordinárias são convocadas pela Presidência da Comissão, “de ofício” (por iniciativa própria) ou a requerimento de um terço dos membros (§ 4º), anunciadas com antecedência, com dia, hora, local e objeto no aviso, publicado no Diário e comunicado aos membros por telegrama ou aviso protocolizado (§ 5º). As reuniões duram o tempo necessário ao exame da pauta, a juízo da Presidência (§ 6º).",
+                "trap": "Trocar um terço por maioria dos membros no requerimento de convocação, ou omitir o objeto no aviso. Classificação analítica.",
+                "src": "RICD, art. 46, §§ 4º a 6º (RICD txt, linhas 2224-2244)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.1.3",
+              "t": "Terças e quartas para votar",
+              "n": "Só discussão e votação, salvo sem matéria pendente; pauta com 24 horas",
+              "conceito": "Nas Permanentes, as reuniões de terça e quarta destinam-se exclusivamente a discutir e votar proposições, salvo se não houver matéria pendente; o Presidente organiza a Ordem do Dia e distribui avulsos com pelo menos 24 horas.",
+              "refs": [
+                "RICD, art. 46, § 7º",
+                "RICD, art. 47, caput e parágrafo único"
+              ],
+              "x": {
+                "e": "Nas Comissões Permanentes, as reuniões de terça e quarta destinam-se “exclusivamente” a discussão e votação de proposições, salvo se não houver matéria pendente de deliberação (art. 46, § 7º). O Presidente organiza a Ordem do Dia (pauta) das reuniões ordinárias e extraordinárias conforme o Capítulo IX do Título V (art. 47, caput) e, ao fim dos trabalhos, anuncia a pauta da reunião seguinte, dá ciência às Lideranças e distribui os avulsos com pelo menos 24 horas de antecedência (art. 47, parágrafo único).",
+                "trap": "Aplicar a restrição de terça e quarta a quinta-feira ou a todas as Comissões (o § 7º fala das Permanentes), ou trocar 24 horas por 48. Classificação analítica.",
+                "src": "RICD, art. 46, § 7º (RICD txt, linhas 2242-2244); art. 47, caput e parágrafo único (linhas 2246-2251)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2",
+          "t": "Publicidade das reuniões",
+          "n": "Públicas, reservadas ou secretas",
+          "conceito": "Os três graus de publicidade e o rito da reunião secreta.",
+          "refs": [
+            "RICD, art. 48, caput e §§ 1º a 6º"
+          ],
+          "x": {
+            "e": "O art. 48 gradua a publicidade das reuniões: a regra é a reunião pública; a Comissão pode torná-la reservada; e nos casos do § 2º ela é obrigatoriamente secreta, com rito próprio de secretaria, presença e guarda da ata.",
+            "src": "RICD, art. 48, caput e §§ 1º a 6º (RICD txt, linhas 2253-2275); Aula 3, p. 75/124"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.1",
+              "t": "Públicas, reservadas e secretas",
+              "n": "Secretas: guerra ou paz; forças estrangeiras no território",
+              "conceito": "As reuniões são públicas, salvo deliberação em contrário; reservadas, a juízo da comissão, com só funcionários e convidados; secretas ao deliberar sobre declaração de guerra ou acordo de paz e sobre passagem ou permanência de forças estrangeiras.",
+              "refs": [
+                "RICD, art. 48, caput",
+                "RICD, art. 48, § 1º",
+                "RICD, art. 48, § 2º, incs. I e II"
+              ],
+              "x": {
+                "e": "As reuniões são públicas “salvo deliberação em contrário” (caput). São “reservadas”, a juízo da Comissão, as que devam ser debatidas apenas com funcionários em serviço e técnicos ou autoridades convidados (§ 1º). São secretas quando a Comissão tiver de deliberar sobre declaração de guerra ou acordo sobre a paz (I) e passagem de forças estrangeiras pelo território nacional ou sua permanência nele (II); o inc. III foi revogado em 1994.",
+                "trap": "Estender as reuniões secretas a qualquer matéria sigilosa ou trocar “reservada” (decisão da Comissão) por “secreta” (obrigatória nos casos do § 2º). Classificação analítica.",
+                "src": "RICD, art. 48, caput, § 1º e § 2º, incs. I e II (RICD txt, linhas 2253-2275)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.2.2",
+              "t": "Rito da reunião secreta",
+              "n": "Só Deputados e Senadores; membro secretaria; ata lacrada no Arquivo",
+              "conceito": "Na secreta, um membro designado secretaria e faz a ata; só Deputados e Senadores assistem (Ministros e testemunhas só o tempo necessário); decide-se antes se os pareceres irão a reunião pública ou secreta; a ata vai lacrada ao Arquivo com prazo de indisponibilidade.",
+              "refs": [
+                "RICD, art. 48, §§ 3º a 6º"
+              ],
+              "x": {
+                "e": "Na reunião secreta, um dos membros, designado pelo Presidente, serve como Secretário e elabora a ata (§ 3º); só Deputados e Senadores assistem, e Ministros de Estado e testemunhas só pelo tempo necessário (§ 4º); decide-se preliminarmente se os pareceres serão discutidos e votados em reunião pública ou secreta, e se por escrutínio secreto (§ 5º); e a ata, com pareceres, emendas e votos em separado, vai em invólucro lacrado ao Arquivo da Câmara, com indicação do prazo em que ficará indisponível para consulta (§ 6º).",
+                "trap": "Dizer que servidores da Comissão secretariam a reunião secreta (o § 3º designa um membro) ou que a ata fica na secretaria da Comissão (vai ao Arquivo, lacrada). Classificação analítica.",
+                "src": "RICD, art. 48, §§ 3º a 6º (RICD txt, linhas 2253-2275)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3",
+          "t": "Ordem dos trabalhos",
+          "n": "Reunião conjunta, quórum de metade, ata-expediente-Ordem do Dia",
+          "conceito": "Como as comissões estudam matérias em conjunto, quando podem abrir os trabalhos e em que ordem trabalham.",
+          "refs": [
+            "RICD, art. 49",
+            "RICD, art. 50",
+            "RICD, art. 51"
+          ],
+          "x": {
+            "e": "Os arts. 49 a 51 organizam a ordem dos trabalhos: a reunião conjunta de Comissões sobre a mesma proposição (art. 49), o quórum de abertura e a sequência ata-expediente-Ordem do Dia (art. 50) e as regras próprias que cada Permanente pode estabelecer (art. 51).",
+            "src": "RICD, arts. 49 a 51 (RICD txt, linhas 2283-2331)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.1",
+              "t": "Reunião conjunta de comissões",
+              "n": "Acordo dos Presidentes, um só Relator; dirige o Presidente mais idoso",
+              "conceito": "Comissões podem estudar juntas a proposição, por acordo dos Presidentes, com um só Relator, dirigidas pelo Presidente mais idoso de mais legislaturas; o procedimento é adotado na Especial do art. 34, II, e para harmonizar texto aprovado com emendas por mais de uma comissão; Relatores-Parciais têm metade do prazo do Relator-Geral.",
+              "refs": [
+                "RICD, art. 49, caput",
+                "RICD, art. 49, § 1º, incs. I e II",
+                "RICD, art. 49, § 2º"
+              ],
+              "x": {
+                "e": "As Comissões a que for distribuída uma proposição “poderão estudá-la em reunião conjunta”, por acordo dos Presidentes, com um só Relator ou Relator substituto, e dirigidos os trabalhos pelo Presidente mais idoso dentre os de maior número de legislaturas (caput). O procedimento é adotado (I) na Comissão Especial do art. 34, II, e (II) na proposição aprovada com emendas por mais de uma Comissão, para harmonizar o texto na redação final, se necessário por iniciativa da CCJC (§ 1º). Na reunião conjunta, pode haver Relator-Geral e Relatores-Parciais (um por Comissão), cabendo a estes metade do prazo do Relator-Geral; as emendas vão aos Relatores-Parciais segundo a matéria (§ 2º).",
+                "trap": "Atribuir a direção da reunião conjunta ao Presidente da Câmara, ou dar aos Relatores-Parciais o mesmo prazo do Relator-Geral (têm metade). Classificação analítica.",
+                "src": "RICD, art. 49, caput e §§ 1º e 2º (RICD txt, linhas 2283-2297); Aula 4, p. 23/136"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.2",
+              "t": "Quórum de abertura e participação",
+              "n": "Metade dos membros; qualquer número sem deliberação; não membro sem voto",
+              "conceito": "Os trabalhos começam com pelo menos metade dos membros, ou com qualquer número se não houver deliberação; a abertura conta presença na Casa e a votação, presença no recinto; Deputado não membro participa sem voto.",
+              "refs": [
+                "RICD, art. 50, caput",
+                "RICD, art. 50, § 2º",
+                "RICD, art. 50, § 3º"
+              ],
+              "trap": "Confundir o quórum de abertura (metade) com o de deliberação (maioria absoluta presente, art. 56, § 2º).",
+              "x": {
+                "e": "Os trabalhos são iniciados com pelo menos metade dos membros, ou com qualquer número se não houver matéria sujeita a deliberação ou se a reunião se destinar a atividades do inc. III, alínea a, do próprio art. 50 (conhecimento, exame ou instrução de matéria legislativa, fiscalizatória ou informativa, ou outros assuntos da alçada da Comissão) (caput). O comparecimento é aferido pela presença na Casa para o quórum de abertura e pela presença no recinto da reunião para o quórum de votação (§ 2º). O Deputado que não é membro pode participar dos trabalhos e debates, sem direito a voto (§ 3º).",
+                "trap": "Confundir o quórum de abertura (metade dos membros, aferida pela presença na Casa) com o de deliberação (maioria absoluta dos membros presente, para decidir por maioria dos votos, art. 56, § 2º). Também: “qualquer número” vale quando não há deliberação ou quando a reunião é de instrução (inc. III, a), e não apenas no primeiro caso.",
+                "src": "RICD, art. 50, caput, §§ 2º e 3º (RICD txt, linhas 2299-2326)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.3",
+              "t": "Sequência ata, expediente, Ordem do Dia",
+              "n": "Ordem alterável a requerimento de qualquer membro; regras próprias da comissão",
+              "conceito": "A reunião segue: ata, expediente e Ordem do Dia (instrução, requerimentos, matérias do Plenário, projetos conclusivos); a comissão pode alterar a ordem a requerimento de qualquer membro e fixar regras próprias, com Relatores previamente designados por assunto.",
+              "refs": [
+                "RICD, art. 50, incs. I a III",
+                "RICD, art. 50, § 1º",
+                "RICD, art. 51"
+              ],
+              "x": {
+                "e": "A sequência da reunião é: I, discussão e votação da ata da reunião anterior; II, expediente (sinopse da correspondência e documentos recebidos e da agenda, e comunicação das matérias distribuídas aos Relatores); III, Ordem do Dia (instrução de matéria; requerimentos e relatórios em geral; proposições e pareceres sujeitos à aprovação do Plenário da Câmara; projetos de lei que dispensarem a aprovação do Plenário). A Comissão pode alterar essa ordem, a requerimento de qualquer membro, para tratar de matéria em regime de urgência, prioridade ou tramitação ordinária, ou de comparecimento de Ministro ou autoridade e de audiência pública (§ 1º). As Permanentes podem fixar regras específicas, observados o Regimento e o Regulamento das Comissões, e ter Relatores e substitutos previamente designados por assunto (art. 51).",
+                "trap": "Dizer que a alteração da ordem depende de decisão do Presidente (o § 1º exige requerimento de qualquer membro e a deliberação da Comissão) ou que as regras específicas do art. 51 podem contrariar o Regimento. Classificação analítica.",
+                "src": "RICD, art. 50, incs. I a III e § 1º (RICD txt, linhas 2299-2326); art. 51 (linhas 2328-2331)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4",
+          "t": "Prazos das comissões",
+          "n": "5, 10 e 40 sessões; Relator com metade; mecanismos contra a demora",
+          "conceito": "Os prazos para a comissão decidir, o prazo do Relator e o que acontece quando os prazos se esgotam.",
+          "refs": [
+            "RICD, art. 52, incs. I a IV, §§ 1º a 6º"
+          ],
+          "refsAula": [
+            "Aula 4, p. 47/136 em diante (exemplos com quatro comissões)"
+          ],
+          "x": {
+            "e": "O art. 52 fixa os prazos para a Comissão examinar e decidir as proposições (5, 10 e 40 sessões conforme o regime) e as regras do prazo do Relator, da prorrogação, da avocação e dos mecanismos para destravar a matéria quando os prazos se esgotam. Toda a contagem é em sessões, salvo outra indicação no texto.",
+            "trap": "Contar os prazos em dias em vez de sessões, ou confundir o prazo da Comissão com o do Relator. Classificação analítica.",
+            "src": "RICD, art. 52, incs. I a IV e §§ 1º a 6º (RICD txt, linhas 2336-2372); Aula 4, p. 47/136 em diante"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.1",
+              "t": "Prazos de 5, 10 e 40 sessões",
+              "n": "Urgência, prioridade, ordinária; emendas de Plenário no prazo da principal",
+              "conceito": "Salvo regra diversa, a comissão tem 5 sessões na urgência, 10 na prioridade e 40 na tramitação ordinária; emendas de Plenário seguem o prazo da principal, correndo em conjunto para todas as comissões.",
+              "refs": [
+                "RICD, art. 52, incs. I a IV"
+              ],
+              "trap": "Trocar os números entre os regimes ou contá-los em dias.",
+              "x": {
+                "e": "Excetuados os casos em que o Regimento determine de forma diversa, as Comissões têm: cinco sessões para matéria em regime de urgência (I); dez sessões, em regime de prioridade (II); quarenta sessões, em tramitação ordinária (III); e, para emendas apresentadas no Plenário da Câmara, o mesmo prazo da proposição principal, correndo em conjunto para todas as Comissões, observado o parágrafo único do art. 121 (IV). Os regimes de tramitação (urgência, prioridade e ordinária) são tratados em outro título do RICD.",
+                "trap": "Trocar os números entre os regimes (5 urgência, 10 prioridade, 40 ordinária) ou contá-los em dias; dizer que as emendas de Plenário têm prazo próprio em vez do da proposição principal.",
+                "src": "RICD, art. 52, incs. I a IV (RICD txt, linhas 2336-2372)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.2",
+              "t": "Prazo do Relator e avocação",
+              "n": "Metade do prazo; prorrogação até metade salvo urgência; 2 ou 5 sessões",
+              "conceito": "O Relator dispõe da metade do prazo da Comissão (§ 1º); o Presidente pode, a requerimento fundamentado do Relator, conceder prorrogação de até metade dos prazos previstos no art. 52, exceto em regime de urgência (§ 2º; leitura da aula diverge, ver divergências); esgotado o prazo do Relator, o Presidente avoca a proposição ou designa outro membro para relatá-la, no prazo improrrogável de duas sessões (prioridade) ou cinco (tramitação ordinária) (§ 3º).",
+              "refs": [
+                "RICD, art. 52, § 1º",
+                "RICD, art. 52, § 2º",
+                "RICD, art. 52, § 3º"
+              ],
+              "x": {
+                "e": "O Relator dispõe da metade do prazo da Comissão (§ 1º). O Presidente da Comissão pode, a requerimento fundamentado do Relator, conceder-lhe prorrogação “de até metade dos prazos previstos neste artigo”, exceto na urgência (§ 2º). Esgotado o prazo do Relator, o Presidente avoca a proposição (toma para si a relatoria) ou designa outro membro, no prazo improrrogável de duas sessões em regime de prioridade e de cinco em tramitação ordinária (§ 3º). O § 3º não diz expressamente a quem se atribui esse prazo improrrogável (ao Presidente, para avocar ou designar, ou a quem relata a proposição avocada ou redistribuída); a Aula 4 (linhas 2734-2737) lê como o prazo para elaborar o parecer depois de esgotado o do Relator (leitura da aula, classificação analítica). Classificação analítica (aula, p. 54 e 55/136): a aula lê a prorrogação como metade do prazo do Relator e calcula 8 sessões (prioridade) e 30 sessões (ordinária) no total; o texto literal é “metade dos prazos previstos neste artigo”, e a divergência de leitura não é resolvida aqui.",
+                "trap": "Aceitar prorrogação na urgência (o § 2º a exclui), trocar duas e cinco sessões entre os regimes ou usar os números calculados pela aula (8 e 30 sessões) como se fossem texto do RICD. Item deve reproduzir a redação literal “até metade dos prazos previstos neste artigo” e, no § 3º, o texto sem atribuir o prazo a um sujeito que o artigo não nomeia.",
+                "src": "RICD, art. 52, §§ 1º a 3º (RICD txt, linhas 2336-2372); Aula 4, p. 54/136 e 55/136"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.4.3",
+              "t": "Destravar matéria sem parecer",
+              "n": "Pedido do Autor; 1/3 com maioria absoluta; Presidente da Câmara envia adiante",
+              "conceito": "Esgotados os prazos, a comissão pode, a pedido do Autor, pôr a matéria na pauta pendente de parecer; um terço pode requerer, com aprovação da maioria absoluta, apreciação imediata; e o Presidente da Câmara pode mandar a proposição à comissão seguinte ou ao Plenário.",
+              "refs": [
+                "RICD, art. 52, § 4º",
+                "RICD, art. 52, § 5º",
+                "RICD, art. 52, § 6º"
+              ],
+              "x": {
+                "e": "Esgotados os prazos do art. 52, três saídas: (§ 4º) a Comissão pode, a requerimento do Autor, deferir a inclusão da proposição na Ordem do Dia da reunião imediata, pendente de parecer, e, se o Relator não oferecer parecer até o início da discussão, o Presidente designa outro membro para relatar na mesma reunião ou até a seguinte; (§ 5º) um terço dos membros pode requerer a inclusão para apreciação imediata, com aprovação da maioria absoluta da composição plenária da Comissão, desde que a matéria esteja publicada e distribuída, e, sem parecer, o Presidente designa Relator para proferi-lo oralmente; (§ 6º) o Presidente da Câmara, de ofício ou a requerimento de qualquer Deputado, pode determinar o envio da proposição pendente de parecer à Comissão seguinte ou ao Plenário, independentemente do recurso do art. 132, § 2º, para as proposições do art. 24, II.",
+                "trap": "Trocar quem pode requerer a apreciação imediata (um terço dos membros, e não o Autor ou qualquer Deputado) ou exigir maioria simples em vez de maioria absoluta da composição plenária no § 5º. Classificação analítica.",
+                "src": "RICD, art. 52, §§ 4º a 6º (RICD txt, linhas 2336-2372)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6",
+      "cor": 6,
+      "t": "Apreciação, parecer, fiscalização e apoio",
+      "n": "Mérito-CFT-CCJC, parecer terminativo, deliberação, recurso, fiscalização e secretaria",
+      "conceito": "Como as comissões apreciam e votam as proposições, quando o parecer encerra a tramitação, o recurso contra a apreciação conclusiva, a fiscalização e controle e os serviços de apoio.",
+      "refs": [
+        "RICD, arts. 53 a 64"
+      ],
+      "srcLinhas": "RICD txt, linhas 2374-2613",
+      "x": {
+        "e": "Este bloco acompanha a proposição depois de distribuída: a ordem das Comissões que a apreciam e o parecer terminativo (arts. 53 a 55), a deliberação e a construção do parecer (arts. 56 e 57), o destino após a apreciação conclusiva e o recurso (arts. 58 e 59), a fiscalização e o controle dos atos do Executivo (arts. 60, 61 e 61-A) e os serviços de apoio: secretaria, atas e assessoramento (arts. 62 a 64). Atenção: os arts. 22 a 24 (competências gerais das Comissões, incluindo fiscalização e convocação de Ministro) ficam fora do intervalo literal do edital, mas a prova Cebraspe CD 2026 cobrou o art. 24 (itens 99, 100 e 101 do caderno de específicos de Analista); a ressalva está registrada no mapa de estrutura e o gabarito oficial não está na pasta.",
+        "src": "RICD, arts. 53 a 64 (RICD txt, linhas 2374-2613)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1",
+          "t": "Ordem de apreciação e parecer terminativo",
+          "n": "Mérito, CFT, CCJC; terminativo da CCJC, CFT e Especial",
+          "conceito": "A sequência de comissões que examinam a proposição e os pareceres que encerram a tramitação.",
+          "refs": [
+            "RICD, art. 53",
+            "RICD, art. 54",
+            "RICD, art. 55"
+          ],
+          "x": {
+            "e": "Os arts. 53 a 55 respondem a três perguntas: por quais Comissões a proposição passa antes do Plenário (mérito, CFT, CCJC, ou só a Especial do art. 34, II), em que casos o parecer é terminativo e o que ocorre quando uma Comissão se manifesta fora de sua atribuição.",
+            "src": "RICD, arts. 53 a 55 (RICD txt, linhas 2378-2413); Aula 4, p. 25/136 a 30/136"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.1",
+              "t": "Sequência: mérito, CFT, CCJC",
+              "n": "Exceto requerimentos; Especial do art. 34, II, faz tudo",
+              "conceito": "Exceto requerimentos, as proposições passam pelas comissões de mérito, pela CFT (adequação financeira e orçamentária e mérito quando couber) e pela CCJC (constitucionalidade, legalidade, juridicidade, regimentalidade e técnica legislativa); na Especial do art. 34, II, ela faz admissibilidade e mérito.",
+              "refs": [
+                "RICD, art. 53, incs. I a IV"
+              ],
+              "x": {
+                "e": "Antes da deliberação do Plenário, ou quando ela for dispensada, as proposições, exceto os requerimentos, são apreciadas: (I) pelas Comissões de mérito a que a matéria estiver afeta; (II) pela CFT, para o exame dos aspectos financeiro e orçamentário públicos (compatibilidade ou adequação com PPA, LDO e LOA) e do mérito, quando for o caso; (III) pela CCJC, para constitucionalidade, legalidade, juridicidade, regimentalidade e técnica legislativa, e, com as comissões técnicas, o mérito, quando for o caso; (IV) pela Comissão Especial do art. 34, II, para admissibilidade jurídica e legislativa, compatibilidade orçamentária, quando for o caso, e mérito.",
+                "ex": "Para um projeto de lei que cria programa com despesa, a ordem é: comissão(ões) temática(s) de mérito, depois CFT (adequação financeira e orçamentária) e por fim CCJC (juridicidade); em regra, requerimentos não passam por essa trilha (art. 53, caput).",
+                "src": "RICD, art. 53, incs. I a IV (RICD txt, linhas 2378-2393); Aula 4, p. 28/136 (ordem do menor para o maior mérito, depois as terminativas)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.2",
+              "t": "Parecer terminativo: três hipóteses",
+              "n": "CCJC (constitucionalidade ou juridicidade), CFT (adequação), Especial (ambas)",
+              "conceito": "É terminativo o parecer da CCJC quanto à constitucionalidade ou juridicidade, o da CFT sobre adequação financeira ou orçamentária e o da Especial do art. 34, II, sobre ambas as preliminares.",
+              "refs": [
+                "RICD, art. 54, incs. I a III"
+              ],
+              "trap": "Estender o terminativo da CCJC à técnica legislativa, à regimentalidade ou ao mérito, ou dar efeito terminativo ao parecer de comissão de mérito.",
+              "x": {
+                "e": "É terminativo o parecer: (I) da CCJC, quanto à constitucionalidade ou juridicidade da matéria; (II) da CFT, sobre a adequação financeira ou orçamentária da proposição; (III) da Comissão Especial do art. 34, II, acerca de ambas as preliminares (redação da Resolução nº 10/1991). Segundo a aula (classificação analítica), “terminativo” é o parecer que pode encerrar a tramitação ao negar a admissibilidade financeira ou jurídica, salvo recurso ao Plenário (apreciação preliminar, art. 144, fora do recorte); já o parecer de mérito não tem esse efeito.",
+                "trap": "Estender o terminativo da CCJC à técnica legislativa, à regimentalidade ou ao mérito, ou dar efeito terminativo ao parecer de comissão de mérito; o RICD só diz “constitucionalidade ou juridicidade” para a CCJC e “adequação financeira ou orçamentária” para a CFT. Classificação analítica.",
+                "src": "RICD, art. 54, incs. I a III (RICD txt, linhas 2395-2406); Aula 4, p. 25/136 a 30/136 (art. 144 citado pela aula)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1.3",
+              "t": "Parecer fora da competência",
+              "n": "Tido como não escrito, se provida reclamação antes da aprovação definitiva",
+              "conceito": "Nenhuma comissão se manifesta fora de sua atribuição; o parecer (ou parte) que o fizer, e emendas que violem o art. 119, §§ 2º e 3º, são tidos como não escritos se provida reclamação antes da aprovação definitiva.",
+              "refs": [
+                "RICD, art. 55, caput e parágrafo único"
+              ],
+              "x": {
+                "e": "A nenhuma Comissão cabe manifestar-se sobre o que não for de sua “atribuição específica” (art. 55, caput). Considera-se “como não escrito” o parecer, ou parte dele, que infringir o disposto (e as emendas ou substitutivos elaborados com violação do art. 119, §§ 2º e 3º), mas apenas “desde que provida reclamação apresentada antes da aprovação definitiva da matéria pelas Comissões ou pelo Plenário” (parágrafo único). Incremento (glosa): “reclamação” é a impugnação da irregularidade (o texto não diz quem a apresenta nem em que forma); “provida” é aceita.",
+                "trap": "Dizer que o parecer é automaticamente nulo, sem reclamação provida e antes da aprovação definitiva. Classificação analítica.",
+                "src": "RICD, art. 55, caput e parágrafo único (RICD txt, linhas 2408-2413)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2",
+          "t": "Deliberação e construção do parecer",
+          "n": "Maioria de votos com maioria absoluta presente; normas do art. 57",
+          "conceito": "Quem relata, quem vota, com que quórum e as normas de discussão, votação e vista do art. 57.",
+          "refs": [
+            "RICD, art. 56",
+            "RICD, art. 57"
+          ],
+          "x": {
+            "e": "O art. 56 diz que o Relator examina e dá parecer e que o Plenário da Comissão discute e vota, com quórum e desempate próprios. O art. 57 reúne as normas de trabalho das Comissões em 21 incisos (alguns revogados): pronunciamento sobre apensadas, divisão do estudo, o que a Comissão pode propor, discussão, votação, parecer vencedor, vista, gravação, retenção de papéis e questão de ordem.",
+            "src": "RICD, arts. 56 e 57 (RICD txt, linhas 2415-2497)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.1",
+              "t": "Quórum de deliberação e empate",
+              "n": "Maioria dos votos, presente a maioria absoluta; empate: prevalece o Relator",
+              "conceito": "O Relator (da comissão, Subcomissão ou Turma) dá parecer; discussão e votação cabem ao Plenário da Comissão; salvo norma constitucional diversa, decide-se por maioria dos votos, presente a maioria absoluta, e no empate prevalece o voto do Relator.",
+              "refs": [
+                "RICD, art. 56, caput",
+                "RICD, art. 56, § 1º",
+                "RICD, art. 56, § 2º"
+              ],
+              "trap": "Dar ao Presidente o voto de desempate ('voto de qualidade'); no empate prevalece o voto do Relator.",
+              "x": {
+                "e": "Os projetos e demais proposições distribuídos às Comissões são examinados pelo Relator designado em seu âmbito, ou no de Subcomissão ou Turma, para proferir parecer (caput). A discussão e a votação do parecer e da proposição são feitas pelo Plenário da Comissão (§ 1º). “Salvo disposição constitucional em contrário”, as deliberações são tomadas “por maioria dos votos, presente a maioria absoluta de seus membros”, e “prevalecendo em caso de empate o voto do Relator” (§ 2º). Maioria absoluta dos membros é mais da metade do total, exigida como presença; incremento: “maioria dos votos” é a que vence entre os votantes (a chamada maioria simples, expressão que o art. 56 não usa).",
+                "trap": "Dar ao Presidente o voto de desempate (“voto de qualidade”); no empate prevalece o voto do Relator (art. 56, § 2º), embora o Presidente tenha voto comum (art. 41, § 1º). Também: trocar “maioria dos votos” por “maioria absoluta dos membros” como critério de aprovação (a maioria absoluta é a presença).",
+                "src": "RICD, art. 56, caput e §§ 1º e 2º (RICD txt, linhas 2415-2422)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.2",
+              "t": "O que a comissão pode fazer",
+              "n": "Apensadas, Relatores-Parciais, desmembrar, rejeitar, substitutivo, emenda, arquivar papéis",
+              "conceito": "A comissão se pronuncia sobre todas as apensadas, pode dividir a matéria entre Relatores-Parciais com um só parecer, separar matérias diferentes, propor adoção ou rejeição total ou parcial, sugerir arquivamento, oferecer projeto, substitutivo, emenda ou subemenda, e arquivar papéis que não sejam proposições.",
+              "refs": [
+                "RICD, art. 57, incs. I a V"
+              ],
+              "trap": "Arquivar proposição por despacho da comissão; o inc. V só permite arquivar papéis, 'exceto proposições'.",
+              "x": {
+                "e": "O art. 57 permite à Comissão: pronunciar-se sobre todas as proposições apensadas (I, apensadas são as unidas por dependência para tramitar juntas); dividir a matéria entre Relatores-Parciais e Relator-Geral, com um só parecer à Mesa (II); separar matérias diferentes de um mesmo projeto em proposições distintas, remetendo-as à Mesa para renumeração e distribuição (III); propor a adoção ou a rejeição total ou parcial, sugerir o arquivamento, formular projeto dela decorrente, dar-lhe substitutivo e apresentar emenda ou subemenda (IV); e determinar o arquivamento de papéis enviados à sua apreciação, exceto proposições, publicando o despacho na ata (V).",
+                "trap": "Arquivar proposição por despacho da Comissão: o inc. IV só permite “sugerir o seu arquivamento” da matéria, e o inc. V permite arquivar papéis, “exceto proposições”. Classificação analítica.",
+                "src": "RICD, art. 57, incs. I a V (RICD txt, linhas 2426-2442)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.3",
+              "t": "Discussão, votação e parecer vencedor",
+              "n": "15 min membros, 10 não membros; réplica 20; titulares antes dos suplentes",
+              "conceito": "Na discussão falam Autor, Relator, membros e Líder por 15 minutos e não membros por 10, com encerramento possível após dez oradores; o Relator replica por 20 minutos; votam primeiro os titulares e depois suplentes dos titulares ausentes; se o Relator aceita alterações, tem até a reunião seguinte para redigir o novo texto; vencido o Relator, o vencedor é redigido pelo Relator substituto (ou outro designado) e o voto do Relator vira voto em separado; 'com restrições' e 'em separado' concordantes contam a favor.",
+              "refs": [
+                "RICD, art. 57, incs. VI, VII, IX, IX-A, X a XV"
+              ],
+              "x": {
+                "e": "Lido o parecer (ou dispensada a leitura se distribuído em avulsos), segue-se a discussão (VI). Podem falar o Autor, o Relator, os demais membros e o Líder por quinze minutos improrrogáveis, e os Deputados que não pertençam à Comissão por dez; o requerimento de encerramento da discussão pode ser apresentado após falarem dez Deputados (VII). Encerrada a discussão, o Relator tem vinte minutos para réplica e vota-se (IX); votam primeiro os titulares presentes e depois os suplentes dos partidos dos titulares ausentes (IX-A). Aprovado o parecer em todos os termos, é tido como da Comissão e assinado (X); se ao voto do Relator forem sugeridas alterações com as quais ele concorde, concede-se prazo até a reunião seguinte para a redação do novo texto (XI); se o voto do Relator não for adotado, o parecer vencedor é redigido até a reunião ordinária seguinte pelo Relator substituto (XII) e o voto do Relator vira voto em separado (XIII). Contam-se como favoráveis os votos “pelas conclusões”, “com restrições” e “em separado” não divergentes, e como contrários os “vencidos” e os “em separado” divergentes (XIV); quem vota com restrição deve dizer em que consiste a divergência, sob pena de ser contado como favorável integral (XV).",
+                "trap": "Trocar os tempos: 15 minutos para membros e 10 para não membros; a réplica de 20 minutos é só do Relator. Também: votar os suplentes antes dos titulares presentes, ou contar “com restrições” como contrário sem a divergência expressa. Classificação analítica.",
+                "src": "RICD, art. 57, incs. VI, VII, IX, IX-A, X a XV (RICD txt, linhas 2443-2473)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.4",
+              "t": "Vista, papéis retidos e questão de ordem",
+              "n": "Vista de 2 sessões salvo urgência, conjunta; apelo em 2 sessões; recurso ao Presidente da Câmara",
+              "conceito": "Pedida vista, concede-se por duas sessões (não na urgência), conjunta se simultânea e sem pedidos sucessivos; quem retiver papéis recebe apelo do Presidente da Câmara com prazo de duas sessões, sob pena de substituição; gravação só com autorização do Presidente da comissão; questão de ordem resolvida pelo Presidente da comissão admite recurso escrito ao Presidente da Câmara, sem suspender a matéria.",
+              "refs": [
+                "RICD, art. 57, incs. XVI, XVIII a XXI"
+              ],
+              "trap": "Vista 'por cinco sessões' ou concedida também na urgência.",
+              "x": {
+                "e": "Pedida vista, é concedida por duas sessões, se a matéria não estiver em regime de urgência; vários pedidos simultâneos geram vista conjunta, na própria Comissão, sem pedidos sucessivos (XVI). Podem ser publicadas exposições escritas, resumos de orais, extratos redigidos pelos Autores ou notas taquigráficas, se a Comissão assim entender (XVIII). Nenhuma irradiação ou gravação é feita sem autorização do Presidente da Comissão (XIX). Quem retiver papéis da Comissão: reclamação escrita do Presidente, comunicação à Mesa, apelo do Presidente da Câmara com prazo de duas sessões e, vencido o prazo, substituição do membro por indicação do Líder e restauração dos autos (XX). A questão de ordem sobre ação ou omissão do órgão técnico só vai, em recurso por escrito, ao Presidente da Câmara depois de resolvida conclusivamente pelo Presidente da Comissão, sem suspender o andamento da matéria (XXI).",
+                "trap": "Vista “por cinco sessões” ou concedida também na urgência; dizer que o Presidente da Comissão designa o substituto do retentor de papéis (é o Presidente da Câmara, no inc. XX, c); ou que o recurso da questão de ordem suspende a matéria (não suspende). Classificação analítica.",
+                "src": "RICD, art. 57, incs. XVI, XVIII, XIX, XX e XXI (RICD txt, linhas 2474-2497)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3",
+          "t": "Apreciação conclusiva e recurso",
+          "n": "Recurso de 1/10 em 5 sessões; sem ele, redação final ou arquivo",
+          "conceito": "O caminho da proposição depois que as comissões terminam: recurso contra a apreciação conclusiva (CF, art. 58, § 2º, I) ou envio ao Plenário.",
+          "refs": [
+            "RICD, art. 58",
+            "RICD, art. 59"
+          ],
+          "x": {
+            "e": "Os arts. 58 e 59 descrevem o caminho depois que as Comissões terminam. Se a apreciação é conclusiva (incremento: a Comissão decide em nome da Câmara, dispensado o Plenário, nos termos do art. 24, II, fora do recorte; os arts. 58 e 59 não definem o termo), cabe recurso ao Plenário no prazo de cinco sessões; sem recurso, a matéria segue para a redação final ou é arquivada. Se a matéria é de deliberação do Plenário, ou se o recurso é provido, ela aguarda inclusão na Ordem do Dia.",
+            "src": "RICD, arts. 58 e 59 (RICD txt, linhas 2499-2519)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.1",
+              "t": "Recurso de um décimo em 5 sessões",
+              "n": "Contado da publicação; dirigido ao Presidente da Câmara; indica o que o Plenário deliberará",
+              "conceito": "Encerrada a apreciação conclusiva, publica-se e remete-se à Mesa; em cinco sessões da publicação cabe recurso ao Presidente da Câmara, assinado por pelo menos um décimo dos membros da Casa, indicando o que o Plenário deliberará; o avulso da Ordem do Dia consigna a data final.",
+              "refs": [
+                "RICD, art. 58, caput",
+                "RICD, art. 58, § 1º",
+                "RICD, art. 58, § 2º",
+                "RICD, art. 58, § 3º"
+              ],
+              "trap": "Trocar um décimo por um terço ou por um quinto, ou contar o prazo em dias.",
+              "x": {
+                "e": "Encerrada a apreciação conclusiva, a proposição e os pareceres são mandados à publicação e remetidos à Mesa até a sessão subsequente, para anúncio na Ordem do Dia (caput). “Dentro de cinco sessões da publicação”, pode ser apresentado o recurso do art. 58, § 2º, I, da CF (§ 1º). Durante o prazo, o avulso da Ordem do Dia de cada sessão consigna a data final para interposição (§ 2º). O recurso é dirigido ao Presidente da Câmara, assinado por “um décimo, pelo menos, dos membros da Casa”, e deve indicar expressamente, dentre a matéria apreciada pelas Comissões, o que será objeto de deliberação do Plenário (§ 3º).",
+                "trap": "Trocar um décimo por um terço ou por um quinto, contar o prazo em dias, atribuir o recurso a membros da Comissão (são membros da Casa) ou dispensar a indicação da parte que o Plenário deliberará. Classificação analítica.",
+                "src": "RICD, art. 58, caput e §§ 1º a 3º (RICD txt, linhas 2499-2515)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.2",
+              "t": "Destino após o prazo recursal",
+              "n": "Sem recurso: redação final ou arquivo; segue ao Senado ou à sanção em 72 horas",
+              "conceito": "Sem recurso, ou improvido, a matéria vai à redação final ou é arquivada; aprovada a redação final, volta à Mesa e segue ao Senado ou à Presidência da República em 72 horas; matéria sujeita ao Plenário, ou com recurso provido, aguarda a Ordem do Dia.",
+              "refs": [
+                "RICD, art. 58, § 4º",
+                "RICD, art. 58, § 5º",
+                "RICD, art. 59"
+              ],
+              "x": {
+                "e": "Fluído o prazo sem recurso, ou improvido este (rejeitado), a matéria é enviada à redação final ou arquivada, conforme o caso (§ 4º). Aprovada a redação final pela Comissão competente, o projeto de lei volta à Mesa e é encaminhado ao Senado Federal ou à Presidência da República (conforme o caso), “no prazo de setenta e duas horas” (§ 5º). Pelo art. 59, encerrada a apreciação pelas Comissões da matéria sujeita à deliberação do Plenário, ou provido o recurso, a proposição vai à Mesa e aguarda inclusão na Ordem do Dia.",
+                "trap": "Trocar 72 horas por 72 sessões ou por cinco sessões, ou dizer que o projeto aprovado conclusivamente vai ao Plenário mesmo sem recurso. Classificação analítica.",
+                "src": "RICD, art. 58, §§ 4º e 5º (RICD txt, linhas 2511-2515); art. 59 (linhas 2517-2519)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4",
+          "t": "Fiscalização e controle",
+          "n": "Atos sujeitos, proposta de fiscalização e controle, PAFC e RAFC",
+          "conceito": "O que pode ser fiscalizado, o rito da proposta de fiscalização e controle nas comissões e o plano anual da CFFC.",
+          "refs": [
+            "RICD, art. 60",
+            "RICD, art. 61",
+            "RICD, art. 61-A"
+          ],
+          "x": {
+            "e": "Os arts. 60, 61 e 61-A tratam da fiscalização e do controle exercidos pelas Comissões: o que está sujeito a eles (art. 60), o rito da proposta de fiscalização e controle sobre os atos do Poder Executivo (art. 61) e o plano e o relatório anuais da CFFC (art. 61-A). Esses artigos conversam com o art. 24, IX a XII (fora do recorte), que o RICD também cobra em fiscalização; a prova CD 2026 cobrou o art. 24, o que está registrado nas ressalvas.",
+            "src": "RICD, arts. 60, 61 e 61-A (RICD txt, linhas 2521-2567)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.1",
+              "t": "Atos sujeitos à fiscalização",
+              "n": "Art. 70 da CF, gestão do Executivo, crimes de responsabilidade e art. 253",
+              "conceito": "Sujeitam-se à fiscalização os atos passíveis de controle contábil, financeiro, orçamentário, operacional e patrimonial, os de gestão do Executivo (inclusive indireta), os que tipicamente configurem crime de responsabilidade de Presidente e Vice, Ministros de Estado e do STF, PGR e AGU, e os do art. 253.",
+              "refs": [
+                "RICD, art. 60, incs. I a IV"
+              ],
+              "x": {
+                "e": "Constituem atos ou fatos sujeitos à fiscalização e controle do Congresso, de suas Casas e Comissões: (I) os passíveis de fiscalização contábil, financeira, orçamentária, operacional e patrimonial referida no art. 70 da CF; (II) os atos de gestão administrativa do Poder Executivo, incluídos os da administração indireta, “seja qual for a autoridade que os tenha praticado”; (III) os atos do Presidente e do Vice-Presidente da República, dos Ministros de Estado, dos Ministros do STF, do Procurador-Geral da República e do Advogado-Geral da União que importarem, tipicamente, crime de responsabilidade; (IV) os de que trata o art. 253.",
+                "trap": "Incluir Deputados ou membros do Judiciário em geral no rol do inc. III, que enumera só Presidente e Vice, Ministros de Estado e do STF, PGR e AGU. Classificação analítica.",
+                "src": "RICD, art. 60, incs. I a IV (RICD txt, linhas 2524-2533)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.2",
+              "t": "Rito da proposta de fiscalização",
+              "n": "Qualquer membro ou Deputado; relatório prévio; mesmo Relator executa; prazo ≥ 10 dias",
+              "conceito": "Qualquer membro ou Deputado propõe à comissão, indicando o ato; relata-se previamente a oportunidade e o plano de execução; aprovado, o mesmo Relator implementa; pode-se pedir ao TCU providências (CF, art. 71, IV e VII); prazos não inferiores a dez dias; sigilosos seguem o art. 98, § 5º; o relatório final segue o art. 37.",
+              "refs": [
+                "RICD, art. 61, incs. I a IV",
+                "RICD, art. 61, §§ 1º a 4º"
+              ],
+              "trap": "Prazo 'de até dez dias'; o texto fixa prazos 'não inferiores a dez dias'.",
+              "x": {
+                "e": "A proposta de fiscalização e controle dos atos do Poder Executivo pode ser apresentada por qualquer membro ou Deputado, com indicação específica do ato e fundamentação (I); é relatada previamente quanto à oportunidade, à conveniência e ao alcance da medida, definindo-se plano de execução e metodologia (II); aprovado o relatório prévio, o mesmo Relator o implementa, aplicando-se o § 6º do art. 35 (III); o relatório final segue, no que couber, o art. 37 (IV). A Comissão pode solicitar ao TCU as providências ou informações do art. 71, IV e VII, da CF (§ 1º); os prazos assinados são “não inferiores a dez dias” (§ 2º), o descumprimento enseja apuração de responsabilidade (§ 3º) e documentos sigilosos seguem o art. 98, § 5º (§ 4º).",
+                "trap": "Prazo “de até dez dias”; o texto fixa prazos “não inferiores a dez dias” (mínimo). Também: dizer que a proposta só pode vir de membro da Comissão (vale “qualquer membro ou Deputado”) ou que o Relator da execução é outro (é o mesmo do relatório prévio).",
+                "src": "RICD, art. 61, incs. I a IV e §§ 1º a 4º (RICD txt, linhas 2535-2560)"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.3",
+              "t": "PAFC e RAFC da CFFC",
+              "n": "PAFC aprovado em até 5 sessões da reinstalação; RAFC até o fim da sessão legislativa",
+              "conceito": "A CFFC implementa a cada sessão legislativa o Plano Anual de Fiscalização e Controle, aprovado em até cinco sessões da reinstalação, e apresenta o Relatório Anual até o fim da sessão legislativa, encaminhado ao TCU e ao controle interno do Executivo.",
+              "refs": [
+                "RICD, art. 61-A, caput, §§ 1º e 2º",
+                "RICD, art. 32, inc. XI, alíneas g e h"
+              ],
+              "x": {
+                "e": "A CFFC “implementará, em cada sessão legislativa, o Plano Anual de Fiscalização Financeira e Controle (PAFC), a ser aprovado em até cinco sessões contadas a partir da reinstalação da Comissão” (caput). Apresentará o Relatório Anual de Fiscalização e Controle (RAFC), “a ser aprovado até o fim da sessão legislativa” (§ 1º), encaminhado ao TCU e ao órgão de controle interno do Poder Executivo (§ 2º). “Reinstalação” é o novo começo dos trabalhos da Comissão a cada sessão legislativa. Observação de fonte: o art. 32, XI, g, chama o plano de “Plano Anual de Fiscalização e Controle”, sem o termo “Financeira”.",
+                "trap": "Trocar cinco sessões por cinco dias, dizer que o RAFC é encaminhado ao Senado ou ao Presidente da República (vai ao TCU e ao órgão de controle interno do Executivo), ou confundir PAFC (plano, no início) com RAFC (relatório, no fim). Classificação analítica.",
+                "src": "RICD, art. 61-A, caput e §§ 1º e 2º (RICD txt, linhas 2561-2567); art. 32, inc. XI, alíneas g e h (linhas 1693-1697)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5",
+          "t": "Secretaria, atas e assessoramento",
+          "n": "Secretaria de apoio; ata assinada e publicada; consultoria técnico-legislativa",
+          "conceito": "Os serviços de apoio administrativo, o conteúdo e a publicação da ata e o assessoramento técnico.",
+          "refs": [
+            "RICD, art. 62",
+            "RICD, art. 63",
+            "RICD, art. 64"
+          ],
+          "x": {
+            "e": "Os arts. 62 a 64 tratam do apoio às Comissões: a secretaria (art. 62), a ata das reuniões (art. 63) e o assessoramento técnico-legislativo (art. 64). São artigos de organização, cobrados com perguntas de detalhe sobre quem faz o quê e em que prazo.",
+            "src": "RICD, arts. 62 a 64 (RICD txt, linhas 2569-2613)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5.1",
+              "t": "Secretaria e ata das reuniões",
+              "n": "Processo ao Relator até o dia seguinte; ata assinada pelo Presidente e publicada",
+              "conceito": "A secretaria redige a ata, protocola, faz a sinopse, informa o Presidente no último dia do mês, monta os autos e entrega o processo ao Relator até o dia seguinte à distribuição; a ata aprovada é assinada pelo Presidente, rubricada e publicada de preferência no dia seguinte, com conteúdo padronizado.",
+              "refs": [
+                "RICD, art. 62, parágrafo único, incs. I a X",
+                "RICD, art. 63, parágrafo único, incs. I a V"
+              ],
+              "x": {
+                "e": "Cada Comissão tem uma secretaria de apoio administrativo (art. 62, caput), que apoia os trabalhos e redige a ata, organiza o protocolo, faz a sinopse, informa o Presidente no último dia de cada mês, organiza os processos como autos judiciais com páginas numeradas e rubricadas, entrega o processo ao Relator até o dia seguinte à distribuição e acompanha a distribuição e os prazos regimentais, entre outras atribuições (parágrafo único, incs. I a X). Lida e aprovada, a ata é assinada pelo Presidente e rubricada em todas as folhas, e publicada no Diário da Câmara, de preferência no dia seguinte, em padrão uniforme com data, hora e local, presentes e ausentes (com as faltas justificadas), resumo do expediente, matérias distribuídas e proposições apreciadas com suas conclusões (art. 63).",
+                "trap": "Trocar “até o dia seguinte à distribuição” por outro prazo, ou dizer que a ata é assinada pelo Relator ou pelo Secretário (é pelo Presidente, rubricada em todas as folhas). Classificação analítica.",
+                "src": "RICD, art. 62, parágrafo único, incs. I a X (linhas 2572-2593); art. 63, caput e parágrafo único, incs. I a V (linhas 2595-2606); Aula 3, p. 77/124 e 81/124"
+              }
+            },
+            {
+              "id": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.5.2",
+              "t": "Assessoramento técnico-legislativo",
+              "n": "Órgão de assessoramento institucional da Câmara, nos termos do art. 278, § 1º",
+              "conceito": "As comissões contam com assessoramento e consultoria técnico-legislativa e especializada do órgão de assessoramento institucional da Câmara, nos termos de resolução específica e do art. 278, § 1º.",
+              "refs": [
+                "RICD, art. 64"
+              ],
+              "x": {
+                "e": "As Comissões contam com assessoramento e consultoria técnico-legislativa e especializada “em suas áreas de competência”, a cargo do órgão de assessoramento institucional da Câmara, nos termos de resolução específica e do art. 278, § 1º. O art. 41, XXIII, permite ao Presidente da Comissão solicitar essa assessoria, por iniciativa própria ou a pedido do Relator.",
+                "trap": "Atribuir o assessoramento à própria Comissão (é do órgão de assessoramento institucional da Câmara) ou omitir a necessidade de resolução específica. Classificação analítica.",
+                "src": "RICD, art. 64 (RICD txt, linhas 2610-2613); art. 41, inc. XXIII (linhas 2163-2166); Aula 3, p. 82/124"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "a publicação da composição convoca a eleição de Presidente e Vices",
+      "de": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r1.4",
+      "para": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.1"
+    },
+    {
+      "rotulo": "a Especial do art. 34, II, faz admissibilidade e mérito e dá parecer terminativo",
+      "de": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2",
+      "para": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.1"
+    },
+    {
+      "rotulo": "reunião conjunta obrigatória na proposição da Especial do art. 34, II",
+      "de": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r3.2",
+      "para": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.1"
+    },
+    {
+      "rotulo": "Presidente vota; no empate prevalece o voto do Relator",
+      "de": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r4.3.2",
+      "para": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.1"
+    },
+    {
+      "rotulo": "PAFC e RAFC estão no campo da CFFC e no art. 61-A",
+      "de": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.4.3",
+      "para": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.4.3"
+    },
+    {
+      "rotulo": "relatório de Subcomissão ou Turma é votado pelo Plenário da Comissão",
+      "de": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r2.3",
+      "para": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.2.1"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-PL-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03": {}
   }
- ]
 }
