@@ -1,5 +1,6 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
+import { RadialPointer, RadialTicks, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
 
 function Ring({ value = 0, size, stroke = 6 }) {
   const r = (size - stroke) / 2;
@@ -27,6 +28,7 @@ function Ring({ value = 0, size, stroke = 6 }) {
 export default function RadialNavigation({ items = [], activeId, onSelect, center = {}, size = 520, layout = 'auto', artifact = true, style }) {
   const ref = React.useRef(null);
   const [avail, setAvail] = React.useState(size);
+  const pointer = useRadialPointer(items.length);
 
   React.useEffect(() => {
     if (!ref.current) return;
@@ -54,7 +56,7 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
         justifyContent: 'center',
         textAlign: 'center',
         background: 'var(--hub-bg)',
-        boxShadow: 'inset 0 0 0 1px rgba(208,179,134,.4), var(--shadow-float)',
+        boxShadow: 'inset 0 0 0 1.5px color-mix(in srgb, var(--qb-bronze) 78%, transparent), inset 0 0 0 5px color-mix(in srgb, var(--qb-gold) 16%, transparent), var(--shadow-float)',
       }}
     >
       {artifact && <div className="qb-img qb-artifact-disc" aria-hidden="true" style={{ position: 'absolute', inset: 10, borderRadius: '50%', opacity: 0.16, mixBlendMode: 'luminosity' }} />}
@@ -104,18 +106,22 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
   return (
     <nav ref={ref} aria-label="Atalhos de estudo" style={{ width: '100%', display: 'flex', justifyContent: 'center', ...style }}>
       <div style={{ position: 'relative', width: size, height: size, flexShrink: 0 }}>
-        <div aria-hidden="true" style={{ position: 'absolute', inset: 64 - 2, borderRadius: '50%', border: '1px solid rgba(165,138,103,.35)' }} />
-        <div aria-hidden="true" style={{ position: 'absolute', inset: 64 + 30, borderRadius: '50%', border: '1px dashed rgba(165,138,103,.25)' }} />
-        <div aria-hidden="true" style={{ position: 'absolute', inset: 18, borderRadius: '50%', border: '1px solid rgba(165,138,103,.12)' }} />
+        <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 64 - 2 }} />
+        <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 64 + 30 }} />
+        <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--outer" style={{ inset: 18 }} />
+        <RadialTicks size={size} radius={cs / 2 + 14} depth={7} />
+        <RadialPointer deg={pointer.deg} on={pointer.on} from={cs / 2 + 16} to={R - 36 - 8} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{Center}</div>
         {items.map((it, i) => {
-          const a = ((-90 + (360 / items.length) * i) * Math.PI) / 180;
+          const deg = -90 + (360 / items.length) * i;
+          const a = (deg * Math.PI) / 180;
           return (
             <button
               key={it.id}
               className="qb-radial__node"
               aria-current={it.id === activeId ? 'true' : undefined}
               onClick={() => onSelect && onSelect(it.id)}
+              {...pointer.bind(deg)}
               style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a) }}
             >
               <span className="qb-radial__orb">
