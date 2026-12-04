@@ -9,13 +9,13 @@ export default function HeroAscension({ scene = 'night', eyebrow, title, subtitl
       ? 'linear-gradient(90deg,rgba(10,30,52,.97) 0%,rgba(10,30,52,.88) 34%,rgba(10,30,52,.35) 64%,rgba(10,30,52,.05) 100%)'
       : 'var(--gradient-scene-protect)';
   return (
-    <section className={scene === 'day' ? 'qb-ink qb-hero-ascension--day' : 'qb-ink'} style={{ position: 'relative', overflow: 'hidden', borderRadius: radius, minHeight: height, border: 'var(--border-hairline)', background: 'var(--qb-midnight)', isolation: 'isolate', ...style }}>
+    <section className={scene === 'day' ? 'qb-hero-ascension qb-hero-ascension--day' : 'qb-hero-ascension qb-ink'} style={{ position: 'relative', overflow: 'hidden', borderRadius: radius, minHeight: height, border: 'var(--border-hairline)', background: 'var(--qb-midnight)', isolation: 'isolate', ...style }}>
       <div className={`qb-img ${SCENES[scene] || SCENES.night}`} aria-hidden="true" style={{ position: 'absolute', inset: 0, backgroundPosition: pos, zIndex: -2 }} />
       <div className="qb-hero-ascension__veil" aria-hidden="true" style={{ position: 'absolute', inset: 0, '--qb-hero-protect': protect, zIndex: -1 }} />
-      <div aria-hidden="true" style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: '45%', background: 'linear-gradient(180deg,rgba(10,30,52,0),rgba(10,30,52,.75))', zIndex: -1 }} />
+      <div className="qb-hero-ascension__floor" aria-hidden="true" style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: '45%', background: 'linear-gradient(180deg,rgba(10,30,52,0),rgba(10,30,52,.75))', zIndex: -1 }} />
       <div style={{ position: 'relative', display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 14, minHeight: height, padding: 'clamp(24px,4vw,48px)', maxWidth: 620 }}>
         {eyebrow && <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>{eyebrow}</span>}
-        {title && <h1 style={{ font: '600 clamp(32px,4.4vw,52px)/1.08 var(--font-display)', color: 'var(--qb-ivory)', letterSpacing: '.02em', textShadow: '0 2px 18px rgba(8,10,15,.6)' }}>{title}</h1>}
+        {title && <h1 className="qb-hero-ascension__title" style={{ font: '600 clamp(32px,4.4vw,52px)/1.08 var(--font-display)', color: 'var(--qb-ivory)', letterSpacing: '.02em', textShadow: '0 2px 18px rgba(8,10,15,.6)' }}>{title}</h1>}
         {quote && <figure className="qb-hero-motto">
           <blockquote>“{quote.text}”</blockquote>
           <figcaption className="qb-overline">{quote.author}</figcaption>
