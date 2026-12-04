@@ -1,4 +1,4 @@
-import { Eye, EyeOff, GraduationCap, Lock, Mail, User, UserPlus } from "lucide-react";
+import { Eye, EyeOff, UserPlus } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 import { base44 } from "@/api/base44Client";
@@ -158,29 +158,25 @@ export function RegisterPage() {
         <div className="space-y-2">
           <Label htmlFor="register-name">Nome</Label>
           <div className="relative">
-            <User className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-            <Input id="register-name" type="text" autoComplete="name" autoFocus placeholder="Seu nome" value={name} onChange={(e) => setName(e.target.value)} maxLength={NAME_MAX} className="h-12 pl-10" disabled={busy} required />
+            <Input id="register-name" type="text" autoComplete="name" autoFocus placeholder="Seu nome" value={name} onChange={(e) => setName(e.target.value)} maxLength={NAME_MAX} className="h-12" disabled={busy} required />
           </div>
         </div>
         <div className="space-y-2">
           <Label htmlFor="register-exam">Concurso <span className="font-normal opacity-80">(opcional)</span></Label>
           <div className="relative">
-            <GraduationCap className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-            <Input id="register-exam" type="text" autoComplete="off" placeholder="Ex.: Analista Legislativo, Câmara dos Deputados" value={exam} onChange={(e) => setExam(e.target.value)} maxLength={EXAM_MAX} className="h-12 pl-10" disabled={busy} />
+            <Input id="register-exam" type="text" autoComplete="off" placeholder="Ex.: Analista Legislativo, Câmara dos Deputados" value={exam} onChange={(e) => setExam(e.target.value)} maxLength={EXAM_MAX} className="h-12" disabled={busy} />
           </div>
         </div>
         <div className="space-y-2">
           <Label htmlFor="register-email">E-mail</Label>
           <div className="relative">
-            <Mail className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-            <Input id="register-email" type="email" autoComplete="email" placeholder="voce@exemplo.com" value={email} onChange={(e) => setEmail(e.target.value)} className="h-12 pl-10" disabled={busy} required />
+            <Input id="register-email" type="email" autoComplete="email" placeholder="voce@exemplo.com" value={email} onChange={(e) => setEmail(e.target.value)} className="h-12" disabled={busy} required />
           </div>
         </div>
         <div className="space-y-2">
           <Label htmlFor="register-password">Senha</Label>
           <div className="relative">
-            <Lock className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-            <Input id="register-password" type={showPassword ? "text" : "password"} autoComplete="new-password" placeholder="••••••••" value={password} onChange={(e) => setPassword(e.target.value)} className="h-12 pl-10 pr-12" disabled={busy} required />
+            <Input id="register-password" type={showPassword ? "text" : "password"} autoComplete="new-password" placeholder="••••••••" value={password} onChange={(e) => setPassword(e.target.value)} className="h-12 pr-12" disabled={busy} required />
             <button className="qb-auth-ascension__visibility" type="button" aria-label={showPassword ? "Ocultar senha" : "Mostrar senha"} aria-controls="register-password register-confirm" onClick={() => setShowPassword((value) => !value)}>
               {showPassword ? <EyeOff size={18} aria-hidden="true" /> : <Eye size={18} aria-hidden="true" />}
             </button>
@@ -189,8 +185,7 @@ export function RegisterPage() {
         <div className="space-y-2">
           <Label htmlFor="register-confirm">Confirmar senha</Label>
           <div className="relative">
-            <Lock className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-            <Input id="register-confirm" type={showPassword ? "text" : "password"} autoComplete="new-password" placeholder="••••••••" value={confirm} onChange={(e) => setConfirm(e.target.value)} className="h-12 pl-10" disabled={busy} required />
+            <Input id="register-confirm" type={showPassword ? "text" : "password"} autoComplete="new-password" placeholder="••••••••" value={confirm} onChange={(e) => setConfirm(e.target.value)} className="h-12" disabled={busy} required />
           </div>
         </div>
         <SubmitButton busy={busy} busyLabel="Criando conta…">

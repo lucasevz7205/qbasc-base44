@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Loader2, Lock, Mail } from "lucide-react";
+import { Loader2 } from "lucide-react";
 import { GoogleIcon } from "@/components/auth/GoogleIcon";
 import { MfaFlow } from "@/components/auth/MfaFlow";
 import { MfaManage } from "@/components/auth/MfaManage";
@@ -100,17 +100,15 @@ function ConfirmIdentity({ returnTo, onChallenge, initialError }) {
               <div className="space-y-2">
                 <Label htmlFor="mfa-email">Email</Label>
                 <div className="relative">
-                  <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" aria-hidden="true" />
                   <Input id="mfa-email" type="email" autoComplete="email" placeholder="you@example.com" value={email}
-                    onChange={(e) => setEmail(e.target.value)} className="pl-10 h-12" required />
+                    onChange={(e) => setEmail(e.target.value)} className="h-12" required />
                 </div>
               </div>
               <div className="space-y-2">
                 <Label htmlFor="mfa-password">Password</Label>
                 <div className="relative">
-                  <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" aria-hidden="true" />
                   <Input id="mfa-password" type="password" autoComplete="current-password" placeholder="••••••••" value={password}
-                    onChange={(e) => setPassword(e.target.value)} className="pl-10 h-12" required />
+                    onChange={(e) => setPassword(e.target.value)} className="h-12" required />
                 </div>
               </div>
               <Button type="submit" className="w-full h-12 font-medium" disabled={busy}>
