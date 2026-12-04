@@ -579,6 +579,10 @@ body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 [data-qb-theme="light"] .ti6-figure[data-result="protect"] { --ti6-signal-ink: #A92E3A; }
 [data-qb-theme="light"] .ti6-figure > svg,
 [data-qb-theme="light"] .nexo-da101-instrument > svg { filter: invert(1) hue-rotate(180deg); }
+/* Papel e tarjas ficam com a cor trocada antes do filtro, para saírem papel claro e tarja escura. */
+[data-qb-theme="light"] .ti6-figure > svg [fill="#dce8ec"],
+[data-qb-theme="light"] .nexo-da101-instrument > svg [fill="#d8e7ee"] { fill: #0b1017; }
+[data-qb-theme="light"] .ti6-masked { stroke: #e6ecf2; }
 [data-qb-theme="light"] .ti6-figure figcaption { background: #F1EADB; }
 [data-qb-theme="light"] .ti6-figure figcaption strong { color: var(--ti6-signal-ink); }
 [data-qb-theme="light"] .ti6-figure span { color: #4A5868; }
