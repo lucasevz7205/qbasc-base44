@@ -116,6 +116,9 @@ export function QBStudyProvider({ children }) {
   const [returnTo, setReturnTo] = React.useState(null);
 
   const activeView = PATH_TO_VIEW[location.pathname] || 'dashboard';
+  // As preferências salvas só são regravadas depois de lidas: sem isso, a primeira gravação
+  // (com os padrões) podia apagar o tema escolhido antes de ele ser restaurado.
+  const [prefsLoaded, setPrefsLoaded] = React.useState(false);
 
   React.useEffect(() => {
     try {
@@ -125,9 +128,16 @@ export function QBStudyProvider({ children }) {
     } catch {
       // ignore
     }
+    setPrefsLoaded(true);
   }, []);
 
+  // O tema vale para o documento inteiro (sessões, modais e portais ficam fora do AppShell).
   React.useEffect(() => {
+    if (prefsLoaded) document.documentElement.setAttribute('data-qb-theme', ui.theme);
+  }, [prefsLoaded, ui.theme]);
+
+  React.useEffect(() => {
+    if (!prefsLoaded) return;
     try {
       localStorage.setItem(
         KEY,
@@ -140,7 +150,7 @@ export function QBStudyProvider({ children }) {
     } catch {
       // ignore
     }
-  }, [activeView, subs, ui.bg, ui.theme, ui.focus]);
+  }, [prefsLoaded, activeView, subs, ui.bg, ui.theme, ui.focus]);
 
   const setUi = React.useCallback(p => {
     setUiState(u => {
