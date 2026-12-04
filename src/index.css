@@ -463,7 +463,7 @@ body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 
 /* Faixa escura dentro do tema claro (hero, boas-vindas, laboratório visual do Arquiteto):
    devolve os tokens do tema escuro para a subárvore, como a classe .qb-ink do design system. */
-[data-qb-theme="light"] .qb-ink {
+[data-qb-theme="light"] :is(.qb-ink, .ti6-figure, .nexo-da101-instrument) {
   color-scheme: dark;
   color: #F1E8D5;
 
@@ -526,6 +526,94 @@ body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 }
 [data-qb-theme="light"] .qb-ink ::selection { background: rgba(242, 199, 110, .35); }
 [data-qb-theme="light"] .qb-ink--panel { background: var(--canvas); border: var(--border-hairline); border-radius: var(--radius-card); padding: 12px; }
+
+/* ===== Laboratório Visual (práticas NEXO) no tema claro =====
+   A casca e os comandos usam os tokens --qb-*, que já se invertem. Aqui ficam só as cores fixas
+   das figuras. Os dois instrumentos desenhados com metal escuro no próprio SVG (.ti6-figure e
+   .nexo-da101-instrument) continuam escuros e recebem os tokens escuros na regra .qb-ink acima. */
+[data-qb-theme="light"] .iso {
+  --anatomy-page:#f2f2ef;--anatomy-card:#fbfbfa;--anatomy-text:#57575a;--anatomy-strong:#18181a;--anatomy-muted:#8c8c90;
+  --anatomy-paper:#fbfbfa;--anatomy-face:#ffffff;--anatomy-top:#ffffff;
+  --anatomy-shade-0:#dcdcd9;--anatomy-shade-1:#e5e5e2;--anatomy-shade-2:#ededea;--anatomy-shade-3:#f4f4f1;
+  --anatomy-lit-top:#ffffff;--anatomy-lit-shade:#eeeeeb;
+  --anatomy-hi:#26262a;--anatomy-mid:#8a8a8f;--anatomy-lo:#b4b4b8;--anatomy-faint:#d4d4d6;--anatomy-lit:#000000;
+  --anatomy-halo:#8a8a80;--anatomy-halo-opacity:.32;--anatomy-dot:#3a3a3e;
+  --anatomy-red:#e5484d;--anatomy-green:#30a46c;--anatomy-blue:#3e63dd;
+  --anatomy-lift:inset 0 1px 0 0 #ffffff,0 0 0 1px #0000000f,0 1px 1px -.5px #0000000a,0 3px 3px -1.5px #0000000a,0 6px 6px -3px #0000000a,0 12px 12px -6px #0000000a;
+}
+[data-qb-theme="light"] :is(.kitp-bancada, .pl21-sala, .lg34-figura),
+[data-qb-theme="light"] .lg35-practice .kitp-bancada { background: #f2f2ef; box-shadow: inset 0 0 0 1px var(--border); }
+@container (max-width: 719.98px) {
+  [data-qb-theme="light"] :is(.kitp-bloco > .kitp-bancada, .pl21-bloco > .pl21-sala, .lg34-bloco > .lg34-figura, .rf-bloco > .rf-bancada, .ti14-bloco > .ti14-instrumento) { box-shadow: inset 0 0 0 1px var(--border), 0 8px 14px -10px rgba(10, 30, 52, .4); }
+}
+[data-qb-theme="light"] .nexo-exp-scrim { background: rgba(10, 30, 52, .45); }
+[data-qb-theme="light"] .nexo-nep-stack span { color: #0A1E34; }
+
+/* PL 2.1 · sala da comissão e Plenário */
+[data-qb-theme="light"] .pl21-f-fundo { fill: #F4EEE1; }
+[data-qb-theme="light"] :is(.pl21-f-painel, .pl21-f-ficha, .pl21-f-relogio) { fill: #FCF9F1; }
+[data-qb-theme="light"] .pl21-f-trilho { fill: #DDD3BE; }
+[data-qb-theme="light"] :is(.pl21-f-mesa rect, .pl21-f-tribuna path, .pl21-f-tribuna rect) { fill: #D9BE8E; }
+[data-qb-theme="light"] :is(.pl21-f-mesa circle, .pl21-f-tribuna circle, .pl21-f-relogio-botao) { fill: #DCE4EE; }
+[data-qb-theme="light"] :where(.pl21-f-cadeira, .pl21-f-sessao, .pl21-f-amostra, .pl21-f-tique) { fill: #E9E1CE; stroke: #8FA3BA; }
+[data-qb-theme="light"] .pl21-f-folha { fill: #FFFDF6; }
+[data-qb-theme="light"] .pl21-f-marca circle { stroke: #FCF9F1; }
+[data-qb-theme="light"] .pl21-f-marca.is-ok path { stroke: #fff; }
+
+/* RF 1.2 e 1.3 · estações */
+[data-qb-theme="light"] :is(.rfm-folha, .rfm-tela, .rfm-caixa, .rfm-ficha) { fill: color-mix(in srgb, var(--qb-steel-blue) 12%, #FCF9F1); }
+[data-qb-theme="light"] :is(.rfm-caixa--vazia, .rfm-ficha--branco) { fill: none; }
+[data-qb-theme="light"] .rfm-est--erro .rfm-moldura { stroke: var(--qb-crimson); }
+[data-qb-theme="light"] .rfm-est--erro :is(.rfm-marca, .rfm-marca-traco) { stroke: var(--qb-crimson); }
+[data-qb-theme="light"] .nexo-rf13-console :is(.nexo-rf13-console__example, .nexo-rf13-console__bench, .nexo-rf13-console__result) { background: var(--surface); }
+[data-qb-theme="light"] .nexo-rf13-console__controls select,
+[data-qb-theme="light"] .nexo-rf13-console__controls select option { background: var(--surface-sunken); }
+
+/* TI 6 · bancada (a figura do instrumento segue escura) */
+[data-qb-theme="light"] .ti6-lab { --ti6-bg: #FCF9F1; --ti6-deep: #F1EADB; --ti6-line: #8FA3BA; --ti6-text: #0A1E34; --ti6-muted: #4A5868; }
+[data-qb-theme="light"] .ti6-figure { --ti6-line: #435c73; --ti6-text: #f0f4f8; --ti6-muted: #c3d2df; color: #f0f5f9; }
+[data-qb-theme="light"] .ti6-header p,
+[data-qb-theme="light"] .ti6-result .ti6-verdict,
+[data-qb-theme="light"] .ti6-sources a { color: #2F5480; }
+[data-qb-theme="light"] .ti6-dial input { accent-color: #2F5480; }
+[data-qb-theme="light"] .ti6-dial output strong { background: #E3EAF2; }
+[data-qb-theme="light"] :is(.ti6-lab, .ti6-switch) :focus-visible,
+[data-qb-theme="light"] .ti6-result:focus { outline-color: #2F5480; }
+[data-qb-theme="light"] .ti6-clocks progress { background: #D9E1EA; color: #1C7355; }
+[data-qb-theme="light"] .ti6-clocks progress::-webkit-progress-bar { background: #D9E1EA; }
+[data-qb-theme="light"] .ti6-clocks progress::-webkit-progress-value { background: #1C7355; }
+[data-qb-theme="light"] .ti6-clocks progress::-moz-progress-bar { background: #1C7355; }
+[data-qb-theme="light"] .ti6-clocks div:nth-child(2) progress::-webkit-progress-value { background: #2F5480; }
+[data-qb-theme="light"] .ti6-clocks div:nth-child(2) progress::-moz-progress-bar { background: #2F5480; }
+[data-qb-theme="light"] .ti6-fields li { background: #E3EAF2; color: #0A1E34; border-left-color: #2F5480; }
+[data-qb-theme="light"] .ti6-fields div:nth-child(2) li { background: #F3DDE2; border-left-color: #A92E3A; }
+
+/* TI 1.3 · janela do PowerPoint em modo claro */
+[data-qb-theme="light"] .pp-fig {
+  --pp-janela: #f3f3f3; --pp-faixa: #fbfbfb; --pp-painel: #ececec; --pp-mesa: #dedede; --pp-linha: #c2c6cc;
+  --pp-texto: #1f2328; --pp-suave: #5d646e; --pp-tinta: #7b818b;
+}
+[data-qb-theme="light"] .pp .pp-etiqueta { stroke: #fff; }
+[data-qb-theme="light"] .pp :is(.pp-grupo, .pp-campo, .pp-caixinha, .pp-mes, .pp-ficha-caixa) { fill: #fff; }
+[data-qb-theme="light"] .pp .pp-caixinha--on, [data-qb-theme="light"] .pp .pp-mes--on { fill: var(--pp-verde); }
+[data-qb-theme="light"] .pp .pp-ficha--ok .pp-ficha-caixa { fill: #1f6b4c; }
+[data-qb-theme="light"] .pp .pp-ficha--erro .pp-ficha-caixa { fill: #7c1f2c; }
+[data-qb-theme="light"] .pp .pp-caixa-barra { fill: #d9dce1; }
+[data-qb-theme="light"] .pp .pp-icone, [data-qb-theme="light"] .pp .pp-pessoa { fill: #8a9099; }
+[data-qb-theme="light"] .pp .pp-visto { stroke: #fff; }
+
+/* TI 1.4 · área de trabalho e janelas do OneDrive em modo claro */
+[data-qb-theme="light"] .ti14-iso {
+  --od-janela: #f6f7f9; --od-barra: #e6e8ec; --od-cabecalho: #eceef1; --od-linha: #c9ccd2;
+  --od-texto: #1f2328; --od-suave: #5d646e; --od-azul: #1b6ec2;
+}
+[data-qb-theme="light"] .od .od-papel { fill: #cfe0f2; }
+[data-qb-theme="light"] .od .od-tarefas { fill: #e9ecf0; }
+[data-qb-theme="light"] .od .od-janela { stroke: #9aa1ab; }
+[data-qb-theme="light"] .od .od-janela--on { stroke: var(--od-verde); }
+[data-qb-theme="light"] .od :is(.od-numero--on, .od-botao-texto) { fill: #fff; }
+[data-qb-theme="light"] .od .od-ok-visto { stroke: #fff; }
+[data-qb-theme="light"] .od .od-disco { fill: #fff; }
 
 /* Base rules */
 *, *::before, *::after { box-sizing: border-box; }
