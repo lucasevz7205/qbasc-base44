@@ -203,7 +203,6 @@ export default function TrainingRadial({
   const pages = radial ? Math.max(1, Math.ceil(nodes.length / pageSize)) : 1;
   const p = Math.min(page, pages - 1);
   const shown = radial ? nodes.slice(p * pageSize, p * pageSize + pageSize) : nodes;
-  const tAcc = topic ? rate(topic.correct, topic.wrong) : null;
   const sAcc = subj ? subjRate(subj) : null;
   const tPend = topic ? pending[topic.id] : 0;
   const attrs = n =>
