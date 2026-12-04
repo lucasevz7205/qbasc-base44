@@ -1,6 +1,7 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
+import { RadialPointer, RadialTicks, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
 
 export const TRAINING_ACTIONS = [
   { id: 'train', label: 'Treinar', icon: 'target', hint: 'Questões deste assunto' },
@@ -213,6 +214,7 @@ export default function TrainingRadial({
   );
 
   const R = size / 2 - 64;
+  const pointer = useRadialPointer(level + ':' + (subj ? subj.id : '') + ':' + p);
   return (
     <div
       ref={ref}
@@ -251,12 +253,15 @@ export default function TrainingRadial({
       {radial ? (
         <>
           <div style={{ position: 'relative', width: size, height: size, flexShrink: 0, alignSelf: 'center' }}>
-            <div aria-hidden="true" style={{ position: 'absolute', inset: 8, borderRadius: '50%', border: '1px solid rgba(208,179,134,.4)', background: 'var(--disc-bg)' }} />
-            <div aria-hidden="true" style={{ position: 'absolute', inset: 64, borderRadius: '50%', border: '1px dashed rgba(165,138,103,.3)' }} />
-            <div aria-hidden="true" style={{ position: 'absolute', inset: size * 0.26, borderRadius: '50%', border: '1px solid rgba(208,179,134,.35)', background: 'var(--surface-sunken)' }} />
+            <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 8, background: 'var(--disc-bg)' }} />
+            <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 64 }} />
+            <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.26, background: 'var(--surface-sunken)' }} />
+            <RadialTicks size={size} radius={size * 0.24 + 14} depth={7} />
+            <RadialPointer deg={pointer.deg} on={pointer.on} from={size * 0.24 + 16} to={R - 42 - 8} />
             <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)', width: size * 0.4 }}>{center}</div>
             {shown.map((n, i) => {
-              const a = ((-90 + (360 / shown.length) * i) * Math.PI) / 180;
+              const deg = -90 + (360 / shown.length) * i;
+              const a = (deg * Math.PI) / 180;
               return (
                 <button
                   key={n.key}
@@ -264,6 +269,7 @@ export default function TrainingRadial({
                   title={n.full}
                   onClick={n.onClick}
                   {...attrs(n)}
+                  {...pointer.bind(deg)}
                   style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: 128, marginLeft: -64, gap: 8 }}
                 >
                   <span style={{ position: 'relative', display: 'flex' }}>
