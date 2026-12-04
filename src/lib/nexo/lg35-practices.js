@@ -144,7 +144,7 @@ const r3 = pratica({
   },
   treino: {
     mecanica: 'associar',
-    caso: 'Cinco palavras estão desmontadas na bancada, cada uma com uma peça em destaque. Dê a cada peça destacada o nome do morfema, pela função que ela cumpre. Cada nome serve a uma só peça.',
+    caso: 'Cinco palavras estão desmontadas, cada uma com uma peça em destaque. Dê a cada peça destacada o nome do morfema, pela função que ela cumpre; cada nome serve a uma só peça.',
     instrucao: 'Toque numa peça e depois no nome do morfema.',
     alvos: [
       d('vt', 'Vogal temática', 'Liga o radical às desinências e, nos verbos, marca a conjugação.'),
@@ -191,7 +191,7 @@ const r4 = pratica({
   },
   treino: {
     mecanica: 'classificar',
-    caso: 'Cinco palavras chegam à bancada de montagem. Leve cada uma à bandeja do processo que a formou. Depois de conferir, a figura mostra de onde cada palavra veio.',
+    caso: 'Cinco palavras chegam à bancada de montagem. Leve cada uma à bandeja do processo que a formou; depois de conferir, a figura mostra de onde ela veio.',
     instrucao: 'Toque numa palavra e depois na bandeja do processo.',
     categorias: [
       d('par', 'Derivação parassintética', 'Prefixo e sufixo entram ao mesmo tempo no radical.', { curto: 'Parassintética', molde: 'prefixo + radical + sufixo, juntos' }),
