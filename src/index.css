@@ -388,6 +388,10 @@
 [data-qb-theme="light"] .qb-select { color-scheme: light; color: var(--text-primary); background-color: var(--surface-sunken); }
 [data-qb-theme="light"] .qb-select option { background: var(--surface); color: var(--text-primary); }
 [data-qb-theme="light"] .qb-input:focus, [data-qb-theme="light"] .qb-textarea:focus { box-shadow: 0 0 0 3px rgba(154, 82, 0, .18); }
+[data-qb-theme="light"] .qb-hero-ascension__veil { background: var(--gradient-scene-protect) !important; }
+@media (max-width: 640px) {
+  [data-qb-theme="light"] .qb-hero-ascension--day .qb-hero-ascension__veil { background: linear-gradient(90deg, rgba(244, 238, 225, .96), rgba(244, 238, 225, .8)) !important; }
+}
 
 /* Base rules */
 *, *::before, *::after { box-sizing: border-box; }
