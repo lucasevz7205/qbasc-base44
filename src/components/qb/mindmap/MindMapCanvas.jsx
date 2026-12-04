@@ -556,7 +556,7 @@ export default function MindMapCanvas({
         WebkitUserSelect: 'none',
         cursor: drag.current ? 'grabbing' : 'grab',
         backgroundImage:
-          'radial-gradient(circle at 50% 50%,rgba(30,65,102,.55) 0%,rgba(16,28,45,0) 65%),radial-gradient(rgba(165,138,103,.16) 1px,transparent 1px)',
+          'radial-gradient(circle at 50% 50%,var(--map-glow) 0%,transparent 65%),radial-gradient(rgba(165,138,103,.16) 1px,transparent 1px)',
         backgroundSize: `100% 100%,${gridStep}px ${gridStep}px`,
         backgroundPosition: `0 0,${pan.x + off.x}px ${pan.y + off.y}px`,
         ...style,
@@ -580,7 +580,7 @@ export default function MindMapCanvas({
           style={{
             padding: '3px 8px',
             borderRadius: 999,
-            background: 'rgba(10,30,52,.85)',
+            background: 'var(--surface-veil)',
             border: '1px solid var(--divider)',
             font: '500 11px/1.2 var(--font-mono)',
             color: 'var(--qb-gold)',
