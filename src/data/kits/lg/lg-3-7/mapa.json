@@ -1,0 +1,1381 @@
+{
+  "topico": "lg-3-7",
+  "materia": "lg",
+  "centro": "Compreensão crítica: seleção de inferência",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1",
+      "cor": 1,
+      "t": "Inferir e o degrau crítico",
+      "n": "Informação nova a partir da dada; o crítico julga conclusões alheias",
+      "conceito": "Define inferência, situa a compreensão crítica como terceiro degrau do edital e separa juízo sobre o apoio textual de opinião sobre o tema.",
+      "refs": [
+        "E14 p.2",
+        "E14 p.3",
+        "E14 p.4",
+        "AULA3 p.62"
+      ],
+      "x": {
+        "e": "Bloco que define inferir (gerar informação nova a partir da informação dada), situa a compreensão crítica como o terceiro degrau do edital (literal, interpretativa, crítica) e esclarece que “crítica” aqui é julgar se uma conclusão tem apoio no texto, e não opinar sobre o assunto. A apostila estima o peso do tema como muito alto, porque “infere-se”, “depreende-se” e “conclui-se” são comandos centrais dos itens de leitura (estimativa da apostila, não dado do edital).",
+        "src": "Etapa 14 · Cap. 3.7, p. 2, 3, 4; 3. Leitura (aula 3), p. 62",
+        "trap": "Tratar o item de inferência como pergunta de opinião, ou aceitar qualquer conclusão só porque a inferência acontece na cabeça do leitor."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.1",
+          "t": "O que é inferir",
+          "n": "Gerar informação nova a partir de informação dada",
+          "conceito": "Reúne as formulações de inferência das fontes e as três ideias que elas compartilham.",
+          "refs": [
+            "E14 p.3",
+            "E14 p.9"
+          ],
+          "x": {
+            "e": "Reúne as formulações de inferência de quatro autores, todas lidas em artigos abertos e não nas obras originais, e as ideias que elas têm em comum: a inferência parte do dado, ocorre no leitor e é limitada pelo texto. Termina separando o implícito (informação não dita) da inferência (ato de chegar a ela).",
+            "src": "Etapa 14 · Cap. 3.7, p. 3, 9, 10"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.1.1",
+              "t": "Quatro formulações de inferência",
+              "n": "Dell'Isola: gerar novo do dado; Leffa: ir indiretamente de proposição a outra; Marcuschi: preencher lacunas, coautoria; Muniz: raciocinar",
+              "conceito": "Associa cada autor à sua formulação de inferência, todas citadas por fontes abertas.",
+              "marca": "✓ (via Tornquist 2007, Spinillo e Mahon 2007, Muniz)",
+              "refs": [
+                "E14 p.3",
+                "E14 p.9"
+              ],
+              "x": {
+                "e": "Cada autor diz de um modo que inferir é produzir sentido além do literal. Dell'Isola (2001, via Tornquist 2007): atividade cognitiva de gerar informações novas a partir de informações dadas. Leffa (1996, via Tornquist): capacidade de ir, indiretamente, de uma proposição a outra. Marcuschi (1996, via Spinillo e Mahon 2007): a inferência preenche lacunas (o que o autor deixou sem dizer) e o sentido é coautoria, isto é, construído por autor e leitor. Muniz: inferir é raciocinar, indo de conhecimentos linguísticos, partilhados e de mundo a outros conhecimentos. A apostila não abriu as obras originais (marca ◐ na obra, ✓ no artigo aberto).",
+                "src": "Etapa 14 · Cap. 3.7, p. 3, 9"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.1.2",
+              "t": "Sem dado de partida, há palpite",
+              "n": "A inferência parte do dado",
+              "conceito": "Primeira ideia comum às fontes: toda inferência se apoia em informação de partida; sem ela, o que existe é palpite.",
+              "refs": [
+                "E14 p.3"
+              ],
+              "x": {
+                "e": "“Dado de partida” é a informação que o texto efetivamente traz e de onde o leitor parte. Sem ela não há inferência, só palpite (conclusão sem apoio). Exemplo da apostila: em “A sessão voltou a ser suspensa”, o ponto de partida é “voltou a”, que leva a concluir que a sessão já fora suspensa antes.",
+                "src": "Etapa 14 · Cap. 3.7, p. 3, 13",
+                "trap": "Aceitar como inferência uma conclusão para a qual não se consegue apontar nenhuma palavra ou relação de partida no texto (pegadinha 1: verdadeiro, mas fora do texto)."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.1.3",
+              "t": "Ato do leitor, limite do texto",
+              "n": "Tornquist: ocorre na mente de quem lê; Marcuschi: o texto orienta e admite várias leituras, não qualquer",
+              "conceito": "Concilia a divergência 1: o ato de inferir é do leitor, mas o texto orienta e limita o que se pode inferir; se tudo pudesse ser inferido, não haveria item errado.",
+              "trap": "Concluir que, por ocorrer no leitor, qualquer inferência é válida.",
+              "refs": [
+                "E14 p.3",
+                "E14 p.10"
+              ],
+              "x": {
+                "e": "Concilia duas afirmações aparentemente opostas (divergência teórica 1). Tornquist (2007): a inferência ocorre na mente do leitor, não no texto. Marcuschi, nas fontes consultadas (Spinillo e Mahon 2007; Muniz): o texto orienta a compreensão, admite várias leituras, mas não qualquer leitura. Logo, o ato é do leitor e o critério de validade é do texto; em prova, vale o critério. Se tudo pudesse ser inferido, nenhum item seria errado.",
+                "src": "Etapa 14 · Cap. 3.7, p. 3, 10",
+                "trap": "Divergência 1 (registrada, não resolvida): onde está a inferência? A apostila concilia (ato do leitor, critério do texto), mas quem lê só a primeira metade conclui que qualquer inferência vale."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.1.4",
+              "t": "Implícito × inferência",
+              "n": "Implícito é a informação não dita; inferência é o ato de chegar a ela",
+              "conceito": "Separa o produto (informação implícita, tema do 3.6) do processo (inferir).",
+              "refs": [
+                "E14 p.10",
+                "E14 p.8"
+              ],
+              "x": {
+                "e": "Implícito é a informação que o texto traz sem dizer; é o produto, tema do Cap. 3.6 (pressuposto, subentendido, propósito, fato e opinião). Inferir é o ato de chegar a essa informação. O quadro do capítulo resume: o 3.6 pergunta que informações o texto traz sem dizer; o 3.7 pergunta se esta conclusão, formulada por outra pessoa, tem apoio no texto e com que força.",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 10"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.2",
+          "t": "Três degraus da compreensão",
+          "n": "Literal (3.1), interpretativa (3.6), crítica (3.7)",
+          "conceito": "Situa o item 3.7 na progressão do edital e mostra que o número e o nome dos níveis variam entre autores.",
+          "refs": [
+            "E14 p.3",
+            "E14 p.4",
+            "AULA3 p.62"
+          ],
+          "x": {
+            "e": "Mostra a progressão do edital: compreensão literal (3.1), interpretativa (3.6) e crítica (3.7), cada uma com uma pergunta do leitor. Os estudos de leitura variam o número e o nome dos níveis (3 em Pinzás, 5 em Barrett), e a origem da tríade usada no edital não foi localizada pela apostila. Para a prova, guarde a progressão: do dito ao não dito, e do não dito ao julgamento.",
+            "src": "Etapa 14 · Cap. 3.7, p. 3, 4, 10; 3. Leitura (aula 3), p. 62"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.2.1",
+              "t": "Uma pergunta por degrau",
+              "n": "O que o texto diz? O que dá a entender? Qual conclusão ele sustenta?",
+              "conceito": "Traduz cada degrau do edital na pergunta que o leitor faz: literal, interpretativo e crítico.",
+              "marca": "◐ leitura do edital pela apostila",
+              "refs": [
+                "E14 p.4"
+              ],
+              "x": {
+                "e": "Traduz cada degrau do edital em uma pergunta: literal, “o que o texto diz?”; interpretativo, “o que o texto dá a entender sem dizer?”; crítico, “dentre as conclusões que me oferecem, qual o texto sustenta?”. Essa tradução é leitura do edital feita pela apostila (◐): o edital só lista os itens 3.1, 3.6 e 3.7 e, no terceiro, indica um único conteúdo, a seleção de inferência.",
+                "src": "Etapa 14 · Cap. 3.7, p. 2, 4"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.2.2",
+              "t": "Interpretativo produz, crítico julga",
+              "n": "No crítico, a banca formula a conclusão e o candidato decide se ela se sustenta",
+              "conceito": "A diferença entre o 2º e o 3º degrau é de posição: no crítico, o leitor julga inferências já formuladas, as suas e as alheias.",
+              "marca": "◐ leitura do edital pela apostila",
+              "refs": [
+                "E14 p.4"
+              ],
+              "x": {
+                "e": "A diferença entre o 2º e o 3º degrau é de posição. No interpretativo, o leitor produz a inferência; no crítico, julga inferências já formuladas, as suas e as alheias. Isso coincide com o item Certo/Errado: a banca formula a conclusão e o candidato decide se ela se sustenta. A leitura é da apostila (◐), não do edital.",
+                "src": "Etapa 14 · Cap. 3.7, p. 4"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.2.3",
+              "t": "Número de níveis varia",
+              "n": "Pinzás: 3 (literal, inferencial, crítico); Barrett: 5 (literal, reorganização, inferencial, avaliação, apreciação)",
+              "conceito": "Não há número fixo de níveis nem nome único para o segundo; a origem da tríade do edital não foi localizada. Para Pinzás, no nível crítico o leitor emite juízos, distingue fatos de opiniões, deduz conclusões e julga a verossimilhança.",
+              "trap": "Afirmar que a tríade do edital é de autor determinado (origem não localizada pela apostila).",
+              "refs": [
+                "E14 p.3",
+                "E14 p.4",
+                "E14 p.10"
+              ],
+              "x": {
+                "e": "Não há número fixo de níveis nem nome único para o segundo. Pinzás (2007, via Macay-Zambrano e Véliz-Castro 2019): três níveis, literal, inferencial e crítico; no crítico o leitor emite juízos, distingue fatos de opiniões, deduz conclusões e julga a verossimilhança (se o que lê é plausível). Barrett (1968, via Silva Júnior 2017): cinco, literal, reorganização, inferencial, avaliação e apreciação. O segundo nível é “inferencial” nas fontes e “interpretativo” no edital; a origem da tríade do edital não foi localizada pela apostila (lacuna registrada; isso não equivale a afirmar que não haja autor).",
+                "src": "Etapa 14 · Cap. 3.7, p. 3, 4, 10",
+                "trap": "Afirmar que a tríade literal/interpretativa/crítica do edital é de um autor determinado: a apostila não localizou a origem."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.2.4",
+              "t": "Compreender × interpretar na aula 3",
+              "n": "Compreender localiza o explícito; interpretar depreende, deduz por pistas, infere",
+              "conceito": "Registra a distinção da aula complementar, que usa compreender para o explícito e interpretar para o inferido (terminologia diferente da do edital).",
+              "trap": "Divergência de nomenclatura: na aula, 'compreender' não envolve inferência; no edital, 'compreensão crítica' é justamente seleção de inferência.",
+              "refs": [
+                "AULA3 p.62"
+              ],
+              "x": {
+                "e": "A aula 3 (prof. Patricia Manzato) usa outro vocabulário: interpretar é depreender informações, deduzir por pistas e inferir um subtexto não explícito, mas pressuposto; compreender é localizar informação explícita, sem nenhuma inferência. A mesma aula (p. 67) afirma que questões de inferência exigem dedução baseada em pressupostos, enquanto a Etapa 14 admite também apoio em conhecimento partilhado (r2.3.2). Diferença de nomenclatura e de ênfase entre as fontes, registrada e não resolvida.",
+                "src": "3. Leitura (aula 3), p. 62, 67",
+                "trap": "Divergência de nomenclatura: na aula, “compreender” não envolve inferência; no edital, “compreensão crítica” é justamente seleção de inferência. Não importe o sentido da aula para o item 3.7."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.3",
+          "t": "Crítica não é opinião",
+          "n": "O juízo é sobre a relação texto-conclusão, não sobre o tema",
+          "conceito": "Mostra que a leitura crítica cobrada na prova objetiva julga o apoio da conclusão no texto, e não o que o leitor acha do assunto.",
+          "refs": [
+            "E14 p.4",
+            "E14 p.10",
+            "E14 p.11"
+          ],
+          "x": {
+            "e": "Na linguagem comum, leitura crítica sugere dizer o que se acha do texto. Na prova objetiva, o juízo cobrado é sobre a relação entre o texto e a conclusão, não sobre o tema. Dois critérios ajudam: o tipo de pergunta (Marcuschi) e o que justifica a resposta (apontar o texto ou apontar o leitor).",
+            "src": "Etapa 14 · Cap. 3.7, p. 4, 10, 11"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.3.1",
+              "t": "Tipologia de perguntas de Marcuschi",
+              "n": "Objetivas (cópia); subjetivas e vale-tudo (opinião); inferenciais e globais (interpretação)",
+              "conceito": "Classifica perguntas de compreensão em três grupos e situa o item de inferência no terceiro.",
+              "marca": "✓ via Monteiro (2006)",
+              "trap": "Responder ao item inferencial como se fosse pergunta subjetiva.",
+              "refs": [
+                "E14 p.4"
+              ],
+              "x": {
+                "e": "Tipologia de perguntas de compreensão de Marcuschi, segundo Monteiro (2006). Objetivas: pedem cópia ou localização. Subjetivas e “vale-tudo”: pedem opinião pessoal ou admitem qualquer resposta. Inferenciais e globais (incremento do mapa: as que tratam do sentido do texto como um todo): exigem interpretação. O item de seleção de inferência pertence ao terceiro grupo.",
+                "src": "Etapa 14 · Cap. 3.7, p. 4",
+                "trap": "Responder ao item inferencial como se fosse pergunta subjetiva (“o que eu acho?”): quem responde assim erra."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r1.3.2",
+              "t": "Apoio no texto, não opinião",
+              "n": "Inferência se justifica pelo texto, opinião pelo leitor; não é julgar se o autor tem razão",
+              "conceito": "Separa a inferência (justificada apontando o texto) da opinião (justificada apontando o leitor) e a compreensão crítica da crítica ao texto (julgar qualidade ou razão do autor).",
+              "refs": [
+                "E14 p.10",
+                "E14 p.11"
+              ],
+              "x": {
+                "e": "Duas regras do quadro “Não confunda”. Inferência × opinião: a inferência se justifica apontando o texto; a opinião se justifica apontando o leitor. Compreensão crítica × crítica ao texto: a primeira julga se a conclusão se sustenta; a segunda julga se o texto é bom ou se o autor tem razão, e não é o que o item cobra.",
+                "src": "Etapa 14 · Cap. 3.7, p. 10, 11",
+                "trap": "Julgar o item por concordar ou discordar do autor, em vez de verificar o apoio no texto."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2",
+      "cor": 2,
+      "t": "Tipos de inferência",
+      "n": "Classificações pela base de apoio; o nome importa menos que o apoio",
+      "conceito": "Apresenta as classificações de inferência (Marcuschi, Warren, Graesser/Kintsch, Coscarelli) e a grade prática das três fontes de apoio.",
+      "refs": [
+        "E14 p.4",
+        "E14 p.5",
+        "E14 p.6",
+        "E14 p.9"
+      ],
+      "x": {
+        "e": "Reúne as classificações de inferência da literatura (Marcuschi 2008 e Tornquist; Warren; Graesser e Kintsch; Coscarelli) e a grade de três fontes de apoio criada pela apostila. Não há classificação única: Marcuschi classifica pela base de apoio, Coscarelli pelo papel na coerência. Em prova, o nome do tipo importa menos que a pergunta de onde vem o apoio.",
+        "src": "Etapa 14 · Cap. 3.7, p. 4, 5, 6, 9",
+        "trap": "Decorar nomes de tipos em vez de perguntar, diante da conclusão, em que ela se apoia."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.1",
+          "t": "Os três blocos de Marcuschi (2008)",
+          "n": "Base textual, base contextual, sem base",
+          "conceito": "Classificação de Marcuschi em Produção textual, análise de gêneros e compreensão, pela origem do apoio; o terceiro bloco nomeia as inferências más.",
+          "marca": "✓ nomes via resenha de Melo; glosas ◐",
+          "refs": [
+            "E14 p.5",
+            "E14 p.9"
+          ],
+          "x": {
+            "e": "Classificação de Marcuschi (2008, Produção textual: análise de gêneros e compreensão), em três blocos conforme a origem do apoio: base textual, base contextual e sem base textual nem contextual. Os nomes dos tipos vêm da resenha de Melo (✓); as glosas são da apostila (◐) e servem de orientação, não de definição do autor. A classificação nomeia também as inferências más, no terceiro bloco.",
+            "src": "Etapa 14 · Cap. 3.7, p. 5, 9"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.1.1",
+              "t": "Com base textual",
+              "n": "Dedutivas, indutivas, abdutivas, condicionais, sintáticas, associativas, generalizadoras, correferenciais",
+              "conceito": "Inferências que operam lógica e semanticamente sobre o que está escrito (tirar consequência, generalizar, supor a melhor explicação, identificar referente).",
+              "refs": [
+                "E14 p.5"
+              ],
+              "x": {
+                "e": "Bloco das inferências com apoio nas próprias palavras do texto: dedutivas, indutivas, abdutivas, condicionais, sintáticas, associativas, generalizadoras e correferenciais. A apostila glosa o bloco todo como operações lógicas e semânticas sobre o que está escrito: tirar consequência, generalizar, supor a melhor explicação e identificar a que um termo se refere (correferência). Ex.: no caso do relator, perceber que “a reunião” remarcada é aquela em que ele pediu vista.",
+                "src": "Etapa 14 · Cap. 3.7, p. 4, 5"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.1.2",
+              "t": "Com base contextual",
+              "n": "Intencionais, conversacionais, avaliativas, experienciais, esquemáticas, analógicas, composicionais",
+              "conceito": "Inferências que juntam o texto ao conhecimento de mundo (propósito do autor, subentendidos, roteiros conhecidos, experiência do leitor).",
+              "refs": [
+                "E14 p.5"
+              ],
+              "x": {
+                "e": "Bloco das inferências que juntam o texto ao conhecimento de mundo: intencionais, conversacionais, avaliativas, experienciais, esquemáticas, analógicas e composicionais. A glosa da apostila (◐): propósito do autor, subentendidos, roteiros conhecidos (incremento do mapa: sequências de situações que o leitor já conhece) e experiência do leitor. O apoio deixa de estar só nas palavras e passa a incluir saber partilhado.",
+                "src": "Etapa 14 · Cap. 3.7, p. 5"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.1.3",
+              "t": "Sem base: falseadoras e extrapoladoras",
+              "n": "Falseia quem contradiz; extrapola quem acrescenta",
+              "conceito": "Terceiro bloco, chave do edital: conclusões que afirmam o que o texto não permite ou vão além dele; selecionar inferência é em boa parte reconhecê-las.",
+              "trap": "Divergência 3: em Spinillo e Mahon, 'extrapolar' é ir além do literal (o que toda inferência faz); em Marcuschi (2008) e em concurso, extrapoladora é a inferência sem base.",
+              "refs": [
+                "E14 p.5",
+                "E14 p.10",
+                "E14 p.14"
+              ],
+              "x": {
+                "e": "Terceiro bloco de Marcuschi, chave do edital: conclusões sem apoio no texto nem no contexto. Falseadora é a inferência que contradiz o texto; extrapoladora é a que acrescenta o que o texto não traz. Mnemônico do capítulo: falseia quem contradiz; extrapola quem acrescenta. Selecionar inferência é, em boa parte, reconhecer essas duas.",
+                "src": "Etapa 14 · Cap. 3.7, p. 5, 10, 14",
+                "trap": "Divergência 3 (registrada, não resolvida): em Spinillo e Mahon (2007), extrapolar é ir além do literal, o que toda inferência faz; em Marcuschi (2008) e no vocabulário de concurso, extrapoladora é a inferência sem base, sempre erro. O termo é o mesmo; o sentido muda com o autor."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.1.4",
+              "t": "Três grupos, segundo Tornquist",
+              "n": "Lógicas, analógico-semânticas, pragmático-culturais",
+              "conceito": "Outra apresentação de Marcuschi, de data não indicada na fonte, que reúne as inferências em três grupos.",
+              "refs": [
+                "E14 p.5",
+                "E14 p.9"
+              ],
+              "x": {
+                "e": "Tornquist (2007) registra outra apresentação das inferências do mesmo autor, em três grupos: lógicas, analógico-semânticas e pragmático-culturais. A fonte não indica a data da obra de Marcuschi, e a apostila não glosa os grupos; guarde apenas os três nomes.",
+                "src": "Etapa 14 · Cap. 3.7, p. 5, 9"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.2",
+          "t": "Outras classificações",
+          "n": "Warren; Graesser e Kintsch; Coscarelli",
+          "conceito": "Classificações alternativas: Warren (lógicas, informacionais, avaliativas), Graesser e Kintsch (intratextuais, extratextuais) e Coscarelli (conectivas, elaborativas, pelo papel na coerência). Os critérios “operação” (Warren) e “posição em relação ao texto” (Graesser e Kintsch) são glosa do mapa (classificação analítica).",
+          "refs": [
+            "E14 p.5",
+            "E14 p.6",
+            "E14 p.9"
+          ],
+          "x": {
+            "e": "Três classificações alternativas: Warren (lógicas, informacionais, avaliativas), Graesser e Kintsch (intratextuais, extratextuais) e Coscarelli (conectivas, elaborativas). O único critério explícito na fonte é o de Coscarelli, o papel na coerência; Marcuschi separa pela base de apoio (p. 6). Rotular Warren como separação “por operação” e Graesser e Kintsch como separação “por posição em relação ao texto” é glosa do mapa (classificação analítica), não da fonte. São citadas por artigos abertos (Spinillo e Mahon 2007; Silva e Rigueira 2019), não pelas obras. Servem para reconhecer termos na prova, não para decidir itens.",
+            "src": "Etapa 14 · Cap. 3.7, p. 5, 6, 9"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.2.1",
+              "t": "Warren et al. (1979)",
+              "n": "Lógicas, informacionais, avaliativas; criticada por Marcuschi",
+              "conceito": "Classificação que Marcuschi criticou por privilegiar relações internas ao texto e minimizar o papel do leitor.",
+              "refs": [
+                "E14 p.5",
+                "E14 p.6"
+              ],
+              "x": {
+                "e": "Warren e colaboradores (1979, via Spinillo e Mahon 2007) classificam as inferências em lógicas, informacionais e avaliativas. Marcuschi criticou essa taxonomia (classificação) por privilegiar as relações internas ao texto e minimizar o papel do leitor.",
+                "src": "Etapa 14 · Cap. 3.7, p. 5, 6"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.2.2",
+              "t": "Graesser et al. (1994); Kintsch",
+              "n": "Intratextuais × extratextuais",
+              "conceito": "Separa inferências que ficam dentro do texto das que recorrem a conhecimento externo.",
+              "refs": [
+                "E14 p.5"
+              ],
+              "x": {
+                "e": "Graesser e colaboradores (1994) e Kintsch (via Spinillo e Mahon 2007) separam as inferências intratextuais (o apoio está dentro do texto) das extratextuais (recorrem a conhecimento externo). A grade da apostila retoma a divisão: a linha “só o texto” corresponde, em linhas gerais, às intratextuais.",
+                "src": "Etapa 14 · Cap. 3.7, p. 5"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.2.3",
+              "t": "Coscarelli (2002): conectivas × elaborativas",
+              "n": "Conectivas estabelecem a coerência; elaborativas acrescentam informação dispensável",
+              "conceito": "Classifica pelo papel na coerência: a conectiva é necessária para ligar as partes; a elaborativa enriquece, mas pode faltar.",
+              "ex": "Relator pediu vista / reunião remarcada: 'remarcada porque pediu vista' é conectiva; 'pediu vista para atrasar' seria elaborativa e, sem apoio, extrapoladora.",
+              "refs": [
+                "E14 p.5",
+                "E14 p.11"
+              ],
+              "x": {
+                "e": "Coscarelli (2002, via Silva e Rigueira 2019) classifica pelo papel na coerência (ligação de sentido que faz as partes formarem um todo). Conectivas estabelecem a coerência (temporais, causais, espaciais, lógicas, intencionais); sem elas as frases ficam soltas. Elaborativas acrescentam informação extra, não essencial ao sentido: enriquecem, mas são dispensáveis.",
+                "src": "Etapa 14 · Cap. 3.7, p. 4, 5, 11",
+                "ex": "Relator pediu vista / reunião remarcada: 'remarcada porque pediu vista' é conectiva; 'pediu vista para atrasar' seria elaborativa e, sem apoio, extrapoladora.",
+                "trap": "Tomar a elaborativa por necessária: sem apoio no texto, a elaborativa (o relator pediu vista “para atrasar”) vira extrapolação."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.3",
+          "t": "Grade das três fontes de apoio",
+          "n": "Só o texto (alto), texto + saber partilhado (médio), só o leitor (nenhum)",
+          "conceito": "Reduz as classificações a uma pergunta prática: de onde vem o apoio da conclusão e qual o grau de segurança dela.",
+          "marca": "◐ grade da apostila",
+          "refs": [
+            "E14 p.4",
+            "E14 p.5"
+          ],
+          "x": {
+            "e": "Construção da apostila (◐) que reduz as classificações a uma pergunta prática: de onde vem o apoio da conclusão? Três linhas, da mais segura à menos segura: só o texto (segurança alta), texto mais conhecimento partilhado (média) e só o leitor (nenhuma). As conclusões e os rótulos de segurança são da apostila, não de Marcuschi.",
+            "src": "Etapa 14 · Cap. 3.7, p. 4, 5"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.3.1",
+              "t": "Só o texto: segurança alta",
+              "n": "Pressuposto, consequência lógica, referente; negá-la contradiz o texto",
+              "conceito": "Inferências que a própria formulação obriga a aceitar; correspondem, em linhas gerais, às intratextuais.",
+              "refs": [
+                "E14 p.5"
+              ],
+              "x": {
+                "e": "O leitor tira o que a própria formulação obriga a aceitar: pressuposto (informação que o enunciado dá por assumida, como “voltou a” indicar ocorrência anterior), consequência lógica e identificação de referente (a que um termo se refere). Segurança alta: negar a inferência contradiz o texto. Corresponde, em linhas gerais, às inferências intratextuais.",
+                "src": "Etapa 14 · Cap. 3.7, p. 5"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.3.2",
+              "t": "Texto + conhecimento partilhado: média",
+              "n": "Causa entre frases vizinhas, subentendido, sentido de termo técnico; admite cancelamento",
+              "conceito": "O leitor completa o texto com saber comum e não controverso; é a leitura mais provável, mas pode ser cancelada.",
+              "refs": [
+                "E14 p.5"
+              ],
+              "x": {
+                "e": "O leitor completa o texto com saber comum e não controverso: relação de causa entre frases vizinhas, subentendido (o que o enunciado deixa entender e depende do interlocutor) ou sentido de termo técnico (falta de quórum = falta do número mínimo de presentes). Segurança média: é a leitura mais provável, mas admite cancelamento, isto é, uma informação nova pode desfazê-la. Corresponde às extratextuais legitimadas pelo texto.",
+                "src": "Etapa 14 · Cap. 3.7, p. 4, 5",
+                "trap": "Tratar como necessária uma inferência que é só a mais provável: ela admite cancelamento."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.3.3",
+              "t": "Só o leitor: nenhuma",
+              "n": "Motivos não declarados, consequências futuras, juízos de valor",
+              "conceito": "O leitor projeta opinião, experiência ou suposição; é extrapolação, as inferências 'desautorizadas' de Spinillo e Mahon.",
+              "refs": [
+                "E14 p.5"
+              ],
+              "x": {
+                "e": "O leitor projeta opinião, experiência particular ou suposição: motivos não declarados, consequências futuras, juízos de valor. Segurança nenhuma: é extrapolação, as inferências “desautorizadas” de Spinillo e Mahon (2007), isto é, as que o texto não autoriza.",
+                "src": "Etapa 14 · Cap. 3.7, p. 4, 5",
+                "trap": "Aceitar motivo, consequência futura ou juízo de valor como se fosse inferência: o apoio vem só da cabeça do leitor."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3",
+      "cor": 3,
+      "t": "Força da inferência e comando do item",
+      "n": "Necessária, provável, possível; o comando diz que força se exige",
+      "conceito": "Mostra que inferências válidas têm forças diferentes e que o comando do item Cebraspe indica a força exigida e o tipo de leitura pedido.",
+      "refs": [
+        "E14 p.6",
+        "E14 p.11",
+        "E14 p.12",
+        "E14 p.13",
+        "AULA3 p.40"
+      ],
+      "x": {
+        "e": "Mostra que nem toda inferência válida tem a mesma força e que o comando do item indica a leitura e a força exigidas. Dois eixos: a força da conclusão em relação ao texto (necessária, provável, possível, lição corrente de lógica ◐ retomada no Cap. 12-C) e a fórmula do comando (“o texto afirma”, “infere-se”, “conclui-se”…). As fórmulas de comando são as correntes (◐): a redação exata dos comandos de provas anteriores da Câmara não foi conferida (lacuna).",
+        "src": "Etapa 14 · Cap. 3.7, p. 6, 11, 12, 13; 3. Leitura (aula 3), p. 40"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.1",
+          "t": "Necessária, provável, possível",
+          "n": "Exemplo: 'A sessão voltou a ser suspensa às 16 horas'",
+          "conceito": "Escala de força da conclusão em relação ao texto, tomada da lógica e retomada no Cap. 12-C.",
+          "marca": "◐ lição corrente de lógica",
+          "refs": [
+            "E14 p.6",
+            "E14 p.11"
+          ],
+          "x": {
+            "e": "Escala de três forças aplicada à frase “A sessão voltou a ser suspensa às 16 horas”. Incremento do mapa: quanto mais forte, menos a conclusão depende de ponte. O item de prova costuma indicar a força que atribui à conclusão. A escala vem da lógica corrente (◐) e será retomada no Cap. 12-C (validade de argumentos).",
+            "src": "Etapa 14 · Cap. 3.7, p. 6, 11"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.1.1",
+              "t": "Inferência necessária",
+              "n": "Texto verdadeiro, conclusão não pode ser falsa (houve suspensão anterior)",
+              "conceito": "Conclusão que o texto garante: se ele é verdadeiro, ela não pode ser falsa.",
+              "refs": [
+                "E14 p.6"
+              ],
+              "x": {
+                "e": "Necessária: se o texto é verdadeiro, a conclusão não pode ser falsa. No exemplo, houve suspensão anterior, porque “voltou a” pressupõe uma ocorrência prévia. É a conclusão que o comando “conclui-se necessariamente” exige.",
+                "src": "Etapa 14 · Cap. 3.7, p. 6"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.1.2",
+              "t": "Inferência provável",
+              "n": "Hipótese mais razoável (suspensão anterior no mesmo dia)",
+              "conceito": "Conclusão que o texto torna a melhor hipótese, sem garanti-la.",
+              "refs": [
+                "E14 p.6"
+              ],
+              "x": {
+                "e": "Provável: o texto torna a conclusão a hipótese mais razoável, mas não a garante. No exemplo, que a suspensão anterior ocorreu no mesmo dia. É a força que o comando “é possível inferir” aceita.",
+                "src": "Etapa 14 · Cap. 3.7, p. 6"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.1.3",
+              "t": "Inferência apenas possível",
+              "n": "O texto não exclui nem apoia (retomada no mesmo dia)",
+              "conceito": "Conclusão compatível com o texto, mas sem apoio nele; nenhum comando a torna certa.",
+              "trap": "Aceitar como inferência uma conclusão apenas não excluída pelo texto.",
+              "refs": [
+                "E14 p.6"
+              ],
+              "x": {
+                "e": "Possível: o texto não exclui a conclusão, mas também não a apoia (no exemplo, que a sessão será retomada no mesmo dia). Estar apenas compatível com o texto não é inferir: nenhum comando torna certa uma conclusão que esteja só neste nível.",
+                "src": "Etapa 14 · Cap. 3.7, p. 6",
+                "trap": "Aceitar como inferência uma conclusão que o texto apenas não exclui. “É possível inferir” aceita a provável, não a meramente possível."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.2",
+          "t": "Comandos e a força exigida",
+          "n": "'O texto afirma' pede o dito; 'infere-se' admite o não dito apoiado",
+          "conceito": "Liga as fórmulas de comando da banca ao tipo de leitura e à força que cada uma exige.",
+          "refs": [
+            "E14 p.6",
+            "E14 p.11",
+            "E14 p.12",
+            "E14 p.13",
+            "AULA3 p.40"
+          ],
+          "x": {
+            "e": "Liga as fórmulas de comando da banca ao tipo de leitura e à força que cada uma exige: o dito (“o texto afirma”), o não dito apoiado (“infere-se”, “depreende-se”, “conclui-se”), a voz de quem diz (atribuição ao autor), o trecho localizado e a pista lexical. Os formatos do quadro “Como o Cebraspe pode cobrar” são projeções da apostila a partir do estilo da banca (◐), não comandos conferidos em prova da Câmara.",
+            "src": "Etapa 14 · Cap. 3.7, p. 6, 11, 12, 13; 3. Leitura (aula 3), p. 40"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.2.1",
+              "t": "'O texto afirma' × 'infere-se'",
+              "n": "Segundo o texto = dito; infere-se, depreende-se, conclui-se = não dito com apoio",
+              "conceito": "O primeiro comando pede informação explícita; o segundo admite informação implícita, desde que apoiada. Na aula 3, conclui-se e infere-se aparecem também como operadores que iniciam a conclusão do texto dissertativo.",
+              "refs": [
+                "E14 p.11",
+                "E14 p.12",
+                "AULA3 p.40"
+              ],
+              "x": {
+                "e": "“O texto afirma” e “segundo o texto” pedem o dito (informação explícita). “Infere-se”, “depreende-se” e “conclui-se” admitem o não dito, desde que apoiado. Na aula 3 (p. 40), “conclui-se” e “infere-se” aparecem ainda em outra função: são operadores que iniciam a conclusão do parágrafo dissertativo, ao lado de logo, portanto e desse modo.",
+                "src": "Etapa 14 · Cap. 3.7, p. 11, 12; 3. Leitura (aula 3), p. 40",
+                "trap": "Responder a “infere-se” como se pedisse o que está escrito, ou a “o texto afirma” como se admitisse o não dito."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.2.2",
+              "t": "Força pedida pelo comando",
+              "n": "'Conclui-se necessariamente' pede a necessária; 'é possível inferir' aceita a provável",
+              "conceito": "O item costuma indicar a força que atribui à conclusão, e 'conclui-se' exige apoio mais firme.",
+              "refs": [
+                "E14 p.6",
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "O item costuma indicar a força que atribui à conclusão. “Conclui-se necessariamente” pede a inferência necessária; “é possível inferir” aceita a provável. Pelo quadro de formatos (◐), “conclui-se” exige apoio mais firme que “infere-se”, e “depreende-se” costuma envolver o sentido global do texto.",
+                "src": "Etapa 14 · Cap. 3.7, p. 6, 13",
+                "trap": "Dar o mesmo apoio a “conclui-se” e a “é possível inferir”: o primeiro exige mais."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.2.3",
+              "t": "Atribuição ao autor e trecho localizado",
+              "n": "'Para o autor…': de quem é a ideia? 'No 2º parágrafo…': o resto não desmente?",
+              "conceito": "Formatos que exigem conferir a voz (autor ou citado) e checar se o restante do texto não contradiz o trecho.",
+              "marca": "◐ projeção da apostila",
+              "refs": [
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "Dois formatos de comando que pedem uma conferência extra. “Para o autor…” e “O autor defende que…”: de quem é a ideia, do autor ou de alguém citado por ele? “No segundo parágrafo, sugere-se que…”: releia o trecho, mas confira se o resto do texto não o desmente. Os formatos são projeção da apostila (◐).",
+                "src": "Etapa 14 · Cap. 3.7, p. 13",
+                "trap": "Voz trocada: o texto relata a opinião de terceiro e o item a atribui ao autor (pegadinha 8)."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.2.4",
+              "t": "Inferência por palavra",
+              "n": "'O emprego de ainda indica que…'; 'consequente'; 'logo'",
+              "conceito": "Itens que pedem a inferência ancorada numa pista lexical: pressuposto de item lexical, adjetivo de consequência ou conector conclusivo.",
+              "provas": [
+                "E14 p.6 e p.23: Q7 SLU/DF 2019, 'consequente' (C, segundo a apostila)",
+                "E14 p.6 e p.23: Q8 CPNU-JE 2024, 'Logo, será uma ficção' (C, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.13",
+                "E14 p.23"
+              ],
+              "x": {
+                "e": "Itens que ancoram a inferência numa palavra (pista lexical). “O emprego de ainda indica que…” pede o pressuposto do item lexical (Cap. 3.6). “Consequente” é adjetivo que marca efeito; “logo” é conector conclusivo (fecha uma conclusão). Nos dois itens de prova da apostila, o gabarito informado é Certo, e o apoio é a palavra. Ponto de atenção: no item do SLU/DF, passar de “ausência de projetos consequente da falta de dados” a “projetos dependem de dados” é uma ponte que a apostila trata como legítima (“por extensão de sentido”); registrado, não resolvido.",
+                "src": "Etapa 14 · Cap. 3.7, p. 6, 13, 23"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4",
+      "cor": 4,
+      "t": "Horizontes de compreensão (Marcuschi)",
+      "n": "Cópia, paráfrase, inferência, extrapolação, erro (C-P-I-E-E)",
+      "conceito": "Escala de cinco horizontes que serve de régua para situar cada resposta e mostra que o item certo de inferência mora no horizonte máximo.",
+      "marca": "✓ via Monteiro (2006), texto de Marcuschi de 1996",
+      "refs": [
+        "E14 p.7",
+        "E14 p.10",
+        "E14 p.11",
+        "E14 p.14"
+      ],
+      "x": {
+        "e": "Escala de cinco horizontes de compreensão (Marcuschi, texto de 1996, resumido por Monteiro 2006): cópia, paráfrase, inferência, extrapolação e erro (mnemônico C-P-I-E-E). “Horizonte” é o alcance da leitura em relação ao texto. A leitura competente fica entre o segundo e o terceiro; o item certo de inferência mora no horizonte máximo e o errado, quase sempre, no problemático ou no indevido.",
+        "src": "Etapa 14 · Cap. 3.7, p. 7, 10, 11, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.1",
+          "t": "Leituras apoiadas no texto",
+          "n": "Falta de horizonte, mínimo, máximo",
+          "conceito": "Os três primeiros horizontes da escala (agrupamento do mapa); a apostila diz que a leitura competente fica entre o segundo e o terceiro.",
+          "refs": [
+            "E14 p.7"
+          ],
+          "x": {
+            "e": "Os três primeiros horizontes da escala: a leitura copia, reformula ou infere com apoio (agrupamento do mapa, classificação analítica). Pela fonte, a leitura competente fica entre o segundo (mínimo, reformular) e o terceiro (máximo, inferir).",
+            "src": "Etapa 14 · Cap. 3.7, p. 7"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.1.1",
+              "t": "Falta de horizonte",
+              "n": "Copia ou repete o texto",
+              "conceito": "O leitor só reproduz o que está escrito, sem reformular nem inferir.",
+              "refs": [
+                "E14 p.7",
+                "E14 p.11"
+              ],
+              "x": {
+                "e": "O leitor só copia ou repete o texto, sem reformular nem inferir. No exemplo das audiências é a resposta 1, “a comissão realizou nove das doze audiências previstas”, quase literal. O quadro “Não confunda” a separa do mínimo: falta de horizonte é cópia; mínimo é paráfrase.",
+                "src": "Etapa 14 · Cap. 3.7, p. 7, 11"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.1.2",
+              "t": "Horizonte mínimo",
+              "n": "Localiza e reformula; inferências mínimas (paráfrase)",
+              "conceito": "O leitor reformula a informação com outras palavras; a paráfrase diz o mesmo, sem acrescentar.",
+              "refs": [
+                "E14 p.7",
+                "E14 p.10",
+                "E14 p.11"
+              ],
+              "x": {
+                "e": "O leitor localiza informações e as reformula; as inferências são mínimas (incremento do mapa: quase não vão além do dito). Paráfrase é dizer o mesmo com outras palavras, sem acrescentar. No exemplo é a resposta 2, “a maior parte das audiências previstas foi realizada” (nove de doze).",
+                "src": "Etapa 14 · Cap. 3.7, p. 7, 10, 11"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.1.3",
+              "t": "Horizonte máximo",
+              "n": "Infere, percebe o sentido global, lê nas entrelinhas",
+              "conceito": "O leitor acrescenta informação apoiada no texto; o conhecimento dele serve ao texto. É onde mora o item certo de inferência.",
+              "trap": "Item 3 da apostila: atribuir ao horizonte máximo a descrição do problemático (conhecimento pessoal acima do texto).",
+              "refs": [
+                "E14 p.7",
+                "E14 p.10",
+                "E14 p.18"
+              ],
+              "x": {
+                "e": "O leitor faz inferências, percebe o sentido global (a ideia do texto como um todo) e lê nas entrelinhas (o que está implícito, mas apoiado). O conhecimento dele serve ao texto. No exemplo é a resposta 3, “os cancelamentos não partiram da comissão”, apoiada em “a pedido dos convidados”. É onde mora o item certo de inferência.",
+                "src": "Etapa 14 · Cap. 3.7, p. 7, 10, 15, 18",
+                "trap": "O item 3 da apostila descreve o horizonte máximo como a leitura em que os conhecimentos pessoais pesam mais que o texto; essa é a descrição do problemático, e o item é Errado."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.2",
+          "t": "Leituras que se afastam do texto",
+          "n": "Problemático e indevido",
+          "conceito": "Os dois últimos horizontes da escala (agrupamento do mapa); é onde mora, quase sempre, o item errado.",
+          "refs": [
+            "E14 p.7",
+            "E14 p.10"
+          ],
+          "x": {
+            "e": "Os dois últimos horizontes da escala (agrupamento do mapa) são onde mora, quase sempre, o item errado, segundo a fonte. A diferença entre os dois: o problemático se afasta do texto; o indevido atribui ao texto o que ele não contém. A apostila não decide, no item 4 (registro de discurso), em qual dos dois cai a leitura que atribui ao orador um juízo que ele não emitiu: diz “problemático ou indevido” (ponto aberto).",
+            "src": "Etapa 14 · Cap. 3.7, p. 7, 10, 15, 18"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.2.1",
+              "t": "Horizonte problemático",
+              "n": "Conhecimentos pessoais pesam mais que o texto; a resposta pode até ser verdadeira",
+              "conceito": "O leitor se afasta do texto e sobrepõe a ele o que sabe; o defeito não é a falsidade, é a falta de apoio.",
+              "trap": "Aceitar a conclusão porque é verdadeira no mundo.",
+              "refs": [
+                "E14 p.7",
+                "E14 p.10"
+              ],
+              "x": {
+                "e": "O leitor se afasta do texto, e seus conhecimentos pessoais pesam mais que as informações textuais. No exemplo é a resposta 4, “os convidados não têm interesse nos trabalhos da comissão”. Lição extra da apostila: a resposta pode até ser verdadeira; o defeito não é a falsidade, é a falta de apoio.",
+                "src": "Etapa 14 · Cap. 3.7, p. 7, 10",
+                "trap": "Aceitar a conclusão porque é verdadeira no mundo (verdade no mundo não é verdade no texto)."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.2.2",
+              "t": "Horizonte indevido",
+              "n": "Atribui ao texto o que ele não contém",
+              "conceito": "Leitura errada, que põe no texto conteúdo ausente ou contrário a ele.",
+              "refs": [
+                "E14 p.7",
+                "E14 p.10"
+              ],
+              "x": {
+                "e": "Leitura errada, que atribui ao texto o que ele não contém. No exemplo é a resposta 5, “a comissão cancelou três audiências por falta de organização”, que contradiz “a pedido dos convidados”. Atenção à fronteira: o problemático é leitura que se afasta do texto; o indevido, a que põe no texto conteúdo ausente.",
+                "src": "Etapa 14 · Cap. 3.7, p. 7, 10"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.3",
+          "t": "A escada aplicada às audiências",
+          "n": "12 previstas, 9 realizadas, 3 canceladas a pedido dos convidados",
+          "conceito": "Aplica os cinco horizontes a cinco respostas sobre o mesmo texto: repete, reformula, conclui com apoio, vai além, contradiz.",
+          "ex": "'Os cancelamentos não partiram da comissão' (máximo); 'Os convidados não têm interesse' (problemático); 'A comissão cancelou por falta de organização' (indevido).",
+          "refs": [
+            "E14 p.7"
+          ],
+          "x": {
+            "e": "Aplica os cinco horizontes ao texto “Das doze audiências previstas para o semestre, a comissão realizou nove. Três foram canceladas a pedido dos convidados.” Cinco respostas à pergunta “o que se pode dizer sobre as audiências?”: a 1 repete, a 2 reformula, a 3 conclui algo que o texto não diz, mas sustenta, a 4 vai além, a 5 contradiz. Essa escada tem nome: horizontes de compreensão.",
+            "src": "Etapa 14 · Cap. 3.7, p. 7",
+            "ex": "'Os cancelamentos não partiram da comissão' (máximo); 'Os convidados não têm interesse' (problemático); 'A comissão cancelou por falta de organização' (indevido)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5",
+      "cor": 5,
+      "t": "Como validar: âncora, ponte, força",
+      "n": "Três testes, dois auxiliares e roteiro em quatro passos",
+      "conceito": "Método da apostila para decidir se uma conclusão é autorizada: achar o trecho de apoio, medir o conhecimento acrescentado e comparar a força.",
+      "marca": "◐ roteiro da apostila, traduzindo os limites descritos nas fontes",
+      "refs": [
+        "E14 p.7",
+        "E14 p.8",
+        "E14 p.11",
+        "E14 p.12",
+        "E14 p.14"
+      ],
+      "x": {
+        "e": "Método da apostila (◐) para decidir se uma conclusão é autorizada pelo texto, traduzindo em perguntas os limites descritos nas fontes: o teste da âncora (em que trecho se apoia?), o da ponte (que conhecimento acrescentei?) e o da força (o item afirma com a mesma intensidade?), mais dois testes auxiliares (negação e contrário), um roteiro em quatro passos e uma aplicação a seis conclusões. Os testes são construção da apostila, não de Marcuschi.",
+        "src": "Etapa 14 · Cap. 3.7, p. 7, 8, 11, 12, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.1",
+          "t": "Teste 1: a âncora",
+          "n": "Em que trecho se apoia? Sem palavra, frase ou relação entre frases, não há base",
+          "conceito": "Exige apontar no texto o ponto de apoio; se o dedo não encontra onde pousar, o item está errado.",
+          "refs": [
+            "E14 p.7",
+            "E14 p.14"
+          ],
+          "x": {
+            "e": "Âncora é o ponto do texto que sustenta a conclusão: uma palavra, uma frase ou uma relação entre frases. Se não se consegue apontar nada, a inferência não tem base textual. É a terceira das “frases para levar”: antes de marcar, aponte o trecho; se o dedo não encontra onde pousar, o item está errado.",
+            "src": "Etapa 14 · Cap. 3.7, p. 7, 14",
+            "trap": "Marcar Certo por achar a conclusão razoável, sem conseguir indicar o trecho de apoio (pegadinhas 1 e 2)."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.2",
+          "t": "Teste 2: a ponte",
+          "n": "Que conhecimento acrescentei para chegar lá?",
+          "conceito": "Mede o conhecimento que o leitor junta ao texto e separa a ponte legítima da ilegítima.",
+          "refs": [
+            "E14 p.7"
+          ],
+          "x": {
+            "e": "Ponte é o conhecimento que o leitor acrescenta para ir do trecho âncora à conclusão. O teste pergunta qual foi esse conhecimento e o classifica em legítimo ou ilegítimo conforme sua origem: saber comum ou opinião e suposição do leitor.",
+            "src": "Etapa 14 · Cap. 3.7, p. 7"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.2.1",
+              "t": "Ponte legítima",
+              "n": "Saber comum e não controverso (o que é quórum; cancelar a pedido de alguém não é iniciativa própria)",
+              "conceito": "O conhecimento acrescentado é partilhado e pacífico, por isso a conclusão continua sendo do texto.",
+              "refs": [
+                "E14 p.7"
+              ],
+              "x": {
+                "e": "A ponte é legítima quando o conhecimento acrescentado é comum e não controverso, por isso a conclusão continua sendo do texto. Exemplos da apostila: o que é quórum (número mínimo de presentes); cancelar a pedido de alguém não é cancelar por iniciativa própria.",
+                "src": "Etapa 14 · Cap. 3.7, p. 7"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.2.2",
+              "t": "Ponte ilegítima",
+              "n": "Opinião, experiência particular, suposição sobre motivos",
+              "conceito": "O que se acrescenta vem do leitor, não do texto; a conclusão deixa de ser autorizada.",
+              "ex": "'O arquivo reduziu o número de servidores depois da mudança': suposição sobre o que costuma ocorrer quando um serviço se informatiza.",
+              "refs": [
+                "E14 p.7",
+                "E14 p.12"
+              ],
+              "x": {
+                "e": "A ponte é ilegítima quando o que se acrescenta é opinião, experiência particular ou suposição sobre motivos. A conclusão deixa de ser do texto e passa a ser do leitor. No texto do arquivo, concluir que “o arquivo reduziu o número de servidores” exige supor o que costuma ocorrer quando um serviço se informatiza.",
+                "src": "Etapa 14 · Cap. 3.7, p. 7, 12",
+                "ex": "'O arquivo reduziu o número de servidores depois da mudança': suposição sobre o que costuma ocorrer quando um serviço se informatiza.",
+                "trap": "Passar a ponte como se fosse do texto: a conclusão plausível que depende de suposição sobre motivos é extrapolação (pegadinha 2)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.3",
+          "t": "Teste 3: a força",
+          "n": "Comparar palavra por palavra a intensidade do texto e a do item",
+          "conceito": "Verifica se o item afirma com a mesma força que o texto; na tabela da apostila, o item errado é o que reforça a afirmação do texto (pode → deve, alguns → todos).",
+          "tabela": [
+            [
+              "O texto diz",
+              [
+                "pode, é possível",
+                "alguns, parte, a maioria",
+                "depois de, ao mesmo tempo que",
+                "contribuiu para",
+                "a diretora afirma que",
+                "de preferência"
+              ]
+            ],
+            [
+              "O item diz (errado)",
+              [
+                "deve, é obrigatório",
+                "todos, sempre, exclusivamente",
+                "por causa de",
+                "foi a causa de",
+                "é fato que",
+                "obrigatoriamente"
+              ]
+            ]
+          ],
+          "refs": [
+            "E14 p.7",
+            "E14 p.8",
+            "E14 p.12"
+          ],
+          "x": {
+            "e": "Compara palavra por palavra a intensidade do texto e a do item: na tabela da apostila, o item errado é o que reforça a afirmação do texto (aperta o que o texto afirma). O passo 4 do roteiro (p. 12) manda procurar as palavras que apertam ou afrouxam a afirmação, mas a tabela só traz trocas que reforçam; o item mais fraco que o texto não está na tabela e se julga caso a caso pelo teste 3 (incremento do mapa). Cada linha da tabela é um par (texto diz × item diz) com o nome do defeito: pode → deve (troca de modalidade, passagem do possível ao necessário); alguns, parte, a maioria → todos, sempre, exclusivamente (generalização indevida); depois de, ao mesmo tempo que → por causa de (causa fabricada); contribuiu para → foi a causa de (causa única fabricada); a diretora afirma que → é fato que (opinião convertida em fato, ver Cap. 3.6); de preferência → obrigatoriamente (troca de modalidade).",
+            "src": "Etapa 14 · Cap. 3.7, p. 7, 8, 12",
+            "trap": "Manter a relação do texto e mudar só a força da palavra (pode → deve, alguns → todos): é o tipo de troca que a tabela da força lista como item errado."
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.4",
+          "t": "Testes auxiliares",
+          "n": "Negação e contrário, quando houver dúvida",
+          "conceito": "Dois testes de apoio: um identifica o pressuposto (inferência segura); o outro diz se a inferência é necessária.",
+          "refs": [
+            "E14 p.8"
+          ],
+          "x": {
+            "e": "Dois testes de apoio, para quando houver dúvida. O da negação identifica o pressuposto (inferência segura); o do contrário diz se a inferência é necessária. Ambos funcionam como perguntas rápidas sobre o texto, sem mudar o que a conclusão diz.",
+            "src": "Etapa 14 · Cap. 3.7, p. 8"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.4.1",
+              "t": "Teste da negação",
+              "n": "'A sessão não voltou a ser suspensa' ainda indica suspensão anterior",
+              "conceito": "Se a informação sobrevive à negação da frase, é pressuposto e a inferência é segura; tratar o pressuposto como a inferência mais segura que existe.",
+              "trap": "Divergência 2: na linha de Ducrot, recuperar pressuposto é quase leitura literal; a banca usa 'infere-se' nos dois casos (◐).",
+              "refs": [
+                "E14 p.8",
+                "E14 p.10"
+              ],
+              "x": {
+                "e": "Nega-se a frase e vê-se se a informação continua indicada. Se continua, é pressuposto (informação que o enunciado dá por assumida) e a inferência é segura. “A sessão não voltou a ser suspensa” continua a indicar suspensão anterior. A apostila manda tratar o pressuposto como a inferência mais segura que existe.",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 10",
+                "trap": "Divergência 2 (registrada, não resolvida): na linha de Ducrot (Cap. 3.6), recuperar pressuposto é quase leitura literal; nas classificações de inferência, entra entre as de base textual (◐); a banca costuma usar “infere-se” nos dois casos (◐). Cuidado também com o candidato que marca Errado por “não estar escrito” (pegadinha 14)."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.4.2",
+              "t": "Teste do contrário",
+              "n": "O texto pode ser verdadeiro e a conclusão falsa?",
+              "conceito": "Se pode, a inferência não é necessária; resta ver se o item a apresenta como certa ou como possível.",
+              "refs": [
+                "E14 p.8"
+              ],
+              "x": {
+                "e": "Pergunta: o texto pode ser verdadeiro e a conclusão, falsa? Se pode, a inferência não é necessária. Resta ver se o item a apresenta como certa ou como possível (incremento: apresentada como certa, o item tende a errar; como possível, pode acertar, se for ao menos provável).",
+                "src": "Etapa 14 · Cap. 3.7, p. 8"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.5",
+          "t": "Roteiro em quatro passos",
+          "n": "Comando, âncora, ponte, força",
+          "conceito": "Sequência para o dia da prova: ler o comando, achar a âncora, medir a ponte e comparar as palavras que apertam ou afrouxam a afirmação.",
+          "refs": [
+            "E14 p.12"
+          ],
+          "x": {
+            "e": "Roteiro do dia da prova, em quatro passos: 1) ler o comando (infere-se, depreende-se, conclui-se admitem o não dito; o texto afirma, segundo o texto pedem o dito); 2) voltar ao texto e achar a âncora (sem trecho, sem inferência); 3) medir a ponte (se foi preciso opinião ou suposição, não é do texto); 4) comparar a força, procurando palavras que apertam (sempre, nunca, apenas, exclusivamente, todos, deve, necessariamente) ou afrouxam a afirmação (pode, alguns, em parte, tende a). Roteiro da apostila (◐).",
+            "src": "Etapa 14 · Cap. 3.7, p. 12"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.6",
+          "t": "Testes aplicados ao texto do arquivo",
+          "n": "Pedidos pela internet desde 2025; prazo caiu de 10 para 4 dias",
+          "conceito": "Aplica âncora, ponte e força a seis conclusões sobre um mesmo texto, com veredicto de cada uma.",
+          "ex": "Autorizadas: 'antes de 2025 não recebia pela internet' (pressuposto); 'pode ter contribuído para a queda'. Não autorizadas: 'deveu-se exclusivamente' (causa única); 'originais consultados pela internet' (contradição).",
+          "refs": [
+            "E14 p.11",
+            "E14 p.12"
+          ],
+          "x": {
+            "e": "Aplica âncora, ponte e força ao texto do arquivo (“Em 2025, o arquivo passou a receber pela internet os pedidos de consulta. Desde então, o prazo médio de resposta caiu de dez dias para quatro. Os documentos originais continuam a ser consultados apenas na sala de leitura…”). Seis conclusões: 1) antes de 2025 não recebia pela internet: pressuposto de “passou a”, necessária, autorizada; 2) pode ter contribuído para a queda: ponte de saber comum e força igual à do texto, autorizada; 3) deveu-se exclusivamente ao novo modo: causa única fabricada, não autorizada; 4) originais passaram a ser consultados pela internet: contradiz “apenas na sala de leitura”, não autorizada; 5) para a coordenadora o arquivista continua necessário: subentendido da fala citada, autorizada; 6) reduziu servidores: extrapolação, não autorizada.",
+            "src": "Etapa 14 · Cap. 3.7, p. 11, 12",
+            "ex": "Autorizadas: 'antes de 2025 não recebia pela internet' (pressuposto); 'pode ter contribuído para a queda'. Não autorizadas: 'deveu-se exclusivamente' (causa única); 'originais consultados pela internet' (contradição).",
+            "trap": "Conclusão 4: o erro nasce de confundir pedidos de consulta com documentos originais."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6",
+      "cor": 6,
+      "t": "Inferências inválidas e pegadinhas",
+      "n": "Dizer mais, menos ou o oposto; distorcer força e relação; erro do candidato",
+      "conceito": "Catálogo dos defeitos de inferência e das armadilhas que a apostila associa aos itens de leitura do Cebraspe, mais o reflexo do tema na redação oficial da Câmara.",
+      "refs": [
+        "E14 p.8",
+        "E14 p.10",
+        "E14 p.12",
+        "E14 p.13",
+        "E14 p.14",
+        "E14 p.22",
+        "E14 p.23",
+        "AULA3 p.90",
+        "AULA3 p.104"
+      ],
+      "x": {
+        "e": "Catálogo dos defeitos de inferência e das armadilhas que a apostila associa aos itens de leitura do Cebraspe: dizer mais, menos ou o oposto; distorcer a força; fabricar relações e conteúdos; e os erros do próprio candidato. Termina no outro lado da mesa: quem redige texto oficial deve reduzir a inferência exigida do leitor. Os subagrupamentos “distorções de força”, “relações e conteúdos fabricados” e “erros do próprio candidato” são organização do mapa (classificação analítica), não termos da apostila. O catálogo e as 15 pegadinhas são projeções da apostila (◐) e os nomes extrapolação, redução e contradição são tradicionais no ensino para concursos; as questões de concurso citadas têm gabarito e comentário informados pela apostila, não conferidos contra o caderno oficial.",
+        "src": "Etapa 14 · Cap. 3.7, p. 8, 10, 12, 13, 14, 22, 23; 3. Leitura (aula 3), p. 90, 104"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.1",
+          "t": "Mais, menos ou o oposto",
+          "n": "Extrapolação, redução, contradição",
+          "conceito": "Os três defeitos tradicionais (◐), dois deles com correspondência em Marcuschi: extrapoladoras e falseadoras.",
+          "refs": [
+            "E14 p.8",
+            "E14 p.10"
+          ],
+          "x": {
+            "e": "Os três defeitos tradicionais (◐): a conclusão diz mais que o texto (extrapolação), diz menos (redução) ou diz o oposto (contradição). Os dois extremos têm correspondência na classificação de Marcuschi: inferências extrapoladoras e falseadoras (✓).",
+            "src": "Etapa 14 · Cap. 3.7, p. 8, 10"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.1.1",
+              "t": "Extrapolação: diz mais",
+              "n": "Acrescenta o que o texto não dá; inclui a plausível",
+              "conceito": "A conclusão diz mais do que o texto, mesmo que siga o 'espírito' dele, acrescentando motivo, consequência ou juízo.",
+              "provas": [
+                "E14 p.22: Q5 PC-DF 2025, previsão de fake news (E, segundo a apostila)",
+                "E14 p.23: Q12 Inoversasul 2025, ser humano 'perfeitíssimo' (E, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.8",
+                "E14 p.13",
+                "AULA3 p.90",
+                "AULA3 p.104"
+              ],
+              "x": {
+                "e": "A conclusão acrescenta informação que o texto não dá, mesmo plausível e no “espírito” do texto: um motivo, uma consequência ou um juízo. No texto das audiências: “os convidados não têm interesse nos trabalhos”. Nas aulas, o comentário usa o termo do mesmo modo: alternativa que “extrapola” o texto é a que traz o que ele não diz (aula 3, pp. 90 e 104).",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 13; 3. Leitura (aula 3), p. 90, 104",
+                "trap": "Extrapolação plausível (pegadinha 2): a conclusão razoável, que segue o espírito do texto, mas acrescenta motivo, consequência ou juízo que o texto não traz."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.1.2",
+              "t": "Redução: diz menos",
+              "n": "Detalhe verdadeiro apresentado como síntese",
+              "conceito": "A conclusão diz menos do que o texto: toma um detalhe pela ideia central e deixa de fora dado essencial.",
+              "refs": [
+                "E14 p.8",
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "A conclusão diz menos que o texto: toma um detalhe verdadeiro como síntese e deixa de fora dado essencial. No texto das audiências, apresentar “a comissão realizou audiências no semestre” como síntese esconde que três foram canceladas a pedido dos convidados.",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 13",
+                "trap": "Redução (pegadinha 9): o item apresenta um detalhe verdadeiro como se fosse a ideia central (ver Cap. 3.2)."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.1.3",
+              "t": "Contradição: diz o oposto",
+              "n": "Afirma o oposto do texto",
+              "conceito": "A conclusão nega o que o texto diz; conclusão que desmente o texto nunca é inferência válida.",
+              "provas": [
+                "E14 p.23: Q10 Inoversasul 2025, 'não é um acordo..., mas um pacto' (E, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.8",
+                "E14 p.10",
+                "E14 p.23"
+              ],
+              "x": {
+                "e": "A conclusão nega o que o texto diz. No texto das audiências: “a comissão cancelou, por iniciativa própria, três audiências”. Conclusão que desmente o texto nunca é inferência válida; é a falseadora de Marcuschi. A extrapolação acrescenta o que não está; a contradição nega o que está.",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 10, 23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.2",
+          "t": "Distorções de força",
+          "n": "Quantificador, modalidade, palavra absoluta, necessário → suficiente",
+          "conceito": "Defeitos em que a relação existe no texto, mas o item muda a intensidade da afirmação (agrupamento do mapa, não termo da apostila).",
+          "refs": [
+            "E14 p.8",
+            "E14 p.13",
+            "E14 p.14"
+          ],
+          "x": {
+            "e": "Defeitos em que a relação existe no texto, mas o item muda a intensidade: o quantificador (quantos), a modalidade (possibilidade ou obrigação), a palavra absoluta ou a passagem de condição necessária a suficiente. Atalho da apostila: pode não é deve; alguns não é todos. “Distorções de força” é agrupamento do mapa, não termo da apostila.",
+            "src": "Etapa 14 · Cap. 3.7, p. 8, 13, 14"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.2.1",
+              "t": "Generalização e troca de quantificador",
+              "n": "Alguns → todos; a maioria → a totalidade; parte do aumento → o aumento",
+              "conceito": "O item estende a todos ou ao todo o que o texto afirma de parte.",
+              "provas": [
+                "E14 p.23: Q9 CPNU-JE 2024, 'os consumidores brasileiros' (E, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.8",
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "Quantificador é a palavra que diz quantos (alguns, a maioria, todos, parte). A generalização estende a todos ou ao todo o que o texto afirma de parte: alguns vira todos; a maioria vira a totalidade; parte do aumento vira o aumento. Ex. de prova: “os consumidores brasileiros” generaliza o que o texto diz do consumidor que age por critério pessoal de justiça.",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 13, 23",
+                "trap": "Troca de quantificador (pegadinha 4): alguns → todos, a maioria → a totalidade, parte do aumento → o aumento."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.2.2",
+              "t": "Troca de modalidade",
+              "n": "Pode → deve; de preferência → obrigatoriamente; reconhece → inevitáveis",
+              "conceito": "O item passa do possível ao necessário ou da constatação ao determinismo.",
+              "provas": [
+                "E14 p.22: Q2 BCB 2024, 'reconhece' → 'inevitáveis' (E, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.8",
+                "E14 p.13",
+                "E14 p.22"
+              ],
+              "x": {
+                "e": "Modalidade é o modo da afirmação: possibilidade (pode), obrigação (deve), preferência (de preferência), constatação (reconhece). A troca passa do possível ao necessário (pode → deve; de preferência → obrigatoriamente; poderá → obrigatoriamente) ou da constatação ao determinismo (reconhece os impactos → considera-os inevitáveis). Classificação analítica do mapa: a pegadinha 3 da apostila (p. 13) traz só pode → deve e de preferência → obrigatoriamente; o gabarito da Q2 (p. 22) descreve o caso do BCB como “troca constatação por determinismo”, e a definição de modalidade acima é glosa do mapa.",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 13, 22",
+                "trap": "Troca de modalidade (pegadinha 3): o texto diz pode, o item diz deve. Na prova do BCB, “reconhece” virou “inevitáveis” (enquadramento do mapa; o gabarito fala em troca de constatação por determinismo)."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.2.3",
+              "t": "Palavra absoluta",
+              "n": "Sempre, nunca, apenas, exclusivamente, em nenhuma hipótese; uma ressalva derruba",
+              "conceito": "Uma única ressalva no texto (salvo, em regra) basta para tornar errado o item com termo absoluto.",
+              "refs": [
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "Palavras absolutas (sempre, nunca, apenas, exclusivamente, em nenhuma hipótese) tornam a afirmação inatacável por qualquer exceção. Basta uma ressalva no texto (“salvo”, “em regra”) para derrubar o item. No texto 3.7-C, “Salvo lei específica” derruba “em nenhuma hipótese” (item 19).",
+                "src": "Etapa 14 · Cap. 3.7, p. 13, 17, 18",
+                "trap": "Palavra absoluta (pegadinha 5): uma ressalva no texto derruba o item com termo absoluto."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.2.4",
+              "t": "Condição necessária lida como suficiente",
+              "n": "X é preciso para Y ≠ X basta para Y",
+              "conceito": "O item transforma exigência em garantia.",
+              "refs": [
+                "E14 p.14"
+              ],
+              "x": {
+                "e": "Condição necessária é a exigência sem a qual algo não ocorre (X é preciso para Y); condição suficiente é a que, sozinha, garante o resultado (X basta para Y). O item não pode transformar exigência em garantia. Exemplo do capítulo (item 16): “é necessário existir certificação digital” para o e-mail ser aceito como original corresponde a condição necessária, e o item que a descreve como condição está Certo.",
+                "src": "Etapa 14 · Cap. 3.7, p. 14, 17, 18",
+                "trap": "Condição necessária lida como suficiente (pegadinha 11): o texto diz que X é preciso para Y; o item diz que X basta para Y."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.3",
+          "t": "Relações e conteúdos fabricados",
+          "n": "Causa, inversão, comparação, futuro, valor, voz trocada",
+          "conceito": "Defeitos em que o item cria relação ou conteúdo que o texto não estabelece (agrupamento do mapa, não termo da apostila).",
+          "refs": [
+            "E14 p.8",
+            "E14 p.11",
+            "E14 p.13",
+            "E14 p.14"
+          ],
+          "x": {
+            "e": "Defeitos em que o item cria uma relação ou um conteúdo que o texto não estabelece: causa a partir de sucessão, causa única, inversão, comparação, previsão, juízo de valor e voz trocada. O texto relata; o item acrescenta. “Relações e conteúdos fabricados” é agrupamento do mapa, não termo da apostila.",
+            "src": "Etapa 14 · Cap. 3.7, p. 8, 11, 13, 14"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.3.1",
+              "t": "Sucessão lida como causa",
+              "n": "Desde então, depois de ≠ porque",
+              "conceito": "Marcas de tempo não autorizam causa; a causa precisa de outra marca ou de ponte segura (Cap. 3.3).",
+              "provas": [
+                "E14 p.23: Q6 SLU/DF 2019, 'por isso' inserido pelo examinador (E, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.8",
+                "E14 p.11",
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "“Desde então” e “depois de” marcam tempo, não causa. A causa precisa de outra marca (porque, por isso) ou de uma ponte segura (Cap. 3.3). Em prova, o examinador pode inserir o conector causal, como o “por isso” do item do SLU/DF.",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 11, 13, 23",
+                "trap": "Sucessão lida como causa (pegadinha 6): desde então e depois não são porque."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.3.2",
+              "t": "Causa parcial lida como única",
+              "n": "Contribuiu para ≠ foi a causa de",
+              "conceito": "O item converte um fator entre outros em causa exclusiva.",
+              "refs": [
+                "E14 p.7",
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "O item converte um fator entre outros em causa exclusiva: “contribuiu para” não é “foi a causa de”. Na biblioteca do capítulo, a diretora atribui ao novo horário só “parte do aumento” (item 7 Errado); “pode ter contribuído” mantém a força do texto (item 8 Certo).",
+                "src": "Etapa 14 · Cap. 3.7, p. 7, 13, 16, 18",
+                "trap": "Causa parcial lida como causa única (pegadinha 7): contribuiu para ≠ foi a causa de."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.3.3",
+              "t": "Inversão de causa e efeito",
+              "n": "Troca causa e efeito, ou condição e consequência",
+              "conceito": "O item mantém os dois termos da relação, mas inverte a direção.",
+              "refs": [
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "O item mantém os dois termos da relação, mas inverte a direção: troca causa e efeito, ou condição e consequência. (Incremento, só para ilustrar: se o texto diz que a sessão foi suspensa por falta de quórum, “faltou quórum porque a sessão foi suspensa” inverte a relação.)",
+                "src": "Etapa 14 · Cap. 3.7, p. 13",
+                "trap": "Inversão (pegadinha 10): o item troca causa e efeito, ou condição e consequência."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.3.4",
+              "t": "Comparação que o texto não faz",
+              "n": "A é melhor, maior, mais seguro que B; o texto só descreve A",
+              "conceito": "O item cria hierarquia ou ranking ausente no texto, inclusive transformando enumeração em lista dos 'principais' (a apostila chama este último caso de “extrapolação por ênfase”; o mapa o funde com a pegadinha 12).",
+              "provas": [
+                "E14 p.22: Q3 BCB 2024, 'entre outros aspectos' → 'principais' (E, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.14",
+                "E14 p.22"
+              ],
+              "x": {
+                "e": "O item afirma que A é melhor, maior ou mais seguro que B, enquanto o texto só descreve A, ou transforma uma enumeração em ranking. Na prova do BCB, “entre outros aspectos” (lista sem hierarquia) virou “principais”. O gabarito da Q3 (p. 22) chama o caso de “extrapolação por ênfase: transformar enumeração em ranking”; enquadrá-lo na pegadinha 12 (comparação que o texto não faz) é fusão do mapa (classificação analítica), e as duas leituras valem. No capítulo, o item 20 compara a segurança do e-mail certificado e do documento físico, comparação que o texto não faz.",
+                "src": "Etapa 14 · Cap. 3.7, p. 14, 17, 18, 22",
+                "trap": "Comparação que o texto não faz (pegadinha 12) ou “extrapolação por ênfase”, nome que o gabarito da Q3 usa: enumeração tomada por ranking (a fusão dos dois nomes é do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.3.5",
+              "t": "Projeção para o futuro e de valor",
+              "n": "Texto descreve o presente, item prevê; texto relata, item julga",
+              "conceito": "O item acrescenta previsão ou juízo de valor que o texto não faz.",
+              "refs": [
+                "E14 p.8",
+                "E14 p.14"
+              ],
+              "x": {
+                "e": "Dois acréscimos: o texto descreve o presente e o item prevê o que acontecerá (projeção para o futuro); o texto relata e o item julga (projeção de valor). Exemplos do capítulo: “a sessão não será retomada” (futuro) e “o desempenho da comissão foi insatisfatório” (valor).",
+                "src": "Etapa 14 · Cap. 3.7, p. 3, 8, 14",
+                "trap": "Projeção para o futuro (pegadinha 13): o texto descreve o presente; o item conclui o que acontecerá."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.3.6",
+              "t": "Voz trocada e posição radicalizada",
+              "n": "Opinião de terceiro atribuída ao autor; crítica lida como rejeição total",
+              "conceito": "O item muda o dono da ideia ou endurece a posição do autor além do que o texto mostra.",
+              "provas": [
+                "E14 p.22: Q4 PC-DF 2025, linguistas 'contrários ao uso' da IA (E, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.13",
+                "E14 p.22"
+              ],
+              "x": {
+                "e": "Voz trocada: o texto relata a opinião de terceiro e o item a atribui ao autor. Posição radicalizada: o autor critica uma concepção e o item diz que ele é “contrário ao uso”. Na prova do PC-DF, os linguistas veem na IA motivo “tanto para otimismo como para preocupação”, e o item os faz contrários ao uso.",
+                "src": "Etapa 14 · Cap. 3.7, p. 13, 22",
+                "trap": "Voz trocada (pegadinha 8): o item atribui ao autor o que o texto só relata de terceiro."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.4",
+          "t": "Erros do próprio candidato",
+          "n": "Verdade no mundo, pressuposto ignorado, excesso de cautela",
+          "conceito": "Armadilhas que nascem da atitude de quem julga, e não de defeito na assertiva (agrupamento do mapa, não termo da apostila).",
+          "refs": [
+            "E14 p.11",
+            "E14 p.13",
+            "E14 p.14"
+          ],
+          "x": {
+            "e": "Armadilhas que nascem da atitude de quem julga, e não de um defeito na assertiva: confundir verdade no mundo com apoio no texto, não ver o pressuposto e rejeitar toda inferência por prudência. Duas delas fazem o candidato errar mesmo diante de item certo. O grupo “erros do próprio candidato” é organização do mapa: corresponde às pegadinhas 1, 14 e 15 da apostila.",
+            "src": "Etapa 14 · Cap. 3.7, p. 11, 13, 14"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.4.1",
+              "t": "Verdadeiro × autorizado",
+              "n": "Verdade no mundo não é verdade no texto",
+              "conceito": "Uma afirmação pode ser verdadeira e não ter apoio no texto; o item pergunta pelo apoio.",
+              "refs": [
+                "E14 p.2",
+                "E14 p.11",
+                "E14 p.13",
+                "E14 p.14"
+              ],
+              "x": {
+                "e": "Uma afirmação pode ser verdadeira no mundo e não ter apoio no texto; o item pergunta pelo apoio. Mnemônico do capítulo: verdade no mundo não é verdade no texto. Vale para o item 6 da apostila, em que o candidato sabe que a informação é verdadeira, mas não acha trecho de apoio.",
+                "src": "Etapa 14 · Cap. 3.7, p. 2, 11, 13, 14, 15, 18",
+                "trap": "Verdadeiro, mas fora do texto (pegadinha 1): a afirmação é correta segundo o conhecimento geral e o texto não a apoia; item Errado."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.4.2",
+              "t": "Pressuposto ignorado",
+              "n": "Voltar a, continuar, deixar de, ainda, já",
+              "conceito": "O candidato marca errado porque 'não está escrito', quando a informação é pressuposta por esses marcadores.",
+              "refs": [
+                "E14 p.14"
+              ],
+              "x": {
+                "e": "O candidato marca Errado porque “não está escrito”, quando a informação é pressuposta (dada por assumida) por marcadores como voltar a, continuar, deixar de, ainda, já. O pressuposto sobrevive à negação da frase e é a inferência mais segura.",
+                "src": "Etapa 14 · Cap. 3.7, p. 8, 14",
+                "trap": "Pressuposto ignorado (pegadinha 14): marcar Errado por “não está escrito” quando voltar a, continuar, deixar de, ainda ou já pressupõem a informação."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.4.3",
+              "t": "Excesso de cautela",
+              "n": "Rejeitar toda inferência é tão errado quanto aceitar todas",
+              "conceito": "A inferência autorizada existe e a banca a cobra; cada parte do item com trecho de apoio torna o item certo.",
+              "provas": [
+                "E14 p.22: Q1 BCB 2024, defesa de justiça, confiança e equidade (C, segundo a apostila)",
+                "E14 p.23: Q11 Inoversasul 2025, Woolf 'não pode, nem pretende' (C, segundo a apostila)"
+              ],
+              "refs": [
+                "E14 p.14",
+                "E14 p.22",
+                "E14 p.23"
+              ],
+              "x": {
+                "e": "Rejeitar toda inferência é tão errado quanto aceitar todas: a inferência autorizada existe e a banca a cobra. Quando cada parte do item tem trecho de apoio, o item é Certo. Na prova da Inoversasul (Woolf), cada parte de “não pode, nem pretende” tinha trecho de apoio.",
+                "src": "Etapa 14 · Cap. 3.7, p. 14, 22, 23",
+                "trap": "Excesso de cautela (pegadinha 15): rejeitar toda inferência é tão errado quanto aceitar todas."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.5",
+          "t": "Do outro lado: redigir sem obrigar a inferir",
+          "n": "Sumário registra o dito; proposição explícita; sem duplo sentido",
+          "conceito": "Leva o tema à rotina do cargo: quem redige texto oficial ou sumário deve reduzir a inferência exigida do leitor e não registrar como dito o que concluiu.",
+          "marca": "✓ normas conferidas pela apostila; ligação com inferência é comentário da apostila (◐)",
+          "refs": [
+            "E14 p.12",
+            "E14 p.13"
+          ],
+          "x": {
+            "e": "Leva o tema à rotina do cargo: quem redige texto oficial ou sumário está do outro lado do problema, e cada inferência exigida do leitor é um risco de leitura errada. Só entram fatos conferidos pela apostila em texto oficial aberto (✓); a ligação de cada fato com a inferência é comentário da apostila (◐). Lacuna registrada: normas internas sobre sumários de discursos não foram localizadas em fonte aberta.",
+            "src": "Etapa 14 · Cap. 3.7, p. 12, 13"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.5.1",
+              "t": "Sumário de discurso: selecionar sem acrescentar",
+              "n": "Edital, subitem 2.7: sumários de discursos e intervenções em plenário",
+              "conceito": "O sumário registra o que o orador disse; anotar conclusão própria troca o registro pela inferência.",
+              "ex": "Item 4 da apostila: registrar que o orador 'criticou a gestão' quando ele só apresentou dados é projeção de valor.",
+              "refs": [
+                "E14 p.12",
+                "E14 p.18"
+              ],
+              "x": {
+                "e": "O edital inclui entre as atividades do cargo elaborar sumários de discursos e de demais intervenções ocorridas em sessões plenárias (subitem 2.7). Comentário da apostila (◐): sumário registra o que o orador disse; se o redator anota o que concluiu por conta própria, troca o registro pela inferência. Ex. do item 4: registrar que o orador “criticou a gestão” quando ele só apresentou dados é projeção de valor. O programa de Reconhecimento de Fala também lista revisão de transcrições com critérios de fidelidade (item 2.3).",
+                "src": "Etapa 14 · Cap. 3.7, p. 12, 15, 18",
+                "ex": "Item 4 da apostila: registrar que o orador 'criticou a gestão' quando ele só apresentou dados é projeção de valor."
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.5.2",
+              "t": "Normas de explicitude e fidelidade",
+              "n": "RICD arts. 63 par. único V, 98 § 1º, 100 §§ 2º e 3º; LC 95, art. 11, II, c",
+              "conceito": "Proposição explícita e sem matéria estranha à ementa ou dela não decorrente; lei sem duplo sentido; discurso não reescrito sob pretexto de correção (errata); ata registra as conclusões das proposições apreciadas.",
+              "refs": [
+                "E14 p.12",
+                "E14 p.13"
+              ],
+              "x": {
+                "e": "Normas conferidas pela apostila em texto oficial aberto (✓): RICD, art. 63, parágrafo único, V (padrão uniforme da ata de Comissão inclui o registro das proposições apreciadas e das respectivas conclusões); art. 98, § 1º (discursos não são reproduzidos no Diário da Câmara com o fundamento de corrigir erros e omissões; correções vão na seção Errata); art. 100, § 2º (proposição com clareza, em termos explícitos e concisos) e § 3º (sem matéria estranha ao enunciado da ementa ou dele decorrente). LC 95/1998, art. 11, II, c: evitar expressão ou palavra que confira duplo sentido ao texto. Comentário da apostila: decidir o que decorre de um enunciado é selecionar inferências.",
+                "src": "Etapa 14 · Cap. 3.7, p. 12, 13"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Extrapoladoras e falseadoras = extrapolação e contradição",
+      "de": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.1.3",
+      "para": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.1"
+    },
+    {
+      "rotulo": "Problemático: pode ser verdadeiro, mas sem apoio",
+      "de": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r4.2.1",
+      "para": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.4.1"
+    },
+    {
+      "rotulo": "Pressuposto: apoio só no texto, confirmado pela negação",
+      "de": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.3.1",
+      "para": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.4.1"
+    },
+    {
+      "rotulo": "Escala de força medida no teste 3",
+      "de": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r3.1",
+      "para": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.3"
+    },
+    {
+      "rotulo": "Mudar a força gera as distorções",
+      "de": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.3",
+      "para": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r6.2"
+    },
+    {
+      "rotulo": "Elaborativa sem apoio vira ponte ilegítima",
+      "de": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r2.2.3",
+      "para": "kit-arr-lg-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03-r5.2"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03": {}
+  }
+}
