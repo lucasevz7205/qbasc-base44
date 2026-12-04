@@ -108,8 +108,6 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
     <nav ref={ref} aria-label="Atalhos de estudo" style={{ width: '100%', display: 'flex', justifyContent: 'center', ...style }}>
       <div style={{ position: 'relative', width: size, height: size, flexShrink: 0 }}>
         <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 64 - 2 }} />
-        <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 64 + 30 }} />
-        <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--outer" style={{ inset: 18 }} />
         <AstrolabeFace size={size} hub={cs / 2} band={size / 2 - 94} outer={size / 2 - 18} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{Center}</div>
         {items.map((it, i) => {
