@@ -87,6 +87,15 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'brasil',
     objetosReais: ['Congresso Nacional','urna eleitoral','bandeira','coroa do Império','palanque do comício','tanque do regime militar','diploma recusado e ponte do apoio mútuo'],
   }),
+  // LG 3.7 (seleção de inferência): cada destino, alvo ou saída é um objeto do assunto no mostruário
+  // (kit-emblemas.mjs, tema `inferencia`); neutro antes de corrigir, verde ou carmesim depois; na
+  // validação (r5), âncora, ponte, balança e selo acendem pelo mesmo modelo que corrige.
+  'lg-3-7': kit(FIDELITY.TEMATICA, {
+    cena: 'inferencia',
+    objetosReais: ['folha do texto com o trecho grifado', 'leitor com o balão do que supõe', 'ponte do saber partilhado', 'âncora presa ao trecho de apoio',
+      'balança que compara a força do item com a do texto', 'selo de conclusão autorizada', 'medidores de força (necessária, provável, apenas possível)',
+      'escada dos cinco horizontes de compreensão', 'folha com tira acrescentada (extrapolação), folha cortada (redução) e folha riscada (contradição)'],
+  }),
   // A janela do Word reage ao estado: a guia aberta acende, o Modo de Leitura tira as ferramentas,
   // o Painel de Navegação e a página lado a lado aparecem, e a página mostra o arquivo, a foto,
   // o vídeo, o título ou a caixa Salvar como conforme as escolhas (kit-cenas.mjs).

@@ -1,4 +1,4 @@
-// Registro das práticas visuais por Tópico de CP 9, CP 10 e TI 1.1, em módulo próprio.
+// Registro das práticas visuais por Tópico de CP 9, CP 10, TI 1.1 e LG 3.7, em módulo próprio.
 // A ligação ao app foi feita em revision-activities.js, visual-revision-topics.js e
 // NexoControlledPilot.jsx (PR #93). PENDING_REGISTRATION guarda o histórico do que faltava.
 import { CP9_TOPIC_ID, cp9Activities, recommendCp9Practice } from './cp9-practices.js';
@@ -6,6 +6,7 @@ import { CP10_TOPIC_ID, cp10Activities, recommendCp10Practice } from './cp10-pra
 import { TI11_TOPIC_ID, ti11Activities, recommendTi11Practice } from './ti11-practices.js';
 import { LG35_TOPIC_ID, lg35Activities, recommendLg35Practice } from './lg35-practices.js';
 import { LG36_TOPIC_ID, lg36Activities, recommendLg36Practice } from './lg36-practices.js';
+import { LG37_TOPIC_ID, lg37Activities, recommendLg37Practice } from './lg37-practices.js';
 
 export const KIT_PRACTICE_KITS = Object.freeze([
   { topicId: CP9_TOPIC_ID, activities: cp9Activities, recommend: recommendCp9Practice, component: 'NexoCp9Practice' },
@@ -13,6 +14,7 @@ export const KIT_PRACTICE_KITS = Object.freeze([
   { topicId: TI11_TOPIC_ID, activities: ti11Activities, recommend: recommendTi11Practice, component: 'NexoTi11Practice' },
   { topicId: LG35_TOPIC_ID, activities: lg35Activities, recommend: recommendLg35Practice, component: 'NexoLg35Practice' },
   { topicId: LG36_TOPIC_ID, activities: lg36Activities, recommend: recommendLg36Practice, component: 'NexoLg36Practice' },
+  { topicId: LG37_TOPIC_ID, activities: lg37Activities, recommend: recommendLg37Practice, component: 'NexoLg37Practice' },
 ]);
 
 export const kitPracticeActivities = () => KIT_PRACTICE_KITS.flatMap(kit => kit.activities());

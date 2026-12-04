@@ -1,0 +1,383 @@
+{
+ "topico": "lg-3-7",
+ "materia": "lg",
+ "kit": "KIT-ARR-LG-3.7-compreensao-critica-selecao-de-inferenci-2026-12-03",
+ "centro": "Compreensão crítica: seleção de inferência",
+ "nota": "Estrutura (ids e títulos) do mapa revisado do kit; o conteúdo completo fica na entrega da Central.",
+ "ramos": [
+  {
+   "id": "r1",
+   "t": "Inferir e o degrau crítico",
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "O que é inferir",
+     "f": [
+      {
+       "id": "r1.1.1",
+       "t": "Quatro formulações de inferência"
+      },
+      {
+       "id": "r1.1.2",
+       "t": "Sem dado de partida, há palpite"
+      },
+      {
+       "id": "r1.1.3",
+       "t": "Ato do leitor, limite do texto"
+      },
+      {
+       "id": "r1.1.4",
+       "t": "Implícito × inferência"
+      }
+     ]
+    },
+    {
+     "id": "r1.2",
+     "t": "Três degraus da compreensão",
+     "f": [
+      {
+       "id": "r1.2.1",
+       "t": "Uma pergunta por degrau"
+      },
+      {
+       "id": "r1.2.2",
+       "t": "Interpretativo produz, crítico julga"
+      },
+      {
+       "id": "r1.2.3",
+       "t": "Número de níveis varia"
+      },
+      {
+       "id": "r1.2.4",
+       "t": "Compreender × interpretar na aula 3"
+      }
+     ]
+    },
+    {
+     "id": "r1.3",
+     "t": "Crítica não é opinião",
+     "f": [
+      {
+       "id": "r1.3.1",
+       "t": "Tipologia de perguntas de Marcuschi"
+      },
+      {
+       "id": "r1.3.2",
+       "t": "Apoio no texto, não opinião"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "t": "Tipos de inferência",
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "Os três blocos de Marcuschi (2008)",
+     "f": [
+      {
+       "id": "r2.1.1",
+       "t": "Com base textual"
+      },
+      {
+       "id": "r2.1.2",
+       "t": "Com base contextual"
+      },
+      {
+       "id": "r2.1.3",
+       "t": "Sem base: falseadoras e extrapoladoras"
+      },
+      {
+       "id": "r2.1.4",
+       "t": "Três grupos, segundo Tornquist"
+      }
+     ]
+    },
+    {
+     "id": "r2.2",
+     "t": "Outras classificações",
+     "f": [
+      {
+       "id": "r2.2.1",
+       "t": "Warren et al. (1979)"
+      },
+      {
+       "id": "r2.2.2",
+       "t": "Graesser et al. (1994); Kintsch"
+      },
+      {
+       "id": "r2.2.3",
+       "t": "Coscarelli (2002): conectivas × elaborativas"
+      }
+     ]
+    },
+    {
+     "id": "r2.3",
+     "t": "Grade das três fontes de apoio",
+     "f": [
+      {
+       "id": "r2.3.1",
+       "t": "Só o texto: segurança alta"
+      },
+      {
+       "id": "r2.3.2",
+       "t": "Texto + conhecimento partilhado: média"
+      },
+      {
+       "id": "r2.3.3",
+       "t": "Só o leitor: nenhuma"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "t": "Força da inferência e comando do item",
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Necessária, provável, possível",
+     "f": [
+      {
+       "id": "r3.1.1",
+       "t": "Inferência necessária"
+      },
+      {
+       "id": "r3.1.2",
+       "t": "Inferência provável"
+      },
+      {
+       "id": "r3.1.3",
+       "t": "Inferência apenas possível"
+      }
+     ]
+    },
+    {
+     "id": "r3.2",
+     "t": "Comandos e a força exigida",
+     "f": [
+      {
+       "id": "r3.2.1",
+       "t": "'O texto afirma' × 'infere-se'"
+      },
+      {
+       "id": "r3.2.2",
+       "t": "Força pedida pelo comando"
+      },
+      {
+       "id": "r3.2.3",
+       "t": "Atribuição ao autor e trecho localizado"
+      },
+      {
+       "id": "r3.2.4",
+       "t": "Inferência por palavra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "t": "Horizontes de compreensão (Marcuschi)",
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Leituras apoiadas no texto",
+     "f": [
+      {
+       "id": "r4.1.1",
+       "t": "Falta de horizonte"
+      },
+      {
+       "id": "r4.1.2",
+       "t": "Horizonte mínimo"
+      },
+      {
+       "id": "r4.1.3",
+       "t": "Horizonte máximo"
+      }
+     ]
+    },
+    {
+     "id": "r4.2",
+     "t": "Leituras que se afastam do texto",
+     "f": [
+      {
+       "id": "r4.2.1",
+       "t": "Horizonte problemático"
+      },
+      {
+       "id": "r4.2.2",
+       "t": "Horizonte indevido"
+      }
+     ]
+    },
+    {
+     "id": "r4.3",
+     "t": "A escada aplicada às audiências"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "t": "Como validar: âncora, ponte, força",
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Teste 1: a âncora"
+    },
+    {
+     "id": "r5.2",
+     "t": "Teste 2: a ponte",
+     "f": [
+      {
+       "id": "r5.2.1",
+       "t": "Ponte legítima"
+      },
+      {
+       "id": "r5.2.2",
+       "t": "Ponte ilegítima"
+      }
+     ]
+    },
+    {
+     "id": "r5.3",
+     "t": "Teste 3: a força"
+    },
+    {
+     "id": "r5.4",
+     "t": "Testes auxiliares",
+     "f": [
+      {
+       "id": "r5.4.1",
+       "t": "Teste da negação"
+      },
+      {
+       "id": "r5.4.2",
+       "t": "Teste do contrário"
+      }
+     ]
+    },
+    {
+     "id": "r5.5",
+     "t": "Roteiro em quatro passos"
+    },
+    {
+     "id": "r5.6",
+     "t": "Testes aplicados ao texto do arquivo"
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "t": "Inferências inválidas e pegadinhas",
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Mais, menos ou o oposto",
+     "f": [
+      {
+       "id": "r6.1.1",
+       "t": "Extrapolação: diz mais"
+      },
+      {
+       "id": "r6.1.2",
+       "t": "Redução: diz menos"
+      },
+      {
+       "id": "r6.1.3",
+       "t": "Contradição: diz o oposto"
+      }
+     ]
+    },
+    {
+     "id": "r6.2",
+     "t": "Distorções de força",
+     "f": [
+      {
+       "id": "r6.2.1",
+       "t": "Generalização e troca de quantificador"
+      },
+      {
+       "id": "r6.2.2",
+       "t": "Troca de modalidade"
+      },
+      {
+       "id": "r6.2.3",
+       "t": "Palavra absoluta"
+      },
+      {
+       "id": "r6.2.4",
+       "t": "Condição necessária lida como suficiente"
+      }
+     ]
+    },
+    {
+     "id": "r6.3",
+     "t": "Relações e conteúdos fabricados",
+     "f": [
+      {
+       "id": "r6.3.1",
+       "t": "Sucessão lida como causa"
+      },
+      {
+       "id": "r6.3.2",
+       "t": "Causa parcial lida como única"
+      },
+      {
+       "id": "r6.3.3",
+       "t": "Inversão de causa e efeito"
+      },
+      {
+       "id": "r6.3.4",
+       "t": "Comparação que o texto não faz"
+      },
+      {
+       "id": "r6.3.5",
+       "t": "Projeção para o futuro e de valor"
+      },
+      {
+       "id": "r6.3.6",
+       "t": "Voz trocada e posição radicalizada"
+      }
+     ]
+    },
+    {
+     "id": "r6.4",
+     "t": "Erros do próprio candidato",
+     "f": [
+      {
+       "id": "r6.4.1",
+       "t": "Verdadeiro × autorizado"
+      },
+      {
+       "id": "r6.4.2",
+       "t": "Pressuposto ignorado"
+      },
+      {
+       "id": "r6.4.3",
+       "t": "Excesso de cautela"
+      }
+     ]
+    },
+    {
+     "id": "r6.5",
+     "t": "Do outro lado: redigir sem obrigar a inferir",
+     "f": [
+      {
+       "id": "r6.5.1",
+       "t": "Sumário de discurso: selecionar sem acrescentar"
+      },
+      {
+       "id": "r6.5.2",
+       "t": "Normas de explicitude e fidelidade"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
