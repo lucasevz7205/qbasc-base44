@@ -38,7 +38,7 @@ const clamp = n => ({ overflow: 'hidden', display: '-webkit-box', WebkitLineClam
 // (cor do tema, forma e texto) e a contagem. A cor fica só no selo.
 function Score({ correct = 0, wrong = 0, sinal, minimo, extra }) {
   const valid = correct + wrong;
-  if (!valid) return <span style={{ font: 'italic 400 14px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Sem respostas válidas</span>;
+  if (!valid) return <span style={{ font: 'italic 400 14px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Sem respostas válidas{extra ? ' · ' + extra : ''}</span>;
   const acc = Math.round((correct / valid) * 100);
   const err = 100 - acc;
   const key = SELOS[sinal] ? sinal : 'insuficiente';
@@ -213,7 +213,6 @@ export default function TrainingRadial({
       : level === 2
         ? { 'data-subject-id': subj.id, 'data-topic-id': n.key }
         : { 'data-subject-id': n.key };
-  const stat = { font: '500 13px/1.3 var(--font-mono)', color: 'var(--text-secondary)' };
   const over = { color: 'var(--qb-gold)', fontSize: 12 };
   const all = subjects.reduce((t, s) => { const r = subjRate(s); return { correct: t.correct + r.correct, wrong: t.wrong + r.wrong }; }, { correct: 0, wrong: 0 });
 
