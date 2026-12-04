@@ -54,7 +54,9 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
           topicLabel: topicLabel.slice(0, scopeLimits.topic),
           subjectLabel: subjectName?.slice(0, scopeLimits.subject),
           ...(subjectId && { subjectId: subjectId.slice(0, 60) }),
+          topicId: topicId.slice(0, 160),
           ...(node && { node: {
+            id: node.id.slice(0, 250),
             label: node.label.slice(0, scopeLimits.node),
             path: node.path.slice(-scopeLimits.path).map(label => label.slice(0, scopeLimits.node)),
             summary: QB_DATA.concepts[node.id]?.summary?.slice(0, scopeLimits.summary),
@@ -62,7 +64,7 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
           audience, explanation: clean,
         },
       });
-      updateAttempt({ fb: res });
+      updateAttempt({ fb: { ...res, evaluatedText: clean } });
     } catch (err) {
       updateAttempt({ error: err?.message || 'Não foi possível avaliar sua explicação agora.' });
     } finally {
@@ -104,7 +106,7 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
               className="qb-textarea"
               style={{ minHeight: 200 }}
               value={text}
-              onChange={e => updateAttempt({ text: e.target.value, fb: null, error: null })}
+              onChange={e => updateAttempt({ text: e.target.value, error: null })}
               readOnly={busy}
               placeholder={profile.guide}
               aria-label="Sua explicação"
@@ -123,7 +125,7 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
           <section className="qb-panel qb-panel--sunken" style={{ padding: 16, display: 'flex', flexDirection: 'column', gap: 10 }} aria-live="polite">
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
               <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>2 · Diagnóstico Feynman (IA)</span>
-              {fb && typeof fb.clarityScore === 'number' && (
+              {fb && typeof fb.clarityScore === 'number' && fb.evaluatedText === text.trim() && (
                 <span title="Estimativa do modelo para orientar a reescrita. Não é nota de prova.">
                   <Badge tone={fb.clarityScore >= 80 ? 'correct' : fb.clarityScore >= 60 ? 'gold' : 'attention'}>
                     Estimativa de clareza (IA): {Math.round(fb.clarityScore)}/100
@@ -143,6 +145,12 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
               </p>
             ) : fb ? (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+                {fb.evaluatedText !== undefined && fb.evaluatedText !== text.trim() && (
+                  <p role="status" style={{ margin: 0, font: '400 13px/1.5 var(--font-body)', color: 'var(--text-muted)' }}>
+                    Este diagnóstico é da versão anterior do seu texto. Clique em <strong>Avaliar com IA</strong> para avaliar a nova.
+                  </p>
+                )}
+                {fb.quota && <small style={{ color: 'var(--text-muted)' }}>Tentativa {fb.attemptNo} deste recorte · avaliações hoje: {fb.quota.used}/{fb.quota.limit}{fb.recorded === false ? ' · não foi possível registrar esta tentativa' : ''}</small>}
                 {Array.isArray(fb.gaps) && fb.gaps.length > 0 && (
                   <div style={{ paddingTop: 8, borderTop: '1px solid var(--divider)', display: 'flex', flexDirection: 'column', gap: 6 }}>
                     <span className="qb-overline" style={{ color: 'var(--state-attention)' }}>Pontos técnicos para reforçar</span>
@@ -170,10 +178,16 @@ export default function FeynmanLab({ subjects, subjectName, subjectId, topicId, 
                   <FeedbackItem ok={fb.sentenceClarityOk}>{fb.sentenceFeedback}</FeedbackItem>
                   <FeedbackItem ok={fb.hasConcreteExample}>{fb.exampleFeedback}</FeedbackItem>
                 </ul>
-                <section style={{ borderTop: '1px solid var(--divider)', paddingTop: 12 }}>
-                  <h3 className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Resposta-modelo · {profile.label}</h3>
-                  <p style={{ whiteSpace: 'pre-line', font: '400 14px/1.5 var(--font-body)', color: 'var(--text-primary)' }}>{fb.modelAnswer}</p>
-                </section>
+                {fb.modelAnswer ? (
+                  <section style={{ borderTop: '1px solid var(--divider)', paddingTop: 12 }}>
+                    <h3 className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Resposta-modelo · {profile.label}</h3>
+                    <p style={{ whiteSpace: 'pre-line', font: '400 14px/1.5 var(--font-body)', color: 'var(--text-primary)' }}>{fb.modelAnswer}</p>
+                  </section>
+                ) : fb.modelAnswerLocked ? (
+                  <p style={{ margin: 0, borderTop: '1px solid var(--divider)', paddingTop: 12, font: '400 13px/1.5 var(--font-body)', color: 'var(--text-secondary)' }}>
+                    <strong>Resposta-modelo bloqueada.</strong> Ela aparece na 2ª avaliação deste recorte. Reescreva a explicação de memória a partir dos pontos acima e avalie de novo.
+                  </p>
+                ) : null}
               </div>
             ) : null}
           </section>
