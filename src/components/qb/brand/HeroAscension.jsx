@@ -9,7 +9,7 @@ export default function HeroAscension({ scene = 'night', eyebrow, title, subtitl
       ? 'linear-gradient(90deg,rgba(10,30,52,.97) 0%,rgba(10,30,52,.88) 34%,rgba(10,30,52,.35) 64%,rgba(10,30,52,.05) 100%)'
       : 'var(--gradient-scene-protect)';
   return (
-    <section className={scene === 'day' ? 'qb-hero-ascension--day' : undefined} style={{ position: 'relative', overflow: 'hidden', borderRadius: radius, minHeight: height, border: 'var(--border-hairline)', background: 'var(--qb-midnight)', isolation: 'isolate', ...style }}>
+    <section className={scene === 'day' ? 'qb-ink qb-hero-ascension--day' : 'qb-ink'} style={{ position: 'relative', overflow: 'hidden', borderRadius: radius, minHeight: height, border: 'var(--border-hairline)', background: 'var(--qb-midnight)', isolation: 'isolate', ...style }}>
       <div className={`qb-img ${SCENES[scene] || SCENES.night}`} aria-hidden="true" style={{ position: 'absolute', inset: 0, backgroundPosition: pos, zIndex: -2 }} />
       <div className="qb-hero-ascension__veil" aria-hidden="true" style={{ position: 'absolute', inset: 0, '--qb-hero-protect': protect, zIndex: -1 }} />
       <div aria-hidden="true" style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: '45%', background: 'linear-gradient(180deg,rgba(10,30,52,0),rgba(10,30,52,.75))', zIndex: -1 }} />
