@@ -370,7 +370,7 @@
   --viz-area: rgba(154, 82, 0, .1);
 }
 
-[data-qb-theme="light"] body { background: var(--canvas); color: var(--text-primary); }
+body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 [data-qb-theme="light"] a { color: var(--text-accent); text-decoration-color: rgba(122, 83, 32, .5); }
 [data-qb-theme="light"] a:hover { color: #8A4B00; }
 [data-qb-theme="light"] .qb-btn--primary { background: var(--accent); color: var(--text-on-accent); }
