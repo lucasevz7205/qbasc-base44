@@ -92,7 +92,7 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
           onScopeChange={({ subjectId, topicId, nodeId }) => { tutorHistory.rememberTopic(accountId, topicId); onContextChange?.({ ...context, subjectId, topicId, nodeId }); }} />}
         {tool === 'cornell' && <CornellNotebook topicId={topic?.id || ''} topicLabel={tLabel} subjects={subjects}
           onTopicChange={changeTopic} />}
-        {pilotAllowed && tool === 'visual-lab' && <div className="qb-ink qb-ink--panel" style={{ minWidth: 0 }}><React.Suspense fallback={<p>Carregando o laboratório…</p>}>
+        {pilotAllowed && tool === 'visual-lab' && <div style={{ minWidth: 0 }}><React.Suspense fallback={<p>Carregando o laboratório…</p>}>
           <AccountPilot accountId={accountId} subjects={subjects} context={{
             topicId: context.topicId ?? topic?.id, nodeId: context.nodeId, visualLabEntry: context.visualLabEntry,
           }} />
