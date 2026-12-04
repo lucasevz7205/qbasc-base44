@@ -1,6 +1,7 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
+import { RadialPointer, RadialTicks, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
 import { subjectStats } from '@/components/qb/edital/EditalTree';
 
 function groups(s) {
@@ -24,6 +25,7 @@ export default function SubjectRadial({ subjects = [], summary, size = 520, page
   const [avail, setAvail] = React.useState(size);
   const [subjectId, setSubjectId] = React.useState(null);
   const [page, setPage] = React.useState(0);
+  const pointer = useRadialPointer((subjectId || '') + ':' + page);
   React.useLayoutEffect(() => {
     if (!ref.current) return;
     setAvail(ref.current.getBoundingClientRect().width);
@@ -80,14 +82,17 @@ export default function SubjectRadial({ subjects = [], summary, size = 520, page
   return (
     <div ref={ref} style={{ display: 'flex', flexDirection: 'column', gap: 16, alignItems: 'center', ...style }}>
       <nav aria-label={subj ? 'Assuntos de ' + subj.name : 'Matérias do edital'} style={{ position: 'relative', width: size, height: size, flexShrink: 0 }}>
-        <div aria-hidden="true" style={{ position: 'absolute', inset: 8, borderRadius: '50%', border: '1px solid rgba(208,179,134,.4)', background: 'var(--disc-bg)' }} />
-        <div aria-hidden="true" style={{ position: 'absolute', inset: 70, borderRadius: '50%', border: '1px dashed rgba(165,138,103,.3)' }} />
-        <div aria-hidden="true" style={{ position: 'absolute', inset: size * 0.27, borderRadius: '50%', border: '1px solid rgba(208,179,134,.35)', background: 'var(--surface-sunken)' }} />
+        <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 8, background: 'var(--disc-bg)' }} />
+        <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 70 }} />
+        <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.27, background: 'var(--surface-sunken)' }} />
+        <RadialTicks size={size} radius={size * 0.23 + 14} depth={7} />
+        <RadialPointer deg={pointer.deg} on={pointer.on} from={size * 0.23 + 16} to={R - 36 - 8} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{center}</div>
         {shown.map((n, i) => {
-          const a = (-90 + (360 / shown.length) * i) * Math.PI / 180;
+          const deg = -90 + (360 / shown.length) * i;
+          const a = deg * Math.PI / 180;
           return (
-            <button key={n.id} className="qb-radial__node" onClick={() => pick(n)} style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: 132, marginLeft: -66 }}>
+            <button key={n.id} className="qb-radial__node" onClick={() => pick(n)} {...pointer.bind(deg)} style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: 132, marginLeft: -66 }}>
               <span className="qb-radial__orb"><Icon name={n.icon} size={24} strokeWidth={1.5} /></span>
               <span className="qb-radial__label" style={{ fontSize: 13, maxWidth: 132, overflow: 'hidden', textOverflow: 'ellipsis', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>{n.label}</span>
               <span className="qb-radial__meta">{n.meta}</span>
