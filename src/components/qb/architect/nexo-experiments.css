@@ -69,7 +69,7 @@
 @media (prefers-reduced-motion:reduce){.nexo-nep-stack>div{transition:none}}
 /* Tela cheia do Laboratório Visual (mesmo molde do mapa mental) */
 .nexo-exp-main-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.nexo-exp-main-head .qb-btn{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px}
-.nexo-exp-scrim{position:fixed;inset:0;z-index:69;background:rgba(8,10,15,.82);backdrop-filter:blur(6px)}
+.nexo-exp-scrim{position:fixed;inset:0;z-index:69;background:rgba(8,10,15,.82)}
 .nexo-exp-full .qb-map-full-header__actions .qb-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px}
 .nexo-exp-full .qb-map-full-header__picker select{width:100%;min-height:44px}
 .nexo-exp-full .nexo-exp-workbench{flex:1;min-height:0;grid-template-columns:minmax(0,1fr) minmax(300px,400px);align-items:stretch}

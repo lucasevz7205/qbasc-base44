@@ -10,7 +10,7 @@ export function AuthLayout({ icon: Icon, title, subtitle, footer, children, asce
         <div className="qb-auth-ascension__inner">
           <BrandLogo variant="q-full" size={110} />
           <section className="qb-auth-ascension__card" aria-labelledby="qb-auth-title">
-            <h1 id="qb-auth-title"><Icon size={24} aria-hidden="true" />{title}</h1>
+            <h1 id="qb-auth-title">{title}</h1>
             {subtitle && <p className="qb-auth-ascension__subtitle">{subtitle}</p>}
             {children}
           </section>

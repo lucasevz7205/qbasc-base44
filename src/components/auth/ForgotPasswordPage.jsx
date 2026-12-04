@@ -37,8 +37,7 @@ export function ForgotPasswordPage() {
           <div className="space-y-2">
             <Label htmlFor="forgot-email">Email address</Label>
             <div className="relative">
-              <Mail className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
-              <Input id="forgot-email" type="email" autoComplete="email" autoFocus placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} className="h-12 pl-10" required />
+              <Input id="forgot-email" type="email" autoComplete="email" autoFocus placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} className="h-12" required />
             </div>
           </div>
           <SubmitButton busy={busy} busyLabel="Sending...">
