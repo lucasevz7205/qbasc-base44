@@ -57,7 +57,7 @@ export default function AchievementEmblem({ variant = 'soldado', state = 'earned
       </div>
       {showLabel && (
         <figcaption style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, textAlign: 'center' }}>
-          <span style={{ font: '600 13px/1.2 var(--font-display)', letterSpacing: '.12em', color: locked ? 'var(--text-muted)' : 'var(--qb-ivory)', textTransform: 'uppercase' }}>{e.name}</span>
+          <span style={{ font: '600 12px/1.2 var(--font-display)', letterSpacing: '.06em', maxWidth: '100%', overflowWrap: 'anywhere', color: locked ? 'var(--text-muted)' : 'var(--qb-ivory)', textTransform: 'uppercase' }}>{e.name}</span>
           <span style={{ font: 'italic 500 15px/1.25 var(--font-serif)', color: 'var(--text-secondary)' }}>{e.virtue}</span>
           {state === 'in-progress' && pct != null && (
             <span style={{ width: Math.min(size, 120), height: 4, borderRadius: 999, background: 'var(--state-progress-track)', marginTop: 4, overflow: 'hidden' }}>
