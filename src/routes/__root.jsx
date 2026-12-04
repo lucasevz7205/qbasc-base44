@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { HeadContent, Outlet, Scripts, createRootRoute, useLocation } from "@tanstack/react-router";
 import { DefaultCatchBoundary } from "@/components/DefaultCatchBoundary";
 import { NotFound } from "@/components/NotFound";
@@ -31,8 +32,26 @@ export const Route = createRootRoute({
   component: RootComponent,
 });
 
+// Tema salvo em localStorage ("qb-uikit-v2"), aplicado no <html> antes da primeira pintura para
+// não piscar escuro. As telas de entrada têm cores próprias e ficam sempre no tema escuro.
+const THEME_BOOT = "try{var p=location.pathname.replace(/\\/+$/,'')||'/';if(!/^\\/(boas-vindas|login|register|forgot-password|reset-password|mfa)$/.test(p)){var s=JSON.parse(localStorage.getItem('qb-uikit-v2'))||{};if(s.prefs&&s.prefs.theme)document.documentElement.setAttribute('data-qb-theme',s.prefs.theme)}}catch(e){}";
+
 function RootComponent() {
   const pathname = useLocation({ select: location => location.pathname });
+  useEffect(() => {
+    const root = document.documentElement;
+    if (isAuthPage(pathname)) {
+      root.removeAttribute('data-qb-theme');
+      return;
+    }
+    if (root.hasAttribute('data-qb-theme')) return;
+    try {
+      const theme = JSON.parse(localStorage.getItem('qb-uikit-v2'))?.prefs?.theme;
+      if (theme) root.setAttribute('data-qb-theme', theme);
+    } catch {
+      // ignore
+    }
+  }, [pathname]);
   return (
     <AuthProvider>
       {(isAuthPage(pathname) || pathname.replace(/\/$/, '') === '/administracao') ? <Outlet /> : (
@@ -51,9 +70,10 @@ function RootComponent() {
 // The document. There is no index.html: the server renders <html> from here.
 function RootDocument({ children }) {
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" suppressHydrationWarning>
       <head>
         <HeadContent />
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
       </head>
       {/* data-react-root: the builder's preview bridge looks for #root and falls back to this. */}
       <body data-react-root="true">
