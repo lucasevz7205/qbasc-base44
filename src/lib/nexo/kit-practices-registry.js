@@ -7,6 +7,7 @@ import { TI11_TOPIC_ID, ti11Activities, recommendTi11Practice } from './ti11-pra
 import { LG35_TOPIC_ID, lg35Activities, recommendLg35Practice } from './lg35-practices.js';
 import { LG36_TOPIC_ID, lg36Activities, recommendLg36Practice } from './lg36-practices.js';
 import { LG37_TOPIC_ID, lg37Activities, recommendLg37Practice } from './lg37-practices.js';
+import { LG38_TOPIC_ID, lg38Activities, recommendLg38Practice } from './lg38-practices.js';
 
 export const KIT_PRACTICE_KITS = Object.freeze([
   { topicId: CP9_TOPIC_ID, activities: cp9Activities, recommend: recommendCp9Practice, component: 'NexoCp9Practice' },
@@ -15,6 +16,7 @@ export const KIT_PRACTICE_KITS = Object.freeze([
   { topicId: LG35_TOPIC_ID, activities: lg35Activities, recommend: recommendLg35Practice, component: 'NexoLg35Practice' },
   { topicId: LG36_TOPIC_ID, activities: lg36Activities, recommend: recommendLg36Practice, component: 'NexoLg36Practice' },
   { topicId: LG37_TOPIC_ID, activities: lg37Activities, recommend: recommendLg37Practice, component: 'NexoLg37Practice' },
+  { topicId: LG38_TOPIC_ID, activities: lg38Activities, recommend: recommendLg38Practice, component: 'NexoLg38Practice' },
 ]);
 
 export const kitPracticeActivities = () => KIT_PRACTICE_KITS.flatMap(kit => kit.activities());

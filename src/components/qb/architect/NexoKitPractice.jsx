@@ -133,7 +133,7 @@ function Distribuir({ modelo, resposta, setResposta }) {
     if (selecionado === id) setSelecionado(null);
   };
   return <div className="kitp-distribuir">
-    <p className="kitp-instrucao">{modelo.instrucao ?? (associar ? 'Toque numa tese e depois no nome que a completa.' : 'Toque numa ficha e depois na bandeja.')}</p>
+    <p className="kitp-instrucao">{modelo.instrucao ? modelo.instrucao : modelo.instrucao ?? (associar ? 'Toque numa tese e depois no nome que a completa.' : 'Toque numa ficha e depois na bandeja.')}</p>
     <ul className="kitp-fichas" aria-label="Fichas">
       {modelo.itens.map(item => {
         const destino = resposta[item.id] ?? null;

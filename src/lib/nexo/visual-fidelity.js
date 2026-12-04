@@ -119,6 +119,14 @@ export const VISUAL_FIDELITY = Object.freeze({
     objetosReais: ['folha com o trecho em leitura (frase, diálogo, tiras do parecer)', 'enunciados com letra', 'carimbo de margem com a leitura dada a cada enunciado',
       'carimbos disponíveis (propósito, ato de fala, camada do sentido, limite do implícito, fato ou opinião, parte do parecer)', 'grifo na palavra que aciona a leitura', 'margem da folha'],
   }),
+  // LG 3.8 (anatomy/lg38-bench.mjs): a figura é a folha com os períodos do próprio caso; a etiqueta de
+  // função sai da margem de cada período conforme a decisão e só ganha ✓ ou ✕ depois de conferir.
+  'lg-3-8': kit(FIDELITY.TEMATICA, {
+    cena: 'paragrafo',
+    objetosReais: ['folha com o parágrafo em análise, um período por linha', 'letra de cada período, a mesma da lista de comandos',
+      'etiqueta de função na margem do período (núcleo, satélite, generaliza, restringe, discrimina, exemplifica, define, descreve, lista aberta ou fechada)',
+      'posição de cada período no molde da resposta discursiva', 'marca de certo ou errado na etiqueta depois de conferir'],
+  }),
 });
 
 export function fidelityOf(topicId) {
