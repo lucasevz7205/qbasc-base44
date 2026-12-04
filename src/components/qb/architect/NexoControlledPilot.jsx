@@ -13,6 +13,7 @@ import NexoRf17Practice from './NexoRf17Practice';
 import NexoCp9Practice from './NexoCp9Practice';
 import NexoCp10Practice from './NexoCp10Practice';
 import NexoTi11Practice from './NexoTi11Practice';
+import NexoLg35Practice from './NexoLg35Practice';
 import React from 'react';
 import StudyTopicPicker from '@/components/qb/study/StudyTopicPicker';
 import { SelectField } from '@/components/qb/data/SelectField';
@@ -261,7 +262,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       { 'rf-1': NexoRf1Practice, 'rf-1-5': NexoRf15Practice, 'rf-1-6': NexoRf16Practice, 'rf-1-7': NexoRf17Practice, 'lg-3-4': NexoLg34Practice }[topicId] ?? NexoTi14Practice,
       { key: modelId, practice: revision.anatomyPractice, reference: decision.reference })
     : model && revision?.kitPractice ? React.createElement(
-      { 'cp-9': NexoCp9Practice, 'cp-10': NexoCp10Practice, 'ti-1-1': NexoTi11Practice }[topicId],
+      { 'cp-9': NexoCp9Practice, 'cp-10': NexoCp10Practice, 'ti-1-1': NexoTi11Practice, 'lg-3-5': NexoLg35Practice }[topicId],
       { key: modelId, practice: revision.kitPractice, reference: decision.reference })
     : model && rotatingRevision && topicId === 'ti-6' ? <NexoTi6Bench key={modelId} nodeId={nodeId}
       revision={revision} reference={decision.reference} rotationKey={accountId + ':' + modelId} />
