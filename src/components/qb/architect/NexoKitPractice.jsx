@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  corrigir, destinosDo, girar, mover, respostaInicial, responder, saidasDa, siglasDo,
+  corrigir, destinosDo, exemplosDa, girar, mover, respostaInicial, responder, saidasDa, siglasDo, treinosDa,
 } from '@/lib/nexo/kit-practice-engine';
 import './nexo-kit-practice.css';
 
@@ -43,10 +43,31 @@ function Resultado({ item }) {
 
 // ---------- Explorar ----------
 
-function Explorar({ practice, bench }) {
-  const { passos, modelo } = practice.exemplo;
+// Escolha entre vários exemplos ou casos da mesma prática. Só aparece quando há mais de um.
+function Seletor({ total, atual, setAtual, nome, rotulo }) {
+  if (total < 2) return null;
+  return <div className="qb-seg kitp-seletor" role="group" aria-label={rotulo}>
+    {Array.from({ length: total }, (_, n) => <button key={n} type="button" className="qb-seg__opt" aria-pressed={n === atual}
+      onClick={() => setAtual(n)}>{nome} {n + 1}</button>)}
+  </div>;
+}
+
+// Item criado pelo tutor, e não tirado de prova real: a origem abre o texto do caso, na mesma linha.
+const Origem = ({ origem }) => (origem ? <span className="kitp-origem">Caso inédito ({origem.replace(/^inédito\s*/i, '')}). </span> : null);
+
+// Qual exemplo mostrar vem de fora: o seletor fica na linha dos modos, e não acima da figura.
+function Explorar({ practice, bench, qual }) {
+  const exemplos = exemplosDa(practice);
+  return <ExemploResolvido exemplo={exemplos[Math.min(qual, exemplos.length - 1)]} bench={bench} />;
+}
+
+function ExemploResolvido({ exemplo, bench }) {
+  const { passos, modelo } = exemplo;
   const [indice, setIndice] = React.useState(0);
-  const passo = passos[indice];
+  // Outro exemplo escolhido: volta ao primeiro passo sem remontar o bloco (o foco fica no seletor).
+  const [mostrado, setMostrado] = React.useState(exemplo);
+  if (mostrado !== exemplo) { setMostrado(exemplo); setIndice(0); }
+  const passo = passos[Math.min(indice, passos.length - 1)];
   const ultimo = indice === passos.length - 1;
   return <div className="kitp-bloco">
     <div className="qb-seg kitp-passos" role="group" aria-label="Passos do exemplo">
@@ -55,7 +76,7 @@ function Explorar({ practice, bench }) {
     <Bancada bench={bench} modelo={modelo} resposta={passo.resposta} corrigido rotulo={'Bancada no passo ' + (indice + 1)} />
     {modelo.mecanica === 'simular' && <Lampadas modelo={modelo} resposta={passo.resposta} />}
     <dl className="kitp-leitura" aria-live="polite">
-      <div><dt>Situação</dt><dd>{practice.exemplo.caso}</dd></div>
+      <div><dt>Situação</dt><dd><Origem origem={exemplo.origem} />{exemplo.caso}</dd></div>
       <div><dt>Ação</dt><dd>{passo.acao}</dd></div>
       <div><dt>Efeito visível</dt><dd>{passo.efeito}</dd></div>
       <div><dt>Por que acontece</dt><dd>{passo.porque}</dd></div>
@@ -64,7 +85,7 @@ function Explorar({ practice, bench }) {
       <button type="button" className="kitp-botao" onClick={() => setIndice(indice - 1)} disabled={indice === 0}>Passo anterior</button>
       <button type="button" className="kitp-botao kitp-botao--primario" onClick={() => setIndice(indice + 1)} disabled={ultimo}>Próximo passo</button>
     </div>
-    {ultimo && <p className="kitp-resumo"><strong>Resumo:</strong> {practice.exemplo.resumo}</p>}
+    {ultimo && <p className="kitp-resumo"><strong>Resumo:</strong> {exemplo.resumo}</p>}
   </div>;
 }
 
@@ -168,12 +189,19 @@ const CONTROLES = { simular: Simular, ordenar: Ordenar, comparar: Comparar, clas
 
 // ---------- Treinar ----------
 
-function Treinar({ practice, bench }) {
-  const modelo = practice.treino;
+function Treinar({ practice, bench, qual }) {
+  const treinos = treinosDa(practice);
+  return <CasoDeTreino modelo={treinos[Math.min(qual, treinos.length - 1)]} bench={bench} />;
+}
+
+function CasoDeTreino({ modelo, bench }) {
   const [resposta, setRespostaBruta] = React.useState(() => respostaInicial(modelo));
   const [resultado, setResultado] = React.useState(null);
   const [incompleto, setIncompleto] = React.useState(false);
   const setResposta = proxima => { setRespostaBruta(proxima); setResultado(null); setIncompleto(false); };
+  // Outro caso escolhido: decisões e correção zeradas, sem remontar o bloco (o foco fica no seletor).
+  const [mostrado, setMostrado] = React.useState(modelo);
+  if (mostrado !== modelo) { setMostrado(modelo); setResposta(respostaInicial(modelo)); }
   const Controles = CONTROLES[modelo.mecanica];
 
   const verificar = () => {
@@ -184,7 +212,7 @@ function Treinar({ practice, bench }) {
   const recomecar = () => setResposta(respostaInicial(modelo));
 
   return <div className="kitp-bloco">
-    <p className="kitp-caso">{modelo.caso}</p>
+    <p className="kitp-caso"><Origem origem={modelo.origem} />{modelo.caso}</p>
     <Bancada bench={bench} modelo={modelo} resposta={resposta} corrigido={Boolean(resultado)} rotulo="Bancada do treino" />
     <Controles modelo={modelo} resposta={resposta} setResposta={setResposta} />
     <div className="kitp-navegacao">
@@ -204,6 +232,12 @@ function Treinar({ practice, bench }) {
 // `className` permite a cada prática trazer a sua folha de estilo (figura condensada).
 export default function NexoKitPractice({ practice, reference, etiqueta, bench, className }) {
   const [modo, setModo] = React.useState('explorar');
+  const [qualExemplo, setQualExemplo] = React.useState(0);
+  const [qualCaso, setQualCaso] = React.useState(0);
+  // Outra prática na mesma tela: volta ao primeiro exemplo e ao primeiro caso.
+  const [praticaMostrada, setPraticaMostrada] = React.useState(practice.nodeId);
+  if (praticaMostrada !== practice.nodeId) { setPraticaMostrada(practice.nodeId); setQualExemplo(0); setQualCaso(0); }
+  const explorar = modo === 'explorar';
   return <section className={'kitp-practice' + (className ? ' ' + className : '')} aria-label={'Prática visual: ' + practice.title}>
     <header>
       <span className="kitp-etiqueta">{etiqueta}</span>
@@ -211,12 +245,22 @@ export default function NexoKitPractice({ practice, reference, etiqueta, bench, 
       {practice.objetivo && <p className="kitp-objetivo">{practice.objetivo}</p>}
       {reference && <p className="kitp-fonte">Fonte: {reference}</p>}
     </header>
-    <div className="qb-seg" role="group" aria-label="Modo da prática">
-      <button type="button" className="qb-seg__opt" aria-pressed={modo === 'explorar'} onClick={() => setModo('explorar')}>1. Explorar</button>
-      <button type="button" className="qb-seg__opt" aria-pressed={modo === 'treinar'} onClick={() => setModo('treinar')}>2. Treinar e corrigir</button>
-    </div>
-    {modo === 'explorar'
-      ? <Explorar key={practice.nodeId} practice={practice} bench={bench} />
-      : <Treinar key={practice.nodeId} practice={practice} bench={bench} />}
+    {(() => {
+      const modos = <div className="qb-seg" role="group" aria-label="Modo da prática">
+        <button type="button" className="qb-seg__opt" aria-pressed={modo === 'explorar'} onClick={() => setModo('explorar')}>1. Explorar</button>
+        <button type="button" className="qb-seg__opt" aria-pressed={modo === 'treinar'} onClick={() => setModo('treinar')}>2. Treinar e corrigir</button>
+      </div>;
+      const total = explorar ? exemplosDa(practice).length : treinosDa(practice).length;
+      // Com mais de um exemplo ou caso, a escolha fica na mesma linha dos modos, sem empurrar a figura.
+      if (total < 2) return modos;
+      return <div className="kitp-modos">
+        {modos}
+        <Seletor key={modo} total={total} atual={explorar ? qualExemplo : qualCaso} setAtual={explorar ? setQualExemplo : setQualCaso}
+          nome={explorar ? 'Exemplo' : 'Caso'} rotulo={explorar ? 'Exemplos resolvidos' : 'Casos de treino'} />
+      </div>;
+    })()}
+    {explorar
+      ? <Explorar key={practice.nodeId} practice={practice} bench={bench} qual={qualExemplo} />
+      : <Treinar key={practice.nodeId} practice={practice} bench={bench} qual={qualCaso} />}
   </section>;
 }

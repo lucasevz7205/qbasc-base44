@@ -7,9 +7,12 @@
 .lg35-practice .kitp-bancada { background: #0b1420; }
 .lg35-practice .kitp-bancada svg { display: block; width: 100%; height: auto; max-height: 42vh; margin-inline: auto; } /* 42vh + moldura = até 44% da janela */
 .lg35-practice .kitp-practice h3 { margin: .1rem 0; }
-.lg35-practice .kitp-practice > .qb-seg { padding: .2rem; }
-.lg35-practice .kitp-practice > .qb-seg button { padding-block: .35rem; min-height: 0; }
+.lg35-practice .kitp-practice > .qb-seg, .lg35-practice .kitp-modos > .qb-seg { padding: .2rem; }
+.lg35-practice .kitp-practice > .qb-seg button, .lg35-practice .kitp-modos > .qb-seg button { padding-block: .35rem; min-height: 0; }
 .lg35-practice .kitp-caso { font-size: .95rem; line-height: 1.4; }
+/* Escolha do exemplo ou do caso: na linha dos modos, à direita, sem linha nova acima da figura. */
+.lg35-practice .kitp-seletor { padding: .2rem; flex: 0 1 auto; }
+.lg35-practice .kitp-seletor button { padding-block: .35rem; min-height: 0; }
 /* Explorar: a leitura do passo em duas colunas, para caber com a figura e os botões de passo. */
 .lg35-practice .kitp-leitura { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .35rem; }
 .lg35-practice .kitp-leitura div { padding: .4rem .6rem; }
