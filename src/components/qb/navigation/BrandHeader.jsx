@@ -36,7 +36,7 @@ export default function BrandHeader({ variant = 'full', items = [], activeId, on
       <header ref={ref} style={{ ...shell, height: 'var(--header-h-compact)', padding: '0 12px 0 16px' }}>
         <BrandLogo variant="mark" mark="q-sword" size={30} />
         <Divider />
-        <div style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 16 }}>{children}</div>
+        <div className="qb-brandheader__slot" style={{ flex: 1, minWidth: 0 }}>{children}</div>
         {onExit && <IconButton icon="x" label="Sair da sessão" onClick={onExit} />}
       </header>
     );

@@ -1397,3 +1397,8 @@ body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 
 /* Open Sans é mais larga: abas segmentadas cabem em telas estreitas sem rolagem lateral */
 @media (max-width:480px){.qb-tab{padding:0 12px;gap:6px}}
+/* Barra compacta das sessões: rótulo e título em uma linha com reticências; empilhados em telas estreitas */
+.qb-brandheader__slot{display:flex;align-items:center;gap:16px}
+.qb-brandheader__slot>*{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qb-brandheader__slot>.qb-overline{flex:0 0 auto}
+@media (max-width:640px){.qb-brandheader__slot{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}.qb-brandheader__slot>*{max-width:100%}.qb-brandheader__slot>.qb-overline{flex:0 1 auto}}
