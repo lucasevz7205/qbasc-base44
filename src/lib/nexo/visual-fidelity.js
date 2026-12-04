@@ -96,6 +96,15 @@ export const VISUAL_FIDELITY = Object.freeze({
       'balança que compara a força do item com a do texto', 'selo de conclusão autorizada', 'medidores de força (necessária, provável, apenas possível)',
       'escada dos cinco horizontes de compreensão', 'folha com tira acrescentada (extrapolação), folha cortada (redução) e folha riscada (contradição)'],
   }),
+  // PL 2.1 (Comissões, RICD arts. 25 a 64): a sala de reunião de uma Comissão vista de cima
+  // (anatomy/pl21-comissao-figura.mjs). Cada número que o aluno ajusta muda uma peça: o painel de
+  // presença na Casa, as cadeiras ocupadas, as sessões contornadas e preenchidas, as fichas de prazo.
+  'pl-2-1': kit(FIDELITY.TEMATICA, {
+    cena: 'comissao',
+    objetosReais: ['painel de presença na Casa', 'mesa da Presidência com o Relator', 'bancada em ferradura, uma cadeira por membro',
+      'calendário de sessões com o prazo da Comissão e a parte do Relator', 'avulso com o carimbo do regime de tramitação',
+      'fichas de vista, avocação e recurso ao Plenário'],
+  }),
   // A janela do Word reage ao estado: a guia aberta acende, o Modo de Leitura tira as ferramentas,
   // o Painel de Navegação e a página lado a lado aparecem, e a página mostra o arquivo, a foto,
   // o vídeo, o título ou a caixa Salvar como conforme as escolhas (kit-cenas.mjs).
