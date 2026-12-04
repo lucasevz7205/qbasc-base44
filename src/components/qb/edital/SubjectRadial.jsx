@@ -1,7 +1,7 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
-import { RadialPointer, RadialTicks, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
+import { RadialPointer, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
 import { subjectStats } from '@/components/qb/edital/EditalTree';
 
 function groups(s) {
@@ -85,8 +85,7 @@ export default function SubjectRadial({ subjects = [], summary, size = 520, page
         <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 8, background: 'var(--disc-bg)' }} />
         <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 70 }} />
         <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.27, background: 'var(--surface-sunken)' }} />
-        <RadialTicks size={size} radius={size * 0.23 + 14} depth={7} />
-        <RadialPointer deg={pointer.deg} on={pointer.on} from={size * 0.23 + 16} to={R - 36 - 8} />
+        <RadialPointer deg={pointer.deg} on={pointer.on} hub={size * 0.23} to={R - 36 - 6} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{center}</div>
         {shown.map((n, i) => {
           const deg = -90 + (360 / shown.length) * i;

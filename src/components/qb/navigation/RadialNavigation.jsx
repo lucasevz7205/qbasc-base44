@@ -1,6 +1,6 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
-import { RadialPointer, RadialTicks, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
+import { RadialPointer, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
 
 function Ring({ value = 0, size, stroke = 6 }) {
   const r = (size - stroke) / 2;
@@ -109,8 +109,6 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
         <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 64 - 2 }} />
         <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 64 + 30 }} />
         <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--outer" style={{ inset: 18 }} />
-        <RadialTicks size={size} radius={cs / 2 + 14} depth={7} />
-        <RadialPointer deg={pointer.deg} on={pointer.on} from={cs / 2 + 16} to={R - 36 - 8} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{Center}</div>
         {items.map((it, i) => {
           const deg = -90 + (360 / items.length) * i;

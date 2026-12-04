@@ -1,7 +1,7 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
-import { RadialPointer, RadialTicks, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
+import { RadialPointer, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
 
 export const TRAINING_ACTIONS = [
   { id: 'train', label: 'Treinar', icon: 'target', hint: 'Questões deste assunto' },
@@ -256,8 +256,7 @@ export default function TrainingRadial({
             <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 8, background: 'var(--disc-bg)' }} />
             <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 64 }} />
             <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.26, background: 'var(--surface-sunken)' }} />
-            <RadialTicks size={size} radius={size * 0.24 + 14} depth={7} />
-            <RadialPointer deg={pointer.deg} on={pointer.on} from={size * 0.24 + 16} to={R - 42 - 8} />
+            <RadialPointer deg={pointer.deg} on={pointer.on} hub={size * 0.24} to={R - 42 - 6} />
             <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)', width: size * 0.4 }}>{center}</div>
             {shown.map((n, i) => {
               const deg = -90 + (360 / shown.length) * i;

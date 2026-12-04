@@ -813,34 +813,23 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .qb-radial__ring--dashed { border-width: 1.5px; border-style: dashed; border-color: color-mix(in srgb, var(--qb-bronze) 62%, transparent); }
 .qb-radial__ring--outer { border-width: 1px; border-color: color-mix(in srgb, var(--qb-bronze) 38%, transparent); }
 .qb-radial__ring--hub { box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--qb-gold) 22%, transparent); }
-.qb-radial__ticks {
-  position: absolute; border-radius: 50%; pointer-events: none;
-  background: repeating-conic-gradient(from -0.6deg, color-mix(in srgb, var(--qb-bronze) 80%, transparent) 0 1.2deg, transparent 1.2deg 10deg);
-  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - var(--tick-depth, 7px)), #000 calc(100% - var(--tick-depth, 7px)));
-  mask: radial-gradient(farthest-side, transparent calc(100% - var(--tick-depth, 7px)), #000 calc(100% - var(--tick-depth, 7px)));
+.qb-radial__alidade {
+  position: absolute; left: 50%; top: 50%; pointer-events: none; opacity: .55;
+  transition: opacity var(--dur-base) var(--ease-standard);
+  -webkit-mask: radial-gradient(circle at center, rgba(0, 0, 0, .3) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
+  mask: radial-gradient(circle at center, rgba(0, 0, 0, .3) 0 var(--hub-r), #000 calc(var(--hub-r) + 1px));
 }
-.qb-radial__pointer {
-  position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none;
-  transform: rotate(var(--ptr-angle, -90deg)); opacity: 0;
-  transition: transform 460ms cubic-bezier(.34, 1.4, .5, 1), opacity var(--dur-base) var(--ease-standard);
+.qb-radial__alidade[data-on="true"] { opacity: 1; }
+.qb-radial__alidade svg {
+  display: block; overflow: visible; transform: rotate(var(--ptr-angle, -90deg));
+  transition: transform 560ms cubic-bezier(.34, 1.3, .5, 1);
+  filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .28));
 }
-.qb-radial__pointer[data-on="true"] { opacity: 1; }
-.qb-radial__pointer::before {
-  content: ''; position: absolute; left: var(--ptr-from); top: -1.5px; height: 3px; width: var(--ptr-len); border-radius: 2px;
-  background: linear-gradient(90deg, color-mix(in srgb, var(--qb-gold-bright) 25%, transparent), var(--qb-gold-bright));
-  transform-origin: left center; transform: scaleX(.35); transition: transform var(--dur-slow) var(--ease-enter);
-}
-.qb-radial__pointer[data-on="true"]::before { transform: scaleX(1); }
-.qb-radial__pointer::after {
-  content: ''; position: absolute; left: calc(var(--ptr-from) + var(--ptr-len) - 6px); top: -5px; width: 10px; height: 10px;
-  background: var(--qb-gold-bright); transform: rotate(45deg) scale(.4); border-radius: 1.5px;
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--qb-gold-bright) 22%, transparent);
-  transition: transform var(--dur-slow) var(--ease-enter);
-}
-.qb-radial__pointer[data-on="true"]::after { transform: rotate(45deg) scale(1); }
-@media (prefers-reduced-motion: reduce) {
-  .qb-radial__pointer, .qb-radial__pointer::before, .qb-radial__pointer::after { transition: none; }
-}
+.qb-radial__alidade-arm { fill: var(--qb-bronze); stroke: var(--qb-gold-bright); stroke-width: 1; stroke-linejoin: round; }
+.qb-radial__alidade-mark { stroke: color-mix(in srgb, var(--qb-bronze) 35%, #000); stroke-width: .8; stroke-linecap: round; }
+.qb-radial__alidade-pin { fill: var(--qb-gold-bright); stroke: color-mix(in srgb, var(--qb-bronze) 55%, #000); stroke-width: 1; }
+.qb-radial__alidade-core { fill: color-mix(in srgb, var(--qb-bronze) 35%, #000); }
+@media (prefers-reduced-motion: reduce) { .qb-radial__alidade svg { transition: none; } }
 .qb-radial__label { font: 500 14px/1.2 var(--font-body); text-align: center; }
 .qb-radial__meta { font: 400 12px/1.2 var(--font-body); color: var(--text-muted); margin-top: -6px; text-align: center; }
 .qb-radial__row {
