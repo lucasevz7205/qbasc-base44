@@ -53,7 +53,9 @@ function decisaoSvg(item, destino, x0, y, cor) {
   }
   const por = (texto, opcoes) => { const t = tipo(x, y, texto, { borda: cor, ...opcoes }); pecas.push(t.svg); x += t.w; };
   if (item.vistas?.[destino.value]) {
-    for (const silaba of item.vistas[destino.value].split('-')) { por(silaba); x += 4; }
+    // O hífen da vista separa sílabas; com `inteira` (prefixo e hífen) ele é da própria palavra.
+    const vista = item.vistas[destino.value];
+    for (const silaba of item.inteira ? [vista] : vista.split('-')) { por(silaba); x += 4; }
   } else if (item.partes) {
     item.partes.forEach((parte, i) => {
       if (i === item.foco) por(parte, { cheio: cor, letra: COR.tinta });

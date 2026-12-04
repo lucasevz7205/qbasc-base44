@@ -1,4 +1,5 @@
-// Confere a rota real das práticas do LG 3.5: /tutor → Laboratório Visual → Linguística 3.8.
+// Confere a rota real das práticas do LG 3.5: /tutor → Laboratório Visual → Linguística 3.5.
+// Percorre todos os exemplos resolvidos e todos os casos de treino de cada Tópico.
 // Conta fictícia, gravações bloqueadas. Uso (servidor em NEXO_TEST_PORT, padrão 4179):
 //   NEXO_PLAYWRIGHT=<playwright> NEXO_CHROMIUM=<chrome> node scripts/nexo/lg35-practice-browser.mjs [pasta-das-capturas]
 /* global window, document */
@@ -9,7 +10,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import process from 'node:process';
 import { LG35_PRACTICES } from '../../src/lib/nexo/lg35-practices.js';
-import { destinosDo } from '../../src/lib/nexo/kit-practice-engine.js';
+import { destinosDo, exemplosDa, treinosDa } from '../../src/lib/nexo/kit-practice-engine.js';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.NEXO_PLAYWRIGHT || 'playwright');
@@ -118,17 +119,37 @@ try {
     const area = pratica(page);
     await area.getByRole('heading', { name: p.title, exact: true }).waitFor();
     assert.equal(await area.getByRole('radio').count(), 0, 'sem múltipla escolha');
-    // Explorar: avançar e voltar pelo teclado; a explicação fica ao lado da figura.
-    for (let n = 1; n < p.exemplo.passos.length; n += 1) await teclar(page, area.getByRole('button', { name: 'Próximo passo' }));
-    await area.getByText(p.exemplo.resumo).waitFor();
-    await teclar(page, area.getByRole('button', { name: 'Passo anterior' }));
-    await area.getByText(p.exemplo.passos.at(-2).porque).waitFor();
-    // Treinar: sem gabarito antes de conferir.
+    // Explorar: cada exemplo, avançando e voltando pelo teclado; a explicação fica ao lado da figura.
+    for (const [k, exemplo] of exemplosDa(p).entries()) {
+      if (k > 0) await teclar(page, area.getByRole('group', { name: 'Exemplos resolvidos' }).getByRole('button', { name: 'Exemplo ' + (k + 1), exact: true }));
+      await area.getByText(exemplo.caso).waitFor();
+      for (let n = 1; n < exemplo.passos.length; n += 1) await teclar(page, area.getByRole('button', { name: 'Próximo passo' }));
+      await area.getByText(exemplo.resumo).waitFor();
+      await teclar(page, area.getByRole('button', { name: 'Passo anterior' }));
+      await area.getByText(exemplo.passos.at(-2).porque).waitFor();
+      const fig = area.locator('.kitp-bancada');
+      await fig.evaluate(el => el.closest('.kitp-practice').scrollIntoView({ block: 'start' }));
+      const cx = await fig.boundingBox();
+      assert.ok(cx.height <= 800 * 0.44 + 1, p.title + ' exemplo ' + (k + 1) + ': figura com ' + Math.round(cx.height) + ' px');
+      for (const [nome, alvo] of [['figura', fig], ['próximo passo', area.getByRole('button', { name: 'Próximo passo' })]]) {
+        const aVista = await inteiroAVista(alvo);
+        if (!aVista && pasta) await page.screenshot({ path: path.join(pasta, 'falha-' + p.nodeId + '-exemplo' + (k + 1) + '.png') });
+        assert.equal(aVista, true, p.title + ' exemplo ' + (k + 1) + ': ' + nome + ' fora da área visível em 1280 × 800');
+      }
+      if (pasta && k > 0) await page.screenshot({ path: path.join(pasta, 'nexo-lg35-' + p.nodeId + '-exemplo' + (k + 1) + '-1280x800.png') });
+      process.stdout.write('1280×800 · ' + p.nodeId + ' exemplo ' + (k + 1) + ': figura ' + Math.round(cx.height) + ' px\n');
+    }
+    // Treinar: cada caso, sem gabarito antes de conferir.
     await teclar(page, area.getByRole('button', { name: '2. Treinar e corrigir' }));
+    for (const [k, treino] of treinosDa(p).entries()) {
+    if (k > 0) await teclar(page, area.getByRole('group', { name: 'Casos de treino' }).getByRole('button', { name: 'Caso ' + (k + 1), exact: true }));
+    await area.getByText(treino.caso).waitFor();
+    if (k > 0) assert.equal(await page.evaluate(() => document.activeElement?.textContent), 'Caso ' + (k + 1), p.title + ': o foco fica no seletor de casos');
+    const rotuloCaso = p.nodeId + (k > 0 ? '-caso' + (k + 1) : '');
     const figura = area.locator('.kitp-bancada');
     assert.doesNotMatch(await figura.innerHTML(), /lg35-(ok|erro)"|data-estado="(certa|errada)"|Certo: |Errado: /, p.title + ': gabarito antes de conferir');
     const verificar = area.getByRole('button', { name: 'Verificar decisões' });
-    if (p.treino.mecanica !== 'ordenar') {
+    if (treino.mecanica !== 'ordenar') {
       await teclar(page, verificar);
       await area.getByText('Tome todas as decisões antes de verificar.').waitFor();
     }
@@ -140,21 +161,23 @@ try {
     assert.ok(caixaFigura.height <= 800 * 0.44 + 1, p.title + ': figura com ' + Math.round(caixaFigura.height) + ' px');
     assert.ok(caixaBotao.y + caixaBotao.height - topo <= 800, p.title + ': a prática inteira até o botão tem ' + Math.round(caixaBotao.y + caixaBotao.height - topo) + ' px');
     for (const [nome, alvo] of [['título', area.getByRole('heading', { name: p.title, exact: true })], ['figura', figura], ['botão de verificar', verificar]]) {
-      assert.equal(await inteiroAVista(alvo), true, p.title + ': ' + nome + ' fora da área visível do estúdio em 1280 × 800');
+      const aVista = await inteiroAVista(alvo);
+      if (!aVista && pasta) await page.screenshot({ path: path.join(pasta, 'falha-' + rotuloCaso + '.png') });
+      assert.equal(aVista, true, p.title + ' (' + rotuloCaso + '): ' + nome + ' fora da área visível do estúdio em 1280 × 800');
     }
     assert.ok(caixaBotao.x >= caixaFigura.x + caixaFigura.width - 1, p.title + ': comandos à direita da figura');
     // Trajetória errada, depois certa.
-    await decidir(page, p.treino, false);
+    await decidir(page, treino, false);
     await teclar(page, verificar);
-    const total = (p.treino.itens ?? p.treino.etapas).length;
+    const total = (treino.itens ?? treino.etapas).length;
     await area.getByText('0 de ' + total, { exact: true }).waitFor();
     assert.equal(await area.locator('.kitp-item.is-erro').count(), total);
     assert.equal(await figura.locator('.lg35-erro').count(), total);
     await area.getByText('Gabarito:').first().waitFor();
-    if (pasta && p.nodeId === 'r3') await page.screenshot({ path: path.join(pasta, 'nexo-lg35-r3-1280x800-corrigido-erro.png') });
-    await decidir(page, p.treino, true);
+    if (pasta && p.nodeId === 'r3' && k === 0) await page.screenshot({ path: path.join(pasta, 'nexo-lg35-r3-1280x800-corrigido-erro.png') });
+    await decidir(page, treino, true);
     await figura.evaluate(el => el.closest('.kitp-practice').scrollIntoView({ block: 'start' }));
-    if (pasta) await page.screenshot({ path: path.join(pasta, 'nexo-lg35-' + p.nodeId + '-1280x800.png') });
+    if (pasta) await page.screenshot({ path: path.join(pasta, 'nexo-lg35-' + rotuloCaso + '-1280x800.png') });
     const depois = await verificar.boundingBox();
     process.stdout.write('  decidido: até o botão ' + Math.round(depois.y + depois.height - (await area.boundingBox()).y) + ' px\n');
     // Com todas as decisões tomadas (o estado mais alto da lista), tudo continua à vista.
@@ -164,7 +187,8 @@ try {
     await teclar(page, verificar);
     await area.getByText(total + ' de ' + total, { exact: true }).waitFor();
     assert.equal(await figura.locator('.lg35-ok').count(), total);
-    process.stdout.write('1280×800 · ' + p.nodeId + ' ' + p.treino.mecanica + ': figura ' + Math.round(caixaFigura.height) + ' px, até o botão ' + Math.round(caixaBotao.y + caixaBotao.height - topo) + ' px; errada 0/' + total + ', certa ' + total + '/' + total + '\n');
+    process.stdout.write('1280×800 · ' + rotuloCaso + ' ' + treino.mecanica + ': figura ' + Math.round(caixaFigura.height) + ' px, até o botão ' + Math.round(caixaBotao.y + caixaBotao.height - topo) + ' px; errada 0/' + total + ', certa ' + total + '/' + total + '\n');
+    }
   }
   assert.deepEqual(largo.erros, []);
   assert.deepEqual(largo.escritas, [], 'nenhuma gravação de estudo');
@@ -178,6 +202,9 @@ try {
     const area = pratica(page);
     await area.getByRole('heading', { name: p.title, exact: true }).waitFor();
     await area.getByRole('button', { name: '2. Treinar e corrigir' }).click();
+    for (const [k, treino] of treinosDa(p).entries()) {
+    if (k > 0) await area.getByRole('group', { name: 'Casos de treino' }).getByRole('button', { name: 'Caso ' + (k + 1), exact: true }).click();
+    await area.getByText(treino.caso).waitFor();
     const figura = area.locator('.kitp-bancada');
     const verificar = area.getByRole('button', { name: 'Verificar decisões' });
     await verificar.scrollIntoViewIfNeeded();
@@ -185,12 +212,15 @@ try {
     assert.ok(caixa.height <= 844 * 0.32 + 1, p.title + ': figura com ' + Math.round(caixa.height) + ' px em 390');
     assert.ok(caixa.y >= 0 && caixa.y + caixa.height <= 844, p.title + ': figura presa à vista enquanto se decide');
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, 'sem rolagem lateral');
-    if (pasta && p.nodeId === 'r3') {
-      await decidir(page, p.treino, true);
-      await area.locator('.kitp-ficha--botao').nth(2).scrollIntoViewIfNeeded();
-      await page.screenshot({ path: path.join(pasta, 'nexo-lg35-r3-390.png') });
+    if (pasta && (p.nodeId === 'r3' || k > 0)) {
+      await decidir(page, treino, true);
+      // Fichas de associar só existem no r3; nos outros casos a captura vai até o botão de verificar.
+      if (treino.mecanica === 'associar') await area.locator('.kitp-ficha--botao').nth(2).scrollIntoViewIfNeeded();
+      else await verificar.scrollIntoViewIfNeeded();
+      await page.screenshot({ path: path.join(pasta, 'nexo-lg35-' + p.nodeId + (k > 0 ? '-caso' + (k + 1) : '') + '-390.png') });
     }
-    process.stdout.write('390×844 · ' + p.nodeId + ': figura presa, ' + Math.round(caixa.height) + ' px (' + Math.round(caixa.height / 8.44) + '% da janela)\n');
+    process.stdout.write('390×844 · ' + p.nodeId + ' caso ' + (k + 1) + ': figura presa, ' + Math.round(caixa.height) + ' px (' + Math.round(caixa.height / 8.44) + '% da janela)\n');
+    }
   }
   assert.deepEqual(estreito.erros, []);
   assert.deepEqual(estreito.escritas, []);

@@ -10,6 +10,11 @@
 
 export const MECANICAS = Object.freeze(['simular', 'ordenar', 'comparar', 'classificar', 'associar']);
 
+// Uma prática tem um exemplo e um treino principais e, opcionalmente, exemplos e casos extras
+// (`exemplosExtras`, `treinosExtras`). Estas duas funções devolvem todos, o principal primeiro.
+export const exemplosDa = practice => [practice.exemplo, ...(practice.exemplosExtras ?? [])];
+export const treinosDa = practice => [practice.treino, ...(practice.treinosExtras ?? [])];
+
 // Destinos possíveis de um item, conforme a mecânica.
 export function destinosDo(modelo) {
   if (modelo.mecanica === 'comparar') return modelo.lados;
@@ -249,7 +254,8 @@ export function criarValidador({ topicId, subjectId, mapa, cartoes, prefixosFont
     const coletar = item => (item.f || []).forEach(filho => { doTopico.add(filho.id); coletar(filho); });
     coletar(ramo);
     const porId = new Map(cartoes.map(card => [card.id, card]));
-    const citados = new Set([...practice.cartoes, ...cartoesDoModelo(practice.treino), ...cartoesDoModelo(practice.exemplo.modelo)]);
+    const modelos = [...treinosDa(practice), ...exemplosDa(practice).map(exemplo => exemplo.modelo)];
+    const citados = new Set([...practice.cartoes, ...modelos.flatMap(cartoesDoModelo)]);
     const fora = [...citados].filter(id => {
       const card = porId.get(id);
       return !card || !doTopico.has(card.no) || !prefixosFonte.some(p => String(card.fonte).startsWith(p));
@@ -257,7 +263,7 @@ export function criarValidador({ topicId, subjectId, mapa, cartoes, prefixosFont
     if (fora.length) return { status: 'review', reason: 'Citações sem cartão correspondente no Tópico: ' + fora.join(', ') + '.' };
     const naoListados = [...citados].filter(id => !practice.cartoes.includes(id));
     if (naoListados.length) return { status: 'review', reason: 'Cartões usados e não listados na prática: ' + naoListados.join(', ') + '.' };
-    const problemas = [...problemasDoModelo(practice.treino), ...problemasDoModelo(practice.exemplo.modelo)];
+    const problemas = modelos.flatMap(problemasDoModelo);
     if (problemas.length) return { status: 'review', reason: 'Modelo incoerente: ' + problemas.join('; ') + '.' };
     const fontes = [...new Set(practice.cartoes.map(id => String(porId.get(id).fonte).split(',')[0]))];
     return {

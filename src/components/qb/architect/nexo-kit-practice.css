@@ -5,6 +5,10 @@
 .kitp-objetivo, .kitp-caso { margin: 0; line-height: 1.55; color: var(--qb-parchment); }
 .kitp-fonte, .kitp-gabarito, .kitp-instrucao { margin: 0; font-size: .85rem; color: var(--qb-ivory-muted); }
 .kitp-bloco { display: grid; gap: .85rem; min-width: 0; }
+.kitp-modos { display: flex; flex-wrap: wrap; gap: .5rem; align-items: stretch; }
+.kitp-modos > .qb-seg { flex: 1 1 auto; }
+.kitp-seletor { flex-wrap: wrap; }
+.kitp-origem { font-style: italic; color: var(--qb-ivory-muted); }
 .kitp-passos { flex-wrap: wrap; }
 .kitp-bancada { min-width: 0; padding: .3rem; border-radius: 10px; background: #0b0b0b; }
 .kitp-bancada svg { display: block; width: 100%; height: auto; }
