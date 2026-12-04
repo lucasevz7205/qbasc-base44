@@ -230,8 +230,8 @@ export default function NavegadorPanel() {
         </div>
         <div className="nv-legenda" aria-hidden="true">
           <span><i style={{ width: 10, height: 10, borderRadius: '50%', background: 'var(--qb-ivory)' }} />estimativa</span>
-          <span><i style={{ width: 22, height: 8, borderRadius: 4, background: 'rgba(241,232,213,.25)', border: '1px solid rgba(241,232,213,.6)' }} />intervalo de 95%: amostra pequena, faixa larga</span>
-          <span><i style={{ width: 0, height: 12, borderLeft: '1.5px dashed rgba(241,232,213,.7)' }} />50%</span>
+          <span><i style={{ width: 22, height: 8, borderRadius: 4, background: 'color-mix(in srgb, var(--text-primary) 25%, transparent)', border: '1px solid color-mix(in srgb, var(--text-primary) 60%, transparent)' }} />intervalo de 95%: amostra pequena, faixa larga</span>
+          <span><i style={{ width: 0, height: 12, borderLeft: '1.5px dashed color-mix(in srgb, var(--text-primary) 70%, transparent)' }} />50%</span>
         </div>
         {!assuntosFiltrados.length && <EmptyState compact title="Nenhum assunto com este filtro" description={porMateria.length ? 'Troque o sinal ou a matéria.' : 'Resolva questões novas para ver os assuntos.'} />}
         <NavListaAssuntos topicos={assuntosFiltrados} titles={titles} materiaDe={filtroMateria ? undefined : nomeMateria} abertoInicial={navegadorScope?.topicId || null} />
