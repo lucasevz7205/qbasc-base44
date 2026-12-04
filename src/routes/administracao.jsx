@@ -7,7 +7,8 @@ import { PageHeader } from '@/components/qb/navigation/PageHeader';
 import { IMPORTABLE } from '@/lib/account-boundary';
 import FlashcardBatchPanel from '@/components/qb/study/FlashcardBatchPanel';
 import CoverageExportPanel from '@/components/qb/study/CoverageExportPanel';
-import { listStudyAccounts, updateStudyAccount, inspectStudyAccount, importStudyDocuments, previewStudyBank, importStudyBank } from '@/lib/study-accounts';
+import AccountOverview from '@/components/qb/study/AccountOverview';
+import { viewStudyAccount, listStudyAccounts, updateStudyAccount, inspectStudyAccount, importStudyDocuments, previewStudyBank, importStudyBank } from '@/lib/study-accounts';
 
 export const Route = createFileRoute('/administracao')({
   ssr: false,
@@ -29,6 +30,7 @@ function Administration() {
 
 function AccountList() {
   const [profiles, setProfiles] = useState([]);
+  const [viewId, setViewId] = useState('');
   const [selected, setSelected] = useState('');
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
@@ -41,6 +43,7 @@ function AccountList() {
   };
   useEffect(() => { void refresh(); }, []);
   const profile = profiles.find(item => item.id === selected);
+  if (viewId) return <ReadOnlyAccount key={viewId} id={viewId} close={() => setViewId('')} />;
   return <main style={{ maxWidth: 1120, margin: '0 auto', padding: '24px 16px 60px', display: 'grid', gap: 16 }}>
     <PageHeader overline="Administração" title="Contas" description="Gerencie o acesso e o conteúdo dos espaços individuais." actions={<Link to="/">Voltar ao estudo</Link>} />
     <Panel style={{ display: 'grid', gap: 12 }}>
@@ -50,14 +53,28 @@ function AccountList() {
       </div>
       {error && <p role="alert">{error}</p>}
       {!profiles.length && <p>{loading ? 'Carregando…' : 'Após o primeiro login, o candidato aparece aqui como pendente.'}</p>}
-      {profiles.map(item => <Button key={item.id} variant={item.id === selected ? 'primary' : 'secondary'} aria-pressed={item.id === selected} onClick={() => setSelected(item.id)}>
+      {profiles.map(item => <div key={item.id} style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}><Button variant={item.id === selected ? 'primary' : 'secondary'} aria-pressed={item.id === selected} onClick={() => setSelected(item.id)}>
         {item.name} {item.email ? '· ' + item.email : ''} · {STATUS[item.status] || item.status}
-      </Button>)}
+      </Button><Button variant="secondary" aria-label={'Ver conta de ' + item.name} onClick={() => setViewId(item.id)}>Ver conta</Button></div>)}
     </Panel>
     <FlashcardBatchPanel />
     <CoverageExportPanel />
     {profile && <AccountDetails key={profile.id} profile={profile} refresh={refresh} />}
   </main>;
+}
+
+function ReadOnlyAccount({ id, close }) {
+  const [account, setAccount] = useState(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let current = true;
+    viewStudyAccount({ data: { id } }).then(
+      result => { if (current) setAccount(result); },
+      () => { if (current) setFailed(true); },
+    );
+    return () => { current = false; };
+  }, [id]);
+  return <AccountOverview account={account} failed={failed} close={close} />;
 }
 
 function AccountDetails({ profile, refresh }) {
