@@ -1,0 +1,730 @@
+[
+  {
+    "id": "lg-3-8-c01",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.1",
+    "pergunta": "Em “organização retórica”, lida no sentido da Teoria da Estrutura Retórica, o adjetivo “retórica” qualifica o quê?",
+    "resposta": [
+      "Relações funcionais entre as partes do texto"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 2, 4, 11",
+    "explicacao": "Não é a arte de persuadir (item 5.3 do edital) nem figura de linguagem (item 10); vale para qualquer texto, persuasivo ou não. A apostila registra que a expressão do edital não foi localizada como termo definido em fonte aberta e por isso a lê no sentido da RST.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+  },
+  {
+    "id": "lg-3-8-c02",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.2",
+    "pergunta": "Para a Teoria da Estrutura Retórica, quando um texto é coerente?",
+    "resposta": [
+      "Quando cada parte tem uma função plausível"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 3",
+    "explicacao": "Sem sequências ilógicas nem lacunas. A teoria descreve textos prontos, não os processos de escrever ou de ler.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+  },
+  {
+    "id": "lg-3-8-c03",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.3",
+    "pergunta": "Na Teoria da Estrutura Retórica, como se chama a unidade mais essencial para os objetivos do autor?",
+    "resposta": [
+      "Núcleo"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 3, 11",
+    "explicacao": "O satélite é a unidade que apoia ou complementa o núcleo, antes ou depois dele. O exemplo é satélite da afirmação que ilustra.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+  },
+  {
+    "id": "lg-3-8-c04",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.4",
+    "pergunta": "Em que relação da Teoria da Estrutura Retórica o leitor reconhece que o satélite proporciona informações adicionais ao núcleo?",
+    "resposta": [
+      "Elaboração"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 4",
+    "explicacao": "A elaboração tem seis pares núcleo::satélite e reúne quatro dos cinco termos do edital.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+  },
+  {
+    "id": "lg-3-8-c05",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.4",
+    "pergunta": "Qual das cinco funções da organização retórica não aparece como par na lista clássica da elaboração?",
+    "resposta": [
+      "Definição"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 4, 11",
+    "explicacao": "No manual de Carlson e Marcu (2001), “definition” figura na classe da elaboração, mas a obra não foi aberta pela apostila (◐). Como a lista de relações da RST não é fechada, a definição pode figurar na lista do edital. Ressalva da revisão (P-C04): a resposta única (definição) só se sustenta pela coluna “termo do edital mais próximo”, aproximação da própria apostila (◐, p. 4); exemplificação e descrição também não aparecem por nome na lista dos seis pares. Leia “não aparece como par” como “sem correspondente na tabela da apostila”.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+  },
+  {
+    "id": "lg-3-8-c06",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.5",
+    "pergunta": "Na sequência “Os documentos oficiais seguem padrões. Os expedientes de comunicação, por exemplo, têm partes fixas. O ofício traz identificação, data, endereçamento e assunto.”, que função a segunda frase cumpre em relação à terceira?",
+    "resposta": [
+      "Generaliza"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 6",
+    "explicacao": "Em relação à primeira, a mesma frase exemplifica. Uma frase só é geral ou específica em relação à vizinha; por isso a estrutura retórica é hierárquica.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+  },
+  {
+    "id": "lg-3-8-c07",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r1.5",
+    "pergunta": "Que efeito tem sobre o leitor o movimento do particular ao geral, em que a afirmação ampla vem depois dos casos?",
+    "resposta": [
+      "A conclusão aparece como resultado do que foi mostrado"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 4",
+    "explicacao": "Casos e detalhes vêm primeiro e a afirmação ampla fica no fim. No movimento oposto (do geral ao particular), o tópico frasal abre o parágrafo e o leitor sabe desde o início aonde o texto vai.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+  },
+  {
+    "id": "lg-3-8-c08",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1",
+    "pergunta": "Que função retórica afirma algo sobre uma classe inteira, e não sobre um caso?",
+    "resposta": [
+      "Generalização"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 5",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c09",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1.1",
+    "pergunta": "A que tipo de marca de generalização pertencem “todo”, “qualquer”, “nenhum”, “sempre” e “nunca”?",
+    "resposta": [
+      "Quantificador universal"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 5",
+    "explicacao": "As outras três marcas são a expressão de regra, o plural ou singular genérico e o presente atemporal.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c10",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1.2",
+    "pergunta": "Como marcas de generalização, o que “em geral”, “ordinariamente” e “costuma” admitem, ao contrário de “todo” e “sempre”?",
+    "resposta": [
+      "Exceções"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 5, 14",
+    "explicacao": "Pegadinha 12: ler a generalização com ressalva como universal. Na escrita, prefira “em regra” a “sempre” quando houver exceção.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c11",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.1.3",
+    "pergunta": "A hiperonímia (documento contém ofício; órgão contém biblioteca) é relação entre quais elementos da língua?",
+    "resposta": [
+      "Palavras"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 5, 11; 5. Coesão e coerência textual (aula), p. 22–23",
+    "explicacao": "Hiperônimo é o termo mais amplo que contém outros. A generalização, ao contrário, é função de um enunciado: apoia-se no hiperônimo no léxico, mas não se confunde com ele.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c12",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2",
+    "pergunta": "Que função retórica torna preciso o que foi dito de modo amplo?",
+    "resposta": [
+      "Especificação"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 5",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c13",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2.1",
+    "pergunta": "Quais são os dois modos de especificar descritos na apostila?",
+    "resposta": [
+      "Restringir",
+      "Discriminar"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 5",
+    "explicacao": "Restringir reduz o alcance a uma parte da classe (“Os expedientes, em particular os ofícios…”); discriminar enumera os elementos do todo (“Em três casos, a saber: …”). A divisão em dois modos é glosa da apostila (◐), não da RST.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c14",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2.2",
+    "pergunta": "Quando um número anuncia a lista (“três casos”) e a enumeração o completa, que tipo de lista se forma?",
+    "resposta": [
+      "Lista fechada"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 6, 14",
+    "explicacao": "É especificação, não exemplo (pegadinha 2). “A saber” tem o mesmo efeito.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c15",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2.2",
+    "pergunta": "Além de introduzir lista, que outras três funções os dois-pontos podem ter?",
+    "resposta": [
+      "Explicação",
+      "Consequência",
+      "Citação"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 14",
+    "explicacao": "Pegadinha 11: a função dos dois-pontos depende do que vem depois. Os parênteses também são multifuncionais: podem trazer exemplo, explicação ou especificação (pegadinha 10).",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=3",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c16",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.2.3",
+    "pergunta": "Diante de “isto é” ou “ou seja”, que verificação decide se o trecho especifica ou apenas reformula?",
+    "resposta": [
+      "Se o trecho traz informação nova"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 5, 11, 14",
+    "explicacao": "A especificação acrescenta precisão; a reformulação diz o mesmo com outras palavras, em extensão semelhante (pegadinha 6).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c17",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.3",
+    "pergunta": "Pela LC nº 95/1998, em que dispositivos se expressam os aspectos complementares à norma do caput e as exceções à regra?",
+    "resposta": [
+      "Parágrafos"
+    ],
+    "fonte": "LC nº 95/1998, art. 11, III, c (conforme Etapa 15 · Cap. 3.8, p. 5, 13)",
+    "explicacao": "Ler o parágrafo como especificação por complemento ou restrição é leitura da apostila (◐); a lei só distribui as funções.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c18",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r2.3",
+    "pergunta": "Pela LC nº 95/1998, por meio de que três dispositivos se promovem as discriminações e enumerações?",
+    "resposta": [
+      "Incisos",
+      "Alíneas",
+      "Itens"
+    ],
+    "fonte": "LC nº 95/1998, art. 11, III, d (conforme Etapa 15 · Cap. 3.8, p. 5, 13)",
+    "explicacao": "Mnemônico da apostila: “o caput afirma, o parágrafo ajusta, o inciso enumera”. A leitura como especificação por discriminação é da apostila (◐).",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=3",
+    "tema": "Generalização × especificação"
+  },
+  {
+    "id": "lg-3-8-c19",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1",
+    "pergunta": "Que função retórica apresenta um ou mais casos concretos de uma ideia geral?",
+    "resposta": [
+      "Exemplificação"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 6",
+    "explicacao": "Na RST corresponde ao par abstração::exemplo.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c20",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1",
+    "pergunta": "Na proposta de Carlson e Marcu (2001), como fica o exemplo em relação aos pares da elaboração?",
+    "resposta": [
+      "Rótulo próprio, agrupado na classe da elaboração"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 10, 11",
+    "explicacao": "Divergência teórica registrada pela apostila: na lista clássica o exemplo é um dos pares da elaboração (abstração::exemplo). A obra de Carlson e Marcu não foi aberta (◐; chegou pela leitura de Cavalcante Filho e Nogueira, 2020). Para a prova, trate generalização, especificação e exemplificação como funções distintas. Ressalva da revisão (P-C09): o nível 3 vem da baixa saliência da fonte (Carlson e Marcu via terceiros, ◐), não da sutileza da regra; baixo rendimento provável de prova.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c21",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1.1",
+    "pergunta": "Que duas expressões, no fim de uma enumeração, sinalizam que a lista fica aberta?",
+    "resposta": [
+      "“etc.”",
+      "“entre outros”"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 6, 11, 14",
+    "explicacao": "Pegadinha 3: item que chama de “completa” ou “exaustiva” a lista com essas marcas está errado. Mnemônico: “Etc. nunca fecha lista”.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c22",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1.2",
+    "pergunta": "Retirado o exemplo de um parágrafo, o que acontece com a generalização que ele ilustrava?",
+    "resposta": [
+      "Continua de pé; perde só concretude"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 6",
+    "explicacao": "É a segunda das três propriedades do exemplo: aberto, dispensável para a verdade da afirmação e capaz de servir de prova (evidência).",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c23",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1.2",
+    "pergunta": "De “Vários órgãos da Casa adotaram o novo sistema; é o caso da biblioteca e do arquivo”, que conclusão sobre os órgãos o leitor não pode tirar?",
+    "resposta": [
+      "Que só a biblioteca e o arquivo adotaram o sistema"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 5, 6, 14",
+    "explicacao": "“É o caso de” introduz exemplo, e o exemplo não esgota a classe (pegadinha 1). Tirar essa conclusão é ler exemplo como especificação.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=1;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c24",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.1.3",
+    "pergunta": "Quando o texto cita a classificação geral feita por uma autoridade para apoiar a tese, que função essa citação cumpre, em lugar de exemplificar?",
+    "resposta": [
+      "Fundamentação (argumento de autoridade)"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 6–7, 11, 21, 23",
+    "explicacao": "Caso de Vieira: a observação de Santo Tomás (coisas imperfeitas, perfeitas e perfeitíssimas) apoia a tese; o caso particular do texto é o do ouro e da prata. A apostila dá Errado como gabarito oficial do item Cebraspe 2025 (Inoversasul, Q4), mas o caderno e o gabarito originais não foram conferidos.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c25",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2",
+    "pergunta": "Que função retórica delimita o sentido de um termo, de modo que se saiba o que ele abrange e o que deixa de fora?",
+    "resposta": [
+      "Definição"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 7",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c26",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.1",
+    "pergunta": "Em sentido restrito (Finatto, 1998), que duas peças a definição indica sobre o termo definido?",
+    "resposta": [
+      "Gênero próximo",
+      "Diferença específica"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 7, 15",
+    "explicacao": "Gênero próximo é a classe mais ampla em que o termo se encaixa; diferença específica é o traço que o separa dos demais membros da classe. Mnemônico T-G-D.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c27",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.1",
+    "pergunta": "Em “Proposição é toda matéria sujeita à deliberação da Câmara”, que trecho é a diferença específica?",
+    "resposta": [
+      "“sujeita à deliberação da Câmara”"
+    ],
+    "fonte": "RICD, art. 100, caput (conforme Etapa 15 · Cap. 3.8, p. 7)",
+    "explicacao": "“Proposição” é o termo definido e “matéria”, o gênero próximo.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=3;E2=1;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c28",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.2",
+    "pergunta": "No RICD, parecer é definido como proposição; proposição, por sua vez, é definida como quê?",
+    "resposta": [
+      "Matéria"
+    ],
+    "fonte": "RICD, arts. 100 e 126 (conforme Etapa 15 · Cap. 3.8, p. 7–8)",
+    "explicacao": "O gênero próximo de uma definição pode ser o termo definido de outra; a cadeia é relação de hiperonímia.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c29",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.3",
+    "pergunta": "Na classificação de Finatto (1998), que tipo de definição traz predominantemente informação sobre o referente, a “coisa”?",
+    "resposta": [
+      "Enciclopédica"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 8",
+    "explicacao": "A lexicográfica traz informação linguística sobre a palavra; a terminológica, conhecimento formal de área técnica (tipo das definições do RICD e dos manuais).",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c30",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.3",
+    "pergunta": "Para Rey, citado por Finatto (1998), a definição terminológica combina quais duas coisas?",
+    "resposta": [
+      "Definição lexicográfica",
+      "Descrição enciclopédica"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 8, 9",
+    "explicacao": "Por isso há zona de fronteira entre definição e descrição. A autora apresenta a própria divisão em três tipos como provisória. Ressalva da revisão (P-C09): o nível 3 vem da baixa saliência (nota de autor, Rey via Finatto), não da sutileza da regra; baixo rendimento provável de prova.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c31",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.4",
+    "pergunta": "Quais são as três qualidades da boa definição, na lição da lógica tradicional?",
+    "resposta": [
+      "Não é circular",
+      "Não é ampla nem estreita demais",
+      "Admite inversão"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 8",
+    "explicacao": "A apostila apresenta as qualidades como lição corrente da lógica tradicional, sem obra conferida (◐). Por isso não se define por exemplo: “Sigla é, por exemplo, INSS” ilustra, não define (pegadinha 15).",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=3",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=3",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c32",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.2.4",
+    "pergunta": "Pela lógica tradicional, se “A é B” é uma boa definição, que outra afirmação também vale?",
+    "resposta": [
+      "“B é A” (admite inversão)"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 8",
+    "explicacao": "Lição corrente da lógica tradicional, segundo a apostila (◐). A mesma inversão é o teste que separa a definição da generalização. O termo “circularidade” não é literal na fonte, que diz “não é circular” (qualidade já testada no cartão sobre as três qualidades da boa definição).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c33",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3",
+    "pergunta": "Que função retórica diz de que partes algo se compõe, que propriedades tem, onde está e com que se parece?",
+    "resposta": [
+      "Descrição"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 8",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c34",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.1",
+    "pergunta": "Na sequência descritiva de Adam, que operação nomeia o objeto descrito?",
+    "resposta": [
+      "Tematização (ancoragem)"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 8",
+    "explicacao": "Resumo de Ramacciotti (2015). A tematização pode vir no início, no fim ou ser retomada.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c35",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.1",
+    "pergunta": "Que operação da sequência descritiva toma uma parte já mencionada e a descreve por sua vez?",
+    "resposta": [
+      "Expansão por subtematização"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 9",
+    "explicacao": "Exemplo da apostila: “As assinaturas são três, todas ao final.”",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c36",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.2",
+    "pergunta": "Na aspectualização, como se chama a operação que atribui propriedades ao objeto ou às suas partes?",
+    "resposta": [
+      "Qualificação"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 8, 11",
+    "explicacao": "A fragmentação seleciona as partes. A apostila liga a qualificação ao par objeto::atributo e a fragmentação ao par todo::parte da RST (◐).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c37",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.3",
+    "pergunta": "Segundo Ramacciotti (2015), que ordem de organização a sequência descritiva segue?",
+    "resposta": [
+      "Nenhuma ordem fixa"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 9",
+    "explicacao": "A fonte dá dois traços literais: a sequência descritiva é “menos estruturada que as demais” e “não segue ordem fixa”. A aula complementar a caracteriza como quadro estático, quase sempre dentro de outros tipos textuais.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c38",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r3.3.3",
+    "pergunta": "Que relação própria da Teoria da Estrutura Retórica corresponde à descrição?",
+    "resposta": [
+      "Nenhuma: a descrição se distribui pelos pares da elaboração"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 9",
+    "explicacao": "Divergência teórica registrada pela apostila: para Adam a descrição é sequência textual (tipos textuais, item 6.1); na RST não há “relação de descrição”. Para a prova, os enfoques convergem: descrever é atribuir partes e propriedades.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "tema": "Exemplificação, definição e descrição"
+  },
+  {
+    "id": "lg-3-8-c39",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.1",
+    "pergunta": "Se um marcador aceita a troca por “a saber” sem mudar o sentido, que função ele cumpre?",
+    "resposta": [
+      "Especificação (por discriminação)"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 6",
+    "explicacao": "Se aceita “por exemplo”, é exemplificação (lista aberta). O teste da troca é da apostila (◐). Mnemônico: “o exemplo abre; a especificação fecha”.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c40",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.1",
+    "pergunta": "No vocabulário jurídico corrente, que par de termos corresponde à diferença entre exemplificação e especificação?",
+    "resposta": [
+      "Rol exemplificativo × rol taxativo"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 6",
+    "explicacao": "Analogia da apostila (◐), não da teoria: o rol exemplificativo fica aberto, como o exemplo; o taxativo fecha, como a especificação.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c41",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.1",
+    "pergunta": "No parágrafo sobre as partes do ofício, em “Algumas são breves, como o assunto, que cabe em uma linha”, o que a frase passaria a dizer se “como” fosse trocado por “a saber”?",
+    "resposta": [
+      "Que só o assunto é breve"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 12",
+    "explicacao": "O sentido muda; logo, “como” introduzia exemplo (lista aberta), e não especificação.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c42",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.2",
+    "pergunta": "Que teste separa a definição da generalização?",
+    "resposta": [
+      "Inversão"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 8, 11, 15",
+    "explicacao": "“Definição dá meia-volta”: “Proposição é toda matéria sujeita à deliberação da Câmara” volta como “toda matéria sujeita à deliberação da Câmara é proposição”; “Toda proposição deverá ser redigida com clareza” não volta (pegadinha 5).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c43",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.3",
+    "pergunta": "Que pergunta sobre o objeto o trecho descritivo responde?",
+    "resposta": [
+      "“Como é?”"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 9, 15",
+    "explicacao": "A definição responde “o que é?”, trata de uma classe e vale para todo membro; a descrição trata, em regra, de um objeto determinado (pegadinha 4).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c44",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.4",
+    "pergunta": "Na narração, o que se encadeia no tempo?",
+    "resposta": [
+      "Ações"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 11, 14",
+    "explicacao": "Pegadinha 13: descrição trocada por narração. A descrição atribui propriedades simultâneas; propriedades simultâneas não são ações em sequência.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c45",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.4",
+    "pergunta": "Que função cumpre o enunciado “Toda proposição deverá ser redigida com clareza” (RICD, art. 100, § 2º)?",
+    "resposta": [
+      "Prescreve (generalização normativa)"
+    ],
+    "fonte": "RICD, art. 100, § 2º (conforme Etapa 15 · Cap. 3.8, p. 8, 19)",
+    "explicacao": "“Deverá” impõe requisito a todas as proposições; ainda que fale de característica do documento, não descreve o documento (item inédito 14 da apostila, gabarito Errado).",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c46",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.5",
+    "pergunta": "Em “como chovia, adiou-se”, que relação o “como” expressa?",
+    "resposta": [
+      "Causa"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 14",
+    "explicacao": "Pegadinha 7: “como” também pode exemplificar (órgãos como a biblioteca), comparar (claro como água) ou indicar conformidade (como dispõe o art. 100).",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c47",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r4.5",
+    "pergunta": "Antes de classificar um trecho como generalização, especificação ou exemplo, o que se deve localizar?",
+    "resposta": [
+      "O alvo (a afirmação que o trecho elabora)"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 14, 15",
+    "explicacao": "O exemplo ilustra a afirmação vizinha, que nem sempre é o tópico do parágrafo (pegadinha 8). Parágrafo aberto por “entretanto” ou “contudo” não exemplifica o anterior: opõe-se a ele ou o restringe (pegadinha 9).",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Testes para discriminar as funções"
+  },
+  {
+    "id": "lg-3-8-c48",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.1",
+    "pergunta": "Em que ordem se repete o molde dos treze modelos de documento do manual da Câmara?",
+    "resposta": [
+      "Definição",
+      "Partes que o documento deve conter",
+      "Observações"
+    ],
+    "fonte": "Manual da Câmara (conforme Etapa 15 · Cap. 3.8, p. 13)",
+    "explicacao": "Fato conferido pela apostila em texto oficial (✓), com a fórmula “deve conter as seguintes partes”. A leitura retórica (definição, especificação das partes, complementos) é comentário da apostila.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=3",
+    "tema": "Organização retórica na Câmara e na prova"
+  },
+  {
+    "id": "lg-3-8-c49",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.1",
+    "pergunta": "Por que ler o § 1º do art. 100 do RICD como especificação do caput, com base na LC nº 95/1998, é apenas analogia?",
+    "resposta": [
+      "A LC nº 95/1998 não rege o RICD"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 19 (gabarito do item inédito 13)",
+    "explicacao": "O § 1º desce do gênero às espécies, indicando em que as proposições poderão consistir; a LC nº 95/1998 prescreve a ordem lógica das leis.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "tema": "Organização retórica na Câmara e na prova"
+  },
+  {
+    "id": "lg-3-8-c50",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.2",
+    "pergunta": "Qual é o primeiro passo para mapear a organização retórica de um parágrafo?",
+    "resposta": [
+      "Achar a afirmação mais ampla (a generalização)"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 12",
+    "explicacao": "Depois: perguntar o que cada período faz com o anterior, testar os marcadores por troca e montar o esquema hierárquico.",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "tema": "Organização retórica na Câmara e na prova"
+  },
+  {
+    "id": "lg-3-8-c51",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.2",
+    "pergunta": "Num parágrafo em que o período 1 generaliza sobre documentos oficiais, o 2 define “padrão”, o 3 especifica as oito partes do ofício, o 4 exemplifica uma parte breve e o 5 descreve uma parte longa, a que período se ligam diretamente o 4 e o 5?",
+    "resposta": [
+      "Ao período 3"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 12",
+    "explicacao": "O esquema é hierárquico: exemplo e descrição elaboram a especificação das partes, e não a generalização inicial.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Organização retórica na Câmara e na prova"
+  },
+  {
+    "id": "lg-3-8-c52",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.3",
+    "pergunta": "No molde de resposta discursiva para quesito conceitual, que três movimentos seguem a generalização, em ordem?",
+    "resposta": [
+      "Definição",
+      "Especificação",
+      "Exemplo"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 12–13",
+    "explicacao": "Em até 20 linhas: a generalização situa o tema, a definição mostra domínio do conceito, a especificação dá critérios ou partes e o exemplo concretiza.",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=3",
+    "tema": "Organização retórica na Câmara e na prova"
+  },
+  {
+    "id": "lg-3-8-c53",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.3",
+    "pergunta": "Ao especificar numa resposta discursiva, o que se deve anunciar para o corretor localizar os itens com facilidade?",
+    "resposta": [
+      "O número (duas condições, três tipos)"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 13",
+    "explicacao": "Os outros dois cuidados: não definir por exemplo e não generalizar sem ressalva o que só vale em regra.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Organização retórica na Câmara e na prova"
+  },
+  {
+    "id": "lg-3-8-c54",
+    "no": "kit-arr-lg-3.8-organizacao-retorica-generalizacao-exemp-2026-12-03-r5.4",
+    "pergunta": "Ao julgar um item que diz que os dois-pontos introduzem especificação, o que decide a função deles?",
+    "resposta": [
+      "O que vem depois dos dois-pontos (lista, explicação ou citação)"
+    ],
+    "fonte": "Etapa 15 · Cap. 3.8, p. 14",
+    "explicacao": "Pegadinha 11: os dois-pontos podem introduzir lista, explicação, consequência ou citação, e a função depende do que vem depois. O formato de item sobre pontuação é projetado pela apostila (◐); ela não localizou itens do Cebraspe rotulados com o tópico, mas o item real Q8 (Cebraspe 2026, Câmara Municipal de Boa Vista/RR, adaptado) traz dois-pontos que introduzem enumeração que especifica.",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "tema": "Organização retórica na Câmara e na prova"
+  }
+]
