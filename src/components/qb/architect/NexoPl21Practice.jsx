@@ -1,39 +1,54 @@
 import React from 'react';
-import {
-  INSTRUMENTOS, REGIMES, ajustar, corrigir, estadoDaSala, respostaInicial,
-} from '@/lib/nexo/pl21-comissoes-practice';
+import * as comissao from '@/lib/nexo/pl21-comissoes-practice';
+import * as plenario from '@/lib/nexo/pl21-plenario-practice';
 import { descricaoDaSala, pl21ComissaoFigura } from '@/lib/nexo/anatomy/pl21-comissao-figura.mjs';
+import { descricaoDoPlenario, pl21PlenarioFigura } from '@/lib/nexo/anatomy/pl21-plenario-figura.mjs';
 import './nexo-pl21-practice.css';
 
-// Prática visual do PL 2.1 · Comissões (RICD, arts. 25 a 64). O aluno regula os instrumentos da
-// sala (presenças e prazos em sessões) com − / + ou digitando o número. Não há alternativas nem
-// arraste. A figura e a correção leem o mesmo estado (estadoDaSala). Nada é gravado.
+// Práticas visuais do PL 2.1 (RICD): Comissões (arts. 25 a 64) e Plenário (arts. 95 a 200). O aluno
+// regula os instrumentos da cena (presenças, assinaturas, prazos em sessões, minutos) com − / + ou
+// digitando o número. Não há alternativas nem arraste. A figura e a correção leem o mesmo estado
+// (estadoDaSala ou estadoDoPlenario). Nada é gravado.
 
-const ROTULOS = Object.fromEntries(Object.entries(INSTRUMENTOS).map(([id, instrumento]) => [id, instrumento.label]));
+const rotulosDe = instrumentos => Object.fromEntries(Object.entries(instrumentos).map(([id, instrumento]) => [id, instrumento.label]));
+// Uma bancada por cena: o modelo que corrige, a figura que o desenha e os textos da cena.
+const BANCADAS = {
+  comissao: {
+    ...comissao, estado: comissao.estadoDaSala, figura: pl21ComissaoFigura, descricao: descricaoDaSala, rotulos: rotulosDe(comissao.INSTRUMENTOS),
+    etiqueta: 'PL 2.1 · Comissões da Câmara', nome: 'Sala da Comissão', onde: 'na sala', grupo: 'Instrumentos da sala',
+    ficha: caso => [caso.membros + ' membros', 'Regime: ' + comissao.REGIMES[caso.regime].label],
+  },
+  plenario: {
+    ...plenario, estado: plenario.estadoDoPlenario, figura: pl21PlenarioFigura, descricao: descricaoDoPlenario, rotulos: rotulosDe(plenario.INSTRUMENTOS),
+    etiqueta: 'PL 2.1 · Proposições e Plenário', nome: 'Plenário da Câmara', onde: 'no Plenário', grupo: 'Instrumentos do Plenário',
+    ficha: caso => [caso.deputados + ' Deputados', 'Regime: ' + plenario.REGIMES[caso.regime].label],
+  },
+};
+const bancadaDa = practice => BANCADAS[practice.cena] ?? BANCADAS.comissao;
 
-function Sala({ caso, resposta, corrigido, rotulo }) {
-  const estado = React.useMemo(() => estadoDaSala(caso, resposta, { corrigido }), [caso, resposta, corrigido]);
+function Sala({ bancada, caso, resposta, corrigido, rotulo }) {
+  const estado = React.useMemo(() => bancada.estado(caso, resposta, { corrigido }), [bancada, caso, resposta, corrigido]);
   // SVG de função pura do próprio app; os textos são fixos ou numéricos.
   return <div className="pl21-sala">
-    <div dangerouslySetInnerHTML={{ __html: pl21ComissaoFigura(estado, { titulo: rotulo }) }} />
-    <p className="pl21-sr" aria-live="polite">{descricaoDaSala(estado, ROTULOS)}</p>
+    <div dangerouslySetInnerHTML={{ __html: bancada.figura(estado, { titulo: rotulo }) }} />
+    <p className="pl21-sr" aria-live="polite">{bancada.descricao(estado, bancada.rotulos)}</p>
   </div>;
 }
 
-function Ficha({ caso }) {
-  return <p className="pl21-ficha-caso"><span>{caso.membros} membros</span><span>Regime: {REGIMES[caso.regime].label}</span></p>;
+function Ficha({ bancada, caso }) {
+  return <p className="pl21-ficha-caso">{bancada.ficha(caso).map(dado => <span key={dado}>{dado}</span>)}</p>;
 }
 
 // ---------- Explorar: exemplo resolvido, passo a passo ----------
 
-function Explorar({ practice }) {
+function Explorar({ practice, bancada }) {
   const { caso, passos, resumo } = practice.exemplo;
   const [indice, setIndice] = React.useState(0);
   const passo = passos[indice];
   const ultimo = indice === passos.length - 1;
   return <div className="pl21-bloco">
-    <Sala caso={caso} resposta={passo.resposta} corrigido rotulo={'Sala da Comissão no passo ' + (indice + 1)} />
-    <p className="pl21-instrucao">Exemplo resolvido: avance um passo por vez e veja o que muda na sala.</p>
+    <Sala bancada={bancada} caso={caso} resposta={passo.resposta} corrigido rotulo={bancada.nome + ' no passo ' + (indice + 1)} />
+    <p className="pl21-instrucao">Exemplo resolvido: avance um passo por vez e veja o que muda {bancada.onde}.</p>
     <div className="qb-seg pl21-passos" role="group" aria-label="Passos do exemplo">
       {passos.map((p, n) => <button key={p.titulo} type="button" className="qb-seg__opt" aria-pressed={n === indice} onClick={() => setIndice(n)}>{n + 1}. {p.titulo}</button>)}
     </div>
@@ -53,8 +68,8 @@ function Explorar({ practice }) {
 
 // ---------- Treinar: caso inédito, quantidades ajustadas pelo aluno ----------
 
-function Regulador({ caso, id, valor, onChange }) {
-  const instrumento = INSTRUMENTOS[id];
+function Regulador({ bancada, caso, id, valor, onChange }) {
+  const instrumento = bancada.INSTRUMENTOS[id];
   const max = instrumento.max(caso);
   const campo = 'pl21-' + caso.id + '-' + id;
   return <div className="pl21-regulador">
@@ -86,7 +101,8 @@ function Resultado({ item }) {
   </li>;
 }
 
-function Treinar({ practice }) {
+function Treinar({ practice, bancada }) {
+  const { ajustar, corrigir, respostaInicial } = bancada;
   const [numero, setNumero] = React.useState(0);
   const caso = practice.casos[numero % practice.casos.length];
   const [resposta, setRespostaBruta] = React.useState(respostaInicial);
@@ -100,11 +116,11 @@ function Treinar({ practice }) {
     setResultado(avaliacao);
   };
   return <div className="pl21-bloco">
-    <Sala caso={caso} resposta={resposta} corrigido={Boolean(resultado)} rotulo="Sala da Comissão do treino" />
+    <Sala bancada={bancada} caso={caso} resposta={resposta} corrigido={Boolean(resultado)} rotulo={bancada.nome + ' do treino'} />
     <p className="pl21-caso">{caso.texto}</p>
-    <Ficha caso={caso} />
-    <div className="pl21-reguladores" role="group" aria-label="Instrumentos da sala">
-      {caso.controles.map(id => <Regulador key={caso.id + id} caso={caso} id={id} valor={resposta[id] ?? null} onChange={mudar} />)}
+    <Ficha bancada={bancada} caso={caso} />
+    <div className="pl21-reguladores" role="group" aria-label={bancada.grupo}>
+      {caso.controles.map(id => <Regulador key={caso.id + id} bancada={bancada} caso={caso} id={id} valor={resposta[id] ?? null} onChange={mudar} />)}
     </div>
     <div className="pl21-navegacao">
       <button type="button" className="pl21-botao pl21-botao--primario" onClick={verificar}>Verificar decisões</button>
@@ -123,9 +139,10 @@ function Treinar({ practice }) {
 
 export default function NexoPl21Practice({ practice, reference }) {
   const [modo, setModo] = React.useState('explorar');
+  const bancada = bancadaDa(practice);
   return <section className="pl21-practice" aria-label={'Prática visual: ' + practice.title}>
     <header>
-      <span className="pl21-etiqueta">PL 2.1 · Comissões da Câmara</span>
+      <span className="pl21-etiqueta">{bancada.etiqueta}</span>
       <h3>{practice.title}</h3>
       <p className="pl21-objetivo">{practice.objetivo}</p>
       {reference && <p className="pl21-fonte">Fonte: {reference}</p>}
@@ -134,6 +151,6 @@ export default function NexoPl21Practice({ practice, reference }) {
       <button type="button" className="qb-seg__opt" aria-pressed={modo === 'explorar'} onClick={() => setModo('explorar')}>1. Explorar</button>
       <button type="button" className="qb-seg__opt" aria-pressed={modo === 'treinar'} onClick={() => setModo('treinar')}>2. Treinar e corrigir</button>
     </div>
-    {modo === 'explorar' ? <Explorar practice={practice} /> : <Treinar practice={practice} />}
+    {modo === 'explorar' ? <Explorar practice={practice} bancada={bancada} /> : <Treinar practice={practice} bancada={bancada} />}
   </section>;
 }
