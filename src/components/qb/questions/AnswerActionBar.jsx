@@ -25,7 +25,7 @@ export default function AnswerActionBar({
         flexWrap: 'wrap',
         padding: '12px 16px',
         borderTop: '1px solid var(--divider)',
-        background: 'rgba(10,30,52,.92)',
+        background: 'var(--surface-veil)',
         backdropFilter: 'blur(8px)',
         ...(sticky ? { position: 'sticky', bottom: 0, zIndex: 'var(--z-header)' } : {}),
         ...style,
