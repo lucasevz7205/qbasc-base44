@@ -825,11 +825,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
   transition: transform 560ms cubic-bezier(.34, 1.3, .5, 1);
   filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, .28));
 }
-.qb-radial__alidade-arm { fill: var(--qb-bronze); stroke: var(--qb-gold-bright); stroke-width: 1; stroke-linejoin: round; }
+.qb-radial__alidade-arm { fill: var(--qb-bronze); stroke: color-mix(in srgb, var(--qb-bronze) 55%, #000); stroke-width: .8; stroke-linejoin: round; }
+.qb-radial__alidade-edge { stroke: var(--qb-gold-bright); stroke-width: 1.6; stroke-linecap: round; }
 .qb-radial__alidade-mark { stroke: color-mix(in srgb, var(--qb-bronze) 35%, #000); stroke-width: .8; stroke-linecap: round; }
 .qb-radial__alidade-pin { fill: var(--qb-gold-bright); stroke: color-mix(in srgb, var(--qb-bronze) 55%, #000); stroke-width: 1; }
-.qb-radial__alidade-vane { fill: var(--qb-gold-bright); stroke: color-mix(in srgb, var(--qb-bronze) 55%, #000); stroke-width: .8; }
 .qb-radial__alidade-core { fill: color-mix(in srgb, var(--qb-bronze) 35%, #000); }
+.qb-radial__face { position: absolute; inset: 0; pointer-events: none; fill: none; stroke-linecap: round; }
+.qb-radial__face-limb { stroke: color-mix(in srgb, var(--qb-bronze) 70%, transparent); stroke-width: 1; }
+.qb-radial__face-tympan { stroke: color-mix(in srgb, var(--qb-bronze) 34%, transparent); stroke-width: .8; }
+.qb-radial__face-rete { stroke: color-mix(in srgb, var(--qb-bronze) 62%, transparent); stroke-width: 1.1; }
+.qb-radial__face-star { fill: color-mix(in srgb, var(--qb-bronze) 50%, transparent); stroke: none; }
 @media (prefers-reduced-motion: reduce) { .qb-radial__alidade svg { transition: none; } }
 .qb-radial__label { font: 500 14px/1.2 var(--font-body); text-align: center; }
 .qb-radial__meta { font: 400 12px/1.2 var(--font-body); color: var(--text-muted); margin-top: -6px; text-align: center; }

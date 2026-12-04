@@ -1,6 +1,6 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
-import { RadialPointer, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
+import { AstrolabeFace, RadialPointer, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
 
 function Ring({ value = 0, size, stroke = 6 }) {
   const r = (size - stroke) / 2;
@@ -61,7 +61,7 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
     >
       {artifact && <div className="qb-img qb-artifact-disc" aria-hidden="true" style={{ position: 'absolute', inset: 10, borderRadius: '50%', opacity: 0.16, mixBlendMode: 'luminosity' }} />}
       {center.value != null && <Ring value={center.value} size={cs} />}
-      {mode === 'radial' && <RadialPointer deg={pointer.deg} on={pointer.on} hub={cs / 2} to={size / 2 - 64 - 36 - 6} />}
+      {mode === 'radial' && <RadialPointer deg={pointer.deg} on={pointer.on} hub={cs / 2} to={size / 2 - 94 - 2} />}
       <span style={{ position: 'relative', font: '600 12px/1.2 var(--font-body)', letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--text-muted)' }}>
         {center.overline || 'Edital'}
       </span>
@@ -110,6 +110,7 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
         <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 64 - 2 }} />
         <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--dashed" style={{ inset: 64 + 30 }} />
         <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--outer" style={{ inset: 18 }} />
+        <AstrolabeFace size={size} hub={cs / 2} band={size / 2 - 94} outer={size / 2 - 18} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{Center}</div>
         {items.map((it, i) => {
           const deg = -90 + (360 / items.length) * i;
