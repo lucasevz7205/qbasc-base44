@@ -53,8 +53,8 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
         alignItems: 'center',
         justifyContent: 'center',
         textAlign: 'center',
-        background: 'radial-gradient(circle at 50% 35%,#173653 0%,#0A1E34 75%)',
-        boxShadow: 'inset 0 0 0 1px rgba(208,179,134,.4), 0 20px 50px -20px rgba(8,10,15,.9)',
+        background: 'var(--hub-bg)',
+        boxShadow: 'inset 0 0 0 1px rgba(208,179,134,.4), var(--shadow-float)',
       }}
     >
       {artifact && <div className="qb-img qb-artifact-disc" aria-hidden="true" style={{ position: 'absolute', inset: 10, borderRadius: '50%', opacity: 0.16, mixBlendMode: 'luminosity' }} />}
