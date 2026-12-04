@@ -3,6 +3,7 @@ import { Icon } from '@/components/qb/core/Icon';
 import { chanceDeAcerto, orientacaoEstudo, orientacaoProva, NOMES_CAUSA } from '@/lib/navegador-orientacao';
 import { NavBarraIntervalo } from '@/components/qb/navegador/NavBarraIntervalo';
 import { NavSelo } from '@/components/qb/navegador/NavSelo';
+import { NavBotaoFeynman } from '@/components/qb/navegador/NavBotaoFeynman';
 
 /** Ação de prova: marcar, chutar, deixar em branco ou ainda sem dados. */
 export const ACOES_PROVA = {
@@ -70,6 +71,7 @@ export function NavCartaoAcao({ stats, titulo, subtitulo, destaque }) {
           <span>{stats.validas} resp.</span><span>{stats.E} {stats.E === 1 ? 'erro' : 'erros'}</span>
           {stats.certezaErros > 0 && <span style={{ color: 'var(--state-incorrect)' }}>{stats.certezaErros} com certeza</span>}
         </div>
+        {estudo?.metodo === 'feynman' && stats.topico && <NavBotaoFeynman topicId={stats.topico} />}
         <details className="nv-porque">
           <summary>Por quê <Icon name="chevron-down" size={14} /></summary>
           <p>{prova.texto}</p>
