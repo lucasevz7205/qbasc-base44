@@ -48,7 +48,7 @@ export function TopicRow({ topic, highlight, onAction, evokeFirst, preview = fal
         </span>}
       </div>
       <div style={{ display: 'flex', gap: 2 }}>
-        {(preview ? ACTIONS.filter(([key]) => ['questions', 'flashcards'].includes(key)) : ACTIONS).map(([id, icon, label]) => (
+        {(preview ? ACTIONS.filter(([key]) => ['questions', 'flashcards', 'map'].includes(key)) : ACTIONS).map(([id, icon, label]) => (
           <button key={id} className="qb-iconbtn qb-iconbtn--sm" aria-label={(id === 'study' && evokeFirst ? 'Evocar e estudar' : label) + ': ' + topic.num} title={id === 'study' && evokeFirst ? 'Evocar antes de ler' : label} onClick={() => onAction && onAction(id, topic)}>
             <Icon name={id === 'study' && evokeFirst ? 'brain' : icon} size={17} />
           </button>

@@ -103,3 +103,31 @@ test('prévia valida sessão, papel, conta e assunto em cada leitura sem alterar
   await assert.rejects(read({ ...request, screen: 'save' }), { name: 'ZodError' });
   assert.equal(JSON.stringify(records), snapshot);
 });
+
+test('inventário cobre as rotas de aluno; todas exigem admin e preservam contas e sessões', async () => {
+  const { readdirSync } = await import('node:fs');
+  const { previewRoutes, previewResources } = await import('../src/lib/student-preview-routes.js');
+  const outside = ['__root','administracao','boas-vindas','login','register','forgot-password','reset-password','mfa'];
+  const files = readdirSync('src/routes').filter(f => f.endsWith('.jsx')).map(f => f.slice(0,-4));
+  assert.deepEqual(files.filter(f => !outside.includes(f)).map(f => f === 'index' ? '/' : '/' + f).sort(), Object.values(previewRoutes).sort());
+  const rows = Object.freeze([
+    { collection: 'qbasc-contas', legacy_id: 'fixture', payload_json: '{"status":"active","architectEnabled":true}' },
+    { collection: 'qbasc-conta:fixture:edital', legacy_id: 'da-1', payload_json: '{"materia":"Direito","prova":"P1","titulo":"Tema"}' },
+    { collection: 'qbasc-conta:fixture:revisao', legacy_id: 'da-1.mapa', payload_json: '{"topico":"da-1","mapa":{"centro":"PRIVADO"}}' },
+  ].map(Object.freeze));
+  const reads = [];
+  const entities = { ClaudeDocument: { filter: async q => {
+    reads.push(q.collection);
+    return rows.filter(r => Object.entries(q).every(([k,v]) => r[k] === v));
+  } }, User: { filter: async ({id}) => [{id,role:'user'}] } };
+  for (const screen of [...Object.keys(previewRoutes),'clock']) {
+    const data = { id:'fixture', screen, ...(previewResources.includes(screen) ? { topic:'da-1',index:0 } : {}) };
+    await assert.rejects(previewStudentScreen({ context:{user:{role:'user'}}, data }), /administrativo restrito/);
+    const context = { user:{role:'admin'}, getBase44:()=>({asServiceRole:{entities}}) };
+    const value = await previewStudentScreen({ context, data });
+    assert.deepEqual(value, await previewStudentScreen({ context, data }));
+    assert.doesNotMatch(JSON.stringify(value), /PRIVADO/);
+    if(screen === 'map') assert.deepEqual(value.nodes, []);
+  }
+  assert.ok(reads.every(c => ['qbasc-contas', ...['edital','questoes','curadoria','revisao'].map(k => 'qbasc-conta:fixture:'+k)].includes(c)));
+});

@@ -1,3 +1,4 @@
+import { PreviewMenu, PreviewArea } from './PreviewArea';
 import { useEffect, useState } from 'react';
 import { Button } from '@/components/qb/core/Button';
 import { Panel } from '@/components/qb/core/Panel';
@@ -9,6 +10,7 @@ import { Flashcard } from '@/components/qb/flashcards/Flashcard';
 // This boundary receives a read capability and preview navigation only. It never mounts
 // the learner providers, session controllers or mutation hooks.
 export function StudentPreview({ request, read, navigate, close }) {
+  const [editalTab, setEditalTab] = useState('lista');
   const [page, setPage] = useState(null);
   const [failed, fail] = useState(false);
   useEffect(() => {
@@ -22,10 +24,13 @@ export function StudentPreview({ request, read, navigate, close }) {
       <div><strong>Ver como aluno · Somente leitura</strong>{page?.exam && <p>{page.exam}</p>}</div>
       <Button variant="secondary" onClick={close}>Sair para a lista de contas</Button>
     </Panel>
+    {page && page.screen !== 'blocked' && <PreviewMenu page={page} go={screen => navigate({ id: request.id, screen })} />}
     {failed ? <p role="alert">Falha ao consultar a prévia ou acesso indisponível.</p> :
       !page ? <p role="status">Verificando acesso…</p> :
       page.screen === 'blocked' ? <PageHeader title={page.suspended ? 'Acesso suspenso' : 'Aguardando ativação'} /> :
-      page.screen === 'edital' ? <EditalContent preview edital={page.edital} go={(screen, { topicId }) => openTopic(screen, topicId)} /> : <>
+      !['edital','questions','flashcards'].includes(page.screen) ? <PreviewArea page={page}
+        go={screen => navigate({ id: request.id, screen })} openTopic={openTopic} /> :
+      page.screen === 'edital' ? <EditalContent preview tab={editalTab} setTab={setEditalTab} edital={page.edital} go={(screen, { topicId }) => openTopic(screen, topicId)} /> : <>
         <Button variant="ghost" onClick={() => navigate({ id: request.id, screen: 'edital' })}>Voltar ao edital</Button>
         <PageHeader emblema={page.screen === 'questions' ? 'target' : 'layers'} overline={page.title}
           title={page.screen === 'questions' ? 'Questões' : 'Flashcards do kit central'} />
@@ -38,6 +43,6 @@ export function StudentPreview({ request, read, navigate, close }) {
           <Button variant="secondary" disabled={request.index + 1 >= page.total} onClick={() => openTopic(request.screen, request.topic, request.index + 1)}>Próximo</Button>
         </nav>}
       </>}
-    <p style={{ color: 'var(--text-muted)' }}>A prévia inclui edital, enunciados de questões e cartões do kit central. Progresso, cartões pessoais, mapas, IA e sessões de treino ficam fora desta navegação.</p>
+    <p style={{ color: 'var(--text-muted)' }}>Prévia administrativa. Respostas, anotações, conversas e histórico individual permanecem protegidos.</p>
   </main>;
 }

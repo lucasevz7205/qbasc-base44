@@ -8,6 +8,7 @@ import { IMPORTABLE } from '@/lib/account-boundary';
 import FlashcardBatchPanel from '@/components/qb/study/FlashcardBatchPanel';
 import CoverageExportPanel from '@/components/qb/study/CoverageExportPanel';
 import AccountOverview from '@/components/qb/study/AccountOverview';
+import { previewResources } from '@/lib/student-preview-routes';
 import { StudentPreview } from '@/components/qb/study/StudentPreview';
 import { previewStudentScreen, viewStudyAccount, listStudyAccounts, updateStudyAccount, inspectStudyAccount, importStudyDocuments, previewStudyBank, importStudyBank } from '@/lib/study-accounts';
 
@@ -35,12 +36,12 @@ function Administration() {
 function AdminContent() {
   const { aluno, tela, assunto, item } = Route.useSearch();
   const navigate = Route.useNavigate();
-  const request = useMemo(() => tela === 'edital' ? { id: aluno, screen: tela } :
+  const request = useMemo(() => !previewResources.includes(tela) ? { id: aluno, screen: tela } :
     { id: aluno, screen: tela, topic: assunto, index: item }, [aluno, tela, assunto, item]);
   const open = ({ id, screen, topic, index }) => navigate({ search: { aluno: id, tela: screen, assunto: topic, item: index } });
   if (aluno) return <StudentPreview key={JSON.stringify(request)} request={request} read={previewStudentScreen}
     navigate={open} close={() => navigate({ search: {} })} />;
-  return <AccountList openPreview={id => open({ id, screen: 'edital' })} />;
+  return <AccountList openPreview={id => open({ id, screen: 'dashboard' })} />;
 }
 
 function AccountList({ openPreview }) {
