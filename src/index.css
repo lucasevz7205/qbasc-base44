@@ -628,6 +628,24 @@ body:has([data-qb-theme="light"]) { background: #F4EEE1; color: #0A1E34; }
 [data-qb-theme="light"] .pp .pp-tinta--clara { stroke: #9aa1ab; }
 
 /* TI 1.4 · área de trabalho e janelas do OneDrive em modo claro */
+/* LG 3.6 e 3.8 no claro: mesa e bases com cor fixa escura no .mjs */
+[data-qb-theme="light"] .lg36 .lg36-mesa { fill: #E9E1CE; }
+[data-qb-theme="light"] .lg36 .lg36-sombra { opacity: .14; }
+[data-qb-theme="light"] .lg36 .lg36-base { fill: #FCF9F1; stroke: #7A5320; }
+[data-qb-theme="light"] .lg36 .lg36-base-nome { fill: #0A1E34; }
+[data-qb-theme="light"] .lg36 .lg36-cabo { fill: #B99A63; }
+[data-qb-theme="light"] .lg36 .lg36-ficha:not(.lg36-ficha--ok):not(.lg36-ficha--erro) rect { stroke: #7A5320; }
+[data-qb-theme="light"] .lg36 .lg36-ficha:not(.lg36-ficha--ok):not(.lg36-ficha--erro) text { fill: #7A5320; }
+[data-qb-theme="light"] .lg36 .lg36-ficha--ok rect { stroke: #1C7355; }
+[data-qb-theme="light"] .lg36 .lg36-ficha--ok text { fill: #1C7355; }
+[data-qb-theme="light"] .lg36 .lg36-ficha--erro rect { stroke: #A92E3A; }
+[data-qb-theme="light"] .lg36 .lg36-ficha--erro text { fill: #A92E3A; }
+[data-qb-theme="light"] .lg38-furo { fill: #EBE2CF; }
+[data-qb-theme="light"] .lg38-aba:not(.lg38-aba--posta):not(.kit-bench--ok):not(.kit-bench--erro) path { fill: #EBE2CF; }
+[data-qb-theme="light"] .lg38-aba.kit-bench--ok text,
+[data-qb-theme="light"] .lg38-aba.kit-bench--erro text { fill: #fff; }
+[data-qb-theme="light"] .lg38-aba.kit-bench--erro path { stroke: #A92E3A; }
+
 [data-qb-theme="light"] .ti14-iso {
   --od-janela: #f6f7f9; --od-barra: #e6e8ec; --od-cabecalho: #eceef1; --od-linha: #c9ccd2;
   --od-texto: #1f2328; --od-suave: #5d646e; --od-azul: #1b6ec2;
