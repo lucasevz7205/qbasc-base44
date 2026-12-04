@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..500&family=Source+Sans+3:wght@400..600&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -212,10 +214,10 @@
   --z-toast: 60;
 
   /* Typography */
-  --font-display: 'Cinzel', 'Trajan Pro', Georgia, serif;
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Literata', Georgia, serif;
+  --font-serif: 'Literata', Georgia, serif;
   --font-heading: var(--font-serif);
-  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --fs-display: 56px; --fs-display-sm: 36px;
@@ -283,6 +285,109 @@
     --dur-scene: 0ms;
   }
 }
+
+/* Tema claro ("Dia"): mesma cidadela de dia. Entra com data-qb-theme="light" no contêiner do app.
+   Os tokens semânticos vêm do design system; os --qb-* de texto são remapeados para a tinta, e as peças
+   com fundo navy fixo (barra principal, botão primário) recebem overrides próprios. */
+[data-qb-theme="light"] {
+  color-scheme: light;
+
+  --qb-ivory: #0A1E34;
+  --qb-parchment: #2B3F57;
+  --qb-ivory-muted: #5A6472;
+  --qb-gold: #7A5320;
+  --qb-gold-bright: #9A5200;
+
+  --canvas: #F4EEE1;
+  --surface: #FCF9F1;
+  --surface-hover: #F1E9D8;
+  --surface-pressed: #E9DFCA;
+  --surface-task-hover: #F7F1E4;
+  --surface-sunken: #EBE2CF;
+  --surface-deep: var(--qb-obsidian);
+  --surface-glass: rgba(244, 238, 225, .8);
+  --surface-paper: #FFFDF8;
+
+  --text-primary: #0A1E34;
+  --text-secondary: #2B3F57;
+  --text-muted: #5A6472;
+  --text-accent: #7A5320;
+  --text-on-paper: #0A1E34;
+  --text-on-accent: #FFF8E8;
+  --text-on-crimson: #FFF8E8;
+
+  --border: rgba(143, 116, 80, .42);
+  --border-strong: #8F7450;
+  --border-accent: #9C7A45;
+  --divider: rgba(143, 116, 80, .24);
+
+  --accent: #7A5320;
+  --accent-hover: #8A6128;
+  --accent-pressed: #68461A;
+  --accent-hero: #9A5200;
+  --accent-line: #9C7A45;
+  --focus: #8A4B00;
+  --info: #2F5480;
+
+  --shadow-ink: rgba(74, 52, 20, .09);
+  --scrim-ink: #0A1E34;
+
+  --state-correct: #1C7355;
+  --state-correct-bg: rgba(28, 115, 85, .1);
+  --state-incorrect: #B03F26;
+  --state-incorrect-bg: rgba(176, 63, 38, .09);
+  --state-progress: #9A5200;
+  --state-progress-track: rgba(143, 116, 80, .2);
+  --state-no-evidence: #686155;
+  --state-no-evidence-bg: rgba(104, 97, 85, .1);
+  --state-attention: #9A5200;
+  --state-attention-bg: rgba(154, 82, 0, .09);
+
+  --shadow-sm: 0 1px 2px rgba(74, 52, 20, .07);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, .7) inset, 0 1px 2px rgba(74, 52, 20, .05), 0 10px 28px -16px rgba(74, 52, 20, .16);
+  --shadow-raised: 0 1px 0 rgba(255, 255, 255, .8) inset, 0 2px 4px rgba(74, 52, 20, .05), 0 18px 44px -20px rgba(74, 52, 20, .22);
+  --shadow-drawer: -24px 0 64px -24px rgba(10, 30, 52, .28);
+  --glow-gold: 0 0 0 1px rgba(122, 83, 32, .7), 0 0 0 4px rgba(154, 82, 0, .12);
+  --ring-focus: 0 0 0 2px var(--canvas), 0 0 0 4px var(--focus);
+
+  --border-hairline: 1px solid rgba(143, 116, 80, .42);
+  --border-ornament: 1px solid rgba(122, 83, 32, .55);
+
+  --heat-1-bg: #B03F26; --heat-1-fg: #FFFFFF; --heat-1-border: #B03F26;
+  --heat-2-bg: rgba(176, 63, 38, .14); --heat-2-fg: #0A1E34; --heat-2-border: #B03F26;
+  --heat-3-bg: rgba(154, 82, 0, .14); --heat-3-fg: #0A1E34; --heat-3-border: #9C7A45;
+  --heat-4-bg: rgba(28, 115, 85, .14); --heat-4-fg: #0A1E34; --heat-4-border: #1C7355;
+  --heat-5-bg: #1C7355; --heat-5-fg: #FFFFFF; --heat-5-border: #1C7355;
+  --heat-none-bg: #EBE2CF; --heat-none-fg: #5A6472; --heat-none-border: rgba(104, 97, 85, .45);
+
+  --status-not-started: #686155;
+  --status-studying: #9A5200;
+  --status-reviewing: #2F5480;
+  --status-mastered: #1C7355;
+
+  --viz-1: #9A5200; --viz-2: #2F5480; --viz-3: #1C7355; --viz-4: #B03F26;
+  --viz-grid: rgba(143, 116, 80, .22);
+  --viz-area: rgba(154, 82, 0, .1);
+}
+
+[data-qb-theme="light"] body { background: var(--canvas); color: var(--text-primary); }
+[data-qb-theme="light"] a { color: var(--text-accent); text-decoration-color: rgba(122, 83, 32, .5); }
+[data-qb-theme="light"] a:hover { color: #8A4B00; }
+[data-qb-theme="light"] .qb-btn--primary { background: var(--accent); color: var(--text-on-accent); }
+[data-qb-theme="light"] .qb-btn--primary:hover:not(:disabled) { background: var(--accent-hover); }
+[data-qb-theme="light"] .qb-btn--primary:active:not(:disabled) { background: var(--accent-pressed); }
+[data-qb-theme="light"] .qb-btn--secondary { border-color: rgba(122, 83, 32, .55); }
+[data-qb-theme="light"] .qb-btn--secondary:hover:not(:disabled) { background: rgba(122, 83, 32, .08); border-color: var(--accent); }
+[data-qb-theme="light"] .qb-mainnav { background: linear-gradient(180deg, #FFFDF8 0%, #F1E9D8 100%); border-color: rgba(143, 116, 80, .6); box-shadow: inset 0 0 0 3px #F4EEE1, inset 0 0 0 4px rgba(143, 116, 80, .3), var(--shadow-raised); }
+[data-qb-theme="light"] .qb-mainnav__item[aria-current="page"] { color: var(--text-accent); background: rgba(122, 83, 32, .1); box-shadow: inset 0 0 0 1px rgba(122, 83, 32, .45); }
+[data-qb-theme="light"] .qb-mainnav__quick { background: var(--surface); color: var(--text-accent); border-color: rgba(122, 83, 32, .45); }
+[data-qb-theme="light"] .qb-mainnav__quick[aria-current="true"] { background: var(--accent); color: var(--text-on-accent); border-color: var(--accent); }
+[data-qb-theme="light"] .qb-tool { background: var(--surface); color: var(--text-secondary); border-color: rgba(143, 116, 80, .45); }
+[data-qb-theme="light"] .qb-tool:hover { color: var(--text-primary); border-color: var(--accent); }
+[data-qb-theme="light"] .qb-tool--accent { color: var(--text-accent); border-color: rgba(122, 83, 32, .6); }
+[data-qb-theme="light"] .qb-select { color-scheme: light; color: var(--text-primary); background-color: var(--surface-sunken); }
+[data-qb-theme="light"] .qb-select option { background: var(--surface); color: var(--text-primary); }
+[data-qb-theme="light"] .qb-input:focus, [data-qb-theme="light"] .qb-textarea:focus { box-shadow: 0 0 0 3px rgba(154, 82, 0, .18); }
 
 /* Base rules */
 *, *::before, *::after { box-sizing: border-box; }
