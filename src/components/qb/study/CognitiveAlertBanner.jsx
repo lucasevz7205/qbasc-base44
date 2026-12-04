@@ -37,7 +37,7 @@ export default function CognitiveAlertBanner({ tone = 'fatigue', title, children
           justifyContent: 'center',
           color: t.color,
           border: `1px solid ${t.border}`,
-          background: 'rgba(10,30,52,.5)',
+          background: 'var(--surface-well)',
         }}
       >
         <Icon name={t.icon} size={18} />
