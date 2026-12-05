@@ -56,7 +56,7 @@ function RootComponent() {
   }, [pathname]);
   return (
     <AuthProvider>
-      {(isAuthPage(pathname) || pathname.replace(/\/$/, '') === '/administracao') ? <Outlet /> : (
+      {(isAuthPage(pathname) || pathname.replace(/\/$/, '') === '/administracao' || pathname.replace(/\/$/, '') === '/oauth/consent') ? <Outlet /> : (
         <RealStudyGate>
           <QBStudyProvider>
             <Outlet />
