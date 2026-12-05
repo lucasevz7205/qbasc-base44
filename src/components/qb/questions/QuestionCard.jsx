@@ -3,6 +3,8 @@ import { Icon } from '@/components/qb/core/Icon';
 import { IconButton } from '@/components/qb/core/IconButton';
 import { Badge } from '@/components/qb/core/Badge';
 import { Button } from '@/components/qb/core/Button';
+import StatementBlocks from '@/components/qb/questions/StatementBlocks';
+import { splitStatement } from '@/lib/statement-structure';
 
 const CONF = [
   ['baixa', 'Baixa'],
@@ -37,6 +39,7 @@ export default function QuestionCard({
   style,
 }) {
   const revealed = answerKey != null;
+  const hasCommand = splitStatement(statement).some((b) => b.kind === 'comando');
   const choice = (k, label) => {
     let cls = 'qb-choice';
     let status = null;
@@ -98,9 +101,9 @@ export default function QuestionCard({
           {context}
         </div>
       )}
-      <p style={{ font: 'var(--type-reading)', color: 'var(--text-primary)', maxWidth: 'var(--measure)' }}>{statement}</p>
+      <StatementBlocks text={statement} />
       <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-        <span style={{ font: '500 13px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>Julgue o item.</span>
+        {!hasCommand && <span style={{ font: '500 13px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>Julgue o item.</span>}
         <div role="group" aria-label="Resposta" style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
           {choice('C', 'Certo')}
           {choice('E', 'Errado')}
