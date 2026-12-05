@@ -61,7 +61,7 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
     >
       {artifact && <div className="qb-img qb-artifact-disc" aria-hidden="true" style={{ position: 'absolute', inset: 10, borderRadius: '50%', opacity: 0.16, mixBlendMode: 'luminosity' }} />}
       {center.value != null && <Ring value={center.value} size={cs} />}
-      {mode === 'radial' && <RadialPointer deg={pointer.deg} on={pointer.on} hub={cs / 2} to={size / 2 - 64 - 36} />}
+      {mode === 'radial' && <RadialPointer deg={pointer.deg} on={pointer.on} hub={cs / 2} to={size / 2 - (size < 420 ? 51 : 64) - 36} />}
       <span style={{ position: 'relative', font: '600 12px/1.2 var(--font-body)', letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--text-muted)' }}>
         {center.overline || 'Edital'}
       </span>
@@ -103,7 +103,7 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
     );
   }
 
-  const R = size / 2 - 64;
+  const R = size / 2 - (size < 420 ? 51 : 64);
   return (
     <nav ref={ref} aria-label="Atalhos de estudo" style={{ width: '100%', display: 'flex', justifyContent: 'center', ...style }}>
       <div style={{ position: 'relative', width: size, height: size, flexShrink: 0 }}>

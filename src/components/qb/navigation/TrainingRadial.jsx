@@ -1,4 +1,5 @@
 import React from 'react';
+import { useShortDesktop } from '@/hooks/useShortDesktop';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { AstrolabeFace, RadialPointer, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
@@ -81,7 +82,7 @@ export default function TrainingRadial({
   topicMeta,
   pending = {},
   linkInfo,
-  size = 540,
+  size: requestedSize = 540,
   pageSize = 9,
   layout = 'auto',
   emptyTitle = 'Título não disponível nos arquivos',
@@ -95,6 +96,8 @@ export default function TrainingRadial({
   };
   const [mode, setMode] = React.useState(layout === 'list' ? 'list' : 'radial');
   const [page, setPage] = React.useState(0);
+  const shortDesktop = useShortDesktop();
+  const size = shortDesktop ? Math.min(requestedSize, 440) : requestedSize;
   const [avail, setAvail] = React.useState(size);
   const ref = React.useRef(null);
   const first = React.useRef(true);
@@ -118,8 +121,8 @@ export default function TrainingRadial({
       first.current = false;
       return;
     }
-    ref.current && ref.current.focus();
-  }, [level, subj && subj.id]);
+    ref.current && ref.current.focus({ preventScroll: shortDesktop });
+  }, [level, subj && subj.id, shortDesktop]);
 
   const narrow = avail < size;
   const radial = mode === 'radial' && !narrow && layout !== 'list';

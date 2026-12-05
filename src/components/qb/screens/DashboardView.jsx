@@ -1,4 +1,5 @@
 import React from 'react';
+import { useShortDesktop } from '@/hooks/useShortDesktop';
 import { HeroAscension } from '@/components/qb/brand/HeroAscension';
 import { RadialNavigation } from '@/components/qb/navigation/RadialNavigation';
 import { Panel } from '@/components/qb/core/Panel';
@@ -12,6 +13,7 @@ import { useRealStudy } from '@/lib/qb-real-data';
 
 export default function DashboardView({ go, openArchitect }) {
   const { QB_EDITAL, QB_PLAN, QB_SIM, QB_DATA, isAdmin, architectAccess } = useRealStudy();
+  const shortDesktop = useShortDesktop();
   const M = QB_METRICS, P = QB_PLAN;
   const tot = M.totals(QB_EDITAL.subjects);
   const todayTasks = P.weeks[0].filter(t => t.date === P.today);
@@ -20,25 +22,29 @@ export default function DashboardView({ go, openArchitect }) {
   const currentBlock = P.cycle.find(block => block.subjectId === P.currentSubjectId);
   const late = Object.values(P.weeks).flat().filter(t => t.status === 'late').length;
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-      <HeroAscension scene="day" height={220} focal="right" eyebrow={QB_DATA.exam} title="Sua preparação continua"
-        quote={{ text: 'A memória é a mãe de toda a sabedoria', author: 'Ésquilo' }}
-        subtitle={(usingCycle ? 'Ciclo: ' + (currentBlock?.name || 'sem matérias') : 'Hoje: ' + todayTasks.length + ' tarefas planejadas') + ' · Simulado: ' + QB_SIM.next.label + '.'}>
-        <Button iconRight="arrow-right" onClick={() => go('plan', 'hoje')}>Ver o plano de hoje</Button>
-        <Button variant="secondary" icon="target" onClick={() => go('train')}>Treinar agora</Button>
-      </HeroAscension>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}><Badge tone="neutral" icon="info">{isAdmin ? 'Versão de teste · dados importados' : 'Projeto individual'}</Badge><span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Métricas acumuladas do edital (treino). Simulados ficam separados.</span></div>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(220px,1fr))', gap: 12 }}>
-        <StatCard label="Taxa de acertos" icon="target" tone="correct" value={M.pct(tot.accuracy)} detail={tot.correct + ' de ' + tot.valid + ' respostas válidas'} note="acertos ÷ (acertos + erros). Brancos fora." onClick={() => go('performance')} />
-        <StatCard label="Cobertura do edital" icon="scroll-text" value={M.pct(tot.coverage)} detail={tot.studied + ' de ' + tot.total + ' tópicos com estudo iniciado'} note="Tópico coberto = status diferente de Não iniciado." onClick={() => go('edital')} />
-        <StatCard label="Questões respondidas" icon="list-checks" value={tot.answered} detail={tot.blank + ' em branco incluídas'} onClick={() => go('performance')} />
-        {usingCycle ? <StatCard label="Bloco atual" icon="repeat" value={currentBlock ? currentBlock.minutes + ' min' : '—'} detail={currentBlock?.name || 'Sem matérias no ciclo'} onClick={() => go('plan', 'hoje')} />
-          : <StatCard label="Tarefas de hoje" icon="calendar" value={done + '/' + todayTasks.length} detail={late ? late + ' atrasadas (últimos 14 dias)' : 'Nenhuma atrasada'} warning={late ? 'Há tarefas atrasadas' : null} onClick={() => go('plan', 'hoje')} />}
+    <div className="qb-desktop-dashboard">
+      <div className="qb-desktop-dashboard__overview">
+        <HeroAscension scene="day" height="var(--qb-dashboard-hero-height, 220px)" focal="right" eyebrow={QB_DATA.exam} title="Sua preparação continua"
+          quote={{ text: 'A memória é a mãe de toda a sabedoria', author: 'Ésquilo' }}
+          subtitle={(usingCycle ? 'Ciclo: ' + (currentBlock?.name || 'sem matérias') : 'Hoje: ' + todayTasks.length + ' tarefas planejadas') + ' · Simulado: ' + QB_SIM.next.label + '.'}>
+          <Button iconRight="arrow-right" onClick={() => go('plan', 'hoje')}>Ver o plano de hoje</Button>
+          <Button variant="secondary" icon="target" onClick={() => go('train')}>Treinar agora</Button>
+        </HeroAscension>
+        <div className="qb-desktop-dashboard__metrics">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}><Badge tone="neutral" icon="info">{isAdmin ? 'Versão de teste · dados importados' : 'Projeto individual'}</Badge><span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Métricas acumuladas do edital (treino). Simulados ficam separados.</span></div>
+          <div className="qb-desktop-dashboard__stats">
+            <StatCard label="Taxa de acertos" icon="target" tone="correct" value={M.pct(tot.accuracy)} detail={tot.correct + ' de ' + tot.valid + ' respostas válidas'} note="acertos ÷ (acertos + erros). Brancos fora." onClick={() => go('performance')} />
+            <StatCard label="Cobertura do edital" icon="scroll-text" value={M.pct(tot.coverage)} detail={tot.studied + ' de ' + tot.total + ' tópicos com estudo iniciado'} note="Tópico coberto = status diferente de Não iniciado." onClick={() => go('edital')} />
+            <StatCard label="Questões respondidas" icon="list-checks" value={tot.answered} detail={tot.blank + ' em branco incluídas'} onClick={() => go('performance')} />
+            {usingCycle ? <StatCard label="Bloco atual" icon="repeat" value={currentBlock ? currentBlock.minutes + ' min' : '—'} detail={currentBlock?.name || 'Sem matérias no ciclo'} onClick={() => go('plan', 'hoje')} />
+              : <StatCard label="Tarefas de hoje" icon="calendar" value={done + '/' + todayTasks.length} detail={late ? late + ' atrasadas (últimos 14 dias)' : 'Nenhuma atrasada'} warning={late ? 'Há tarefas atrasadas' : null} onClick={() => go('plan', 'hoje')} />}
+        </div>
+        </div>
       </div>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,460px),1fr))', gap: 20, alignItems: 'start' }}>
+      <div className="qb-desktop-dashboard__secondary">
         <Panel padding="20px 16px 24px" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6 }}>
           <h2 className="nv-title" style={{ alignSelf: 'flex-start', padding: '0 8px' }}>Atalhos</h2>
-          <RadialNavigation size={480} onSelect={id => id === 'architect' ? openArchitect() : go(id)}
+          <RadialNavigation size={shortDesktop ? 386 : 480} onSelect={id => id === 'architect' ? openArchitect() : go(id)}
             center={{ value: tot.coverage / 100, overline: 'Cobertura', label: tot.studied + ' de ' + tot.total + ' tópicos' }}
             items={[
               { id: 'train', label: 'Treinar', icon: 'target', meta: late + ' pendências' },

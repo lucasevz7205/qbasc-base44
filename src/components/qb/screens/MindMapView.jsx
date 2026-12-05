@@ -652,7 +652,7 @@ export default function MindMapView({
         )}
         {ganError && <p role="alert" className="qb-gan-review__problems">{ganError}</p>}
         <div
-          className={mapMaximized ? 'qb-map-full__body' : undefined}
+          className={mapMaximized ? 'qb-map-full__body' : 'qb-desktop-map'}
           data-show-panel={mapMaximized ? showPanelInMax : undefined}
           style={mapMaximized ? undefined : { display: 'flex', flexWrap: 'wrap', gap: 20, alignItems: 'stretch', flex: 1, minHeight: 0 }}
         >
@@ -662,10 +662,10 @@ export default function MindMapView({
             selectedId={node.id}
             onSelect={setSelected}
             defaultExpanded={expanded}
-            height={mapMaximized ? '100%' : 620}
+            height={mapMaximized ? '100%' : 'var(--qb-map-height, 620px)'}
             maximized={mapMaximized}
             onToggleMaximize={setMapMaximized}
-            style={{ flex: '1 1 520px', minWidth: 0, height: mapMaximized ? '100%' : 620 }}
+            style={{ flex: '1 1 520px', minWidth: 0, height: mapMaximized ? '100%' : 'var(--qb-map-height, 620px)' }}
           />
           {(!mapMaximized || showPanelInMax) && (
             <ConceptPanel
@@ -699,7 +699,7 @@ export default function MindMapView({
               onOpenGanReview={ganReviewPending && ganReview.anchor.id === node.id ? openGanReview : undefined}
               returnTo={sessionReturn ? undefined : returnTo?.label}
               onReturn={onReturn}
-              style={mapMaximized ? { height: '100%' } : { flex: '1 1 340px', maxWidth: 420, height: 620 }}
+              style={mapMaximized ? { height: '100%' } : { flex: '1 1 340px', maxWidth: 'var(--qb-map-sidebar, 420px)', height: 'var(--qb-map-height, 620px)' }}
             />
           )}
         </div>

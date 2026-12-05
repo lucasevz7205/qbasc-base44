@@ -19,7 +19,7 @@ export function StudentPreview({ request, read, navigate, close }) {
     return () => { current = false; };
   }, [request, read]);
   const openTopic = (screen, topic, index = 0) => navigate({ id: request.id, screen, topic, index });
-  return <main style={{ maxWidth: 1050, margin: '0 auto', display: 'grid', gap: 18, padding: '20px 16px 60px' }}>
+  return <main className="qb-desktop-admin" style={{ maxWidth: 'var(--qb-admin-width, 1050px)', margin: '0 auto', display: 'grid', gap: 18, padding: '20px 16px 60px' }}>
     <Panel style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 12 }}>
       <div><strong>Ver como aluno · Somente leitura</strong>{page?.exam && <p>{page.exam}</p>}</div>
       <Button variant="secondary" onClick={close}>Sair para a lista de contas</Button>

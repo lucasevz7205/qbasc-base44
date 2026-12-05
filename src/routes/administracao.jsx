@@ -60,7 +60,7 @@ function AccountList({ openPreview }) {
   useEffect(() => { void refresh(); }, []);
   const profile = profiles.find(item => item.id === selected);
   if (viewId) return <ReadOnlyAccount key={viewId} id={viewId} close={() => setViewId('')} />;
-  return <main style={{ maxWidth: 1120, margin: '0 auto', padding: '24px 16px 60px', display: 'grid', gap: 16 }}>
+  return <main className="qb-desktop-admin" style={{ maxWidth: 'var(--qb-admin-width, 1120px)', margin: '0 auto', padding: '24px 16px 60px', display: 'grid', gap: 16 }}>
     <PageHeader overline="Administração" title="Contas" description="Gerencie o acesso e o conteúdo dos espaços individuais." actions={<Link to="/">Voltar ao estudo</Link>} />
     <Panel style={{ display: 'grid', gap: 12 }}>
       <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', justifyContent: 'space-between', gap: 8 }}>

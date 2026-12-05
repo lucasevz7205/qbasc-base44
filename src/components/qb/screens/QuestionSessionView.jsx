@@ -302,7 +302,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
         onBack={returnFromQuestions}
       />
       <div style={{ position: 'relative', flex: 1, display: 'flex', flexDirection: 'column' }}>
-        <main key={stageKey} ref={stageRef} tabIndex={-1} data-current-question={done ? undefined : questionId} style={{ width: '100%', maxWidth: 820, margin: '0 auto', padding: '28px 16px', display: 'flex', flexDirection: 'column', gap: 16 }}>
+        <main key={stageKey} ref={stageRef} tabIndex={-1} data-current-question={done ? undefined : questionId} className="qb-desktop-session qb-desktop-session--questions">
           {error && <p role="alert">{error}</p>}
           {!ganBatch && !scheduledReview && !session.selection?.errorTraining && (!done && idx === 0 && !st.revealed || !qs.length) && session.questionIds && (
             <QuestionFilters value={session.selection?.filter} disabled={loading} onChange={filter => {
@@ -358,6 +358,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
                 </CognitiveAlertBanner>
               )}
               <QuestionCard
+                desktopSplit={!focus}
                 code={q.code}
                 year={q.year}
                 exam={QB_DATA.exam}

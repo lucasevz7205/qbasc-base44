@@ -1,0 +1,186 @@
+/* The work area expands; reading measures and workflows stay independent. */
+.qb-desktop-shell__chrome {
+  max-width: var(--qb-shell-width);
+  margin-inline: auto;
+}
+.qb-desktop-shell__main {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: var(--qb-content-width);
+  margin-inline: auto;
+  padding: 20px 16px 96px;
+}
+.qb-desktop-shell[data-qb-view="plan"] > .qb-desktop-shell__main {
+  padding: 12px 16px 16px;
+}
+
+.qb-desktop-dashboard__overview,
+.qb-desktop-dashboard__metrics,
+.qb-desktop-card__review,
+.qb-desktop-card__support,
+.qb-desktop-question__body,
+.qb-desktop-question__side { display: contents; }
+
+.qb-desktop-dashboard { display: flex; flex-direction: column; gap: 20px; }
+.qb-desktop-dashboard__secondary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,460px),1fr));
+  gap: 20px;
+  align-items: start;
+}
+.qb-desktop-dashboard__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 12px;
+}
+
+.qb-desktop-session {
+  width: 100%;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.qb-desktop-session--questions { max-width: 820px; padding: 28px 16px; }
+.qb-desktop-session--cards { max-width: 720px; padding: 40px 16px; }
+.qb-desktop-question,
+.qb-desktop-card,
+.qb-desktop-question__feedback {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.qb-desktop-question { gap: 20px; }
+.qb-desktop-question__feedback {
+  padding-top: 16px;
+  border-top: 1px solid var(--divider);
+}
+
+.qb-desktop-exam {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(260px,320px);
+  align-items: start;
+  gap: 18px;
+}
+/* Preserve reflow in a narrow window, including high browser zoom. */
+@media (max-width: 599px) {
+  .qb-desktop-exam {
+    grid-template-columns: minmax(0,1fr);
+    --qb-exam-sidebar-position: static;
+  }
+}
+
+@media (min-width: 1024px) {
+  .qb-desktop-shell__chrome,
+  .qb-desktop-shell__main { max-width: none; }
+  .qb-desktop-shell__main,
+  .qb-desktop-shell[data-qb-view="plan"] > .qb-desktop-shell__main {
+    padding: 12px clamp(16px, 1.5vw, 32px) 24px;
+  }
+  .qb-desktop-admin { --qb-admin-width: none; }
+  .qb-desktop-dashboard__overview {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 16px;
+    --qb-dashboard-hero-height: 208px;
+  }
+  .qb-desktop-dashboard__metrics { min-width: 0; display: grid; align-content: start; gap: 10px; }
+  .qb-desktop-dashboard__stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .qb-desktop-shell .qb-train__main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  }
+  .qb-desktop-shell .qb-train__side { gap: 12px; }
+  .qb-desktop-map {
+    --qb-map-height: clamp(340px, calc(100dvh - 285px), 1000px);
+    --qb-map-sidebar: clamp(340px, 27vw, 520px);
+  }
+  .qb-desktop-exam {
+    grid-template-columns: minmax(0,1fr) minmax(290px,28%);
+    --qb-exam-sidebar-top: 80px;
+  }
+  .qb-desktop-session { max-width: none; padding: 12px clamp(16px, 2vw, 40px) 24px; }
+  .qb-desktop-session--questions { --qb-question-padding: clamp(16px, 1.5vw, 28px); }
+  .qb-desktop-session--cards { --qb-desktop-card-height: clamp(300px, 52dvh, 540px); }
+  .qb-desktop-session .qb-desktop-question[data-split="true"],
+  .qb-desktop-session .qb-desktop-card[data-split="true"] {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(16px, 2vw, 32px);
+  }
+  .qb-desktop-session .qb-desktop-question[data-split="true"] > *,
+  .qb-desktop-session .qb-desktop-card[data-split="true"] > * {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+  }
+  .qb-desktop-session .qb-desktop-question[data-split="true"] > .qb-desktop-question__side {
+    border-inline-start: 1px solid var(--divider);
+    padding-inline-start: clamp(16px, 2vw, 32px);
+  }
+  .qb-desktop-session .qb-desktop-question[data-split="true"] .qb-desktop-question__feedback {
+    padding-top: 0;
+    border-top: 0;
+  }
+  .qb-desktop-session .qb-desktop-question__body > div { overflow-wrap: anywhere; }
+  .qb-studio-frame[data-qb-theme] { padding: 12px 16px; }
+}
+
+/* Keep the main paths and the overview side by side on laptop displays. */
+@media (min-width: 1280px) {
+  .qb-desktop-dashboard {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(422px, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+  }
+  .qb-desktop-dashboard__overview {
+    grid-template-columns: minmax(0, 1fr);
+    --qb-dashboard-hero-height: 194px;
+    --qb-dashboard-hero-padding: clamp(16px, 1.5vw, 26px);
+    --qb-dashboard-hero-title: clamp(28px, 2.6vw, 46px);
+  }
+  .qb-desktop-dashboard__secondary { display: contents; }
+  .qb-desktop-dashboard__overview > .qb-hero-ascension { --qb-dashboard-hero-gap: 9px; }
+  .qb-desktop-dashboard__overview .qb-hero-ascension__veil {
+    background: linear-gradient(90deg, rgba(10,30,52,.97), rgba(10,30,52,.75));
+  }
+  [data-qb-theme="light"] .qb-desktop-dashboard__overview .qb-hero-ascension--day .qb-hero-ascension__veil {
+    background: linear-gradient(90deg, rgba(248,243,232,.96), rgba(248,243,232,.76));
+  }
+  .qb-desktop-dashboard__overview .qb-hero-motto blockquote { font-size: clamp(18px, 1.65vw, 24px); }
+  .qb-desktop-dashboard__secondary nav[aria-label] { padding-bottom: 18px; }
+}
+@media (min-width: 1180px) {
+  .qb-desktop-shell .qb-train {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 12px 16px;
+  }
+  .qb-desktop-shell .qb-train > :first-child,
+  .qb-desktop-shell .qb-train > .qb-train-fold { grid-column: 1 / -1; }
+  .qb-desktop-shell .qb-train__main { display: contents; }
+  .qb-desktop-shell .qb-train__stats {
+    grid-column: 2;
+    grid-row: 2;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .qb-desktop-shell .qb-train__radial {
+    grid-column: 1;
+    grid-row: 2 / 4;
+    padding: 12px;
+  }
+  .qb-desktop-shell .qb-train__side {
+    grid-column: 2;
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    align-items: start;
+  }
+  .qb-desktop-shell .qb-train__side > :last-child:nth-child(3) { grid-column: 1 / -1; }
+  .qb-desktop-shell .qb-train__card { padding: 14px; }
+}

@@ -63,7 +63,7 @@ export default function SimuladoScreen({ toast }) {
   if (stage === 'exam') {
     const it = S.items[cur], a = answers[cur];
     return (
-      <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) minmax(260px,320px)', gap: 18, alignItems: 'start' }}>
+      <div className="qb-desktop-exam">
         <Panel style={{ display: 'flex', flexDirection: 'column', gap: 18 }} padding={28}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}><span style={{ font: '500 13px/1 var(--font-mono)', color: 'var(--text-muted)' }}>Item {cur + 1} de {answers.length}</span><Badge tone="neutral" icon={null}>{it.s}</Badge><Badge tone="gold" icon={null}>Simulado</Badge><span style={{ flex: 1 }} /><button className="qb-iconbtn qb-iconbtn--sm" aria-pressed={a.flagged} aria-label="Marcar para revisão" onClick={() => setA(cur, { flagged: !a.flagged })}><Icon name="flag" size={18} /></button></div>
           <StatementBlocks text={it.text} />
@@ -76,7 +76,7 @@ export default function SimuladoScreen({ toast }) {
             <div style={{ display: 'flex', gap: 8 }}>{cur < answers.length - 1 && <Button variant="secondary" iconRight="chevron-right" onClick={() => setCur(cur + 1)}>Próximo</Button>}<Button variant="crimson" icon="flag" onClick={() => setAsk(true)}>Finalizar</Button></div>
           </div>
         </Panel>
-        <Panel style={{ display: 'flex', flexDirection: 'column', gap: 16, position: 'sticky', top: 150 }}>
+        <Panel style={{ display: 'flex', flexDirection: 'column', gap: 16, position: 'var(--qb-exam-sidebar-position, sticky)', top: 'var(--qb-exam-sidebar-top, 150px)' }}>
           <ExamTimer remaining={left} total={total} />
           <QuestionNavigator items={answers} current={cur} onGo={setCur} filter={filter} onFilter={setFilter} />
         </Panel>

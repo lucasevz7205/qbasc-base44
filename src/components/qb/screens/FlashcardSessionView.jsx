@@ -76,7 +76,7 @@ export default function FlashcardSessionView({ cards, setCards, go, backTo }) {
         <span style={{ font: '600 20px/1.25 var(--font-serif)', color: 'var(--text-primary)', overflowWrap: 'anywhere' }}>{topicLabel}</span>
       </BrandHeader>
       <StudySessionHeader subject={subject?.name || 'Flashcards'} topic={topicLabel} unit="Cartão" current={Math.min(idx + 1, deck.length)} total={deck.length} onBack={returnFromCards} />
-      <main style={{ width: '100%', maxWidth: 720, margin: '0 auto', padding: '40px 16px', display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <main className="qb-desktop-session qb-desktop-session--cards">
         {!cards.scheduledReview && <div>
           <div className="qb-seg" role="group" aria-label="Filtrar flashcards" style={{ flexWrap: 'wrap' }}>
             {FLASHCARD_FILTERS.map(({ id, label }) => (
@@ -106,7 +106,7 @@ export default function FlashcardSessionView({ cards, setCards, go, backTo }) {
           </Panel>
         ) : (
           <>
-            <Flashcard key={mode + ':' + card.id + ':' + ratings.length} deck={[subject?.name, topic?.title].filter(Boolean).join(' · ') || 'Flashcards'} demo={false} intervals={intervals} height={380} front={stripFlashcardContext(card.front, subject?.name, [topic?.title, topicLabel])}
+            <Flashcard key={mode + ':' + card.id + ':' + ratings.length} deck={[subject?.name, topic?.title].filter(Boolean).join(' · ') || 'Flashcards'} demo={false} intervals={intervals} desktopSplit height="var(--qb-desktop-card-height, 380px)" front={stripFlashcardContext(card.front, subject?.name, [topic?.title, topicLabel])}
               back={<><div style={{ color: 'var(--text-primary)', fontSize: 19, lineHeight: 1.5 }}><ChatMarkdown text={card.back} /></div><p style={{ margin: '14px 0 0', font: '400 13px/1.4 var(--font-mono)', color: 'var(--text-muted)' }}>{card.basis}</p></>}
               origin={node && `${parent ? parent.label + ' › ' : ''}${node.label}`} onOpenOrigin={() => go('map', { node: card.node, topicId: card.topicId, returnTo: { label: 'revisão de flashcards', view: 'flashcards' } })}
               flipped={flipped} onFlip={() => setCards(c => ({ ...c, flipped: !c.flipped }))} onRate={rate}
