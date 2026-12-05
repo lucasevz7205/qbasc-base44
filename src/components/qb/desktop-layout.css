@@ -149,7 +149,13 @@
     background: linear-gradient(90deg, rgba(10,30,52,.97), rgba(10,30,52,.75));
   }
   [data-qb-theme="light"] .qb-desktop-dashboard__overview .qb-hero-ascension--day .qb-hero-ascension__veil {
-    background: linear-gradient(90deg, rgba(248,243,232,.96), rgba(248,243,232,.76));
+    background: linear-gradient(90deg, rgba(248,243,232,.97) 0%, rgba(248,243,232,.9) 44%, rgba(248,243,232,.65) 60%, rgba(248,243,232,.24) 79%, rgba(248,243,232,.08) 100%);
+  }
+  [data-qb-theme="light"] .qb-desktop-dashboard__overview .qb-hero-ascension--day .qb-btn--secondary {
+    background: var(--surface);
+  }
+  [data-qb-theme="light"] .qb-desktop-dashboard__overview .qb-hero-ascension--day .qb-btn--secondary:hover {
+    background: var(--surface-hover);
   }
   .qb-desktop-dashboard__overview .qb-hero-motto blockquote { font-size: clamp(18px, 1.65vw, 24px); }
   .qb-desktop-dashboard__secondary nav[aria-label] { padding-bottom: 18px; }

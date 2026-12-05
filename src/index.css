@@ -650,6 +650,29 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .qb-img { background-repeat: no-repeat; background-position: center; background-size: cover; }
 .qb-scene-night { background-image: url('/assets/scenes/ascension-night.jpg'); }
 .qb-scene-night-ascensao { background-image: url('/assets/scenes/ascensao-noturna.webp'); }
+
+/* Let the landscape show between readable study panels; focus mode omits it. */
+.qb-desktop-shell {
+  --qb-app-scene-nav: linear-gradient(180deg, rgba(10,30,52,.92) 60%, rgba(10,30,52,0));
+}
+.qb-desktop-shell[data-qb-theme="light"] {
+  --qb-app-scene-nav: linear-gradient(180deg, rgba(248,243,232,.99) 62%, rgba(248,243,232,.88));
+}
+.qb-app-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.qb-app-backdrop > * { position: absolute; inset: 0; }
+.qb-app-backdrop > .qb-img { background-position: 70% 30%; }
+.qb-app-backdrop__veil {
+  background: linear-gradient(180deg, rgba(10,30,52,.55) 0%, rgba(10,30,52,.88) 280px, rgba(10,30,52,.94) 100%);
+}
+.qb-app-backdrop[data-light="true"] > .qb-img { background-position: 70% 45%; }
+.qb-app-backdrop[data-light="true"] > .qb-app-backdrop__veil {
+  background: linear-gradient(180deg, rgba(248,243,232,.95), rgba(248,243,232,.62) 28%, rgba(248,243,232,.38) 80%, rgba(248,243,232,.56));
+}
 .qb-scene-day { background-image: url('/assets/scenes/ascensao-diurna.webp'); }
 .qb-hero-motto { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0; color: var(--qb-ivory); }
 .qb-hero-motto blockquote { margin: 0; font: italic var(--fw-medium) clamp(20px, 2.1vw, 26px)/1.3 var(--font-serif); }
