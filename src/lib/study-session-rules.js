@@ -134,13 +134,27 @@ export function nextQuestionIndex(questions, from, excludedIds, deletingId) {
   return index;
 }
 
+// Próximo intervalo = intervalo anterior × multiplicador: Difícil 1,25×, Bom 1,5×, Fácil 2×.
+// Errei zera para 1 dia (com repescagem na sessão). Cada avaliação cai num dia distinto:
+// o arredondamento nunca iguala duas avaliações e o teto do calendário da prova achata
+// as maiores primeiro, sem encostar Bom em Fácil nem Difícil em Bom (salvo teto de 1-3 dias).
+export const FLASHCARD_MULTIPLIERS = Object.freeze({ dificil: 1.25, bom: 1.5, facil: 2 });
+
 export function flashcardOptions(previousReview, today) {
-  const current = flashcardLevel(previousReview);
+  const interval = Number(previousReview?.intervalo);
+  const base = interval >= 1 ? interval : REVIEW_INTERVALS[flashcardLevel(previousReview)];
+  const dificil = Math.max(Math.round(base * FLASHCARD_MULTIPLIERS.dificil), base + 1);
+  const bom = Math.max(Math.round(base * FLASHCARD_MULTIPLIERS.bom), dificil + 1);
+  const facil = Math.max(Math.round(base * FLASHCARD_MULTIPLIERS.facil), bom + 1);
+  const ceiling = scheduleReview(today, Number.MAX_SAFE_INTEGER).days;
+  const cappedFacil = Math.min(facil, ceiling);
+  const cappedBom = Math.min(bom, Math.max(1, cappedFacil - 1));
+  const cappedDificil = Math.min(dificil, Math.max(1, cappedBom - 1));
+  const wanted = { errei: 1, dificil: cappedDificil, bom: cappedBom, facil: cappedFacil };
   return Object.fromEntries(RATINGS.map(rating => {
     const repeat = rating === 'errei';
-    const step = rating === 'facil' ? 2 : rating === 'bom' ? 1 : rating === 'dificil' ? -1 : 0;
-    const level = repeat ? 0 : Math.max(0, Math.min(REVIEW_INTERVALS.length - 1, current + step));
-    const { days, date } = scheduleReview(today, REVIEW_INTERVALS[level]);
+    const { days, date } = scheduleReview(today, wanted[rating]);
+    const level = repeat ? 0 : Math.max(0, REVIEW_INTERVALS.findLastIndex(step => step <= days));
     return [rating, { level, days, date, label: repeat ? 'Repescagem e amanhã' : days === 1 ? '1 dia' : days + ' dias', repeat }];
   }));
 }

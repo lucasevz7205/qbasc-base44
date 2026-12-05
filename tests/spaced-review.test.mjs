@@ -51,21 +51,39 @@ test('registro de questões reage a erro, chute, dúvida e acerto com certeza', 
   assert.equal(second.proxRevisao, '2026-11-22');
 });
 
-test('cartões ajustam os degraus (Difícil recua 1) e Errei vai para repescagem após o baralho', () => {
-  const novo = flashcardOptions({}, today);
-  assert.deepEqual(
-    [novo.errei.label, novo.dificil.label, novo.bom.label, novo.facil.label],
-    ['Repescagem e amanhã', '1 dia', '3 dias', '7 dias'],
-  );
-  assert.equal(novo.dificil.level, 0);
+test('cartões multiplicam o intervalo (Difícil 1,25×, Bom 1,5×, Fácil 2×) e Errei vai para repescagem após o baralho', () => {
+  const days = options => [options.errei.days, options.dificil.days, options.bom.days, options.facil.days];
+  const early = '2026-01-01'; // longe da prova: o teto do calendário não interfere
 
+  // Cartão novo parte de 1 dia; arredondar nunca junta duas avaliações na mesma data.
+  const novo = flashcardOptions({}, early);
+  assert.deepEqual(days(novo), [1, 2, 3, 4]);
+  assert.equal(novo.errei.label, 'Repescagem e amanhã');
+  assert.equal(novo.errei.repeat, true);
+  assert.equal(novo.dificil.repeat, false);
+
+  // Proporções exatas quando o arredondamento permite.
+  assert.deepEqual(days(flashcardOptions({ intervalo: 8 }, early)), [1, 10, 12, 16]);
+  assert.deepEqual(days(flashcardOptions({ intervalo: 20 }, early)), [1, 25, 30, 40]);
+  // Sem teto fixo de 30 dias: só o teto da prova (76 dias nesta data) limita, e Bom e Fácil seguem separados.
+  assert.deepEqual(days(flashcardOptions({ intervalo: 40 }, early)), [1, 50, 60, 76]);
+  // Cartão antigo só com nível usa o degrau antigo como intervalo anterior.
+  assert.deepEqual(days(flashcardOptions({ nivel: 3 }, early)), [1, 19, 23, 30]);
+
+  // Em qualquer intervalo anterior, Errei < Difícil < Bom < Fácil.
+  for (let interval = 1; interval <= 60; interval++) {
+    const [errei, dificil, bom, facil] = days(flashcardOptions({ intervalo: interval }, early));
+    assert.ok(errei < dificil && dificil < bom && bom < facil && dificil > interval, 'intervalo ' + interval);
+  }
+
+  // Teto do calendário da prova: achata o Fácil primeiro e preserva datas distintas.
   const rating = flashcardOptions({ intervalo: 7 }, today);
-  assert.deepEqual([rating.dificil.level, rating.dificil.days, rating.bom.level, rating.facil.level], [1, 3, 3, 4]);
+  assert.deepEqual(days(rating), [1, 9, 11, 12]);
   assert.equal(rating.errei.date, '2026-11-16');
-  assert.equal(rating.errei.repeat, true);
-
   const level3 = flashcardOptions({ nivel: 3 }, '2026-11-22');
-  assert.deepEqual([level3.dificil.label, level3.bom.label, level3.facil.label], ['7 dias', '11 dias', '11 dias']);
+  assert.deepEqual([level3.dificil.label, level3.bom.label, level3.facil.label], ['9 dias', '10 dias', '11 dias']);
+  // Na última semana todos voltam em 1 dia (regra da prova).
+  assert.deepEqual(days(flashcardOptions({ intervalo: 7 }, '2027-01-12')), [1, 1, 1, 1]);
 
   let session = { idx: 0, ratings: [], queue: ['a', 'b', 'c'] };
   session = advanceFlashcardSession(session, session.queue, 'errei', rating.errei.repeat);
