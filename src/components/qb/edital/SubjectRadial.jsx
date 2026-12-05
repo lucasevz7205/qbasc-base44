@@ -93,8 +93,10 @@ export default function SubjectRadial({ subjects = [], summary, size = 520, page
           return (
             <button key={n.id} className="qb-radial__node" onClick={() => pick(n)} {...pointer.bind(deg)} style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: 132, marginLeft: -66 }}>
               <span className="qb-radial__orb"><Icon name={n.icon} size={24} strokeWidth={1.5} /></span>
-              <span className="qb-radial__label" style={{ fontSize: 13, maxWidth: 132, overflow: 'hidden', textOverflow: 'ellipsis', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>{n.label}</span>
-              <span className="qb-radial__meta">{n.meta}</span>
+              <span className="qb-radial__caption">
+                <span className="qb-radial__label" style={{ fontSize: 13, maxWidth: 132, overflow: 'hidden', textOverflow: 'ellipsis', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>{n.label}</span>
+                <span className="qb-radial__meta">{n.meta}</span>
+              </span>
             </button>
           );
         })}

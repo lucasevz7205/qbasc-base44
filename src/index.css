@@ -843,6 +843,23 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) { .qb-radial__alidade svg { transition: none; } }
 .qb-radial__label { font: 500 14px/1.2 var(--font-body); text-align: center; }
 .qb-radial__meta { font: 400 12px/1.2 var(--font-body); color: var(--text-muted); margin-top: -6px; text-align: center; }
+/* Plaqueta do rótulo: fundo da superfície sob o nome e o dado do item, para o texto não disputar
+   com as gravuras do astrolábio. Acende em ouro no item apontado, em foco ou ativo. */
+.qb-radial__caption {
+  display: flex; flex-direction: column; align-items: center; gap: 3px; max-width: 100%;
+  padding: 5px 10px 6px; border-radius: 10px;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--qb-bronze) 34%, transparent), 0 1px 3px rgba(0, 0, 0, .1);
+  transition: background var(--dur-base) var(--ease-standard), box-shadow var(--dur-base) var(--ease-standard);
+}
+.qb-radial__caption .qb-radial__label { font-weight: 600; color: var(--text-primary); }
+.qb-radial__caption .qb-radial__meta { margin-top: 0; color: var(--text-secondary); }
+.qb-radial__node:hover .qb-radial__caption,
+.qb-radial__node:focus-visible .qb-radial__caption,
+.qb-radial__node[aria-current="true"] .qb-radial__caption {
+  background: var(--surface);
+  box-shadow: 0 0 0 1.5px var(--qb-gold-bright), 0 2px 6px rgba(0, 0, 0, .14);
+}
 .qb-radial__row {
   display: flex; align-items: center; gap: 14px; width: 100%; min-height: 56px; padding: 8px 14px;
   border-radius: 14px; border: var(--border-hairline); background: var(--surface);

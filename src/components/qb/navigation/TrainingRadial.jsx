@@ -354,14 +354,16 @@ export default function TrainingRadial({
                     {level < 3 && <Ring value={n.ring} />}
                     {n.pend ? <span aria-hidden="true" className="qb-iconbtn__count" style={{ top: -2, right: -6 }}>{n.pend}</span> : null}
                   </span>
-                  {n.label && (
-                    <span className="qb-radial__label" style={{ fontSize: 13, overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>
-                      {n.label}
+                  <span className="qb-radial__caption">
+                    {n.label && (
+                      <span className="qb-radial__label" style={{ fontSize: 13, overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>
+                        {n.label}
+                      </span>
+                    )}
+                    <span className="qb-radial__meta" style={n.off ? { color: 'var(--text-muted)' } : undefined}>
+                      {n.meta}
+                      {n.pend ? <span style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> · {n.pend} pendentes</span> : null}
                     </span>
-                  )}
-                  <span className="qb-radial__meta" style={{ marginTop: n.label ? -4 : 0, color: n.off ? 'var(--text-muted)' : 'var(--text-secondary)' }}>
-                    {n.meta}
-                    {n.pend ? <span style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}> · {n.pend} pendentes</span> : null}
                   </span>
                 </button>
               );

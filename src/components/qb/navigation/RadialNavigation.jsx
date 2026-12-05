@@ -124,8 +124,10 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
               <span className="qb-radial__orb">
                 <Icon name={it.icon} size={28} strokeWidth={1.5} />
               </span>
-              <span className="qb-radial__label">{it.label}</span>
-              {it.meta && <span className="qb-radial__meta">{it.meta}</span>}
+              <span className="qb-radial__caption">
+                <span className="qb-radial__label">{it.label}</span>
+                {it.meta && <span className="qb-radial__meta">{it.meta}</span>}
+              </span>
             </button>
           );
         })}
