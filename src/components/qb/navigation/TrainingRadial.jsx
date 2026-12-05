@@ -218,16 +218,50 @@ export default function TrainingRadial({
 
   const erroGeral = all.correct + all.wrong ? all.wrong / (all.correct + all.wrong) : null;
 
+  // Item sob a régua (cursor ou foco): enquanto ela aponta uma matéria ou um assunto, o centro
+  // passa a falar dele. A saída tem um pequeno atraso para o centro não piscar entre vizinhos.
+  const [hot, setHot] = React.useState(null);
+  const hotTimer = React.useRef(null);
+  React.useEffect(() => () => clearTimeout(hotTimer.current), []);
+  React.useEffect(() => { clearTimeout(hotTimer.current); setHot(null); }, [level, subj && subj.id, p]);
+  const aimAt = key => { clearTimeout(hotTimer.current); setHot(key); };
+  const aimOff = () => { clearTimeout(hotTimer.current); hotTimer.current = setTimeout(() => setHot(null), 180); };
+  const hotNode = radial && hot != null ? shown.find(n => n.key === hot) || null : null;
+  const hotSubj = level === 1 && hotNode ? subjects.find(s => s.id === hotNode.key) || null : null;
+  const hotTopic = level === 2 && hotNode ? subj.topics.find(t => t.id === hotNode.key) || null : null;
+  const hotRate = hotSubj ? subjRate(hotSubj) : null;
+  const hotPend = hotTopic ? pending[hotTopic.id] : 0;
+  const code = { font: '600 14px/1.2 var(--font-mono)', color: 'var(--qb-gold)' };
+
   const center = (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, textAlign: 'center' }}>
-      {level === 1 && (
+      {level === 1 && hotSubj && (
+        <>
+          <span className="qb-overline" style={over}>{hotSubj.short ? hotSubj.short + ' · ' : ''}{hotSubj.topics.length} assuntos</span>
+          <span style={{ font: '600 21px/1.2 var(--font-heading)', color: 'var(--text-primary)', ...clamp(2) }}>{hotSubj.name}</span>
+          <Score correct={hotRate.correct} wrong={hotRate.wrong} minimo={MIN_RESPOSTAS_DISCIPLINA} sinal={sinalDeContagem(hotRate.correct, hotRate.wrong, erroGeral, MIN_RESPOSTAS_DISCIPLINA)} />
+        </>
+      )}
+      {level === 1 && !hotSubj && (
         <>
           <span className="qb-overline" style={over}>Nível 1 · {subjects.length} matérias</span>
           <span style={{ font: '600 23px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>Escolha a matéria</span>
           <Score correct={all.correct} wrong={all.wrong} minimo={MIN_RESPOSTAS_DISCIPLINA} sinal={sinalDeContagem(all.correct, all.wrong, null, MIN_RESPOSTAS_DISCIPLINA)} />
         </>
       )}
-      {level === 2 && (
+      {level === 2 && hotTopic && (
+        <>
+          <span style={code}>{subj.short} {hotTopic.num}</span>
+          <span style={{ font: hotTopic.title ? '600 18px/1.25 var(--font-heading)' : 'italic 400 15px/1.3 var(--font-body)', color: hotTopic.title ? 'var(--text-primary)' : 'var(--text-muted)', ...clamp(2) }}>
+            {hotTopic.title || emptyTitle}
+          </span>
+          {topicMeta
+            ? <span style={{ font: '400 14px/1.3 var(--font-body)', color: 'var(--text-secondary)' }}>{hotNode.meta}</span>
+            : <Score correct={hotTopic.correct} wrong={hotTopic.wrong} minimo={MIN_RESPOSTAS_TOPICO} sinal={sinalDeContagem(hotTopic.correct, hotTopic.wrong, erroGeral, MIN_RESPOSTAS_TOPICO)} extra={hotPend ? hotPend + (hotPend > 1 ? ' pendentes' : ' pendente') : null} />}
+          <Button variant="ghost" size="sm" icon="arrow-left" onClick={toSubjects}>Matérias</Button>
+        </>
+      )}
+      {level === 2 && !hotTopic && (
         <>
           <span className="qb-overline" style={over}>Nível 2 · {subj.topics.length} assuntos</span>
           <span title={subj.name} style={{ font: '600 22px/1.2 var(--font-heading)', color: 'var(--text-primary)', ...clamp(2) }}>{subj.name}</span>
@@ -239,7 +273,7 @@ export default function TrainingRadial({
       )}
       {level === 3 && (
         <>
-          <span style={{ font: '600 14px/1.2 var(--font-mono)', color: 'var(--qb-gold)' }}>{subj.short} {topic.num}</span>
+          <span style={code}>{subj.short} {topic.num}</span>
           <span title={topic.title || undefined} style={{ font: topic.title ? '600 18px/1.25 var(--font-heading)' : 'italic 400 15px/1.3 var(--font-body)', color: topic.title ? 'var(--text-primary)' : 'var(--text-muted)', ...clamp(2) }}>
             {topic.title || emptyTitle}
           </span>
@@ -298,6 +332,7 @@ export default function TrainingRadial({
             {shown.map((n, i) => {
               const deg = -90 + (360 / shown.length) * i;
               const a = (deg * Math.PI) / 180;
+              const aim = pointer.bind(deg);
               return (
                 <button
                   key={n.key}
@@ -305,7 +340,10 @@ export default function TrainingRadial({
                   title={n.full}
                   onClick={n.onClick}
                   {...attrs(n)}
-                  {...pointer.bind(deg)}
+                  onMouseEnter={() => { aim.onMouseEnter(); aimAt(n.key); }}
+                  onFocus={() => { aim.onFocus(); aimAt(n.key); }}
+                  onMouseLeave={() => { aim.onMouseLeave(); aimOff(); }}
+                  onBlur={() => { aim.onBlur(); aimOff(); }}
                   style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: 128, marginLeft: -64, gap: 8 }}
                 >
                   <span style={{ position: 'relative', display: 'flex' }}>
