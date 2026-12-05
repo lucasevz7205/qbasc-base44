@@ -21,6 +21,7 @@ const subjRate = s => {
   return { acc: rate(c, w), valid: c + w, correct: c, wrong: w };
 };
 const pct = v => Math.round(v) + '%';
+const nAssuntos = n => n + (n === 1 ? ' assunto' : ' assuntos');
 
 function Ring({ value }) {
   const r = 39, C = 2 * Math.PI * r;
@@ -237,7 +238,7 @@ export default function TrainingRadial({
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, textAlign: 'center' }}>
       {level === 1 && hotSubj && (
         <>
-          <span className="qb-overline" style={over}>{hotSubj.short ? hotSubj.short + ' · ' : ''}{hotSubj.topics.length} assuntos</span>
+          <span className="qb-overline" style={over}>{hotSubj.short ? hotSubj.short + ' · ' : ''}{nAssuntos(hotSubj.topics.length)}</span>
           <span style={{ font: '600 21px/1.2 var(--font-heading)', color: 'var(--text-primary)', ...clamp(2) }}>{hotSubj.name}</span>
           <Score correct={hotRate.correct} wrong={hotRate.wrong} minimo={MIN_RESPOSTAS_DISCIPLINA} sinal={sinalDeContagem(hotRate.correct, hotRate.wrong, erroGeral, MIN_RESPOSTAS_DISCIPLINA)} />
         </>
@@ -263,7 +264,7 @@ export default function TrainingRadial({
       )}
       {level === 2 && !hotTopic && (
         <>
-          <span className="qb-overline" style={over}>Nível 2 · {subj.topics.length} assuntos</span>
+          <span className="qb-overline" style={over}>Nível 2 · {nAssuntos(subj.topics.length)}</span>
           <span title={subj.name} style={{ font: '600 22px/1.2 var(--font-heading)', color: 'var(--text-primary)', ...clamp(2) }}>{subj.name}</span>
           {onSelectTopic
             ? <span style={{ font: '400 15px/1.3 var(--font-body)', color: 'var(--text-secondary)' }}>Escolha o assunto</span>
