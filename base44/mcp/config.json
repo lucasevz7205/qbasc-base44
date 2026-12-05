@@ -1,0 +1,49 @@
+{
+  "auth": "oauth",
+  "tools": {
+    "entity_overrides": {
+      "ClaudeDocument": { "operations": [] },
+      "ClaudeDocumentPart": { "operations": [] },
+      "CornellNote": { "operations": ["read"] },
+      "CornellNoteVersion": { "operations": ["read"] },
+      "FeynmanAttempt": { "operations": ["read"] }
+    },
+    "functions": [
+      {
+        "name": "propose_editorial_revision",
+        "title": "Propose Editorial Revision",
+        "description": "Propose a curated edit or revision for a specific flashcard, mental map node, or question. This does not automatically save the change, but submits it for the student's review.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "sourceId": { "type": "string" },
+            "sourceType": { "type": "string", "description": "'flashcard', 'map_node', or 'question'" },
+            "rationale": { "type": "string" },
+            "proposalJson": { "type": "string" }
+          },
+          "required": ["sourceId", "sourceType", "rationale", "proposalJson"]
+        },
+        "handler": "/api/mcp/propose-editorial-revision",
+        "method": "post",
+        "annotations": { "read_only_hint": false, "destructive_hint": false, "idempotent_hint": false }
+      },
+      {
+        "name": "generate_gan_questions",
+        "title": "Generate GAN Questions",
+        "description": "Generate questions for a specific mental map using the GAN methodology. Provide the map constraints and instructions.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "deckId": { "type": "string" },
+            "topicLabel": { "type": "string" },
+            "coverageParams": { "type": "string" }
+          },
+          "required": ["topicLabel"]
+        },
+        "handler": "/api/mcp/generate-gan-questions",
+        "method": "post",
+        "annotations": { "read_only_hint": false, "destructive_hint": false, "idempotent_hint": false }
+      }
+    ]
+  }
+}
