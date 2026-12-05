@@ -9,11 +9,11 @@ import { NavegadorAviso } from '@/components/qb/performance/NavegadorAviso';
 import { NAV, TOOLS } from '@/lib/qb-navigation';
 export { NAV, TOOLS };
 
-function Backdrop({ light }) {
+function Backdrop() {
   return (
-    <div aria-hidden="true" className="qb-app-backdrop" data-light={light}>
-      <div className={`qb-img ${light ? 'qb-scene-day' : 'qb-scene-night-ascensao'}`} />
-      <div className="qb-app-backdrop__veil" />
+    <div aria-hidden="true" style={{ position: 'fixed', inset: 0, zIndex: -1 }}>
+      <div className="qb-img qb-scene-night-ascensao" style={{ position: 'absolute', inset: 0, backgroundPosition: '70% 30%' }} />
+      <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg,rgba(10,30,52,.55) 0%,rgba(10,30,52,.88) 280px,rgba(10,30,52,.94) 100%)' }} />
     </div>
   );
 }
@@ -22,13 +22,12 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
   const { QB_DATA, QB_PLAN, refresh, logout, isAdmin, architectAccess } = useRealStudy();
   const openStudio = useOpenStudio(ui, setUi);
   const compact = !!ui.focus;
-  const scene = ui.bg === 'dynamic' && !ui.focus;
-  const light = ui.theme === 'light';
+  const scene = ui.bg === 'dynamic' && !ui.focus && ui.theme !== 'light';
   const isWide = wide ?? (view === 'study' || view === 'plan' || view === 'train');
   const shellWidth = view === 'plan' ? 1680 : 1360;
   return (
     <div className="qb-desktop-shell" data-qb-view={view} data-qb-theme={ui.theme} style={{ minHeight: '100vh', '--qb-shell-width': shellWidth + 'px', '--qb-content-width': (isWide ? shellWidth : 1280) + 'px', display: 'flex', flexDirection: 'column', position: 'relative', isolation: 'isolate' }}>
-      {scene && <Backdrop light={light} />}
+      {scene && <Backdrop />}
       <div style={{ padding: '10px 16px 0' }}>
         <div className="qb-desktop-shell__chrome">
           {!ui.collapsed && (
@@ -72,7 +71,7 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
           )}
         </div>
       </div>
-      <div style={{ position: 'sticky', top: 0, zIndex: 'var(--z-header)', padding: '8px 16px', background: scene ? 'var(--qb-app-scene-nav)' : 'var(--canvas)' }}>
+      <div style={{ position: 'sticky', top: 0, zIndex: 'var(--z-header)', padding: '8px 16px', background: scene ? 'linear-gradient(180deg,rgba(10,30,52,.92) 60%,rgba(10,30,52,0))' : 'var(--canvas)' }}>
         <div className="qb-desktop-shell__chrome">
           <MainNav
             items={NAV(QB_PLAN.tasks.filter(t => t.status === 'late').length)}
