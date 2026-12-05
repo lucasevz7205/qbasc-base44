@@ -10,6 +10,7 @@ import { QuestionNavigator } from '@/components/qb/simulado/QuestionNavigator';
 import { ExamTimer } from '@/components/qb/simulado/ExamTimer';
 import { ConfirmDialog } from '@/components/qb/feedback/ConfirmDialog';
 import { Icon } from '@/components/qb/core/Icon';
+import StatementBlocks from '@/components/qb/questions/StatementBlocks';
 import { useRealStudy } from '@/lib/qb-real-data';
 
 const RULES = { cebraspe: { label: '+1 certo · −1 errado · 0 branco', c: 1, w: -1 }, simples: { label: '+1 certo · 0 errado · 0 branco', c: 1, w: 0 } };
@@ -65,7 +66,7 @@ export default function SimuladoScreen({ toast }) {
       <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) minmax(260px,320px)', gap: 18, alignItems: 'start' }}>
         <Panel style={{ display: 'flex', flexDirection: 'column', gap: 18 }} padding={28}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}><span style={{ font: '500 13px/1 var(--font-mono)', color: 'var(--text-muted)' }}>Item {cur + 1} de {answers.length}</span><Badge tone="neutral" icon={null}>{it.s}</Badge><Badge tone="gold" icon={null}>Simulado</Badge><span style={{ flex: 1 }} /><button className="qb-iconbtn qb-iconbtn--sm" aria-pressed={a.flagged} aria-label="Marcar para revisão" onClick={() => setA(cur, { flagged: !a.flagged })}><Icon name="flag" size={18} /></button></div>
-          <p style={{ font: 'var(--type-reading)', color: 'var(--text-primary)', maxWidth: '68ch' }}>{it.text}</p>
+          <StatementBlocks text={it.text} />
           <div role="group" aria-label="Resposta" style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
             {[['C', 'Certo'], ['E', 'Errado'], ['B', 'Em branco']].map(([k, l]) => <button key={k} className="qb-choice" aria-pressed={a.answer === k} onClick={() => setA(cur, { answer: a.answer === k ? null : k })}><span className="qb-choice__key">{k}</span>{l}</button>)}
           </div>
