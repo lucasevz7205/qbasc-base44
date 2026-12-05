@@ -1,12 +1,36 @@
 {
   "auth": "oauth",
+  "login_path": null,
+  "consent_path": null,
   "tools": {
+    "excluded_agents": [],
     "entity_overrides": {
-      "ClaudeDocument": { "operations": [] },
-      "ClaudeDocumentPart": { "operations": [] },
-      "CornellNote": { "operations": ["read"] },
-      "CornellNoteVersion": { "operations": ["read"] },
-      "FeynmanAttempt": { "operations": ["read"] }
+      "ClaudeDocument": {
+        "operations": [],
+        "description": null
+      },
+      "ClaudeDocumentPart": {
+        "operations": [],
+        "description": null
+      },
+      "CornellNote": {
+        "operations": [
+          "read"
+        ],
+        "description": null
+      },
+      "CornellNoteVersion": {
+        "operations": [
+          "read"
+        ],
+        "description": null
+      },
+      "FeynmanAttempt": {
+        "operations": [
+          "read"
+        ],
+        "description": null
+      }
     },
     "functions": [
       {
@@ -16,16 +40,36 @@
         "input_schema": {
           "type": "object",
           "properties": {
-            "sourceId": { "type": "string" },
-            "sourceType": { "type": "string", "description": "'flashcard', 'map_node', or 'question'" },
-            "rationale": { "type": "string" },
-            "proposalJson": { "type": "string" }
+            "sourceId": {
+              "type": "string"
+            },
+            "sourceType": {
+              "type": "string",
+              "description": "'flashcard', 'map_node', or 'question'"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "proposalJson": {
+              "type": "string"
+            }
           },
-          "required": ["sourceId", "sourceType", "rationale", "proposalJson"]
+          "required": [
+            "sourceId",
+            "sourceType",
+            "rationale",
+            "proposalJson"
+          ]
+        },
+        "annotations": {
+          "read_only_hint": false,
+          "destructive_hint": false,
+          "idempotent_hint": false,
+          "open_world_hint": null
         },
         "handler": "/api/mcp/propose-editorial-revision",
         "method": "post",
-        "annotations": { "read_only_hint": false, "destructive_hint": false, "idempotent_hint": false }
+        "disabled": false
       },
       {
         "name": "generate_gan_questions",
@@ -34,15 +78,80 @@
         "input_schema": {
           "type": "object",
           "properties": {
-            "deckId": { "type": "string" },
-            "topicLabel": { "type": "string" },
-            "coverageParams": { "type": "string" }
+            "deckId": {
+              "type": "string"
+            },
+            "topicLabel": {
+              "type": "string"
+            },
+            "coverageParams": {
+              "type": "string"
+            }
           },
-          "required": ["topicLabel"]
+          "required": [
+            "topicLabel"
+          ]
+        },
+        "annotations": {
+          "read_only_hint": false,
+          "destructive_hint": false,
+          "idempotent_hint": false,
+          "open_world_hint": null
         },
         "handler": "/api/mcp/generate-gan-questions",
         "method": "post",
-        "annotations": { "read_only_hint": false, "destructive_hint": false, "idempotent_hint": false }
+        "disabled": false
+      },
+      {
+        "name": "nexo_practice",
+        "title": "Praticar com o NEXO",
+        "description": "Liste pr\u00e1ticas NEXO (listar), apresente um caso (abrir) e corrija a resposta do estudante (corrigir). Use as alternativas e a ordem de campos retornadas ao abrir. A corre\u00e7\u00e3o \u00e9 em mem\u00f3ria.",
+        "input_schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "acao": {
+              "type": "string",
+              "enum": [
+                "listar",
+                "abrir",
+                "corrigir"
+              ]
+            },
+            "topico": {
+              "type": "string",
+              "description": "Filtro opcional da listagem, p.ex. cp-9."
+            },
+            "atividade": {
+              "type": "string",
+              "description": "ID retornado pela listagem."
+            },
+            "caso": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "N\u00famero do caso. Padr\u00e3o 1."
+            },
+            "resposta": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "IDs das etapas em ordem ou um valor para cada campo na ordem apresentada."
+            }
+          },
+          "required": [
+            "acao"
+          ]
+        },
+        "annotations": {
+          "read_only_hint": true,
+          "destructive_hint": false,
+          "idempotent_hint": true,
+          "open_world_hint": null
+        },
+        "handler": "/api/mcp/nexo-practice",
+        "method": "post",
+        "disabled": false
       }
     ]
   }
