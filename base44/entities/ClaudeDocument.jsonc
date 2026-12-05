@@ -23,9 +23,22 @@
   ],
   "rls": {
     "read": {
-      "user_condition": {
-        "role": "admin"
-      }
+      "$or": [
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        },
+        {
+          "data.collection": {
+            "$in": [
+              "edital",
+              "questoes",
+              "justificativas"
+            ]
+          }
+        }
+      ]
     },
     "create": {
       "user_condition": {
