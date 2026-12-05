@@ -13,7 +13,10 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
   const [tray,setTray]=React.useState(()=>shufflePieces?.(puzzle) ?? (shuffle&&puzzle?.pieces ? shufflePuzzlePieces(puzzle.pieces) : null));
   const [submitted,setSubmitted]=React.useState(false);
   const focusedSlotRef=React.useRef(null);
+  const trayOrder=React.useMemo(()=>validPuzzle(puzzle) ? ensureTrayOrder(puzzle,pieceOrder ?? tray ?? rotatePieces(puzzle.pieces,round)) : [],[puzzle,pieceOrder,tray,round]);
+  
   if(!validPuzzle(puzzle))return <p>Atividade indisponível: vínculo de peças inválido.</p>;
+  
   const result=evaluatePuzzle(puzzle,placements);
   const reveal=mode==='train'&&(!puzzle.reviewTogether||submitted);
   const complete=result.status==='correct';
@@ -35,7 +38,7 @@ export default function NexoAssociationPuzzle({puzzle,mode,onFocus,onFeedback,on
   };
   const reset=()=>{if(shufflePieces||shuffle)setTray(shufflePieces?.(puzzle) ?? shufflePuzzlePieces(puzzle.pieces));setSubmitted(false);setRound(r=>r+1);setPlacements({});setSelected(null);setFocus(null);onFocus?.(null);onFeedback?.(null);onReveal?.(false);onReviewChange?.(null);};
   const used=new Set(Object.values(placements));
-  const trayOrder=React.useMemo(()=>ensureTrayOrder(puzzle,pieceOrder ?? tray ?? rotatePieces(puzzle.pieces,round)),[puzzle,pieceOrder,tray,round]);
+  
   const pieces=trayOrder.filter(piece=>!used.has(piece.id));
   const choosing=mode==='train'&&!submitted;
   return <div className="nexo-association" data-nexo-puzzle={puzzle.id}>
