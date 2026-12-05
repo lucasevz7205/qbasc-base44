@@ -9,17 +9,19 @@ export function WeeklyPlanEditor({ days, date, onDayChange, formatDay, editable,
   const [selection, setSelection] = React.useState('');
   const selected = editable.find(task => task.id === selection);
   return <>
-    <label style={{ ...field, maxWidth: 300 }}>Dia da semana
-      <select className="qb-select" value={date} onChange={event => { setSelection(''); onDayChange(event.target.value); }} disabled={busy}>
-        {days.map(day => <option key={day.date} value={day.date}>{formatDay(day.date)}</option>)}
-      </select>
-    </label>
-    <label style={field}>Atividade
-      <select className="qb-select" value={selected?.id || ''} onChange={event => setSelection(event.target.value)} disabled={busy}>
-        <option value="">Nova atividade</option>
-        {editable.map(task => <option key={task.id} value={task.id}>{task.title}{task.subject ? ' · ' + task.subject : ''} ({TASK_TYPES[task.type]?.label || task.type})</option>)}
-      </select>
-    </label>
+    <div className="qb-plan-pickers">
+      <label style={field}>Dia da semana
+        <select className="qb-select" value={date} onChange={event => { setSelection(''); onDayChange(event.target.value); }} disabled={busy}>
+          {days.map(day => <option key={day.date} value={day.date}>{formatDay(day.date)}</option>)}
+        </select>
+      </label>
+      <label style={field}>Atividade
+        <select className="qb-select" value={selected?.id || ''} onChange={event => setSelection(event.target.value)} disabled={busy}>
+          <option value="">Nova atividade</option>
+          {editable.map(task => <option key={task.id} value={task.id}>{task.title}{task.subject ? ' · ' + task.subject : ''} ({TASK_TYPES[task.type]?.label || task.type})</option>)}
+        </select>
+      </label>
+    </div>
     <TaskForm key={date + ':' + (selected?.id || 'new')} task={selected} date={date} days={days} formatDay={formatDay}
       subjects={subjects} busy={busy} onSave={async fields => {
         const saved = await onSave(selected, fields);
@@ -50,7 +52,7 @@ function TaskForm({ task, date, days, formatDay, subjects, busy, onSave, onArchi
     event.preventDefault();
     if (title.trim()) void onSave({ titulo: title.trim(), materia: subject.trim(), tipo: type, data: activityDate, minutos: Number(minutes), horario: time });
   }}>
-    <fieldset disabled={busy} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 210px), 1fr))', gap: 12, minInlineSize: 0, padding: 0, border: 0 }}>
+    <fieldset disabled={busy} className="qb-plan-fields">
       <label style={field}>Título
         <input className="qb-input" value={title} onChange={event => setTitle(event.target.value)} required maxLength={280} />
       </label>

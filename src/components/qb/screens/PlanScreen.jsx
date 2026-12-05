@@ -1,10 +1,11 @@
 import React from 'react';
+import '@/components/qb/planning/planning.css';
 import { PageHeader } from '@/components/qb/navigation/PageHeader';
 import { Tabs } from '@/components/qb/navigation/Tabs';
 import { StatCard } from '@/components/qb/data/StatCard';
 import { BarChart } from '@/components/qb/data/BarChart';
 import { Panel } from '@/components/qb/core/Panel';
-import { WeekCalendar } from '@/components/qb/planning/WeekCalendar';
+import { CalendarNavigation, WeekCalendar } from '@/components/qb/planning/WeekCalendar';
 import { TaskCard } from '@/components/qb/planning/TaskCard';
 import { RescheduleActions } from '@/components/qb/planning/RescheduleActions';
 import { CycleConfigurator } from '@/components/qb/planning/CycleConfigurator';
@@ -32,9 +33,11 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const [moveDate, setMoveDate] = React.useState('');
   const [editor, setEditor] = React.useState(null);
   const [draft, setDraft] = React.useState(null);
-  const editorHeading = React.useRef(null);
+  const editorToggle = React.useRef(null);
+  const editorPanel = React.useRef(null);
   const [error, setError] = React.useState('');
-  React.useEffect(() => { if (editor) editorHeading.current?.focus(); }, [editor]);
+  const editing = !!editor;
+  React.useEffect(() => { if (editing) editorPanel.current?.focus(); }, [editing]);
 
   const dl = iso => { const d = new Date(iso + 'T12:00:00Z'); return WDL[d.getUTCDay()] + ' ' + M.fmtDate(iso); };
   const start = P.weekStart(offset), end = P.addDays(start, 6);
@@ -105,7 +108,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
     setDraft(savedSettings);
     setEditor(mode);
   };
-  const closeEditor = () => { setEditor(null); setDraft(null); };
+  const closeEditor = () => { setEditor(null); setDraft(null); editorToggle.current?.focus(); };
   const changeMode = async mode => {
     if (!await saveSettings({ ...(mode === 'cycle' ? draft : savedSettings), mode })) return;
     closeEditor();
@@ -139,6 +142,14 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const pickTask = task => { setSelTask(task.id); setSelDate(task.date); setMoveDate(''); };
   const previews = preview ? Object.fromEntries(preview.changes.map(c => [c.id, '→ ' + c.to])) : {};
 
+  const weekNavigation = {
+    weekLabel: M.fmtDate(start) + ' a ' + M.fmtDate(end) + (offset === 0 ? ' · semana atual' : ''),
+    onPrevWeek: () => setOffset(o => Math.max(-1, o - 1)),
+    onNextWeek: () => setOffset(o => Math.min(1, o + 1)),
+    onToday: () => setOffset(0),
+    isCurrentWeek: offset === 0,
+  };
+
   const today = QB_PERF.days[QB_PERF.days.length - 1];
   const td = M.dayStats(today);
   const last7 = QB_PERF.days.slice(-7).map(M.dayStats);
@@ -153,6 +164,14 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
     <RescheduleActions dayLabel={dl(selDate)} quantity={qty} onQuantity={setQty} counts={{ late: late.filter(t => !t.auto).length, day: dayMovable.length, week: weekPending.length + late.filter(t => !t.auto).length }}
       glass={tab === 'semana'} preview={preview} onPreview={compute} onConfirm={apply} onCancel={() => setPreview(null)} lastApplied={undo && undo.msg} onUndo={restore} />
   );
+
+  const adjustments = (
+    <details className="qb-plan-disclosure">
+      <summary>Ajustes do cronograma</summary>
+      {reschedule}
+    </details>
+  );
+  const taskCard = task => <TaskCard key={task.id} task={task} selected={task.id === selTask} preview={previews[task.id]} onClick={() => pickTask(task)} />;
 
   const taskDetails = sel && (tab !== 'semana' || days.some(d => d.date === sel.date)) && (
     <Panel className={tab === 'semana' ? 'qb-plan-glass' : ''} variant={tab === 'semana' ? 'glass' : 'ornate'} style={{ display: 'grid', gap: 12 }} aria-label="Tarefa selecionada">
@@ -179,28 +198,34 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   );
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
-      <PageHeader emblema="calendar-days" overline="Planejamento de estudos" title="Planejamento" description="Tarefas do dia, calendário da semana e sequência do ciclo de matérias."
+    <div className="qb-planning">
+      <PageHeader emblema="calendar-days" overline={'Modo ativo · ' + (P.mode === 'cycle' ? 'Ciclo de estudos' : 'Cronograma semanal')} title={editor ? 'Editar planejamento' : 'Planejamento'} description={editor ? undefined : 'Tarefas do dia, calendário da semana e sequência do ciclo de matérias.'}
         actions={<div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-          <Tabs label="Visualização do planejamento" value={tab} onChange={setTab} items={[{ id: 'hoje', label: 'Hoje', icon: 'calendar' }, { id: 'semana', label: 'Semana', icon: 'calendar-days' }, { id: 'ciclos', label: 'Ciclos', icon: 'repeat' }]} />
-          <Button variant="secondary" icon="pencil" disabled={saving} aria-expanded={!!editor} aria-controls={editor ? 'qb-plan-editor' : undefined} onClick={() => editor ? closeEditor() : openEditor(tab === 'semana' ? 'weekly' : tab === 'ciclos' ? 'cycle' : P.mode)}>Editar cronograma</Button>
+          {editor ? <Tabs label="Formato do planejamento" value={editor} onChange={value => { if (!saving) setEditor(value); }}
+            items={[{ id: 'weekly', label: 'Cronograma semanal', icon: 'calendar-days' }, { id: 'cycle', label: 'Ciclo de estudos', icon: 'repeat' }]} /> : <Tabs label="Visualização do planejamento" value={tab} onChange={setTab} items={[{ id: 'hoje', label: 'Hoje', icon: 'calendar' }, { id: 'semana', label: 'Semana', icon: 'calendar-days' }, { id: 'ciclos', label: 'Ciclos', icon: 'repeat' }]} />}
+          <Button ref={editorToggle} variant="secondary" icon={editor ? 'x' : 'pencil'} disabled={saving} aria-expanded={!!editor} aria-controls={editor ? 'qb-plan-editor' : undefined} onClick={() => editor ? closeEditor() : openEditor(tab === 'semana' ? 'weekly' : tab === 'ciclos' ? 'cycle' : P.mode)}>{editor ? 'Fechar editor' : 'Editar cronograma'}</Button>
         </div>} />
-      <p style={{ margin: 0, color: 'var(--text-secondary)' }}>Modo ativo · <strong>{P.mode === 'cycle' ? 'Ciclo de estudos' : 'Cronograma semanal'}</strong></p>
       {error && <p role="alert" style={{ color: 'var(--state-incorrect)' }}>{error}</p>}
-      {editor && <Panel id="qb-plan-editor" padding={16} style={{ display: 'grid', gap: 12 }}>
-        <h2 tabIndex={-1} ref={editorHeading} style={{ font: 'var(--type-h2)' }}>Editar planejamento</h2>
-        <Tabs label="Formato do planejamento" value={editor} onChange={value => { if (!saving) setEditor(value); }}
-          items={[{ id: 'weekly', label: 'Cronograma semanal', icon: 'calendar-days' }, { id: 'cycle', label: 'Ciclo de estudos', icon: 'repeat' }]} />
+      {editor ? <Panel as="section" ref={editorPanel} tabIndex={-1} aria-label="Editar planejamento" id="qb-plan-editor" padding={16} className="qb-plan-stack">
         {editor === 'weekly' ? <>
-          <p>{M.fmtDate(start)} a {M.fmtDate(end)}. Selecione um dia e uma atividade pendente, ou adicione uma nova.</p>
-          <WeeklyPlanEditor days={days} date={editorDate} onDayChange={setSelDate} formatDay={dl}
-            editable={tasks.filter(task => task.date === editorDate && movable(task))}
-            archived={P.archivedTasks.filter(task => task.date === editorDate)}
-            subjects={[...new Set(QB_EDITAL.subjects.map(subject => subject.name))]}
-            busy={saving} onSave={saveActivity} onArchive={archiveActivity} />
-          <HorasPorDia hours={draft.hours} onChange={hours => setDraft(value => ({ ...value, hours }))} />
-          <Button variant="secondary" icon="check" disabled={saving} onClick={async () => { if (await saveSettings({ ...savedSettings, hours: draft.hours })) toast?.({ tone: 'success', title: 'Horas salvas' }); }}>Salvar horas</Button>
-          {P.mode !== 'weekly' && <Button variant="secondary" disabled={saving} onClick={() => changeMode('weekly')}>Usar cronograma semanal</Button>}
+          <div className="qb-plan-editor-context">
+            <CalendarNavigation {...weekNavigation} />
+            <p>Selecione um dia e uma atividade pendente, ou adicione uma nova.</p>
+          </div>
+          <div className="qb-plan-weekly-editor">
+            <div className="qb-plan-stack">
+              <WeeklyPlanEditor days={days} date={editorDate} onDayChange={setSelDate} formatDay={dl}
+                editable={tasks.filter(task => task.date === editorDate && movable(task))}
+                archived={P.archivedTasks.filter(task => task.date === editorDate)}
+                subjects={[...new Set(QB_EDITAL.subjects.map(subject => subject.name))]}
+                busy={saving} onSave={saveActivity} onArchive={archiveActivity} />
+            </div>
+            <section className="qb-plan-hours qb-plan-stack" aria-label="Disponibilidade semanal">
+              <HorasPorDia hours={draft.hours} onChange={hours => setDraft(value => ({ ...value, hours }))} />
+              <Button variant="secondary" icon="check" disabled={saving} onClick={async () => { if (await saveSettings({ ...savedSettings, hours: draft.hours })) toast?.({ tone: 'success', title: 'Horas salvas' }); }}>Salvar horas</Button>
+              {P.mode !== 'weekly' && <Button variant="secondary" disabled={saving} onClick={() => changeMode('weekly')}>Usar cronograma semanal</Button>}
+            </section>
+          </div>
         </> : <>
           <CycleConfigurator hours={draft.hours} onHoursChange={hours => setDraft(value => ({ ...value, hours }))}
             cycle={draft.cycle} onCycleChange={cycle => setDraft(value => ({ ...value, cycle }))}
@@ -216,78 +241,81 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
             {P.mode !== 'cycle' && <Button disabled={saving || !draft.cycle.length} onClick={() => changeMode('cycle')}>Usar ciclo de estudos</Button>}
           </div>
         </>}
-      </Panel>}
-      <Panel padding={16} style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,320px),1fr))', gap: 16, alignItems: 'center' }}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Panorama de {dl(P.today)}</span>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,132px),1fr))', gap: 8 }}>
-            <StatCard compact label="Respostas C/E" value={td.valid} detail={td.blank + ' em branco à parte'} />
-            <StatCard compact label="Taxa de acertos" tone="correct" value={M.pct(td.accuracy)} detail={td.correct + '/' + td.valid} />
-            <StatCard compact label="Tarefas" value={tDone + '/' + todayTasks.length} detail={P.mode === 'cycle' ? 'do cronograma semanal' : 'concluídas hoje'} />
-          </div>
-          <button className="qb-linkbtn" style={{ alignSelf: 'flex-start' }} onClick={() => go('performance')}>Abrir análise diária →</button>
-        </div>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-          <span style={{ font: '500 13px/1.3 var(--font-body)', color: 'var(--text-secondary)' }}>Acertos nas rodadas de treino · últimos 7 dias</span>
-          <BarChart height={120} max={100} format={v => Math.round(v) + '%'} label="Taxa de acertos por dia" data={last7.map(d => ({ label: M.fmtDate(d.date), value: d.accuracy, muted: d.valid > 0 && d.valid < 10, title: M.fmtDate(d.date) + ': ' + (d.valid ? M.pct(d.accuracy) + ' (' + d.correct + '/' + d.valid + ')' : 'sem respostas') }))} />
-          <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>No período: {s7.c}/{s7.v} acertos ({M.pct(s7.c / s7.v * 100)}). Brancos fora do cálculo; barra esmaecida = menos de 10 respostas.</span>
-        </div>
-      </Panel>
-
-      {tab === 'hoje' && P.mode === 'cycle' && (
-        <Panel style={{ display: 'grid', gap: 12 }}>
-          <h2 style={{ font: 'var(--type-h2)' }}>Bloco atual do ciclo</h2>
-          {nextBlock ? <>
-            <p><strong>{nextBlock.name}</strong> · {nextBlock.minutes} min</p>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-              <Button variant="secondary" icon="book-open" onClick={() => go('study')}>Abrir Estudo</Button>
-              <Button icon="check" disabled={saving} onClick={async () => {
-                if (await saveSettings(advanceCycle(savedSettings))) toast?.({ tone: 'success', title: 'Bloco concluído' });
-              }}>Concluir bloco e avançar</Button>
+      </Panel> : <div className="qb-plan-overview">
+        <Panel padding={14} className="qb-plan-panorama qb-plan-stack">
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Panorama de {dl(P.today)}</span>
+            <div className="qb-plan-stats">
+              <StatCard compact label="Respostas C/E" value={td.valid} detail={td.blank + ' em branco à parte'} />
+              <StatCard compact label="Taxa de acertos" tone="correct" value={M.pct(td.accuracy)} detail={td.correct + '/' + td.valid} />
+              <StatCard compact label="Tarefas" value={tDone + '/' + todayTasks.length} detail={P.mode === 'cycle' ? 'do cronograma semanal' : 'concluídas hoje'} />
             </div>
-          </> : <Button variant="secondary" onClick={() => openEditor('cycle')}>Configurar ciclo</Button>}
-        </Panel>
-      )}
-      {tab === 'hoje' && P.mode === 'weekly' && (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(100%,420px),1fr))', gap: 16, alignItems: 'start' }}>
-          <Panel style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}><h2 style={{ font: 'var(--type-h2)', flex: 1 }}>Hoje · {dl(P.today)}</h2><span style={{ font: '400 13px/1 var(--font-mono)', color: 'var(--text-muted)' }}>{Math.round(todayTasks.reduce((a, t) => a + t.minutes, 0) / 6) / 10} h planejadas · {P.hours[new Date(P.today+'T12:00:00Z').getUTCDay()] || '—'} h disponíveis</span></div>
-            {todayTasks.map(t => <TaskCard key={t.id} task={t} selected={t.id === selTask} preview={previews[t.id]} onClick={() => pickTask(t)} />)}
-            {late.length > 0 && <>
-              <span className="qb-overline" style={{ color: 'var(--state-incorrect)', marginTop: 8 }}>Atrasadas · {late.length}</span>
-              {late.slice(0, 3).map(t => <TaskCard key={t.id} task={t} selected={t.id === selTask} preview={previews[t.id]} onClick={() => pickTask(t)} />)}
-              {late.length > 3 && <span style={{ font: '400 13px/1 var(--font-body)', color: 'var(--text-muted)' }}>+ {late.length - 3} atrasadas — veja a semana</span>}
-            </>}
-          </Panel>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-            {taskDetails || <EmptyState icon="calendar" title="Selecione uma tarefa" description="Veja detalhes, inicie a atividade ou abra O Arquiteto no contexto dela." />}
-            {reschedule}
+            <button className="qb-linkbtn" style={{ alignSelf: 'flex-start' }} onClick={() => go('performance')}>Abrir análise diária →</button>
           </div>
-        </div>
-      )}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+            <span style={{ font: '500 13px/1.3 var(--font-body)', color: 'var(--text-secondary)' }}>Acertos nas rodadas de treino · últimos 7 dias</span>
+            <BarChart height={86} max={100} format={v => Math.round(v) + '%'} label="Taxa de acertos por dia" data={last7.map(d => ({ label: M.fmtDate(d.date), value: d.accuracy, muted: d.valid > 0 && d.valid < 10, title: M.fmtDate(d.date) + ': ' + (d.valid ? M.pct(d.accuracy) + ' (' + d.correct + '/' + d.valid + ')' : 'sem respostas') }))} />
+            <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>No período: {s7.c}/{s7.v} acertos ({M.pct(s7.c / s7.v * 100)}). Brancos fora do cálculo; barra esmaecida = menos de 10 respostas.</span>
+          </div>
+        </Panel>
 
-      {tab === 'semana' && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-          {reschedule}
-          {taskDetails}
-          <Panel variant="glass" className="qb-plan-glass qb-plan-calendar-glass" padding={14}>
-            <WeekCalendar days={days} today={P.today} selectedDate={selDate} onSelectDay={d => { setSelDate(d); setPreview(null); }} selectedTaskId={selTask} onSelectTask={pickTask} previews={previews} onMove={moveTask} busy={saving || !!preview} formatDay={dl}
-              weekLabel={M.fmtDate(start) + ' a ' + M.fmtDate(end) + (offset === 0 ? ' · semana atual' : '')} onPrevWeek={() => setOffset(o => Math.max(-1, o - 1))} onNextWeek={() => setOffset(o => Math.min(1, o + 1))} onToday={() => setOffset(0)} isCurrentWeek={offset === 0} />
+        {tab === 'hoje' && P.mode === 'cycle' && (
+          <Panel style={{ display: 'grid', gap: 12 }}>
+            <h2 style={{ font: 'var(--type-h2)' }}>Bloco atual do ciclo</h2>
+            {nextBlock ? <>
+              <p><strong>{nextBlock.name}</strong> · {nextBlock.minutes} min</p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                <Button variant="secondary" icon="book-open" onClick={() => go('study')}>Abrir Estudo</Button>
+                <Button icon="check" disabled={saving} onClick={async () => {
+                  if (await saveSettings(advanceCycle(savedSettings))) toast?.({ tone: 'success', title: 'Bloco concluído' });
+                }}>Concluir bloco e avançar</Button>
+              </div>
+            </> : <Button variant="secondary" onClick={() => openEditor('cycle')}>Configurar ciclo</Button>}
           </Panel>
-          <span style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}> Carga da semana: {Math.round(days.reduce((a, d) => a + d.tasks.reduce((x, t) => x + t.minutes, 0), 0) / 60)} h planejadas · {Math.round(days.reduce((a, d) => a + d.tasks.filter(t => t.status === 'done').reduce((x, t) => x + t.minutes, 0), 0) / 60)} h realizadas · {P.hours.reduce((a, b) => a + b, 0)} h disponíveis.</span>
-        </div>
-      )}
+        )}
+        {tab === 'hoje' && P.mode === 'weekly' && (
+          <div className="qb-plan-today qb-plan-stack">
+            <Panel className="qb-plan-stack" padding={14}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}><h2 style={{ font: 'var(--type-h2)', flex: 1 }}>Hoje · {dl(P.today)}</h2><span style={{ font: '400 13px/1 var(--font-mono)', color: 'var(--text-muted)' }}>{Math.round(todayTasks.reduce((a, t) => a + t.minutes, 0) / 6) / 10} h planejadas · {P.hours[new Date(P.today+'T12:00:00Z').getUTCDay()] || '—'} h disponíveis</span></div>
+              <div className="qb-plan-task-grid">{todayTasks.slice(0, 2).map(taskCard)}</div>
+              {todayTasks.length > 2 && <details className="qb-plan-disclosure">
+                <summary>Mais {todayTasks.length - 2} atividades de hoje</summary>
+                <div className="qb-plan-task-grid">{todayTasks.slice(2).map(taskCard)}</div>
+              </details>}
+              {late.length > 0 && <details className="qb-plan-disclosure">
+                <summary>Atrasadas · {late.length}</summary>
+                <div className="qb-plan-task-grid">{late.map(taskCard)}</div>
+              </details>}
+            </Panel>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+              {taskDetails || <EmptyState compact icon="calendar" title="Selecione uma tarefa" description="Veja detalhes, inicie a atividade ou abra O Arquiteto no contexto dela." />}
+              {adjustments}
+            </div>
+          </div>
+        )}
 
-      {tab === 'ciclos' && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          <p style={{ font: '400 14px/1.5 var(--font-body)', color: 'var(--text-secondary)', maxWidth: '72ch' }}>O <strong>calendário</strong> diz quando você estuda (horas por dia). O <strong>ciclo</strong> diz o que vem a seguir (sequência de matérias) — ao terminar uma matéria, o plano passa para a próxima, independentemente do dia da semana.</p>
-          {P.cycle.length ? <Panel as="ol" aria-label="Ordem do ciclo" style={{ display: 'grid', gap: 8, paddingInlineStart: 40 }}>
-            {P.cycle.map(block => <li key={block.subjectId} aria-current={block.subjectId === P.currentSubjectId ? 'step' : undefined}>
-              {block.name} · {block.minutes} min{block.subjectId === P.currentSubjectId ? ' · bloco atual' : ''}
-            </li>)}
-          </Panel> : <EmptyState icon="repeat" title="Nenhuma matéria no ciclo" description="Abra Editar cronograma para montar a sequência de matérias." />}
-        </div>
-      )}
+        {tab === 'semana' && (
+          <div className="qb-plan-stack">
+            {adjustments}
+            {taskDetails}
+            <Panel variant="glass" className="qb-plan-glass qb-plan-calendar-glass" padding={14}>
+              <WeekCalendar {...weekNavigation} maxVisible={2} days={days} today={P.today} selectedDate={selDate} onSelectDay={d => { setSelDate(d); setPreview(null); }} selectedTaskId={selTask} onSelectTask={pickTask} previews={previews} onMove={moveTask} busy={saving || !!preview} formatDay={dl} />
+            </Panel>
+            <span style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}> Carga da semana: {Math.round(days.reduce((a, d) => a + d.tasks.reduce((x, t) => x + t.minutes, 0), 0) / 60)} h planejadas · {Math.round(days.reduce((a, d) => a + d.tasks.filter(t => t.status === 'done').reduce((x, t) => x + t.minutes, 0), 0) / 60)} h realizadas · {P.hours.reduce((a, b) => a + b, 0)} h disponíveis.</span>
+          </div>
+        )}
+
+        {tab === 'ciclos' && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+            <p style={{ font: '400 14px/1.5 var(--font-body)', color: 'var(--text-secondary)', maxWidth: '72ch' }}>O <strong>calendário</strong> diz quando você estuda (horas por dia). O <strong>ciclo</strong> diz o que vem a seguir (sequência de matérias) — ao terminar uma matéria, o plano passa para a próxima, independentemente do dia da semana.</p>
+            {P.cycle.length ? <Panel as="ol" className="qb-plan-cycle-list" aria-label="Ordem do ciclo" style={{ paddingInlineStart: 40 }}>
+              {P.cycle.map(block => <li key={block.subjectId} aria-current={block.subjectId === P.currentSubjectId ? 'step' : undefined}>
+                {block.name} · {block.minutes} min{block.subjectId === P.currentSubjectId ? ' · bloco atual' : ''}
+              </li>)}
+            </Panel> : <EmptyState icon="repeat" title="Nenhuma matéria no ciclo" description="Abra Editar cronograma para montar a sequência de matérias." />}
+          </div>
+        )}
+      </div>}
     </div>
   );
 }

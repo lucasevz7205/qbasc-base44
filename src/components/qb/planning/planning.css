@@ -1,0 +1,190 @@
+.qb-planning,
+.qb-plan-stack,
+.qb-plan-weekly-editor,
+.qb-plan-task-grid,
+.qb-plan-pickers,
+.qb-plan-fields,
+.qb-plan-week-grid {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.qb-planning {
+  overflow-wrap: break-word;
+}
+
+.qb-plan-stack,
+.qb-plan-weekly-editor {
+  align-content: start;
+  align-items: start;
+}
+
+.qb-plan-weekly-editor {
+  gap: 16px;
+}
+
+.qb-plan-task-grid,
+.qb-plan-fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+
+.qb-plan-fields {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.qb-plan-pickers {
+  grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr);
+}
+
+.qb-plan-hours {
+  padding: 14px;
+  border: var(--border-hairline);
+  border-radius: 12px;
+  background: var(--surface-sunken);
+}
+
+.qb-plan-hours > button {
+  justify-self: start;
+}
+
+.qb-plan-disclosure > summary {
+  cursor: pointer;
+  padding: 6px 8px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.qb-plan-disclosure[open] > summary {
+  margin-bottom: 6px;
+}
+
+.qb-plan-week-grid {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+@media (min-width: 60rem) {
+  .qb-plan-weekly-editor {
+    grid-template-columns: minmax(0, 2fr) minmax(19rem, 1fr);
+  }
+}
+
+@media (max-width: 64rem) {
+  .qb-plan-week-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  }
+}
+
+@media (max-width: 36rem) {
+  .qb-plan-pickers {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .qb-planning .qb-tabs {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
+
+.qb-plan-overview,
+.qb-plan-stats,
+.qb-plan-cycle-list {
+  display: grid;
+  gap: 10px;
+  align-items: start;
+}
+
+.qb-plan-stats {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 5.4rem), 1fr));
+}
+
+.qb-plan-panorama {
+  gap: 18px;
+}
+
+.qb-plan-cycle-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  column-gap: 32px;
+}
+
+@media (min-width: 76rem) {
+  .qb-plan-overview {
+    grid-template-columns: minmax(18rem, 1fr) minmax(0, 3.2fr);
+    gap: 14px;
+  }
+}
+
+@media (min-width: 60rem) and (max-height: 52rem) {
+  .qb-planning .nv-faixa {
+    padding-block: 10px;
+  }
+
+  .qb-plan-weekly-editor {
+    --control-h-md: 40px;
+  }
+
+  .qb-planning .qb-plan-fields {
+    row-gap: 8px;
+  }
+}
+
+
+@media (min-width: 76rem) {
+  .qb-plan-stats {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .qb-plan-stats .nv-stat {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 2px 8px;
+    padding: 8px 12px;
+  }
+
+  .qb-plan-stats .nv-stat__valor {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .qb-plan-stats .nv-numero__legenda {
+    grid-column: 1;
+  }
+}
+
+.qb-plan-week-grid .qb-task {
+  overflow-wrap: anywhere;
+}
+
+.qb-plan-week-grid .qb-task > span:first-child {
+  flex-wrap: wrap;
+}
+
+.qb-plan-week-grid .qb-task > span:first-child > span:last-child {
+  white-space: nowrap;
+}
+
+.qb-plan-editor-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 20px;
+}
+
+@media (min-width: 76rem) and (max-height: 44rem) {
+  .qb-plan-panorama {
+    gap: 6px;
+  }
+
+  .qb-plan-stats .nv-stat {
+    padding-block: 5px;
+  }
+
+  .qb-plan-today {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+}

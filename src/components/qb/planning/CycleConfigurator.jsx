@@ -27,19 +27,22 @@ export default function CycleConfigurator({ hours = [0, 0, 0, 0, 0, 0, 0], onHou
       <section className="qb-panel" style={{ padding: 18, display: 'flex', flexDirection: 'column', gap: 10 }} aria-label="Sequência de matérias do ciclo">
         <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Sequência do ciclo</span>
         <span style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}>Ordem em que as matérias se repetem, independente do dia da semana.</span>
-        <ol style={{ margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 6 }}>
-          {cycle.map((c, i) => (
-            <li key={c.subjectId} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, padding: '6px 8px', borderRadius: 10, background: 'var(--surface-sunken)', border: 'var(--border-hairline)' }}>
-              <span style={{ width: 24, font: '600 13px/1 var(--font-mono)', color: 'var(--qb-gold)', textAlign: 'center' }}>{i + 1}</span>
-              <span style={{ flex: 1, minWidth: 0, font: '500 14px/1.3 var(--font-body)', color: 'var(--text-primary)' }}>{c.name}</span>
-              <input type="number" min="15" max="1440" step="1" className="qb-input" value={c.minutes} onChange={e => setMin(i, +e.target.value)} aria-label={'Minutos de ' + c.name} style={{ width: 72, minHeight: 44, padding: '6px 8px', fontFamily: 'var(--font-mono)', textAlign: 'right' }} />
-              <span style={{ font: '400 12px/1 var(--font-body)', color: 'var(--text-muted)' }}>min</span>
-              <IconButton size="sm" icon="chevron-up" label={'Subir ' + c.name} onClick={() => move(i, -1)} disabled={i === 0} />
-              <IconButton size="sm" icon="chevron-down" label={'Descer ' + c.name} onClick={() => move(i, 1)} disabled={i === cycle.length - 1} />
-              <IconButton size="sm" icon="x" label={'Remover ' + c.name} onClick={() => remove(i)} />
-            </li>
-          ))}
-        </ol>
+        <details className="qb-plan-disclosure" open={cycle.length <= 2 || undefined}>
+          <summary>Ordem das matérias ({cycle.length})</summary>
+          <ol style={{ margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 6 }}>
+            {cycle.map((c, i) => (
+              <li key={c.subjectId} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, padding: '6px 8px', borderRadius: 10, background: 'var(--surface-sunken)', border: 'var(--border-hairline)' }}>
+                <span style={{ width: 24, font: '600 13px/1 var(--font-mono)', color: 'var(--qb-gold)', textAlign: 'center' }}>{i + 1}</span>
+                <span style={{ flex: 1, minWidth: 0, font: '500 14px/1.3 var(--font-body)', color: 'var(--text-primary)' }}>{c.name}</span>
+                <input type="number" min="15" max="1440" step="1" className="qb-input" value={c.minutes} onChange={e => setMin(i, +e.target.value)} aria-label={'Minutos de ' + c.name} style={{ width: 72, minHeight: 44, padding: '6px 8px', fontFamily: 'var(--font-mono)', textAlign: 'right' }} />
+                <span style={{ font: '400 12px/1 var(--font-body)', color: 'var(--text-muted)' }}>min</span>
+                <IconButton size="sm" icon="chevron-up" label={'Subir ' + c.name} onClick={() => move(i, -1)} disabled={i === 0} />
+                <IconButton size="sm" icon="chevron-down" label={'Descer ' + c.name} onClick={() => move(i, 1)} disabled={i === cycle.length - 1} />
+                <IconButton size="sm" icon="x" label={'Remover ' + c.name} onClick={() => remove(i)} />
+              </li>
+            ))}
+          </ol>
+        </details>
         {addable.length > 0 && (
           <select className="qb-select" value="" onChange={e => { const a = available.find(x => x.id === e.target.value); if (a) onCycleChange && onCycleChange([...cycle, { subjectId: a.id, name: a.name, minutes: 60 }]); }} aria-label="Adicionar matéria ao ciclo">
             <option value="">+ Adicionar matéria ao ciclo</option>{addable.map(a => <option key={a.id} value={a.id}>{a.name}</option>)}

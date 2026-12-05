@@ -24,11 +24,12 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
   const compact = !!ui.focus;
   const scene = ui.bg === 'dynamic' && !ui.focus && ui.theme !== 'light';
   const isWide = wide ?? (view === 'study' || view === 'plan' || view === 'train');
+  const shellWidth = view === 'plan' ? 1680 : 1360;
   return (
     <div data-qb-theme={ui.theme} style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', position: 'relative', isolation: 'isolate' }}>
       {scene && <Backdrop />}
       <div style={{ padding: '10px 16px 0' }}>
-        <div style={{ maxWidth: 1360, margin: '0 auto' }}>
+        <div style={{ maxWidth: shellWidth, margin: '0 auto' }}>
           {!ui.collapsed && (
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
               {!compact && (
@@ -71,7 +72,7 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
         </div>
       </div>
       <div style={{ position: 'sticky', top: 0, zIndex: 'var(--z-header)', padding: '8px 16px', background: scene ? 'linear-gradient(180deg,rgba(10,30,52,.92) 60%,rgba(10,30,52,0))' : 'var(--canvas)' }}>
-        <div style={{ maxWidth: 1360, margin: '0 auto' }}>
+        <div style={{ maxWidth: shellWidth, margin: '0 auto' }}>
           <MainNav
             items={NAV(QB_PLAN.tasks.filter(t => t.status === 'late').length)}
             activeId={view}
@@ -95,7 +96,7 @@ export default function AppShell({ ui, setUi, view, quick, go, mapReturn, childr
         </div>
       </div>
       <NavegadorAviso go={go} />
-      <main style={{ flex: 1, width: '100%', maxWidth: isWide ? 1360 : 1280, margin: '0 auto', padding: '20px 16px 96px' }}>{children}</main>
+      <main style={{ flex: 1, width: '100%', maxWidth: isWide ? shellWidth : 1280, margin: '0 auto', padding: view === 'plan' ? '12px 16px 16px' : '20px 16px 96px' }}>{children}</main>
     </div>
   );
 }

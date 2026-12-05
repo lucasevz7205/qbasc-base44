@@ -41,6 +41,15 @@ function CalendarTask({ task, selected, preview, onClick, item, dragging, showHa
 
 export default function WeekCalendar({ days = [], today, selectedDate, onSelectDay, selectedTaskId, onSelectTask, previews = {}, maxVisible = 4, weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek = true, style, onMove, busy = false, formatDay }) {
   const [openDays, setOpenDays] = React.useState([]);
+  const [shortDesktop, setShortDesktop] = React.useState(false);
+  React.useEffect(() => {
+    const media = window.matchMedia('(min-width: 64rem) and (max-height: 50rem)');
+    const update = () => setShortDesktop(media.matches);
+    update();
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
+  }, []);
+  const previewCount = shortDesktop ? 0 : maxVisible;
   return (
     <section aria-label="Calendário semanal" style={{ display: 'flex', flexDirection: 'column', gap: 12, ...style }}>
       <CalendarNavigation {...{ weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek }} />
@@ -55,13 +64,16 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
           announce('Salvando a nova data.');
           void onMove?.(draggableId, destination.droppableId, source.droppableId);
         }}>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(' + days.length + ', minmax(190px, 1fr))', gap: 6, overflowX: 'auto', paddingBottom: 4 }}>
+        <div className="qb-plan-week-grid">
           {days.map(d => {
             const done = d.tasks.filter(t => t.status === 'done').length;
             const mins = d.tasks.reduce((a, t) => a + t.minutes, 0);
             const open = openDays.includes(d.date);
             const selectedIndex = d.tasks.findIndex(t => t.id === selectedTaskId);
-            const vis = open || selectedIndex < maxVisible ? d.tasks.slice(0, open ? undefined : maxVisible) : [...d.tasks.slice(0, maxVisible - 1), d.tasks[selectedIndex]];
+            let vis = open ? d.tasks : d.tasks.slice(0, previewCount);
+            if (!open && previewCount > 0 && selectedIndex >= previewCount) {
+              vis = [...vis.slice(0, -1), d.tasks[selectedIndex]];
+            }
             const isToday = d.date === today, isSel = d.date === selectedDate;
             return (
               <Droppable key={d.date} droppableId={d.date} isDropDisabled={busy || !onMove}>
@@ -84,9 +96,9 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
                     </Draggable>;
                   })}
                   {provided.placeholder}
-                  {d.tasks.length > maxVisible && (
-                    <button className="qb-linkbtn" style={{ fontSize: 13, padding: '2px 4px' }} onClick={() => setOpenDays(o => open ? o.filter(x => x !== d.date) : [...o, d.date])}>
-                      <Icon name={open ? 'chevron-up' : 'chevron-down'} size={14} />{open ? 'Mostrar menos' : '+ ' + (d.tasks.length - maxVisible) + ' tarefas'}
+                  {d.tasks.length > previewCount && (
+                    <button className="qb-linkbtn" aria-expanded={open} aria-label={(open ? 'Mostrar menos tarefas de ' : 'Ver todas as tarefas de ') + (formatDay?.(d.date) || d.date)} style={{ fontSize: 13, padding: '2px 4px' }} onClick={() => setOpenDays(o => open ? o.filter(x => x !== d.date) : [...o, d.date])}>
+                      <Icon name={open ? 'chevron-up' : 'chevron-down'} size={14} />{open ? 'Mostrar menos' : (previewCount ? '+ ' : 'Ver ') + (d.tasks.length - previewCount) + ' tarefas'}
                     </button>
                   )}
                   {d.autoReviews ? <span style={{ font: '400 11px/1.3 var(--font-body)', color: 'var(--text-muted)', display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon name="lock" size={12} />{d.autoReviews} revisões automáticas</span> : null}
