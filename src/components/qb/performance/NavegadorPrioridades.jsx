@@ -4,6 +4,9 @@ import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { dataBR } from '@/lib/navegador-visual';
+import { NOMES_CAUSA } from '@/lib/navegador-orientacao';
+import { NavChipProva, NavChipEstudo } from '@/components/qb/navegador/NavCartaoAcao';
+import { NavBotaoFeynman } from '@/components/qb/navegador/NavBotaoFeynman';
 import { nexoShortcutFor } from '@/lib/nexo/visual-revision-topics';
 import { calcularPrioridadesNavegador, montarPlanoNavegador, registroMetaPrioridade, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
 
@@ -17,8 +20,9 @@ function Evidencias({ p }) {
   return <details>
     <summary>Por que este assunto?</summary>
     <ul>
-      <li>Primeira tentativa por item · {dataBR(e.janela.de)} a {dataBR(e.janela.ate)}: {e.erros} erros em {e.n} respostas válidas{e.n ? ' (' + percent(e.taxaErro) + ')' : ''}.</li>
+      <li>Primeira tentativa por item · {dataBR(e.janela.de)} a {dataBR(e.janela.ate)}: {e.erros} erros em {e.n} respostas válidas{e.n ? ' (' + percent(e.taxaErro) + ')' : ''}{e.intervaloAcerto ? ` · chance estimada ${percent(e.intervaloAcerto.low)}–${percent(e.intervaloAcerto.high)}` : ''}.</li>
       {e.totalCerteza > 0 && <li>Erros com alta confiança: {e.certeza} de {e.totalCerteza} primeiras tentativas marcadas com alta confiança.</li>}
+      {e.causaDominante && e.causaDominante !== 'indeterminada' && <li>Causa dominante registrada nos erros: <strong>{NOMES_CAUSA[e.causaDominante] || e.causaDominante}</strong>.</li>}
       <li>Pareto · {dataBR(e.pareto.de)} a {dataBR(e.pareto.ate)}: {e.pareto.erros} dos {e.pareto.totalErros} erros, incluindo repetições{e.pareto.foco ? '; no grupo que reúne pelo menos 80% dos erros' : ''}.</li>
       {e.incidencia
         ? <li>Incidência documentada: {e.incidencia.itens} de {e.incidencia.total} itens. <a href={e.incidencia.fonte} target="_blank" rel="noreferrer">Ver fonte</a></li>
@@ -94,14 +98,22 @@ export default function NavegadorPrioridades({ respostas, subjectId, topicId, on
       {prioridades.map(p => <li key={p.topicId} className="nv-cartao nv-stack" style={{ gap: 9, alignContent: 'start', overflowWrap: 'anywhere' }}>
         <span className="nv-overline">{nomes[p.tipo]} · {p.materia}</span>
         <h4 className="nv-title nv-title--sm">{p.titulo}</h4>
+        {p.orientacao && <div className="nv-acao__linha" style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+          {p.orientacao.prova && <NavChipProva prova={p.orientacao.prova} />}
+          {p.orientacao.estudo && <NavChipEstudo estudo={p.orientacao.estudo} />}
+        </div>}
         <p className="nv-note">{p.motivo}</p>
         <Evidencias p={p} />
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
           <Button size="sm" variant="secondary" icon={p.acao.tipo === 'questoes' ? 'target' : 'network'} onClick={() => iniciar(p)}>
             {p.acao.tipo === 'nexo' ? 'Abrir prática NEXO' : p.acao.tipo === 'mapa' ? 'Abrir mapa' : 'Iniciar questões novas (' + p.acao.questionIds.length + ')'}
           </Button>
           {p.acao.tipo !== 'questoes' && p.treino &&
             <Button size="sm" variant="ghost" onClick={() => iniciar({ acao: p.treino })}>Questões novas</Button>}
+          {p.orientacao?.estudo?.metodo === 'feynman' && <NavBotaoFeynman topicId={p.topicId} />}
+          {p.orientacao?.estudo?.metodo === 'flashcards' && (
+            <Button size="sm" variant="ghost" icon="layers" onClick={() => go('flashcards', { subjectId: p.subjectId, topicId: p.topicId })}>Flashcards</Button>
+          )}
         </div>
       </li>)}
     </ol>}

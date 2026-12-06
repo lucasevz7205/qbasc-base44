@@ -2,27 +2,30 @@ import React from 'react';
 import { useServerFn } from '@tanstack/react-start';
 import { ArchitectLauncher } from '@/components/qb/architect/ArchitectLauncher';
 import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
-import { calcularPrioridadesNavegador, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
+import { calcularPrioridadesNavegador, montarPlanoNavegador, registroMetaPrioridade, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
+import { nexoShortcutFor } from '@/lib/nexo/visual-revision-topics';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { useRealStudy } from '@/lib/qb-real-data';
+import { useQBStudy } from '@/lib/QBStudyContext';
 import { askNavegadorPlanner } from '@/lib/server-fns';
 import { analiseErros, navegadorExport, navegadorTopicos } from '@/lib/navegador';
+import { navegadorCartoes } from '@/lib/navegador-cartoes';
 import {
-  atrasadasParaConfirmar, pedidoDeAtrasadas, podeAlterarTarefa, registroConcluida, resumoParaPlanner,
+  atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, registroConcluida, resumoParaPlanner,
 } from '@/lib/navegador-planner';
-import { HorasPorDia } from '@/components/qb/planning/HorasPorDia';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
 import { posicaoAtalhoNavegador, posicaoInicialNavegador } from '@/lib/navegador-launcher-position';
+import { CartaoProposta, CartaoAtrasadas, CartaoHoras, CartaoPlanoPrioridades } from '@/components/qb/navegador/NavegadorPlannerCards';
 import './navegador-launcher.css';
 
 const POS_KEY = 'qbasc-navegador-planner-position-v1';
 const HIST_KEY = 'qbasc-navegador-planner-history:v1:';
-const SUGESTOES = ['Definir minhas horas de estudo', 'Ver metas atrasadas', 'Analisar minha semana', 'Onde estou errando mais?', 'Por que devo priorizar esses assuntos?'];
-const dataBR = iso => iso.split('-').reverse().join('/');
+const SUGESTOES = ['Montar plano no tempo livre', 'Analisar minha semana', 'Onde estou errando mais?', 'Por que devo priorizar esses assuntos?', 'Definir minhas horas de estudo', 'Ver metas atrasadas'];
+const NOMES_PRIORIDADE = { recuperacao: 'Revisar e aferir', reforco: 'Praticar', diagnostico: 'Diagnosticar' };
 
 function lerHistorico(account) {
-  try { const v = JSON.parse(localStorage.getItem(HIST_KEY + account) || '[]'); return Array.isArray(v) ? v.slice(-30).map(m => (m?.grupo?.estado === 'pendente' ? { ...m, grupo: { ...m.grupo, estado: 'ignorada' } } : m?.atrasadas?.estado === 'pendente' ? { ...m, atrasadas: { ...m.atrasadas, estado: 'cancelada' } } : m?.horas?.estado === 'pendente' ? { ...m, horas: { ...m.horas, estado: 'cancelada' } } : m)) : []; } catch { return []; }
+  try { const v = JSON.parse(localStorage.getItem(HIST_KEY + account) || '[]'); return Array.isArray(v) ? v.slice(-30).map(m => (m?.grupo?.estado === 'pendente' ? { ...m, grupo: { ...m.grupo, estado: 'ignorada' } } : m?.plano?.estado === 'pendente' ? { ...m, plano: { ...m.plano, estado: 'cancelada' } } : m?.atrasadas?.estado === 'pendente' ? { ...m, atrasadas: { ...m.atrasadas, estado: 'cancelada' } } : m?.horas?.estado === 'pendente' ? { ...m, horas: { ...m.horas, estado: 'cancelada' } } : m)) : []; } catch { return []; }
 }
 function gravarHistorico(account, msgs) {
   try { localStorage.setItem(HIST_KEY + account, JSON.stringify(msgs.slice(-30))); } catch { /* sem armazenamento local */ }
@@ -48,52 +51,6 @@ function Bussola({ size = 28 }) {
   </svg>;
 }
 
-function CartaoProposta({ grupo, onDesfazer, busy }) {
-  const { validas, descartadas, estado } = grupo;
-  return (
-    <div style={{ border: '1px solid var(--divider)', borderRadius: 12, padding: 12, display: 'grid', gap: 8, background: 'var(--surface-2, transparent)' }}>
-      <strong style={{ font: '600 13px/1.3 var(--font-body)' }}>
-        {validas.length ? (estado === 'confirmada' ? 'Revisões agendadas' : 'Revisões propostas') : 'Nenhuma proposta válida'}
-      </strong>
-      {validas.map(p => (
-        <div key={p.id} style={{ font: '400 13px/1.4 var(--font-body)' }}>
-          <div><strong>{dataBR(p.data)}</strong> · {p.minutos} min · {p.materia}</div>
-          <div style={{ color: 'var(--text-secondary)' }}>{p.titulo}</div>
-          <div style={{ color: 'var(--text-muted)' }}>{p.motivo}</div>
-        </div>
-      ))}
-      {descartadas.length > 0 && <div style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}>
-        Descartadas pelas regras: {descartadas.map(d => d.motivo).join('; ')}.
-      </div>}
-      {estado === 'confirmada' && <Button size="sm" variant="secondary" icon="undo-2" disabled={busy} onClick={onDesfazer}>Desfazer</Button>}
-      {estado === 'ignorada' && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Ignorada.</span>}
-      {estado === 'desfeita' && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Desfeita: as tarefas foram arquivadas.</span>}
-    </div>
-  );
-}
-
-function CartaoAtrasadas({ grupo, busy, onConfirmar, onCancelar, onDesfazer }) {
-  const { itens, estado, automaticasIgnoradas } = grupo;
-  return (
-    <div style={{ border: '1px solid var(--divider)', borderRadius: 12, padding: 12, display: 'grid', gap: 8 }}>
-      <strong style={{ font: '600 13px/1.3 var(--font-body)' }}>{itens.length ? 'Metas atrasadas (' + itens.length + ')' : 'Nenhuma meta atrasada'}</strong>
-      {itens.map(t => <div key={t.id} style={{ font: '400 13px/1.4 var(--font-body)' }}>
-        <strong>{dataBR(t.data)}</strong> · {t.titulo}{t.materia ? ' · ' + t.materia : ''}{t.minutos ? ' · ' + t.minutos + ' min' : ''}</div>)}
-      {automaticasIgnoradas > 0 && <div style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}>{automaticasIgnoradas} revisões automáticas atrasadas ficam como estão.</div>}
-      {estado === 'pendente' && itens.length > 0 && <>
-        <div style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}>Confirmar marca estas metas como concluídas. Nada é apagado e dá para desfazer.</div>
-        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-          <Button size="sm" icon="check" disabled={busy} onClick={onConfirmar}>Já cumpri: marcar como concluídas</Button>
-          <Button size="sm" variant="secondary" disabled={busy} onClick={onCancelar}>Cancelar</Button>
-        </div></>}
-      {estado === 'confirmada' && <Button size="sm" variant="secondary" icon="undo-2" disabled={busy} onClick={onDesfazer}>Desfazer</Button>}
-      {estado === 'cancelada' && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Cancelado. Nada foi alterado.</span>}
-      {estado === 'desfeita' && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Desfeito: as metas voltaram a ficar como estavam.</span>}
-    </div>
-  );
-}
-
-
 /** Borda de baixo da navegação principal (que fica fixa no topo), para o painel nunca cobrir as abas. */
 function useTopoLivre() {
   const [top, setTop] = React.useState(8);
@@ -114,25 +71,12 @@ function useTopoLivre() {
   return top;
 }
 
-function CartaoHoras({ grupo, busy, onSalvar, onCancelar }) {
-  const [hours, setHours] = React.useState(grupo.hours);
-  if (grupo.estado !== 'pendente') return <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>{grupo.estado === 'salva' ? 'Horas salvas no planejamento.' : 'Horas não alteradas.'}</span>;
-  return (
-    <div style={{ border: '1px solid var(--divider)', borderRadius: 12, padding: 12, display: 'grid', gap: 10 }}>
-      <HorasPorDia hours={hours} onChange={setHours} />
-      <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-        <Button size="sm" icon="check" disabled={busy || !hours.some(h => h > 0)} onClick={() => onSalvar(hours)}>Salvar horas</Button>
-        <Button size="sm" variant="secondary" disabled={busy} onClick={onCancelar}>Cancelar</Button>
-      </div>
-    </div>
-  );
-}
-
 function Painel({ onClose, onOpenPrioridades }) {
   const titleRef = React.useRef(null);
   const titleId = React.useId();
   const top = useTopoLivre();
   const { records, QB_DATA, QB_PLAN, QB_EDITAL, accountId, save } = useRealStudy();
+  const { go, dispatch, openArchitect } = useQBStudy();
   const ask = useServerFn(askNavegadorPlanner);
   const podeNexo = useAccountPilotAccess(true);
   const [msgs, setMsgs] = React.useState(() => lerHistorico(accountId));
@@ -141,7 +85,7 @@ function Painel({ onClose, onOpenPrioridades }) {
   const [erro, setErro] = React.useState('');
   const fim = React.useRef(null);
   const today = QB_PLAN.today;
-  React.useEffect(() => { gravarHistorico(accountId, msgs.map(({ role, text, grupo, atrasadas, horas }) => ({ role, text, grupo, atrasadas, horas }))); fim.current?.scrollIntoView?.({ block: 'end' }); }, [msgs, accountId]);
+  React.useEffect(() => { gravarHistorico(accountId, msgs.map(({ role, text, grupo, plano, atrasadas, horas }) => ({ role, text, grupo, plano, atrasadas, horas }))); fim.current?.scrollIntoView?.({ block: 'end' }); }, [msgs, accountId]);
   React.useEffect(() => {
     const k = e => {
       if (e.key !== 'Escape' || e.defaultPrevented || document.querySelector('[role=alertdialog]')) return;
@@ -153,19 +97,66 @@ function Painel({ onClose, onOpenPrioridades }) {
   }, [onClose]);
   React.useEffect(() => { titleRef.current?.focus({ preventScroll: true }); }, []);
 
-  const contexto = () => {
+  const analiseViva = React.useMemo(() => {
     const payload = navegadorExport(records, QB_DATA.questions, today);
     const topicos = navegadorTopicos(payload.respostas, today);
     const erros = analiseErros(payload.respostas, today);
-    const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours });
-    const prioridadesCalculadas = calcularPrioridadesNavegador({
+    const cartoes = navegadorCartoes(records?.cartoes_aval, QB_DATA.flashcards, today);
+    const nexoTopics = topicosComNexoNavegador(podeNexo, QB_DATA.mindMaps);
+    const prioridades = calcularPrioridadesNavegador({
       respostas: payload.respostas, records, questions: QB_DATA.questionBank, mindMaps: QB_DATA.mindMaps,
-      subjects: QB_EDITAL.subjects, today, tasks: QB_PLAN.tasks,
-      nexoTopics: topicosComNexoNavegador(podeNexo, QB_DATA.mindMaps),
-    }).map(({ topicId, titulo, materia, motivo, evidencias, acao, medicao }) => ({
-      topicId, titulo, materia, motivo, evidencias, medicao, acao: acao.tipo,
+      subjects: QB_EDITAL.subjects, today, tasks: QB_PLAN.tasks, nexoTopics,
+    });
+    const diagnostico = diagnosticarMomentoEstudo({
+      topicos, erros, cartoes, tasks: QB_PLAN.tasks, today, horas: QB_PLAN.hours, prioridades,
+    });
+    return { payload, topicos, erros, cartoes, prioridades, diagnostico };
+  }, [records, QB_DATA.questions, QB_DATA.questionBank, QB_DATA.mindMaps, QB_DATA.flashcards, QB_EDITAL.subjects, QB_PLAN.tasks, QB_PLAN.hours, today, podeNexo]);
+
+  const iniciarAcaoPrioridade = p => {
+    if (!p?.acao) return;
+    const { tipo, subjectId, topicId, questionIds } = p.acao;
+    onClose();
+    if (tipo === 'nexo') {
+      const shortcut = nexoShortcutFor(topicId, QB_DATA.mindMaps.some(map => map.topicId === topicId));
+      if (podeNexo && shortcut) openArchitect({ subjectId, topicId, origin: 'Navegador', visualLabEntry: shortcut.visualLabEntry }, 'visual-lab');
+    } else if (tipo === 'mapa') {
+      dispatch({ action: 'mindmap', subjectId, topicId }, 'performance');
+    } else {
+      go('questions', { subjectId, topicId, questionIds, filter: 'unseen' });
+    }
+  };
+
+  const contexto = () => {
+    const { topicos, erros, cartoes, prioridades } = analiseViva;
+    const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, cartoes });
+    const prioridadesCalculadas = prioridades.map(({ topicId, titulo, materia, tipo, motivo, evidencias, orientacao, acao, medicao }) => ({
+      topicId, titulo, materia, tipo, motivo, evidencias,
+      metodoEstudo: orientacao?.estudo?.metodo || null,
+      acaoProva: orientacao?.prova?.acao || null,
+      medicao, acao: acao.tipo,
     }));
     return { ...resumo, prioridadesCalculadas };
+  };
+
+  const abrirCartaoHoras = () => {
+    setMsgs(m => [...m, { role: 'tutor', text: 'Escolha as horas de estudo de cada dia. Só salvo quando você clicar em Salvar horas.', horas: { hours: Array.from({ length: 7 }, (_, i) => Number(QB_PLAN.hours?.[i]) || 0), estado: 'pendente' } }]);
+  };
+
+  const abrirPreviaPlano = () => {
+    const { prioridades } = analiseViva;
+    if (!prioridades.length) {
+      setMsgs(m => [...m, { role: 'tutor', text: 'Ainda não há prioridades com sinal acionável ou questões novas disponíveis para agendar.' }]);
+      return;
+    }
+    const plano = montarPlanoNavegador({ prioridades, tasks: QB_PLAN.tasks, archivedTasks: QB_PLAN.archivedTasks, hours: QB_PLAN.hours, today });
+    const temHoras = Array.isArray(QB_PLAN.hours) && QB_PLAN.hours.some(h => Number(h) > 0);
+    const textoPlano = plano.propostas.length
+      ? 'Distribuí as prioridades atuais no seu tempo livre (exercício, revisão e resumo em dias separados), sem alterar suas metas existentes. Revise e confirme abaixo:'
+      : !temHoras
+        ? 'Você ainda não definiu suas horas disponíveis na semana. Configure suas horas para eu encaixar as metas.'
+        : 'Nenhuma nova etapa coube no calendário atual sem mexer nas metas existentes.';
+    setMsgs(m => [...m, { role: 'tutor', text: textoPlano, plano: { ...plano, temHoras, estado: 'pendente' } }]);
   };
 
   const enviar = async mensagem => {
@@ -175,13 +166,18 @@ function Painel({ onClose, onOpenPrioridades }) {
     const anteriores = msgs;
     setMsgs([...anteriores, { role: 'user', text: t }]);
     if (/\bhoras?\b/i.test(t) && /(defin|configur|escolh|mud|ajust|alter|quant|dispon)/i.test(t)) {
-      setMsgs(m => [...m, { role: 'tutor', text: 'Escolha as horas de estudo de cada dia. Só salvo quando você clicar em Salvar horas.', horas: { hours: Array.from({ length: 7 }, (_, i) => Number(QB_PLAN.hours?.[i]) || 0), estado: 'pendente' } }]);
+      abrirCartaoHoras();
       setBusy(false);
       return;
     }
     if (pedidoDeAtrasadas(t) || t === 'Ver metas atrasadas') {
       const a = atrasadasParaConfirmar(QB_PLAN.tasks);
       setMsgs(m => [...m, { role: 'tutor', text: a.itens.length ? 'Estas são as metas atrasadas. Confirme abaixo se já foram cumpridas; eu não altero nada antes disso.' : 'Não há metas atrasadas no momento.', atrasadas: { ...a, estado: 'pendente' } }]);
+      setBusy(false);
+      return;
+    }
+    if (pedidoDePlano(t) || t === 'Montar plano no tempo livre') {
+      abrirPreviaPlano();
       setBusy(false);
       return;
     }
@@ -247,6 +243,39 @@ function Painel({ onClose, onOpenPrioridades }) {
     } catch { setErro('Não foi possível desfazer agora.'); }
     finally { setBusy(false); }
   };
+  const mudarPlano = (i, estado, extra = {}) => setMsgs(m => m.map((x, j) => (j === i ? { ...x, plano: { ...x.plano, estado, ...extra } } : x)));
+  const confirmarPlano = async i => {
+    const planoMsg = msgs[i]?.plano;
+    if (!planoMsg?.propostas?.length) return;
+    setBusy(true); setErro('');
+    try {
+      const ts = new Date().toISOString();
+      for (const p of planoMsg.propostas) {
+        await save('planejamento', p.id, registroMetaPrioridade(p, ts));
+      }
+      mudarPlano(i, 'confirmada');
+    } catch {
+      setErro('Não foi possível salvar o plano no Base44. Tente novamente.');
+    } finally { setBusy(false); }
+  };
+  const desfazerPlano = async i => {
+    const planoMsg = msgs[i]?.plano;
+    if (!planoMsg?.propostas?.length) return;
+    setBusy(true); setErro('');
+    try {
+      const ts = new Date().toISOString();
+      for (const p of planoMsg.propostas) {
+        const task = QB_PLAN.tasks.find(t => t.id === p.id);
+        if (task && podeAlterarTarefa(task)) await save('planejamento', p.id, { ...task.raw, arquivadaEm: ts, atualizadoEm: ts });
+      }
+      mudarPlano(i, 'desfeita');
+    } catch {
+      setErro('Não foi possível desfazer o plano agora.');
+    } finally { setBusy(false); }
+  };
+
+  const { diagnostico } = analiseViva;
+  const prioPrincipal = diagnostico.principal;
 
   return (
     <div role="dialog" aria-label="O Navegador — planejamento em conversa" data-qb-navegador-planner className="qb-panel qb-panel--ornate qb-navegador-planner"
@@ -255,13 +284,65 @@ function Painel({ onClose, onOpenPrioridades }) {
         <span className="qb-navegador-emblem"><Bussola /></span>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div ref={titleRef} id={titleId} tabIndex={-1} style={{ font: '600 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>O Navegador</div>
-          <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Desempenho e prioridades de estudo</div>
+          <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Direção cognitiva e prioridades de estudo</div>
         </div>
         <button type="button" className="qb-iconbtn" aria-label="Fechar o Navegador" onClick={onClose}><Icon name="x" size={16} /></button>
       </header>
       <div style={{ flex: 1, minHeight: 0, overflowY: 'auto', padding: 12, display: 'grid', gap: 10, alignContent: 'start' }} aria-live="polite">
+        <section aria-label="Direção imediata" style={{ border: '1px solid var(--border)', borderRadius: 12, padding: 10, background: 'var(--surface-sunken)', display: 'grid', gap: 8 }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+            <span className="qb-overline" style={{ color: 'var(--text-accent)' }}>
+              {prioPrincipal ? `${NOMES_PRIORIDADE[prioPrincipal.tipo] || 'Prioridade'} · ${prioPrincipal.materia}` : 'Bússola de estudo'}
+            </span>
+            {diagnostico.causaGlobal && (
+              <span style={{ font: '500 11px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>
+                Foco cognitivo: {diagnostico.causaGlobal.nome}
+              </span>
+            )}
+          </div>
+          {prioPrincipal ? (
+            <>
+              <div style={{ font: '600 14px/1.3 var(--font-heading)', color: 'var(--text-primary)' }}>{prioPrincipal.titulo}</div>
+              <div style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>
+                {prioPrincipal.motivo}
+                {prioPrincipal.orientacao?.estudo?.titulo ? ` · ${prioPrincipal.orientacao.estudo.titulo}.` : ''}
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                <Button size="sm" icon={prioPrincipal.acao.tipo === 'questoes' ? 'target' : 'network'} onClick={() => iniciarAcaoPrioridade(prioPrincipal)}>
+                  {prioPrincipal.acao.tipo === 'nexo' ? 'Abrir prática NEXO' : prioPrincipal.acao.tipo === 'mapa' ? 'Abrir mapa' : `Iniciar questões novas (${prioPrincipal.acao.questionIds.length})`}
+                </Button>
+                <Button size="sm" variant="secondary" icon="calendar-days" disabled={busy} onClick={() => enviar('Montar plano no tempo livre')}>
+                  Agendar no tempo livre
+                </Button>
+              </div>
+            </>
+          ) : (
+            <div style={{ font: '400 13px/1.45 var(--font-body)', color: 'var(--text-secondary)' }}>
+              Resolva questões inéditas para calibrar suas prioridades estatísticas, ou consulte seu histórico no painel completo.
+            </div>
+          )}
+          {(diagnostico.atrasadasCount > 0 || diagnostico.cartoesAtrasados > 0 || diagnostico.certezaErros > 0) && (
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, paddingTop: 4, borderTop: '1px solid var(--divider)' }}>
+              {diagnostico.atrasadasCount > 0 && (
+                <button type="button" className="qb-chip" onClick={() => enviar('Ver metas atrasadas')}>
+                  <Icon name="clock" size={13} />{diagnostico.atrasadasCount} {diagnostico.atrasadasCount === 1 ? 'meta atrasada' : 'metas atrasadas'}
+                </button>
+              )}
+              {diagnostico.cartoesAtrasados > 0 && (
+                <button type="button" className="qb-chip" onClick={() => { onClose(); go('flashcards'); }}>
+                  <Icon name="layers" size={13} />{diagnostico.cartoesAtrasados} {diagnostico.cartoesAtrasados === 1 ? 'cartão atrasado' : 'cartões atrasados'}
+                </button>
+              )}
+              {diagnostico.certezaErros > 0 && (
+                <button type="button" className="qb-chip" onClick={() => enviar('Onde estou errando com alta certeza e como corrigir?')}>
+                  <Icon name="triangle-alert" size={13} />{diagnostico.certezaErros} {diagnostico.certezaErros === 1 ? 'erro com certeza' : 'erros com certeza'}
+                </button>
+              )}
+            </div>
+          )}
+        </section>
         {!msgs.length && <p style={{ margin: 0, font: '400 13px/1.5 var(--font-body)', color: 'var(--text-secondary)' }}>
-          Eu explico por que um assunto aparece como prioridade e como acompanhar sua evolução. Você não precisa conversar comigo para montar ou iniciar um plano.
+          Eu cruzo taxa de erro, intervalo de Wilson, causa dos seus erros e retenção em cartões para apontar a próxima ação de maior ganho líquido.
         </p>}
         {msgs.map((m, i) => (
           <div key={i} style={{ display: 'grid', gap: 8, justifyItems: m.role === 'user' ? 'end' : 'start' }}>
@@ -270,6 +351,7 @@ function Painel({ onClose, onOpenPrioridades }) {
               border: m.role === 'user' ? 'none' : '1px solid var(--divider)' }}>{m.text}</div>
             {m.horas && <CartaoHoras grupo={m.horas} busy={busy} onSalvar={h => salvarHoras(i, h)} onCancelar={() => setMsgs(x => x.map((y, j) => (j === i ? { ...y, horas: { ...y.horas, estado: 'cancelada' } } : y)))} />}
             {m.atrasadas && <CartaoAtrasadas grupo={m.atrasadas} busy={busy} onConfirmar={() => concluirAtrasadas(i)} onCancelar={() => mudarAtrasadas(i, 'cancelada')} onDesfazer={() => desfazerAtrasadas(i)} />}
+            {m.plano && <CartaoPlanoPrioridades plano={m.plano} busy={busy} onConfirmar={() => confirmarPlano(i)} onCancelar={() => mudarPlano(i, 'cancelada')} onDesfazer={() => desfazerPlano(i)} onPedirHoras={() => { mudarPlano(i, 'cancelada'); abrirCartaoHoras(); }} />}
             {m.grupo && <CartaoProposta grupo={m.grupo} busy={busy} onDesfazer={() => desfazer(i)} />}
           </div>
         ))}

@@ -143,3 +143,45 @@ test('quando o aplicativo calcula as prioridades, chat explica e descarta propos
     resposta: 'Acesse o painel.', propostas: [],
   });
 });
+
+import { diagnosticarMomentoEstudo, pedidoDePlano, resumoParaPlanner } from '../src/lib/navegador-planner.js';
+
+test('diagnóstico cognitivo e resumo integram causas de erro, cartões atrasados e capacidade da agenda', () => {
+  assert.equal(pedidoDePlano('Montar plano no tempo livre'), true);
+  assert.equal(pedidoDePlano('quero agendar minhas revisões na semana'), true);
+  assert.equal(pedidoDePlano('qual minha nota líquida?'), false);
+
+  const topicos = {
+    geral: { validas: 20, acerto: 0.65, certezaN: 8, certezaErros: 3, causas: { recuperacao: 4, compreensao: 1, interferencia: 0, leitura: 0 } },
+    calibracao: [{ nivel: 3, n: 8, acerto: 0.625, amostraPequena: true }],
+    topicos: [{ topico: 'da-1', validas: 10, acerto: 0.4, intervaloAcerto: { low: 0.17, high: 0.69 }, E: 6, certezaErros: 3, causaDominante: 'recuperacao', sinal: 'fraco' }],
+  };
+  const erros = {
+    de: '2026-11-20', ate: '2026-11-26', totalErros: 6,
+    pareto: [{ topico: 'da-1', erros: 6, certeza: 3, acumulada: 1 }],
+    foco: ['da-1'],
+    recuperacao: { diasMinimos: 2, errosComRetorno: 2, taxa: 0.5 },
+    meta: { alvo: 0.8, acertoFoco: 0.4, nFoco: 10 },
+    mitigacao: [],
+  };
+  const cartoes = { atrasados: 4, revisoesValidas: 15, principal: { taxa: 0.8, amostraSuficiente: false }, lapsosRepetidos: [{ topico: 'da-1', lapsos: 2 }] };
+  const tasks = [{ id: 't1', status: 'late', auto: false, date: '2026-11-25', title: 'T1', minutes: 30, raw: {} }];
+
+  const resumo = resumoParaPlanner({ topicos, erros, tasks, today, subjects, horas, cartoes });
+  assert.equal(resumo.geral.causaPrincipal, 'recuperacao');
+  assert.equal(resumo.assuntosComSinal[0].metodoRecomendado, 'flashcards');
+  assert.equal(resumo.assuntosComSinal[0].acaoProva, 'branco');
+  assert.equal(resumo.cartoes.atrasados, 4);
+  assert.equal(resumo.agendaResumo.atrasadasManuais, 1);
+
+  const diag = diagnosticarMomentoEstudo({
+    topicos, erros, cartoes, tasks, today, horas,
+    prioridades: [{ topicId: 'da-1', titulo: 'Atos', materia: 'Direito Administrativo', tipo: 'recuperacao' }],
+  });
+  assert.equal(diag.principal.topicId, 'da-1');
+  assert.equal(diag.causaGlobal.codigo, 'recuperacao');
+  assert.equal(diag.atrasadasCount, 1);
+  assert.equal(diag.cartoesAtrasados, 4);
+  assert.equal(diag.certezaErros, 3);
+  assert.ok(diag.minutosLivres7d > 0);
+});

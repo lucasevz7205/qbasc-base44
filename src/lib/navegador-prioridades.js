@@ -1,4 +1,5 @@
 import { analiseErros, janelaDe, MIN_RESPOSTAS_TOPICO, navegadorTopicos, wilson } from './navegador.js';
+import { orientacaoEstudo, orientacaoProva } from './navegador-orientacao.js';
 import { DATA_PROVA, ORIGEM_NAVEGADOR } from './navegador-planner.js';
 import { distinctRoundQuestions, pickQuestionRound } from './study-session-rules.js';
 
@@ -134,10 +135,14 @@ export function calcularPrioridadesNavegador({
       const motivo = !suficiente ? `Amostra pequena: ${n}/${MIN_RESPOSTAS_TOPICO} respostas válidas. Faça questões nunca tentadas para diagnosticar.`
         : persistente ? (acaoRevisao ? 'Revise o conceito antes de medir novamente em questões que você nunca tentou.' : 'Não há mapa ou NEXO disponível: faça questões novas para localizar o erro.')
           : 'O assunto está no Pareto e tem erros em itens distintos. Reforce em questões novas.';
+      const orientacao = statsDoTopico ? { prova: orientacaoProva(statsDoTopico), estudo: orientacaoEstudo(statsDoTopico) } : null;
       candidatos.push({
         topicId: t.id, subjectId: materia.id, titulo: t.title || t.titulo || t.id, materia: materia.name, tipo, score, motivo,
         acao: acaoPara(tipoAcao, ids), treino: lista.length ? acaoPara('questoes', ids) : null, revisao: acaoRevisao,
+        orientacao,
         evidencias: { n, erros: e, taxaErro, certeza, totalCerteza: statsDoTopico?.certezaN ?? 0, suficiente,
+          causaDominante: statsDoTopico?.causaDominante ?? null,
+          intervaloAcerto: statsDoTopico?.intervaloAcerto ?? null,
           janela: { de: analise.de, ate: analise.ate },
           pareto: { de: erros.de, ate: erros.ate, foco: emFoco, erros: p?.erros ?? 0, totalErros: erros.totalErros }, incidencia },
       });

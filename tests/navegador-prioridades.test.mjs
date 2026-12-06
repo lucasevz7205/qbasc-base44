@@ -23,6 +23,8 @@ test('40/200 volume cannot outrank 9/14 with seven confident errors; 2/2 is diag
   assert.deepEqual(result.map(p => p.tipo), ['recuperacao', 'reforco', 'diagnostico']);
   assert.equal(result[0].acao.tipo, 'mapa');
   assert.equal(result[0].evidencias.certeza, 7);
+  assert.equal(result[0].orientacao.prova.acao, 'branco');
+  assert.ok(result[0].evidencias.intervaloAcerto.high < 0.7);
   assert.equal(result[1].evidencias.pareto.erros, 40);
   assert.equal(result[2].evidencias.suficiente, false);
   assert.equal(result[2].acao.questionIds.length, 8);
