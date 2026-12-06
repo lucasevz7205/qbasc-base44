@@ -53,7 +53,7 @@ export default function StudyTimeMetric({ data, from, to = from }) {
     const day = days.get(row.date) ?? [];
     day.push(row);
     days.set(row.date, day);
-    for (const [kind] of byActivity) totals[kind] += row.time[kind];
+    for (const [kind] of byActivity) totals[kind] += row.time[kind] || 0;
   }
   const total = formatStudyTime(studyTimeTotal(totals));
   const count = new Set(rows.map(row => row.sessionId)).size;

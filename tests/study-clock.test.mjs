@@ -63,3 +63,13 @@ test('a stale or retried snapshot does not add or erase time', () => {
   const latest = studyClockRecords(state, 8000);
   assert.deepEqual(mergeStudyClockRecords(latest, early, latest), latest);
 });
+
+test('o Laboratório NEXO conta tempo próprio e registros antigos sem o campo continuam válidos', () => {
+  let state = open(initialStudyClock, 0, 'nexo');
+  state = action(state, 6000, { type: 'finish' });
+  const [record] = studyClockRecords(state, 9000);
+  assert.equal(record.time.nexo, 6000);
+  const legacy = { ...record, time: { questions: 1000, flashcards: 0, maps: 0, tutor: 0 } };
+  const [merged] = mergeStudyClockRecords(legacy, record);
+  assert.deepEqual(merged.time, { questions: 1000, flashcards: 0, maps: 0, tutor: 0, nexo: 6000 });
+});

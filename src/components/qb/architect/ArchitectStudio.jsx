@@ -48,7 +48,7 @@ export default function ArchitectStudio({ open = true, mode = 'modal', onClose, 
   const tools = personal ? available.filter(item => item.id !== 'cornell') : available;
   const requestedTool = toolProp || toolState;
   const tool = clockOnly ? 'study-clock' : tools.some(item => item.id === requestedTool) ? requestedTool : 'socratico';
-  useStudyActivity('tutor', open && !['study-clock','visual-lab'].includes(tool) ? mode : null);
+  useStudyActivity(tool === 'visual-lab' ? 'nexo' : 'tutor', open && tool !== 'study-clock' ? mode : null);
   const setTool = t => { setToolState(t); onToolChange && onToolChange(t); };
   React.useEffect(() => {
     if (!open || mode === 'inline') return;

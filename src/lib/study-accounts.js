@@ -387,7 +387,7 @@ const clockRecord = z.object({
   sessionId: z.uuid(),
   date: z.iso.date(),
   startedAt: z.number().int().positive().max(253402300799999),
-  time: z.object(Object.fromEntries(Object.keys(STUDY_ACTIVITIES).map(kind => [kind, clockTime]))).strict(),
+  time: z.object(Object.fromEntries(Object.keys(STUDY_ACTIVITIES).map(kind => [kind, clockTime.default(0)]))).strict(),
 }).strict().refine(row => row.id === row.sessionId + ':' + row.date && studyTimeTotal(row.time) > 0);
 
 async function studyClockAccess(context) {

@@ -31,7 +31,7 @@ export function StudyClockProvider({ children, onOpen, accountId }) {
     const token = Symbol(activity.kind);
     const refresh = () => {
       const entries = [...activities.current.values()];
-      const active = entries.findLast(entry => entry.kind === 'tutor') || entries.at(-1) || null;
+      const active = entries.findLast(entry => entry.kind === 'tutor' || entry.kind === 'nexo') || entries.at(-1) || null;
       if (stateRef.current.activity !== active) send({ type: 'activity', activity: active });
     };
     activities.current.set(token, activity);

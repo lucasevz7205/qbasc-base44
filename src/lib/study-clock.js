@@ -5,6 +5,7 @@ export const STUDY_ACTIVITIES = {
   flashcards: 'Flashcards',
   maps: 'Mapas mentais',
   tutor: 'Tutor',
+  nexo: 'Laboratório NEXO',
 };
 
 const emptySession = {
@@ -100,7 +101,7 @@ export function studyTimeTotal(time) {
 
 // Each update is cumulative for this session and day. Retrying it cannot add time twice.
 export function mergeStudyClockRecord(before, next) {
-  const time = Object.fromEntries(Object.keys(STUDY_ACTIVITIES).map(kind => [kind, Math.max(before.time[kind], next.time[kind])]));
+  const time = Object.fromEntries(Object.keys(STUDY_ACTIVITIES).map(kind => [kind, Math.max(before.time[kind] || 0, next.time[kind] || 0)]));
   return { ...next, time };
 }
 
