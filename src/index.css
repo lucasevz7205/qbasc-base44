@@ -1394,7 +1394,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (any-pointer: coarse) { .qb-plan-task-wrap--movable { --qb-plan-grip-height: 44px; } }
 body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 
-/* Cor por tipo de meta: Estudo (azul), Revisão (violeta) e Exercícios (magenta). Ficam fora de verde, vermelho e âmbar,
+/* Cor por tipo de meta: Estudo (azul), Revisão (violeta), Exercícios (magenta) e Prática NEXO (lima). Ficam fora de verde, vermelho e âmbar,
    que já dizem a força no assunto. O ícone e o rótulo repetem a informação: a cor nunca vai sozinha. */
 :root { --task-estudo: #7FBCF2; --task-revisao: #B7A2F5; --task-exercicios: #F08FC0; --task-pratica: #C6D86C; }
 [data-qb-theme="light"] { --task-estudo: #1F5E96; --task-revisao: #6A3FB0; --task-exercicios: #9C2665; --task-pratica: #485A0E; }
