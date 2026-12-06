@@ -26,10 +26,10 @@ test('fila automática lê só o acervo ativo e reserva vagas de Pareto para que
     ],
     rodadas: [{
       modo: 'revisao-qbasc', fim: '2026-11-15',
-      itens: Array.from({ length: 68 }, (_, i) => ({ qid: 'retired-' + i })),
+      itens: Array.from({ length: 88 }, (_, i) => ({ qid: 'retired-' + i })),
     }],
   };
-  for (let i = 0; i < 68; i++) reviews['fc-retired-' + i] = { hist: [{ rev: true, em: '2026-11-15' }] };
+  for (let i = 0; i < 88; i++) reviews['fc-retired-' + i] = { hist: [{ rev: true, em: '2026-11-15' }] };
   const queue = buildDailyReviewQueue({ questionBank, questions: [...questionBank, outside], flashcards, reviews }, records, '2026-11-15');
   const counts = ids => Object.fromEntries(subjects.map(subject => [subject, ids.filter(id => id.startsWith(subject)).length]));
   for (const [collection, prefix] of [[queue.questions, ''], [queue.flashcards, 'fc-']]) {

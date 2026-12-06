@@ -131,7 +131,7 @@ test('fila limita revisões do dia, prioriza atrasos e erros, intercala tópicos
   const result = scheduledReviewQueues(data);
   assert.deepEqual(result.questions.ids, ['a', 'c', 'b']);
   assert.deepEqual(result.flashcards.ids, ['x', 'y']);
-  const rounds = [{ modo: 'revisao', inicio: today, itens: Array.from({ length: 79 }, (_, i) => ({ qid: 'p' + i })) }];
+  const rounds = [{ modo: 'revisao', inicio: today, itens: Array.from({ length: 99 }, (_, i) => ({ qid: 'p' + i })) }];
   const limited = scheduledReviewQueues({ ...data, rounds });
   assert.deepEqual(limited.questions, { ids: ['a'], due: 3, postponed: 2 });
   assert.deepEqual(scheduledReviewQueues({ ...data, topicId: 'da-2' }).flashcards.ids, []);
@@ -169,7 +169,7 @@ const due = (id, subjectId, topicId, response = {}) => ({
 test('prioriza Pareto nas vagas, intercala materias e assuntos e nao espalha itens fora do recorte', () => {
   const questions = ['da', 'cp', 'ti'].flatMap(subject =>
     Array.from({ length: 12 }, (_, i) => due(subject + i, subject, subject + '-' + (i % 3))));
-  const rounds = [{ modo: 'revisao-qbasc', fim: today, itens: Array.from({ length: 68 }, (_, i) => ({ qid: 'old-' + i })) }];
+  const rounds = [{ modo: 'revisao-qbasc', fim: today, itens: Array.from({ length: 88 }, (_, i) => ({ qid: 'old-' + i })) }];
   const base = { questions, rounds, today, flashcards: [], reviews: {} };
   const counts = ids => Object.fromEntries(['da', 'cp', 'ti'].map(key => [key, ids.filter(id => id.startsWith(key)).length]));
   const selected = scheduledReviewQueues({ ...base, focusSubjectIds: new Set(['ti']) }).questions.ids;
@@ -224,8 +224,8 @@ test('questões e cartões reservam a primeira passagem para todas as matérias 
   const flashcards = questions.map(q => ({ ...q, id: 'fc-' + q.id }));
   const reviews = Object.fromEntries(flashcards.map(c => [c.id, { ult: 'bom', prox: previousDay }]));
   const rounds = [{ modo: 'revisao-qbasc', fim: today,
-    itens: Array.from({ length: 74 }, (_, i) => ({ qid: 'old-' + i })) }];
-  for (let i = 0; i < 74; i++) reviews['fc-old-' + i] = { hist: [{ em: today, rev: true }] };
+    itens: Array.from({ length: 94 }, (_, i) => ({ qid: 'old-' + i })) }];
+  for (let i = 0; i < 94; i++) reviews['fc-old-' + i] = { hist: [{ em: today, rev: true }] };
   const result = scheduledReviewQueues({ questions, flashcards, reviews, rounds, today, focusSubjectIds: new Set(['ti']) });
   for (const [name, prefix] of [['questions', ''], ['flashcards', 'fc-']]) {
     const ids = result[name].ids.map(id => id.slice(prefix.length, prefix.length + 2));
@@ -235,12 +235,12 @@ test('questões e cartões reservam a primeira passagem para todas as matérias 
   }
 });
 
-test('a cota de 80 e o teto de 10 por matéria também valem para flashcards e deduplicam reapresentações', () => {
+test('a cota de 100 e o teto de 10 por matéria também valem para flashcards e deduplicam reapresentações', () => {
   const flashcards = Array.from({ length: 120 }, (_, i) => ({ id: 'fc-' + i, subjectId: 's' + i % 10, topicId: 't' + i }));
   const reviews = Object.fromEntries(flashcards.map(c => [c.id, { ult: 'bom', prox: previousDay }]));
   reviews['fc-0'].hist = Array.from({ length: 7 }, () => ({ em: today, rev: true }));
   const ids = scheduledReviewQueues({ questions: [], flashcards: [...flashcards, flashcards[1]], reviews, today }).flashcards.ids;
-  assert.equal(ids.length, 79);
+  assert.equal(ids.length, 99);
   assert.equal(ids.includes('fc-0'), false);
   const counts = Array.from({ length: 10 }, (_, i) => ids.filter(id => Number(id.slice(3)) % 10 === i).length);
   assert.ok(counts.every((n,i) => n + Number(i === 0) <= 10));

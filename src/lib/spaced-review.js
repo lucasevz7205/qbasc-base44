@@ -1,5 +1,5 @@
 export const REVIEW_INTERVALS = [1, 3, 7, 15, 30];
-export const DAILY_REVIEW_LIMIT = 80;
+export const DAILY_REVIEW_LIMIT = 100;
 export const DAILY_SUBJECT_REVIEW_LIMIT = 10;
 export const LEGACY_EXAM_DATE = '2027-01-17';
 
