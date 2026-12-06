@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { NEXO_TASK_TYPE, nexoPracticeContext, planTaskNexo } from '../src/lib/plan-task-nexo.js';
 import { planTaskTarget } from '../src/lib/plan-task-target.js';
 
-const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
+const read = path => readFileSync(path, 'utf8');
 
 test('meta do tipo prática é reconhecida e só ganha atalho quando o assunto tem prática no NEXO', () => {
   const task = { id: 't1', type: NEXO_TASK_TYPE, subjectId: 'lg' };
