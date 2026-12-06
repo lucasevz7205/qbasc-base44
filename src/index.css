@@ -785,6 +785,23 @@ button, input, select, textarea { font: inherit; color: inherit; }
   border-radius: 50%; border: 1px solid currentColor; font: 600 15px/1 var(--font-display); color: var(--qb-gold);
 }
 
+[data-qb-theme="light"] .qb-desktop-question :is(.qb-choice, .qb-seg__opt)[aria-pressed="true"]:not(:where(.qb-ink *)) {
+  background: var(--qb-gold-bright);
+  border-color: var(--qb-gold-bright);
+  color: hsl(var(--primary-foreground));
+  font-weight: 600;
+  box-shadow: none;
+}
+
+[data-qb-theme="light"] .qb-desktop-question :is(.qb-choice, .qb-seg__opt)[aria-pressed="true"]:focus-visible:not(:where(.qb-ink *)) {
+  outline: 2px solid var(--qb-gold-bright);
+  outline-offset: 2px;
+}
+
+[data-qb-theme="light"] .qb-desktop-question .qb-choice[aria-pressed="true"]:not(:where(.qb-ink *)) .qb-choice__key {
+  color: inherit;
+}
+
 .qb-navlink {
   display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px;
   border-radius: 10px; border: 0; background: transparent; color: var(--text-muted);
