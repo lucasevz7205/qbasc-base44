@@ -54,14 +54,14 @@ function CalendarTask({ task, selected, preview, onClick, item, dragging, showHa
     className={'qb-plan-task-wrap' + (showHandle ? ' qb-plan-task-wrap--movable' : '')} data-family={taskFamily(task.type)} data-dragging={dragging.isDragging || undefined}>
     {showHandle && <span {...handle} className="qb-plan-task-grip" aria-label={handle ? 'Mover meta: ' + task.title : undefined}
       data-unavailable={!handle || undefined} aria-hidden={!handle || undefined}
-      title={handle ? 'Arrastar para mudar o dia' : 'Finalize o ajuste atual para mover esta meta'}>
+      title={handle ? 'Arrastar para reordenar ou mudar o dia' : 'Finalize o ajuste atual para mover esta meta'}>
       <span className="qb-plan-task-grip__bar" aria-hidden="true" />
     </span>}
     <TaskCard task={task} compact selected={selected} preview={preview} strength={strength} onClick={onClick} />
   </div>;
 }
 
-export default function WeekCalendar({ days = [], today, selectedDate, onSelectDay, selectedTaskId, onSelectTask, previews = {}, maxVisible = 4, weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek = true, style, onMove, busy = false, formatDay, strengths }) {
+export default function WeekCalendar({ days = [], today, selectedDate, onSelectDay, selectedTaskId, onSelectTask, previews = {}, maxVisible = 4, weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek = true, style, onMove, busy = false, formatDay, strengths, onReorder }) {
   const [openDays, setOpenDays] = React.useState([]);
   const [shortDesktop, setShortDesktop] = React.useState(false);
   React.useEffect(() => {
@@ -72,10 +72,17 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
     return () => media.removeEventListener('change', update);
   }, []);
   const previewCount = shortDesktop ? 0 : maxVisible;
+  function visibleTasks(day) {
+    if (openDays.includes(day.date)) return day.tasks;
+    const visible = day.tasks.slice(0, previewCount);
+    const selected = day.tasks.findIndex(task => task.id === selectedTaskId);
+    if (previewCount && selected >= previewCount) visible[visible.length - 1] = day.tasks[selected];
+    return visible;
+  }
   return (
     <section aria-label="Calendário semanal" style={{ display: 'flex', flexDirection: 'column', gap: 12, ...style }}>
       <CalendarNavigation {...{ weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek }} />
-      <small style={{ color: 'var(--text-secondary)' }}>Segure a alça e arraste a meta para outro dia, ou selecione a meta e use “Mudar dia”. Metas concluídas e revisões automáticas não se movem.</small>
+      <small style={{ color: 'var(--text-secondary)' }}>Arraste pela alça para reordenar no dia ou mudar a data. Em “Editar cronograma”, use Subir e Descer para ordenar sem alterar horários. Metas concluídas e revisões automáticas mantêm a data.</small>
       <PlanLegend />
       <DragDropContext enableDefaultSensors={false} sensors={CALENDAR_SENSORS} dragHandleUsageInstructions="Use espaço para pegar ou soltar a meta, setas para mover e Escape para cancelar."
         onDragStart={(_, { announce }) => announce('Meta selecionada para mover.')}
@@ -83,7 +90,15 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
           if (destination) announce('Destino: ' + (formatDay?.(destination.droppableId) || destination.droppableId));
         }}
         onDragEnd={({ draggableId, source, destination }, { announce }) => {
-          if (!destination || source.droppableId === destination.droppableId || busy) { announce('Data mantida.'); return; }
+          if (!destination || busy) { announce('Posição mantida.'); return; }
+          if (source.droppableId === destination.droppableId) {
+            const day = days.find(item => item.date === source.droppableId);
+            const target = day && visibleTasks(day)[destination.index];
+            if (!target || target.id === draggableId) { announce('Posição mantida.'); return; }
+            announce('Salvando a ordem das atividades.');
+            void onReorder?.(day.date, draggableId, target.id);
+            return;
+          }
           announce('Salvando a nova data.');
           void onMove?.(draggableId, destination.droppableId, source.droppableId);
         }}>
@@ -92,11 +107,7 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
             const done = d.tasks.filter(t => t.status === 'done').length;
             const mins = d.tasks.reduce((a, t) => a + t.minutes, 0);
             const open = openDays.includes(d.date);
-            const selectedIndex = d.tasks.findIndex(t => t.id === selectedTaskId);
-            let vis = open ? d.tasks : d.tasks.slice(0, previewCount);
-            if (!open && previewCount > 0 && selectedIndex >= previewCount) {
-              vis = [...vis.slice(0, -1), d.tasks[selectedIndex]];
-            }
+            const vis = visibleTasks(d);
             const isToday = d.date === today, isSel = d.date === selectedDate;
             return (
               <Droppable key={d.date} droppableId={d.date} isDropDisabled={busy || !onMove}>

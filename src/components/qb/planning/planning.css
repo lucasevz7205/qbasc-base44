@@ -188,3 +188,38 @@
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   }
 }
+
+.qb-plan-order {
+  list-style: decimal;
+  padding-inline-start: 2rem;
+}
+
+.qb-plan-order li {
+  padding: 8px 4px;
+  border-bottom: var(--border-hairline);
+  overflow-wrap: anywhere;
+}
+
+.qb-plan-order-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+
+.qb-plan-order-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-block: 2px;
+}
+
+.qb-plan-order-actions button {
+  min-height: 44px;
+}
+
+.qb-plan-order-actions [aria-disabled="true"] {
+  opacity: .55;
+  cursor: default;
+}

@@ -6,6 +6,7 @@ import {parseImport,importResult} from './map-import.js';
 import { applyEditorialOverlays } from '@/lib/editorial-overrides';
 import { indexQuestionMechanisms, resolveQuestionTrap } from '@/lib/question-feedback';
 import { dailyQuestionPerformance } from '@/lib/daily-question-performance';
+import { applyDayOrders } from '@/lib/plan-day-order';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
 import { DC_8_2_REVISAO } from '@/lib/kits/dc-8-2';
 import { loadCentralKits } from '@/lib/kits/central-kits';
@@ -299,7 +300,8 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   }).sort((a,b)=>a.date.localeCompare(b.date));
   const tasks = allTasks.filter(task => !task.raw.arquivadaEm);
   const archivedTasks = allTasks.filter(task => task.raw.arquivadaEm);
-  for(const o of [-1,0,1]) weeks[o]=tasks.filter(x=>x.date>=weekStart(o)&&x.date<=shift(weekStart(o),6));
+  const displayTasks = applyDayOrders(tasks, planning);
+  for(const o of [-1,0,1]) weeks[o]=displayTasks.filter(x=>x.date>=weekStart(o)&&x.date<=shift(weekStart(o),6));
   const { days: dates, attemptsByDay, roundsByDay, review } = dailyQuestionPerformance({
     answers, questions: rawQuestions, rounds: source('rodadas'), day,
   });

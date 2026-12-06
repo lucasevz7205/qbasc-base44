@@ -1,12 +1,14 @@
 import React from 'react';
+import { movablePlanTask } from '@/lib/plan-task-target';
 import { Button } from '@/components/qb/core/Button';
 import { TASK_TYPES } from '@/components/qb/planning/TaskCard';
 
 const field = { display: 'grid', gap: 5, minWidth: 0 };
 const row = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 };
 
-export function WeeklyPlanEditor({ days, date, onDayChange, formatDay, editable, archived, subjects, busy, onSave, onArchive }) {
+export function WeeklyPlanEditor({ days, date, onDayChange, formatDay, dayTasks, onReorder, archived, subjects, busy, onSave, onArchive }) {
   const [selection, setSelection] = React.useState('');
+  const editable = dayTasks.filter(movablePlanTask);
   const selected = editable.find(task => task.id === selection);
   return <>
     <div className="qb-plan-pickers">
@@ -22,6 +24,21 @@ export function WeeklyPlanEditor({ days, date, onDayChange, formatDay, editable,
         </select>
       </label>
     </div>
+    {dayTasks.length > 1 && <details className="qb-plan-disclosure">
+      <summary>Ordem das atividades ({dayTasks.length})</summary>
+      <p>A ordem é salva a cada movimento. Os horários continuam os mesmos.</p>
+      <ol className="qb-plan-order">
+        {dayTasks.map((task, index) => <li key={task.id} value={index + 1}><div className="qb-plan-order-row">
+          <span>{task.title}{task.raw?.horario && <time> · {task.raw.horario}</time>}{task.status === 'done' && ' · Concluída'}{task.auto && ' · Revisão automática'}</span>
+          <div className="qb-plan-order-actions">
+            <Button size="sm" variant="secondary" icon="chevron-up" aria-label={'Subir ' + task.title}
+              aria-disabled={busy || index === 0} onClick={() => { if (!busy && index > 0) onReorder(date, task.id, dayTasks[index - 1].id); }}>Subir</Button>
+            <Button size="sm" variant="secondary" icon="chevron-down" aria-label={'Descer ' + task.title}
+              aria-disabled={busy || index === dayTasks.length - 1} onClick={() => { if (!busy && index < dayTasks.length - 1) onReorder(date, task.id, dayTasks[index + 1].id); }}>Descer</Button>
+          </div>
+        </div></li>)}
+      </ol>
+    </details>}
     <TaskForm key={date + ':' + (selected?.id || 'new')} task={selected} date={date} days={days} formatDay={formatDay}
       subjects={subjects} busy={busy} onSave={async fields => {
         const saved = await onSave(selected, fields);

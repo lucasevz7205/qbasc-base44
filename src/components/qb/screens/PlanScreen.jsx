@@ -11,6 +11,7 @@ import { RescheduleActions } from '@/components/qb/planning/RescheduleActions';
 import { CycleConfigurator } from '@/components/qb/planning/CycleConfigurator';
 import { HorasPorDia } from '@/components/qb/planning/HorasPorDia';
 import { WeeklyPlanEditor } from '@/components/qb/planning/WeeklyPlanEditor';
+import { dayOrderId, moveWithinDay } from '@/lib/plan-day-order';
 import { PLAN_SETTINGS_ID, advanceCycle, planSettings, taskRecord } from '@/lib/plan-settings';
 import { movablePlanTask, planTaskTarget } from '@/lib/plan-task-target';
 import { describeStrength, planTaskStrengths } from '@/lib/plan-task-strength';
@@ -33,6 +34,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const [qty, setQty] = React.useState(3);
   const [preview, setPreview] = React.useState(null);
   const [undo, setUndo] = React.useState(null);
+  const [orderMessage, setOrderMessage] = React.useState('');
   const [moveDate, setMoveDate] = React.useState('');
   const [editor, setEditor] = React.useState(null);
   const [draft, setDraft] = React.useState(null);
@@ -44,7 +46,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
 
   const dl = iso => { const d = new Date(iso + 'T12:00:00Z'); return WDL[d.getUTCDay()] + ' ' + M.fmtDate(iso); };
   const start = P.weekStart(offset), end = P.addDays(start, 6);
-  const days = Array.from({ length: 7 }, (_, i) => { const date = P.addDays(start, i); const ts = tasks.filter(t => t.date === date); return { date, weekday: P.weekday[i], dayNum: +date.slice(8), tasks: ts, autoReviews: ts.filter(t => t.auto).length }; });
+  const days = Array.from({ length: 7 }, (_, i) => { const date = P.addDays(start, i); const ts = P.weeks[offset].filter(t => t.date === date); return { date, weekday: P.weekday[i], dayNum: +date.slice(8), tasks: ts, autoReviews: ts.filter(t => t.auto).length }; });
   const movable = movablePlanTask;
   const editorDate = selDate >= start && selDate <= end ? selDate : start;
   const nextBlock = P.cycle.find(block => block.subjectId === P.currentSubjectId);
@@ -133,6 +135,18 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
     });
     if (await updateTasks(changes)) setUndo(null);
   };
+  const reorderTask = (date, id, targetId) => {
+    const day = days.find(item => item.date === date);
+    if (!day || preview) return;
+    const taskIds = moveWithinDay(day.tasks, id, targetId);
+    if (!taskIds) return;
+    return persist(async () => {
+      await save('planejamento', dayOrderId(date), { taskIds });
+      const task = day.tasks.find(item => item.id === id);
+      setOrderMessage(task.title + ' · posição ' + (taskIds.indexOf(id) + 1) + ' de ' + taskIds.length + '.');
+      return true;
+    });
+  };
   const moveTask = async (id, to, from) => {
     const task = tasks.find(t => t.id === id);
     if (!movable(task) || task.date !== from || task.date === to || !days.some(d => d.date === to)) return;
@@ -157,7 +171,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const td = M.dayStats(today);
   const last7 = QB_PERF.days.slice(-7).map(M.dayStats);
   const s7 = last7.reduce((a, d) => ({ c: a.c + d.correct, v: a.v + d.valid }), { c: 0, v: 0 });
-  const todayTasks = tasks.filter(t => t.date === P.today);
+  const todayTasks = P.weeks[0].filter(t => t.date === P.today);
   const tDone = todayTasks.filter(t => t.status === 'done').length;
   const sel = selTask && tasks.find(t => t.id === selTask);
   const studySubjects = QB_DATA.studySubjects?.length ? QB_DATA.studySubjects : QB_EDITAL.subjects;
@@ -224,6 +238,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
             items={[{ id: 'weekly', label: 'Cronograma semanal', icon: 'calendar-days' }, { id: 'cycle', label: 'Ciclo de estudos', icon: 'repeat' }]} /> : <Tabs label="Visualização do planejamento" value={tab} onChange={setTab} items={[{ id: 'hoje', label: 'Hoje', icon: 'calendar' }, { id: 'semana', label: 'Semana', icon: 'calendar-days' }, { id: 'ciclos', label: 'Ciclos', icon: 'repeat' }]} />}
           <Button ref={editorToggle} variant="secondary" icon={editor ? 'x' : 'pencil'} disabled={saving} aria-expanded={!!editor} aria-controls={editor ? 'qb-plan-editor' : undefined} onClick={() => editor ? closeEditor() : openEditor(tab === 'semana' ? 'weekly' : tab === 'ciclos' ? 'cycle' : P.mode)}>{editor ? 'Fechar editor' : 'Editar cronograma'}</Button>
         </div>} />
+      <span className="sr-only" role="status">{orderMessage}</span>
       {error && <p role="alert" style={{ color: 'var(--state-incorrect)' }}>{error}</p>}
       {editor ? <Panel as="section" ref={editorPanel} tabIndex={-1} aria-label="Editar planejamento" id="qb-plan-editor" padding={16} className="qb-plan-stack">
         {editor === 'weekly' ? <>
@@ -234,7 +249,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
           <div className="qb-plan-weekly-editor">
             <div className="qb-plan-stack">
               <WeeklyPlanEditor days={days} date={editorDate} onDayChange={setSelDate} formatDay={dl}
-                editable={tasks.filter(task => task.date === editorDate && movable(task))}
+                dayTasks={days.find(day => day.date === editorDate).tasks} onReorder={reorderTask}
                 archived={P.archivedTasks.filter(task => task.date === editorDate)}
                 subjects={[...new Set(QB_EDITAL.subjects.map(subject => subject.name))]}
                 busy={saving} onSave={saveActivity} onArchive={archiveActivity} />
@@ -318,7 +333,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
             {adjustments}
             {taskDetails}
             <Panel variant="glass" className="qb-plan-glass qb-plan-calendar-glass" padding={14}>
-              <WeekCalendar {...weekNavigation} maxVisible={2} days={days} today={P.today} selectedDate={selDate} onSelectDay={d => { setSelDate(d); setPreview(null); }} selectedTaskId={selTask} onSelectTask={pickTask} previews={previews} strengths={strengths} onMove={moveTask} busy={saving || !!preview} formatDay={dl} />
+              <WeekCalendar {...weekNavigation} maxVisible={2} days={days} today={P.today} selectedDate={selDate} onSelectDay={d => { setSelDate(d); setPreview(null); }} selectedTaskId={selTask} onSelectTask={pickTask} previews={previews} strengths={strengths} onMove={moveTask} onReorder={reorderTask} busy={saving || !!preview} formatDay={dl} />
             </Panel>
             <span style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-muted)' }}> Carga da semana: {Math.round(days.reduce((a, d) => a + d.tasks.reduce((x, t) => x + t.minutes, 0), 0) / 60)} h planejadas · {Math.round(days.reduce((a, d) => a + d.tasks.filter(t => t.status === 'done').reduce((x, t) => x + t.minutes, 0), 0) / 60)} h realizadas · {P.hours.reduce((a, b) => a + b, 0)} h disponíveis.</span>
           </div>
