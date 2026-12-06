@@ -38,6 +38,8 @@ import NexoTopicAssembly from './NexoTopicAssembly';
 import NexoModePicker from './NexoModePicker';
 import NexoBattery from './NexoBattery';
 import { BATTERY_ACTIVITIES, BATTERY_TASKS, recommendBattery } from '@/lib/nexo/batteries';
+import { annotateNexoCatalog, nexoAgenda, nexoTaskStatus, transferItems } from '@/lib/nexo/catalog-status';
+import NexoCatalogAgenda from './NexoCatalogAgenda';
 
 // As baterias entram depois das tarefas existentes; nenhum id anterior muda.
 const TASKS = [...PILOT_TASKS, ...REVISION_TASKS, ...BATTERY_TASKS];
@@ -113,7 +115,7 @@ function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBa
   </section>;
 }
 
-export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, context, subjects, syllabus, onOpenLp2, getLp2Targets, getLp2BoardNode }) {
+export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, context, subjects, syllabus, onOpenLp2, getLp2Targets, getLp2BoardNode, today, paretoTopics }) {
   const key = 'qbasc:' + PILOT_VERSION + ':' + accountId;
   const saved = React.useMemo(()=>studioResume.read(accountId),[accountId]);
   const savedTask = TASKS.find(t=>t.id===saved.pilotTask);
@@ -130,6 +132,14 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const setSelected = id => { setSelectedState(id); studioResume.write(accountId,{pilotTask:id,pilotItem:null}); };
   const [attempts, setAttempts] = React.useState(null);
   const [storageError, setStorageError] = React.useState('');
+  const statusByTask = React.useMemo(() => new Map(TASKS.flatMap(entry => {
+    const status = nexoTaskStatus(ACTIVITIES.find(item => item.modelId === entry.modelId), attempts, today);
+    return status ? [[entry.id, status]] : [];
+  })), [attempts, today]);
+  const annotated = React.useMemo(() => annotateNexoCatalog(catalog, statusByTask, paretoTopics),
+    [catalog, statusByTask, paretoTopics]);
+  const agenda = React.useMemo(() => nexoAgenda(annotated, statusByTask, paretoTopics),
+    [annotated, statusByTask, paretoTopics]);
   const [activeItem, setActiveItemState] = React.useState(()=>{
     return !entryTask && ALL_PILOT_ACTIVITIES.find(e=>e.modelId===initialTask.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
   });
@@ -148,7 +158,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const chosenTopic = catalog.topicByTask.get(currentActivity);
   const task = TASKS.find(entry=>entry.id===selected);
   const activity = ACTIVITIES.find(entry=>entry.modelId===task.modelId);
-  const { modelId, topicId, nodeId, items = [], revision, battery } = activity ?? {};
+  const { modelId, topicId, nodeId, revision, battery } = activity ?? {};
   const decision = showDirectProcurement ? {} : battery ? recommendBattery(activity, subjects) : activity
     ? recommend(task, activity) : { reason: 'A atividade antiga não tem um vínculo publicado.' };
   const model = decision.model;
@@ -224,17 +234,18 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     onSubmit={submit} onBack={()=>{setActiveItem(null);setPrediction(false);setRevisionRevealed(false);setReadingRevealed(false);}}/>;
 
   const rotatingRevision = Boolean(revision?.lesson?.boards?.length && (topicId === 'ti-5-2' || revision.rotateScenarios));
-  const [first, followUp] = rotatingRevision ? [] : items;
+  const { first, followUp } = transferItems(activity) ?? {};
   const due = dueDay(attempts?.[first?.id]);
   return <section className="nexo-exp nexo-pilot" aria-label="Piloto curado do NEXO">
     <header className="nexo-pilot-heading">
       <h2 ref={heading} tabIndex={-1}>Piloto curado do NEXO</h2>
     </header>
+    {!lp2Only && <NexoCatalogAgenda agenda={agenda} onChoose={chooseActivity} />}
     <div className="nexo-catalog-selectors" role="group" aria-label="Seleção de atividade visual">
-      {!lp2Only && <StudyTopicPicker label="Matéria e assunto" subjects={catalog.subjects} value={chosenTopic}
+      {!lp2Only && <StudyTopicPicker label="Matéria e assunto" subjects={annotated.subjects} value={chosenTopic}
         onSelect={chooseTopic} placeholder="Buscar por matéria, código, assunto ou atividade" />}
       <SelectField label={lp2Only ? 'Tópico de Português 2' : 'Tarefa de estudo'} value={currentActivity}
-        onChange={chooseActivity} options={catalog.topicById.get(chosenTopic)?.options ?? []} />
+        onChange={chooseActivity} options={annotated.topicById.get(chosenTopic)?.options ?? []} />
     </div>
     <div aria-label="Área da atividade visual" role="region" className="nexo-pilot-workspace">
     {showDirectProcurement ? <NexoDirectProcurement /> : <>

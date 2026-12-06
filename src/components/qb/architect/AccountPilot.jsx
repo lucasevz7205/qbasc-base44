@@ -30,6 +30,7 @@ import { recommendRf13Visual, rf13VisualTopic } from '@/lib/nexo/rf13-visual-com
 import { rfAsrBoardNode } from '@/lib/nexo/rf-asr-topics';
 import { verifiedTopicAssembly } from '@/lib/nexo/topic-assemblies';
 import NexoControlledPilot from './NexoControlledPilot';
+import { obterAnaliseNavegadorCache } from '@/lib/navegador-cache';
 import './nexo-experiments.css';
 const fmt=(v,d=0)=>v.toLocaleString('pt-BR',{maximumFractionDigits:d});
 const X=t=>48+584*t, Y=y=>120-82*y;
@@ -79,7 +80,13 @@ const pilotModels = [
   ...lgBoards.map(([id, board]) => ({ id, title: board.title })),
 ];
 export default function AccountPilot({accountId,subjects,context}) {
-  const { QB_DATA, QB_EDITAL } = useRealStudy();
+  const { QB_DATA, QB_EDITAL, QB_PLAN, records } = useRealStudy();
+  const today = QB_PLAN.today;
+  const paretoTopics = React.useMemo(() => {
+    const { erros } = obterAnaliseNavegadorCache({ records, questions: QB_DATA.questions,
+      flashcards: QB_DATA.flashcards, subjects: QB_EDITAL.subjects, today });
+    return erros?.focoDano?.length ? erros.focoDano : erros?.foco ?? [];
+  }, [records, QB_DATA.questions, QB_DATA.flashcards, QB_EDITAL.subjects, today]);
   const { go, setUi } = useQBStudy();
   const openLp2 = (view, target) => {
     if (!target) return;
@@ -96,7 +103,7 @@ export default function AccountPilot({accountId,subjects,context}) {
       ? revisionTaskId(context.topicId, rf13VisualTopic(context.nodeId, QB_DATA)) : undefined;
   return <NexoControlledPilot key={accountId + ':' + entryKey}
     accountId={accountId} context={{ ...context, initialTask }} subjects={QB_DATA.studySubjects ?? subjects}
-    syllabus={QB_EDITAL.subjects} onOpenLp2={openLp2}
+    syllabus={QB_EDITAL.subjects} onOpenLp2={openLp2} today={today} paretoTopics={paretoTopics}
     getLp2BoardNode={node => lp2BoardNode(node, QB_DATA)}
     getLp2Targets={node => lp2RevisionTargets(node, QB_DATA)}
     directProcurementAvailable={directProcurementAvailable}
