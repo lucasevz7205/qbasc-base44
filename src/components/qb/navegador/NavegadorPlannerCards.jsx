@@ -58,6 +58,11 @@ export function BussolaDirecao({ diagnostico, busy, onIniciarPrioridade, onEnvia
               <Icon name="triangle-alert" size={13} />{diagnostico.certezaErros} {diagnostico.certezaErros === 1 ? 'erro com certeza' : 'erros com certeza'}
             </button>
           )}
+          {diagnostico.mecanismoPrincipal && (
+            <button type="button" className="qb-chip" onClick={() => onEnviar(`Analise meu Pareto 80/20 de dano líquido e a armadilha ${diagnostico.mecanismoPrincipal.codigo}`)}>
+              <Icon name="shield-alert" size={13} />{diagnostico.mecanismoPrincipal.codigo} · {diagnostico.mecanismoPrincipal.nome} ({diagnostico.mecanismoPrincipal.erros})
+            </button>
+          )}
         </div>
       )}
     </section>

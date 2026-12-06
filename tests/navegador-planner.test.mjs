@@ -198,4 +198,18 @@ test('diagnóstico cognitivo e resumo integram causas de erro, cartões atrasado
   const localFeynman = respostaAgenteLocal({ userMessage: 'Como funciona o método Feynman?', diagnostico: diag, topicos, erros });
   assert.match(localFeynman.resposta, /Feynman/);
   assert.equal(localFeynman.acoes[0].tipo, 'abrir_feynman');
+
+  const localPareto = respostaAgenteLocal({
+    userMessage: 'Qual meu Pareto 80/20 de dano líquido e mecanismos?',
+    diagnostico: diag,
+    topicos,
+    erros: {
+      ...erros,
+      paretoDano: [{ topico: 'dc-1', dano: 8, erros: 5, certeza: 3, acumulada: 0.65 }],
+      paretoMecanismos: [{ codigo: 'F3', erros: 4, certeza: 2, dano: 6, acumulada: 0.8, topicos: ['dc-1'] }],
+    },
+  });
+  assert.match(localPareto.resposta, /F3/);
+  assert.equal(localPareto.acoes[0].tipo, 'abrir_tutor');
+  assert.equal(localPareto.acoes[0].modoTutor, 'armadilhas');
 });

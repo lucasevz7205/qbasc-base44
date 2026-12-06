@@ -187,3 +187,27 @@ test('Pareto usa todas as tentativas, recuperação exige 2 dias e meta mede o f
  assert.equal(a.recuperacao.recuperados, 1);
  assert.ok(a.foco.includes('A'));
 });
+
+test('Pareto de dano líquido pondera erros com certeza e agrega mecanismos e causas', () => {
+ const r = (itemId, topico, data, resultado, confianca, mecanismo, causa) => ({
+  itemId, topico, data: data + 'T12:00:00.000Z', resultado, confianca, mecanismo, causa,
+ });
+ // Tópico A: 3 erros em chute (confiança 1) -> dano = 3
+ // Tópico B: 2 erros com certeza (confiança 3) -> dano = 4 (supera A no Pareto de dano líquido)
+ const respostas = [
+  r('1', 'A', '2026-11-24', 'E', 1, 'F1', 'leitura'),
+  r('2', 'A', '2026-11-25', 'E', 1, 'F1', 'leitura'),
+  r('3', 'A', '2026-11-26', 'E', 1, 'F2', 'leitura'),
+  r('4', 'B', '2026-11-25', 'E', 3, 'F3', 'compreensao'),
+  r('5', 'B', '2026-11-26', 'E', 3, 'F3', 'compreensao'),
+ ];
+ const a = analiseErros(respostas, today);
+ assert.equal(a.pareto[0].topico, 'A');
+ assert.equal(a.paretoDano[0].topico, 'B');
+ assert.equal(a.paretoDano[0].dano, 4);
+ assert.equal(a.paretoDano[0].mecanismoDominante, 'F3');
+ assert.equal(a.paretoDano[0].causaDominante, 'compreensao');
+ assert.equal(a.paretoMecanismos[0].codigo, 'F3');
+ assert.equal(a.paretoMecanismos[0].dano, 4);
+ assert.equal(a.paretoCausas[0].codigo, 'compreensao');
+});

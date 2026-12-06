@@ -9,8 +9,7 @@ import { Button } from '@/components/qb/core/Button';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { askNavegadorPlanner } from '@/lib/server-fns';
-import { analiseErros, navegadorExport, navegadorTopicos } from '@/lib/navegador';
-import { navegadorCartoes } from '@/lib/navegador-cartoes';
+import { obterAnaliseNavegadorCache } from '@/lib/navegador-cache';
 import {
   atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, registroConcluida, respostaAgenteLocal, resumoParaPlanner,
 } from '@/lib/navegador-planner';
@@ -107,10 +106,13 @@ function Painel({ onClose, onOpenPrioridades }) {
   React.useEffect(() => { titleRef.current?.focus({ preventScroll: true }); }, []);
 
   const analiseViva = React.useMemo(() => {
-    const payload = navegadorExport(records, QB_DATA.questions, today);
-    const topicos = navegadorTopicos(payload.respostas, today);
-    const erros = analiseErros(payload.respostas, today);
-    const cartoes = navegadorCartoes(records?.cartoes_aval, QB_DATA.flashcards, today);
+    const { payload, analise: topicos, erros, cartoes } = obterAnaliseNavegadorCache({
+      records,
+      questions: QB_DATA.questions,
+      flashcards: QB_DATA.flashcards,
+      subjects: QB_EDITAL.subjects,
+      today,
+    });
     const nexoTopics = topicosComNexoNavegador(podeNexo, QB_DATA.mindMaps);
     const prioridades = calcularPrioridadesNavegador({
       respostas: payload.respostas, records, questions: QB_DATA.questionBank, mindMaps: QB_DATA.mindMaps,

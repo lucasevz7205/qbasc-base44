@@ -2,6 +2,7 @@
 // A IA só propõe; nada é gravado sem confirmação, e só como tarefa nova na coleção `planejamento`.
 import { MIN_RESPOSTAS_TOPICO, MIN_RESPOSTAS_CONFIANCA, CAUSAS, referenciaDe } from './navegador.js';
 import { NOMES_CAUSA, orientacaoEstudo, orientacaoProva } from './navegador-orientacao.js';
+import { CEBRASPE_V1_TAXONOMY } from './cebraspe-v1-taxonomy.js';
 
 export const DATA_PROVA = '2027-01-17';
 export const MAX_REVISOES_SEMANA = 5;
@@ -53,8 +54,37 @@ export function resumoParaPlanner({ topicos, erros, tasks = [], today, subjects 
       causasDeErro: causasTotais, causaPrincipal: qtdCausa > 0 ? causaPrincipal : null,
     },
     calibracaoConfianca,
-    pareto: erros.pareto.slice(0, 8).map(g => ({ ...nomeDe(g.topico), erros: g.erros, comCerteza: g.certeza, acumuladaPct: pct(g.acumulada) })),
+    pareto: erros.pareto.slice(0, 8).map(g => ({
+      ...nomeDe(g.topico), erros: g.erros, comCerteza: g.certeza, dano: g.dano ?? (g.erros + (g.certeza || 0)),
+      mecanismoDominante: g.mecanismoDominante || null, causaDominante: g.causaDominante || null,
+      acumuladaPct: pct(g.acumulada),
+    })),
+    paretoDano: (erros.paretoDano || erros.pareto || []).slice(0, 8).map(g => ({
+      ...nomeDe(g.topico), dano: g.dano ?? (g.erros + (g.certeza || 0)), erros: g.erros, comCerteza: g.certeza,
+      mecanismoDominante: g.mecanismoDominante || null, causaDominante: g.causaDominante || null,
+      acumuladaDanoPct: pct(g.acumulada),
+    })),
     foco80: erros.foco.slice(0, 10).map(nomeDe),
+    focoDano80: (erros.focoDano || erros.foco || []).slice(0, 10).map(nomeDe),
+    paretoMecanismos: (erros.paretoMecanismos || []).slice(0, 6).map(m => ({
+      codigo: m.codigo,
+      nome: CEBRASPE_V1_TAXONOMY[m.codigo]?.n || m.codigo,
+      vacina: CEBRASPE_V1_TAXONOMY[m.codigo]?.v || '',
+      erros: m.erros,
+      comCerteza: m.certeza,
+      dano: m.dano,
+      acumuladaPct: pct(m.acumulada),
+      topicos: (m.topicos || []).slice(0, 3),
+    })),
+    paretoCausas: (erros.paretoCausas || []).slice(0, 4).map(c => ({
+      codigo: c.codigo,
+      nome: NOMES_CAUSA[c.codigo] || c.codigo,
+      erros: c.erros,
+      comCerteza: c.certeza,
+      dano: c.dano,
+      acumuladaPct: pct(c.acumulada),
+      topicos: (c.topicos || []).slice(0, 3),
+    })),
     recuperacao: { diasMinimos: erros.recuperacao.diasMinimos, errosComRetorno: erros.recuperacao.errosComRetorno, taxaPct: pct(erros.recuperacao.taxa) },
     metaFoco: { alvoPct: pct(erros.meta.alvo), acertoPct: pct(erros.meta.acertoFoco), respostas: erros.meta.nFoco },
     mitigacao: erros.mitigacao.filter(m => m.variacao !== null).slice(0, 8).map(m => ({ ...nomeDe(m.topico), taxaErroAntesPct: pct(m.taxaAntes), taxaErroAgoraPct: pct(m.taxaAgora) })),
@@ -270,6 +300,24 @@ export function respostaAgenteLocal({ userMessage = '', diagnostico, topicos, er
       acoes: [{ tipo: 'abrir_flashcards', rotulo: atrasados > 0 ? `Revisar ${atrasados} cartões atrasados` : 'Abrir Flashcards', ...(prio ? { topicId: prio.topicId } : {}) }, ...acoes.slice(0, 2)],
     };
   }
+  if (/pareto|80\/20|onde estou errando|mecanismo|armadilha|dano l[ií]quido/.test(msg)) {
+    const listaDano = (erros?.paretoDano || erros?.pareto || []).slice(0, 3);
+    const mecTop = erros?.paretoMecanismos?.[0];
+    const mecInfo = mecTop ? CEBRASPE_V1_TAXONOMY[mecTop.codigo] : null;
+    const resumoTopicos = listaDano.length
+      ? `Seus principais focos de dano líquido (80/20) na semana são: ${listaDano.map((g, idx) => `${idx + 1}. ${g.topico} (dano −${g.dano ?? g.erros}, ${g.erros} erros${g.certeza ? `, ${g.certeza} com certeza` : ''})`).join('; ')}.`
+      : 'Ainda não há erros suficientes na semana recente para traçar a curva 80/20.';
+    const resumoMec = mecTop
+      ? `\n\nNa análise transversal de mecanismos CEBRASPE, a armadilha mais frequente é **${mecTop.codigo} (${mecInfo?.n || mecTop.codigo})** com ${mecTop.erros} erros.${mecInfo?.v ? ` Vacina: ${mecInfo.v}` : ''}`
+      : '';
+    return {
+      resposta: `${resumoTopicos}${resumoMec}`,
+      acoes: [
+        ...(mecTop?.topicos?.[0] ? [{ tipo: 'abrir_tutor', modoTutor: 'armadilhas', topicId: mecTop.topicos[0], rotulo: `Vacina ${mecTop.codigo} no Tutor` }] : []),
+        ...acoes.slice(0, 2),
+      ],
+    };
+  }
   if (/cebraspe|certo|errado|branco|chut|nota l[ií]quida|wilson/.test(msg)) {
     return {
       resposta: 'Na modalidade Certo/Errado do CEBRASPE (1 erro anula 1 acerto), o ponto de equilíbrio matemático é 50% de chance real de acerto. O Navegador calcula o intervalo de confiança de Wilson a 95% em cada assunto: quando o limite inferior supera 50%, a recomendação tática é Marcar; quando o limite superior fica abaixo de 50%, deixar em branco preserva sua nota líquida.',
@@ -314,7 +362,17 @@ export function diagnosticarMomentoEstudo({ topicos, erros, cartoes = null, task
     certezaErros: geral.certezaErros || 0,
     minutosLivres7d,
     focoParetoCount: erros?.foco?.length || 0,
+    focoDanoCount: (erros?.focoDano || erros?.foco)?.length || 0,
     totalErrosSemana: erros?.totalErros || 0,
+    totalDanoSemana: erros?.totalDano || erros?.totalErros || 0,
+    mecanismoPrincipal: erros?.paretoMecanismos?.[0]
+      ? {
+          codigo: erros.paretoMecanismos[0].codigo,
+          nome: CEBRASPE_V1_TAXONOMY[erros.paretoMecanismos[0].codigo]?.n || erros.paretoMecanismos[0].codigo,
+          erros: erros.paretoMecanismos[0].erros,
+          topico: erros.paretoMecanismos[0].topicos?.[0] || null,
+        }
+      : null,
   };
 }
 
