@@ -3,6 +3,7 @@ const asText = (v, max = 12000) => String(v == null ? "" : v).trim().slice(0, ma
 import { GAN_MAP_EXERCISE_PREFIX, verifyGanEvidence } from './gan-grounding.js';
 
 import { CEBRASPE_V1_TAXONOMY, CEBRASPE_V1_GENERATION_RULES, mechanismForKey } from './cebraspe-v1-taxonomy.js';
+import { normalizeDifficultyLevel } from './question-difficulty.js';
 
 export const CEBRASPE_MECHANISMS = Object.freeze(Object.fromEntries(
   Object.entries(CEBRASPE_V1_TAXONOMY).map(([code, data]) => [code, data.n])
@@ -87,6 +88,7 @@ export function normalizeGanConfrontation(generatorItems, discriminatorItems, ma
     );
     const rawScore = disc?.scoreRealismo ?? disc?.score;
     const ganScore = Number.isFinite(rawScore) && rawScore >= 0 && rawScore <= 100 ? rawScore : null;
+    const dificuldade = normalizeDifficultyLevel(disc?.dificuldade) ?? normalizeDifficultyLevel(rawQ?.dificuldade);
     const motivosConfronto = [];
 
     const validKeys = ["C", "E"];
@@ -162,6 +164,7 @@ export function normalizeGanConfrontation(generatorItems, discriminatorItems, ma
       enunciado: finalStatement,
       ...(finalStatement !== genStatement ? { enunciadoOriginal: genStatement } : {}),
       gabarito: finalKey,
+      ...(dificuldade ? { dificuldade } : {}),
       mecanismo,
       mecanismoNome,
       trechoDecisivo,

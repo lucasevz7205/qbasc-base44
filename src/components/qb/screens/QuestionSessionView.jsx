@@ -388,6 +388,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
                 confidence={st.confidence || null}
                 onConfidence={c => chooseAnswer({ confidence: c })}
                 answerKey={showCorrection ? keyAtAnswer : null}
+                difficulty={q.difficulty ?? q.raw?.dificuldade ?? null}
                 correctionRef={correctionRef}
                 feedback={showCorrection && (
                   <QuestionFeedback

@@ -1,6 +1,7 @@
 import { ganFailureLabel } from './gan-diagnostics.js';
 import { mechanismDetail } from './cebraspe-v1-taxonomy.js';
 import { questionQualityProblems } from './item-quality.js';
+import { normalizeDifficultyLevel } from './question-difficulty.js';
 
 const text = value => typeof value === 'string' ? value.trim() : '';
 const statementKey = value => text(value).normalize('NFC').replace(/\s+/g, ' ').toLowerCase();
@@ -11,6 +12,7 @@ export function ganReviewDraft(item) {
     key: item.gabarito || '',
     explanation: item.comentario || '',
     mecanismo: item.mecanismo || '',
+    dificuldade: normalizeDifficultyLevel(item.dificuldade) ? String(normalizeDifficultyLevel(item.dificuldade)) : '',
     trechoDecisivo: item.trechoDecisivo || '',
     correcaoMinima: item.correcaoMinima || '',
   };
@@ -53,6 +55,7 @@ export function approveGanReview(item, draft, questionBank = []) {
     comentario: text(draft.explanation),
     mecanismo: draft.mecanismo,
     mecanismoNome: mechanismDetail(draft.mecanismo).n,
+    ...(normalizeDifficultyLevel(draft.dificuldade) ? { dificuldade: normalizeDifficultyLevel(draft.dificuldade) } : {}),
     trechoDecisivo: text(draft.trechoDecisivo),
     correcaoMinima: text(draft.correcaoMinima),
     statusConfronto: 'aprovada_manual',

@@ -73,6 +73,7 @@ export function buildGanQuestionRecord(item, { chosen, node, queue = false }) {
     tema: item.tema || node.label,
     enunciado: item.enunciado,
     gabarito: item.gabarito,
+    ...(item.dificuldade ? { dificuldade: item.dificuldade } : {}),
     comentario: explanation,
     ref: item.trechoDecisivo ? `Trecho decisivo: ${item.trechoDecisivo}` : `Conceito: ${item.nodeTitle || node.label}`,
     origem: queue ? 'GAN · Mapa Mental · fila do Arquiteto' : 'GAN · Mapa Mental',

@@ -5,6 +5,7 @@ import { Badge } from '@/components/qb/core/Badge';
 import { Button } from '@/components/qb/core/Button';
 import StatementBlocks from '@/components/qb/questions/StatementBlocks';
 import { splitStatement } from '@/lib/statement-structure';
+import { difficultyDetail } from '@/lib/question-difficulty';
 
 const CONF = [
   ['baixa', 'Baixa'],
@@ -29,6 +30,7 @@ export default function QuestionCard({
   readOnly = false,
   answerDetails,
   answerKey = null,
+  difficulty = null,
   correctionRef,
   feedback,
   conceptLink,
@@ -40,6 +42,7 @@ export default function QuestionCard({
   style,
 }) {
   const revealed = answerKey != null;
+  const difficultyMeta = difficultyDetail(difficulty);
   const hasCommand = splitStatement(statement).some((b) => b.kind === 'comando');
   const choice = (k, label) => {
     let cls = 'qb-choice';
@@ -131,6 +134,7 @@ export default function QuestionCard({
             <div ref={correctionRef} style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap', scrollMarginBlock: '12px 116px' }}>
               <strong>Gabarito: {answerKey === 'C' ? 'Certo' : 'Errado'}</strong>
               <Badge tone={answer === answerKey ? 'correct' : 'incorrect'}>{answer === answerKey ? 'Você acertou' : 'Você errou'}</Badge>
+              {difficultyMeta && <Badge tone={difficultyMeta.tone} icon={null}>Dificuldade: {difficultyMeta.label}</Badge>}
               {confidence && <span style={{ font: '400 13px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>Confiança: {CONF.find((c) => c[0] === confidence)[1].toLowerCase()}</span>}
             </div>
             {feedback}

@@ -4,6 +4,7 @@ import { Badge } from '@/components/qb/core/Badge';
 import { Button } from '@/components/qb/core/Button';
 import { mechanismOptionList } from '@/lib/cebraspe-v1-taxonomy';
 import { ganReviewDraft, ganReviewQuality } from '@/lib/gan-review';
+import { DIFFICULTY_OPTIONS, difficultyDetail } from '@/lib/question-difficulty';
 
 const verdicts = {
   APROVADA: 'Aprovar',
@@ -69,6 +70,12 @@ function ReviewFields({ draft, onChange, quality, busy }) {
           </select>
         </label>
       </div>
+      <label>Dificuldade
+        <select value={draft.dificuldade || ''} onChange={e => onChange('dificuldade', e.target.value)}>
+          <option value="">Sem classificação</option>
+          {DIFFICULTY_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}
+        </select>
+      </label>
       <label>Trecho decisivo da fonte
         <textarea rows={2} maxLength={400} value={draft.trechoDecisivo} onChange={e => onChange('trechoDecisivo', e.target.value)} />
       </label>
@@ -151,6 +158,10 @@ export function GanReviewDialog({ review, open, onOpenChange, returnFocus, fallb
                       {machineBlocked ? 'Bloqueada pelo confronto' : machineRefined ? 'Proposta refinada' : 'Passou no confronto'}
                     </Badge>
                     <Badge tone="gold">{Number.isFinite(item.ganScore) ? `Escore de realismo ${item.ganScore}/100` : 'Sem escore'}</Badge>
+                    {(() => {
+                      const diff = difficultyDetail(draft.dificuldade || item.dificuldade);
+                      return diff ? <Badge tone={diff.tone} icon={null}>Dificuldade: {diff.label}</Badge> : null;
+                    })()}
                     {status === 'saved' && <Badge tone="correct">Gravada</Badge>}
                     {status === 'discarded' && <Badge>Descartada</Badge>}
                   </div>
