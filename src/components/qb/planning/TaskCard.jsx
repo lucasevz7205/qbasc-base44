@@ -8,6 +8,7 @@ export const TASK_FAMILIES = [
   { id: 'estudo', label: 'Estudo', hint: 'Teoria e leitura' },
   { id: 'revisao', label: 'Revisão', hint: 'Revisão e flashcards' },
   { id: 'exercicios', label: 'Exercícios', hint: 'Questões, simulado e discursiva' },
+  { id: 'pratica', label: 'Prática NEXO', hint: 'Prática visual no NEXO: prever, testar e corrigir' },
 ];
 
 export const TASK_TYPES = {
@@ -17,6 +18,7 @@ export const TASK_TYPES = {
   flashcards: { label: 'Flashcards', icon: 'layers', family: 'revisao' },
   simulado: { label: 'Simulado', icon: 'graduation-cap', family: 'exercicios' },
   discursiva: { label: 'Discursiva', icon: 'square-pen', family: 'exercicios' },
+  pratica: { label: 'Prática NEXO', icon: 'network', family: 'pratica' },
 };
 
 export const taskFamily = type => (TASK_TYPES[type] || TASK_TYPES.estudo).family;
