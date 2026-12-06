@@ -1394,6 +1394,35 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (any-pointer: coarse) { .qb-plan-task-wrap--movable { --qb-plan-grip-height: 44px; } }
 body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 
+/* Cor por tipo de meta: Estudo (azul), Revisão (violeta) e Exercícios (magenta). Ficam fora de verde, vermelho e âmbar,
+   que já dizem a força no assunto. O ícone e o rótulo repetem a informação: a cor nunca vai sozinha. */
+:root { --task-estudo: #7FBCF2; --task-revisao: #B7A2F5; --task-exercicios: #F08FC0; }
+[data-qb-theme="light"] { --task-estudo: #1F5E96; --task-revisao: #6A3FB0; --task-exercicios: #9C2665; }
+[data-qb-theme="light"] .qb-ink { --task-estudo: #7FBCF2; --task-revisao: #B7A2F5; --task-exercicios: #F08FC0; }
+:is(.qb-task, .qb-plan-task-wrap, .qb-plan-legend__item)[data-family="estudo"] { --task-tone: var(--task-estudo); }
+:is(.qb-task, .qb-plan-task-wrap, .qb-plan-legend__item)[data-family="revisao"] { --task-tone: var(--task-revisao); }
+:is(.qb-task, .qb-plan-task-wrap, .qb-plan-legend__item)[data-family="exercicios"] { --task-tone: var(--task-exercicios); }
+.qb-task[data-family] { position: relative; background: color-mix(in srgb, var(--task-tone) 9%, var(--surface-sunken)); }
+.qb-task[data-family]::before { content: ""; position: absolute; inset-block: 9px; inset-inline-start: 0; width: 3px; border-radius: 0 3px 3px 0; background: var(--task-tone); }
+.qb-task[data-family]:hover { background: color-mix(in srgb, var(--task-tone) 14%, var(--surface-task-hover)); }
+.qb-plan-calendar-glass .qb-task[data-family] { background: color-mix(in srgb, var(--task-tone) 10%, color-mix(in srgb, var(--surface-sunken) 68%, transparent)); }
+.qb-plan-calendar-glass .qb-task[data-family]:hover { background: color-mix(in srgb, var(--task-tone) 15%, color-mix(in srgb, var(--surface-hover) 84%, transparent)); }
+[data-qb-theme="contrast"] .qb-plan-calendar-glass .qb-task[data-family] { background: color-mix(in srgb, var(--task-tone) 12%, var(--surface)); }
+.qb-task__type { color: var(--task-tone, var(--qb-gold)); }
+.qb-plan-task-wrap[data-family] > .qb-plan-task-grip:not([data-unavailable]) { color: var(--task-tone); }
+.qb-plan-task-wrap[data-family] > .qb-plan-task-grip:not([data-unavailable]):hover,
+.qb-plan-task-wrap[data-family][data-dragging] > .qb-plan-task-grip { color: color-mix(in srgb, var(--task-tone) 68%, var(--text-primary)); }
+
+/* Selo de força no assunto, ao lado do nome: forma + texto + cor de estado. */
+.qb-task__strength { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px 2px 6px; border: 1px solid; border-radius: 999px; font: 600 11px/1.2 var(--font-body); letter-spacing: 0; text-transform: none; white-space: nowrap; vertical-align: middle; }
+.qb-task__strength svg { flex-shrink: 0; }
+.qb-plan-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; font: 500 12px/1.2 var(--font-body); color: var(--text-secondary); }
+.qb-plan-legend__group { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.qb-plan-legend__item { display: inline-flex; align-items: center; gap: 6px; }
+.qb-plan-legend__item[data-family] { color: var(--task-tone); font-weight: 600; }
+.qb-plan-legend__swatch { width: 18px; height: 7px; border-radius: 999px; background: var(--task-tone); }
+.qb-plan-legend__title { color: var(--text-muted); }
+
 
 /* Open Sans é mais larga: abas segmentadas cabem em telas estreitas sem rolagem lateral */
 @media (max-width:480px){.qb-tab{padding:0 12px;gap:6px}}
