@@ -54,11 +54,11 @@ export function resumoParaPlanner({ topicos, erros, tasks = [], today, subjects 
     },
     calibracaoConfianca,
     pareto: erros.pareto.slice(0, 8).map(g => ({ ...nomeDe(g.topico), erros: g.erros, comCerteza: g.certeza, acumuladaPct: pct(g.acumulada) })),
-    foco80: erros.foco.map(nomeDe),
+    foco80: erros.foco.slice(0, 10).map(nomeDe),
     recuperacao: { diasMinimos: erros.recuperacao.diasMinimos, errosComRetorno: erros.recuperacao.errosComRetorno, taxaPct: pct(erros.recuperacao.taxa) },
     metaFoco: { alvoPct: pct(erros.meta.alvo), acertoPct: pct(erros.meta.acertoFoco), respostas: erros.meta.nFoco },
-    mitigacao: erros.mitigacao.filter(m => m.variacao !== null).slice(0, 10).map(m => ({ ...nomeDe(m.topico), taxaErroAntesPct: pct(m.taxaAntes), taxaErroAgoraPct: pct(m.taxaAgora) })),
-    assuntosComSinal: fracos,
+    mitigacao: erros.mitigacao.filter(m => m.variacao !== null).slice(0, 8).map(m => ({ ...nomeDe(m.topico), taxaErroAntesPct: pct(m.taxaAntes), taxaErroAgoraPct: pct(m.taxaAgora) })),
+    assuntosComSinal: fracos.slice(0, 10),
     ...(cartoes ? {
       cartoes: {
         atrasados: cartoes.atrasados || 0,
@@ -69,7 +69,7 @@ export function resumoParaPlanner({ topicos, erros, tasks = [], today, subjects 
       },
     } : {}),
     agendaResumo: { atrasadasManuais, minutosHoje: ocupHoje, disponivelHojeMin: dispHoje, minutosLivres7d },
-    proximasTarefas: tasks.filter(t => t.date >= today && t.date <= addDays(today, 14)).slice(0, 20)
+    proximasTarefas: tasks.filter(t => t.date >= today && t.date <= addDays(today, 14)).slice(0, 12)
       .map(t => ({ data: t.date, materia: t.subject, titulo: t.title, minutos: t.minutes, tipo: t.type })),
     revisoesDoNavegadorNaSemana: tasks.filter(t => t.raw?.origem === ORIGEM_NAVEGADOR && t.raw?.semanaRef === referenciaDe(today)).length,
   };

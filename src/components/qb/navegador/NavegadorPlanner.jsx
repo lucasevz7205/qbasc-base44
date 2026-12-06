@@ -23,8 +23,18 @@ const POS_KEY = 'qbasc-navegador-planner-position-v1';
 const HIST_KEY = 'qbasc-navegador-planner-history:v1:';
 const SUGESTOES = ['Montar plano no tempo livre', 'Analisar minha semana', 'Como usar Feynman e Cornell hoje?', 'Onde estou errando mais?', 'Definir minhas horas de estudo', 'Ver metas atrasadas'];
 
+const isMensagemFalhaAntiga = m =>
+  typeof m?.text === 'string' && m.text.startsWith('O chat não conseguiu responder agora.');
+
 function lerHistorico(account) {
-  try { const v = JSON.parse(localStorage.getItem(HIST_KEY + account) || '[]'); return Array.isArray(v) ? v.slice(-30).map(m => (m?.grupo?.estado === 'pendente' ? { ...m, grupo: { ...m.grupo, estado: 'ignorada' } } : m?.plano?.estado === 'pendente' ? { ...m, plano: { ...m.plano, estado: 'cancelada' } } : m?.atrasadas?.estado === 'pendente' ? { ...m, atrasadas: { ...m.atrasadas, estado: 'cancelada' } } : m?.horas?.estado === 'pendente' ? { ...m, horas: { ...m.horas, estado: 'cancelada' } } : m)) : []; } catch { return []; }
+  try {
+    const v = JSON.parse(localStorage.getItem(HIST_KEY + account) || '[]');
+    if (!Array.isArray(v)) return [];
+    return v
+      .filter(m => m && !isMensagemFalhaAntiga(m))
+      .slice(-30)
+      .map(m => (m?.grupo?.estado === 'pendente' ? { ...m, grupo: { ...m.grupo, estado: 'ignorada' } } : m?.plano?.estado === 'pendente' ? { ...m, plano: { ...m.plano, estado: 'cancelada' } } : m?.atrasadas?.estado === 'pendente' ? { ...m, atrasadas: { ...m.atrasadas, estado: 'cancelada' } } : m?.horas?.estado === 'pendente' ? { ...m, horas: { ...m.horas, estado: 'cancelada' } } : m));
+  } catch { return []; }
 }
 function gravarHistorico(account, msgs) {
   try { localStorage.setItem(HIST_KEY + account, JSON.stringify(msgs.slice(-30))); } catch { /* sem armazenamento local */ }
@@ -155,9 +165,11 @@ function Painel({ onClose, onOpenPrioridades }) {
       estudoAtual: { subjectId: studyState?.subjectId || null, topicId: studyState?.topicId || null },
       prioridadesCalculadas,
     };
-    if (JSON.stringify(payload).length > 22000) {
-      payload.proximasTarefas = (payload.proximasTarefas || []).slice(0, 8);
-      payload.assuntosComSinal = (payload.assuntosComSinal || []).slice(0, 6);
+    if (JSON.stringify(payload).length > 18000) {
+      payload.proximasTarefas = (payload.proximasTarefas || []).slice(0, 6);
+      payload.assuntosComSinal = (payload.assuntosComSinal || []).slice(0, 5);
+      payload.foco80 = (payload.foco80 || []).slice(0, 5);
+      payload.mitigacao = (payload.mitigacao || []).slice(0, 4);
     }
     return payload;
   };
@@ -279,7 +291,11 @@ function Painel({ onClose, onOpenPrioridades }) {
     let resumo;
     try {
       resumo = contexto();
-      const r = await ask({ data: { resumo, userMessage: t, history: anteriores.slice(-10).map(m => ({ role: m.role, text: m.text })) } });
+      const historyLimpo = anteriores
+        .filter(m => (m?.role === 'user' || m?.role === 'tutor') && typeof m.text === 'string' && m.text.trim() && !isMensagemFalhaAntiga(m))
+        .slice(-10)
+        .map(m => ({ role: m.role, text: m.text.slice(0, 2500) }));
+      const r = await ask({ data: { resumo, userMessage: t, history: historyLimpo } });
       const acoes = Array.isArray(r.acoes) ? r.acoes : [];
       const querPlano = pedidoDePlano(t);
       const querHoras = /\bhoras?\b/i.test(t) && /(defin|configur|escolh|mud|ajust|alter)/i.test(t) && !/\?/.test(t);
@@ -391,6 +407,11 @@ function Painel({ onClose, onOpenPrioridades }) {
           <div ref={titleRef} id={titleId} tabIndex={-1} style={{ font: '600 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>O Navegador</div>
           <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Agente de direção estratégica e cognitiva</div>
         </div>
+        {msgs.length > 0 && (
+          <button type="button" className="qb-iconbtn" aria-label="Limpar conversa do Navegador" title="Limpar conversa" disabled={busy} onClick={() => setMsgs([])}>
+            <Icon name="trash-2" size={15} />
+          </button>
+        )}
         <button type="button" className="qb-iconbtn" aria-label="Fechar o Navegador" onClick={onClose}><Icon name="x" size={16} /></button>
       </header>
       <div style={{ flex: 1, minHeight: 0, overflowY: 'auto', padding: 12, display: 'grid', gap: 10, alignContent: 'start' }} aria-live="polite">
