@@ -1,0 +1,142 @@
+{
+  "topico": "lg-5",
+  "materia": "lg",
+  "centro": "Teoria da Enunciação e Análise do Discurso",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r1",
+      "t": "Reconstituir a fala para outro leitor",
+      "n": "Que ato originou o trecho e quais referências mudam no relato?",
+      "refs": [
+        "Etapa 18, cap. 5.1, p. 6–8; Etapa 18, cap. 5.1, p. 10–11"
+      ],
+      "x": {
+        "e": "A enunciação é o ato situado de produzir um enunciado. O registro escrito é um novo enunciado, produzido em outra enunciação para outro leitor. Quem relata uma fala precisa preservar tanto a referência das expressões quanto a identidade de quem assumiu o que foi dito.",
+        "ex": "O “amanhã” de uma fala proferida na quarta continua a indicar quinta-feira mesmo se o relato for publicado na sexta.",
+        "trap": "Manter “amanhã” sem identificar em relação a qual dia o leitor deve interpretá-lo.",
+        "src": "Etapa 18, cap. 5.1, p. 6–8; Etapa 18, cap. 5.1, p. 10–11"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r1.1",
+          "t": "Ato, produto e centro de referência",
+          "n": "Localize as marcas de pessoa, espaço e tempo.",
+          "refs": [
+            "Etapa 18, cap. 5.1, p. 6–8"
+          ],
+          "x": {
+            "e": "O ato de enunciar instala um locutor e um destinatário e fornece coordenadas que permitem interpretar “eu”, “aqui” e “agora”. Uma expressão que retoma um elemento já identificado no texto pode ser resolvida por anáfora.",
+            "ex": "Em “O parecer chegou. Esse documento será lido aqui”, “esse documento” retoma o parecer; “aqui” depende do lugar da fala.",
+            "trap": "Classificar todo demonstrativo como dêitico apenas pela forma da palavra.",
+            "src": "Etapa 18, cap. 5.1, p. 6–8"
+          }
+        },
+        {
+          "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r1.2",
+          "t": "Discurso relatado e fidelidade",
+          "n": "Ajuste as âncoras e escolha o verbo de relato.",
+          "refs": [
+            "Etapa 18, cap. 5.1, p. 10–11"
+          ],
+          "x": {
+            "e": "No discurso indireto, preserve o dia indicado na fala original e ajuste pessoas, dêiticos e tempos verbais à perspectiva do relato. Depois de “disse”, o futuro “votarei” pode passar a “votaria”. O verbo “insinuou” acrescenta uma interpretação de quem relata.",
+            "ex": "Falando na terça, Lia diz “Eu votarei amanhã”. Na sexta, é possível registrar que Lia disse na terça que votaria no dia seguinte.",
+            "trap": "Trocar “disse” por “admitiu” sem apoio para a ideia de reconhecimento sugerida pelo segundo verbo.",
+            "src": "Etapa 18, cap. 5.1, p. 10–11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r2",
+      "t": "Atribuir vozes e situar o discurso",
+      "n": "Quem assume este ponto de vista e em qual esfera ele circula?",
+      "refs": [
+        "Etapa 19, cap. 5.2, p. 3–4 e 8; Etapa 19, cap. 5.2, p. 6–7 e 11"
+      ],
+      "x": {
+        "e": "No estudo do discurso, as condições sociais e históricas de produção participam do sentido. Além de identificar quem assina um texto, é preciso examinar quais posições aparecem nele e como o locutor se relaciona com elas.",
+        "ex": "Uma relatora pode citar o receio de uma associação e em seguida refutá-lo. A citação integra o voto sem tornar o receio a conclusão da relatora.",
+        "trap": "Contar falantes empíricos para determinar quantos pontos de vista o enunciado encena.",
+        "src": "Etapa 19, cap. 5.2, p. 3–4 e 8; Etapa 19, cap. 5.2, p. 6–7 e 11"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r2.1",
+          "t": "Texto, condições de produção e esfera",
+          "n": "Interprete o texto no campo de atividade em que circula.",
+          "refs": [
+            "Etapa 19, cap. 5.2, p. 3–4 e 8"
+          ],
+          "x": {
+            "e": "A configuração verbal do texto pode permanecer igual quando o efeito de sentido muda com a posição social do locutor. Em Bakhtin, cada esfera de atividade elabora gêneros relativamente estáveis que cumprem funções naquela prática.",
+            "ex": "“Precisamos de uma resposta” pode formular cobrança de um representante da oposição ou compromisso de investigação de um dirigente, conforme a situação.",
+            "trap": "Deduzir a esfera ou o gênero só pelo assunto mencionado.",
+            "src": "Etapa 19, cap. 5.2, p. 3–4 e 8"
+          }
+        },
+        {
+          "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r2.2",
+          "t": "Dialogismo e posições encenadas",
+          "n": "Identifique a posição citada e a orientação do locutor.",
+          "refs": [
+            "Etapa 19, cap. 5.2, p. 6–7 e 11"
+          ],
+          "x": {
+            "e": "O dialogismo vincula toda enunciação a outros dizeres. Na análise polifônica de Ducrot, o locutor pode encenar perspectivas diferentes. A negação pode recusar uma posição. Na concessão, o locutor admite um ponto e faz prevalecer outra conclusão.",
+            "ex": "“Dizem que é caro. Mas o custo caiu.” A primeira frase introduz uma objeção e a segunda orienta a conclusão em sentido diverso. Trata-se de atribuição e contraposição.",
+            "trap": "Atribuir adesão ao locutor pelo simples fato de ele mencionar uma crítica.",
+            "src": "Etapa 19, cap. 5.2, p. 6–7 e 11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r3",
+      "t": "Explicar a estratégia parlamentar",
+      "n": "O que o orador quer que o auditório faça e como tenta obtê-lo?",
+      "refs": [
+        "Etapa 20, cap. 5.3, p. 3–4, 13 e 16"
+      ],
+      "x": {
+        "e": "Um pronunciamento pode narrar fatos passados, louvar alguém e ainda buscar uma decisão futura. A finalidade dominante orienta a identificação do gênero retórico. A análise das provas mostra o caminho utilizado para conquistar adesão.",
+        "ex": "Ao pedir recursos para uma sinalização acessível, a parlamentar pode recordar um acidente e apresentar razões para o investimento.",
+        "trap": "Classificar todo pronunciamento parlamentar como deliberativo só por ter ocorrido no plenário.",
+        "src": "Etapa 20, cap. 5.3, p. 3–4, 13 e 16"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r3.1",
+          "t": "Finalidade e provas retóricas",
+          "n": "Relacione o pedido ao fundamento da adesão.",
+          "refs": [
+            "Etapa 20, cap. 5.3, p. 3–4, 13 e 16"
+          ],
+          "x": {
+            "e": "Na classificação aristotélica, aconselhar ou desaconselhar uma medida futura pelo que é útil caracteriza a deliberação. Ethos mobiliza a imagem de credibilidade do orador, pathos as emoções suscitadas no auditório e logos a argumentação desenvolvida na fala.",
+            "ex": "Uma comparação documentada de custos pode apoiar um pedido de voto pelo logos. Um relato de experiência que construa autoridade pode atuar pelo ethos.",
+            "trap": "Confundir a menção de uma vivência do orador com um apelo emocional em qualquer contexto.",
+            "src": "Etapa 20, cap. 5.3, p. 3–4, 13 e 16"
+          }
+        },
+        {
+          "id": "kit-arr-lg-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05-r3.2",
+          "t": "Realização oral e força da razão",
+          "n": "Distinga a maneira de apresentar da sustentação do argumento.",
+          "refs": [
+            "Etapa 20, cap. 5.3, p. 4 e 8–9"
+          ],
+          "x": {
+            "e": "Na actio, ritmo, gesto e entonação modulam a apresentação. A pergunta retórica pode envolver o auditório. Nenhum desses efeitos demonstra por si o vínculo anunciado entre uma causa e sua consequência.",
+            "ex": "Uma pausa prolonga a expectativa antes de “Deu resultado?”. A sucessão de uma votação e de uma melhora continua insuficiente para atribuir a melhora à votação.",
+            "trap": "Interpretar o êxito expressivo de uma fala como garantia da validade de sua inferência.",
+            "src": "Etapa 20, cap. 5.3, p. 4 e 8–9"
+          }
+        }
+      ]
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-5-teoria-da-enunciacao-e-analise-do-discur-2026-12-05": {}
+  }
+}
