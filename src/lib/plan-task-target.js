@@ -11,7 +11,7 @@ export function planTaskTarget(task, subjects = []) {
   const candidates = subject ? subject.topics || [] : subjects.flatMap(s => s.topics || []);
   for (const id of explicit) if (candidates.some(t => t.id === id)) return id;
   if (!subject) return null;
-  const title = String(task.title ?? '').replace(/^(?:revis[aã]o|estudo|quest[oõ]es|exerc[ií]cios|flashcards)\s*[:–—-]\s*/i, '').trim();
+  const title = String(task.title ?? '').replace(/^(?:revis[aã]o|estudo|quest[oõ]es|exerc[ií]cios|flashcards|pr[aá]tica(?:\s+(?:visual\s+)?nexo)?|nexo)\s*[:–—-]\s*/i, '').trim();
   const numbered = title.match(/^(\d+(?:\.\d+)*)\s*(?:[.·:–—-]\s*|\s+|$)(.*)/);
   const cleanTitle = normalize(numbered ? numbered[2] : title);
   if (cleanTitle) {
