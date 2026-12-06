@@ -2,7 +2,8 @@ import React from 'react';
 import { DragDropContext, Draggable, Droppable, useKeyboardSensor, useMouseSensor, useTouchSensor } from '@hello-pangea/dnd';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
-import { TaskCard } from '@/components/qb/planning/TaskCard';
+import { TASK_FAMILIES, TaskCard, taskFamily } from '@/components/qb/planning/TaskCard';
+import { NavForma, SELOS } from '@/components/qb/navegador/NavSelo';
 import { movablePlanTask } from '@/lib/plan-task-target';
 
 // Preserve the pressed pixel rather than offsetting the preview by the mouse drag threshold.
@@ -26,20 +27,41 @@ function useAnchoredMouseSensor(api) {
 
 const CALENDAR_SENSORS = [useAnchoredMouseSensor, useKeyboardSensor, useTouchSensor];
 
-function CalendarTask({ task, selected, preview, onClick, item, dragging, showHandle }) {
+const STRENGTH_LEGEND = [['forte', 'Forte'], ['sem-sinal', 'Sem sinal claro'], ['fraco', 'Ponto fraco'], ['insuficiente', 'Amostra pequena']];
+
+/** Legenda das cores por tipo de meta e dos selos de força no assunto. */
+export function PlanLegend() {
+  return (
+    <div className="qb-plan-legend" role="group" aria-label="Legenda do calendário">
+      <span className="qb-plan-legend__group">
+        {TASK_FAMILIES.map(family => <span key={family.id} className="qb-plan-legend__item" data-family={family.id} title={family.hint}>
+          <span className="qb-plan-legend__swatch" aria-hidden="true" />{family.label}
+        </span>)}
+      </span>
+      <span className="qb-plan-legend__group" title="Taxa de acertos nas questões do assunto, com o mesmo critério do Navegador. Passe o cursor no selo da meta para ver a conta.">
+        <span className="qb-plan-legend__title">Força no assunto</span>
+        {STRENGTH_LEGEND.map(([sinal, label]) => <span key={sinal} className="qb-plan-legend__item" style={{ color: 'var(--state-' + SELOS[sinal].tom + ')' }}>
+          <NavForma forma={SELOS[sinal].forma} size={9} />{label}
+        </span>)}
+      </span>
+    </div>
+  );
+}
+
+function CalendarTask({ task, selected, preview, onClick, item, dragging, showHandle, strength }) {
   const handle = item.dragHandleProps;
   return <div ref={item.innerRef} {...item.draggableProps}
-    className={'qb-plan-task-wrap' + (showHandle ? ' qb-plan-task-wrap--movable' : '')} data-dragging={dragging.isDragging || undefined}>
+    className={'qb-plan-task-wrap' + (showHandle ? ' qb-plan-task-wrap--movable' : '')} data-family={taskFamily(task.type)} data-dragging={dragging.isDragging || undefined}>
     {showHandle && <span {...handle} className="qb-plan-task-grip" aria-label={handle ? 'Mover meta: ' + task.title : undefined}
       data-unavailable={!handle || undefined} aria-hidden={!handle || undefined}
       title={handle ? 'Arrastar para mudar o dia' : 'Finalize o ajuste atual para mover esta meta'}>
       <span className="qb-plan-task-grip__bar" aria-hidden="true" />
     </span>}
-    <TaskCard task={task} compact selected={selected} preview={preview} onClick={onClick} />
+    <TaskCard task={task} compact selected={selected} preview={preview} strength={strength} onClick={onClick} />
   </div>;
 }
 
-export default function WeekCalendar({ days = [], today, selectedDate, onSelectDay, selectedTaskId, onSelectTask, previews = {}, maxVisible = 4, weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek = true, style, onMove, busy = false, formatDay }) {
+export default function WeekCalendar({ days = [], today, selectedDate, onSelectDay, selectedTaskId, onSelectTask, previews = {}, maxVisible = 4, weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek = true, style, onMove, busy = false, formatDay, strengths }) {
   const [openDays, setOpenDays] = React.useState([]);
   const [shortDesktop, setShortDesktop] = React.useState(false);
   React.useEffect(() => {
@@ -54,6 +76,7 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
     <section aria-label="Calendário semanal" style={{ display: 'flex', flexDirection: 'column', gap: 12, ...style }}>
       <CalendarNavigation {...{ weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek }} />
       <small style={{ color: 'var(--text-secondary)' }}>Segure a alça e arraste a meta para outro dia, ou selecione a meta e use “Mudar dia”. Metas concluídas e revisões automáticas não se movem.</small>
+      <PlanLegend />
       <DragDropContext enableDefaultSensors={false} sensors={CALENDAR_SENSORS} dragHandleUsageInstructions="Use espaço para pegar ou soltar a meta, setas para mover e Escape para cancelar."
         onDragStart={(_, { announce }) => announce('Meta selecionada para mover.')}
         onDragUpdate={({ destination }, { announce }) => {
@@ -91,7 +114,7 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
                   {vis.map((t, index) => {
                     const canDrag = !!onMove && movablePlanTask(t);
                     return <Draggable key={t.id} draggableId={t.id} index={index} isDragDisabled={!canDrag || busy}>
-                      {(item, dragging) => <CalendarTask task={t} selected={t.id === selectedTaskId} preview={previews[t.id]}
+                      {(item, dragging) => <CalendarTask task={t} selected={t.id === selectedTaskId} preview={previews[t.id]} strength={strengths?.get(t.id)}
                         item={item} dragging={dragging} showHandle={canDrag} onClick={() => onSelectTask?.(t)} />}
                     </Draggable>;
                   })}
