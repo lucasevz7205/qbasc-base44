@@ -1,7 +1,10 @@
 import React from 'react';
+import { DragDropContext, Draggable, Droppable } from '@hello-pangea/dnd';
 import { movablePlanTask } from '@/lib/plan-task-target';
 import { Button } from '@/components/qb/core/Button';
+import { Icon } from '@/components/qb/core/Icon';
 import { TASK_TYPES } from '@/components/qb/planning/TaskCard';
+import { PLAN_DRAG_SENSORS } from '@/components/qb/planning/WeekCalendar';
 
 const field = { display: 'grid', gap: 5, minWidth: 0 };
 const row = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 };
@@ -26,18 +29,36 @@ export function WeeklyPlanEditor({ days, date, onDayChange, formatDay, dayTasks,
     </div>
     {dayTasks.length > 1 && <details className="qb-plan-disclosure">
       <summary>Ordem das atividades ({dayTasks.length})</summary>
-      <p>A ordem é salva a cada movimento. Os horários continuam os mesmos.</p>
-      <ol className="qb-plan-order">
-        {dayTasks.map((task, index) => <li key={task.id} value={index + 1}><div className="qb-plan-order-row">
-          <span>{task.title}{task.raw?.horario && <time> · {task.raw.horario}</time>}{task.status === 'done' && ' · Concluída'}{task.auto && ' · Revisão automática'}</span>
-          <div className="qb-plan-order-actions">
-            <Button size="sm" variant="secondary" icon="chevron-up" aria-label={'Subir ' + task.title}
-              aria-disabled={busy || index === 0} onClick={() => { if (!busy && index > 0) onReorder(date, task.id, dayTasks[index - 1].id); }}>Subir</Button>
-            <Button size="sm" variant="secondary" icon="chevron-down" aria-label={'Descer ' + task.title}
-              aria-disabled={busy || index === dayTasks.length - 1} onClick={() => { if (!busy && index < dayTasks.length - 1) onReorder(date, task.id, dayTasks[index + 1].id); }}>Descer</Button>
-          </div>
-        </div></li>)}
-      </ol>
+      <p>Arraste uma atividade ou use Subir e Descer. A ordem é salva a cada movimento.</p>
+      <DragDropContext enableDefaultSensors={false} sensors={PLAN_DRAG_SENSORS}
+        dragHandleUsageInstructions="Use espaço para pegar ou soltar a atividade, setas para mover e Escape para cancelar."
+        onDragEnd={({ draggableId, source, destination }, { announce }) => {
+          if (!destination || source.index === destination.index || busy) { announce('Posição mantida.'); return; }
+          announce('Salvando a ordem das atividades.');
+          void onReorder(date, draggableId, dayTasks[destination.index].id);
+        }}>
+        <Droppable droppableId={date}>
+          {list => <ol ref={list.innerRef} {...list.droppableProps} className="qb-plan-order">
+            {dayTasks.map((task, index) => <Draggable key={task.id} draggableId={task.id} index={index} isDragDisabled={busy}>
+              {(item, snapshot) => <li ref={item.innerRef} {...item.draggableProps} value={index + 1} data-dragging={snapshot.isDragging || undefined}>
+                <div className="qb-plan-order-row">
+                  <span {...item.dragHandleProps} className="qb-plan-order-grip" aria-label={item.dragHandleProps ? 'Mover atividade: ' + task.title : undefined}>
+                    <Icon name="menu" size={16} />
+                    <span>{task.title}{task.raw?.horario && <time> · {task.raw.horario}</time>}{task.status === 'done' && ' · Concluída'}{task.auto && ' · Revisão automática'}</span>
+                  </span>
+                  <div className="qb-plan-order-actions">
+                    <Button size="sm" variant="secondary" icon="chevron-up" aria-label={'Subir ' + task.title}
+                      aria-disabled={busy || index === 0} onClick={() => { if (!busy && index > 0) onReorder(date, task.id, dayTasks[index - 1].id); }}>Subir</Button>
+                    <Button size="sm" variant="secondary" icon="chevron-down" aria-label={'Descer ' + task.title}
+                      aria-disabled={busy || index === dayTasks.length - 1} onClick={() => { if (!busy && index < dayTasks.length - 1) onReorder(date, task.id, dayTasks[index + 1].id); }}>Descer</Button>
+                  </div>
+                </div>
+              </li>}
+            </Draggable>)}
+            {list.placeholder}
+          </ol>}
+        </Droppable>
+      </DragDropContext>
     </details>}
     <TaskForm key={date + ':' + (selected?.id || 'new')} task={selected} date={date} days={days} formatDay={formatDay}
       subjects={subjects} busy={busy} onSave={async fields => {

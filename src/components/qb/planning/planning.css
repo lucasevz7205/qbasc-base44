@@ -160,6 +160,37 @@
   overflow-wrap: anywhere;
 }
 
+.qb-plan-week-grid .qb-day {
+  gap: 0;
+}
+
+.qb-plan-week-grid .qb-day__head,
+.qb-plan-week-grid .qb-plan-task-wrap {
+  margin-block-end: 8px;
+}
+
+.qb-plan-task-wrap[data-plan-drag-body] > .qb-task {
+  cursor: grab;
+}
+
+.qb-plan-task-wrap[data-drop-edge]::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--text-accent);
+  pointer-events: none;
+}
+
+.qb-plan-task-wrap[data-drop-edge="before"]::after {
+  top: -5px;
+}
+
+.qb-plan-task-wrap[data-drop-edge="after"]::after {
+  bottom: -5px;
+}
+
 .qb-plan-week-grid .qb-task > span:first-child {
   flex-wrap: wrap;
 }
@@ -194,10 +225,15 @@
   padding-inline-start: 2rem;
 }
 
-.qb-plan-order li {
+.qb-plan-order > li {
   padding: 8px 4px;
   border-bottom: var(--border-hairline);
   overflow-wrap: anywhere;
+}
+
+.qb-plan-order > li[data-dragging] {
+  background: var(--surface);
+  box-shadow: var(--shadow-raised);
 }
 
 .qb-plan-order-row {
@@ -213,6 +249,27 @@
   flex-wrap: wrap;
   gap: 6px;
   margin-block: 2px;
+}
+
+.qb-plan-order-grip {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  align-self: stretch;
+  min-width: 0;
+  gap: 8px;
+}
+
+.qb-plan-order-grip svg {
+  flex-shrink: 0;
+}
+
+.qb-plan-order-grip[role="button"] {
+  cursor: grab;
+}
+
+.qb-plan-order > li[data-dragging] .qb-plan-order-grip {
+  cursor: grabbing;
 }
 
 .qb-plan-order-actions button {

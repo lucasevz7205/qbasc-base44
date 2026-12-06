@@ -11,7 +11,7 @@ import { RescheduleActions } from '@/components/qb/planning/RescheduleActions';
 import { CycleConfigurator } from '@/components/qb/planning/CycleConfigurator';
 import { HorasPorDia } from '@/components/qb/planning/HorasPorDia';
 import { WeeklyPlanEditor } from '@/components/qb/planning/WeeklyPlanEditor';
-import { dayOrderId, moveWithinDay } from '@/lib/plan-day-order';
+import { applyDayOrders, dayOrderId, moveWithinDay } from '@/lib/plan-day-order';
 import { PLAN_SETTINGS_ID, advanceCycle, planSettings, taskRecord } from '@/lib/plan-settings';
 import { movablePlanTask, planTaskTarget } from '@/lib/plan-task-target';
 import { describeStrength, planTaskStrengths } from '@/lib/plan-task-strength';
@@ -25,7 +25,7 @@ import { useRealStudy } from '@/lib/qb-real-data';
 const WDL = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
 
 export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, toast }) {
-  const { QB_DATA, QB_EDITAL, QB_PLAN, QB_PERF, save } = useRealStudy();
+  const { QB_DATA, QB_EDITAL, QB_PLAN, QB_PERF, records, save } = useRealStudy();
   const P = QB_PLAN, M = QB_METRICS;
   const tasks = P.tasks;
   const [offset, setOffset] = React.useState(0);
@@ -35,6 +35,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const [preview, setPreview] = React.useState(null);
   const [undo, setUndo] = React.useState(null);
   const [orderMessage, setOrderMessage] = React.useState('');
+  const [pendingOrder, setPendingOrder] = React.useState(null);
   const [moveDate, setMoveDate] = React.useState('');
   const [editor, setEditor] = React.useState(null);
   const [draft, setDraft] = React.useState(null);
@@ -43,10 +44,19 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const [error, setError] = React.useState('');
   const editing = !!editor;
   React.useEffect(() => { if (editing) editorPanel.current?.focus(); }, [editing]);
+  const confirmedOrder = pendingOrder && records.planejamento?.find(row => row.id === pendingOrder.id)?.taskIds;
+  React.useEffect(() => {
+    if (Array.isArray(confirmedOrder) && confirmedOrder.length === pendingOrder.taskIds.length &&
+        confirmedOrder.every((id, index) => id === pendingOrder.taskIds[index])) {
+      setPendingOrder(null);
+    }
+  }, [confirmedOrder, pendingOrder]);
 
   const dl = iso => { const d = new Date(iso + 'T12:00:00Z'); return WDL[d.getUTCDay()] + ' ' + M.fmtDate(iso); };
   const start = P.weekStart(offset), end = P.addDays(start, 6);
-  const days = Array.from({ length: 7 }, (_, i) => { const date = P.addDays(start, i); const ts = P.weeks[offset].filter(t => t.date === date); return { date, weekday: P.weekday[i], dayNum: +date.slice(8), tasks: ts, autoReviews: ts.filter(t => t.auto).length }; });
+  const orderedWeek = week => pendingOrder ? applyDayOrders(P.weeks[week], [pendingOrder]) : P.weeks[week];
+  const weekTasks = orderedWeek(offset);
+  const days = Array.from({ length: 7 }, (_, i) => { const date = P.addDays(start, i); const ts = weekTasks.filter(t => t.date === date); return { date, weekday: P.weekday[i], dayNum: +date.slice(8), tasks: ts, autoReviews: ts.filter(t => t.auto).length }; });
   const movable = movablePlanTask;
   const editorDate = selDate >= start && selDate <= end ? selDate : start;
   const nextBlock = P.cycle.find(block => block.subjectId === P.currentSubjectId);
@@ -137,14 +147,20 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   };
   const reorderTask = (date, id, targetId) => {
     const day = days.find(item => item.date === date);
-    if (!day || preview) return;
+    if (!day || preview || writeInProgress.current) return;
     const taskIds = moveWithinDay(day.tasks, id, targetId);
     if (!taskIds) return;
-    return persist(async () => {
-      await save('planejamento', dayOrderId(date), { taskIds });
+    const orderId = dayOrderId(date);
+    const write = persist(async () => {
+      await save('planejamento', orderId, { taskIds });
       const task = day.tasks.find(item => item.id === id);
       setOrderMessage(task.title + ' · posição ' + (taskIds.indexOf(id) + 1) + ' de ' + taskIds.length + '.');
       return true;
+    });
+    setPendingOrder({ id: orderId, taskIds });
+    return write.then(saved => {
+      if (!saved) setPendingOrder(null);
+      return saved;
     });
   };
   const moveTask = async (id, to, from) => {
@@ -171,7 +187,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const td = M.dayStats(today);
   const last7 = QB_PERF.days.slice(-7).map(M.dayStats);
   const s7 = last7.reduce((a, d) => ({ c: a.c + d.correct, v: a.v + d.valid }), { c: 0, v: 0 });
-  const todayTasks = P.weeks[0].filter(t => t.date === P.today);
+  const todayTasks = orderedWeek(0).filter(t => t.date === P.today);
   const tDone = todayTasks.filter(t => t.status === 'done').length;
   const sel = selTask && tasks.find(t => t.id === selTask);
   const studySubjects = QB_DATA.studySubjects?.length ? QB_DATA.studySubjects : QB_EDITAL.subjects;

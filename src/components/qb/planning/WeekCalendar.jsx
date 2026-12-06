@@ -10,6 +10,12 @@ import { movablePlanTask } from '@/lib/plan-task-target';
 function useAnchoredMouseSensor(api) {
   const anchoredApi = React.useMemo(() => ({
     ...api,
+    findClosestDraggableId(event) {
+      const handle = event.target instanceof Element
+        ? event.target.closest('[data-plan-drag-body]')?.querySelector('.qb-plan-task-grip')
+        : null;
+      return api.findClosestDraggableId(handle ? { target: handle } : event);
+    },
     tryGetLock(id, stop, options) {
       const actions = api.tryGetLock(id, stop, options);
       const event = options?.sourceEvent;
@@ -25,7 +31,8 @@ function useAnchoredMouseSensor(api) {
   useMouseSensor(anchoredApi);
 }
 
-const CALENDAR_SENSORS = [useAnchoredMouseSensor, useKeyboardSensor, useTouchSensor];
+export const PLAN_DRAG_SENSORS = [useAnchoredMouseSensor, useKeyboardSensor, useTouchSensor];
+const CALENDAR_SCROLL = { startFromPercentage: 0.12, maxScrollAtPercentage: 0.03, maxPixelScroll: 14 };
 
 const STRENGTH_LEGEND = [['forte', 'Forte'], ['sem-sinal', 'Sem sinal claro'], ['fraco', 'Ponto fraco'], ['insuficiente', 'Amostra pequena']];
 
@@ -48,10 +55,11 @@ export function PlanLegend() {
   );
 }
 
-function CalendarTask({ task, selected, preview, onClick, item, dragging, showHandle, strength }) {
+function CalendarTask({ task, selected, preview, onClick, item, dragging, showHandle, strength, dropEdge }) {
   const handle = item.dragHandleProps;
   return <div ref={item.innerRef} {...item.draggableProps}
-    className={'qb-plan-task-wrap' + (showHandle ? ' qb-plan-task-wrap--movable' : '')} data-family={taskFamily(task.type)} data-dragging={dragging.isDragging || undefined}>
+    className={'qb-plan-task-wrap' + (showHandle ? ' qb-plan-task-wrap--movable' : '')} data-family={taskFamily(task.type)}
+    data-plan-drag-body={handle ? '' : undefined} data-dragging={dragging.isDragging || undefined} data-drop-edge={dropEdge}>
     {showHandle && <span {...handle} className="qb-plan-task-grip" aria-label={handle ? 'Mover meta: ' + task.title : undefined}
       data-unavailable={!handle || undefined} aria-hidden={!handle || undefined}
       title={handle ? 'Arrastar para reordenar ou mudar o dia' : 'Finalize o ajuste atual para mover esta meta'}>
@@ -63,6 +71,7 @@ function CalendarTask({ task, selected, preview, onClick, item, dragging, showHa
 
 export default function WeekCalendar({ days = [], today, selectedDate, onSelectDay, selectedTaskId, onSelectTask, previews = {}, maxVisible = 4, weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek = true, style, onMove, busy = false, formatDay, strengths, onReorder }) {
   const [openDays, setOpenDays] = React.useState([]);
+  const [dropTarget, setDropTarget] = React.useState(null);
   const [shortDesktop, setShortDesktop] = React.useState(false);
   React.useEffect(() => {
     const media = window.matchMedia('(min-width: 64rem) and (max-height: 50rem)');
@@ -82,21 +91,34 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
   return (
     <section aria-label="Calendário semanal" style={{ display: 'flex', flexDirection: 'column', gap: 12, ...style }}>
       <CalendarNavigation {...{ weekLabel, onPrevWeek, onNextWeek, onToday, isCurrentWeek }} />
-      <small style={{ color: 'var(--text-secondary)' }}>Arraste pela alça para reordenar no dia ou mudar a data. Em “Editar cronograma”, use Subir e Descer para ordenar sem alterar horários. Metas concluídas e revisões automáticas mantêm a data.</small>
+      <small style={{ color: 'var(--text-secondary)' }}>Arraste o cartão para reordenar no dia ou mudar a data. Metas concluídas e revisões automáticas mantêm a data.</small>
       <PlanLegend />
-      <DragDropContext enableDefaultSensors={false} sensors={CALENDAR_SENSORS} dragHandleUsageInstructions="Use espaço para pegar ou soltar a meta, setas para mover e Escape para cancelar."
+      <DragDropContext enableDefaultSensors={false} sensors={PLAN_DRAG_SENSORS} autoScrollerOptions={CALENDAR_SCROLL}
+        dragHandleUsageInstructions="Use espaço para pegar ou soltar a meta, setas para mover e Escape para cancelar."
         onDragStart={(_, { announce }) => announce('Meta selecionada para mover.')}
-        onDragUpdate={({ destination }, { announce }) => {
-          if (destination) announce('Destino: ' + (formatDay?.(destination.droppableId) || destination.droppableId));
+        onDragUpdate={({ source, destination }, { announce }) => {
+          setDropTarget(destination?.droppableId === source.droppableId && destination.index !== source.index
+            ? { date: destination.droppableId, index: destination.index, edge: destination.index < source.index ? 'before' : 'after' }
+            : null);
+          if (destination) announce('Destino: ' + (formatDay?.(destination.droppableId) || destination.droppableId) + ', posição ' + (destination.index + 1));
         }}
         onDragEnd={({ draggableId, source, destination }, { announce }) => {
+          setDropTarget(null);
           if (!destination || busy) { announce('Posição mantida.'); return; }
+          const day = days.find(item => item.date === source.droppableId);
+          if (!day) return;
           if (source.droppableId === destination.droppableId) {
-            const day = days.find(item => item.date === source.droppableId);
-            const target = day && visibleTasks(day)[destination.index];
+            const target = visibleTasks(day)[destination.index];
             if (!target || target.id === draggableId) { announce('Posição mantida.'); return; }
+            if (!openDays.includes(day.date) && day.tasks.indexOf(target) >= previewCount) {
+              setOpenDays(open => [...open, day.date]);
+            }
             announce('Salvando a ordem das atividades.');
             void onReorder?.(day.date, draggableId, target.id);
+            return;
+          }
+          if (!movablePlanTask(day.tasks.find(task => task.id === draggableId))) {
+            announce('Esta atividade só pode ser reordenada no próprio dia.');
             return;
           }
           announce('Salvando a nova data.');
@@ -110,7 +132,7 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
             const vis = visibleTasks(d);
             const isToday = d.date === today, isSel = d.date === selectedDate;
             return (
-              <Droppable key={d.date} droppableId={d.date} isDropDisabled={busy || !onMove}>
+              <Droppable key={d.date} droppableId={d.date} isDropDisabled={busy || (!onMove && !onReorder)}>
                 {(provided, snapshot) => <div ref={provided.innerRef} {...provided.droppableProps} data-plan-day={d.date}
                   className={'qb-day' + (isToday ? ' is-today' : '') + (isSel && !isToday ? ' is-selected' : '') + (snapshot.isDraggingOver ? ' qb-plan-drop-target' : '')}>
                   <button className="qb-day__head" onClick={() => onSelectDay?.(d.date)} aria-pressed={isSel} aria-label={d.weekday + ' ' + d.dayNum + ', ' + done + ' de ' + d.tasks.length + ' tarefas concluídas'}>
@@ -123,10 +145,11 @@ export default function WeekCalendar({ days = [], today, selectedDate, onSelectD
                   </button>
                   {d.tasks.length === 0 && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)', padding: '4px' }}>Sem tarefas</span>}
                   {vis.map((t, index) => {
-                    const canDrag = !!onMove && movablePlanTask(t);
-                    return <Draggable key={t.id} draggableId={t.id} index={index} isDragDisabled={!canDrag || busy}>
+                    const canDrag = !!onReorder || (!!onMove && movablePlanTask(t));
+                    return <Draggable key={t.id} draggableId={t.id} index={index} isDragDisabled={!canDrag || busy} disableInteractiveElementBlocking>
                       {(item, dragging) => <CalendarTask task={t} selected={t.id === selectedTaskId} preview={previews[t.id]} strength={strengths?.get(t.id)}
-                        item={item} dragging={dragging} showHandle={canDrag} onClick={() => onSelectTask?.(t)} />}
+                        item={item} dragging={dragging} showHandle={canDrag} onClick={() => onSelectTask?.(t)}
+                        dropEdge={dropTarget?.date === d.date && dropTarget.index === index ? dropTarget.edge : undefined} />}
                     </Draggable>;
                   })}
                   {provided.placeholder}
