@@ -57,7 +57,7 @@ export function resumoParaPlanner({ topicos, erros, tasks = [], today, subjects 
     foco80: erros.foco.map(nomeDe),
     recuperacao: { diasMinimos: erros.recuperacao.diasMinimos, errosComRetorno: erros.recuperacao.errosComRetorno, taxaPct: pct(erros.recuperacao.taxa) },
     metaFoco: { alvoPct: pct(erros.meta.alvo), acertoPct: pct(erros.meta.acertoFoco), respostas: erros.meta.nFoco },
-    mitigacao: erros.mitigacao.filter(m => m.variacao !== null).map(m => ({ ...nomeDe(m.topico), taxaErroAntesPct: pct(m.taxaAntes), taxaErroAgoraPct: pct(m.taxaAgora) })),
+    mitigacao: erros.mitigacao.filter(m => m.variacao !== null).slice(0, 10).map(m => ({ ...nomeDe(m.topico), taxaErroAntesPct: pct(m.taxaAntes), taxaErroAgoraPct: pct(m.taxaAgora) })),
     assuntosComSinal: fracos,
     ...(cartoes ? {
       cartoes: {
@@ -69,11 +69,25 @@ export function resumoParaPlanner({ topicos, erros, tasks = [], today, subjects 
       },
     } : {}),
     agendaResumo: { atrasadasManuais, minutosHoje: ocupHoje, disponivelHojeMin: dispHoje, minutosLivres7d },
-    proximasTarefas: tasks.filter(t => t.date >= today && t.date <= addDays(today, 14))
+    proximasTarefas: tasks.filter(t => t.date >= today && t.date <= addDays(today, 14)).slice(0, 20)
       .map(t => ({ data: t.date, materia: t.subject, titulo: t.title, minutos: t.minutes, tipo: t.type })),
     revisoesDoNavegadorNaSemana: tasks.filter(t => t.raw?.origem === ORIGEM_NAVEGADOR && t.raw?.semanaRef === referenciaDe(today)).length,
   };
 }
+
+export const TIPOS_ACAO_AGENTE = [
+  'iniciar_questoes',
+  'abrir_flashcards',
+  'abrir_mapa',
+  'abrir_feynman',
+  'abrir_cornell',
+  'abrir_nexo',
+  'abrir_tutor',
+  'montar_plano',
+  'configurar_horas',
+  'revisar_atrasadas',
+  'navegar',
+];
 
 export const PLANNER_SCHEMA = {
   type: 'object',
@@ -87,6 +101,20 @@ export const PLANNER_SCHEMA = {
         required: ['topicId', 'data', 'minutos', 'motivo'],
       },
     },
+    acoes: {
+      type: 'array',
+      items: {
+        type: 'object',
+        properties: {
+          tipo: { type: 'string', enum: TIPOS_ACAO_AGENTE },
+          rotulo: { type: 'string' },
+          topicId: { type: 'string' },
+          destino: { type: 'string' },
+          modoTutor: { type: 'string' },
+        },
+        required: ['tipo', 'rotulo'],
+      },
+    },
   },
   required: ['resposta', 'propostas'],
 };
@@ -94,20 +122,46 @@ export const PLANNER_SCHEMA = {
 export function plannerPrompt({ resumo, history = [], userMessage }) {
   const hist = history.slice(-10).map(m => `${m.role === 'user' ? 'Estudante' : 'Navegador'}: ${m.text}`).join('\n\n');
   return [
-    "Você é 'O Navegador', assistente de direção estratégica e cognitiva de estudos do Quebrando a Banca. Com a mesma disciplina analítica do Arquiteto, você guia o estudante com base em evidências estatísticas (intervalo de Wilson a 95%, Pareto de erros, recuperação espaçada, calibração metacognitiva de confiança e retenção em flashcards).",
-    'Seja preciso, tático e direto, em português (pt-BR), no máximo 3 parágrafos curtos ou tópicos objetivos. Separe fato dos dados, inferência e hipótese. Nunca invente números, fontes, artigos ou assuntos: use só os dados abaixo.',
-    `Só trate um assunto como fraco se ele tiver ao menos ${MIN_RESPOSTAS_TOPICO} respostas válidas; com menos, diga que a amostra é insuficiente. Confiança e chute exigem ${MIN_RESPOSTAS_CONFIANCA} respostas.`,
-    'Raciocínio cognitivo obrigatório quando os dados estiverem presentes: (1) Cruze erros com alta confiança (ilusão de competência, crítica na nota líquida C − E do CEBRASPE) com a causa dominante do erro (recuperacao → Flashcards/evocação; compreensao → Autoexplicação Feynman; interferencia → estudo por contraste; leitura → marcação da assertiva); (2) Aponte a postura tática de prova (marcar quando o limite inferior > 50%, deixar em branco quando o superior < 50%); (3) Mencione atrasos de flashcards ou metas quando afetarem a retenção.',
-    'Faça no máximo uma pergunta por vez. Pule saudações quando já houver histórico.',
+    "Você é 'O Navegador', agente autônomo de direção estratégica, cognitiva e metodológica de estudos do Quebrando a Banca — A Ascensão (foco: Câmara dos Deputados · banca CEBRASPE).",
+    "Postura de Agente Completo: você responde com fluidez, profundidade e precisão a QUALQUER pergunta do estudante — incluindo perguntas genéricas sobre técnicas de estudo (Feynman, Cornell, revisão espaçada, evocação ativa, ciclo de estudos, práticas visuais NEXO), estratégia de prova CEBRASPE (nota líquida C − E, quando deixar em branco, gestão de tempo e ansiedade/procrastinação), dúvidas conceituais sobre matérias do concurso, funcionamento dos módulos do aplicativo ou análise do desempenho atual. Sempre responda diretamente ao que foi perguntado, mesmo que o estudante ainda tenha poucos dados ou que `prioridadesCalculadas` esteja vazio.",
+    "Ações de Agente (`acoes`): além de responder no campo `resposta`, atue proativamente sugerindo de 1 a 3 botões de ação em `acoes` sempre que puder conduzir o estudante ao próximo passo prático no aplicativo. Tipos disponíveis: `iniciar_questoes` (bateria de questões inéditas/prioritárias), `abrir_flashcards` (revisão de cartões), `abrir_mapa` (mapa mental do assunto), `abrir_feynman` (laboratório de autoexplicação Feynman no Arquiteto), `abrir_cornell` (caderno Cornell no Arquiteto), `abrir_nexo` (prática visual NEXO no Arquiteto), `abrir_tutor` (tutoria socrática/banca no Arquiteto; informe `modoTutor`: socratico, banca, armadilhas, oral, retencao ou analogia), `montar_plano` (abre a prévia interativa do plano no tempo livre), `configurar_horas` (abre o seletor de horas por dia), `revisar_atrasadas` (abre a conferência de metas atrasadas), `navegar` (informe `destino`: treinar, planejamento, desempenho, edital ou simulado). Se a ação for sobre um assunto específico, informe o código em `topicId`.",
+    'Seja preciso, empático, tático e direto, em português (pt-BR), em 2 a 4 parágrafos curtos ou tópicos objetivos. Separe fato dos dados, inferência e orientação metodológica. Quando citar estatísticas pessoais do estudante, Nunca invente números, fontes, artigos ou assuntos: use só os dados abaixo.',
+    `Só trate um assunto do estudante como estatisticamente fraco se ele tiver ao menos ${MIN_RESPOSTAS_TOPICO} respostas válidas; com menos, diga que a amostra é insuficiente. Confiança e chute exigem ${MIN_RESPOSTAS_CONFIANCA} respostas.`,
+    'Raciocínio cognitivo quando analisar desempenho: (1) Cruze erros com alta confiança (ilusão de competência, crítica na nota líquida C − E do CEBRASPE) com a causa dominante do erro (recuperacao → Flashcards/evocação; compreensao → Autoexplicação Feynman; interferencia → estudo por contraste; leitura → marcação da assertiva); (2) Aponte a postura tática de prova (marcar quando o limite inferior > 50%, deixar em branco quando o superior < 50%); (3) Mencione atrasos de flashcards ou metas quando afetarem a retenção.',
+    'Faça no máximo uma pergunta por vez ao final se quiser continuar o diálogo. Pule saudações repetitivas quando já houver histórico.',
     Array.isArray(resumo.prioridadesCalculadas)
-      ? 'As prioridades em prioridadesCalculadas foram calculadas pelo aplicativo e são a fonte de verdade. Explique quais são os dados, o mecanismo cognitivo do erro e por que a próxima ação recomendada gera o maior ganho líquido. Se o array vier vazio, diga que não há recomendação acionável com os dados disponíveis, sem inventar uma. O chat não monta datas ou metas: direcione pedidos de agenda para “O que estudar agora” ou para o botão de montar plano no painel. Devolva sempre propostas: [].'
+      ? 'As prioridades em prioridadesCalculadas foram calculadas pelo aplicativo e são a fonte de verdade para o ranking estatístico. Quando o estudante perguntar sobre suas prioridades, explique quais são os dados e por que a próxima ação ajuda; se o array vier vazio e a pergunta for especificamente sobre prioridades dos dados, diga que não há recomendação acionável com os dados disponíveis, sem inventar uma, e ofereça `iniciar_questoes` em `acoes`. O chat não monta datas ou metas brutas em `propostas`: direcione pedidos de agenda para “O que estudar agora” ou inclua `montar_plano` em `acoes`. Devolva sempre propostas: [].'
       : `Você pode propor revisões em "propostas" (no máximo ${MAX_REVISOES_SEMANA}, de ${MIN_MINUTOS} a ${MAX_MINUTOS} minutos, datas futuras AAAA-MM-DD antes de ${DATA_PROVA}, topicId exatamente como aparece nos dados). Elas só valem depois que o estudante confirmar. Só proponha quando houver sinal nos dados ou o estudante pedir; caso contrário devolva "propostas": [].`,
-    'Você não altera respostas, status do edital, flashcards, revisão espaçada nem tarefas do estudante, e não registra nada no Tutory.',
-    'Responda SOMENTE em JSON no formato {"resposta": string, "propostas": [{"topicId","data","minutos","motivo"}]}.',
+    'Você não altera respostas, status do edital, flashcards, revisão espaçada nem tarefas do estudante sem confirmação, e não registra nada no Tutory.',
+    'Responda SOMENTE em JSON no formato {"resposta": string, "propostas": [{"topicId","data","minutos","motivo"}], "acoes": [{"tipo","rotulo","topicId","destino","modoTutor"}]}.',
     `Dados calculados do estudante:\n${JSON.stringify(resumo)}`,
     hist ? `Histórico recente:\n${hist}` : '',
     `Mensagem atual do estudante:\n${userMessage}`,
   ].filter(Boolean).join('\n\n');
+}
+
+export function normalizarAcoesAgente(acoes) {
+  if (!Array.isArray(acoes)) return [];
+  const validos = new Set(TIPOS_ACAO_AGENTE);
+  const vistos = new Set();
+  const out = [];
+  for (const a of acoes) {
+    if (!a || typeof a !== 'object' || !validos.has(a.tipo)) continue;
+    const rotulo = String(a.rotulo || '').trim().slice(0, 80);
+    if (!rotulo) continue;
+    const chave = `${a.tipo}:${a.topicId || ''}:${a.destino || ''}`;
+    if (vistos.has(chave)) continue;
+    vistos.add(chave);
+    out.push({
+      tipo: a.tipo,
+      rotulo,
+      ...(typeof a.topicId === 'string' && a.topicId.trim() ? { topicId: a.topicId.trim().slice(0, 80) } : {}),
+      ...(typeof a.destino === 'string' && a.destino.trim() ? { destino: a.destino.trim().slice(0, 40) } : {}),
+      ...(typeof a.modoTutor === 'string' && a.modoTutor.trim() ? { modoTutor: a.modoTutor.trim().slice(0, 30) } : {}),
+    });
+    if (out.length >= 4) break;
+  }
+  return out;
 }
 
 /** Lê a resposta bruta da IA; nunca lança. */
@@ -115,7 +169,12 @@ export function lerRespostaPlanner(reply, { somenteExplicacao = false } = {}) {
   let obj;
   try { obj = typeof reply === 'string' ? JSON.parse(reply.replace(/^```(?:json)?\s*|\s*```$/g, '')) : reply; } catch { obj = null; }
   if (!obj || typeof obj !== 'object') return { resposta: typeof reply === 'string' ? reply.slice(0, 2000) : '', propostas: [] };
-  return { resposta: typeof obj.resposta === 'string' ? obj.resposta.slice(0, 3000) : '', propostas: !somenteExplicacao && Array.isArray(obj.propostas) ? obj.propostas : [] };
+  const acoes = normalizarAcoesAgente(obj.acoes);
+  return {
+    resposta: typeof obj.resposta === 'string' ? obj.resposta.slice(0, 3000) : '',
+    propostas: !somenteExplicacao && Array.isArray(obj.propostas) ? obj.propostas : [],
+    ...(acoes.length ? { acoes } : {}),
+  };
 }
 
 export const prefixoSemana = today => 'qbasc-nav-' + referenciaDe(today) + '-';
@@ -170,7 +229,61 @@ export function atrasadasParaConfirmar(tasks = []) {
     automaticasIgnoradas: tasks.filter(t => t.status === 'late' && t.auto).length };
 }
 export const pedidoDeAtrasadas = texto => /atrasad/i.test(texto || '') && /(retir|remov|tir[ae]|limp|conclu|cumpr|apag|arquiv)/i.test(texto || '');
-export const pedidoDePlano = texto => /(montar|gerar|criar|agendar| encaixar|distribuir)\b.*\b(plano|metas|revis[oõ]es|agenda|semana|tempo livre)/i.test(texto || '');
+export const pedidoDePlano = texto => /(montar|gerar|criar|agendar|encaixar|distribuir)\b.*\b(plano|metas|revis[oõ]es|agenda|semana|tempo livre)/i.test(texto || '');
+
+/**
+ * Fallback determinístico local caso os provedores de IA estejam indisponíveis:
+ * responde perguntas genéricas sobre metodologia, estratégia CEBRASPE, módulos do QBAsc e dados do estudante,
+ * sempre sugerindo ações práticas de agente.
+ */
+export function respostaAgenteLocal({ userMessage = '', diagnostico, topicos, erros }) {
+  const msg = String(userMessage || '').toLowerCase();
+  const prio = diagnostico?.principal;
+  const acoes = [];
+  if (prio) {
+    acoes.push({
+      tipo: prio.acao?.tipo === 'nexo' ? 'abrir_nexo' : prio.acao?.tipo === 'mapa' ? 'abrir_mapa' : 'iniciar_questoes',
+      rotulo: prio.acao?.tipo === 'nexo' ? `Prática NEXO: ${prio.titulo}` : prio.acao?.tipo === 'mapa' ? `Mapa: ${prio.titulo}` : `Questões: ${prio.titulo}`,
+      topicId: prio.topicId,
+    });
+  } else {
+    acoes.push({ tipo: 'iniciar_questoes', rotulo: 'Iniciar bateria diagnóstica' });
+  }
+  acoes.push({ tipo: 'montar_plano', rotulo: 'Montar plano no tempo livre' });
+
+  if (/feynman|autoexplica/.test(msg)) {
+    return {
+      resposta: 'O Laboratório Feynman treina sua capacidade de explicar um conceito com suas próprias palavras, sem jargão decorado, expondo imediatamente lacunas de compreensão. É o método mais eficaz quando você erra questões por dúvida conceitual ou troca de fundamento.\n\nPosso abrir o Laboratório Feynman para você agora mesmo no assunto prioritário ou no tópico que estiver estudando.',
+      acoes: [{ tipo: 'abrir_feynman', rotulo: 'Abrir Laboratório Feynman', ...(prio ? { topicId: prio.topicId } : {}) }, ...acoes.slice(0, 2)],
+    };
+  }
+  if (/cornell|caderno|anota|resumo/.test(msg)) {
+    return {
+      resposta: 'O Caderno Cornell divide seu estudo em Pistas (perguntas de evocação), Notas estruturadas e Síntese final. No QBAsc, o Arquiteto pode gerar pistas automáticas e avaliar a cobertura das suas notas frente às fontes do edital.',
+      acoes: [{ tipo: 'abrir_cornell', rotulo: 'Abrir Caderno Cornell', ...(prio ? { topicId: prio.topicId } : {}) }, ...acoes.slice(0, 2)],
+    };
+  }
+  if (/flashcard|cart[aã]o|cart[oõ]es|repeti[cç][aã]o espa[cç]ada|srs/.test(msg)) {
+    const atrasados = diagnostico?.cartoesAtrasados || 0;
+    return {
+      resposta: `Os Flashcards usam repetição espaçada para combater a curva do esquecimento, sendo ideais quando a causa dominante do erro é falha de recuperação de memória (prazos, quóruns, competências e listas).${atrasados > 0 ? ` Você tem ${atrasados} ${atrasados === 1 ? 'cartão atrasado' : 'cartões atrasados'} aguardando revisão hoje.` : ''}`,
+      acoes: [{ tipo: 'abrir_flashcards', rotulo: atrasados > 0 ? `Revisar ${atrasados} cartões atrasados` : 'Abrir Flashcards', ...(prio ? { topicId: prio.topicId } : {}) }, ...acoes.slice(0, 2)],
+    };
+  }
+  if (/cebraspe|certo|errado|branco|chut|nota l[ií]quida|wilson/.test(msg)) {
+    return {
+      resposta: 'Na modalidade Certo/Errado do CEBRASPE (1 erro anula 1 acerto), o ponto de equilíbrio matemático é 50% de chance real de acerto. O Navegador calcula o intervalo de confiança de Wilson a 95% em cada assunto: quando o limite inferior supera 50%, a recomendação tática é Marcar; quando o limite superior fica abaixo de 50%, deixar em branco preserva sua nota líquida.',
+      acoes: [{ tipo: 'navegar', destino: 'desempenho', rotulo: 'Ver análise de Desempenho' }, ...acoes.slice(0, 2)],
+    };
+  }
+  const resValidas = topicos?.geral?.validas || 0;
+  const acertoGeral = topicos?.geral?.acerto != null ? Math.round(topicos.geral.acerto * 100) + '%' : 'sem amostra suficiente';
+  const resumoPrio = prio ? `Sua prioridade número 1 agora é **${prio.materia} — ${prio.titulo}** (${prio.motivo}).` : 'Ainda não há prioridades ranqueadas; resolver uma bateria de questões inéditas calibrará seu diagnóstico.';
+  return {
+    resposta: `Sou O Navegador, seu agente de direção estratégica no QBAsc. Nos últimos 14 dias você registra ${resValidas} primeiras tentativas válidas (acerto de ${acertoGeral}, ${erros?.totalErros || 0} erros na semana). ${resumoPrio}\n\nVocê pode me pedir para analisar matérias, tirar dúvidas sobre métodos de estudo (Feynman, Cornell, Flashcards, NEXO), ajustar suas horas ou montar seu plano da semana.`,
+    acoes,
+  };
+}
 
 /** Síntese determinística do estado cognitivo atual para exibição imediata na bússola do Navegador. */
 export function diagnosticarMomentoEstudo({ topicos, erros, cartoes = null, tasks = [], today, horas = [], prioridades = [] }) {

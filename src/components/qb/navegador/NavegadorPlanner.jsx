@@ -12,17 +12,16 @@ import { askNavegadorPlanner } from '@/lib/server-fns';
 import { analiseErros, navegadorExport, navegadorTopicos } from '@/lib/navegador';
 import { navegadorCartoes } from '@/lib/navegador-cartoes';
 import {
-  atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, registroConcluida, resumoParaPlanner,
+  atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, registroConcluida, respostaAgenteLocal, resumoParaPlanner,
 } from '@/lib/navegador-planner';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
 import { posicaoAtalhoNavegador, posicaoInicialNavegador } from '@/lib/navegador-launcher-position';
-import { CartaoProposta, CartaoAtrasadas, CartaoHoras, CartaoPlanoPrioridades } from '@/components/qb/navegador/NavegadorPlannerCards';
+import { BussolaDirecao, CartaoProposta, CartaoAtrasadas, CartaoHoras, CartaoPlanoPrioridades, CartaoAcoesAgente } from '@/components/qb/navegador/NavegadorPlannerCards';
 import './navegador-launcher.css';
 
 const POS_KEY = 'qbasc-navegador-planner-position-v1';
 const HIST_KEY = 'qbasc-navegador-planner-history:v1:';
-const SUGESTOES = ['Montar plano no tempo livre', 'Analisar minha semana', 'Onde estou errando mais?', 'Por que devo priorizar esses assuntos?', 'Definir minhas horas de estudo', 'Ver metas atrasadas'];
-const NOMES_PRIORIDADE = { recuperacao: 'Revisar e aferir', reforco: 'Praticar', diagnostico: 'Diagnosticar' };
+const SUGESTOES = ['Montar plano no tempo livre', 'Analisar minha semana', 'Como usar Feynman e Cornell hoje?', 'Onde estou errando mais?', 'Definir minhas horas de estudo', 'Ver metas atrasadas'];
 
 function lerHistorico(account) {
   try { const v = JSON.parse(localStorage.getItem(HIST_KEY + account) || '[]'); return Array.isArray(v) ? v.slice(-30).map(m => (m?.grupo?.estado === 'pendente' ? { ...m, grupo: { ...m.grupo, estado: 'ignorada' } } : m?.plano?.estado === 'pendente' ? { ...m, plano: { ...m.plano, estado: 'cancelada' } } : m?.atrasadas?.estado === 'pendente' ? { ...m, atrasadas: { ...m.atrasadas, estado: 'cancelada' } } : m?.horas?.estado === 'pendente' ? { ...m, horas: { ...m.horas, estado: 'cancelada' } } : m)) : []; } catch { return []; }
@@ -76,7 +75,7 @@ function Painel({ onClose, onOpenPrioridades }) {
   const titleId = React.useId();
   const top = useTopoLivre();
   const { records, QB_DATA, QB_PLAN, QB_EDITAL, accountId, save } = useRealStudy();
-  const { go, dispatch, openArchitect } = useQBStudy();
+  const { state: studyState, go, dispatch, openArchitect } = useQBStudy();
   const ask = useServerFn(askNavegadorPlanner);
   const podeNexo = useAccountPilotAccess(true);
   const [msgs, setMsgs] = React.useState(() => lerHistorico(accountId));
@@ -85,7 +84,7 @@ function Painel({ onClose, onOpenPrioridades }) {
   const [erro, setErro] = React.useState('');
   const fim = React.useRef(null);
   const today = QB_PLAN.today;
-  React.useEffect(() => { gravarHistorico(accountId, msgs.map(({ role, text, grupo, plano, atrasadas, horas }) => ({ role, text, grupo, plano, atrasadas, horas }))); fim.current?.scrollIntoView?.({ block: 'end' }); }, [msgs, accountId]);
+  React.useEffect(() => { gravarHistorico(accountId, msgs.map(({ role, text, acoes, grupo, plano, atrasadas, horas }) => ({ role, text, acoes, grupo, plano, atrasadas, horas }))); fim.current?.scrollIntoView?.({ block: 'end' }); }, [msgs, accountId]);
   React.useEffect(() => {
     const k = e => {
       if (e.key !== 'Escape' || e.defaultPrevented || document.querySelector('[role=alertdialog]')) return;
@@ -127,6 +126,21 @@ function Painel({ onClose, onOpenPrioridades }) {
     }
   };
 
+  const resolverAlvo = topicIdSugerido => {
+    const subjects = QB_EDITAL?.subjects || [];
+    if (topicIdSugerido) {
+      for (const s of subjects) {
+        const top = s.topics.find(t => t.id === topicIdSugerido || t.code === topicIdSugerido);
+        if (top) return { subjectId: s.id, topicId: top.id };
+      }
+    }
+    const prio = analiseViva.prioridades[0];
+    if (prio) return { subjectId: prio.subjectId, topicId: prio.topicId, prio };
+    const fallbackSub = subjects.find(s => s.id === studyState?.subjectId) || subjects[0];
+    const fallbackTop = fallbackSub?.topics?.find(t => t.id === studyState?.topicId) || fallbackSub?.topics?.[0];
+    return { subjectId: fallbackSub?.id || 'dc', topicId: fallbackTop?.id || 'dc-1' };
+  };
+
   const contexto = () => {
     const { topicos, erros, cartoes, prioridades } = analiseViva;
     const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, cartoes });
@@ -136,7 +150,23 @@ function Painel({ onClose, onOpenPrioridades }) {
       acaoProva: orientacao?.prova?.acao || null,
       medicao, acao: acao.tipo,
     }));
-    return { ...resumo, prioridadesCalculadas };
+    const payload = {
+      ...resumo,
+      estudoAtual: { subjectId: studyState?.subjectId || null, topicId: studyState?.topicId || null },
+      prioridadesCalculadas,
+    };
+    if (JSON.stringify(payload).length > 22000) {
+      payload.proximasTarefas = (payload.proximasTarefas || []).slice(0, 8);
+      payload.assuntosComSinal = (payload.assuntosComSinal || []).slice(0, 6);
+    }
+    return payload;
+  };
+
+  const criarDadosPlano = () => {
+    const { prioridades } = analiseViva;
+    const plano = montarPlanoNavegador({ prioridades, tasks: QB_PLAN.tasks, archivedTasks: QB_PLAN.archivedTasks, hours: QB_PLAN.hours, today });
+    const temHoras = Array.isArray(QB_PLAN.hours) && QB_PLAN.hours.some(h => Number(h) > 0);
+    return { ...plano, temHoras, estado: 'pendente' };
   };
 
   const abrirCartaoHoras = () => {
@@ -146,17 +176,82 @@ function Painel({ onClose, onOpenPrioridades }) {
   const abrirPreviaPlano = () => {
     const { prioridades } = analiseViva;
     if (!prioridades.length) {
-      setMsgs(m => [...m, { role: 'tutor', text: 'Ainda não há prioridades com sinal acionável ou questões novas disponíveis para agendar.' }]);
+      setMsgs(m => [...m, {
+        role: 'tutor',
+        text: 'Ainda não há prioridades com sinal acionável ou questões novas disponíveis para agendar. Que tal iniciar uma bateria diagnóstica de questões inéditas?',
+        acoes: [{ tipo: 'iniciar_questoes', rotulo: 'Iniciar bateria diagnóstica' }],
+      }]);
       return;
     }
-    const plano = montarPlanoNavegador({ prioridades, tasks: QB_PLAN.tasks, archivedTasks: QB_PLAN.archivedTasks, hours: QB_PLAN.hours, today });
-    const temHoras = Array.isArray(QB_PLAN.hours) && QB_PLAN.hours.some(h => Number(h) > 0);
+    const plano = criarDadosPlano();
     const textoPlano = plano.propostas.length
       ? 'Distribuí as prioridades atuais no seu tempo livre (exercício, revisão e resumo em dias separados), sem alterar suas metas existentes. Revise e confirme abaixo:'
-      : !temHoras
+      : !plano.temHoras
         ? 'Você ainda não definiu suas horas disponíveis na semana. Configure suas horas para eu encaixar as metas.'
         : 'Nenhuma nova etapa coube no calendário atual sem mexer nas metas existentes.';
-    setMsgs(m => [...m, { role: 'tutor', text: textoPlano, plano: { ...plano, temHoras, estado: 'pendente' } }]);
+    setMsgs(m => [...m, { role: 'tutor', text: textoPlano, plano }]);
+  };
+
+  const executarAcaoAgente = acao => {
+    if (!acao) return;
+    if (acao.tipo === 'configurar_horas') { abrirCartaoHoras(); return; }
+    if (acao.tipo === 'montar_plano') { abrirPreviaPlano(); return; }
+    if (acao.tipo === 'revisar_atrasadas') {
+      const a = atrasadasParaConfirmar(QB_PLAN.tasks);
+      setMsgs(m => [...m, { role: 'tutor', text: a.itens.length ? 'Estas são as metas atrasadas. Confirme abaixo se já foram cumpridas; eu não altero nada antes disso.' : 'Não há metas atrasadas no momento.', atrasadas: { ...a, estado: 'pendente' } }]);
+      return;
+    }
+    const alvo = resolverAlvo(acao.topicId);
+    const prioMatch = analiseViva.prioridades.find(p => p.topicId === alvo.topicId);
+    if (acao.tipo === 'iniciar_questoes') {
+      if (prioMatch?.treino || prioMatch?.acao?.tipo === 'questoes') {
+        iniciarAcaoPrioridade({ acao: prioMatch.treino || prioMatch.acao });
+      } else {
+        onClose();
+        go('questions', { subjectId: alvo.subjectId, topicId: alvo.topicId, filter: 'unseen' });
+      }
+      return;
+    }
+    if (acao.tipo === 'abrir_flashcards') {
+      onClose();
+      go('flashcards', { subjectId: alvo.subjectId, topicId: alvo.topicId });
+      return;
+    }
+    if (acao.tipo === 'abrir_mapa') {
+      onClose();
+      dispatch({ action: 'mindmap', subjectId: alvo.subjectId, topicId: alvo.topicId }, 'performance');
+      return;
+    }
+    if (acao.tipo === 'abrir_feynman') {
+      onClose();
+      openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, origin: 'Navegador' }, 'feynman');
+      return;
+    }
+    if (acao.tipo === 'abrir_cornell') {
+      onClose();
+      openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, origin: 'Navegador' }, 'cornell');
+      return;
+    }
+    if (acao.tipo === 'abrir_nexo') {
+      const shortcut = nexoShortcutFor(alvo.topicId, QB_DATA.mindMaps.some(map => map.topicId === alvo.topicId));
+      onClose();
+      if (podeNexo && shortcut) {
+        openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, origin: 'Navegador', visualLabEntry: shortcut.visualLabEntry }, 'visual-lab');
+      } else {
+        openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, origin: 'Navegador' }, 'visual-lab');
+      }
+      return;
+    }
+    if (acao.tipo === 'abrir_tutor') {
+      onClose();
+      openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, origin: 'Navegador', tutorMode: acao.modoTutor || 'socratico' }, 'tutor');
+      return;
+    }
+    if (acao.tipo === 'navegar') {
+      const mapaRotas = { treinar: 'train', planejamento: 'plan', desempenho: 'performance', edital: 'edital', simulado: 'simulado', questoes: 'questions', flashcards: 'flashcards', mapas: 'mindmap' };
+      onClose();
+      go(mapaRotas[acao.destino] || 'train');
+    }
   };
 
   const enviar = async mensagem => {
@@ -165,7 +260,7 @@ function Painel({ onClose, onOpenPrioridades }) {
     setErro(''); setBusy(true); setTexto('');
     const anteriores = msgs;
     setMsgs([...anteriores, { role: 'user', text: t }]);
-    if (/\bhoras?\b/i.test(t) && /(defin|configur|escolh|mud|ajust|alter|quant|dispon)/i.test(t)) {
+    if (t === 'Definir minhas horas de estudo') {
       abrirCartaoHoras();
       setBusy(false);
       return;
@@ -176,7 +271,7 @@ function Painel({ onClose, onOpenPrioridades }) {
       setBusy(false);
       return;
     }
-    if (pedidoDePlano(t) || t === 'Montar plano no tempo livre') {
+    if (t === 'Montar plano no tempo livre') {
       abrirPreviaPlano();
       setBusy(false);
       return;
@@ -185,14 +280,25 @@ function Painel({ onClose, onOpenPrioridades }) {
     try {
       resumo = contexto();
       const r = await ask({ data: { resumo, userMessage: t, history: anteriores.slice(-10).map(m => ({ role: m.role, text: m.text })) } });
-      setMsgs(m => [...m, { role: 'tutor', text: r.resposta || 'Não veio resposta. O painel de prioridades continua disponível.' }]);
+      const acoes = Array.isArray(r.acoes) ? r.acoes : [];
+      const querPlano = pedidoDePlano(t);
+      const querHoras = /\bhoras?\b/i.test(t) && /(defin|configur|escolh|mud|ajust|alter)/i.test(t) && !/\?/.test(t);
+      const acoesBotoes = acoes.filter(a => !(querPlano && a.tipo === 'montar_plano') && !(querHoras && a.tipo === 'configurar_horas'));
+      setMsgs(m => [...m, {
+        role: 'tutor',
+        text: r.resposta || 'Aqui está minha análise com base no seu momento de estudo.',
+        ...(acoesBotoes.length ? { acoes: acoesBotoes } : {}),
+        ...(querPlano && analiseViva.prioridades.length ? { plano: criarDadosPlano() } : {}),
+        ...(querHoras ? { horas: { hours: Array.from({ length: 7 }, (_, i) => Number(QB_PLAN.hours?.[i]) || 0), estado: 'pendente' } } : {}),
+      }]);
     } catch {
-      const linhas = resumo?.prioridadesCalculadas.map(({ materia, titulo, motivo }) => `${materia}: ${titulo}. ${motivo}`);
-      const texto = ['O chat não conseguiu responder agora.',
-        ...(linhas?.length ? linhas : []),
-        'Em “O que estudar agora”, o painel de prioridades e a montagem do plano funcionam sem o chat.',
-      ].join('\n\n');
-      setMsgs(m => [...m, { role: 'tutor', text: texto }]);
+      const local = respostaAgenteLocal({ userMessage: t, diagnostico: analiseViva.diagnostico, topicos: analiseViva.topicos, erros: analiseViva.erros });
+      setMsgs(m => [...m, {
+        role: 'tutor',
+        text: local.resposta,
+        ...(local.acoes?.length ? { acoes: local.acoes } : {}),
+        ...(pedidoDePlano(t) && analiseViva.prioridades.length ? { plano: criarDadosPlano() } : {}),
+      }]);
     } finally { setBusy(false); }
   };
 
@@ -275,7 +381,6 @@ function Painel({ onClose, onOpenPrioridades }) {
   };
 
   const { diagnostico } = analiseViva;
-  const prioPrincipal = diagnostico.principal;
 
   return (
     <div role="dialog" aria-label="O Navegador — planejamento em conversa" data-qb-navegador-planner className="qb-panel qb-panel--ornate qb-navegador-planner"
@@ -284,71 +389,27 @@ function Painel({ onClose, onOpenPrioridades }) {
         <span className="qb-navegador-emblem"><Bussola /></span>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div ref={titleRef} id={titleId} tabIndex={-1} style={{ font: '600 20px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>O Navegador</div>
-          <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Direção cognitiva e prioridades de estudo</div>
+          <div style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Agente de direção estratégica e cognitiva</div>
         </div>
         <button type="button" className="qb-iconbtn" aria-label="Fechar o Navegador" onClick={onClose}><Icon name="x" size={16} /></button>
       </header>
       <div style={{ flex: 1, minHeight: 0, overflowY: 'auto', padding: 12, display: 'grid', gap: 10, alignContent: 'start' }} aria-live="polite">
-        <section aria-label="Direção imediata" style={{ border: '1px solid var(--border)', borderRadius: 12, padding: 10, background: 'var(--surface-sunken)', display: 'grid', gap: 8 }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
-            <span className="qb-overline" style={{ color: 'var(--text-accent)' }}>
-              {prioPrincipal ? `${NOMES_PRIORIDADE[prioPrincipal.tipo] || 'Prioridade'} · ${prioPrincipal.materia}` : 'Bússola de estudo'}
-            </span>
-            {diagnostico.causaGlobal && (
-              <span style={{ font: '500 11px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>
-                Foco cognitivo: {diagnostico.causaGlobal.nome}
-              </span>
-            )}
-          </div>
-          {prioPrincipal ? (
-            <>
-              <div style={{ font: '600 14px/1.3 var(--font-heading)', color: 'var(--text-primary)' }}>{prioPrincipal.titulo}</div>
-              <div style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>
-                {prioPrincipal.motivo}
-                {prioPrincipal.orientacao?.estudo?.titulo ? ` · ${prioPrincipal.orientacao.estudo.titulo}.` : ''}
-              </div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-                <Button size="sm" icon={prioPrincipal.acao.tipo === 'questoes' ? 'target' : 'network'} onClick={() => iniciarAcaoPrioridade(prioPrincipal)}>
-                  {prioPrincipal.acao.tipo === 'nexo' ? 'Abrir prática NEXO' : prioPrincipal.acao.tipo === 'mapa' ? 'Abrir mapa' : `Iniciar questões novas (${prioPrincipal.acao.questionIds.length})`}
-                </Button>
-                <Button size="sm" variant="secondary" icon="calendar-days" disabled={busy} onClick={() => enviar('Montar plano no tempo livre')}>
-                  Agendar no tempo livre
-                </Button>
-              </div>
-            </>
-          ) : (
-            <div style={{ font: '400 13px/1.45 var(--font-body)', color: 'var(--text-secondary)' }}>
-              Resolva questões inéditas para calibrar suas prioridades estatísticas, ou consulte seu histórico no painel completo.
-            </div>
-          )}
-          {(diagnostico.atrasadasCount > 0 || diagnostico.cartoesAtrasados > 0 || diagnostico.certezaErros > 0) && (
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, paddingTop: 4, borderTop: '1px solid var(--divider)' }}>
-              {diagnostico.atrasadasCount > 0 && (
-                <button type="button" className="qb-chip" onClick={() => enviar('Ver metas atrasadas')}>
-                  <Icon name="clock" size={13} />{diagnostico.atrasadasCount} {diagnostico.atrasadasCount === 1 ? 'meta atrasada' : 'metas atrasadas'}
-                </button>
-              )}
-              {diagnostico.cartoesAtrasados > 0 && (
-                <button type="button" className="qb-chip" onClick={() => { onClose(); go('flashcards'); }}>
-                  <Icon name="layers" size={13} />{diagnostico.cartoesAtrasados} {diagnostico.cartoesAtrasados === 1 ? 'cartão atrasado' : 'cartões atrasados'}
-                </button>
-              )}
-              {diagnostico.certezaErros > 0 && (
-                <button type="button" className="qb-chip" onClick={() => enviar('Onde estou errando com alta certeza e como corrigir?')}>
-                  <Icon name="triangle-alert" size={13} />{diagnostico.certezaErros} {diagnostico.certezaErros === 1 ? 'erro com certeza' : 'erros com certeza'}
-                </button>
-              )}
-            </div>
-          )}
-        </section>
+        <BussolaDirecao
+          diagnostico={diagnostico}
+          busy={busy}
+          onIniciarPrioridade={iniciarAcaoPrioridade}
+          onEnviar={enviar}
+          onAbrirFlashcards={() => { onClose(); go('flashcards'); }}
+        />
         {!msgs.length && <p style={{ margin: 0, font: '400 13px/1.5 var(--font-body)', color: 'var(--text-secondary)' }}>
-          Eu cruzo taxa de erro, intervalo de Wilson, causa dos seus erros e retenção em cartões para apontar a próxima ação de maior ganho líquido.
+          Pergunte qualquer dúvida sobre método de estudo, estratégia de prova, matérias ou seu desempenho — e clique nas ações para executar direto no aplicativo.
         </p>}
         {msgs.map((m, i) => (
           <div key={i} style={{ display: 'grid', gap: 8, justifyItems: m.role === 'user' ? 'end' : 'start' }}>
             <div style={{ maxWidth: '92%', whiteSpace: 'pre-wrap', padding: '8px 12px', borderRadius: 12, font: '400 14px/1.5 var(--font-body)',
               background: m.role === 'user' ? 'var(--qb-navy)' : 'transparent', color: m.role === 'user' ? 'var(--qb-ivory)' : 'var(--text-primary)',
               border: m.role === 'user' ? 'none' : '1px solid var(--divider)' }}>{m.text}</div>
+            {m.acoes && <CartaoAcoesAgente acoes={m.acoes} busy={busy} onExecutar={executarAcaoAgente} />}
             {m.horas && <CartaoHoras grupo={m.horas} busy={busy} onSalvar={h => salvarHoras(i, h)} onCancelar={() => setMsgs(x => x.map((y, j) => (j === i ? { ...y, horas: { ...y.horas, estado: 'cancelada' } } : y)))} />}
             {m.atrasadas && <CartaoAtrasadas grupo={m.atrasadas} busy={busy} onConfirmar={() => concluirAtrasadas(i)} onCancelar={() => mudarAtrasadas(i, 'cancelada')} onDesfazer={() => desfazerAtrasadas(i)} />}
             {m.plano && <CartaoPlanoPrioridades plano={m.plano} busy={busy} onConfirmar={() => confirmarPlano(i)} onCancelar={() => mudarPlano(i, 'cancelada')} onDesfazer={() => desfazerPlano(i)} onPedirHoras={() => { mudarPlano(i, 'cancelada'); abrirCartaoHoras(); }} />}

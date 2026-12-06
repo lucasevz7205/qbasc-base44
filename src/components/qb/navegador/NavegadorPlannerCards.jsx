@@ -1,8 +1,68 @@
 import React from 'react';
+import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { HorasPorDia } from '@/components/qb/planning/HorasPorDia';
 
 const dataBR = iso => String(iso || '').split('-').reverse().join('/');
+const NOMES_PRIORIDADE = { recuperacao: 'Revisar e aferir', reforco: 'Praticar', diagnostico: 'Diagnosticar' };
+
+export function BussolaDirecao({ diagnostico, busy, onIniciarPrioridade, onEnviar, onAbrirFlashcards }) {
+  const prioPrincipal = diagnostico?.principal;
+  return (
+    <section aria-label="Direção imediata" style={{ border: '1px solid var(--border)', borderRadius: 12, padding: 10, background: 'var(--surface-sunken)', display: 'grid', gap: 8 }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+        <span className="qb-overline" style={{ color: 'var(--text-accent)' }}>
+          {prioPrincipal ? `${NOMES_PRIORIDADE[prioPrincipal.tipo] || 'Prioridade'} · ${prioPrincipal.materia}` : 'Bússola de estudo'}
+        </span>
+        {diagnostico?.causaGlobal && (
+          <span style={{ font: '500 11px/1.2 var(--font-body)', color: 'var(--text-muted)' }}>
+            Foco cognitivo: {diagnostico.causaGlobal.nome}
+          </span>
+        )}
+      </div>
+      {prioPrincipal ? (
+        <>
+          <div style={{ font: '600 14px/1.3 var(--font-heading)', color: 'var(--text-primary)' }}>{prioPrincipal.titulo}</div>
+          <div style={{ font: '400 12px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>
+            {prioPrincipal.motivo}
+            {prioPrincipal.orientacao?.estudo?.titulo ? ` · ${prioPrincipal.orientacao.estudo.titulo}.` : ''}
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+            <Button size="sm" icon={prioPrincipal.acao.tipo === 'questoes' ? 'target' : 'network'} onClick={() => onIniciarPrioridade(prioPrincipal)}>
+              {prioPrincipal.acao.tipo === 'nexo' ? 'Abrir prática NEXO' : prioPrincipal.acao.tipo === 'mapa' ? 'Abrir mapa' : `Iniciar questões novas (${prioPrincipal.acao.questionIds.length})`}
+            </Button>
+            <Button size="sm" variant="secondary" icon="calendar-days" disabled={busy} onClick={() => onEnviar('Montar plano no tempo livre')}>
+              Agendar no tempo livre
+            </Button>
+          </div>
+        </>
+      ) : (
+        <div style={{ font: '400 13px/1.45 var(--font-body)', color: 'var(--text-secondary)' }}>
+          Pergunte sobre qualquer método de estudo, estratégia CEBRASPE, dúvida do edital ou peça para organizar sua rotina.
+        </div>
+      )}
+      {(diagnostico?.atrasadasCount > 0 || diagnostico?.cartoesAtrasados > 0 || diagnostico?.certezaErros > 0) && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, paddingTop: 4, borderTop: '1px solid var(--divider)' }}>
+          {diagnostico.atrasadasCount > 0 && (
+            <button type="button" className="qb-chip" onClick={() => onEnviar('Ver metas atrasadas')}>
+              <Icon name="clock" size={13} />{diagnostico.atrasadasCount} {diagnostico.atrasadasCount === 1 ? 'meta atrasada' : 'metas atrasadas'}
+            </button>
+          )}
+          {diagnostico.cartoesAtrasados > 0 && (
+            <button type="button" className="qb-chip" onClick={onAbrirFlashcards}>
+              <Icon name="layers" size={13} />{diagnostico.cartoesAtrasados} {diagnostico.cartoesAtrasados === 1 ? 'cartão atrasado' : 'cartões atrasados'}
+            </button>
+          )}
+          {diagnostico.certezaErros > 0 && (
+            <button type="button" className="qb-chip" onClick={() => onEnviar('Onde estou errando com alta certeza e como corrigir?')}>
+              <Icon name="triangle-alert" size={13} />{diagnostico.certezaErros} {diagnostico.certezaErros === 1 ? 'erro com certeza' : 'erros com certeza'}
+            </button>
+          )}
+        </div>
+      )}
+    </section>
+  );
+}
 
 export function CartaoProposta({ grupo, onDesfazer, busy }) {
   const { validas, descartadas, estado } = grupo;
@@ -94,6 +154,40 @@ export function CartaoPlanoPrioridades({ plano, busy, onConfirmar, onCancelar, o
       {estado === 'confirmada' && <Button size="sm" variant="secondary" icon="undo-2" disabled={busy} onClick={onDesfazer}>Desfazer</Button>}
       {estado === 'cancelada' && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Prévia fechada sem alterações.</span>}
       {estado === 'desfeita' && <span style={{ font: '400 12px/1.3 var(--font-body)', color: 'var(--text-muted)' }}>Desfeito: as metas criadas foram arquivadas.</span>}
+    </div>
+  );
+}
+
+const ICONE_ACAO = {
+  iniciar_questoes: 'target',
+  abrir_flashcards: 'layers',
+  abrir_mapa: 'network',
+  abrir_feynman: 'brain',
+  abrir_cornell: 'notebook-pen',
+  abrir_nexo: 'sparkles',
+  abrir_tutor: 'message-circle',
+  montar_plano: 'calendar-days',
+  configurar_horas: 'clock',
+  revisar_atrasadas: 'list-checks',
+  navegar: 'compass',
+};
+
+export function CartaoAcoesAgente({ acoes, busy, onExecutar }) {
+  if (!Array.isArray(acoes) || !acoes.length) return null;
+  return (
+    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+      {acoes.map((a, idx) => (
+        <Button
+          key={`${a.tipo}-${a.topicId || ''}-${idx}`}
+          size="sm"
+          variant={idx === 0 ? 'primary' : 'secondary'}
+          icon={ICONE_ACAO[a.tipo] || 'arrow-right'}
+          disabled={busy}
+          onClick={() => onExecutar(a)}
+        >
+          {a.rotulo}
+        </Button>
+      ))}
     </div>
   );
 }

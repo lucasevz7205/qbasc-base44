@@ -144,7 +144,7 @@ test('quando o aplicativo calcula as prioridades, chat explica e descarta propos
   });
 });
 
-import { diagnosticarMomentoEstudo, pedidoDePlano, resumoParaPlanner } from '../src/lib/navegador-planner.js';
+import { diagnosticarMomentoEstudo, normalizarAcoesAgente, pedidoDePlano, respostaAgenteLocal, resumoParaPlanner } from '../src/lib/navegador-planner.js';
 
 test('diagnóstico cognitivo e resumo integram causas de erro, cartões atrasados e capacidade da agenda', () => {
   assert.equal(pedidoDePlano('Montar plano no tempo livre'), true);
@@ -184,4 +184,18 @@ test('diagnóstico cognitivo e resumo integram causas de erro, cartões atrasado
   assert.equal(diag.cartoesAtrasados, 4);
   assert.equal(diag.certezaErros, 3);
   assert.ok(diag.minutosLivres7d > 0);
+
+  const acoes = normalizarAcoesAgente([
+    { tipo: 'abrir_feynman', rotulo: 'Aplicar Feynman', topicId: 'da-1' },
+    { tipo: 'invalido', rotulo: 'Ignorar' },
+  ]);
+  assert.equal(acoes.length, 1);
+  assert.equal(acoes[0].tipo, 'abrir_feynman');
+
+  const comAcoes = lerRespostaPlanner({ resposta: 'Use Feynman.', propostas: [], acoes }, { somenteExplicacao: true });
+  assert.equal(comAcoes.acoes.length, 1);
+
+  const localFeynman = respostaAgenteLocal({ userMessage: 'Como funciona o método Feynman?', diagnostico: diag, topicos, erros });
+  assert.match(localFeynman.resposta, /Feynman/);
+  assert.equal(localFeynman.acoes[0].tipo, 'abrir_feynman');
 });
