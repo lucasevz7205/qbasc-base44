@@ -14,6 +14,8 @@ import { WeeklyPlanEditor } from '@/components/qb/planning/WeeklyPlanEditor';
 import { PLAN_SETTINGS_ID, advanceCycle, planSettings, taskRecord } from '@/lib/plan-settings';
 import { movablePlanTask, planTaskTarget } from '@/lib/plan-task-target';
 import { describeStrength, planTaskStrengths } from '@/lib/plan-task-strength';
+import { nexoPracticeContext, planTaskNexo } from '@/lib/plan-task-nexo';
+import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 import { Button } from '@/components/qb/core/Button';
 import { EmptyState } from '@/components/qb/data/EmptyState';
 import { QB_METRICS } from '@/lib/qb-data';
@@ -164,6 +166,11 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const strengths = React.useMemo(() => planTaskStrengths(tasks, studySubjects, QB_EDITAL.subjects), [tasks, studySubjects, QB_EDITAL.subjects]);
   const selStrength = sel ? strengths.get(sel.id) : null;
   const selectedMap = selectedTopicId && QB_DATA.mindMaps.find(m => m.topicId === selectedTopicId);
+  // Prática visual do NEXO: só aparece se o assunto tem prática no catálogo e a conta tem acesso.
+  const nexo = planTaskNexo(sel, selectedTopicId, Boolean(selectedMap));
+  const nexoAllowed = useAccountPilotAccess(Boolean(nexo.shortcut));
+  const startsInNexo = nexo.isPractice && nexoAllowed;
+  const openNexo = () => openArchitect?.(nexoPracticeContext(sel, selectedTopicId, nexo.shortcut, 'tarefa de ' + dl(sel.date)), 'visual-lab');
 
   const reschedule = (
     <RescheduleActions dayLabel={dl(selDate)} quantity={qty} onQuantity={setQty} counts={{ late: late.filter(t => !t.auto).length, day: dayMovable.length, week: weekPending.length + late.filter(t => !t.auto).length }}
@@ -187,12 +194,16 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         <TaskStrength strength={selStrength} />{describeStrength(selStrength).detail}
       </span>}
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-        <Button icon="play" disabled={!selectedTopicId} onClick={() => go('map', { topicId: selectedTopicId, node: selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } })}>Iniciar</Button>
+        {startsInNexo
+          ? <Button icon="network" onClick={openNexo}>Iniciar prática</Button>
+          : <Button icon="play" disabled={!selectedTopicId} onClick={() => go('map', { topicId: selectedTopicId, node: selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } })}>Iniciar</Button>}
+        {nexoAllowed && !nexo.isPractice && <Button variant="secondary" icon="network" onClick={openNexo}>Prática visual NEXO</Button>}
         <Button variant="secondary" icon="check" disabled={saving || sel.status === 'done'} onClick={async () => { if (await updateTasks([[sel, { status: 'concluida', concluidaEm: new Date().toISOString() }]])) toast?.({ tone: 'success', title: 'Tarefa concluída' }); }}>Marcar concluída</Button>
         <Button variant="ghost" icon="astrolabe" onClick={() => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date) })}>O Arquiteto</Button>
       </div>
       {!selectedTopicId && <small style={{ color: 'var(--text-secondary)' }}>Não encontrei um assunto vinculado a esta meta. Ajuste a matéria e o título no cronograma para abrir o mapa certo.</small>}
       {selectedTopicId && !selectedMap && <small style={{ color: 'var(--text-secondary)' }}>Este assunto ainda não tem um mapa vinculado.</small>}
+      {nexo.isPractice && selectedTopicId && !nexo.shortcut && <small style={{ color: 'var(--text-secondary)' }}>Este assunto ainda não tem prática visual no NEXO. Iniciar abre o mapa.</small>}
       {tab === 'semana' && movable(sel) && <form onSubmit={e => { e.preventDefault(); void moveTask(sel.id, moveDate, sel.date); }} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'end', gap: 8 }}>
         <label style={{ display: 'grid', gap: 4 }}>Mudar dia
           <select className="qb-select" value={moveDate} onChange={e => setMoveDate(e.target.value)} disabled={saving || !!preview}>
