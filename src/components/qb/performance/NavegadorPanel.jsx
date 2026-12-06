@@ -5,12 +5,13 @@ import { Tabs } from '@/components/qb/navigation/Tabs';
 import { EmptyState } from '@/components/qb/data/EmptyState';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { useQBStudy } from '@/lib/QBStudyContext';
-import { navegadorExport, navegadorSemanal, navegadorTopicos, navegadorDisciplinas, compararJanelas, analiseErros, MIN_RESPOSTAS_CONFIANCA } from '@/lib/navegador';
-import { navegadorCartoes } from '@/lib/navegador-cartoes';
+import { compararJanelas, MIN_RESPOSTAS_CONFIANCA } from '@/lib/navegador';
+import { obterAnaliseNavegadorCache } from '@/lib/navegador-cache';
 import NavegadorCartoes from '@/components/qb/performance/NavegadorCartoes';
 import { contarSinais, dataBR, diaMes, pontosTendencia, tomDoIntervalo } from '@/lib/navegador-visual';
 import { NavCartaoAcao, NavCartaoMateria, NavForma, NavTendencia, SELOS } from '@/components/qb/navegador';
 import NavegadorPrioridades from '@/components/qb/performance/NavegadorPrioridades';
+import NavegadorPareto from '@/components/qb/performance/NavegadorPareto';
 import NavegadorConferencia from '@/components/qb/performance/NavegadorConferencia';
 import { NavegadorRelatorio, NavListaAssuntos, NavResumoNumeros, pct, periodoNumeros, tituloRelatorio } from '@/components/qb/performance/NavegadorRelatorio';
 import { marcarVisto, useNavegadorRelatorios } from '@/components/qb/performance/useNavegadorRelatorios';
@@ -71,12 +72,10 @@ export default function NavegadorPanel() {
   const [todosRelatorios, setTodosRelatorios] = React.useState(false);
   const today = QB_PLAN.today;
   const subjects = QB_EDITAL.subjects;
-  const payload = React.useMemo(() => navegadorExport(records, QB_DATA.questions, today), [records, QB_DATA.questions, today]);
-  const semanal = React.useMemo(() => navegadorSemanal(payload.respostas, today), [payload, today]);
-  const analise = React.useMemo(() => navegadorTopicos(payload.respostas, today), [payload, today]);
-  const materias = React.useMemo(() => navegadorDisciplinas(analise, subjects), [analise, subjects]);
-  const erros = React.useMemo(() => analiseErros(payload.respostas, today), [payload, today]);
-  const cartoes = React.useMemo(() => navegadorCartoes(records?.cartoes_aval, QB_DATA.flashcards, today), [records, QB_DATA.flashcards, today]);
+  const { payload, semanal, analise, materias, erros, cartoes } = React.useMemo(
+    () => obterAnaliseNavegadorCache({ records, questions: QB_DATA.questions, flashcards: QB_DATA.flashcards, subjects, today }),
+    [records, QB_DATA.questions, QB_DATA.flashcards, subjects, today],
+  );
   const titles = React.useMemo(() => new Map(subjects.flatMap(s => s.topics.map(t => [t.id, t.title]))), [subjects]);
   const donoDe = React.useMemo(() => new Map(subjects.flatMap(s => s.topics.map(t => [t.id, s]))), [subjects]);
   const pontos = React.useMemo(() => pontosTendencia(relatorios), [relatorios]);
@@ -159,28 +158,15 @@ export default function NavegadorPanel() {
       {aba === 'resumo' && <>
         <NavegadorPrioridades respostas={payload.respostas} subjectId={subject?.id} topicId={navegadorScope?.topicId}
           onVerTodos={analise.topicos.length > 0 ? () => { setFiltroSinal('todos'); setAba('assuntos'); } : undefined} />
-        {!!erros.pareto.length && !subject && <section className="nv-stack" aria-label="Erros e recuperação" style={{ gap: 10 }}>
-          <h3 className="nv-title nv-title--sm">Erros da semana (Pareto)</h3>
-          <p className="nv-note">Todas as tentativas da semana recente. {erros.foco.length} de {erros.pareto.length} assuntos concentram 80% dos {erros.totalErros} erros.</p>
-          <ol className="nv-pareto">{erros.pareto.slice(0, 6).map((g, i) => {
-            const m = erros.mitigacao.find(x => x.topico === g.topico);
-            const acum = Math.round(g.acumulada * 100);
-            return <li key={g.topico} className="nv-cartao nv-pareto__item">
-              <span className="nv-pareto__pos nv-mono" aria-hidden="true">{i + 1}</span>
-              <span className="nv-pareto__nome">
-                <span className="nv-pareto__titulo">{titles.get(g.topico) || g.topico}</span>
-                {m && m.taxaAntes !== null && m.taxaAgora !== null && <span className="nv-muted">taxa de erro {Math.round(m.taxaAntes * 100)}% → {Math.round(m.taxaAgora * 100)}%</span>}
-              </span>
-              <span className="nv-pareto__erros"><strong className="nv-mono">{g.erros}</strong><span>{g.erros === 1 ? 'erro' : 'erros'}</span></span>
-              <span className="nv-pareto__acum" title={acum + '% dos erros acumulados até este assunto'}>
-                <span className="nv-pareto__barra" aria-hidden="true"><i style={{ width: acum + '%' }} /></span>
-                <span className="nv-mono">{acum}% acumulado</span>
-              </span>
-            </li>;
-          })}</ol>
-          <p className="nv-note"><strong>Recuperação</strong> (indicador separado): {erros.recuperacao.recuperados} de {erros.recuperacao.errosComRetorno} erros foram acertados depois, com pelo menos {erros.recuperacao.diasMinimos} dias de intervalo.</p>
-          <p className="nv-note"><strong>Meta de {pct(erros.meta.alvo)}</strong> em questões novas nos assuntos do Pareto: {erros.meta.acertoFoco === null ? 'sem respostas suficientes' : pct(erros.meta.acertoFoco) + ' (' + erros.meta.nFoco + ' respostas)'}.</p>
-        </section>}
+        {!!erros.pareto.length && !subject && (
+          <NavegadorPareto
+            erros={erros}
+            titles={titles}
+            donoDe={donoDe}
+            mindMaps={QB_DATA.mindMaps}
+            questionBank={QB_DATA.questionBank}
+          />
+        )}
         {!analise.geral.n && <EmptyState compact title="Sem atividade nova com dados suficientes" description="Resolva questões novas para o Navegador ter o que analisar. O dia de hoje entra a partir de amanhã." />}
         {!!analise.geral.n && <NavResumoNumeros stats={statsResumo} placar={subject ? null : semanal} comparacao={compararJanelas(semanal)}
           rotuloMedidor={subject ? 'Chance de acerto na matéria' : 'Chance geral de acerto'}

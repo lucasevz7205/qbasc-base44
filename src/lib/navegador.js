@@ -305,22 +305,106 @@ export function analiseErros(respostas, today, janela = janelaDe(today)) {
   const { start, cut, end } = janela;
   const inWindow = respostas.filter(r => { const d = day(r.data); return d && d >= start && d < end && d < today; });
   const current = inWindow.filter(r => day(r.data) >= cut);
-  // Pareto: erros de todas as tentativas da janela atual, por assunto, com fração acumulada.
+  // Pareto: erros de todas as tentativas da janela atual, por assunto, por dano líquido (erro com certeza pesa 2) e por mecanismo/causa.
   const porTopico = new Map();
+  const porMecanismo = new Map();
+  const porCausa = new Map();
   for (const r of current) {
     if (r.resultado !== 'E' || r.topico === 'sem-tópico') continue;
-    const g = porTopico.get(r.topico) || { topico: r.topico, erros: 0, certeza: 0 };
+    const isCerteza = r.confianca === 3 ? 1 : 0;
+    const pesoDano = 1 + isCerteza;
+    const g = porTopico.get(r.topico) || { topico: r.topico, erros: 0, certeza: 0, dano: 0, _mecs: new Map(), _causas: new Map() };
     g.erros++;
-    if (r.confianca === 3) g.certeza++;
+    g.certeza += isCerteza;
+    g.dano += pesoDano;
+    if (r.mecanismo) {
+      g._mecs.set(r.mecanismo, (g._mecs.get(r.mecanismo) || 0) + 1);
+      const m = porMecanismo.get(r.mecanismo) || { codigo: r.mecanismo, erros: 0, certeza: 0, dano: 0, topicosSet: new Set() };
+      m.erros++;
+      m.certeza += isCerteza;
+      m.dano += pesoDano;
+      m.topicosSet.add(r.topico);
+      porMecanismo.set(r.mecanismo, m);
+    }
+    if (r.causa && CAUSAS.includes(r.causa)) {
+      g._causas.set(r.causa, (g._causas.get(r.causa) || 0) + 1);
+      const c = porCausa.get(r.causa) || { codigo: r.causa, erros: 0, certeza: 0, dano: 0, topicosSet: new Set() };
+      c.erros++;
+      c.certeza += isCerteza;
+      c.dano += pesoDano;
+      c.topicosSet.add(r.topico);
+      porCausa.set(r.causa, c);
+    }
     porTopico.set(r.topico, g);
   }
-  const totalErros = [...porTopico.values()].reduce((a, g) => a + g.erros, 0);
+  const topEntry = map => {
+    const [k, n] = [...map.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])))[0] || [null, 0];
+    return [k, n];
+  };
+  const topicosBase = [...porTopico.values()].map(({ _mecs, _causas, ...g }) => {
+    const [mecanismoDominante, mecanismoErros] = topEntry(_mecs);
+    const [causaDominante, causaErros] = topEntry(_causas);
+    return {
+      ...g,
+      mecanismoDominante,
+      mecanismoErros,
+      causaDominante,
+      causaErros,
+    };
+  });
+  const totalErros = topicosBase.reduce((a, g) => a + g.erros, 0);
+  const totalDano = topicosBase.reduce((a, g) => a + g.dano, 0);
   let acumulado = 0;
-  const pareto = [...porTopico.values()].sort((a, b) => b.erros - a.erros || b.certeza - a.certeza || a.topico.localeCompare(b.topico))
+  const pareto = [...topicosBase].sort((a, b) => b.erros - a.erros || b.certeza - a.certeza || a.topico.localeCompare(b.topico))
     .map(g => { acumulado += g.erros; return { ...g, fracao: g.erros / totalErros, acumulada: acumulado / totalErros }; });
   // Conjunto que cobre 80% dos erros: é onde a meta de acerto é medida.
   const foco = new Set();
   for (const g of pareto) { foco.add(g.topico); if (g.acumulada >= META_ACERTO) break; }
+  // Pareto ponderado pelo dano na nota líquida (erro com certeza = 2, erro comum = 1).
+  let acumDano = 0;
+  const paretoDano = [...topicosBase].sort((a, b) => b.dano - a.dano || b.certeza - a.certeza || b.erros - a.erros || a.topico.localeCompare(b.topico))
+    .map(g => {
+      acumDano += g.dano;
+      return {
+        ...g,
+        fracao: totalDano ? g.dano / totalDano : 0,
+        acumulada: totalDano ? acumDano / totalDano : 0,
+        fracaoErros: totalErros ? g.erros / totalErros : 0,
+      };
+    });
+  const focoDano = new Set();
+  for (const g of paretoDano) { focoDano.add(g.topico); if (g.acumulada >= META_ACERTO) break; }
+  // Pareto transversal de mecanismos de armadilha (F1–F10 / V1–V4) e de causas de erro.
+  const totalErrosMecanismo = [...porMecanismo.values()].reduce((a, m) => a + m.erros, 0);
+  let acumMec = 0;
+  const paretoMecanismos = [...porMecanismo.values()]
+    .sort((a, b) => b.dano - a.dano || b.erros - a.erros || a.codigo.localeCompare(b.codigo))
+    .map(({ topicosSet, ...m }) => {
+      acumMec += m.erros;
+      return {
+        ...m,
+        topicos: [...topicosSet],
+        fracao: totalErrosMecanismo ? m.erros / totalErrosMecanismo : 0,
+        acumulada: totalErrosMecanismo ? acumMec / totalErrosMecanismo : 0,
+      };
+    });
+  const focoMecanismos = [];
+  for (const m of paretoMecanismos) { focoMecanismos.push(m.codigo); if (m.acumulada >= META_ACERTO) break; }
+  const totalErrosCausa = [...porCausa.values()].reduce((a, c) => a + c.erros, 0);
+  let acumCausa = 0;
+  const paretoCausas = [...porCausa.values()]
+    .sort((a, b) => b.dano - a.dano || b.erros - a.erros || a.codigo.localeCompare(b.codigo))
+    .map(({ topicosSet, ...c }) => {
+      acumCausa += c.erros;
+      return {
+        ...c,
+        topicos: [...topicosSet],
+        fracao: totalErrosCausa ? c.erros / totalErrosCausa : 0,
+        acumulada: totalErrosCausa ? acumCausa / totalErrosCausa : 0,
+      };
+    });
+  const focoCausas = [];
+  for (const c of paretoCausas) { focoCausas.push(c.codigo); if (c.acumulada >= META_ACERTO) break; }
   // Recuperação: cada erro da janela atual, e se o mesmo item foi acertado depois, com pelo menos 2 dias de intervalo.
   const porItem = new Map();
   for (const r of inWindow) { const b = porItem.get(r.itemId) || []; b.push(r); porItem.set(r.itemId, b); }
@@ -369,7 +453,10 @@ export function analiseErros(respostas, today, janela = janelaDe(today)) {
     return { topico: g.topico, taxaAntes, taxaAgora, variacao: taxaAntes !== null && taxaAgora !== null ? taxaAgora - taxaAntes : null };
   });
   return {
-    de: cut, ate: delta(end, -1), totalErros, pareto, foco: [...foco],
+    de: cut, ate: delta(end, -1), totalErros, totalDano, pareto, foco: [...foco],
+    paretoDano, focoDano: [...focoDano],
+    paretoMecanismos, focoMecanismos, totalErrosMecanismo,
+    paretoCausas, focoCausas, totalErrosCausa,
     recuperacao: { diasMinimos: DIAS_RECUPERACAO, errosComRetorno, recuperados, taxa: errosComRetorno ? recuperados / errosComRetorno : null },
     meta: { alvo: META_ACERTO, acertoFoco, nFoco: focoRows.length, atingiu: acertoFoco === null ? null : acertoFoco >= META_ACERTO },
     mitigacao,
