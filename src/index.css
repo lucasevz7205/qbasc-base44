@@ -1396,12 +1396,13 @@ body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 
 /* Cor por tipo de meta: Estudo (azul), Revisão (violeta) e Exercícios (magenta). Ficam fora de verde, vermelho e âmbar,
    que já dizem a força no assunto. O ícone e o rótulo repetem a informação: a cor nunca vai sozinha. */
-:root { --task-estudo: #7FBCF2; --task-revisao: #B7A2F5; --task-exercicios: #F08FC0; }
-[data-qb-theme="light"] { --task-estudo: #1F5E96; --task-revisao: #6A3FB0; --task-exercicios: #9C2665; }
-[data-qb-theme="light"] .qb-ink { --task-estudo: #7FBCF2; --task-revisao: #B7A2F5; --task-exercicios: #F08FC0; }
+:root { --task-estudo: #7FBCF2; --task-revisao: #B7A2F5; --task-exercicios: #F08FC0; --task-pratica: #C6D86C; }
+[data-qb-theme="light"] { --task-estudo: #1F5E96; --task-revisao: #6A3FB0; --task-exercicios: #9C2665; --task-pratica: #485A0E; }
+[data-qb-theme="light"] .qb-ink { --task-estudo: #7FBCF2; --task-revisao: #B7A2F5; --task-exercicios: #F08FC0; --task-pratica: #C6D86C; }
 :is(.qb-task, .qb-plan-task-wrap, .qb-plan-legend__item)[data-family="estudo"] { --task-tone: var(--task-estudo); }
 :is(.qb-task, .qb-plan-task-wrap, .qb-plan-legend__item)[data-family="revisao"] { --task-tone: var(--task-revisao); }
 :is(.qb-task, .qb-plan-task-wrap, .qb-plan-legend__item)[data-family="exercicios"] { --task-tone: var(--task-exercicios); }
+:is(.qb-task, .qb-plan-task-wrap, .qb-plan-legend__item)[data-family="pratica"] { --task-tone: var(--task-pratica); }
 .qb-task[data-family] { position: relative; background: color-mix(in srgb, var(--task-tone) 9%, var(--surface-sunken)); }
 .qb-task[data-family]::before { content: ""; position: absolute; inset-block: 9px; inset-inline-start: 0; width: 3px; border-radius: 0 3px 3px 0; background: var(--task-tone); }
 .qb-task[data-family]:hover { background: color-mix(in srgb, var(--task-tone) 14%, var(--surface-task-hover)); }
