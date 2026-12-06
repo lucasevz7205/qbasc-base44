@@ -1,7 +1,6 @@
 import { recommendDc82Procedure } from '@/lib/nexo/dc82-procedures';
 import { topicOrientation } from '@/lib/nexo/topic-orientation';
 import React from 'react';
-import { Icon } from '@/components/qb/core/Icon';
 import rfKit from '@/data/kits/rf/rf-1/mapa.json';
 import {sampleSignal,signal} from '@/lib/nexo/experiments';
 import NexoVisualTraining from './NexoVisualTraining';
@@ -23,14 +22,14 @@ import { LG32_PRACTICES } from '@/lib/nexo/lg32-practices';
 import NexoPilotReadingBoard from './NexoPilotReadingBoard';
 import { recommendPilotTask } from '@/lib/nexo/pilot-recommendation';
 import { useQBStudy } from '@/lib/QBStudyContext';
-import { lp2BoardNode, lp2RevisionTargets } from '@/lib/nexo/lp-2-revision';
+import { lp2BoardNode } from '@/lib/nexo/lp-2-revision';
 import { DIRECT_PROCUREMENT_TOPIC, LP2_TOPIC } from '@/lib/nexo/visual-revision-topics';
 import { recommendCuratedRevision, revisionTaskId } from '@/lib/nexo/revision-activities';
 import { recommendRf13Visual, rf13VisualTopic } from '@/lib/nexo/rf13-visual-companion';
 import { rfAsrBoardNode } from '@/lib/nexo/rf-asr-topics';
 import { verifiedTopicAssembly } from '@/lib/nexo/topic-assemblies';
+import { nexoPostBenchTargets } from '@/lib/nexo/post-bench-targets';
 import NexoControlledPilot from './NexoControlledPilot';
-import { obterAnaliseNavegadorCache } from '@/lib/navegador-cache';
 import './nexo-experiments.css';
 const fmt=(v,d=0)=>v.toLocaleString('pt-BR',{maximumFractionDigits:d});
 const X=t=>48+584*t, Y=y=>120-82*y;
@@ -80,15 +79,10 @@ const pilotModels = [
   ...lgBoards.map(([id, board]) => ({ id, title: board.title })),
 ];
 export default function AccountPilot({accountId,subjects,context}) {
-  const { QB_DATA, QB_EDITAL, QB_PLAN, records } = useRealStudy();
+  const { QB_DATA, QB_EDITAL, QB_PLAN } = useRealStudy();
   const today = QB_PLAN.today;
-  const paretoTopics = React.useMemo(() => {
-    const { erros } = obterAnaliseNavegadorCache({ records, questions: QB_DATA.questions,
-      flashcards: QB_DATA.flashcards, subjects: QB_EDITAL.subjects, today });
-    return erros?.focoDano?.length ? erros.focoDano : erros?.foco ?? [];
-  }, [records, QB_DATA.questions, QB_DATA.flashcards, QB_EDITAL.subjects, today]);
   const { go, setUi } = useQBStudy();
-  const openLp2 = (view, target) => {
+  const openStudyTarget = (view, target) => {
     if (!target) return;
     setUi({ studio: { open: false } });
     go(view, target);
@@ -103,9 +97,9 @@ export default function AccountPilot({accountId,subjects,context}) {
       ? revisionTaskId(context.topicId, rf13VisualTopic(context.nodeId, QB_DATA)) : undefined;
   return <NexoControlledPilot key={accountId + ':' + entryKey}
     accountId={accountId} context={{ ...context, initialTask }} subjects={QB_DATA.studySubjects ?? subjects}
-    syllabus={QB_EDITAL.subjects} onOpenLp2={openLp2} today={today} paretoTopics={paretoTopics}
+    syllabus={QB_EDITAL.subjects} onOpenTarget={openStudyTarget} today={today}
     getLp2BoardNode={node => lp2BoardNode(node, QB_DATA)}
-    getLp2Targets={node => lp2RevisionTargets(node, QB_DATA)}
+    getPostBenchTargets={binding => nexoPostBenchTargets(binding, QB_DATA)}
     directProcurementAvailable={directProcurementAvailable}
     recommend={(task,activity)=>{
       const { subjectId, topicId, nodeId } = activity;

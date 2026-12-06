@@ -16,9 +16,8 @@ function Row({ icon, title, items, onChoose }) {
 }
 
 export default function NexoCatalogAgenda({ agenda, onChoose }) {
-  if (!agenda.ready.length && !agenda.focus.length) return null;
+  if (!agenda.ready.length) return null;
   return <section className="nexo-agenda" aria-label="Prioridades do Laboratório Visual">
     <Row icon="calendar-clock" title={'D+7 prontos para aferição (' + agenda.ready.length + ')'} items={agenda.ready} onChoose={onChoose} />
-    <Row icon="target" title="Bancadas do seu foco 80% (Pareto)" items={agenda.focus} onChoose={onChoose} />
   </section>;
 }

@@ -38,8 +38,10 @@ import NexoTopicAssembly from './NexoTopicAssembly';
 import NexoModePicker from './NexoModePicker';
 import NexoBattery from './NexoBattery';
 import { BATTERY_ACTIVITIES, BATTERY_TASKS, recommendBattery } from '@/lib/nexo/batteries';
+import { DIRECT_PROCUREMENT_TOPIC } from '@/lib/nexo/visual-revision-topics';
 import { annotateNexoCatalog, nexoAgenda, nexoTaskStatus, transferItems } from '@/lib/nexo/catalog-status';
 import NexoCatalogAgenda from './NexoCatalogAgenda';
+import NexoPostBenchActions from './NexoPostBenchActions';
 
 // As baterias entram depois das tarefas existentes; nenhum id anterior muda.
 const TASKS = [...PILOT_TASKS, ...REVISION_TASKS, ...BATTERY_TASKS];
@@ -115,7 +117,7 @@ function TransferItem({ item, attempt, source, topicId, revision, onSubmit, onBa
   </section>;
 }
 
-export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, context, subjects, syllabus, onOpenLp2, getLp2Targets, getLp2BoardNode, today, paretoTopics }) {
+export default function NexoControlledPilot({ accountId, recommend, renderers, sources, directProcurementAvailable, context, subjects, syllabus, onOpenTarget, onOpenLp2, getPostBenchTargets, getLp2Targets, getLp2BoardNode, today }) {
   const key = 'qbasc:' + PILOT_VERSION + ':' + accountId;
   const saved = React.useMemo(()=>studioResume.read(accountId),[accountId]);
   const savedTask = TASKS.find(t=>t.id===saved.pilotTask);
@@ -136,10 +138,10 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     const status = nexoTaskStatus(ACTIVITIES.find(item => item.modelId === entry.modelId), attempts, today);
     return status ? [[entry.id, status]] : [];
   })), [attempts, today]);
-  const annotated = React.useMemo(() => annotateNexoCatalog(catalog, statusByTask, paretoTopics),
-    [catalog, statusByTask, paretoTopics]);
-  const agenda = React.useMemo(() => nexoAgenda(annotated, statusByTask, paretoTopics),
-    [annotated, statusByTask, paretoTopics]);
+  const annotated = React.useMemo(() => annotateNexoCatalog(catalog, statusByTask),
+    [catalog, statusByTask]);
+  const agenda = React.useMemo(() => nexoAgenda(annotated, statusByTask),
+    [annotated, statusByTask]);
   const [activeItem, setActiveItemState] = React.useState(()=>{
     return !entryTask && ALL_PILOT_ACTIVITIES.find(e=>e.modelId===initialTask.modelId)?.items.find(i=>i.id===saved.pilotItem)||null;
   });
@@ -168,7 +170,15 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
   const showAssembly = readingModes && readingMode === 'train' && assemblyMode;
   const practiceNavigation = id => selectActivity(revisionTaskId(topicId,id));
   const Renderer = renderers[modelId];
-  const lp2Targets = revision?.association && getLp2Targets?.(nodeId);
+  const postBenchBinding = showDirectProcurement
+    ? { subjectId: 'da', topicId: DIRECT_PROCUREMENT_TOPIC }
+    : model && activity
+      ? { subjectId: activity.subjectId, topicId, nodeId }
+      : null;
+  const postBenchTargets = postBenchBinding
+    ? (getPostBenchTargets?.(postBenchBinding) ?? (revision?.association ? getLp2Targets?.(nodeId) : null))
+    : null;
+  const handleOpenTarget = onOpenTarget ?? onOpenLp2;
   const selectActivity = id => {
     setSelected(id);
     setPrediction(false);
@@ -325,11 +335,8 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
         ? <p>Data sugerida para o D+7 <time dateTime={due}>{due.split('-').reverse().join('/')}</time>. Você pode julgar o item quando quiser.</p>
         : <p>Para revisão espaçada, a sugestão é fazer o D+7 sete dias após o item inicial.</p>)}
     </section>}
-    {model&&revision?.association&&<div className="nexo-pilot-actions">
-      <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.map} onClick={()=>onOpenLp2?.("map",lp2Targets?.map)}>Ver Tópico no mapa</button>
-      <button type="button" className="qb-btn qb-btn--secondary" disabled={!lp2Targets?.questions} onClick={()=>onOpenLp2?.("questions",lp2Targets?.questions)}>Abrir questões C/E deste Tópico</button>
-    </div>}
     </>}
+    <NexoPostBenchActions targets={postBenchTargets} onOpen={handleOpenTarget} />
     </div>
   </section>;
 }

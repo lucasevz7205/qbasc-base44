@@ -26,9 +26,8 @@ export function nexoTaskStatus(activity, attempts, today) {
     : { code: 'aguarda', label: 'D0 feito · D+7 em ' + shortDate(due), due };
 }
 
-/** Anota o catálogo com estado por tarefa e destaque nos assuntos do foco de Pareto. */
-export function annotateNexoCatalog(catalog, statusByTask, paretoTopics = []) {
-  const focus = new Set(paretoTopics);
+/** Anota o catálogo com o estado D0/D+7 de cada tarefa. */
+export function annotateNexoCatalog(catalog, statusByTask) {
   const subjects = catalog.subjects.map(subject => ({
     ...subject,
     topics: subject.topics.map(topic => {
@@ -36,17 +35,15 @@ export function annotateNexoCatalog(catalog, statusByTask, paretoTopics = []) {
         const status = statusByTask.get(option.value);
         return status ? { ...option, label: option.label + ' · ' + status.label } : option;
       });
-      const inFocus = focus.has(topic.id);
-      return { ...topic, options, title: inFocus ? (topic.title || topic.id) + ' · Foco 80%' : topic.title,
-        searchTerms: topic.searchTerms + (inFocus ? ' foco pareto 80%' : '') };
+      return { ...topic, options };
     }),
   }));
   const topicById = new Map(subjects.flatMap(subject => subject.topics.map(topic => [topic.id, topic])));
   return { ...catalog, subjects, topicById };
 }
 
-/** Atalhos: D+7 prontos e assuntos do foco de Pareto que têm bancada, sem repetir. */
-export function nexoAgenda(catalog, statusByTask, paretoTopics = []) {
+/** Atalhos de D+7 prontos para aferição, ordenados por vencimento. */
+export function nexoAgenda(catalog, statusByTask) {
   const ready = [];
   for (const topic of catalog.topicById.values()) {
     for (const option of topic.options) {
@@ -55,11 +52,5 @@ export function nexoAgenda(catalog, statusByTask, paretoTopics = []) {
     }
   }
   ready.sort((a, b) => a.due.localeCompare(b.due) || a.label.localeCompare(b.label, 'pt-BR'));
-  const focus = paretoTopics.flatMap(topicId => {
-    const topic = catalog.topicById.get(topicId);
-    if (!topic?.options.length) return [];
-    const pending = topic.options.find(option => statusByTask.get(option.value)?.code !== 'feito') ?? topic.options[0];
-    return [{ taskId: pending.value, topic: topic.num, label: (topic.title || topic.id).replace(/ · Foco 80%$/, '') }];
-  });
-  return { ready, focus };
+  return { ready };
 }

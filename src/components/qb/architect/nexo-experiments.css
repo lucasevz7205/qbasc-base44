@@ -171,6 +171,8 @@
 .nexo-agenda__list{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
 .nexo-agenda__list .qb-chip{min-height:44px;max-width:100%;white-space:normal;text-align:left}
 .nexo-agenda__list .qb-picker__code{margin-right:4px}
+.nexo-post-bench{display:grid;gap:10px;padding:12px 14px;border:var(--border-hairline);border-radius:var(--radius-control);background:var(--surface-sunken)}
+.nexo-post-bench__title{display:inline-flex;align-items:center;gap:6px;color:var(--text-accent)}
 .nexo-catalog-selectors .qb-picker__trigger{min-width:0;overflow-wrap:anywhere}
 
 /* NEXO orientation is optional support, never a completed board. */
