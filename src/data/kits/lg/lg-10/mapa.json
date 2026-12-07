@@ -1,0 +1,397 @@
+{
+  "topico": "lg-10",
+  "materia": "lg",
+  "centro": "Retórica e figuras de linguagem",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r1",
+      "t": "Conceito e classificações",
+      "n": "Figura argumenta, não enfeita",
+      "src": "Etapa 30 — Cap. 10-A, 10.1",
+      "cor": 1,
+      "x": {
+        "e": "Para Fiorin, as figuras são operações enunciativas que intensificam o sentido e têm sempre papel argumentativo. A escola as divide em quatro grupos; Fiorin parte das operações.",
+        "src": "Etapa 30 — Cap. 10-A, 10.1"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r1.1",
+          "t": "Figura como operação argumentativa",
+          "n": "Fiorin: papel sempre argumentativo",
+          "src": "Etapa 30 — Cap. 10-A, 10.1",
+          "x": {
+            "e": "Fiorin: as figuras são \"operações enunciativas para intensificar o sentido\" e \"exercem sempre um papel argumentativo\". Perelman e Olbrechts-Tyteca só veem figura argumentativa quando há \"mudança de perspectiva\"; do contrário, é figura de estilo.",
+            "src": "Etapa 30 — Cap. 10-A, 10.1",
+            "trap": "Para Fiorin, figura não é mero ornamento."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r1.2",
+          "t": "Classificação escolar",
+          "n": "Palavra, pensamento, construção, som",
+          "src": "Etapa 30 — Cap. 10-A, 10.1",
+          "x": {
+            "e": "A classificação escolar divide as figuras em quatro grupos: de palavra (tropos), de pensamento, de construção e de som. A classificação varia entre autores.",
+            "src": "Etapa 30 — Cap. 10-A, 10.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r1.3",
+          "t": "Classificação de Fiorin",
+          "n": "Concentração e difusão",
+          "src": "Etapa 30 — Cap. 10-A, 10.1",
+          "x": {
+            "e": "Em Fiorin, os tropos produzem concentração semântica (metáfora, prosopopeia, oxímoro) ou difusão (metonímia, ironia, hipérbole). Ironia e prosopopeia, de pensamento na escola, são tropos em Fiorin.",
+            "src": "Etapa 30 — Cap. 10-A, 10.1",
+            "trap": "Se o item nomear Fiorin, vale a classificação dele."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2",
+      "t": "Figuras de palavra (tropos)",
+      "n": "Semelhança, contiguidade, inclusão",
+      "src": "Etapa 30 — Cap. 10-A, 10.2",
+      "cor": 2,
+      "x": {
+        "e": "Os tropos mudam o sentido de uma palavra ou expressão: metáfora, comparação, metonímia, sinédoque, catacrese, antonomásia, sinestesia.",
+        "src": "Etapa 30 — Cap. 10-A, 10.2"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.1",
+          "t": "Metáfora × comparação",
+          "n": "Semelhança sem e com conectivo",
+          "src": "Etapa 30 — Cap. 10-A, 10.2",
+          "x": {
+            "e": "A metáfora aproxima por semelhança, sem conectivo; a comparação faz o mesmo com conectivo (como, tal qual). Reconhece-se a metáfora pela \"não pertinência\" na predicação.",
+            "src": "Etapa 30 — Cap. 10-A, 10.2",
+            "trap": "Comparação tem como."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.2",
+          "t": "Metonímia",
+          "n": "Contiguidade: autor pela obra, lugar pela instituição",
+          "src": "Etapa 30 — Cap. 10-A, 10.2",
+          "x": {
+            "e": "A metonímia troca nomes por contiguidade: autor pela obra (ler Machado), lugar pela instituição. \"O Plenário aplaudiu\" não tem semelhança, tem contiguidade.",
+            "src": "Etapa 30 — Cap. 10-A, 10.2",
+            "trap": "Metáfora parece; metonímia encosta."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.3",
+          "t": "Sinédoque",
+          "n": "Inclusão: parte pelo todo",
+          "src": "Etapa 30 — Cap. 10-A, 10.2",
+          "x": {
+            "e": "A sinédoque é a relação de inclusão (parte pelo todo, todo pela parte); muitos autores a tratam como tipo de metonímia. Exemplo: lenhos por navios, em Camões.",
+            "src": "Etapa 30 — Cap. 10-A, 10.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.4",
+          "t": "Catacrese",
+          "n": "Metáfora gasta que virou nome comum",
+          "src": "Etapa 30 — Cap. 10-A, 10.2",
+          "x": {
+            "e": "Catacrese é a metáfora que virou nome comum (pé da mesa); não é erro.",
+            "src": "Etapa 30 — Cap. 10-A, 10.2",
+            "trap": "Catacrese é metáfora aposentada."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.5",
+          "t": "Antonomásia",
+          "n": "Epíteto no lugar do nome",
+          "src": "Etapa 30 — Cap. 10-A, 10.2",
+          "x": {
+            "e": "Antonomásia designa alguém por um epíteto ou atributo: o Bruxo do Cosme Velho (Machado de Assis).",
+            "src": "Etapa 30 — Cap. 10-A, 10.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.6",
+          "t": "Sinestesia",
+          "n": "Cruzamento de sentidos",
+          "src": "Etapa 30 — Cap. 10-A, 10.2",
+          "x": {
+            "e": "Sinestesia mistura sensações de sentidos diferentes (voz áspera).",
+            "src": "Etapa 30 — Cap. 10-A, 10.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.7",
+          "t": "Metáfora conceptual",
+          "n": "Lakoff e Johnson: modo de pensar",
+          "src": "Etapa 30 — Cap. 10-A, 10.2",
+          "x": {
+            "e": "Para Lakoff e Johnson, a metáfora é antes de tudo um modo de pensar um domínio em termos de outro (DISCUSSÃO É GUERRA), presente na linguagem comum e no debate parlamentar.",
+            "src": "Etapa 30 — Cap. 10-A, 10.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3",
+      "t": "Figuras de pensamento",
+      "n": "Jogo com o sentido do enunciado",
+      "src": "Etapa 30 — Cap. 10-A, 10.3",
+      "cor": 3,
+      "x": {
+        "e": "As figuras de pensamento atuam na relação entre o que se diz e o que se quer dizer: antítese, paradoxo, ironia, eufemismo, hipérbole, lítotes, prosopopeia, gradação, apóstrofe, preterição, pergunta retórica.",
+        "src": "Etapa 30 — Cap. 10-A, 10.3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3.1",
+          "t": "Antítese × paradoxo",
+          "n": "Lado a lado × no mesmo ser",
+          "src": "Etapa 30 — Cap. 10-A, 10.3",
+          "x": {
+            "e": "Na antítese, os opostos ficam lado a lado; no paradoxo, recaem sobre o mesmo ser ao mesmo tempo.",
+            "src": "Etapa 30 — Cap. 10-A, 10.3",
+            "trap": "Antítese põe lado a lado; paradoxo põe no mesmo lugar."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3.2",
+          "t": "Ironia",
+          "n": "Dizer o contrário; depende do contexto",
+          "src": "Etapa 30 — Cap. 10-A, 10.3",
+          "x": {
+            "e": "A ironia diz o contrário do que pensa e depende do contexto: sem contexto, não há como afirmar ironia. É intencional, ao contrário da ambiguidade.",
+            "src": "Etapa 30 — Cap. 10-A, 10.3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3.3",
+          "t": "Eufemismo × lítotes",
+          "n": "Suavizar × afirmar negando o contrário",
+          "src": "Etapa 30 — Cap. 10-A, 10.3",
+          "x": {
+            "e": "O eufemismo troca a palavra dura por outra mais branda; a lítotes exprime uma ideia afirmativa pela negação do seu contrário (\"não foi das mais felizes\").",
+            "src": "Etapa 30 — Cap. 10-A, 10.3",
+            "trap": "Lítotes nega para afirmar."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3.4",
+          "t": "Hipérbole × gradação",
+          "n": "Exagero de um termo × escala",
+          "src": "Etapa 30 — Cap. 10-A, 10.3",
+          "x": {
+            "e": "A hipérbole exagera um termo e é reconhecida como exagero pelo auditório; a gradação ordena vários termos em escala.",
+            "src": "Etapa 30 — Cap. 10-A, 10.3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3.5",
+          "t": "Prosopopeia e apóstrofe",
+          "n": "Humanizar; interpelar",
+          "src": "Etapa 30 — Cap. 10-A, 10.3",
+          "x": {
+            "e": "A prosopopeia atribui características humanas a seres não humanos (\"a lei protege\"). A apóstrofe interpela alguém; o vocativo é o meio, a apóstrofe é a figura.",
+            "src": "Etapa 30 — Cap. 10-A, 10.3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3.6",
+          "t": "Pergunta retórica e preterição",
+          "n": "Afirma perguntando; fala dizendo que não fala",
+          "src": "Etapa 30 — Cap. 10-A, 10.3",
+          "x": {
+            "e": "A pergunta retórica não espera resposta e afirma algo. A preterição diz que não vai falar de um assunto e fala.",
+            "src": "Etapa 30 — Cap. 10-A, 10.3",
+            "trap": "Preterição: nem vou falar... e fala."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r4",
+      "t": "Figuras de construção",
+      "n": "Omitir, repetir, inverter, romper, concordar pelo sentido",
+      "src": "Etapa 31 — Cap. 10-B, 10.4",
+      "cor": 4,
+      "x": {
+        "e": "Figuras de construção mexem na frase: omitem (elipse, zeugma, assíndeto), repetem (anáfora, polissíndeto, pleonasmo), invertem (hipérbato, quiasmo), rompem (anacoluto) ou concordam pelo sentido (silepse).",
+        "src": "Etapa 31 — Cap. 10-B, 10.4"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r4.1",
+          "t": "Elipse × zeugma",
+          "n": "Termo não dito × termo já dito",
+          "src": "Etapa 31 — Cap. 10-B, 10.4",
+          "x": {
+            "e": "Elipse é a omissão de termo facilmente identificável; zeugma é a elipse de termo já expresso, \"uma das formas de elipse\" para Cunha e Cintra. É recurso legítimo.",
+            "src": "Etapa 31 — Cap. 10-B, 10.4",
+            "trap": "Zeugma: já disse, não repito."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r4.2",
+          "t": "Assíndeto × polissíndeto",
+          "n": "Sem conjunções × conjunções repetidas",
+          "src": "Etapa 31 — Cap. 10-B, 10.4",
+          "x": {
+            "e": "Assíndeto retira as conjunções (vírgulas no lugar); polissíndeto as repete de modo proposital e enfático.",
+            "src": "Etapa 31 — Cap. 10-B, 10.4",
+            "trap": "Assíndeto: sem; polissíndeto: muitos."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r4.3",
+          "t": "Anáfora e paralelismo",
+          "n": "Repete palavras × repete estruturas",
+          "src": "Etapa 31 — Cap. 10-B, 10.4",
+          "x": {
+            "e": "A anáfora repete palavras no início de frases; o paralelismo repete estruturas e, no texto oficial, é exigência: \"ideias similares numa forma gramatical idêntica\" (MRPR, 11.4).",
+            "src": "Etapa 31 — Cap. 10-B, 10.4"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r4.4",
+          "t": "Hipérbato × anacoluto",
+          "n": "Ordem alterada × frase rompida",
+          "src": "Etapa 31 — Cap. 10-B, 10.4",
+          "x": {
+            "e": "No hipérbato, a ordem é alterada e a frase se completa; no anacoluto, a frase é interrompida e retomada com outra construção, e o termo inicial fica como tópico. Quiasmo é simetria invertida (ABBA).",
+            "src": "Etapa 31 — Cap. 10-B, 10.4"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r4.5",
+          "t": "Silepse",
+          "n": "Concordância pelo sentido",
+          "src": "Etapa 31 — Cap. 10-B, 10.4",
+          "x": {
+            "e": "Silepse é a concordância pela ideia, de número, gênero ou pessoa. Conforme o caso, é recurso expressivo, variante admitida (\"a maior parte deles foram\", MRPR 11.7.1, j) ou desvio.",
+            "src": "Etapa 31 — Cap. 10-B, 10.4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r5",
+      "t": "Figuras de som",
+      "n": "Consoantes, vogais, som parecido, imitação",
+      "src": "Etapa 31 — Cap. 10-B, 10.5",
+      "cor": 5,
+      "x": {
+        "e": "Figuras de som: aliteração (consoantes), assonância (vogais), paronomásia (palavras de som parecido e sentido diferente), onomatopeia (imitação de sons).",
+        "src": "Etapa 31 — Cap. 10-B, 10.5"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r5.1",
+          "t": "Aliteração × assonância",
+          "n": "Consoantes × vogais",
+          "src": "Etapa 31 — Cap. 10-B, 10.5",
+          "x": {
+            "e": "Aliteração é a repetição insistente do mesmo som consonântico; assonância é a harmonização de sons vocálicos.",
+            "src": "Etapa 31 — Cap. 10-B, 10.5",
+            "trap": "Aliteração é consoante; assonância é vogal."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r5.2",
+          "t": "Paronomásia e onomatopeia",
+          "n": "Jogo de parônimos; imitação de som",
+          "src": "Etapa 31 — Cap. 10-B, 10.5",
+          "x": {
+            "e": "Paronomásia é o uso intencional de palavras de som parecido e sentido diferente; a troca involuntária de parônimos é impropriedade. Onomatopeia é a palavra que imita um som (tic-tac).",
+            "src": "Etapa 31 — Cap. 10-B, 10.5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r6",
+      "t": "Vícios de linguagem e texto oficial",
+      "n": "Figura tem efeito; vício tem defeito",
+      "src": "Etapa 31 — Cap. 10-B, 10.6",
+      "cor": 6,
+      "x": {
+        "e": "Vícios prejudicam a clareza ou a correção. A fronteira entre figura e vício é o efeito. O MRPR exige paralelismo, condena a ambiguidade, trata o cacófato com moderação e afasta figuras próprias do estilo literário.",
+        "src": "Etapa 31 — Cap. 10-B, 10.6"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r6.1",
+          "t": "Barbarismo × solecismo",
+          "n": "Na palavra × na construção",
+          "src": "Etapa 31 — Cap. 10-B, 10.6",
+          "x": {
+            "e": "Barbarismo é vício na palavra (grafia, pronúncia, forma, sentido); solecismo, na construção (concordância, regência, colocação): \"Se houverem dúvidas\".",
+            "src": "Etapa 31 — Cap. 10-B, 10.6",
+            "trap": "Barbarismo na palavra, solecismo na frase."
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r6.2",
+          "t": "Ambiguidade e cacófato",
+          "n": "Duplo sentido; som torpe ou ridículo",
+          "src": "Etapa 31 — Cap. 10-B, 10.6",
+          "x": {
+            "e": "Ambígua é a frase que pode ser tomada em mais de um sentido, em geral por pronome com mais de um antecedente (MRPR, 11.6). Quanto ao cacófato, o MRPR manda evitar com moderação: é \"questão de estilo\".",
+            "src": "Etapa 31 — Cap. 10-B, 10.6"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r6.3",
+          "t": "Pleonasmo expressivo × vicioso",
+          "n": "Reforço intencional × redundância",
+          "src": "Etapa 31 — Cap. 10-B, 10.6",
+          "x": {
+            "e": "O pleonasmo expressivo reforça intencionalmente a ideia (vi com estes olhos); o vicioso é redundância sem efeito (retornar de volta, elo de ligação).",
+            "src": "Etapa 31 — Cap. 10-B, 10.6"
+          }
+        },
+        {
+          "id": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r6.4",
+          "t": "Figuras no texto oficial",
+          "n": "MRPR afasta as próprias do estilo literário",
+          "src": "Etapa 30 — Cap. 10-A, 10.1",
+          "x": {
+            "e": "O MRPR afirma que o padrão culto não significa \"utilizar figuras de linguagem próprias do estilo literário\" (3.6). Metáforas correntes da língua (teto de gastos) continuam; evita-se a figura que chama atenção para si ou cria ambiguidade.",
+            "src": "Etapa 30 — Cap. 10-A, 10.1"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Ironia é tropo em Fiorin",
+      "de": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r1.3",
+      "para": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3.2"
+    },
+    {
+      "rotulo": "Metáfora retórica × conceptual",
+      "de": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.1",
+      "para": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r2.7"
+    },
+    {
+      "rotulo": "Ambiguidade involuntária × ironia intencional",
+      "de": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r6.2",
+      "para": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r3.2"
+    },
+    {
+      "rotulo": "Som: figura ou vício",
+      "de": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r5.2",
+      "para": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r6.2"
+    },
+    {
+      "rotulo": "Paralelismo exigido pelo MRPR",
+      "de": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r4.3",
+      "para": "kit-arr-lg-10-retorica-e-figuras-de-linguagem-2026-12-07-r6.4"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-10-retorica-e-figuras-de-linguagem-2026-12-07": {}
+  }
+}
