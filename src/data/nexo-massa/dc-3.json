@@ -19,41 +19,184 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "a25", "label": "Integração microrregional (art. 25, § 3º)", "curto": "Art. 25, § 3º", "desc": "O estado institui microrregião por lei complementar e pode integrar compulsoriamente municípios para função de interesse comum." },
-            { "value": "a22", "label": "Competência privativa da União (art. 22, I)", "curto": "Art. 22, I", "desc": "A matéria é enquadrada como direito processual: a competência para legislar é privativa da União." },
-            { "value": "a24", "label": "Competência concorrente (art. 24, XI)", "curto": "Art. 24, XI", "desc": "A matéria é enquadrada como procedimentos em matéria processual: o regime é o da competência legislativa concorrente." }
+            {
+              "value": "a25",
+              "label": "Integração microrregional (art. 25, § 3º)",
+              "curto": "Art. 25, § 3º",
+              "desc": "O estado institui microrregião por lei complementar e pode integrar compulsoriamente municípios para função de interesse comum."
+            },
+            {
+              "value": "a22",
+              "label": "Competência privativa da União (art. 22, I)",
+              "curto": "Art. 22, I",
+              "desc": "A matéria é enquadrada como direito processual: a competência para legislar é privativa da União."
+            },
+            {
+              "value": "a24",
+              "label": "Competência concorrente (art. 24, XI)",
+              "curto": "Art. 24, XI",
+              "desc": "A matéria é enquadrada como procedimentos em matéria processual: o regime é o da competência legislativa concorrente."
+            }
           ],
           "itens": [
-            { "id": "institui", "label": "ADI 7.899: o estado institui microrregião por lei complementar estadual.", "expected": "a25", "cartao": ["dc-3-c03", "dc-3-c04"], "why": "Quem institui é o estado, e o ato é a lei complementar estadual: é o dispositivo que o kit vincula à microrregião." },
-            { "id": "ingresso", "label": "Ingresso compulsório de municípios para gerir função de interesse comum.", "expected": "a25", "cartao": ["dc-3-c01", "dc-3-c05"], "why": "O ingresso decorre da lei complementar estadual, sem adesão voluntária, e a finalidade é gerir função de interesse comum." },
-            { "id": "adpf", "label": "ADPF 1.341: matéria enquadrada como direito processual.", "expected": "a22", "cartao": ["dc-3-c08", "dc-3-c09"], "why": "Direito processual é a matéria destacada no recorte da ADPF 1.341, e seu regime é a competência privativa da União." },
-            { "id": "adi4188", "label": "ADI 4.188: matéria enquadrada como procedimentos em matéria processual.", "expected": "a24", "cartao": ["dc-3-c02", "dc-3-c10"], "why": "Procedimentos em matéria processual integram a competência concorrente; não se transpõe para eles o enquadramento do direito processual." }
+            {
+              "id": "institui",
+              "label": "ADI 7.899: o estado institui microrregião por lei complementar estadual.",
+              "expected": "a25",
+              "cartao": [
+                "dc-3-c03",
+                "dc-3-c04"
+              ],
+              "why": "Quem institui é o estado, e o ato é a lei complementar estadual: é o dispositivo que o kit vincula à microrregião."
+            },
+            {
+              "id": "ingresso",
+              "label": "Ingresso compulsório de municípios para gerir função de interesse comum.",
+              "expected": "a25",
+              "cartao": [
+                "dc-3-c01",
+                "dc-3-c05"
+              ],
+              "why": "O ingresso decorre da lei complementar estadual, sem adesão voluntária, e a finalidade é gerir função de interesse comum."
+            },
+            {
+              "id": "adpf",
+              "label": "ADPF 1.341: matéria enquadrada como direito processual.",
+              "expected": "a22",
+              "cartao": [
+                "dc-3-c08",
+                "dc-3-c09"
+              ],
+              "why": "Direito processual é a matéria destacada no recorte da ADPF 1.341, e seu regime é a competência privativa da União."
+            },
+            {
+              "id": "adi4188",
+              "label": "ADI 4.188: matéria enquadrada como procedimentos em matéria processual.",
+              "expected": "a24",
+              "cartao": [
+                "dc-3-c02",
+                "dc-3-c10"
+              ],
+              "why": "Procedimentos em matéria processual integram a competência concorrente; não se transpõe para eles o enquadramento do direito processual."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro linhas e separe o que fala de microrregião do que fala de matéria ligada ao processo.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "O recorte trata de duas questões de organização do Estado: a integração microrregional e a repartição legislativa." },
-          { "titulo": "Microrregião", "acao": "Etiquete as duas linhas que tratam da instituição da microrregião e do ingresso dos municípios.", "resposta": { "institui": "a25", "ingresso": "a25" }, "efeito": "A etiqueta «Art. 25, § 3º» aparece nas duas primeiras linhas.", "porque": "Lei complementar estadual pode integrar compulsoriamente municípios em microrregião para função de interesse comum." },
-          { "titulo": "Direito processual", "acao": "Etiquete a linha da ADPF 1.341.", "resposta": { "institui": "a25", "ingresso": "a25", "adpf": "a22" }, "efeito": "A etiqueta «Art. 22, I» aparece na 3ª linha.", "porque": "A Constituição atribui à União competência legislativa privativa sobre direito processual." },
-          { "titulo": "Procedimentos", "acao": "Etiquete a linha da ADI 4.188.", "resposta": { "institui": "a25", "ingresso": "a25", "adpf": "a22", "adi4188": "a24" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Procedimentos em matéria processual estão na competência concorrente. Trocar o enquadramento das duas matérias é a armadilha do ramo." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e separe o que fala de microrregião do que fala de matéria ligada ao processo.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "O recorte trata de duas questões de organização do Estado: a integração microrregional e a repartição legislativa."
+          },
+          {
+            "titulo": "Microrregião",
+            "acao": "Etiquete as duas linhas que tratam da instituição da microrregião e do ingresso dos municípios.",
+            "resposta": {
+              "institui": "a25",
+              "ingresso": "a25"
+            },
+            "efeito": "A etiqueta «Art. 25, § 3º» aparece nas duas primeiras linhas.",
+            "porque": "Lei complementar estadual pode integrar compulsoriamente municípios em microrregião para função de interesse comum."
+          },
+          {
+            "titulo": "Direito processual",
+            "acao": "Etiquete a linha da ADPF 1.341.",
+            "resposta": {
+              "institui": "a25",
+              "ingresso": "a25",
+              "adpf": "a22"
+            },
+            "efeito": "A etiqueta «Art. 22, I» aparece na 3ª linha.",
+            "porque": "A Constituição atribui à União competência legislativa privativa sobre direito processual."
+          },
+          {
+            "titulo": "Procedimentos",
+            "acao": "Etiquete a linha da ADI 4.188.",
+            "resposta": {
+              "institui": "a25",
+              "ingresso": "a25",
+              "adpf": "a22",
+              "adi4188": "a24"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Procedimentos em matéria processual estão na competência concorrente. Trocar o enquadramento das duas matérias é a armadilha do ramo."
+          }
         ],
         "resumo": "Microrregião: lei complementar estadual, com integração compulsória para função de interesse comum (art. 25, § 3º). Direito processual é privativo da União (art. 22, I); procedimentos em matéria processual são concorrentes (art. 24, XI)."
       },
       "treino": {
         "mecanica": "classificar",
-        "caso": "Seis proposições chegam à consultoria da Assembleia do Estado fictício de Rio Dourado, cada uma já com o enquadramento da matéria. Indique o dispositivo da Constituição que rege cada uma. Estados, municípios e proposições fictícios do treino, sem valor de regra.",
+        "caso": "Cinco proposições chegam à consultoria da Assembleia do Estado fictício de Rio Dourado, cada uma já com o enquadramento da matéria. Indique o dispositivo da Constituição que rege cada uma. Estados, municípios e proposições fictícios do treino, sem valor de regra.",
         "instrucao": "Toque numa linha e depois na etiqueta do dispositivo que rege a matéria.",
         "categorias": [
-          { "value": "a25", "label": "Integração microrregional (art. 25, § 3º)", "curto": "Art. 25, § 3º", "desc": "O estado institui microrregião por lei complementar e pode integrar compulsoriamente municípios para função de interesse comum." },
-          { "value": "a22", "label": "Competência privativa da União (art. 22, I)", "curto": "Art. 22, I", "desc": "A matéria é enquadrada como direito processual: a competência para legislar é privativa da União." },
-          { "value": "a24", "label": "Competência concorrente (art. 24, XI)", "curto": "Art. 24, XI", "desc": "A matéria é enquadrada como procedimentos em matéria processual: o regime é o da competência legislativa concorrente." }
+          {
+            "value": "a25",
+            "label": "Integração microrregional (art. 25, § 3º)",
+            "curto": "Art. 25, § 3º",
+            "desc": "O estado institui microrregião por lei complementar e pode integrar compulsoriamente municípios para função de interesse comum."
+          },
+          {
+            "value": "a22",
+            "label": "Competência privativa da União (art. 22, I)",
+            "curto": "Art. 22, I",
+            "desc": "A matéria é enquadrada como direito processual: a competência para legislar é privativa da União."
+          },
+          {
+            "value": "a24",
+            "label": "Competência concorrente (art. 24, XI)",
+            "curto": "Art. 24, XI",
+            "desc": "A matéria é enquadrada como procedimentos em matéria processual: o regime é o da competência legislativa concorrente."
+          }
         ],
         "itens": [
-          { "id": "alto", "label": "Projeto de lei complementar cria a Microrregião do Alto Dourado para gerir serviço que interessa a oito municípios.", "expected": "a25", "cartao": ["dc-3-c01", "dc-3-c04"], "why": "O estado institui a microrregião por lei complementar, e a finalidade é gerir função de interesse comum aos municípios agrupados." },
-          { "id": "lajedo", "label": "O projeto inclui o Município de Lajedo no agrupamento, sem depender da concordância dele.", "expected": "a25", "cartao": ["dc-3-c03", "dc-3-c05"], "why": "O ingresso pode ocorrer compulsoriamente, por força da lei complementar estadual; exigir adesão voluntária é a armadilha." },
-          { "id": "codigo", "label": "Projeto estadual que a consultoria enquadra como direito processual.", "expected": "a22", "cartao": ["dc-3-c08", "dc-3-c09"], "why": "Enquadrada como direito processual, a matéria segue o regime da ADPF 1.341: competência legislativa privativa da União." },
-          { "id": "rotina", "label": "Projeto estadual que a consultoria enquadra como procedimentos em matéria processual.", "expected": "a24", "cartao": ["dc-3-c02", "dc-3-c10"], "why": "É a categoria da ADI 4.188: procedimentos em matéria processual pertencem à competência concorrente." },
-          { "id": "emenda", "label": "Emenda de deputado sobre tema que o parecer classifica, sem ressalva, como direito processual.", "expected": "a22", "cartao": "dc-3-c09", "why": "O que decide é o enquadramento da matéria, não a origem da emenda: direito processual é matéria privativa da União." },
-          { "id": "protocolo", "label": "Substitutivo sobre rotina de protocolo, classificado pelo parecer entre os procedimentos em matéria processual.", "expected": "a24", "cartao": "dc-3-c10", "why": "A ligação com o processo não leva ao regime privativo: classificada como procedimento, a matéria é concorrente." }
+          {
+            "id": "alto",
+            "label": "Projeto de lei complementar cria a Microrregião do Alto Dourado para gerir serviço comum a oito municípios.",
+            "expected": "a25",
+            "cartao": [
+              "dc-3-c01",
+              "dc-3-c04"
+            ],
+            "why": "O estado institui a microrregião por lei complementar, e a finalidade é gerir função de interesse comum aos municípios agrupados."
+          },
+          {
+            "id": "lajedo",
+            "label": "O projeto inclui o Município de Lajedo no agrupamento, sem depender da concordância dele.",
+            "expected": "a25",
+            "cartao": [
+              "dc-3-c03",
+              "dc-3-c05"
+            ],
+            "why": "O ingresso pode ocorrer compulsoriamente, por força da lei complementar estadual; exigir adesão voluntária é a armadilha."
+          },
+          {
+            "id": "codigo",
+            "label": "Projeto estadual que a consultoria enquadra como direito processual.",
+            "expected": "a22",
+            "cartao": [
+              "dc-3-c08",
+              "dc-3-c09"
+            ],
+            "why": "Enquadrada como direito processual, a matéria segue o regime da ADPF 1.341: competência legislativa privativa da União."
+          },
+          {
+            "id": "rotina",
+            "label": "Projeto estadual que a consultoria enquadra como procedimentos em matéria processual.",
+            "expected": "a24",
+            "cartao": [
+              "dc-3-c02",
+              "dc-3-c10"
+            ],
+            "why": "É a categoria da ADI 4.188: procedimentos em matéria processual pertencem à competência concorrente."
+          },
+          {
+            "id": "protocolo",
+            "label": "Substitutivo sobre rotina de protocolo, que o parecer situa nos procedimentos em matéria processual.",
+            "expected": "a24",
+            "cartao": "dc-3-c10",
+            "why": "A ligação com o processo não leva ao regime privativo: classificada como procedimento, a matéria é concorrente."
+          }
         ]
       }
     },
@@ -66,21 +209,97 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "uniao", "label": "Privativa da União", "curto": "Privativa", "desc": "A matéria é direito processual: a Constituição reserva à União o poder de legislar sobre ela." },
-            { "value": "fora", "label": "Fora da atribuição privativa", "curto": "Não alcançada", "desc": "A matéria só se liga ao processo, sem ser enquadrada como direito processual: a atribuição da União não se estende a ela." }
+            {
+              "value": "uniao",
+              "label": "Privativa da União",
+              "curto": "Privativa",
+              "desc": "A matéria é direito processual: a Constituição reserva à União o poder de legislar sobre ela."
+            },
+            {
+              "value": "fora",
+              "label": "Fora da atribuição privativa",
+              "curto": "Não alcançada",
+              "desc": "A matéria só se liga ao processo, sem ser enquadrada como direito processual: a atribuição da União não se estende a ela."
+            }
           ],
           "itens": [
-            { "id": "adpf", "label": "A matéria da ADPF 1.341, enquadrada como direito processual.", "expected": "uniao", "cartao": ["dc-3-c11", "dc-3-c12"], "why": "Para direito processual, o dispositivo citado no recorte atribui o poder de legislar à União, e só a ela." },
-            { "id": "leis", "label": "O poder de editar leis sobre direito processual.", "expected": "uniao", "cartao": "dc-3-c11", "why": "Competência legislativa é o poder de editar leis sobre determinada matéria; em direito processual, a titular é a União." },
-            { "id": "procedimentos", "label": "Procedimentos em matéria processual.", "expected": "fora", "cartao": "dc-3-c12", "why": "O regime reservado à União é o do direito processual. Os procedimentos têm regime próprio, o concorrente, e não se confundem com ele." },
-            { "id": "toda", "label": "Toda e qualquer matéria que tenha ligação com o processo.", "expected": "fora", "cartao": ["dc-3-c11", "dc-3-c12"], "why": "Estender a atribuição a tudo o que se liga ao processo é a armadilha: ela recai sobre o direito processual." }
+            {
+              "id": "adpf",
+              "label": "A matéria da ADPF 1.341, enquadrada como direito processual.",
+              "expected": "uniao",
+              "cartao": [
+                "dc-3-c11",
+                "dc-3-c12"
+              ],
+              "why": "Para direito processual, o dispositivo citado no recorte atribui o poder de legislar à União, e só a ela."
+            },
+            {
+              "id": "leis",
+              "label": "O poder de editar leis sobre direito processual.",
+              "expected": "uniao",
+              "cartao": "dc-3-c11",
+              "why": "Competência legislativa é o poder de editar leis sobre determinada matéria; em direito processual, a titular é a União."
+            },
+            {
+              "id": "procedimentos",
+              "label": "Procedimentos em matéria processual.",
+              "expected": "fora",
+              "cartao": "dc-3-c12",
+              "why": "O regime reservado à União é o do direito processual. Os procedimentos têm regime próprio, o concorrente, e não se confundem com ele."
+            },
+            {
+              "id": "toda",
+              "label": "Toda e qualquer matéria que tenha ligação com o processo.",
+              "expected": "fora",
+              "cartao": [
+                "dc-3-c11",
+                "dc-3-c12"
+              ],
+              "why": "Estender a atribuição a tudo o que se liga ao processo é a armadilha: ela recai sobre o direito processual."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte de cada uma: é direito processual ou apenas se liga ao processo?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "O ramo identifica a quem a Constituição reserva o poder de legislar sobre direito processual." },
-          { "titulo": "Titular", "acao": "Etiquete as duas linhas que falam de direito processual.", "resposta": { "adpf": "uniao", "leis": "uniao" }, "efeito": "A etiqueta «Privativa» aparece nas duas primeiras linhas.", "porque": "A União detém competência privativa para legislar sobre direito processual; é o enquadramento da ADPF 1.341." },
-          { "titulo": "Regime próprio", "acao": "Etiquete a linha dos procedimentos em matéria processual.", "resposta": { "adpf": "uniao", "leis": "uniao", "procedimentos": "fora" }, "efeito": "A etiqueta «Não alcançada» aparece na 3ª linha.", "porque": "Aplicar aos procedimentos o regime do direito processual, ou o inverso, é trocar o enquadramento." },
-          { "titulo": "Sem extensão", "acao": "Etiquete a linha que fala de toda matéria ligada ao processo.", "resposta": { "adpf": "uniao", "leis": "uniao", "procedimentos": "fora", "toda": "fora" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A atribuição privativa não se estende a toda matéria ligada ao processo." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte de cada uma: é direito processual ou apenas se liga ao processo?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "O ramo identifica a quem a Constituição reserva o poder de legislar sobre direito processual."
+          },
+          {
+            "titulo": "Titular",
+            "acao": "Etiquete as duas linhas que falam de direito processual.",
+            "resposta": {
+              "adpf": "uniao",
+              "leis": "uniao"
+            },
+            "efeito": "A etiqueta «Privativa» aparece nas duas primeiras linhas.",
+            "porque": "A União detém competência privativa para legislar sobre direito processual; é o enquadramento da ADPF 1.341."
+          },
+          {
+            "titulo": "Regime próprio",
+            "acao": "Etiquete a linha dos procedimentos em matéria processual.",
+            "resposta": {
+              "adpf": "uniao",
+              "leis": "uniao",
+              "procedimentos": "fora"
+            },
+            "efeito": "A etiqueta «Não alcançada» aparece na 3ª linha.",
+            "porque": "Aplicar aos procedimentos o regime do direito processual, ou o inverso, é trocar o enquadramento."
+          },
+          {
+            "titulo": "Sem extensão",
+            "acao": "Etiquete a linha que fala de toda matéria ligada ao processo.",
+            "resposta": {
+              "adpf": "uniao",
+              "leis": "uniao",
+              "procedimentos": "fora",
+              "toda": "fora"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A atribuição privativa não se estende a toda matéria ligada ao processo."
+          }
         ],
         "resumo": "A União detém competência privativa para legislar sobre direito processual (art. 22, I). Essa atribuição não se estende a toda matéria ligada ao processo."
       },
@@ -89,15 +308,61 @@
         "caso": "A consultoria da Assembleia do Estado fictício de Arvoredo examina cinco textos, cada um com o enquadramento da matéria já feito no parecer. Diga se o tema está reservado à União ou se a reserva não chega até ele. Estados, municípios e proposições fictícios do treino, sem valor de regra.",
         "instrucao": "Envie cada linha ao lado que corresponde ao enquadramento da matéria.",
         "lados": [
-          { "value": "uniao", "label": "Privativa da União", "curto": "Privativa", "desc": "A matéria é direito processual: a Constituição reserva à União o poder de legislar sobre ela." },
-          { "value": "fora", "label": "Fora da atribuição privativa", "curto": "Não alcançada", "desc": "A matéria só se liga ao processo, sem ser enquadrada como direito processual: a atribuição da União não se estende a ela." }
+          {
+            "value": "uniao",
+            "label": "Privativa da União",
+            "curto": "Privativa",
+            "desc": "A matéria é direito processual: a Constituição reserva à União o poder de legislar sobre ela."
+          },
+          {
+            "value": "fora",
+            "label": "Fora da atribuição privativa",
+            "curto": "Não alcançada",
+            "desc": "A matéria só se liga ao processo, sem ser enquadrada como direito processual: a atribuição da União não se estende a ela."
+          }
         ],
         "itens": [
-          { "id": "pl12", "label": "Projeto de lei estadual nº 12, que o parecer enquadra como norma de direito processual.", "expected": "uniao", "cartao": ["dc-3-c11", "dc-3-c12"], "why": "Enquadrada como direito processual, a matéria pertence à União, em regime que exclui a lei estadual pretendida." },
-          { "id": "pl30", "label": "Projeto de lei estadual nº 30, enquadrado entre os procedimentos em matéria processual.", "expected": "fora", "cartao": "dc-3-c12", "why": "O regime reservado à União é o do direito processual; os procedimentos seguem o regime concorrente." },
-          { "id": "federal", "label": "Projeto em curso no Congresso Nacional para disciplinar tema de direito processual.", "expected": "uniao", "cartao": "dc-3-c11", "why": "É a União exercendo o poder de editar leis sobre a matéria que a Constituição lhe atribui." },
-          { "id": "balcao", "label": "Substitutivo sobre atendimento em balcão, que o parecer situa nos procedimentos em matéria processual.", "expected": "fora", "cartao": "dc-3-c12", "why": "A simples ligação com o processo não basta: sem enquadramento como direito processual, a atribuição da União não alcança o tema." },
-          { "id": "emenda7", "label": "Emenda nº 7, que o parecer afirma tratar, por inteiro, de direito processual.", "expected": "uniao", "cartao": ["dc-3-c11", "dc-3-c12"], "why": "Vale o enquadramento da matéria: sendo direito processual, quem legisla é a União." }
+          {
+            "id": "pl12",
+            "label": "Projeto de lei estadual nº 12, que o parecer enquadra como norma de direito processual.",
+            "expected": "uniao",
+            "cartao": [
+              "dc-3-c11",
+              "dc-3-c12"
+            ],
+            "why": "Enquadrada como direito processual, a matéria pertence à União, em regime que exclui a lei estadual pretendida."
+          },
+          {
+            "id": "pl30",
+            "label": "Projeto de lei estadual nº 30, enquadrado entre os procedimentos em matéria processual.",
+            "expected": "fora",
+            "cartao": "dc-3-c12",
+            "why": "O regime reservado à União é o do direito processual; os procedimentos seguem o regime concorrente."
+          },
+          {
+            "id": "federal",
+            "label": "Projeto em curso no Congresso Nacional para disciplinar tema de direito processual.",
+            "expected": "uniao",
+            "cartao": "dc-3-c11",
+            "why": "É a União exercendo o poder de editar leis sobre a matéria que a Constituição lhe atribui."
+          },
+          {
+            "id": "balcao",
+            "label": "Substitutivo sobre atendimento em balcão, que o parecer situa nos procedimentos em matéria processual.",
+            "expected": "fora",
+            "cartao": "dc-3-c12",
+            "why": "A simples ligação com o processo não basta: sem enquadramento como direito processual, a atribuição da União não alcança o tema."
+          },
+          {
+            "id": "emenda7",
+            "label": "Emenda nº 7, que o parecer afirma tratar, por inteiro, de direito processual.",
+            "expected": "uniao",
+            "cartao": [
+              "dc-3-c11",
+              "dc-3-c12"
+            ],
+            "why": "Vale o enquadramento da matéria: sendo direito processual, quem legisla é a União."
+          }
         ]
       }
     },
@@ -110,22 +375,102 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "cabe", "label": "Cabe ao estado", "curto": "Estado pode", "desc": "Lei complementar para função de interesse comum, ou lei sobre procedimentos em matéria processual, no regime concorrente." },
-            { "value": "nao", "label": "Não se sustenta", "curto": "Não sustenta", "desc": "Troca a espécie legislativa, aplica a integração a interesse exclusivamente local ou estica o regime concorrente até o direito processual." }
+            {
+              "value": "cabe",
+              "label": "Cabe ao estado",
+              "curto": "Estado pode",
+              "desc": "Lei complementar para função de interesse comum, ou lei sobre procedimentos em matéria processual, no regime concorrente."
+            },
+            {
+              "value": "nao",
+              "label": "Não se sustenta",
+              "curto": "Não sustenta",
+              "desc": "Troca a espécie legislativa, aplica a integração a interesse exclusivamente local ou estica o regime concorrente até o direito processual."
+            }
           ],
           "itens": [
-            { "id": "lc", "label": "Instituir microrregião por lei complementar.", "expected": "cabe", "cartao": "dc-3-c13", "why": "A espécie legislativa estadual que pode instituir microrregiões é a lei complementar." },
-            { "id": "comum", "label": "Reunir compulsoriamente municípios para função de interesse comum.", "expected": "cabe", "cartao": "dc-3-c15", "why": "A função de interesse comum, que interessa ao conjunto dos municípios agrupados, é o que justifica a integração compulsória." },
-            { "id": "proced", "label": "Legislar sobre procedimentos em matéria processual, no regime concorrente.", "expected": "cabe", "cartao": ["dc-3-c14", "dc-3-c16"], "why": "É a matéria ligada ao processo sobre a qual os estados podem legislar, em competência concorrente." },
-            { "id": "local", "label": "Aplicar a regra de integração a matéria de interesse exclusivamente local.", "expected": "nao", "cartao": "dc-3-c15", "why": "Sem função de interesse comum falta a finalidade que justifica reunir os municípios." },
-            { "id": "abranger", "label": "Usar o enquadramento da ADI 4.188 para abranger direito processual.", "expected": "nao", "cartao": "dc-3-c16", "why": "O campo concorrente do recorte é o dos procedimentos em matéria processual; ele não abrange o direito processual." }
+            {
+              "id": "lc",
+              "label": "Instituir microrregião por lei complementar.",
+              "expected": "cabe",
+              "cartao": "dc-3-c13",
+              "why": "A espécie legislativa estadual que pode instituir microrregiões é a lei complementar."
+            },
+            {
+              "id": "comum",
+              "label": "Reunir compulsoriamente municípios para função de interesse comum.",
+              "expected": "cabe",
+              "cartao": "dc-3-c15",
+              "why": "A função de interesse comum, que interessa ao conjunto dos municípios agrupados, é o que justifica a integração compulsória."
+            },
+            {
+              "id": "proced",
+              "label": "Legislar sobre procedimentos em matéria processual, no regime concorrente.",
+              "expected": "cabe",
+              "cartao": [
+                "dc-3-c14",
+                "dc-3-c16"
+              ],
+              "why": "É a matéria ligada ao processo sobre a qual os estados podem legislar, em competência concorrente."
+            },
+            {
+              "id": "local",
+              "label": "Aplicar a regra de integração a matéria de interesse exclusivamente local.",
+              "expected": "nao",
+              "cartao": "dc-3-c15",
+              "why": "Sem função de interesse comum falta a finalidade que justifica reunir os municípios."
+            },
+            {
+              "id": "abranger",
+              "label": "Usar o enquadramento da ADI 4.188 para abranger direito processual.",
+              "expected": "nao",
+              "cartao": "dc-3-c16",
+              "why": "O campo concorrente do recorte é o dos procedimentos em matéria processual; ele não abrange o direito processual."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as cinco linhas: todas descrevem algo que um estado faria ou alegaria.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "O ramo reúne duas competências estaduais e as deduções indevidas que as cercam." },
-          { "titulo": "Microrregião", "acao": "Etiquete as duas linhas que respeitam a espécie legislativa e a finalidade da integração.", "resposta": { "lc": "cabe", "comum": "cabe" }, "efeito": "A etiqueta «Estado pode» aparece nas duas primeiras linhas.", "porque": "O estado institui microrregião por lei complementar, para uma função de interesse comum." },
-          { "titulo": "Regime concorrente", "acao": "Etiquete a linha dos procedimentos em matéria processual.", "resposta": { "lc": "cabe", "comum": "cabe", "proced": "cabe" }, "efeito": "A etiqueta «Estado pode» aparece também na 3ª linha.", "porque": "Os estados legislam sobre procedimentos em matéria processual no regime da competência concorrente." },
-          { "titulo": "Deduções", "acao": "Etiquete as duas linhas que vão além do que o recorte autoriza.", "resposta": { "lc": "cabe", "comum": "cabe", "proced": "cabe", "local": "nao", "abranger": "nao" }, "efeito": "A etiqueta «Não sustenta» aparece nas duas últimas linhas.", "porque": "A integração pede interesse comum, não exclusivamente local; e o enquadramento da ADI 4.188 fica nos procedimentos." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas: todas descrevem algo que um estado faria ou alegaria.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "O ramo reúne duas competências estaduais e as deduções indevidas que as cercam."
+          },
+          {
+            "titulo": "Microrregião",
+            "acao": "Etiquete as duas linhas que respeitam a espécie legislativa e a finalidade da integração.",
+            "resposta": {
+              "lc": "cabe",
+              "comum": "cabe"
+            },
+            "efeito": "A etiqueta «Estado pode» aparece nas duas primeiras linhas.",
+            "porque": "O estado institui microrregião por lei complementar, para uma função de interesse comum."
+          },
+          {
+            "titulo": "Regime concorrente",
+            "acao": "Etiquete a linha dos procedimentos em matéria processual.",
+            "resposta": {
+              "lc": "cabe",
+              "comum": "cabe",
+              "proced": "cabe"
+            },
+            "efeito": "A etiqueta «Estado pode» aparece também na 3ª linha.",
+            "porque": "Os estados legislam sobre procedimentos em matéria processual no regime da competência concorrente."
+          },
+          {
+            "titulo": "Deduções",
+            "acao": "Etiquete as duas linhas que vão além do que o recorte autoriza.",
+            "resposta": {
+              "lc": "cabe",
+              "comum": "cabe",
+              "proced": "cabe",
+              "local": "nao",
+              "abranger": "nao"
+            },
+            "efeito": "A etiqueta «Não sustenta» aparece nas duas últimas linhas.",
+            "porque": "A integração pede interesse comum, não exclusivamente local; e o enquadramento da ADI 4.188 fica nos procedimentos."
+          }
         ],
         "resumo": "O estado institui microrregião por lei complementar, para função de interesse comum, e legisla sobre procedimentos em matéria processual no regime concorrente. Esse regime não abrange o direito processual."
       },
@@ -134,15 +479,61 @@
         "caso": "Cinco iniciativas do Estado fictício de Serra Azul chegam à comissão de constituição e justiça da Assembleia. Diga quais cabem ao estado e quais não se sustentam pelo que o kit ensina. Estados, municípios e proposições fictícios do treino, sem valor de regra.",
         "instrucao": "Confira a espécie legislativa, a finalidade da integração e o enquadramento da matéria; depois envie cada linha a um dos lados.",
         "lados": [
-          { "value": "cabe", "label": "Cabe ao estado", "curto": "Estado pode", "desc": "Lei complementar para função de interesse comum, ou lei sobre procedimentos em matéria processual, no regime concorrente." },
-          { "value": "nao", "label": "Não se sustenta", "curto": "Não sustenta", "desc": "Troca a espécie legislativa, aplica a integração a interesse exclusivamente local ou estica o regime concorrente até o direito processual." }
+          {
+            "value": "cabe",
+            "label": "Cabe ao estado",
+            "curto": "Estado pode",
+            "desc": "Lei complementar para função de interesse comum, ou lei sobre procedimentos em matéria processual, no regime concorrente."
+          },
+          {
+            "value": "nao",
+            "label": "Não se sustenta",
+            "curto": "Não sustenta",
+            "desc": "Troca a espécie legislativa, aplica a integração a interesse exclusivamente local ou estica o regime concorrente até o direito processual."
+          }
         ],
         "itens": [
-          { "id": "nove", "label": "Lei complementar de Serra Azul reúne nove municípios para gerir serviço que interessa a todos eles.", "expected": "cabe", "cartao": ["dc-3-c13", "dc-3-c15"], "why": "Espécie legislativa correta e finalidade presente: a atividade interessa ao conjunto dos municípios agrupados." },
-          { "id": "ordinaria", "label": "Lei ordinária de Serra Azul cria a Microrregião do Vale e nela inclui seis municípios.", "expected": "nao", "cartao": "dc-3-c13", "why": "Microrregião se institui por lei complementar; trocar a espécie por lei ordinária é a armadilha." },
-          { "id": "praca", "label": "Lei complementar agrupa quatro municípios para cuidar de assunto de interesse exclusivo de um deles.", "expected": "nao", "cartao": "dc-3-c15", "why": "A espécie legislativa está certa, mas falta a função de interesse comum: o interesse é exclusivamente local." },
-          { "id": "cartorio", "label": "Lei de Serra Azul sobre tema que o parecer enquadra como procedimentos em matéria processual.", "expected": "cabe", "cartao": ["dc-3-c14", "dc-3-c16"], "why": "É a matéria ligada ao processo que os estados podem regular, no regime da competência concorrente." },
-          { "id": "relator", "label": "O relator invoca a ADI 4.188 para sustentar lei de Serra Azul sobre direito processual.", "expected": "nao", "cartao": "dc-3-c16", "why": "O julgado é associado aos procedimentos em matéria processual; usá-lo para abranger direito processual é a armadilha." }
+          {
+            "id": "nove",
+            "label": "Lei complementar de Serra Azul reúne nove municípios para gerir serviço que interessa a todos eles.",
+            "expected": "cabe",
+            "cartao": [
+              "dc-3-c13",
+              "dc-3-c15"
+            ],
+            "why": "Espécie legislativa correta e finalidade presente: a atividade interessa ao conjunto dos municípios agrupados."
+          },
+          {
+            "id": "ordinaria",
+            "label": "Lei ordinária de Serra Azul cria a Microrregião do Vale e nela inclui seis municípios.",
+            "expected": "nao",
+            "cartao": "dc-3-c13",
+            "why": "Microrregião se institui por lei complementar; trocar a espécie por lei ordinária é a armadilha."
+          },
+          {
+            "id": "praca",
+            "label": "Lei complementar agrupa quatro municípios para cuidar de assunto de interesse exclusivo de um deles.",
+            "expected": "nao",
+            "cartao": "dc-3-c15",
+            "why": "A espécie legislativa está certa, mas falta a função de interesse comum: o interesse é exclusivamente local."
+          },
+          {
+            "id": "cartorio",
+            "label": "Lei de Serra Azul sobre tema que o parecer enquadra como procedimentos em matéria processual.",
+            "expected": "cabe",
+            "cartao": [
+              "dc-3-c14",
+              "dc-3-c16"
+            ],
+            "why": "É a matéria ligada ao processo que os estados podem regular, no regime da competência concorrente."
+          },
+          {
+            "id": "relator",
+            "label": "O relator invoca a ADI 4.188 para sustentar lei de Serra Azul sobre direito processual.",
+            "expected": "nao",
+            "cartao": "dc-3-c16",
+            "why": "O julgado é associado aos procedimentos em matéria processual; usá-lo para abranger direito processual é a armadilha."
+          }
         ]
       }
     },
@@ -155,22 +546,99 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "impor", "label": "A lei pode impor", "curto": "Pode impor", "desc": "O ingresso dos municípios na microrregião instituída por lei complementar estadual para função de interesse comum." },
-            { "value": "vedado", "label": "Concentração vedada", "curto": "Vedado", "desc": "O poder de definir o resultado das decisões fica nas mãos de um único ente." },
-            { "value": "varia", "label": "Não é exigência geral", "curto": "Pode variar", "desc": "Os pesos de voto do desenho examinado: outro arranjo serve, desde que nenhum ente concentre as decisões." }
+            {
+              "value": "impor",
+              "label": "A lei pode impor",
+              "curto": "Pode impor",
+              "desc": "O ingresso dos municípios na microrregião instituída por lei complementar estadual para função de interesse comum."
+            },
+            {
+              "value": "vedado",
+              "label": "Concentração vedada",
+              "curto": "Vedado",
+              "desc": "O poder de definir o resultado das decisões fica nas mãos de um único ente."
+            },
+            {
+              "value": "varia",
+              "label": "Não é exigência geral",
+              "curto": "Pode variar",
+              "desc": "Os pesos de voto do desenho examinado: outro arranjo serve, desde que nenhum ente concentre as decisões."
+            }
           ],
           "itens": [
-            { "id": "ingresso", "label": "O ingresso dos municípios na microrregião, por força da lei complementar estadual.", "expected": "impor", "cartao": "dc-3-c17", "why": "É o que a lei complementar estadual pode tornar obrigatório ao instituir a microrregião: o ingresso não depende de adesão." },
-            { "id": "unico", "label": "O poder de definir o resultado das decisões concentrado em um único ente.", "expected": "vedado", "cartao": ["dc-3-c18", "dc-3-c19"], "why": "É o limite geral da votação microrregional: evitar a concentração decisória em um ente." },
-            { "id": "justifica", "label": "A obrigatoriedade da integração usada para justificar que um só ente decida.", "expected": "vedado", "cartao": "dc-3-c19", "why": "Mesmo com ingresso compulsório, o poder de decidir deve permanecer distribuído entre os integrantes." },
-            { "id": "para", "label": "Os percentuais de votação do modelo paraense examinado na ADI 7.899.", "expected": "varia", "cartao": "dc-3-c20", "why": "Os percentuais expressam os pesos de voto daquele desenho; não há obrigação de reproduzi-los em outras microrregiões." }
+            {
+              "id": "ingresso",
+              "label": "O ingresso dos municípios na microrregião, por força da lei complementar estadual.",
+              "expected": "impor",
+              "cartao": "dc-3-c17",
+              "why": "É o que a lei complementar estadual pode tornar obrigatório ao instituir a microrregião: o ingresso não depende de adesão."
+            },
+            {
+              "id": "unico",
+              "label": "O poder de definir o resultado das decisões concentrado em um único ente.",
+              "expected": "vedado",
+              "cartao": [
+                "dc-3-c18",
+                "dc-3-c19"
+              ],
+              "why": "É o limite geral da votação microrregional: evitar a concentração decisória em um ente."
+            },
+            {
+              "id": "justifica",
+              "label": "A obrigatoriedade da integração usada para justificar que um só ente decida.",
+              "expected": "vedado",
+              "cartao": "dc-3-c19",
+              "why": "Mesmo com ingresso compulsório, o poder de decidir deve permanecer distribuído entre os integrantes."
+            },
+            {
+              "id": "para",
+              "label": "Os percentuais de votação do modelo paraense examinado na ADI 7.899.",
+              "expected": "varia",
+              "cartao": "dc-3-c20",
+              "why": "Os percentuais expressam os pesos de voto daquele desenho; não há obrigação de reproduzi-los em outras microrregiões."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro linhas: todas vêm do mesmo julgado sobre a gestão microrregional.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A autonomia municipal aparece no recorte no contexto da gestão da microrregião." },
-          { "titulo": "Ingresso", "acao": "Etiquete a linha que trata da entrada dos municípios.", "resposta": { "ingresso": "impor" }, "efeito": "A etiqueta «Pode impor» aparece na 1ª linha.", "porque": "A lei complementar estadual pode tornar obrigatório o ingresso dos municípios." },
-          { "titulo": "Limite", "acao": "Etiquete as duas linhas em que um só ente passa a decidir.", "resposta": { "ingresso": "impor", "unico": "vedado", "justifica": "vedado" }, "efeito": "A etiqueta «Vedado» aparece na 2ª e na 3ª linha.", "porque": "A inclusão compulsória não autoriza concentrar as decisões: o limite geral vale justamente nesse contexto." },
-          { "titulo": "Percentuais", "acao": "Etiquete a linha dos percentuais do Pará.", "resposta": { "ingresso": "impor", "unico": "vedado", "justifica": "vedado", "para": "varia" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A exigência geral é a vedação da concentração decisória; converter os percentuais paraenses em requisito para os demais estados é a armadilha." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas: todas vêm do mesmo julgado sobre a gestão microrregional.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "A autonomia municipal aparece no recorte no contexto da gestão da microrregião."
+          },
+          {
+            "titulo": "Ingresso",
+            "acao": "Etiquete a linha que trata da entrada dos municípios.",
+            "resposta": {
+              "ingresso": "impor"
+            },
+            "efeito": "A etiqueta «Pode impor» aparece na 1ª linha.",
+            "porque": "A lei complementar estadual pode tornar obrigatório o ingresso dos municípios."
+          },
+          {
+            "titulo": "Limite",
+            "acao": "Etiquete as duas linhas em que um só ente passa a decidir.",
+            "resposta": {
+              "ingresso": "impor",
+              "unico": "vedado",
+              "justifica": "vedado"
+            },
+            "efeito": "A etiqueta «Vedado» aparece na 2ª e na 3ª linha.",
+            "porque": "A inclusão compulsória não autoriza concentrar as decisões: o limite geral vale justamente nesse contexto."
+          },
+          {
+            "titulo": "Percentuais",
+            "acao": "Etiquete a linha dos percentuais do Pará.",
+            "resposta": {
+              "ingresso": "impor",
+              "unico": "vedado",
+              "justifica": "vedado",
+              "para": "varia"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A exigência geral é a vedação da concentração decisória; converter os percentuais paraenses em requisito para os demais estados é a armadilha."
+          }
         ],
         "resumo": "O ingresso dos municípios pode ser compulsório, mas a gestão deve evitar a concentração do poder decisório em um único ente. Os percentuais de votação do Pará não são exigência geral."
       },
@@ -179,16 +647,67 @@
         "caso": "A lei complementar do Estado fictício de Monte Belo institui a Microrregião de Águas Claras, com doze municípios, e uma emenda propõe mudar o colegiado. Classifique cinco pontos do desenho. Estados, municípios e proposições fictícios do treino, sem valor de regra.",
         "instrucao": "Toque numa linha e depois na etiqueta: o ponto pode ser imposto, é vedado ou pode mudar de um arranjo para outro?",
         "categorias": [
-          { "value": "impor", "label": "A lei pode impor", "curto": "Pode impor", "desc": "O ingresso dos municípios na microrregião instituída por lei complementar estadual para função de interesse comum." },
-          { "value": "vedado", "label": "Concentração vedada", "curto": "Vedado", "desc": "O poder de definir o resultado das decisões fica nas mãos de um único ente." },
-          { "value": "varia", "label": "Não é exigência geral", "curto": "Pode variar", "desc": "Os pesos de voto do desenho examinado: outro arranjo serve, desde que nenhum ente concentre as decisões." }
+          {
+            "value": "impor",
+            "label": "A lei pode impor",
+            "curto": "Pode impor",
+            "desc": "O ingresso dos municípios na microrregião instituída por lei complementar estadual para função de interesse comum."
+          },
+          {
+            "value": "vedado",
+            "label": "Concentração vedada",
+            "curto": "Vedado",
+            "desc": "O poder de definir o resultado das decisões fica nas mãos de um único ente."
+          },
+          {
+            "value": "varia",
+            "label": "Não é exigência geral",
+            "curto": "Pode variar",
+            "desc": "Os pesos de voto do desenho examinado: outro arranjo serve, desde que nenhum ente concentre as decisões."
+          }
         ],
         "itens": [
-          { "id": "pedra", "label": "Pedra Alta é incluída na microrregião, embora sua Câmara Municipal tenha rejeitado a adesão.", "expected": "impor", "cartao": "dc-3-c17", "why": "O ingresso decorre da lei complementar estadual e pode ser obrigatório; a recusa do município não o afasta." },
-          { "id": "estado", "label": "No colegiado, o voto do estado basta, sozinho, para aprovar ou barrar qualquer deliberação.", "expected": "vedado", "cartao": ["dc-3-c18", "dc-3-c19"], "why": "Um ente define sozinho o resultado: é a concentração do poder decisório que o desenho deve impedir." },
-          { "id": "pesos", "label": "Os pesos de voto diferem dos adotados no Pará, e nenhum integrante decide sozinho.", "expected": "varia", "cartao": ["dc-3-c20", "dc-3-c18"], "why": "Os percentuais são o elemento que muda entre microrregiões; o limite geral está atendido, pois ninguém concentra as decisões." },
-          { "id": "capital", "label": "A emenda dá à capital peso de voto que lhe garante, isolada, o resultado de toda votação.", "expected": "vedado", "cartao": "dc-3-c19", "why": "Mesmo em microrregião de adesão compulsória, a distribuição das decisões não pode deixar o poder com um único ente." },
-          { "id": "doze", "label": "A lei torna obrigatória a participação dos doze municípios na gestão do serviço de interesse comum.", "expected": "impor", "cartao": "dc-3-c17", "why": "Instituída a microrregião para função de interesse comum, a lei complementar pode tornar obrigatório o ingresso dos municípios." }
+          {
+            "id": "pedra",
+            "label": "Pedra Alta é incluída na microrregião, embora sua Câmara Municipal tenha rejeitado a adesão.",
+            "expected": "impor",
+            "cartao": "dc-3-c17",
+            "why": "O ingresso decorre da lei complementar estadual e pode ser obrigatório; a recusa do município não o afasta."
+          },
+          {
+            "id": "estado",
+            "label": "No colegiado, o voto do estado basta, sozinho, para aprovar ou barrar qualquer deliberação.",
+            "expected": "vedado",
+            "cartao": [
+              "dc-3-c18",
+              "dc-3-c19"
+            ],
+            "why": "Um ente define sozinho o resultado: é a concentração do poder decisório que o desenho deve impedir."
+          },
+          {
+            "id": "pesos",
+            "label": "Os pesos de voto diferem dos adotados no Pará, e nenhum integrante decide sozinho.",
+            "expected": "varia",
+            "cartao": [
+              "dc-3-c20",
+              "dc-3-c18"
+            ],
+            "why": "Os percentuais são o elemento que muda entre microrregiões; o limite geral está atendido, pois ninguém concentra as decisões."
+          },
+          {
+            "id": "capital",
+            "label": "A emenda dá à capital peso de voto que lhe garante, isolada, o resultado de toda votação.",
+            "expected": "vedado",
+            "cartao": "dc-3-c19",
+            "why": "Mesmo em microrregião de adesão compulsória, a distribuição das decisões não pode deixar o poder com um único ente."
+          },
+          {
+            "id": "doze",
+            "label": "A lei torna obrigatória a participação dos doze municípios na gestão do serviço de interesse comum.",
+            "expected": "impor",
+            "cartao": "dc-3-c17",
+            "why": "Instituída a microrregião para função de interesse comum, a lei complementar pode tornar obrigatório o ingresso dos municípios."
+          }
         ]
       }
     }
