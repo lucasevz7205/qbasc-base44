@@ -142,6 +142,15 @@ export const VISUAL_FIDELITY = Object.freeze({
       'etiqueta de função na margem do período (núcleo, satélite, generaliza, restringe, discrimina, exemplifica, define, descreve, lista aberta ou fechada)',
       'posição de cada período no molde da resposta discursiva', 'marca de certo ou errado na etiqueta depois de conferir'],
   }),
+  // LG 6.2 (anatomy/lg38-bench.mjs): a mesma folha do LG 3.8, um trecho por linha (passagem, reescrita,
+  // operação de retextualização ou frase de ata); a etiqueta da margem recebe a relação ou o juízo escolhido
+  // e só ganha ✓ ou ✕ depois de conferir.
+  'lg-6-2': kit(FIDELITY.TEMATICA, {
+    cena: 'paragrafo',
+    objetosReais: ['folha com os trechos em análise, um por linha', 'letra de cada trecho, a mesma da lista de comandos',
+      'etiqueta na margem do trecho (intertexto, forma de Genette, operação de Marcuschi, juízo da reescrita, destino do registro)',
+      'ordem das frases da ata no caso do Regimento', 'marca de certo ou errado na etiqueta depois de conferir'],
+  }),
   // A janela do PowerPoint no monitor muda com a resposta: número cortado do slide oculto, espaços
   // reservados, tema, Backstage e caixa Salvar como, monitores do público e do orador, fita de slides,
   // modos da guia Exibir e logomarca do Slide Mestre. As fichas pousam no lugar real da janela (ti13-bench.mjs).
