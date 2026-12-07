@@ -1,0 +1,438 @@
+{
+  "topicId": "lg-9",
+  "subjectId": "lg",
+  "rotulo": "LG 9",
+  "kitTitulo": "LG 9 · Funções da linguagem (Jakobson)",
+  "etiqueta": "LG 9 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (a função, o fator ou o autor a que o trecho pertence)",
+    "falas de plenário e linhas de ofício, como aparecem no pronunciamento e no texto oficial"
+  ],
+  "practices": [
+    {
+      "nodeId": "kit-arr-lg-9-r1",
+      "title": "Fatores da comunicação e funções",
+      "objetivo": "Decidir, pelo fator da comunicação posto em destaque, qual função de Jakobson aparece no trecho.",
+      "exemplo": {
+        "caso": "Quatro associações da apostila: o vocativo «Sr. Presidente», a exposição de dados e fatos, os nomes «apelativa» e «injuntiva» e a fala voltada para o código.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "referencial", "label": "Referencial (contexto)", "curto": "Referencial", "desc": "O destaque recai no contexto, o referente: o trecho expõe dados e fatos." },
+            { "value": "conativa", "label": "Conativa (destinatário)", "curto": "Conativa", "desc": "O destaque recai no destinatário: o trecho apela a quem recebe a mensagem." },
+            { "value": "fatica", "label": "Fática (contato)", "curto": "Fática", "desc": "O destaque recai no contato, o canal: o trecho abre, testa ou mantém a comunicação." },
+            { "value": "metalinguistica", "label": "Metalinguística (código)", "curto": "Metalinguíst.", "desc": "O destaque recai no código: o trecho fala da própria linguagem." }
+          ],
+          "itens": [
+            { "id": "vocativo", "label": "O vocativo «Sr. Presidente» abre o contato com quem ouve.", "expected": "fatica", "cartao": "lg-9-r1-c02", "why": "O fator em destaque é o contato, o canal; ao contato corresponde a função fática." },
+            { "id": "fatos", "label": "A exposição de dados e fatos volta-se para o contexto, o referente.", "expected": "referencial", "cartao": "lg-9-r1-c02", "why": "Ao contexto corresponde a referencial. Ligar a exposição de fatos à fática é a troca que a apostila aponta como erro." },
+            { "id": "apelo", "label": "«Apelativa» e «injuntiva»: nomes dados à função centrada no destinatário.", "expected": "conativa", "cartao": ["lg-9-r1-c02", "lg-9-r1-c03"], "why": "Em Jakobson é uma só função, a conativa, também chamada apelativa, centrada no destinatário." },
+            { "id": "codigo", "label": "A fala se volta para o código que remetente e destinatário partilham.", "expected": "metalinguistica", "cartao": "lg-9-r1-c02", "why": "Ao código corresponde a metalinguística. A fática liga-se ao contato, não ao código." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte, em cada uma: qual dos seis fatores está em destaque?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Todo ato verbal reúne seis fatores, e a cada fator corresponde uma função." },
+          { "titulo": "Canal ou assunto", "acao": "Etiquete o vocativo e a exposição de fatos.", "resposta": { "vocativo": "fatica", "fatos": "referencial" }, "efeito": "Aparecem «Fática» e «Referencial».", "porque": "O vocativo cuida do contato; a exposição de fatos cuida do contexto. Trocar uma pela outra é o erro mais comum." },
+          { "titulo": "Quem recebe", "acao": "Etiquete a linha dos nomes «apelativa» e «injuntiva».", "resposta": { "vocativo": "fatica", "fatos": "referencial", "apelo": "conativa" }, "efeito": "A etiqueta «Conativa» aparece na 3ª linha.", "porque": "Não são funções separadas: são nomes da função centrada no destinatário." },
+          { "titulo": "A própria língua", "acao": "Etiquete a fala voltada para o código.", "resposta": { "vocativo": "fatica", "fatos": "referencial", "apelo": "conativa", "codigo": "metalinguistica" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "O código é o fator da função metalinguística." }
+        ],
+        "resumo": "A cada fator, uma função: remetente, emotiva; destinatário, conativa; contexto, referencial; código, metalinguística; contato, fática; mensagem, poética."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco falas de uma sessão da Assembleia de Aurora, país fictício. Em cada uma, identifique o fator em destaque e a função que lhe corresponde. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa fala e depois na etiqueta da função.",
+        "categorias": [
+          { "value": "referencial", "label": "Referencial (contexto)", "curto": "Referencial", "desc": "O destaque recai no contexto, o referente: o trecho expõe dados e fatos." },
+          { "value": "conativa", "label": "Conativa (destinatário)", "curto": "Conativa", "desc": "O destaque recai no destinatário: o trecho apela a quem recebe a mensagem." },
+          { "value": "fatica", "label": "Fática (contato)", "curto": "Fática", "desc": "O destaque recai no contato, o canal: o trecho abre, testa ou mantém a comunicação." },
+          { "value": "metalinguistica", "label": "Metalinguística (código)", "curto": "Metalinguíst.", "desc": "O destaque recai no código: o trecho fala da própria linguagem." }
+        ],
+        "itens": [
+          { "id": "microfone", "label": "«O microfone está ligado? A galeria me escuta?»", "expected": "fatica", "cartao": "lg-9-r1-c02", "why": "A fala só verifica o canal: o fator em destaque é o contato, e a ele corresponde a fática." },
+          { "id": "escolas", "label": "«O relatório registra 412 escolas reformadas no último biênio.»", "expected": "referencial", "cartao": "lg-9-r1-c02", "why": "A fala expõe um dado sobre o assunto: o destaque está no contexto, o referente." },
+          { "id": "veto", "label": "«Deputados de Aurora, rejeitem este veto ainda hoje!»", "expected": "conativa", "cartao": ["lg-9-r1-c02", "lg-9-r1-c03"], "why": "A fala se dirige a quem ouve para obter uma ação: o destaque está no destinatário." },
+          { "id": "aglutinativa", "label": "«Por emenda aglutinativa entende-se a fusão de emendas já apresentadas.»", "expected": "metalinguistica", "cartao": "lg-9-r1-c02", "why": "A fala explica um termo: volta-se para o código, e não para os fatos da sessão." },
+          { "id": "destaque", "label": "«A palavra \"destaque\", aqui, tem sentido técnico: votação em separado.»", "expected": "metalinguistica", "cartao": "lg-9-r1-c02", "why": "O orador comenta o sentido de uma palavra: o fator em destaque é o código." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-lg-9-r2",
+      "title": "Função predominante e coexistência",
+      "objetivo": "Decidir se a análise reconhece a coexistência das funções e aponta a que prevalece, ou se reduz o texto a uma função só.",
+      "exemplo": {
+        "caso": "Quatro afirmações sobre o discurso político, tiradas da apostila e das pegadinhas que ela registra.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "predominancia", "label": "Leitura pela predominância", "curto": "Predominância", "desc": "Reconhece que as funções coexistem no texto e aponta a que prevalece." },
+            { "value": "exclusividade", "label": "Leitura pela exclusividade", "curto": "Exclusividade", "desc": "Atribui ao texto uma função única e nega as demais: é o erro que a banca pune." }
+          ],
+          "itens": [
+            { "id": "politico", "label": "No discurso político predomina a conativa, mas há vocativo e emoção.", "expected": "predominancia", "cartao": ["lg-9-r2-c01", "lg-9-r2-c03"], "why": "A conativa prevalece porque o discurso busca persuadir, e as outras funções continuam presentes." },
+            { "id": "nadamais", "label": "«O discurso é conativo e nada mais.»", "expected": "exclusividade", "cartao": "lg-9-r2-c02", "why": "Raramente um texto cumpre uma só função; negar as demais é o erro registrado no espelho." },
+            { "id": "prevalece", "label": "Classifica-se o texto pela função que prevalece entre as que coexistem.", "expected": "predominancia", "cartao": "lg-9-r2-c01", "why": "É a própria definição: a classificação se faz pela função que prevalece, não pela única." },
+            { "id": "unica", "label": "«Cada texto tem uma única função da linguagem.»", "expected": "exclusividade", "cartao": "lg-9-r2-c02", "why": "As funções coexistem; afirmar a função única recebe conceito 0 no espelho." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro afirmações e pergunte: ela admite outras funções no mesmo texto?", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "O critério é a coexistência: raramente uma mensagem cumpre uma só função." },
+          { "titulo": "Admite outras", "acao": "Etiquete as duas afirmações que apontam a função que prevalece sem negar as demais.", "resposta": { "politico": "predominancia", "prevalece": "predominancia" }, "efeito": "A etiqueta «Predominância» aparece em duas linhas.", "porque": "No discurso político prevalece a conativa, mas o mesmo discurso traz vocativo e emoção." },
+          { "titulo": "Nega as outras", "acao": "Etiquete as duas afirmações que reduzem o texto a uma função.", "resposta": { "politico": "predominancia", "prevalece": "predominancia", "nadamais": "exclusividade", "unica": "exclusividade" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "«Nada mais» e «única» negam a coexistência: é a leitura que a banca rejeita." }
+        ],
+        "resumo": "As funções coexistem no mesmo texto. Classifica-se pela predominante, não pela exclusiva; no discurso político costuma predominar a conativa."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis frases de candidatos que analisaram o discurso de uma líder partidária fictícia. Separe as análises que a banca aceita das que ela rejeita. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada análise ao tipo de leitura que ela faz do discurso.",
+        "lados": [
+          { "value": "predominancia", "label": "Leitura pela predominância", "curto": "Predominância", "desc": "Reconhece que as funções coexistem no texto e aponta a que prevalece." },
+          { "value": "exclusividade", "label": "Leitura pela exclusividade", "curto": "Exclusividade", "desc": "Atribui ao texto uma função única e nega as demais: é o erro que a banca pune." }
+        ],
+        "itens": [
+          { "id": "persuadir", "label": "«O discurso busca sobretudo persuadir, embora também cumprimente a Mesa.»", "expected": "predominancia", "cartao": ["lg-9-r2-c01", "lg-9-r2-c03"], "why": "A análise aponta a função que prevalece e admite outra ao lado dela." },
+          { "id": "sopode", "label": "«Por ser pronunciamento político, o texto só pode ter a função conativa.»", "expected": "exclusividade", "cartao": "lg-9-r2-c02", "why": "«Só pode ter» nega a coexistência: o discurso político também traz outras funções." },
+          { "id": "segundo", "label": "«O apelo ao voto prevalece; a indignação da oradora fica em segundo plano.»", "expected": "predominancia", "cartao": "lg-9-r2-c01", "why": "Duas funções são reconhecidas e uma delas é apontada como a que prevalece." },
+          { "id": "desabafo", "label": "«Como há um desabafo, o discurso deixa de ser apelo e é apenas emotivo.»", "expected": "exclusividade", "cartao": "lg-9-r2-c02", "why": "A presença de uma função não elimina as outras; «apenas» reduz o texto a uma só." },
+          { "id": "saudacao", "label": "«A saudação inicial não muda a análise: no conjunto, sobressai o convencimento.»", "expected": "predominancia", "cartao": ["lg-9-r2-c01", "lg-9-r2-c03"], "why": "A saudação é reconhecida, e a classificação se faz pelo que sobressai no conjunto." },
+          { "id": "nenhuma", "label": "«O texto cumpre uma função, e nenhuma outra aparece nele.»", "expected": "exclusividade", "cartao": "lg-9-r2-c02", "why": "Afirmar que nenhuma outra função aparece é tratar o texto como de função única." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-lg-9-r3",
+      "title": "Funções no pronunciamento parlamentar",
+      "objetivo": "Decidir se a fala do orador cuida do contato, expressa o que ele sente e avalia, ou apela aos colegas.",
+      "exemplo": {
+        "caso": "Quatro falas que a apostila usa como exemplo no pronunciamento: «Sr. Presidente, Sras. e Srs. Deputados», «peço a palavra», «declaro minha indignação» e «peço que votem a favor do projeto».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "fatica", "label": "Fática", "curto": "Fática", "desc": "Vocativo e fórmulas de abertura e manutenção do contato." },
+            { "value": "emotiva", "label": "Emotiva", "curto": "Emotiva", "desc": "Sentimentos e avaliações do orador, em primeira pessoa." },
+            { "value": "conativa", "label": "Conativa", "curto": "Conativa", "desc": "Apelo aos colegas, com vocativo e imperativo." }
+          ],
+          "itens": [
+            { "id": "abertura", "label": "«Sr. Presidente, Sras. e Srs. Deputados»", "expected": "fatica", "cartao": "lg-9-r3-c01", "why": "É a fórmula de abertura: estabelece o contato antes de qualquer conteúdo." },
+            { "id": "palavra", "label": "«Peço a palavra.»", "expected": "fatica", "cartao": "lg-9-r3-c01", "why": "A fórmula abre o contato com a Mesa; não informa nem tenta convencer." },
+            { "id": "indignacao", "label": "«Declaro minha indignação.»", "expected": "emotiva", "cartao": "lg-9-r3-c02", "why": "O orador expressa um sentimento seu, em primeira pessoa." },
+            { "id": "votem", "label": "«Peço que votem a favor do projeto.»", "expected": "conativa", "cartao": "lg-9-r3-c03", "why": "A fala apela aos colegas para obter um voto: volta-se para quem ouve." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro falas do pronunciamento.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "No pronunciamento as funções se sucedem: contato, sentimento, apelo." },
+          { "titulo": "Contato", "acao": "Etiquete as duas fórmulas que abrem a fala.", "resposta": { "abertura": "fatica", "palavra": "fatica" }, "efeito": "A etiqueta «Fática» aparece em duas linhas.", "porque": "Vocativo e fórmulas de abertura cuidam do contato; expor dados e fatos seria referencial." },
+          { "titulo": "O orador", "acao": "Etiquete a fala em que o orador diz o que sente.", "resposta": { "abertura": "fatica", "palavra": "fatica", "indignacao": "emotiva" }, "efeito": "A etiqueta «Emotiva» aparece na 3ª linha.", "porque": "Exige-se só isto: sentimentos e avaliações do orador, em primeira pessoa." },
+          { "titulo": "Os colegas", "acao": "Etiquete o pedido de voto.", "resposta": { "abertura": "fatica", "palavra": "fatica", "indignacao": "emotiva", "votem": "conativa" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "O apelo aos colegas é a marca da conativa no pronunciamento." }
+        ],
+        "resumo": "No pronunciamento, a fática está no vocativo e nas fórmulas de abertura; a emotiva, nos sentimentos e avaliações do orador; a conativa, nos apelos aos colegas."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis falas de um senador fictício na tribuna, depois de enchentes em seu estado. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa fala e depois na etiqueta da função que nela sobressai.",
+        "categorias": [
+          { "value": "fatica", "label": "Fática", "curto": "Fática", "desc": "Vocativo e fórmulas de abertura e manutenção do contato." },
+          { "value": "emotiva", "label": "Emotiva", "curto": "Emotiva", "desc": "Sentimentos e avaliações do orador, em primeira pessoa." },
+          { "value": "conativa", "label": "Conativa", "curto": "Conativa", "desc": "Apelo aos colegas, com vocativo e imperativo." }
+        ],
+        "itens": [
+          { "id": "boatarde", "label": "«Senhora Presidente, senhoras e senhores Senadores, boa tarde.»", "expected": "fatica", "cartao": "lg-9-r3-c01", "why": "Vocativo e cumprimento de abertura: a fala apenas estabelece o contato." },
+          { "id": "tristeza", "label": "«Confesso a esta Casa a minha tristeza com o que vi nas enchentes.»", "expected": "emotiva", "cartao": "lg-9-r3-c02", "why": "O orador expressa um sentimento próprio, em primeira pessoa." },
+          { "id": "credito", "label": "«Senadores, aprovem hoje o crédito para as cidades atingidas!»", "expected": "conativa", "cartao": "lg-9-r3-c03", "why": "Vocativo e imperativo dirigidos aos colegas, para obter a aprovação." },
+          { "id": "ouve", "label": "«Vossa Excelência me ouve? Então prossigo.»", "expected": "fatica", "cartao": "lg-9-r3-c01", "why": "A fala só confere e mantém o contato com a Mesa antes de seguir." },
+          { "id": "vergonhosa", "label": "«Considero vergonhosa essa demora e me sinto traído por ela.»", "expected": "emotiva", "cartao": "lg-9-r3-c02", "why": "Há avaliação e sentimento do orador, ambos em primeira pessoa." },
+          { "id": "rogo", "label": "«Rogo a Vossas Excelências que rejeitem o destaque.»", "expected": "conativa", "cartao": "lg-9-r3-c03", "why": "É apelo aos colegas: a fala quer levar quem ouve a votar de certo modo." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-lg-9-r4",
+      "title": "Função referencial no registro e cuidado do redator",
+      "objetivo": "Decidir o que o redator do registro conserva, o que adapta à escrita e o que não pode fazer.",
+      "exemplo": {
+        "caso": "Exemplo da apostila: retextualizar «é... assim... eu acho, né, que» em frase limpa, mas manter o apelo «peço a V.Exas. que votem»; e os dois erros que ela aponta ao redator.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "conservar", "label": "Conservar a marca do orador", "curto": "Conservar", "desc": "Marcas emotivas e conativas pertencem ao orador e integram o sentido do que foi dito." },
+            { "value": "adaptar", "label": "Adaptar à escrita", "curto": "Adaptar", "desc": "Hesitações e repetições sem função saem na passagem da fala para a escrita." },
+            { "value": "vedado", "label": "Não fazer", "curto": "Vedado", "desc": "Acrescentar juízo próprio, alterar o sentido ou apagar a emoção do orador." }
+          ],
+          "itens": [
+            { "id": "hesita", "label": "«é... assim... eu acho, né, que»", "expected": "adaptar", "cartao": "lg-9-r4-c02", "why": "São hesitações sem função: o redator as retextualiza em frase limpa." },
+            { "id": "apelo", "label": "«Peço a V.Exas. que votem.»", "expected": "conservar", "cartao": "lg-9-r4-c02", "why": "O apelo é marca conativa do orador e integra o sentido da fala: fica no registro." },
+            { "id": "limpar", "label": "«Limpar» a fala, retirando dela a emoção do orador.", "expected": "vedado", "cartao": "lg-9-r4-c02", "why": "A predominância referencial do registro não autoriza apagar as marcas emotivas do orador." },
+            { "id": "juizo", "label": "Acrescentar ao registro um juízo do próprio redator.", "expected": "vedado", "cartao": ["lg-9-r4-c01", "lg-9-r4-c02"], "why": "O registro informa com fidelidade o que ocorreu; o redator não acrescenta juízo próprio." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas: duas são trechos da fala e duas são intervenções do redator.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "No registro predomina a referencial, e não a fática: o propósito é informar com fidelidade o que ocorreu." },
+          { "titulo": "Fala para escrita", "acao": "Etiquete o trecho que só traz hesitações.", "resposta": { "hesita": "adaptar" }, "efeito": "A etiqueta «Adaptar» aparece na 1ª linha.", "porque": "As únicas adaptações são as da passagem da fala para a escrita: hesitações e repetições sem função." },
+          { "titulo": "Marca do orador", "acao": "Etiquete o apelo aos colegas.", "resposta": { "hesita": "adaptar", "apelo": "conservar" }, "efeito": "A etiqueta «Conservar» aparece na 2ª linha.", "porque": "As marcas emotivas e conativas pertencem ao orador." },
+          { "titulo": "Limites", "acao": "Etiquete as duas intervenções que o redator não pode fazer.", "resposta": { "hesita": "adaptar", "apelo": "conservar", "limpar": "vedado", "juizo": "vedado" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Retirar a emoção do orador e acrescentar juízo próprio alteram o que foi dito." }
+        ],
+        "resumo": "No registro predomina a referencial. O redator conserva as marcas emotivas e conativas do orador, adapta só hesitações e repetições sem função e não acrescenta juízo próprio."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis pontos da revisão do registro de uma sessão da Câmara de Vila Serena, município fictício: trechos da fala bruta de um vereador e intervenções propostas por um revisor. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta do que o redator deve fazer com ela.",
+        "categorias": [
+          { "value": "conservar", "label": "Conservar a marca do orador", "curto": "Conservar", "desc": "Marcas emotivas e conativas pertencem ao orador e integram o sentido do que foi dito." },
+          { "value": "adaptar", "label": "Adaptar à escrita", "curto": "Adaptar", "desc": "Hesitações e repetições sem função saem na passagem da fala para a escrita." },
+          { "value": "vedado", "label": "Não fazer", "curto": "Vedado", "desc": "Acrescentar juízo próprio, alterar o sentido ou apagar a emoção do orador." }
+        ],
+        "itens": [
+          { "id": "bom", "label": "Trecho da fala: «é... bom... como eu ia dizendo, né...»", "expected": "adaptar", "cartao": "lg-9-r4-c02", "why": "São hesitações sem função: saem na passagem da fala para a escrita." },
+          { "id": "revoltado", "label": "Trecho da fala: «Estou revoltado com este corte!»", "expected": "conservar", "cartao": "lg-9-r4-c02", "why": "É marca emotiva do orador e integra o sentido do que ele disse." },
+          { "id": "derrubem", "label": "Trecho da fala: «Peço aos colegas que derrubem o veto.»", "expected": "conservar", "cartao": "lg-9-r4-c02", "why": "É marca conativa do orador: o apelo faz parte do que foi dito na sessão." },
+          { "id": "repete", "label": "Trecho da fala: «o projeto, o projeto, o projeto ele chegou ontem»", "expected": "adaptar", "cartao": "lg-9-r4-c02", "why": "A repetição não tem função: é ajuste da passagem da fala para a escrita." },
+          { "id": "nota", "label": "Proposta do revisor: anotar que «o orador exagerou, como de costume».", "expected": "vedado", "cartao": ["lg-9-r4-c01", "lg-9-r4-c02"], "why": "É juízo de quem redige: o registro informa o que ocorreu, sem opinião do redator." },
+          { "id": "suavizar", "label": "Proposta do revisor: trocar «exijo» por «sugiro», para suavizar a fala.", "expected": "vedado", "cartao": "lg-9-r4-c02", "why": "A troca altera o sentido do que o orador disse, e isso o redator não faz." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1",
+      "title": "Bühler: três funções",
+      "objetivo": "Decidir a qual das três funções de Bühler o trecho se liga: aos objetos, ao emissor ou ao receptor.",
+      "exemplo": {
+        "caso": "O quadro de Bühler na apostila (modelo do órganon): cada elemento do evento de fala tem uma função e um aspecto do signo.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "representacao", "label": "Representação", "curto": "Representação", "desc": "Liga-se aos objetos e estados de coisas; o signo funciona como símbolo." },
+            { "value": "expressao", "label": "Expressão", "curto": "Expressão", "desc": "Liga-se ao emissor; o signo funciona como sintoma." },
+            { "value": "apelo", "label": "Apelo", "curto": "Apelo", "desc": "Liga-se ao receptor; o signo funciona como sinal." }
+          ],
+          "itens": [
+            { "id": "simbolo", "label": "Objetos e estados de coisas: o signo funciona como símbolo.", "expected": "representacao", "cartao": "lg-9-c04", "why": "O símbolo é o aspecto do signo que corresponde aos objetos e estados de coisas." },
+            { "id": "sintoma", "label": "Emissor: o signo funciona como sintoma.", "expected": "expressao", "cartao": "lg-9-c05", "why": "O sintoma é o aspecto do signo que corresponde ao emissor." },
+            { "id": "sinal", "label": "Receptor: o signo funciona como sinal.", "expected": "apelo", "cartao": "lg-9-c06", "why": "O sinal é o aspecto do signo que corresponde ao receptor." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três linhas: cada uma traz um elemento do evento de fala e um aspecto do signo.", "resposta": {}, "efeito": "As três linhas estão sem etiqueta.", "porque": "Bühler descreve a linguagem como instrumento e distingue três funções, não seis." },
+          { "titulo": "Objetos", "acao": "Etiquete a linha do símbolo.", "resposta": { "simbolo": "representacao" }, "efeito": "A etiqueta «Representação» aparece na 1ª linha.", "porque": "Falar dos objetos e estados de coisas é representar." },
+          { "titulo": "Emissor", "acao": "Etiquete a linha do sintoma.", "resposta": { "simbolo": "representacao", "sintoma": "expressao" }, "efeito": "A etiqueta «Expressão» aparece na 2ª linha.", "porque": "O signo que revela o emissor funciona como sintoma." },
+          { "titulo": "Receptor", "acao": "Etiquete a linha do sinal.", "resposta": { "simbolo": "representacao", "sintoma": "expressao", "sinal": "apelo" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "O signo dirigido ao receptor funciona como sinal." }
+        ],
+        "resumo": "Bühler tem três funções: representação (objetos, símbolo), expressão (emissor, sintoma) e apelo (receptor, sinal). As seis são de Jakobson."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis falas ouvidas num posto rodoviário fictício, num dia de chuva forte. Em cada uma, veja qual elemento do evento de fala está em primeiro plano. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa fala e depois na etiqueta da função de Bühler que nela sobressai.",
+        "categorias": [
+          { "value": "representacao", "label": "Representação", "curto": "Representação", "desc": "Liga-se aos objetos e estados de coisas; o signo funciona como símbolo." },
+          { "value": "expressao", "label": "Expressão", "curto": "Expressão", "desc": "Liga-se ao emissor; o signo funciona como sintoma." },
+          { "value": "apelo", "label": "Apelo", "curto": "Apelo", "desc": "Liga-se ao receptor; o signo funciona como sinal." }
+        ],
+        "itens": [
+          { "id": "ponte", "label": "«A ponte do quilômetro 12 foi interditada às seis horas.»", "expected": "representacao", "cartao": "lg-9-c04", "why": "A fala descreve um estado de coisas: o signo vale como símbolo do que ocorreu." },
+          { "id": "alivio", "label": "«Ai, que alívio!»", "expected": "expressao", "cartao": "lg-9-c05", "why": "A fala revela o estado de quem fala: o signo vale como sintoma do emissor." },
+          { "id": "pista", "label": "«Saiam da pista agora!»", "expected": "apelo", "cartao": "lg-9-c06", "why": "A fala quer mover quem ouve: o signo vale como sinal para o receptor." },
+          { "id": "medo", "label": "«Que medo eu senti naquela travessia!»", "expected": "expressao", "cartao": "lg-9-c05", "why": "Em primeiro plano está o que o emissor sentiu, e não a travessia em si." },
+          { "id": "rio", "label": "«O nível do rio subiu dois metros durante a noite.»", "expected": "representacao", "cartao": "lg-9-c04", "why": "A fala informa sobre objetos e estados de coisas, sem se voltar para quem fala ou ouve." },
+          { "id": "motorista", "label": "«Motorista, reduza a velocidade.»", "expected": "apelo", "cartao": "lg-9-c06", "why": "A fala se dirige ao receptor para orientar o que ele deve fazer." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2",
+      "title": "Jakobson: seis fatores",
+      "objetivo": "Decidir em qual fator da comunicação recai a ênfase do trecho: destinatário, contato, código ou mensagem.",
+      "exemplo": {
+        "caso": "Quatro dos seis fatores de «Linguística e poética» (1960), como a apostila os define, e a função que nasce da ênfase em cada um.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "destinatario", "label": "Destinatário", "curto": "Destinatário", "desc": "Quem recebe a mensagem; a ênfase nele gera a função conativa." },
+            { "value": "contato", "label": "Contato", "curto": "Contato", "desc": "Canal físico e conexão psicológica; a ênfase nele gera a função fática." },
+            { "value": "codigo", "label": "Código", "curto": "Código", "desc": "Sistema comum a quem envia e a quem recebe; a ênfase nele gera a função metalinguística." },
+            { "value": "mensagem", "label": "Mensagem", "curto": "Mensagem", "desc": "O próprio enunciado, com a forma que tem; a ênfase nela gera a função poética." }
+          ],
+          "itens": [
+            { "id": "sistema", "label": "O sistema comum ao remetente e a quem recebe o enunciado.", "expected": "codigo", "cartao": ["lg-9-c13", "lg-9-c09"], "why": "É a definição de código; a ênfase nele gera a função metalinguística." },
+            { "id": "canal", "label": "O canal físico e a conexão psicológica que permitem entrar e permanecer em comunicação.", "expected": "contato", "cartao": ["lg-9-c12", "lg-9-c10"], "why": "É a definição de contato; a ênfase nele gera a função fática. Contexto é o assunto, não o canal." },
+            { "id": "enunciado", "label": "O próprio enunciado, com a forma que recebeu.", "expected": "mensagem", "cartao": "lg-9-c14", "why": "A mensagem é o enunciado com sua forma; a ênfase nela gera a função poética." },
+            { "id": "recebe", "label": "Aquele a quem o remetente envia o que diz.", "expected": "destinatario", "cartao": "lg-9-c11", "why": "Quem recebe é o destinatário; a ênfase nele gera a função conativa." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro definições.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "Jakobson distingue seis fatores: remetente, destinatário, contexto, código, contato e mensagem." },
+          { "titulo": "Sistema e canal", "acao": "Etiquete o sistema comum e o canal que mantém a comunicação.", "resposta": { "sistema": "codigo", "canal": "contato" }, "efeito": "Aparecem «Código» e «Contato».", "porque": "O código é o sistema partilhado; o contato é o canal e a conexão psicológica." },
+          { "titulo": "A forma", "acao": "Etiquete a linha do enunciado e de sua forma.", "resposta": { "sistema": "codigo", "canal": "contato", "enunciado": "mensagem" }, "efeito": "A etiqueta «Mensagem» aparece na 3ª linha.", "porque": "A ênfase no próprio enunciado, com a forma que tem, gera a função poética." },
+          { "titulo": "Quem recebe", "acao": "Etiquete a última linha.", "resposta": { "sistema": "codigo", "canal": "contato", "enunciado": "mensagem", "recebe": "destinatario" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A ênfase em quem recebe gera a função conativa." }
+        ],
+        "resumo": "O remetente envia uma mensagem ao destinatário; ela requer um contexto, um código comum e um contato. Contexto é o assunto; contato é o canal."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis falas de uma audiência pública em Porto Azul, cidade fictícia. Em cada uma, descubra o fator que a fala põe em destaque. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa fala e depois na etiqueta do fator em que recai a ênfase.",
+        "categorias": [
+          { "value": "destinatario", "label": "Destinatário", "curto": "Destinatário", "desc": "Quem recebe a mensagem; a ênfase nele gera a função conativa." },
+          { "value": "contato", "label": "Contato", "curto": "Contato", "desc": "Canal físico e conexão psicológica; a ênfase nele gera a função fática." },
+          { "value": "codigo", "label": "Código", "curto": "Código", "desc": "Sistema comum a quem envia e a quem recebe; a ênfase nele gera a função metalinguística." },
+          { "value": "mensagem", "label": "Mensagem", "curto": "Mensagem", "desc": "O próprio enunciado, com a forma que tem; a ênfase nela gera a função poética." }
+        ],
+        "itens": [
+          { "id": "cabine", "label": "«Alô, cabine de som, o áudio chega aí no fundo?»", "expected": "contato", "cartao": ["lg-9-c12", "lg-9-c10"], "why": "A fala só confere se o canal funciona, para poder permanecer em comunicação." },
+          { "id": "quorum", "label": "«Quando digo \"quórum\", refiro-me ao número mínimo de presentes.»", "expected": "codigo", "cartao": ["lg-9-c13", "lg-9-c09"], "why": "A fala acerta o sentido de um termo: volta-se para o sistema comum aos dois lados." },
+          { "id": "lista", "label": "«Moradores, assinem a lista antes de sair.»", "expected": "destinatario", "cartao": "lg-9-c11", "why": "A fala se dirige a quem ouve para obter uma ação." },
+          { "id": "lema", "label": "Lema da campanha, escolhido pela rima: «Voto consciente, cidade contente.»", "expected": "mensagem", "cartao": "lg-9-c14", "why": "O que se destaca é a forma do enunciado, com sua rima e seu ritmo." },
+          { "id": "acompanham", "label": "«Só para confirmar: todos continuam me acompanhando?»", "expected": "contato", "cartao": ["lg-9-c12", "lg-9-c10"], "why": "A fala verifica a conexão com os ouvintes, sem acrescentar informação." },
+          { "id": "tombamento", "label": "«\"Tombamento\", aqui, não é queda: é a proteção legal do prédio.»", "expected": "codigo", "cartao": ["lg-9-c13", "lg-9-c09"], "why": "A fala explica uma palavra para evitar incompreensão: o destaque está no sistema da língua." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3",
+      "title": "As seis funções de Jakobson",
+      "objetivo": "Reconhecer a função pelas marcas do trecho e decidir se ela veio de Bühler ou foi acrescentada por Jakobson.",
+      "exemplo": {
+        "caso": "Cinco exemplos e marcas do quadro das seis funções na apostila, entre eles «Alô, está me ouvindo?» e «I like Ike».",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "herdada", "label": "Mantida de Bühler, com novo nome", "curto": "Herdada", "desc": "Referencial, emotiva e conativa: as três funções de Bühler, renomeadas por Jakobson." },
+            { "value": "acrescentada", "label": "Acrescentada por Jakobson", "curto": "Acrescentada", "desc": "Fática, metalinguística e poética: as três que Jakobson somou ao modelo." }
+          ],
+          "itens": [
+            { "id": "alo", "label": "«Alô, está me ouvindo?»: testa o canal, com conteúdo informativo mínimo.", "expected": "acrescentada", "cartao": ["lg-9-c20", "lg-9-c24", "lg-9-c15"], "why": "É a função fática, em que o canal importa mais que o conteúdo; ela não estava em Bühler." },
+            { "id": "terceira", "label": "Marcas de 3ª pessoa e transmissão de informação sobre o assunto.", "expected": "herdada", "cartao": ["lg-9-c17", "lg-9-c21"], "why": "É a referencial, também chamada denotativa ou cognitiva: a representação de Bühler com novo nome." },
+            { "id": "ike", "label": "«I like Ike»: slogan político em que o enunciado vale pela própria forma.", "expected": "acrescentada", "cartao": ["lg-9-c18", "lg-9-c15"], "why": "É a função poética, que aparece também em slogans; foi somada por Jakobson." },
+            { "id": "segunda", "label": "2ª pessoa, vocativo e imperativo, voltados para quem recebe.", "expected": "herdada", "cartao": "lg-9-c16", "why": "É a conativa, o apelo de Bühler. Não se confunde com conotação, que é sentido figurado." },
+            { "id": "glosa", "label": "Conversa que acerta o sentido de uma palavra: a glosa.", "expected": "acrescentada", "cartao": ["lg-9-c19", "lg-9-c25", "lg-9-c15"], "why": "É a metalinguística: discurso voltado para o código, presente em toda incompreensão." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e nomeie, em cada uma, a função de Jakobson.", "resposta": {}, "efeito": "As cinco linhas estão sem etiqueta.", "porque": "Cada função é a ênfase em um fator; primeiro se reconhece a função, depois a sua origem." },
+          { "titulo": "As de Bühler", "acao": "Etiquete as linhas da 3ª pessoa e da 2ª pessoa.", "resposta": { "terceira": "herdada", "segunda": "herdada" }, "efeito": "A etiqueta «Herdada» aparece em duas linhas.", "porque": "Referencial e conativa, como a emotiva, são as funções de Bühler com novos nomes." },
+          { "titulo": "Canal e código", "acao": "Etiquete o teste do canal e a glosa.", "resposta": { "terceira": "herdada", "segunda": "herdada", "alo": "acrescentada", "glosa": "acrescentada" }, "efeito": "A etiqueta «Acrescentada» aparece em duas linhas.", "porque": "Fática e metalinguística foram somadas por Jakobson." },
+          { "titulo": "A forma", "acao": "Etiquete o slogan.", "resposta": { "terceira": "herdada", "segunda": "herdada", "alo": "acrescentada", "glosa": "acrescentada", "ike": "acrescentada" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "A poética é a terceira função acrescentada; não é exclusiva da poesia." }
+        ],
+        "resumo": "Jakobson manteve as três funções de Bühler com novos nomes (referencial, emotiva, conativa) e acrescentou fática, metalinguística e poética."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis enunciados colhidos na campanha eleitoral de Aurora, país fictício. Reconheça a função de cada um e diga de onde ela vem no modelo. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada enunciado ao grupo a que pertence a função que nele sobressai.",
+        "lados": [
+          { "value": "herdada", "label": "Mantida de Bühler, com novo nome", "curto": "Herdada", "desc": "Referencial, emotiva e conativa: as três funções de Bühler, renomeadas por Jakobson." },
+          { "value": "acrescentada", "label": "Acrescentada por Jakobson", "curto": "Acrescentada", "desc": "Fática, metalinguística e poética: as três que Jakobson somou ao modelo." }
+        ],
+        "itens": [
+          { "id": "placar", "label": "«O plenário aprovou o texto por 31 votos a 9.»", "expected": "herdada", "cartao": ["lg-9-c17", "lg-9-c21"], "why": "3ª pessoa e informação sobre o assunto: é a referencial, a representação de Bühler renomeada." },
+          { "id": "teste", "label": "«Teste, teste... som, um, dois.»", "expected": "acrescentada", "cartao": ["lg-9-c24", "lg-9-c15"], "why": "Só o canal importa, sem conteúdo informativo: é a fática, que Jakobson somou ao modelo." },
+          { "id": "orgulho", "label": "«Que orgulho sinto desta bancada!»", "expected": "herdada", "cartao": "lg-9-c22", "why": "1ª pessoa e exclamação dão a impressão de uma emoção, verdadeira ou fingida: é a emotiva." },
+          { "id": "obstrucao", "label": "«\"Obstrução\" quer dizer usar o regimento para atrasar a votação.»", "expected": "acrescentada", "cartao": ["lg-9-c19", "lg-9-c25", "lg-9-c15"], "why": "O enunciado explica um termo, voltado para o código: é a metalinguística." },
+          { "id": "urnas", "label": "«Eleitor, compareça às urnas no domingo.»", "expected": "herdada", "cartao": "lg-9-c16", "why": "Vocativo e imperativo, 2ª pessoa: é a conativa, o apelo de Bühler com novo nome." },
+          { "id": "rima", "label": "Lema rimado de um comitê: «Quem ama Aurora não a deixa agora.»", "expected": "acrescentada", "cartao": ["lg-9-c18", "lg-9-c15"], "why": "Como no slogan político, o enunciado chama atenção para a própria forma: é a poética." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4",
+      "title": "Predominância e limites do modelo",
+      "objetivo": "Decidir a quem pertence cada tese sobre a predominância e sobre os limites do modelo: a Jakobson, a Auroux ou à crítica da UFS.",
+      "exemplo": {
+        "caso": "Cinco teses registradas na apostila sobre a predominância das funções e sobre as críticas ao modelo.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "jakobson", "label": "Jakobson", "curto": "Jakobson", "desc": "Formula a predominância mensagem a mensagem; a função que sobressai não é a única." },
+            { "value": "auroux", "label": "Auroux e Infopédia", "curto": "Auroux", "desc": "Veem a referencial como dominante nos processos de comunicação em geral." },
+            { "value": "ufs", "label": "Material da UFS (críticas)", "curto": "UFS", "desc": "Aponta os limites do modelo e da sua versão vulgarizada." }
+          ],
+          "itens": [
+            { "id": "estrutura", "label": "«A estrutura verbal de uma mensagem depende basicamente da função predominante.»", "expected": "jakobson", "cartao": "lg-9-c27", "why": "A frase é do próprio autor do modelo: a função que sobressai molda a estrutura verbal." },
+            { "id": "dominante", "label": "A referencial é a função dominante nos processos de comunicação.", "expected": "auroux", "cartao": ["lg-9-c28", "lg-9-c32"], "why": "Teixeira (2016) registra essa tese neste autor; o criador do modelo formula a predominância mensagem a mensagem." },
+            { "id": "circuito", "label": "A versão vulgarizada trata a comunicação como «circuito fechado perfeito».", "expected": "ufs", "cartao": "lg-9-c29", "why": "É a crítica do material universitário à versão vulgarizada, com ruídos a eliminar." },
+            { "id": "arte", "label": "Na arte verbal, a poética é função dominante, não única.", "expected": "jakobson", "cartao": "lg-9-c30", "why": "Mesmo na poesia a função que sobressai convive com as outras." },
+            { "id": "treinamento", "label": "Identificar funções pode virar «treinamento».", "expected": "ufs", "cartao": "lg-9-c34", "why": "É outra das críticas desse material ao uso escolar do modelo." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco teses e pergunte quem fala em cada uma.", "resposta": {}, "efeito": "As cinco linhas estão sem etiqueta.", "porque": "Todas as funções podem estar presentes num ato comunicativo; o que varia é o que cada fonte diz sobre a que sobressai." },
+          { "titulo": "O autor do modelo", "acao": "Etiquete a tese da estrutura verbal e a da arte verbal.", "resposta": { "estrutura": "jakobson", "arte": "jakobson" }, "efeito": "A etiqueta «Jakobson» aparece em duas linhas.", "porque": "Para ele, a predominância se decide mensagem a mensagem, e dominante não quer dizer única." },
+          { "titulo": "Sempre a mesma?", "acao": "Etiquete a tese que põe a referencial como dominante em geral.", "resposta": { "estrutura": "jakobson", "arte": "jakobson", "dominante": "auroux" }, "efeito": "A etiqueta «Auroux» aparece na 2ª linha.", "porque": "Item que diga «em todo texto predomina a função referencial» está errado no modelo de Jakobson." },
+          { "titulo": "Críticas", "acao": "Etiquete as duas críticas.", "resposta": { "estrutura": "jakobson", "arte": "jakobson", "dominante": "auroux", "circuito": "ufs", "treinamento": "ufs" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "O modelo é útil, mas recebeu críticas: circuito fechado perfeito e identificação que vira treinamento." }
+        ],
+        "resumo": "Jakobson formula a predominância mensagem a mensagem: uma função sobressai, sem ser única. A tese da referencial sempre dominante é de Auroux e da Infopédia; as críticas ao modelo vulgarizado vêm do material da UFS."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis frases anotadas num seminário fictício sobre o modelo das funções. Atribua cada frase à fonte cuja posição ela reproduz. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa frase e depois na etiqueta da fonte que sustenta aquela posição.",
+        "categorias": [
+          { "value": "jakobson", "label": "Jakobson", "curto": "Jakobson", "desc": "Formula a predominância mensagem a mensagem; a função que sobressai não é a única." },
+          { "value": "auroux", "label": "Auroux e Infopédia", "curto": "Auroux", "desc": "Veem a referencial como dominante nos processos de comunicação em geral." },
+          { "value": "ufs", "label": "Material da UFS (críticas)", "curto": "UFS", "desc": "Aponta os limites do modelo e da sua versão vulgarizada." }
+        ],
+        "itens": [
+          { "id": "panfleto", "label": "«Neste panfleto sobressai o apelo; noutra mensagem, a função principal pode ser outra.»", "expected": "jakobson", "cartao": "lg-9-c32", "why": "A frase decide a predominância mensagem a mensagem, sem fixar uma função para todos os textos." },
+          { "id": "informar", "label": "«Em qualquer processo de comunicação, a função dominante é a de informar sobre o assunto.»", "expected": "auroux", "cartao": "lg-9-c28", "why": "A frase põe a referencial como dominante em geral, tese que Teixeira (2016) registra neste autor." },
+          { "id": "adestramento", "label": "«Caçar funções em textos pode virar mero exercício mecânico de escola.»", "expected": "ufs", "cartao": "lg-9-c34", "why": "É a crítica de que a identificação de funções pode virar treinamento." },
+          { "id": "semfalhas", "label": "«O esquema vulgarizado supõe uma troca sem falhas, em que basta eliminar os ruídos.»", "expected": "ufs", "cartao": "lg-9-c29", "why": "É a crítica à comunicação tratada como circuito fechado perfeito." },
+          { "id": "soneto", "label": "«No soneto, a forma do enunciado domina, mas não está sozinha.»", "expected": "jakobson", "cartao": "lg-9-c30", "why": "Na arte verbal a poética é função dominante, não única." },
+          { "id": "aviso", "label": "«A organização verbal deste aviso depende da função que nele sobressai.»", "expected": "jakobson", "cartao": ["lg-9-c27", "lg-9-c31"], "why": "A estrutura verbal de uma mensagem depende basicamente da função predominante." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5",
+      "title": "Funções no texto oficial e na fala parlamentar",
+      "objetivo": "Decidir qual função cada parte do documento oficial ou da fala parlamentar traz para o texto.",
+      "exemplo": {
+        "caso": "Quatro partes do texto oficial, como a apostila as lê com o MRPR: o corpo impessoal, o vocativo, o fecho e a definição «para os fins desta lei, considera-se».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "referencial", "label": "Referencial", "curto": "Referencial", "desc": "Corpo do texto oficial: informa, sem impressões individuais de quem comunica." },
+            { "value": "conativa", "label": "Conativa", "curto": "Conativa", "desc": "Invocação ao destinatário e apelo aos pares." },
+            { "value": "fatica", "label": "Fática", "curto": "Fática", "desc": "Cumprimentos e despedidas, que abrem ou encerram o contato." },
+            { "value": "metalinguistica", "label": "Metalinguística", "curto": "Metalinguíst.", "desc": "Definições que fixam o sentido de um termo no próprio texto." }
+          ],
+          "itens": [
+            { "id": "corpo", "label": "Corpo do texto oficial, sem impressões individuais de quem comunica.", "expected": "referencial", "cartao": ["lg-9-c35", "lg-9-c40"], "why": "No texto oficial predomina a referencial; a impessoalidade contém a emotiva, a mais contida das funções." },
+            { "id": "vocativo", "label": "Vocativo do documento: invocação ao destinatário.", "expected": "conativa", "cartao": "lg-9-c41", "why": "O MRPR define o vocativo como invocação ao destinatário; isolado, ele aponta para a conativa." },
+            { "id": "fecho", "label": "Cumprimentos e despedidas do fecho, que arremata o texto e saúda o destinatário.", "expected": "fatica", "cartao": "lg-9-c42", "why": "Cumprimentos e despedidas encerram o contato: são marca fática." },
+            { "id": "definicao", "label": "«Para os fins desta lei, considera-se...»", "expected": "metalinguistica", "cartao": "lg-9-c37", "why": "A definição fixa o sentido de um termo: o texto se volta para o código." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro partes do texto oficial.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "A referencial domina o documento, mas vocativo e fecho guardam o destinatário." },
+          { "titulo": "O corpo", "acao": "Etiquete o corpo impessoal do texto.", "resposta": { "corpo": "referencial" }, "efeito": "A etiqueta «Referencial» aparece na 1ª linha.", "porque": "Não há lugar na redação oficial para impressões pessoais." },
+          { "titulo": "Abre e fecha", "acao": "Etiquete o vocativo e o fecho.", "resposta": { "corpo": "referencial", "vocativo": "conativa", "fecho": "fatica" }, "efeito": "Aparecem «Conativa» e «Fática».", "porque": "O vocativo invoca o destinatário; cumprimentos e despedidas cuidam do contato." },
+          { "titulo": "O termo", "acao": "Etiquete a definição legal.", "resposta": { "corpo": "referencial", "vocativo": "conativa", "fecho": "fatica", "definicao": "metalinguistica" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Definir um termo é falar do código dentro do próprio texto." }
+        ],
+        "resumo": "No texto oficial predomina a referencial e a emotiva é a mais contida. O vocativo traz a conativa; o fecho, a fática; as definições, a metalinguística."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco linhas de um ofício da Assembleia de Belmar, estado fictício, e uma fala de plenário da mesma Casa. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta da função que ela traz para o texto.",
+        "categorias": [
+          { "value": "referencial", "label": "Referencial", "curto": "Referencial", "desc": "Corpo do texto oficial: informa, sem impressões individuais de quem comunica." },
+          { "value": "conativa", "label": "Conativa", "curto": "Conativa", "desc": "Invocação ao destinatário e apelo aos pares." },
+          { "value": "fatica", "label": "Fática", "curto": "Fática", "desc": "Cumprimentos e despedidas, que abrem ou encerram o contato." },
+          { "value": "metalinguistica", "label": "Metalinguística", "curto": "Metalinguíst.", "desc": "Definições que fixam o sentido de um termo no próprio texto." }
+        ],
+        "itens": [
+          { "id": "corregedor", "label": "«Senhor Corregedor,», sozinho na linha que abre o ofício.", "expected": "conativa", "cartao": "lg-9-c41", "why": "É o vocativo isolado: invocação a quem vai ler o ofício." },
+          { "id": "vistoria", "label": "«A vistoria ocorreu em 4 de março e apontou três infiltrações.»", "expected": "referencial", "cartao": ["lg-9-c35", "lg-9-c40"], "why": "A linha informa fatos, em 3ª pessoa, sem impressão pessoal de quem escreve." },
+          { "id": "sede", "label": "«Para os efeitos deste ofício, entende-se por \"sede\" o prédio principal.»", "expected": "metalinguistica", "cartao": "lg-9-c37", "why": "A linha define um termo, como nas definições legais: o texto se volta para o código." },
+          { "id": "atenciosamente", "label": "«Atenciosamente,», a despedida que arremata o ofício.", "expected": "fatica", "cartao": "lg-9-c42", "why": "A despedida do fecho encerra o contato com quem lê." },
+          { "id": "contrato", "label": "«O contrato vigora até dezembro e prevê duas renovações.»", "expected": "referencial", "cartao": ["lg-9-c35", "lg-9-c40"], "why": "A linha transmite informação sobre o assunto, de modo impessoal." },
+          { "id": "urgencia", "label": "Fala de plenário: «Nobres pares, aprovem a urgência deste projeto!»", "expected": "conativa", "cartao": ["lg-9-c43", "lg-9-c41"], "why": "O orador dirige a palavra aos Deputados para obter uma decisão: é apelo aos pares." }
+        ]
+      }
+    }
+  ]
+}
