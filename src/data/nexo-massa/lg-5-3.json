@@ -145,7 +145,7 @@
         "itens": [
           {
             "id": "fusao",
-            "label": "«Peço que o Plenário rejeite a fusão das autarquias: ela trará mais prejuízo que economia.»",
+            "label": "«Peço que o Plenário rejeite a fusão das autarquias: trará mais prejuízo que economia.»",
             "expected": "deliberativo",
             "cartao": [
               "lg-5-3-c02",
@@ -169,7 +169,7 @@
           },
           {
             "id": "gravacoes",
-            "label": "«A colega não faltou com o decoro naquela sessão: as gravações mostram que só se defendeu.»",
+            "label": "«A colega não faltou com o decoro naquela sessão: as gravações o demonstram.»",
             "expected": "judiciario",
             "cartao": "lg-5-3-c14",
             "why": "O orador defende alguém quanto a uma conduta já ocorrida, como diante de quem julga."
@@ -496,14 +496,14 @@
           },
           {
             "id": "cantor",
-            "label": "«O projeto é constitucional: o cantor mais ouvido do país declarou que não vê problema nele.»",
+            "label": "«O projeto é constitucional: o cantor mais ouvido do país não vê problema nele.»",
             "expected": "falacia",
             "cartao": "lg-5-3-c09",
             "why": "A fama do cantor não lhe dá competência em análise constitucional: é apelo ilegítimo à autoridade."
           },
           {
             "id": "mel",
-            "label": "«Se a isenção vale para as cooperativas de leite, deve valer para as de mel, de mesmo porte.»",
+            "label": "«Se a isenção vale para as cooperativas de leite, deve valer para as de mel, de igual porte.»",
             "expected": "tecnica",
             "cartao": "lg-5-3-c26",
             "why": "Aplica-se a regra de justiça: situações equivalentes devem receber o mesmo tratamento."
@@ -517,7 +517,7 @@
           },
           {
             "id": "feiras",
-            "label": "O relator pede rever o horário das feiras; o colega diz que ele quer acabar com o comércio de rua.",
+            "label": "O relator pede rever o horário das feiras; o colega diz que ele quer acabar com elas.",
             "expected": "falacia",
             "cartao": "lg-5-3-c18",
             "why": "A resposta ataca uma versão distorcida da proposta, e não o que o relator disse: é o espantalho."
