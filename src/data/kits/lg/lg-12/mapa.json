@@ -1,0 +1,392 @@
+{
+  "topico": "lg-12",
+  "materia": "lg",
+  "centro": "Noções básicas de lógica",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1",
+      "t": "Proposições",
+      "n": "Declarativa com valor V ou F",
+      "src": "Etapa 36 — Cap. 12-A, 12.1",
+      "cor": 1,
+      "x": {
+        "e": "Proposição é frase declarativa que pode ser julgada verdadeira ou falsa. Regem-na os princípios da identidade, da não contradição e do terceiro excluído.",
+        "src": "Etapa 36 — Cap. 12-A, 12.1"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1.1",
+          "t": "Conceito de proposição",
+          "n": "Pergunta, ordem e exclamação não são",
+          "src": "Etapa 36 — Cap. 12-A, 12.1",
+          "x": {
+            "e": "Perguntas, ordens, exclamações, optativas e frases sem verbo não são proposições: não têm valor lógico.",
+            "src": "Etapa 36 — Cap. 12-A, 12.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1.2",
+          "t": "Sentença aberta",
+          "n": "Depende de variável",
+          "src": "Etapa 36 — Cap. 12-A, 12.1",
+          "x": {
+            "e": "Sentença aberta depende de variável (x > 2; \"ele votou contra\" sem referência) e não tem valor lógico definido.",
+            "src": "Etapa 36 — Cap. 12-A, 12.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1.3",
+          "t": "Princípios lógicos",
+          "n": "Identidade, não contradição, terceiro excluído",
+          "src": "Etapa 36 — Cap. 12-A, 12.1",
+          "x": {
+            "e": "Não contradição: nada é V e F ao mesmo tempo. Terceiro excluído: ou V, ou F, sem terceira opção.",
+            "src": "Etapa 36 — Cap. 12-A, 12.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1.4",
+          "t": "Simples × composta",
+          "n": "Conectivo ou negação",
+          "src": "Etapa 36 — Cap. 12-A, Não confunda",
+          "x": {
+            "e": "Proposição simples é uma afirmação, sem conectivo; composta liga afirmações por conectivo ou nega uma afirmação.",
+            "src": "Etapa 36 — Cap. 12-A, Não confunda"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2",
+      "t": "Conectivos e tabelas-verdade",
+      "n": "E exige tudo; ou se contenta com um",
+      "src": "Etapa 36 — Cap. 12-A, 12.2",
+      "cor": 2,
+      "x": {
+        "e": "Os conectivos lógicos determinam o valor da composta apenas pelos valores das partes.",
+        "src": "Etapa 36 — Cap. 12-A, 12.2"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.1",
+          "t": "Negação",
+          "n": "Inverte o valor",
+          "src": "Etapa 36 — Cap. 12-A, Resumo",
+          "x": {
+            "e": "A negação (¬) inverte o valor lógico da proposição.",
+            "src": "Etapa 36 — Cap. 12-A, Resumo"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.2",
+          "t": "Conjunção",
+          "n": "V só com as duas V; mas vale como e",
+          "src": "Etapa 36 — Cap. 12-A, 12.2",
+          "x": {
+            "e": "A conjunção (∧) só é verdadeira com as duas partes verdadeiras. Na lógica, \"mas\" vale como \"e\".",
+            "src": "Etapa 36 — Cap. 12-A, 12.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.3",
+          "t": "Disjunção inclusiva",
+          "n": "F só com as duas F",
+          "src": "Etapa 36 — Cap. 12-A, 12.2",
+          "x": {
+            "e": "A disjunção inclusiva (∨) só é falsa com as duas partes falsas.",
+            "src": "Etapa 36 — Cap. 12-A, 12.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.4",
+          "t": "Disjunção exclusiva",
+          "n": "Um e só um",
+          "src": "Etapa 36 — Cap. 12-A, 12.2",
+          "x": {
+            "e": "A disjunção exclusiva (\"ou... ou\") é verdadeira quando exatamente uma parte é verdadeira; com as duas V, é falsa.",
+            "src": "Etapa 36 — Cap. 12-A, 12.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.5",
+          "t": "Condicional",
+          "n": "Promessa quebrada: V → F",
+          "src": "Etapa 36 — Cap. 12-A, 12.2",
+          "x": {
+            "e": "A condicional (se... então) só é falsa quando o antecedente é V e o consequente é F. Antecedente F torna a condicional V.",
+            "src": "Etapa 36 — Cap. 12-A, 12.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.6",
+          "t": "Bicondicional",
+          "n": "Gosta de iguais",
+          "src": "Etapa 36 — Cap. 12-A, 12.2",
+          "x": {
+            "e": "A bicondicional (se, e somente se) é verdadeira quando as partes têm o mesmo valor, inclusive F ↔ F.",
+            "src": "Etapa 36 — Cap. 12-A, 12.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.7",
+          "t": "Número de linhas",
+          "n": "2 elevado ao número de simples distintas",
+          "src": "Etapa 36 — Cap. 12-A, 12.2",
+          "x": {
+            "e": "A tabela-verdade tem 2 elevado ao número de proposições simples distintas linhas: 2 proposições, 4 linhas; 3, 8. Não se contam repetições.",
+            "src": "Etapa 36 — Cap. 12-A, 12.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3",
+      "t": "Condicional em português",
+      "n": "O se aponta o suficiente; o somente se, o necessário",
+      "src": "Etapa 36 — Cap. 12-A, 12.2 e 12.3",
+      "cor": 3,
+      "x": {
+        "e": "Em se P, então Q, P é condição suficiente para Q, e Q é condição necessária para P. A condicional tem várias formas em português.",
+        "src": "Etapa 36 — Cap. 12-A, 12.2 e 12.3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3.1",
+          "t": "Suficiente × necessária",
+          "n": "Antecedente basta; consequente é indispensável",
+          "src": "Etapa 36 — Cap. 12-A, Em um minuto",
+          "x": {
+            "e": "Em se P, então Q, P é condição suficiente para Q, e Q é condição necessária para P.",
+            "src": "Etapa 36 — Cap. 12-A, Em um minuto"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3.2",
+          "t": "\"Somente se\" e \"Q, se P\"",
+          "n": "Ambas são P → Q",
+          "src": "Etapa 36 — Cap. 12-A, Pegadinhas",
+          "x": {
+            "e": "\"P somente se Q\" é P → Q; \"Q, se P\" também é P → Q: o se marca o antecedente onde quer que esteja. \"Somente se\" não é \"se, e somente se\".",
+            "src": "Etapa 36 — Cap. 12-A, Pegadinhas"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3.3",
+          "t": "Conector causal × conectivo lógico",
+          "n": "Porque não entra na tabela",
+          "src": "Etapa 36 — Cap. 12-A, Não confunda",
+          "x": {
+            "e": "\"Porque\" exige relação de causa, que não depende só dos valores das partes; por isso não é conectivo da tabela-verdade.",
+            "src": "Etapa 36 — Cap. 12-A, Não confunda"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4",
+      "t": "Equivalências e negações",
+      "n": "Inverte e nega: vale",
+      "src": "Etapa 37 — Cap. 12-B, 12.4 a 12.6",
+      "cor": 4,
+      "x": {
+        "e": "Equivalentes têm o mesmo valor em todas as linhas; negações têm valor oposto em todas elas.",
+        "src": "Etapa 37 — Cap. 12-B, 12.4 a 12.6"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.1",
+          "t": "Tautologia, contradição, contingência",
+          "n": "Sempre V; sempre F; às vezes",
+          "src": "Etapa 37 — Cap. 12-B, 12.4",
+          "x": {
+            "e": "Tautologia é sempre V (P ou não P); contradição, sempre F (P e não P); contingência, às vezes V, às vezes F.",
+            "src": "Etapa 37 — Cap. 12-B, 12.4"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.2",
+          "t": "Equivalentes da condicional",
+          "n": "Contrapositiva e não P ou Q",
+          "src": "Etapa 37 — Cap. 12-B, 12.5",
+          "x": {
+            "e": "Se P, então Q equivale à contrapositiva se não Q, então não P, e a não P ou Q.",
+            "src": "Etapa 37 — Cap. 12-B, 12.5"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.3",
+          "t": "Recíproca e contrária",
+          "n": "Só inverte ou só nega: não vale",
+          "src": "Etapa 37 — Cap. 12-B, 12.5",
+          "x": {
+            "e": "A recíproca (se Q, então P) e a contrária (se não P, então não Q) não equivalem a se P, então Q.",
+            "src": "Etapa 37 — Cap. 12-B, 12.5"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.4",
+          "t": "Leis de De Morgan",
+          "n": "Nega as partes, troca o conectivo",
+          "src": "Etapa 37 — Cap. 12-B, 12.6",
+          "x": {
+            "e": "Negar P e Q dá não P ou não Q; negar P ou Q dá não P e não Q.",
+            "src": "Etapa 37 — Cap. 12-B, 12.6"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.5",
+          "t": "Negação da condicional",
+          "n": "Fica o primeiro, cai o segundo, entra o e",
+          "src": "Etapa 37 — Cap. 12-B, 12.6",
+          "x": {
+            "e": "A negação de se P, então Q é P e não Q: mantém-se o antecedente e nega-se o consequente. A negação é conjunção, não outra condicional.",
+            "src": "Etapa 37 — Cap. 12-B, 12.6"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.6",
+          "t": "Negação de quantificadores",
+          "n": "Todo cai com um",
+          "src": "Etapa 37 — Cap. 12-B, 12.6",
+          "x": {
+            "e": "Não (todo A é B) = algum A não é B; não (algum A é B) = nenhum A é B; não (nenhum A é B) = algum A é B. \"Nenhum A é B\" é a contrária de \"todo A é B\", não a negação.",
+            "src": "Etapa 37 — Cap. 12-B, 12.6"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.7",
+          "t": "Negação × antônimo",
+          "n": "Negar é contradizer, não contrariar",
+          "src": "Etapa 37 — Cap. 12-B, 12.6",
+          "x": {
+            "e": "Rejeitado não nega aprovado, salvo estipulação expressa. Concordância negativa (\"Não houve nenhum pedido\") nega uma vez só.",
+            "src": "Etapa 37 — Cap. 12-B, 12.6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+      "t": "Argumentos",
+      "n": "Válido protege a verdade, mas não a cria",
+      "src": "Etapa 38 — Cap. 12-C, 12.7 a 12.9",
+      "cor": 5,
+      "x": {
+        "e": "Argumento é um conjunto de premissas oferecidas em apoio a uma conclusão. Validade é questão de forma; verdade, de conteúdo.",
+        "src": "Etapa 38 — Cap. 12-C, 12.7 a 12.9"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.1",
+          "t": "Premissas, conclusão e indicadores",
+          "n": "Portanto anuncia conclusão; porque, premissa",
+          "src": "Etapa 38 — Cap. 12-C, 12.7",
+          "x": {
+            "e": "\"Portanto\" e \"logo\" anunciam a conclusão; \"porque\" e \"já que\", a premissa. O argumento pode depender de premissa implícita.",
+            "src": "Etapa 38 — Cap. 12-C, 12.7"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.2",
+          "t": "Validade × verdade",
+          "n": "Válido: impossível premissas V e conclusão F",
+          "src": "Etapa 38 — Cap. 12-C, 12.7",
+          "x": {
+            "e": "Válido é o argumento em que é impossível ter premissas verdadeiras e conclusão falsa. Sólido (correto) é o válido com premissas verdadeiras. Válido pode ter conclusão falsa, se alguma premissa for falsa.",
+            "src": "Etapa 38 — Cap. 12-C, 12.7"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.3",
+          "t": "Dedução, indução, abdução",
+          "n": "Garante, aposta, explica",
+          "src": "Etapa 38 — Cap. 12-C, 12.8",
+          "x": {
+            "e": "Dedução garante a conclusão; indução a torna provável; abdução propõe a melhor explicação, que é hipótese.",
+            "src": "Etapa 38 — Cap. 12-C, 12.8"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.4",
+          "t": "Modus ponens e modus tollens",
+          "n": "Afirma o antecedente; nega o consequente",
+          "src": "Etapa 38 — Cap. 12-C, 12.8",
+          "x": {
+            "e": "Modus ponens: se P, Q; P; logo Q. Modus tollens: se P, Q; não Q; logo não P.",
+            "src": "Etapa 38 — Cap. 12-C, 12.8"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.5",
+          "t": "Silogismos hipotético e disjuntivo",
+          "n": "Encadeia condicionais; elimina alternativa",
+          "src": "Etapa 38 — Cap. 12-C, 12.8",
+          "x": {
+            "e": "Silogismo hipotético: se P, Q; se Q, R; logo, se P, R. Disjuntivo: P ou Q; não P; logo Q (vale também com ou inclusivo). Afirmar uma alternativa para negar a outra só vale com o exclusivo.",
+            "src": "Etapa 38 — Cap. 12-C, 12.8"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.6",
+          "t": "Falácias formais",
+          "n": "Afirma o consequente ou nega o antecedente: cai",
+          "src": "Etapa 38 — Cap. 12-C, 12.8",
+          "x": {
+            "e": "Afirmação do consequente (se P, Q; Q; logo P) e negação do antecedente (se P, Q; não P; logo não Q) são falácias formais.",
+            "src": "Etapa 38 — Cap. 12-C, 12.8"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.7",
+          "t": "Silogismo categórico",
+          "n": "Termo médio: o casamenteiro que não vai à festa",
+          "src": "Etapa 38 — Cap. 12-C, 12.9",
+          "x": {
+            "e": "Três termos; o termo médio liga os outros dois, não aparece na conclusão e precisa ser tomado em toda a sua extensão ao menos uma vez.",
+            "src": "Etapa 38 — Cap. 12-C, 12.9"
+          }
+        },
+        {
+          "id": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.8",
+          "t": "Falácias informais",
+          "n": "Erram no motivo, não no desenho",
+          "src": "Etapa 38 — Cap. 12-C, 12.9",
+          "x": {
+            "e": "Falácias informais falham no conteúdo, não na forma: o ad hominem pode ter forma válida e razões inadequadas.",
+            "src": "Etapa 38 — Cap. 12-C, 12.9"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Único caso F da condicional é a sua negação",
+      "de": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.5",
+      "para": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.5"
+    },
+    {
+      "rotulo": "Contrapositiva sustenta o modus tollens",
+      "de": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.2",
+      "para": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.4"
+    },
+    {
+      "rotulo": "Recíproca e contrária geram falácias formais",
+      "de": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.3",
+      "para": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.6"
+    },
+    {
+      "rotulo": "De Morgan troca e por ou",
+      "de": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.2",
+      "para": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.4"
+    },
+    {
+      "rotulo": "Antecedente suficiente",
+      "de": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3.1",
+      "para": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.4"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07": {}
+  }
+}

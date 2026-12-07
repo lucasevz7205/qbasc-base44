@@ -1,0 +1,820 @@
+[
+  {
+    "id": "lg-12-c01",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1",
+    "pergunta": "O que define uma proposição?",
+    "resposta": [
+      "Frase declarativa que pode ser julgada V ou F"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.1",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Proposições"
+  },
+  {
+    "id": "lg-12-c02",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1",
+    "pergunta": "Que princípio afirma que nada é V e F ao mesmo tempo?",
+    "resposta": [
+      "Não contradição"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Proposições"
+  },
+  {
+    "id": "lg-12-c03",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1",
+    "pergunta": "Que princípio afirma que não há terceira opção além de V ou F?",
+    "resposta": [
+      "Terceiro excluído"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Proposições"
+  },
+  {
+    "id": "lg-12-c04",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1",
+    "pergunta": "Que tipo de sentença é \"x é maior que 2\"?",
+    "resposta": [
+      "Sentença aberta"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Proposições"
+  },
+  {
+    "id": "lg-12-c05",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1.1",
+    "pergunta": "Que tipos de frase não são proposições?",
+    "resposta": [
+      "Perguntas",
+      "Ordens",
+      "Exclamações"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Em um minuto",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Proposições"
+  },
+  {
+    "id": "lg-12-c06",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1.2",
+    "pergunta": "Do que depende a sentença aberta?",
+    "resposta": [
+      "De variável"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Não confunda",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Proposições"
+  },
+  {
+    "id": "lg-12-c07",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1.3",
+    "pergunta": "Quais são os três princípios lógicos clássicos?",
+    "resposta": [
+      "Identidade",
+      "Não contradição",
+      "Terceiro excluído"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Proposições"
+  },
+  {
+    "id": "lg-12-c08",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r1.4",
+    "pergunta": "Que classificação recebe, no quadro Não confunda, a afirmação negada?",
+    "resposta": [
+      "Composta"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Não confunda",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
+    "tema": "Proposições"
+  },
+  {
+    "id": "lg-12-c09",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2",
+    "pergunta": "Quando a conjunção é verdadeira?",
+    "resposta": [
+      "Só com as duas partes V"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c10",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2",
+    "pergunta": "Quando a disjunção inclusiva é falsa?",
+    "resposta": [
+      "Só com as duas partes F"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c11",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2",
+    "pergunta": "Quando a condicional é falsa?",
+    "resposta": [
+      "Antecedente V e consequente F"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c12",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2",
+    "pergunta": "Quando a bicondicional é verdadeira?",
+    "resposta": [
+      "Quando as partes têm o mesmo valor"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c13",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2",
+    "pergunta": "Quando a disjunção exclusiva é verdadeira?",
+    "resposta": [
+      "Quando exatamente uma parte é V"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.2",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c14",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2",
+    "pergunta": "Quantas linhas tem a tabela-verdade de três proposições simples distintas?",
+    "resposta": [
+      "8"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.2",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c15",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2",
+    "pergunta": "Que notação o Cebraspe usou no caderno INPI 2023?",
+    "resposta": [
+      "Notação em palavras"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Resumo",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c16",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.1",
+    "pergunta": "Que conectivo inverte o valor lógico da proposição?",
+    "resposta": [
+      "Negação (¬)"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Resumo",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c17",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.2",
+    "pergunta": "Que valor lógico tem \"mas\" na lógica proposicional?",
+    "resposta": [
+      "O mesmo da conjunção (e)"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Em um minuto",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c18",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.3",
+    "pergunta": "Com as duas partes verdadeiras, que valor tem a disjunção inclusiva?",
+    "resposta": [
+      "Verdadeiro"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Não confunda",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c19",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.4",
+    "pergunta": "Com as duas partes verdadeiras, que valor tem a disjunção exclusiva?",
+    "resposta": [
+      "Falso"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Pegadinhas",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c20",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.5",
+    "pergunta": "Com antecedente falso, que valor tem a condicional?",
+    "resposta": [
+      "Verdadeiro"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Pegadinhas",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c21",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.6",
+    "pergunta": "Que valor tem a bicondicional F ↔ F?",
+    "resposta": [
+      "Verdadeiro"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Pegadinhas",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c22",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r2.7",
+    "pergunta": "Na contagem das linhas da tabela-verdade, que elementos se contam?",
+    "resposta": [
+      "As letras sem repetição (simples distintas)"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Pegadinhas",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
+    "tema": "Conectivos e tabelas-verdade"
+  },
+  {
+    "id": "lg-12-c23",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3",
+    "pergunta": "Em se P, então Q, que tipo de condição Q é para P?",
+    "resposta": [
+      "Necessária"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.2",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Condicional em português"
+  },
+  {
+    "id": "lg-12-c24",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3",
+    "pergunta": "Que forma lógica tem \"P somente se Q\"?",
+    "resposta": [
+      "P → Q"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Em um minuto",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "Condicional em português"
+  },
+  {
+    "id": "lg-12-c25",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3",
+    "pergunta": "Que expressão completa marca a bicondicional?",
+    "resposta": [
+      "Se, e somente se"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Pegadinhas",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Condicional em português"
+  },
+  {
+    "id": "lg-12-c26",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3.1",
+    "pergunta": "Em se P, então Q, que tipo de condição P é para Q?",
+    "resposta": [
+      "Suficiente"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, 12.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Condicional em português"
+  },
+  {
+    "id": "lg-12-c27",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3.2",
+    "pergunta": "Que forma lógica tem \"Q, se P\"?",
+    "resposta": [
+      "P → Q"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Pegadinhas",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "Condicional em português"
+  },
+  {
+    "id": "lg-12-c28",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r3.3",
+    "pergunta": "Por que \"porque\" não é conectivo da tabela-verdade?",
+    "resposta": [
+      "A causa não depende só dos valores das partes"
+    ],
+    "fonte": "Etapa 36 — Cap. 12-A, Pegadinhas",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "Condicional em português"
+  },
+  {
+    "id": "lg-12-c29",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4",
+    "pergunta": "Que nome recebe a proposição sempre verdadeira?",
+    "resposta": [
+      "Tautologia"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.4",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c30",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4",
+    "pergunta": "Que nome recebe a proposição sempre falsa?",
+    "resposta": [
+      "Contradição"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.4",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c31",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4",
+    "pergunta": "Quando duas proposições são equivalentes?",
+    "resposta": [
+      "Mesmo valor em todas as linhas"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.4",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c32",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4",
+    "pergunta": "Qual é a negação de \"algum A é B\"?",
+    "resposta": [
+      "Nenhum A é B"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.6",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c33",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4",
+    "pergunta": "Que relação há entre \"todo A é B\" e \"nenhum A é B\"?",
+    "resposta": [
+      "Contrárias"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.6",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c34",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4",
+    "pergunta": "Que forma disjuntiva equivale a se P, então Q?",
+    "resposta": [
+      "Não P ou Q"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.5",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c35",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4",
+    "pergunta": "Qual é a negação da bicondicional P ↔ Q?",
+    "resposta": [
+      "Ou P, ou Q (disjunção exclusiva)"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, Resumo",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c36",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.1",
+    "pergunta": "Que nome recebe a proposição V em algumas linhas e F em outras?",
+    "resposta": [
+      "Contingência"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.4",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c37",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.2",
+    "pergunta": "Que nome tem a forma se não Q, então não P?",
+    "resposta": [
+      "Contrapositiva"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.5",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c38",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.3",
+    "pergunta": "Que nome tem a forma se Q, então P, em relação a se P, então Q?",
+    "resposta": [
+      "Recíproca"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.5",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c39",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.4",
+    "pergunta": "Qual é a negação de \"P e Q\"?",
+    "resposta": [
+      "Não P ou não Q"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.6",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c40",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.5",
+    "pergunta": "Qual é a negação de se P, então Q?",
+    "resposta": [
+      "P e não Q"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.6",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c41",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.6",
+    "pergunta": "Qual é a negação de \"todo A é B\"?",
+    "resposta": [
+      "Algum A não é B"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, 12.6",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c42",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r4.7",
+    "pergunta": "Que relação há entre \"rejeitado\" e \"aprovado\", que não configura negação lógica?",
+    "resposta": [
+      "Antonímia"
+    ],
+    "fonte": "Etapa 37 — Cap. 12-B, Pegadinhas",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
+    "tema": "Equivalências e negações"
+  },
+  {
+    "id": "lg-12-c43",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+    "pergunta": "Que nome recebe o argumento válido com premissas verdadeiras?",
+    "resposta": [
+      "Sólido (correto)"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, 12.7",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c44",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+    "pergunta": "Que tipo de raciocínio torna a conclusão apenas provável?",
+    "resposta": [
+      "Indução"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, 12.8",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c45",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+    "pergunta": "Que forma válida encadeia condicionais (se P, Q; se Q, R; logo, se P, R)?",
+    "resposta": [
+      "Silogismo hipotético"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, 12.8",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c46",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+    "pergunta": "Que falácia formal tem a forma se P, Q; Q; logo P?",
+    "resposta": [
+      "Afirmação do consequente"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, 12.8",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c47",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+    "pergunta": "Que falácia formal tem a forma se P, Q; não P; logo não Q?",
+    "resposta": [
+      "Negação do antecedente"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, 12.8",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c48",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+    "pergunta": "Quantos termos tem o silogismo categórico?",
+    "resposta": [
+      "Três"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Em um minuto",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c49",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+    "pergunta": "O que basta para derrubar a validade de uma forma?",
+    "resposta": [
+      "Um contraexemplo (premissas V e conclusão F)"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Na prova",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c50",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5",
+    "pergunta": "Onde falham as falácias informais?",
+    "resposta": [
+      "No conteúdo (razões inadequadas)"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Em um minuto",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c51",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.1",
+    "pergunta": "Que palavras anunciam a conclusão?",
+    "resposta": [
+      "Portanto",
+      "Logo"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Em um minuto",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c52",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.2",
+    "pergunta": "A validade de um argumento é questão de quê?",
+    "resposta": [
+      "Da forma"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Em um minuto",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c53",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.3",
+    "pergunta": "Que tipo de raciocínio propõe a melhor explicação?",
+    "resposta": [
+      "Abdução"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Em um minuto",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c54",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.4",
+    "pergunta": "Que forma válida tem: se P, Q; não Q; logo não P?",
+    "resposta": [
+      "Modus tollens"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Resumo",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c55",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.5",
+    "pergunta": "No silogismo disjuntivo com \"ou\" inclusivo, o que se conclui ao negar uma das alternativas?",
+    "resposta": [
+      "Que a outra alternativa é verdadeira"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Pegadinhas",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c56",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.6",
+    "pergunta": "Quais são as duas falácias formais estudadas?",
+    "resposta": [
+      "Afirmação do consequente",
+      "Negação do antecedente"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Em um minuto",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c57",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.7",
+    "pergunta": "Que termo do silogismo liga os outros dois e não aparece na conclusão?",
+    "resposta": [
+      "Termo médio"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, 12.9",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Argumentos"
+  },
+  {
+    "id": "lg-12-c58",
+    "no": "kit-arr-lg-12-nocoes-basicas-de-logica-conectivos-argu-2026-12-07-r5.8",
+    "pergunta": "Em que tipo de falácia se enquadra o ad hominem?",
+    "resposta": [
+      "Informal"
+    ],
+    "fonte": "Etapa 38 — Cap. 12-C, Pegadinhas",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "Argumentos"
+  }
+]
