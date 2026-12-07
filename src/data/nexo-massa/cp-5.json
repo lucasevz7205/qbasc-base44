@@ -160,7 +160,7 @@
         "itens": [
           {
             "id": "valdoria",
-            "label": "Em Valdória, o presidente só vence na primeira votação com metade mais um dos votos válidos.",
+            "label": "Em Valdória, o presidente só vence de primeira com metade mais um dos votos válidos.",
             "expected": "majoritario",
             "cartao": [
               "cp-e04-c87",
@@ -170,35 +170,35 @@
           },
           {
             "id": "quociente",
-            "label": "Na Câmara de Valdória, dividem-se os votos válidos pelas cadeiras para achar o mínimo por sigla.",
+            "label": "Em Valdória, dividem-se os votos válidos pelas cadeiras: é o mínimo por sigla.",
             "expected": "proporcional",
             "cartao": "cp-e04-c100",
             "why": "Votos válidos divididos pelas cadeiras é o quociente eleitoral, o mínimo que o partido precisa atingir para eleger alguém."
           },
           {
             "id": "lirio",
-            "label": "Em Lírio do Norte, vota-se na sigla, e as vagas seguem a ordem de nomes que ela fixou antes.",
+            "label": "Em Lírio do Norte, vota-se na sigla; as vagas seguem a ordem que ela fixou antes.",
             "expected": "proporcional",
             "cartao": "cp-e04-c98",
             "why": "É a lista fechada: a alocação dos assentos obedece à ordem pré-estabelecida da lista partidária."
           },
           {
             "id": "serra",
-            "label": "Em Serra Azul, cada eleitor dá um voto a um candidato do distrito e outro a um partido.",
+            "label": "Em Serra Azul, o eleitor dá um voto a um candidato do distrito e outro a um partido.",
             "expected": "misto",
             "cartao": "cp-e04-c110",
             "why": "Dois votos, um pela lógica do distrito e outro pela do partido: é a combinação dos dois sistemas, como no modelo paralelo."
           },
           {
             "id": "porto",
-            "label": "Em Porto Sereno, os mais votados do distrito ficam com as vagas, seja qual for o resultado da sigla.",
+            "label": "Em Porto Sereno, os mais votados do distrito levam as vagas, vá bem ou mal a sigla.",
             "expected": "majoritario",
             "cartao": "cp-e04-c92",
             "why": "É o desenho do «distritão»: elegem-se os mais votados, independentemente do desempenho partidário, o que enfraquece os partidos."
           },
           {
             "id": "ilha",
-            "label": "Em Ilha Clara, os votos dados aos partidos corrigem distorções saídas das disputas de distrito.",
+            "label": "Em Ilha Clara, os votos dados aos partidos corrigem distorções saídas dos distritos.",
             "expected": "misto",
             "cartao": "cp-e04-c111",
             "why": "Usar os votos em partido para compensar distorções dos distritos é a marca do modelo compensatório, que combina os dois sistemas."
