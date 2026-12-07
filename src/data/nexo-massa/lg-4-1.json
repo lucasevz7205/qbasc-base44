@@ -228,35 +228,35 @@
           "itens": [
             {
               "id": "rima",
-              "label": "Aliteração e rima, que favorecem a musicalidade e a memorização em slogan e poesia.",
+              "label": "Aliteração e rima, que favorecem a musicalidade e a memorização.",
               "expected": "som",
               "cartao": "lg-4-1-c05",
               "why": "Repetir sons é recurso da estilística fônica: o efeito está na matéria sonora, não na sintaxe."
             },
             {
               "id": "cao",
-              "label": "«Cão» ou «cachorro»: duas opções dentro da norma, com efeitos distintos no romance.",
+              "label": "«Cão» ou «cachorro»: duas opções com efeitos distintos no romance.",
               "expected": "palavra",
               "cartao": "lg-4-1-c05",
               "why": "A decisão é lexical: escolher entre dois vocábulos possíveis é recurso da estilística léxica."
             },
             {
               "id": "passiva",
-              "label": "«O relatório foi aprovado»: a voz passiva apaga ou adia o agente, como em atas e leis.",
+              "label": "«O relatório foi aprovado»: a voz passiva apaga ou adia o agente.",
               "expected": "frase",
               "cartao": "lg-4-1-c05",
               "why": "A voz passiva é construção sintática: mexe na armação do período para apagar ou adiar o agente da ação."
             },
             {
               "id": "inversa",
-              "label": "«Na Câmara, foi iniciado o debate sobre drogas»: ordem inversa por necessidade de entendimento.",
+              "label": "«Na Câmara, foi iniciado o debate sobre drogas»: ordem inversa, para o entendimento.",
               "expected": "frase",
               "cartao": "lg-4-1-c06",
               "why": "Deslocar termos é recurso sintático; o Manual da Câmara aconselha a ordem inversa quando o entendimento a exige."
             },
             {
               "id": "solicito",
-              "label": "«Solicito a essa Secretaria…»: a 1ª pessoa do singular assume a autoria do ato no ofício.",
+              "label": "«Solicito a essa Secretaria…»: a 1ª pessoa do singular assume a autoria do ato.",
               "expected": "enunciacao",
               "cartao": "lg-4-1-c07",
               "why": "A pessoa do discurso marca a posição de quem diz; quem assina fala pelo serviço, sem contrariar a impessoalidade."
@@ -364,14 +364,14 @@
           },
           {
             "id": "rejeitadas",
-            "label": "«As emendas foram rejeitadas na reunião de ontem»: a construção não informa quem as rejeitou.",
+            "label": "«As emendas foram rejeitadas ontem»: não se informa quem as rejeitou.",
             "expected": "frase",
             "cartao": "lg-4-1-c05",
             "why": "É voz passiva: a construção sintática apaga o agente da ação, como é frequente em atas e leis."
           },
           {
             "id": "plenario",
-            "label": "«Ao Plenário, a Mesa encaminhou o recurso»: o complemento veio para o início do período.",
+            "label": "«Ao Plenário, a Mesa encaminhou o recurso»: o complemento abre o período.",
             "expected": "frase",
             "cartao": "lg-4-1-c06",
             "why": "É ordem inversa: o deslocamento sintático dá relevo ao termo; no expediente, só se aconselha por necessidade de entendimento."
