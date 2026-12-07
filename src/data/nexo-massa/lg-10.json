@@ -1,0 +1,303 @@
+{
+  "topicId": "lg-10",
+  "subjectId": "lg",
+  "rotulo": "LG 10",
+  "kitTitulo": "LG 10 · Retórica e figuras de linguagem",
+  "etiqueta": "LG 10 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (classificação seguida, nome da figura, operação feita na frase, destino no texto oficial)",
+    "frases de discursos, anotações e minutas de ofício postas na folha"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Conceito e classificações",
+      "objetivo": "Decidir se a afirmação sobre uma figura segue a divisão escolar em quatro grupos ou a classificação de Fiorin, que parte das operações.",
+      "exemplo": {
+        "caso": "Quatro afirmações que a apostila faz ao apresentar as classificações: os quatro grupos da escola, o nome das figuras de palavra, as operações dos tropos e o lugar da ironia.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "escolar", "label": "Classificação escolar", "curto": "Escolar", "desc": "Divide as figuras em quatro grupos: de palavra (tropos), de pensamento, de construção e de som." },
+            { "value": "fiorin", "label": "Classificação de Fiorin", "curto": "Fiorin", "desc": "Parte das operações: os tropos produzem concentração ou difusão semântica, e ironia e prosopopeia são tropos." }
+          ],
+          "itens": [
+            { "id": "quatro", "label": "As figuras se dividem em quatro grupos: de palavra, de pensamento, de construção e de som.", "expected": "escolar", "cartao": "lg-10-c02", "why": "A divisão em quatro grupos é a da escola; a apostila lembra que ela varia entre autores." },
+            { "id": "tropos", "label": "«Tropos» é o nome das figuras de palavra, um dos grupos da divisão.", "expected": "escolar", "cartao": "lg-10-c05", "why": "Tratar os tropos como um grupo ao lado dos outros três é o desenho da divisão em quatro." },
+            { "id": "operacoes", "label": "Os tropos produzem concentração ou difusão semântica.", "expected": "fiorin", "cartao": "lg-10-c03", "why": "Aqui o critério deixa de ser o grupo e passa a ser a operação semântica que a figura realiza." },
+            { "id": "ironia", "label": "A ironia é tropo de difusão, ao lado da metonímia e da hipérbole.", "expected": "fiorin", "cartao": "lg-10-c06", "why": "Na divisão em quatro grupos, a ironia é figura de pensamento; só na classificação pelas operações ela é tropo, e de difusão." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro afirmações e pergunte: o critério é o grupo ou a operação?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "As duas classificações convivem na apostila; o item de prova vale pela que ele nomear." },
+          { "titulo": "Quatro grupos", "acao": "Etiquete as duas linhas que falam em grupos de figuras.", "resposta": { "quatro": "escolar", "tropos": "escolar" }, "efeito": "A etiqueta «Escolar» aparece nas duas primeiras linhas.", "porque": "Palavra, pensamento, construção e som são os quatro grupos; os tropos são as figuras de palavra." },
+          { "titulo": "Operações", "acao": "Etiquete a linha que descreve o que os tropos fazem com o sentido.", "resposta": { "quatro": "escolar", "tropos": "escolar", "operacoes": "fiorin" }, "efeito": "A etiqueta «Fiorin» aparece na 3ª linha.", "porque": "Concentração e difusão são as operações semânticas que ele atribui aos tropos." },
+          { "titulo": "Ironia", "acao": "Etiquete a linha que põe a ironia entre os tropos.", "resposta": { "quatro": "escolar", "tropos": "escolar", "operacoes": "fiorin", "ironia": "fiorin" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Ironia e prosopopeia, de pensamento na escola, são tropos para ele: a ironia, de difusão; a prosopopeia, de concentração." }
+        ],
+        "resumo": "A escola divide as figuras em quatro grupos (palavra, pensamento, construção, som). Fiorin parte das operações: tropos de concentração (metáfora, prosopopeia, oxímoro) e de difusão (metonímia, ironia, hipérbole)."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco anotações do caderno de uma candidata fictícia. Diga que classificação sustenta cada uma. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          { "value": "escolar", "label": "Classificação escolar", "curto": "Escolar", "desc": "Divide as figuras em quatro grupos: de palavra (tropos), de pensamento, de construção e de som." },
+          { "value": "fiorin", "label": "Classificação de Fiorin", "curto": "Fiorin", "desc": "Parte das operações: os tropos produzem concentração ou difusão semântica, e ironia e prosopopeia são tropos." }
+        ],
+        "instrucao": "Envie cada anotação à classificação em que ela é verdadeira.",
+        "itens": [
+          { "id": "pensamento", "label": "«A ironia é figura de pensamento; fica fora dos tropos.»", "expected": "escolar", "cartao": ["lg-10-c05", "lg-10-c06"], "why": "Na divisão em quatro grupos, tropos são só as figuras de palavra, e a ironia fica no grupo de pensamento." },
+          { "id": "concentra", "label": "«A prosopopeia é tropo: concentra o sentido, como a metáfora.»", "expected": "fiorin", "cartao": "lg-10-c03", "why": "Metáfora, prosopopeia e oxímoro são os tropos de concentração semântica; o critério é a operação." },
+          { "id": "som", "label": "«As figuras de som formam um dos quatro grupos, ao lado das de construção.»", "expected": "escolar", "cartao": "lg-10-c02", "why": "Falar em quatro grupos, com som e construção entre eles, é seguir a divisão tradicional." },
+          { "id": "espalha", "label": "«A hipérbole faz a mesma operação que a metonímia: difunde o sentido.»", "expected": "fiorin", "cartao": ["lg-10-c03", "lg-10-c06"], "why": "Metonímia, ironia e hipérbole são os tropos de difusão; a anotação classifica pela operação semântica." },
+          { "id": "humaniza", "label": "«A prosopopeia entra entre as figuras de pensamento.»", "expected": "escolar", "cartao": ["lg-10-c02", "lg-10-c05"], "why": "É na divisão em quatro grupos que a prosopopeia é figura de pensamento; na outra classificação ela é tropo." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Figuras de palavra (tropos)",
+      "objetivo": "Decidir, pela relação entre os termos, se o tropo aproxima por semelhança (sem ou com conectivo), por contiguidade ou por inclusão.",
+      "exemplo": {
+        "caso": "As relações que a apostila usa para separar os tropos e três exemplos dela: «O Plenário aplaudiu», «ler Machado» e «lenhos» por navios, em Camões.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "metafora", "label": "Metáfora", "curto": "Metáfora", "desc": "Aproxima por semelhança, sem conectivo; reconhece-se pela não pertinência na predicação." },
+            { "value": "comparacao", "label": "Comparação", "curto": "Comparação", "desc": "Aproxima por semelhança, com conectivo expresso (como, tal qual)." },
+            { "value": "metonimia", "label": "Metonímia", "curto": "Metonímia", "desc": "Troca nomes por contiguidade: autor pela obra, lugar pela instituição." },
+            { "value": "sinedoque", "label": "Sinédoque", "curto": "Sinédoque", "desc": "Relação de inclusão: a parte pelo todo ou o todo pela parte." }
+          ],
+          "itens": [
+            { "id": "semconectivo", "label": "Aproximação por semelhança, sem conectivo, com predicação «não pertinente».", "expected": "metafora", "cartao": ["lg-10-c09", "lg-10-c14"], "why": "Semelhança é a relação que a fundamenta, e a falta de conectivo é o que a separa da figura vizinha." },
+            { "id": "comconectivo", "label": "A mesma aproximação por semelhança, agora com «como» ou «tal qual».", "expected": "comparacao", "cartao": "lg-10-c14", "why": "O conectivo é a diferença formal: com «como», a semelhança fica declarada." },
+            { "id": "plenario", "label": "«O Plenário aplaudiu.»", "expected": "metonimia", "cartao": ["lg-10-c15", "lg-10-c07"], "why": "O lugar está pela instituição ou pelas pessoas: não há semelhança, há contiguidade." },
+            { "id": "machado", "label": "«Ler Machado.»", "expected": "metonimia", "cartao": "lg-10-c07", "why": "O autor está no lugar da obra: os dois nomes se tocam, sem se parecer." },
+            { "id": "lenhos", "label": "«Lenhos» por navios, em Camões.", "expected": "sinedoque", "cartao": ["lg-10-c16", "lg-10-c08"], "why": "A relação é de inclusão, entre parte e todo; muitos autores tratam a figura como tipo de metonímia." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte, em cada uma: os termos se parecem, se tocam ou um está contido no outro?", "resposta": {}, "efeito": "As cinco linhas estão sem etiqueta.", "porque": "Os tropos mudam o sentido de uma palavra; o que os separa é a relação entre o sentido próprio e o figurado." },
+          { "titulo": "Semelhança", "acao": "Etiquete as duas linhas de semelhança, separando-as pelo conectivo.", "resposta": { "semconectivo": "metafora", "comconectivo": "comparacao" }, "efeito": "Aparecem «Metáfora» e «Comparação».", "porque": "As duas aproximam por semelhança; só a segunda traz «como» ou «tal qual»." },
+          { "titulo": "Contiguidade", "acao": "Etiquete as linhas em que um nome está no lugar de outro vizinho.", "resposta": { "semconectivo": "metafora", "comconectivo": "comparacao", "plenario": "metonimia", "machado": "metonimia" }, "efeito": "A etiqueta «Metonímia» aparece em duas linhas.", "porque": "Lugar pela instituição e autor pela obra: metáfora parece, metonímia encosta." },
+          { "titulo": "Inclusão", "acao": "Etiquete o exemplo de Camões.", "resposta": { "semconectivo": "metafora", "comconectivo": "comparacao", "plenario": "metonimia", "machado": "metonimia", "lenhos": "sinedoque" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Quando a relação é de parte e todo, a apostila fala em inclusão." }
+        ],
+        "resumo": "Metáfora: semelhança sem conectivo. Comparação: semelhança com conectivo. Metonímia: contiguidade. Sinédoque: inclusão (parte e todo)."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis frases ditas numa sessão fictícia de câmara municipal. Identifique o tropo de cada uma pela relação entre os termos. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          { "value": "metafora", "label": "Metáfora", "curto": "Metáfora", "desc": "Aproxima por semelhança, sem conectivo; reconhece-se pela não pertinência na predicação." },
+          { "value": "comparacao", "label": "Comparação", "curto": "Comparação", "desc": "Aproxima por semelhança, com conectivo expresso (como, tal qual)." },
+          { "value": "metonimia", "label": "Metonímia", "curto": "Metonímia", "desc": "Troca nomes por contiguidade: autor pela obra, lugar pela instituição." },
+          { "value": "sinedoque", "label": "Sinédoque", "curto": "Sinédoque", "desc": "Relação de inclusão: a parte pelo todo ou o todo pela parte." }
+        ],
+        "instrucao": "Toque numa frase e depois na etiqueta do tropo.",
+        "itens": [
+          { "id": "cobertor", "label": "«O orçamento deste ano é um cobertor curto.»", "expected": "metafora", "cartao": ["lg-10-c09", "lg-10-c14"], "why": "Orçamento não é cobertor: a predicação não pertinente aproxima os dois por semelhança, e não há conectivo." },
+          { "id": "tartaruga", "label": "«A reforma avança como tartaruga em ladeira.»", "expected": "comparacao", "cartao": "lg-10-c14", "why": "A semelhança vem declarada pelo conectivo «como»." },
+          { "id": "paco", "label": "«O Paço Municipal ainda não respondeu ao nosso ofício.»", "expected": "metonimia", "cartao": ["lg-10-c07", "lg-10-c15"], "why": "O lugar está pela instituição que nele funciona: relação de contiguidade, sem semelhança." },
+          { "id": "bracos", "label": "«Faltam braços para a colheita no município.»", "expected": "sinedoque", "cartao": "lg-10-c08", "why": "Uma parte do corpo designa os trabalhadores inteiros: é a parte pelo todo, relação de inclusão." },
+          { "id": "rosa", "label": "«Passei o recesso lendo Guimarães Rosa.»", "expected": "metonimia", "cartao": "lg-10-c07", "why": "O nome do autor está no lugar dos livros que escreveu: autor pela obra, por contiguidade." },
+          { "id": "relogio", "label": "«A oposição, tal qual relógio parado, repete sempre a mesma hora.»", "expected": "comparacao", "cartao": "lg-10-c14", "why": "«Tal qual» é conectivo: a aproximação por semelhança fica explícita." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Figuras de pensamento",
+      "objetivo": "Reconhecer, pela relação entre o que se diz e o que se quer dizer, qual figura de pensamento a frase realiza.",
+      "exemplo": {
+        "caso": "Quatro figuras com os exemplos e as fórmulas da apostila: «não foi uma decisão das mais felizes», «a lei protege», «nem vou falar...» e a pergunta que não espera resposta.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "litotes", "label": "Lítotes", "curto": "Lítotes", "desc": "Exprime uma ideia afirmativa pela negação do seu contrário." },
+            { "value": "prosopopeia", "label": "Prosopopeia", "curto": "Prosopopeia", "desc": "Atribui características humanas a seres não humanos." },
+            { "value": "pretericao", "label": "Preterição (paralipse)", "curto": "Preterição", "desc": "Diz que não vai falar de um assunto e, ao dizê-lo, fala." },
+            { "value": "retorica", "label": "Pergunta retórica", "curto": "Perg. retórica", "desc": "Afirma uma ideia sob forma de pergunta, sem esperar resposta." }
+          ],
+          "itens": [
+            { "id": "felizes", "label": "«Não foi uma decisão das mais felizes.»", "expected": "litotes", "cartao": ["lg-10-c29", "lg-10-c26"], "why": "Nega o contrário (ser feliz) para afirmar que a decisão foi ruim: nega para afirmar." },
+            { "id": "protege", "label": "«A lei protege.»", "expected": "prosopopeia", "cartao": "lg-10-c22", "why": "Proteger é ação de gente; a frase a atribui a um ser não humano." },
+            { "id": "nemvou", "label": "«Nem vou falar...», diz o orador, e fala do assunto.", "expected": "pretericao", "cartao": ["lg-10-c25", "lg-10-c32"], "why": "Anunciar o silêncio é o modo de dizer: a figura também se chama paralipse." },
+            { "id": "semresposta", "label": "A frase interrogativa não espera resposta: afirma algo.", "expected": "retorica", "cartao": "lg-10-c21", "why": "A forma é de pergunta, mas o conteúdo é uma afirmação que o auditório já conhece." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e compare, em cada uma, o que é dito com o que se quer dizer.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "As figuras de pensamento atuam na relação entre o dito e o pretendido, e não numa palavra isolada." },
+          { "titulo": "Nega para afirmar", "acao": "Etiquete a frase que afirma pela negação do contrário.", "resposta": { "felizes": "litotes" }, "efeito": "A etiqueta «Lítotes» aparece na 1ª linha.", "porque": "Não se troca a palavra dura por uma branda, como no eufemismo; nega-se o contrário." },
+          { "titulo": "Humaniza", "acao": "Etiquete a frase em que um ser não humano age como gente.", "resposta": { "felizes": "litotes", "protege": "prosopopeia" }, "efeito": "A etiqueta «Prosopopeia» aparece na 2ª linha.", "porque": "A lei recebe uma característica humana." },
+          { "titulo": "Diz sem dizer", "acao": "Etiquete o anúncio de silêncio e a pergunta que já traz a resposta.", "resposta": { "felizes": "litotes", "protege": "prosopopeia", "nemvou": "pretericao", "semresposta": "retorica" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Uma fala dizendo que não fala; a outra afirma perguntando." }
+        ],
+        "resumo": "Lítotes nega o contrário para afirmar; prosopopeia humaniza o não humano; preterição fala dizendo que não fala; pergunta retórica afirma sem esperar resposta."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Sete frases de um debate fictício sobre a reforma de uma escola. Identifique a figura de pensamento de cada uma. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          { "value": "litotes", "label": "Lítotes", "curto": "Lítotes", "desc": "Exprime uma ideia afirmativa pela negação do seu contrário." },
+          { "value": "prosopopeia", "label": "Prosopopeia", "curto": "Prosopopeia", "desc": "Atribui características humanas a seres não humanos." },
+          { "value": "pretericao", "label": "Preterição (paralipse)", "curto": "Preterição", "desc": "Diz que não vai falar de um assunto e, ao dizê-lo, fala." },
+          { "value": "retorica", "label": "Pergunta retórica", "curto": "Perg. retórica", "desc": "Afirma uma ideia sob forma de pergunta, sem esperar resposta." }
+        ],
+        "instrucao": "Compare o que a frase diz com o que ela quer dizer. Toque na frase e depois na etiqueta.",
+        "itens": [
+          { "id": "curto", "label": "«O parecer do relator não é dos mais breves.»", "expected": "litotes", "cartao": "lg-10-c26", "why": "Nega a brevidade para afirmar que o parecer é longo: a ideia afirmativa vem pela negação do contrário." },
+          { "id": "socorro", "label": "«O telhado da escola pede socorro há três invernos.»", "expected": "prosopopeia", "cartao": "lg-10-c22", "why": "Pedir socorro é gesto humano, aqui atribuído a um telhado." },
+          { "id": "faltas", "label": "«Não mencionarei as três faltas do empreiteiro às vistorias.»", "expected": "pretericao", "cartao": "lg-10-c25", "why": "Ao declarar que não mencionará, o orador já mencionou as faltas e até as contou." },
+          { "id": "quem", "label": "«Quem, nesta Casa, deseja ver crianças estudando sob goteiras?»", "expected": "retorica", "cartao": "lg-10-c21", "why": "Ninguém vai responder: a interrogação afirma que nenhum dos presentes deseja isso." },
+          { "id": "pequeno", "label": "«Não é pequeno o atraso desta obra.»", "expected": "litotes", "cartao": ["lg-10-c26", "lg-10-c29"], "why": "Negar que seja pequeno é o modo de afirmar que o atraso é grande, como em «não foi das mais felizes»." },
+          { "id": "calar", "label": "«Sobre o aditivo ao contrato, prefiro calar: dobrou o preço e nada entregou.»", "expected": "pretericao", "cartao": ["lg-10-c25", "lg-10-c32"], "why": "O anúncio de que vai calar é seguido justamente do que se dizia omitir: é a paralipse." },
+          { "id": "cidade", "label": "«A cidade inteira acordou indignada e exige explicações.»", "expected": "prosopopeia", "cartao": "lg-10-c22", "why": "Acordar, indignar-se e exigir são atos humanos, atribuídos à cidade." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Figuras de construção",
+      "objetivo": "Decidir o que a figura fez com a frase: deixou um termo de fora, disse de novo, trocou a ordem ou quebrou a construção.",
+      "exemplo": {
+        "caso": "Cinco figuras de construção, nas definições da apostila, agrupadas pelo que fazem com a frase.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "omite", "label": "Omite um termo", "curto": "Omite", "desc": "Um termo fica de fora e é recuperado pelo leitor: elipse, zeugma, assíndeto." },
+            { "value": "repete", "label": "Repete", "curto": "Repete", "desc": "Palavra ou conjunção volta de propósito, para dar ênfase: anáfora, polissíndeto." },
+            { "value": "inverte", "label": "Inverte a ordem", "curto": "Inverte", "desc": "A ordem dos termos é alterada, mas a frase se completa: hipérbato, quiasmo." },
+            { "value": "rompe", "label": "Rompe a frase", "curto": "Rompe", "desc": "A frase iniciada é interrompida e retomada com outra construção: anacoluto." }
+          ],
+          "itens": [
+            { "id": "zeugma", "label": "Zeugma: o termo já expresso antes não volta a aparecer.", "expected": "omite", "cartao": ["lg-10-c38", "lg-10-c34"], "why": "Para Cunha e Cintra, o zeugma é uma das formas de elipse: o termo já dito fica subentendido." },
+            { "id": "polissindeto", "label": "Polissíndeto: conjunções em série, de modo proposital e enfático.", "expected": "repete", "cartao": "lg-10-c39", "why": "A mesma conjunção volta várias vezes, por escolha de quem escreve." },
+            { "id": "anafora", "label": "Anáfora: a mesma palavra no início de frases sucessivas.", "expected": "repete", "cartao": "lg-10-c36", "why": "O que volta é a palavra de abertura de cada frase." },
+            { "id": "quiasmo", "label": "Quiasmo: simetria cruzada, no esquema ABBA.", "expected": "inverte", "cartao": "lg-10-c33", "why": "A segunda metade retoma os termos da primeira em ordem trocada." },
+            { "id": "anacoluto", "label": "Anacoluto: a frase iniciada é abandonada e retomada com outra construção.", "expected": "rompe", "cartao": "lg-10-c35", "why": "A construção não se completa; o termo inicial fica solto, como tópico." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco definições e pergunte o que cada figura faz com a frase.", "resposta": {}, "efeito": "As cinco linhas estão sem etiqueta.", "porque": "As figuras de construção mexem na frase, e não no sentido de uma palavra." },
+          { "titulo": "Fica de fora", "acao": "Etiquete a figura em que um termo já dito não reaparece.", "resposta": { "zeugma": "omite" }, "efeito": "A etiqueta «Omite» aparece na 1ª linha.", "porque": "Zeugma: já disse, não repito." },
+          { "titulo": "Volta", "acao": "Etiquete as duas figuras em que algo é dito mais de uma vez.", "resposta": { "zeugma": "omite", "polissindeto": "repete", "anafora": "repete" }, "efeito": "A etiqueta «Repete» aparece em duas linhas.", "porque": "No polissíndeto voltam as conjunções; na anáfora, a palavra inicial." },
+          { "titulo": "Ordem ou quebra", "acao": "Separe a figura que só troca a ordem da que deixa a frase sem completar.", "resposta": { "zeugma": "omite", "polissindeto": "repete", "anafora": "repete", "quiasmo": "inverte", "anacoluto": "rompe" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Na ordem alterada a frase se completa; no anacoluto ela é interrompida e recomeça de outro modo." }
+        ],
+        "resumo": "Figuras de construção omitem (elipse, zeugma, assíndeto), repetem (anáfora, polissíndeto), invertem (hipérbato, quiasmo) ou rompem a frase (anacoluto); a silepse concorda pelo sentido."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis frases de um discurso fictício sobre o atraso de uma votação. Diga o que a construção de cada uma fez com a frase. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          { "value": "omite", "label": "Omite um termo", "curto": "Omite", "desc": "Um termo fica de fora e é recuperado pelo leitor: elipse, zeugma, assíndeto." },
+          { "value": "repete", "label": "Repete", "curto": "Repete", "desc": "Palavra ou conjunção volta de propósito, para dar ênfase: anáfora, polissíndeto." },
+          { "value": "inverte", "label": "Inverte a ordem", "curto": "Inverte", "desc": "A ordem dos termos é alterada, mas a frase se completa: hipérbato, quiasmo." },
+          { "value": "rompe", "label": "Rompe a frase", "curto": "Rompe", "desc": "A frase iniciada é interrompida e retomada com outra construção: anacoluto." }
+        ],
+        "instrucao": "Observe a construção, e não o assunto. Toque na frase e depois na etiqueta.",
+        "itens": [
+          { "id": "revisor", "label": "«A relatora votou pela aprovação; o revisor, pela rejeição.»", "expected": "omite", "cartao": "lg-10-c38", "why": "O verbo «votou», já expresso na primeira oração, fica subentendido na segunda: é zeugma." },
+          { "id": "enada", "label": "«E discute, e emenda, e adia, e nada vota.»", "expected": "repete", "cartao": "lg-10-c39", "why": "A conjunção «e» volta a cada oração, de modo proposital e enfático: polissíndeto." },
+          { "id": "falta", "label": "«Falta verba. Falta prazo. Falta vontade.»", "expected": "repete", "cartao": "lg-10-c36", "why": "A mesma palavra abre as três frases sucessivas: anáfora." },
+          { "id": "emendas", "label": "«Das emendas rejeitadas tratará amanhã a comissão.»", "expected": "inverte", "cartao": "lg-10-c41", "why": "Complemento, verbo e sujeito estão fora da ordem direta, mas a frase se completa: hipérbato." },
+          { "id": "esse", "label": "«Esse projeto, ninguém me avisou da votação.»", "expected": "rompe", "cartao": "lg-10-c35", "why": "A frase começa por «esse projeto» e recomeça com outra construção; o termo inicial fica solto, como tópico." },
+          { "id": "uns", "label": "«Uns votam por convicção; por conveniência votam outros.»", "expected": "inverte", "cartao": "lg-10-c33", "why": "A segunda oração cruza a ordem da primeira (verbo e motivo, motivo e verbo): é o esquema ABBA do quiasmo." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Figuras de som",
+      "objetivo": "Decidir, pelo som que a frase explora, se há repetição de consoantes, de vogais, jogo de palavras parecidas ou imitação de um ruído.",
+      "exemplo": {
+        "caso": "As quatro figuras de som nas definições da apostila; «tic-tac» é o exemplo dela.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "aliteracao", "label": "Aliteração", "curto": "Aliteração", "desc": "Repetição insistente do mesmo som consonântico." },
+            { "value": "assonancia", "label": "Assonância", "curto": "Assonância", "desc": "Harmonização de sons vocálicos." },
+            { "value": "paronomasia", "label": "Paronomásia", "curto": "Paronomásia", "desc": "Uso intencional de palavras de som parecido e sentido diferente." },
+            { "value": "onomatopeia", "label": "Onomatopeia", "curto": "Onomatopeia", "desc": "Palavra que imita um som do mundo real." }
+          ],
+          "itens": [
+            { "id": "consoante", "label": "O mesmo som consonântico volta com insistência.", "expected": "aliteracao", "cartao": "lg-10-c45", "why": "Se o som que volta é de consoante, a figura não é a das vogais: aliteração é consoante." },
+            { "id": "vogal", "label": "Sons vocálicos harmonizados ao longo da frase.", "expected": "assonancia", "cartao": "lg-10-c45", "why": "O par se separa pelo tipo de som: aqui são as vogais." },
+            { "id": "paronimos", "label": "Duas palavras de som parecido e sentido diferente, postas juntas de propósito.", "expected": "paronomasia", "cartao": ["lg-10-c44", "lg-10-c46"], "why": "O uso é intencional; a troca involuntária de parônimos seria impropriedade, e não figura." },
+            { "id": "tictac", "label": "«Tic-tac»: a palavra imita o som do relógio.", "expected": "onomatopeia", "cartao": "lg-10-c43", "why": "A palavra reproduz um som do mundo real." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas em voz baixa: que som cada uma explora?", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "Nas figuras de som, o efeito está no que se ouve, e não no sentido das palavras." },
+          { "titulo": "Consoante ou vogal", "acao": "Etiquete as duas linhas de repetição de sons, separando consoantes de vogais.", "resposta": { "consoante": "aliteracao", "vogal": "assonancia" }, "efeito": "Aparecem «Aliteração» e «Assonância».", "porque": "Aliteração é consoante; assonância é vogal." },
+          { "titulo": "Som parecido", "acao": "Etiquete o jogo intencional entre palavras parecidas.", "resposta": { "consoante": "aliteracao", "vogal": "assonancia", "paronimos": "paronomasia" }, "efeito": "A etiqueta «Paronomásia» aparece na 3ª linha.", "porque": "O que faz a figura é a intenção; sem ela, a troca de parônimos é impropriedade." },
+          { "titulo": "Imitação", "acao": "Etiquete a palavra que imita um ruído.", "resposta": { "consoante": "aliteracao", "vogal": "assonancia", "paronimos": "paronomasia", "tictac": "onomatopeia" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "«Tic-tac» reproduz o som do relógio." }
+        ],
+        "resumo": "Aliteração repete consoantes; assonância harmoniza vogais; paronomásia joga, de propósito, com palavras de som parecido e sentido diferente; onomatopeia imita sons."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis frases de efeito de um orador fictício, que as escolheu pelo som. Identifique o recurso sonoro de cada uma. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          { "value": "aliteracao", "label": "Aliteração", "curto": "Aliteração", "desc": "Repetição insistente do mesmo som consonântico." },
+          { "value": "assonancia", "label": "Assonância", "curto": "Assonância", "desc": "Harmonização de sons vocálicos." },
+          { "value": "paronomasia", "label": "Paronomásia", "curto": "Paronomásia", "desc": "Uso intencional de palavras de som parecido e sentido diferente." },
+          { "value": "onomatopeia", "label": "Onomatopeia", "curto": "Onomatopeia", "desc": "Palavra que imita um som do mundo real." }
+        ],
+        "instrucao": "Leia cada frase em voz baixa e ouça o que se repete ou se imita. Toque na frase e depois na etiqueta.",
+        "itens": [
+          { "id": "rato", "label": "«O rato roeu o rascunho do relatório do relator.»", "expected": "aliteracao", "cartao": "lg-10-c45", "why": "O que volta com insistência é o som consonântico do «r» no início das palavras, e não uma vogal." },
+          { "id": "ata", "label": "«A ata abarca a casa, a sala, a alma da praça.»", "expected": "assonancia", "cartao": "lg-10-c45", "why": "As consoantes variam; o que se harmoniza é o som vocálico «a», do começo ao fim." },
+          { "id": "toctoc", "label": "«O martelo fez toc-toc na mesa da presidência.»", "expected": "onomatopeia", "cartao": "lg-10-c43", "why": "«Toc-toc» é palavra que imita a batida do martelo." },
+          { "id": "ratifica", "label": "«Quem hoje ratifica o erro amanhã não o retifica.»", "expected": "paronomasia", "cartao": "lg-10-c44", "why": "«Ratifica» e «retifica» soam parecido e têm sentidos diferentes; o orador as aproxima de propósito." },
+          { "id": "zumzum", "label": "«O plenário ouviu o zum-zum das galerias.»", "expected": "onomatopeia", "cartao": "lg-10-c43", "why": "«Zum-zum» reproduz o rumor das vozes: a palavra imita um som real." },
+          { "id": "discricao", "label": "«Peço menos discrição e mais descrição dos gastos.»", "expected": "paronomasia", "cartao": ["lg-10-c44", "lg-10-c46"], "why": "O jogo entre as duas palavras de som parecido é intencional; involuntária, a troca seria impropriedade." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Vícios de linguagem e texto oficial",
+      "objetivo": "Decidir se o trecho pode ficar no texto oficial ou se deve ser reescrito, por vício de linguagem ou por figura própria do estilo literário.",
+      "exemplo": {
+        "caso": "Exemplos e regras da apostila sobre o texto oficial: «teto de gastos», «retornamos de volta», «Se houverem dúvidas», o pronome com mais de um antecedente e as figuras próprias do estilo literário.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "fica", "label": "Cabe no texto oficial", "curto": "Cabe", "desc": "Não prejudica a clareza nem a correção: metáfora corrente da língua, que não chama atenção para si." },
+            { "value": "sai", "label": "Reescrever", "curto": "Reescrever", "desc": "Vício de linguagem (solecismo, ambiguidade, pleonasmo vicioso) ou figura própria do estilo literário." }
+          ],
+          "itens": [
+            { "id": "teto", "label": "«Teto de gastos», metáfora corrente da língua.", "expected": "fica", "cartao": "lg-10-c54", "why": "O MRPR afasta as figuras próprias do estilo literário; as metáforas correntes da língua continuam." },
+            { "id": "volta", "label": "«Retornamos de volta.»", "expected": "sai", "cartao": ["lg-10-c53", "lg-10-c47"], "why": "É pleonasmo vicioso: redundância sem efeito. A fronteira entre figura e vício é o efeito." },
+            { "id": "houverem", "label": "«Se houverem dúvidas.»", "expected": "sai", "cartao": "lg-10-c51", "why": "É solecismo: o vício está na construção, no caso a concordância." },
+            { "id": "pronome", "label": "Frase com pronome de 3ª pessoa que tem mais de um antecedente possível.", "expected": "sai", "cartao": ["lg-10-c52", "lg-10-c48", "lg-10-c49"], "why": "É a origem mais comum da ambiguidade (anfibologia), que o MRPR condena e a LC nº 95/1998 manda evitar na lei." },
+            { "id": "literaria", "label": "Figura própria do estilo literário, que chama atenção para si.", "expected": "sai", "cartao": "lg-10-c54", "why": "Para o MRPR (3.6), padrão culto não significa usar figuras de linguagem próprias do estilo literário." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia os cinco trechos e pergunte, em cada um: prejudica a clareza ou a correção?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Figura tem efeito; vício tem defeito. No texto oficial, o critério é clareza e correção." },
+          { "titulo": "O que fica", "acao": "Etiquete a metáfora que já é da língua comum.", "resposta": { "teto": "fica" }, "efeito": "A etiqueta «Cabe» aparece na 1ª linha.", "porque": "Ela não chama atenção para si nem cria duplo sentido." },
+          { "titulo": "Vícios", "acao": "Etiquete a redundância sem efeito, o erro de construção e o duplo sentido.", "resposta": { "teto": "fica", "volta": "sai", "houverem": "sai", "pronome": "sai" }, "efeito": "A etiqueta «Reescrever» aparece em três linhas.", "porque": "Pleonasmo vicioso, solecismo e ambiguidade prejudicam a clareza ou a correção." },
+          { "titulo": "Estilo literário", "acao": "Etiquete a figura que chama atenção para si.", "resposta": { "teto": "fica", "volta": "sai", "houverem": "sai", "pronome": "sai", "literaria": "sai" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "O MRPR afasta da redação oficial as figuras próprias do estilo literário." }
+        ],
+        "resumo": "A fronteira entre figura e vício é o efeito. No texto oficial ficam as metáforas correntes da língua; saem o solecismo, a ambiguidade, o pleonasmo vicioso e as figuras próprias do estilo literário."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis frases da minuta de um ofício fictício de uma secretaria municipal. Decida, como revisor, o que pode seguir como está. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          { "value": "fica", "label": "Cabe no texto oficial", "curto": "Cabe", "desc": "Não prejudica a clareza nem a correção: metáfora corrente da língua, que não chama atenção para si." },
+          { "value": "sai", "label": "Reescrever", "curto": "Reescrever", "desc": "Vício de linguagem (solecismo, ambiguidade, pleonasmo vicioso) ou figura própria do estilo literário." }
+        ],
+        "instrucao": "Envie cada frase ao destino que o revisor lhe daria.",
+        "itens": [
+          { "id": "prazo", "label": "«O prazo corre a partir da publicação do edital.»", "expected": "fica", "cartao": "lg-10-c54", "why": "«O prazo corre» é metáfora corrente da língua: ninguém a nota, e o sentido é um só." },
+          { "id": "seu", "label": "«O fiscal informou ao diretor que seu pedido foi negado.»", "expected": "sai", "cartao": ["lg-10-c52", "lg-10-c48"], "why": "«Seu» pode retomar o fiscal ou o diretor: pronome com mais de um antecedente, origem típica da ambiguidade." },
+          { "id": "adiar", "label": "«A comissão decidiu adiar para depois a abertura das propostas.»", "expected": "sai", "cartao": ["lg-10-c53", "lg-10-c47"], "why": "Adiar já é deixar para depois: a redundância não reforça nada, é pleonasmo vicioso." },
+          { "id": "fazem", "label": "«Fazem dois meses que o processo aguarda despacho.»", "expected": "sai", "cartao": "lg-10-c51", "why": "O verbo «fazer», indicando tempo decorrido, não vai ao plural: o defeito está na construção, e isso é solecismo." },
+          { "id": "rio", "label": "«O orçamento, rio caudaloso de promessas, deságua em 2027.»", "expected": "sai", "cartao": "lg-10-c54", "why": "A imagem chama atenção para si e pertence ao estilo literário, que o MRPR afasta da redação oficial." },
+          { "id": "ponte", "label": "«O convênio abre caminho para novas parcerias.»", "expected": "fica", "cartao": "lg-10-c54", "why": "«Abrir caminho» é expressão figurada já incorporada ao uso comum; não cria duplo sentido nem desvia a atenção." }
+        ]
+      }
+    }
+  ]
+}
