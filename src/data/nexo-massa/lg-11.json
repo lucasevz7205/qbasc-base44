@@ -598,7 +598,7 @@
       "title": "Estrutura do padrão ofício",
       "objetivo": "Pôr em ordem as partes do padrão ofício do MRPR, reconhecendo cada uma pela forma.",
       "exemplo": {
-        "caso": "As nove partes do padrão ofício do MRPR, como a apostila as enumera: cabeçalho, identificação, local e data, endereçamento, assunto, texto, fecho, identificação do signatário e numeração das páginas.",
+        "caso": "As partes do padrão ofício do MRPR, na ordem em que a apostila as enumera. São nove; a folha traz as oito primeiras, e a nona, a numeração das páginas, vem depois de todas.",
         "modelo": {
           "mecanica": "ordenar",
           "etapas": [
@@ -648,13 +648,7 @@
               "id": "sign",
               "label": "Identificação do signatário, em maiúsculas.",
               "cartao": "lg-11-c46",
-              "why": "Nome e cargo de quem assina vêm depois do fecho."
-            },
-            {
-              "id": "pag",
-              "label": "Numeração das páginas.",
-              "cartao": "lg-11-c53",
-              "why": "É a nona e última parte do padrão ofício."
+              "why": "Nome e cargo de quem assina vêm depois do fecho; depois deles, só resta a numeração das páginas."
             }
           ],
           "ordemCorreta": [
@@ -665,12 +659,10 @@
             "assunto",
             "texto",
             "fecho",
-            "sign",
-            "pag"
+            "sign"
           ],
           "ordemInicial": [
             "texto",
-            "pag",
             "cab",
             "fecho",
             "data",
@@ -683,10 +675,9 @@
         "passos": [
           {
             "titulo": "Fora de ordem",
-            "acao": "Leia as nove partes como estão na folha.",
+            "acao": "Leia as oito partes como estão na folha.",
             "resposta": [
               "texto",
-              "pag",
               "cab",
               "fecho",
               "data",
@@ -696,7 +687,7 @@
               "ender"
             ],
             "efeito": "As linhas ficam marcadas com ✕.",
-            "porque": "O padrão ofício tem nove partes em ordem fixa; o texto não pode vir antes de se saber de quem, para quem e sobre o quê."
+            "porque": "O padrão ofício tem ordem fixa; o texto não pode vir antes de se saber de quem, para quem e sobre o quê."
           },
           {
             "titulo": "Topo",
@@ -706,7 +697,6 @@
               "ident",
               "data",
               "texto",
-              "pag",
               "fecho",
               "assunto",
               "sign",
@@ -716,8 +706,8 @@
             "porque": "O documento começa dizendo de onde vem, qual é o expediente e onde e quando foi escrito."
           },
           {
-            "titulo": "Antes do texto",
-            "acao": "Ponha o endereçamento e o assunto antes do texto.",
+            "titulo": "Antes e depois do texto",
+            "acao": "Ponha o endereçamento e o assunto antes do texto; o fecho e o signatário ficam depois dele.",
             "resposta": [
               "cab",
               "ident",
@@ -725,29 +715,11 @@
               "ender",
               "assunto",
               "texto",
-              "pag",
               "fecho",
               "sign"
             ],
-            "efeito": "Seis linhas estão no lugar.",
-            "porque": "Primeiro o destinatário, depois o assunto; só então o texto, com introdução, desenvolvimento e conclusão."
-          },
-          {
-            "titulo": "Final",
-            "acao": "Leve a numeração das páginas para o fim, depois do fecho e do signatário.",
-            "resposta": [
-              "cab",
-              "ident",
-              "data",
-              "ender",
-              "assunto",
-              "texto",
-              "fecho",
-              "sign",
-              "pag"
-            ],
-            "efeito": "As nove linhas ganham ✓.",
-            "porque": "O fecho arremata o texto, o signatário se identifica em seguida e a numeração das páginas encerra a lista."
+            "efeito": "As oito linhas ganham ✓.",
+            "porque": "Primeiro o destinatário e o assunto; depois o texto, com introdução, desenvolvimento e conclusão; o fecho arremata e o signatário se identifica."
           }
         ],
         "resumo": "Padrão ofício do MRPR, nove partes: cabeçalho, identificação, local e data, endereçamento, assunto, texto, fecho, identificação do signatário e numeração das páginas."
