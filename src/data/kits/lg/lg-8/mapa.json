@@ -1,0 +1,357 @@
+{
+  "topico": "lg-8",
+  "materia": "lg",
+  "centro": "Língua e gramática: concepções e tipos de gramática; correção e incorreção; propriedade e impropriedade",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r1",
+      "t": "Concepções de linguagem",
+      "n": "Pensamento, código, interação (Travaglia)",
+      "src": "Etapa 27 — Cap. 8-A, 8.1",
+      "cor": 1,
+      "x": {
+        "e": "Travaglia distingue três modos de entender a linguagem. Cada um responde de forma diferente à pergunta \"para que serve a língua?\" e puxa uma visão de gramática e de ensino.",
+        "src": "Etapa 27 — Cap. 8-A, 8.1",
+        "trap": "A associação expressão do pensamento → normativa está nas fontes; as demais associações são leitura corrente."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r1.1",
+          "t": "Expressão do pensamento",
+          "n": "Quem não se expressa bem não pensa bem",
+          "src": "Etapa 27 — Cap. 8-A, 8.1, quadro das concepções de linguagem",
+          "x": {
+            "e": "A linguagem exterioriza o pensamento. As fontes associam essa concepção à gramática normativa e ao ensino prescritivo.",
+            "src": "Etapa 27 — Cap. 8-A, 8.1, quadro das concepções de linguagem"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r1.2",
+          "t": "Instrumento de comunicação",
+          "n": "A língua como código entre emissor e receptor",
+          "src": "Etapa 27 — Cap. 8-A, 8.1, quadro das concepções de linguagem",
+          "x": {
+            "e": "A língua é vista como código que transmite mensagens de um emissor a um receptor. É uma visão formalista, que estuda o funcionamento interno da língua.",
+            "src": "Etapa 27 — Cap. 8-A, 8.1, quadro das concepções de linguagem"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r1.3",
+          "t": "Forma (ou processo) de interação",
+          "n": "Lugar de produção de sentidos entre sujeitos",
+          "src": "Etapa 27 — Cap. 8-A, 8.1, quadro das concepções de linguagem",
+          "x": {
+            "e": "A linguagem é ação entre sujeitos, lugar de interação e de produção de sentidos. É a base das propostas atuais de ensino; Souza (2015) a liga aos PCN.",
+            "src": "Etapa 27 — Cap. 8-A, 8.1, quadro das concepções de linguagem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r2",
+      "t": "Concepções de gramática",
+      "n": "Deve, faz, sabe",
+      "src": "Etapa 27 — Cap. 8-A, 8.1, Três concepções de gramática",
+      "cor": 2,
+      "x": {
+        "e": "Possenti, Travaglia e Franchi trabalham com três sentidos de gramática. O que muda entre eles é o que se entende por \"regra\".",
+        "src": "Etapa 27 — Cap. 8-A, 8.1, Três concepções de gramática",
+        "trap": "Na descritiva não há erro, há diferença."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r2.1",
+          "t": "Gramática normativa",
+          "n": "Regras que devem ser seguidas",
+          "src": "Etapa 27 — Cap. 8-A, 8.1",
+          "x": {
+            "e": "É o \"conjunto de regras que devem ser seguidas\" (Possenti) ou \"um manual com regras de bom uso da língua\" (Travaglia). O que foge às regras é erro.",
+            "src": "Etapa 27 — Cap. 8-A, 8.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r2.2",
+          "t": "Gramática descritiva",
+          "n": "Regras de fato utilizadas, encontradas nos dados",
+          "src": "Etapa 27 — Cap. 8-A, 8.1",
+          "x": {
+            "e": "Torna explícitas \"as regras de fato utilizadas pelos falantes\"; é o conjunto de regras que o estudioso encontra nos dados. Não há certo e errado, mas diferença.",
+            "src": "Etapa 27 — Cap. 8-A, 8.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r2.3",
+          "t": "Gramática internalizada",
+          "n": "O que todo falante nativo já sabe",
+          "src": "Etapa 27 — Cap. 8-A, 8.1",
+          "x": {
+            "e": "É o conjunto das regras que o falante aprendeu e de que lança mão ao falar; \"um saber que não se aprende na escola\". Uma regra internalizada pode ser \"errada\" para a normativa e continuar sendo regra para quem fala.",
+            "src": "Etapa 27 — Cap. 8-A, 8.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r2.4",
+          "t": "Internalizada × competência",
+          "n": "Aproximar é legítimo; igualar, não",
+          "src": "Etapa 27 — Cap. 8-A, Quem disse o quê, divergência teórica",
+          "x": {
+            "e": "As duas designam o saber da língua sem ensino formal, mas a competência chomskiana é de um falante-ouvinte ideal, numa comunidade homogênea, e é inata; a internalizada de Possenti inclui regras de variedades não padrão.",
+            "src": "Etapa 27 — Cap. 8-A, Quem disse o quê, divergência teórica"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r3",
+      "t": "Tipos de gramática e de ensino",
+      "n": "Prescreve troca, descreve mostra, produz amplia",
+      "src": "Etapa 27 — Cap. 8-A, 8.2",
+      "cor": 3,
+      "x": {
+        "e": "Além das três concepções, há tipos de gramática (produtos) e tipos de ensino. Listas fechadas variam conforme o autor; o item precisa nomear de quem é a lista.",
+        "src": "Etapa 27 — Cap. 8-A, 8.2"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r3.1",
+          "t": "Três tipos de ensino",
+          "n": "Prescritivo, descritivo, produtivo",
+          "src": "Etapa 27 — Cap. 8-A, 8.1, Três tipos de ensino",
+          "x": {
+            "e": "Travaglia retoma de Halliday, McIntosh e Strevens: o prescritivo substitui padrões considerados errados pelos considerados certos; o descritivo mostra como a língua funciona; o produtivo amplia os recursos do aluno sem descartar os que ele já tem.",
+            "src": "Etapa 27 — Cap. 8-A, 8.1, Três tipos de ensino"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r3.2",
+          "t": "Gramáticas do ensino em Travaglia",
+          "n": "De uso, reflexiva, teórica, normativa",
+          "src": "Etapa 27 — Cap. 8-A, 8.2",
+          "x": {
+            "e": "Para o ensino de língua materna, Travaglia propõe trabalhar sobretudo a gramática de uso (implícita, não consciente) e a reflexiva (explicitação a partir da reflexão sobre o uso), com um pouco de teórica e de normativa.",
+            "src": "Etapa 27 — Cap. 8-A, 8.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r3.3",
+          "t": "Histórica, contrastiva e comparada",
+          "n": "Tempo, duas línguas, origem comum",
+          "src": "Etapa 27 — Cap. 8-A, 8.2 e Não confunda",
+          "x": {
+            "e": "A histórica analisa a evolução da língua no tempo (diacronia), ao passo que a descritiva olha um estado da língua (sincronia). A contrastiva analisa duas línguas ao mesmo tempo; a comparada trata línguas aparentadas, em busca da origem comum.",
+            "src": "Etapa 27 — Cap. 8-A, 8.2 e Não confunda"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r3.4",
+          "t": "Gerativismo",
+          "n": "Competência × desempenho; gramaticalidade × aceitabilidade",
+          "src": "Etapa 27 — Cap. 8-A, 8.2",
+          "x": {
+            "e": "Em Chomsky, competência é o conhecimento mental e inato que o falante-ouvinte possui da língua; desempenho é o uso efetivo. Gramaticalidade é boa formação segundo as regras (competência); aceitabilidade diz respeito a enunciados naturais e compreensíveis (desempenho). Uma frase pode ser gramatical e de baixa aceitabilidade.",
+            "src": "Etapa 27 — Cap. 8-A, 8.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r3.5",
+          "t": "Funcionalismo",
+          "n": "Língua como fenômeno social",
+          "src": "Etapa 27 — Cap. 8-A, 8.2",
+          "x": {
+            "e": "Para o funcionalismo (Neves, Braga e Paiva), a língua é fenômeno primariamente social, e as regras são \"tendências relativizadas em razão de objetivos comunicativos\", não regras absolutas.",
+            "src": "Etapa 27 — Cap. 8-A, 8.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r4",
+      "t": "Gramática, norma e texto oficial",
+      "n": "NGB: nomes, não regras",
+      "src": "Etapa 27 — Cap. 8-A, 8.3",
+      "cor": 4,
+      "x": {
+        "e": "O texto oficial segue a gramática padrão, mas o próprio MRPR reconhece limites da gramática. A NGB fixa nomenclatura, não uso.",
+        "src": "Etapa 27 — Cap. 8-A, 8.3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r4.1",
+          "t": "NGB",
+          "n": "Portaria nº 36, de 28/1/1959; terminologia recomendada",
+          "src": "Etapa 27 — Cap. 8-A, 8.3",
+          "x": {
+            "e": "A Nomenclatura Gramatical Brasileira foi aprovada pela Portaria Ministerial nº 36, de 28 de janeiro de 1959, e uniformizou a terminologia do ensino. É recomendada, não imposta (\"Recomendar a adoção\"), e fixa nomes, não regras de uso.",
+            "src": "Etapa 27 — Cap. 8-A, 8.3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r4.2",
+          "t": "Gramática padrão no MRPR",
+          "n": "Fixada a partir das normativas; nenhuma gramática esgota a língua",
+          "src": "Etapa 27 — Cap. 8-A, 8.3",
+          "x": {
+            "e": "Segundo o MRPR (item 7), o texto oficial segue a gramática padrão, \"fixada a partir das gramáticas normativas\". O mesmo manual ressalva que nenhuma gramática esgota a língua e que o conhecimento das regras é condição necessária, não suficiente, para a boa redação.",
+            "src": "Etapa 27 — Cap. 8-A, 8.3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r5",
+      "t": "Correção e incorreção",
+      "n": "Norma, sistema, situação",
+      "src": "Etapa 28 — Cap. 8-B, 8.4",
+      "cor": 5,
+      "x": {
+        "e": "Correto, gramatical e adequado são três juízos diferentes. Na escrita formal, desvio da norma-padrão continua contando como erro.",
+        "src": "Etapa 28 — Cap. 8-B, 8.4"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r5.1",
+          "t": "Erro na tradição",
+          "n": "Desvio da norma socialmente esperada",
+          "src": "Etapa 28 — Cap. 8-B, 8.4, quadro de perspectivas",
+          "x": {
+            "e": "Para a gramática tradicional (Cunha e Cintra, via Gomes, 2016), erro é desvio da norma socialmente esperada.",
+            "src": "Etapa 28 — Cap. 8-B, 8.4, quadro de perspectivas"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r5.2",
+          "t": "Posições sobre o erro",
+          "n": "Bagno, Fiorin, Possenti, Faraco",
+          "src": "Etapa 28 — Cap. 8-B, 8.4, quadro de perspectivas",
+          "x": {
+            "e": "Bagno: \"simplesmente não existe erro em língua\". Fiorin: substituir certo/errado por adequado/inadequado. Possenti distingue a visão conservadora (erro é fugir da variedade-modelo) da flexível (erro é forma que não existe em variedade nenhuma). Faraco: muitos \"erros\" são formas correntes, habituais e normais.",
+            "src": "Etapa 28 — Cap. 8-B, 8.4, quadro de perspectivas"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r5.3",
+          "t": "Bortoni-Ricardo",
+          "n": "Na fala, adequação; na escrita, erro",
+          "src": "Etapa 28 — Cap. 8-B, 8.4",
+          "x": {
+            "e": "Na fala, faz mais sentido perguntar se a forma é adequada; na escrita, erro é transgressão de código convencionado (sobretudo a ortografia). É a régua que serve ao edital, que desconta erros na discursiva.",
+            "src": "Etapa 28 — Cap. 8-B, 8.4"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r5.4",
+          "t": "Três réguas",
+          "n": "Correto, gramatical, adequado",
+          "src": "Etapa 28 — Cap. 8-B, 8.4, Três réguas",
+          "x": {
+            "e": "Norma-padrão (correto/incorreto), sistema da língua (gramatical/agramatical) e situação (adequado/inadequado). As réguas se cruzam: uma forma pode ser gramatical e incorreta, ou correta e inadequada. O não padrão ocorre no uso e tem regras; o agramatical nenhum falante produziria.",
+            "src": "Etapa 28 — Cap. 8-B, 8.4, Três réguas"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r5.5",
+          "t": "Hipercorreção",
+          "n": "Erro de quem quer acertar",
+          "src": "Etapa 28 — Cap. 8-B, 8.4, Hipercorreção",
+          "x": {
+            "e": "O falante, ao buscar a forma prestigiada, aplica a regra onde ela não é necessária. Segundo Moreno, comete-a quem tem algum estudo e se preocupa com o uso correto. Exemplo: \"precisam-se de técnicos\", quando o MRPR registra \"Precisa-se de\".",
+            "src": "Etapa 28 — Cap. 8-B, 8.4, Hipercorreção"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r6",
+      "t": "Propriedade e impropriedade",
+      "n": "Própria é a palavra que diz o que eu quero",
+      "src": "Etapa 28 — Cap. 8-B, 8.5",
+      "cor": 6,
+      "x": {
+        "e": "Propriedade é escolher a palavra que diz exatamente o que se quer naquele contexto. Uma frase pode ser correta e imprópria. Para o edital, propriedade vocabular é aspecto de natureza gramatical.",
+        "src": "Etapa 28 — Cap. 8-B, 8.5"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r6.1",
+          "t": "Impropriedade",
+          "n": "Emprego de uma palavra num contexto impróprio",
+          "src": "Etapa 28 — Cap. 8-B, 8.5",
+          "x": {
+            "e": "Impropriedade é o \"emprego de uma palavra num contexto impróprio\" (Helênio Fonseca de Oliveira, via Seide, 2014). Difere da inadequação de registro, em que a palavra diz o que se quer, mas no tom errado para o gênero.",
+            "src": "Etapa 28 — Cap. 8-B, 8.5"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r6.2",
+          "t": "Parônimos",
+          "n": "Forma parecida, sentido diferente",
+          "src": "Etapa 28 — Cap. 8-B, Pegadinhas",
+          "x": {
+            "e": "Eminente (elevado) × iminente (prestes a acontecer); deferir (conceder) × diferir (adiar); infligir (aplicar pena) × infringir (violar); despercebido (que não se notou) × desapercebido (desprevenido).",
+            "src": "Etapa 28 — Cap. 8-B, Pegadinhas"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r6.3",
+          "t": "Expressões a evitar no MRPR",
+          "n": "O mesmo, a nível de, onde sem lugar",
+          "src": "Etapa 28 — Cap. 8-B, 8.5 e Pegadinhas",
+          "x": {
+            "e": "O MRPR manda não usar \"o mesmo\" no lugar de pronome pessoal; chama \"a nível de\" de modismo (\"em nível de\" é nessa instância; \"ao nível de\", à mesma altura de); \"onde\" só com ideia de lugar, senão \"em que\" ou \"no qual\".",
+            "src": "Etapa 28 — Cap. 8-B, 8.5 e Pegadinhas"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r6.4",
+          "t": "Propriedade na lei",
+          "n": "Mesmas palavras para a mesma ideia",
+          "src": "Etapa 28 — Cap. 8-B, 8.5",
+          "x": {
+            "e": "A LC nº 95/1998 (art. 11, II, b e c) manda expressar a ideia, quando repetida no texto, por meio das mesmas palavras, evitando sinonímia com propósito meramente estilístico, e evitar palavra que confira duplo sentido ao texto.",
+            "src": "Etapa 28 — Cap. 8-B, 8.5"
+          }
+        },
+        {
+          "id": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r6.5",
+          "t": "Propriedade na prova discursiva",
+          "n": "Grafia, morfossintaxe, propriedade vocabular",
+          "src": "Etapa 28 — Cap. 8-B, 8.6",
+          "x": {
+            "e": "O edital (subitem 9.8.5.1, b) conta como erro os \"aspectos de natureza gramatical, tais como: grafia, morfossintaxe e propriedade vocabular\". Na questão, NQ = NC − 3 × NE ÷ TL; na peça, o multiplicador é 6.",
+            "src": "Etapa 28 — Cap. 8-B, 8.6"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Expressão do pensamento associa-se à normativa",
+      "de": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r1.1",
+      "para": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r2.1"
+    },
+    {
+      "rotulo": "Internalizada aproxima-se da competência, sem igualar",
+      "de": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r2.3",
+      "para": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r3.4"
+    },
+    {
+      "rotulo": "Agramatical é juízo do sistema, não da norma",
+      "de": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r5.4",
+      "para": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r3.4"
+    },
+    {
+      "rotulo": "Texto oficial mede erro pela norma-padrão",
+      "de": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r4.2",
+      "para": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r5.3"
+    },
+    {
+      "rotulo": "Na lei, variar a palavra pode gerar impropriedade",
+      "de": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r6.4",
+      "para": "kit-arr-lg-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07-r6.1"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-8-lingua-e-gramatica-concepcoes-de-gramati-2026-12-07": {}
+  }
+}
