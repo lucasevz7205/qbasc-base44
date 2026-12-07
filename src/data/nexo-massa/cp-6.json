@@ -1,0 +1,1714 @@
+{
+  "topicId": "cp-6",
+  "subjectId": "cp",
+  "rotulo": "CP 6",
+  "kitTitulo": "CP 6 · Teoria dos partidos políticos",
+  "etiqueta": "CP 6 · Ciência Política",
+  "inedito": "Países, legendas e números inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (autor, modelo de partido, tipo de sistema partidário ou resposta da regra)",
+    "definição, traço de partido ou descrição de sistema partidário em uma linha da folha",
+    "linha do tempo dos tipos de partido, para pôr em ordem"
+  ],
+  "practices": [
+    {
+      "nodeId": "kit-arr-cp-6-teoria-dos-partidos-politicos-2026-11-26-r1",
+      "title": "Conceito e funções do partido",
+      "objetivo": "Reconhecer, pela ênfase da definição, de qual autor clássico ela é: Burke, Weber, Downs ou Sartori.",
+      "exemplo": {
+        "caso": "As quatro definições clássicas que a apostila resume. A armadilha apontada por ela é trocar o autor: atribuir a Burke a equipe que busca cargos.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "burke",
+              "label": "Burke: princípio comum",
+              "curto": "Burke",
+              "desc": "O que une o grupo é um princípio com o qual todos concordam, para promover o interesse nacional."
+            },
+            {
+              "value": "weber",
+              "label": "Weber: poder para os líderes",
+              "curto": "Weber",
+              "desc": "A organização busca poder para seus líderes, e disso resultam vantagens ideais ou materiais para os membros."
+            },
+            {
+              "value": "downs",
+              "label": "Downs: equipe que busca o governo",
+              "curto": "Downs",
+              "desc": "Equipe que quer controlar o governo vencendo eleições; as políticas são formuladas para ganhar o voto."
+            },
+            {
+              "value": "sartori",
+              "label": "Sartori: definição mínima",
+              "curto": "Sartori",
+              "desc": "Bastam três elementos: rótulo oficial, apresentação em eleições e capacidade de levar candidatos a cargos públicos."
+            }
+          ],
+          "itens": [
+            {
+              "id": "principio",
+              "label": "Grupo unido por um princípio com o qual todos concordam, para promover o interesse nacional.",
+              "expected": "burke",
+              "cartao": "cp-6-c02",
+              "why": "A ênfase está no princípio comum e no interesse nacional: é a definição de Burke."
+            },
+            {
+              "id": "lideres",
+              "label": "Organização que busca poder para seus líderes, com vantagens ideais ou materiais para os membros.",
+              "expected": "weber",
+              "cartao": "cp-6-c03",
+              "why": "Poder para os líderes, dentro de uma organização, com vantagens para os membros: é a ênfase de Weber."
+            },
+            {
+              "id": "equipe",
+              "label": "Equipe que busca controlar o governo pela vitória em eleições.",
+              "expected": "downs",
+              "cartao": "cp-6-c01",
+              "why": "Para Downs, os partidos formulam políticas para ganhar eleições, e não o contrário."
+            },
+            {
+              "id": "rotulo",
+              "label": "Grupo com rótulo oficial que se apresenta em eleições e leva candidatos a cargos públicos.",
+              "expected": "sartori",
+              "cartao": "cp-6-c04",
+              "why": "São os três elementos da definição mínima de Sartori: rótulo, eleições e candidatos em cargos."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro definições e procure a palavra que carrega a ênfase de cada uma.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "As definições clássicas falam do mesmo objeto, mas mudam de ênfase: princípio, poder, equipe ou rótulo."
+          },
+          {
+            "titulo": "Princípio",
+            "acao": "Etiquete a definição que fala em princípio comum e interesse nacional.",
+            "resposta": {
+              "principio": "burke"
+            },
+            "efeito": "A etiqueta «Burke» aparece na 1ª linha.",
+            "porque": "Em Burke, o que une os membros é um princípio com o qual todos concordam."
+          },
+          {
+            "titulo": "Poder",
+            "acao": "Etiquete a definição que põe o poder nas mãos dos líderes.",
+            "resposta": {
+              "principio": "burke",
+              "lideres": "weber"
+            },
+            "efeito": "A etiqueta «Weber» aparece na 2ª linha.",
+            "porque": "Em Weber, o partido busca poder para seus líderes, e daí vêm vantagens para os membros."
+          },
+          {
+            "titulo": "Eleições",
+            "acao": "Separe a equipe que quer o governo da definição mínima em três elementos.",
+            "resposta": {
+              "principio": "burke",
+              "lideres": "weber",
+              "equipe": "downs",
+              "rotulo": "sartori"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "As duas falam de eleições, mas Downs define pela busca do governo e Sartori pelo mínimo que identifica um partido."
+          }
+        ],
+        "resumo": "Burke: princípio. Weber: poder para os líderes. Downs: equipe que busca o governo pelas eleições. Sartori: rótulo que se apresenta em eleições e leva candidatos a cargos."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Num seminário sobre a política da fictícia República de Aldara, cinco falas descrevem legendas do país. Cada uma segue a ênfase de um dos quatro autores. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "burke",
+            "label": "Burke: princípio comum",
+            "curto": "Burke",
+            "desc": "O que une o grupo é um princípio com o qual todos concordam, para promover o interesse nacional."
+          },
+          {
+            "value": "weber",
+            "label": "Weber: poder para os líderes",
+            "curto": "Weber",
+            "desc": "A organização busca poder para seus líderes, e disso resultam vantagens ideais ou materiais para os membros."
+          },
+          {
+            "value": "downs",
+            "label": "Downs: equipe que busca o governo",
+            "curto": "Downs",
+            "desc": "Equipe que quer controlar o governo vencendo eleições; as políticas são formuladas para ganhar o voto."
+          },
+          {
+            "value": "sartori",
+            "label": "Sartori: definição mínima",
+            "curto": "Sartori",
+            "desc": "Bastam três elementos: rótulo oficial, apresentação em eleições e capacidade de levar candidatos a cargos públicos."
+          }
+        ],
+        "instrucao": "Toque em cada fala e depois no autor cuja definição ela aplica.",
+        "itens": [
+          {
+            "id": "ideal",
+            "label": "A Liga da Aurora só reúne quem professa a mesma convicção e diz trabalhar pelo bem de todo o país.",
+            "expected": "burke",
+            "cartao": "cp-6-c02",
+            "why": "A legenda é descrita pela convicção partilhada e pelo interesse do país inteiro: princípio comum, como em Burke."
+          },
+          {
+            "id": "chefes",
+            "label": "Na União Serrana, a máquina existe para dar o comando aos chefes, e os sócios esperam cargos em troca.",
+            "expected": "weber",
+            "cartao": "cp-6-c03",
+            "why": "Poder para os líderes e vantagens materiais para os membros, dentro de uma organização: é a definição de Weber."
+          },
+          {
+            "id": "pesquisa",
+            "label": "A Frente do Vale reescreve as propostas a cada pesquisa: para ela, programa serve para ganhar o pleito.",
+            "expected": "downs",
+            "cartao": "cp-6-c01",
+            "why": "As políticas são meio para vencer eleições e chegar ao governo, e não o contrário: é a lógica de Downs."
+          },
+          {
+            "id": "sigla",
+            "label": "Para o analista, basta ao Bloco Azul ter sigla registrada, disputar o pleito e conseguir eleger nomes.",
+            "expected": "sartori",
+            "cartao": "cp-6-c04",
+            "why": "Sigla oficial, apresentação em eleições e capacidade de eleger: são os três elementos da definição mínima."
+          },
+          {
+            "id": "centro",
+            "label": "Só duas legendas disputam um eleitorado concentrado no centro, e ambas caminham para o eleitor mediano.",
+            "expected": "downs",
+            "cartao": "cp-6-c06",
+            "why": "Dois partidos e eleitores no centro são as duas condições do modelo espacial em que os partidos convergem."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-6-teoria-dos-partidos-politicos-2026-11-26-r2",
+      "title": "Origem e modelos de partido",
+      "objetivo": "Decidir a qual dos três modelos posteriores a Duverger pertence o traço descrito: pega-tudo, profissional-eleitoral ou cartel.",
+      "exemplo": {
+        "caso": "Traços com que a apostila descreve os modelos que vieram depois de Duverger. O mnemônico dela é K-P-K: Kirchheimer pega-tudo, Panebianco profissional, Katz e Mair «kartel».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "pegatudo",
+              "label": "Pega-tudo (Kirchheimer, 1966)",
+              "curto": "Pega-tudo",
+              "desc": "Reduz a bagagem ideológica, desvaloriza o filiado e busca eleitores de todas as classes."
+            },
+            {
+              "value": "profissional",
+              "label": "Profissional-eleitoral (Panebianco, 1982)",
+              "curto": "Profissional",
+              "desc": "Papel central de especialistas em marketing e comunicação, apelo ao eleitor de opinião e liderança personalizada."
+            },
+            {
+              "value": "cartel",
+              "label": "Cartel (Katz e Mair, 1995)",
+              "curto": "Cartel",
+              "desc": "Os partidos se aproximam do Estado, vivem de recursos públicos e cooperam para limitar novos competidores."
+            }
+          ],
+          "itens": [
+            {
+              "id": "bagagem",
+              "label": "Reduz a bagagem ideológica e desvaloriza o filiado, em busca de eleitores de todas as classes.",
+              "expected": "pegatudo",
+              "cartao": [
+                "cp-6-c13",
+                "cp-6-c12"
+              ],
+              "why": "São os traços que Kirchheimer descreveu em 1966: menos ideologia, filiado desvalorizado, eleitorado de todas as classes."
+            },
+            {
+              "id": "opiniao",
+              "label": "Dá papel central a especialistas em marketing e comunicação e apela ao eleitor de opinião.",
+              "expected": "profissional",
+              "cartao": "cp-6-c15",
+              "why": "O apelo ao eleitor de opinião, conduzido por especialistas, é a marca do modelo de Panebianco."
+            },
+            {
+              "id": "burocratico",
+              "label": "Opõe-se ao partido burocrático de massa e tem liderança personalizada.",
+              "expected": "profissional",
+              "cartao": "cp-6-c14",
+              "why": "Panebianco constrói o modelo por oposição ao partido burocrático de massa."
+            },
+            {
+              "id": "estado",
+              "label": "Aproxima-se do Estado, vive de recursos públicos e coopera para limitar novos competidores.",
+              "expected": "cartel",
+              "cartao": [
+                "cp-6-c17",
+                "cp-6-c16"
+              ],
+              "why": "Cooperar para barrar a entrada de novos competidores é o núcleo do conceito de Katz e Mair."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia os quatro traços e pergunte em que cada partido se apoia.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Os três modelos se distinguem pelo apoio principal: eleitores de todas as classes, especialistas ou o próprio Estado."
+          },
+          {
+            "titulo": "Todas as classes",
+            "acao": "Etiquete o traço que encolhe a ideologia para alcançar qualquer eleitor.",
+            "resposta": {
+              "bagagem": "pegatudo"
+            },
+            "efeito": "A etiqueta «Pega-tudo» aparece na 1ª linha.",
+            "porque": "Reduzir a bagagem ideológica e desvalorizar o filiado é o caminho descrito por Kirchheimer."
+          },
+          {
+            "titulo": "Especialistas",
+            "acao": "Etiquete os dois traços do modelo de Panebianco.",
+            "resposta": {
+              "bagagem": "pegatudo",
+              "opiniao": "profissional",
+              "burocratico": "profissional"
+            },
+            "efeito": "A etiqueta «Profissional» aparece na 2ª e na 3ª linha.",
+            "porque": "Eleitor de opinião, especialistas e oposição ao partido burocrático de massa definem o modelo."
+          },
+          {
+            "titulo": "Estado",
+            "acao": "Etiquete o traço em que os partidos cooperam entre si.",
+            "resposta": {
+              "bagagem": "pegatudo",
+              "opiniao": "profissional",
+              "burocratico": "profissional",
+              "estado": "cartel"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "No modelo de Katz e Mair, os partidos vivem perto do Estado e fecham a entrada a novos competidores."
+          }
+        ],
+        "resumo": "Pega-tudo: menos ideologia e eleitores de todas as classes. Profissional-eleitoral: especialistas e eleitor de opinião. Cartel: proximidade com o Estado e cooperação contra novos competidores."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Um relatório sobre as legendas da fictícia República de Cendra descreve cinco mudanças recentes. Diga qual modelo de partido cada mudança revela. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "pegatudo",
+            "label": "Pega-tudo (Kirchheimer, 1966)",
+            "curto": "Pega-tudo",
+            "desc": "Reduz a bagagem ideológica, desvaloriza o filiado e busca eleitores de todas as classes."
+          },
+          {
+            "value": "profissional",
+            "label": "Profissional-eleitoral (Panebianco, 1982)",
+            "curto": "Profissional",
+            "desc": "Papel central de especialistas em marketing e comunicação, apelo ao eleitor de opinião e liderança personalizada."
+          },
+          {
+            "value": "cartel",
+            "label": "Cartel (Katz e Mair, 1995)",
+            "curto": "Cartel",
+            "desc": "Os partidos se aproximam do Estado, vivem de recursos públicos e cooperam para limitar novos competidores."
+          }
+        ],
+        "instrucao": "Toque em cada linha do relatório e depois no modelo de partido.",
+        "itens": [
+          {
+            "id": "classes",
+            "label": "O Partido Solar trocou a doutrina por um discurso que serve a qualquer um, do operário ao empresário.",
+            "expected": "pegatudo",
+            "cartao": "cp-6-c13",
+            "why": "Menos bagagem ideológica para alcançar eleitores de todas as classes: é a mudança descrita por Kirchheimer."
+          },
+          {
+            "id": "consultores",
+            "label": "Na Aliança Norte, a campanha é decidida por consultores de marketing contratados, não pela velha burocracia.",
+            "expected": "profissional",
+            "cartao": "cp-6-c14",
+            "why": "Especialistas no lugar da burocracia de massa: é a oposição com que Panebianco define o modelo."
+          },
+          {
+            "id": "registro",
+            "label": "Governo e oposição, as três siglas tradicionais votaram juntas a regra que dificulta criar legendas novas.",
+            "expected": "cartel",
+            "cartao": "cp-6-c17",
+            "why": "Adversários que cooperam para limitar a entrada de novos competidores formam o cartel de Katz e Mair."
+          },
+          {
+            "id": "socio",
+            "label": "No Partido Solar, quem paga mensalidade de sócio já quase não é ouvido, e o programa encolheu.",
+            "expected": "pegatudo",
+            "cartao": "cp-6-c13",
+            "why": "Desvalorização do filiado e redução da bagagem ideológica são os dois traços do cartão sobre o pega-tudo."
+          },
+          {
+            "id": "tema",
+            "label": "A propaganda do Movimento Azul fala ao eleitor de opinião, e toda a campanha gira em torno do líder.",
+            "expected": "profissional",
+            "cartao": "cp-6-c15",
+            "why": "O apelo se dirige ao eleitor de opinião, com liderança personalizada: traços do modelo de Panebianco."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-6-teoria-dos-partidos-politicos-2026-11-26-r3",
+      "title": "Oligarquia e clivagens",
+      "objetivo": "Decidir se o fato se explica pelo que acontece dentro da organização (Michels) ou pelos conflitos da sociedade que moldam o sistema partidário (Lipset e Rokkan).",
+      "exemplo": {
+        "caso": "Os dois clássicos da sociologia dos partidos, como a apostila os resume. A banca costuma trocar o autor da lei de ferro por Weber.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "oligarquia",
+              "label": "Lei de ferro da oligarquia (Michels)",
+              "curto": "Oligarquia",
+              "desc": "Olha para dentro da organização: uma minoria de dirigentes passa a dominá-la, por especialização, competência técnica e apatia das bases."
+            },
+            {
+              "value": "clivagens",
+              "label": "Clivagens (Lipset e Rokkan)",
+              "curto": "Clivagens",
+              "desc": "Olha para a sociedade: os sistemas partidários refletem conflitos como centro × periferia, Estado × Igreja, campo × cidade e capital × trabalho."
+            }
+          ],
+          "itens": [
+            {
+              "id": "minoria",
+              "label": "Toda organização grande, mesmo democrática, tende a ser dominada por uma minoria de dirigentes.",
+              "expected": "oligarquia",
+              "cartao": "cp-6-c18",
+              "why": "É o enunciado da lei de ferro, formulada por Robert Michels a partir da social-democracia alemã."
+            },
+            {
+              "id": "fatores",
+              "label": "Especialização, competência técnica dos líderes e apatia das bases explicam a tendência.",
+              "expected": "oligarquia",
+              "cartao": "cp-6-c19",
+              "why": "São os três fatores com que Michels explica por que os dirigentes se tornam uma minoria dominante."
+            },
+            {
+              "id": "quatro",
+              "label": "Centro × periferia, Estado × Igreja, campo × cidade e capital × trabalho.",
+              "expected": "clivagens",
+              "cartao": "cp-6-c20",
+              "why": "São as quatro oposições sociais de Lipset e Rokkan, produzidas pelas revoluções nacional e industrial."
+            },
+            {
+              "id": "congelamento",
+              "label": "Os sistemas partidários dos anos 1960 refletiam as divisões dos anos 1920.",
+              "expected": "clivagens",
+              "cartao": "cp-6-c21",
+              "why": "É a tese do congelamento: as divisões sociais antigas continuaram a estruturar os sistemas partidários."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: a explicação está dentro do partido ou na sociedade?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Michels explica a organização por dentro; Lipset e Rokkan explicam o sistema partidário pelos conflitos sociais."
+          },
+          {
+            "titulo": "Por dentro",
+            "acao": "Etiquete o enunciado sobre a minoria de dirigentes.",
+            "resposta": {
+              "minoria": "oligarquia"
+            },
+            "efeito": "A etiqueta «Oligarquia» aparece na 1ª linha.",
+            "porque": "Quem diz organização diz oligarquia: a lei de ferro é de Michels, não de Weber."
+          },
+          {
+            "titulo": "Três fatores",
+            "acao": "Etiquete a linha que explica por que os dirigentes dominam.",
+            "resposta": {
+              "minoria": "oligarquia",
+              "fatores": "oligarquia"
+            },
+            "efeito": "A etiqueta «Oligarquia» aparece também na 2ª linha.",
+            "porque": "Especialização, competência técnica e apatia das bases são fatores internos à organização."
+          },
+          {
+            "titulo": "Sociedade",
+            "acao": "Etiquete as quatro oposições sociais e a tese do congelamento.",
+            "resposta": {
+              "minoria": "oligarquia",
+              "fatores": "oligarquia",
+              "quatro": "clivagens",
+              "congelamento": "clivagens"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "As duas linhas tratam dos conflitos sociais que deram origem aos partidos e de sua permanência no tempo."
+          }
+        ],
+        "resumo": "Michels: toda organização grande tende à oligarquia, por especialização, competência técnica dos líderes e apatia das bases. Lipset e Rokkan: quatro clivagens sociais e a tese do congelamento."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis observações de um pesquisador sobre os partidos do fictício Reino de Mirante. Diga qual dos dois clássicos explica cada uma. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "oligarquia",
+            "label": "Lei de ferro da oligarquia (Michels)",
+            "curto": "Oligarquia",
+            "desc": "Olha para dentro da organização: uma minoria de dirigentes passa a dominá-la, por especialização, competência técnica e apatia das bases."
+          },
+          {
+            "value": "clivagens",
+            "label": "Clivagens (Lipset e Rokkan)",
+            "curto": "Clivagens",
+            "desc": "Olha para a sociedade: os sistemas partidários refletem conflitos como centro × periferia, Estado × Igreja, campo × cidade e capital × trabalho."
+          }
+        ],
+        "instrucao": "Envie cada observação à teoria que a explica: a da organização por dentro ou a dos conflitos da sociedade.",
+        "itens": [
+          {
+            "id": "sete",
+            "label": "No Partido Operário, que se diz democrático, os mesmos sete dirigentes mandam há trinta anos.",
+            "expected": "oligarquia",
+            "cartao": "cp-6-c18",
+            "why": "Uma organização grande e democrática dominada por uma minoria de dirigentes é o que a lei de ferro prevê."
+          },
+          {
+            "id": "assembleia",
+            "label": "Os filiados quase não vão às assembleias e deixam as decisões para a cúpula.",
+            "expected": "oligarquia",
+            "cartao": "cp-6-c19",
+            "why": "A apatia das bases é um dos três fatores com que Michels explica o domínio dos dirigentes."
+          },
+          {
+            "id": "tecnica",
+            "label": "Só os dirigentes dominam as contas e a estratégia de campanha, e por isso ninguém os substitui.",
+            "expected": "oligarquia",
+            "cartao": "cp-6-c19",
+            "why": "Especialização e competência técnica dos líderes tornam a minoria dirigente difícil de substituir."
+          },
+          {
+            "id": "rural",
+            "label": "O Partido Agrário nasceu para defender os produtores rurais contra os interesses dos centros urbanos.",
+            "expected": "clivagens",
+            "cartao": "cp-6-c20",
+            "why": "A legenda expressa a oposição campo × cidade, uma das quatro de Lipset e Rokkan."
+          },
+          {
+            "id": "provincia",
+            "label": "A Liga das Províncias existe para enfrentar o partido que fala em nome da capital e do poder central.",
+            "expected": "clivagens",
+            "cartao": "cp-6-c20",
+            "why": "O conflito que origina a legenda é centro × periferia: a explicação está na sociedade, não na organização."
+          },
+          {
+            "id": "mapa",
+            "label": "Quarenta anos depois, o quadro das legendas ainda repete as divisões sociais da época em que surgiram.",
+            "expected": "clivagens",
+            "cartao": "cp-6-c21",
+            "why": "É o raciocínio da tese do congelamento: o sistema partidário reflete divisões sociais de décadas antes."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-6-teoria-dos-partidos-politicos-2026-11-26-r4",
+      "title": "Sistemas partidários",
+      "objetivo": "Classificar um sistema na tipologia de Sartori, pesando se há competição livre, quantos partidos são relevantes e para onde a disputa empurra.",
+      "exemplo": {
+        "caso": "Quatro dos sete tipos de Sartori, nas palavras da apostila. Os dois critérios dele são o número de partidos relevantes e a distância ideológica entre eles.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "hegemonico",
+              "label": "Partido hegemônico",
+              "curto": "Hegemônico",
+              "desc": "Não competitivo: outros partidos existem, mas como satélites, sem alternância possível."
+            },
+            {
+              "value": "predominante",
+              "label": "Partido predominante",
+              "curto": "Predominante",
+              "desc": "Competitivo: a competição é livre, mas um partido vence seguidamente com maioria absoluta das cadeiras."
+            },
+            {
+              "value": "moderado",
+              "label": "Pluralismo moderado",
+              "curto": "Moderado",
+              "desc": "De três a cinco partidos relevantes, pequena distância ideológica, competição centrípeta e governos de coalizão."
+            },
+            {
+              "value": "polarizado",
+              "label": "Pluralismo polarizado",
+              "curto": "Polarizado",
+              "desc": "Mais de cinco partidos, grande distância ideológica, oposições antissistema e competição centrífuga."
+            }
+          ],
+          "itens": [
+            {
+              "id": "satelites",
+              "label": "Outros partidos existem como satélites, e não há alternância possível.",
+              "expected": "hegemonico",
+              "cartao": [
+                "cp-6-c25",
+                "cp-6-c24"
+              ],
+              "why": "Sem alternância possível, o sistema é não competitivo, mesmo com outros partidos tolerados."
+            },
+            {
+              "id": "seguidas",
+              "label": "Há competição livre, mas um partido vence seguidamente com maioria absoluta.",
+              "expected": "predominante",
+              "cartao": "cp-6-c25",
+              "why": "A competição livre é o que separa este tipo do hegemônico: a alternância é possível, só não ocorre."
+            },
+            {
+              "id": "tres",
+              "label": "De três a cinco partidos relevantes, com competição centrípeta.",
+              "expected": "moderado",
+              "cartao": [
+                "cp-6-c26",
+                "cp-6-c27"
+              ],
+              "why": "Poucos partidos relevantes e disputa que converge para o centro definem o tipo."
+            },
+            {
+              "id": "centrifuga",
+              "label": "Mais de cinco partidos, oposições antissistema e competição centrífuga.",
+              "expected": "polarizado",
+              "cartao": "cp-6-c27",
+              "why": "A competição foge do centro: é o mnemônico da apostila para este tipo."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro descrições e pergunte primeiro: a competição é livre?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Sartori separa os sistemas não competitivos (partido único e hegemônico) dos competitivos."
+          },
+          {
+            "titulo": "Sem alternância",
+            "acao": "Etiquete o sistema em que os demais partidos são satélites.",
+            "resposta": {
+              "satelites": "hegemonico"
+            },
+            "efeito": "A etiqueta «Hegemônico» aparece na 1ª linha.",
+            "porque": "Os outros partidos existem, mas não podem chegar ao poder: o sistema é não competitivo."
+          },
+          {
+            "titulo": "Competição livre",
+            "acao": "Etiquete o sistema em que um partido vence sempre, mas poderia perder.",
+            "resposta": {
+              "satelites": "hegemonico",
+              "seguidas": "predominante"
+            },
+            "efeito": "A etiqueta «Predominante» aparece na 2ª linha.",
+            "porque": "A armadilha é confundir os dois: aqui há competição livre e vitórias seguidas com maioria absoluta."
+          },
+          {
+            "titulo": "Dois pluralismos",
+            "acao": "Separe os dois tipos de multipartidarismo pela direção da competição.",
+            "resposta": {
+              "satelites": "hegemonico",
+              "seguidas": "predominante",
+              "tres": "moderado",
+              "centrifuga": "polarizado"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Moderado converge (centrípeto); polarizado foge (centrífugo)."
+          }
+        ],
+        "resumo": "Hegemônico: satélites, sem alternância. Predominante: competição livre, vitórias seguidas com maioria absoluta. Moderado: três a cinco partidos, centrípeto. Polarizado: mais de cinco, centrífugo."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Um atlas político descreve seis países fictícios. Classifique o sistema partidário de cada um pela tipologia de Sartori. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "hegemonico",
+            "label": "Partido hegemônico",
+            "curto": "Hegemônico",
+            "desc": "Não competitivo: outros partidos existem, mas como satélites, sem alternância possível."
+          },
+          {
+            "value": "predominante",
+            "label": "Partido predominante",
+            "curto": "Predominante",
+            "desc": "Competitivo: a competição é livre, mas um partido vence seguidamente com maioria absoluta das cadeiras."
+          },
+          {
+            "value": "moderado",
+            "label": "Pluralismo moderado",
+            "curto": "Moderado",
+            "desc": "De três a cinco partidos relevantes, pequena distância ideológica, competição centrípeta e governos de coalizão."
+          },
+          {
+            "value": "polarizado",
+            "label": "Pluralismo polarizado",
+            "curto": "Polarizado",
+            "desc": "Mais de cinco partidos, grande distância ideológica, oposições antissistema e competição centrífuga."
+          }
+        ],
+        "instrucao": "Toque em cada país e depois no tipo de sistema partidário.",
+        "itens": [
+          {
+            "id": "aldara",
+            "label": "Aldara: eleições livres, mas a União Nacional conquista sozinha mais da metade das cadeiras há cinco pleitos.",
+            "expected": "predominante",
+            "cartao": "cp-6-c25",
+            "why": "A competição é livre e um partido vence seguidamente com maioria absoluta: a alternância é possível, só não ocorre."
+          },
+          {
+            "id": "borgania",
+            "label": "Borgânia: três legendas menores são toleradas, apoiam sempre o governo e não podem chegar ao poder.",
+            "expected": "hegemonico",
+            "cartao": [
+              "cp-6-c24",
+              "cp-6-c25"
+            ],
+            "why": "Os outros partidos são satélites e não há alternância possível: sistema não competitivo."
+          },
+          {
+            "id": "cendra",
+            "label": "Cendra: quatro partidos relevantes, próximos nas ideias, disputam o centro e governam em coalizão.",
+            "expected": "moderado",
+            "cartao": [
+              "cp-6-c26",
+              "cp-6-c27"
+            ],
+            "why": "Entre três e cinco partidos relevantes, com disputa que converge para o centro."
+          },
+          {
+            "id": "dravena",
+            "label": "Dravena: oito partidos relevantes e oposições antissistema nas duas pontas, cada vez mais longe do centro.",
+            "expected": "polarizado",
+            "cartao": "cp-6-c27",
+            "why": "Mais de cinco partidos e competição que foge do centro, com oposições bilaterais antissistema."
+          },
+          {
+            "id": "elmar",
+            "label": "Elmar: a oposição governa cidades e disputa de igual para igual, mas o Partido Verde tem maioria absoluta há 20 anos.",
+            "expected": "predominante",
+            "cartao": "cp-6-c25",
+            "why": "A oposição compete livremente e poderia vencer; o que há é um partido que ganha seguidamente com maioria absoluta."
+          },
+          {
+            "id": "faria",
+            "label": "Fária: cinco partidos relevantes, pequena distância entre eles e gabinetes formados por alianças.",
+            "expected": "moderado",
+            "cartao": "cp-6-c26",
+            "why": "Cinco partidos ainda cabem na faixa de três a cinco, e a pequena distância ideológica confirma o tipo."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-6-teoria-dos-partidos-politicos-2026-11-26-r5",
+      "title": "Partidos no direito brasileiro",
+      "objetivo": "Decidir se a regra brasileira dos partidos admite ou veda a conduta: recursos, coligações, federações, fidelidade e doações.",
+      "exemplo": {
+        "caso": "Cinco condutas que a apostila examina à luz do art. 17 da Constituição, da Lei nº 9.096/1995 e das decisões do STF.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "admite",
+              "label": "A regra brasileira admite",
+              "curto": "Admite",
+              "desc": "A Constituição, a lei ou a decisão do STF permite a conduta, cumpridas as condições que fixam."
+            },
+            {
+              "value": "veda",
+              "label": "A regra brasileira veda",
+              "curto": "Veda",
+              "desc": "A Constituição, a lei ou a decisão do STF proíbe a conduta ou nega o efeito pretendido."
+            }
+          ],
+          "itens": [
+            {
+              "id": "estrangeiro",
+              "label": "Receber recursos de entidade ou governo estrangeiros.",
+              "expected": "veda",
+              "cartao": "cp-6-c31",
+              "why": "A proibição de recursos estrangeiros é um dos preceitos que limitam a liberdade partidária."
+            },
+            {
+              "id": "proporcional",
+              "label": "Celebrar coligação nas eleições proporcionais.",
+              "expected": "veda",
+              "cartao": "cp-6-c33",
+              "why": "A Constituição veda a coligação exatamente nas eleições proporcionais."
+            },
+            {
+              "id": "majoritaria",
+              "label": "Adotar o regime de coligações nas eleições majoritárias.",
+              "expected": "admite",
+              "cartao": "cp-6-c33",
+              "why": "A vedação alcança só as proporcionais; nas majoritárias, os partidos têm autonomia para coligar-se."
+            },
+            {
+              "id": "federacao",
+              "label": "Reunir-se em federação por quatro anos, cada partido com a sua identidade.",
+              "expected": "admite",
+              "cartao": [
+                "cp-6-c38",
+                "cp-6-c39"
+              ],
+              "why": "A federação exige permanência mínima de quatro anos e preserva a identidade dos partidos; na fusão é que eles deixam de existir."
+            },
+            {
+              "id": "empresas",
+              "label": "Receber doações de empresas para campanhas e partidos.",
+              "expected": "veda",
+              "cartao": "cp-6-c42",
+              "why": "O STF vedou as doações de empresas na ADI 4650, em 2015."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco condutas e localize a regra que trata de cada uma.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "A criação de partidos é livre, mas a Constituição, a lei e o STF fixam limites."
+          },
+          {
+            "titulo": "Dinheiro",
+            "acao": "Etiquete as duas fontes de recursos fechadas aos partidos.",
+            "resposta": {
+              "estrangeiro": "veda",
+              "empresas": "veda"
+            },
+            "efeito": "A etiqueta «Veda» aparece na 1ª e na 5ª linha.",
+            "porque": "Recursos estrangeiros são proibidos pela Constituição; doações de empresas, pelo STF desde 2015."
+          },
+          {
+            "titulo": "Coligações",
+            "acao": "Separe a coligação proporcional da majoritária.",
+            "resposta": {
+              "estrangeiro": "veda",
+              "empresas": "veda",
+              "proporcional": "veda",
+              "majoritaria": "admite"
+            },
+            "efeito": "Aparecem «Veda» na 2ª linha e «Admite» na 3ª.",
+            "porque": "Coligação só na eleição majoritária; nas proporcionais, a Constituição a veda."
+          },
+          {
+            "titulo": "Federação",
+            "acao": "Etiquete a união de partidos que dura quatro anos.",
+            "resposta": {
+              "estrangeiro": "veda",
+              "empresas": "veda",
+              "proporcional": "veda",
+              "majoritaria": "admite",
+              "federacao": "admite"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "A federação atua como uma única agremiação, mas cada partido mantém a identidade."
+          }
+        ],
+        "resumo": "Vedados: recursos estrangeiros, coligação nas proporcionais e doações de empresas. Admitidas: coligação nas majoritárias e federação, com quatro anos de permanência e registro no TSE seis meses antes da eleição."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis consultas chegam à assessoria jurídica de legendas brasileiras fictícias (Aurora, Litoral e Serra). Responda a cada uma pela regra que a apostila ensina. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "admite",
+            "label": "A regra brasileira admite",
+            "curto": "Admite",
+            "desc": "A Constituição, a lei ou a decisão do STF permite a conduta, cumpridas as condições que fixam."
+          },
+          {
+            "value": "veda",
+            "label": "A regra brasileira veda",
+            "curto": "Veda",
+            "desc": "A Constituição, a lei ou a decisão do STF proíbe a conduta ou nega o efeito pretendido."
+          }
+        ],
+        "instrucao": "Envie cada consulta ao lado que dá a resposta da regra brasileira.",
+        "itens": [
+          {
+            "id": "fundacao",
+            "label": "O Partido Litoral quer receber verba de uma fundação mantida pelo governo de outro país.",
+            "expected": "veda",
+            "cartao": "cp-6-c31",
+            "why": "Recurso de entidade ou governo estrangeiros é proibido pela Constituição."
+          },
+          {
+            "id": "chapa",
+            "label": "Três legendas querem chapa única de candidatos a vereador, só para esta eleição, sem formar federação.",
+            "expected": "veda",
+            "cartao": "cp-6-c33",
+            "why": "União que vale só para uma eleição proporcional é coligação, e a Constituição não a permite nessas eleições."
+          },
+          {
+            "id": "governadora",
+            "label": "Aurora e Serra querem apoiar juntas a mesma candidata a governadora, em aliança só para este pleito.",
+            "expected": "admite",
+            "cartao": "cp-6-c33",
+            "why": "Governador é cargo de eleição majoritária, e a proibição de coligar alcança apenas as proporcionais."
+          },
+          {
+            "id": "setemeses",
+            "label": "Aurora e Litoral registram federação no TSE sete meses antes do pleito, e cada um conserva sua sigla.",
+            "expected": "admite",
+            "cartao": [
+              "cp-6-c40",
+              "cp-6-c39"
+            ],
+            "why": "O registro ocorreu mais de seis meses antes da eleição, e manter a identidade é próprio da federação."
+          },
+          {
+            "id": "quatromeses",
+            "label": "Outra federação obtém registro no TSE quatro meses antes da eleição e quer disputá-la unida.",
+            "expected": "veda",
+            "cartao": "cp-6-c40",
+            "why": "Após a ADI 7.021, a federação precisa estar registrada seis meses antes da eleição."
+          },
+          {
+            "id": "senadora",
+            "label": "Senadora eleita pelo Partido Aurora troca de legenda e quer conservar o mandato.",
+            "expected": "admite",
+            "cartao": "cp-6-c41",
+            "why": "Na ADI 5081, o STF afastou a perda do mandato por infidelidade para os cargos majoritários, como o de senador."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-6-teoria-dos-partidos-politicos-2026-11-26-r6",
+      "title": "O sistema partidário brasileiro em 2026",
+      "objetivo": "Decidir se a legenda alcança a exigência em jogo: a distribuição por nove UFs na cláusula de desempenho ou a bancada de seis deputados para escolher líder.",
+      "exemplo": {
+        "caso": "Conjuntura de outubro de 2026, com os números provisórios da apostila: a federação PSOL-Rede diante da cláusula de desempenho e a bancada mínima para liderança na Câmara.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "atinge",
+              "label": "Atinge a marca",
+              "curto": "Atinge",
+              "desc": "Cumpre a exigência em jogo: distribuição por nove UFs na cláusula de desempenho, ou bancada de um centésimo da Câmara (seis deputados) para escolher líder."
+            },
+            {
+              "value": "nao",
+              "label": "Não atinge a marca",
+              "curto": "Não atinge",
+              "desc": "Falha na exigência em jogo: menos de nove UFs nos dois caminhos da cláusula, ou bancada menor que seis deputados."
+            }
+          ],
+          "itens": [
+            {
+              "id": "psolrede",
+              "label": "PSOL-Rede: 4,9% dos votos e 15 eleitos, mas 1,5% em só oito UFs e eleitos em menos de nove. Em jogo: a cláusula.",
+              "expected": "nao",
+              "cartao": "cp-6-c44",
+              "why": "Votação nacional alta não basta: faltou a distribuição por nove UFs, tanto nos votos quanto nos eleitos."
+            },
+            {
+              "id": "quatorze",
+              "label": "Catorze dos 30 partidos registrados em 2026. Em jogo: a cláusula de desempenho.",
+              "expected": "atinge",
+              "cartao": "cp-6-c43",
+              "why": "Pela regra de transição, 14 dos 30 partidos registrados superaram a cláusula, segundo os números provisórios."
+            },
+            {
+              "id": "centesimo",
+              "label": "Bancada de um centésimo da Câmara, isto é, seis deputados. Em jogo: a escolha de líder.",
+              "expected": "atinge",
+              "cartao": "cp-6-c45",
+              "why": "Um centésimo da Câmara é a bancada mínima que permite escolher líder (RICD, art. 9º)."
+            },
+            {
+              "id": "menor",
+              "label": "Bancada de três deputados. Em jogo: a escolha de líder.",
+              "expected": "nao",
+              "cartao": "cp-6-c45",
+              "why": "Abaixo de seis deputados, a bancada tem só um deputado que expressa a posição do partido."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e veja qual exigência está em jogo em cada uma.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "São duas réguas diferentes: a cláusula de desempenho olha votos e UFs; a liderança olha o tamanho da bancada."
+          },
+          {
+            "titulo": "Nove UFs",
+            "acao": "Etiquete a federação com votação alta e má distribuição.",
+            "resposta": {
+              "psolrede": "nao"
+            },
+            "efeito": "A etiqueta «Não atinge» aparece na 1ª linha.",
+            "porque": "Com 1,5% em apenas oito UFs e eleitos que não se distribuíam por nove, a federação ficou abaixo da cláusula."
+          },
+          {
+            "titulo": "Catorze",
+            "acao": "Etiquete os partidos que passaram pela regra de transição.",
+            "resposta": {
+              "psolrede": "nao",
+              "quatorze": "atinge"
+            },
+            "efeito": "A etiqueta «Atinge» aparece na 2ª linha.",
+            "porque": "São os 14 dos 30 registrados que superaram a cláusula em 2026."
+          },
+          {
+            "titulo": "Liderança",
+            "acao": "Etiquete as duas bancadas pela régua de um centésimo da Câmara.",
+            "resposta": {
+              "psolrede": "nao",
+              "quatorze": "atinge",
+              "centesimo": "atinge",
+              "menor": "nao"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Seis deputados permitem escolher líder; três, não."
+          }
+        ],
+        "resumo": "Na cláusula de desempenho, votação nacional alta não basta: é preciso distribuição por nove UFs. Para escolher líder na Câmara, a bancada mínima é um centésimo da Casa, seis deputados."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Legendas fictícias numa eleição regida pelas mesmas regras de 2026. Todas têm votação nacional e número de eleitos acima do mínimo; decida pela distribuição nas UFs ou pelo tamanho da bancada. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "atinge",
+            "label": "Atinge a marca",
+            "curto": "Atinge",
+            "desc": "Cumpre a exigência em jogo: distribuição por nove UFs na cláusula de desempenho, ou bancada de um centésimo da Câmara (seis deputados) para escolher líder."
+          },
+          {
+            "value": "nao",
+            "label": "Não atinge a marca",
+            "curto": "Não atinge",
+            "desc": "Falha na exigência em jogo: menos de nove UFs nos dois caminhos da cláusula, ou bancada menor que seis deputados."
+          }
+        ],
+        "instrucao": "Veja a exigência em jogo em cada linha e envie a legenda ao lado correto.",
+        "itens": [
+          {
+            "id": "aurora",
+            "label": "Partido Aurora: 5% dos votos válidos e 1,5% em onze UFs. Em jogo: a cláusula de desempenho.",
+            "expected": "atinge",
+            "cartao": "cp-6-c44",
+            "why": "Onze UFs com 1,5% superam as nove exigidas: foi justamente o que faltou à federação do exemplo, que ficou em oito."
+          },
+          {
+            "id": "litoral",
+            "label": "Federação Litoral: 6% dos votos e 16 eleitos, mas 1,5% em só sete UFs e eleitos de seis UFs. Em jogo: a cláusula.",
+            "expected": "nao",
+            "cartao": "cp-6-c44",
+            "why": "Nem os votos nem os eleitos se distribuem por nove UFs: é o mesmo caso da federação PSOL-Rede."
+          },
+          {
+            "id": "serra",
+            "label": "Partido Serra: 1,5% em só oito UFs, mas 15 eleitos espalhados por dez UFs. Em jogo: a cláusula.",
+            "expected": "atinge",
+            "cartao": "cp-6-c44",
+            "why": "Os dois caminhos são alternativos: os eleitos distribuídos por mais de nove UFs suprem a falta nos votos."
+          },
+          {
+            "id": "campos",
+            "label": "Partido Campos: bancada de sete deputados federais. Em jogo: a escolha de líder na Câmara.",
+            "expected": "atinge",
+            "cartao": "cp-6-c45",
+            "why": "Sete deputados superam o centésimo da Câmara, que corresponde a seis."
+          },
+          {
+            "id": "ribeira",
+            "label": "Partido Ribeira: bancada de quatro deputados federais. Em jogo: a escolha de líder na Câmara.",
+            "expected": "nao",
+            "cartao": "cp-6-c45",
+            "why": "Quatro deputados ficam abaixo de seis: a bancada tem só um deputado que expressa a posição do partido."
+          },
+          {
+            "id": "bloco",
+            "label": "Bloco de dois partidos com três deputados cada. Em jogo: a escolha de líder do bloco na Câmara.",
+            "expected": "atinge",
+            "cartao": "cp-6-c45",
+            "why": "A regra vale para partido, federação ou bloco: somados, os seis deputados perfazem um centésimo da Câmara."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a04-r2",
+      "title": "Definição de partido político",
+      "objetivo": "Reconhecer qual das três abordagens de Jairo Nicolau sustenta uma explicação para o número de partidos: a ideológica, a sociológica ou a institucionalista.",
+      "exemplo": {
+        "caso": "Para Jairo Nicolau, as diferentes definições de partido decorrem de três abordagens. A apostila resume o que cada uma aponta como causa do número de partidos.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "ideologica",
+              "label": "Abordagem ideológica",
+              "curto": "Ideológica",
+              "desc": "O número de partidos decorre da diversidade de opiniões e visões na sociedade."
+            },
+            {
+              "value": "sociologica",
+              "label": "Abordagem sociológica",
+              "curto": "Sociológica",
+              "desc": "O número de partidos reflete as divisões sociais e as demandas de diferentes segmentos da sociedade."
+            },
+            {
+              "value": "institucional",
+              "label": "Abordagem institucionalista",
+              "curto": "Institucional",
+              "desc": "As estruturas institucionais (sistema eleitoral, sistema de governo, organização do Estado) moldam o sistema partidário."
+            }
+          ],
+          "itens": [
+            {
+              "id": "opinioes",
+              "label": "A diversidade de opiniões e visões na sociedade é o principal determinante do número de partidos.",
+              "expected": "ideologica",
+              "cartao": [
+                "cp-e04-c27",
+                "cp-e04-c26"
+              ],
+              "why": "Quanto mais diversa a paisagem de ideias, mais partidos: a causa está nas opiniões."
+            },
+            {
+              "id": "divisoes",
+              "label": "O número de partidos é reflexo das divisões sociais e das demandas dos segmentos da sociedade.",
+              "expected": "sociologica",
+              "cartao": "cp-e04-c28",
+              "why": "A causa está nos grupos e segmentos sociais, não nas ideias nem nas regras."
+            },
+            {
+              "id": "estruturas",
+              "label": "O sistema eleitoral, o sistema de governo e a organização do Estado influenciam o sistema partidário.",
+              "expected": "institucional",
+              "cartao": "cp-e04-c29",
+              "why": "As instituições criam o cenário em que os partidos operam: o sistema eleitoral é causa, não efeito."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três linhas e pergunte de onde cada uma tira o número de partidos.",
+            "resposta": {},
+            "efeito": "As três linhas estão com a etiqueta vazia.",
+            "porque": "As três abordagens respondem à mesma pergunta com causas diferentes: ideias, grupos sociais ou regras."
+          },
+          {
+            "titulo": "Ideias",
+            "acao": "Etiquete a linha que parte das opiniões e visões.",
+            "resposta": {
+              "opinioes": "ideologica"
+            },
+            "efeito": "A etiqueta «Ideológica» aparece na 1ª linha.",
+            "porque": "A diversidade de opiniões é, nessa abordagem, o principal determinante."
+          },
+          {
+            "titulo": "Grupos",
+            "acao": "Etiquete a linha que parte das divisões e dos segmentos da sociedade.",
+            "resposta": {
+              "opinioes": "ideologica",
+              "divisoes": "sociologica"
+            },
+            "efeito": "A etiqueta «Sociológica» aparece na 2ª linha.",
+            "porque": "Aqui os partidos espelham as divisões sociais e as demandas de cada segmento."
+          },
+          {
+            "titulo": "Regras",
+            "acao": "Etiquete a linha que parte das estruturas do Estado.",
+            "resposta": {
+              "opinioes": "ideologica",
+              "divisoes": "sociologica",
+              "estruturas": "institucional"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "Sistema eleitoral, sistema de governo e organização do Estado moldam os partidos."
+          }
+        ],
+        "resumo": "Nicolau: a abordagem ideológica explica o número de partidos pela diversidade de opiniões; a sociológica, pelas divisões sociais; a institucionalista, pelas regras e estruturas do Estado."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis analistas explicam por que há muitos ou poucos partidos em países fictícios. Diga em qual das abordagens de Nicolau cada explicação se apoia. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "ideologica",
+            "label": "Abordagem ideológica",
+            "curto": "Ideológica",
+            "desc": "O número de partidos decorre da diversidade de opiniões e visões na sociedade."
+          },
+          {
+            "value": "sociologica",
+            "label": "Abordagem sociológica",
+            "curto": "Sociológica",
+            "desc": "O número de partidos reflete as divisões sociais e as demandas de diferentes segmentos da sociedade."
+          },
+          {
+            "value": "institucional",
+            "label": "Abordagem institucionalista",
+            "curto": "Institucional",
+            "desc": "As estruturas institucionais (sistema eleitoral, sistema de governo, organização do Estado) moldam o sistema partidário."
+          }
+        ],
+        "instrucao": "Toque em cada explicação e depois na abordagem que ela adota.",
+        "itens": [
+          {
+            "id": "barreira",
+            "label": "«Aldara tem doze partidos porque a regra de voto proporcional, sem barreira, premia legendas pequenas.»",
+            "expected": "institucional",
+            "cartao": "cp-e04-c29",
+            "why": "A causa apontada é o sistema eleitoral, uma das estruturas que moldam o sistema partidário."
+          },
+          {
+            "id": "correntes",
+            "label": "«Há tantas siglas quantas correntes de pensamento: liberais, verdes, socialistas e conservadores.»",
+            "expected": "ideologica",
+            "cartao": "cp-e04-c27",
+            "why": "O analista deriva o número de partidos da diversidade de opiniões e visões."
+          },
+          {
+            "id": "segmentos",
+            "label": "«Cada legenda de Borgânia fala por um grupo: os agricultores, os operários, a minoria do norte.»",
+            "expected": "sociologica",
+            "cartao": "cp-e04-c28",
+            "why": "Os partidos aparecem como reflexo das divisões sociais e dos segmentos da sociedade."
+          },
+          {
+            "id": "provincias",
+            "label": "«Depois que o país passou a se organizar como federação, surgiram partidos em cada província.»",
+            "expected": "institucional",
+            "cartao": "cp-e04-c29",
+            "why": "A organização do Estado é apontada como causa: é uma das estruturas destacadas por essa abordagem."
+          },
+          {
+            "id": "migrantes",
+            "label": "«As demandas dos migrantes das periferias, sem voz nas siglas antigas, geraram um partido novo.»",
+            "expected": "sociologica",
+            "cartao": "cp-e04-c28",
+            "why": "Um segmento da sociedade com demandas próprias gera um partido: o número de legendas reflete as divisões sociais."
+          },
+          {
+            "id": "visoes",
+            "label": "«Quanto mais visões de mundo diferentes convivem em Cendra, mais partidos aparecem.»",
+            "expected": "ideologica",
+            "cartao": "cp-e04-c27",
+            "why": "Quanto mais diversa a paisagem de ideias, mais partidos: é o determinante dessa abordagem."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a04-r3",
+      "title": "Origem e tipologias dos partidos",
+      "objetivo": "Pôr em ordem a sequência histórica de Duverger: do partido de quadros, nascido no Parlamento, ao partido de massa, criado de fora, com seus filiados.",
+      "exemplo": {
+        "caso": "A linha do tempo da apostila, que segue o método histórico de Maurice Duverger: a origem dos partidos acompanha o desenvolvimento da democracia e o aumento do sufrágio popular.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "quadros",
+              "label": "Primeira metade do século XIX: partidos de quadros, clubes parlamentares de notáveis.",
+              "cartao": [
+                "cp-e04-c40",
+                "cp-e04-c41"
+              ],
+              "why": "É o primeiro momento: clubes parlamentares com pouca ou nenhuma penetração social."
+            },
+            {
+              "id": "massa",
+              "label": "Segunda metade do século XIX: grupos de fora do Estado e do Parlamento criam partidos de massa.",
+              "cartao": "cp-e04-c43",
+              "why": "Os partidos exteriores vêm depois dos parlamentares, criados por quem estava fora da arena do Estado."
+            },
+            {
+              "id": "filiado",
+              "label": "Com o partido de massa aparece o filiado, que o financia com pequenas contribuições.",
+              "cartao": "cp-e04-c44",
+              "why": "A figura do filiado só surge com o partido de massa e substitui o financiamento dos notáveis."
+            },
+            {
+              "id": "debate",
+              "label": "Pós-Segunda Guerra: consolida-se a democracia de massas e cresce o debate sobre modelos de partido.",
+              "cartao": "cp-e04-c35",
+              "why": "O debate sobre modelos se desenvolve sobretudo a partir da consolidação da moderna democracia de massas."
+            }
+          ],
+          "ordemCorreta": [
+            "quadros",
+            "massa",
+            "filiado",
+            "debate"
+          ],
+          "ordemInicial": [
+            "debate",
+            "massa",
+            "quadros",
+            "filiado"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as quatro linhas como estão na folha.",
+            "resposta": [
+              "debate",
+              "massa",
+              "quadros",
+              "filiado"
+            ],
+            "efeito": "As linhas fora do lugar ficam marcadas com ✕.",
+            "porque": "O debate do pós-guerra não pode abrir a história, e os partidos de massa não vêm antes dos de quadros."
+          },
+          {
+            "titulo": "Parlamento primeiro",
+            "acao": "Suba os partidos de quadros para a 1ª posição.",
+            "resposta": [
+              "quadros",
+              "debate",
+              "massa",
+              "filiado"
+            ],
+            "efeito": "A 1ª linha ganha ✓.",
+            "porque": "Numa linha do tempo, existiram primeiro os partidos parlamentares, na primeira metade do século XIX."
+          },
+          {
+            "titulo": "Massa e filiado",
+            "acao": "Ponha o partido de massa e o filiado antes do debate do pós-guerra.",
+            "resposta": [
+              "quadros",
+              "massa",
+              "filiado",
+              "debate"
+            ],
+            "efeito": "As quatro linhas ganham ✓.",
+            "porque": "O partido de massa surge na segunda metade do século XIX e traz o filiado; o debate sobre modelos vem depois."
+          }
+        ],
+        "resumo": "Primeiro os partidos de quadros, parlamentares e de notáveis; depois os de massa, criados de fora, com filiados e pequenas contribuições; no pós-guerra, o debate sobre modelos."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco frases de um manual de história política da fictícia República de Aldara, embaralhadas. Reconstitua a sequência que o método de Duverger permite esperar. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "etapas": [
+          {
+            "id": "clube",
+            "label": "Deputados que votavam juntos fundam, dentro do Parlamento, o Clube Constitucional.",
+            "cartao": [
+              "cp-e04-c37",
+              "cp-e04-c39"
+            ],
+            "why": "O partido de criação parlamentar nasce da iniciativa de legisladores e vem primeiro na linha do tempo."
+          },
+          {
+            "id": "notaveis",
+            "label": "O Clube segue restrito a notáveis e quase não tem presença fora do Parlamento.",
+            "cartao": "cp-e04-c41",
+            "why": "É o retrato do partido de quadros: mero clube parlamentar, com pouca ou nenhuma penetração social."
+          },
+          {
+            "id": "liga",
+            "label": "Ampliado o direito de voto, sindicatos criam, de fora do Parlamento, a Liga dos Trabalhadores.",
+            "cartao": [
+              "cp-e04-c38",
+              "cp-e04-c36"
+            ],
+            "why": "O partido de organização externa é fundado por sindicatos e outros grupos da sociedade civil, depois dos parlamentares, com o aumento do sufrágio."
+          },
+          {
+            "id": "socios",
+            "label": "A Liga passa a inscrever filiados, que a sustentam com pequenas contribuições.",
+            "cartao": "cp-e04-c44",
+            "why": "O filiado aparece com o partido de massa: só pode vir depois da criação da Liga."
+          },
+          {
+            "id": "coexistem",
+            "label": "Hoje, legendas nascidas no Parlamento e fora dele coexistem na disputa.",
+            "cartao": "cp-e04-c39",
+            "why": "É o ponto de chegada: primeiro os parlamentares, depois os exteriores, e hoje coexistem os dois."
+          }
+        ],
+        "ordemCorreta": [
+          "clube",
+          "notaveis",
+          "liga",
+          "socios",
+          "coexistem"
+        ],
+        "ordemInicial": [
+          "socios",
+          "coexistem",
+          "clube",
+          "liga",
+          "notaveis"
+        ],
+        "instrucao": "Mova as frases até que o manual conte a história na ordem em que os tipos de partido surgem."
+      }
+    },
+    {
+      "nodeId": "est-a04-r4",
+      "title": "Partidos nas democracias contemporâneas: catch-all e cartel",
+      "objetivo": "Decidir se o traço descrito é do partido catch-all, voltado para o eleitor médio, ou do partido cartel, que opera a partir do Estado.",
+      "exemplo": {
+        "caso": "Traços dos dois modelos contemporâneos, nas palavras da aula: o de Otto Kirchheimer e o de Katz e Mair.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "catchall",
+              "label": "Partido catch-all (Kirchheimer)",
+              "curto": "Catch-all",
+              "desc": "Concentra-se na disputa eleitoral imediata, busca o eleitor médio, trata o eleitor como consumidor e propõe reformas graduais."
+            },
+            {
+              "value": "cartel",
+              "label": "Partido cartel (Katz e Mair)",
+              "curto": "Cartel",
+              "desc": "Opera a partir do Estado em direção à sociedade; as legendas estabelecidas cooperam para controlar o sistema e barrar novos atores."
+            }
+          ],
+          "itens": [
+            {
+              "id": "imediata",
+              "label": "Concentra-se na disputa eleitoral imediata e busca o eleitor médio.",
+              "expected": "catchall",
+              "cartao": [
+                "cp-e04-c48",
+                "cp-e04-c45"
+              ],
+              "why": "É a característica central do modelo de Kirchheimer: dialogar com um eleitorado além das bases originais."
+            },
+            {
+              "id": "consumidores",
+              "label": "Os eleitores são mais consumidores do que participantes ativos.",
+              "expected": "catchall",
+              "cartao": "cp-e04-c49",
+              "why": "A aula compara o modelo ao consumo de massa."
+            },
+            {
+              "id": "graduais",
+              "label": "Não busca transformações radicais, mas reformas e melhorias graduais.",
+              "expected": "catchall",
+              "cartao": "cp-e04-c50",
+              "why": "Reformas graduais combinam com a busca de consenso amplo."
+            },
+            {
+              "id": "doestado",
+              "label": "Os partidos passam a operar a partir do Estado em direção à sociedade.",
+              "expected": "cartel",
+              "cartao": "cp-e04-c47",
+              "why": "A relação se inverte: em vez de levar demandas sociais ao Estado, o partido fala a partir dele."
+            },
+            {
+              "id": "cooperam",
+              "label": "Legendas estabelecidas cooperam para controlar o sistema e barrar novos atores.",
+              "expected": "cartel",
+              "cartao": "cp-e04-c52",
+              "why": "É a definição de Katz e Mair: cooperação que reduz a competição efetiva."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: o partido olha para o eleitor ou para o Estado?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "O catch-all quer ampliar o eleitorado; o cartel quer controlar o sistema a partir do Estado."
+          },
+          {
+            "titulo": "Eleitor médio",
+            "acao": "Etiquete a linha da disputa eleitoral imediata.",
+            "resposta": {
+              "imediata": "catchall"
+            },
+            "efeito": "A etiqueta «Catch-all» aparece na 1ª linha.",
+            "porque": "Concentrar-se na eleição imediata e no eleitor médio é a marca do modelo."
+          },
+          {
+            "titulo": "Consumo e reforma",
+            "acao": "Etiquete o eleitor consumidor e as reformas graduais.",
+            "resposta": {
+              "imediata": "catchall",
+              "consumidores": "catchall",
+              "graduais": "catchall"
+            },
+            "efeito": "A etiqueta «Catch-all» aparece nas três primeiras linhas.",
+            "porque": "Eleitor tratado como consumidor e programa sem rupturas pertencem ao mesmo modelo."
+          },
+          {
+            "titulo": "A partir do Estado",
+            "acao": "Etiquete as duas linhas em que os partidos se fecham no Estado.",
+            "resposta": {
+              "imediata": "catchall",
+              "consumidores": "catchall",
+              "graduais": "catchall",
+              "doestado": "cartel",
+              "cooperam": "cartel"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Operar do Estado para a sociedade e cooperar contra novos atores definem o partido cartel."
+          }
+        ],
+        "resumo": "Catch-all: disputa eleitoral imediata, eleitor médio tratado como consumidor, reformas graduais. Cartel: partidos que operam a partir do Estado e cooperam para barrar novos atores."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis notas de um observador sobre as legendas da fictícia República de Dravena. Diga qual dos dois modelos contemporâneos cada nota retrata. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "catchall",
+            "label": "Partido catch-all (Kirchheimer)",
+            "curto": "Catch-all",
+            "desc": "Concentra-se na disputa eleitoral imediata, busca o eleitor médio, trata o eleitor como consumidor e propõe reformas graduais."
+          },
+          {
+            "value": "cartel",
+            "label": "Partido cartel (Katz e Mair)",
+            "curto": "Cartel",
+            "desc": "Opera a partir do Estado em direção à sociedade; as legendas estabelecidas cooperam para controlar o sistema e barrar novos atores."
+          }
+        ],
+        "instrucao": "Envie cada nota ao modelo de partido que ela retrata.",
+        "itens": [
+          {
+            "id": "mesquevem",
+            "label": "De olho na eleição do mês que vem, o Partido Central dilui o programa para falar ao eleitor médio.",
+            "expected": "catchall",
+            "cartao": "cp-e04-c48",
+            "why": "Concentração na disputa eleitoral imediata e busca do eleitor médio, além das bases originais."
+          },
+          {
+            "id": "marcas",
+            "label": "A campanha oferece candidatos como marcas, e o cidadão apenas escolhe entre os produtos.",
+            "expected": "catchall",
+            "cartao": "cp-e04-c49",
+            "why": "O eleitor aparece como consumidor, e não como participante ativo."
+          },
+          {
+            "id": "passo",
+            "label": "O programa do Partido Central promete ajustes passo a passo, sem romper com a ordem vigente.",
+            "expected": "catchall",
+            "cartao": "cp-e04-c50",
+            "why": "Reformas e melhorias graduais, em vez de transformações radicais."
+          },
+          {
+            "id": "governo",
+            "label": "As siglas no poder já não levam demandas da sociedade ao governo: falam do governo para a sociedade.",
+            "expected": "cartel",
+            "cartao": "cp-e04-c47",
+            "why": "A relação com a sociedade se inverteu: os partidos operam a partir do Estado."
+          },
+          {
+            "id": "novatos",
+            "label": "As legendas antigas combinam entre si regras que reduzem a competição e fecham a porta a novatos.",
+            "expected": "cartel",
+            "cartao": "cp-e04-c52",
+            "why": "Cooperação entre legendas estabelecidas para controlar o sistema e dificultar a entrada de novos atores."
+          },
+          {
+            "id": "base",
+            "label": "A militância dos bairros definhou, enquanto a bancada e a direção nacional ganharam peso.",
+            "expected": "cartel",
+            "cartao": "cp-e04-c51",
+            "why": "É o enfraquecimento do party on the ground, com o fortalecimento das faces no governo e na direção central, que Katz e Mair observam."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a04-r5",
+      "title": "Sistemas partidários: Duverger e Sartori",
+      "objetivo": "Reconhecer se a análise de um sistema partidário usa só a contagem de partidos, como Duverger, ou acrescenta relevância e distância ideológica, como Sartori.",
+      "exemplo": {
+        "caso": "Afirmações da aula sobre as duas classificações. Cuidado da própria aula: Sartori não descarta o critério numérico, ele o complementa.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "duverger",
+              "label": "Contagem de partidos (Duverger)",
+              "curto": "Duverger",
+              "desc": "Critério numérico: o sistema é classificado pelo número de partidos em unipartidarismo, bipartidarismo ou multipartidarismo."
+            },
+            {
+              "value": "sartori",
+              "label": "Relevância e ideologia (Sartori)",
+              "curto": "Sartori",
+              "desc": "Além da contagem, pesa a profundidade das diferenças ideológicas e só entram os partidos relevantes, pelo potencial de coalizão."
+            }
+          ],
+          "itens": [
+            {
+              "id": "tres",
+              "label": "Os sistemas contemporâneos se classificam em unipartidarismo, bipartidarismo e multipartidarismo.",
+              "expected": "duverger",
+              "cartao": "cp-e04-c58",
+              "why": "São as três categorias principais, definidas pelo número de partidos."
+            },
+            {
+              "id": "distincao",
+              "label": "A distinção de destaque é a que separa sistemas bipartidários de multipartidários.",
+              "expected": "duverger",
+              "cartao": "cp-e04-c55",
+              "why": "É a distinção das primeiras tipologias, com raiz na obra de Duverger."
+            },
+            {
+              "id": "profundidade",
+              "label": "O sistema deve ser avaliado também pela profundidade das diferenças ideológicas entre os partidos.",
+              "expected": "sartori",
+              "cartao": [
+                "cp-e04-c65",
+                "cp-e04-c57"
+              ],
+              "why": "É a abordagem alternativa à simples contagem: a qualidade das divisões políticas entra na análise."
+            },
+            {
+              "id": "irrelevante",
+              "label": "Partido menor que nunca integra coalizão majoritária possível é irrelevante.",
+              "expected": "sartori",
+              "cartao": "cp-e04-c66",
+              "why": "É o critério do potencial de coalizão: conta o partido que pode determinar uma maioria."
+            },
+            {
+              "id": "fragmentados",
+              "label": "Entre os sistemas multipartidários, há os fragmentados e os polarizados.",
+              "expected": "sartori",
+              "cartao": "cp-e04-c68",
+              "why": "A variável ideológica permite distinguir dois multipartidarismos que a contagem trataria como iguais."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco afirmações e pergunte: basta contar os partidos?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "O critério numérico passou a ser questionado porque a simples contagem não captava as diferenças ideológicas."
+          },
+          {
+            "titulo": "Só o número",
+            "acao": "Etiquete as duas afirmações que classificam pela quantidade de partidos.",
+            "resposta": {
+              "tres": "duverger",
+              "distincao": "duverger"
+            },
+            "efeito": "A etiqueta «Duverger» aparece na 1ª e na 2ª linha.",
+            "porque": "Uni, bi e multipartidarismo são categorias definidas pela contagem."
+          },
+          {
+            "titulo": "Ideologia",
+            "acao": "Etiquete a afirmação que acrescenta as diferenças ideológicas.",
+            "resposta": {
+              "tres": "duverger",
+              "distincao": "duverger",
+              "profundidade": "sartori"
+            },
+            "efeito": "A etiqueta «Sartori» aparece na 3ª linha.",
+            "porque": "A contagem continua relevante, mas deve vir acompanhada da análise das diferenças ideológicas."
+          },
+          {
+            "titulo": "Relevância",
+            "acao": "Etiquete o critério do potencial de coalizão e a distinção entre multipartidarismos.",
+            "resposta": {
+              "tres": "duverger",
+              "distincao": "duverger",
+              "profundidade": "sartori",
+              "irrelevante": "sartori",
+              "fragmentados": "sartori"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Só entram na conta os partidos relevantes, e o multipartidarismo se divide pela variável ideológica."
+          }
+        ],
+        "resumo": "Duverger conta partidos: uni, bi e multipartidarismo. Sartori mantém a contagem, mas só dos partidos relevantes, e acrescenta a profundidade das diferenças ideológicas."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis frases de uma nota técnica sobre o Parlamento da fictícia Ilha de Elmar. Diga qual critério de análise cada frase aplica. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "duverger",
+            "label": "Contagem de partidos (Duverger)",
+            "curto": "Duverger",
+            "desc": "Critério numérico: o sistema é classificado pelo número de partidos em unipartidarismo, bipartidarismo ou multipartidarismo."
+          },
+          {
+            "value": "sartori",
+            "label": "Relevância e ideologia (Sartori)",
+            "curto": "Sartori",
+            "desc": "Além da contagem, pesa a profundidade das diferenças ideológicas e só entram os partidos relevantes, pelo potencial de coalizão."
+          }
+        ],
+        "instrucao": "Envie cada frase ao critério de classificação que ela aplica.",
+        "itens": [
+          {
+            "id": "sete",
+            "label": "«Elmar tem sete legendas com cadeiras; logo, é um sistema de muitos partidos, e isso basta.»",
+            "expected": "duverger",
+            "cartao": [
+              "cp-e04-c56",
+              "cp-e04-c58"
+            ],
+            "why": "A frase classifica pela simples contagem, o critério numérico das três categorias."
+          },
+          {
+            "id": "liga",
+            "label": "«A Liga Insular tem só duas cadeiras, mas sem ela nenhuma maioria se forma: precisa entrar na conta.»",
+            "expected": "sartori",
+            "cartao": "cp-e04-c66",
+            "why": "O partido pequeno conta porque pode determinar uma maioria parlamentar: é o potencial de coalizão."
+          },
+          {
+            "id": "coral",
+            "label": "«O Partido Coral nunca foi necessário a nenhuma maioria possível: fica fora da contagem.»",
+            "expected": "sartori",
+            "cartao": "cp-e04-c66",
+            "why": "Partido menor que nunca integra coalizão majoritária possível é irrelevante e não é contado."
+          },
+          {
+            "id": "distancia",
+            "label": "«Mais que o total de siglas, importa quão distantes elas estão umas das outras nas ideias.»",
+            "expected": "sartori",
+            "cartao": "cp-e04-c65",
+            "why": "A profundidade das diferenças ideológicas é o critério acrescentado à quantidade de partidos."
+          },
+          {
+            "id": "duas",
+            "label": "«Com apenas duas legendas em disputa, o país cai na categoria do meio, entre as três possíveis.»",
+            "expected": "duverger",
+            "cartao": "cp-e04-c58",
+            "why": "A frase aplica a classificação em três categorias pelo número: uma, duas ou três ou mais legendas."
+          },
+          {
+            "id": "forca",
+            "label": "«A força de cada sigla se lê nas cadeiras que ocupa e na chance que tem de compor uma maioria.»",
+            "expected": "sartori",
+            "cartao": [
+              "cp-e04-c67",
+              "cp-e04-c66"
+            ],
+            "why": "Força eleitoral medida em cadeiras, somada ao potencial de coalizão, é o modo de pesar cada partido."
+          }
+        ]
+      }
+    }
+  ]
+}
