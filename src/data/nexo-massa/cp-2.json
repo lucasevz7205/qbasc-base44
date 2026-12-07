@@ -1,0 +1,1384 @@
+{
+  "topicId": "cp-2",
+  "subjectId": "cp",
+  "rotulo": "CP 2",
+  "kitTitulo": "CP 2 · Sistemas e formas de governo",
+  "etiqueta": "CP 2 · Ciência Política",
+  "inedito": "Países, cartas e sessões fictícios do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (forma de Estado, forma de governo, sistema de governo ou regime)",
+    "verbete de atlas político e artigo de Constituição, um por linha da folha",
+    "diário de sessões e legendas de exposição, postos em ordem"
+  ],
+  "practices": [
+    {
+      "nodeId": "est-a02-r1",
+      "title": "Sistema político e instituições",
+      "objetivo": "Decidir se o poder descrito é o de autodeterminação do Estado ou a capacidade de um ente interno de se governar dentro do ordenamento.",
+      "exemplo": {
+        "caso": "Três formulações da apostila sobre o poder do Estado e o dos entes que o compõem: «É o poder de autodeterminação» e a capacidade das «entidades estatais internas (Estados-membros, Distrito Federal e Municípios, por exemplo)».",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "soberania",
+              "label": "Soberania",
+              "curto": "Soberania",
+              "desc": "Poder de autodeterminação do Estado, que só encontra limites na determinação do próprio Estado."
+            },
+            {
+              "value": "autonomia",
+              "label": "Autonomia",
+              "curto": "Autonomia",
+              "desc": "Capacidade das entidades estatais internas de compor seu governo e prover sua Administração, segundo o ordenamento vigente."
+            }
+          ],
+          "itens": [
+            {
+              "id": "autodet",
+              "label": "Poder de autodeterminação, que só encontra limites na determinação do próprio Estado.",
+              "expected": "soberania",
+              "cartao": "cp-e02-c06",
+              "why": "É a síntese da aula: o Estado se autodetermina e só se limita pelo que ele mesmo determina."
+            },
+            {
+              "id": "compor",
+              "label": "Estados-membros, DF e Municípios compõem seu governo segundo o ordenamento jurídico vigente.",
+              "expected": "autonomia",
+              "cartao": "cp-e02-c07",
+              "why": "O sujeito é uma entidade estatal interna e o limite é o ordenamento vigente: capacidade exercida dentro do Estado."
+            },
+            {
+              "id": "proprio",
+              "label": "Administrar o que é próprio, dentro do poder maior do Estado.",
+              "expected": "autonomia",
+              "cartao": "cp-e02-c07",
+              "why": "Prover a própria Administração é capacidade do ente interno; ela se exerce dentro do poder de autodeterminação do Estado."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três linhas e pergunte de quem é o poder: do Estado ou de um ente dentro dele?",
+            "resposta": {},
+            "efeito": "As três linhas estão com a etiqueta vazia.",
+            "porque": "A aula separa o poder de autodeterminação do Estado da capacidade das entidades estatais internas."
+          },
+          {
+            "titulo": "O Estado",
+            "acao": "Etiquete a linha em que o poder só se limita pela determinação do próprio Estado.",
+            "resposta": {
+              "autodet": "soberania"
+            },
+            "efeito": "A etiqueta «Soberania» aparece na 1ª linha.",
+            "porque": "Autodeterminar-se sem limite externo é o que a aula chama de soberania."
+          },
+          {
+            "titulo": "Os entes",
+            "acao": "Etiquete a linha dos Estados-membros, do DF e dos Municípios.",
+            "resposta": {
+              "autodet": "soberania",
+              "compor": "autonomia"
+            },
+            "efeito": "A etiqueta «Autonomia» aparece na 2ª linha.",
+            "porque": "Compor governo e prover a Administração segundo o ordenamento vigente é capacidade de ente interno."
+          },
+          {
+            "titulo": "O que é próprio",
+            "acao": "Etiquete a linha de quem administra o que é seu dentro de um poder maior.",
+            "resposta": {
+              "autodet": "soberania",
+              "compor": "autonomia",
+              "proprio": "autonomia"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "Quem administra o que é próprio dentro do poder do Estado não se autodetermina sem limites."
+          }
+        ],
+        "resumo": "Soberania é o poder de autodeterminação do Estado. Autonomia é a capacidade das entidades internas de compor seu governo e prover sua Administração, segundo o ordenamento vigente."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "lados": [
+          {
+            "value": "soberania",
+            "label": "Soberania",
+            "curto": "Soberania",
+            "desc": "Poder de autodeterminação do Estado, que só encontra limites na determinação do próprio Estado."
+          },
+          {
+            "value": "autonomia",
+            "label": "Autonomia",
+            "curto": "Autonomia",
+            "desc": "Capacidade das entidades estatais internas de compor seu governo e prover sua Administração, segundo o ordenamento vigente."
+          }
+        ],
+        "caso": "Cinco anotações sobre a República de Arandu, país fictício formado por províncias e municípios. Em cada uma, veja se o poder descrito é o do Estado ou o de um ente interno. Países, cartas e sessões fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada anotação ao conceito que descreve o poder exercido.",
+        "itens": [
+          {
+            "id": "carta",
+            "label": "Arandu decide a própria Constituição sem depender da vontade de outro Estado.",
+            "expected": "soberania",
+            "cartao": "cp-e02-c06",
+            "why": "É o Estado determinando a si mesmo: poder de autodeterminação."
+          },
+          {
+            "id": "governador",
+            "label": "A província de Sete Lagos compõe seu governo conforme a Constituição de Arandu.",
+            "expected": "autonomia",
+            "cartao": "cp-e02-c07",
+            "why": "Uma entidade interna compõe o próprio governo, mas segundo o ordenamento do país."
+          },
+          {
+            "id": "limites",
+            "label": "Arandu só reconhece, para o seu poder, os limites que ele mesmo fixou.",
+            "expected": "soberania",
+            "cartao": "cp-e02-c06",
+            "why": "O poder que só encontra limites na determinação do próprio Estado é o de autodeterminação."
+          },
+          {
+            "id": "municipio",
+            "label": "O município de Pedra Alta organiza sua Administração dentro das leis do país.",
+            "expected": "autonomia",
+            "cartao": "cp-e02-c07",
+            "why": "Prover a própria Administração segundo o ordenamento vigente é capacidade de ente interno."
+          },
+          {
+            "id": "servicos",
+            "label": "Sete Lagos cuida do que é seu, sem poder contrariar o ordenamento de Arandu.",
+            "expected": "autonomia",
+            "cartao": "cp-e02-c07",
+            "why": "Administra o que é próprio, dentro do poder maior do Estado: não se autodetermina sem limites."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a02-r2",
+      "title": "Forma de Estado: unitário e federado",
+      "objetivo": "Reconhecer, pela distribuição do poder no território, se a descrição é de Estado unitário, de Estado federado ou de Confederação.",
+      "exemplo": {
+        "caso": "Cinco traços com que a apostila distingue as formas de organização territorial do poder, incluindo a lição de Dalmo Dallari sobre o Estado Federal.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "unitario",
+              "label": "Estado unitário",
+              "curto": "Unitário",
+              "desc": "Poder político centralizado em um único governo nacional; as subdivisões têm autoridade delegada e são subordinadas a ele."
+            },
+            {
+              "value": "federacao",
+              "label": "Estado federado",
+              "curto": "Federação",
+              "desc": "Unidades autônomas sob uma soberania una e indivisível; a base jurídica é a Constituição e não há direito de secessão."
+            },
+            {
+              "value": "confed",
+              "label": "Confederação",
+              "curto": "Confederação",
+              "desc": "Estados que se unem e mantêm cada um a sua soberania; o governo comum não tem poder de império."
+            }
+          ],
+          "itens": [
+            {
+              "id": "central",
+              "label": "Poder político centralizado em um único governo nacional.",
+              "expected": "unitario",
+              "cartao": "cp-e02-c08",
+              "why": "É a definição da aula para o Estado unitário."
+            },
+            {
+              "id": "delegada",
+              "label": "Subdivisões com autoridade delegada pelo governo central e subordinadas a ele.",
+              "expected": "unitario",
+              "cartao": "cp-e02-c09",
+              "why": "As subdivisões existem, mas sua autoridade vem de delegação e fica subordinada ao centro."
+            },
+            {
+              "id": "auto",
+              "label": "Unidades com auto-organização, autoadministração e autolegislação.",
+              "expected": "federacao",
+              "cartao": "cp-e02-c12",
+              "why": "São as três capacidades das unidades autônomas do Estado federado."
+            },
+            {
+              "id": "dallari",
+              "label": "Base jurídica na Constituição, e não em tratado; não existe direito de secessão.",
+              "expected": "federacao",
+              "cartao": [
+                "cp-e02-c16",
+                "cp-e02-c17"
+              ],
+              "why": "Para Dallari, o Estado Federal se funda na Constituição e não admite secessão, ao contrário da Confederação."
+            },
+            {
+              "id": "imperio",
+              "label": "Governo comum sem poder de império: não exerce soberania sobre o território.",
+              "expected": "confed",
+              "cartao": "cp-e02-c14",
+              "why": "Na Confederação, cada estado mantém a sua soberania."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia os cinco traços e pergunte onde está o poder: num centro, repartido, ou nos membros?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "Forma de Estado descreve como o poder se organiza no território."
+          },
+          {
+            "titulo": "Um só centro",
+            "acao": "Etiquete as duas linhas em que tudo parte de um governo nacional.",
+            "resposta": {
+              "central": "unitario",
+              "delegada": "unitario"
+            },
+            "efeito": "A etiqueta «Unitário» aparece nas duas primeiras linhas.",
+            "porque": "Poder centralizado e subdivisões com autoridade apenas delegada são as marcas do Estado unitário."
+          },
+          {
+            "titulo": "Unidades autônomas",
+            "acao": "Etiquete as linhas das três capacidades e da lição de Dallari.",
+            "resposta": {
+              "central": "unitario",
+              "delegada": "unitario",
+              "auto": "federacao",
+              "dallari": "federacao"
+            },
+            "efeito": "A etiqueta «Federação» aparece em duas linhas.",
+            "porque": "As unidades têm autonomia, mas a soberania é do Estado Federal: Constituição como base e nenhuma secessão."
+          },
+          {
+            "titulo": "Membros soberanos",
+            "acao": "Etiquete a linha do governo comum sem poder de império.",
+            "resposta": {
+              "central": "unitario",
+              "delegada": "unitario",
+              "auto": "federacao",
+              "dallari": "federacao",
+              "imperio": "confed"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Sem poder de império, o governo confederado não exerce soberania: ela continua com cada estado."
+          }
+        ],
+        "resumo": "No Estado unitário, o centro delega. No federado, unidades autônomas vivem sob soberania una, com base na Constituição e sem secessão. Na Confederação, cada membro mantém a soberania."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "unitario",
+            "label": "Estado unitário",
+            "curto": "Unitário",
+            "desc": "Poder político centralizado em um único governo nacional; as subdivisões têm autoridade delegada e são subordinadas a ele."
+          },
+          {
+            "value": "federacao",
+            "label": "Estado federado",
+            "curto": "Federação",
+            "desc": "Unidades autônomas sob uma soberania una e indivisível; a base jurídica é a Constituição e não há direito de secessão."
+          },
+          {
+            "value": "confed",
+            "label": "Confederação",
+            "curto": "Confederação",
+            "desc": "Estados que se unem e mantêm cada um a sua soberania; o governo comum não tem poder de império."
+          }
+        ],
+        "caso": "Seis verbetes de um atlas político fictício. Classifique cada país ou liga pela forma como o poder se distribui no território. Países, cartas e sessões fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque num verbete e depois na etiqueta.",
+        "itens": [
+          {
+            "id": "valdaria",
+            "label": "Em Valdária, as regiões só exercem as tarefas que a capital lhes delega.",
+            "expected": "unitario",
+            "cartao": "cp-e02-c09",
+            "why": "A autoridade das subdivisões vem de delegação do governo central, a quem ficam subordinadas."
+          },
+          {
+            "id": "norlandia",
+            "label": "Em Norlândia, cada província tem constituição e leis próprias; defesa e moeda cabem ao governo central.",
+            "expected": "federacao",
+            "cartao": [
+              "cp-e02-c12",
+              "cp-e02-c13"
+            ],
+            "why": "As unidades se auto-organizam e legislam; o governo central fica com as questões de âmbito nacional."
+          },
+          {
+            "id": "ostra",
+            "label": "A Liga de Ostra nasceu de um tratado, e cada membro pode retirar-se quando quiser.",
+            "expected": "confed",
+            "cartao": [
+              "cp-e02-c16",
+              "cp-e02-c17"
+            ],
+            "why": "Tratado como base e direito de secessão são o oposto do que Dallari aponta no Estado Federal."
+          },
+          {
+            "id": "tarsis",
+            "label": "Em Tarsis, um só governo nacional concentra todo o poder político.",
+            "expected": "unitario",
+            "cartao": "cp-e02-c08",
+            "why": "Poder político centralizado em um único governo nacional."
+          },
+          {
+            "id": "merua",
+            "label": "Em Meruá, as províncias se autogovernam, mas a soberania é una e nenhuma pode separar-se.",
+            "expected": "federacao",
+            "cartao": [
+              "cp-e02-c15",
+              "cp-e02-c17"
+            ],
+            "why": "A fórmula federalista cria soberania una e indivisível, sem direito de secessão para as unidades."
+          },
+          {
+            "id": "brumal",
+            "label": "O conselho comum da Aliança de Brumal não tem poder de império sobre os territórios dos membros.",
+            "expected": "confed",
+            "cartao": "cp-e02-c14",
+            "why": "Sem poder de império, o governo comum não exerce soberania: ela permanece com cada membro."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a02-r3",
+      "title": "Forma de governo: monarquia e república",
+      "objetivo": "Decidir, por quem tem a autoridade e como chegou a ela, se a forma de governo é monarquia ou república.",
+      "exemplo": {
+        "caso": "Cinco traços com que a apostila separa as duas formas de governo da sistematização de Pedro Lenza. A palavra-chave do assunto é «autoridade».",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "monarquia",
+              "label": "Monarquia",
+              "curto": "Monarquia",
+              "desc": "Chefe de Estado que geralmente detém o poder por hereditariedade; a legitimidade vem da história, da linhagem ou da tradição."
+            },
+            {
+              "value": "republica",
+              "label": "República",
+              "curto": "República",
+              "desc": "Poder não hereditário, baseado na representação e na soberania popular, com participação dos cidadãos na escolha dos líderes."
+            }
+          ],
+          "itens": [
+            {
+              "id": "heranca",
+              "label": "O chefe de Estado geralmente detém o poder por hereditariedade.",
+              "expected": "monarquia",
+              "cartao": "cp-e02-c27",
+              "why": "A autoridade é transmitida por herança, com legitimidade na história, na linhagem ou na tradição."
+            },
+            {
+              "id": "reina",
+              "label": "«O rei reina, mas não governa»: o governo é realizado pelo parlamento.",
+              "expected": "monarquia",
+              "cartao": "cp-e02-c28",
+              "why": "É a situação das monarquias constitucionais modernas: a chefia de Estado continua hereditária."
+            },
+            {
+              "id": "representa",
+              "label": "Sistema político baseado na representação e na soberania popular.",
+              "expected": "republica",
+              "cartao": "cp-e02-c30",
+              "why": "São as bases da República Moderna: o governo é visto como órgão representativo da maioria."
+            },
+            {
+              "id": "rui",
+              "label": "Legislativo e Executivo devem derivar de eleição popular (Rui Barbosa).",
+              "expected": "republica",
+              "cartao": "cp-e02-c32",
+              "why": "Na definição de Rui Barbosa, os dois primeiros dos três poderes saem do voto popular."
+            },
+            {
+              "id": "democratico",
+              "label": "O poder é do tipo democrático: os cidadãos participam da escolha dos líderes.",
+              "expected": "republica",
+              "cartao": "cp-e02-c31",
+              "why": "A aula contrapõe o poder democrático da república ao poder autocrático da monarquia."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: como se chegou à autoridade?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "Forma de governo diz quem tem a autoridade legítima e como ela foi alcançada."
+          },
+          {
+            "titulo": "Herança",
+            "acao": "Etiquete a linha em que o poder vem por hereditariedade.",
+            "resposta": {
+              "heranca": "monarquia"
+            },
+            "efeito": "A etiqueta «Monarquia» aparece na 1ª linha.",
+            "porque": "Poder herdado, legitimado pela tradição, é o traço central da monarquia."
+          },
+          {
+            "titulo": "Rei que não governa",
+            "acao": "Etiquete a linha em que o parlamento realiza o governo.",
+            "resposta": {
+              "heranca": "monarquia",
+              "reina": "monarquia"
+            },
+            "efeito": "A etiqueta «Monarquia» aparece também na 2ª linha.",
+            "porque": "Quem governa mudou, mas a chefia de Estado segue hereditária: a forma de governo é a mesma."
+          },
+          {
+            "titulo": "Voto e representação",
+            "acao": "Etiquete as três linhas em que a autoridade vem dos cidadãos.",
+            "resposta": {
+              "heranca": "monarquia",
+              "reina": "monarquia",
+              "representa": "republica",
+              "rui": "republica",
+              "democratico": "republica"
+            },
+            "efeito": "A etiqueta «República» aparece nas três últimas linhas.",
+            "porque": "Representação, soberania popular e eleição dos poderes políticos definem a forma republicana."
+          }
+        ],
+        "resumo": "Na monarquia, o chefe de Estado geralmente herda o poder, ainda que o parlamento governe. Na república, o poder não é hereditário e se apoia na representação e na soberania popular."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "lados": [
+          {
+            "value": "monarquia",
+            "label": "Monarquia",
+            "curto": "Monarquia",
+            "desc": "Chefe de Estado que geralmente detém o poder por hereditariedade; a legitimidade vem da história, da linhagem ou da tradição."
+          },
+          {
+            "value": "republica",
+            "label": "República",
+            "curto": "República",
+            "desc": "Poder não hereditário, baseado na representação e na soberania popular, com participação dos cidadãos na escolha dos líderes."
+          }
+        ],
+        "caso": "Cinco notas de um guia de países fictícios. Em cada uma, observe como se chega à chefia do Estado e de onde vem a legitimidade. Países, cartas e sessões fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada nota à forma de governo que ela descreve.",
+        "itens": [
+          {
+            "id": "altamar",
+            "label": "Em Altamar, a chefia do Estado passa de mãe para filha há seis gerações.",
+            "expected": "monarquia",
+            "cartao": "cp-e02-c27",
+            "why": "A autoridade é transmitida por hereditariedade, dentro de uma linhagem."
+          },
+          {
+            "id": "corintia",
+            "label": "Em Coríntia, os cidadãos escolhem os líderes, e nenhum cargo se transmite por herança.",
+            "expected": "republica",
+            "cartao": [
+              "cp-e02-c30",
+              "cp-e02-c31"
+            ],
+            "why": "Participação dos cidadãos na escolha e poder não hereditário: bases da soberania popular."
+          },
+          {
+            "id": "belmonte",
+            "label": "Em Belmonte, a dinastia ocupa o trono por tradição, mas quem dirige o governo é o parlamento.",
+            "expected": "monarquia",
+            "cartao": [
+              "cp-e02-c27",
+              "cp-e02-c28"
+            ],
+            "why": "O parlamento governa, como nas constitucionais modernas, mas a chefia de Estado segue na dinastia."
+          },
+          {
+            "id": "saronia",
+            "label": "Em Sarônia, o governo é tido como órgão representativo da maioria do povo.",
+            "expected": "republica",
+            "cartao": "cp-e02-c30",
+            "why": "Representação e soberania popular são as bases do sistema político republicano moderno."
+          },
+          {
+            "id": "itapua",
+            "label": "Em Itapuã do Norte, os membros do Legislativo e o chefe do Executivo saem das urnas.",
+            "expected": "republica",
+            "cartao": "cp-e02-c32",
+            "why": "É a forma descrita por Rui Barbosa: os dois primeiros poderes derivam de eleição popular."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a02-r4",
+      "title": "Sistema de governo: divisão e relação entre poderes",
+      "objetivo": "Reconhecer, pela relação entre Executivo e Legislativo, se o sistema é parlamentarista, presidencialista ou semipresidencialista.",
+      "exemplo": {
+        "caso": "Cinco traços da apostila sobre os sistemas de governo, cuja noção-chave é «divisão e relação entre poderes».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "parl",
+              "label": "Parlamentarismo",
+              "curto": "Parlament.",
+              "desc": "O Executivo emerge do Parlamento e depende de sua confiança; o Chefe de Estado tem papel representativo e o Primeiro Ministro governa."
+            },
+            {
+              "value": "pres",
+              "label": "Presidencialismo",
+              "curto": "Presidenc.",
+              "desc": "O Presidente, eleito diretamente pelo povo, acumula as chefias de Estado e de Governo, com mandato de prazo determinado."
+            },
+            {
+              "value": "semi",
+              "label": "Semipresidencialismo",
+              "curto": "Semipresid.",
+              "desc": "Sistema dualista: coexistem um Presidente eleito pelo povo e um Primeiro-Ministro que depende da confiança do Parlamento."
+            }
+          ],
+          "itens": [
+            {
+              "id": "emerge",
+              "label": "O Executivo emerge do Parlamento e é responsável perante ele.",
+              "expected": "parl",
+              "cartao": "cp-e02-c38",
+              "why": "O governo nasce do Parlamento e depende da confiança dele."
+            },
+            {
+              "id": "desconf",
+              "label": "A perda da maioria ou um voto de desconfiança pode demitir o Primeiro Ministro.",
+              "expected": "parl",
+              "cartao": "cp-e02-c42",
+              "why": "O Primeiro Ministro não tem mandato de prazo determinado: fica enquanto tiver a confiança parlamentar."
+            },
+            {
+              "id": "acumula",
+              "label": "O Presidente da República é tanto Chefe de Estado quanto Chefe de Governo.",
+              "expected": "pres",
+              "cartao": "cp-e02-c45",
+              "why": "A mesma pessoa acumula as duas funções, em chefia de governo unipessoal."
+            },
+            {
+              "id": "prazo",
+              "label": "Mandato de prazo determinado; sem crime, o Presidente não pode ser destituído.",
+              "expected": "pres",
+              "cartao": [
+                "cp-e02-c48",
+                "cp-e02-c51"
+              ],
+              "why": "O prazo fixo evita a monarquia eletiva, e a perda de apoio político não basta para a destituição."
+            },
+            {
+              "id": "dois",
+              "label": "Coexistem um Presidente eleito diretamente pelo povo e um Primeiro-Ministro.",
+              "expected": "semi",
+              "cartao": [
+                "cp-e02-c53",
+                "cp-e02-c54"
+              ],
+              "why": "São dois centros de poder político: Bonavides fala em sistema de governo dualista."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia os cinco traços e pergunte: de quem o Executivo depende para existir e para continuar?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "Sistema de governo trata de como o poder se divide e de como seus detentores se relacionam."
+          },
+          {
+            "titulo": "Confiança",
+            "acao": "Etiquete as duas linhas em que o governo depende do Parlamento.",
+            "resposta": {
+              "emerge": "parl",
+              "desconf": "parl"
+            },
+            "efeito": "A etiqueta «Parlament.» aparece nas duas primeiras linhas.",
+            "porque": "Executivo que emerge do Parlamento e cai com o voto de desconfiança é a marca do parlamentarismo."
+          },
+          {
+            "titulo": "Chefia acumulada",
+            "acao": "Etiquete as linhas do acúmulo de chefias e do mandato de prazo determinado.",
+            "resposta": {
+              "emerge": "parl",
+              "desconf": "parl",
+              "acumula": "pres",
+              "prazo": "pres"
+            },
+            "efeito": "A etiqueta «Presidenc.» aparece em duas linhas.",
+            "porque": "O Presidente tem legitimidade popular direta e mandato fixo: só sai por crime, não por falta de apoio."
+          },
+          {
+            "titulo": "Dois centros",
+            "acao": "Etiquete a linha em que duas autoridades dividem o Executivo.",
+            "resposta": {
+              "emerge": "parl",
+              "desconf": "parl",
+              "acumula": "pres",
+              "prazo": "pres",
+              "dois": "semi"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Presidente eleito pelo povo ao lado de um Primeiro-Ministro: sistema misto, dualista."
+          }
+        ],
+        "resumo": "No parlamentarismo, o governo depende da confiança do Parlamento. No presidencialismo, o Presidente acumula as chefias, com mandato fixo. No semipresidencialismo, Presidente eleito e Primeiro-Ministro coexistem."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "parl",
+            "label": "Parlamentarismo",
+            "curto": "Parlament.",
+            "desc": "O Executivo emerge do Parlamento e depende de sua confiança; o Chefe de Estado tem papel representativo e o Primeiro Ministro governa."
+          },
+          {
+            "value": "pres",
+            "label": "Presidencialismo",
+            "curto": "Presidenc.",
+            "desc": "O Presidente, eleito diretamente pelo povo, acumula as chefias de Estado e de Governo, com mandato de prazo determinado."
+          },
+          {
+            "value": "semi",
+            "label": "Semipresidencialismo",
+            "curto": "Semipresid.",
+            "desc": "Sistema dualista: coexistem um Presidente eleito pelo povo e um Primeiro-Ministro que depende da confiança do Parlamento."
+          }
+        ],
+        "caso": "Seis notícias de países fictícios. Identifique, pela relação entre o Executivo e o Legislativo, o sistema de governo de cada um. Países, cartas e sessões fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque numa notícia e depois na etiqueta.",
+        "itens": [
+          {
+            "id": "lorena",
+            "label": "Em Lorena, a chefe de governo deixou o cargo depois que a maioria dos deputados lhe retirou a confiança.",
+            "expected": "parl",
+            "cartao": [
+              "cp-e02-c42",
+              "cp-e02-c43"
+            ],
+            "why": "A retirada da confiança da maioria derruba o governo, que não tem mandato de prazo determinado."
+          },
+          {
+            "id": "caure",
+            "label": "Em Cauré, o chefe de Estado eleito pelo povo divide o Executivo com um premiê que responde à Câmara.",
+            "expected": "semi",
+            "cartao": [
+              "cp-e02-c53",
+              "cp-e02-c54"
+            ],
+            "why": "Há dois centros de poder: um eleito diretamente e outro dependente da confiança do Legislativo."
+          },
+          {
+            "id": "palmares",
+            "label": "Em Palmares do Sul, a mesma pessoa representa o Estado e dirige o governo, por prazo fixo.",
+            "expected": "pres",
+            "cartao": [
+              "cp-e02-c45",
+              "cp-e02-c48"
+            ],
+            "why": "Acúmulo das duas chefias e mandato de prazo determinado."
+          },
+          {
+            "id": "tunapolis",
+            "label": "Em Tunápolis, o rei só representa o Estado; o poder executivo é exercido pelo premiê.",
+            "expected": "parl",
+            "cartao": [
+              "cp-e02-c40",
+              "cp-e02-c41"
+            ],
+            "why": "Chefe de Estado com papel representativo e Chefe de Governo como figura central do Executivo."
+          },
+          {
+            "id": "jaciara",
+            "label": "Em Jaciara, o governante impopular segue no cargo: sem crime, o Congresso não pode destituí-lo.",
+            "expected": "pres",
+            "cartao": "cp-e02-c51",
+            "why": "Perda de apoio ou impopularidade não bastam; a destituição exige crime."
+          },
+          {
+            "id": "ribeira",
+            "label": "Em Ribeira, a premiê levou à dissolução da Câmara, na expectativa de ampliar sua maioria nas urnas.",
+            "expected": "parl",
+            "cartao": "cp-e02-c44",
+            "why": "A dissolução do parlamento pode ocorrer quando o chefe de governo crê que eleições gerais ampliarão sua maioria."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a02-r5",
+      "title": "Controle entre poderes e crises de governo",
+      "objetivo": "Pôr em ordem o caminho de uma crise de governo no parlamentarismo, da perda da confiança ao novo Gabinete.",
+      "exemplo": {
+        "caso": "A apostila sobre as crises no parlamentarismo: «geralmente são enfrentadas com a dissolução do Gabinete», ao retirar-se o voto de confiança do Primeiro Ministro, e «um novo Gabinete é nomeado por meio de negociações no Legislativo».",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "confianca",
+              "label": "O voto de confiança é retirado do Primeiro Ministro.",
+              "cartao": "cp-e02-c69",
+              "why": "É o que abre a crise de governo: o Gabinete perde a sustentação do Legislativo."
+            },
+            {
+              "id": "dissolve",
+              "label": "O Gabinete é dissolvido.",
+              "cartao": [
+                "cp-e02-c69",
+                "cp-e02-c71"
+              ],
+              "why": "A dissolução é a forma como a crise é geralmente enfrentada, e é medida de último recurso: vem depois da perda da confiança."
+            },
+            {
+              "id": "novo",
+              "label": "Um novo Gabinete é nomeado por meio de negociações no Legislativo.",
+              "cartao": "cp-e02-c70",
+              "why": "Só depois de dissolvido o Gabinete anterior se negocia e se nomeia o seguinte."
+            }
+          ],
+          "ordemCorreta": [
+            "confianca",
+            "dissolve",
+            "novo"
+          ],
+          "ordemInicial": [
+            "novo",
+            "confianca",
+            "dissolve"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as três linhas como estão na folha.",
+            "resposta": [
+              "novo",
+              "confianca",
+              "dissolve"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "Não se nomeia novo Gabinete antes de o anterior cair, nem ele cai antes de perder a confiança."
+          },
+          {
+            "titulo": "Confiança",
+            "acao": "Suba a retirada do voto de confiança para a 1ª posição.",
+            "resposta": [
+              "confianca",
+              "novo",
+              "dissolve"
+            ],
+            "efeito": "A 1ª linha ganha ✓.",
+            "porque": "A crise começa quando o Legislativo retira a confiança do Primeiro Ministro."
+          },
+          {
+            "titulo": "Queda e sucessão",
+            "acao": "Ponha a dissolução do Gabinete antes da nomeação do novo.",
+            "resposta": [
+              "confianca",
+              "dissolve",
+              "novo"
+            ],
+            "efeito": "As três linhas ganham ✓.",
+            "porque": "A dissolução é medida de último recurso; depois dela, o novo Gabinete sai de negociações no Legislativo."
+          }
+        ],
+        "resumo": "No parlamentarismo, a crise se resolve trocando o governo: retira-se a confiança, dissolve-se o Gabinete e nomeia-se outro por negociações no Legislativo."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco frases embaralhadas do diário de sessões da Assembleia de Montreal do Sul, país fictício de governo parlamentar e muitos partidos. Reconstitua a crise. Países, cartas e sessões fictícios do treino, sem valor de regra.",
+        "etapas": [
+          {
+            "id": "racha",
+            "label": "A coalizão de três partidos se desfez, e o governo perdeu a maioria na Assembleia.",
+            "cartao": "cp-e02-c73",
+            "why": "Em parlamento multipartidário, é a coalizão que sustenta o governo; sem ela, começa a crise."
+          },
+          {
+            "id": "retira",
+            "label": "A Assembleia retirou o voto de confiança do premiê Aldo Reis.",
+            "cartao": "cp-e02-c69",
+            "why": "Perdida a sustentação, a Assembleia retira a confiança; só então se fala em dissolver o Gabinete."
+          },
+          {
+            "id": "cai",
+            "label": "O Gabinete de Aldo Reis foi dissolvido.",
+            "cartao": [
+              "cp-e02-c69",
+              "cp-e02-c71"
+            ],
+            "why": "A dissolução responde à retirada da confiança e, como último recurso, não a antecede."
+          },
+          {
+            "id": "negocia",
+            "label": "Os partidos negociaram na Assembleia um nome de amplo consenso para a chefia.",
+            "cartao": [
+              "cp-e02-c70",
+              "cp-e02-c73"
+            ],
+            "why": "O novo Gabinete nasce de negociações no Legislativo, que deve chegar a amplo consenso sobre a chefia."
+          },
+          {
+            "id": "posse",
+            "label": "O novo Gabinete foi nomeado e assumiu o governo.",
+            "cartao": "cp-e02-c70",
+            "why": "A nomeação é o desfecho: resulta das negociações feitas no Legislativo."
+          }
+        ],
+        "ordemCorreta": [
+          "racha",
+          "retira",
+          "cai",
+          "negocia",
+          "posse"
+        ],
+        "ordemInicial": [
+          "cai",
+          "posse",
+          "racha",
+          "negocia",
+          "retira"
+        ],
+        "instrucao": "Mova as frases até que o diário conte a crise na ordem em que ela se desenrola."
+      }
+    },
+    {
+      "nodeId": "est-a03-r1",
+      "title": "Sistema político: forma, sistema e regime",
+      "objetivo": "Decidir a que camada do sistema político pertence cada característica: forma de Estado, forma de governo, sistema de governo ou regime político.",
+      "exemplo": {
+        "caso": "As quatro camadas do sistema político, com a resposta que a apostila dá para o Brasil em três delas: «Forma de Governo: República», «Sistema de Governo: Presidencialista», «Regime Político: Democrático».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "festado",
+              "label": "Forma de Estado",
+              "curto": "F. de Estado",
+              "desc": "Como o poder é distribuído geograficamente: organização territorial, com centralização ou descentralização."
+            },
+            {
+              "value": "fgoverno",
+              "label": "Forma de governo",
+              "curto": "F. de governo",
+              "desc": "Quem detém a autoridade, qual a sua legitimidade e como ela é transmitida. Palavra-chave: autoridade."
+            },
+            {
+              "value": "sgoverno",
+              "label": "Sistema de governo",
+              "curto": "Sist. governo",
+              "desc": "Como o poder está dividido e como seus detentores se relacionam. Noção-chave: divisão e relação entre poderes."
+            },
+            {
+              "value": "regime",
+              "label": "Regime político",
+              "curto": "Regime",
+              "desc": "A forma da distinção entre governantes e governados (Duverger): as regras do exercício do poder, como no regime democrático."
+            }
+          ],
+          "itens": [
+            {
+              "id": "geo",
+              "label": "Unitário ou federado: como o poder é distribuído geograficamente.",
+              "expected": "festado",
+              "cartao": [
+                "cp-e03-c01",
+                "cp-e03-c05"
+              ],
+              "why": "A camada que descreve a distribuição geográfica do poder tem como formas mais comuns o Estado Unitário e o Federado."
+            },
+            {
+              "id": "rep",
+              "label": "República: quem detém a autoridade e como ela é transmitida.",
+              "expected": "fgoverno",
+              "cartao": [
+                "cp-e03-c02",
+                "cp-e03-c06"
+              ],
+              "why": "A palavra-chave aqui é autoridade; no Brasil, a resposta é República."
+            },
+            {
+              "id": "pres",
+              "label": "Presidencialista: como o poder se divide e como seus detentores se relacionam.",
+              "expected": "sgoverno",
+              "cartao": [
+                "cp-e03-c03",
+                "cp-e03-c07"
+              ],
+              "why": "A noção-chave é divisão e relação entre poderes; no Brasil, o sistema é presidencialista."
+            },
+            {
+              "id": "dem",
+              "label": "Democrático: a forma que assume a distinção entre governantes e governados.",
+              "expected": "regime",
+              "cartao": [
+                "cp-e03-c04",
+                "cp-e03-c08"
+              ],
+              "why": "É a definição de Duverger; no Brasil, o regime é democrático."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas: cada uma responde a uma pergunta diferente sobre o poder.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "O erro típico é misturar as camadas; cada uma tem a sua palavra-chave."
+          },
+          {
+            "titulo": "Território",
+            "acao": "Etiquete a linha que fala da distribuição geográfica do poder.",
+            "resposta": {
+              "geo": "festado"
+            },
+            "efeito": "A etiqueta «F. de Estado» aparece na 1ª linha.",
+            "porque": "Organização espacial e territorial do poder é assunto da forma de Estado."
+          },
+          {
+            "titulo": "Autoridade e poderes",
+            "acao": "Etiquete a linha da autoridade e a linha da relação entre os poderes.",
+            "resposta": {
+              "geo": "festado",
+              "rep": "fgoverno",
+              "pres": "sgoverno"
+            },
+            "efeito": "Aparecem «F. de governo» e «Sist. governo».",
+            "porque": "Quem detém a autoridade é forma de governo; como os poderes se dividem e se relacionam é sistema de governo."
+          },
+          {
+            "titulo": "Governantes e governados",
+            "acao": "Etiquete a linha da distinção de Duverger.",
+            "resposta": {
+              "geo": "festado",
+              "rep": "fgoverno",
+              "pres": "sgoverno",
+              "dem": "regime"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Democrático ou autoritário é resposta de regime político, não de sistema de governo."
+          }
+        ],
+        "resumo": "Forma de Estado: território. Forma de governo: autoridade. Sistema de governo: divisão e relação entre poderes. Regime político: distinção entre governantes e governados."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "festado",
+            "label": "Forma de Estado",
+            "curto": "F. de Estado",
+            "desc": "Como o poder é distribuído geograficamente: organização territorial, com centralização ou descentralização."
+          },
+          {
+            "value": "fgoverno",
+            "label": "Forma de governo",
+            "curto": "F. de governo",
+            "desc": "Quem detém a autoridade, qual a sua legitimidade e como ela é transmitida. Palavra-chave: autoridade."
+          },
+          {
+            "value": "sgoverno",
+            "label": "Sistema de governo",
+            "curto": "Sist. governo",
+            "desc": "Como o poder está dividido e como seus detentores se relacionam. Noção-chave: divisão e relação entre poderes."
+          },
+          {
+            "value": "regime",
+            "label": "Regime político",
+            "curto": "Regime",
+            "desc": "A forma da distinção entre governantes e governados (Duverger): as regras do exercício do poder, como no regime democrático."
+          }
+        ],
+        "caso": "Seis trechos de um parecer fictício sobre a reforma constitucional do país de Guaraci. Diga em que camada do sistema político cada mudança mexe. Países, cartas e sessões fictícios do treino, sem valor de regra.",
+        "instrucao": "Pergunte a cada trecho: trata de território, de autoridade, da relação entre poderes ou das regras entre governantes e governados?",
+        "itens": [
+          {
+            "id": "provincias",
+            "label": "A reforma reparte o poder entre a capital e doze províncias com governo próprio.",
+            "expected": "festado",
+            "cartao": [
+              "cp-e03-c01",
+              "cp-e03-c05"
+            ],
+            "why": "Trata da distribuição geográfica do poder, com descentralização."
+          },
+          {
+            "id": "herdada",
+            "label": "A chefia do Estado deixa de ser herdada: a autoridade passa a vir do voto.",
+            "expected": "fgoverno",
+            "cartao": "cp-e03-c02",
+            "why": "Muda quem detém a autoridade, sua legitimidade e o modo de transmiti-la."
+          },
+          {
+            "id": "confianca",
+            "label": "O chefe do Executivo deixa de depender da confiança dos deputados para ficar no cargo.",
+            "expected": "sgoverno",
+            "cartao": "cp-e03-c03",
+            "why": "Muda a relação entre os detentores do poder, Executivo e Legislativo."
+          },
+          {
+            "id": "autoritario",
+            "label": "O exercício autoritário do poder cede lugar a um Estado Democrático de Direito.",
+            "expected": "regime",
+            "cartao": [
+              "cp-e03-c04",
+              "cp-e03-c08"
+            ],
+            "why": "Democrático ou autoritário diz respeito às regras do exercício do poder entre governantes e governados."
+          },
+          {
+            "id": "capital",
+            "label": "Decisões hoje tomadas nas províncias passam a concentrar-se na capital.",
+            "expected": "festado",
+            "cartao": "cp-e03-c01",
+            "why": "Centralizar ou descentralizar no território é matéria da distribuição geográfica do poder."
+          },
+          {
+            "id": "funcoes",
+            "label": "O texto redistribui competências entre Executivo, Legislativo e Judiciário.",
+            "expected": "sgoverno",
+            "cartao": "cp-e03-c03",
+            "why": "Como o poder está dividido entre seus detentores é a noção-chave desta camada."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a03-r4",
+      "title": "Presidencialismo: noções gerais",
+      "objetivo": "Julgar se cada afirmação sobre o Presidente, o mandato, os ministros e o veto confere com o presidencialismo descrito na aula.",
+      "exemplo": {
+        "caso": "Cinco afirmações sobre o presidencialismo: três reproduzem a apostila (Azambuja, chefia unipessoal, ministros) e duas são os enganos que ela mesma aponta (permanência no cargo e veto).",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "compat",
+              "label": "Compatível com o presidencialismo",
+              "curto": "Compatível",
+              "desc": "Confere com o modelo da aula: Presidente chefe de Estado e de governo, eleito diretamente, mandato fixo, veto que o Legislativo pode derrubar."
+            },
+            {
+              "value": "incomp",
+              "label": "Incompatível com o presidencialismo",
+              "curto": "Incompatível",
+              "desc": "Contraria o modelo: faz o Presidente depender de confiança parlamentar, torna o veto absoluto ou tira dele a condução do governo."
+            }
+          ],
+          "itens": [
+            {
+              "id": "unipessoal",
+              "label": "O Presidente é Chefe de Estado e Chefe de Governo, em chefia de governo unipessoal.",
+              "expected": "compat",
+              "cartao": [
+                "cp-e03-c35",
+                "cp-e03-c36"
+              ],
+              "why": "O Presidente acumula as duas chefias, e a de governo cabe só a ele."
+            },
+            {
+              "id": "maioria",
+              "label": "O Presidente depende de maioria parlamentar para permanecer no cargo.",
+              "expected": "incomp",
+              "cartao": [
+                "cp-e03-c38",
+                "cp-e03-c34"
+              ],
+              "why": "O mandato é fixo: ele só deixa o cargo antes do fim por impeachment, em circunstâncias graves."
+            },
+            {
+              "id": "azambuja",
+              "label": "A separação entre os poderes não é oposição, mas ausência de subordinação.",
+              "expected": "compat",
+              "cartao": "cp-e03-c31",
+              "why": "É a lição de Darcy Azambuja: os poderes são independentes e colaboram."
+            },
+            {
+              "id": "absoluto",
+              "label": "O veto presidencial é absoluto: o Legislativo não pode derrubá-lo.",
+              "expected": "incomp",
+              "cartao": "cp-e03-c33",
+              "why": "O veto nega total ou parcialmente as leis, mas o Legislativo tem o poder de derrubá-lo."
+            },
+            {
+              "id": "ministros",
+              "label": "Os ministros devem seguir a política do Presidente, não a sua ou a do seu partido.",
+              "expected": "compat",
+              "cartao": "cp-e03-c39",
+              "why": "No presidencialismo, a política do governo é a do Presidente."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco afirmações e compare cada uma com os traços do presidencialismo.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "Chefias acumuladas, eleição direta, mandato fixo, ministros do Presidente e veto relativo formam o modelo."
+          },
+          {
+            "titulo": "Chefia e separação",
+            "acao": "Etiquete a linha da chefia unipessoal e a linha de Azambuja.",
+            "resposta": {
+              "unipessoal": "compat",
+              "azambuja": "compat"
+            },
+            "efeito": "A etiqueta «Compatível» aparece em duas linhas.",
+            "porque": "O Presidente acumula as chefias, e os poderes são independentes sem serem opostos."
+          },
+          {
+            "titulo": "Permanência",
+            "acao": "Etiquete a linha que faz o Presidente depender de maioria parlamentar.",
+            "resposta": {
+              "unipessoal": "compat",
+              "azambuja": "compat",
+              "maioria": "incomp"
+            },
+            "efeito": "A etiqueta «Incompatível» aparece na 2ª linha.",
+            "porque": "Depender de confiança parlamentar é traço do parlamentarismo; aqui o mandato é fixo."
+          },
+          {
+            "titulo": "Veto e ministros",
+            "acao": "Etiquete as duas linhas restantes.",
+            "resposta": {
+              "unipessoal": "compat",
+              "azambuja": "compat",
+              "maioria": "incomp",
+              "absoluto": "incomp",
+              "ministros": "compat"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "O veto evita a ditadura legislativa, mas pode ser derrubado; os ministros seguem a política do Presidente."
+          }
+        ],
+        "resumo": "No presidencialismo, o Presidente acumula as chefias, deriva seus poderes da Nação e tem mandato fixo, salvo impeachment. O veto é relativo, e os ministros seguem a política presidencial."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "lados": [
+          {
+            "value": "compat",
+            "label": "Compatível com o presidencialismo",
+            "curto": "Compatível",
+            "desc": "Confere com o modelo da aula: Presidente chefe de Estado e de governo, eleito diretamente, mandato fixo, veto que o Legislativo pode derrubar."
+          },
+          {
+            "value": "incomp",
+            "label": "Incompatível com o presidencialismo",
+            "curto": "Incompatível",
+            "desc": "Contraria o modelo: faz o Presidente depender de confiança parlamentar, torna o veto absoluto ou tira dele a condução do governo."
+          }
+        ],
+        "caso": "Seis artigos do anteprojeto de Constituição da República de Ibiá, país fictício que declara adotar o presidencialismo. Confira se cada artigo cabe no sistema anunciado. Países, cartas e sessões fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada artigo ao lado certo, conforme ele respeite ou contrarie o presidencialismo.",
+        "itens": [
+          {
+            "id": "art10",
+            "label": "Art. 10. O Presidente representa o Estado e dirige, sozinho, a administração.",
+            "expected": "compat",
+            "cartao": [
+              "cp-e03-c35",
+              "cp-e03-c36"
+            ],
+            "why": "Chefia de Estado (representação) e chefia de governo (direção da administração), esta unipessoal."
+          },
+          {
+            "id": "art12",
+            "label": "Art. 12. O Presidente é escolhido pelos deputados, entre os líderes do partido mais votado.",
+            "expected": "incomp",
+            "cartao": [
+              "cp-e03-c32",
+              "cp-e03-c37"
+            ],
+            "why": "O Presidente deriva seus poderes diretamente da Nação, e o voto recai na figura do candidato, não no partido."
+          },
+          {
+            "id": "art15",
+            "label": "Art. 15. O mandato dura cinco anos e só se interrompe por impeachment, em circunstâncias graves.",
+            "expected": "compat",
+            "cartao": "cp-e03-c38",
+            "why": "Mandato fixo, com saída antecipada apenas por impeachment."
+          },
+          {
+            "id": "art18",
+            "label": "Art. 18. A Câmara pode demitir o Presidente sempre que lhe retirar a confiança.",
+            "expected": "incomp",
+            "cartao": [
+              "cp-e03-c38",
+              "cp-e03-c34"
+            ],
+            "why": "Cada ramo é independente, e o Presidente não deixa o cargo por perda de confiança parlamentar."
+          },
+          {
+            "id": "art21",
+            "label": "Art. 21. A lei vetada pelo Presidente volta ao Legislativo, que pode derrubar o veto.",
+            "expected": "compat",
+            "cartao": [
+              "cp-e03-c33",
+              "cp-e03-c41"
+            ],
+            "why": "O veto evita a ditadura legislativa, mas não é absoluto: o Legislativo pode derrubá-lo."
+          },
+          {
+            "id": "art24",
+            "label": "Art. 24. Cada ministro executa o programa do seu partido, ainda que contrarie o Presidente.",
+            "expected": "incomp",
+            "cartao": "cp-e03-c39",
+            "why": "Os ministros devem seguir a política do Presidente, não a sua nem a do partido."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a03-r5",
+      "title": "Presidencialismo no Brasil: história e Constituições",
+      "objetivo": "Pôr na ordem do tempo os marcos do presidencialismo brasileiro e as Constituições que o moldaram.",
+      "exemplo": {
+        "caso": "Quatro marcos da trajetória contada pela apostila: «Seu início remonta à Proclamação da República em 1889»; a crise de 1961; o retorno «em 1963 após um plebiscito»; e a escolha «reafirmada pelo plebiscito de 1993».",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "procl",
+              "label": "Proclamação da República: início do presidencialismo no Brasil.",
+              "cartao": "cp-e03-c42",
+              "why": "É o ponto de partida: 1889."
+            },
+            {
+              "id": "janio",
+              "label": "Renúncia de Jânio Quadros e adoção do parlamentarismo.",
+              "cartao": "cp-e03-c45",
+              "why": "A crise de 1961 abriu a breve experiência parlamentarista, já na República presidencialista."
+            },
+            {
+              "id": "pleb63",
+              "label": "Plebiscito em que o eleitorado escolhe o retorno ao presidencialismo.",
+              "cartao": "cp-e03-c46",
+              "why": "O plebiscito de 1963 encerrou a experiência de 1961 a 1963; não se confunde com o de 1993."
+            },
+            {
+              "id": "pleb93",
+              "label": "Plebiscito que reafirma o presidencialismo após a Constituição de 1988.",
+              "cartao": "cp-e03-c43",
+              "why": "É o último marco: 1993, depois da CF/88."
+            }
+          ],
+          "ordemCorreta": [
+            "procl",
+            "janio",
+            "pleb63",
+            "pleb93"
+          ],
+          "ordemInicial": [
+            "pleb93",
+            "janio",
+            "procl",
+            "pleb63"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia os quatro marcos como estão na folha.",
+            "resposta": [
+              "pleb93",
+              "janio",
+              "procl",
+              "pleb63"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "Há dois plebiscitos na história; a ordem depende de saber o que cada um encerrou ou confirmou."
+          },
+          {
+            "titulo": "Início",
+            "acao": "Suba a Proclamação da República para a 1ª posição.",
+            "resposta": [
+              "procl",
+              "pleb93",
+              "janio",
+              "pleb63"
+            ],
+            "efeito": "A 1ª linha ganha ✓.",
+            "porque": "O presidencialismo brasileiro começa em 1889."
+          },
+          {
+            "titulo": "Parlamentarismo breve",
+            "acao": "Ponha a renúncia de Jânio Quadros logo depois, seguida do plebiscito do retorno.",
+            "resposta": [
+              "procl",
+              "janio",
+              "pleb63",
+              "pleb93"
+            ],
+            "efeito": "As quatro linhas ganham ✓.",
+            "porque": "A crise de 1961 abre o parlamentarismo, e o plebiscito de 1963 o encerra; o de 1993 só vem depois da CF/88."
+          }
+        ],
+        "resumo": "Presidencialismo desde 1889; parlamentarismo de 1961 a 1963, encerrado por plebiscito; Constituição de 1988 e plebiscito de 1993, que reafirmou o sistema."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Para a mostra fictícia «Os Poderes em cinco Cartas», uma servidora escreveu cinco legendas sem data, uma para cada Constituição brasileira, e elas se embaralharam. Países, cartas e sessões fictícios do treino, sem valor de regra.",
+        "etapas": [
+          {
+            "id": "c34",
+            "label": "Legenda A: a Carta declara os três Poderes «independentes e coordenados entre si».",
+            "cartao": "cp-e03-c48",
+            "why": "É a Constituição de 1934, que manteve os três poderes clássicos; vem antes do Estado Novo."
+          },
+          {
+            "id": "c37",
+            "label": "Legenda B: a Carta do Estado Novo quebra a função do Poder Legislativo.",
+            "cartao": "cp-e03-c44",
+            "why": "É a Constituição de 1937, do regime ditatorial de Vargas."
+          },
+          {
+            "id": "c46",
+            "label": "Legenda C: a Carta retoma a tripartição e veda a qualquer Poder delegar atribuições.",
+            "cartao": "cp-e03-c49",
+            "why": "É a Constituição de 1946: o retorno à tripartição vem depois da quebra de 1937."
+          },
+          {
+            "id": "c67",
+            "label": "Legenda D: a divisão dos Poderes segue no papel, com centralização no Executivo Federal.",
+            "cartao": "cp-e03-c50",
+            "why": "É a Constituição de 1967, no contexto do Regime Militar."
+          },
+          {
+            "id": "c88",
+            "label": "Legenda E: o Presidente pode editar medidas provisórias.",
+            "cartao": "cp-e03-c52",
+            "why": "É a Constituição de 1988, a mais recente das cinco."
+          }
+        ],
+        "ordemCorreta": [
+          "c34",
+          "c37",
+          "c46",
+          "c67",
+          "c88"
+        ],
+        "ordemInicial": [
+          "c67",
+          "c34",
+          "c88",
+          "c46",
+          "c37"
+        ],
+        "instrucao": "Reconheça a Constituição de cada legenda e ponha as cinco da mais antiga para a mais recente."
+      }
+    }
+  ]
+}
