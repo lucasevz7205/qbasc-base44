@@ -19,22 +19,106 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "conforme", "label": "Conforme os manuais", "curto": "Conforme", "desc": "Vocativo com Senhor + cargo (Excelentíssimo só para Chefe de Poder), abertura direta e um dos dois fechos, escolhido pela hierarquia." },
-            { "value": "fora", "label": "Fora do padrão", "curto": "Fora do padrão", "desc": "Forma extinta ou abolida, abertura com rodeio de cortesia ou fecho que não é um dos dois admitidos, ou que ignora a hierarquia." }
+            {
+              "value": "conforme",
+              "label": "Conforme os manuais",
+              "curto": "Conforme",
+              "desc": "Vocativo com Senhor + cargo (Excelentíssimo só para Chefe de Poder), abertura direta e um dos dois fechos, escolhido pela hierarquia."
+            },
+            {
+              "value": "fora",
+              "label": "Fora do padrão",
+              "curto": "Fora do padrão",
+              "desc": "Forma extinta ou abolida, abertura com rodeio de cortesia ou fecho que não é um dos dois admitidos, ou que ignora a hierarquia."
+            }
           ],
           "itens": [
-            { "id": "vocchefe", "label": "Vocativo de ofício ao Presidente da República: «Excelentíssimo Senhor Presidente da República,».", "expected": "conforme", "cartao": "lg-11-c09", "why": "Para Chefe de Poder, o vocativo é Excelentíssimo Senhor seguido do cargo, com vírgula ao final." },
-            { "id": "honra", "label": "Abertura do texto: «Tenho a honra de informar que o relatório foi concluído.»", "expected": "fora", "cartao": ["lg-11-c10", "lg-11-c04"], "why": "A introdução apresenta o objetivo em forma direta. A cortesia mora no vocativo e no fecho, e não em rodeios na abertura." },
-            { "id": "informo", "label": "Abertura do texto: «Informo que o relatório foi concluído.»", "expected": "conforme", "cartao": "lg-11-c10", "why": "A introdução se abre com verbo direto, como Informo, Solicito e Comunico, e vai logo ao assunto." },
-            { "id": "dd", "label": "Vocativo de ofício a um diretor: «Digníssimo Senhor Diretor,».", "expected": "fora", "cartao": "lg-11-c09", "why": "Digníssimo está extinto. Para as demais autoridades, o vocativo é apenas Senhor seguido do cargo." },
-            { "id": "fechopr", "label": "Fecho de ofício dirigido ao Presidente da República: «Respeitosamente,».", "expected": "conforme", "cartao": ["lg-11-c11", "lg-11-c02"], "why": "É um dos dois fechos admitidos, e é o que cabe a autoridade de hierarquia superior, inclusive o Presidente da República." }
+            {
+              "id": "vocchefe",
+              "label": "Vocativo de ofício ao Presidente da República: «Excelentíssimo Senhor Presidente da República,».",
+              "expected": "conforme",
+              "cartao": "lg-11-c09",
+              "why": "Para Chefe de Poder, o vocativo é Excelentíssimo Senhor seguido do cargo, com vírgula ao final."
+            },
+            {
+              "id": "honra",
+              "label": "Abertura do texto: «Tenho a honra de informar que o relatório foi concluído.»",
+              "expected": "fora",
+              "cartao": [
+                "lg-11-c10",
+                "lg-11-c04"
+              ],
+              "why": "A introdução apresenta o objetivo em forma direta. A cortesia mora no vocativo e no fecho, e não em rodeios na abertura."
+            },
+            {
+              "id": "informo",
+              "label": "Abertura do texto: «Informo que o relatório foi concluído.»",
+              "expected": "conforme",
+              "cartao": "lg-11-c10",
+              "why": "A introdução se abre com verbo direto, como Informo, Solicito e Comunico, e vai logo ao assunto."
+            },
+            {
+              "id": "dd",
+              "label": "Vocativo de ofício a um diretor: «Digníssimo Senhor Diretor,».",
+              "expected": "fora",
+              "cartao": "lg-11-c09",
+              "why": "Digníssimo está extinto. Para as demais autoridades, o vocativo é apenas Senhor seguido do cargo."
+            },
+            {
+              "id": "fechopr",
+              "label": "Fecho de ofício dirigido ao Presidente da República: «Respeitosamente,».",
+              "expected": "conforme",
+              "cartao": [
+                "lg-11-c11",
+                "lg-11-c02"
+              ],
+              "why": "É um dos dois fechos admitidos, e é o que cabe a autoridade de hierarquia superior, inclusive o Presidente da República."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as cinco linhas e identifique em cada uma se é vocativo, abertura ou fecho.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Cada parte tem a sua regra: o vocativo olha o cargo, a abertura vai direto ao assunto e o fecho olha a hierarquia." },
-          { "titulo": "Vocativos", "acao": "Etiquete os dois vocativos.", "resposta": { "vocchefe": "conforme", "dd": "fora" }, "efeito": "Aparecem «Conforme» na 1ª linha e «Fora do padrão» na 4ª.", "porque": "Excelentíssimo Senhor é reservado a Chefe de Poder. Digníssimo está extinto e não volta para nenhum cargo." },
-          { "titulo": "Aberturas", "acao": "Etiquete as duas aberturas do texto.", "resposta": { "vocchefe": "conforme", "dd": "fora", "honra": "fora", "informo": "conforme" }, "efeito": "A 2ª linha recebe «Fora do padrão»; a 3ª, «Conforme».", "porque": "A introdução apresenta o objetivo em forma direta. «Tenho a honra de» é fórmula a evitar." },
-          { "titulo": "Fecho", "acao": "Etiquete o fecho do ofício ao Presidente da República.", "resposta": { "vocchefe": "conforme", "dd": "fora", "honra": "fora", "informo": "conforme", "fechopr": "conforme" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Só há dois fechos. Para hierarquia superior a quem assina, o fecho é Respeitosamente." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e identifique em cada uma se é vocativo, abertura ou fecho.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "Cada parte tem a sua regra: o vocativo olha o cargo, a abertura vai direto ao assunto e o fecho olha a hierarquia."
+          },
+          {
+            "titulo": "Vocativos",
+            "acao": "Etiquete os dois vocativos.",
+            "resposta": {
+              "vocchefe": "conforme",
+              "dd": "fora"
+            },
+            "efeito": "Aparecem «Conforme» na 1ª linha e «Fora do padrão» na 4ª.",
+            "porque": "Excelentíssimo Senhor é reservado a Chefe de Poder. Digníssimo está extinto e não volta para nenhum cargo."
+          },
+          {
+            "titulo": "Aberturas",
+            "acao": "Etiquete as duas aberturas do texto.",
+            "resposta": {
+              "vocchefe": "conforme",
+              "dd": "fora",
+              "honra": "fora",
+              "informo": "conforme"
+            },
+            "efeito": "A 2ª linha recebe «Fora do padrão»; a 3ª, «Conforme».",
+            "porque": "A introdução apresenta o objetivo em forma direta. «Tenho a honra de» é fórmula a evitar."
+          },
+          {
+            "titulo": "Fecho",
+            "acao": "Etiquete o fecho do ofício ao Presidente da República.",
+            "resposta": {
+              "vocchefe": "conforme",
+              "dd": "fora",
+              "honra": "fora",
+              "informo": "conforme",
+              "fechopr": "conforme"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Só há dois fechos. Para hierarquia superior a quem assina, o fecho é Respeitosamente."
+          }
         ],
         "resumo": "Excelentíssimo Senhor só para Chefe de Poder; para os demais, Senhor e o cargo. A introdução vai direto ao objetivo. Fechos, só dois: Respeitosamente para hierarquia superior e Atenciosamente para os demais casos."
       },
@@ -43,17 +127,78 @@
         "caso": "Sete trechos de ofícios de uma secretaria municipal fictícia. Em cada um, confira o vocativo, a abertura ou o fecho pelo que os manuais atuais admitem. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Envie cada trecho ao lado que descreve a sua situação diante dos manuais.",
         "lados": [
-          { "value": "conforme", "label": "Conforme os manuais", "curto": "Conforme", "desc": "Vocativo com Senhor + cargo (Excelentíssimo só para Chefe de Poder), abertura direta e um dos dois fechos, escolhido pela hierarquia." },
-          { "value": "fora", "label": "Fora do padrão", "curto": "Fora do padrão", "desc": "Forma extinta ou abolida, abertura com rodeio de cortesia ou fecho que não é um dos dois admitidos, ou que ignora a hierarquia." }
+          {
+            "value": "conforme",
+            "label": "Conforme os manuais",
+            "curto": "Conforme",
+            "desc": "Vocativo com Senhor + cargo (Excelentíssimo só para Chefe de Poder), abertura direta e um dos dois fechos, escolhido pela hierarquia."
+          },
+          {
+            "value": "fora",
+            "label": "Fora do padrão",
+            "curto": "Fora do padrão",
+            "desc": "Forma extinta ou abolida, abertura com rodeio de cortesia ou fecho que não é um dos dois admitidos, ou que ignora a hierarquia."
+          }
         ],
         "itens": [
-          { "id": "excdir", "label": "Vocativo de ofício a um diretor de logística: «Excelentíssimo Senhor Diretor,».", "expected": "fora", "cartao": "lg-11-c09", "why": "Excelentíssimo Senhor é vocativo de Chefe de Poder. Para um diretor, basta Senhor seguido do cargo." },
-          { "id": "ministra", "label": "Vocativo de ofício a uma ministra de Estado: «Senhora Ministra,».", "expected": "conforme", "cartao": "lg-11-c09", "why": "Ministra não é Chefe de Poder: o vocativo é Senhora e o cargo, seguido de vírgula." },
-          { "id": "cumpre", "label": "Abertura do texto: «Cumpre-me informar que a vistoria foi adiada.»", "expected": "fora", "cartao": "lg-11-c10", "why": "A introdução se abre com verbo direto. «Cumpre-me informar que» é rodeio que os manuais mandam evitar." },
-          { "id": "solicito", "label": "Abertura do texto: «Solicito o envio da lista de servidores até sexta-feira.»", "expected": "conforme", "cartao": "lg-11-c10", "why": "O objetivo da comunicação aparece logo, em forma direta, com o verbo Solicito." },
-          { "id": "chefesup", "label": "Chefe de seção escreve ao secretário, seu superior, e fecha com «Atenciosamente,».", "expected": "fora", "cartao": ["lg-11-c11", "lg-11-c02"], "why": "O critério do fecho é a hierarquia em relação a quem assina. Para autoridade superior, o fecho é Respeitosamente." },
-          { "id": "estima", "label": "Fecho: «Com protestos de elevada estima e distinta consideração,».", "expected": "fora", "cartao": ["lg-11-c02", "lg-11-c05"], "why": "Os manuais atuais admitem só dois fechos. Fórmulas longas pertencem ao tempo dos quinze fechos da Portaria de 1937." },
-          { "id": "pares", "label": "Diretora escreve a outro diretor, de mesma hierarquia, e fecha com «Atenciosamente,».", "expected": "conforme", "cartao": ["lg-11-c02", "lg-11-c11"], "why": "Para autoridade de mesma hierarquia ou de hierarquia inferior, o fecho é Atenciosamente." }
+          {
+            "id": "excdir",
+            "label": "Vocativo de ofício a um diretor de logística: «Excelentíssimo Senhor Diretor,».",
+            "expected": "fora",
+            "cartao": "lg-11-c09",
+            "why": "Excelentíssimo Senhor é vocativo de Chefe de Poder. Para um diretor, basta Senhor seguido do cargo."
+          },
+          {
+            "id": "ministra",
+            "label": "Vocativo a uma ministra: «Senhora Ministra,».",
+            "expected": "conforme",
+            "cartao": "lg-11-c09",
+            "why": "Ministra não é Chefe de Poder: o vocativo é Senhora e o cargo, seguido de vírgula."
+          },
+          {
+            "id": "cumpre",
+            "label": "Abertura do texto: «Cumpre-me informar que a vistoria foi adiada.»",
+            "expected": "fora",
+            "cartao": "lg-11-c10",
+            "why": "A introdução se abre com verbo direto. «Cumpre-me informar que» é rodeio que os manuais mandam evitar."
+          },
+          {
+            "id": "solicito",
+            "label": "Abertura do texto: «Solicito o envio da lista de servidores até sexta-feira.»",
+            "expected": "conforme",
+            "cartao": "lg-11-c10",
+            "why": "O objetivo da comunicação aparece logo, em forma direta, com o verbo Solicito."
+          },
+          {
+            "id": "chefesup",
+            "label": "Chefe de seção escreve ao secretário, seu superior, e fecha com «Atenciosamente,».",
+            "expected": "fora",
+            "cartao": [
+              "lg-11-c11",
+              "lg-11-c02"
+            ],
+            "why": "O critério do fecho é a hierarquia em relação a quem assina. Para autoridade superior, o fecho é Respeitosamente."
+          },
+          {
+            "id": "estima",
+            "label": "Fecho: «Com elevada estima e consideração,».",
+            "expected": "fora",
+            "cartao": [
+              "lg-11-c02",
+              "lg-11-c05"
+            ],
+            "why": "Os manuais atuais admitem só dois fechos. Fórmulas longas pertencem ao tempo dos quinze fechos da Portaria de 1937."
+          },
+          {
+            "id": "pares",
+            "label": "Diretora escreve a outro diretor, de mesma hierarquia, e fecha com «Atenciosamente,».",
+            "expected": "conforme",
+            "cartao": [
+              "lg-11-c02",
+              "lg-11-c11"
+            ],
+            "why": "Para autoridade de mesma hierarquia ou de hierarquia inferior, o fecho é Atenciosamente."
+          }
         ]
       }
     },
@@ -66,22 +211,100 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "vexa", "label": "Vossa Excelência", "curto": "V. Excelência", "desc": "Falo com a autoridade, e o cargo dela é de Chefe de Poder ou de primeiro escalão (deputados, senadores, ministros)." },
-            { "value": "sexa", "label": "Sua Excelência", "curto": "Sua Excelência", "desc": "Falo da autoridade de primeiro escalão, e não com ela." },
-            { "value": "vsa", "label": "Vossa Senhoria", "curto": "Vossa Senhoria", "desc": "Falo com autoridades em geral ou com particulares." }
+            {
+              "value": "vexa",
+              "label": "Vossa Excelência",
+              "curto": "V. Excelência",
+              "desc": "Falo com a autoridade, e o cargo dela é de Chefe de Poder ou de primeiro escalão (deputados, senadores, ministros)."
+            },
+            {
+              "value": "sexa",
+              "label": "Sua Excelência",
+              "curto": "Sua Excelência",
+              "desc": "Falo da autoridade de primeiro escalão, e não com ela."
+            },
+            {
+              "value": "vsa",
+              "label": "Vossa Senhoria",
+              "curto": "Vossa Senhoria",
+              "desc": "Falo com autoridades em geral ou com particulares."
+            }
           ],
           "itens": [
-            { "id": "primeiro", "label": "O ofício se dirige a um deputado, a um senador ou a um ministro.", "expected": "vexa", "cartao": "lg-11-c23", "why": "Quem escolhe o pronome é o cargo do destinatário, e esses são cargos de primeiro escalão." },
-            { "id": "particular", "label": "O ofício se dirige a um particular.", "expected": "vsa", "cartao": "lg-11-c15", "why": "Para particulares, como para as autoridades em geral, o tratamento é o da Senhoria." },
-            { "id": "falode", "label": "O texto fala do ministro a outra pessoa, sem se dirigir a ele.", "expected": "sexa", "cartao": "lg-11-c21", "why": "Falo com: Vossa. Falo de: Sua. O cargo é o mesmo; muda a pessoa a quem o texto se dirige." },
-            { "id": "plenario", "label": "No Plenário, o deputado se dirige diretamente ao colega.", "expected": "vexa", "cartao": ["lg-11-c19", "lg-11-c26"], "why": "Pelo RICD, para falar do colega usa-se Senhor ou Deputado antes do nome; para dirigir-se a ele, a forma é a da Excelência com Vossa." }
+            {
+              "id": "primeiro",
+              "label": "O ofício se dirige a um deputado, a um senador ou a um ministro.",
+              "expected": "vexa",
+              "cartao": "lg-11-c23",
+              "why": "Quem escolhe o pronome é o cargo do destinatário, e esses são cargos de primeiro escalão."
+            },
+            {
+              "id": "particular",
+              "label": "O ofício se dirige a um particular.",
+              "expected": "vsa",
+              "cartao": "lg-11-c15",
+              "why": "Para particulares, como para as autoridades em geral, o tratamento é o da Senhoria."
+            },
+            {
+              "id": "falode",
+              "label": "O texto fala do ministro a outra pessoa, sem se dirigir a ele.",
+              "expected": "sexa",
+              "cartao": "lg-11-c21",
+              "why": "Falo com: Vossa. Falo de: Sua. O cargo é o mesmo; muda a pessoa a quem o texto se dirige."
+            },
+            {
+              "id": "plenario",
+              "label": "No Plenário, o deputado se dirige diretamente ao colega.",
+              "expected": "vexa",
+              "cartao": [
+                "lg-11-c19",
+                "lg-11-c26"
+              ],
+              "why": "Pelo RICD, para falar do colega usa-se Senhor ou Deputado antes do nome; para dirigir-se a ele, a forma é a da Excelência com Vossa."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro situações e faça duas perguntas: qual é o cargo? Falo com a pessoa ou dela?", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "O tratamento segue o cargo do destinatário; Vossa e Sua separam falar com e falar de." },
-          { "titulo": "Cargo", "acao": "Etiquete o destinatário de primeiro escalão e o particular.", "resposta": { "primeiro": "vexa", "particular": "vsa" }, "efeito": "Aparecem «V. Excelência» na 1ª linha e «Vossa Senhoria» na 2ª.", "porque": "Deputados, senadores e ministros recebem Excelência; autoridades em geral e particulares, Senhoria." },
-          { "titulo": "Falo de", "acao": "Etiquete a linha em que o ministro é assunto, e não destinatário.", "resposta": { "primeiro": "vexa", "particular": "vsa", "falode": "sexa" }, "efeito": "A etiqueta «Sua Excelência» aparece na 3ª linha.", "porque": "Para falar da autoridade, e não com ela, troca-se Vossa por Sua." },
-          { "titulo": "Plenário", "acao": "Etiquete a fala dirigida ao colega.", "resposta": { "primeiro": "vexa", "particular": "vsa", "falode": "sexa", "plenario": "vexa" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "O Regimento Interno rege o tratamento entre deputados: dirigir-se ao colega pede Vossa Excelência." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro situações e faça duas perguntas: qual é o cargo? Falo com a pessoa ou dela?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "O tratamento segue o cargo do destinatário; Vossa e Sua separam falar com e falar de."
+          },
+          {
+            "titulo": "Cargo",
+            "acao": "Etiquete o destinatário de primeiro escalão e o particular.",
+            "resposta": {
+              "primeiro": "vexa",
+              "particular": "vsa"
+            },
+            "efeito": "Aparecem «V. Excelência» na 1ª linha e «Vossa Senhoria» na 2ª.",
+            "porque": "Deputados, senadores e ministros recebem Excelência; autoridades em geral e particulares, Senhoria."
+          },
+          {
+            "titulo": "Falo de",
+            "acao": "Etiquete a linha em que o ministro é assunto, e não destinatário.",
+            "resposta": {
+              "primeiro": "vexa",
+              "particular": "vsa",
+              "falode": "sexa"
+            },
+            "efeito": "A etiqueta «Sua Excelência» aparece na 3ª linha.",
+            "porque": "Para falar da autoridade, e não com ela, troca-se Vossa por Sua."
+          },
+          {
+            "titulo": "Plenário",
+            "acao": "Etiquete a fala dirigida ao colega.",
+            "resposta": {
+              "primeiro": "vexa",
+              "particular": "vsa",
+              "falode": "sexa",
+              "plenario": "vexa"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "O Regimento Interno rege o tratamento entre deputados: dirigir-se ao colega pede Vossa Excelência."
+          }
         ],
         "resumo": "O cargo do destinatário escolhe entre Excelência e Senhoria. Vossa é para falar com a autoridade; Sua, para falar dela. Em qualquer caso, verbo e possessivo vão para a terceira pessoa."
       },
@@ -90,17 +313,74 @@
         "caso": "A secretaria de uma comissão fictícia da Câmara redige seis frases. Em cada uma, a lacuna espera uma forma de tratamento. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Veja o cargo de quem recebe e se a frase fala com a pessoa ou dela. Toque na frase e depois na etiqueta.",
         "categorias": [
-          { "value": "vexa", "label": "Vossa Excelência", "curto": "V. Excelência", "desc": "Falo com a autoridade, e o cargo dela é de Chefe de Poder ou de primeiro escalão (deputados, senadores, ministros)." },
-          { "value": "sexa", "label": "Sua Excelência", "curto": "Sua Excelência", "desc": "Falo da autoridade de primeiro escalão, e não com ela." },
-          { "value": "vsa", "label": "Vossa Senhoria", "curto": "Vossa Senhoria", "desc": "Falo com autoridades em geral ou com particulares." }
+          {
+            "value": "vexa",
+            "label": "Vossa Excelência",
+            "curto": "V. Excelência",
+            "desc": "Falo com a autoridade, e o cargo dela é de Chefe de Poder ou de primeiro escalão (deputados, senadores, ministros)."
+          },
+          {
+            "value": "sexa",
+            "label": "Sua Excelência",
+            "curto": "Sua Excelência",
+            "desc": "Falo da autoridade de primeiro escalão, e não com ela."
+          },
+          {
+            "value": "vsa",
+            "label": "Vossa Senhoria",
+            "curto": "Vossa Senhoria",
+            "desc": "Falo com autoridades em geral ou com particulares."
+          }
         ],
         "itens": [
-          { "id": "senadora", "label": "Em ofício a uma senadora: «Convido ___ a participar da audiência pública.»", "expected": "vexa", "cartao": "lg-11-c23", "why": "O cargo de senadora é de primeiro escalão, e a frase se dirige a ela: Excelência, com Vossa." },
-          { "id": "associacao", "label": "Em ofício ao presidente de uma associação de moradores: «Agradeço a ___ o envio do abaixo-assinado.»", "expected": "vsa", "cartao": "lg-11-c15", "why": "O destinatário é um particular. O título de presidente da associação não o põe entre as autoridades de primeiro escalão." },
-          { "id": "ausente", "label": "Em ofício a um diretor de escola: «O Ministro não virá; ___ enviará representante.»", "expected": "sexa", "cartao": "lg-11-c21", "why": "A frase fala do Ministro ao diretor. Para falar da autoridade, e não com ela, a forma é com Sua." },
-          { "id": "ministro", "label": "Em ofício a um ministro de Estado: «Informo a ___ que seu pedido de audiência foi atendido.»", "expected": "vexa", "cartao": ["lg-11-c23", "lg-11-c20"], "why": "Ministro é cargo de primeiro escalão, e a frase fala com ele. O possessivo «seu» confirma a concordância na terceira pessoa." },
-          { "id": "almoxarife", "label": "Em ofício ao chefe do almoxarifado de uma autarquia: «Solicito a ___ a relação dos bens cedidos.»", "expected": "vsa", "cartao": ["lg-11-c23", "lg-11-c15"], "why": "Chefe de almoxarifado está entre as autoridades em geral: o cargo não alcança o primeiro escalão." },
-          { "id": "supremo", "label": "Em relatório: «A Presidente do Supremo confirmou que ___ receberá a comissão em maio.»", "expected": "sexa", "cartao": "lg-11-c21", "why": "O relatório fala da Presidente do Supremo, e não com ela: a forma leva Sua, e o verbo fica na terceira pessoa." }
+          {
+            "id": "senadora",
+            "label": "Em ofício a uma senadora: «Convido ___ a participar da audiência pública.»",
+            "expected": "vexa",
+            "cartao": "lg-11-c23",
+            "why": "O cargo de senadora é de primeiro escalão, e a frase se dirige a ela: Excelência, com Vossa."
+          },
+          {
+            "id": "associacao",
+            "label": "Ao presidente de uma associação de moradores: «Agradeço a ___ o abaixo-assinado.»",
+            "expected": "vsa",
+            "cartao": "lg-11-c15",
+            "why": "O destinatário é um particular. O título de presidente da associação não o põe entre as autoridades de primeiro escalão."
+          },
+          {
+            "id": "ausente",
+            "label": "Em ofício a um diretor de escola: «O Ministro não virá; ___ enviará representante.»",
+            "expected": "sexa",
+            "cartao": "lg-11-c21",
+            "why": "A frase fala do Ministro ao diretor. Para falar da autoridade, e não com ela, a forma é com Sua."
+          },
+          {
+            "id": "ministro",
+            "label": "Em ofício a um ministro de Estado: «Informo a ___ que seu pedido de audiência foi atendido.»",
+            "expected": "vexa",
+            "cartao": [
+              "lg-11-c23",
+              "lg-11-c20"
+            ],
+            "why": "Ministro é cargo de primeiro escalão, e a frase fala com ele. O possessivo «seu» confirma a concordância na terceira pessoa."
+          },
+          {
+            "id": "almoxarife",
+            "label": "Ao chefe do almoxarifado de uma autarquia: «Solicito a ___ a relação dos bens.»",
+            "expected": "vsa",
+            "cartao": [
+              "lg-11-c23",
+              "lg-11-c15"
+            ],
+            "why": "Chefe de almoxarifado está entre as autoridades em geral: o cargo não alcança o primeiro escalão."
+          },
+          {
+            "id": "supremo",
+            "label": "Em relatório: «A Presidente do Supremo confirmou que ___ receberá a comissão.»",
+            "expected": "sexa",
+            "cartao": "lg-11-c21",
+            "why": "O relatório fala da Presidente do Supremo, e não com ela: a forma leva Sua, e o verbo fica na terceira pessoa."
+          }
         ]
       }
     },
@@ -113,23 +393,108 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "abreviatura", "label": "Abreviatura", "curto": "Abreviatura", "desc": "Redução que só existe no papel: leva ponto e pode ir ao plural." },
-            { "value": "sigla", "label": "Sigla", "curto": "Sigla", "desc": "Soma das iniciais de um título, sem ponto (distinção do MRPR)." },
-            { "value": "acronimo", "label": "Acrônimo", "curto": "Acrônimo", "desc": "Soma de sílabas ou partes dos vocábulos de um título (distinção do MRPR)." },
-            { "value": "simbolo", "label": "Símbolo", "curto": "Símbolo", "desc": "Representa unidade ou grandeza: não leva ponto nem plural." }
+            {
+              "value": "abreviatura",
+              "label": "Abreviatura",
+              "curto": "Abreviatura",
+              "desc": "Redução que só existe no papel: leva ponto e pode ir ao plural."
+            },
+            {
+              "value": "sigla",
+              "label": "Sigla",
+              "curto": "Sigla",
+              "desc": "Soma das iniciais de um título, sem ponto (distinção do MRPR)."
+            },
+            {
+              "value": "acronimo",
+              "label": "Acrônimo",
+              "curto": "Acrônimo",
+              "desc": "Soma de sílabas ou partes dos vocábulos de um título (distinção do MRPR)."
+            },
+            {
+              "value": "simbolo",
+              "label": "Símbolo",
+              "curto": "Símbolo",
+              "desc": "Representa unidade ou grandeza: não leva ponto nem plural."
+            }
           ],
           "itens": [
-            { "id": "art", "label": "«art.», em «art. 98 do Regimento».", "expected": "abreviatura", "cartao": "lg-11-c40", "why": "Leva ponto e admite plural («arts.»): são as duas marcas que o símbolo não tem." },
-            { "id": "inss", "label": "«INSS», de Instituto Nacional do Seguro Social.", "expected": "sigla", "cartao": ["lg-11-c28", "lg-11-c33"], "why": "Soma as iniciais do título e se lê letra a letra; não leva ponto." },
-            { "id": "anvisa", "label": "«Anvisa», de Agência Nacional de Vigilância Sanitária.", "expected": "acronimo", "cartao": "lg-11-c36", "why": "Junta partes dos vocábulos, e não só as iniciais; lê-se como palavra. A distinção é do MRPR." },
-            { "id": "kg", "label": "«kg», em «15 kg».", "expected": "simbolo", "cartao": ["lg-11-c35", "lg-11-c40"], "why": "Representa uma unidade: fica sem ponto e sem plural, qualquer que seja a quantidade." }
+            {
+              "id": "art",
+              "label": "«art.», em «art. 98 do Regimento».",
+              "expected": "abreviatura",
+              "cartao": "lg-11-c40",
+              "why": "Leva ponto e admite plural («arts.»): são as duas marcas que o símbolo não tem."
+            },
+            {
+              "id": "inss",
+              "label": "«INSS», de Instituto Nacional do Seguro Social.",
+              "expected": "sigla",
+              "cartao": [
+                "lg-11-c28",
+                "lg-11-c33"
+              ],
+              "why": "Soma as iniciais do título e se lê letra a letra; não leva ponto."
+            },
+            {
+              "id": "anvisa",
+              "label": "«Anvisa», de Agência Nacional de Vigilância Sanitária.",
+              "expected": "acronimo",
+              "cartao": "lg-11-c36",
+              "why": "Junta partes dos vocábulos, e não só as iniciais; lê-se como palavra. A distinção é do MRPR."
+            },
+            {
+              "id": "kg",
+              "label": "«kg», em «15 kg».",
+              "expected": "simbolo",
+              "cartao": [
+                "lg-11-c35",
+                "lg-11-c40"
+              ],
+              "why": "Representa uma unidade: fica sem ponto e sem plural, qualquer que seja a quantidade."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro formas encurtadas e observe se há ponto e de onde vêm as letras.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "Redução é toda forma encurtada de escrever; o tipo depende de como ela se forma e de como se grafa." },
-          { "titulo": "Com ponto", "acao": "Etiquete a forma que leva ponto.", "resposta": { "art": "abreviatura" }, "efeito": "A etiqueta «Abreviatura» aparece na 1ª linha.", "porque": "Ponto e plural são marcas da abreviatura." },
-          { "titulo": "Nomes de órgãos", "acao": "Etiquete as duas reduções de nomes de órgãos: iniciais ou partes dos vocábulos?", "resposta": { "art": "abreviatura", "inss": "sigla", "anvisa": "acronimo" }, "efeito": "Aparecem «Sigla» na 2ª linha e «Acrônimo» na 3ª.", "porque": "Sigla soma iniciais; acrônimo soma sílabas ou partes. O manual da Câmara chama as duas de sigla; quem distingue é o MRPR." },
-          { "titulo": "Unidade", "acao": "Etiquete a forma que acompanha o número.", "resposta": { "art": "abreviatura", "inss": "sigla", "anvisa": "acronimo", "kg": "simbolo" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "O símbolo não leva ponto nem plural." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro formas encurtadas e observe se há ponto e de onde vêm as letras.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Redução é toda forma encurtada de escrever; o tipo depende de como ela se forma e de como se grafa."
+          },
+          {
+            "titulo": "Com ponto",
+            "acao": "Etiquete a forma que leva ponto.",
+            "resposta": {
+              "art": "abreviatura"
+            },
+            "efeito": "A etiqueta «Abreviatura» aparece na 1ª linha.",
+            "porque": "Ponto e plural são marcas da abreviatura."
+          },
+          {
+            "titulo": "Nomes de órgãos",
+            "acao": "Etiquete as duas reduções de nomes de órgãos: iniciais ou partes dos vocábulos?",
+            "resposta": {
+              "art": "abreviatura",
+              "inss": "sigla",
+              "anvisa": "acronimo"
+            },
+            "efeito": "Aparecem «Sigla» na 2ª linha e «Acrônimo» na 3ª.",
+            "porque": "Sigla soma iniciais; acrônimo soma sílabas ou partes. O manual da Câmara chama as duas de sigla; quem distingue é o MRPR."
+          },
+          {
+            "titulo": "Unidade",
+            "acao": "Etiquete a forma que acompanha o número.",
+            "resposta": {
+              "art": "abreviatura",
+              "inss": "sigla",
+              "anvisa": "acronimo",
+              "kg": "simbolo"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "O símbolo não leva ponto nem plural."
+          }
         ],
         "resumo": "Abreviatura leva ponto e pode ir ao plural; símbolo não leva nenhum dos dois. Sigla soma iniciais e acrônimo soma sílabas ou partes, na distinção do MRPR. Sigla nunca leva ponto."
       },
@@ -138,19 +503,93 @@
         "caso": "Sete formas encurtadas tiradas do relatório de um órgão fictício. Os nomes de entidades são inventados. Classifique cada uma pela distinção do MRPR. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Observe o ponto, o plural e a origem das letras. Toque na linha e depois na etiqueta.",
         "categorias": [
-          { "value": "abreviatura", "label": "Abreviatura", "curto": "Abreviatura", "desc": "Redução que só existe no papel: leva ponto e pode ir ao plural." },
-          { "value": "sigla", "label": "Sigla", "curto": "Sigla", "desc": "Soma das iniciais de um título, sem ponto (distinção do MRPR)." },
-          { "value": "acronimo", "label": "Acrônimo", "curto": "Acrônimo", "desc": "Soma de sílabas ou partes dos vocábulos de um título (distinção do MRPR)." },
-          { "value": "simbolo", "label": "Símbolo", "curto": "Símbolo", "desc": "Representa unidade ou grandeza: não leva ponto nem plural." }
+          {
+            "value": "abreviatura",
+            "label": "Abreviatura",
+            "curto": "Abreviatura",
+            "desc": "Redução que só existe no papel: leva ponto e pode ir ao plural."
+          },
+          {
+            "value": "sigla",
+            "label": "Sigla",
+            "curto": "Sigla",
+            "desc": "Soma das iniciais de um título, sem ponto (distinção do MRPR)."
+          },
+          {
+            "value": "acronimo",
+            "label": "Acrônimo",
+            "curto": "Acrônimo",
+            "desc": "Soma de sílabas ou partes dos vocábulos de um título (distinção do MRPR)."
+          },
+          {
+            "value": "simbolo",
+            "label": "Símbolo",
+            "curto": "Símbolo",
+            "desc": "Representa unidade ou grandeza: não leva ponto nem plural."
+          }
         ],
         "itens": [
-          { "id": "pags", "label": "«págs.», em «ver págs. 12 a 15 do anexo».", "expected": "abreviatura", "cartao": "lg-11-c40", "why": "Tem ponto e está no plural: as duas marcas juntas só cabem a esse tipo de redução." },
-          { "id": "km", "label": "«km», em «a obra fica a 30 km da sede».", "expected": "simbolo", "cartao": ["lg-11-c35", "lg-11-c40"], "why": "Indica unidade de medida: sem ponto e sem plural, mesmo com trinta unidades." },
-          { "id": "irpt", "label": "«IRPT», de Instituto Regional de Pesquisa Territorial, lida letra a letra.", "expected": "sigla", "cartao": ["lg-11-c28", "lg-11-c33"], "why": "Cada letra é a inicial de uma palavra do título, e não há ponto entre elas." },
-          { "id": "cofisc", "label": "«Cofisc», de Comissão de Fiscalização, lida como uma palavra.", "expected": "acronimo", "cartao": "lg-11-c36", "why": "Junta partes dos vocábulos («Co» e «fisc»), e não apenas as iniciais." },
-          { "id": "tel", "label": "«tel.», em «tel. da ouvidoria».", "expected": "abreviatura", "cartao": "lg-11-c40", "why": "Encurta a palavra só na escrita e termina em ponto." },
-          { "id": "h", "label": "«h», em «a sessão começou às 9h15».", "expected": "simbolo", "cartao": ["lg-11-c35", "lg-11-c40"], "why": "Representa a unidade de tempo: vem sem ponto, sem plural e colado ao número." },
-          { "id": "tcm", "label": "«TCM», de Tribunal de Contas Municipal.", "expected": "sigla", "cartao": ["lg-11-c37", "lg-11-c28"], "why": "Soma as três iniciais do título; com até três letras, vai toda em maiúsculas." }
+          {
+            "id": "pags",
+            "label": "«págs.», em «ver págs. 12 a 15 do anexo».",
+            "expected": "abreviatura",
+            "cartao": "lg-11-c40",
+            "why": "Tem ponto e está no plural: as duas marcas juntas só cabem a esse tipo de redução."
+          },
+          {
+            "id": "km",
+            "label": "«km», em «a obra fica a 30 km da sede».",
+            "expected": "simbolo",
+            "cartao": [
+              "lg-11-c35",
+              "lg-11-c40"
+            ],
+            "why": "Indica unidade de medida: sem ponto e sem plural, mesmo com trinta unidades."
+          },
+          {
+            "id": "irpt",
+            "label": "«IRPT», de Instituto Regional de Pesquisa Territorial, lida letra a letra.",
+            "expected": "sigla",
+            "cartao": [
+              "lg-11-c28",
+              "lg-11-c33"
+            ],
+            "why": "Cada letra é a inicial de uma palavra do título, e não há ponto entre elas."
+          },
+          {
+            "id": "cofisc",
+            "label": "«Cofisc», de Comissão de Fiscalização, lida como uma palavra.",
+            "expected": "acronimo",
+            "cartao": "lg-11-c36",
+            "why": "Junta partes dos vocábulos («Co» e «fisc»), e não apenas as iniciais."
+          },
+          {
+            "id": "tel",
+            "label": "«tel.», em «tel. da ouvidoria».",
+            "expected": "abreviatura",
+            "cartao": "lg-11-c40",
+            "why": "Encurta a palavra só na escrita e termina em ponto."
+          },
+          {
+            "id": "h",
+            "label": "«h», em «a sessão começou às 9h15».",
+            "expected": "simbolo",
+            "cartao": [
+              "lg-11-c35",
+              "lg-11-c40"
+            ],
+            "why": "Representa a unidade de tempo: vem sem ponto, sem plural e colado ao número."
+          },
+          {
+            "id": "tcm",
+            "label": "«TCM», de Tribunal de Contas Municipal.",
+            "expected": "sigla",
+            "cartao": [
+              "lg-11-c37",
+              "lg-11-c28"
+            ],
+            "why": "Soma as três iniciais do título; com até três letras, vai toda em maiúsculas."
+          }
         ]
       }
     },
@@ -163,24 +602,153 @@
         "modelo": {
           "mecanica": "ordenar",
           "etapas": [
-            { "id": "cab", "label": "Cabeçalho, com os órgãos da maior para a menor hierarquia.", "cartao": "lg-11-c44", "why": "O cabeçalho abre o documento e traz os órgãos em ordem decrescente de hierarquia." },
-            { "id": "ident", "label": "Identificação do expediente.", "cartao": "lg-11-c53", "why": "É a segunda das nove partes: diz que documento é, logo abaixo do cabeçalho." },
-            { "id": "data", "label": "Local e data, sem a sigla do estado.", "cartao": "lg-11-c45", "why": "Vem depois da identificação. No MRPR, o local se escreve sem a sigla do estado." },
-            { "id": "ender", "label": "Endereçamento do destinatário.", "cartao": "lg-11-c47", "why": "Diz a quem o documento vai. Para quem recebe Vossa Senhoria, a forma é «Ao Senhor»." },
-            { "id": "assunto", "label": "Assunto, sem verbos, em negrito e com ponto-final.", "cartao": "lg-11-c49", "why": "Resume o tema antes do texto, depois do endereçamento." },
-            { "id": "texto", "label": "Texto: introdução, desenvolvimento e conclusão.", "cartao": "lg-11-c50", "why": "O corpo do documento vem depois do assunto e tem três partes." },
-            { "id": "fecho", "label": "Fecho.", "cartao": "lg-11-c53", "why": "Arremata o texto e antecede a identificação de quem assina." },
-            { "id": "sign", "label": "Identificação do signatário, em maiúsculas, sem negrito e sem linha.", "cartao": "lg-11-c46", "why": "Nome e cargo de quem assina vêm depois do fecho." },
-            { "id": "pag", "label": "Numeração das páginas.", "cartao": "lg-11-c53", "why": "É a nona e última parte do padrão ofício." }
+            {
+              "id": "cab",
+              "label": "Cabeçalho, da maior para a menor hierarquia.",
+              "cartao": "lg-11-c44",
+              "why": "O cabeçalho abre o documento e traz os órgãos em ordem decrescente de hierarquia."
+            },
+            {
+              "id": "ident",
+              "label": "Identificação do expediente.",
+              "cartao": "lg-11-c53",
+              "why": "É a segunda das nove partes: diz que documento é, logo abaixo do cabeçalho."
+            },
+            {
+              "id": "data",
+              "label": "Local e data, sem a sigla do estado.",
+              "cartao": "lg-11-c45",
+              "why": "Vem depois da identificação. No MRPR, o local se escreve sem a sigla do estado."
+            },
+            {
+              "id": "ender",
+              "label": "Endereçamento do destinatário.",
+              "cartao": "lg-11-c47",
+              "why": "Diz a quem o documento vai. Para quem recebe Vossa Senhoria, a forma é «Ao Senhor»."
+            },
+            {
+              "id": "assunto",
+              "label": "Assunto, sem verbos e com ponto-final.",
+              "cartao": "lg-11-c49",
+              "why": "Resume o tema antes do texto, depois do endereçamento."
+            },
+            {
+              "id": "texto",
+              "label": "Texto, dividido em três partes.",
+              "cartao": "lg-11-c50",
+              "why": "O corpo do documento vem depois do assunto e tem três partes."
+            },
+            {
+              "id": "fecho",
+              "label": "Fecho.",
+              "cartao": "lg-11-c53",
+              "why": "Arremata o texto e antecede a identificação de quem assina."
+            },
+            {
+              "id": "sign",
+              "label": "Identificação do signatário, em maiúsculas.",
+              "cartao": "lg-11-c46",
+              "why": "Nome e cargo de quem assina vêm depois do fecho."
+            },
+            {
+              "id": "pag",
+              "label": "Numeração das páginas.",
+              "cartao": "lg-11-c53",
+              "why": "É a nona e última parte do padrão ofício."
+            }
           ],
-          "ordemCorreta": ["cab", "ident", "data", "ender", "assunto", "texto", "fecho", "sign", "pag"],
-          "ordemInicial": ["texto", "pag", "cab", "fecho", "data", "assunto", "ident", "sign", "ender"]
+          "ordemCorreta": [
+            "cab",
+            "ident",
+            "data",
+            "ender",
+            "assunto",
+            "texto",
+            "fecho",
+            "sign",
+            "pag"
+          ],
+          "ordemInicial": [
+            "texto",
+            "pag",
+            "cab",
+            "fecho",
+            "data",
+            "assunto",
+            "ident",
+            "sign",
+            "ender"
+          ]
         },
         "passos": [
-          { "titulo": "Fora de ordem", "acao": "Leia as nove partes como estão na folha.", "resposta": ["texto", "pag", "cab", "fecho", "data", "assunto", "ident", "sign", "ender"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "O padrão ofício tem nove partes em ordem fixa; o texto não pode vir antes de se saber de quem, para quem e sobre o quê." },
-          { "titulo": "Topo", "acao": "Suba o cabeçalho, a identificação e o local e data para as três primeiras posições.", "resposta": ["cab", "ident", "data", "texto", "pag", "fecho", "assunto", "sign", "ender"], "efeito": "As três primeiras linhas ganham ✓.", "porque": "O documento começa dizendo de onde vem, qual é o expediente e onde e quando foi escrito." },
-          { "titulo": "Antes do texto", "acao": "Ponha o endereçamento e o assunto antes do texto.", "resposta": ["cab", "ident", "data", "ender", "assunto", "texto", "pag", "fecho", "sign"], "efeito": "Seis linhas estão no lugar.", "porque": "Primeiro o destinatário, depois o assunto; só então o texto, com introdução, desenvolvimento e conclusão." },
-          { "titulo": "Final", "acao": "Leve a numeração das páginas para o fim, depois do fecho e do signatário.", "resposta": ["cab", "ident", "data", "ender", "assunto", "texto", "fecho", "sign", "pag"], "efeito": "As nove linhas ganham ✓.", "porque": "O fecho arremata o texto, o signatário se identifica em seguida e a numeração das páginas encerra a lista." }
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as nove partes como estão na folha.",
+            "resposta": [
+              "texto",
+              "pag",
+              "cab",
+              "fecho",
+              "data",
+              "assunto",
+              "ident",
+              "sign",
+              "ender"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "O padrão ofício tem nove partes em ordem fixa; o texto não pode vir antes de se saber de quem, para quem e sobre o quê."
+          },
+          {
+            "titulo": "Topo",
+            "acao": "Suba o cabeçalho, a identificação e o local e data para as três primeiras posições.",
+            "resposta": [
+              "cab",
+              "ident",
+              "data",
+              "texto",
+              "pag",
+              "fecho",
+              "assunto",
+              "sign",
+              "ender"
+            ],
+            "efeito": "As três primeiras linhas ganham ✓.",
+            "porque": "O documento começa dizendo de onde vem, qual é o expediente e onde e quando foi escrito."
+          },
+          {
+            "titulo": "Antes do texto",
+            "acao": "Ponha o endereçamento e o assunto antes do texto.",
+            "resposta": [
+              "cab",
+              "ident",
+              "data",
+              "ender",
+              "assunto",
+              "texto",
+              "pag",
+              "fecho",
+              "sign"
+            ],
+            "efeito": "Seis linhas estão no lugar.",
+            "porque": "Primeiro o destinatário, depois o assunto; só então o texto, com introdução, desenvolvimento e conclusão."
+          },
+          {
+            "titulo": "Final",
+            "acao": "Leve a numeração das páginas para o fim, depois do fecho e do signatário.",
+            "resposta": [
+              "cab",
+              "ident",
+              "data",
+              "ender",
+              "assunto",
+              "texto",
+              "fecho",
+              "sign",
+              "pag"
+            ],
+            "efeito": "As nove linhas ganham ✓.",
+            "porque": "O fecho arremata o texto, o signatário se identifica em seguida e a numeração das páginas encerra a lista."
+          }
         ],
         "resumo": "Padrão ofício do MRPR, nove partes: cabeçalho, identificação, local e data, endereçamento, assunto, texto, fecho, identificação do signatário e numeração das páginas."
       },
@@ -189,16 +757,67 @@
         "caso": "Sete pedaços de um ofício fictício, do Departamento de Dragagem de um Ministério das Águas inventado, chegaram embaralhados. Reconheça cada parte pela forma e monte o documento. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Mova os pedaços até que o ofício fique na ordem do padrão ofício do MRPR.",
         "etapas": [
-          { "id": "orgaos", "label": "Ministério das Águas · Secretaria de Portos · Departamento de Dragagem", "cartao": "lg-11-c44", "why": "Os órgãos aparecem da maior para a menor hierarquia: é o cabeçalho, que abre o documento." },
-          { "id": "quando", "label": "Porto Belo, 9 de abril de 2026.", "cartao": "lg-11-c45", "why": "Local e data, sem a sigla do estado, vêm logo depois do que identifica o documento, antes do destinatário." },
-          { "id": "aosenhor", "label": "Ao Senhor Caio Brandão, Diretor do Arquivo Regional", "cartao": "lg-11-c47", "why": "«Ao Senhor» é a forma do endereçamento para quem recebe Vossa Senhoria; ele vem depois do local e data." },
-          { "id": "tema", "label": "Empréstimo de mapas náuticos.", "cartao": "lg-11-c49", "why": "Frase sem verbo, com ponto-final: é o assunto, que antecede o texto." },
-          { "id": "corpo", "label": "Solicito o empréstimo dos mapas náuticos de 1950 a 1960, para consulta da equipe técnica.", "cartao": "lg-11-c50", "why": "É o texto, aberto pela introdução, que diz o objetivo; só vem depois do assunto." },
-          { "id": "saudacao", "label": "Atenciosamente,", "cartao": "lg-11-c53", "why": "O fecho arremata o texto e fica entre ele e o nome de quem assina." },
-          { "id": "assina", "label": "LÍVIA MOURÃO, Diretora do Departamento de Dragagem", "cartao": "lg-11-c46", "why": "Nome em maiúsculas, com o cargo: é a identificação do signatário, que vem depois do fecho." }
+          {
+            "id": "orgaos",
+            "label": "Ministério das Águas · Secretaria de Portos · Departamento de Dragagem",
+            "cartao": "lg-11-c44",
+            "why": "Os órgãos aparecem da maior para a menor hierarquia: é o cabeçalho, que abre o documento."
+          },
+          {
+            "id": "quando",
+            "label": "Porto Belo, 9 de abril de 2026.",
+            "cartao": "lg-11-c45",
+            "why": "Local e data, sem a sigla do estado, vêm logo depois do que identifica o documento, antes do destinatário."
+          },
+          {
+            "id": "aosenhor",
+            "label": "Ao Senhor Caio Brandão, Diretor do Arquivo Regional",
+            "cartao": "lg-11-c47",
+            "why": "«Ao Senhor» é a forma do endereçamento para quem recebe Vossa Senhoria; ele vem depois do local e data."
+          },
+          {
+            "id": "tema",
+            "label": "Empréstimo de mapas náuticos.",
+            "cartao": "lg-11-c49",
+            "why": "Frase sem verbo, com ponto-final: é o assunto, que antecede o texto."
+          },
+          {
+            "id": "corpo",
+            "label": "Solicito o empréstimo dos mapas náuticos de 1950 a 1960, para consulta da equipe técnica.",
+            "cartao": "lg-11-c50",
+            "why": "É o texto, aberto pela introdução, que diz o objetivo; só vem depois do assunto."
+          },
+          {
+            "id": "saudacao",
+            "label": "Atenciosamente,",
+            "cartao": "lg-11-c53",
+            "why": "O fecho arremata o texto e fica entre ele e o nome de quem assina."
+          },
+          {
+            "id": "assina",
+            "label": "LÍVIA MOURÃO, Diretora do Departamento de Dragagem",
+            "cartao": "lg-11-c46",
+            "why": "Nome em maiúsculas, com o cargo: é a identificação do signatário, que vem depois do fecho."
+          }
         ],
-        "ordemCorreta": ["orgaos", "quando", "aosenhor", "tema", "corpo", "saudacao", "assina"],
-        "ordemInicial": ["corpo", "assina", "quando", "tema", "orgaos", "saudacao", "aosenhor"]
+        "ordemCorreta": [
+          "orgaos",
+          "quando",
+          "aosenhor",
+          "tema",
+          "corpo",
+          "saudacao",
+          "assina"
+        ],
+        "ordemInicial": [
+          "corpo",
+          "assina",
+          "quando",
+          "tema",
+          "orgaos",
+          "saudacao",
+          "aosenhor"
+        ]
       }
     }
   ]

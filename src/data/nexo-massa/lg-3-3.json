@@ -1,0 +1,301 @@
+{
+  "topicId": "lg-3-3",
+  "subjectId": "lg",
+  "rotulo": "LG 3.3",
+  "kitTitulo": "LG 3.3 · Comparação, causa e efeito e contraste",
+  "etiqueta": "LG 3.3 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (o recurso que marca a relação, o valor de «como», a ponta da seta causal, a ideia que prevalece, o juízo da reescrita)",
+    "período com o conector ou o trecho entre colchetes em exame"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Relações lógicas e coesão sequencial",
+      "objetivo": "Decidir como a relação lógica entre as ideias aparece no período: por conector, por forma nominal do verbo ou só por justaposição.",
+      "exemplo": {
+        "caso": "Quatro versões com que a apostila liga os mesmos fatos, a falta de energia e a sessão: a relação nasce no sentido, e o que muda é o recurso que a mostra.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "conector", "label": "Conector explícito", "curto": "Conector", "desc": "Uma conjunção, preposição ou advérbio assinala a relação na superfície da frase: é a coesão sequencial por conexão." },
+            { "value": "nominal", "label": "Forma nominal do verbo", "curto": "Forma nominal", "desc": "Um gerúndio ou particípio marca a relação, sem conjunção alguma." },
+            { "value": "justa", "label": "Justaposição sem conectivo", "curto": "Justaposição", "desc": "Os períodos vêm lado a lado, separados só pela pontuação; o leitor infere a relação pelo contexto." }
+          ],
+          "itens": [
+            { "id": "porque", "label": "«A sessão foi suspensa porque faltou energia.»", "expected": "conector", "cartao": "lg-3-3-c03", "why": "A conjunção «porque» põe a relação de causa na superfície da frase: é a coesão sequencial operada por conjunções, preposições e advérbios." },
+            { "id": "faltando", "label": "«Faltando energia, a sessão foi suspensa.»", "expected": "nominal", "cartao": "lg-3-3-c02", "why": "Não há conjunção: é o gerúndio «faltando» que marca a causa. Gerúndio e particípio podem fazer esse papel." },
+            { "id": "ponto", "label": "«Faltou energia. A sessão foi suspensa.»", "expected": "justa", "cartao": "lg-3-3-c01", "why": "Dois períodos lado a lado, sem conectivo: a causa existe no sentido, e o leitor a estabelece por inferência, pelo contexto." },
+            { "id": "mas", "label": "«Faltou energia, mas a sessão continuou.»", "expected": "conector", "cartao": "lg-3-3-c03", "why": "Agora a relação é de contraste, e quem a mostra é a conjunção «mas»: de novo, coesão sequencial por conexão." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: que palavra, se houver alguma, mostra a relação entre as ideias?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A relação lógica nasce no sentido entre as ideias; os recursos gramaticais apenas a tornam explícita." },
+          { "titulo": "Palavra de ligação", "acao": "Etiquete as duas linhas em que uma conjunção faz a ligação.", "resposta": { "porque": "conector", "mas": "conector" }, "efeito": "A etiqueta «Conector» aparece na 1ª e na 4ª linha.", "porque": "«Porque» e «mas» são conjunções: operam a coesão sequencial, articulando uma oração à seguinte." },
+          { "titulo": "Verbo sem conjunção", "acao": "Etiquete a linha em que a forma do verbo carrega a causa.", "resposta": { "porque": "conector", "mas": "conector", "faltando": "nominal" }, "efeito": "A etiqueta «Forma nominal» aparece na 2ª linha.", "porque": "O gerúndio marca a relação de causa sem o uso de conjunção; o particípio faz o mesmo." },
+          { "titulo": "Nada na superfície", "acao": "Etiquete a linha em que só um ponto separa os dois fatos.", "resposta": { "porque": "conector", "mas": "conector", "faltando": "nominal", "ponto": "justa" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Sem conectivo, a relação continua lá: o leitor a infere pelo contexto. Por isso a banca pode cobrar a relação entre frases justapostas." }
+        ],
+        "resumo": "A relação existe no sentido. O conector a mostra (coesão sequencial); o gerúndio e o particípio a marcam sem conjunção; na justaposição, o leitor a infere pelo contexto."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis períodos do boletim de uma comissão fictícia. Em cada um há uma relação lógica entre dois fatos: diga por qual recurso ela aparece. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Procure primeiro uma palavra de ligação; se não houver, veja se o verbo está no gerúndio ou no particípio. Toque na linha e depois na etiqueta.",
+        "categorias": [
+          { "value": "conector", "label": "Conector explícito", "curto": "Conector", "desc": "Uma conjunção, preposição ou advérbio assinala a relação na superfície da frase: é a coesão sequencial por conexão." },
+          { "value": "nominal", "label": "Forma nominal do verbo", "curto": "Forma nominal", "desc": "Um gerúndio ou particípio marca a relação, sem conjunção alguma." },
+          { "value": "justa", "label": "Justaposição sem conectivo", "curto": "Justaposição", "desc": "Os períodos vêm lado a lado, separados só pela pontuação; o leitor infere a relação pelo contexto." }
+        ],
+        "itens": [
+          { "id": "esgotado", "label": "«Esgotado o prazo, a comissão arquivou o pedido.»", "expected": "nominal", "cartao": "lg-3-3-c02", "why": "Não há conjunção: o particípio «esgotado» carrega a relação entre o fim do prazo e o arquivamento." },
+          { "id": "painel", "label": "«O painel apagou. A votação foi adiada.»", "expected": "justa", "cartao": "lg-3-3-c01", "why": "Dois períodos separados só pelo ponto. Que o apagão motivou o adiamento é inferência do leitor, pelo contexto." },
+          { "id": "porisso", "label": "«A relatora adoeceu; por isso, a reunião foi remarcada.»", "expected": "conector", "cartao": "lg-3-3-c03", "why": "A locução adverbial «por isso» explicita a relação e faz o texto avançar: é mecanismo de coesão sequencial." },
+          { "id": "chovendo", "label": "«Chovendo muito, o arquivo fechou mais cedo.»", "expected": "nominal", "cartao": "lg-3-3-c02", "why": "O gerúndio «chovendo» marca o motivo do fechamento, sem conjunção." },
+          { "id": "oficio", "label": "«O ofício chegou tarde; o protocolo já estava fechado.»", "expected": "justa", "cartao": "lg-3-3-c01", "why": "Nenhuma palavra liga as duas orações; só o ponto e vírgula as separa. O nexo entre elas é inferido pelo contexto." },
+          { "id": "greve", "label": "«Devido à greve, a audiência não ocorreu.»", "expected": "conector", "cartao": "lg-3-3-c03", "why": "A locução prepositiva «devido a» põe a relação na superfície: preposições também operam a coesão sequencial." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Comparação e valores de «como»",
+      "objetivo": "Decidir, pelo teste de substituição e pela posição, que relação o «como» (ou o «bem como») estabelece em cada período.",
+      "exemplo": {
+        "caso": "Quatro períodos da apostila com a mesma palavra. A presença gráfica de «como» não prova comparação: é preciso testar a troca em cada contexto.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "comparacao", "label": "Comparação", "curto": "Comparação", "desc": "Aproxima dois termos; o «como» se troca por «do mesmo modo que». Com «como se» e subjuntivo, é comparação hipotética." },
+            { "value": "causa", "label": "Causa", "curto": "Causa", "desc": "O «como» vem antes da oração principal e se troca por «já que»." },
+            { "value": "conformidade", "label": "Conformidade", "curto": "Conformidade", "desc": "Indica acordo com uma fonte ou norma; o «como» se troca por «conforme»." },
+            { "value": "adicao", "label": "Adição", "curto": "Adição", "desc": "A locução «bem como» soma termos coordenados, sem medir nem aproximar por semelhança." }
+          ],
+          "itens": [
+            { "id": "suplente", "label": "«O suplente votou como o titular.»", "expected": "comparacao", "cartao": "lg-3-3-c11", "why": "Troca-se por «do mesmo modo que o titular»: o voto de um é aproximado do voto do outro." },
+            { "id": "quorum", "label": "«Como não havia quórum, a sessão foi encerrada.»", "expected": "causa", "cartao": ["lg-3-3-c12", "lg-3-3-c11"], "why": "O «como» está antes da oração principal e equivale a «já que»: a falta de quórum é o motivo do encerramento." },
+            { "id": "regimento", "label": "«A votação foi nominal, como determina o Regimento.»", "expected": "conformidade", "cartao": "lg-3-3-c11", "why": "Troca-se por «conforme determina o Regimento»: a oração indica acordo com a norma." },
+            { "id": "valores", "label": "«Evidenciar seus pontos de vista, intenções, bem como valores afetivos e sociais.»", "expected": "adicao", "cartao": "lg-3-3-c13", "why": "«Bem como» acrescenta «valores afetivos e sociais» à lista: é soma entre termos coordenados, apesar da palavra «como»." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia os quatro períodos: todos trazem a palavra «como».", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "A conjunção «como» tem três valores adverbiais principais, e a locução «bem como» tem outro. A forma idêntica não decide nada." },
+          { "titulo": "Do mesmo modo que", "acao": "Etiquete o período em que a troca por «do mesmo modo que» funciona.", "resposta": { "suplente": "comparacao" }, "efeito": "A etiqueta «Comparação» aparece na 1ª linha.", "porque": "Só ali dois termos são aproximados: o suplente e o titular, quanto ao modo de votar." },
+          { "titulo": "Posição", "acao": "Etiquete o período em que o «como» abre a frase, antes da oração principal.", "resposta": { "suplente": "comparacao", "quorum": "causa" }, "efeito": "A etiqueta «Causa» aparece na 2ª linha.", "porque": "Anteposto à principal e trocável por «já que», o «como» é causal." },
+          { "titulo": "Conforme", "acao": "Etiquete o período em que a oração remete a uma norma.", "resposta": { "suplente": "comparacao", "quorum": "causa", "regimento": "conformidade" }, "efeito": "A etiqueta «Conformidade» aparece na 3ª linha.", "porque": "«Como determina o Regimento» equivale a «conforme determina o Regimento»." },
+          { "titulo": "Bem como", "acao": "Etiquete o período em que a locução apenas acrescenta um termo à lista.", "resposta": { "suplente": "comparacao", "quorum": "causa", "regimento": "conformidade", "valores": "adicao" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "«Bem como» integra o grupo das aditivas: exprime soma, não comparação." }
+        ],
+        "resumo": "«Como» compara (do mesmo modo que), indica causa quando vem antes da principal (já que) ou conformidade (conforme). «Bem como» soma."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis períodos de atas e ofícios da Assembleia de Lumar, país fictício. Em todos aparece «como». Aplique o teste de substituição e diga que relação ele estabelece. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Teste «do mesmo modo que», «já que» e «conforme»; veja também a posição da oração. Toque na linha e depois na etiqueta.",
+        "categorias": [
+          { "value": "comparacao", "label": "Comparação", "curto": "Comparação", "desc": "Aproxima dois termos; o «como» se troca por «do mesmo modo que». Com «como se» e subjuntivo, é comparação hipotética." },
+          { "value": "causa", "label": "Causa", "curto": "Causa", "desc": "O «como» vem antes da oração principal e se troca por «já que»." },
+          { "value": "conformidade", "label": "Conformidade", "curto": "Conformidade", "desc": "Indica acordo com uma fonte ou norma; o «como» se troca por «conforme»." },
+          { "value": "adicao", "label": "Adição", "curto": "Adição", "desc": "A locução «bem como» soma termos coordenados, sem medir nem aproximar por semelhança." }
+        ],
+        "itens": [
+          { "id": "parecer", "label": "«Como o parecer não ficou pronto, a pauta foi invertida.»", "expected": "causa", "cartao": ["lg-3-3-c12", "lg-3-3-c11"], "why": "O «como» abre o período, antes da oração principal, e se troca por «já que»: o atraso do parecer motivou a inversão." },
+          { "id": "estatuto", "label": "«A ata foi lavrada como manda o estatuto da Assembleia.»", "expected": "conformidade", "cartao": "lg-3-3-c11", "why": "Equivale a «conforme manda o estatuto»: a oração indica acordo com a norma, não aproxima dois termos." },
+          { "id": "secretaria", "label": "«A nova secretária redige como a antiga redigia.»", "expected": "comparacao", "cartao": "lg-3-3-c11", "why": "Troca-se por «do mesmo modo que a antiga redigia»: o modo de redigir de uma é aproximado do da outra." },
+          { "id": "prefeitos", "label": "«Foram ouvidos os prefeitos, bem como os vereadores da região.»", "expected": "adicao", "cartao": "lg-3-3-c13", "why": "A locução acrescenta os vereadores aos prefeitos: soma entre termos coordenados, sem medir semelhança entre eles." },
+          { "id": "chovia", "label": "«Como chovia em Lumar, a sessão solene foi transferida.»", "expected": "causa", "cartao": "lg-3-3-c12", "why": "Posição anteposta à principal e troca por «já que»: a chuva é o motivo da transferência." },
+          { "id": "comose", "label": "«O orador falava como se já conhecesse o resultado.»", "expected": "comparacao", "cartao": ["lg-3-3-c08", "lg-3-3-c11"], "why": "«Como se» com subjuntivo («conhecesse») aproxima a fala de uma situação apenas suposta: é a forma hipotética da relação." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Relações de causa e efeito",
+      "objetivo": "Decidir, respondendo «o que causou o quê?», se o trecho entre colchetes é o fato que produz ou o fato que resulta.",
+      "exemplo": {
+        "caso": "Cinco períodos da apostila. A ordem das orações e a ponta que recebe a marca variam, mas a seta entre os dois fatos não muda. Observe o trecho entre colchetes.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "causa", "label": "Causa: o fato que produz", "curto": "Causa", "desc": "O trecho traz o fato de que o outro decorre. É a origem da seta." },
+            { "value": "efeito", "label": "Efeito: o fato que resulta", "curto": "Efeito", "desc": "O trecho traz a consequência, o fato produzido pelo outro. É a ponta da seta." }
+          ],
+          "itens": [
+            { "id": "porque", "label": "«A sessão foi suspensa [porque faltou energia].»", "expected": "causa", "cartao": "lg-3-3-c14", "why": "Com «porque», o conector fica na ponta de origem: a falta de energia produziu a suspensão." },
+            { "id": "demodo", "label": "«Faltou energia, [de modo que a sessão foi suspensa].»", "expected": "efeito", "cartao": "lg-3-3-c14", "why": "Com «de modo que», a marca recai sobre o fato que resulta. A seta é a mesma do período anterior." },
+            { "id": "provocou", "label": "«[A falta de energia] provocou a suspensão.»", "expected": "causa", "cartao": "lg-3-3-c16", "why": "«Provocar» funciona como «acarretar»: no esquema «X acarretou Y», o termo que vem antes do verbo é a origem." },
+            { "id": "decorreu", "label": "«[A suspensão] decorreu da falta de energia.»", "expected": "efeito", "cartao": "lg-3-3-c16", "why": "No esquema «X decorreu de Y», o termo que vem antes é o resultado; a origem está no complemento com «de»." },
+            { "id": "tantas", "label": "«Lidamos com tantas combinações, [que já se fala de uma nova categoria de estresse].»", "expected": "efeito", "cartao": "lg-3-3-c17", "why": "Depois de «tantas», o «que» introduz oração subordinada adverbial consecutiva: ela traz o resultado da intensidade." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Pergunta-chave", "acao": "Em cada linha, pergunte: o que causou o quê?", "resposta": {}, "efeito": "As cinco linhas estão sem etiqueta.", "porque": "A sintaxe apresenta o par nas duas ordens; a direção de produção entre os fatos é uma só." },
+          { "titulo": "Mesma seta", "acao": "Etiquete as duas primeiras linhas: energia e suspensão, com conectores em pontas diferentes.", "resposta": { "porque": "causa", "demodo": "efeito" }, "efeito": "Aparecem «Causa» na 1ª linha e «Efeito» na 2ª.", "porque": "No primeiro período o conector está na origem; no segundo, no resultado. Os dois dizem o mesmo." },
+          { "titulo": "Verbos", "acao": "Etiquete as linhas em que o próprio verbo exprime a relação.", "resposta": { "porque": "causa", "demodo": "efeito", "provocou": "causa", "decorreu": "efeito" }, "efeito": "A 3ª linha recebe «Causa» e a 4ª, «Efeito».", "porque": "Verbos como «acarretar» põem a origem antes; «decorrer de» põe a origem depois. Trocar um pelo outro sem trocar os termos inverte a seta." },
+          { "titulo": "Intensidade", "acao": "Etiquete a oração iniciada por «que» depois de «tantas».", "resposta": { "porque": "causa", "demodo": "efeito", "provocou": "causa", "decorreu": "efeito", "tantas": "efeito" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Na estrutura intensiva «tantas... que», o «que» é consecutivo: a oração traz o que resultou." }
+        ],
+        "resumo": "A seta vai sempre do fato que produz ao fato que resulta, seja qual for a ordem da frase. «Acarretou» põe a origem antes; «decorreu de» põe a origem depois; «tão/tanto... que» anuncia o resultado."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis frases do relatório da junta eleitoral de Lumar, país fictício, sobre uma eleição adiada. Em cada uma, diga que ponta da seta está entre colchetes. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Pergunte «o que causou o quê?» e repare no verbo ou no conector. Envie cada frase ao lado que corresponde ao trecho entre colchetes.",
+        "lados": [
+          { "value": "causa", "label": "Causa: o fato que produz", "curto": "Causa", "desc": "O trecho traz o fato de que o outro decorre. É a origem da seta." },
+          { "value": "efeito", "label": "Efeito: o fato que resulta", "curto": "Efeito", "desc": "O trecho traz a consequência, o fato produzido pelo outro. É a ponta da seta." }
+        ],
+        "itens": [
+          { "id": "queda", "label": "«[A queda do sistema] acarretou o adiamento da eleição.»", "expected": "causa", "cartao": "lg-3-3-c16", "why": "Em «X acarretou Y», o termo que vem antes do verbo é a origem: a queda do sistema produziu o adiamento." },
+          { "id": "atraso", "label": "«[O atraso na apuração] decorreu de uma falha no cadastro.»", "expected": "efeito", "cartao": "lg-3-3-c16", "why": "Em «X decorreu de Y», o que vem antes é o resultado; a origem é a falha no cadastro, no complemento com «de»." },
+          { "id": "mutirao", "label": "«Graças [ao mutirão dos servidores], o cadastro foi refeito a tempo.»", "expected": "causa", "cartao": "lg-3-3-c15", "why": "«Graças a» introduz o termo de origem e costuma pressupor resultado favorável, como aqui: o cadastro ficou pronto a tempo." },
+          { "id": "recursos", "label": "«Houve tantos recursos, [que a apuração entrou pela madrugada].»", "expected": "efeito", "cartao": "lg-3-3-c17", "why": "Depois de «tantos», o «que» abre oração consecutiva: ela diz o que resultou do grande número de recursos." },
+          { "id": "luz", "label": "«A junta suspendeu a contagem [porque faltou luz].»", "expected": "causa", "cartao": "lg-3-3-c14", "why": "Com «porque», o conector fica no fato que produz: a falta de luz levou à suspensão da contagem." },
+          { "id": "cedulas", "label": "«Faltaram cédulas, [de modo que duas seções abriram tarde].»", "expected": "efeito", "cartao": "lg-3-3-c14", "why": "Com «de modo que», a marca recai sobre o fato que resulta: a abertura tardia veio da falta de cédulas." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Distinções fronteiriças da causalidade",
+      "objetivo": "Separar a causa de três vizinhas: decidir se o fato é dado como real, apenas suposto, pretendido ou só situado no tempo.",
+      "exemplo": {
+        "caso": "Cinco períodos com que a apostila separa a causa de suas vizinhas, quase todos sobre a mesma sessão e o mesmo quórum.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "causa", "label": "Causa", "curto": "Causa", "desc": "Motivo já existente, apresentado como fato dado; a oração vem com verbo no indicativo." },
+            { "value": "condicao", "label": "Condição", "curto": "Condição", "desc": "O fato é apenas suposto: uma hipótese de que o outro depende." },
+            { "value": "finalidade", "label": "Finalidade", "curto": "Finalidade", "desc": "Objetivo a alcançar, que ainda não existe quando se age; a oração vem tipicamente no subjuntivo." },
+            { "value": "tempo", "label": "Só sucessão no tempo", "curto": "Só tempo", "desc": "O período apenas situa um fato depois do outro, sem afirmar que um produziu o outro." }
+          ],
+          "itens": [
+            { "id": "porque", "label": "«A sessão caiu porque não havia quórum.»", "expected": "causa", "cartao": ["lg-3-3-c24", "lg-3-3-c25"], "why": "A falta de quórum é motivo já existente, e o verbo está no indicativo («havia»)." },
+            { "id": "jaque", "label": "«Já que não havia quórum, a sessão caiu.»", "expected": "causa", "cartao": "lg-3-3-c23", "why": "Com «já que», a falta de quórum é apresentada como fato dado, não como hipótese." },
+            { "id": "se", "label": "«Se não houver quórum, a sessão cairá.»", "expected": "condicao", "cartao": "lg-3-3-c23", "why": "Com «se», a falta de quórum é fato suposto: a queda da sessão depende de uma hipótese." },
+            { "id": "paraque", "label": "«A sessão foi prorrogada para que a votação terminasse.»", "expected": "finalidade", "cartao": ["lg-3-3-c24", "lg-3-3-c25"], "why": "O término da votação é o objetivo a alcançar, ainda não realizado; por isso «para que» com subjuntivo («terminasse»)." },
+            { "id": "depois", "label": "«Depois que o líder falou, a sessão caiu.»", "expected": "tempo", "cartao": "lg-3-3-c27", "why": "O período só informa a ordem dos fatos. Reescrevê-lo com «em razão da fala do líder» distorce o sentido." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia os cinco períodos e pergunte, em cada um, qual é o estatuto do fato ligado ao principal.", "resposta": {}, "efeito": "As cinco linhas estão sem etiqueta.", "porque": "A banca troca o conector causal por um vizinho; o critério é o estatuto do fato, não a semelhança da frase." },
+          { "titulo": "Fato dado", "acao": "Etiquete os dois períodos em que a falta de quórum é apresentada como real.", "resposta": { "porque": "causa", "jaque": "causa" }, "efeito": "A etiqueta «Causa» aparece nas duas primeiras linhas.", "porque": "«Porque» e «já que» trazem motivo já existente, com verbo no indicativo." },
+          { "titulo": "Fato suposto", "acao": "Etiquete o período em que a falta de quórum é só uma hipótese.", "resposta": { "porque": "causa", "jaque": "causa", "se": "condicao" }, "efeito": "A etiqueta «Condição» aparece na 3ª linha.", "porque": "Trocar «já que» por «se» converte um fato dado em simples hipótese." },
+          { "titulo": "Objetivo", "acao": "Etiquete o período em que a oração diz o que se queria obter.", "resposta": { "porque": "causa", "jaque": "causa", "se": "condicao", "paraque": "finalidade" }, "efeito": "A etiqueta «Finalidade» aparece na 4ª linha.", "porque": "A causa é motivo que já existe; a finalidade é efeito pretendido, marcada pelo subjuntivo depois de «para que»." },
+          { "titulo": "Vir depois", "acao": "Etiquete o período que só põe um fato depois do outro.", "resposta": { "porque": "causa", "jaque": "causa", "se": "condicao", "paraque": "finalidade", "depois": "tempo" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Sucessão no tempo não é causa: vir depois não é vir por causa." }
+        ],
+        "resumo": "Causa: fato dado, motivo já existente, indicativo. Condição: fato suposto. Finalidade: objetivo a alcançar, subjuntivo. E sucessão no tempo não é causa."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis períodos do informativo de um concurso fictício para o serviço público de Lumar. Em cada um, diga que relação a oração ou o termo inicial mantém com o fato principal. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Pergunte: o fato é dado como real, é só uma hipótese, é um objetivo, ou o período só diz o que veio antes? Toque na linha e depois na etiqueta.",
+        "categorias": [
+          { "value": "causa", "label": "Causa", "curto": "Causa", "desc": "Motivo já existente, apresentado como fato dado; a oração vem com verbo no indicativo." },
+          { "value": "condicao", "label": "Condição", "curto": "Condição", "desc": "O fato é apenas suposto: uma hipótese de que o outro depende." },
+          { "value": "finalidade", "label": "Finalidade", "curto": "Finalidade", "desc": "Objetivo a alcançar, que ainda não existe quando se age; a oração vem tipicamente no subjuntivo." },
+          { "value": "tempo", "label": "Só sucessão no tempo", "curto": "Só tempo", "desc": "O período apenas situa um fato depois do outro, sem afirmar que um produziu o outro." }
+        ],
+        "itens": [
+          { "id": "edital", "label": "«Já que o edital foi publicado, as inscrições estão abertas.»", "expected": "causa", "cartao": "lg-3-3-c23", "why": "«Já que» apresenta a publicação do edital como fato dado, e dele decorre a abertura das inscrições." },
+          { "id": "caso", "label": "«Se o edital for publicado hoje, as inscrições abrirão amanhã.»", "expected": "condicao", "cartao": "lg-3-3-c23", "why": "Com «se», a publicação é fato suposto: a abertura das inscrições depende de uma hipótese." },
+          { "id": "afim", "label": "«O prazo foi estendido para que todos os servidores se inscrevessem.»", "expected": "finalidade", "cartao": ["lg-3-3-c24", "lg-3-3-c25"], "why": "A inscrição de todos é o objetivo a alcançar com a extensão do prazo; daí «para que» com subjuntivo («inscrevessem»)." },
+          { "id": "troca", "label": "«Depois que a banca mudou de sede, o número de inscritos caiu.»", "expected": "tempo", "cartao": "lg-3-3-c27", "why": "O período só diz que a queda veio depois da mudança. Atribuir a queda à mudança seria acrescentar o que o texto não afirma." },
+          { "id": "gabarito", "label": "«A prova foi anulada porque o gabarito vazou.»", "expected": "causa", "cartao": ["lg-3-3-c24", "lg-3-3-c25"], "why": "O vazamento é motivo já existente que produziu a anulação, com verbo no indicativo («vazou»)." },
+          { "id": "resultado", "label": "«Depois que o resultado saiu, dois candidatos desistiram da posse.»", "expected": "tempo", "cartao": "lg-3-3-c27", "why": "«Depois que» marca apenas a ordem dos fatos: sucessão no tempo não é causa." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Contraste: oposição e concessão",
+      "objetivo": "Decidir qual das duas ideias em contraste prevalece, pela posição do conector: na adversativa ele fica na ideia que manda; na concessiva, na que cede.",
+      "exemplo": {
+        "caso": "Par da apostila: «O projeto é caro» leva a rejeitar; «O projeto é necessário» leva a aprovar. Os quatro períodos afirmam os mesmos fatos, mas nem todos orientam para a mesma conclusão.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "aprovar", "label": "Prevalece «é necessário»", "curto": "Aprovar", "desc": "A ideia da necessidade conduz a conclusão: ela vem depois da adversativa ou é a oração principal da concessiva." },
+            { "value": "rejeitar", "label": "Prevalece «é caro»", "curto": "Rejeitar", "desc": "A ideia do custo conduz a conclusão: ela vem depois da adversativa ou é a oração principal da concessiva." }
+          ],
+          "itens": [
+            { "id": "mas", "label": "«O projeto é caro, mas é necessário.»", "expected": "aprovar", "cartao": "lg-3-3-c28", "why": "Na adversativa, o conector fica na ideia que prevalece: o que vem depois de «mas» conduz a conclusão." },
+            { "id": "emboracaro", "label": "«Embora seja caro, o projeto é necessário.»", "expected": "aprovar", "cartao": "lg-3-3-c28", "why": "Na concessiva, o conector fica na ideia que cede. O custo é admitido, e prevalece a oração principal." },
+            { "id": "emboranec", "label": "«Embora seja necessário, o projeto é caro.»", "expected": "rejeitar", "cartao": "lg-3-3-c29", "why": "Agora quem cede é a necessidade. Os fatos são os mesmos, mas a ideia prevalecente e a conclusão sugerida se invertem." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Duas direções", "acao": "Leia os três períodos: todos dizem que o projeto é caro e que é necessário.", "resposta": {}, "efeito": "As três linhas estão sem etiqueta.", "porque": "Afirmar os mesmos fatos não basta para ter o mesmo sentido: importa qual ideia conduz a conclusão." },
+          { "titulo": "Adversativa", "acao": "Etiquete o período com «mas»: a ideia que vem depois dele manda.", "resposta": { "mas": "aprovar" }, "efeito": "A etiqueta «Aprovar» aparece na 1ª linha.", "porque": "Na oposição, o conector está na ideia que prevalece." },
+          { "titulo": "Concessiva", "acao": "Etiquete o período em que «embora» está no custo.", "resposta": { "mas": "aprovar", "emboracaro": "aprovar" }, "efeito": "A etiqueta «Aprovar» aparece também na 2ª linha.", "porque": "Na concessão, o conector está na ideia que cede; prevalece a outra oração. Os dois primeiros períodos têm a mesma orientação." },
+          { "titulo": "Inversão", "acao": "Etiquete o período em que «embora» passou para a necessidade.", "resposta": { "mas": "aprovar", "emboracaro": "aprovar", "emboranec": "rejeitar" }, "efeito": "A etiqueta «Rejeitar» aparece na 3ª linha.", "porque": "Trocar a oração que recebe «embora» inverte a ideia prevalecente e a conclusão sugerida." }
+        ],
+        "resumo": "Na adversativa, o conector fica na ideia que prevalece; na concessiva, na ideia que cede. «A, mas B» e «Embora A, B» fazem prevalecer B; «Embora B, A» inverte a conclusão."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Parecer fictício sobre o novo sistema de protocolo de uma repartição. «O sistema é lento» leva a não adotá-lo; «o sistema é seguro» leva a adotá-lo. Seis redações do mesmo trecho: diga para onde cada uma orienta. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Ache o conector, veja se ele marca a ideia que prevalece ou a que cede, e envie a redação ao lado da ideia que conduz a conclusão.",
+        "lados": [
+          { "value": "adotar", "label": "Prevalece «é seguro»", "curto": "Adotar", "desc": "A ideia da segurança conduz a conclusão: ela vem depois do conector adversativo ou é a principal de uma concessiva." },
+          { "value": "manter", "label": "Prevalece «é lento»", "curto": "Não adotar", "desc": "A ideia da lentidão conduz a conclusão: ela vem depois do conector adversativo ou é a principal de uma concessiva." }
+        ],
+        "itens": [
+          { "id": "lentomas", "label": "«O sistema é lento, mas é seguro.»", "expected": "adotar", "cartao": "lg-3-3-c28", "why": "Adversativa: o conector está na ideia que prevalece, a que vem depois de «mas»." },
+          { "id": "emboraseg", "label": "«Embora seja seguro, o sistema é lento.»", "expected": "manter", "cartao": ["lg-3-3-c28", "lg-3-3-c29"], "why": "Concessiva: «embora» marca a ideia que cede (a segurança). Prevalece a oração principal, e a conclusão se inverte." },
+          { "id": "apesar", "label": "«Apesar de ser lento, o sistema é seguro.»", "expected": "adotar", "cartao": ["lg-3-3-c30", "lg-3-3-c28"], "why": "«Apesar de» com infinitivo é locução concessiva: a lentidão cede, e prevalece a oração principal." },
+          { "id": "naoobst1", "label": "«O sistema é seguro. Não obstante, é lento.»", "expected": "manter", "cartao": ["lg-3-3-c33", "lg-3-3-c28"], "why": "Sozinho, abrindo o período, «não obstante» tem valor adversativo: fica na ideia que prevalece, a que vem com ele." },
+          { "id": "conquanto", "label": "«Conquanto seja lento, o sistema é seguro.»", "expected": "adotar", "cartao": ["lg-3-3-c30", "lg-3-3-c28"], "why": "«Conquanto» com subjuntivo é concessiva como «embora»: marca a ideia que cede, e prevalece a principal." },
+          { "id": "naoobst2", "label": "«Não obstante a segurança, o sistema é lento.»", "expected": "manter", "cartao": ["lg-3-3-c33", "lg-3-3-c28"], "why": "Antes de um nome, «não obstante» tem valor concessivo: a segurança é a ideia que cede, e prevalece a oração principal." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Reescritura, padrão oficial e armadilhas",
+      "objetivo": "Julgar se a troca de conector mantém a correção e o sentido, só afeta o sentido ou já fere a correção gramatical.",
+      "exemplo": {
+        "caso": "Cinco trocas discutidas na apostila, com apoio no Manual de Redação da Presidência da República. Em cada uma: a frase continua correta? Diz o mesmo?",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "mantem", "label": "Mantém correção e sentido", "curto": "Mantém", "desc": "A relação e a ideia que prevalece são as mesmas, e a frase segue bem formada, com modo verbal e pontuação ajustados." },
+            { "value": "afeta", "label": "Correta, mas afeta o sentido", "curto": "Afeta sentido", "desc": "A frase está bem formada, mas o conector novo exprime outra relação." },
+            { "value": "fere", "label": "Fere a correção gramatical", "curto": "Fere correção", "desc": "A frase deixa de seguir a norma: falta oração principal, falta a vírgula devida ou há contração indevida." }
+          ],
+          "itens": [
+            { "id": "postoque", "label": "«Vivia modestamente, posto que tivesse muito dinheiro» → «embora tivesse muito dinheiro».", "expected": "mantem", "cartao": "lg-3-3-c39", "why": "Na linguagem formal, «posto que» é concessivo, sinônimo de «embora»; o subjuntivo foi conservado." },
+            { "id": "tecnologia", "label": "«Embora a tecnologia aproxime, ela também exclui» → «Porque a tecnologia aproxima, ela também exclui».", "expected": "afeta", "cartao": "lg-3-3-c40", "why": "A gramática se sustenta no indicativo, mas o obstáculo concedido vira motivo: a aproximação passa a causar a exclusão." },
+            { "id": "conquanto", "label": "Trocar «Entretanto,», que abre período independente, por «Conquanto,».", "expected": "fere", "cartao": "lg-3-3-c35", "why": "«Conquanto» é subordinativa e exige oração principal; no lugar de «Entretanto,», deixa a subordinada sozinha." },
+            { "id": "doprazo", "label": "«Apesar de o prazo ser curto» → «Apesar do prazo ser curto».", "expected": "fere", "cartao": "lg-3-3-c37", "why": "O artigo pertence ao sujeito do infinitivo («o prazo ser curto»); a norma-padrão não o contrai com a preposição." },
+            { "id": "medida", "label": "Trocar «à medida que» por «na medida em que» num período de variação conjunta.", "expected": "afeta", "cartao": "lg-3-3-c38", "why": "«À medida que» exprime proporção; «na medida em que» exprime causa. A frase segue correta, mas a proporção se perde." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Dois juízos", "acao": "Leia as cinco trocas. Para cada uma, pergunte: continua correta? Diz o mesmo?", "resposta": {}, "efeito": "As cinco linhas estão sem etiqueta.", "porque": "Conferir só o sentido e esquecer o modo verbal e a pontuação, ou o contrário, é a armadilha do item de reescritura." },
+          { "titulo": "Correção", "acao": "Etiquete as duas trocas que quebram a norma.", "resposta": { "conquanto": "fere", "doprazo": "fere" }, "efeito": "A etiqueta «Fere correção» aparece na 3ª e na 4ª linha.", "porque": "Uma deixa a subordinada sem oração principal; a outra contrai a preposição com o artigo do sujeito de um infinitivo." },
+          { "titulo": "Sentido", "acao": "Entre as corretas, etiquete as que mudam a relação.", "resposta": { "conquanto": "fere", "doprazo": "fere", "tecnologia": "afeta", "medida": "afeta" }, "efeito": "A etiqueta «Afeta sentido» aparece na 2ª e na 5ª linha.", "porque": "Concessão virou causa numa; proporção virou causa na outra. A frase bem formada não garante o mesmo sentido." },
+          { "titulo": "Equivalência", "acao": "Etiquete a troca que resta.", "resposta": { "conquanto": "fere", "doprazo": "fere", "tecnologia": "afeta", "medida": "afeta", "postoque": "mantem" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "«Posto que» e «embora» são concessivos na linguagem formal: a relação é a mesma, e o verbo segue no subjuntivo." }
+        ],
+        "resumo": "Reescritura pede dois juízos: correção (oração principal, vírgulas, «de o» antes de sujeito de infinitivo) e sentido (mesma relação). «Embora» por «porque» e «à medida que» por «na medida em que» mudam a relação."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Original, de um relatório fictício: «O orçamento era reduzido; a prefeitura, porém, concluiu a ponte.» Julgue cada reescrita como num item que afirma manter a correção gramatical e o sentido. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Compare cada reescrita com o original: primeiro a correção, depois a relação entre as ideias. Toque na linha e depois na etiqueta.",
+        "categorias": [
+          { "value": "mantem", "label": "Mantém correção e sentido", "curto": "Mantém", "desc": "A relação e a ideia que prevalece são as mesmas, e a frase segue bem formada, com modo verbal e pontuação ajustados." },
+          { "value": "afeta", "label": "Correta, mas afeta o sentido", "curto": "Afeta sentido", "desc": "A frase está bem formada, mas o conector novo exprime outra relação." },
+          { "value": "fere", "label": "Fere a correção gramatical", "curto": "Fere correção", "desc": "A frase deixa de seguir a norma: falta oração principal, falta a vírgula devida ou há contração indevida." }
+        ],
+        "itens": [
+          { "id": "apesardeo", "label": "«Apesar de o orçamento ser reduzido, a prefeitura concluiu a ponte.»", "expected": "mantem", "cartao": "lg-3-3-c37", "why": "O contraste continua, com a conclusão da ponte na oração principal, e «de o» fica sem contração porque «o orçamento» é sujeito do infinitivo." },
+          { "id": "apesardo", "label": "«Apesar do orçamento ser reduzido, a prefeitura concluiu a ponte.»", "expected": "fere", "cartao": "lg-3-3-c37", "why": "O artigo pertence ao sujeito do infinitivo «ser»; a norma-padrão pede «de o orçamento», sem a contração." },
+          { "id": "porque", "label": "«Porque o orçamento era reduzido, a prefeitura concluiu a ponte.»", "expected": "afeta", "cartao": "lg-3-3-c40", "why": "A frase está bem formada, no indicativo, mas o obstáculo virou motivo: o orçamento reduzido passa a explicar a conclusão da obra." },
+          { "id": "postoque", "label": "«Posto que o orçamento fosse reduzido, a prefeitura concluiu a ponte.»", "expected": "mantem", "cartao": "lg-3-3-c39", "why": "Na linguagem formal, «posto que» é concessivo, como «embora», e vem com subjuntivo: o orçamento segue sendo o obstáculo que não impediu a obra." },
+          { "id": "conquanto", "label": "«O orçamento era reduzido. Conquanto, a prefeitura concluiu a ponte.»", "expected": "fere", "cartao": "lg-3-3-c35", "why": "«Conquanto» é subordinativa e exige oração principal; não pode ocupar o lugar de um adversativo que abre período independente." },
+          { "id": "semvirgula", "label": "«O orçamento era reduzido; a prefeitura porém concluiu a ponte.»", "expected": "fere", "cartao": "lg-3-3-c36", "why": "Conjunção coordenativa intercalada fica isolada entre vírgulas, segundo o Manual de Redação da Presidência da República." },
+          { "id": "namedida", "label": "«Na medida em que o orçamento era reduzido, a prefeitura concluiu a ponte.»", "expected": "afeta", "cartao": "lg-3-3-c38", "why": "«Na medida em que» é locução causal: a frase é correta, mas troca o contraste do original por uma relação de causa." }
+        ]
+      }
+    }
+  ]
+}
