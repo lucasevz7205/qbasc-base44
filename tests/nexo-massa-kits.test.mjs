@@ -7,6 +7,7 @@ import { kitPracticeComponentFor, recommendKitPractice } from '../src/lib/nexo/k
 import { REVISION_ACTIVITIES, recommendCuratedRevision } from '../src/lib/nexo/revision-activities.js';
 import { fidelityOf, kitProntoParaAluno, validateFidelity } from '../src/lib/nexo/visual-fidelity.js';
 import { nexoShortcutFor } from '../src/lib/nexo/visual-revision-topics.js';
+import process from 'node:process';
 
 // Cada kit da produção em massa passa pela mesma conferência do LG 6.2 (scripts/check-nexo-massa.mjs).
 for (const kit of MASSA_KITS) {

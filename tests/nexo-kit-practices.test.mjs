@@ -12,6 +12,7 @@ import {
 } from '../src/lib/nexo/kit-practice-engine.js';
 import { kitPracticeActivities, recommendKitPractice, PENDING_REGISTRATION } from '../src/lib/nexo/kit-practices-registry.js';
 import { recommendTi14Practice } from '../src/lib/nexo/ti14-practices.js';
+import { massaActivities } from '../src/lib/nexo/massa/index.js';
 
 const json = path => JSON.parse(readFileSync(new URL(path, import.meta.url)));
 const KITS = [
@@ -177,7 +178,7 @@ test('the bench model uses the grading: marks appear only after checking', () =>
 
 test('registry dispatches each kit and lists the pending registration', () => {
   const activities = kitPracticeActivities();
-  assert.equal(activities.length, 53); // 24 de CP 9, CP 10 e TI 1.1 + 6 de cada um dos LG 3.5, 3.6 e 3.7 + 5 do LG 3.8 + 6 do LG 6.2
+  assert.equal(activities.length, 53 + massaActivities().length); // 24 de CP 9, CP 10 e TI 1.1 + 6 de cada um dos LG 3.5, 3.6 e 3.7 + 5 do LG 3.8 + 6 do LG 6.2 + os kits em massa
   for (const a of activities) assert.equal(recommendKitPractice(a).status, 'recommended', a.label);
   // O validador do TI 1.4 não aceita estas práticas: o despachante atual precisa ser ajustado.
   assert.equal(recommendTi14Practice(activities[0]).status, 'review');

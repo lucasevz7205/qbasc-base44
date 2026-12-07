@@ -7,6 +7,8 @@ import { montarKitMassa, normalizarFonte, ramosDoKit } from '../src/lib/nexo/mas
 import { corrigir, destinosDo, modeloDaBancada, problemasDoModelo, respostaInicial } from '../src/lib/nexo/kit-practice-engine.js';
 import { acesosEsperados } from '../src/lib/nexo/anatomy/kit-practice-bench.mjs';
 import { lg38Bench, quebrarLinhas, LG38_CENA } from '../src/lib/nexo/anatomy/lg38-bench.mjs';
+import process from 'node:process';
+import console from 'node:console';
 
 const [topicId, modo] = process.argv.slice(2);
 if (!topicId) { console.error('uso: node scripts/check-nexo-massa.mjs <topicId> [--ramos]'); process.exit(2); }
