@@ -1,0 +1,2014 @@
+{
+  "topicId": "cp-1",
+  "subjectId": "cp",
+  "rotulo": "CP 1",
+  "kitTitulo": "CP 1 · Regimes políticos",
+  "etiqueta": "CP 1 · Ciência Política",
+  "inedito": "Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (camada do sistema político, eixo de Dahl, modelo de Lijphart, tipo de regime ou de democracia)",
+    "artigo da carta de um país fictício",
+    "ficha de linha do tempo da democracia"
+  ],
+  "practices": [
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-r1",
+      "title": "As quatro camadas do sistema político",
+      "objetivo": "Decidir se a afirmação fala da forma de Estado, da forma de governo, do sistema de governo ou do regime político.",
+      "exemplo": {
+        "caso": "O exemplo da apostila: «O Brasil combina Estado federado, República, presidencialismo e democracia», conforme a CF/88. São quatro respostas a quatro perguntas diferentes.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "estado",
+              "label": "Forma de Estado",
+              "curto": "Forma Estado",
+              "desc": "Diz se o Estado é federado. No Brasil: Estado federado (federação)."
+            },
+            {
+              "value": "governo",
+              "label": "Forma de governo",
+              "curto": "Forma governo",
+              "desc": "Trata da autoridade e da sucessão na chefia de Estado: república ou monarquia."
+            },
+            {
+              "value": "sistema",
+              "label": "Sistema de governo",
+              "curto": "Sistema",
+              "desc": "Trata da divisão e da relação entre os Poderes: presidencialismo ou parlamentarismo."
+            },
+            {
+              "value": "regime",
+              "label": "Regime político",
+              "curto": "Regime",
+              "desc": "Responde como o poder é conquistado e exercido: democrático ou autocrático."
+            }
+          ],
+          "itens": [
+            {
+              "id": "fed",
+              "label": "O Brasil é um Estado federado (federação).",
+              "expected": "estado",
+              "cartao": "cp-1-c01-a",
+              "why": "Federação é a resposta à pergunta sobre a forma de Estado adotada pela CF/88."
+            },
+            {
+              "id": "rep",
+              "label": "O Brasil é uma República.",
+              "expected": "governo",
+              "cartao": "cp-1-c01-b",
+              "why": "República é forma de governo: não há hereditariedade na chefia de Estado."
+            },
+            {
+              "id": "pres",
+              "label": "O Brasil adota o presidencialismo.",
+              "expected": "sistema",
+              "cartao": "cp-1-c01-c",
+              "why": "Presidencialismo diz como os Poderes se relacionam: é sistema de governo."
+            },
+            {
+              "id": "dem",
+              "label": "O Brasil é democrático.",
+              "expected": "regime",
+              "cartao": "cp-1-c01-d",
+              "why": "Democrático responde como o poder é conquistado e exercido: é o regime político."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas: todas descrevem o Brasil, mas cada uma responde a uma pergunta.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Um mesmo país recebe quatro classificações independentes; a troca entre elas é o erro mais comum."
+          },
+          {
+            "titulo": "Estado e chefia",
+            "acao": "Etiquete a linha da federação e a linha da República.",
+            "resposta": {
+              "fed": "estado",
+              "rep": "governo"
+            },
+            "efeito": "Aparecem «Forma Estado» e «Forma governo».",
+            "porque": "Federação é forma de Estado; República é forma de governo, a que se opõe a monarquia."
+          },
+          {
+            "titulo": "Relação entre Poderes",
+            "acao": "Etiquete a linha do presidencialismo.",
+            "resposta": {
+              "fed": "estado",
+              "rep": "governo",
+              "pres": "sistema"
+            },
+            "efeito": "A etiqueta «Sistema» aparece na 3ª linha.",
+            "porque": "O sistema de governo trata da relação entre os Poderes; não se confunde com a forma de governo."
+          },
+          {
+            "titulo": "Como se exerce o poder",
+            "acao": "Etiquete a linha que diz que o país é democrático.",
+            "resposta": {
+              "fed": "estado",
+              "rep": "governo",
+              "pres": "sistema",
+              "dem": "regime"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "O regime político diz como o poder é conquistado e exercido; os autores tratam, em regra, do democrático e do autocrático."
+          }
+        ],
+        "resumo": "Brasil na CF/88: Estado federado (forma de Estado), República (forma de governo), presidencialismo (sistema de governo) e democracia (regime político). São camadas diferentes."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "estado",
+            "label": "Forma de Estado",
+            "curto": "Forma Estado",
+            "desc": "Diz se o Estado é federado. No Brasil: Estado federado (federação)."
+          },
+          {
+            "value": "governo",
+            "label": "Forma de governo",
+            "curto": "Forma governo",
+            "desc": "Trata da autoridade e da sucessão na chefia de Estado: república ou monarquia."
+          },
+          {
+            "value": "sistema",
+            "label": "Sistema de governo",
+            "curto": "Sistema",
+            "desc": "Trata da divisão e da relação entre os Poderes: presidencialismo ou parlamentarismo."
+          },
+          {
+            "value": "regime",
+            "label": "Regime político",
+            "curto": "Regime",
+            "desc": "Responde como o poder é conquistado e exercido: democrático ou autocrático."
+          }
+        ],
+        "caso": "Cinco dispositivos da carta de Aruanda, um reino fictício. Diga de que camada cada um trata. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta da camada.",
+        "itens": [
+          {
+            "id": "prov",
+            "label": "Art. 1º: Aruanda é uma federação de doze províncias.",
+            "expected": "estado",
+            "cartao": "cp-1-c01-a",
+            "why": "Ser ou não federação é a pergunta da forma de Estado, a mesma que no Brasil se responde com «Estado federado»."
+          },
+          {
+            "id": "casa",
+            "label": "Art. 2º: a chefia de Estado é hereditária e cabe à Casa Real.",
+            "expected": "governo",
+            "cartao": "cp-1-c01-b",
+            "why": "Hereditariedade na chefia de Estado define a monarquia, que se opõe à república: é forma de governo."
+          },
+          {
+            "id": "conf",
+            "label": "Art. 3º: o gabinete depende do voto de confiança do Parlamento.",
+            "expected": "sistema",
+            "cartao": "cp-1-c01-c",
+            "why": "Voto de confiança é relação entre Poderes, própria do parlamentarismo: é a camada em que o Brasil responde «presidencialismo»."
+          },
+          {
+            "id": "livre",
+            "label": "Art. 4º: chega-se ao poder por eleições livres, com oposição e imprensa garantidas.",
+            "expected": "regime",
+            "cartao": "cp-1-c01-d",
+            "why": "O artigo diz como o poder é conquistado e exercido. Uma monarquia parlamentarista pode ser democrática."
+          },
+          {
+            "id": "emenda",
+            "label": "Emenda 7: extingue-se o trono; o chefe de Estado passa a ser eleito por prazo certo.",
+            "expected": "governo",
+            "cartao": "cp-1-c01-b",
+            "why": "Trocar a hereditariedade por eletividade e temporalidade é passar de monarquia a república: muda a forma de governo, não o sistema."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2",
+      "title": "Constant: duas liberdades",
+      "objetivo": "Decidir se a situação corresponde à liberdade de participar diretamente da decisão coletiva ou à liberdade individual protegida, com representação.",
+      "exemplo": {
+        "caso": "A contraposição de Benjamin Constant, como a apostila a resume: de um lado, soberania exercida em praça pública; de outro, liberdades individuais e representação.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "antigos",
+              "label": "Liberdade dos antigos",
+              "curto": "Antigos",
+              "desc": "Exercício direto e coletivo da soberania em praça pública, compatível com a sujeição do indivíduo ao grupo."
+            },
+            {
+              "value": "modernos",
+              "label": "Liberdade dos modernos",
+              "curto": "Modernos",
+              "desc": "Proteção das liberdades individuais contra o arbítrio estatal e participação política por representação."
+            }
+          ],
+          "itens": [
+            {
+              "id": "praca",
+              "label": "Exercício direto e coletivo da soberania, em praça pública.",
+              "expected": "antigos",
+              "cartao": "cp-1-c05",
+              "why": "Para Constant, é assim que os cidadãos da Antiguidade eram livres: decidindo pessoalmente, em conjunto."
+            },
+            {
+              "id": "sujeicao",
+              "label": "Liberdade compatível com a sujeição do indivíduo ao grupo.",
+              "expected": "antigos",
+              "cartao": "cp-1-c05",
+              "why": "A participação coletiva convivia com a submissão do indivíduo à coletividade."
+            },
+            {
+              "id": "arbitrio",
+              "label": "Proteção das liberdades individuais contra o arbítrio estatal.",
+              "expected": "modernos",
+              "cartao": "cp-1-c05",
+              "why": "O centro passa a ser a esfera individual resguardada do Estado."
+            },
+            {
+              "id": "repres",
+              "label": "Participação política por representação.",
+              "expected": "modernos",
+              "cartao": "cp-1-c05",
+              "why": "O cidadão participa por meio de representantes, e não em assembleia."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: aqui se é livre decidindo junto ou sendo protegido?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Constant separa duas ideias de liberdade; cada linha pertence a uma só."
+          },
+          {
+            "titulo": "Decidir em conjunto",
+            "acao": "Etiquete a linha da praça pública.",
+            "resposta": {
+              "praca": "antigos"
+            },
+            "efeito": "A etiqueta «Antigos» aparece na 1ª linha.",
+            "porque": "O exercício direto e coletivo da soberania é a marca de um dos polos."
+          },
+          {
+            "titulo": "O preço",
+            "acao": "Etiquete a linha da sujeição do indivíduo ao grupo.",
+            "resposta": {
+              "praca": "antigos",
+              "sujeicao": "antigos"
+            },
+            "efeito": "A 2ª linha recebe a mesma etiqueta.",
+            "porque": "Essa liberdade era compatível com a sujeição individual: é o ponto que as bancas exploram."
+          },
+          {
+            "titulo": "Indivíduo e representante",
+            "acao": "Etiquete as duas linhas restantes.",
+            "resposta": {
+              "praca": "antigos",
+              "sujeicao": "antigos",
+              "arbitrio": "modernos",
+              "repres": "modernos"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Proteção contra o arbítrio e participação por representação andam juntas no outro polo."
+          }
+        ],
+        "resumo": "Antigos: soberania direta e coletiva, com o indivíduo sujeito ao grupo. Modernos: liberdades individuais contra o arbítrio estatal e participação por representação."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "lados": [
+          {
+            "value": "antigos",
+            "label": "Liberdade dos antigos",
+            "curto": "Antigos",
+            "desc": "Exercício direto e coletivo da soberania em praça pública, compatível com a sujeição do indivíduo ao grupo."
+          },
+          {
+            "value": "modernos",
+            "label": "Liberdade dos modernos",
+            "curto": "Modernos",
+            "desc": "Proteção das liberdades individuais contra o arbítrio estatal e participação política por representação."
+          }
+        ],
+        "caso": "Seis registros sobre duas cidades fictícias, Tessália Nova e Lindora. Diga a que liberdade de Constant cada registro corresponde. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada registro ao lado a que ele corresponde.",
+        "itens": [
+          {
+            "id": "votam",
+            "label": "Em Tessália Nova, os cidadãos votam as leis reunidos na praça central.",
+            "expected": "antigos",
+            "cartao": "cp-1-c05",
+            "why": "É o exercício direto e coletivo da soberania em praça pública."
+          },
+          {
+            "id": "banir",
+            "label": "A assembleia de Tessália Nova pode banir quem quiser: ninguém tem esfera própria contra o grupo.",
+            "expected": "antigos",
+            "cartao": "cp-1-c05",
+            "why": "A sujeição do indivíduo à coletividade é compatível com essa liberdade de participar."
+          },
+          {
+            "id": "casa",
+            "label": "A carta de Lindora proíbe o governo de invadir a casa ou censurar a opinião de alguém.",
+            "expected": "modernos",
+            "cartao": "cp-1-c05",
+            "why": "É a proteção das liberdades individuais contra o arbítrio estatal."
+          },
+          {
+            "id": "deput",
+            "label": "Os lindorenses elegem deputados e voltam aos seus negócios particulares.",
+            "expected": "modernos",
+            "cartao": "cp-1-c05",
+            "why": "A participação política se faz por representação, e a vida privada fica resguardada."
+          },
+          {
+            "id": "orador",
+            "label": "Diz um orador: ser livre é tomar parte, em pessoa, em cada decisão da cidade.",
+            "expected": "antigos",
+            "cartao": "cp-1-c05",
+            "why": "A liberdade é definida pela participação direta na decisão coletiva."
+          },
+          {
+            "id": "deputada",
+            "label": "Responde uma deputada: ser livre é não sofrer arbítrio do Estado na vida privada.",
+            "expected": "modernos",
+            "cartao": "cp-1-c05",
+            "why": "A liberdade é definida pela esfera individual protegida do poder estatal."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-r3",
+      "title": "Dahl: os dois eixos da democratização",
+      "objetivo": "Decidir se o fato mexe no direito de a oposição disputar o poder ou na extensão de quem pode participar.",
+      "exemplo": {
+        "caso": "Os dois eixos pelos quais Dahl mede a democratização e os dois exemplos da apostila: a Inglaterra do século XIX e a União Soviética com sufrágio universal.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "contest",
+              "label": "Contestação pública (liberalização)",
+              "curto": "Contestação",
+              "desc": "Grau em que a oposição pode disputar legalmente o poder."
+            },
+            {
+              "value": "inclus",
+              "label": "Inclusividade (participação)",
+              "curto": "Inclusividade",
+              "desc": "Proporção da população com direito igualitário de participar."
+            }
+          ],
+          "itens": [
+            {
+              "id": "opos",
+              "label": "Grau em que a oposição pode disputar legalmente o poder.",
+              "expected": "contest",
+              "cartao": "cp-1-c09",
+              "why": "É a definição do primeiro eixo de Dahl, também chamado de liberalização."
+            },
+            {
+              "id": "prop",
+              "label": "Proporção da população com direito igualitário de participar.",
+              "expected": "inclus",
+              "cartao": "cp-1-c09",
+              "why": "É a definição do segundo eixo: a extensão do direito de participação."
+            },
+            {
+              "id": "ingl",
+              "label": "Inglaterra do século XIX: este eixo era alto, e o outro, baixo.",
+              "expected": "contest",
+              "cartao": "cp-1-c10",
+              "why": "É a oligarquia competitiva: havia disputa, mas poucos participavam."
+            },
+            {
+              "id": "urss",
+              "label": "União Soviética com sufrágio universal: este eixo era alto, e o outro, baixo.",
+              "expected": "inclus",
+              "cartao": "cp-1-c10",
+              "why": "É a hegemonia inclusiva: todos votavam, mas sem disputa pelo poder."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas: duas definem os eixos e duas trazem exemplos históricos.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Os eixos são independentes: um regime pode ter muito de um e pouco do outro."
+          },
+          {
+            "titulo": "Definições",
+            "acao": "Etiquete a linha da oposição e a linha da proporção da população.",
+            "resposta": {
+              "opos": "contest",
+              "prop": "inclus"
+            },
+            "efeito": "Aparecem «Contestação» e «Inclusividade».",
+            "porque": "Disputar legalmente o poder é um eixo; quantos têm direito de participar é o outro."
+          },
+          {
+            "titulo": "Disputa entre poucos",
+            "acao": "Etiquete a linha da Inglaterra do século XIX.",
+            "resposta": {
+              "opos": "contest",
+              "prop": "inclus",
+              "ingl": "contest"
+            },
+            "efeito": "A 3ª linha recebe «Contestação».",
+            "porque": "Na oligarquia competitiva havia disputa, mas baixa participação."
+          },
+          {
+            "titulo": "Todos votam, ninguém disputa",
+            "acao": "Etiquete a linha da União Soviética.",
+            "resposta": {
+              "opos": "contest",
+              "prop": "inclus",
+              "ingl": "contest",
+              "urss": "inclus"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Sufrágio universal sem disputa é hegemonia inclusiva: dar voto a todos não cria poliarquia."
+          }
+        ],
+        "resumo": "Dahl mede a democratização por dois eixos: contestação pública (a oposição pode disputar legalmente o poder) e inclusividade (quantos têm direito igualitário de participar)."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "lados": [
+          {
+            "value": "contest",
+            "label": "Contestação pública (liberalização)",
+            "curto": "Contestação",
+            "desc": "Grau em que a oposição pode disputar legalmente o poder."
+          },
+          {
+            "value": "inclus",
+            "label": "Inclusividade (participação)",
+            "curto": "Inclusividade",
+            "desc": "Proporção da população com direito igualitário de participar."
+          }
+        ],
+        "caso": "Seis notícias de Marvânia, um país fictício em reforma. Diga em qual eixo de Dahl cada fato se situa. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada notícia ao eixo de que ela trata.",
+        "itens": [
+          {
+            "id": "registro",
+            "label": "A lei passa a permitir que partidos de oposição registrem candidatos.",
+            "expected": "contest",
+            "cartao": "cp-1-c09",
+            "why": "A oposição ganha o direito de disputar legalmente o poder."
+          },
+          {
+            "id": "propriet",
+            "label": "O voto, antes só de proprietários, é estendido a todos os adultos.",
+            "expected": "inclus",
+            "cartao": "cp-1-c09",
+            "why": "Cresce a proporção da população com direito de participar."
+          },
+          {
+            "id": "presos",
+            "label": "Opositores deixam de ser presos por concorrer à chefia do governo.",
+            "expected": "contest",
+            "cartao": "cp-1-c09",
+            "why": "O que muda é a possibilidade de a oposição disputar o poder dentro da lei."
+          },
+          {
+            "id": "mulheres",
+            "label": "As mulheres ganham o direito de votar e de ser votadas.",
+            "expected": "inclus",
+            "cartao": "cp-1-c09",
+            "why": "O direito de participação passa a alcançar mais gente, em condições iguais."
+          },
+          {
+            "id": "oficial",
+            "label": "Todos já votam, mas só o partido oficial pode concorrer: é este o eixo que falta.",
+            "expected": "contest",
+            "cartao": "cp-1-c10",
+            "why": "Participação alta sem disputa é hegemonia inclusiva; o que falta é a oposição poder concorrer."
+          },
+          {
+            "id": "nove",
+            "label": "As elites disputam eleições livres, mas nove em dez adultos não votam: é este o eixo que falta.",
+            "expected": "inclus",
+            "cartao": "cp-1-c10",
+            "why": "Disputa alta com poucos participantes é oligarquia competitiva; o que falta é ampliar a participação."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-r4",
+      "title": "Lijphart: concentrar ou partilhar o poder",
+      "objetivo": "Decidir se o traço institucional concentra o poder na maioria ou o partilha, dispersa e limita.",
+      "exemplo": {
+        "caso": "A tipologia de Arend Lijphart, com os exemplos da apostila: Reino Unido de um lado; Suíça e Bélgica do outro. Em seguida, os traços da dimensão executivos-partidos.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "maj",
+              "label": "Modelo majoritário (Westminster)",
+              "curto": "Majoritário",
+              "desc": "Concentra o poder na maioria: partido único no gabinete, predomínio do Executivo, bipartidarismo."
+            },
+            {
+              "value": "cons",
+              "label": "Modelo consensual",
+              "curto": "Consensual",
+              "desc": "Partilha, dispersa e limita o poder: coalizões amplas, equilíbrio entre Poderes, multipartidarismo, representação proporcional."
+            }
+          ],
+          "itens": [
+            {
+              "id": "conc",
+              "label": "Concentra o poder na maioria (exemplo: Reino Unido).",
+              "expected": "maj",
+              "cartao": "cp-1-c12",
+              "why": "É o critério central do modelo de Westminster."
+            },
+            {
+              "id": "part",
+              "label": "Partilha, dispersa e limita o poder (exemplos: Suíça e Bélgica).",
+              "expected": "cons",
+              "cartao": "cp-1-c12",
+              "why": "O objetivo é ampliar a maioria envolvida nas decisões."
+            },
+            {
+              "id": "coal",
+              "label": "Gabinetes de coalizão amplos, multipartidarismo e representação proporcional.",
+              "expected": "cons",
+              "cartao": "cp-1-c13",
+              "why": "São traços da dimensão executivos-partidos no polo da partilha."
+            },
+            {
+              "id": "unico",
+              "label": "Gabinete de partido único, predomínio do Executivo e bipartidarismo.",
+              "expected": "maj",
+              "cartao": "cp-1-c13",
+              "why": "São os traços opostos, do polo da concentração."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: o poder está concentrado ou partilhado?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "O critério que separa os dois modelos é um só: concentração na maioria ou partilha do poder."
+          },
+          {
+            "titulo": "Critério central",
+            "acao": "Etiquete as duas primeiras linhas.",
+            "resposta": {
+              "conc": "maj",
+              "part": "cons"
+            },
+            "efeito": "Aparecem «Majoritário» e «Consensual».",
+            "porque": "Reino Unido concentra o poder; Suíça e Bélgica o partilham, dispersam e limitam."
+          },
+          {
+            "titulo": "Coalizão ampla",
+            "acao": "Etiquete a linha das coalizões, do multipartidarismo e da representação proporcional.",
+            "resposta": {
+              "conc": "maj",
+              "part": "cons",
+              "coal": "cons"
+            },
+            "efeito": "A 3ª linha recebe «Consensual».",
+            "porque": "Vários partidos no governo e no Parlamento ampliam a maioria que decide."
+          },
+          {
+            "titulo": "Partido único",
+            "acao": "Etiquete a última linha.",
+            "resposta": {
+              "conc": "maj",
+              "part": "cons",
+              "coal": "cons",
+              "unico": "maj"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Um partido no gabinete, Executivo predominante e dois partidos: tudo concentra o poder."
+          }
+        ],
+        "resumo": "Majoritário (Westminster): concentra o poder na maioria. Consensual: partilha, dispersa e limita o poder, com coalizões amplas, multipartidarismo, representação proporcional e bicameralismo forte."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "lados": [
+          {
+            "value": "maj",
+            "label": "Modelo majoritário (Westminster)",
+            "curto": "Majoritário",
+            "desc": "Concentra o poder na maioria: partido único no gabinete, predomínio do Executivo, bipartidarismo."
+          },
+          {
+            "value": "cons",
+            "label": "Modelo consensual",
+            "curto": "Consensual",
+            "desc": "Partilha, dispersa e limita o poder: coalizões amplas, equilíbrio entre Poderes, multipartidarismo, representação proporcional."
+          }
+        ],
+        "caso": "Seis traços de dois países fictícios, Baltária e Corvânia. Diga a que modelo de Lijphart cada traço pertence. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada traço ao modelo a que ele pertence.",
+        "itens": [
+          {
+            "id": "minima",
+            "label": "Em Baltária, um só partido forma o gabinete, apoiado em maioria mínima.",
+            "expected": "maj",
+            "cartao": "cp-1-c13",
+            "why": "Gabinete de partido único e maioria mínima é traço do modelo de Westminster."
+          },
+          {
+            "id": "cinco",
+            "label": "Em Corvânia, cinco partidos dividem os ministérios numa coalizão ampla.",
+            "expected": "cons",
+            "cartao": "cp-1-c13",
+            "why": "Gabinetes de coalizão amplos são a marca da dimensão executivos-partidos no polo da partilha."
+          },
+          {
+            "id": "domina",
+            "label": "O Executivo de Baltária domina o Parlamento, onde só dois partidos contam.",
+            "expected": "maj",
+            "cartao": "cp-1-c13",
+            "why": "Predomínio do Executivo e bipartidarismo concentram o poder."
+          },
+          {
+            "id": "camaras",
+            "label": "As duas câmaras de Corvânia têm poderes iguais e são eleitas por métodos diferentes.",
+            "expected": "cons",
+            "cartao": "cp-1-c14",
+            "why": "Simetria e incongruência configuram o bicameralismo forte, que dispersa o poder."
+          },
+          {
+            "id": "propor",
+            "label": "Corvânia elege seus deputados por representação proporcional.",
+            "expected": "cons",
+            "cartao": "cp-1-c13",
+            "why": "A representação proporcional favorece o multipartidarismo e a partilha."
+          },
+          {
+            "id": "sozinho",
+            "label": "Regra de Baltária: quem vence a eleição decide sozinho até a próxima.",
+            "expected": "maj",
+            "cartao": "cp-1-c12",
+            "why": "É a lógica de concentrar o poder na maioria, critério central do modelo."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-r5",
+      "title": "Totalitarismo, autoritarismo e regimes híbridos",
+      "objetivo": "Decidir se o traço descrito é de dominação total, de autoritarismo no sentido de Linz ou de regime que mantém eleições com práticas autoritárias.",
+      "exemplo": {
+        "caso": "As caracterizações da apostila: o totalitarismo em Hannah Arendt, as quatro dimensões do autoritarismo em Juan Linz e o autoritarismo competitivo de Levitsky e Way.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "tot",
+              "label": "Totalitarismo (Arendt)",
+              "curto": "Totalitarismo",
+              "desc": "Ideologia e terror apoiados em movimentos de massas; destrói até os grupos e laços da vida privada."
+            },
+            {
+              "value": "aut",
+              "label": "Autoritarismo (Linz)",
+              "curto": "Autoritarismo",
+              "desc": "Pluralismo limitado, mentalidades genéricas, baixa mobilização e poder em limites mal definidos, porém previsíveis."
+            },
+            {
+              "value": "hib",
+              "label": "Regime híbrido",
+              "curto": "Híbrido",
+              "desc": "Há eleições, mas com disputa desequilibrada, fraca fiscalização entre instituições ou falta de garantias liberais."
+            }
+          ],
+          "itens": [
+            {
+              "id": "terror",
+              "label": "Ideologia e terror apoiados em movimentos de massas.",
+              "expected": "tot",
+              "cartao": "cp-1-c16-a",
+              "why": "É a caracterização de Hannah Arendt."
+            },
+            {
+              "id": "lacos",
+              "label": "Destrói inclusive os grupos e laços da vida privada.",
+              "expected": "tot",
+              "cartao": "cp-1-c16-a",
+              "why": "A dominação alcança a esfera privada, o que o autoritarismo não faz."
+            },
+            {
+              "id": "plural",
+              "label": "Pluralismo político limitado e mentalidades genéricas, sem ideologia elaborada.",
+              "expected": "aut",
+              "cartao": "cp-1-c17-a",
+              "why": "Em Linz, alguns grupos subsistem e não há doutrina elaborada."
+            },
+            {
+              "id": "baixa",
+              "label": "Baixa mobilização das massas; limites do poder mal definidos, porém previsíveis.",
+              "expected": "aut",
+              "cartao": "cp-1-c17-b",
+              "why": "São as outras duas dimensões de Linz: apatia e previsibilidade."
+            },
+            {
+              "id": "abuso",
+              "label": "Eleições são o meio principal, mas o abuso de recursos estatais desequilibra a disputa.",
+              "expected": "hib",
+              "cartao": "cp-1-c18",
+              "why": "É o autoritarismo competitivo de Levitsky e Way, na zona entre democracia e autocracia."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas: nenhuma descreve uma democracia plena.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "A pergunta é de que tipo de regime não democrático, ou de zona cinzenta, cada traço é próprio."
+          },
+          {
+            "titulo": "Ideologia, terror, vida privada",
+            "acao": "Etiquete as duas primeiras linhas.",
+            "resposta": {
+              "terror": "tot",
+              "lacos": "tot"
+            },
+            "efeito": "As duas recebem «Totalitarismo».",
+            "porque": "Arendt: ideologia e terror, com apoio de massas, que desfazem até os laços privados."
+          },
+          {
+            "titulo": "O contraste de Linz",
+            "acao": "Etiquete as linhas do pluralismo limitado e da baixa mobilização.",
+            "resposta": {
+              "terror": "tot",
+              "lacos": "tot",
+              "plural": "aut",
+              "baixa": "aut"
+            },
+            "efeito": "As duas recebem «Autoritarismo».",
+            "porque": "Atribuir ideologia elaborada e mobilização intensa ao autoritarismo é a pegadinha clássica."
+          },
+          {
+            "titulo": "Eleição desequilibrada",
+            "acao": "Etiquete a última linha.",
+            "resposta": {
+              "terror": "tot",
+              "lacos": "tot",
+              "plural": "aut",
+              "baixa": "aut",
+              "abuso": "hib"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Havendo eleições como meio principal de chegar ao poder, o regime está na zona híbrida."
+          }
+        ],
+        "resumo": "Totalitarismo: ideologia, terror e massas, até na vida privada. Autoritarismo (Linz): pluralismo limitado, mentalidades, baixa mobilização, limites previsíveis. Híbridos: eleições com práticas autoritárias."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "tot",
+            "label": "Totalitarismo (Arendt)",
+            "curto": "Totalitarismo",
+            "desc": "Ideologia e terror apoiados em movimentos de massas; destrói até os grupos e laços da vida privada."
+          },
+          {
+            "value": "aut",
+            "label": "Autoritarismo (Linz)",
+            "curto": "Autoritarismo",
+            "desc": "Pluralismo limitado, mentalidades genéricas, baixa mobilização e poder em limites mal definidos, porém previsíveis."
+          },
+          {
+            "value": "hib",
+            "label": "Regime híbrido",
+            "curto": "Híbrido",
+            "desc": "Há eleições, mas com disputa desequilibrada, fraca fiscalização entre instituições ou falta de garantias liberais."
+          }
+        ],
+        "caso": "Seis trechos de um relatório sobre três países fictícios: Nordávia, Sulmara e Ostrália. Classifique o traço descrito em cada trecho. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta do tipo de regime.",
+        "itens": [
+          {
+            "id": "doutrina",
+            "label": "Em Nordávia, o partido mobiliza as massas em torno de uma doutrina oficial e governa pelo terror.",
+            "expected": "tot",
+            "cartao": "cp-1-c16-a",
+            "why": "Ideologia e terror apoiados em movimentos de massas: é a combinação descrita por Arendt."
+          },
+          {
+            "id": "clubes",
+            "label": "A polícia de Nordávia desfaz clubes, igrejas e até amizades tidas por suspeitas.",
+            "expected": "tot",
+            "cartao": "cp-1-c16-a",
+            "why": "Destruir grupos e laços da vida privada é a marca que distingue a dominação total."
+          },
+          {
+            "id": "junta",
+            "label": "Em Sulmara, a junta tolera igreja e sindicatos dóceis e só fala em ordem e pátria.",
+            "expected": "aut",
+            "cartao": "cp-1-c17-a",
+            "why": "Subsistem alguns grupos (pluralismo limitado) e os apelos são genéricos, sem ideologia elaborada."
+          },
+          {
+            "id": "apatia",
+            "label": "A junta de Sulmara prefere o povo em casa, apático, a comícios permanentes.",
+            "expected": "aut",
+            "cartao": "cp-1-c17-b",
+            "why": "A baixa mobilização política das massas é dimensão do tipo de Linz."
+          },
+          {
+            "id": "maquina",
+            "label": "Em Ostrália, a oposição concorre de verdade, mas o governo usa a máquina do Estado na campanha.",
+            "expected": "hib",
+            "cartao": "cp-1-c18",
+            "why": "Eleições reais com disputa desequilibrada pelo abuso de recursos estatais: autoritarismo competitivo."
+          },
+          {
+            "id": "entende",
+            "label": "O presidente eleito de Ostrália governa como entende e ignora os órgãos de controle.",
+            "expected": "hib",
+            "cartao": "cp-1-c18",
+            "why": "É a democracia delegativa de O'Donnell: eleito, mas com fraca accountability horizontal."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-r6",
+      "title": "Da abertura à consolidação",
+      "objetivo": "Pôr em ordem o caminho de uma transição: liberalização, democratização e consolidação.",
+      "exemplo": {
+        "caso": "A sequência da apostila: em O'Donnell e Schmitter, a liberalização antecede a democratização; em Linz e Stepan, a democracia está consolidada quando se torna «o único jogo na cidade».",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "lib",
+              "label": "Liberalização: voltam as garantias individuais e de grupos.",
+              "cartao": "cp-1-c19",
+              "why": "Para O'Donnell e Schmitter, a liberalização costuma anteceder a democratização."
+            },
+            {
+              "id": "dem",
+              "label": "Democratização: eleições competitivas pelo poder.",
+              "cartao": "cp-1-c19",
+              "why": "Só depois da abertura de garantias vem a disputa eleitoral pelo poder."
+            },
+            {
+              "id": "con",
+              "label": "Consolidação: a democracia torna-se «o único jogo na cidade».",
+              "cartao": "cp-1-c20-b",
+              "why": "Para Linz e Stepan, a consolidação é o ponto de chegada, quando ninguém busca o poder fora das regras."
+            }
+          ],
+          "ordemCorreta": [
+            "lib",
+            "dem",
+            "con"
+          ],
+          "ordemInicial": [
+            "con",
+            "lib",
+            "dem"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as três linhas como estão na folha.",
+            "resposta": [
+              "con",
+              "lib",
+              "dem"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "Não há consolidação antes de haver eleições, nem eleições competitivas antes da abertura."
+          },
+          {
+            "titulo": "Abertura primeiro",
+            "acao": "Suba a linha da liberalização para a 1ª posição.",
+            "resposta": [
+              "lib",
+              "con",
+              "dem"
+            ],
+            "efeito": "A 1ª linha ganha ✓.",
+            "porque": "Liberalização é restaurar garantias; não se confunde com democratização."
+          },
+          {
+            "titulo": "Eleição e chegada",
+            "acao": "Ponha a democratização antes da consolidação.",
+            "resposta": [
+              "lib",
+              "dem",
+              "con"
+            ],
+            "efeito": "As três linhas ganham ✓.",
+            "porque": "Primeiro as eleições competitivas; a consolidação vem quando a democracia é o único jogo."
+          }
+        ],
+        "resumo": "Liberalização (garantias individuais e de grupos) antecede a democratização (eleições competitivas). A democracia está consolidada quando é «o único jogo na cidade»."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Quatro registros da história recente de Altamira, um país fictício que saiu de um regime autoritário, fora de ordem. Reconstitua a sequência da transição. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Arraste os registros até a ordem em que os fatos ocorreram.",
+        "etapas": [
+          {
+            "id": "racha",
+            "label": "Os brandos do regime de Altamira impõem-se aos duros e aceitam negociar a abertura.",
+            "cartao": "cp-1-c19",
+            "why": "O processo depende da divisão interna do regime entre duros e brandos: é o ponto de partida."
+          },
+          {
+            "id": "garant",
+            "label": "O governo restaura garantias individuais e de grupos, ainda sem disputa pelo poder.",
+            "cartao": "cp-1-c19",
+            "why": "É a liberalização, que antecede a democratização."
+          },
+          {
+            "id": "eleic",
+            "label": "A oposição concorre em eleições competitivas pelo poder.",
+            "cartao": "cp-1-c19",
+            "why": "É a democratização propriamente dita, posterior à liberalização."
+          },
+          {
+            "id": "regras",
+            "label": "Anos depois, nenhum grupo relevante cogita chegar ao poder fora das regras.",
+            "cartao": "cp-1-c20-b",
+            "why": "A democracia tornou-se o único jogo na cidade: está consolidada."
+          }
+        ],
+        "ordemCorreta": [
+          "racha",
+          "garant",
+          "eleic",
+          "regras"
+        ],
+        "ordemInicial": [
+          "eleic",
+          "regras",
+          "racha",
+          "garant"
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-2-r7",
+      "title": "Três condições da democracia igualitária",
+      "objetivo": "Decidir qual das três condições da igualdade efetiva está em jogo: proteção das liberdades, distribuição de recursos ou acesso ao poder.",
+      "exemplo": {
+        "caso": "A democracia igualitária, na apostila, pergunta se os grupos conseguem exercer os direitos que lhes são formalmente assegurados. Examina três condições.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "prot",
+              "label": "Proteção igual das liberdades",
+              "curto": "Proteção igual",
+              "desc": "As liberdades individuais são garantidas de maneira igual a todos os grupos sociais."
+            },
+            {
+              "value": "rec",
+              "label": "Distribuição igual de recursos",
+              "curto": "Recursos",
+              "desc": "Os meios de exercer direitos e de participar estão distribuídos igualmente entre os grupos."
+            },
+            {
+              "value": "acesso",
+              "label": "Acesso igual ao poder",
+              "curto": "Acesso poder",
+              "desc": "Grupos e indivíduos têm a mesma capacidade de influenciar as decisões políticas."
+            }
+          ],
+          "itens": [
+            {
+              "id": "igual",
+              "label": "As liberdades individuais devem ser protegidas de maneira igual entre os grupos sociais.",
+              "expected": "prot",
+              "cartao": "cp-1-c29",
+              "why": "É a primeira condição da concepção igualitária."
+            },
+            {
+              "id": "desig",
+              "label": "Desigualdades materiais e imateriais dificultam o exercício de direitos formalmente reconhecidos.",
+              "expected": "rec",
+              "cartao": [
+                "cp-1-c24",
+                "cp-1-c23"
+              ],
+              "why": "Quem tem menos meios exerce pior o direito que a lei lhe reconhece: é a condição da distribuição."
+            },
+            {
+              "id": "influ",
+              "label": "Capacidade de grupos e indivíduos influenciarem decisões políticas.",
+              "expected": "acesso",
+              "cartao": "cp-1-c30",
+              "why": "É a dimensão da igualdade que trata de quem consegue pesar nas decisões."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três linhas: cada uma corresponde a uma condição.",
+            "resposta": {},
+            "efeito": "As três linhas estão sem etiqueta.",
+            "porque": "Reconhecer um direito no papel não garante que todos os grupos o exerçam em condições equivalentes."
+          },
+          {
+            "titulo": "Garantia",
+            "acao": "Etiquete a linha que fala em proteger as liberdades.",
+            "resposta": {
+              "igual": "prot"
+            },
+            "efeito": "A etiqueta «Proteção igual» aparece na 1ª linha.",
+            "porque": "A proteção tem de alcançar igualmente os integrantes de todos os grupos."
+          },
+          {
+            "titulo": "Meios",
+            "acao": "Etiquete a linha das desigualdades materiais e imateriais.",
+            "resposta": {
+              "igual": "prot",
+              "desig": "rec"
+            },
+            "efeito": "A etiqueta «Recursos» aparece na 2ª linha.",
+            "porque": "Sem meios equivalentes, o direito formal não se exerce em pé de igualdade."
+          },
+          {
+            "titulo": "Influência",
+            "acao": "Etiquete a linha da capacidade de influenciar decisões.",
+            "resposta": {
+              "igual": "prot",
+              "desig": "rec",
+              "influ": "acesso"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "O acesso ao poder mede quem consegue pesar nas decisões políticas."
+          }
+        ],
+        "resumo": "A concepção igualitária examina três condições: proteção igual das liberdades, distribuição igual de recursos e acesso igual ao poder."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "prot",
+            "label": "Proteção igual das liberdades",
+            "curto": "Proteção igual",
+            "desc": "As liberdades individuais são garantidas de maneira igual a todos os grupos sociais."
+          },
+          {
+            "value": "rec",
+            "label": "Distribuição igual de recursos",
+            "curto": "Recursos",
+            "desc": "Os meios de exercer direitos e de participar estão distribuídos igualmente entre os grupos."
+          },
+          {
+            "value": "acesso",
+            "label": "Acesso igual ao poder",
+            "curto": "Acesso poder",
+            "desc": "Grupos e indivíduos têm a mesma capacidade de influenciar as decisões políticas."
+          }
+        ],
+        "caso": "Seis achados de um relatório sobre a República de Cantária, país fictício em que todos têm os mesmos direitos no papel. Diga que condição falha em cada um. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta da condição.",
+        "itens": [
+          {
+            "id": "bairro",
+            "label": "A polícia garante as reuniões de um bairro e dissolve as do bairro vizinho.",
+            "expected": "prot",
+            "cartao": "cp-1-c29",
+            "why": "O mesmo direito de reunião é protegido para um grupo e não para o outro."
+          },
+          {
+            "id": "tempo",
+            "label": "Só as famílias ricas têm tempo e dinheiro para acompanhar as audiências públicas.",
+            "expected": "rec",
+            "cartao": [
+              "cp-1-c23",
+              "cp-1-c24"
+            ],
+            "why": "A desigualdade material tira de alguns os meios de exercer um direito que todos têm."
+          },
+          {
+            "id": "interior",
+            "label": "Os povos do interior votam, mas nunca conseguem influir no que o governo decide.",
+            "expected": "acesso",
+            "cartao": "cp-1-c30",
+            "why": "Falta a capacidade de influenciar as decisões políticas, apesar do voto."
+          },
+          {
+            "id": "tribunal",
+            "label": "O tribunal defende os jornais de um grupo e ignora a censura sofrida por outro.",
+            "expected": "prot",
+            "cartao": "cp-1-c29",
+            "why": "A liberdade de imprensa não é garantida de maneira igual entre os grupos."
+          },
+          {
+            "id": "escola",
+            "label": "Escolas e renda concentradas num grupo o deixam mais apto a exercer seus direitos.",
+            "expected": "rec",
+            "cartao": [
+              "cp-1-c23",
+              "cp-1-c24"
+            ],
+            "why": "Desigualdades materiais e imateriais mal distribuídas dificultam o exercício dos direitos pelos demais."
+          },
+          {
+            "id": "mesas",
+            "label": "Nenhuma liderança das minorias chega às mesas em que as decisões são tomadas.",
+            "expected": "acesso",
+            "cartao": "cp-1-c30",
+            "why": "O problema está em quem consegue pesar na decisão política."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-2-r8",
+      "title": "Requisitos: consulta popular e iniciativa popular",
+      "objetivo": "Decidir se o requisito pertence à proposta de plebiscito ou referendo ou ao projeto de lei subscrito pelos eleitores.",
+      "exemplo": {
+        "caso": "Os números da revisão de véspera da apostila: um terço dos membros, 1% do eleitorado nacional, cinco estados e 0,3% dos eleitores de cada um. Cada número tem dono.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "consulta",
+              "label": "Plebiscito ou referendo",
+              "curto": "Consulta",
+              "desc": "Proposta parlamentar com apoio de um terço dos membros, na apresentação; a decisão cabe ao Congresso Nacional."
+            },
+            {
+              "value": "inic",
+              "label": "Iniciativa popular de lei",
+              "curto": "Iniciativa",
+              "desc": "Projeto subscrito por 1% do eleitorado nacional, em pelo menos cinco estados, com 0,3% dos eleitores de cada um; vai à Câmara dos Deputados."
+            }
+          ],
+          "itens": [
+            {
+              "id": "terco",
+              "label": "Apoio de um terço dos membros, exigido na apresentação da proposta.",
+              "expected": "consulta",
+              "cartao": [
+                "cp-1-c34",
+                "cp-1-c31"
+              ],
+              "why": "O requisito é de apoio parlamentar e vale para apresentar a proposta de plebiscito ou referendo."
+            },
+            {
+              "id": "autor",
+              "label": "Autorização do Congresso Nacional para realizar o referendo.",
+              "expected": "consulta",
+              "cartao": "cp-1-c33",
+              "why": "No âmbito federal, é o Congresso que autoriza o referendo."
+            },
+            {
+              "id": "camara",
+              "label": "Apresentação do projeto à Câmara dos Deputados.",
+              "expected": "inic",
+              "cartao": "cp-1-c32",
+              "why": "Os eleitores apresentam o projeto federal a essa Casa."
+            },
+            {
+              "id": "um",
+              "label": "Subscrição por, no mínimo, 1% do eleitorado nacional.",
+              "expected": "inic",
+              "cartao": "cp-1-c36",
+              "why": "O requisito nacional mede assinaturas de eleitores, não apoio de parlamentares."
+            },
+            {
+              "id": "cinco",
+              "label": "Assinaturas em pelo menos cinco estados, com 0,3% dos eleitores de cada um.",
+              "expected": "inic",
+              "cartao": [
+                "cp-1-c37",
+                "cp-1-c38"
+              ],
+              "why": "A distribuição mínima é de cinco estados, cada qual com 0,3% do próprio eleitorado."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: quem apoia aqui, parlamentares ou eleitores?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "O erro típico é tratar o apoio parlamentar das consultas como se fosse percentual de assinaturas."
+          },
+          {
+            "titulo": "Apoio parlamentar",
+            "acao": "Etiquete a linha do um terço dos membros.",
+            "resposta": {
+              "terco": "consulta"
+            },
+            "efeito": "A etiqueta «Consulta» aparece na 1ª linha.",
+            "porque": "Um terço é apoio para apresentar a proposta, e não quórum de aprovação."
+          },
+          {
+            "titulo": "Quem decide",
+            "acao": "Etiquete a linha da autorização do Congresso Nacional.",
+            "resposta": {
+              "terco": "consulta",
+              "autor": "consulta"
+            },
+            "efeito": "A 2ª linha recebe «Consulta».",
+            "porque": "A proposta de consulta passa pelo Congresso Nacional."
+          },
+          {
+            "titulo": "Assinaturas dos eleitores",
+            "acao": "Etiquete as três linhas restantes.",
+            "resposta": {
+              "terco": "consulta",
+              "autor": "consulta",
+              "camara": "inic",
+              "um": "inic",
+              "cinco": "inic"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Casa de entrada, percentual nacional e distribuição por estados são os requisitos do projeto subscrito pelos eleitores."
+          }
+        ],
+        "resumo": "Plebiscito e referendo: proposta com apoio de um terço dos membros; o Congresso decide. Iniciativa popular: 1% do eleitorado nacional, cinco estados, 0,3% dos eleitores de cada um, apresentação à Câmara."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "lados": [
+          {
+            "value": "consulta",
+            "label": "Plebiscito ou referendo",
+            "curto": "Consulta",
+            "desc": "Proposta parlamentar com apoio de um terço dos membros, na apresentação; a decisão cabe ao Congresso Nacional."
+          },
+          {
+            "value": "inic",
+            "label": "Iniciativa popular de lei",
+            "curto": "Iniciativa",
+            "desc": "Projeto subscrito por 1% do eleitorado nacional, em pelo menos cinco estados, com 0,3% dos eleitores de cada um; vai à Câmara dos Deputados."
+          }
+        ],
+        "caso": "Seis cenas de duas mobilizações fictícias que correm ao mesmo tempo no país. Diga a qual dos dois caminhos pertence o requisito que aparece em cada cena. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada cena ao instrumento cujo requisito ela mostra.",
+        "itens": [
+          {
+            "id": "colegas",
+            "label": "Um grupo de deputados colhe o apoio de um terço dos colegas antes de apresentar a proposta.",
+            "expected": "consulta",
+            "cartao": [
+              "cp-1-c34",
+              "cp-1-c31"
+            ],
+            "why": "Apoio de um terço dos membros, na etapa de apresentação, é requisito da proposta de plebiscito ou referendo."
+          },
+          {
+            "id": "somam",
+            "label": "Voluntários somam assinaturas até alcançar 1% dos eleitores do país.",
+            "expected": "inic",
+            "cartao": "cp-1-c36",
+            "why": "O percentual mínimo do eleitorado nacional é requisito do projeto subscrito pelos eleitores."
+          },
+          {
+            "id": "confere",
+            "label": "A coordenação confere se as assinaturas se distribuem por ao menos cinco estados.",
+            "expected": "inic",
+            "cartao": "cp-1-c37",
+            "why": "A distribuição mínima por cinco estados vale para o projeto dos eleitores."
+          },
+          {
+            "id": "ouvir",
+            "label": "O Congresso Nacional delibera se autoriza ouvir o povo sobre a lei já aprovada.",
+            "expected": "consulta",
+            "cartao": "cp-1-c33",
+            "why": "Autorizar o referendo é atribuição do Congresso Nacional."
+          },
+          {
+            "id": "acre",
+            "label": "No Acre, a conta é feita sobre os eleitores do próprio estado: 0,3%.",
+            "expected": "inic",
+            "cartao": [
+              "cp-1-c35",
+              "cp-1-c38"
+            ],
+            "why": "O percentual de cada estado calcula-se sobre o eleitorado do próprio estado, não sobre o nacional."
+          },
+          {
+            "id": "entrega",
+            "label": "O texto, acompanhado das assinaturas dos eleitores, é entregue à Câmara dos Deputados.",
+            "expected": "inic",
+            "cartao": "cp-1-c32",
+            "why": "O projeto federal dos eleitores é apresentado à Câmara dos Deputados."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-1-regimes-politicos-2026-11-22-2-r9",
+      "title": "Preferências, opinião e agenda",
+      "objetivo": "Decidir qual mecanismo está em ação: perda de autonomia na multidão, atenção pautada pela mídia, silêncio por medo de isolamento ou tema barrado antes da decisão.",
+      "exemplo": {
+        "caso": "Quatro situações da apostila: os leitores de jornal de Le Bon, a hipótese do agendamento, o silêncio descrito por Noelle-Neumann e a proposta que não entra na pauta.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "mult",
+              "label": "Multidão psicológica (Le Bon)",
+              "curto": "Multidão",
+              "desc": "Pessoas que recebem mensagens semelhantes, mesmo sem estar reunidas, perdem autonomia de julgamento."
+            },
+            {
+              "value": "agend",
+              "label": "Agendamento",
+              "curto": "Agendamento",
+              "desc": "A mídia influencia os assuntos aos quais o público dá atenção."
+            },
+            {
+              "value": "espiral",
+              "label": "Espiral do silêncio (Noelle-Neumann)",
+              "curto": "Espiral",
+              "desc": "Quem percebe sua opinião como minoritária evita expressá-la, por medo de isolamento social."
+            },
+            {
+              "value": "face",
+              "label": "Controle da agenda (Bachrach e Baratz)",
+              "curto": "2ª face poder",
+              "desc": "Segunda face do poder: impedir que um tema chegue à decisão, mantendo-o fora da pauta."
+            }
+          ],
+          "itens": [
+            {
+              "id": "jornal",
+              "label": "Leitores de jornal fisicamente separados reagem como um só corpo.",
+              "expected": "mult",
+              "cartao": "cp-1-c41",
+              "why": "Para Le Bon, não é preciso reunião física: basta receber mensagens semelhantes."
+            },
+            {
+              "id": "assunt",
+              "label": "A mídia influencia os assuntos aos quais o público dá atenção.",
+              "expected": "agend",
+              "cartao": "cp-1-c40",
+              "why": "A hipótese trata de quais temas ganham atenção, e não da posição sobre cada um."
+            },
+            {
+              "id": "medo",
+              "label": "Quem percebe sua opinião como minoritária evita expressá-la.",
+              "expected": "espiral",
+              "cartao": "cp-1-c44",
+              "why": "O motor é o medo de isolamento social."
+            },
+            {
+              "id": "pauta",
+              "label": "Uma proposta fica fora da pauta do plenário por meses, sem votação do mérito.",
+              "expected": "face",
+              "cartao": [
+                "cp-1-c45",
+                "cp-1-c43"
+              ],
+              "why": "O bloqueio age antes de qualquer votação: o tema não chega à decisão."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas: todas tratam de como opiniões e temas se formam ou são barrados.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Dois mecanismos atuam sobre as pessoas; dois, sobre os temas em debate ou em decisão."
+          },
+          {
+            "titulo": "Sem reunião física",
+            "acao": "Etiquete a linha dos leitores de jornal.",
+            "resposta": {
+              "jornal": "mult"
+            },
+            "efeito": "A etiqueta «Multidão» aparece na 1ª linha.",
+            "porque": "A multidão é psicológica: pessoas dispersas reagem do mesmo modo."
+          },
+          {
+            "titulo": "Atenção e silêncio",
+            "acao": "Etiquete a linha da mídia e a linha da opinião minoritária.",
+            "resposta": {
+              "jornal": "mult",
+              "assunt": "agend",
+              "medo": "espiral"
+            },
+            "efeito": "Aparecem «Agendamento» e «Espiral».",
+            "porque": "Um mecanismo escolhe os assuntos; o outro cala quem se julga em minoria."
+          },
+          {
+            "titulo": "Fora da pauta",
+            "acao": "Etiquete a última linha.",
+            "resposta": {
+              "jornal": "mult",
+              "assunt": "agend",
+              "medo": "espiral",
+              "pauta": "face"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Impedir que o tema chegue à decisão é a segunda face do poder."
+          }
+        ],
+        "resumo": "Le Bon: na multidão, mesmo dispersa, o julgamento próprio diminui. Agendamento: a mídia pauta a atenção. Noelle-Neumann: o medo de isolamento cala a minoria. Bachrach e Baratz: controlar a agenda impede a decisão."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "mult",
+            "label": "Multidão psicológica (Le Bon)",
+            "curto": "Multidão",
+            "desc": "Pessoas que recebem mensagens semelhantes, mesmo sem estar reunidas, perdem autonomia de julgamento."
+          },
+          {
+            "value": "agend",
+            "label": "Agendamento",
+            "curto": "Agendamento",
+            "desc": "A mídia influencia os assuntos aos quais o público dá atenção."
+          },
+          {
+            "value": "espiral",
+            "label": "Espiral do silêncio (Noelle-Neumann)",
+            "curto": "Espiral",
+            "desc": "Quem percebe sua opinião como minoritária evita expressá-la, por medo de isolamento social."
+          },
+          {
+            "value": "face",
+            "label": "Controle da agenda (Bachrach e Baratz)",
+            "curto": "2ª face poder",
+            "desc": "Segunda face do poder: impedir que um tema chegue à decisão, mantendo-o fora da pauta."
+          }
+        ],
+        "caso": "Seis cenas da vida política de uma cidade fictícia. Identifique o mecanismo que atua em cada uma. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta do mecanismo.",
+        "itens": [
+          {
+            "id": "transm",
+            "label": "Espectadores da mesma transmissão, cada um em sua casa, cedem ao mesmo impulso sem refletir.",
+            "expected": "mult",
+            "cartao": [
+              "cp-1-c41",
+              "cp-1-c42"
+            ],
+            "why": "Recebem mensagens semelhantes sem estar reunidos, e a autonomia de julgamento diminui."
+          },
+          {
+            "id": "manch",
+            "label": "Depois de semanas de manchetes sobre segurança, o eleitor passa a citar o tema como o principal.",
+            "expected": "agend",
+            "cartao": "cp-1-c40",
+            "why": "A mídia influenciou o assunto a que o público dá atenção."
+          },
+          {
+            "id": "cala",
+            "label": "Na reunião, a servidora cala sua discordância por achar que só ela pensa assim.",
+            "expected": "espiral",
+            "cartao": "cp-1-c44",
+            "why": "Percebe a opinião como minoritária e a omite por medo de isolamento."
+          },
+          {
+            "id": "ordem",
+            "label": "O presidente da comissão nunca inclui o projeto na ordem do dia; ninguém chega a votá-lo.",
+            "expected": "face",
+            "cartao": [
+              "cp-1-c45",
+              "cp-1-c43"
+            ],
+            "why": "A proposta é mantida fora da pauta e o mérito fica sem votação."
+          },
+          {
+            "id": "semana",
+            "label": "Os telejornais não dizem o que pensar da reforma, mas fazem dela o assunto da semana.",
+            "expected": "agend",
+            "cartao": "cp-1-c40",
+            "why": "O efeito é sobre o tema em evidência, não sobre a posição de cada um."
+          },
+          {
+            "id": "isolado",
+            "label": "Com menos gente defendendo a ideia em público, quem a apoia teme ficar só e também se cala.",
+            "expected": "espiral",
+            "cartao": "cp-1-c44",
+            "why": "O silêncio de uns reforça o receio de isolamento dos outros."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a02-r6",
+      "title": "Tipos de democracia",
+      "objetivo": "Decidir a que tipo de democracia da sistematização pertence o valor defendido: responsividade, limites ao governo, governo direto ou razão pública.",
+      "exemplo": {
+        "caso": "A sistematização dos tipos de democracia que a apostila traz com os mapas do V-Dem. Cada tipo tem um eixo próprio. Aqui, quatro deles, nas palavras da aula.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "eleit",
+              "label": "Democracia eleitoral",
+              "curto": "Eleitoral",
+              "desc": "Valor central: tornar os governantes responsivos aos cidadãos."
+            },
+            {
+              "value": "liber",
+              "label": "Democracia liberal",
+              "curto": "Liberal",
+              "desc": "Julga a qualidade democrática pelos limites impostos ao governo."
+            },
+            {
+              "value": "partic",
+              "label": "Democracia participativa",
+              "curto": "Participativa",
+              "desc": "Prefere, sempre que possível, o governo direto pelos cidadãos."
+            },
+            {
+              "value": "delib",
+              "label": "Democracia deliberativa",
+              "curto": "Deliberativa",
+              "desc": "Concentra-se no processo de decisão motivado pela razão pública, focada no bem comum."
+            }
+          ],
+          "itens": [
+            {
+              "id": "respons",
+              "label": "Tem como valor central tornar os governantes responsivos aos cidadãos.",
+              "expected": "eleit",
+              "cartao": "cp-e02-c92",
+              "why": "A competição pelo voto obriga quem governa a responder a quem vota."
+            },
+            {
+              "id": "limites",
+              "label": "Julga a qualidade democrática pelos limites impostos ao governo.",
+              "expected": "liber",
+              "cartao": "cp-e02-c93",
+              "why": "É a visão negativa do poder: boa democracia é a que contém o governo."
+            },
+            {
+              "id": "direto",
+              "label": "Prefere, sempre que possível, o governo direto pelos cidadãos.",
+              "expected": "partic",
+              "cartao": "cp-e02-c94",
+              "why": "A ênfase está na participação ativa, e não na delegação."
+            },
+            {
+              "id": "razao",
+              "label": "Decisões motivadas pela razão pública, focada no bem comum.",
+              "expected": "delib",
+              "cartao": [
+                "cp-e02-c89",
+                "cp-e02-c90"
+              ],
+              "why": "O foco é o processo de decisão; a democracia exige mais que agregar preferências existentes."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas: cada uma enuncia o que um tipo de democracia valoriza.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Os tipos não se excluem na prática, mas cada um mede a democracia por um critério."
+          },
+          {
+            "titulo": "Responder ao cidadão",
+            "acao": "Etiquete a linha da responsividade.",
+            "resposta": {
+              "respons": "eleit"
+            },
+            "efeito": "A etiqueta «Eleitoral» aparece na 1ª linha.",
+            "porque": "O foco é a competição eleitoral, não a participação em todos os processos."
+          },
+          {
+            "titulo": "Conter o governo",
+            "acao": "Etiquete a linha dos limites impostos ao governo.",
+            "resposta": {
+              "respons": "eleit",
+              "limites": "liber"
+            },
+            "efeito": "A etiqueta «Liberal» aparece na 2ª linha.",
+            "porque": "Esse tipo julga pelos limites, não pela participação."
+          },
+          {
+            "titulo": "Participar ou deliberar",
+            "acao": "Etiquete as duas linhas restantes.",
+            "resposta": {
+              "respons": "eleit",
+              "limites": "liber",
+              "direto": "partic",
+              "razao": "delib"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Governo direto pelos cidadãos é um critério; decidir pela razão pública é outro."
+          }
+        ],
+        "resumo": "Eleitoral: governantes responsivos. Liberal: limites ao governo. Participativa: governo direto sempre que possível. Deliberativa: razão pública voltada ao bem comum, além da soma de preferências."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "eleit",
+            "label": "Democracia eleitoral",
+            "curto": "Eleitoral",
+            "desc": "Valor central: tornar os governantes responsivos aos cidadãos."
+          },
+          {
+            "value": "liber",
+            "label": "Democracia liberal",
+            "curto": "Liberal",
+            "desc": "Julga a qualidade democrática pelos limites impostos ao governo."
+          },
+          {
+            "value": "partic",
+            "label": "Democracia participativa",
+            "curto": "Participativa",
+            "desc": "Prefere, sempre que possível, o governo direto pelos cidadãos."
+          },
+          {
+            "value": "delib",
+            "label": "Democracia deliberativa",
+            "curto": "Deliberativa",
+            "desc": "Concentra-se no processo de decisão motivado pela razão pública, focada no bem comum."
+          }
+        ],
+        "caso": "Seis falas de um seminário fictício sobre a qualidade da democracia. Diga que tipo de democracia cada orador tem em mente. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque numa fala e depois na etiqueta do tipo de democracia.",
+        "itens": [
+          {
+            "id": "disputa",
+            "label": "«O que importa é a disputa por votos obrigar quem governa a responder ao cidadão.»",
+            "expected": "eleit",
+            "cartao": "cp-e02-c92",
+            "why": "O valor defendido é a responsividade dos governantes."
+          },
+          {
+            "id": "barreiras",
+            "label": "«Meço um país pelas barreiras que impedem o governo de avançar sobre o indivíduo.»",
+            "expected": "liber",
+            "cartao": "cp-e02-c93",
+            "why": "A qualidade é julgada pelos limites impostos ao governo."
+          },
+          {
+            "id": "interm",
+            "label": "«Onde for possível, o próprio povo deve decidir, sem intermediários.»",
+            "expected": "partic",
+            "cartao": "cp-e02-c94",
+            "why": "É a preferência pelo governo direto pelos cidadãos."
+          },
+          {
+            "id": "somar",
+            "label": "«Somar opiniões prontas não basta: é preciso debater com razões voltadas ao bem de todos.»",
+            "expected": "delib",
+            "cartao": [
+              "cp-e02-c89",
+              "cp-e02-c90"
+            ],
+            "why": "Exige mais que agregação de preferências: decisão motivada pela razão pública."
+          },
+          {
+            "id": "bairro",
+            "label": "«Tudo o que os moradores puderem resolver por si não deve ser entregue a representantes.»",
+            "expected": "partic",
+            "cartao": "cp-e02-c94",
+            "why": "Sempre que possível, quem governa são os próprios cidadãos."
+          },
+          {
+            "id": "maos",
+            "label": "«Boa carta é a que amarra as mãos de quem governa, vença quem vencer.»",
+            "expected": "liber",
+            "cartao": "cp-e02-c93",
+            "why": "O critério é o limite ao governo, qualquer que seja o vencedor."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a02-r7",
+      "title": "Democracia na história",
+      "objetivo": "Pôr em ordem os momentos da democracia na história, da praça de Atenas ao sufrágio universal.",
+      "exemplo": {
+        "caso": "O percurso histórico da apostila: a Ágora de Atenas, a forma representativa de Roma, o monarca soberano dos séculos XV a XVIII e as Constituições das revoluções liberais.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "agora",
+              "label": "Atenas: o povo reunido na Ágora exerce diretamente o poder político.",
+              "cartao": "cp-e02-c99",
+              "why": "A Grécia vem primeiro: é o exercício direto do poder pelo povo reunido."
+            },
+            {
+              "id": "roma",
+              "label": "Roma: predomina a forma representativa de exercício político.",
+              "cartao": "cp-e02-c103",
+              "why": "Depois de Atenas, Roma: da forma direta à representativa."
+            },
+            {
+              "id": "leviata",
+              "label": "Séculos XV a XVIII: o monarca soberano que Hobbes descreveu como Leviatã.",
+              "cartao": "cp-e02-c98",
+              "why": "Só muito depois da Antiguidade vem o monarca soberano da era moderna."
+            },
+            {
+              "id": "const",
+              "label": "Revoluções liberais: Constituições para ampliar a cidadania e limitar o poder.",
+              "cartao": "cp-e02-c106",
+              "why": "As revoluções liberais reagem ao poder do monarca: vêm por último."
+            }
+          ],
+          "ordemCorreta": [
+            "agora",
+            "roma",
+            "leviata",
+            "const"
+          ],
+          "ordemInicial": [
+            "const",
+            "agora",
+            "leviata",
+            "roma"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as quatro linhas como estão na folha.",
+            "resposta": [
+              "const",
+              "agora",
+              "leviata",
+              "roma"
+            ],
+            "efeito": "As linhas fora do lugar ficam marcadas com ✕.",
+            "porque": "As Constituições liberais não podem abrir a linha: elas limitam um poder que veio antes."
+          },
+          {
+            "titulo": "Antiguidade",
+            "acao": "Ponha Atenas e, logo depois, Roma no início.",
+            "resposta": [
+              "agora",
+              "roma",
+              "const",
+              "leviata"
+            ],
+            "efeito": "As duas primeiras linhas ganham ✓.",
+            "porque": "Na Grécia prevaleceu o exercício direto; em Roma, a forma representativa."
+          },
+          {
+            "titulo": "Do monarca à Constituição",
+            "acao": "Ponha o monarca soberano antes das revoluções liberais.",
+            "resposta": [
+              "agora",
+              "roma",
+              "leviata",
+              "const"
+            ],
+            "efeito": "As quatro linhas ganham ✓.",
+            "porque": "As revoluções liberais usaram Constituições para limitar o poder e ampliar a cidadania."
+          }
+        ],
+        "resumo": "Atenas: poder exercido diretamente na Ágora. Roma: forma representativa. Séculos XV a XVIII: monarca soberano (Leviatã). Revoluções liberais: Constituições para limitar o poder."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco fichas sem data, de um grupo de estudos fictício, sobre momentos da democracia na história. Monte a linha do tempo. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Arraste as fichas até a ordem cronológica.",
+        "etapas": [
+          {
+            "id": "exclui",
+            "label": "Só os cidadãos decidem na praça; mulheres, escravos e estrangeiros ficam de fora.",
+            "cartao": "cp-e02-c100",
+            "why": "É a democracia ateniense, direta e restrita: o começo da linha."
+          },
+          {
+            "id": "coisa",
+            "label": "A coisa pública passa a ser conduzida por representantes, e não pelo povo reunido.",
+            "cartao": [
+              "cp-e02-c103",
+              "cp-e02-c104"
+            ],
+            "why": "É Roma: República quer dizer coisa pública, e ali predominou a forma representativa."
+          },
+          {
+            "id": "estam",
+            "label": "Estamentos rígidos separam as pessoas e tornam impossível uma verdadeira democracia.",
+            "cartao": "cp-e02-c97",
+            "why": "É a Idade Média, com seus sistemas estamentais, depois da Antiguidade."
+          },
+          {
+            "id": "textos",
+            "label": "Revoluções produzem textos escritos que limitam o poder e ampliam a cidadania.",
+            "cartao": "cp-e02-c106",
+            "why": "São as revoluções liberais e suas Constituições, já na era moderna."
+          },
+          {
+            "id": "sufrag",
+            "label": "À custa de muita luta social, estabelece-se o sufrágio universal.",
+            "cartao": "cp-e02-c108",
+            "why": "Para Lefort, o sufrágio universal exigiu luta social: é conquista posterior às revoluções liberais."
+          }
+        ],
+        "ordemCorreta": [
+          "exclui",
+          "coisa",
+          "estam",
+          "textos",
+          "sufrag"
+        ],
+        "ordemInicial": [
+          "textos",
+          "exclui",
+          "sufrag",
+          "estam",
+          "coisa"
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a02-r8",
+      "title": "A classificação de regimes do V-Dem",
+      "objetivo": "Decidir a categoria do regime por duas perguntas: há eleições? Elas são legítimas?",
+      "exemplo": {
+        "caso": "As categorias do V-Dem que a apostila usa para medir a onda de autocratização, descritas nas palavras da aula.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "fech",
+              "label": "Autocracia fechada",
+              "curto": "Aut. fechada",
+              "desc": "Não há sequer eleições livres e multipartidárias."
+            },
+            {
+              "value": "autel",
+              "label": "Autocracia eleitoral",
+              "curto": "Aut. eleitoral",
+              "desc": "Há eleições, mas restrições a liberdades comprometem a legitimidade dos pleitos."
+            },
+            {
+              "value": "demel",
+              "label": "Democracia eleitoral",
+              "curto": "Dem. eleitoral",
+              "desc": "As eleições são legítimas, mas há problemas significativos na garantia de direitos."
+            }
+          ],
+          "itens": [
+            {
+              "id": "sequer",
+              "label": "Não há sequer eleições livres e multipartidárias.",
+              "expected": "fech",
+              "cartao": "cp-e02-c149",
+              "why": "É o degrau mais baixo da classificação do V-Dem."
+            },
+            {
+              "id": "compro",
+              "label": "Há eleições, mas restrições a liberdades comprometem a legitimidade dos pleitos.",
+              "expected": "autel",
+              "cartao": "cp-e02-c150",
+              "why": "Vota-se, mas o pleito não é legítimo: ainda é autocracia."
+            },
+            {
+              "id": "legit",
+              "label": "Eleições legítimas, mas problemas significativos na garantia de direitos.",
+              "expected": "demel",
+              "cartao": "cp-e02-c151",
+              "why": "O pleito é legítimo; o defeito está nos direitos."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três linhas: a diferença está nas eleições e na sua legitimidade.",
+            "resposta": {},
+            "efeito": "As três linhas estão sem etiqueta.",
+            "porque": "Haver eleição não basta para ser democracia: importa se o pleito é legítimo."
+          },
+          {
+            "titulo": "Sem eleição",
+            "acao": "Etiquete a linha em que nem eleições livres e multipartidárias existem.",
+            "resposta": {
+              "sequer": "fech"
+            },
+            "efeito": "A etiqueta «Aut. fechada» aparece na 1ª linha.",
+            "porque": "Sem eleições livres e multipartidárias, o regime é a autocracia do tipo mais fechado."
+          },
+          {
+            "titulo": "Eleição viciada",
+            "acao": "Etiquete a linha em que as restrições comprometem os pleitos.",
+            "resposta": {
+              "sequer": "fech",
+              "compro": "autel"
+            },
+            "efeito": "A etiqueta «Aut. eleitoral» aparece na 2ª linha.",
+            "porque": "As restrições a liberdades tiram a legitimidade da eleição."
+          },
+          {
+            "titulo": "Eleição legítima",
+            "acao": "Etiquete a última linha.",
+            "resposta": {
+              "sequer": "fech",
+              "compro": "autel",
+              "legit": "demel"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "Com eleições legítimas já há democracia, ainda que com falhas na garantia de direitos."
+          }
+        ],
+        "resumo": "V-Dem: autocracia fechada (sem eleições livres e multipartidárias), autocracia eleitoral (eleições com legitimidade comprometida) e democracia eleitoral (eleições legítimas, direitos mal garantidos)."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "fech",
+            "label": "Autocracia fechada",
+            "curto": "Aut. fechada",
+            "desc": "Não há sequer eleições livres e multipartidárias."
+          },
+          {
+            "value": "autel",
+            "label": "Autocracia eleitoral",
+            "curto": "Aut. eleitoral",
+            "desc": "Há eleições, mas restrições a liberdades comprometem a legitimidade dos pleitos."
+          },
+          {
+            "value": "demel",
+            "label": "Democracia eleitoral",
+            "curto": "Dem. eleitoral",
+            "desc": "As eleições são legítimas, mas há problemas significativos na garantia de direitos."
+          }
+        ],
+        "caso": "Seis verbetes de um anuário fictício sobre regimes políticos. Classifique cada país pela escala do V-Dem. Países, cartas e relatórios fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque num verbete e depois na etiqueta da categoria.",
+        "itens": [
+          {
+            "id": "karvia",
+            "label": "Karvia: o chefe é escolhido pela cúpula do partido único; não há pleito disputado.",
+            "expected": "fech",
+            "cartao": "cp-e02-c149",
+            "why": "Não existem eleições livres e multipartidárias."
+          },
+          {
+            "id": "lumeria",
+            "label": "Lumeria: vota-se a cada quatro anos, mas jornais fechados e comícios proibidos viciam o resultado.",
+            "expected": "autel",
+            "cartao": "cp-e02-c150",
+            "why": "Há eleições, porém as restrições a liberdades comprometem sua legitimidade."
+          },
+          {
+            "id": "soltera",
+            "label": "Soltera: o pleito é limpo e aceito por todos, mas minorias sofrem violações frequentes.",
+            "expected": "demel",
+            "cartao": "cp-e02-c151",
+            "why": "As eleições são legítimas; o problema está na garantia de direitos."
+          },
+          {
+            "id": "brumal",
+            "label": "Brumal: a oposição concorre, porém a censura e o veto a associações tiram o crédito da apuração.",
+            "expected": "autel",
+            "cartao": "cp-e02-c150",
+            "why": "A eleição existe, mas sem legitimidade, por causa das restrições a liberdades."
+          },
+          {
+            "id": "vessel",
+            "label": "Vessel: ninguém contesta a lisura da votação; o defeito está na fraca proteção de garantias.",
+            "expected": "demel",
+            "cartao": "cp-e02-c151",
+            "why": "Pleito legítimo com problemas significativos de direitos."
+          },
+          {
+            "id": "ordan",
+            "label": "Ordan: uma junta governa há décadas sem convocar votação alguma com vários partidos.",
+            "expected": "fech",
+            "cartao": "cp-e02-c149",
+            "why": "Sem eleições livres e multipartidárias, o regime fica no degrau mais baixo."
+          }
+        ]
+      }
+    }
+  ]
+}
