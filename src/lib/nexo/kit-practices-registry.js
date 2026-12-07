@@ -9,6 +9,8 @@ import { LG36_TOPIC_ID, lg36Activities, recommendLg36Practice } from './lg36-pra
 import { LG37_TOPIC_ID, lg37Activities, recommendLg37Practice } from './lg37-practices.js';
 import { LG38_TOPIC_ID, lg38Activities, recommendLg38Practice } from './lg38-practices.js';
 import { LG62_TOPIC_ID, lg62Activities, recommendLg62Practice } from './lg62-practices.js';
+import { MASSA_KITS } from './massa/index.js';
+import { MASSA_COMPONENTE } from './massa/kit-massa.js';
 
 export const KIT_PRACTICE_KITS = Object.freeze([
   { topicId: CP9_TOPIC_ID, activities: cp9Activities, recommend: recommendCp9Practice, component: 'NexoCp9Practice' },
@@ -19,6 +21,8 @@ export const KIT_PRACTICE_KITS = Object.freeze([
   { topicId: LG37_TOPIC_ID, activities: lg37Activities, recommend: recommendLg37Practice, component: 'NexoLg37Practice' },
   { topicId: LG38_TOPIC_ID, activities: lg38Activities, recommend: recommendLg38Practice, component: 'NexoLg38Practice' },
   { topicId: LG62_TOPIC_ID, activities: lg62Activities, recommend: recommendLg62Practice, component: 'NexoLg62Practice' },
+  // Produção em massa (dez. 2026): um componente comum para todos (NexoMassaPractice).
+  ...MASSA_KITS.map(kit => ({ topicId: kit.topicId, activities: kit.activities, recommend: kit.recommend, component: MASSA_COMPONENTE })),
 ]);
 
 export const kitPracticeActivities = () => KIT_PRACTICE_KITS.flatMap(kit => kit.activities());
