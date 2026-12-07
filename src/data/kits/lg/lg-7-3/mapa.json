@@ -1,0 +1,612 @@
+{
+  "topico": "lg-7-3",
+  "materia": "lg",
+  "centro": "A variação linguística no português do Brasil; a variação e a construção do texto escrito",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r1",
+      "t": "Português do Brasil: unidade e pesquisa",
+      "n": "Conjunto de variedades descrito por atlas, corpora e estudos variacionistas",
+      "cor": 1,
+      "src": "Etapa 26 — Cap. 7.3, 7.3.1 O português do Brasil: unidade, diversidade e pesquisa (7.3.txt, l. 104–198)",
+      "x": {
+        "e": "Bloco que diz o que é o português brasileiro e como a pesquisa o descreve. A aula parte do verbete implicar do MRPR para mostrar três coisas: o português do Brasil tem usos próprios, esses usos são frequentes (e não só entre pessoas de pouca escolaridade) e o texto oficial, ainda assim, segue a forma tradicional. As três frentes de pesquisa respondem a perguntas diferentes, e a distância entre fala culta e norma-padrão é o terreno das provas e da revisão.",
+        "ex": "O MRPR (11.8.1) dá O Convênio implica a aceitação dos novos preços e, sobre O Convênio implica na aceitação..., diz que é \"inovação sintática bastante frequente no Brasil\".",
+        "trap": "Tratar o português brasileiro como um bloco uniforme (Pegadinha 15) ou a fala culta como se fosse a norma-padrão (Pegadinha 2).",
+        "src": "Etapa 26 — Cap. 7.3, 7.3.1 O português do Brasil: unidade, diversidade e pesquisa (7.3.txt, l. 104–198)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r1.1",
+          "t": "Variedades, frentes de pesquisa e camadas",
+          "n": "Atlas: onde se diz o quê; NURC: como falam os letrados; variacionistas: quem usa e quando",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.1 (7.3.txt, l. 119–184)",
+          "x": {
+            "e": "O português brasileiro é um conjunto de variedades. Atlas mapeiam onde se diz o quê; corpora como o NURC dão evidência de como falam certos grupos escolarizados; estudos variacionistas medem o uso das variantes e os fatores que o condicionam. Concordância verbal e alternância entre nós e a gente são exemplos mediados pela apostila a partir do material da UFS/Cesad, não citações de uma obra teórica primária. O esquema de variedades estigmatizadas, fala culta e norma-padrão é uma síntese didática.",
+            "trap": "Misturar as frentes: o atlas diz onde se usa cada forma; o corpus de fala culta, como falam os escolarizados (Não confunda \"Atlas × corpus de fala culta\").",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.1 (7.3.txt, l. 119–184)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r1.1.1",
+              "t": "Português brasileiro é conjunto de variedades",
+              "n": "Variedades regionais, sociais e de situação; não um bloco uniforme",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.1 De que se fala quando se diz \"português brasileiro\"; Pegadinha 15 (7.3.txt, l. 119–126; l. 767)",
+              "x": {
+                "e": "Variedade é cada modo de falar o português, delimitado por região, por grupo social ou pela situação de uso. Português brasileiro é o nome do conjunto de todas elas (lição corrente, segundo a apostila ◐), e por isso a aula insiste no plural.",
+                "trap": "Pegadinha 15: \"Português brasileiro é uma variedade uniforme.\" Errado: é um conjunto de variedades.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.1 De que se fala quando se diz \"português brasileiro\"; Pegadinha 15 (7.3.txt, l. 119–126; l. 767)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r1.1.2",
+              "t": "ALiB: distribuição das formas no território",
+              "n": "Aragão (2013): inquéritos do ALiB no Ceará mostram variação lexical regional e social",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.1 Três frentes de pesquisa (7.3.txt, l. 128–143)",
+              "x": {
+                "e": "Atlas linguístico é um mapeamento que registra em que parte do território cada forma é usada; ALiB é a sigla do Atlas Linguístico do Brasil. Variação lexical é a diferença de palavras entre regiões e grupos, e os inquéritos são as coletas de dados feitas com falantes.",
+                "ex": "Aragão (2013) trabalha com inquéritos do ALiB no Ceará, que mostram variação lexical regional e social ✓.",
+                "trap": "Não confunda atlas × corpus de fala culta: o atlas mostra onde se usa cada forma; o corpus, como falam os escolarizados. Na Q6 inédita do capítulo, o ALiB descreve a distribuição geográfica; o NURC, a norma urbana culta falada.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.1 Três frentes de pesquisa; Não confunda; Questão 6 (7.3.txt, l. 128–143; l. 568–569; l. 1149–1155)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r1.1.3",
+              "t": "NURC: fala culta em cinco capitais",
+              "n": "Nível superior completo; Porto Alegre, São Paulo, Rio de Janeiro, Salvador e Recife (Freire, 2020)",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.1 Três frentes de pesquisa (7.3.txt, l. 128–143)",
+              "x": {
+                "e": "NURC é o projeto de fala culta (o gabarito da Q6 desdobra a sigla em \"Norma Urbana Culta\"); corpus de fala é um conjunto de gravações organizado para estudo, aqui de pessoas escolarizadas. O critério do falante é o nível superior completo, e o interesse era a fala real dos escolarizados, \"e não a que as gramáticas lhes atribuem\".",
+                "ex": "Entrevistas em Porto Alegre, São Paulo, Rio de Janeiro, Salvador e Recife (Freire, 2020 ✓).",
+                "trap": "Item 10 do capítulo (Errado): dizer que as entrevistas foram feitas com falantes de todos os níveis de escolaridade, em todas as capitais. Foram pessoas de nível superior completo, em cinco capitais.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.1 Três frentes de pesquisa; Texto 7.3-A; Questão 6 (7.3.txt, l. 128–143; l. 877–879; l. 1016; l. 1149–1155)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r1.1.4",
+              "t": "Fala culta não é norma-padrão",
+              "n": "Três camadas: variedades estigmatizadas · fala culta (implicar em) · norma-padrão escrita (implicar sem preposição)",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.1 Três camadas; Pegadinha 2 (7.3.txt, l. 173–184; l. 730–731)",
+              "x": {
+                "e": "Fala culta é o uso real de falantes escolarizados, com traços graduais; norma-padrão escrita é o modelo das gramáticas e dos manuais. A aula acrescenta uma camada abaixo, as variedades estigmatizadas (usos com traços descontínuos, avaliados negativamente), e avisa que esse esquema de três camadas é organização da apostila (◐).",
+                "ex": "Fala culta: implicar em; o funcionário que você falou. Norma-padrão: implicar sem preposição; de quem você falou.",
+                "trap": "Pegadinha 2: tomar a fala culta por norma-padrão. O que os escolarizados falam não coincide, ponto por ponto, com o que as gramáticas prescrevem; essa distância é o terreno das provas de língua portuguesa e da revisão de textos.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.1 Três camadas; Pegadinha 2 (7.3.txt, l. 173–184; l. 730–731)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r2",
+      "t": "Contínuo de urbanização (Bortoni-Ricardo)",
+      "n": "Polo rural → zona rurbana → polo urbano; traços descontínuos × graduais",
+      "cor": 2,
+      "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização (7.3.txt, l. 145–171)",
+      "x": {
+        "e": "No modelo de Bortoni-Ricardo, apresentado por Cyranka et al. (2010) (artigo conferido pela apostila ✓; obra original não consultada ◐), as variedades distribuem-se entre os polos rural e urbano, com a zona rurbana na faixa intermediária. Os tipos de traço se distinguem pelo alcance no contínuo e pela avaliação social; alguns graduais variam também com o grau de monitoração e aparecem na fala de escolarizados.",
+        "ex": "Descontínuo: nois qué. Gradual: Vi ele passar ali; falá, sem o r do infinitivo.",
+        "trap": "Inverter os dois tipos (Pegadinha 14) ou classificar \"Vi ele\" como descontínuo (Pegadinha 16); dizer que o traço da fala é \"coisa de quem não estudou\" (Pegadinha 1).",
+        "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização (7.3.txt, l. 145–171)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r2.1",
+          "t": "Zonas do contínuo e tipos de traço",
+          "n": "Traços graduais ao longo do contínuo; descontínuos concentrados no polo rural",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização; Mnemônicos (7.3.txt, l. 145–171; l. 777)",
+          "x": {
+            "e": "O contínuo tem polo rural, zona rurbana e polo urbano. Os traços graduais se distribuem por todo o contínuo; os descontínuos se concentram no polo rural e são fortemente estigmatizados. Concentração não significa exclusividade.",
+            "trap": "Evite ler literalmente o atalho da apostila “Gradual anda; descontínuo para”. A distinção é entre distribuição ao longo do contínuo e concentração no polo rural.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização; Mnemônicos (7.3.txt, l. 145–171; l. 777)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r2.1.1",
+              "t": "Rural, rurbano, urbano",
+              "n": "Zona rurbana: migrantes de origem rural e comunidades do interior sob influência urbana",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização (7.3.txt, l. 145–153)",
+              "x": {
+                "e": "Contínuo indica que não há corte brusco. A zona rurbana é a faixa intermediária: inclui migrantes de origem rural que preservam traços de seu repertório e comunidades do interior sob influência urbana (✓ conforme a exposição da apostila). Rural e urbano são os polos; as associações explicativas com comunidades mais isoladas e com maior exposição à escrita ou à escola são aproximações didáticas da aula (◐), não critérios exclusivos.",
+                "trap": "Não confunda os polos do contínuo com categorias discretas. A descrição da zona rurbana remete à fonte conferida pela apostila; as caracterizações adicionais dos polos são aproximações didáticas.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização (7.3.txt, l. 145–153)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r2.1.2",
+              "t": "Traço descontínuo: polo rural, estigma",
+              "n": "Concentra-se no polo rural e é fortemente estigmatizado: nois qué",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização; Pegadinha 14 (7.3.txt, l. 155–168; l. 766)",
+              "x": {
+                "e": "Traço descontínuo se concentra no polo rural, sem que isso implique ausência em outras zonas. É fortemente estigmatizado, isto é, recebe forte avaliação social negativa. A avaliação social do traço não é juízo de valor sobre o falante.",
+                "ex": "Formas como nois qué.",
+                "trap": "Não inverta distribuição por todo o contínuo (gradual) e concentração no polo rural (descontínuo).",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização; Pegadinha 14 (7.3.txt, l. 155–168; l. 766)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r2.1.3",
+              "t": "Traço gradual: em todo o contínuo",
+              "n": "Vi ele passar ali; ausência do r no infinitivo; aparece mais na fala descontraída",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização; Como o Cebraspe pode cobrar; Pegadinhas 1 e 16 (7.3.txt, l. 161–171; l. 195–197; l. 727–728; l. 768–770)",
+              "x": {
+                "e": "Traço gradual é o que \"anda\" por todo o contínuo, inclusive nas áreas urbanas, com avaliação social que vai de muito estigmatizado a nada percebido. Varia com o grau de monitoração: a mesma pessoa o usa mais em situação descontraída e menos quando vigia a própria fala, e por isso ele aparece até em quem domina a norma-padrão.",
+                "ex": "Objeto direto com pronome reto (Vi ele passar ali); ausência do r no infinitivo.",
+                "trap": "Pegadinhas 1 e 16: \"Traço da fala é coisa de quem não estudou\" é falso, e \"Vi ele\" é gradual, não descontínuo. Afirmar que certa construção \"é exclusiva de falantes sem escolaridade\" pede cuidado: vários traços aparecem em todas as faixas, em proporções diferentes.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.1 O Brasil no contínuo de urbanização; Como o Cebraspe pode cobrar; Pegadinhas 1 e 16 (7.3.txt, l. 161–171; l. 195–197; l. 727–728; l. 768–770)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3",
+      "t": "Fenômenos: pronúncia, pronomes e concordância",
+      "n": "Fenômenos variáveis conferidos em fonte aberta; os quadros não esgotam o assunto",
+      "cor": 3,
+      "src": "Etapa 26 — Cap. 7.3, 7.3.2 Fenômenos variáveis do português brasileiro (7.3.txt, l. 224–286)",
+      "x": {
+        "e": "Reúne os fenômenos variáveis que a aula conferiu em fonte aberta, comparando a fala brasileira com a norma-padrão: pronúncia, pronomes e concordância (regência, relativas e léxico vêm no ramo seguinte). Os quadros não esgotam o assunto, e a aula avisa que os fenômenos são descritos, não julgados; quando o texto oficial pede outra forma, a fonte é o MRPR.",
+        "ex": "Frase da aula, elaborada para a apostila: \"A gente pediu para o setor mandar o documento que a comissão precisa, mas isso implica em mais prazo.\"",
+        "trap": "Confundir descrever com recomendar: dizer que um fenômeno é variável na fala brasileira não equivale a autorizá-lo no texto oficial (comentário da Q7 do capítulo).",
+        "src": "Etapa 26 — Cap. 7.3, 7.3.2 Fenômenos variáveis do português brasileiro (7.3.txt, l. 224–286)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3.1",
+          "t": "Pronúncia e pronomes",
+          "n": "Fala: tô, nós e a gente, Vi ele · Padrão: estou, nós, Vi-o",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.2 Pronúncia; Pronomes (7.3.txt, l. 241–273)",
+          "x": {
+            "e": "A aula compara exemplos de pronúncia e de uso dos pronomes na fala brasileira com as formas da escrita padrão. Nos exemplos de pronúncia, a grafia padrão conserva formas como falar e para. Nos pronomes, o recorte inclui a alternância entre nós e a gente, o registro de vós em desuso e o emprego do reto em contextos em que a norma-padrão exemplifica o oblíquo átono.",
+            "ex": "Na fala, aparecem tô, pra, a gente e Vi ele passar. O quadro compara esses usos com estou, para, nós e Vi-o passar na escrita padrão; a comparação não implica que as variantes de fala sejam exclusivas da oralidade.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.2 Pronúncia; Pronomes (7.3.txt, l. 241–273)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3.1.1",
+              "t": "Monotongação e r do infinitivo",
+              "n": "peixe, caixa, ouro sem semivogal; falá, vendê; tô, pra: fato de pronúncia, não de grafia",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Pronúncia; Pegadinha 9 (7.3.txt, l. 241–258; l. 748–750)",
+              "x": {
+                "e": "Monotongação é a redução de um ditongo a uma só vogal na pronúncia de formas como peixe, caixa e ouro; a grafia padrão mantém o ditongo nesses exemplos. Ditongo, para decodificar o termo, é a combinação de uma vogal e uma semivogal na mesma sílaba (glossário, não citação da apostila). A ausência do r final de falar e vender e as formas reduzidas tô e pra são outros fenômenos de pronúncia do quadro.",
+                "ex": "Fala: falá, vendê, tô, pra. Escrita padrão: falar, vender, estou, para; a grafia mantém o ditongo.",
+                "trap": "Monotongação é fenômeno de pronúncia. A divergência de grafia só aparece se a pronúncia for reproduzida de modo não convencional em exemplos como peixe ou caixa.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Pronúncia; Pegadinha 9 (7.3.txt, l. 241–258; l. 748–750)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3.1.2",
+              "t": "A gente e o desuso de vós",
+              "n": "MRPR 11.7.1: Tu e o teu colega devem (e não deveis)",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Pronomes (7.3.txt, l. 260–268)",
+              "x": {
+                "e": "Na primeira pessoa do plural, a fala brasileira alterna nós e a gente; na segunda do plural, vós e suas formas verbais (como deveis) estão em desuso, e em seu lugar se usa vocês. O próprio MRPR registra o desuso no item 11.7.1.",
+                "ex": "MRPR, 11.7.1: \"Tu e o teu colega devem (e não deveis)\".",
+                "trap": "A gente é forma de registro menos formal, sem verbete no MRPR; na discursiva da aula, tratá-la como \"erro\" derruba nota: pode ser citada, desde que descrita assim.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Pronomes; Questão discursiva (7.3.txt, l. 260–268; l. 234; l. 1223)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3.1.3",
+              "t": "Pronome reto como objeto direto",
+              "n": "Objeto direto: Vi ele passar → Vi-o passar; construção com infinitivo: deixava nós sair → deixava-nos sair",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Pronomes (7.3.txt, l. 262–273)",
+              "x": {
+                "e": "No contraste de objeto direto apresentado pela aula, a fala emprega o pronome reto ele em Vi ele passar, e a escrita padrão exemplificada emprega o oblíquo átono o em Vi-o passar. Em deixava nós sair, nós funciona como sujeito do infinitivo sair; a forma correspondente no quadro é deixava-nos sair. Esses exemplos não autorizam uma generalização para todos os pronomes ou contextos.",
+                "ex": "Vi ele passar ali → Vi-o passar; deixava nós sair → deixava-nos sair.",
+                "trap": "Pegadinha 16: \"Vi ele\" é, na fonte, exemplo de traço gradual, não descontínuo.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Pronomes; Pegadinha 16 (7.3.txt, l. 262–273; l. 768–770)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3.2",
+          "t": "Concordância variável",
+          "n": "A marca de plural pode não aparecer em todos os termos; o padrão marca todos",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.2 Concordância (7.3.txt, l. 275–286)",
+          "x": {
+            "e": "Na concordância, a fala brasileira é variável: a marca de plural pode não aparecer em todos os termos, enquanto a norma-padrão marca todos. O MRPR (11.7.1) dá como \"Errado\" os exemplos com haver e fazer impessoais e chama de \"muito frequentes\" os erros com o auxiliar. Os dois casos do bloco, impessoais e se apassivador, são o que a lista de revisão manda procurar nos pontos 6, 7 e 8.",
+            "ex": "Se houverem dúvidas × Se houver dúvidas; Fazem cinco anos × Faz cinco anos; Aluga-se casas × Vendem-se apartamentos.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.2 Concordância (7.3.txt, l. 275–286)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3.2.1",
+              "t": "Haver e fazer impessoais",
+              "n": "Houve dúvidas; Faz cinco anos; pode haver, vai fazer (MRPR 11.7.1: \"Errado\")",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Concordância; Pegadinha 4 (7.3.txt, l. 275–286; l. 736–737)",
+              "x": {
+                "e": "Verbo impessoal não tem sujeito e, por isso, fica no singular; haver no sentido de existir e fazer indicando tempo transcorrido são assim (Houve dúvidas; Faz cinco anos). Em locução, o auxiliar acompanha a impessoalidade e também fica no singular (pode haver, vai fazer).",
+                "ex": "Se houverem dúvidas → Se houver dúvidas; Fazem cinco anos → Faz cinco anos; podem haver → pode haver. O MRPR (11.7.1) dá como \"Errado\" os dois primeiros e chama de \"muito frequentes\" os erros com auxiliar.",
+                "trap": "Pegadinha 4: aceitar houveram e fazem. Não confunda haver impessoal (Houve dúvidas, sem plural) com haver auxiliar (Haviam chegado, que concorda com o sujeito; lição corrente ◐). A aula explica houveram como extensão indevida da concordância, do mesmo modo que a hipercorreção (◐); o MRPR o dá como \"Errado\", sem usar o termo.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Concordância; 7.3.3 Dois caminhos da fala para o texto; Não confunda; Pegadinha 4 (7.3.txt, l. 275–286; l. 411–412; l. 562; l. 736–737)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3.2.2",
+              "t": "Se apassivador concorda com o sujeito",
+              "n": "Vendem-se apartamentos (não Aluga-se casas); mas Precisa-se de servidores",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Concordância; Não confunda (7.3.txt, l. 275–286; l. 562–577)",
+              "x": {
+                "e": "Se apassivador é o \"se\" que, com verbo transitivo direto (o que pede complemento sem preposição), faz a frase equivaler a uma passiva: o complemento vira sujeito e o verbo concorda com ele. Com verbo que pede preposição não há sujeito plural a concordar, e o verbo fica no singular.",
+                "ex": "Vendem-se apartamentos (não Aluga-se casas). Precisa-se de servidores. Lista de revisão, ponto 8: vende-se ou aluga-se + plural → vendem-se, alugam-se (MRPR 11.7.1, h).",
+                "trap": "A explicação \"com preposição, não há sujeito plural a concordar\" é lição corrente (◐); o exemplo Precisa-se de homens corajosos (E não *Precisam-se de...) tem apoio no MRPR, 11.7.1, i ✓. A aula registra a divergência de Bagno sobre a equivalência entre a passiva com se e a passiva com ser (◐ obra) e diz que, para prova e texto oficial, a referência é a gramática normativa tal como o MRPR a aplica; em item sobre variação, a descrição.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Concordância; Divergência teórica: erro ou variação?; Não confunda; Lista de revisão (7.3.txt, l. 275–286; l. 362–366; l. 562–577; l. 597)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4",
+      "t": "Regência, relativas e léxico",
+      "n": "Implicar em, pedir para, que você falou: frequentes na fala, fora do padrão",
+      "cor": 4,
+      "src": "Etapa 26 — Cap. 7.3, 7.3.2 Regência; Orações relativas; Léxico e expressões (7.3.txt, l. 288–335)",
+      "x": {
+        "e": "Bloco de regência (que preposição o verbo pede), de orações relativas (o que acontece com a preposição antes do relativo) e de léxico. A aula mostra que a frase da repartição tem quatro pontos de afastamento do texto oficial e que, em três deles, o MRPR tem verbete, cada um com seu rótulo próprio. O MRPR trata a relativa na regência: os recursos de que o Estado dispõe, e não recursos que dispõe.",
+        "ex": "\"A gente pediu para o setor mandar o documento que a comissão precisa, mas isso implica em mais prazo.\" (pediu para: \"linguagem oral, informal\"; que a comissão precisa: \"da linguagem oral ou escrita informal\"; implica em: \"inovação sintática bastante frequente no Brasil\").",
+        "trap": "\"Frequente não é padrão\": o MRPR registra a frequência e, em regra, mantém a forma tradicional. Reservar \"erro\" só quando o enunciado adotar a régua normativa (aula, \"Na prova\").",
+        "src": "Etapa 26 — Cap. 7.3, 7.3.2 Regência; Orações relativas; Léxico e expressões (7.3.txt, l. 288–335)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.1",
+          "t": "Regência em quatro verbos (I-P-P-C)",
+          "n": "Implicar sem em; pedir que; preferir a; custa-me",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.2 Regência; Mnemônicos (7.3.txt, l. 288–302; l. 782–784)",
+          "x": {
+            "e": "Regência é a relação entre o verbo e o complemento, inclusive a preposição que ele pede. O mnemônico I-P-P-C junta os quatro verbos do quadro: Implicar (sem em), Pedir (que, não para), Preferir (a, não do que), Custar (custa-me). Cada um traz um rótulo diferente do MRPR, e é a letra desse rótulo que a banca pode cobrar; a aula registra ainda, a partir de Santana e Silva (2015), ir e chegar com uso indistinto de onde e aonde (ir a, chegar a), ponto em que o MRPR não foi conferido.",
+            "ex": "implica a aceitação; pediu ao setor que mandasse; preferir uma coisa a outra; custa-me entender.",
+            "trap": "Item 4 do capítulo (Errado): a frequência de implicar em não faz o MRPR passar a recomendá-lo.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.2 Regência; Mnemônicos (7.3.txt, l. 288–302; l. 782–784)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.1.1",
+              "t": "Implicar em: inovação frequente",
+              "n": "MRPR 11.8.1: \"inovação sintática bastante frequente no Brasil\"; mesmo assim, implica a aceitação",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.1 Um exemplo antes do conceito; 7.3.2 Regência; Pegadinha 3 (7.3.txt, l. 106–117; l. 288–291; l. 733–734)",
+              "x": {
+                "e": "Implicar no sentido de \"acarretar\" (produzir como consequência) é transitivo direto, isto é, o complemento vem sem preposição (implica isso, implica-o). Implicar em é, para o MRPR, \"inovação sintática bastante frequente no Brasil\", e o manual acrescenta: \"Mesmo assim, aconselha-se manter a sintaxe originária\".",
+                "ex": "O Convênio implica a aceitação dos novos preços para a mercadoria × O Convênio implica na aceitação... (MRPR, 11.8.1).",
+                "trap": "Pegadinha 3: dar implicar em como norma-padrão por ser frequente. Mnemônico \"Frequente não é padrão\". Também não se pode ligar a construção a falantes sem escolaridade: o texto do MRPR só diz que é frequente no Brasil.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.1 Um exemplo antes do conceito; 7.3.2 Regência; Pegadinha 3 (7.3.txt, l. 106–117; l. 288–291; l. 733–734)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.1.2",
+              "t": "Pedir para: linguagem oral, informal",
+              "n": "Padrão: pediu ao setor que mandasse (e não para que)",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Regência; Pegadinha 13 (7.3.txt, l. 228–237; l. 288–294; l. 763–764)",
+              "x": {
+                "e": "O MRPR dá dois padrões para pedir: pedir a alguém alguma coisa, e pedir a alguém que faça alguma coisa (pedir que + subjuntivo, e não *para que). Pedir a alguém para fazer alguma coisa é classificado como \"linguagem oral, informal\".",
+                "ex": "Pediu ao setor que mandasse (e não pediu para o setor mandar); Pediu aos interessados (pediu-lhes) que procurassem a repartição.",
+                "trap": "Pegadinha 13: usar pedir para em qualquer caso. O rótulo vale só para pedir a alguém para fazer; o verbete não trata de outros usos de para com o verbo (◐). Item 16 (Errado): a construção existe, é oral e informal, e não \"inexistente\". Na fala de um depoente, trocar pediu para por pediu que é reescrever a sintaxe de quem falou.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Regência; Pegadinha 13; Do outro lado: quando não mexer (7.3.txt, l. 228–237; l. 288–294; l. 763–764; l. 635–639)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.1.3",
+              "t": "Preferir do que e custar a",
+              "n": "Preferir uma coisa a outra (\"evite\" do que); Custa-me entender (eu custo a: \"oral, escrita informal\")",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Regência (7.3.txt, l. 288–302)",
+              "x": {
+                "e": "Preferir pede a: preferir uma coisa a outra, e o MRPR manda evitar do que. Custar no sentido de \"ser difícil\" tem como sujeito a coisa difícil e a pessoa no pronome oblíquo (custa-me entender), enquanto eu custo a entender é rotulado \"linguagem oral, escrita informal\".",
+                "ex": "Lista de revisão: preferir… do que → preferir… a; eu custo a, ele custou a → custa-me, custou-lhe. Texto 7.3-C: \"prefere contratar serviço externo a treinar a própria equipe\".",
+                "trap": "Os rótulos diferem: \"evite\" para preferir do que; \"linguagem oral, escrita informal\" para eu custo a. A aula lembra que a banca pode cobrar o rótulo exato do manual.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Regência; Como o MRPR gradua os rótulos; Lista de revisão; Como o Cebraspe pode cobrar (7.3.txt, l. 288–302; l. 337–358; l. 593–598; l. 717–718; l. 984–985)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.2",
+          "t": "Três estratégias de relativização",
+          "n": "Padrão: de quem você falou · Cortadora: que você falou · Copiadora: que você falou dele",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.2 Orações relativas (7.3.txt, l. 304–324)",
+          "x": {
+            "e": "Uma oração relativa modifica um antecedente. Santos e Yacovenco (2022), com base em Tarallo, comparam três estratégias (fonte conferida pela aula ✓; obra de referência não consultada ◐). Se a regência exige preposição, a relativa padrão a coloca antes do relativo; a cortadora a omite; a copiadora retoma o antecedente com um pronome-cópia. A aula registra ainda que a relativa com cujo é escassa até na escrita, a cortadora não costuma ser repreendida nas aulas e a copiadora já aparece na escrita.",
+            "ex": "Padrão: o funcionário de quem você falou. Cortadora: o funcionário que você falou. Copiadora: o funcionário que você falou dele.",
+            "trap": "Mnemônico \"Cortadora corta; copiadora copia\". Trocar as duas é a Pegadinha 5. O exemplo da cortadora é de Santana e Silva (2015), que citam Bagno; os outros dois são adaptações da apostila.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.2 Orações relativas (7.3.txt, l. 304–324)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.2.1",
+              "t": "Cortadora corta a preposição",
+              "n": "o funcionário que você falou; usada por brasileiros cultos e não cultos (Bagno)",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Orações relativas; Pegadinha 5 (7.3.txt, l. 304–324; l. 739–740)",
+              "x": {
+                "e": "Cortadora é a estratégia em que se corta a preposição que o verbo exige antes do relativo: falar pede de, e a fala diz que você falou em vez de de quem você falou. É a construção que a aula dá como exemplo de transferência da fala para a escrita.",
+                "ex": "O funcionário que você falou (padrão: o funcionário de quem você falou); o documento que a comissão precisa (padrão: de que a comissão precisa). Santana e Silva (2015), que citam Bagno, registram que brasileiros cultos e não cultos a usam na fala ✓.",
+                "trap": "Pegadinha 5: trocar cortadora e copiadora. Item 3 (Errado): descrever a cortadora como retomada por pronome-cópia é descrever a copiadora. Item 18: \"o projeto que a diretoria mais confia\" é cortadora, pois falta \"em que\".",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Orações relativas; Pegadinha 5 (7.3.txt, l. 304–324; l. 739–740)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.2.2",
+              "t": "Copiadora retoma com pronome-cópia",
+              "n": "o funcionário que você falou dele; já chegou à escrita",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Orações relativas; 7.3.3 Escrito não quer dizer formal (7.3.txt, l. 304–322; l. 419)",
+              "x": {
+                "e": "Copiadora é a estratégia em que o relativo é mantido e o antecedente é repetido por um pronome-cópia, isto é, um pronome (como dele) que \"copia\" o termo já dito dentro da própria relativa. Mnemônico: cortadora corta; copiadora copia.",
+                "ex": "O funcionário que você falou dele (exemplo adaptado pela apostila). Segundo Santos e Yacovenco (2022), a copiadora já chegou à escrita.",
+                "trap": "Pegadinha 5: a cortadora suprime a preposição; a copiadora acrescenta um pronome que retoma o antecedente.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Orações relativas; 7.3.3 Escrito não quer dizer formal (7.3.txt, l. 304–322; l. 419)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.2.3",
+              "t": "Relativa com cujo é escassa",
+              "n": "Escassa até na escrita; depende da escola para ser aprendida",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Orações relativas; Pegadinha 6 (7.3.txt, l. 319–322; l. 742)",
+              "x": {
+                "e": "A relativa com cujo é a que usa o pronome relativo cujo, forma da norma-padrão. Segundo Santos e Yacovenco (2022), é escassa até na escrita e depende da escola para ser aprendida.",
+                "trap": "Não confunda o estatuto de forma da norma-padrão com frequência de uso. Segundo as autoras citadas na aula, a relativa com cujo é escassa até na escrita.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Orações relativas; Pegadinha 6 (7.3.txt, l. 319–322; l. 742)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.3",
+          "t": "Léxico e expressões",
+          "n": "Palavras regionais (macaxeira, aipim, mandioca); posto que causal; enquanto que",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.2 Léxico e expressões; Lista de revisão, ponto 10 (7.3.txt, l. 326–335; l. 609–612)",
+          "x": {
+            "e": "Léxico é o vocabulário. O quadro da aula separa palavras regionais (que variam por lugar) de expressões de registro informal, que o MRPR (12.2) desaconselha no texto formal. Regionalismo é marca de lugar; coloquialismo é marca de situação informal (Não confunda \"Regionalismo × coloquialismo\").",
+            "ex": "macaxeira, aipim, mandioca (Sena Neto e Tavares, 2024; Cap. 7.1); posto que causal; enquanto que; uma cesta a cada.",
+            "trap": "Lista de revisão, ponto 10: as formas sugeridas para o posto que causal são sugestão da apostila; o manual apenas desaconselha o uso causal na linguagem formal.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.2 Léxico e expressões; Lista de revisão, ponto 10 (7.3.txt, l. 326–335; l. 609–612)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.3.1",
+              "t": "Posto que: concessivo × causal",
+              "n": "Formal: concessiva (embora); causal: regionalismo brasileiro informal (Houaiss, citado pelo MRPR 12.2)",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Léxico e expressões; Não confunda; Lista de revisão, ponto 10; Pegadinha 12 (7.3.txt, l. 331–332; l. 565–567; l. 599–612; l. 755–757)",
+              "x": {
+                "e": "Posto que é uma locução que, na linguagem formal, é concessiva, isto é, equivale a \"embora\" (admite um fato que não impede o outro). Com valor causal (\"porque\") é, segundo o Houaiss citado pelo MRPR (12.2), regionalismo brasileiro de uso informal, e o manual o desaconselha na linguagem formal.",
+                "ex": "Lista de revisão, ponto 10: posto que com sentido de causa; as formas sugeridas (porque, uma vez que) são sugestão da apostila, pois o manual apenas desaconselha o uso causal.",
+                "trap": "Pegadinha 12: tomar posto que como causal na linguagem formal. Não confunda regionalismo (marca de lugar) com coloquialismo (marca de situação informal). As edições dos dicionários citados não foram conferidas.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Léxico e expressões; Não confunda; Lista de revisão, ponto 10; Pegadinha 12 (7.3.txt, l. 331–332; l. 565–567; l. 599–612; l. 755–757)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.3.2",
+              "t": "Enquanto que: construção coloquial",
+              "n": "MRPR 12.2: enquanto que e uma cesta a cada são construção coloquial, a evitar; padrão: enquanto",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Léxico e expressões; Lista de revisão, ponto 10 (7.3.txt, l. 333–335; l. 599–609)",
+              "x": {
+                "e": "Enquanto que e uma cesta a cada são classificados pelo MRPR (12.2) como \"construção coloquial\", isto é, própria da conversa informal, a evitar no texto formal. Para enquanto que a forma padrão é enquanto; para uma cesta a cada, a aula registra só o rótulo.",
+                "ex": "Lista de revisão, ponto 10: enquanto que → enquanto.",
+                "trap": "\"Construção coloquial\" é um degrau diferente de \"evite\" (preferir do que) e de \"linguagem oral, informal\" (pedir para); a leitura dos rótulos como escala é organização da apostila (◐).",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Léxico e expressões; Lista de revisão, ponto 10 (7.3.txt, l. 333–335; l. 599–609)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5",
+      "t": "Da fala ao texto escrito",
+      "n": "No primeiro deslize a fala entra no texto; no segundo, o medo da fala",
+      "cor": 5,
+      "src": "Etapa 26 — Cap. 7.3, 7.3.3 A variação e a construção do texto escrito (7.3.txt, l. 372–422)",
+      "x": {
+        "e": "Bloco sobre como a variação passa da fala ao texto escrito. A aula abre com dois deslizes de naturezas opostas: no relatório, o documento que a comissão precisa (a fala entrou no texto); no caderno escolar, taboada por tabuada (o medo da fala entrou no texto). Os dois têm nome, transferência e hipercorreção, e por trás deles está a ideia de que a escrita não é transcrição da fala nem sinônimo de formal.",
+        "trap": "Pegadinha 7 (confundir hipercorreção com transferência) e Pegadinha 8 (\"Texto escrito é sempre formal e padrão\").",
+        "src": "Etapa 26 — Cap. 7.3, 7.3.3 A variação e a construção do texto escrito (7.3.txt, l. 372–422)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5.1",
+          "t": "Dois caminhos: transferência e hipercorreção",
+          "n": "T: escrevo como falo · H: fujo tanto da fala que erro para o outro lado",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.3 Dois caminhos da fala para o texto; Mnemônicos (7.3.txt, l. 395–412; l. 779–781)",
+          "x": {
+            "e": "Dois caminhos levam a fala ao texto: a transferência (influência da oralidade) e a hipercorreção (Scremin e Aimi, 2010, com base em Bortone). O mnemônico é T e H: Transferência (escrevo como falo) e Hipercorreção (fujo tanto da fala que erro para o outro lado). Nos dois casos a causa está na fala, mas o texto recebe coisas opostas: a própria fala, ou a tentativa de fugir dela.",
+            "ex": "Transferência: o documento que a comissão precisa. Hipercorreção: taboada, creativa.",
+            "trap": "Pegadinha 7: na transferência, a fala entra no texto; na hipercorreção, o que entra é a tentativa de fugir dela.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.3 Dois caminhos da fala para o texto; Mnemônicos (7.3.txt, l. 395–412; l. 779–781)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5.1.1",
+              "t": "Transferência: escreve-se como se fala",
+              "n": "o documento que a comissão precisa; implica em; pedir para",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.3 Um exemplo antes do conceito; Dois caminhos da fala para o texto (7.3.txt, l. 374–384; l. 395–405)",
+              "x": {
+                "e": "Transferência é levar para a escrita a construção que se usa ao falar, por isso também chamada influência da oralidade (a oralidade é a fala). Na fala, as relativas são \"naturalmente realizadas [...] sem as preposições\" (Scremin e Aimi, 2010).",
+                "ex": "Relatório: o documento que a comissão precisa; implica em; pedir para. Rascunho da aula: \"Fazem três meses que a unidade pediu para a contratada entregar os equipamentos que o setor precisa.\" Versão revista: \"Faz três meses que a unidade pediu à contratada que entregasse os equipamentos de que o setor precisa.\"",
+                "trap": "O autor do rascunho \"não sabia português\"? Não: escreveu como se fala no Brasil, em gênero que pede outra coisa. Não confunda com hipercorreção (Pegadinha 7).",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.3 Um exemplo antes do conceito; Dois caminhos da fala para o texto; Do conceito ao texto (7.3.txt, l. 374–384; l. 395–405; l. 614–633)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5.1.2",
+              "t": "Hipercorreção: regra onde não cabe",
+              "n": "taboada, creativa; Mattoso Câmara: equívoco nascido do desejo de falar bem",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.3 Dois caminhos da fala para o texto; Pegadinha 7 (7.3.txt, l. 376–384; l. 395–412; l. 743–745)",
+              "x": {
+                "e": "Hipercorreção é aplicar uma regra onde ela não cabe, por excesso de zelo em evitar um erro; taboada (por tabuada) vem de quem sabe que muitas palavras ditas com u se escrevem com o (como bonito) e estende a lição onde ela não vale. Para Mattoso Câmara, é um equívoco nascido do desejo de falar bem; para Moreno, o falante, ansioso por evitar um erro, aplica a regra onde não devia (via Scremin e Aimi, 2010; obras ◐).",
+                "ex": "taboada, creativa: troca de u por o e de i por e.",
+                "trap": "Pegadinha 7: confundir com transferência. A aula adverte ainda que zelo sem critério produz hipercorreção e rebuscamento (Cap. 4.2): \"não corrigir demais\".",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.3 Dois caminhos da fala para o texto; O que a variação ensina a quem escreve; Pegadinha 7 (7.3.txt, l. 376–384; l. 395–412; l. 468; l. 743–745)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5.2",
+          "t": "Escrita não espelha a fala",
+          "n": "Está escrito não garante está no padrão; o gênero decide",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.3 A escrita não é transcrição da fala; Escrito não quer dizer formal (7.3.txt, l. 386–422)",
+          "x": {
+            "e": "Duas ideias de fundo: a escrita não é mera transcrição da fala (Scremin e Aimi, 2010) e escrito não quer dizer formal, nem padrão (Santos e Yacovenco, 2022). Por isso \"está escrito\" não garante \"está no padrão\": o que decide é o gênero.",
+            "ex": "Bilhete com tô e pra: gênero escrito informal, em que os traços da fala são esperados.",
+            "trap": "Item 6 do capítulo (Errado): concluir que tô e pra em um bilhete descumprem uma norma-padrão exigida de todo texto escrito.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.3 A escrita não é transcrição da fala; Escrito não quer dizer formal (7.3.txt, l. 386–422)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5.2.1",
+              "t": "Escrita não é transcrição da fala",
+              "n": "Um som pode ter grafias diferentes; uma grafia convencional admite pronúncias diferentes",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.3 A escrita não é transcrição da fala (7.3.txt, l. 386–393)",
+              "x": {
+                "e": "Nos exemplos discutidos por Scremin e Aimi (2010) e pela aula, escrever não é reproduzir sons um a um. O mesmo som pode aparecer representado por letras diferentes; além disso, uma palavra com pronúncias diferentes pode manter a mesma grafia convencional.",
+                "ex": "O som de s pode ser representado por s, c ou x em palavras diferentes. A pronúncia de peixe pode variar sem que se altere sua grafia padrão.",
+                "trap": "A grafia convencional não tem de variar junto com a pronúncia. Nas formas peixe e caixa, a escrita padrão preserva o ditongo mesmo quando o falante o reduz a uma vogal.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.3 A escrita não é transcrição da fala; 7.3.2 Pronúncia (7.3.txt, l. 386–393; l. 251)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5.2.2",
+              "t": "Escrito não é sinônimo de formal",
+              "n": "Modalidade escrita não determina registro formal nem adoção da norma-padrão",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.3 Escrito não quer dizer formal, nem padrão; Pegadinha 8 (7.3.txt, l. 414–422; l. 747)",
+              "x": {
+                "e": "Escrita é modalidade, formalidade é registro e norma-padrão é o modelo codificado. Esses três eixos não se confundem. Santos e Yacovenco (2022), pela exposição da aula, registram que também há variação na escrita. O gênero e a situação orientam a escolha de registro.",
+                "ex": "Um bilhete ou uma mensagem informal pode acolher usos familiares da fala. A relativa copiadora aparece também na escrita, e a relativa com cujo é escassa até na escrita segundo as autoras.",
+                "trap": "Afirmar que todo texto escrito é formal e padrão confunde modalidade, registro e norma.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.3 Escrito não quer dizer formal, nem padrão; Pegadinha 8 (7.3.txt, l. 414–422; l. 747)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6",
+      "t": "Norma do gênero e prática da Câmara",
+      "n": "Redação própria: norma do gênero; registro fiel de fala: preservar o que foi dito",
+      "cor": 6,
+      "src": "Etapa 26 — Cap. 7.3, 7.3.2 Como o MRPR gradua os rótulos; 7.3.3 Que norma para que texto; Na prática da Câmara (7.3.txt, l. 337–358; l. 424–473; l. 653–693)",
+      "x": {
+        "e": "No texto oficial de autoria do órgão, o MRPR prescreve a norma-padrão e relaciona a escolha de linguagem à compreensão do público. Na lei, aplicam-se os critérios de redação da LC nº 95/1998. Na citação ou no registro cujo objetivo é reproduzir fielmente a fala alheia, observar a finalidade e distinguir a voz do falante da voz do redator. A aula prioriza essas aplicações como estratégia de estudo, sem demonstrar peso de prova ou instituir política interna de registro.",
+        "ex": "Atalho didático: texto meu, norma do gênero; fala alheia reproduzida, fidelidade.",
+        "trap": "Pegadinhas 10 e 11: dizer que o MRPR ignora a variação, ou que o texto oficial evita coloquialismos por serem \"errados\" (a razão declarada é a compreensão pelo público).",
+        "src": "Etapa 26 — Cap. 7.3, 7.3.2 Como o MRPR gradua os rótulos; 7.3.3 Que norma para que texto; Na prática da Câmara (7.3.txt, l. 337–358; l. 424–473; l. 653–693)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6.1",
+          "t": "MRPR, texto oficial e lei",
+          "n": "MRPR 12.2: norma-padrão no texto oficial; LC 95/1998: clareza e precisão na redação legal",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.2 Como o MRPR gradua os rótulos; 7.3.3 Que norma para que texto; Na prática da Câmara (7.3.txt, l. 337–358; l. 424–443; l. 653–671)",
+          "x": {
+            "e": "O MRPR (12.2) orienta a norma-padrão no texto do órgão. Na redação legal, o art. 11, I, a, da LC nº 95/1998 manda usar palavras e expressões em sentido comum, salvo quando a norma tratar de assunto técnico, caso em que se empregará a nomenclatura própria da área. O art. 11, II, d, pede termos com o mesmo sentido na maior parte do território nacional e evita expressões locais ou regionais. A apostila também compara os rótulos de uso do MRPR e relaciona a discursiva ao registro formal padrão.",
+            "trap": "Item de prova: \"A construção X é própria da oralidade e deve ser evitada no texto oficial\" costuma estar certa quando X consta do MRPR com o rótulo \"oral, informal\".",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.2 Como o MRPR gradua os rótulos; 7.3.3 Que norma para que texto; Na prática da Câmara (7.3.txt, l. 337–358; l. 424–443; l. 653–671)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6.1.1",
+              "t": "MRPR reconhece a variação, exige norma padrão",
+              "n": "12.2: sem coloquialismos nem expressões de uso restrito; razão é clareza e transparência, não gosto",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Como o MRPR gradua os rótulos; Na prática da Câmara, 1 a 3; Pegadinhas 10 e 11 (7.3.txt, l. 337–358; l. 658–667; l. 751–754)",
+              "x": {
+                "e": "O MRPR descreve o uso brasileiro antes de recomendar (implicar em é \"inovação sintática bastante frequente no Brasil\"; vós está em desuso; pedir para é \"linguagem oral, informal\") e, para o texto oficial, aplica o item 12.2: a linguagem dos textos oficiais deve pautar-se pela norma padrão, sem coloquialismos nem expressões de uso restrito a determinados grupos. A razão declarada é que isso comprometeria a compreensão pelo público, isto é, a clareza e a transparência, e não mera preferência ou gosto.",
+                "trap": "Pegadinhas 10 e 11: dizer que o texto oficial evita coloquialismos \"por serem errados\" (a razão é a compreensão pelo público) ou que o MRPR \"ignora a variação\" (ele a descreve e, para o texto oficial, opta pela forma tradicional). Reconhecer que a variação é natural não autoriza qualquer variedade em texto oficial (comentário da Q8).",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Como o MRPR gradua os rótulos; Na prática da Câmara, 1 a 3; Pegadinhas 10 e 11 (7.3.txt, l. 337–358; l. 658–667; l. 751–754)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6.1.2",
+              "t": "Lei evita expressões regionais",
+              "n": "LC 95/1998, art. 11, II, d: termos com o mesmo sentido na maior parte do território",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.3 Que norma para que texto; Na prática da Câmara, 4 (7.3.txt, l. 435–438; l. 669–671)",
+              "x": {
+                "e": "Pelo art. 11, II, d, da LC nº 95/1998, devem-se escolher termos que tenham o mesmo sentido na maior parte do território nacional, evitando expressões locais ou regionais. É uma orientação de precisão distinta da orientação de clareza do art. 11, I, a, sobre sentido comum e a exceção para nomenclatura da área em norma técnica.",
+                "trap": "Não confundir com a regra do MRPR para o texto oficial em geral (coloquialismos e expressões restritas, item 12.2): aqui a fonte é a LC 95/1998 e o alvo é a lei.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.3 Que norma para que texto; Na prática da Câmara, 4 (7.3.txt, l. 435–438; l. 669–671)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6.1.3",
+              "t": "Rótulos do MRPR em comparação didática",
+              "n": "Errado · oral, informal · construção coloquial · evite · inovação sintática frequente no Brasil",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.2 Como o MRPR gradua os rótulos (7.3.txt, l. 337–358)",
+              "x": {
+                "e": "Os exemplos recebem rótulos diferentes no MRPR: “Errado” (Se houverem dúvidas); “linguagem oral, informal” (pedir para); “construção coloquial” (enquanto que); “evite” (preferir do que); “inovação sintática bastante frequente no Brasil” (implicar em). O arranjo comparativo é da aula. Para visar no sentido de ter por finalidade, o manual admite o uso transitivo direto, sem torná-lo obrigatório.",
+                "trap": "Rótulos de casos específicos (✓ conforme o manual consultado pela aula), não uma escala unificada oficial. O arranjo graduado é didático (◐).",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.2 Como o MRPR gradua os rótulos (7.3.txt, l. 337–358)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6.2",
+          "t": "Texto próprio × texto alheio",
+          "n": "Distinguir a voz do redator e a voz do falante conforme gênero e finalidade",
+          "src": "Etapa 26 — Cap. 7.3, 7.3.3 Como a variação entra em um texto escrito; O que a variação ensina; Do outro lado: quando não mexer (7.3.txt, l. 445–473; l. 635–639)",
+          "x": {
+            "e": "Texto de autoria do órgão segue a norma do gênero. Quando a finalidade é reproduzir fielmente a fala alheia, a aula recomenda não a reescrever como se fosse do redator. A citação direta e o discurso indireto são recursos diferentes: na primeira há reprodução atribuída, no segundo há reformulação. Trata-se de aplicação didática; critérios internos da Câmara não foram localizados.",
+            "ex": "Na atividade da aula, a fala do gestor é reproduzida fielmente em registro com esse objetivo e reformulada no ofício da unidade. Isso não estabelece o formato de toda memória de reunião.",
+            "trap": "Invocar norma interna da Câmara sobre transcrição: a aula não localizou; o argumento deve vir dos conceitos de fidelidade e de gênero.",
+            "src": "Etapa 26 — Cap. 7.3, 7.3.3 Como a variação entra em um texto escrito; O que a variação ensina; Do outro lado: quando não mexer (7.3.txt, l. 445–473; l. 635–639)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6.2.1",
+              "t": "Citação direta preserva; indireto reformula",
+              "n": "Citação direta fiel atribui as palavras ao falante; discurso indireto reformula",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.3 Como a variação entra em um texto escrito sem deixá-lo fora do padrão (7.3.txt, l. 445–460)",
+              "x": {
+                "e": "No contraste didático da aula, a citação direta fiel reproduz e atribui as palavras ao falante; uma forma informal ou regional da fala pode ser conservada. No discurso indireto, quem redige reformula o enunciado no próprio registro e pode não conservar marcas da formulação original (◐). A distinção é da aula, não redação literal do MRPR.",
+                "ex": "Aspas de distanciamento: o manual da Câmara (item 2.2.1) as prevê para termo ainda não incorporado à língua e para sentido irônico, figurado ou impróprio.",
+                "trap": "Cuidado da apostila (◐): pôr entre aspas a palavra regional de um depoente, fora de citação, pode sugerir estranheza ou ironia; se a intenção é só registrar, a citação direta completa é mais neutra.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.3 Como a variação entra em um texto escrito sem deixá-lo fora do padrão (7.3.txt, l. 445–460)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6.2.2",
+              "t": "Correção não é adequação",
+              "n": "\"X é incorreta em qualquer situação\" costuma estar errado; na fala do depoente, não trocar pediu para",
+              "src": "Etapa 26 — Cap. 7.3, 7.3.3 Como o Cebraspe pode cobrar; Do outro lado: quando não mexer (7.3.txt, l. 469–473; l. 635–639)",
+              "x": {
+                "e": "Correção é saber se a forma é aceita pela norma-padrão; adequação é saber se ela serve ao gênero e a quem responde pelo texto. Dizer que \"a construção X é incorreta em qualquer situação de uso\" mistura as duas e costuma estar errado; o que se evita no texto oficial pode ser mantido no registro fiel da fala alheia.",
+                "ex": "Se o parágrafo do relatório fosse a fala de um depoente, trocar pediu para por pediu que seria reescrever a sintaxe de quem falou. Na discursiva da aula, a transcrição respeita a fala do gestor (fidelidade) e o ofício da unidade usa a norma-padrão.",
+                "trap": "Na discursiva, derrubam nota: dizer que a transcrição deve \"corrigir\" a fala sem ressalva, ou que o ofício pode manter as construções \"porque todo mundo fala assim\". Critérios internos da Câmara para o registro da fala não foram localizados; argumente por fidelidade e gênero.",
+                "src": "Etapa 26 — Cap. 7.3, 7.3.3 Como o Cebraspe pode cobrar; Do outro lado: quando não mexer; Questão discursiva (7.3.txt, l. 471–473; l. 635–639; l. 1216–1230)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "transferência típica: relativa cortadora no relatório",
+      "de": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5.1.1",
+      "para": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.2.1"
+    },
+    {
+      "rotulo": "traços graduais explicam a fala culta fora do padrão",
+      "de": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r2.1.3",
+      "para": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r1.1.4"
+    },
+    {
+      "rotulo": "frequente não é padrão: o MRPR registra e mantém a tradição",
+      "de": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r4.1.1",
+      "para": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r6.1.1"
+    },
+    {
+      "rotulo": "houveram explicado como extensão indevida da concordância (◐)",
+      "de": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r5.1.2",
+      "para": "kit-arr-lg-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06-r3.2.1"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-7.3-a-variacao-linguistica-no-portugues-do-b-2026-12-06": {}
+  }
+}

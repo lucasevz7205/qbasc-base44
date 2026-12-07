@@ -1,0 +1,626 @@
+{
+  "topico": "lg-7-2",
+  "materia": "lg",
+  "centro": "Oralidade e escrita; formalidade e informalidade; normas linguísticas",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1",
+      "t": "Oralidade e escrita",
+      "n": "Duas modalidades da mesma língua, em contínuo",
+      "cor": 1,
+      "conceito": "Fala e escrita são duas modalidades da mesma língua, distribuídas em um contínuo e sem hierarquia entre elas. Diferem no modo de produzir o texto, não no valor.",
+      "src": "Etapa 25 — Cap. 7.2, 7.2.1 Oralidade e escrita (7.2.txt, l. 99–234)",
+      "trecho": "Fala e escrita são duas modalidades da mesma língua.",
+      "x": {
+        "e": "Fala e escrita são modalidades de uma mesma língua, e os gêneros se distribuem num contínuo, sem hierarquia linguística. Para analisá-los, separe as práticas sociais das modalidades e o meio de realização da concepção do texto. Na interação espontânea, hesitações, repetições, reformulações e marcadores podem tornar perceptível a formulação em curso; um discurso oral também pode ser planejado previamente.",
+        "ex": "Dita: “Então… a gente, a gente recebeu o relatório ontem, né, e aí…”. Escrita: “Recebemos o relatório ontem.” O conteúdo é um só; a versão escrita não é a fala corrigida, é outro modo de produzir texto. O MRPR (11.5) também reconhece a diferença: a omissão de termos na comparação é “própria da língua falada” (“O salário de um professor é mais baixo do que um médico”).",
+        "trap": "Dizer que a escrita é superior, mais lógica ou mais correta que a fala, ou levar ao pé da letra o quadro de duas colunas (fala não planejada, escrita planejada). A aula avisa que afirmação desse tipo tende a estar errada.",
+        "src": "Etapa 25 — Cap. 7.2, 7.2.1 Oralidade e escrita (7.2.txt, l. 99–234; pegadinhas 1 e 2, l. 749–752)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.1",
+          "t": "Práticas, modalidades e contínuo",
+          "n": "Marcuschi, no resumo de Sousa-Miguel (2022)",
+          "conceito": "A partir de Marcuschi, os estudos brasileiros separam dois planos: as práticas sociais (oralidade e letramento) e as modalidades de uso (fala e escrita). As diferenças entre as modalidades se dão em um contínuo, não em dois polos opostos.",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.1 Dois pares que não se confundem; Nem dicotomia, nem hierarquia (7.2.txt, l. 114–151)",
+          "trecho": "Os estudos brasileiros, a partir de Luiz Antônio Marcuschi, costumam separar dois planos",
+          "x": {
+            "e": "Na discussão de Marcuschi, distinguem-se as práticas sociais de oralidade e letramento e as modalidades de uso da língua, fala e escrita. Quanto às modalidades, a maior parte dos textos se distribui num contínuo tipológico: há polos, mas não dois blocos estanques. A apostila apresenta a posição de Marcuschi por meio de Sousa-Miguel (2022).",
+            "ex": "O quadro de duas colunas (fala contextualizada, não planejada, informal; escrita descontextualizada, planejada, formal) ajuda a começar, mas serve só de apoio didático: as características não são exclusivas de uma modalidade.",
+            "trap": "Tomar o quadro de duas colunas como verdade, ou trocar oralidade e letramento por fala e escrita (pegadinhas 2 e 8).",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.1 Dois pares que não se confundem; Nem dicotomia, nem hierarquia (7.2.txt, l. 114–151; pegadinhas 2 e 8, l. 750–752, 760)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.1.1",
+              "t": "Oralidade e letramento ≠ fala e escrita",
+              "n": "Práticas sociais × modalidades (som e letra)",
+              "conceito": "Oralidade e letramento são práticas sociais de uso da língua (conversar, discursar, ler, redigir, registrar). Fala e escrita são as modalidades: as duas formas de produzir texto, pelo som e pela letra.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.1 Dois pares que não se confundem (7.2.txt, l. 119–121; pegadinha 8, l. 760)",
+              "trecho": "As duas formas de produzir texto: pelo som e pela letra",
+              "x": {
+                "e": "Práticas sociais são o que se faz com a língua na vida social (conversar, discursar, ler, redigir, registrar), e é aí que entram oralidade e letramento. Modalidades são as duas formas de produzir o texto: pelo som (fala) e pela letra (escrita); o sinal de diferente (≠) avisa que os dois pares não são sinônimos.",
+                "ex": "Conversar, discursar, ler, redigir e registrar são práticas; som e letra são as modalidades em que o texto é produzido.",
+                "trap": "Pegadinha 8: trocar oralidade e letramento por fala e escrita. Mas o edital diz “oralidade e escrita”, e em item de prova “oralidade” pode aparecer como sinônimo de fala; a distinção fina só é exigível se o enunciado a trouxer.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.1 Dois pares que não se confundem; divergência sobre “oralidade” no edital (7.2.txt, l. 114–121, 563–566; pegadinha 8, l. 760)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.1.2",
+              "t": "Contínuo tipológico, sem hierarquia",
+              "n": "Diferem no processamento; quadro de duas colunas é só didático",
+              "conceito": "Para Marcuschi, as diferenças entre fala e escrita se dão em um contínuo tipológico, e não em uma dicotomia; decorrem do processamento (tempo, condições e meios de produção), e nenhuma modalidade é superior. A ideia de contínuo foi apresentada primeiro por Biber.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.1 Nem dicotomia, nem hierarquia (7.2.txt, l. 137–151; divergência, l. 230–234)",
+              "trecho": "as diferenças são, sobretudo, de processamento: decorrem do tempo, das condições e dos meios de produção;",
+              "x": {
+                "e": "Os gêneros da fala e da escrita se distribuem num contínuo entre polos, não em dois blocos separados. As modalidades diferem pelas condições e pelos meios de produção, não por superioridade linguística. A atribuição da formulação inicial a Biber vem de Ribeiro (2023), em resenha de Botelho, conforme citada na apostila.",
+                "ex": "O discurso lido é fala planejada; o bilhete é escrita de improviso. No texto de Marcuschi e Dionisio da questão 1, a fala veio antes da escrita (cronologia), mas a supremacia social da escrita é postura ideológica, não critério linguístico.",
+                "trap": "Afirmar que a escrita é “mais complexa”, “mais lógica” ou “mais correta” que a fala, ou que a fala é não planejada e a escrita planejada em qualquer gênero (pegadinhas 1 e 2).",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.1 Nem dicotomia, nem hierarquia; Divergência teórica; Questão 1 (7.2.txt, l. 137–151, 230–250; pegadinhas 1 e 2, l. 749–752)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.2",
+          "t": "Meio e concepção",
+          "n": "Koch e Oesterreicher (1985), via Sousa-Miguel (2022)",
+          "conceito": "Meio é por onde o texto chega: som (fônico) ou letra (gráfico). Concepção é como foi pensado: como conversa, na proximidade, ou como texto elaborado, na distância; meio e concepção variam de forma independente.",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.1 Meio e concepção (7.2.txt, l. 157–174)",
+          "trecho": "Meio: o texto chega pelo som (fônico) ou pela letra (gráfico)?",
+          "x": {
+            "e": "Duas perguntas independentes sobre qualquer texto. Meio: ele chega pelo som (fônico) ou pela letra (gráfico)? Concepção: foi pensado como conversa, na proximidade, ou como texto elaborado, na distância? Como as respostas variam de forma independente, há texto falado com concepção de escrita e texto escrito com concepção de fala; a distinção é de Koch e Oesterreicher, pela apresentação de Sousa-Miguel (2022).",
+            "ex": "Conversa espontânea: fônico e proximidade. Bilhete e carta familiar: gráfico e proximidade. Telejornal lido, conferência, discurso lido: fônico e distância. Lei, ofício, artigo científico: gráfico e distância (a disposição em quadro é da apostila, ◐).",
+            "trap": "Confundir meio com concepção (pegadinha 7). Mnemônico da aula: “meio é o cano; concepção é a água”.",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.1 Meio e concepção (7.2.txt, l. 157–174; mnemônico, l. 792; pegadinha 7, l. 759)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.2.1",
+              "t": "Discurso lido: fônico, concepção escrita",
+              "n": "Como o telejornal lido; o bilhete é o inverso",
+              "conceito": "O discurso lido da tribuna é falado na forma e escrito na origem: meio fônico com concepção de distância (escrita). O bilhete faz o inverso: letra com concepção de fala.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.1 Meio e concepção (7.2.txt, l. 16–17, 172–173; pegadinha 7, l. 759)",
+              "trecho": "O discurso lido da tribuna. É falado na forma e escrito na origem, como o telejornal",
+              "x": {
+                "e": "Meio fônico com concepção de escrita (distância) quer dizer que o texto chega pelo som, mas foi elaborado como texto escrito: é o discurso lido da tribuna, falado na forma e escrito na origem. O bilhete faz o inverso, pois chega pela letra e foi pensado como conversa.",
+                "ex": "O discurso lido da tribuna é como o telejornal lido. Bilhete: “Fui ali e já volto. Deixei a chave na portaria.”",
+                "trap": "Pegadinha 7: tratar o discurso lido como fala espontânea só porque é falado. É fala planejada, com meio fônico e concepção de escrita.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.1 Meio e concepção (7.2.txt, l. 16–17, 165–173, 276–277; pegadinhas 2 e 7, l. 750–752, 759)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.2.2",
+              "t": "Registro de debate: oral, depois escrito",
+              "n": "Como a entrevista publicada; a pausa vira vírgula ou ponto",
+              "conceito": "O registro escrito de um debate é oral na origem e escrito na publicação. Ao passar de uma modalidade à outra, troca-se um conjunto de recursos pelo outro (a pausa vira vírgula ou ponto), trabalho chamado retextualização.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.1 Meio e concepção; O que cada modalidade tem de próprio (7.2.txt, l. 174, 217–226)",
+              "trecho": "O registro escrito de um debate. É oral na origem e escrito na publicação, como a entrevista publicada",
+              "x": {
+                "e": "Num debate o texto nasce falado, e o registro publicado dele é texto escrito: oral na origem, escrito na publicação, como a entrevista publicada. Ao passar de uma modalidade à outra, troca-se um conjunto de recursos pelo outro, trabalho que a apostila chama de retextualização (assunto do Cap. 6.2-B).",
+                "ex": "Na passagem ao escrito, uma citação anunciada pela voz pode ser marcada por aspas. A pausa é uma pista para decidir a pontuação, não corresponde automaticamente a vírgula ou ponto.",
+                "trap": "Misturar com o discurso lido: o discurso lido é escrito na origem e falado na forma, e o registro de debate faz o caminho inverso.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.1 Meio e concepção; O que cada modalidade tem de próprio (7.2.txt, l. 174, 217–226)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.3",
+          "t": "Marcas do processo, não defeitos",
+          "n": "H-R-R-M: hesitação, repetição, replanejamento, marcador",
+          "conceito": "A fala é planejada enquanto é produzida, e as marcas desse processo ficam à mostra. Hesitação, repetição, replanejamento e marcadores são marcas do planejamento em tempo real, não erros.",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.1 As marcas do texto falado (7.2.txt, l. 86–87, 176–196; pegadinha 6, l. 756–758)",
+          "trecho": "A fala é planejada enquanto é produzida. As marcas desse processo ficam à mostra.",
+          "x": {
+            "e": "Na fala espontânea, parte importante da formulação ocorre durante a interação, em que outro participante pode tomar a palavra. Hesitação, repetição, replanejamento e marcadores conversacionais podem tornar esse processo visível. Turno é a vez de falar de cada participante. Esse modo de formulação não define todos os gêneros orais.",
+            "ex": "“Então… a gente, a gente recebeu o relatório ontem, né, e aí…”: duas pausas, uma repetição, um né, um aí. Quem ouviu não estranhou nada, porque as marcas mostram alguém montando a frase na hora.",
+            "trap": "Chamar essas marcas de erro, ou descrever a fala como “desorganizada” ou “pobre” (pegadinha 6). Em prova, nomeie a marca e diga sua função.",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.1 As marcas do texto falado (7.2.txt, l. 86–87, 103–112, 176–196, 662–663, 793; pegadinha 6, l. 756–758)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.3.1",
+              "t": "Hesitação, repetição e replanejamento",
+              "n": "é…; a gente, a gente; o relatório… quer dizer, a tabela",
+              "conceito": "Hesitação é pausa, alongamento ou início interrompido (para Marcuschi, pode convidar à tomada de turno); repetição é a retomada da mesma palavra ou trecho, que dá tempo ao falante. Replanejamento é a frase que começa de um jeito e é refeita no meio do caminho (Urbano).",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.1 As marcas do texto falado (7.2.txt, l. 181–186; Não confunda, l. 590–592)",
+              "trecho": "Pausa, alongamento, início interrompido",
+              "x": {
+                "e": "Hesitação é pausa, alongamento ou início interrompido (para Marcuschi, pode funcionar como convite à tomada de turno); repetição é retomar a mesma palavra ou trecho, o que dá tempo ao falante. Replanejamento é a frase que começa de um jeito e é refeita no meio do caminho (Urbano).",
+                "ex": "Hesitação: “é…, então…”. Repetição: “a gente, a gente recebeu”. Replanejamento: “o relatório… quer dizer, a tabela do relatório”.",
+                "trap": "Confundir hesitação com replanejamento: pausa ou alongamento de um lado, frase refeita no meio do caminho do outro.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.1 As marcas do texto falado (7.2.txt, l. 181–186; Não confunda, l. 590–592)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.3.2",
+              "t": "Marcadores lexicalizados e não lexicalizados",
+              "n": "Palavra (mas, e, certo?) × som (hum, ah!)",
+              "conceito": "Marcadores conversacionais organizam a interação. Os lexicalizados são palavras (mas, e, certo?); os não lexicalizados são sons (hum, ah!), segundo Urbano.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.1 As marcas do texto falado (7.2.txt, l. 187–190; flashcards, l. 1390–1393)",
+              "trecho": "Palavra que organiza a interação (Urbano)",
+              "x": {
+                "e": "Marcadores conversacionais organizam a interação: podem abrir turnos, pedir confirmação ou sinalizar uma reação. Urbano distingue marcadores de forma lexical, como «certo?», e marcadores sem forma lexical, como «hum». A necessidade de mantê-los no registro depende da função que cumprem no trecho.",
+                "ex": "Na fala do expositor em audiência pública, “Bom,” abre o turno e “tá?” checa com o ouvinte; “né” e “aí” são marcadores da fala dita em reunião.",
+                "trap": "Item típico: “O emprego de né e de aí caracteriza a modalidade falada.” Observe o nome e a função da marca, sem chamá-la de erro.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.1 As marcas do texto falado; Aplicação (7.2.txt, l. 86–87, 187–190, 630–632, 726–727, 1390–1393)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2",
+      "t": "Formalidade e informalidade",
+      "n": "Grau de monitoração, não meio nem correção",
+      "cor": 2,
+      "conceito": "Formalidade é o grau de monitoração da linguagem; não é sinônimo de escrita nem de correção. Em alguns gêneros, o grau é prescrito e não fica a critério de quem fala ou escreve.",
+      "src": "Etapa 25 — Cap. 7.2, 7.2.2 Formalidade e informalidade (7.2.txt, l. 258–359)",
+      "trecho": "Formalidade é grau de monitoração. Não é sinônimo de escrita nem de correção.",
+      "x": {
+        "e": "Formalidade é o grau de monitoração da linguagem, isto é, o cuidado que a situação pede. Formal e informal são polos de uma escala; a formalidade não coincide com o meio, nem com a correção, nem com o rebuscamento. Em alguns gêneros, como a comunicação oficial e o debate parlamentar, o grau é prescrito e não fica a critério de quem fala ou escreve.",
+        "ex": "Quatro casas preenchidas: fala formal (“Senhor Presidente, senhoras e senhores, é com respeito que me dirijo a esta Casa”), fala informal (“E aí, tudo certo?”), escrita formal (“Solicito a Vossa Senhoria o envio dos documentos”) e escrita informal (“Fui ali e já volto”).",
+        "trap": "“O trecho é informal porque é oral”: o meio não decide o grau. A questão 7 do capítulo traz a generalização de que gêneros orais são indissociáveis da informalidade, e a aula manda procurar a marca (tratamento, forma reduzida, marcador, gíria).",
+        "src": "Etapa 25 — Cap. 7.2, 7.2.2 Formalidade e informalidade (7.2.txt, l. 258–359; Questão 7, l. 363–367)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.1",
+          "t": "Dois sentidos de formalidade",
+          "n": "Registro (linguagem) × forma (documento)",
+          "conceito": "Formalidade designa o grau de cuidado com a linguagem (registro) e, no MRPR, a obediência a regras de forma e civilidade do documento. Os dois sentidos convivem no texto oficial.",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.2 O que é formalidade (7.2.txt, l. 281–296)",
+          "trecho": "Os dois sentidos convivem no texto oficial: linguagem monitorada, em documento de forma fixa.",
+          "x": {
+            "e": "A palavra formalidade tem dois sentidos que convivem no texto oficial. No primeiro, de registro, a pergunta é quanto cuidado há na escolha das palavras e das construções. No segundo, o do MRPR, a pergunta é se o texto obedece a regras de forma e a certa civilidade de tratamento, isto é, se segue o padrão do gênero. Uma comunicação oficial reúne os dois: linguagem monitorada e atenção às convenções de forma e tratamento pertinentes ao gênero.",
+            "ex": "Registro: “Solicito o envio”, e não “Me manda”. Forma: vocativo, fecho, identificação do signatário.",
+            "trap": "Responder a uma pergunta de um sentido com o critério do outro, por exemplo julgar o padrão do documento pelo vocabulário.",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.2 O que é formalidade (7.2.txt, l. 281–296)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.1.1",
+              "t": "Grau de monitoração estilística",
+              "n": "Escala: oratório, deliberativo, coloquial, casual, íntimo",
+              "conceito": "Formalidade da linguagem é o grau de cuidado que a situação pede e o falante aplica: o contínuo de monitoração estilística de Bortoni-Ricardo, com graus entre os polos formal e informal (cinco, na escala de Travaglia resumida por Bezerra). Regulam o grau o ouvinte, a situação, o assunto e o gênero.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.2 O que é formalidade; Uma escala; O que regula o grau (7.2.txt, l. 281–316)",
+              "trecho": "Formal e informal são polos. Entre eles há graus.",
+              "x": {
+                "e": "Monitoração estilística é o quanto o falante vigia o que diz, da fala menos monitorada à mais monitorada (modelo de Bortoni-Ricardo, via Cyranka et al., 2010). Formal e informal são só os polos; a escala de Travaglia, resumida por Bezerra (1998), tem cinco graus, e o grau é regulado pelo ouvinte, pela situação, pelo assunto e pelo gênero.",
+                "ex": "Oratório e deliberativo são graus de fala formal, onde se situa, em princípio, a fala de tribuna. Tendem ao polo formal: Senhor, Vossa Excelência, nós, solicitar, portanto; ao polo informal: você, a gente, tá, pedir, aí, né, tipo.",
+                "trap": "Tratar formal e informal como dois compartimentos, ou ler o quadro de marcas como regra: são tendências, não regras.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.2 O que é formalidade; Uma escala; O que regula o grau; Marcas que puxam para um polo (7.2.txt, l. 281–338)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.1.2",
+              "t": "Formalidade do documento (MRPR 3.6)",
+              "n": "Vocativo, fecho, identificação do signatário",
+              "conceito": "No MRPR, formal é o que obedece a regras de forma e a certa civilidade de tratamento. A pergunta é se o texto segue o padrão do gênero, e não quanto cuidado há na escolha das palavras.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.2 O que é formalidade (7.2.txt, l. 287–296)",
+              "trecho": "formal é o que obedece a regras de forma e a certa civilidade de",
+              "x": {
+                "e": "No MRPR (item 3.6), a formalidade envolve observar as convenções de forma e de tratamento pertinentes ao gênero. Vocativo, fecho e identificação do signatário são exemplos de componentes formais de um expediente.",
+                "ex": "Vocativo, fecho e identificação do signatário em um ofício.",
+                "trap": "Julgar a formalidade do documento só pelo vocabulário, esquecendo a forma.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.2 O que é formalidade (7.2.txt, l. 287–296)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.2",
+          "t": "Formal não é E-C-R",
+          "n": "Não é Escrito, não é Correto, não é Rebuscado",
+          "conceito": "Formalidade não se confunde com o meio, com a correção nem com o rebuscamento (o MRPR quer padrão culto com simplicidade). Informal não é errado nem desrespeitoso: é o registro adequado à proximidade.",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.2 Quatro confusões a evitar (7.2.txt, l. 340–347; mnemônicos, l. 794)",
+          "trecho": "Não é Escrito, não é Correto, não é Rebuscado.",
+          "x": {
+            "e": "O mnemônico “Formal não é E-C-R” junta três confusões: formal não é escrito, não é correto, não é rebuscado. O MRPR quer padrão culto com simplicidade. A quarta confusão complementa: informal não é errado nem desrespeitoso, é o registro adequado a situações de proximidade. A ideia comum é separar eixos diferentes: o meio, a conformidade à norma e o grau de monitoração.",
+            "ex": "“Fui ali e já volto” é informal e segue a norma-padrão; o discurso solene é fala formal.",
+            "trap": "Ler formal como escrito, correto ou rebuscado (pegadinhas 3, 4 e 5), ou tratar o informal como erro.",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.2 Quatro confusões a evitar (7.2.txt, l. 340–347; mnemônicos, l. 794; pegadinhas 3 a 5, l. 753–755)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.2.1",
+              "t": "Formal não é escrito",
+              "n": "Oratório e deliberativo: fala formal; bilhete: escrita informal",
+              "conceito": "O meio não decide o grau: há fala formal (discurso solene; graus oratório e deliberativo, onde se situa a fala de tribuna) e escrita informal (bilhete). O próprio MRPR fala em \"escrita informal\".",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.2 (7.2.txt, l. 279, 302–304, 342; MRPR, l. 206–211; pegadinhas 3 e 4, l. 753–754)",
+              "trecho": "Há fala formal e escrita informal. Formalidade não é propriedade do meio.",
+              "x": {
+                "e": "O meio (fala ou escrita) não decide o grau de formalidade: há fala formal, como o discurso solene nos graus oratório e deliberativo, onde em princípio se situa a fala de tribuna, e há escrita informal, como o bilhete. O próprio MRPR fala em “escrita informal”.",
+                "ex": "Fala formal: “Senhor Presidente, senhoras e senhores, é com respeito que me dirijo a esta Casa.” Escrita informal: “Fui ali e já volto.” No MRPR, a regência “recursos que o Estado dispõe” é chamada de própria da “linguagem oral ou escrita informal”.",
+                "trap": "Oral tomado como informal e escrito lido como formal (pegadinhas 3 e 4). Diante de “o trecho é informal porque é oral”, desconfie.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.2 Um exemplo antes do conceito; Quatro confusões (7.2.txt, l. 266–279, 302–304, 342, 358–359; MRPR, l. 206–211; pegadinhas 3 e 4, l. 753–754)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.2.2",
+              "t": "Formal não é correto",
+              "n": "\"Fui ali e já volto\": informal e conforme à norma",
+              "conceito": "Formalidade (monitoração) e correção (conformidade à norma-padrão) são eixos diferentes. Um texto informal pode seguir toda a norma-padrão, e um texto em tom solene pode trazer desvio.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.2 Quatro confusões a evitar (7.2.txt, l. 343–347; pegadinha 5, l. 755)",
+              "trecho": "Um texto informal pode seguir toda a norma-padrão (Fui ali e já volto).",
+              "x": {
+                "e": "Formalidade é grau de monitoração; correção é conformidade à norma-padrão. São eixos diferentes: um texto informal pode seguir toda a norma-padrão, e um texto em tom solene pode trazer desvio.",
+                "ex": "“Fui ali e já volto” é informal e conforme à norma-padrão.",
+                "trap": "Pegadinha 5: ler formal como correto.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.2 Quatro confusões a evitar (7.2.txt, l. 343–347; pegadinha 5, l. 755)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.3",
+          "t": "Formalidade prescrita",
+          "n": "O gênero fixa o grau, não o falante",
+          "conceito": "Em alguns gêneros, o grau de formalidade não fica a critério do falante: é fixado pelo manual de redação ou pelo Regimento.",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.2 A formalidade prescrita (7.2.txt, l. 349–356)",
+          "trecho": "Em alguns gêneros, o grau de formalidade não fica a critério do falante.",
+          "x": {
+            "e": "Em alguns gêneros o grau de formalidade não é escolha de quem fala: vem prescrito. Na redação oficial, o MRPR manda ser sempre formal, mesmo em meio eletrônico; no debate parlamentar, o Regimento fixa o tratamento. É o contrário da escolha livre do registro no dia a dia.",
+            "ex": "Na escrita do próprio órgão (ementa, sumário, ofício, parecer) não há fala a preservar, e vale registro formal, norma-padrão e convenções do manual.",
+            "trap": "Achar que o meio eletrônico autoriza informalidade na comunicação oficial, ou escrever em registro informal na prova porque o tema é a informalidade.",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.2 A formalidade prescrita; Na prática da Câmara, 9 (7.2.txt, l. 349–356, 655–658, 664, 705–706)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.3.1",
+              "t": "Comunicação oficial sempre formal",
+              "n": "MRPR 3.6: inclusive em meio eletrônico",
+              "conceito": "Na redação oficial, as comunicações devem ser sempre formais, inclusive em meio eletrônico. Quando quem escreve é o próprio órgão (ementa, sumário, ofício, parecer), vale registro formal e norma-padrão.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.2 A formalidade prescrita; Na escrita do próprio órgão; Na prática da Câmara, 9 (7.2.txt, l. 352, 655–658, 705–706)",
+              "trecho": "as comunicações devem ser sempre formais, inclusive em meio eletrônico (MRPR, item 3.6)",
+              "x": {
+                "e": "O item 3.6 do MRPR exige formalidade nas comunicações oficiais do órgão, inclusive por meio eletrônico. Essa regra diz respeito ao texto produzido pelo órgão; não autoriza aplicar automaticamente a mesma normalização ao discurso de outra pessoa.",
+                "ex": "Ementa, sumário, ofício e parecer. Na peça técnica e nas discursivas, o edital avalia “o uso das normas do registro formal padrão” (subitem 9.8.4).",
+                "trap": "Supor que o meio eletrônico dispensa a formalidade; o MRPR diz “inclusive em meio eletrônico”.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.2 A formalidade prescrita; Na escrita do próprio órgão; Na prática da Câmara, 9 (7.2.txt, l. 352, 486–487, 655–658, 705–706)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.3.2",
+              "t": "Tratamento regimental no debate",
+              "n": "RICD, art. 73, X a XII: Senhor, Deputado, Excelência",
+              "conceito": "O Regimento fixa o tratamento no debate: o Deputado dirige a palavra ao Presidente ou aos Deputados de modo geral, refere-se a colega como Senhor ou Deputado e dirige-se a ele por Excelência. Não pode referir-se de forma descortês ou injuriosa às autoridades e instituições indicadas.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.2 A formalidade prescrita (7.2.txt, l. 353–356)",
+              "trecho": "refere-se a colega como Senhor ou Deputado; dirige-se a ele por Excelência",
+              "x": {
+                "e": "O RICD (art. 73, X a XII) fixa o tratamento no debate: o Deputado dirige a palavra ao Presidente ou aos Deputados de modo geral, refere-se a colega como Senhor ou Deputado e dirige-se a ele por Excelência. Também não pode referir-se de forma descortês ou injuriosa às autoridades e instituições indicadas.",
+                "ex": "Referir-se ao colega como “Senhor” ou “Deputado” e dirigir-se a ele por “Excelência”.",
+                "trap": "Trocar as formas: Senhor ou Deputado para referir-se ao colega; Excelência para dirigir-se a ele.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.2 A formalidade prescrita (7.2.txt, l. 353–356)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3",
+      "t": "Normas linguísticas",
+      "n": "Normal × normativo; norma no plural",
+      "cor": 3,
+      "conceito": "Norma tem dois sentidos: o que é normal (habitual em uma comunidade) e o que é normativo (prescrito). Coseriu, Camacho e Faraco distinguem níveis e tipos de norma, e o edital põe a palavra no plural.",
+      "src": "Etapa 25 — Cap. 7.2, 7.2.3 Normas linguísticas (7.2.txt, l. 378–512)",
+      "trecho": "Norma tem dois sentidos: o que é normal (habitual em uma comunidade) e o que é normativo (prescrito).",
+      "x": {
+        "e": "Norma pode descrever o habitual numa comunidade ou prescrever o modo de dizer considerado correto. A aula distingue três recortes: Coseriu separa sistema, norma e fala; Camacho apresenta norma objetiva, prescritiva e subjetiva; em Faraco, norma culta, padrão, gramatical e curta têm funções diferentes. O edital usa o plural; a distinção deve ser sustentada pelas teorias, sem inferir a intenção do redator.",
+        "ex": "“Esses são os recursos que o Estado dispõe” é a frase que mais se ouve e o MRPR reconhece como tendência da língua falada; “os recursos de que o Estado dispõe” é a forma da norma padrão. Qual é a norma depende do sentido de norma.",
+        "trap": "Pegadinha 9: “Norma é o conjunto das regras da gramática.” É um dos sentidos; no outro, norma é o habitual em uma comunidade.",
+        "src": "Etapa 25 — Cap. 7.2, 7.2.3 Normas linguísticas (7.2.txt, l. 378–512; pegadinha 9, l. 761–763)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.1",
+          "t": "Normal e normativo",
+          "n": "Normal × anormal (uso) / correto × incorreto (gramática)",
+          "conceito": "No sentido descritivo, norma é o usual, comum e corrente em uma comunidade de fala, avaliado como normal ou anormal no uso observado. No prescritivo, é o que se deve dizer ou escrever, avaliado como correto ou incorreto em gramáticas e dicionários.",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.3 Norma: o normal e o normativo (7.2.txt, l. 393–405)",
+          "trecho": "O que é usual, comum e corrente em uma comunidade de fala",
+          "x": {
+            "e": "Normal e normativo é o par que desfaz a ambiguidade da palavra norma. No sentido descritivo, norma é o usual no uso observado e se avalia em normal ou anormal; no prescritivo, é o que se deve dizer ou escrever, encontrado em gramáticas e dicionários, e se avalia em correto ou incorreto. As duas noções que a aula traz aqui (toda variedade tem norma; norma objetiva, prescritiva e subjetiva) desenvolvem esse par.",
+            "ex": "Se norma é o normal, “os recursos que o Estado dispõe” tem bons títulos; se norma é o normativo, vale “os recursos de que o Estado dispõe”.",
+            "trap": "Misturar os pares de avaliação: normal e anormal pertencem ao uso; correto e incorreto, à prescrição.",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.3 Norma: o normal e o normativo (7.2.txt, l. 390–405)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.1.1",
+              "t": "Toda variedade tem norma",
+              "n": "Sentido descritivo (Faraco, via Freire 2020)",
+              "conceito": "No sentido descritivo, norma designa os fatos de língua usuais, comuns e correntes em determinada comunidade de fala. Por isso toda variedade tem norma, e não só a de prestígio: há um modo habitual de falar em cada grupo.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.3 Norma: o normal e o normativo (7.2.txt, l. 403–405; pegadinha 15, l. 771)",
+              "trecho": "Por esse sentido, toda variedade tem norma: há um modo habitual",
+              "x": {
+                "e": "Descritivo quer dizer que a norma descreve o que se faz, sem julgar: em Faraco, citado por Freire (2020), norma designa os fatos de língua usuais, comuns e correntes em uma comunidade de fala. Como cada grupo tem seu modo habitual de falar, toda variedade tem norma, e não só a de prestígio.",
+                "ex": "Há um modo habitual de falar em cada grupo.",
+                "trap": "Pegadinha 15: “Só a variedade de prestígio tem norma.” No sentido descritivo, toda variedade tem.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.3 Norma: o normal e o normativo (7.2.txt, l. 399–405; pegadinha 15, l. 771)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.1.2",
+              "t": "Norma objetiva, prescritiva e subjetiva",
+              "n": "O que se faz; o que se manda fazer; o que se espera",
+              "conceito": "Em Camacho (1981), norma objetiva é o uso efetivo do estrato social de maior prestígio (padrão real); norma prescritiva, os regulamentos institucionalizados em gramáticas e dicionários (norma pedagógica); norma subjetiva, a atitude do falante diante da norma objetiva, o que a comunidade espera (padrão ideal).",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.3 Norma objetiva, prescritiva e subjetiva (7.2.txt, l. 430–441)",
+              "trecho": "A atitude do falante diante da norma objetiva: o que a comunidade espera em cada situação",
+              "x": {
+                "e": "Em Camacho (1981), norma objetiva é o que se faz: o uso efetivo do estrato social de maior prestígio (padrão real). Norma prescritiva é o que se manda fazer (regulamentos de gramáticas e dicionários, norma pedagógica) e norma subjetiva é o que se espera: a atitude do falante diante da norma objetiva (padrão ideal).",
+                "ex": "O falante pode usar uma forma (norma objetiva), condenar essa mesma forma (norma subjetiva) e encontrar a condenação escrita na gramática (norma prescritiva).",
+                "trap": "Trocar objetiva por subjetiva: objetiva é o que os falantes fazem; subjetiva, o que a comunidade espera.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.3 Norma objetiva, prescritiva e subjetiva (7.2.txt, l. 430–441, 819; flashcards, l. 1410–1411)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.2",
+          "t": "Coseriu: sistema, norma e fala",
+          "n": "Três níveis onde Saussure via dois",
+          "conceito": "Coseriu distingue a fala (atos concretos de cada falante), a norma (o que, na fala, repete modelos: o tradicional e habitual; primeiro grau de abstração) e o sistema (só o funcional, as oposições indispensáveis; segundo grau).",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.3 Coseriu: sistema, norma e fala (7.2.txt, l. 407–428)",
+          "trecho": "O que, na fala, repete modelos anteriores: o tradicional e habitual na comunidade",
+          "x": {
+            "e": "Coseriu propôs três níveis onde Saussure via dois (língua e fala). A fala é o ato concreto de cada falante; a norma é o que, na fala, repete modelos anteriores, o tradicional e habitual na comunidade (primeiro grau de abstração, que elimina o ocasional); o sistema guarda só o funcional, as oposições indispensáveis (segundo grau). A aula resume Coseriu por Camacho (1981); a obra não foi aberta (◐).",
+            "ex": "Coseriu em escada: Fala (o que eu digo), Norma (o que nós costumamos dizer), Sistema (o que a língua permite dizer).",
+            "trap": "Item típico: “Para Coseriu, a norma corresponde ao que é tradicional e habitual na comunidade.” Cuidado com sistema e norma invertidos e com chamar de incorreto o que foge à norma.",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.3 Coseriu: sistema, norma e fala (7.2.txt, l. 407–428, 738–739, 795–797)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.2.1",
+              "t": "Sistema libera, norma restringe",
+              "n": "\"eu fazi\": possível no sistema, contrário à norma",
+              "conceito": "O sistema é menos um conjunto de imposições do que de liberdades: admite muitas realizações. A norma restringe, impondo as realizações consagradas por razões sociais e culturais.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.3 Coseriu: sistema, norma e fala (7.2.txt, l. 419–428; pegadinha 11, l. 767)",
+              "trecho": "O sistema é menos um conjunto de imposições do que um conjunto de liberdades",
+              "x": {
+                "e": "Sistema é o conjunto do que a língua permite realizar, por isso é menos um conjunto de imposições do que de liberdades. A norma restringe: entre as possibilidades do sistema, impõe as realizações consagradas por razões sociais e culturais.",
+                "ex": "A criança que diz “eu fazi” usa uma possibilidade do sistema (como em comi, vendi); a norma do português consagrou “fiz”. A forma infantil não viola o sistema, contraria a norma.",
+                "trap": "Pegadinha 11: sistema e norma invertidos. O sistema abre possibilidades; a norma as restringe.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.3 Coseriu: sistema, norma e fala (7.2.txt, l. 419–428; pegadinha 11, l. 767)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.2.2",
+              "t": "Fora da norma é anormal",
+              "n": "Não incorreto; comunidade tem várias normas",
+              "conceito": "Em Coseriu, o que se opõe à norma é o anormal (não habitual), não o incorreto: descrever a norma é mostrar como se diz, não como se deve dizer. Uma comunidade tem mais de uma norma, regionais e socioculturais.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.3 Coseriu: sistema, norma e fala (7.2.txt, l. 422–425; pegadinha 10, l. 764–766)",
+              "trecho": "O que se opõe à norma, nesse sentido, é o anormal, não o incorreto.",
+              "x": {
+                "e": "Como a norma é o habitual, o que se opõe a ela é o anormal (não habitual), e não o incorreto, que pertence ao plano prescritivo. Descrever a norma é mostrar como se diz, não como se deve dizer, e uma comunidade tem mais de uma norma, regionais e socioculturais.",
+                "ex": "Descrever a norma é mostrar como se diz, não como se deve dizer.",
+                "trap": "Pegadinha 10: “Para Coseriu, o que foge à norma é incorreto.” É anormal, isto é, não habitual; correto e incorreto são do plano prescritivo.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.3 Coseriu: sistema, norma e fala (7.2.txt, l. 422–425; pegadinha 10, l. 764–766)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.3",
+          "t": "Faraco: culta, padrão, gramatical, curta",
+          "n": "C-P-G-C: uso, modelo, prescrição flexibilizada, purismo",
+          "conceito": "Faraco (via Freire 2020 e entrevista de 2017) separa o uso real (norma culta) do modelo prescrito (norma-padrão), e distingue ainda a norma gramatical e a norma curta. No uso comum e no MRPR, culta e padrão aparecem como equivalentes; em Faraco, não.",
+          "src": "Etapa 25 — Cap. 7.2, 7.2.3 As normas em Faraco (7.2.txt, l. 447–512; mnemônicos, l. 798–800)",
+          "trecho": "Faraco em quatro: C-P-G-C. Culta (uso), Padrão (modelo), Gramatical (prescrição flexibilizada), Curta",
+          "x": {
+            "e": "Na apresentação de Faraco pela resenha de Freire e pela entrevista citadas na apostila, a norma culta descreve usos, a norma-padrão é um modelo prescrito, a norma gramatical flexibiliza prescrições e a norma curta representa o purismo. O contraste entre uso real e modelo prescrito vale para a exposição discutida, sem atribuição a todos os autores.",
+            "ex": "Em «os recursos que o Estado dispõe», a preposição de «dispor de» não aparece na relativa. Faraco descreve a estratégia cortadora como quase universal na fala culta; a forma prescrita, «os recursos de que o Estado dispõe», predomina na escrita culta.",
+            "trap": "Pegadinha 12: norma culta igualada a norma-padrão. O item que cobra a distinção costuma nomear o autor ou dar as definições.",
+            "src": "Etapa 25 — Cap. 7.2, 7.2.3 As normas em Faraco; O exemplo inicial, classificado; Como o Cebraspe pode cobrar (7.2.txt, l. 447–512; mnemônicos, l. 798–800; pegadinha 12, l. 768)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.3.1",
+              "t": "Norma culta: uso real monitorado",
+              "n": "Não homogênea; difere entre fala e escrita",
+              "conceito": "Norma culta são os fenômenos habituais na fala e na escrita de falantes letrados, em situações monitoradas. É uso real, não homogêneo, e difere entre fala e escrita.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.3 As normas em Faraco (7.2.txt, l. 452–456; pegadinhas 12 e 13, l. 768–769)",
+              "trecho": "Os fenômenos habituais na fala e na escrita de falantes letrados, em situações",
+              "x": {
+                "e": "Norma culta é uso real: os fenômenos habituais na fala e na escrita de falantes letrados, em situações monitoradas, ou a norma praticada pelos chamados falantes cultos em contextos formais. Como é uso, não é homogênea e difere entre fala e escrita.",
+                "ex": "O projeto NURC tomou como cultos falantes com nível superior completo em cinco capitais (Porto Alegre, São Paulo, Rio de Janeiro, Salvador e Recife); em nota, Faraco considera culto quem concluiu o ensino médio.",
+                "trap": "Pegadinha 13: “A norma culta é homogênea.” Não é, e difere entre fala e escrita.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.3 As normas em Faraco (7.2.txt, l. 452–456, 467–472; pegadinhas 12 e 13, l. 768–769)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.3.2",
+              "t": "Norma-padrão: modelo idealizado",
+              "n": "\"recursos de que o Estado dispõe\": forma prescrita",
+              "conceito": "Norma-padrão é codificação abstrata, separada do uso real; no Brasil, projeto do fim do século XIX que tomou por referência escritores portugueses do Romantismo. Ex.: \"os recursos que o Estado dispõe\" é quase universal na fala culta, mas a norma-padrão prescreve \"de que\" (MRPR 11.8.1).",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.3 As normas em Faraco; O exemplo inicial, classificado (7.2.txt, l. 456–459, 474–482)",
+              "trecho": "Codificação abstrata, separada do uso real; no Brasil, projeto do fim do século XIX",
+              "x": {
+                "e": "Norma-padrão é um modelo idealizado, uma codificação abstrata separada do uso real; no Brasil, é um projeto do fim do século XIX que tomou como referência o uso de escritores portugueses do Romantismo. É a forma prescrita, e não o que os falantes cultos de fato fazem.",
+                "ex": "Em «os recursos que o Estado dispõe», a relativa não explicita a preposição de. Faraco descreve como quase universal na fala culta a estratégia da relativa cortadora, não a frequência dessa frase específica. No exemplo, «os recursos de que o Estado dispõe» é a forma prescrita pelo MRPR.",
+                "trap": "Igualar norma-padrão e norma culta (pegadinha 12). Na prática dos manuais, quando uso culto falado e prescrição divergem, o texto oficial tende a seguir a prescrição, embora o MRPR já acolha o uso em alguns casos (visar transitivo direto).",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.3 As normas em Faraco; O exemplo inicial, classificado; E o texto oficial? (7.2.txt, l. 456–459, 474–490; pegadinha 12, l. 768)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.3.3",
+              "t": "Gramatical flexibiliza; curta é purismo",
+              "n": "Prescrição atualizada × \"certo ou errado\"",
+              "conceito": "Norma gramatical são as prescrições de gramáticos da segunda metade do século XX, que flexibilizaram a norma-padrão para acolher traços do português brasileiro. Norma curta é o discurso normativo estreito e categórico do \"certo ou errado\", de consultórios gramaticais, mídia e concursos.",
+              "src": "Etapa 25 — Cap. 7.2, 7.2.3 As normas em Faraco (7.2.txt, l. 457–465; Não confunda, l. 600; pegadinha 14, l. 770)",
+              "trecho": "Discurso normativo estreito e categórico, do \"certo ou errado\", presente em",
+              "x": {
+                "e": "Norma gramatical são as prescrições de gramáticos da segunda metade do século XX, que flexibilizaram a norma-padrão para acolher traços do português brasileiro (prescrição atualizada). Norma curta é o discurso normativo estreito e categórico do “certo ou errado”, presente em consultórios gramaticais, na mídia e em concursos (purismo).",
+                "ex": "Freire (2020) comparou três gramáticas de referência e concluiu que elas mantêm, em grande parte, as prescrições da norma-padrão; para a sala de aula, a distinção lhe parece pouco produtiva.",
+                "trap": "Pegadinha 14: norma curta tomada por norma-padrão. A curta é o discurso do certo ou errado; a padrão é o modelo idealizado.",
+                "src": "Etapa 25 — Cap. 7.2, 7.2.3 As normas em Faraco; Divergência teórica (7.2.txt, l. 457–465, 494–497; pegadinha 14, l. 770)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4",
+      "t": "Prática da Câmara e aplicação",
+      "n": "RICD, arts. 97 e 98; três perguntas antes de mexer em uma fala",
+      "cor": 4,
+      "conceito": "O Regimento prevê uma etapa entre a fala e a publicação: ata, discursos por extenso, errata e revisão pelo orador. Na passagem da fala ao registro escrito, separa-se o que é marca do processo, escolha do orador e convenção da escrita.",
+      "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto; Na prática da Câmara (7.2.txt, l. 609–706)",
+      "trecho": "o Regimento prevê uma etapa entre a fala e a publicação",
+      "x": {
+        "e": "O Regimento distingue a ata com a sinopse dos trabalhos, a publicação dos discursos por extenso sob as ressalvas regimentais e a retirada facultativa para revisão antes da publicação. A Errata corrige erro identificado após publicação. Para passar a fala ao escrito, a apostila propõe um roteiro didático que distingue marcas do processo, escolhas do orador e convenções da escrita.",
+        "ex": "Fala do expositor: “Bom, é… o programa, ele começou em 2019, tá? E… e a gente tinha, na época, dois postos. Hoje são… são doze.” Versão escrita possível: “O programa, ele começou em 2019. A gente tinha, na época, dois postos. Hoje são doze.”",
+        "trap": "Não confunda a revisão facultativa antes de publicar com a Errata posterior. A apostila não apresenta seu roteiro como norma interna da Câmara.",
+        "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto; Na prática da Câmara (7.2.txt, l. 609–716, 740–742)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.1",
+          "t": "RICD: do discurso ao Diário",
+          "n": "Arts. 97 e 98; apanhamento taquigráfico no art. 73, VI e VIII",
+          "conceito": "O Regimento disciplina a publicação, em meio escrito, de textos produzidos oralmente em sessão: o Diário da Câmara publica a ata da sessão do dia anterior, com toda a sequência dos trabalhos.",
+          "src": "Etapa 25 — Cap. 7.2, Na prática da Câmara, 1 a 6 (7.2.txt, l. 675–693)",
+          "trecho": "O Diário da Câmara dos Deputados publica a ata da sessão do dia anterior",
+          "x": {
+            "e": "Dois artigos do RICD disciplinam a publicação, em meio escrito, do que foi dito em sessão. O art. 97 manda lavrar ata com a sinopse dos trabalhos; o art. 98 trata da publicação por extenso dos discursos, da correção por errata e da revisão pelo orador. O art. 73, VI e VIII, marca o início e o fim do apanhamento taquigráfico: só depois de concedida a palavra, e até o Presidente dar o discurso por findo.",
+            "ex": "Mnemônico: “Art. 98 em duas linhas. Parágrafo 1º: por extenso e errata. Parágrafo 2º: revisão do orador, cinco sessões.” O § 6º veda publicar pronunciamentos atentatórios do decoro parlamentar, com recurso do orador ao Plenário.",
+            "trap": "Pegadinha 16: confundir ata (sinopse, art. 97) com publicação dos discursos (por extenso, art. 98, § 1º). O art. 98 foi conferido no Regimento publicado pela Câmara, com nota de redação adaptada à Resolução nº 25, de 2001, no § 6º.",
+            "src": "Etapa 25 — Cap. 7.2, Na prática da Câmara, 1 a 6 (7.2.txt, l. 572–576, 675–693, 801; pegadinha 16, l. 772–774)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.1.1",
+              "t": "Ata é sinopse; discursos por extenso",
+              "n": "Art. 97 × art. 98, § 1º",
+              "conceito": "Lavra-se ata com a sinopse dos trabalhos de cada sessão, em padrão uniforme adotado pela Mesa (art. 97). Os discursos proferidos são publicados por extenso na ata impressa, salvo expressas restrições regimentais (art. 98, § 1º).",
+              "src": "Etapa 25 — Cap. 7.2, Na prática da Câmara, 1 e 2 (7.2.txt, l. 675–680; pegadinha 16, l. 772–774)",
+              "trecho": "Lavra-se ata com a sinopse dos trabalhos de cada sessão",
+              "x": {
+                "e": "Ata é o registro resumido da sessão: sinopse dos trabalhos, em padrão uniforme adotado pela Mesa (art. 97). Já os discursos proferidos não são resumidos, saem por extenso, isto é, na íntegra, na ata impressa do Diário da Câmara, salvo expressas restrições regimentais (art. 98, § 1º).",
+                "ex": "O Diário da Câmara dos Deputados publica a ata da sessão do dia anterior, com toda a sequência dos trabalhos.",
+                "trap": "Pegadinha 16: ata e publicação dos discursos confundidas. Ata é sinopse (art. 97); discursos saem por extenso (art. 98, § 1º).",
+                "src": "Etapa 25 — Cap. 7.2, Na prática da Câmara, 1 e 2 (7.2.txt, l. 675–680; pegadinha 16, l. 772–774)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.1.2",
+              "t": "Correção vai para a Errata",
+              "n": "Art. 98, § 1º: não se reproduz o discurso",
+              "conceito": "Não se permite reproduzir discurso no Diário com o fundamento de corrigir erros e omissões. As correções constam da seção \"Errata\".",
+              "src": "Etapa 25 — Cap. 7.2, Na prática da Câmara, 3 (7.2.txt, l. 682–683; pegadinha 18, l. 783)",
+              "trecho": "as correções constam da seção \"Errata\"",
+              "x": {
+                "e": "Depois de publicado, o discurso não é reproduzido no Diário com o fundamento de corrigir erros e omissões. A correção segue outro caminho: consta da seção “Errata” (art. 98, § 1º).",
+                "ex": "Flashcard da aula: art. 98, § 1º, discursos publicados por extenso e correções na “Errata”.",
+                "trap": "Pegadinha 18: “Erros do discurso publicado são corrigidos por republicação.” Vão para a seção “Errata”.",
+                "src": "Etapa 25 — Cap. 7.2, Na prática da Câmara, 3 (7.2.txt, l. 682–683; pegadinha 18, l. 783; flashcards, l. 1417–1419)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.1.3",
+              "t": "Orador revê o discurso: cinco sessões",
+              "n": "Art. 98, § 2º: sem devolução, sai sem revisão",
+              "conceito": "É lícito ao Deputado retirar o discurso na Taquigrafia para revisão. Se não o devolver em cinco sessões (não cinco dias), a Taquigrafia publica o texto sem revisão do orador.",
+              "src": "Etapa 25 — Cap. 7.2, Na prática da Câmara, 4 (7.2.txt, l. 685–687; pegadinha 17, l. 780–781)",
+              "trecho": "É lícito ao Deputado retirar o discurso na Taquigrafia, para revisão.",
+              "x": {
+                "e": "Antes da publicação, o Deputado pode retirar o próprio discurso na Taquigrafia para revisão. Se não o devolver em cinco sessões, a Taquigrafia publica o texto sem revisão do orador (art. 98, § 2º).",
+                "ex": "Item típico de Letra do Regimento: “O orador pode retirar o discurso para revisão.”",
+                "trap": "Pegadinha 17: quem pode retirar o discurso é o Deputado, e o prazo é de cinco sessões, não de cinco dias.",
+                "src": "Etapa 25 — Cap. 7.2, Na prática da Câmara, 4 (7.2.txt, l. 685–687, 740; pegadinha 17, l. 780–781)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.2",
+          "t": "Três perguntas antes de mexer em fala",
+          "n": "Processo? Escolha do orador? Convenção da escrita?",
+          "conceito": "Roteiro da apostila para passar uma fala ao registro escrito: separar as marcas do processo de fala, as escolhas do orador e as convenções da escrita. Normas internas da Câmara sobre o assunto não foram localizadas.",
+          "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto: Três perguntas antes de mexer em uma fala (7.2.txt, l. 637–653)",
+          "trecho": "O roteiro é desta apostila ◐. Normas internas da Câmara sobre o assunto não foram localizadas.",
+          "x": {
+            "e": "O roteiro didático da apostila distingue marcas do processo de fala, escolhas de expressão do orador e convenções a aplicar ao texto escrito. Antes de editar, identifique a função no trecho: só retire uma marca se não houver perda relevante; preserve informações e escolhas que caracterizam o que foi dito; aplique convenções gráficas conforme estrutura e sentido. A apostila afirma não ter localizado normas internas da Câmara que fixem o que a revisão taquigráfica mantém ou retira.",
+            "ex": "Na fala do expositor: “Bom,”, “é…”, “tá?”, “E… e” e “são… são” são marcas do processo; “o programa, ele começou” é construção do falante; “a gente tinha” é escolha de registro; “programa, 2019, dois postos, doze” é conteúdo.",
+            "trap": "Descrever a fala como desorganizada, ou citar norma interna inexistente: o fundamento é o modo de produção da fala, e a aula não localizou norma da Casa sobre o que a revisão taquigráfica mantém.",
+            "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto: Aplicação; Três perguntas antes de mexer em uma fala (7.2.txt, l. 624–653, 708–711, 1362–1363)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.2.1",
+              "t": "Marcas de fala: retirada exige contexto",
+              "n": "Hesitação, repetição involuntária, marcador",
+              "conceito": "Hesitações, repetições involuntárias e marcadores existem porque a fala se planeja na hora; não têm equivalente na escrita e não carregam conteúdo. Retirá-las não muda o que foi dito.",
+              "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto, pergunta 1 (7.2.txt, l. 640–642)",
+              "trecho": "Retirá-las não muda o que foi dito.",
+              "x": {
+                "e": "Hesitações, repetições involuntárias e alguns marcadores podem ser retirados no roteiro didático quando não desempenham função relevante no trecho. Se a repetição dá ênfase ou o marcador é decisivo para a interação, eliminá-lo pode apagar parte do que o orador quis fazer.",
+                "ex": "“Bom,” (abertura de turno), “é…” (hesitação), “tá?” (checagem com o ouvinte), “E… e” e “são… são” (repetição com pausa).",
+                "trap": "Não trate toda repetição como involuntária nem todo marcador como descartável.",
+                "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto, pergunta 1 (7.2.txt, l. 628–642; pegadinha 6, l. 756–758)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.2.2",
+              "t": "Escolha do orador: trocar altera",
+              "n": "\"a gente tinha\" → \"tínhamos\" é política de registro",
+              "conceito": "Palavras, expressões regionais, construções e grau de formalidade pertencem a quem fala, e trocá-los altera o dizer. Passar \"a gente tinha\" a \"tínhamos\" seria decisão de política de registro, não de linguística.",
+              "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto, pergunta 2 (7.2.txt, l. 643–645, 652–653)",
+              "trecho": "Trocá-las altera o dizer.",
+              "x": {
+                "e": "Palavras, expressões regionais, construções e grau de formalidade pertencem a quem fala, e trocá-los altera o dizer. Passar “a gente tinha” a “tínhamos” só se a Casa adotar critério de adequação ao registro formal, decisão de política de registro, não de linguística.",
+                "ex": "Na versão escrita possível, a retomada pronominal “o programa, ele começou” e o “a gente tinha” permanecem, sem tocar no vocabulário nem no registro.",
+                "trap": "Tratar a troca de registro como simples limpeza do texto: ela muda o que o orador escolheu dizer.",
+                "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto, pergunta 2 (7.2.txt, l. 631–635, 643–645, 649–653)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.2.3",
+              "t": "Convenção da escrita: o registro cria",
+              "n": "Grafia, pontuação, maiúsculas, aspas, números",
+              "conceito": "Grafia, pontuação, maiúsculas, aspas e grafia de números são decisão de quem escreve. A fala não as tem; o registro precisa criá-las.",
+              "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto, pergunta 3 (7.2.txt, l. 646–648)",
+              "trecho": "o registro precisa criá-las",
+              "x": {
+                "e": "O registro escrito requer decisões sobre grafia, maiúsculas, pontuação, aspas e números. Uma pausa pode orientar a escolha, mas não determina por si só vírgula ou ponto: é preciso considerar a estrutura e o sentido do enunciado.",
+                "ex": "Em textos para leitura em voz alta, o manual da Câmara (2.1.8) manda grafar números pelo critério da melhor visualização para o leitor ou orador, como em “10 mil e 300 pessoas”. O edital lista “pontuação automática e capitalização em transcrições”.",
+                "trap": "Achar que pontuação e maiúsculas já vêm na fala: alguém, pessoa ou sistema, precisa decidi-las.",
+                "src": "Etapa 25 — Cap. 7.2, Do conceito ao texto, pergunta 3; Na prática da Câmara, 7 e 8 (7.2.txt, l. 224–226, 646–648, 695–703)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "o meio não decide o grau de formalidade",
+      "de": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.2.1",
+      "para": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.2"
+    },
+    {
+      "rotulo": "norma culta é uso em situação monitorada",
+      "de": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r3.3.1",
+      "para": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r2.1.1"
+    },
+    {
+      "rotulo": "a retirada de uma marca de fala depende da função dela no trecho",
+      "de": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.2.1",
+      "para": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.3"
+    },
+    {
+      "rotulo": "discurso publicado por extenso na ata impressa, salvo restrições regimentais",
+      "de": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r4.1.1",
+      "para": "kit-arr-lg-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2-r1.2.2"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-7.2-oralidade-e-escrita-formalidade-e-inform-2026-12-06-2": {}
+  }
+}

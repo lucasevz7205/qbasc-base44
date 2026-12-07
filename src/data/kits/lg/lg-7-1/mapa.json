@@ -1,0 +1,502 @@
+{
+  "topico": "lg-7-1",
+  "materia": "lg",
+  "centro": "Tipos de variação linguística; dialetos e registros",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1",
+      "t": "Variação, variável e variante",
+      "n": "Toda língua varia, e a variação é sistemática",
+      "src": "Etapa 24 — Cap. 7.1, 7.1.1 Variação, variedade, variável e variante (7.1.txt, l. 115–212)",
+      "cor": 1,
+      "x": {
+        "e": "A língua não é um conjunto de formas usadas igualmente por todos. A sociolinguística variacionista mede a alternância dessas formas e investiga os fatores que tornam cada escolha mais frequente; é isso que torna a diversidade sistemática.",
+        "src": "Etapa 24, cap. 7.1, p. 4–5; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 115–212)",
+        "trap": "Heterogênea não quer dizer aleatória."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.1",
+          "t": "Quatro termos que a prova troca",
+          "n": "Variação, variável, variante, variedade",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.1 Quatro termos que a prova troca (7.1.txt, l. 137–147)",
+          "x": {
+            "e": "Comece por separar o fenômeno linguístico daquilo que se mede e das formas efetivamente usadas. Em «nós» e «a gente», a existência de alternativas é variação, a expressão da primeira pessoa do plural é a variável e cada expressão é uma variante. Uma variedade reúne formas e hábitos de fala de uma comunidade; não é uma terceira opção do mesmo par.",
+            "src": "Etapa 24, cap. 7.1, p. 4; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 137–147)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.1.1",
+              "t": "Variação: mesmo contexto, mesmo valor",
+              "n": "macaxeira, aipim, mandioca: ninguém errou",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 Variação (7.1.txt, l. 117–135)",
+              "x": {
+                "e": "Na definição da sociolinguística variacionista (ligada a William Labov e resumida em material da UFS), há variação quando duas ou mais formas ocupam o mesmo contexto com o mesmo valor de verdade (dizem a mesma coisa sem alterar o que torna o enunciado verdadeiro ou falso). Na feira, «macaxeira», «aipim» e «mandioca» equivalem-se naquele pedido, sem pressupor identidade absoluta em todos os contextos.",
+                "src": "Etapa 24, cap. 7.1, p. 4; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 117–135)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.1.2",
+              "t": "Variável é o lugar; variante, a forma",
+              "n": "Variável: 1ª pessoa do plural; variantes: nós, a gente",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 Quatro termos que a prova troca (7.1.txt, l. 139–147, 211–212)",
+              "x": {
+                "e": "Para descrever a primeira pessoa do plural, separe o ponto do sistema em que ocorre a alternância das formas que o realizam. Variável é o lugar da alternância; variantes são as diversas maneiras de dizer a mesma coisa em um mesmo contexto e com o mesmo valor de verdade (formulação de Tarallo citada por Gontijo et al., 2015), como «nós» e «a gente».",
+                "src": "Etapa 24, cap. 7.1, p. 4, 5; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 139–147, 211–212)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.1.3",
+              "t": "Variedade: o falar de um grupo",
+              "n": "Fala de uma região, geração ou profissão",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 Quatro termos que a prova troca (7.1.txt, l. 143; Não confunda, l. 622)",
+              "x": {
+                "e": "Uma variedade é um conjunto recorrente de traços no modo de falar de uma comunidade ou grupo. Um falante pode usar uma palavra associada à sua região, mas a palavra isolada é uma forma e não descreve toda a variedade regional.",
+                "src": "Etapa 24, cap. 7.1, p. 13; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 622)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.2",
+          "t": "Variantes em competição",
+          "n": "Oposições, fatores e os dados de Labov",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.1 O que condiciona a escolha; Dois estudos de Labov (7.1.txt, l. 149–185)",
+          "x": {
+            "e": "O uso de uma forma não depende apenas da vontade individual: o som vizinho, a posição na frase, a origem ou a escolaridade podem favorecer realizações diferentes. Padrão, conservação e prestígio não medem a mesma coisa, por isso não descreva a concorrência entre variantes como uma única oposição.",
+            "src": "Etapa 24, cap. 7.1, p. 4–5; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 149–185)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.2.1",
+              "t": "Três oposições entre variantes",
+              "n": "Padrão × não padrão; conservadora × inovadora; prestígio × estigma",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 Quatro termos que a prova troca (7.1.txt, l. 149–156)",
+              "x": {
+                "e": "Uma forma pode ser ou não reconhecida pelo padrão, conservar ou inovar em relação a usos anteriores, e receber prestígio ou estigma social. Uma inovação prestigiada mostra que esses três julgamentos não precisam coincidir.",
+                "src": "Etapa 24, cap. 7.1, p. 4; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 149–156)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.2.2",
+              "t": "Fatores linguísticos × extralinguísticos",
+              "n": "Som vizinho, posição × idade, escolaridade, origem",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 O que condiciona a escolha (7.1.txt, l. 158–165)",
+              "x": {
+                "e": "A variável dependente é o aspecto cuja alternância o estudo quer explicar. Os fatores independentes podem pertencer à estrutura da língua, como um som vizinho, ou ao contexto social, como escolaridade e lugar de origem.",
+                "src": "Etapa 24, cap. 7.1, p. 4; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 158–165)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.2.3",
+              "t": "Labov e o paradoxo do observador",
+              "n": "Martha's Vineyard (atitude); Nova York (estratificação social)",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 Dois estudos de Labov (7.1.txt, l. 171–185)",
+              "x": {
+                "e": "Nos estudos de Labov resumidos pelo material da UFS (obra não aberta ◐), a pronúncia centralizada de ditongos em Martha’s Vineyard acompanhou a atitude do falante em relação à ilha, e o «r» pós-vocálico em três lojas de departamentos de Nova York distribuiu-se conforme a estratificação social. Deles vem o paradoxo do observador: quer-se saber como se fala sem observação, mas só se obtêm dados observando — e quem sabe que é gravado tende a cuidar mais da fala (◐). A apostila lembra que a fala em Plenário é observada.",
+                "src": "Etapa 24, cap. 7.1, p. 5; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 171–185)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.3",
+          "t": "Comunidade e valor social",
+          "n": "O que separa as variantes é a avaliação social",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.1 Comunidade de fala; Variação não é erro (7.1.txt, l. 187–209)",
+          "x": {
+            "e": "Uma comunidade de fala pode compartilhar julgamentos sobre as formas mesmo quando seus integrantes usam variantes diferentes. Essa avaliação atribui prestígio ou estigma, mas não mede a capacidade da variedade de transmitir informações. Exigir determinado registro num gênero é outra questão: diz respeito à situação de uso.",
+            "src": "Etapa 24, cap. 7.1, p. 5; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 187–209)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.3.1",
+              "t": "Comunidade de fala: normas compartilhadas",
+              "n": "Vizinhos com variantes diferentes, mesma avaliação",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 Comunidade de fala (7.1.txt, l. 187–194)",
+              "x": {
+                "e": "Dois falantes podem usar formas diferentes e pertencer à mesma comunidade de fala se compartilham expectativas sobre em que situações essas formas são avaliadas de certa maneira. Uma inovação individual só se torna mudança da comunidade quando seu uso se difunde.",
+                "src": "Etapa 24, cap. 7.1, p. 5; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 187–194)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.3.2",
+              "t": "Variação não é erro",
+              "n": "Norma-padrão no texto oficial: gênero e finalidade",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 Variação não é erro (7.1.txt, l. 196–202)",
+              "x": {
+                "e": "A sociolinguística descreve como as formas são usadas e avaliadas, sem confundir estigma social com incapacidade de comunicar. A adequação da variedade ao gênero explica a preferência pela norma-padrão no texto oficial, não uma superioridade linguística intrínseca.",
+                "src": "Etapa 24, cap. 7.1, p. 5; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 196–202)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.3.3",
+              "t": "Crítica de Lavandera",
+              "n": "\"Mesmo significado\" → comparabilidade funcional",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.1 Divergência teórica: \"dizer a mesma coisa\" (7.1.txt, l. 204–209)",
+              "x": {
+                "e": "Na apresentação indireta de Pontes, Lavandera (1978; obra não aberta ◐) critica a exigência de identidade de significado — mais fácil de sustentar na pronúncia do que na sintaxe ou no léxico — e propõe substituí-la por «comparabilidade funcional». Para a prova, vale a definição corrente, mas a crítica explica por que nem todo par de sinônimos é tratado como par de variantes.",
+                "src": "Etapa 24, cap. 7.1, p. 5; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 204–209)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2",
+      "t": "Tipos de variação",
+      "n": "Lugar, grupo, situação, meio; e o tempo",
+      "src": "Etapa 24 — Cap. 7.1, 7.1.2 Tipos de variação (7.1.txt, l. 233–344)",
+      "cor": 2,
+      "x": {
+        "e": "Para classificar um caso, pergunte qual fator o enunciado põe em contraste: lugar, grupo social, situação, meio ou ponto no tempo. A classificação descreve o fator que explica a diferença, não se a forma é melhor ou pior.",
+        "src": "Etapa 24, cap. 7.1, p. 6–8; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 233–344)",
+        "trap": "Uma fala pode ser formal; um bilhete escrito pode ser informal."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1",
+          "t": "Quatro tipos, quatro eixos",
+          "n": "dia- = 'através de'; há listas de três e de quatro",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.2 Os quatro tipos; Três ou quatro? (7.1.txt, l. 252–286, 606–608)",
+          "x": {
+            "e": "Lugar, grupo social, situação e meio correspondem a variação diatópica, diastrática, diafásica e diamésica em Cezario e Votre (2009, via Gontijo et al., 2015); Tarallo (via Pontes) e Coseriu (via Araujo, 2020) listam as três primeiras, sem a diamésica, e Strehler lista a diacrônica ao lado das três. O prefixo grego «dia-» significa «através de» (◐); sem autor nomeado, cobra-se com segurança a correspondência entre nome e eixo, não um número fechado.",
+            "src": "Etapa 24, cap. 7.1, p. 6–7, 12; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 252–286, 606–608)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1.1",
+              "t": "Diatópica: o lugar",
+              "n": "Regional, geográfica; macaxeira × aipim",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.2 Os quatro tipos (7.1.txt, l. 252–259, 281, 821)",
+              "x": {
+                "e": "A distribuição de formas conforme região, estado, cidade ou zona rural e urbana define a variação diatópica (também chamada regional, geográfica, espacial ou territorial). O radical vem do grego «topos» (lugar), e o termo remonta a Leiv Flydal (1951), retomado por Coseriu (lição corrente ◐).",
+                "src": "Etapa 24, cap. 7.1, p. 6, 7, 16; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 252–259, 281, 821)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1.2",
+              "t": "Diastrática: o grupo social",
+              "n": "Escolaridade, faixa etária, sexo, profissão",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.2 Os quatro tipos (7.1.txt, l. 252–261, 821–822)",
+              "x": {
+                "e": "A variação diastrática (social ou sociocultural) decorre da distribuição de formas entre grupos socioeconômicos, níveis de escolaridade, faixas etárias, sexos ou profissões. O radical vem do latim «stratum» (camada ◐) e remonta a Flydal (1951), retomado por Coseriu (◐).",
+                "src": "Etapa 24, cap. 7.1, p. 6, 16; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 252–261, 821–822)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1.3",
+              "t": "Diafásica: a situação",
+              "n": "\"Solicito o envio\" × \"Me manda o relatório?\"",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.2 Os quatro tipos (7.1.txt, l. 247, 262, 281, 850)",
+              "x": {
+                "e": "Quando a escolha muda conforme a situação comunicativa e o grau de formalidade do contexto — como entre «Solicito o envio do relatório» e «Me manda o relatório?» —, há variação diafásica (estilística, de registro ou de estilo), acrescentada por Coseriu ao par de Flydal (lição corrente ◐; grego «phásis», modo de dizer).",
+                "src": "Etapa 24, cap. 7.1, p. 6, 7, 17; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 247, 262, 281, 850)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1.4",
+              "t": "Diamésica: o meio",
+              "n": "\"Aí ele falou que não ia, né\" × ata",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.2 Os quatro tipos; Os tipos se cruzam (7.1.txt, l. 249–250, 263–265, 282, 317–319, 853)",
+              "x": {
+                "e": "A variação diamésica (ou de modalidade) distingue escolhas ligadas ao meio, fala ou escrita, em proposta atribuída ao italiano A. A. Mioni (1983, lição corrente ◐; grego «mésos», meio). Ela não se reduz à diafásica, embora parte dos autores a trate como subtipo desta: há fala formal (discurso) e escrita informal (bilhete).",
+                "src": "Etapa 24, cap. 7.1, p. 6, 7, 17; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 249–250, 263–265, 282, 317–319, 853)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.2",
+          "t": "Além do quadro dos quatro",
+          "n": "Tempo, cruzamentos, níveis e sotaque",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.2 E o tempo?; Os tipos se cruzam; Níveis; Sotaque (7.1.txt, l. 288–344)",
+          "x": {
+            "e": "O eixo histórico compara usos da língua em momentos diferentes, e não substitui a análise de lugar, grupo, situação ou meio. Como esses fatores podem agir juntos, distinga o que explica a alternância do nível em que ela se manifesta, como a pronúncia ou o vocabulário.",
+            "src": "Etapa 24, cap. 7.1, p. 7–8; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 288–344)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.2.1",
+              "t": "Diacrônica: variação × mudança",
+              "n": "Gerações que convivem ficam na fronteira",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.2 E o tempo? A variação diacrônica (7.1.txt, l. 288–307)",
+              "x": {
+                "e": "A variação diacrônica ou histórica percorre o eixo do tempo (Strehler). Variação é convivência de formas num mesmo momento; mudança é a vitória gradual (por frequência, em Labov/UFS) de uma sobre outra ao longo do tempo — toda mudança passa por variação, mas nem toda variação resulta em mudança (◐). Diferenças entre gerações coexistentes ficam na fronteira: são fator social (faixa etária) e apenas possível indício de mudança, embora Araujo (2020) chegue a rotulá-las como diacrônicas.",
+                "src": "Etapa 24, cap. 7.1, p. 7; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 288–307)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.2.2",
+              "t": "Os tipos se cruzam",
+              "n": "Todo dialeto é regional e social (Chambers e Trudgill)",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.2 Os tipos se cruzam (7.1.txt, l. 309–322)",
+              "x": {
+                "e": "Os eixos são distinções de análise que, na fala real, se cruzam: para Chambers e Trudgill (citados por Aragão, 2013), todos os dialetos são regionais e sociais ao mesmo tempo, e um jargão é social (grupo profissional) e situacional (usado no trabalho). Classifica-se o exemplo pelo fator que explica a diferença naquele contexto.",
+                "src": "Etapa 24, cap. 7.1, p. 7; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 309–322)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.2.3",
+              "t": "Níveis: onde a língua varia",
+              "n": "Fonético, morfossintático, lexical, semântico-pragmático",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.2 Em que nível da língua a variação aparece (7.1.txt, l. 324–332)",
+              "x": {
+                "e": "Os tipos dizem por que a língua varia; os níveis dizem onde (organização da apostila ◐): fonético-fonológico (pronúncia, como o «r» de «porta»), morfológico e sintático (formas e construção, como «nós vamos» × «a gente vai» e «vi-o» × «vi ele»), lexical (palavras, como «macaxeira», «aipim», «mandioca») e semântico e pragmático (sentidos, formas de tratamento e fórmulas de cortesia).",
+                "src": "Etapa 24, cap. 7.1, p. 7; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 324–332)"
+              }
+            },
+            {
+              "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.2.4",
+              "t": "Sotaque: pronúncia de origem",
+              "n": "Nível fonético; dialeto inclui palavras e construções",
+              "src": "Etapa 24 — Cap. 7.1, 7.1.2 Sotaque (7.1.txt, l. 338–344)",
+              "x": {
+                "e": "Sotaque é o conjunto de traços de pronúncia que identifica a origem do falante (lição corrente ◐) e fica restrito ao nível fonético. O dialeto é mais amplo, pois abrange também léxico e construções; todo falante tem sotaque — inclusive na variedade prestigiada —, apenas não percebe o próprio.",
+                "src": "Etapa 24, cap. 7.1, p. 8; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 338–344)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r3",
+      "t": "Dialeto × registro",
+      "n": "Dialeto: quem fala; registro: o uso",
+      "src": "Etapa 24 — Cap. 7.1, 7.1.3 Dialetos e registros: A distinção (7.1.txt, l. 374–440)",
+      "cor": 3,
+      "x": {
+        "e": "Na formulação de Travaglia relatada por Sena Neto e Tavares (2024; obra não aberta ◐), dialetos são variedades que ocorrem em função das pessoas que usam a língua, e registros são variedades que ocorrem em função do uso que se faz dela em cada situação. Todo falante tem um dialeto e maneja vários registros.",
+        "src": "Etapa 24, cap. 7.1, p. 8–9; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 374–440)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r3.1",
+          "t": "Ser × fazer: fórmula de Halliday",
+          "n": "Halliday via Acuña, em Araujo (2020)",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.3 A distinção (7.1.txt, l. 395–405)",
+          "x": {
+            "e": "A fórmula «o dialeto é o que a pessoa é; o registro é o que a pessoa faz» (Halliday via Leonor Acuña, em Araujo, 2020; par «segundo o usuário» × «segundo o uso» atribuído a Halliday, McIntosh e Strevens ◐) sintetiza o que tende a manter-se no falante versus o que muda conforme a situação. Associar dialeto a variação diatópica e diastrática e registro a diafásica é aproximação didática da apostila (◐), não equivalência fechada dos autores.",
+            "src": "Etapa 24, cap. 7.1, p. 9; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 395–405)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r3.2",
+          "t": "Seis dimensões do dialeto",
+          "n": "Territorial, social, idade, sexo, geração, função",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.3 As dimensões dos dialetos; Divergência teórica (7.1.txt, l. 407–419, 589–595)",
+          "x": {
+            "e": "Em sentido largo, Travaglia distingue seis dimensões dialetais: territorial (regional), social (com papel de identificação grupal), de idade, de sexo e de geração/histórica (relatadas por Sena Neto e Tavares, 2024; geração ◐), mais a de função (listada por Deus, 2017). Na tradição da dialetologia (sentido estreito ◐), «dialeto» costuma restringir-se à variedade regional, reservando-se «socioleto» à social.",
+            "src": "Etapa 24, cap. 7.1, p. 9, 12; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 407–419, 589–595)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r3.3",
+          "t": "Socioleto, idioleto, gíria, jargão",
+          "n": "Grupo social; indivíduo; grupo informal; grupo profissional",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.3 Socioleto, idioleto, gíria, jargão (7.1.txt, l. 421–432)",
+          "x": {
+            "e": "Socioleto é o dialeto social, usado para diferenças não regionais (Hudson, citado por Aragão, 2013; ◐ obra); idioleto é o modo de falar de um indivíduo (◐). Gíria é vocabulário de grupo, em geral informal e de renovação rápida (◐); jargão é linguagem de grupo profissional, e o MRPR (item 3.6) manda evitar o jargão burocrático, de compreensão limitada.",
+            "src": "Etapa 24, cap. 7.1, p. 9; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 421–432)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r3.4",
+          "t": "Dialeto não é xingamento",
+          "n": "Língua × dialeto depende de história e política",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.3 \"Dialeto\" não é xingamento (7.1.txt, l. 434–440)",
+          "x": {
+            "e": "No sentido linguístico amplo, dialeto não significa língua menor nem fala errada: toda pessoa fala um dialeto, inclusive quem usa a variedade de maior prestígio (lição corrente ◐), e Lope Blanch (citado por Araujo, 2020) afirma que todo ato de fala é um fato dialetal. Segundo Strehler, a fronteira entre língua e dialeto depende também de fatores históricos e políticos, não apenas linguísticos.",
+            "src": "Etapa 24, cap. 7.1, p. 9; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 434–440)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r4",
+      "t": "Registro: formalismo e contínuos",
+      "n": "O mesmo falante maneja vários registros",
+      "src": "Etapa 24 — Cap. 7.1, 7.1.3 As dimensões do registro; contínuos de Bortoni-Ricardo (7.1.txt, l. 442–492, 597–602)",
+      "cor": 4,
+      "x": {
+        "e": "O registro é uma escolha ligada às condições de uso: o falante ajusta seu grau de formalidade, o meio e a sintonia com o interlocutor. As escalas classificam tendências; os contínuos mostram que os usos não se repartem em caixas estanques.",
+        "src": "Etapa 24, cap. 7.1, p. 9–10, 12; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 442–492, 597–602)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r4.1",
+          "t": "Cinco graus de formalismo",
+          "n": "Oratório, deliberativo, coloquial, casual, familiar",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.3 As dimensões do registro: o grau de formalismo (7.1.txt, l. 442–460, 815)",
+          "x": {
+            "e": "A escala de Travaglia com base em Bowen, resumida por Bezerra (1998; obras não abertas ◐), ordena cinco graus do mais ao menos formal (O-D-C-C-F): oratório (muito formal, próprio de especialistas), deliberativo (preparado para público médio ou grande), coloquial (diálogo cotidiano sem preparo), coloquial distenso ou casual (integração total, omissões, gíria) e íntimo ou familiar (privado e afetivo). As situações típicas do quadro são ilustração da apostila (◐).",
+            "src": "Etapa 24, cap. 7.1, p. 9–10, 16; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 442–460, 815)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r4.2",
+          "t": "Três dimensões; o ouvinte",
+          "n": "Status, conhecimento, deferência, norma esperada",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.3 As dimensões do registro (7.1.txt, l. 462–472)",
+          "x": {
+            "e": "Na lição corrente (rótulos em Deus, 2017, com base em Travaglia, 2000, e Halliday, McIntosh e Strevens; ◐), os registros organizam-se em grau de formalismo, modo (oral ou escrito) e sintonia (ajuste ao interlocutor). Pela síntese de Bezerra (1998), a sintonia reúne quatro informações sobre o ouvinte: status, conhecimento suposto do assunto, deferência devida (polidez) e norma linguística esperada.",
+            "src": "Etapa 24, cap. 7.1, p. 10; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 462–472)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r4.3",
+          "t": "Contínuos de Bortoni-Ricardo",
+          "n": "Urbanização; oralidade e letramento; monitoração",
+          "src": "Etapa 24 — Cap. 7.1, 7.1.3 Em vez de caixas, linhas (7.1.txt, l. 474–492)",
+          "x": {
+            "e": "Segundo Cyranka et al. (2010; obra não aberta ◐), Bortoni-Ricardo substitui caixas estanques por três contínuos: urbanização (variedades rurais a urbanas, passando pela zona rurbana), oralidade e letramento (eventos de oralidade a eventos mediados pela escrita) e monitoração estilística (fala menos a mais monitorada, eixo do registro). Traços descontínuos concentram-se no polo rural e sofrem mais estigma; traços graduais aparecem em todo o contínuo conforme o contexto.",
+            "src": "Etapa 24, cap. 7.1, p. 10; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 474–492)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r4.4",
+          "t": "Registro, estilo ou nível?",
+          "n": "\"Níveis de linguagem\" misturam social e situacional",
+          "src": "Etapa 24 — Cap. 7.1, Divergência teórica: registro, estilo, nível de linguagem (7.1.txt, l. 597–602)",
+          "x": {
+            "e": "«Registro» e «estilo» disputam a variação situacional, usados ora como sinônimos, ora separados conforme o autor (◐). Já a expressão escolar «níveis de linguagem» (culto, coloquial, popular) mistura os eixos social e situacional (lição corrente ◐); por isso a aula recomenda preferir os termos do edital («registros» em 7.1 e «formalidade e informalidade» em 7.2).",
+            "src": "Etapa 24, cap. 7.1, p. 12; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 597–602)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r5",
+      "t": "Do conceito ao texto",
+      "n": "Classificar a marca antes de decidir a transcrição",
+      "src": "Etapa 24 — Cap. 7.1, Do conceito ao texto (7.1.txt, l. 645–705)",
+      "cor": 5,
+      "x": {
+        "e": "Classificar um trecho é separar a forma observada, seu possível equivalente e o fator em jogo. Numa audiência pública, tratamento formal, conversação e vocabulário regional podem coexistir na mesma fala sem que qualquer dessas marcas constitua um erro por si.",
+        "src": "Etapa 24, cap. 7.1, p. 13–14; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 645–705)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r5.1",
+          "t": "Roteiro em cinco passos",
+          "n": "Variável, fator, nível, teste da situação, descrever",
+          "src": "Etapa 24 — Cap. 7.1, Roteiro: como classificar um caso de variação (7.1.txt, l. 647–657)",
+          "x": {
+            "e": "O roteiro em cinco passos pede: (1) achar variável e variantes; (2) perguntar pelo fator; (3) localizar o nível; (4) aplicar o teste da situação (heurística da apostila ◐: se o mesmo falante troca a forma em outra situação, há indício de registro; se a forma de base regional ou social o acompanha, de dialeto); e (5) descrever sem julgar, evitando «fala errada».",
+            "src": "Etapa 24, cap. 7.1, p. 13; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 647–657)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r5.2",
+          "t": "Fala em audiência pública",
+          "n": "Senhor Presidente, a gente, tá: registro; guris: dialeto",
+          "src": "Etapa 24 — Cap. 7.1, Aplicação: uma fala em audiência pública (7.1.txt, l. 659–696)",
+          "x": {
+            "e": "Na fala fictícia de audiência pública (elaborada pela apostila ◐), convivem sem defeito «Senhor Presidente» (pragmático, registro), «a gente veio» (morfossintático, registro), «tá» (fonético, redução oral ligada ao meio no quadro) e «guris» (lexical, dialeto regional ◐). O raciocínio sobre preservar «guris» por fidelidade e grafar «está» porque a ortografia registra palavras e não pronúncias é da apostila (◐, sem norma interna da Câmara localizada; conversa com critérios de qualidade e fidelidade de RF, item 2.3).",
+            "src": "Etapa 24, cap. 7.1, p. 13–14; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 659–696)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r6",
+      "t": "Na prática da Câmara",
+      "n": "O texto oficial escolhe uma variedade por função",
+      "src": "Etapa 24 — Cap. 7.1, Na prática da Câmara (7.1.txt, l. 707–746)",
+      "cor": 6,
+      "x": {
+        "e": "A seção reúne normas e documentos oficiais conferidos (LC nº 95/1998, MRPR, Manual da Câmara, RICD e edital do Cargo 11, cujo subitem 2.7 atribui à especialidade registrar discursos e debates para documentar oficialmente e publicizar). Eles mostram que o texto oficial escolhe variedades e convenções por alcance, função, situação e meio, sem tratar as demais variedades como erro.",
+        "src": "Etapa 24, cap. 7.1, p. 14–15; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 707–746)"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r6.1",
+          "t": "Lei e expediente: alcance",
+          "n": "LC 95/1998, art. 11, II, d; MRPR 3.1, d",
+          "src": "Etapa 24 — Cap. 7.1, Na prática da Câmara, itens 1 e 2 (7.1.txt, l. 712–718)",
+          "x": {
+            "e": "Para obter precisão, a LC nº 95/1998 (art. 11, II, d) determina que o texto legal empregue termos com o mesmo sentido e significado na maior parte do território nacional, evitando expressões locais ou regionais; o Manual da Câmara (item 1.3) repete essa fórmula para documentos administrativos, e o MRPR (item 3.1, d) recomenda não utilizar regionalismos e neologismos. A razão é o alcance nacional do gênero oficial, não defeito do regionalismo nem regra para transcrever fala alheia.",
+            "src": "Etapa 24, cap. 7.1, p. 14; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 712–718)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r6.2",
+          "t": "Padrão culto e idioma em mutação",
+          "n": "MRPR 3.6 e 12",
+          "src": "Etapa 24 — Cap. 7.1, Na prática da Câmara, itens 3 e 4 (7.1.txt, l. 720–730)",
+          "x": {
+            "e": "Para o MRPR (item 3.6), o padrão culto é imprescindível na redação oficial por estar acima das diferenças lexicais, morfológicas ou sintáticas regionais, dos modismos vocabulares e das particularidades linguísticas. Já o item 12 afirma que «o idioma está em constante mutação» e que a redação oficial não pode alhear-se das transformações nem incorporá-las acriticamente.",
+            "src": "Etapa 24, cap. 7.1, p. 14–15; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 720–730)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r6.3",
+          "t": "Situação e meio ditam a forma",
+          "n": "RICD, art. 73, XI; manual da Câmara 2.1.8",
+          "src": "Etapa 24 — Cap. 7.1, Na prática da Câmara, itens 6 e 7 (7.1.txt, l. 737–743)",
+          "x": {
+            "e": "No debate parlamentar, o RICD (art. 73, XI) prescreve o tratamento conforme a situação, e não a origem do orador: «Senhor» ou «Deputado» ao referir-se a colega, e «Excelência» ao dirigir-se a ele. Já o Manual de Redação da Câmara (item 2.1.8) manda grafar números, em discursos e textos destinados à leitura em voz alta, pelo critério da melhor visualização para o orador (efeito do meio).",
+            "src": "Etapa 24, cap. 7.1, p. 15; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 737–743)"
+          }
+        },
+        {
+          "id": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r6.4",
+          "t": "Sotaque é conteúdo do concurso",
+          "n": "Reconhecimento de Fala, item 1.6",
+          "src": "Etapa 24 — Cap. 7.1, Na prática da Câmara, item 5 (7.1.txt, l. 732–735)",
+          "x": {
+            "e": "O programa de Reconhecimento de Fala do Cargo 11 (item 1.6) lista os «sotaques» e o «vocabulário técnico e parlamentar» entre os desafios da transcrição automática em português brasileiro: na leitura da apostila, o primeiro ilustra variação diatópica no nível fonético, e o segundo, vocabulário de grupo profissional.",
+            "src": "Etapa 24, cap. 7.1, p. 15; extração local tmp/lg67-prekit/texto/7.1.txt (linhas 732–735)"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Graus de formalismo descrevem a diafásica",
+      "de": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r4.1",
+      "para": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1.3"
+    },
+    {
+      "rotulo": "A origem regional pode aparecer na pronúncia",
+      "de": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.2.4",
+      "para": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1.1"
+    },
+    {
+      "rotulo": "Sotaque cobrado no Reconhecimento de Fala",
+      "de": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r6.4",
+      "para": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.2.4"
+    },
+    {
+      "rotulo": "Dialeto aproxima diatópica e diastrática (aproximação da apostila)",
+      "de": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r3.1",
+      "para": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1.2"
+    },
+    {
+      "rotulo": "Evita-se o regional por alcance, não por erro",
+      "de": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r6.1",
+      "para": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.3.2"
+    },
+    {
+      "rotulo": "Teste da situação separa dialeto de registro (roteiro da apostila)",
+      "de": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r5.1",
+      "para": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r3"
+    },
+    {
+      "rotulo": "Texto para leitura em voz alta: o meio altera a convenção",
+      "de": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r6.3",
+      "para": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r2.1.4"
+    },
+    {
+      "rotulo": "Fala observada tende a ser mais monitorada",
+      "de": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r1.2.3",
+      "para": "kit-arr-lg-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06-r4.3"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-7.1-tipos-de-variacao-linguistica-dialetos-e-2026-12-06": {}
+  }
+}
