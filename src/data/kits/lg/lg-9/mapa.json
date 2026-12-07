@@ -1,55 +1,373 @@
 {
- "topico": "lg-9",
- "materia": "lg",
- "centro": "🧭 9 Funções da linguagem (Jakobson): fatores, predominância e registro parlamentar",
- "ramos": [
-  {
-   "id": "kit-arr-lg-9-r1",
-   "cor": 1,
-   "t": "Fatores da comunicação × seis funções",
-   "n": "remetente→emotiva · destinatário→conativa · contexto→referencial · código→metalinguística · contato→fática · mensagem→poética",
-   "x": {
-    "e": "Para Jakobson, todo ato verbal reúne seis fatores, e a cada fator corresponde uma função: remetente (emotiva ou expressiva), destinatário (conativa ou apelativa), contexto ou referente (referencial ou denotativa), código (metalinguística), contato ou canal (fática) e mensagem (poética).",
-    "ex": "Vocativo 'Sr. Presidente' = contato com o canal = fática.",
-    "trap": "Criar funções que não existem como separadas (apelativa e injuntiva são a conativa) e esquecer referencial e poética. Também: ligar a fática ao código (é o contato) ou à exposição de fatos (é a referencial).",
-    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
-   }
-  },
-  {
-   "id": "kit-arr-lg-9-r2",
-   "cor": 2,
-   "t": "Função predominante e coexistência",
-   "n": "as funções coexistem · classifica-se pela predominante, não pela exclusiva",
-   "x": {
-    "e": "Raramente uma mensagem cumpre uma só função. As seis funções coexistem no mesmo texto, e a classificação se faz pela função predominante, e não pela exclusiva.",
-    "ex": "No discurso político predomina a conativa, mas o mesmo discurso traz vocativo (fática) e emoção (emotiva).",
-    "trap": "Tratar cada texto como se tivesse uma única função ('o discurso é conativo e nada mais'). A banca quer a ideia de predominância.",
-    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
-   }
-  },
-  {
-   "id": "kit-arr-lg-9-r3",
-   "cor": 3,
-   "t": "Funções no pronunciamento parlamentar",
-   "n": "fática: vocativo e abertura · emotiva: sentimentos · conativa: apelo · metalinguística: explicar termo regimental",
-   "x": {
-    "e": "No pronunciamento: a fática aparece no vocativo e nas fórmulas de abertura e manutenção do contato ('Sr. Presidente', 'peço a palavra'); a emotiva, na expressão de sentimentos e avaliações do orador, em primeira pessoa; a conativa, nos apelos aos colegas, com vocativo e imperativo; a metalinguística, quando o orador explica um termo regimental.",
-    "ex": "'Peço aos nobres colegas que votem a favor' = conativa. 'Estou indignado' = emotiva.",
-    "trap": "Chamar de fática a exposição de dados e fatos (isso é referencial) e inventar explicação neurocientífica para a emotiva. O que se exige é: sentimentos e avaliações do orador, em primeira pessoa.",
-    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
-   }
-  },
-  {
-   "id": "kit-arr-lg-9-r4",
-   "cor": 4,
-   "t": "Função referencial no registro e cuidado do redator",
-   "n": "registro: referencial predominante · conserva marcas emotivas e conativas · sem juízo próprio",
-   "x": {
-    "e": "No registro oficial da sessão deve predominar a função referencial, pois o texto tem o propósito de informar com fidelidade o que ocorreu. Isso não autoriza o redator a apagar as marcas emotivas ou conativas, que pertencem ao orador e integram o sentido do que foi dito. Ele as conserva, faz apenas as adaptações da passagem da fala para a escrita (hesitações, repetições sem função) e não acrescenta juízo próprio.",
-    "ex": "Retextualizar 'é... assim... eu acho, né, que' em frase limpa, mas manter o apelo 'peço a V.Exas. que votem'.",
-    "trap": "Indicar a fática como predominante no registro; ou defender 'limpar' a fala retirando a emoção do orador (conceito 1 no espelho).",
-    "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
-   }
+  "topico": "lg-9",
+  "materia": "lg",
+  "centro": "🧭 9 Funções da linguagem (Jakobson): fatores, predominância e registro parlamentar",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-9-r1",
+      "cor": 1,
+      "t": "Fatores da comunicação × seis funções",
+      "n": "remetente→emotiva · destinatário→conativa · contexto→referencial · código→metalinguística · contato→fática · mensagem→poética",
+      "x": {
+        "e": "Para Jakobson, todo ato verbal reúne seis fatores, e a cada fator corresponde uma função: remetente (emotiva ou expressiva), destinatário (conativa ou apelativa), contexto ou referente (referencial ou denotativa), código (metalinguística), contato ou canal (fática) e mensagem (poética).",
+        "ex": "Vocativo 'Sr. Presidente' = contato com o canal = fática.",
+        "trap": "Criar funções que não existem como separadas (apelativa e injuntiva são a conativa) e esquecer referencial e poética. Também: ligar a fática ao código (é o contato) ou à exposição de fatos (é a referencial).",
+        "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
+      }
+    },
+    {
+      "id": "kit-arr-lg-9-r2",
+      "cor": 2,
+      "t": "Função predominante e coexistência",
+      "n": "as funções coexistem · classifica-se pela predominante, não pela exclusiva",
+      "x": {
+        "e": "Raramente uma mensagem cumpre uma só função. As seis funções coexistem no mesmo texto, e a classificação se faz pela função predominante, e não pela exclusiva.",
+        "ex": "No discurso político predomina a conativa, mas o mesmo discurso traz vocativo (fática) e emoção (emotiva).",
+        "trap": "Tratar cada texto como se tivesse uma única função ('o discurso é conativo e nada mais'). A banca quer a ideia de predominância.",
+        "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
+      }
+    },
+    {
+      "id": "kit-arr-lg-9-r3",
+      "cor": 3,
+      "t": "Funções no pronunciamento parlamentar",
+      "n": "fática: vocativo e abertura · emotiva: sentimentos · conativa: apelo · metalinguística: explicar termo regimental",
+      "x": {
+        "e": "No pronunciamento: a fática aparece no vocativo e nas fórmulas de abertura e manutenção do contato ('Sr. Presidente', 'peço a palavra'); a emotiva, na expressão de sentimentos e avaliações do orador, em primeira pessoa; a conativa, nos apelos aos colegas, com vocativo e imperativo; a metalinguística, quando o orador explica um termo regimental.",
+        "ex": "'Peço aos nobres colegas que votem a favor' = conativa. 'Estou indignado' = emotiva.",
+        "trap": "Chamar de fática a exposição de dados e fatos (isso é referencial) e inventar explicação neurocientífica para a emotiva. O que se exige é: sentimentos e avaliações do orador, em primeira pessoa.",
+        "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
+      }
+    },
+    {
+      "id": "kit-arr-lg-9-r4",
+      "cor": 4,
+      "t": "Função referencial no registro e cuidado do redator",
+      "n": "registro: referencial predominante · conserva marcas emotivas e conativas · sem juízo próprio",
+      "x": {
+        "e": "No registro oficial da sessão deve predominar a função referencial, pois o texto tem o propósito de informar com fidelidade o que ocorreu. Isso não autoriza o redator a apagar as marcas emotivas ou conativas, que pertencem ao orador e integram o sentido do que foi dito. Ele as conserva, faz apenas as adaptações da passagem da fala para a escrita (hesitações, repetições sem função) e não acrescenta juízo próprio.",
+        "ex": "Retextualizar 'é... assim... eu acho, né, que' em frase limpa, mas manter o apelo 'peço a V.Exas. que votem'.",
+        "trap": "Indicar a fática como predominante no registro; ou defender 'limpar' a fala retirando a emoção do orador (conceito 1 no espelho).",
+        "src": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)"
+      }
+    },
+    {
+      "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1",
+      "t": "Bühler: três funções",
+      "n": "Eu, tu, ele: expressão, apelo, representação",
+      "src": "Etapa 29 — Cap. 9, 9.1",
+      "cor": 1,
+      "x": {
+        "e": "Karl Bühler descreveu a linguagem como instrumento (órganon). Cada evento de fala reúne emissor, receptor e objetos ou estados de coisas, e a cada elemento corresponde uma função e um aspecto do signo.",
+        "src": "Etapa 29 — Cap. 9, 9.1",
+        "trap": "Bühler tem três funções; as seis são de Jakobson."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.1",
+          "t": "Representação",
+          "n": "Objetos e estados de coisas; símbolo",
+          "src": "Etapa 29 — Cap. 9, 9.1, quadro de Bühler",
+          "x": {
+            "e": "A função de representação (Darstellung) liga-se aos objetos e estados de coisas, e o signo funciona como símbolo. Para Neves, é a representativa que caracteriza a linguagem como atividade tipicamente humana.",
+            "src": "Etapa 29 — Cap. 9, 9.1, quadro de Bühler"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.2",
+          "t": "Expressão",
+          "n": "Emissor; sintoma",
+          "src": "Etapa 29 — Cap. 9, 9.1, quadro de Bühler",
+          "x": {
+            "e": "A função de expressão (Ausdruck) liga-se ao emissor, e o signo funciona como sintoma.",
+            "src": "Etapa 29 — Cap. 9, 9.1, quadro de Bühler"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.3",
+          "t": "Apelo",
+          "n": "Receptor; sinal",
+          "src": "Etapa 29 — Cap. 9, 9.1, quadro de Bühler",
+          "x": {
+            "e": "A função de apelo (Appell) liga-se ao receptor, e o signo funciona como sinal. As três funções coexistem no mesmo evento de fala, hierarquizadas de modo diferente em cada enunciado.",
+            "src": "Etapa 29 — Cap. 9, 9.1, quadro de Bühler"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2",
+      "t": "Jakobson: seis fatores",
+      "n": "Remetente, destinatário, contexto, código, contato, mensagem",
+      "src": "Etapa 29 — Cap. 9, 9.1, Jakobson: seis fatores",
+      "cor": 2,
+      "x": {
+        "e": "No ensaio \"Linguística e poética\" (1960), Jakobson amplia o modelo: o remetente envia uma mensagem ao destinatário; a mensagem requer um contexto, um código comum e um contato.",
+        "src": "Etapa 29 — Cap. 9, 9.1, Jakobson: seis fatores"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.1",
+          "t": "Remetente e destinatário",
+          "n": "Quem envia e quem recebe",
+          "src": "Etapa 29 — Cap. 9, 9.1",
+          "x": {
+            "e": "O remetente envia a mensagem; o destinatário a recebe. A ênfase no primeiro gera a função emotiva; no segundo, a conativa.",
+            "src": "Etapa 29 — Cap. 9, 9.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.2",
+          "t": "Contexto × contato",
+          "n": "Assunto × canal",
+          "src": "Etapa 29 — Cap. 9, 9.1 e Não confunda",
+          "x": {
+            "e": "Contexto é aquilo a que a mensagem se refere e deve ser compreensível ao destinatário. Contato é o canal físico e a conexão psicológica que permitem entrar e permanecer em comunicação.",
+            "src": "Etapa 29 — Cap. 9, 9.1 e Não confunda",
+            "trap": "Contexto é o assunto; contato é o canal."
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.3",
+          "t": "Código",
+          "n": "Sistema comum a remetente e destinatário",
+          "src": "Etapa 29 — Cap. 9, 9.1",
+          "x": {
+            "e": "O código é o sistema comum ao remetente e ao destinatário; a ênfase nele gera a função metalinguística.",
+            "src": "Etapa 29 — Cap. 9, 9.1"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.4",
+          "t": "Mensagem",
+          "n": "O enunciado, com a forma que tem",
+          "src": "Etapa 29 — Cap. 9, 9.1",
+          "x": {
+            "e": "A mensagem é o próprio enunciado, com a forma que recebeu; a ênfase nela gera a função poética.",
+            "src": "Etapa 29 — Cap. 9, 9.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3",
+      "t": "As seis funções de Jakobson",
+      "n": "De quem, para quem, sobre o quê, por onde, em que código, com que forma",
+      "src": "Etapa 29 — Cap. 9, 9.2",
+      "cor": 3,
+      "x": {
+        "e": "Jakobson manteve as três funções de Bühler com novos nomes (referencial, emotiva, conativa) e acrescentou fática, metalinguística e poética. Cada função é a ênfase em um fator.",
+        "src": "Etapa 29 — Cap. 9, 9.2"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.1",
+          "t": "Referencial",
+          "n": "Contexto; 3ª pessoa; informação",
+          "src": "Etapa 29 — Cap. 9, 9.2, quadro das seis funções",
+          "x": {
+            "e": "Centrada no contexto (o assunto); marcas de 3ª pessoa e transmissão de informação; comum em textos científicos e jornalísticos. Nomes alternativos: denotativa, cognitiva.",
+            "src": "Etapa 29 — Cap. 9, 9.2, quadro das seis funções"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.2",
+          "t": "Emotiva",
+          "n": "Remetente; 1ª pessoa; emoção verdadeira ou fingida",
+          "src": "Etapa 29 — Cap. 9, 9.2",
+          "x": {
+            "e": "Centrada no remetente; 1ª pessoa, interjeições, exclamações. Não exige emoção verdadeira: produz a impressão de uma emoção \"verdadeira ou fingida\". A 1ª pessoa é pista, não regra.",
+            "src": "Etapa 29 — Cap. 9, 9.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.3",
+          "t": "Conativa",
+          "n": "Destinatário; vocativo e imperativo",
+          "src": "Etapa 29 — Cap. 9, 9.2 e Pegadinhas",
+          "x": {
+            "e": "Centrada no destinatário; 2ª pessoa, vocativo e imperativo, inclusive em convite, pedido e conselho. Não se confunde com conotativa (sentido figurado).",
+            "src": "Etapa 29 — Cap. 9, 9.2 e Pegadinhas",
+            "trap": "Conativa conquista o outro; conotativa conota."
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.4",
+          "t": "Fática",
+          "n": "Contato; testar, abrir, manter, encerrar",
+          "src": "Etapa 29 — Cap. 9, 9.2",
+          "x": {
+            "e": "Serve para testar, abrir, manter ou encerrar o contato. O exemplo de Jakobson é \"Alô, está me ouvindo?\". O conteúdo informativo é mínimo; o que importa é o canal.",
+            "src": "Etapa 29 — Cap. 9, 9.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.5",
+          "t": "Metalinguística",
+          "n": "Código; também na conversa comum",
+          "src": "Etapa 29 — Cap. 9, 9.2",
+          "x": {
+            "e": "Discurso voltado para o código: dicionários e gramáticas são exemplos por excelência, mas a função aparece em toda conversa que acerta o sentido de uma palavra; \"toda incompreensão é objeto da função metalingüística\" (Corrêa).",
+            "src": "Etapa 29 — Cap. 9, 9.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.6",
+          "t": "Poética",
+          "n": "Mensagem; seleção projetada sobre combinação",
+          "src": "Etapa 29 — Cap. 9, 9.2",
+          "x": {
+            "e": "\"O enfoque da mensagem por ela própria\". Projeta o princípio de equivalência do eixo de seleção sobre o eixo de combinação. Aparece também em slogans (\"I like Ike\"); na poesia, é dominante, não única.",
+            "src": "Etapa 29 — Cap. 9, 9.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4",
+      "t": "Predominância e limites do modelo",
+      "n": "Predomina, não domina tudo",
+      "src": "Etapa 29 — Cap. 9, 9.2 e 9.1",
+      "cor": 4,
+      "x": {
+        "e": "Todas as funções podem estar presentes num ato comunicativo; uma sobressai. O modelo é útil, mas recebeu críticas.",
+        "src": "Etapa 29 — Cap. 9, 9.2 e 9.1"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4.1",
+          "t": "Predominância, não exclusividade",
+          "n": "A estrutura verbal depende da função predominante",
+          "src": "Etapa 29 — Cap. 9, 9.2",
+          "x": {
+            "e": "\"A estrutura verbal de uma mensagem depende basicamente da função predominante\" (Jakobson). Um texto pode ter funções diferentes em trechos diferentes, e o gênero não decide sozinho.",
+            "src": "Etapa 29 — Cap. 9, 9.2"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4.2",
+          "t": "Não há função dominante em todo texto",
+          "n": "Predominância mensagem a mensagem",
+          "src": "Etapa 29 — Cap. 9, 9.2, divergência teórica",
+          "x": {
+            "e": "A Infopédia e Auroux veem a referencial como dominante nos processos de comunicação; Jakobson admite que ela é a \"tarefa principal de numerosas mensagens\", mas formula a predominância mensagem a mensagem. Item que diga \"em todo texto predomina a função referencial\" está errado.",
+            "src": "Etapa 29 — Cap. 9, 9.2, divergência teórica"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4.3",
+          "t": "Nomes alternativos",
+          "n": "Expressiva, apelativa, denotativa",
+          "src": "Etapa 29 — Cap. 9, 9.1, divergência teórica",
+          "x": {
+            "e": "Emotiva também se diz expressiva (o próprio Jakobson registra); apelativa e representativa vêm de Bühler e foram substituídas por conativa e referencial em Jakobson. \"Função apelativa de Jakobson\" usa nome alternativo.",
+            "src": "Etapa 29 — Cap. 9, 9.1, divergência teórica"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4.4",
+          "t": "Críticas ao modelo",
+          "n": "Circuito fechado perfeito",
+          "src": "Etapa 29 — Cap. 9, 9.1, Limites do modelo",
+          "x": {
+            "e": "Material da UFS aponta que identificar funções pode virar \"treinamento\"; que a versão vulgarizada trata a comunicação como \"circuito fechado perfeito\", com ruídos a eliminar; e que pressupõe na linguagem \"a estrutura de um código\".",
+            "src": "Etapa 29 — Cap. 9, 9.1, Limites do modelo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5",
+      "t": "Funções no texto oficial e na fala parlamentar",
+      "n": "Referencial domina; vocativo e fecho guardam o destinatário",
+      "src": "Etapa 29 — Cap. 9, 9.3",
+      "cor": 5,
+      "x": {
+        "e": "No texto oficial, predomina a referencial, a emotiva é contida pela impessoalidade, e vocativo e fecho trazem a conativa e a fática para o documento.",
+        "src": "Etapa 29 — Cap. 9, 9.3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.1",
+          "t": "Corpo do texto oficial",
+          "n": "Referencial; emotiva contida",
+          "src": "Etapa 29 — Cap. 9, 9.3",
+          "x": {
+            "e": "A impessoalidade é \"ausência de impressões individuais de quem comunica\" (MRPR, 3.5). \"Não há lugar na redação oficial para impressões pessoais\", por isso a emotiva é a mais contida.",
+            "src": "Etapa 29 — Cap. 9, 9.3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.2",
+          "t": "Vocativo",
+          "n": "Invocação ao destinatário: conativa",
+          "src": "Etapa 29 — Cap. 9, 9.3",
+          "x": {
+            "e": "\"O vocativo é uma invocação ao destinatário\" (MRPR, 4.4); as fontes o tratam como marca da conativa. Um vocativo ritual pode somar a fática, mas, na prova, o vocativo isolado aponta para a conativa.",
+            "src": "Etapa 29 — Cap. 9, 9.3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.3",
+          "t": "Fecho",
+          "n": "Arrematar e saudar: fática e conativa",
+          "src": "Etapa 29 — Cap. 9, 9.3",
+          "x": {
+            "e": "O fecho objetiva \"arrematar o texto\" e \"saudar o destinatário\" (MRPR, 5.1.7); cumprimentos e despedidas são marca fática.",
+            "src": "Etapa 29 — Cap. 9, 9.3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.4",
+          "t": "Fala parlamentar",
+          "n": "O orador dirige a palavra ao Presidente",
+          "src": "Etapa 29 — Cap. 9, 9.3",
+          "x": {
+            "e": "\"O Deputado, ao falar, dirigirá a palavra ao Presidente, ou aos Deputados de modo geral\" (RICD, art. 73, X). No discurso, as funções se alternam: conativa no apelo aos pares, fática no pedido de aparte ou no teste do microfone.",
+            "src": "Etapa 29 — Cap. 9, 9.3"
+          }
+        },
+        {
+          "id": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.5",
+          "t": "Metafunções de Halliday",
+          "n": "Ideacional, interpessoal, textual",
+          "src": "Etapa 29 — Cap. 9, 9.3",
+          "x": {
+            "e": "Em Halliday, as metafunções são três e são componentes do sistema presentes na oração; em Jakobson, a função é o fator posto em destaque. A textual não corresponde à poética nem à fática.",
+            "src": "Etapa 29 — Cap. 9, 9.3"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Expressão de Bühler vira emotiva em Jakobson",
+      "de": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.2",
+      "para": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.2"
+    },
+    {
+      "rotulo": "Apelo vira conativa",
+      "de": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.3",
+      "para": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.3"
+    },
+    {
+      "rotulo": "Representação vira referencial",
+      "de": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.1",
+      "para": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.1"
+    },
+    {
+      "rotulo": "Contato sustenta a fática",
+      "de": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.2",
+      "para": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.4"
+    },
+    {
+      "rotulo": "Vocativo é marca conativa",
+      "de": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.2",
+      "para": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.3"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-9-funcoes-da-linguagem-2026-12-07": {}
   }
- ]
 }

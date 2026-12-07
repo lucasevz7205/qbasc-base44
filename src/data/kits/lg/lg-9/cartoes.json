@@ -1,163 +1,784 @@
 [
- {
-  "id": "lg-9-r1-c01",
-  "no": "kit-arr-lg-9-r1",
-  "tema": "Fatores da comunicação × seis funções",
-  "tipo": "factual",
-  "pergunta": "Quais são os seis fatores da comunicação em Jakobson?",
-  "resposta": [
-   "Remetente, destinatário, contexto (referente), código, contato (canal) e mensagem."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r1-c02",
-  "no": "kit-arr-lg-9-r1",
-  "tema": "Fatores da comunicação × seis funções",
-  "tipo": "factual",
-  "pergunta": "Associe cada fator à função: remetente, destinatário, contexto, código, contato, mensagem.",
-  "resposta": [
-   "Remetente: emotiva",
-   "Destinatário: conativa",
-   "Contexto: referencial",
-   "Código: metalinguística",
-   "Contato: fática",
-   "Mensagem: poética"
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r1-c03",
-  "no": "kit-arr-lg-9-r1",
-  "tema": "Fatores da comunicação × seis funções",
-  "tipo": "pegadinha",
-  "pergunta": "'Apelativa', 'injuntiva' e 'conativa' são três funções diferentes?",
-  "resposta": [
-   "Não. Em Jakobson é uma só, a conativa (também chamada apelativa), centrada no destinatário."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r2-c01",
-  "no": "kit-arr-lg-9-r2",
-  "tema": "Função predominante e coexistência",
-  "tipo": "conceitual",
-  "pergunta": "O que significa 'função predominante'?",
-  "resposta": [
-   "Entre as funções que coexistem no texto, a que prevalece. Classifica-se pela predominante, não pela exclusiva."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r2-c02",
-  "no": "kit-arr-lg-9-r2",
-  "tema": "Função predominante e coexistência",
-  "tipo": "pegadinha",
-  "pergunta": "Um texto pode cumprir apenas uma função da linguagem?",
-  "resposta": [
-   "Raramente. As funções coexistem; afirmar que cada texto tem uma única função é erro (conceito 0 no espelho)."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r2-c03",
-  "no": "kit-arr-lg-9-r2",
-  "tema": "Função predominante e coexistência",
-  "tipo": "factual",
-  "pergunta": "Qual função costuma predominar no discurso político e por quê?",
-  "resposta": [
-   "A conativa, porque o discurso político busca persuadir o destinatário."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r3-c01",
-  "no": "kit-arr-lg-9-r3",
-  "tema": "Funções no pronunciamento parlamentar",
-  "tipo": "exemplo",
-  "pergunta": "Dê exemplo de função fática em um pronunciamento parlamentar.",
-  "resposta": [
-   "O vocativo e as fórmulas de abertura/manutenção do contato: 'Sr. Presidente, Sras. e Srs. Deputados', 'peço a palavra'."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r3-c02",
-  "no": "kit-arr-lg-9-r3",
-  "tema": "Funções no pronunciamento parlamentar",
-  "tipo": "exemplo",
-  "pergunta": "Dê exemplo de função emotiva no pronunciamento.",
-  "resposta": [
-   "Expressão de sentimentos e avaliações do orador em primeira pessoa: 'declaro minha indignação'."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r3-c03",
-  "no": "kit-arr-lg-9-r3",
-  "tema": "Funções no pronunciamento parlamentar",
-  "tipo": "exemplo",
-  "pergunta": "Dê exemplo de função conativa no pronunciamento.",
-  "resposta": [
-   "Apelo aos colegas, com vocativo e imperativo: 'peço que votem a favor do projeto'."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r4-c01",
-  "no": "kit-arr-lg-9-r4",
-  "tema": "Função referencial no registro e cuidado do redator",
-  "tipo": "conceitual",
-  "pergunta": "Qual função deve predominar no registro oficial da sessão?",
-  "resposta": [
-   "A referencial, pois o texto tem o propósito de informar com fidelidade o que ocorreu."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r4-c02",
-  "no": "kit-arr-lg-9-r4",
-  "tema": "Função referencial no registro e cuidado do redator",
-  "tipo": "conceitual",
-  "pergunta": "O que o redator pode e não pode fazer com as marcas das demais funções?",
-  "resposta": [
-   "Conserva as marcas emotivas e conativas do orador; só adapta hesitações e repetições sem função; não acrescenta juízo próprio nem altera o sentido."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- },
- {
-  "id": "lg-9-r4-c03",
-  "no": "kit-arr-lg-9-r4",
-  "tema": "Função referencial no registro e cuidado do redator",
-  "tipo": "pegadinha",
-  "pergunta": "A função fática predomina no registro oficial?",
-  "resposta": [
-   "Não. Predomina a referencial. A fática é do contato, não da fidelidade informativa."
-  ],
-  "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
-  "fonteVerificada": true,
-  "origem": "inédito Claude"
- }
+  {
+    "id": "lg-9-r1-c01",
+    "no": "kit-arr-lg-9-r1",
+    "tema": "Fatores da comunicação × seis funções",
+    "tipo": "factual",
+    "pergunta": "Quais são os seis fatores da comunicação em Jakobson?",
+    "resposta": [
+      "Remetente, destinatário, contexto (referente), código, contato (canal) e mensagem."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r1-c02",
+    "no": "kit-arr-lg-9-r1",
+    "tema": "Fatores da comunicação × seis funções",
+    "tipo": "factual",
+    "pergunta": "Associe cada fator à função: remetente, destinatário, contexto, código, contato, mensagem.",
+    "resposta": [
+      "Remetente: emotiva",
+      "Destinatário: conativa",
+      "Contexto: referencial",
+      "Código: metalinguística",
+      "Contato: fática",
+      "Mensagem: poética"
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r1-c03",
+    "no": "kit-arr-lg-9-r1",
+    "tema": "Fatores da comunicação × seis funções",
+    "tipo": "pegadinha",
+    "pergunta": "'Apelativa', 'injuntiva' e 'conativa' são três funções diferentes?",
+    "resposta": [
+      "Não. Em Jakobson é uma só, a conativa (também chamada apelativa), centrada no destinatário."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r2-c01",
+    "no": "kit-arr-lg-9-r2",
+    "tema": "Função predominante e coexistência",
+    "tipo": "conceitual",
+    "pergunta": "O que significa 'função predominante'?",
+    "resposta": [
+      "Entre as funções que coexistem no texto, a que prevalece. Classifica-se pela predominante, não pela exclusiva."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r2-c02",
+    "no": "kit-arr-lg-9-r2",
+    "tema": "Função predominante e coexistência",
+    "tipo": "pegadinha",
+    "pergunta": "Um texto pode cumprir apenas uma função da linguagem?",
+    "resposta": [
+      "Raramente. As funções coexistem; afirmar que cada texto tem uma única função é erro (conceito 0 no espelho)."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r2-c03",
+    "no": "kit-arr-lg-9-r2",
+    "tema": "Função predominante e coexistência",
+    "tipo": "factual",
+    "pergunta": "Qual função costuma predominar no discurso político e por quê?",
+    "resposta": [
+      "A conativa, porque o discurso político busca persuadir o destinatário."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r3-c01",
+    "no": "kit-arr-lg-9-r3",
+    "tema": "Funções no pronunciamento parlamentar",
+    "tipo": "exemplo",
+    "pergunta": "Dê exemplo de função fática em um pronunciamento parlamentar.",
+    "resposta": [
+      "O vocativo e as fórmulas de abertura/manutenção do contato: 'Sr. Presidente, Sras. e Srs. Deputados', 'peço a palavra'."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r3-c02",
+    "no": "kit-arr-lg-9-r3",
+    "tema": "Funções no pronunciamento parlamentar",
+    "tipo": "exemplo",
+    "pergunta": "Dê exemplo de função emotiva no pronunciamento.",
+    "resposta": [
+      "Expressão de sentimentos e avaliações do orador em primeira pessoa: 'declaro minha indignação'."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r3-c03",
+    "no": "kit-arr-lg-9-r3",
+    "tema": "Funções no pronunciamento parlamentar",
+    "tipo": "exemplo",
+    "pergunta": "Dê exemplo de função conativa no pronunciamento.",
+    "resposta": [
+      "Apelo aos colegas, com vocativo e imperativo: 'peço que votem a favor do projeto'."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r4-c01",
+    "no": "kit-arr-lg-9-r4",
+    "tema": "Função referencial no registro e cuidado do redator",
+    "tipo": "conceitual",
+    "pergunta": "Qual função deve predominar no registro oficial da sessão?",
+    "resposta": [
+      "A referencial, pois o texto tem o propósito de informar com fidelidade o que ocorreu."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r4-c02",
+    "no": "kit-arr-lg-9-r4",
+    "tema": "Função referencial no registro e cuidado do redator",
+    "tipo": "conceitual",
+    "pergunta": "O que o redator pode e não pode fazer com as marcas das demais funções?",
+    "resposta": [
+      "Conserva as marcas emotivas e conativas do orador; só adapta hesitações e repetições sem função; não acrescenta juízo próprio nem altera o sentido."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-r4-c03",
+    "no": "kit-arr-lg-9-r4",
+    "tema": "Função referencial no registro e cuidado do redator",
+    "tipo": "pegadinha",
+    "pergunta": "A função fática predomina no registro oficial?",
+    "resposta": [
+      "Não. Predomina a referencial. A fática é do contato, não da fidelidade informativa."
+    ],
+    "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (fonte principal); Jakobson, Linguística e comunicação (via espelho)",
+    "fonteVerificada": true,
+    "origem": "inédito Claude"
+  },
+  {
+    "id": "lg-9-c01",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1",
+    "pergunta": "Quantas funções da linguagem Bühler descreveu?",
+    "resposta": [
+      "Três"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Bühler: três funções"
+  },
+  {
+    "id": "lg-9-c02",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1",
+    "pergunta": "Como se chama o modelo de Bühler, que vê a linguagem como instrumento?",
+    "resposta": [
+      "Modelo do órganon"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Bühler: três funções"
+  },
+  {
+    "id": "lg-9-c03",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1",
+    "pergunta": "Por qual obra os estudantes brasileiros conheceram Bühler, segundo Neves?",
+    "resposta": [
+      "Princípios de linguística geral (Mattoso Câmara)"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=1",
+    "tema": "Bühler: três funções"
+  },
+  {
+    "id": "lg-9-c04",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.1",
+    "pergunta": "Que aspecto do signo corresponde, em Bühler, aos objetos e estados de coisas?",
+    "resposta": [
+      "Símbolo"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Bühler: três funções"
+  },
+  {
+    "id": "lg-9-c05",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.2",
+    "pergunta": "Que aspecto do signo corresponde ao emissor, em Bühler?",
+    "resposta": [
+      "Sintoma"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Bühler: três funções"
+  },
+  {
+    "id": "lg-9-c06",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r1.3",
+    "pergunta": "Que aspecto do signo corresponde ao receptor, em Bühler?",
+    "resposta": [
+      "Sinal"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Bühler: três funções"
+  },
+  {
+    "id": "lg-9-c07",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2",
+    "pergunta": "Em que ensaio Jakobson apresenta os seis fatores da comunicação?",
+    "resposta": [
+      "Linguística e poética (1960)"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Jakobson: seis fatores"
+  },
+  {
+    "id": "lg-9-c08",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2",
+    "pergunta": "Quantos fatores da comunicação Jakobson distingue?",
+    "resposta": [
+      "Seis"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Jakobson: seis fatores"
+  },
+  {
+    "id": "lg-9-c09",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2",
+    "pergunta": "Qual função resulta da ênfase no código?",
+    "resposta": [
+      "Metalinguística"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Jakobson: seis fatores"
+  },
+  {
+    "id": "lg-9-c10",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2",
+    "pergunta": "Qual função resulta da ênfase no contato?",
+    "resposta": [
+      "Fática"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Jakobson: seis fatores"
+  },
+  {
+    "id": "lg-9-c11",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.1",
+    "pergunta": "Qual função resulta da ênfase no destinatário?",
+    "resposta": [
+      "Conativa"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Jakobson: seis fatores"
+  },
+  {
+    "id": "lg-9-c12",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.2",
+    "pergunta": "Como Jakobson define o fator que permite entrar e permanecer em comunicação?",
+    "resposta": [
+      "Canal físico e conexão psicológica"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
+    "tema": "Jakobson: seis fatores"
+  },
+  {
+    "id": "lg-9-c13",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.3",
+    "pergunta": "Qual fator é o sistema comum ao remetente e ao destinatário?",
+    "resposta": [
+      "Código"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Jakobson: seis fatores"
+  },
+  {
+    "id": "lg-9-c14",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r2.4",
+    "pergunta": "Qual função resulta da ênfase no próprio enunciado, com a forma que tem?",
+    "resposta": [
+      "Poética"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Jakobson: seis fatores"
+  },
+  {
+    "id": "lg-9-c15",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3",
+    "pergunta": "Quais funções Jakobson acrescentou às de Bühler?",
+    "resposta": [
+      "Fática",
+      "Metalinguística",
+      "Poética"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, Em um minuto",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=3",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=3",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c16",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3",
+    "pergunta": "Qual pessoa gramatical se associa à função conativa?",
+    "resposta": [
+      "2ª pessoa"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c17",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3",
+    "pergunta": "Qual pessoa gramatical se associa à função referencial?",
+    "resposta": [
+      "3ª pessoa"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c18",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3",
+    "pergunta": "Que tipo de texto Jakobson analisa no exemplo \"I like Ike\"?",
+    "resposta": [
+      "Slogan político"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c19",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3",
+    "pergunta": "Que nome Jakobson dá à função metalinguística quando o discurso se volta para o código?",
+    "resposta": [
+      "Glosa"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c20",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3",
+    "pergunta": "Que exemplo de função fática é atribuído ao próprio Jakobson?",
+    "resposta": [
+      "\"Alô, está me ouvindo?\""
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c21",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.1",
+    "pergunta": "Quais nomes alternativos tem a função referencial?",
+    "resposta": [
+      "Denotativa",
+      "Cognitiva"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c22",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.2",
+    "pergunta": "Segundo Jakobson, a função emotiva produz a impressão de que tipo de emoção?",
+    "resposta": [
+      "Verdadeira ou fingida"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c23",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.3",
+    "pergunta": "Como se chama o sentido figurado, que não se confunde com a função conativa?",
+    "resposta": [
+      "Conotação"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, Pegadinhas",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c24",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.4",
+    "pergunta": "Na função fática, o que importa mais que o conteúdo informativo?",
+    "resposta": [
+      "O canal"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c25",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.5",
+    "pergunta": "Segundo Corrêa, que tipo de situação é sempre objeto da função metalinguística?",
+    "resposta": [
+      "Toda incompreensão"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c26",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r3.6",
+    "pergunta": "Na função poética, que eixo se projeta sobre o de combinação?",
+    "resposta": [
+      "Eixo de seleção"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "As seis funções de Jakobson"
+  },
+  {
+    "id": "lg-9-c27",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4",
+    "pergunta": "De que depende basicamente a estrutura verbal de uma mensagem, para Jakobson?",
+    "resposta": [
+      "Da função predominante"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Predominância e limites do modelo"
+  },
+  {
+    "id": "lg-9-c28",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4",
+    "pergunta": "Em que autor Teixeira (2016) registra a tese da referencial como função dominante na comunicação?",
+    "resposta": [
+      "Auroux"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2, divergência",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
+    "tema": "Predominância e limites do modelo"
+  },
+  {
+    "id": "lg-9-c29",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4",
+    "pergunta": "Que crítica o material da UFS faz à versão vulgarizada do modelo?",
+    "resposta": [
+      "Tratar a comunicação como circuito fechado perfeito"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
+    "tema": "Predominância e limites do modelo"
+  },
+  {
+    "id": "lg-9-c30",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4",
+    "pergunta": "Que estatuto a função poética tem na arte verbal, segundo Jakobson?",
+    "resposta": [
+      "Função dominante, não única"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Predominância e limites do modelo"
+  },
+  {
+    "id": "lg-9-c31",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4.1",
+    "pergunta": "Num mesmo texto, onde podem aparecer funções predominantes diferentes?",
+    "resposta": [
+      "Em trechos diferentes"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "tema": "Predominância e limites do modelo"
+  },
+  {
+    "id": "lg-9-c32",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4.2",
+    "pergunta": "Jakobson formula a predominância de uma função em que escala?",
+    "resposta": [
+      "Mensagem a mensagem"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.2, divergência",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=1",
+    "tema": "Predominância e limites do modelo"
+  },
+  {
+    "id": "lg-9-c33",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4.3",
+    "pergunta": "Que nome alternativo o próprio Jakobson registra para a função emotiva?",
+    "resposta": [
+      "Expressiva"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1, divergência",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Predominância e limites do modelo"
+  },
+  {
+    "id": "lg-9-c34",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r4.4",
+    "pergunta": "Segundo o material da UFS, em que pode virar a identificação de funções?",
+    "resposta": [
+      "Treinamento"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.1",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
+    "tema": "Predominância e limites do modelo"
+  },
+  {
+    "id": "lg-9-c35",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5",
+    "pergunta": "Qual função predomina no texto oficial?",
+    "resposta": [
+      "Referencial"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, Em um minuto",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c36",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5",
+    "pergunta": "Qual função é a mais contida no texto oficial?",
+    "resposta": [
+      "Emotiva"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c37",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5",
+    "pergunta": "Que função aparece nas definições do tipo \"para os fins desta lei, considera-se\"?",
+    "resposta": [
+      "Metalinguística"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c38",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5",
+    "pergunta": "Quantas metafunções Halliday propõe?",
+    "resposta": [
+      "Três"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c39",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5",
+    "pergunta": "Segundo o RICD, quando a taquigrafia começa o apanhamento do discurso?",
+    "resposta": [
+      "Depois que o Presidente concede a palavra"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c40",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.1",
+    "pergunta": "Como o MRPR define a impessoalidade?",
+    "resposta": [
+      "Ausência de impressões individuais de quem comunica"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c41",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.2",
+    "pergunta": "Como o MRPR define o vocativo?",
+    "resposta": [
+      "Invocação ao destinatário"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c42",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.3",
+    "pergunta": "Quais objetivos o MRPR atribui ao fecho?",
+    "resposta": [
+      "Arrematar o texto",
+      "Saudar o destinatário"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c43",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.4",
+    "pergunta": "A quem o Deputado dirige a palavra ao falar, segundo o RICD?",
+    "resposta": [
+      "Ao Presidente",
+      "Aos Deputados de modo geral"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  },
+  {
+    "id": "lg-9-c44",
+    "no": "kit-arr-lg-9-funcoes-da-linguagem-2026-12-07-r5.5",
+    "pergunta": "Qual metafunção de Halliday organiza a distribuição da informação na mensagem?",
+    "resposta": [
+      "Textual"
+    ],
+    "fonte": "Etapa 29 — Cap. 9, 9.3",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
+    "tema": "Funções no texto oficial e na fala parlamentar"
+  }
 ]
