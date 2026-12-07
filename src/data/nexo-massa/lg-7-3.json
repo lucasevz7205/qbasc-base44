@@ -1,0 +1,292 @@
+{
+  "topicId": "lg-7-3",
+  "subjectId": "lg",
+  "rotulo": "LG 7.3",
+  "kitTitulo": "LG 7.3 · Variação no português do Brasil e texto escrito",
+  "etiqueta": "LG 7.3 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (frente de pesquisa, tipo de traço, forma padrão ou fora dela, estratégia de relativa, caminho da fala ao texto, adequar ou preservar)",
+    "trechos de ofício, relatório, ata, bilhete e transcrição de depoimento"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Português do Brasil: frentes de pesquisa",
+      "objetivo": "Decidir qual frente de pesquisa responde a cada pergunta sobre as variedades do português brasileiro: onde se diz o quê, como falam os escolarizados ou quem usa e quando.",
+      "exemplo": {
+        "caso": "A apostila define o português brasileiro como o conjunto das variedades faladas no Brasil e apresenta três frentes de pesquisa que o descrevem: o ALiB, o projeto NURC e os estudos que medem o uso das variantes.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "atlas", "label": "Atlas linguístico", "curto": "Atlas", "desc": "Registra a distribuição das formas no território: responde onde se diz o quê." },
+            { "value": "culta", "label": "Corpus de fala culta", "curto": "Fala culta", "desc": "Gravações de falantes escolarizados: evidência direta de como esse grupo efetivamente fala." },
+            { "value": "variac", "label": "Estudo variacionista", "curto": "Variacionista", "desc": "Mede a frequência das variantes e os fatores que a condicionam: quem usa e quando." }
+          ],
+          "itens": [
+            { "id": "alib", "label": "O ALiB registra em que parte do território cada forma é usada.", "expected": "atlas", "cartao": "lg-7-3-c02", "why": "Registrar a distribuição das formas no território é a tarefa dos atlas linguísticos, como o Atlas Linguístico do Brasil." },
+            { "id": "nurc", "label": "O NURC entrevistou pessoas de nível superior completo em cinco capitais.", "expected": "culta", "cartao": "lg-7-3-c03", "why": "O critério do falante é a escolaridade: o projeto reúne a fala de pessoas com nível superior completo." },
+            { "id": "grav", "label": "Gravações que mostram como os falantes com ensino superior efetivamente falam, e não o que a gramática lhes atribui.", "expected": "culta", "cartao": "lg-7-3-c38", "why": "O corpus registra usos efetivos do grupo; a gramática descreve ou prescreve regras conforme seu propósito." },
+            { "id": "freq", "label": "Estudo que mede, em uma mesma cidade, se duas variantes de concordância mudam de frequência conforme a idade e a situação.", "expected": "variac", "cartao": "lg-7-3-c37", "why": "O foco é a frequência das variantes e os fatores que a condicionam, e não a localização geográfica das formas." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte a que pergunta cada pesquisa responde.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "As três frentes respondem a perguntas diferentes; misturá-las é o erro que a apostila manda evitar." },
+          { "titulo": "Onde se diz o quê", "acao": "Etiquete a linha que trata da distribuição das formas no território.", "resposta": { "alib": "atlas" }, "efeito": "A etiqueta «Atlas» aparece na 1ª linha.", "porque": "O atlas mostra onde se usa cada forma." },
+          { "titulo": "Como falam os escolarizados", "acao": "Etiquete as duas linhas que tratam da fala real de quem tem nível superior.", "resposta": { "alib": "atlas", "nurc": "culta", "grav": "culta" }, "efeito": "A etiqueta «Fala culta» aparece na 2ª e na 3ª linha.", "porque": "As gravações do NURC dão evidência direta de como esse grupo fala." },
+          { "titulo": "Quem usa e quando", "acao": "Etiquete a linha que mede frequência e fatores.", "resposta": { "alib": "atlas", "nurc": "culta", "grav": "culta", "freq": "variac" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Medir se a variante fica mais ou menos frequente conforme a idade e a situação é o que faz o estudo variacionista." }
+        ],
+        "resumo": "O atlas diz onde se usa cada forma; o corpus de fala culta, como falam os escolarizados; o estudo variacionista, com que frequência e sob que fatores cada variante aparece."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis projetos de pesquisa de uma universidade fictícia, no país imaginário de Arvânia. Diga a que frente pertence cada um. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta da frente de pesquisa.",
+        "categorias": [
+          { "value": "atlas", "label": "Atlas linguístico", "curto": "Atlas", "desc": "Registra a distribuição das formas no território: responde onde se diz o quê." },
+          { "value": "culta", "label": "Corpus de fala culta", "curto": "Fala culta", "desc": "Gravações de falantes escolarizados: evidência direta de como esse grupo efetivamente fala." },
+          { "value": "variac", "label": "Estudo variacionista", "curto": "Variacionista", "desc": "Mede a frequência das variantes e os fatores que a condicionam: quem usa e quando." }
+        ],
+        "itens": [
+          { "id": "mapa", "label": "Projeto percorre 200 localidades e registra onde se diz jerimum e onde se diz abóbora.", "expected": "atlas", "cartao": "lg-7-3-c02", "why": "O projeto registra a distribuição de duas palavras no território: responde onde se diz o quê." },
+          { "id": "graduados", "label": "Equipe grava entrevistas com 60 graduados de três capitais para descrever como eles de fato falam.", "expected": "culta", "cartao": ["lg-7-3-c03", "lg-7-3-c38"], "why": "O critério é a escolaridade dos entrevistados, e as gravações dão evidência direta do uso desse grupo." },
+          { "id": "agente", "label": "Pesquisa conta, em uma só cidade, quantas vezes jovens e idosos usam «a gente» em vez de «nós».", "expected": "variac", "cartao": "lg-7-3-c37", "why": "O que se mede é a frequência de duas variantes conforme a idade, na mesma cidade, sem interesse pela localização." },
+          { "id": "cartas", "label": "Cartas mostram em que regiões do país se usa cada nome para a mesma raiz comestível.", "expected": "atlas", "cartao": "lg-7-3-c02", "why": "Mostrar em que região circula cada palavra é registrar a distribuição das formas no território." },
+          { "id": "acervo", "label": "Acervo reúne gravações de médicas e advogados para estudar o uso real de quem tem diploma superior.", "expected": "culta", "cartao": ["lg-7-3-c03", "lg-7-3-c38"], "why": "Gravações de pessoas com nível superior registram como esse grupo efetivamente fala, e não o que a gramática prescreve." },
+          { "id": "plural", "label": "Estudo verifica se a marca de plural falta mais em conversa descontraída do que em entrevista formal.", "expected": "variac", "cartao": "lg-7-3-c37", "why": "A situação é tratada como fator que condiciona a frequência da variante: é a pergunta sobre quem usa e quando." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Contínuo de urbanização: tipos de traço",
+      "objetivo": "Decidir, pelo alcance no contínuo de urbanização, se um traço é gradual ou descontínuo.",
+      "exemplo": {
+        "caso": "No modelo de Bortoni-Ricardo, as variedades distribuem-se entre o polo rural, a zona rurbana e o polo urbano. A apostila dá como exemplos «nois qué», «Vi ele passar ali» e «falá», sem o r do infinitivo.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "gradual", "label": "Traço gradual", "curto": "Gradual", "desc": "Distribui-se por todo o contínuo, também nas áreas urbanas; o mesmo falante o usa mais em situação descontraída." },
+            { "value": "descont", "label": "Traço descontínuo", "curto": "Descontínuo", "desc": "Concentra-se no polo rural e é fortemente estigmatizado." }
+          ],
+          "itens": [
+            { "id": "nois", "label": "«Nois qué»: forma fortemente estigmatizada, concentrada no polo rural.", "expected": "descont", "cartao": "lg-7-3-c06", "why": "Concentração no polo rural com forte estigma é o que define o traço descontínuo." },
+            { "id": "viele", "label": "«Vi ele passar ali»: objeto direto com pronome reto, que ocorre em todo o contínuo.", "expected": "gradual", "cartao": "lg-7-3-c08", "why": "A construção aparece também nas áreas urbanas; na fonte, é exemplo de traço gradual, não de descontínuo." },
+            { "id": "fala", "label": "«Falá», sem o r do infinitivo: forma que o mesmo falante usa mais em situação descontraída.", "expected": "gradual", "cartao": "lg-7-3-c07", "why": "Variar com o grau de monitoração é próprio dos traços graduais, que aparecem até em quem domina a norma-padrão." },
+            { "id": "formaa", "label": "Forma com avaliação negativa, mas presente nos dois polos e na zona intermediária.", "expected": "gradual", "cartao": "lg-7-3-c39", "why": "A avaliação social de um traço gradual pode variar; o que decide é o alcance em todo o contínuo." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: a forma anda por todo o contínuo ou se concentra no polo rural?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A distinção é entre distribuição ao longo do contínuo e concentração no polo rural." },
+          { "titulo": "Concentrado", "acao": "Etiquete a forma que se concentra no polo rural e recebe forte estigma.", "resposta": { "nois": "descont" }, "efeito": "A etiqueta «Descontínuo» aparece na 1ª linha.", "porque": "Os traços descontínuos concentram-se no polo rural e são fortemente estigmatizados." },
+          { "titulo": "Em todo o contínuo", "acao": "Etiquete as duas formas que a apostila registra também nas áreas urbanas e na fala descontraída.", "resposta": { "nois": "descont", "viele": "gradual", "fala": "gradual" }, "efeito": "A etiqueta «Gradual» aparece na 2ª e na 3ª linha.", "porque": "«Vi ele» e a ausência do r do infinitivo ocorrem em todo o contínuo e variam com a monitoração." },
+          { "titulo": "Estigma não decide", "acao": "Etiquete a forma malvista que aparece nas três zonas.", "resposta": { "nois": "descont", "viele": "gradual", "fala": "gradual", "formaa": "gradual" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Mesmo com avaliação negativa, a forma que está nos dois polos e na zona intermediária é gradual." }
+        ],
+        "resumo": "Traço gradual distribui-se por todo o contínuo e varia com a monitoração; traço descontínuo concentra-se no polo rural e é fortemente estigmatizado. O alcance decide, não a avaliação social sozinha."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Fichas de um levantamento fictício no Vale do Jaçu, região imaginária com área rural, zona rurbana e capital. Cada ficha descreve o alcance de uma forma. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada ficha ao tipo de traço que a distribuição indica.",
+        "lados": [
+          { "value": "gradual", "label": "Traço gradual", "curto": "Gradual", "desc": "Distribui-se por todo o contínuo, também nas áreas urbanas; o mesmo falante o usa mais em situação descontraída." },
+          { "value": "descont", "label": "Traço descontínuo", "curto": "Descontínuo", "desc": "Concentra-se no polo rural e é fortemente estigmatizado." }
+        ],
+        "itens": [
+          { "id": "fa", "label": "Forma A: muito criticada, mas registrada no campo, na faixa intermediária e na capital.", "expected": "gradual", "cartao": "lg-7-3-c39", "why": "A crítica não decide: a forma aparece nos dois polos e na zona intermediária, alcance de todo o contínuo." },
+          { "id": "fb", "label": "Forma B: forte estigma; quase todos os registros vêm das comunidades rurais mais isoladas.", "expected": "descont", "cartao": ["lg-7-3-c06", "lg-7-3-c39"], "why": "Forte estigma somado à concentração no polo rural caracteriza o traço que não se espalha pelo contínuo." },
+          { "id": "fc", "label": "Forma C: a mesma promotora a usa no almoço de família e a evita na audiência.", "expected": "gradual", "cartao": "lg-7-3-c07", "why": "O mesmo falante usa mais a forma na situação pouco monitorada; por isso ela aparece até em quem domina a norma-padrão." },
+          { "id": "fd", "label": "Forma D: quase ninguém a percebe; ocorre na fala de moradores das três zonas.", "expected": "gradual", "cartao": ["lg-7-3-c08", "lg-7-3-c39"], "why": "Ocorre em todo o contínuo, também nas áreas urbanas; a avaliação social desse tipo de traço pode variar." },
+          { "id": "fe", "label": "Forma E: avaliação fortemente negativa; os registros se concentram no polo rural.", "expected": "descont", "cartao": "lg-7-3-c06", "why": "É no polo rural que se concentram os traços fortemente estigmatizados." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Pronúncia, pronomes e concordância",
+      "objetivo": "Decidir se a forma é a que a norma-padrão registra ou a forma variável que o quadro da aula lhe contrapõe.",
+      "exemplo": {
+        "caso": "Formas dos quadros de pronomes e de concordância da apostila, com os exemplos do MRPR: «Se houverem dúvidas», «Pode haver novas despesas», «Vendem-se apartamentos», «Precisam-se de homens corajosos» e «deixava nós sair».",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "padrao", "label": "Forma da norma-padrão", "curto": "Padrão", "desc": "Forma que a norma-padrão registra: impessoais no singular, verbo de acordo com o sujeito do se apassivador, pronome oblíquo átono." },
+            { "value": "fora", "label": "Forma variável, fora do padrão", "curto": "Fora do padrão", "desc": "Forma que o quadro da aula contrapõe à norma-padrão; no texto oficial, o MRPR pede a outra." }
+          ],
+          "itens": [
+            { "id": "houverem", "label": "Se houverem dúvidas, procure a secretaria.", "expected": "fora", "cartao": "lg-7-3-c12", "why": "Haver no sentido de existir é impessoal e fica no singular: «dúvidas» não é seu sujeito." },
+            { "id": "podehaver", "label": "Pode haver novas despesas.", "expected": "padrao", "cartao": "lg-7-3-c13", "why": "A impessoalidade de haver passa ao auxiliar, que fica no singular diante do substantivo plural." },
+            { "id": "vendem", "label": "Vendem-se apartamentos.", "expected": "padrao", "cartao": "lg-7-3-c14", "why": "Com o se apassivador, o verbo concorda com o sujeito, aqui «apartamentos»." },
+            { "id": "precisam", "label": "Precisam-se de homens corajosos.", "expected": "fora", "cartao": "lg-7-3-c15", "why": "Com se e verbo que rege preposição, o verbo fica no singular: o MRPR registra «Precisa-se de homens corajosos»." },
+            { "id": "deixava", "label": "O chefe deixava nós sair mais cedo.", "expected": "fora", "cartao": "lg-7-3-c11", "why": "No sujeito de infinitivo, a fala usa o pronome reto; o padrão usa o oblíquo átono: «deixava-nos sair»." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e procure, em cada uma, o verbo e o termo com que ele deveria ou não concordar.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Os casos do bloco são os impessoais, o se e o pronome que acompanha o infinitivo." },
+          { "titulo": "Haver impessoal", "acao": "Etiquete as duas linhas com haver no sentido de existir.", "resposta": { "houverem": "fora", "podehaver": "padrao" }, "efeito": "«Fora do padrão» aparece na 1ª linha e «Padrão» na 2ª.", "porque": "Impessoal, haver fica no singular, e o auxiliar da locução acompanha." },
+          { "titulo": "Verbo com se", "acao": "Etiquete as duas linhas com se: veja se o verbo rege preposição.", "resposta": { "houverem": "fora", "podehaver": "padrao", "vendem": "padrao", "precisam": "fora" }, "efeito": "A 3ª linha recebe «Padrão» e a 4ª, «Fora do padrão».", "porque": "Com o se apassivador, o verbo concorda com o sujeito; com verbo que rege preposição, fica no singular." },
+          { "titulo": "Pronome", "acao": "Etiquete a linha em que o pronome reto acompanha o infinitivo.", "resposta": { "houverem": "fora", "podehaver": "padrao", "vendem": "padrao", "precisam": "fora", "deixava": "fora" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "A forma da norma-padrão é «deixava-nos sair», com o oblíquo átono." }
+        ],
+        "resumo": "Haver (existir) e fazer (tempo transcorrido) ficam no singular, inclusive o auxiliar; com o se apassivador o verbo concorda com o sujeito, mas com verbo que rege preposição fica no singular; no sujeito de infinitivo, o padrão usa o oblíquo átono."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis frases da minuta de um ofício fictício da Secretaria de Obras do município imaginário de Pedra Clara. Confira cada uma pelo que a norma-padrão registra. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada frase ao lado que corresponde à forma empregada.",
+        "lados": [
+          { "value": "padrao", "label": "Forma da norma-padrão", "curto": "Padrão", "desc": "Forma que a norma-padrão registra: impessoais no singular, verbo de acordo com o sujeito do se apassivador, pronome oblíquo átono." },
+          { "value": "fora", "label": "Forma variável, fora do padrão", "curto": "Fora do padrão", "desc": "Forma que o quadro da aula contrapõe à norma-padrão; no texto oficial, o MRPR pede a outra." }
+        ],
+        "itens": [
+          { "id": "fazem", "label": "Fazem dois anos que a ponte do bairro foi interditada.", "expected": "fora", "cartao": ["lg-7-3-c12", "lg-7-3-c40"], "why": "Fazer indicando tempo transcorrido é impessoal e fica no singular: «dois anos» não é sujeito." },
+          { "id": "deve", "label": "Deve haver outras rotas para os ônibus escolares.", "expected": "padrao", "cartao": "lg-7-3-c13", "why": "O auxiliar da locução com haver no sentido de existir fica no singular, mesmo diante de substantivo plural." },
+          { "id": "alugam", "label": "Na antiga garagem, alugam-se vagas para os feirantes.", "expected": "padrao", "cartao": "lg-7-3-c14", "why": "Com o se apassivador, o verbo concorda com o sujeito «vagas» e vai para o plural." },
+          { "id": "tratam", "label": "Tratam-se de pedidos antigos dos moradores.", "expected": "fora", "cartao": "lg-7-3-c15", "why": "Tratar rege a preposição «de»: com se e termo plural preposicionado, o verbo fica no singular." },
+          { "id": "deixou", "label": "O prefeito deixou-nos vistoriar a obra antes da reabertura.", "expected": "padrao", "cartao": "lg-7-3-c11", "why": "O sujeito do infinitivo «vistoriar» vem no pronome oblíquo átono, como em «deixava-nos sair»." },
+          { "id": "to", "label": "Tô enviando o laudo pra Secretaria ainda hoje.", "expected": "fora", "cartao": "lg-7-3-c41", "why": "«Tô» e «pra» são formas reduzidas da pronúncia; na escrita do ofício correspondem a «estou» e «para»." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Regência e estratégias de relativização",
+      "objetivo": "Decidir, pela regência do verbo, se a oração relativa traz a preposição antes do relativo, corta a preposição ou retoma o antecedente com pronome-cópia.",
+      "exemplo": {
+        "caso": "Exemplos da apostila para as três estratégias: «o setor que dependemos», «a editora que escrevi para ela» e «os recursos que a equipe dispõe», com as formas correspondentes da norma-padrão.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "padrao", "label": "Relativa padrão", "curto": "Padrão", "desc": "A preposição que o verbo rege vem antes do relativo." },
+            { "value": "cortadora", "label": "Relativa cortadora", "curto": "Cortadora", "desc": "A preposição que o verbo rege é omitida." },
+            { "value": "copiadora", "label": "Relativa copiadora", "curto": "Copiadora", "desc": "O relativo é mantido e um pronome-cópia retoma o antecedente dentro da relativa." }
+          ],
+          "itens": [
+            { "id": "dependemos", "label": "o setor que dependemos", "expected": "cortadora", "cartao": "lg-7-3-c19", "why": "Depender rege «de», e a preposição foi omitida antes do relativo." },
+            { "id": "deque", "label": "o setor de que dependemos", "expected": "padrao", "cartao": "lg-7-3-c19", "why": "A preposição exigida por depender aparece antes do relativo." },
+            { "id": "paraela", "label": "a editora que escrevi para ela", "expected": "copiadora", "cartao": "lg-7-3-c21", "why": "O pronome «ela», em «para ela», retoma o antecedente «a editora» dentro da relativa." },
+            { "id": "aqual", "label": "a editora para a qual escrevi", "expected": "padrao", "cartao": "lg-7-3-c21", "why": "Na estratégia padrão, a preposição antecede o relativo e não há pronome que repita o antecedente." },
+            { "id": "dispoe", "label": "os recursos que a equipe dispõe", "expected": "cortadora", "cartao": "lg-7-3-c43", "why": "Dispor, no sentido de contar com, seleciona «de»; a forma completa é «os recursos de que a equipe dispõe»." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte que preposição o verbo de cada relativa rege.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "A estratégia só se reconhece depois de saber se o verbo pede preposição." },
+          { "titulo": "Preposição no lugar", "acao": "Etiquete as duas linhas em que a preposição vem antes do relativo.", "resposta": { "deque": "padrao", "aqual": "padrao" }, "efeito": "A etiqueta «Padrão» aparece na 2ª e na 4ª linha.", "porque": "«De que dependemos» e «para a qual escrevi» trazem a preposição regida pelo verbo." },
+          { "titulo": "Preposição cortada", "acao": "Etiquete as duas linhas em que a preposição regida sumiu.", "resposta": { "deque": "padrao", "aqual": "padrao", "dependemos": "cortadora", "dispoe": "cortadora" }, "efeito": "A etiqueta «Cortadora» aparece na 1ª e na 5ª linha.", "porque": "Depender e dispor regem «de», que foi omitido antes de «que»." },
+          { "titulo": "Pronome que copia", "acao": "Etiquete a linha em que um pronome repete o antecedente.", "resposta": { "deque": "padrao", "aqual": "padrao", "dependemos": "cortadora", "dispoe": "cortadora", "paraela": "copiadora" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Em «que escrevi para ela», o pronome-cópia retoma «a editora»." }
+        ],
+        "resumo": "Se o verbo rege preposição, a relativa padrão a coloca antes do relativo; a cortadora a omite; a copiadora mantém o relativo e retoma o antecedente com um pronome-cópia."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis trechos do relatório de uma comissão de patrimônio fictícia. Em cada um, descubra a preposição que o verbo rege e veja o que a relativa fez com ela. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque num trecho e depois na etiqueta da estratégia.",
+        "categorias": [
+          { "value": "padrao", "label": "Relativa padrão", "curto": "Padrão", "desc": "A preposição que o verbo rege vem antes do relativo." },
+          { "value": "cortadora", "label": "Relativa cortadora", "curto": "Cortadora", "desc": "A preposição que o verbo rege é omitida." },
+          { "value": "copiadora", "label": "Relativa copiadora", "curto": "Copiadora", "desc": "O relativo é mantido e um pronome-cópia retoma o antecedente dentro da relativa." }
+        ],
+        "itens": [
+          { "id": "galpao", "label": "o galpão que a comissão desconfiava dele", "expected": "copiadora", "cartao": "lg-7-3-c21", "why": "O pronome em «dele» retoma «o galpão» dentro da relativa, como «para ela» retoma «a editora»." },
+          { "id": "planilha", "label": "a planilha que o auditor se referiu", "expected": "cortadora", "cartao": "lg-7-3-c19", "why": "Referir-se rege «a», e a preposição não aparece antes do relativo." },
+          { "id": "prazo", "label": "o prazo a que o edital alude", "expected": "padrao", "cartao": ["lg-7-3-c19", "lg-7-3-c43"], "why": "Aludir rege «a», e a preposição foi colocada antes de «que»." },
+          { "id": "servidora", "label": "a servidora com quem a relatora conversou", "expected": "padrao", "cartao": "lg-7-3-c21", "why": "A preposição pedida por conversar antecede o relativo, sem pronome que repita o antecedente." },
+          { "id": "sistema", "label": "o sistema que ninguém confia", "expected": "cortadora", "cartao": ["lg-7-3-c19", "lg-7-3-c43"], "why": "Confiar rege «em»; falta a preposição antes do relativo: «em que ninguém confia»." },
+          { "id": "empresa", "label": "a empresa que o contrato foi assinado com ela", "expected": "copiadora", "cartao": "lg-7-3-c21", "why": "O relativo é mantido e «ela», em «com ela», repete o antecedente «a empresa»." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Da fala ao texto escrito",
+      "objetivo": "Decidir se o traço entrou no texto por transferência da fala, por hipercorreção ou se é apenas o uso esperado em um gênero escrito informal.",
+      "exemplo": {
+        "caso": "Os dois deslizes com que a apostila abre o assunto, «o documento que a comissão precisa» no relatório e «taboada» no caderno escolar, mais «creativa» e o bilhete com «tô» e «pra».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "transf", "label": "Transferência", "curto": "Transferência", "desc": "A construção usada na fala é levada para a escrita de um gênero que pede a norma-padrão." },
+            { "value": "hiper", "label": "Hipercorreção", "curto": "Hipercorreção", "desc": "Uma regra aprendida é aplicada onde não cabe, por excesso de zelo em evitar um erro." },
+            { "value": "genero", "label": "Traço esperado no gênero", "curto": "Esperado", "desc": "Gênero escrito informal, como bilhete ou mensagem: os traços da fala são esperados, pois o gênero decide a norma." }
+          ],
+          "itens": [
+            { "id": "documento", "label": "No relatório: «o documento que a comissão precisa».", "expected": "transf", "cartao": "lg-7-3-c26", "why": "A construção da fala, sem a preposição, foi levada para a escrita do relatório." },
+            { "id": "taboada", "label": "No caderno escolar: «taboada», por analogia com a grafia de palavras como «bonito».", "expected": "hiper", "cartao": ["lg-7-3-c27", "lg-7-3-c44"], "why": "Não é a pronúncia reproduzida: é a aplicação indevida, por analogia, de uma regra de grafia aprendida." },
+            { "id": "creativa", "label": "«Creativa», em lugar de «criativa».", "expected": "hiper", "cartao": "lg-7-3-c27", "why": "A regra é estendida a um caso em que não cabe, por excesso de zelo em evitar um erro." },
+            { "id": "bilhete", "label": "Bilhete escrito com «tô» e «pra».", "expected": "genero", "cartao": "lg-7-3-c29", "why": "Escrito não é sinônimo de formal: o bilhete é gênero informal, em que os traços da fala são esperados." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: o que entrou no texto foi a fala ou a tentativa de fugir dela? E que gênero é esse?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Nos dois deslizes a causa está na fala, mas o texto recebe coisas opostas; e o gênero decide a norma." },
+          { "titulo": "Escreve como fala", "acao": "Etiquete a linha em que a construção da fala foi parar no relatório.", "resposta": { "documento": "transf" }, "efeito": "A etiqueta «Transferência» aparece na 1ª linha.", "porque": "Levar para a escrita a construção usada na fala é o primeiro caminho." },
+          { "titulo": "Regra onde não cabe", "acao": "Etiquete as duas grafias em que uma regra aprendida foi estendida demais.", "resposta": { "documento": "transf", "taboada": "hiper", "creativa": "hiper" }, "efeito": "A etiqueta «Hipercorreção» aparece na 2ª e na 3ª linha.", "porque": "O desvio nasce da tentativa de evitar a influência da fala, e não de reproduzi-la." },
+          { "titulo": "O gênero decide", "acao": "Etiquete o bilhete.", "resposta": { "documento": "transf", "taboada": "hiper", "creativa": "hiper", "bilhete": "genero" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "No gênero escrito informal, os traços da fala são esperados; não há deslize a apontar." }
+        ],
+        "resumo": "Na transferência, a fala entra no texto; na hipercorreção, entra a tentativa de fugir dela. E escrito não quer dizer formal: o gênero decide a norma do texto."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis trechos escritos por moradores e servidores do município fictício de Pedra Clara, em gêneros diferentes. Diga o que explica cada um. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque num trecho e depois na etiqueta que explica o traço.",
+        "categorias": [
+          { "value": "transf", "label": "Transferência", "curto": "Transferência", "desc": "A construção usada na fala é levada para a escrita de um gênero que pede a norma-padrão." },
+          { "value": "hiper", "label": "Hipercorreção", "curto": "Hipercorreção", "desc": "Uma regra aprendida é aplicada onde não cabe, por excesso de zelo em evitar um erro." },
+          { "value": "genero", "label": "Traço esperado no gênero", "curto": "Esperado", "desc": "Gênero escrito informal, como bilhete ou mensagem: os traços da fala são esperados, pois o gênero decide a norma." }
+        ],
+        "itens": [
+          { "id": "ata", "label": "Na ata da reunião: «o assunto que os vereadores discordaram».", "expected": "transf", "cartao": "lg-7-3-c26", "why": "A relativa sem a preposição, própria da fala, foi levada para a escrita de um documento formal." },
+          { "id": "pateo", "label": "Na redação, o aluno grafa «páteo», certo de que o i que pronuncia esconde um e.", "expected": "hiper", "cartao": ["lg-7-3-c27", "lg-7-3-c44"], "why": "Ele não reproduz a pronúncia: estende, por analogia, uma regra de grafia a uma palavra em que ela não vale." },
+          { "id": "irmao", "label": "Mensagem ao irmão: «tô saindo, guarda um lugar pra mim».", "expected": "genero", "cartao": "lg-7-3-c29", "why": "A mensagem pessoal é gênero escrito informal; nela, as formas reduzidas da fala não são deslize." },
+          { "id": "parecer", "label": "No parecer da assessoria: «a medida implica em novo prazo».", "expected": "transf", "cartao": ["lg-7-3-c26", "lg-7-3-c45"], "why": "A construção corrente na fala entrou na exposição própria do órgão, em gênero que pede a norma-padrão." },
+          { "id": "boeiro", "label": "Na prova, a candidata escreve «boeiro», por lembrar que muitos u da fala se grafam com o.", "expected": "hiper", "cartao": ["lg-7-3-c27", "lg-7-3-c44"], "why": "A lição sobre palavras ditas com u e escritas com o foi aplicada onde não cabe, por zelo em evitar um erro." },
+          { "id": "recado", "label": "Recado na geladeira: «a gente volta cedo, me espera».", "expected": "genero", "cartao": "lg-7-3-c29", "why": "Escrito não é sinônimo de formal: no recado, o gênero acolhe os usos familiares da fala." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Norma do gênero e fala alheia",
+      "objetivo": "Decidir se o trecho é formulação própria do órgão ou da lei, que se adequa à norma do gênero, ou fala alheia reproduzida fielmente, que se preserva.",
+      "exemplo": {
+        "caso": "Situações da apostila sobre a prática da Câmara: a citação direta de um depoente, a transcrição fiel de «pediu para a contratada entregar», a minuta de ofício com expressão regional, o termo de uma lei e o relato em discurso indireto.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "adequar", "label": "Adequar à norma do gênero", "curto": "Adequar", "desc": "Formulação própria do órgão ou texto de lei: evita coloquialismos e expressões de uso restrito, que prejudicam a compreensão pelo público." },
+            { "value": "preservar", "label": "Preservar a fala reproduzida", "curto": "Preservar", "desc": "Citação direta ou transcrição feita para reproduzir fielmente a fala: a forma dita fica atribuída ao falante." }
+          ],
+          "itens": [
+            { "id": "citacao", "label": "Citação direta, entre aspas, com a forma regional usada pelo depoente.", "expected": "preservar", "cartao": "lg-7-3-c35", "why": "A citação reproduz exatamente as palavras do depoente; a marca regional fica atribuída a ele." },
+            { "id": "transcricao", "label": "Transcrição fiel em que o depoente disse «pediu para a contratada entregar».", "expected": "preservar", "cartao": "lg-7-3-c36", "why": "Convertê-la em «pediu que» mudaria a sintaxe do falante, contra a finalidade de reprodução fiel." },
+            { "id": "minuta", "label": "Minuta de ofício com expressão inteligível apenas em uma região, como formulação do órgão.", "expected": "adequar", "cartao": "lg-7-3-c48", "why": "O uso restrito pode comprometer a compreensão pelo público; o problema é o alcance da linguagem do redator oficial." },
+            { "id": "lei", "label": "Texto de lei com termo de circulação local ou regional.", "expected": "adequar", "cartao": "lg-7-3-c31", "why": "Na lei, buscam-se termos com o mesmo sentido na maior parte do território nacional." },
+            { "id": "indireto", "label": "Ofício que relata o conteúdo de uma intervenção sem reproduzir as palavras do orador.", "expected": "adequar", "cartao": "lg-7-3-c51", "why": "No discurso indireto, o redator conserva o conteúdo e reformula o enunciado no registro do ofício." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte de quem é a voz: do redator ou de quem é citado?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Texto do órgão segue a norma do gênero; fala alheia reproduzida pede fidelidade." },
+          { "titulo": "Voz do falante", "acao": "Etiquete as duas linhas que reproduzem fielmente o que o depoente disse.", "resposta": { "citacao": "preservar", "transcricao": "preservar" }, "efeito": "A etiqueta «Preservar» aparece na 1ª e na 2ª linha.", "porque": "Na citação direta e na transcrição fiel, a forma dita é mantida e atribuída ao falante." },
+          { "titulo": "Voz do órgão", "acao": "Etiquete a minuta de ofício e o relato em discurso indireto.", "resposta": { "citacao": "preservar", "transcricao": "preservar", "minuta": "adequar", "indireto": "adequar" }, "efeito": "A etiqueta «Adequar» aparece na 3ª e na 5ª linha.", "porque": "Na formulação própria, o redator escolhe a linguagem que o público compreende e reformula a fala que relata." },
+          { "titulo": "Texto de lei", "acao": "Etiquete a linha da lei.", "resposta": { "citacao": "preservar", "transcricao": "preservar", "minuta": "adequar", "indireto": "adequar", "lei": "adequar" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "A redação legal evita expressões locais ou regionais em favor de termos de mesmo sentido na maior parte do território." }
+        ],
+        "resumo": "Texto de autoria do órgão segue a norma do gênero, em nome da compreensão pelo público; fala alheia reproduzida em citação direta ou transcrição fiel é preservada e fica atribuída ao falante. No discurso indireto, o redator reformula."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis passagens dos documentos de uma comissão fictícia que apura a falta de água no município imaginário de Pedra Clara. Veja de quem é a voz em cada uma. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada passagem ao tratamento que a forma coloquial ou regional deve receber.",
+        "lados": [
+          { "value": "adequar", "label": "Adequar à norma do gênero", "curto": "Adequar", "desc": "Formulação própria do órgão ou texto de lei: evita coloquialismos e expressões de uso restrito, que prejudicam a compreensão pelo público." },
+          { "value": "preservar", "label": "Preservar a fala reproduzida", "curto": "Preservar", "desc": "Citação direta ou transcrição feita para reproduzir fielmente a fala: a forma dita fica atribuída ao falante." }
+        ],
+        "itens": [
+          { "id": "moradora", "label": "A ata registra, entre aspas, o que disse a moradora: «a firma largou a obra de mão».", "expected": "preservar", "cartao": ["lg-7-3-c35", "lg-7-3-c49"], "why": "As aspas de citação direta demarcam outra voz: as palavras ficam atribuídas à moradora, não ao redator." },
+          { "id": "propria", "label": "No relatório, a comissão afirma, em voz própria, que a empresa «deu um perdido» na fiscalização.", "expected": "adequar", "cartao": ["lg-7-3-c30", "lg-7-3-c48"], "why": "É formulação do próprio órgão: o coloquialismo de circulação restrita pode prejudicar a compreensão pelo público." },
+          { "id": "projeto", "label": "O projeto de lei chama o reservatório por um nome que só se usa no sertão do estado.", "expected": "adequar", "cartao": "lg-7-3-c31", "why": "Na lei, escolhem-se termos com o mesmo sentido na maior parte do território, evitando expressões regionais." },
+          { "id": "degravacao", "label": "Degravação fiel do depoimento: «pedi pro fiscal passar lá e ver o vazamento».", "expected": "preservar", "cartao": "lg-7-3-c36", "why": "A finalidade é reproduzir fielmente a fala; trocar a construção seria reescrever a sintaxe de quem falou." },
+          { "id": "resumo", "label": "O ofício resume, sem repetir as palavras do orador, a queixa feita na audiência.", "expected": "adequar", "cartao": "lg-7-3-c51", "why": "É discurso indireto: o redator mantém o conteúdo e reformula o enunciado no registro do ofício." },
+          { "id": "testemunha", "label": "O parecer cita literalmente a testemunha: «nós ia buscar água no açude todo dia».", "expected": "preservar", "cartao": ["lg-7-3-c35", "lg-7-3-c49"], "why": "A citação literal não torna informal o parecer: a forma dita pertence à testemunha e é mantida como foi dita." }
+        ]
+      }
+    }
+  ]
+}
