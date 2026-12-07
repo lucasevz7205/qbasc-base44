@@ -809,7 +809,7 @@
         "itens": [
           {
             "id": "doutrina",
-            "label": "Em Nordávia, o partido mobiliza as massas em torno de uma doutrina oficial e governa pelo terror.",
+            "label": "Em Nordávia, o partido mobiliza as massas com uma doutrina oficial e governa pelo terror.",
             "expected": "tot",
             "cartao": "cp-1-c16-a",
             "why": "Ideologia e terror apoiados em movimentos de massas: é a combinação descrita por Arendt."
@@ -837,7 +837,7 @@
           },
           {
             "id": "maquina",
-            "label": "Em Ostrália, a oposição concorre de verdade, mas o governo usa a máquina do Estado na campanha.",
+            "label": "Em Ostrália, a oposição concorre de verdade, mas o governo usa a máquina do Estado.",
             "expected": "hib",
             "cartao": "cp-1-c18",
             "why": "Eleições reais com disputa desequilibrada pelo abuso de recursos estatais: autoritarismo competitivo."
@@ -1467,7 +1467,7 @@
         "itens": [
           {
             "id": "transm",
-            "label": "Espectadores da mesma transmissão, cada um em sua casa, cedem ao mesmo impulso sem refletir.",
+            "label": "Espectadores da mesma transmissão, cada um em casa, cedem ao mesmo impulso sem refletir.",
             "expected": "mult",
             "cartao": [
               "cp-1-c41",
@@ -1477,7 +1477,7 @@
           },
           {
             "id": "manch",
-            "label": "Depois de semanas de manchetes sobre segurança, o eleitor passa a citar o tema como o principal.",
+            "label": "Após semanas de manchetes sobre segurança, o eleitor passa a ver o tema como o principal.",
             "expected": "agend",
             "cartao": "cp-1-c40",
             "why": "A mídia influenciou o assunto a que o público dá atenção."
@@ -1508,7 +1508,7 @@
           },
           {
             "id": "isolado",
-            "label": "Com menos gente defendendo a ideia em público, quem a apoia teme ficar só e também se cala.",
+            "label": "Com menos gente defendendo a ideia em público, quem a apoia teme ficar só e se cala.",
             "expected": "espiral",
             "cartao": "cp-1-c44",
             "why": "O silêncio de uns reforça o receio de isolamento dos outros."
@@ -1974,7 +1974,7 @@
           },
           {
             "id": "lumeria",
-            "label": "Lumeria: vota-se a cada quatro anos, mas jornais fechados e comícios proibidos viciam o resultado.",
+            "label": "Lumeria: vota-se a cada quatro anos, mas jornais fechados e comícios proibidos viciam tudo.",
             "expected": "autel",
             "cartao": "cp-e02-c150",
             "why": "Há eleições, porém as restrições a liberdades comprometem sua legitimidade."
@@ -1988,14 +1988,14 @@
           },
           {
             "id": "brumal",
-            "label": "Brumal: a oposição concorre, porém a censura e o veto a associações tiram o crédito da apuração.",
+            "label": "Brumal: a oposição concorre, mas a censura e o veto a associações desacreditam a apuração.",
             "expected": "autel",
             "cartao": "cp-e02-c150",
             "why": "A eleição existe, mas sem legitimidade, por causa das restrições a liberdades."
           },
           {
             "id": "vessel",
-            "label": "Vessel: ninguém contesta a lisura da votação; o defeito está na fraca proteção de garantias.",
+            "label": "Vessel: ninguém contesta a lisura da votação; o defeito é a fraca proteção de garantias.",
             "expected": "demel",
             "cartao": "cp-e02-c151",
             "why": "Pleito legítimo com problemas significativos de direitos."
