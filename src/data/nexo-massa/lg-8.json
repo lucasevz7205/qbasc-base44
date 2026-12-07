@@ -1,0 +1,1139 @@
+{
+  "topicId": "lg-8",
+  "subjectId": "lg",
+  "rotulo": "LG 8",
+  "kitTitulo": "LG 8 · Língua e gramática",
+  "etiqueta": "LG 8 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (concepção de linguagem ou de gramática; tipo de gramática; NGB ou gramática padrão; régua do juízo; palavra própria ou imprópria)",
+    "falas de professores, ementas de curso, dúvidas de revisão e trechos de minuta e de ofício postos na folha"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Concepções de linguagem",
+      "objetivo": "Decidir, diante de uma afirmação sobre a língua, qual das três concepções de linguagem de Travaglia ela pressupõe.",
+      "exemplo": {
+        "caso": "Quadro das concepções de linguagem da apostila (Etapa 27, 8.1): Travaglia distingue três modos de responder à pergunta «para que serve a língua?».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "pensamento",
+              "label": "Expressão do pensamento",
+              "curto": "Pensamento",
+              "desc": "A linguagem exterioriza o que se pensa; é a concepção que as fontes associam à gramática normativa."
+            },
+            {
+              "value": "codigo",
+              "label": "Instrumento de comunicação",
+              "curto": "Código",
+              "desc": "A língua é código que leva mensagens de um emissor a um receptor; visão formalista, voltada ao funcionamento interno."
+            },
+            {
+              "value": "interacao",
+              "label": "Forma (ou processo) de interação",
+              "curto": "Interação",
+              "desc": "A linguagem é ação entre sujeitos, lugar de produção de sentidos; base das propostas atuais de ensino."
+            }
+          ],
+          "itens": [
+            {
+              "id": "exterioriza",
+              "label": "«Quem não se expressa bem não pensa bem»: a linguagem exterioriza o que vai na mente.",
+              "expected": "pensamento",
+              "cartao": "lg-8-c04",
+              "why": "Nesta concepção a linguagem apenas exterioriza o pensamento; por isso expressar-se mal seria pensar mal."
+            },
+            {
+              "id": "emissor",
+              "label": "A língua transmite mensagens de um emissor a um receptor.",
+              "expected": "codigo",
+              "cartao": "lg-8-c05",
+              "why": "Tratar a língua como código entre emissor e receptor é a marca da concepção de instrumento de comunicação."
+            },
+            {
+              "id": "sujeitos",
+              "label": "A linguagem é ação entre sujeitos, lugar de produção de sentidos.",
+              "expected": "interacao",
+              "cartao": "lg-8-c03",
+              "why": "Ação entre sujeitos e produção de sentidos definem a linguagem como interação."
+            },
+            {
+              "id": "normativa",
+              "label": "É a concepção que as fontes associam diretamente à gramática normativa.",
+              "expected": "pensamento",
+              "cartao": "lg-8-c02",
+              "why": "A associação com a normativa (e com o ensino prescritivo) está nas fontes para a expressão do pensamento."
+            },
+            {
+              "id": "pcn",
+              "label": "Souza (2015) a liga aos PCN; nela se baseiam as propostas atuais de ensino.",
+              "expected": "interacao",
+              "cartao": [
+                "lg-8-c06",
+                "lg-8-c03"
+              ],
+              "why": "A ligação com os PCN e com as propostas atuais de ensino é da concepção interacional."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte, em cada uma: para que serve a língua aqui?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "Travaglia distingue três concepções; cada uma puxa uma visão de gramática e de ensino."
+          },
+          {
+            "titulo": "Exteriorizar",
+            "acao": "Etiquete as duas linhas em que a língua só põe para fora o que se pensa.",
+            "resposta": {
+              "exterioriza": "pensamento",
+              "normativa": "pensamento"
+            },
+            "efeito": "A etiqueta «Pensamento» aparece na 1ª e na 4ª linha.",
+            "porque": "É a concepção de «quem não se expressa bem não pensa bem», que as fontes associam à gramática normativa."
+          },
+          {
+            "titulo": "Transmitir",
+            "acao": "Etiquete a linha do emissor e do receptor.",
+            "resposta": {
+              "exterioriza": "pensamento",
+              "normativa": "pensamento",
+              "emissor": "codigo"
+            },
+            "efeito": "A etiqueta «Código» aparece na 2ª linha.",
+            "porque": "Mensagem que vai de um polo a outro supõe a língua como código."
+          },
+          {
+            "titulo": "Agir",
+            "acao": "Etiquete as linhas da ação entre sujeitos e dos PCN.",
+            "resposta": {
+              "exterioriza": "pensamento",
+              "normativa": "pensamento",
+              "emissor": "codigo",
+              "sujeitos": "interacao",
+              "pcn": "interacao"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Lugar de interação e de produção de sentidos: é a base das propostas atuais, que Souza (2015) liga aos PCN."
+          }
+        ],
+        "resumo": "São três concepções: a linguagem exterioriza o pensamento, transmite mensagens como código ou é interação entre sujeitos. Só a primeira tem, nas fontes, associação direta com a gramática normativa."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis falas de professores na reunião pedagógica de uma escola fictícia. Em cada uma, descubra a concepção de linguagem que o professor pressupõe. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "pensamento",
+            "label": "Expressão do pensamento",
+            "curto": "Pensamento",
+            "desc": "A linguagem exterioriza o que se pensa; é a concepção que as fontes associam à gramática normativa."
+          },
+          {
+            "value": "codigo",
+            "label": "Instrumento de comunicação",
+            "curto": "Código",
+            "desc": "A língua é código que leva mensagens de um emissor a um receptor; visão formalista, voltada ao funcionamento interno."
+          },
+          {
+            "value": "interacao",
+            "label": "Forma (ou processo) de interação",
+            "curto": "Interação",
+            "desc": "A linguagem é ação entre sujeitos, lugar de produção de sentidos; base das propostas atuais de ensino."
+          }
+        ],
+        "instrucao": "Toque numa fala e depois na etiqueta da concepção que ela pressupõe.",
+        "itens": [
+          {
+            "id": "confuso",
+            "label": "«Quem escreve confuso raciocina confuso: a redação só põe para fora o que vai na cabeça.»",
+            "expected": "pensamento",
+            "cartao": "lg-8-c04",
+            "why": "Para o professor, a língua apenas exterioriza o que já está na mente; escrever mal seria pensar mal."
+          },
+          {
+            "id": "cifrar",
+            "label": "«Ensinar a língua é ensinar a cifrar e decifrar mensagens que vão do emissor ao receptor.»",
+            "expected": "codigo",
+            "cartao": "lg-8-c05",
+            "why": "Cifrar e decifrar mensagens entre emissor e receptor é tratar a língua como código."
+          },
+          {
+            "id": "conversa",
+            "label": "«Ler é agir com o outro: o sentido nasce do encontro entre quem escreve e quem lê.»",
+            "expected": "interacao",
+            "cartao": "lg-8-c03",
+            "why": "O sentido produzido entre sujeitos, numa ação conjunta, é a concepção em que se baseiam as propostas atuais."
+          },
+          {
+            "id": "manual",
+            "label": "«Primeiro o manual do bom uso: quem domina as regras ordena melhor as ideias.»",
+            "expected": "pensamento",
+            "cartao": "lg-8-c02",
+            "why": "Regras de bom uso a serviço da ordem das ideias: é a concepção que as fontes associam à gramática normativa."
+          },
+          {
+            "id": "plano",
+            "label": "«Meu plano parte dos PCN: a aula começa pelo uso da língua entre sujeitos reais.»",
+            "expected": "interacao",
+            "cartao": [
+              "lg-8-c06",
+              "lg-8-c03"
+            ],
+            "why": "Os PCN são o documento a que Souza (2015) liga a concepção de linguagem como ação entre sujeitos."
+          },
+          {
+            "id": "polos",
+            "label": "«Estudo o funcionamento interno do sistema: a mensagem sai de um polo e chega ao outro.»",
+            "expected": "codigo",
+            "cartao": "lg-8-c05",
+            "why": "Visão formalista, centrada no funcionamento interno e na transmissão da mensagem: instrumento de comunicação."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Concepções de gramática",
+      "objetivo": "Decidir o que se entende por «regra» em cada caso: o que se deve seguir, o que de fato se usa ou o que o falante já sabe.",
+      "exemplo": {
+        "caso": "Três concepções de gramática da apostila (Etapa 27, 8.1), com que trabalham Possenti, Travaglia e Franchi. Para Possenti, as três cabem na definição «conjunto de regras»; muda o sentido de regra.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "normativa",
+              "label": "Gramática normativa",
+              "curto": "Normativa",
+              "desc": "Regras que devem ser seguidas; o que foge a elas é erro."
+            },
+            {
+              "value": "descritiva",
+              "label": "Gramática descritiva",
+              "curto": "Descritiva",
+              "desc": "Regras de fato utilizadas, que o estudioso encontra nos dados; não há erro, há diferença."
+            },
+            {
+              "value": "internalizada",
+              "label": "Gramática internalizada",
+              "curto": "Internalizada",
+              "desc": "Regras que o falante já sabe e usa ao falar; saber que não depende de escolarização."
+            }
+          ],
+          "itens": [
+            {
+              "id": "devem",
+              "label": "«Conjunto de regras que devem ser seguidas»; o que foge a elas é erro.",
+              "expected": "normativa",
+              "cartao": "lg-8-c11",
+              "why": "A regra aqui é dever: é a definição de Possenti para a gramática normativa."
+            },
+            {
+              "id": "dados",
+              "label": "«As regras de fato utilizadas pelos falantes», que o estudioso encontra nos dados.",
+              "expected": "descritiva",
+              "cartao": [
+                "lg-8-c12",
+                "lg-8-c10"
+              ],
+              "why": "Responde a «como as pessoas de fato falam e escrevem?»; quem encontra as regras é o estudioso, nos dados."
+            },
+            {
+              "id": "saber",
+              "label": "«Um saber que não se aprende na escola», de que o falante lança mão ao falar.",
+              "expected": "internalizada",
+              "cartao": "lg-8-c13",
+              "why": "É o conjunto de regras que o falante domina; não depende de escolarização."
+            },
+            {
+              "id": "diferenca",
+              "label": "Onde outra concepção aponta erro, esta vê diferença.",
+              "expected": "descritiva",
+              "cartao": "lg-8-c07",
+              "why": "Na descritiva não há certo e errado: o que a normativa chama de erro recebe o rótulo de diferença."
+            },
+            {
+              "id": "franchi",
+              "label": "Franchi a liga à gramática filosófica de Port-Royal e a Soares Barbosa.",
+              "expected": "normativa",
+              "cartao": "lg-8-c09",
+              "why": "A tradição de Port-Royal e de Soares Barbosa é a que Franchi associa à gramática normativa."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: que tipo de regra está em jogo?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "Possenti propõe «conjunto de regras» como definição comum; a diferença está no que é regra: deve, faz ou sabe."
+          },
+          {
+            "titulo": "Deve",
+            "acao": "Etiquete as linhas da regra como obrigação e da tradição de Port-Royal.",
+            "resposta": {
+              "devem": "normativa",
+              "franchi": "normativa"
+            },
+            "efeito": "A etiqueta «Normativa» aparece na 1ª e na 5ª linha.",
+            "porque": "Regra que deve ser seguida, com erro para o que foge dela: gramática normativa, que Franchi liga a Port-Royal e a Soares Barbosa."
+          },
+          {
+            "titulo": "Faz",
+            "acao": "Etiquete as linhas das regras achadas nos dados e da diferença.",
+            "resposta": {
+              "devem": "normativa",
+              "franchi": "normativa",
+              "dados": "descritiva",
+              "diferenca": "descritiva"
+            },
+            "efeito": "A etiqueta «Descritiva» aparece na 2ª e na 4ª linha.",
+            "porque": "O estudioso explicita as regras de fato utilizadas e não fala em erro, mas em diferença."
+          },
+          {
+            "titulo": "Sabe",
+            "acao": "Etiquete a linha do saber que não vem da escola.",
+            "resposta": {
+              "devem": "normativa",
+              "franchi": "normativa",
+              "dados": "descritiva",
+              "diferenca": "descritiva",
+              "saber": "internalizada"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "A gramática internalizada é o que o falante já sabe e usa; não depende de escolarização."
+          }
+        ],
+        "resumo": "Normativa: regras que se devem seguir. Descritiva: regras de fato usadas, achadas nos dados, sem erro, só diferença. Internalizada: regras que o falante já sabe, sem depender de escolarização."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis cenas na cidade fictícia de Vila Aurora. Em cada uma, identifique a concepção de gramática que está em ação. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "normativa",
+            "label": "Gramática normativa",
+            "curto": "Normativa",
+            "desc": "Regras que devem ser seguidas; o que foge a elas é erro."
+          },
+          {
+            "value": "descritiva",
+            "label": "Gramática descritiva",
+            "curto": "Descritiva",
+            "desc": "Regras de fato utilizadas, que o estudioso encontra nos dados; não há erro, há diferença."
+          },
+          {
+            "value": "internalizada",
+            "label": "Gramática internalizada",
+            "curto": "Internalizada",
+            "desc": "Regras que o falante já sabe e usa ao falar; saber que não depende de escolarização."
+          }
+        ],
+        "instrucao": "Toque numa cena e depois na etiqueta da concepção de gramática.",
+        "itens": [
+          {
+            "id": "revisora",
+            "label": "A revisora risca «a gente fomos» no relatório e anota: «proibido; use a forma que o manual manda».",
+            "expected": "normativa",
+            "cartao": "lg-8-c11",
+            "why": "A revisora aplica regras que devem ser seguidas e trata como erro o que foge a elas."
+          },
+          {
+            "id": "feirantes",
+            "label": "A pesquisadora grava feirantes e anota em que contextos eles dizem «os menino chegou».",
+            "expected": "descritiva",
+            "cartao": [
+              "lg-8-c12",
+              "lg-8-c10"
+            ],
+            "why": "Ela busca nos dados as regras de fato utilizadas: quer saber como as pessoas de fato falam."
+          },
+          {
+            "id": "anselmo",
+            "label": "Seu Anselmo nunca foi à escola e jamais diz «menino o chegou»: põe sempre o artigo antes do nome.",
+            "expected": "internalizada",
+            "cartao": "lg-8-c13",
+            "why": "Ele domina a regra sem nunca tê-la estudado: é o saber que não depende de escolarização."
+          },
+          {
+            "id": "conclusao",
+            "label": "O relatório da pesquisa conclui: «não é falha; é outro modo de marcar o plural».",
+            "expected": "descritiva",
+            "cartao": "lg-8-c07",
+            "why": "Trocar o rótulo de erro pelo de diferença é a atitude de quem descreve as regras encontradas."
+          },
+          {
+            "id": "fazi",
+            "label": "Aos quatro anos, Bia diz «eu fazi»: aplica por conta própria a regra dos verbos regulares.",
+            "expected": "internalizada",
+            "cartao": "lg-8-c13",
+            "why": "A criança usa uma regra que já possui, antes de qualquer ensino formal; a regra é dela, ainda que outra concepção a condene."
+          },
+          {
+            "id": "lista",
+            "label": "O professor distribui a lista do que «se deve» e do que «não se deve» dizer em público.",
+            "expected": "normativa",
+            "cartao": "lg-8-c11",
+            "why": "Lista de deveres de uso é gramática como conjunto de regras a seguir."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Tipos de gramática e de ensino",
+      "objetivo": "Decidir, pelo objeto de estudo e pelo modo de entender a regra, de que tipo de gramática se trata.",
+      "exemplo": {
+        "caso": "Tipos de gramática da apostila (Etapa 27, 8.2). Além deles, o ramo traz os três tipos de ensino que Travaglia retoma de Halliday, McIntosh e Strevens: o prescritivo troca, o descritivo mostra, o produtivo amplia.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "historica",
+              "label": "Gramática histórica",
+              "curto": "Histórica",
+              "desc": "Estuda a evolução da língua no tempo (diacronia)."
+            },
+            {
+              "value": "contrastiva",
+              "label": "Gramática contrastiva",
+              "curto": "Contrastiva",
+              "desc": "Analisa duas línguas ao mesmo tempo; não se confunde com a comparada, que busca a origem comum de línguas aparentadas."
+            },
+            {
+              "value": "gerativa",
+              "label": "Gramática gerativa",
+              "curto": "Gerativa",
+              "desc": "Chomsky: competência (saber mental e inato) e desempenho (uso efetivo); gramaticalidade e aceitabilidade."
+            },
+            {
+              "value": "funcional",
+              "label": "Gramática funcional",
+              "curto": "Funcional",
+              "desc": "A língua é fenômeno primariamente social; as regras são tendências ligadas a objetivos comunicativos."
+            }
+          ],
+          "itens": [
+            {
+              "id": "tempo",
+              "label": "Analisa a evolução da língua no tempo, ao passo que a descritiva olha um estado da língua.",
+              "expected": "historica",
+              "cartao": "lg-8-c22",
+              "why": "Evolução no tempo é diacronia: é o objeto da gramática histórica; a descritiva fica na sincronia."
+            },
+            {
+              "id": "duas",
+              "label": "Analisa duas línguas ao mesmo tempo.",
+              "expected": "contrastiva",
+              "cartao": "lg-8-c18",
+              "why": "Pôr duas línguas em análise simultânea define a contrastiva."
+            },
+            {
+              "id": "inato",
+              "label": "Competência é o conhecimento mental e inato que o falante-ouvinte tem da língua.",
+              "expected": "gerativa",
+              "cartao": "lg-8-c23",
+              "why": "Competência, em oposição a desempenho, é conceito de Chomsky."
+            },
+            {
+              "id": "tendencias",
+              "label": "As regras são «tendências relativizadas em razão de objetivos comunicativos».",
+              "expected": "funcional",
+              "cartao": "lg-8-c16",
+              "why": "Regra como tendência, e não como regra absoluta, é a posição do funcionalismo."
+            },
+            {
+              "id": "aceit",
+              "label": "Gramaticalidade pertence à competência; aceitabilidade, ao desempenho.",
+              "expected": "gerativa",
+              "cartao": "lg-8-c17",
+              "why": "O par gramaticalidade e aceitabilidade acompanha, na teoria gerativa, o par competência e desempenho."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: o que cada gramática estuda e como trata a regra?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "Tipos de gramática são produtos diferentes; listas fechadas variam conforme o autor."
+          },
+          {
+            "titulo": "Tempo e línguas",
+            "acao": "Etiquete a linha da evolução no tempo e a linha das duas línguas.",
+            "resposta": {
+              "tempo": "historica",
+              "duas": "contrastiva"
+            },
+            "efeito": "Aparecem «Histórica» na 1ª linha e «Contrastiva» na 2ª.",
+            "porque": "A histórica segue a língua no tempo; a contrastiva analisa duas línguas ao mesmo tempo."
+          },
+          {
+            "titulo": "Mente",
+            "acao": "Etiquete as duas linhas que falam de competência.",
+            "resposta": {
+              "tempo": "historica",
+              "duas": "contrastiva",
+              "inato": "gerativa",
+              "aceit": "gerativa"
+            },
+            "efeito": "A etiqueta «Gerativa» aparece na 3ª e na 5ª linha.",
+            "porque": "Competência e desempenho, gramaticalidade e aceitabilidade são pares de Chomsky."
+          },
+          {
+            "titulo": "Uso social",
+            "acao": "Etiquete a linha em que a regra vira tendência.",
+            "resposta": {
+              "tempo": "historica",
+              "duas": "contrastiva",
+              "inato": "gerativa",
+              "aceit": "gerativa",
+              "tendencias": "funcional"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Para o funcionalismo a língua é fenômeno social e as regras se relativizam pelos objetivos comunicativos."
+          }
+        ],
+        "resumo": "Histórica: a língua no tempo. Contrastiva: duas línguas ao mesmo tempo. Gerativa: competência e desempenho. Funcional: língua como fenômeno social, regras como tendências."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis ementas de cursos de um instituto de Letras fictício. Pela ementa, diga de que tipo de gramática o curso trata. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "historica",
+            "label": "Gramática histórica",
+            "curto": "Histórica",
+            "desc": "Estuda a evolução da língua no tempo (diacronia)."
+          },
+          {
+            "value": "contrastiva",
+            "label": "Gramática contrastiva",
+            "curto": "Contrastiva",
+            "desc": "Analisa duas línguas ao mesmo tempo; não se confunde com a comparada, que busca a origem comum de línguas aparentadas."
+          },
+          {
+            "value": "gerativa",
+            "label": "Gramática gerativa",
+            "curto": "Gerativa",
+            "desc": "Chomsky: competência (saber mental e inato) e desempenho (uso efetivo); gramaticalidade e aceitabilidade."
+          },
+          {
+            "value": "funcional",
+            "label": "Gramática funcional",
+            "curto": "Funcional",
+            "desc": "A língua é fenômeno primariamente social; as regras são tendências ligadas a objetivos comunicativos."
+          }
+        ],
+        "instrucao": "Toque numa ementa e depois na etiqueta do tipo de gramática.",
+        "itens": [
+          {
+            "id": "latim",
+            "label": "Curso 1: do latim vulgar ao português de hoje, como as formas mudaram de século em século.",
+            "expected": "historica",
+            "cartao": "lg-8-c22",
+            "why": "O curso acompanha a evolução da língua no tempo: é estudo diacrônico."
+          },
+          {
+            "id": "japones",
+            "label": "Curso 2: português e japonês lado a lado, estrutura por estrutura, para quem ensina os dois.",
+            "expected": "contrastiva",
+            "cartao": "lg-8-c18",
+            "why": "Duas línguas são analisadas ao mesmo tempo, sem busca de origem comum."
+          },
+          {
+            "id": "dotacao",
+            "label": "Curso 3: o que o falante-ouvinte já sabe da língua, por dotação inata, antes de usá-la.",
+            "expected": "gerativa",
+            "cartao": "lg-8-c23",
+            "why": "Saber mental e inato do falante-ouvinte é a competência de Chomsky."
+          },
+          {
+            "id": "ordem",
+            "label": "Curso 4: a ordem das palavras varia com o que se quer comunicar; regra, aqui, é tendência.",
+            "expected": "funcional",
+            "cartao": "lg-8-c16",
+            "why": "Regras relativizadas pelos objetivos comunicativos são a marca do funcionalismo."
+          },
+          {
+            "id": "naturais",
+            "label": "Curso 5: frases bem formadas que, no uso efetivo, soam pouco naturais e custam a ser entendidas.",
+            "expected": "gerativa",
+            "cartao": "lg-8-c17",
+            "why": "É a distinção entre gramaticalidade (competência) e aceitabilidade (desempenho): a frase pode ser gramatical e pouco aceitável."
+          },
+          {
+            "id": "sociedade",
+            "label": "Curso 6: a língua vista, antes de tudo, como fato da vida em sociedade.",
+            "expected": "funcional",
+            "cartao": "lg-8-c24",
+            "why": "Tomar a língua como fenômeno primariamente social é o ponto de partida do funcionalismo."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Gramática, norma e texto oficial",
+      "objetivo": "Separar o que é questão de nome, resolvida pela NGB, do que é questão de uso no texto oficial, regida pela gramática padrão.",
+      "exemplo": {
+        "caso": "Seção 8.3 da apostila (Etapa 27): a NGB e a gramática padrão do MRPR, «fixada a partir das gramáticas normativas». A pegadinha é tratar a NGB como fonte de regras de uso.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "ngb",
+              "label": "Nomenclatura Gramatical Brasileira",
+              "curto": "NGB",
+              "desc": "Fixa nomes: terminologia do ensino, recomendada pela Portaria nº 36/1959. Não dita regra de uso."
+            },
+            {
+              "value": "padrao",
+              "label": "Gramática padrão (MRPR)",
+              "curto": "Gram. padrão",
+              "desc": "Regras de uso que o texto oficial segue, fixadas a partir das gramáticas normativas; o MRPR ressalva os seus limites."
+            }
+          ],
+          "itens": [
+            {
+              "id": "portaria",
+              "label": "Aprovada pela Portaria Ministerial nº 36, de 28 de janeiro de 1959.",
+              "expected": "ngb",
+              "cartao": "lg-8-c27",
+              "why": "A Portaria nº 36/1959 é o ato que aprovou a NGB."
+            },
+            {
+              "id": "nomes",
+              "label": "Uniformizou a terminologia do ensino: fixa nomes, não regras de uso.",
+              "expected": "ngb",
+              "cartao": "lg-8-c25",
+              "why": "A NGB é nomenclatura: trata de como chamar os fatos da língua, não de como usar a língua."
+            },
+            {
+              "id": "segue",
+              "label": "É a gramática que o texto oficial segue, segundo o MRPR.",
+              "expected": "padrao",
+              "cartao": "lg-8-c26",
+              "why": "O MRPR (item 7) diz que o texto oficial segue a gramática padrão."
+            },
+            {
+              "id": "recomenda",
+              "label": "É recomendada, não imposta: o ato fala em «Recomendar a adoção».",
+              "expected": "ngb",
+              "cartao": [
+                "lg-8-c27",
+                "lg-8-c25"
+              ],
+              "why": "A portaria da NGB recomenda a adoção da terminologia; não a impõe."
+            },
+            {
+              "id": "necessaria",
+              "label": "Conhecer as suas regras é condição necessária, não suficiente, para a boa redação.",
+              "expected": "padrao",
+              "cartao": "lg-8-c28",
+              "why": "É a ressalva do próprio MRPR: nenhuma gramática esgota a língua, e saber as regras não basta para redigir bem."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: isto fala de nomes ou de regras de uso?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "A NGB fixa nomenclatura; o uso no texto oficial segue a gramática padrão."
+          },
+          {
+            "titulo": "Nomes",
+            "acao": "Etiquete as linhas da portaria, da terminologia e da recomendação.",
+            "resposta": {
+              "portaria": "ngb",
+              "nomes": "ngb",
+              "recomenda": "ngb"
+            },
+            "efeito": "A etiqueta «NGB» aparece na 1ª, na 2ª e na 4ª linha.",
+            "porque": "Portaria nº 36/1959, terminologia uniformizada e adoção recomendada, não imposta: tudo isso é NGB."
+          },
+          {
+            "titulo": "Uso",
+            "acao": "Etiquete a linha da gramática que o texto oficial segue.",
+            "resposta": {
+              "portaria": "ngb",
+              "nomes": "ngb",
+              "recomenda": "ngb",
+              "segue": "padrao"
+            },
+            "efeito": "A etiqueta «Gram. padrão» aparece na 3ª linha.",
+            "porque": "Segundo o MRPR, o texto oficial segue a gramática padrão."
+          },
+          {
+            "titulo": "Limite",
+            "acao": "Etiquete a linha da condição necessária, não suficiente.",
+            "resposta": {
+              "portaria": "ngb",
+              "nomes": "ngb",
+              "recomenda": "ngb",
+              "segue": "padrao",
+              "necessaria": "padrao"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "A ressalva é do MRPR sobre as regras gramaticais: são necessárias, mas não bastam para a boa redação."
+          }
+        ],
+        "resumo": "A NGB (Portaria nº 36/1959) fixa nomes e é recomendada, não imposta. O texto oficial segue a gramática padrão, e o MRPR avisa: conhecer as regras é condição necessária, não suficiente."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis dúvidas que chegaram ao setor de revisão de uma secretaria fictícia. Decida, em cada uma, se a resposta está na nomenclatura ou nas regras de uso que o texto oficial segue. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "ngb",
+            "label": "Nomenclatura Gramatical Brasileira",
+            "curto": "NGB",
+            "desc": "Fixa nomes: terminologia do ensino, recomendada pela Portaria nº 36/1959. Não dita regra de uso."
+          },
+          {
+            "value": "padrao",
+            "label": "Gramática padrão (MRPR)",
+            "curto": "Gram. padrão",
+            "desc": "Regras de uso que o texto oficial segue, fixadas a partir das gramáticas normativas; o MRPR ressalva os seus limites."
+          }
+        ],
+        "instrucao": "Envie cada dúvida à fonte que a resolve.",
+        "itens": [
+          {
+            "id": "muito",
+            "label": "Rui pergunta que nome a terminologia escolar uniforme dá à classe da palavra «muito».",
+            "expected": "ngb",
+            "cartao": "lg-8-c25",
+            "why": "A dúvida é de nome: quem uniformiza a terminologia do ensino é a nomenclatura, não uma regra de uso."
+          },
+          {
+            "id": "obliquo",
+            "label": "Ana quer saber se pode abrir o memorando com pronome oblíquo átono.",
+            "expected": "padrao",
+            "cartao": "lg-8-c26",
+            "why": "A dúvida é de uso em texto oficial, e o texto oficial segue as regras fixadas a partir das gramáticas normativas."
+          },
+          {
+            "id": "rotulo",
+            "label": "A apostila do curso hesita entre dois rótulos para a mesma função sintática; Lia quer o oficial.",
+            "expected": "ngb",
+            "cartao": "lg-8-c25",
+            "why": "Escolher o rótulo de uma função é questão de terminologia."
+          },
+          {
+            "id": "trinta",
+            "label": "A banca cita um ato de 1959, de número 36, que «recomenda a adoção». Leo quer saber de que trata.",
+            "expected": "ngb",
+            "cartao": "lg-8-c27",
+            "why": "O ato de 1959 é a portaria ministerial que aprovou a nomenclatura e recomendou a sua adoção."
+          },
+          {
+            "id": "concord",
+            "label": "Iva pergunta qual concordância verbal deve usar no ofício ao ministro.",
+            "expected": "padrao",
+            "cartao": "lg-8-c26",
+            "why": "Concordância em ofício é regra de uso; no texto oficial vale a gramática que o MRPR manda seguir."
+          },
+          {
+            "id": "confuso",
+            "label": "O parecer cumpre todas as regras e, ainda assim, saiu confuso. Onde se lê que regra não basta?",
+            "expected": "padrao",
+            "cartao": "lg-8-c28",
+            "why": "É o MRPR que, ao tratar da gramática do texto oficial, ressalva: conhecer as regras é necessário, não suficiente."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Correção e incorreção",
+      "objetivo": "Decidir que régua está julgando a forma: a norma-padrão, o sistema da língua ou a situação.",
+      "exemplo": {
+        "caso": "As três réguas da apostila (Etapa 28, 8.4): correto, gramatical e adequado são juízos diferentes, que se cruzam. Uma forma pode ser gramatical e incorreta, ou correta e inadequada.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "norma",
+              "label": "Norma-padrão: correto ou incorreto",
+              "curto": "Norma-padrão",
+              "desc": "Mede o desvio em relação à norma-padrão; na escrita formal cobrada no edital, o desvio conta como erro."
+            },
+            {
+              "value": "sistema",
+              "label": "Sistema da língua: gramatical ou agramatical",
+              "curto": "Sistema",
+              "desc": "Pergunta se algum falante nativo produziria a forma; o que ninguém produziria é agramatical."
+            },
+            {
+              "value": "situacao",
+              "label": "Situação: adequado ou inadequado",
+              "curto": "Situação",
+              "desc": "Pergunta se a forma combina com o gênero e o interlocutor."
+            }
+          ],
+          "itens": [
+            {
+              "id": "nativo",
+              "label": "«Algum falante nativo produziria isso?»",
+              "expected": "sistema",
+              "cartao": "lg-8-c30",
+              "why": "A pergunta sobre o que um falante nativo produz mede a gramaticalidade, juízo do sistema da língua."
+            },
+            {
+              "id": "genero",
+              "label": "«A forma combina com o gênero e o interlocutor?»",
+              "expected": "situacao",
+              "cartao": "lg-8-c31",
+              "why": "Combinar com gênero e interlocutor é juízo de adequação."
+            },
+            {
+              "id": "edital",
+              "label": "Na escrita formal cobrada no edital, o desvio conta como erro.",
+              "expected": "norma",
+              "cartao": "lg-8-c32",
+              "why": "Correto e incorreto medem-se pela norma-padrão; na discursiva, o desvio é descontado como erro."
+            },
+            {
+              "id": "agram",
+              "label": "Construção que nenhum falante nativo produziria.",
+              "expected": "sistema",
+              "cartao": "lg-8-c37",
+              "why": "É o agramatical. O não padrão é outra coisa: ocorre no uso e tem regras."
+            },
+            {
+              "id": "hiper",
+              "label": "«Precisam-se de técnicos», quando o MRPR registra «Precisa-se de».",
+              "expected": "norma",
+              "cartao": [
+                "lg-8-c33",
+                "lg-8-c38"
+              ],
+              "why": "É hipercorreção: quem busca a forma prestigiada aplica a regra onde ela não cabe e se afasta do padrão."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: contra o que a forma está sendo medida?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "A apostila distingue três réguas; confundir uma com outra é a pegadinha do assunto."
+          },
+          {
+            "titulo": "Sistema",
+            "acao": "Etiquete as duas linhas que falam do que um falante nativo produziria.",
+            "resposta": {
+              "nativo": "sistema",
+              "agram": "sistema"
+            },
+            "efeito": "A etiqueta «Sistema» aparece na 1ª e na 4ª linha.",
+            "porque": "Gramatical ou agramatical é juízo do sistema; agramatical é o que nenhum falante produziria."
+          },
+          {
+            "titulo": "Situação",
+            "acao": "Etiquete a linha do gênero e do interlocutor.",
+            "resposta": {
+              "nativo": "sistema",
+              "agram": "sistema",
+              "genero": "situacao"
+            },
+            "efeito": "A etiqueta «Situação» aparece na 2ª linha.",
+            "porque": "Para Bortoni-Ricardo, na fala o par adequado e inadequado substitui certo e errado."
+          },
+          {
+            "titulo": "Norma",
+            "acao": "Etiquete a linha do edital e a linha de «precisam-se de».",
+            "resposta": {
+              "nativo": "sistema",
+              "agram": "sistema",
+              "genero": "situacao",
+              "edital": "norma",
+              "hiper": "norma"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Na escrita formal o desvio da norma-padrão é erro, inclusive o de quem erra por querer acertar."
+          }
+        ],
+        "resumo": "Três réguas: norma-padrão (correto ou incorreto), sistema (gramatical ou agramatical) e situação (adequado ou inadequado). Na escrita formal do edital, desvio da norma-padrão conta como erro."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis juízos anotados por uma equipe de revisão e por uma linguista da cidade fictícia de Serra Alva. Diga com que régua cada juízo foi feito. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "norma",
+            "label": "Norma-padrão: correto ou incorreto",
+            "curto": "Norma-padrão",
+            "desc": "Mede o desvio em relação à norma-padrão; na escrita formal cobrada no edital, o desvio conta como erro."
+          },
+          {
+            "value": "sistema",
+            "label": "Sistema da língua: gramatical ou agramatical",
+            "curto": "Sistema",
+            "desc": "Pergunta se algum falante nativo produziria a forma; o que ninguém produziria é agramatical."
+          },
+          {
+            "value": "situacao",
+            "label": "Situação: adequado ou inadequado",
+            "curto": "Situação",
+            "desc": "Pergunta se a forma combina com o gênero e o interlocutor."
+          }
+        ],
+        "instrucao": "Toque num juízo e depois na etiqueta da régua usada.",
+        "itens": [
+          {
+            "id": "livro",
+            "label": "«Livro o chegou ontem» foi recusada: nenhum morador de Serra Alva montaria a frase assim.",
+            "expected": "sistema",
+            "cartao": [
+              "lg-8-c30",
+              "lg-8-c37"
+            ],
+            "why": "O critério é o que um falante nativo produziria: a frase é agramatical."
+          },
+          {
+            "id": "galera",
+            "label": "«E aí, galera?» abre o ofício ao ministro: a forma existe, mas destoa do gênero e do leitor.",
+            "expected": "situacao",
+            "cartao": "lg-8-c31",
+            "why": "Nada se diz de erro de regra; o problema é a forma não combinar com o gênero e o interlocutor."
+          },
+          {
+            "id": "houveram",
+            "label": "«Houveram reuniões» foi descontada na prova discursiva, embora muita gente fale assim.",
+            "expected": "norma",
+            "cartao": "lg-8-c32",
+            "why": "A forma ocorre no uso, mas na escrita formal cobrada no edital o desvio do padrão conta como erro."
+          },
+          {
+            "id": "senhoria",
+            "label": "No bar, entre amigos, Ivo diz «queira Vossa Senhoria sentar-se»: impecável, mas fora de lugar.",
+            "expected": "situacao",
+            "cartao": [
+              "lg-8-c31",
+              "lg-8-c36"
+            ],
+            "why": "A forma é correta; o juízo é de inadequação ao interlocutor, o par que Bortoni-Ricardo propõe para a fala."
+          },
+          {
+            "id": "tratam",
+            "label": "Querendo caprichar, Lia escreveu «tratam-se de casos graves» no parecer; a revisora descontou.",
+            "expected": "norma",
+            "cartao": [
+              "lg-8-c33",
+              "lg-8-c38"
+            ],
+            "why": "É hipercorreção, o erro de quem quer acertar: a regra foi aplicada onde não cabia, e a escrita formal desconta."
+          },
+          {
+            "id": "menino",
+            "label": "Sobre «os menino saiu», a linguista anota: falantes nativos produzem a construção, com regra.",
+            "expected": "sistema",
+            "cartao": [
+              "lg-8-c30",
+              "lg-8-c37"
+            ],
+            "why": "O juízo é de gramaticalidade: a forma não padrão ocorre no uso e tem regras; não é agramatical."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Propriedade e impropriedade",
+      "objetivo": "Decidir se a palavra escolhida diz exatamente o que se quer naquele contexto ou se foi empregada em contexto impróprio.",
+      "exemplo": {
+        "caso": "Pegadinhas e seção 8.5 da apostila (Etapa 28): parônimos, o «onde» do MRPR e a regra da LC nº 95/1998. Uma frase pode ser correta e imprópria; para o edital, propriedade vocabular é aspecto de natureza gramatical.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "propria",
+              "label": "Palavra própria",
+              "curto": "Própria",
+              "desc": "Diz exatamente o que se quer naquele contexto."
+            },
+            {
+              "value": "impropria",
+              "label": "Palavra imprópria",
+              "curto": "Imprópria",
+              "desc": "Palavra empregada em contexto que não é o dela: parônimo trocado, expressão que o MRPR manda evitar, sinônimo por estilo na lei."
+            }
+          ],
+          "itens": [
+            {
+              "id": "iminente",
+              "label": "«Perigo iminente», para dizer que o perigo está prestes a acontecer.",
+              "expected": "propria",
+              "cartao": "lg-8-c45",
+              "why": "Iminente significa «prestes a acontecer»; eminente é que significa «elevado»."
+            },
+            {
+              "id": "deferir",
+              "label": "«A Comissão deferiu a votação», para dizer que a votação foi adiada.",
+              "expected": "impropria",
+              "cartao": [
+                "lg-8-c45",
+                "lg-8-c44"
+              ],
+              "why": "Deferir é conceder; adiar é diferir. A palavra foi empregada em contexto impróprio."
+            },
+            {
+              "id": "lugar",
+              "label": "«A sala onde a Comissão se reúne.»",
+              "expected": "propria",
+              "cartao": "lg-8-c46",
+              "why": "O MRPR admite «onde» com ideia de lugar, e sala é lugar."
+            },
+            {
+              "id": "semlugar",
+              "label": "«O parecer onde se discute o tema.»",
+              "expected": "impropria",
+              "cartao": "lg-8-c46",
+              "why": "Sem ideia de lugar, o MRPR manda trocar «onde» por «em que» ou «no qual»."
+            },
+            {
+              "id": "sinonimo",
+              "label": "Na lei, trocar a palavra a cada repetição da mesma ideia, só por estilo.",
+              "expected": "impropria",
+              "cartao": "lg-8-c47",
+              "why": "A LC nº 95/1998 manda expressar a ideia repetida pelas mesmas palavras e evitar sinonímia meramente estilística."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: a palavra diz o que o redator quer dizer?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "Impropriedade é o «emprego de uma palavra num contexto impróprio» (Helênio Fonseca de Oliveira)."
+          },
+          {
+            "titulo": "Parônimos",
+            "acao": "Etiquete «iminente» e «deferiu» pelo sentido pretendido.",
+            "resposta": {
+              "iminente": "propria",
+              "deferir": "impropria"
+            },
+            "efeito": "Aparecem «Própria» na 1ª linha e «Imprópria» na 2ª.",
+            "porque": "Iminente é prestes a acontecer; deferir é conceder, e adiar é diferir."
+          },
+          {
+            "titulo": "Onde",
+            "acao": "Etiquete as duas linhas com «onde».",
+            "resposta": {
+              "iminente": "propria",
+              "deferir": "impropria",
+              "lugar": "propria",
+              "semlugar": "impropria"
+            },
+            "efeito": "Aparecem «Própria» na 3ª linha e «Imprópria» na 4ª.",
+            "porque": "O MRPR só admite «onde» com ideia de lugar; fora disso, «em que» ou «no qual»."
+          },
+          {
+            "titulo": "Lei",
+            "acao": "Etiquete a linha da troca de palavras na lei.",
+            "resposta": {
+              "iminente": "propria",
+              "deferir": "impropria",
+              "lugar": "propria",
+              "semlugar": "impropria",
+              "sinonimo": "impropria"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Na lei, a mesma ideia se expressa pelas mesmas palavras; variar por estilo pode gerar impropriedade."
+          }
+        ],
+        "resumo": "Própria é a palavra que diz o que se quer. Cuidado com parônimos, com «onde» sem ideia de lugar e, na lei, com a troca de palavras para a mesma ideia."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Sete trechos da minuta de um projeto de lei e de um ofício do município fictício de Porto Sereno, com o sentido que o redator pretendia. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "propria",
+            "label": "Palavra própria",
+            "curto": "Própria",
+            "desc": "Diz exatamente o que se quer naquele contexto."
+          },
+          {
+            "value": "impropria",
+            "label": "Palavra imprópria",
+            "curto": "Imprópria",
+            "desc": "Palavra empregada em contexto que não é o dela: parônimo trocado, expressão que o MRPR manda evitar, sinônimo por estilo na lei."
+          }
+        ],
+        "instrucao": "Envie cada trecho ao lado que descreve a escolha da palavra.",
+        "itens": [
+          {
+            "id": "eminente",
+            "label": "«O eminente relator apresentou o parecer», para dizer que o relator é pessoa de posição elevada.",
+            "expected": "propria",
+            "cartao": "lg-8-c45",
+            "why": "Eminente significa «elevado»; é a palavra que diz o que o redator quer."
+          },
+          {
+            "id": "infringida",
+            "label": "«A multa foi infringida ao motorista», para dizer que a pena lhe foi aplicada.",
+            "expected": "impropria",
+            "cartao": [
+              "lg-8-c45",
+              "lg-8-c44"
+            ],
+            "why": "Aplicar pena é infligir; infringir é violar. O parônimo foi trocado."
+          },
+          {
+            "id": "diferido",
+            "label": "«O prazo foi diferido para março», para dizer que o prazo foi adiado.",
+            "expected": "propria",
+            "cartao": "lg-8-c45",
+            "why": "Diferir é adiar; deferir é que significa conceder."
+          },
+          {
+            "id": "desaperc",
+            "label": "«O erro passou desapercebido», para dizer que ninguém notou o erro.",
+            "expected": "impropria",
+            "cartao": [
+              "lg-8-c45",
+              "lg-8-c44"
+            ],
+            "why": "O que não se notou passa despercebido; desapercebido é desprevenido."
+          },
+          {
+            "id": "hipotese",
+            "label": "«Na hipótese onde o prazo vencer, aplica-se a multa.»",
+            "expected": "impropria",
+            "cartao": "lg-8-c46",
+            "why": "Hipótese não é lugar: o MRPR pede «em que» ou «na qual»."
+          },
+          {
+            "id": "predio",
+            "label": "«O prédio onde funciona o arquivo será reformado.»",
+            "expected": "propria",
+            "cartao": "lg-8-c46",
+            "why": "Prédio é lugar, e é com ideia de lugar que o MRPR admite «onde»."
+          },
+          {
+            "id": "servidor",
+            "label": "O art. 2º diz «servidor»; para a mesma ideia, o art. 3º diz «funcionário» e o 4º, «agente».",
+            "expected": "impropria",
+            "cartao": "lg-8-c47",
+            "why": "Na lei, a ideia repetida se expressa pelas mesmas palavras; a variação por estilo contraria a LC nº 95/1998."
+          }
+        ]
+      }
+    }
+  ]
+}
