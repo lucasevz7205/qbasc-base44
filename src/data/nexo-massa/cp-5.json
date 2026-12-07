@@ -1,0 +1,64 @@
+{
+  "topicId": "cp-5",
+  "subjectId": "cp",
+  "rotulo": "CP 5",
+  "kitTitulo": "CP 5 · Sistemas eleitorais",
+  "etiqueta": "CP 5 · Ciência Política",
+  "inedito": "Países e eleições fictícios do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (majoritário, proporcional ou misto)",
+    "regra de eleição descrita em uma linha da folha"
+  ],
+  "practices": [
+    {
+      "nodeId": "r6",
+      "title": "Sistema eleitoral: conceito e tipos",
+      "objetivo": "Reconhecer, pela regra que transforma votos em mandatos, se o sistema é majoritário, proporcional ou misto.",
+      "exemplo": {
+        "caso": "Cinco regras com que a apostila descreve os três sistemas que se destacam, entre elas as duas do caso brasileiro. Sistema eleitoral é o conjunto de normas que define «como os votos serão contabilizados para ser transformados em mandato».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "majoritario", "label": "Sistema majoritário", "curto": "Majoritário", "desc": "Representação da maioria: vence o candidato mais votado no distrito, por maioria simples ou absoluta, sem olhar o desempenho do partido." },
+            { "value": "proporcional", "label": "Sistema proporcional", "curto": "Proporcional", "desc": "As cadeiras são distribuídas conforme a votação de cada partido, com quociente eleitoral e partidário, voto de legenda e listas." },
+            { "value": "misto", "label": "Sistema misto", "curto": "Misto", "desc": "Combina os dois primeiros: o eleitor tem dois votos, um para candidato do distrito e outro para partido." }
+          ],
+          "itens": [
+            { "id": "maioria", "label": "Vence o candidato que recebe a maioria dos votos válidos no distrito.", "expected": "majoritario", "cartao": "cp-e04-c82", "why": "A base é o princípio da representação da maioria: o mandato vai para quem tem mais votos válidos no distrito." },
+            { "id": "minorias", "label": "As cadeiras seguem a votação de cada partido, com ênfase na inclusão das minorias.", "expected": "proporcional", "cartao": "cp-e04-c93", "why": "Aqui não contam só os votos dados a candidatos: a votação do partido define as cadeiras, para que o Parlamento reflita as correntes da sociedade." },
+            { "id": "doisvotos", "label": "O eleitor tem dois votos: um para um candidato do seu distrito e outro para um partido.", "expected": "misto", "cartao": ["cp-e04-c79", "cp-e04-c110"], "why": "Um voto segue a lógica do distrito e o outro a lógica do partido: é a combinação dos dois primeiros sistemas." },
+            { "id": "senadores", "label": "No Brasil, é o sistema das eleições de Senadores e de titulares do Poder Executivo.", "expected": "majoritario", "cartao": "cp-e04-c81", "why": "No caso brasileiro, Senadores e chefes do Executivo são eleitos pela regra do mais votado." },
+            { "id": "deputados", "label": "No Brasil, é o sistema da eleição de Deputados.", "expected": "proporcional", "cartao": "cp-e04-c80", "why": "Na eleição de Deputados, as vagas dependem da votação dos partidos, e não apenas da votação individual." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco regras e pergunte, em cada uma: o que decide quem leva o mandato?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Os três sistemas se distinguem pelo modo de converter votos em mandatos: maioria no distrito, votação do partido ou a combinação das duas." },
+          { "titulo": "O mais votado", "acao": "Etiquete a regra em que basta ao candidato ter a maioria dos votos válidos no distrito.", "resposta": { "maioria": "majoritario" }, "efeito": "A etiqueta «Majoritário» aparece na 1ª linha.", "porque": "O sistema majoritário tem como base o princípio da representação da maioria." },
+          { "titulo": "Votação do partido", "acao": "Etiquete a regra em que as cadeiras acompanham a votação de cada partido.", "resposta": { "maioria": "majoritario", "minorias": "proporcional" }, "efeito": "A etiqueta «Proporcional» aparece na 2ª linha.", "porque": "O sistema proporcional considera também os votos destinados aos partidos e dá ênfase à inclusão das minorias." },
+          { "titulo": "Dois votos", "acao": "Etiquete a regra em que o eleitor vota duas vezes, em candidato do distrito e em partido.", "resposta": { "maioria": "majoritario", "minorias": "proporcional", "doisvotos": "misto" }, "efeito": "A etiqueta «Misto» aparece na 3ª linha.", "porque": "O sistema misto é a combinação dos dois primeiros, tanto no modelo paralelo quanto no compensatório." },
+          { "titulo": "Caso brasileiro", "acao": "Etiquete as duas linhas que dizem a que cargos cada sistema se aplica no Brasil.", "resposta": { "maioria": "majoritario", "minorias": "proporcional", "doisvotos": "misto", "senadores": "majoritario", "deputados": "proporcional" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "A Constituição consagrou os dois sistemas, que convivem por cargo: um para Senadores e Executivo, outro para Deputados." }
+        ],
+        "resumo": "No majoritário vence quem tem a maioria dos votos no distrito; no proporcional as cadeiras seguem a votação de cada partido; o misto combina os dois, com dois votos por eleitor. No Brasil: Senadores e Executivo de um lado, Deputados do outro."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Sete regras tiradas das leis eleitorais de países fictícios. Em cada uma, identifique o sistema pelo modo como os votos viram mandatos. Países e eleições fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque numa regra e depois na etiqueta do sistema a que ela pertence.",
+        "categorias": [
+          { "value": "majoritario", "label": "Sistema majoritário", "curto": "Majoritário", "desc": "Representação da maioria: vence o candidato mais votado no distrito, por maioria simples ou absoluta, sem olhar o desempenho do partido." },
+          { "value": "proporcional", "label": "Sistema proporcional", "curto": "Proporcional", "desc": "As cadeiras são distribuídas conforme a votação de cada partido, com quociente eleitoral e partidário, voto de legenda e listas." },
+          { "value": "misto", "label": "Sistema misto", "curto": "Misto", "desc": "Combina os dois primeiros: o eleitor tem dois votos, um para candidato do distrito e outro para partido." }
+        ],
+        "itens": [
+          { "id": "valdoria", "label": "Em Valdória, o presidente só vence na primeira votação com metade mais um dos votos válidos.", "expected": "majoritario", "cartao": ["cp-e04-c87", "cp-e04-c83"], "why": "É a regra dos dois turnos: eleito no primeiro só com maioria absoluta dos votos válidos. A disputa é entre candidatos, decidida pela maioria." },
+          { "id": "quociente", "label": "Na Câmara de Valdória, dividem-se os votos válidos pelas cadeiras para achar o mínimo que cada sigla precisa.", "expected": "proporcional", "cartao": "cp-e04-c100", "why": "Votos válidos divididos pelas cadeiras é o quociente eleitoral, o mínimo que o partido precisa atingir para eleger alguém." },
+          { "id": "lirio", "label": "Em Lírio do Norte, o eleitor vota na sigla, e as vagas seguem a ordem de nomes que ela fixou antes.", "expected": "proporcional", "cartao": "cp-e04-c98", "why": "É a lista fechada: a alocação dos assentos obedece à ordem pré-estabelecida da lista partidária." },
+          { "id": "serra", "label": "Em Serra Azul, cada eleitor dá um voto a um candidato do seu distrito e outro voto a um partido.", "expected": "misto", "cartao": "cp-e04-c110", "why": "Dois votos, um pela lógica do distrito e outro pela do partido: é a combinação dos dois sistemas, como no modelo paralelo." },
+          { "id": "porto", "label": "Em Porto Sereno, os mais votados do distrito ficam com as vagas, seja qual for o desempenho da sigla.", "expected": "majoritario", "cartao": "cp-e04-c92", "why": "É o desenho do «distritão»: elegem-se os mais votados, independentemente do desempenho partidário, o que enfraquece os partidos." },
+          { "id": "ilha", "label": "Em Ilha Clara, os votos dados aos partidos servem para corrigir distorções saídas das disputas de distrito.", "expected": "misto", "cartao": "cp-e04-c111", "why": "Usar os votos em partido para compensar distorções dos distritos é a marca do modelo compensatório, que combina os dois sistemas." },
+          { "id": "monte", "label": "Em Monte Belo, o prefeito é o mais votado em fase única, mesmo sem alcançar a metade dos votos.", "expected": "majoritario", "cartao": ["cp-e04-c85", "cp-e04-c84"], "why": "Turno único exige apenas maioria simples: basta ser o mais votado, ainda que sem a metade. Continua valendo a regra da maioria." }
+        ]
+      }
+    }
+  ]
+}
