@@ -19,22 +19,102 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "deliberativo", "label": "Deliberativo", "curto": "Deliberativo", "desc": "Exorta ou dissuade quanto a uma ação futura, avaliada pelo útil e pelo nocivo." },
-            { "value": "judiciario", "label": "Judiciário", "curto": "Judiciário", "desc": "Acusa ou defende a respeito de fatos passados, segundo o justo e o injusto." },
-            { "value": "epiditico", "label": "Epidítico ou demonstrativo", "curto": "Epidítico", "desc": "Elogia ou censura no presente, segundo o belo e o feio, diante do ouvinte como espectador." }
+            {
+              "value": "deliberativo",
+              "label": "Deliberativo",
+              "curto": "Deliberativo",
+              "desc": "Exorta ou dissuade quanto a uma ação futura, avaliada pelo útil e pelo nocivo."
+            },
+            {
+              "value": "judiciario",
+              "label": "Judiciário",
+              "curto": "Judiciário",
+              "desc": "Acusa ou defende a respeito de fatos passados, segundo o justo e o injusto."
+            },
+            {
+              "value": "epiditico",
+              "label": "Epidítico ou demonstrativo",
+              "curto": "Epidítico",
+              "desc": "Elogia ou censura no presente, segundo o belo e o feio, diante do ouvinte como espectador."
+            }
           ],
           "itens": [
-            { "id": "homenagem", "label": "A deputada homenageia a trajetória de um hospital universitário público.", "expected": "epiditico", "cartao": ["lg-5-3-c20", "lg-5-3-c01"], "why": "Homenagear é elogiar no presente, sem pedir decisão: a passagem cria uma disposição nos ouvintes." },
-            { "id": "acusa", "label": "Ela acusa uma gestão anterior de omissão na compra de medicamentos.", "expected": "judiciario", "cartao": "lg-5-3-c20", "why": "Acusar a respeito de um fato passado é a finalidade do gênero que julga pelo justo e pelo injusto." },
-            { "id": "conclama", "label": "Ela conclama os colegas a aprovar uma linha permanente de custeio.", "expected": "deliberativo", "cartao": ["lg-5-3-c20", "lg-5-3-c02"], "why": "Exortar a assembleia a uma ação futura, pela utilidade da medida, é aconselhar sobre o que fazer." },
-            { "id": "decoro", "label": "Em processo disciplinar, um parlamentar relata condutas de mandato anterior para defender uma colega.", "expected": "judiciario", "cartao": "lg-5-3-c14", "why": "Apesar do recinto legislativo, a fala defende alguém quanto a fatos passados: o julgamento de condutas imprime esses traços ao debate." }
+            {
+              "id": "homenagem",
+              "label": "A deputada homenageia a trajetória de um hospital universitário público.",
+              "expected": "epiditico",
+              "cartao": [
+                "lg-5-3-c20",
+                "lg-5-3-c01"
+              ],
+              "why": "Homenagear é elogiar no presente, sem pedir decisão: a passagem cria uma disposição nos ouvintes."
+            },
+            {
+              "id": "acusa",
+              "label": "Ela acusa uma gestão anterior de omissão na compra de medicamentos.",
+              "expected": "judiciario",
+              "cartao": "lg-5-3-c20",
+              "why": "Acusar a respeito de um fato passado é a finalidade do gênero que julga pelo justo e pelo injusto."
+            },
+            {
+              "id": "conclama",
+              "label": "Ela conclama os colegas a aprovar uma linha permanente de custeio.",
+              "expected": "deliberativo",
+              "cartao": [
+                "lg-5-3-c20",
+                "lg-5-3-c02"
+              ],
+              "why": "Exortar a assembleia a uma ação futura, pela utilidade da medida, é aconselhar sobre o que fazer."
+            },
+            {
+              "id": "decoro",
+              "label": "Em processo disciplinar, um parlamentar relata condutas de mandato anterior para defender uma colega.",
+              "expected": "judiciario",
+              "cartao": "lg-5-3-c14",
+              "why": "Apesar do recinto legislativo, a fala defende alguém quanto a fatos passados: o julgamento de condutas imprime esses traços ao debate."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte, em cada uma: o que o orador quer, e sobre que tempo fala?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "O gênero se reconhece pela finalidade predominante, pelo tempo e pelo valor. Um mesmo discurso pode combinar os três." },
-          { "titulo": "Elogio", "acao": "Etiquete a linha em que a oradora presta homenagem.", "resposta": { "homenagem": "epiditico" }, "efeito": "A etiqueta «Epidítico» aparece na 1ª linha.", "porque": "Elogiar ou censurar no presente, sem pedido de votação, é o gênero epidítico." },
-          { "titulo": "Fatos passados", "acao": "Etiquete as duas linhas em que se acusa ou se defende alguém pelo que já ocorreu.", "resposta": { "homenagem": "epiditico", "acusa": "judiciario", "decoro": "judiciario" }, "efeito": "A etiqueta «Judiciário» aparece na 2ª e na 4ª linha.", "porque": "Acusação e defesa sobre o passado caracterizam o judiciário, ainda que a fala ocorra no Plenário." },
-          { "titulo": "Ação futura", "acao": "Etiquete a linha em que a oradora pede a aprovação da linha de custeio.", "resposta": { "homenagem": "epiditico", "acusa": "judiciario", "decoro": "judiciario", "conclama": "deliberativo" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Exortar quanto a uma ação futura, segundo o útil e o nocivo, é o gênero deliberativo." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte, em cada uma: o que o orador quer, e sobre que tempo fala?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "O gênero se reconhece pela finalidade predominante, pelo tempo e pelo valor. Um mesmo discurso pode combinar os três."
+          },
+          {
+            "titulo": "Elogio",
+            "acao": "Etiquete a linha em que a oradora presta homenagem.",
+            "resposta": {
+              "homenagem": "epiditico"
+            },
+            "efeito": "A etiqueta «Epidítico» aparece na 1ª linha.",
+            "porque": "Elogiar ou censurar no presente, sem pedido de votação, é o gênero epidítico."
+          },
+          {
+            "titulo": "Fatos passados",
+            "acao": "Etiquete as duas linhas em que se acusa ou se defende alguém pelo que já ocorreu.",
+            "resposta": {
+              "homenagem": "epiditico",
+              "acusa": "judiciario",
+              "decoro": "judiciario"
+            },
+            "efeito": "A etiqueta «Judiciário» aparece na 2ª e na 4ª linha.",
+            "porque": "Acusação e defesa sobre o passado caracterizam o judiciário, ainda que a fala ocorra no Plenário."
+          },
+          {
+            "titulo": "Ação futura",
+            "acao": "Etiquete a linha em que a oradora pede a aprovação da linha de custeio.",
+            "resposta": {
+              "homenagem": "epiditico",
+              "acusa": "judiciario",
+              "decoro": "judiciario",
+              "conclama": "deliberativo"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Exortar quanto a uma ação futura, segundo o útil e o nocivo, é o gênero deliberativo."
+          }
         ],
         "resumo": "Deliberativo: exorta ou dissuade sobre o futuro (útil e nocivo). Judiciário: acusa ou defende sobre o passado (justo e injusto). Epidítico: elogia ou censura no presente (belo e feio). O critério é a finalidade, não o recinto."
       },
@@ -43,17 +123,74 @@
         "caso": "Seis passagens de uma sessão fictícia da Assembleia de Vale Sereno. Em cada uma, identifique a finalidade predominante, o tempo e o valor em jogo. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Envie cada passagem ao gênero que nela predomina.",
         "categorias": [
-          { "value": "deliberativo", "label": "Deliberativo", "curto": "Deliberativo", "desc": "Exorta ou dissuade quanto a uma ação futura, avaliada pelo útil e pelo nocivo." },
-          { "value": "judiciario", "label": "Judiciário", "curto": "Judiciário", "desc": "Acusa ou defende a respeito de fatos passados, segundo o justo e o injusto." },
-          { "value": "epiditico", "label": "Epidítico ou demonstrativo", "curto": "Epidítico", "desc": "Elogia ou censura no presente, segundo o belo e o feio, diante do ouvinte como espectador." }
+          {
+            "value": "deliberativo",
+            "label": "Deliberativo",
+            "curto": "Deliberativo",
+            "desc": "Exorta ou dissuade quanto a uma ação futura, avaliada pelo útil e pelo nocivo."
+          },
+          {
+            "value": "judiciario",
+            "label": "Judiciário",
+            "curto": "Judiciário",
+            "desc": "Acusa ou defende a respeito de fatos passados, segundo o justo e o injusto."
+          },
+          {
+            "value": "epiditico",
+            "label": "Epidítico ou demonstrativo",
+            "curto": "Epidítico",
+            "desc": "Elogia ou censura no presente, segundo o belo e o feio, diante do ouvinte como espectador."
+          }
         ],
         "itens": [
-          { "id": "fusao", "label": "«Peço que este Plenário rejeite a fusão das duas autarquias: ela trará mais prejuízo que economia.»", "expected": "deliberativo", "cartao": ["lg-5-3-c02", "lg-5-3-c19"], "why": "O orador dissuade a assembleia de uma ação futura e mede a proposta pelo nocivo: aconselha sobre o que decidir." },
-          { "id": "biblioteca", "label": "«Celebro hoje os cem anos da Biblioteca do Vale, casa admirável que honra a nossa gente.»", "expected": "epiditico", "cartao": "lg-5-3-c01", "why": "A fala celebra e elogia no presente, sem pedir decisão alguma sobre política futura." },
-          { "id": "merenda", "label": "«O ex-diretor desviou as verbas da merenda em 2019: os autos o comprovam, e a conduta foi injusta.»", "expected": "judiciario", "cartao": "lg-5-3-c14", "why": "Há acusação a respeito de um fato passado, avaliado pelo justo e pelo injusto." },
-          { "id": "gravacoes", "label": "«A colega não faltou com o decoro naquela sessão: as gravações mostram que apenas respondeu a uma provocação.»", "expected": "judiciario", "cartao": "lg-5-3-c14", "why": "O orador defende alguém quanto a uma conduta já ocorrida, como diante de quem julga." },
-          { "id": "ponte", "label": "«Convém adiar a obra da ponte para o próximo ano: iniciá-la agora seria nocivo às contas do município.»", "expected": "deliberativo", "cartao": "lg-5-3-c19", "why": "A passagem orienta uma ação futura e a avalia pelo par útil e nocivo." },
-          { "id": "patrimonio", "label": "«É vergonhosa a indiferença com que hoje se trata o patrimônio histórico desta cidade.»", "expected": "epiditico", "cartao": ["lg-5-3-c01", "lg-5-3-c20"], "why": "O orador censura no presente, pelo valor do feio, sem acusar ninguém por fato passado nem propor medida." }
+          {
+            "id": "fusao",
+            "label": "«Peço que o Plenário rejeite a fusão das autarquias: ela trará mais prejuízo que economia.»",
+            "expected": "deliberativo",
+            "cartao": [
+              "lg-5-3-c02",
+              "lg-5-3-c19"
+            ],
+            "why": "O orador dissuade a assembleia de uma ação futura e mede a proposta pelo nocivo: aconselha sobre o que decidir."
+          },
+          {
+            "id": "biblioteca",
+            "label": "«Celebro hoje os cem anos da Biblioteca do Vale, casa admirável que honra a nossa gente.»",
+            "expected": "epiditico",
+            "cartao": "lg-5-3-c01",
+            "why": "A fala celebra e elogia no presente, sem pedir decisão alguma sobre política futura."
+          },
+          {
+            "id": "merenda",
+            "label": "«O ex-diretor desviou as verbas da merenda em 2019: os autos o comprovam.»",
+            "expected": "judiciario",
+            "cartao": "lg-5-3-c14",
+            "why": "Há acusação a respeito de um fato passado, apoiada nos autos, como diante de quem julga o justo e o injusto."
+          },
+          {
+            "id": "gravacoes",
+            "label": "«A colega não faltou com o decoro naquela sessão: as gravações mostram que só se defendeu.»",
+            "expected": "judiciario",
+            "cartao": "lg-5-3-c14",
+            "why": "O orador defende alguém quanto a uma conduta já ocorrida, como diante de quem julga."
+          },
+          {
+            "id": "ponte",
+            "label": "«Convém adiar a obra da ponte: iniciá-la agora seria nocivo às contas do município.»",
+            "expected": "deliberativo",
+            "cartao": "lg-5-3-c19",
+            "why": "A passagem orienta uma ação futura e a avalia pelo par útil e nocivo."
+          },
+          {
+            "id": "patrimonio",
+            "label": "«É vergonhosa a indiferença com que hoje se trata o patrimônio histórico da cidade.»",
+            "expected": "epiditico",
+            "cartao": [
+              "lg-5-3-c01",
+              "lg-5-3-c20"
+            ],
+            "why": "O orador censura no presente, pelo valor do feio, sem acusar ninguém por fato passado nem propor medida."
+          }
         ]
       }
     },
@@ -66,20 +203,108 @@
         "modelo": {
           "mecanica": "ordenar",
           "etapas": [
-            { "id": "exordio", "label": "A oradora abre conquistando a atenção e a boa vontade dos ouvintes.", "cartao": "lg-5-3-c16", "why": "É o exórdio: a parte que abre a fala e prepara o auditório para ouvir." },
-            { "id": "narracao", "label": "Expõe os acontecimentos que motivaram o debate.", "cartao": "lg-5-3-c16", "why": "É a narração: a exposição dos fatos vem antes das provas que se apoiam neles." },
-            { "id": "confirmacao", "label": "Sustenta a viabilidade da proposta, com as provas da tese.", "cartao": ["lg-5-3-c05", "lg-5-3-c24"], "why": "É a confirmação: a apresentação das provas da tese, depois de expostos os fatos." },
-            { "id": "refutacao", "label": "Passa a rebater a objeção de que faltam recursos.", "cartao": "lg-5-3-c05", "why": "É a refutação: rebater argumentos e objeções contrários vem depois de sustentada a tese." },
-            { "id": "peroracao", "label": "Fecha retomando a tese, com apelo emocional.", "cartao": "lg-5-3-c16", "why": "É a peroração: encerra retomando os temas e buscando emocionar o auditório." }
+            {
+              "id": "exordio",
+              "label": "A oradora abre conquistando a atenção e a boa vontade dos ouvintes.",
+              "cartao": "lg-5-3-c16",
+              "why": "É o exórdio: a parte que abre a fala e prepara o auditório para ouvir."
+            },
+            {
+              "id": "narracao",
+              "label": "Expõe os acontecimentos que motivaram o debate.",
+              "cartao": "lg-5-3-c16",
+              "why": "É a narração: a exposição dos fatos vem antes das provas que se apoiam neles."
+            },
+            {
+              "id": "confirmacao",
+              "label": "Sustenta a viabilidade da proposta, com as provas da tese.",
+              "cartao": [
+                "lg-5-3-c05",
+                "lg-5-3-c24"
+              ],
+              "why": "É a confirmação: a apresentação das provas da tese, depois de expostos os fatos."
+            },
+            {
+              "id": "refutacao",
+              "label": "Passa a rebater a objeção de que faltam recursos.",
+              "cartao": "lg-5-3-c05",
+              "why": "É a refutação: rebater argumentos e objeções contrários vem depois de sustentada a tese."
+            },
+            {
+              "id": "peroracao",
+              "label": "Fecha retomando a tese, com apelo emocional.",
+              "cartao": "lg-5-3-c16",
+              "why": "É a peroração: encerra retomando os temas e buscando emocionar o auditório."
+            }
           ],
-          "ordemCorreta": ["exordio", "narracao", "confirmacao", "refutacao", "peroracao"],
-          "ordemInicial": ["refutacao", "peroracao", "exordio", "confirmacao", "narracao"]
+          "ordemCorreta": [
+            "exordio",
+            "narracao",
+            "confirmacao",
+            "refutacao",
+            "peroracao"
+          ],
+          "ordemInicial": [
+            "refutacao",
+            "peroracao",
+            "exordio",
+            "confirmacao",
+            "narracao"
+          ]
         },
         "passos": [
-          { "titulo": "Fora de ordem", "acao": "Leia as cinco linhas como estão na folha.", "resposta": ["refutacao", "peroracao", "exordio", "confirmacao", "narracao"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "Organizar a ordem das razões é tarefa da disposição; aqui a fala começa rebatendo uma objeção a uma tese que ainda não foi sustentada." },
-          { "titulo": "Abertura", "acao": "Suba para a 1ª posição a linha em que a oradora conquista a atenção e a boa vontade.", "resposta": ["exordio", "refutacao", "peroracao", "confirmacao", "narracao"], "efeito": "A 1ª linha ganha ✓.", "porque": "O exórdio abre a fala conquistando atenção e boa vontade." },
-          { "titulo": "Fatos", "acao": "Ponha logo depois a exposição dos acontecimentos.", "resposta": ["exordio", "narracao", "refutacao", "peroracao", "confirmacao"], "efeito": "A 2ª linha ganha ✓.", "porque": "A narração expõe os fatos antes de a argumentação começar." },
-          { "titulo": "Provas, objeção e fecho", "acao": "Ponha a sustentação da proposta antes da resposta à objeção e deixe o apelo final por último.", "resposta": ["exordio", "narracao", "confirmacao", "refutacao", "peroracao"], "efeito": "As cinco linhas ganham ✓.", "porque": "A confirmação apresenta as provas, a refutação rebate as objeções e a peroração encerra retomando a tese." }
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as cinco linhas como estão na folha.",
+            "resposta": [
+              "refutacao",
+              "peroracao",
+              "exordio",
+              "confirmacao",
+              "narracao"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "Organizar a ordem das razões é tarefa da disposição; aqui a fala começa rebatendo uma objeção a uma tese que ainda não foi sustentada."
+          },
+          {
+            "titulo": "Abertura",
+            "acao": "Suba para a 1ª posição a linha em que a oradora conquista a atenção e a boa vontade.",
+            "resposta": [
+              "exordio",
+              "refutacao",
+              "peroracao",
+              "confirmacao",
+              "narracao"
+            ],
+            "efeito": "A 1ª linha ganha ✓.",
+            "porque": "O exórdio abre a fala conquistando atenção e boa vontade."
+          },
+          {
+            "titulo": "Fatos",
+            "acao": "Ponha logo depois a exposição dos acontecimentos.",
+            "resposta": [
+              "exordio",
+              "narracao",
+              "refutacao",
+              "peroracao",
+              "confirmacao"
+            ],
+            "efeito": "A 2ª linha ganha ✓.",
+            "porque": "A narração expõe os fatos antes de a argumentação começar."
+          },
+          {
+            "titulo": "Provas, objeção e fecho",
+            "acao": "Ponha a sustentação da proposta antes da resposta à objeção e deixe o apelo final por último.",
+            "resposta": [
+              "exordio",
+              "narracao",
+              "confirmacao",
+              "refutacao",
+              "peroracao"
+            ],
+            "efeito": "As cinco linhas ganham ✓.",
+            "porque": "A confirmação apresenta as provas, a refutação rebate as objeções e a peroração encerra retomando a tese."
+          }
         ],
         "resumo": "Na divisão de trabalho da apostila, a disposição arranja a fala em exórdio, narração, confirmação, refutação e peroração. A enumeração varia entre autores; para Aristóteles, só a exposição da tese e as provas são necessárias."
       },
@@ -88,14 +313,54 @@
         "caso": "Cinco trechos embaralhados de um pronunciamento fictício sobre a balsa de Porto Alvo. Reconstitua a fala pela função de cada trecho. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Mova os trechos até que o pronunciamento siga a ordem das cinco partes do discurso.",
         "etapas": [
-          { "id": "abre", "label": "«Senhoras e Senhores, peço um minuto da atenção generosa desta Casa para um tema que toca a todos.»", "cartao": "lg-5-3-c16", "why": "O orador busca a atenção e a boa vontade dos ouvintes: é a abertura da fala." },
-          { "id": "fatos", "label": "«Em março, a balsa de Porto Alvo parou de circular, e três vilas ficaram sem travessia.»", "cartao": "lg-5-3-c16", "why": "O trecho expõe os acontecimentos que motivam o debate, antes de qualquer prova." },
-          { "id": "provas", "label": "«A linha deve ser retomada: o custo é baixo, e os dados mostram que a travessia sustenta o comércio.»", "cartao": ["lg-5-3-c05", "lg-5-3-c06"], "why": "Aqui a tese é sustentada com razões: as provas vêm depois dos fatos e antes da resposta às objeções." },
-          { "id": "rebate", "label": "«Dirão que não há verba. Há: o fundo de transportes fechou o ano com saldo.»", "cartao": "lg-5-3-c05", "why": "O orador rebate a objeção contrária, o que só cabe depois de sustentada a proposta." },
-          { "id": "fecha", "label": "«Retomemos a balsa, colegas, para que nenhuma criança das vilas volte a perder um dia de aula!»", "cartao": "lg-5-3-c16", "why": "O trecho retoma a tese com apelo emocional: é o encerramento da fala." }
+          {
+            "id": "abre",
+            "label": "«Senhoras e Senhores, peço um minuto da atenção generosa desta Casa para um tema que toca a todos.»",
+            "cartao": "lg-5-3-c16",
+            "why": "O orador busca a atenção e a boa vontade dos ouvintes: é a abertura da fala."
+          },
+          {
+            "id": "fatos",
+            "label": "«Em março, a balsa de Porto Alvo parou de circular, e três vilas ficaram sem travessia.»",
+            "cartao": "lg-5-3-c16",
+            "why": "O trecho expõe os acontecimentos que motivam o debate, antes de qualquer prova."
+          },
+          {
+            "id": "provas",
+            "label": "«A linha deve ser retomada: o custo é baixo, e os dados mostram que a travessia sustenta o comércio.»",
+            "cartao": [
+              "lg-5-3-c05",
+              "lg-5-3-c06"
+            ],
+            "why": "Aqui a tese é sustentada com razões: as provas vêm depois dos fatos e antes da resposta às objeções."
+          },
+          {
+            "id": "rebate",
+            "label": "«Dirão que não há verba. Há: o fundo de transportes fechou o ano com saldo.»",
+            "cartao": "lg-5-3-c05",
+            "why": "O orador rebate a objeção contrária, o que só cabe depois de sustentada a proposta."
+          },
+          {
+            "id": "fecha",
+            "label": "«Retomemos a balsa, colegas, para que nenhuma criança das vilas volte a perder um dia de aula!»",
+            "cartao": "lg-5-3-c16",
+            "why": "O trecho retoma a tese com apelo emocional: é o encerramento da fala."
+          }
         ],
-        "ordemCorreta": ["abre", "fatos", "provas", "rebate", "fecha"],
-        "ordemInicial": ["rebate", "fecha", "fatos", "abre", "provas"]
+        "ordemCorreta": [
+          "abre",
+          "fatos",
+          "provas",
+          "rebate",
+          "fecha"
+        ],
+        "ordemInicial": [
+          "rebate",
+          "fecha",
+          "fatos",
+          "abre",
+          "provas"
+        ]
       }
     },
     {
@@ -107,22 +372,99 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "tecnica", "label": "Técnica argumentativa legítima", "curto": "Técnica", "desc": "A razão sustenta a conclusão: autoridade competente e pertinente, ou tratamento igual para casos equivalentes." },
-            { "value": "falacia", "label": "Falácia informal", "curto": "Falácia", "desc": "O conteúdo ou o contexto dão aparência de apoio à conclusão, sem sustentá-la." }
+            {
+              "value": "tecnica",
+              "label": "Técnica argumentativa legítima",
+              "curto": "Técnica",
+              "desc": "A razão sustenta a conclusão: autoridade competente e pertinente, ou tratamento igual para casos equivalentes."
+            },
+            {
+              "value": "falacia",
+              "label": "Falácia informal",
+              "curto": "Falácia",
+              "desc": "O conteúdo ou o contexto dão aparência de apoio à conclusão, sem sustentá-la."
+            }
           ],
           "itens": [
-            { "id": "tribunal", "label": "O orador invoca a recomendação de um tribunal de contas sobre gestão pública.", "expected": "tecnica", "cartao": "lg-5-3-c09", "why": "A autoridade é competente e pertinente à questão: na nova retórica, é argumento legítimo, por relação de coexistência." },
-            { "id": "atriz", "label": "O orador invoca a fama de uma atriz para tomar sua opinião como prova de que um projeto é constitucional.", "expected": "falacia", "cartao": "lg-5-3-c09", "why": "Ela carece de competência na matéria: atribuir força probatória à sua opinião é apelo ilegítimo à autoridade." },
-            { "id": "calcados", "label": "Se o regime simplificado vale para pequenas indústrias de calçados, deve valer para as têxteis equivalentes.", "expected": "tecnica", "cartao": "lg-5-3-c26", "why": "É a regra de justiça, argumento quase lógico: casos equivalentes pedem o mesmo tratamento." },
-            { "id": "cultura", "label": "Ela propõe restringir a publicidade sonora noturna; o opositor diz que ela quer proibir toda manifestação cultural.", "expected": "falacia", "cartao": "lg-5-3-c18", "why": "O opositor distorce a proposta para atacá-la: é o espantalho, ou boneco de palha." },
-            { "id": "rubrica", "label": "A rubrica deve ter prioridade absoluta porque precisa ser atendida antes de todas as demais despesas.", "expected": "falacia", "cartao": "lg-5-3-c27", "why": "A premissa repete a conclusão com outras palavras: é petição de princípio." }
+            {
+              "id": "tribunal",
+              "label": "O orador invoca a recomendação de um tribunal de contas sobre gestão pública.",
+              "expected": "tecnica",
+              "cartao": "lg-5-3-c09",
+              "why": "A autoridade é competente e pertinente à questão: na nova retórica, é argumento legítimo, por relação de coexistência."
+            },
+            {
+              "id": "atriz",
+              "label": "O orador invoca a fama de uma atriz para tomar sua opinião como prova de que um projeto é constitucional.",
+              "expected": "falacia",
+              "cartao": "lg-5-3-c09",
+              "why": "Ela carece de competência na matéria: atribuir força probatória à sua opinião é apelo ilegítimo à autoridade."
+            },
+            {
+              "id": "calcados",
+              "label": "Se o regime simplificado vale para pequenas indústrias de calçados, deve valer para as têxteis equivalentes.",
+              "expected": "tecnica",
+              "cartao": "lg-5-3-c26",
+              "why": "É a regra de justiça, argumento quase lógico: casos equivalentes pedem o mesmo tratamento."
+            },
+            {
+              "id": "cultura",
+              "label": "Ela propõe restringir a publicidade sonora noturna; o opositor diz que ela quer proibir toda manifestação cultural.",
+              "expected": "falacia",
+              "cartao": "lg-5-3-c18",
+              "why": "O opositor distorce a proposta para atacá-la: é o espantalho, ou boneco de palha."
+            },
+            {
+              "id": "rubrica",
+              "label": "A rubrica deve ter prioridade absoluta porque precisa ser atendida antes de todas as demais despesas.",
+              "expected": "falacia",
+              "cartao": "lg-5-3-c27",
+              "why": "A premissa repete a conclusão com outras palavras: é petição de princípio."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte, em cada uma: a razão dada sustenta a conclusão?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "A análise separa a qualidade inferencial das razões da eficácia da apresentação oral." },
-          { "titulo": "Autoridade", "acao": "Etiquete as duas linhas em que o orador se apoia na palavra de outrem.", "resposta": { "tribunal": "tecnica", "atriz": "falacia" }, "efeito": "A 1ª linha recebe «Técnica» e a 2ª, «Falácia».", "porque": "Nem todo argumento de autoridade é falácia: ele só falha quando a autoridade não tem competência pertinente à questão." },
-          { "titulo": "Casos equivalentes", "acao": "Etiquete a linha das pequenas indústrias.", "resposta": { "tribunal": "tecnica", "atriz": "falacia", "calcados": "tecnica" }, "efeito": "A etiqueta «Técnica» aparece na 3ª linha.", "porque": "Pedir tratamento igual para situações de mesmo porte e faturamento é a regra de justiça." },
-          { "titulo": "Apoio aparente", "acao": "Etiquete as duas últimas linhas.", "resposta": { "tribunal": "tecnica", "atriz": "falacia", "calcados": "tecnica", "cultura": "falacia", "rubrica": "falacia" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Distorcer a ideia do adversário e usar a conclusão como premissa apenas simulam apoio à tese." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte, em cada uma: a razão dada sustenta a conclusão?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "A análise separa a qualidade inferencial das razões da eficácia da apresentação oral."
+          },
+          {
+            "titulo": "Autoridade",
+            "acao": "Etiquete as duas linhas em que o orador se apoia na palavra de outrem.",
+            "resposta": {
+              "tribunal": "tecnica",
+              "atriz": "falacia"
+            },
+            "efeito": "A 1ª linha recebe «Técnica» e a 2ª, «Falácia».",
+            "porque": "Nem todo argumento de autoridade é falácia: ele só falha quando a autoridade não tem competência pertinente à questão."
+          },
+          {
+            "titulo": "Casos equivalentes",
+            "acao": "Etiquete a linha das pequenas indústrias.",
+            "resposta": {
+              "tribunal": "tecnica",
+              "atriz": "falacia",
+              "calcados": "tecnica"
+            },
+            "efeito": "A etiqueta «Técnica» aparece na 3ª linha.",
+            "porque": "Pedir tratamento igual para situações de mesmo porte e faturamento é a regra de justiça."
+          },
+          {
+            "titulo": "Apoio aparente",
+            "acao": "Etiquete as duas últimas linhas.",
+            "resposta": {
+              "tribunal": "tecnica",
+              "atriz": "falacia",
+              "calcados": "tecnica",
+              "cultura": "falacia",
+              "rubrica": "falacia"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Distorcer a ideia do adversário e usar a conclusão como premissa apenas simulam apoio à tese."
+          }
         ],
         "resumo": "O argumento de autoridade é técnica legítima quando a autoridade é competente e pertinente; vira falácia no apelo ilegítimo. Nas falácias informais, conteúdo ou contexto dão aparência de apoio à conclusão sem sustentá-la."
       },
@@ -131,16 +473,62 @@
         "caso": "Seis razões ouvidas em uma comissão fictícia de orçamento. Em cada uma, verifique se o que se alega sustenta a conclusão ou só parece sustentá-la. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Envie cada razão ao lado que descreve o seu valor como argumento.",
         "lados": [
-          { "value": "tecnica", "label": "Técnica argumentativa legítima", "curto": "Técnica", "desc": "A razão sustenta a conclusão: autoridade competente e pertinente, ou tratamento igual para casos equivalentes." },
-          { "value": "falacia", "label": "Falácia informal", "curto": "Falácia", "desc": "O conteúdo ou o contexto dão aparência de apoio à conclusão, sem sustentá-la." }
+          {
+            "value": "tecnica",
+            "label": "Técnica argumentativa legítima",
+            "curto": "Técnica",
+            "desc": "A razão sustenta a conclusão: autoridade competente e pertinente, ou tratamento igual para casos equivalentes."
+          },
+          {
+            "value": "falacia",
+            "label": "Falácia informal",
+            "curto": "Falácia",
+            "desc": "O conteúdo ou o contexto dão aparência de apoio à conclusão, sem sustentá-la."
+          }
         ],
         "itens": [
-          { "id": "auditoria", "label": "«Segundo o parecer da auditoria de contas do Estado, o contrato da merenda tem sobrepreço.»", "expected": "tecnica", "cartao": "lg-5-3-c09", "why": "O órgão de auditoria tem competência pertinente ao exame de contratos públicos: a autoridade é invocada de modo legítimo." },
-          { "id": "cantor", "label": "«O projeto é constitucional: o cantor mais ouvido do país já declarou que não vê problema nele.»", "expected": "falacia", "cartao": "lg-5-3-c09", "why": "A fama do cantor não lhe dá competência em análise constitucional: é apelo ilegítimo à autoridade." },
-          { "id": "mel", "label": "«Se a isenção vale para as cooperativas de leite, deve valer para as de mel, de mesmo porte e faturamento.»", "expected": "tecnica", "cartao": "lg-5-3-c26", "why": "Aplica-se a regra de justiça: situações equivalentes devem receber o mesmo tratamento." },
-          { "id": "praca", "label": "«A praça foi reformada em maio e os furtos caíram em junho; logo, a reforma reduziu os furtos.»", "expected": "falacia", "cartao": "lg-5-3-c10", "why": "Conclui-se que um fato causou o outro apenas porque veio antes dele: é falsa causa." },
-          { "id": "feiras", "label": "O relator pede rever o horário das feiras; o colega responde que ele quer acabar com o comércio de rua.", "expected": "falacia", "cartao": "lg-5-3-c18", "why": "A resposta ataca uma versão distorcida da proposta, e não o que o relator disse: é o espantalho." },
-          { "id": "urgente", "label": "«Esta emenda é a mais urgente de todas porque nenhuma outra tem tanta urgência quanto ela.»", "expected": "falacia", "cartao": "lg-5-3-c27", "why": "A razão apresentada é a própria conclusão dita de outro modo: é petição de princípio." }
+          {
+            "id": "auditoria",
+            "label": "«Segundo o parecer da auditoria de contas do Estado, o contrato da merenda tem sobrepreço.»",
+            "expected": "tecnica",
+            "cartao": "lg-5-3-c09",
+            "why": "O órgão de auditoria tem competência pertinente ao exame de contratos públicos: a autoridade é invocada de modo legítimo."
+          },
+          {
+            "id": "cantor",
+            "label": "«O projeto é constitucional: o cantor mais ouvido do país declarou que não vê problema nele.»",
+            "expected": "falacia",
+            "cartao": "lg-5-3-c09",
+            "why": "A fama do cantor não lhe dá competência em análise constitucional: é apelo ilegítimo à autoridade."
+          },
+          {
+            "id": "mel",
+            "label": "«Se a isenção vale para as cooperativas de leite, deve valer para as de mel, de mesmo porte.»",
+            "expected": "tecnica",
+            "cartao": "lg-5-3-c26",
+            "why": "Aplica-se a regra de justiça: situações equivalentes devem receber o mesmo tratamento."
+          },
+          {
+            "id": "praca",
+            "label": "«A praça foi reformada em maio e os furtos caíram em junho; logo, a reforma os reduziu.»",
+            "expected": "falacia",
+            "cartao": "lg-5-3-c10",
+            "why": "Conclui-se que um fato causou o outro apenas porque veio antes dele: é falsa causa."
+          },
+          {
+            "id": "feiras",
+            "label": "O relator pede rever o horário das feiras; o colega diz que ele quer acabar com o comércio de rua.",
+            "expected": "falacia",
+            "cartao": "lg-5-3-c18",
+            "why": "A resposta ataca uma versão distorcida da proposta, e não o que o relator disse: é o espantalho."
+          },
+          {
+            "id": "urgente",
+            "label": "«Esta emenda é a mais urgente de todas porque nenhuma outra tem tanta urgência quanto ela.»",
+            "expected": "falacia",
+            "cartao": "lg-5-3-c27",
+            "why": "A razão apresentada é a própria conclusão dita de outro modo: é petição de princípio."
+          }
         ]
       }
     }
