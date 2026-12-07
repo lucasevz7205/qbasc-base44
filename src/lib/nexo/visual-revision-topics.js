@@ -1,3 +1,5 @@
+import { MASSA_TOPIC_IDS } from './massa/index.js';
+
 export const LP2_TOPIC = 'lp-2';
 export const DC82_TOPIC = 'dc-8-2';
 export const DIRECT_PROCUREMENT_TOPIC = 'da-10-1';
