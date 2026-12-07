@@ -1,0 +1,256 @@
+{
+  "topicId": "lg-12",
+  "subjectId": "lg",
+  "rotulo": "LG 12",
+  "kitTitulo": "LG 12 · Noções básicas de lógica",
+  "etiqueta": "LG 12 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (tipo de frase, valor lógico, forma lógica, relação entre proposições, forma do argumento)",
+    "frases, proposições compostas e argumentos escritos em linguagem corrente"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Proposições",
+      "objetivo": "Decidir se a frase é proposição, se depende de variável ou se nem chega a ter valor lógico.",
+      "exemplo": {
+        "caso": "A definição e os exemplos da apostila: a frase declarativa julgável, «x é maior que 2», «ele votou contra» sem referência e os tipos de frase que não se julgam.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "prop", "label": "Proposição", "curto": "Proposição", "desc": "Frase declarativa que pode ser julgada verdadeira ou falsa." },
+            { "value": "aberta", "label": "Sentença aberta", "curto": "Aberta", "desc": "Depende de variável ou de referência não fixada; por isso não tem valor lógico definido." },
+            { "value": "semvalor", "label": "Frase sem valor lógico", "curto": "Sem valor", "desc": "Pergunta, ordem, exclamação, optativa ou frase sem verbo: nada é declarado para ser julgado." }
+          ],
+          "itens": [
+            { "id": "declarativa", "label": "Frase declarativa que pode ser julgada V ou F.", "expected": "prop", "cartao": "lg-12-c01", "why": "É a própria definição: declara algo e admite julgamento, com um dos dois valores e sem terceira opção." },
+            { "id": "xmaior", "label": "«x é maior que 2.»", "expected": "aberta", "cartao": ["lg-12-c04", "lg-12-c06"], "why": "Enquanto x não receber valor, não há o que julgar: a frase depende de variável." },
+            { "id": "elevotou", "label": "«Ele votou contra», sem referência para «ele».", "expected": "aberta", "cartao": "lg-12-c06", "why": "O pronome sem referência funciona como variável: não se sabe de quem se fala, e o valor fica indefinido." },
+            { "id": "pergunta", "label": "Uma pergunta, uma ordem ou uma exclamação.", "expected": "semvalor", "cartao": "lg-12-c05", "why": "Nenhuma das três declara algo; não podem ser julgadas verdadeiras nem falsas." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte de cada uma: dá para julgar V ou F?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "O critério é um só: frase declarativa que admite valor lógico." },
+          { "titulo": "Declara e se julga", "acao": "Etiquete a linha que traz a definição.", "resposta": { "declarativa": "prop" }, "efeito": "A etiqueta «Proposição» aparece na 1ª linha.", "porque": "Pelos princípios clássicos, o que se declara é V ou F, nunca os dois e sem terceira opção." },
+          { "titulo": "Falta a variável", "acao": "Etiquete as duas linhas que dependem de algo ainda não fixado.", "resposta": { "declarativa": "prop", "xmaior": "aberta", "elevotou": "aberta" }, "efeito": "A etiqueta «Aberta» aparece na 2ª e na 3ª linha.", "porque": "Tanto «x» quanto «ele» sem referência deixam a frase sem valor lógico definido." },
+          { "titulo": "Nada declarado", "acao": "Etiquete a linha das frases que não declaram.", "resposta": { "declarativa": "prop", "xmaior": "aberta", "elevotou": "aberta", "pergunta": "semvalor" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Perguntas, ordens e exclamações não têm valor lógico." }
+        ],
+        "resumo": "Proposição é frase declarativa que pode ser julgada V ou F. Sentença aberta depende de variável; pergunta, ordem e exclamação não têm valor lógico."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Sete frases anotadas durante a reunião de uma comissão fictícia. Diga, de cada uma, se pode ser julgada. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa frase e depois na etiqueta que diz o que ela é para a lógica.",
+        "categorias": [
+          { "value": "prop", "label": "Proposição", "curto": "Proposição", "desc": "Frase declarativa que pode ser julgada verdadeira ou falsa." },
+          { "value": "aberta", "label": "Sentença aberta", "curto": "Aberta", "desc": "Depende de variável ou de referência não fixada; por isso não tem valor lógico definido." },
+          { "value": "semvalor", "label": "Frase sem valor lógico", "curto": "Sem valor", "desc": "Pergunta, ordem, exclamação, optativa ou frase sem verbo: nada é declarado para ser julgado." }
+        ],
+        "itens": [
+          { "id": "lido", "label": "«O parecer da relatora Dalva Nóbrega foi lido na reunião de terça-feira.»", "expected": "prop", "cartao": "lg-12-c01", "why": "A frase declara um fato sobre pessoa e dia determinados: pode ser julgada verdadeira ou falsa." },
+          { "id": "quem", "label": "«Quem assinou o requerimento?»", "expected": "semvalor", "cartao": "lg-12-c05", "why": "É pergunta: pede uma informação, não declara nada que se possa julgar." },
+          { "id": "ela", "label": "«Ela presidiu a reunião», dito sem que se saiba de quem se fala.", "expected": "aberta", "cartao": "lg-12-c06", "why": "O pronome sem referência faz o papel de variável; enquanto não for fixado, o valor fica indefinido." },
+          { "id": "encaminhe", "label": "«Encaminhe o ofício à Mesa ainda hoje.»", "expected": "semvalor", "cartao": "lg-12-c05", "why": "É ordem: não se julga uma ordem como verdadeira ou falsa." },
+          { "id": "ymais", "label": "«y + 3 é menor que 10.»", "expected": "aberta", "cartao": ["lg-12-c04", "lg-12-c06"], "why": "O julgamento depende do valor de y, que não foi dado: a frase depende de variável." },
+          { "id": "naoprot", "label": "«O servidor Tadeu Brito não protocolou o recurso.»", "expected": "prop", "cartao": ["lg-12-c01", "lg-12-c08"], "why": "A afirmação negada continua declarativa e julgável; a negação apenas faz dela uma composta." },
+          { "id": "longa", "label": "«Que reunião longa!»", "expected": "semvalor", "cartao": "lg-12-c05", "why": "É exclamação: exprime uma reação, sem declarar algo que receba valor lógico." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Conectivos e tabelas-verdade",
+      "objetivo": "Calcular o valor da proposição composta só pelos valores das partes e pelo conectivo.",
+      "exemplo": {
+        "caso": "Linhas das tabelas-verdade que a apostila destaca: a que cada conectivo exige e as pegadinhas do antecedente F, do F ↔ F e do «ou... ou» com as duas partes V.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "v", "label": "Composta verdadeira", "curto": "Verdadeira", "desc": "Os valores das partes satisfazem o que o conectivo exige." },
+            { "value": "f", "label": "Composta falsa", "curto": "Falsa", "desc": "Os valores das partes caem no caso em que o conectivo falha." }
+          ],
+          "itens": [
+            { "id": "conj", "label": "Conjunção com as duas partes V.", "expected": "v", "cartao": "lg-12-c09", "why": "O «e» exige tudo: só com as duas partes V a conjunção tem valor V." },
+            { "id": "disj", "label": "Disjunção inclusiva com as duas partes F.", "expected": "f", "cartao": "lg-12-c10", "why": "O «ou» inclusivo se contenta com uma parte V; só falha quando as duas são F." },
+            { "id": "quebrada", "label": "Condicional com antecedente V e consequente F.", "expected": "f", "cartao": "lg-12-c11", "why": "É a promessa quebrada: o único caso em que a condicional falha." },
+            { "id": "antf", "label": "Condicional com antecedente F.", "expected": "v", "cartao": "lg-12-c20", "why": "Com antecedente F a promessa não chega a ser cobrada: a condicional vale, seja qual for o consequente." },
+            { "id": "bicond", "label": "Bicondicional F ↔ F.", "expected": "v", "cartao": ["lg-12-c21", "lg-12-c12"], "why": "A bicondicional gosta de iguais: partes com o mesmo valor, ainda que F, dão V." },
+            { "id": "exclus", "label": "Disjunção exclusiva («ou... ou») com as duas partes V.", "expected": "f", "cartao": ["lg-12-c19", "lg-12-c13"], "why": "O «ou... ou» pede exatamente uma parte V; com as duas V, falha." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as seis linhas: cada uma dá o conectivo e os valores das partes.", "resposta": {}, "efeito": "As seis linhas estão com a etiqueta vazia.", "porque": "O valor da composta depende apenas dos valores das partes." },
+          { "titulo": "E e ou", "acao": "Etiquete a conjunção e a disjunção inclusiva.", "resposta": { "conj": "v", "disj": "f" }, "efeito": "Aparecem «Verdadeira» na 1ª linha e «Falsa» na 2ª.", "porque": "O «e» exige as duas partes V; o «ou» inclusivo só falha com as duas F." },
+          { "titulo": "Condicional", "acao": "Etiquete as duas linhas da condicional.", "resposta": { "conj": "v", "disj": "f", "quebrada": "f", "antf": "v" }, "efeito": "A 3ª linha recebe «Falsa»; a 4ª, «Verdadeira».", "porque": "A condicional só falha com antecedente V e consequente F; antecedente F a torna V." },
+          { "titulo": "Iguais e um só", "acao": "Etiquete a bicondicional e a disjunção exclusiva.", "resposta": { "conj": "v", "disj": "f", "quebrada": "f", "antf": "v", "bicond": "v", "exclus": "f" }, "efeito": "As seis linhas ficam etiquetadas.", "porque": "A bicondicional quer valores iguais; a exclusiva quer exatamente uma parte V." }
+        ],
+        "resumo": "Conjunção: V só com as duas V. Disjunção inclusiva: F só com as duas F. Condicional: F só em V → F. Bicondicional: V com valores iguais. Exclusiva: V com exatamente uma parte V."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Numa reunião fictícia, sabe-se que «A ata foi publicada» tem valor V e que «O relator compareceu» tem valor F. Calcule o valor de cada composta. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Troque cada parte pelo seu valor, aplique o conectivo e envie a frase ao lado certo.",
+        "lados": [
+          { "value": "v", "label": "Composta verdadeira", "curto": "Verdadeira", "desc": "Os valores das partes satisfazem o que o conectivo exige." },
+          { "value": "f", "label": "Composta falsa", "curto": "Falsa", "desc": "Os valores das partes caem no caso em que o conectivo falha." }
+        ],
+        "itens": [
+          { "id": "ee", "label": "«A ata foi publicada e o relator compareceu.»", "expected": "f", "cartao": "lg-12-c09", "why": "V e F: a conjunção exige as duas partes V, e a segunda é F." },
+          { "id": "mas", "label": "«A ata foi publicada, mas o relator não compareceu.»", "expected": "v", "cartao": ["lg-12-c17", "lg-12-c16", "lg-12-c09"], "why": "«Mas» vale como «e», e a negação inverte o F da segunda parte: V e V dá V." },
+          { "id": "ou", "label": "«A ata foi publicada ou o relator compareceu.»", "expected": "v", "cartao": "lg-12-c10", "why": "V ou F: a disjunção inclusiva só falha com as duas partes F, e uma delas é V." },
+          { "id": "seata", "label": "«Se a ata foi publicada, então o relator compareceu.»", "expected": "f", "cartao": "lg-12-c11", "why": "Antecedente V e consequente F: é o único caso em que a condicional falha." },
+          { "id": "serel", "label": "«Se o relator compareceu, então a ata foi publicada.»", "expected": "v", "cartao": "lg-12-c20", "why": "O antecedente agora é o que tem valor F; com antecedente F, a condicional vale." },
+          { "id": "ouou", "label": "«Ou a ata foi publicada, ou o relator compareceu.»", "expected": "v", "cartao": "lg-12-c13", "why": "Exatamente uma das partes é V: é o que a disjunção exclusiva pede." },
+          { "id": "sse", "label": "«O relator compareceu se, e somente se, a ata foi publicada.»", "expected": "f", "cartao": "lg-12-c12", "why": "F de um lado e V do outro: a bicondicional só vale quando as partes têm o mesmo valor." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Condicional em português",
+      "objetivo": "Passar a frase em português à forma lógica, achando o antecedente onde quer que o «se» esteja.",
+      "exemplo": {
+        "caso": "As quatro formulações das pegadinhas da apostila, com P e Q fixos: «P somente se Q», «Q, se P», «P se, e somente se, Q» e a frase com «porque».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "pq", "label": "Condicional com P de antecedente", "curto": "P → Q", "desc": "P é condição suficiente para Q, e Q é condição necessária para P." },
+            { "value": "qp", "label": "Condicional com Q de antecedente", "curto": "Q → P", "desc": "Q é condição suficiente para P, e P é condição necessária para Q." },
+            { "value": "bi", "label": "Bicondicional", "curto": "P ↔ Q", "desc": "Só a expressão completa «se, e somente se» liga as duas partes nos dois sentidos." },
+            { "value": "fora", "label": "Fora da tabela-verdade", "curto": "Fora da tabela", "desc": "O conector exige relação de causa, que não depende só dos valores das partes." }
+          ],
+          "itens": [
+            { "id": "somente", "label": "«P somente se Q.»", "expected": "pq", "cartao": ["lg-12-c24", "lg-12-c23"], "why": "O «somente se» aponta o necessário: Q é indispensável a P, e P continua sendo o antecedente." },
+            { "id": "qsep", "label": "«Q, se P.»", "expected": "pq", "cartao": "lg-12-c27", "why": "O «se» marca o antecedente onde quer que esteja: aqui ele vem depois, mas introduz P." },
+            { "id": "completa", "label": "«P se, e somente se, Q.»", "expected": "bi", "cartao": "lg-12-c25", "why": "É a expressão completa da bicondicional; «somente se», sozinho, não é ela." },
+            { "id": "porque", "label": "«Q porque P.»", "expected": "fora", "cartao": "lg-12-c28", "why": "«Porque» exige causa entre os fatos, e a causa não depende só dos valores das partes." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e procure, em cada uma, a palavra que liga P e Q.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A condicional tem várias formas em português; a ordem das letras na frase não decide o antecedente." },
+          { "titulo": "Somente se", "acao": "Etiquete a linha do «somente se».", "resposta": { "somente": "pq" }, "efeito": "A etiqueta «P → Q» aparece na 1ª linha.", "porque": "O «se» aponta o suficiente; o «somente se», o necessário. Q necessária para P é P → Q." },
+          { "titulo": "Se deslocado", "acao": "Etiquete a linha em que o «se» vem depois da vírgula.", "resposta": { "somente": "pq", "qsep": "pq" }, "efeito": "A etiqueta «P → Q» aparece também na 2ª linha.", "porque": "O «se» introduz P; logo P é o antecedente, mesmo escrito no fim." },
+          { "titulo": "Completa e causal", "acao": "Etiquete a expressão completa e a frase com «porque».", "resposta": { "somente": "pq", "qsep": "pq", "completa": "bi", "porque": "fora" }, "efeito": "As quatro linhas ficam etiquetadas; nenhuma recebeu «Q → P».", "porque": "«Se, e somente se» marca a bicondicional; «porque» não é conectivo da tabela-verdade." }
+        ],
+        "resumo": "Em se P, então Q, P é suficiente para Q, e Q é necessária para P. «P somente se Q» e «Q, se P» são P → Q; a bicondicional pede «se, e somente se»; «porque» fica fora da tabela."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Parecer fictício. Fixe P = «o projeto é aprovado» e Q = «há quórum» e passe cada frase do parecer à forma lógica. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Ache o antecedente em cada frase (o que basta) e toque na etiqueta da forma correspondente.",
+        "categorias": [
+          { "value": "pq", "label": "Condicional com P de antecedente", "curto": "P → Q", "desc": "P é condição suficiente para Q, e Q é condição necessária para P." },
+          { "value": "qp", "label": "Condicional com Q de antecedente", "curto": "Q → P", "desc": "Q é condição suficiente para P, e P é condição necessária para Q." },
+          { "value": "bi", "label": "Bicondicional", "curto": "P ↔ Q", "desc": "Só a expressão completa «se, e somente se» liga as duas partes nos dois sentidos." },
+          { "value": "fora", "label": "Fora da tabela-verdade", "curto": "Fora da tabela", "desc": "O conector exige relação de causa, que não depende só dos valores das partes." }
+        ],
+        "itens": [
+          { "id": "t-somente", "label": "«O projeto é aprovado somente se há quórum.»", "expected": "pq", "cartao": "lg-12-c24", "why": "O «somente se» introduz o que é indispensável: o quórum é necessário, e a aprovação é o antecedente." },
+          { "id": "t-desloc", "label": "«Há quórum, se o projeto é aprovado.»", "expected": "pq", "cartao": "lg-12-c27", "why": "O «se» vem no fim, mas introduz a aprovação: é ela o antecedente." },
+          { "id": "t-invert", "label": "«O projeto é aprovado, se há quórum.»", "expected": "qp", "cartao": "lg-12-c27", "why": "Agora o «se» introduz o quórum: o antecedente é Q, embora a frase comece por P." },
+          { "id": "t-sse", "label": "«O projeto é aprovado se, e somente se, há quórum.»", "expected": "bi", "cartao": "lg-12-c25", "why": "A expressão completa liga as duas partes nos dois sentidos; não se confunde com o «somente se» isolado." },
+          { "id": "t-porque", "label": "«O projeto é aprovado porque há quórum.»", "expected": "fora", "cartao": "lg-12-c28", "why": "A frase afirma causa entre os dois fatos, e isso não se decide só pelos valores das partes." },
+          { "id": "t-necess", "label": "«Haver quórum é condição necessária para o projeto ser aprovado.»", "expected": "pq", "cartao": "lg-12-c23", "why": "Necessária é a condição que ocupa o lugar do consequente: o quórum é Q, e a aprovação fica de antecedente." },
+          { "id": "t-sufic", "label": "«Haver quórum é condição suficiente para o projeto ser aprovado.»", "expected": "qp", "cartao": "lg-12-c26", "why": "Suficiente é a condição que ocupa o lugar do antecedente: aqui é o quórum que basta." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Equivalências e negações",
+      "objetivo": "Decidir se a segunda proposição diz o mesmo que a primeira, se a nega ou se não faz nem uma coisa nem outra.",
+      "exemplo": {
+        "caso": "Formas que a apostila confronta com «Se P, então Q» (contrapositiva, forma disjuntiva, recíproca e negação) e o par «todo A é B» e «nenhum A é B».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "equiv", "label": "Equivalente", "curto": "Equivalente", "desc": "As duas proposições têm o mesmo valor em todas as linhas." },
+            { "value": "neg", "label": "Negação", "curto": "Negação", "desc": "As duas proposições têm valor oposto em todas as linhas." },
+            { "value": "outra", "label": "Outra relação (nem equivale, nem nega)", "curto": "Outra relação", "desc": "Recíproca, contrária ou antônimo: parece uma das duas, mas os valores não coincidem nem se opõem sempre." }
+          ],
+          "itens": [
+            { "id": "contrap", "label": "«Se P, então Q» × «Se não Q, então não P».", "expected": "equiv", "cartao": ["lg-12-c37", "lg-12-c31"], "why": "É a contrapositiva: inverte e nega ao mesmo tempo, e por isso mantém o mesmo valor em todas as linhas." },
+            { "id": "disjunt", "label": "«Se P, então Q» × «Não P ou Q».", "expected": "equiv", "cartao": "lg-12-c34", "why": "É a forma disjuntiva da condicional: nega-se o antecedente e mantém-se o consequente, ligados por «ou»." },
+            { "id": "recip", "label": "«Se P, então Q» × «Se Q, então P».", "expected": "outra", "cartao": "lg-12-c38", "why": "É a recíproca: só inverte, sem negar, e não vale pela condicional original nem a contradiz." },
+            { "id": "penaoq", "label": "«Se P, então Q» × «P e não Q».", "expected": "neg", "cartao": "lg-12-c40", "why": "Fica o primeiro, cai o segundo e entra o «e»: é o único caso em que a condicional é falsa." },
+            { "id": "todonenhum", "label": "«Todo A é B» × «Nenhum A é B».", "expected": "outra", "cartao": "lg-12-c33", "why": "São contrárias. Para derrubar «todo» basta um: «algum A não é B»." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia os cinco pares e compare a segunda proposição com a primeira.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Equivaler é ter o mesmo valor em todas as linhas; negar é ter valor oposto em todas elas." },
+          { "titulo": "Inverte e nega", "acao": "Etiquete a contrapositiva e a forma disjuntiva.", "resposta": { "contrap": "equiv", "disjunt": "equiv" }, "efeito": "A etiqueta «Equivalente» aparece nas duas primeiras linhas.", "porque": "Se P, então Q vale por se não Q, então não P e por não P ou Q." },
+          { "titulo": "Só inverte", "acao": "Etiquete o par em que antecedente e consequente apenas trocam de lugar.", "resposta": { "contrap": "equiv", "disjunt": "equiv", "recip": "outra" }, "efeito": "A etiqueta «Outra relação» aparece na 3ª linha.", "porque": "Só inverter ou só negar não vale: a recíproca não equivale à condicional." },
+          { "titulo": "Nega de fato", "acao": "Etiquete o par em que a segunda é uma conjunção.", "resposta": { "contrap": "equiv", "disjunt": "equiv", "recip": "outra", "penaoq": "neg" }, "efeito": "A etiqueta «Negação» aparece na 4ª linha.", "porque": "A negação da condicional é conjunção, não outra condicional: P e não Q." },
+          { "titulo": "Todo e nenhum", "acao": "Etiquete o par dos quantificadores.", "resposta": { "contrap": "equiv", "disjunt": "equiv", "recip": "outra", "penaoq": "neg", "todonenhum": "outra" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "«Nenhum A é B» é a contrária de «todo A é B»; negar é contradizer, não contrariar." }
+        ],
+        "resumo": "Se P, então Q equivale à contrapositiva e a não P ou Q; sua negação é P e não Q. A recíproca não equivale, e «nenhum» é a contrária de «todo», não a negação."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Sete pares de frases de um relatório fictício: a original e, depois do ×, a versão proposta por um assessor. Diga que relação a segunda mantém com a primeira. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Compare os valores possíveis das duas frases de cada par e toque na etiqueta da relação.",
+        "categorias": [
+          { "value": "equiv", "label": "Equivalente", "curto": "Equivalente", "desc": "As duas proposições têm o mesmo valor em todas as linhas." },
+          { "value": "neg", "label": "Negação", "curto": "Negação", "desc": "As duas proposições têm valor oposto em todas as linhas." },
+          { "value": "outra", "label": "Outra relação (nem equivale, nem nega)", "curto": "Outra relação", "desc": "Recíproca, contrária ou antônimo: parece uma das duas, mas os valores não coincidem nem se opõem sempre." }
+        ],
+        "itens": [
+          { "id": "prazo", "label": "«Se o prazo venceu, o pedido é arquivado» × «Se o pedido não é arquivado, o prazo não venceu».", "expected": "equiv", "cartao": "lg-12-c37", "why": "A segunda inverte as partes e nega as duas: é a contrapositiva da primeira." },
+          { "id": "emenda-e", "label": "«Se há emenda, o texto volta à comissão» × «Há emenda e o texto não volta à comissão».", "expected": "neg", "cartao": "lg-12-c40", "why": "Manteve-se o antecedente, negou-se o consequente e entrou o «e»: é o caso que torna falsa a condicional." },
+          { "id": "emenda-r", "label": "«Se há emenda, o texto volta à comissão» × «Se o texto volta à comissão, há emenda».", "expected": "outra", "cartao": "lg-12-c38", "why": "As partes só trocaram de lugar, sem negação: é a recíproca, que não vale pela original nem a contradiz." },
+          { "id": "oficio", "label": "«O ofício foi assinado e enviado» × «O ofício não foi assinado ou não foi enviado».", "expected": "neg", "cartao": "lg-12-c39", "why": "De Morgan: negam-se as duas partes e troca-se o «e» por «ou»." },
+          { "id": "todo-algum", "label": "«Todo servidor entregou a declaração» × «Algum servidor não entregou a declaração».", "expected": "neg", "cartao": "lg-12-c41", "why": "Todo cai com um: basta um servidor que não tenha entregado para contradizer a primeira." },
+          { "id": "todo-nenhum", "label": "«Todo servidor entregou a declaração» × «Nenhum servidor entregou a declaração».", "expected": "outra", "cartao": "lg-12-c33", "why": "São contrárias: as duas podem ser falsas juntas, se uns entregaram e outros não." },
+          { "id": "rejeitado", "label": "«O parecer foi aprovado» × «O parecer foi rejeitado».", "expected": "outra", "cartao": "lg-12-c42", "why": "É antonímia: sem estipulação expressa, o parecer pode não ter sido nem uma coisa nem outra." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Argumentos",
+      "objetivo": "Julgar o argumento só pelo desenho: a forma garante a conclusão ou admite premissas V com conclusão F?",
+      "exemplo": {
+        "caso": "As cinco formas que a apostila nomeia: modus tollens, silogismo hipotético, silogismo disjuntivo e as duas falácias formais.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "valida", "label": "Forma válida", "curto": "Forma válida", "desc": "É impossível ter premissas verdadeiras e conclusão falsa." },
+            { "value": "falacia", "label": "Falácia formal", "curto": "Falácia formal", "desc": "O desenho admite contraexemplo: premissas verdadeiras com conclusão falsa." }
+          ],
+          "itens": [
+            { "id": "tollens", "label": "Se P, Q; não Q; logo não P.", "expected": "valida", "cartao": "lg-12-c54", "why": "É o modus tollens: nega o consequente e conclui a negação do antecedente." },
+            { "id": "hipot", "label": "Se P, Q; se Q, R; logo, se P, R.", "expected": "valida", "cartao": "lg-12-c45", "why": "É o silogismo hipotético: as condicionais se encadeiam pelo termo comum Q." },
+            { "id": "afcons", "label": "Se P, Q; Q; logo P.", "expected": "falacia", "cartao": ["lg-12-c46", "lg-12-c49"], "why": "Afirma o consequente: Q pode ser V por outro motivo, com P falso. Um contraexemplo basta para derrubar a forma." },
+            { "id": "negant", "label": "Se P, Q; não P; logo não Q.", "expected": "falacia", "cartao": ["lg-12-c47", "lg-12-c56"], "why": "Nega o antecedente: sem P, a condicional nada garante sobre Q." },
+            { "id": "disj", "label": "P ou Q; não P; logo Q.", "expected": "valida", "cartao": "lg-12-c55", "why": "É o silogismo disjuntivo: eliminada uma alternativa, resta a outra, mesmo com «ou» inclusivo." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco formas olhando só o desenho, sem pensar em conteúdo.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Validade é questão de forma; verdade, de conteúdo." },
+          { "titulo": "Nega o consequente", "acao": "Etiquete a forma que parte de «não Q».", "resposta": { "tollens": "valida" }, "efeito": "A etiqueta «Forma válida» aparece na 1ª linha.", "porque": "Se P traz Q e Q não ocorreu, P não pode ter ocorrido: modus tollens." },
+          { "titulo": "Encadeia e elimina", "acao": "Etiquete o encadeamento de condicionais e a eliminação de alternativa.", "resposta": { "tollens": "valida", "hipot": "valida", "disj": "valida" }, "efeito": "A 2ª e a 5ª linha também recebem «Forma válida».", "porque": "Silogismo hipotético e silogismo disjuntivo garantem a conclusão." },
+          { "titulo": "As duas que caem", "acao": "Etiquete as formas que afirmam o consequente ou negam o antecedente.", "resposta": { "tollens": "valida", "hipot": "valida", "disj": "valida", "afcons": "falacia", "negant": "falacia" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Nas duas, as premissas podem ser verdadeiras e a conclusão falsa." }
+        ],
+        "resumo": "Válido é o argumento em que é impossível ter premissas V e conclusão F. Negar o consequente, encadear condicionais e eliminar alternativa valem; afirmar o consequente e negar o antecedente são falácias formais."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis argumentos ouvidos em debates de uma assembleia fictícia. Não importa se as premissas são verdadeiras: julgue apenas o desenho de cada um. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Ache a condicional ou a alternativa, veja o que a segunda premissa faz com ela e envie o argumento ao lado certo.",
+        "lados": [
+          { "value": "valida", "label": "Forma válida", "curto": "Forma válida", "desc": "É impossível ter premissas verdadeiras e conclusão falsa." },
+          { "value": "falacia", "label": "Falácia formal", "curto": "Falácia formal", "desc": "O desenho admite contraexemplo: premissas verdadeiras com conclusão falsa." }
+        ],
+        "itens": [
+          { "id": "a-tollens", "label": "Se o parecer é favorável, o projeto avança. O projeto não avançou. Logo, o parecer não é favorável.", "expected": "valida", "cartao": "lg-12-c54", "why": "A segunda premissa nega o consequente, e a conclusão nega o antecedente: modus tollens." },
+          { "id": "a-afcons", "label": "Se o parecer é favorável, o projeto avança. O projeto avançou. Logo, o parecer é favorável.", "expected": "falacia", "cartao": ["lg-12-c46", "lg-12-c49"], "why": "Afirma o consequente: o projeto pode ter avançado por outro caminho, com as premissas verdadeiras e a conclusão falsa." },
+          { "id": "a-negant", "label": "Se a sessão é solene, não há votação. A sessão não é solene. Logo, há votação.", "expected": "falacia", "cartao": "lg-12-c47", "why": "Nega o antecedente: a condicional nada diz sobre as sessões que não são solenes." },
+          { "id": "a-hipot", "label": "Se há emenda, há novo parecer. Se há novo parecer, o prazo reabre. Logo, se há emenda, o prazo reabre.", "expected": "valida", "cartao": "lg-12-c45", "why": "O consequente da primeira é o antecedente da segunda: as condicionais se encadeiam." },
+          { "id": "a-disj", "label": "A relatora vota hoje ou amanhã. Não vota hoje. Logo, vota amanhã.", "expected": "valida", "cartao": "lg-12-c55", "why": "Negada uma alternativa, conclui-se a outra; isso vale mesmo com «ou» inclusivo." },
+          { "id": "a-estavel", "label": "Se o servidor é estável, cumpriu o estágio. Lia cumpriu o estágio. Logo, Lia é estável.", "expected": "falacia", "cartao": ["lg-12-c46", "lg-12-c56"], "why": "A segunda premissa afirma o consequente, e a conclusão volta ao antecedente: o desenho não garante isso." }
+        ]
+      }
+    }
+  ]
+}
