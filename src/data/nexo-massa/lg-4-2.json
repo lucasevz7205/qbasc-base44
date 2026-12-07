@@ -19,21 +19,92 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "adequado", "label": "Adequado à situação", "curto": "Adequado", "desc": "As escolhas servem aos participantes, à finalidade, ao gênero e ao meio: o leitor entende e sabe o que fazer." },
-            { "value": "ajuste", "label": "Pede reformulação", "curto": "Pede ajuste", "desc": "Mesmo sem desvio gramatical, o trecho deixa dúvida sobre a providência ou usa um grau de formalidade que não cabe na situação." }
+            {
+              "value": "adequado",
+              "label": "Adequado à situação",
+              "curto": "Adequado",
+              "desc": "As escolhas servem aos participantes, à finalidade, ao gênero e ao meio: o leitor entende e sabe o que fazer."
+            },
+            {
+              "value": "ajuste",
+              "label": "Pede reformulação",
+              "curto": "Pede ajuste",
+              "desc": "Mesmo sem desvio gramatical, o trecho deixa dúvida sobre a providência ou usa um grau de formalidade que não cabe na situação."
+            }
           ],
           "itens": [
-            { "id": "diretora", "label": "«A diretora informou à assessora que ela deve comparecer.»", "expected": "ajuste", "cartao": "lg-4-2-c01", "why": "O pronome «ela» tem dois referentes possíveis. A construção é gramatical, mas o leitor não sabe quem foi convocada e pode não executar a providência correta." },
-            { "id": "formulario", "label": "«Encaminhe o formulário até segunda-feira.»", "expected": "adequado", "cartao": "lg-4-2-c02", "why": "Palavras correntes, ordem direta e pedido explícito realizam o registro formal e deixam a ação clara ao destinatário." },
-            { "id": "saudacao", "label": "Saudação usada em conversa com a equipe, repetida num comunicado a várias unidades.", "expected": "ajuste", "cartao": ["lg-4-2-c01", "lg-4-2-c02"], "why": "O que funciona na conversa pode precisar de reformulação quando mudam os participantes e o gênero: o grau de formalidade acompanha a situação." },
-            { "id": "formulas", "label": "Fórmulas raras e extensas, postas no texto para que ele pareça mais formal.", "expected": "ajuste", "cartao": "lg-4-2-c02", "why": "Formalidade não se mede pelo número de palavras eruditas. O enfeite sem função pode obstruir a compreensão." }
+            {
+              "id": "diretora",
+              "label": "«A diretora informou à assessora que ela deve comparecer.»",
+              "expected": "ajuste",
+              "cartao": "lg-4-2-c01",
+              "why": "O pronome «ela» tem dois referentes possíveis. A construção é gramatical, mas o leitor não sabe quem foi convocada e pode não executar a providência correta."
+            },
+            {
+              "id": "formulario",
+              "label": "«Encaminhe o formulário até segunda-feira.»",
+              "expected": "adequado",
+              "cartao": "lg-4-2-c02",
+              "why": "Palavras correntes, ordem direta e pedido explícito realizam o registro formal e deixam a ação clara ao destinatário."
+            },
+            {
+              "id": "saudacao",
+              "label": "Saudação de conversa com a equipe, repetida em comunicado a várias unidades.",
+              "expected": "ajuste",
+              "cartao": [
+                "lg-4-2-c01",
+                "lg-4-2-c02"
+              ],
+              "why": "O que funciona na conversa pode precisar de reformulação quando mudam os participantes e o gênero: o grau de formalidade acompanha a situação."
+            },
+            {
+              "id": "formulas",
+              "label": "Fórmulas raras e extensas, usadas para o texto parecer mais formal.",
+              "expected": "ajuste",
+              "cartao": "lg-4-2-c02",
+              "why": "Formalidade não se mede pelo número de palavras eruditas. O enfeite sem função pode obstruir a compreensão."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia os quatro trechos e note que nenhum tem desvio gramatical.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Eliminar desvios não garante adequação: o critério é a relação entre as escolhas e a situação." },
-          { "titulo": "Quem deve agir?", "acao": "Etiquete a frase da diretora e da assessora.", "resposta": { "diretora": "ajuste" }, "efeito": "A etiqueta «Pede ajuste» aparece na 1ª linha.", "porque": "A concordância do pronome não garante referência inequívoca: «ela» pode ser qualquer uma das duas." },
-          { "titulo": "Pedido claro", "acao": "Etiquete o pedido de envio do formulário.", "resposta": { "diretora": "ajuste", "formulario": "adequado" }, "efeito": "A etiqueta «Adequado» aparece na 2ª linha.", "porque": "O registro formal se realiza com palavras correntes, ordem direta e pedido explícito." },
-          { "titulo": "Grau de formalidade", "acao": "Etiquete a saudação transportada e as fórmulas raras.", "resposta": { "diretora": "ajuste", "formulario": "adequado", "saudacao": "ajuste", "formulas": "ajuste" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Registro é o grau de formalidade adotado conforme a situação: tanto a marca de conversa fora do lugar quanto o enfeite erudito falham nesse ajuste." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia os quatro trechos e note que nenhum tem desvio gramatical.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Eliminar desvios não garante adequação: o critério é a relação entre as escolhas e a situação."
+          },
+          {
+            "titulo": "Quem deve agir?",
+            "acao": "Etiquete a frase da diretora e da assessora.",
+            "resposta": {
+              "diretora": "ajuste"
+            },
+            "efeito": "A etiqueta «Pede ajuste» aparece na 1ª linha.",
+            "porque": "A concordância do pronome não garante referência inequívoca: «ela» pode ser qualquer uma das duas."
+          },
+          {
+            "titulo": "Pedido claro",
+            "acao": "Etiquete o pedido de envio do formulário.",
+            "resposta": {
+              "diretora": "ajuste",
+              "formulario": "adequado"
+            },
+            "efeito": "A etiqueta «Adequado» aparece na 2ª linha.",
+            "porque": "O registro formal se realiza com palavras correntes, ordem direta e pedido explícito."
+          },
+          {
+            "titulo": "Grau de formalidade",
+            "acao": "Etiquete a saudação transportada e as fórmulas raras.",
+            "resposta": {
+              "diretora": "ajuste",
+              "formulario": "adequado",
+              "saudacao": "ajuste",
+              "formulas": "ajuste"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Registro é o grau de formalidade adotado conforme a situação: tanto a marca de conversa fora do lugar quanto o enfeite erudito falham nesse ajuste."
+          }
         ],
         "resumo": "Adequação é a relação entre as escolhas linguísticas e a situação (participantes, finalidade, gênero e meio). Registro é o grau de formalidade que a situação pede, e ele se realiza com simplicidade."
       },
@@ -42,16 +113,65 @@
         "caso": "Seis trechos que circularam numa secretaria fictícia. Todos estão gramaticalmente corretos: julgue cada um pela situação indicada. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Envie cada trecho ao lado que descreve o que ele faz na situação em que foi usado.",
         "lados": [
-          { "value": "adequado", "label": "Adequado à situação", "curto": "Adequado", "desc": "As escolhas servem aos participantes, à finalidade, ao gênero e ao meio: o leitor entende e sabe o que fazer." },
-          { "value": "ajuste", "label": "Pede reformulação", "curto": "Pede ajuste", "desc": "Mesmo sem desvio gramatical, o trecho deixa dúvida sobre a providência ou usa um grau de formalidade que não cabe na situação." }
+          {
+            "value": "adequado",
+            "label": "Adequado à situação",
+            "curto": "Adequado",
+            "desc": "As escolhas servem aos participantes, à finalidade, ao gênero e ao meio: o leitor entende e sabe o que fazer."
+          },
+          {
+            "value": "ajuste",
+            "label": "Pede reformulação",
+            "curto": "Pede ajuste",
+            "desc": "Mesmo sem desvio gramatical, o trecho deixa dúvida sobre a providência ou usa um grau de formalidade que não cabe na situação."
+          }
         ],
         "itens": [
-          { "id": "parecer", "label": "Ofício: «O coordenador avisou ao relator que seu parecer seria lido na quinta-feira.»", "expected": "ajuste", "cartao": "lg-4-2-c01", "why": "«Seu» pode retomar o coordenador ou o relator. A frase é correta, mas o leitor não sabe de quem é o parecer que será lido." },
-          { "id": "lista", "label": "Ofício: «Envie a lista de presença à Secretaria até quarta-feira, dia 9.»", "expected": "adequado", "cartao": "lg-4-2-c02", "why": "Ordem direta, palavras correntes e pedido explícito: o registro formal está realizado e a providência é clara." },
-          { "id": "eai", "label": "Comunicado a todas as unidades: «E aí, pessoal, tudo certo? Passando pra avisar da mudança.»", "expected": "ajuste", "cartao": ["lg-4-2-c02", "lg-4-2-c01"], "why": "As marcas de conversa não acompanham a mudança de participantes e de gênero: o comunicado a várias unidades pede outro grau de formalidade." },
-          { "id": "fineza", "label": "Ofício: «Roga-se a Vossa Senhoria a obsequiosa fineza de se dignar a remeter o aludido rol.»", "expected": "ajuste", "cartao": "lg-4-2-c02", "why": "A fórmula rara e extensa não acrescenta formalidade útil: ela encobre um pedido simples e dificulta a compreensão." },
-          { "id": "sala", "label": "Convocação: «A servidora Lia Prado deve comparecer à sala 12 na segunda-feira, às 10h.»", "expected": "adequado", "cartao": "lg-4-2-c01", "why": "A pessoa convocada é nomeada, sem pronome de referência duvidosa, e o leitor consegue executar a providência." },
-          { "id": "bomdia", "label": "Conversa do chefe com a própria equipe: «Bom dia, pessoal! Reunião às 10h, na sala 3.»", "expected": "adequado", "cartao": "lg-4-2-c02", "why": "Na conversa com a equipe, o grau de formalidade menor corresponde à situação, e a informação está completa." }
+          {
+            "id": "parecer",
+            "label": "Ofício: «O coordenador avisou ao relator que seu parecer seria lido na quinta.»",
+            "expected": "ajuste",
+            "cartao": "lg-4-2-c01",
+            "why": "«Seu» pode retomar o coordenador ou o relator. A frase é correta, mas o leitor não sabe de quem é o parecer que será lido."
+          },
+          {
+            "id": "lista",
+            "label": "Ofício: «Envie a lista de presença à Secretaria até quarta-feira, dia 9.»",
+            "expected": "adequado",
+            "cartao": "lg-4-2-c02",
+            "why": "Ordem direta, palavras correntes e pedido explícito: o registro formal está realizado e a providência é clara."
+          },
+          {
+            "id": "eai",
+            "label": "Comunicado a todas as unidades: «E aí, pessoal, tudo certo?»",
+            "expected": "ajuste",
+            "cartao": [
+              "lg-4-2-c02",
+              "lg-4-2-c01"
+            ],
+            "why": "As marcas de conversa não acompanham a mudança de participantes e de gênero: o comunicado a várias unidades pede outro grau de formalidade."
+          },
+          {
+            "id": "fineza",
+            "label": "Ofício: «Roga-se a obsequiosa fineza de se dignar a remeter o aludido rol.»",
+            "expected": "ajuste",
+            "cartao": "lg-4-2-c02",
+            "why": "A fórmula rara e extensa não acrescenta formalidade útil: ela encobre um pedido simples e dificulta a compreensão."
+          },
+          {
+            "id": "sala",
+            "label": "Convocação: «Lia Prado deve comparecer à sala 12 na segunda-feira, às 10h.»",
+            "expected": "adequado",
+            "cartao": "lg-4-2-c01",
+            "why": "A pessoa convocada é nomeada, sem pronome de referência duvidosa, e o leitor consegue executar a providência."
+          },
+          {
+            "id": "bomdia",
+            "label": "Conversa com a própria equipe: «Bom dia, pessoal! Reunião às 10h, na sala 3.»",
+            "expected": "adequado",
+            "cartao": "lg-4-2-c02",
+            "why": "Na conversa com a equipe, o grau de formalidade menor corresponde à situação, e a informação está completa."
+          }
         ]
       }
     },
@@ -64,22 +184,97 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "serve", "label": "Serve à peça", "curto": "Serve", "desc": "Cumpre a finalidade do gênero: fato verificável e preciso na ata; pedido formal, com conteúdo e prazo, no e-mail." },
-            { "value": "reformular", "label": "Pede reformulação", "curto": "Reformular", "desc": "Traz apreciação pessoal ou expressão vaga na ata, ou marcas de conversa no corpo do e-mail." },
-            { "value": "dispensar", "label": "Dispensado no e-mail", "curto": "Dispensar", "desc": "O MRPR não pede no corpo da mensagem, porque o sistema já informa." }
+            {
+              "value": "serve",
+              "label": "Serve à peça",
+              "curto": "Serve",
+              "desc": "Cumpre a finalidade do gênero: fato verificável e preciso na ata; pedido formal, com conteúdo e prazo, no e-mail."
+            },
+            {
+              "value": "reformular",
+              "label": "Pede reformulação",
+              "curto": "Reformular",
+              "desc": "Traz apreciação pessoal ou expressão vaga na ata, ou marcas de conversa no corpo do e-mail."
+            },
+            {
+              "value": "dispensar",
+              "label": "Dispensado no e-mail",
+              "curto": "Dispensar",
+              "desc": "O MRPR não pede no corpo da mensagem, porque o sistema já informa."
+            }
           ],
           "itens": [
-            { "id": "tarde", "label": "Na ata: «Infelizmente, começou muito tarde.»", "expected": "reformular", "cartao": "lg-4-2-c03", "why": "É apreciação pessoal e vaga. A ata consigna o ocorrido, e a impressão do redator não pode virar avaliação da instituição." },
-            { "id": "h1420", "label": "Na ata: «A sessão teve início às 14h20.»", "expected": "serve", "cartao": "lg-4-2-c03", "why": "Havendo registro da abertura, o horário de início é a informação objetiva que o gênero pede." },
-            { "id": "corpo", "label": "No corpo do e-mail oficial: marcas de conversa entre colegas, porque a saudação foi menos formal.", "expected": "reformular", "cartao": "lg-4-2-c04", "why": "A flexibilidade pontual da saudação inicial e do fecho não se estende ao corpo da mensagem, que continua formal." },
-            { "id": "localdata", "label": "No corpo do e-mail oficial: linha com o local e a data, como num ofício.", "expected": "dispensar", "cartao": "lg-4-2-c05", "why": "Pelo MRPR, local e data não entram no corpo do e-mail, porque o sistema já os informa." }
+            {
+              "id": "tarde",
+              "label": "Na ata: «Infelizmente, começou muito tarde.»",
+              "expected": "reformular",
+              "cartao": "lg-4-2-c03",
+              "why": "É apreciação pessoal e vaga. A ata consigna o ocorrido, e a impressão do redator não pode virar avaliação da instituição."
+            },
+            {
+              "id": "h1420",
+              "label": "Na ata: «A sessão teve início às 14h20.»",
+              "expected": "serve",
+              "cartao": "lg-4-2-c03",
+              "why": "Havendo registro da abertura, o horário de início é a informação objetiva que o gênero pede."
+            },
+            {
+              "id": "corpo",
+              "label": "No corpo do e-mail oficial: marcas de conversa entre colegas, porque a saudação foi menos formal.",
+              "expected": "reformular",
+              "cartao": "lg-4-2-c04",
+              "why": "A flexibilidade pontual da saudação inicial e do fecho não se estende ao corpo da mensagem, que continua formal."
+            },
+            {
+              "id": "localdata",
+              "label": "No corpo do e-mail oficial: linha com o local e a data, como num ofício.",
+              "expected": "dispensar",
+              "cartao": "lg-4-2-c05",
+              "why": "Pelo MRPR, local e data não entram no corpo do e-mail, porque o sistema já os informa."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Finalidade", "acao": "Leia os quatro trechos e identifique a peça de cada um.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "A finalidade define quais dados e formas interessam: a ata registra fatos e deliberações; o e-mail de serviço orienta uma troca institucional." },
-          { "titulo": "Fato ou impressão", "acao": "Etiquete as duas frases da ata.", "resposta": { "tarde": "reformular", "h1420": "serve" }, "efeito": "Aparecem «Reformular» na 1ª linha e «Serve» na 2ª.", "porque": "O horário documentado informa melhor que a impressão de que a reunião começou tarde." },
-          { "titulo": "Corpo da mensagem", "acao": "Etiquete o corpo do e-mail com marcas de conversa.", "resposta": { "tarde": "reformular", "h1420": "serve", "corpo": "reformular" }, "efeito": "A etiqueta «Reformular» aparece na 3ª linha.", "porque": "O meio eletrônico não muda o registro: o MRPR flexibiliza, em algumas situações, só a saudação inicial e o fecho." },
-          { "titulo": "O sistema informa", "acao": "Etiquete a linha de local e data.", "resposta": { "tarde": "reformular", "h1420": "serve", "corpo": "reformular", "localdata": "dispensar" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Local e data já são informados pelo sistema de correio eletrônico; repeti-los no corpo é desnecessário." }
+          {
+            "titulo": "Finalidade",
+            "acao": "Leia os quatro trechos e identifique a peça de cada um.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "A finalidade define quais dados e formas interessam: a ata registra fatos e deliberações; o e-mail de serviço orienta uma troca institucional."
+          },
+          {
+            "titulo": "Fato ou impressão",
+            "acao": "Etiquete as duas frases da ata.",
+            "resposta": {
+              "tarde": "reformular",
+              "h1420": "serve"
+            },
+            "efeito": "Aparecem «Reformular» na 1ª linha e «Serve» na 2ª.",
+            "porque": "O horário documentado informa melhor que a impressão de que a reunião começou tarde."
+          },
+          {
+            "titulo": "Corpo da mensagem",
+            "acao": "Etiquete o corpo do e-mail com marcas de conversa.",
+            "resposta": {
+              "tarde": "reformular",
+              "h1420": "serve",
+              "corpo": "reformular"
+            },
+            "efeito": "A etiqueta «Reformular» aparece na 3ª linha.",
+            "porque": "O meio eletrônico não muda o registro: o MRPR flexibiliza, em algumas situações, só a saudação inicial e o fecho."
+          },
+          {
+            "titulo": "O sistema informa",
+            "acao": "Etiquete a linha de local e data.",
+            "resposta": {
+              "tarde": "reformular",
+              "h1420": "serve",
+              "corpo": "reformular",
+              "localdata": "dispensar"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Local e data já são informados pelo sistema de correio eletrônico; repeti-los no corpo é desnecessário."
+          }
         ],
         "resumo": "A ata registra fatos verificáveis, sem apreciação pessoal. No e-mail oficial, saudação inicial e fecho podem ser menos formais em algumas situações, mas o corpo continua formal, e local e data são dispensados."
       },
@@ -88,17 +283,68 @@
         "caso": "O Conselho de Águas de Vila Aurora, órgão fictício, redigiu a ata de uma reunião e um e-mail oficial a outra unidade. Julgue seis trechos dessas duas peças. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Veja de que peça é o trecho e o que a finalidade dela pede. Toque na linha e depois na etiqueta.",
         "categorias": [
-          { "value": "serve", "label": "Serve à peça", "curto": "Serve", "desc": "Cumpre a finalidade do gênero: fato verificável e preciso na ata; pedido formal, com conteúdo e prazo, no e-mail." },
-          { "value": "reformular", "label": "Pede reformulação", "curto": "Reformular", "desc": "Traz apreciação pessoal ou expressão vaga na ata, ou marcas de conversa no corpo do e-mail." },
-          { "value": "dispensar", "label": "Dispensado no e-mail", "curto": "Dispensar", "desc": "O MRPR não pede no corpo da mensagem, porque o sistema já informa." }
+          {
+            "value": "serve",
+            "label": "Serve à peça",
+            "curto": "Serve",
+            "desc": "Cumpre a finalidade do gênero: fato verificável e preciso na ata; pedido formal, com conteúdo e prazo, no e-mail."
+          },
+          {
+            "value": "reformular",
+            "label": "Pede reformulação",
+            "curto": "Reformular",
+            "desc": "Traz apreciação pessoal ou expressão vaga na ata, ou marcas de conversa no corpo do e-mail."
+          },
+          {
+            "value": "dispensar",
+            "label": "Dispensado no e-mail",
+            "curto": "Dispensar",
+            "desc": "O MRPR não pede no corpo da mensagem, porque o sistema já informa."
+          }
         ],
         "itens": [
-          { "id": "aberta", "label": "Ata: «A reunião foi aberta às 9h05, com a presença de sete conselheiros.»", "expected": "serve", "cartao": "lg-4-2-c03", "why": "Horário e número de presentes são fatos observáveis e precisos: é o que a ata consigna." },
-          { "id": "arrastou", "label": "Ata: «Lamentavelmente, o debate arrastou-se por tempo demais.»", "expected": "reformular", "cartao": "lg-4-2-c03", "why": "«Lamentavelmente» é apreciação do redator e «tempo demais» é vago. A duração registrada do debate informaria o mesmo com precisão." },
-          { "id": "galera", "label": "Corpo do e-mail: «Galera, manda aí a planilha rapidinho, valeu!»", "expected": "reformular", "cartao": "lg-4-2-c04", "why": "O corpo da mensagem exige linguagem formal, mesmo quando a saudação e o fecho são menos formais." },
-          { "id": "vila", "label": "Primeira linha do corpo do e-mail: «Vila Aurora, 12 de março de 2031.»", "expected": "dispensar", "cartao": "lg-4-2-c05", "why": "Local e data já são informados pelo sistema; o MRPR não os pede no corpo do e-mail." },
-          { "id": "solicito", "label": "Corpo do e-mail: «Solicito o envio da planilha de vazões até sexta-feira, dia 14.»", "expected": "serve", "cartao": "lg-4-2-c04", "why": "Linguagem formal, com o conteúdo do pedido e o prazo explícitos: é o que o corpo da mensagem de serviço requer." },
-          { "id": "produtiva", "label": "Ata: «A reunião foi muito produtiva e todos saíram satisfeitos.»", "expected": "reformular", "cartao": "lg-4-2-c03", "why": "É avaliação do redator, que não se pode verificar. A ata registraria as deliberações tomadas, em vez de julgá-las." }
+          {
+            "id": "aberta",
+            "label": "Ata: «A reunião foi aberta às 9h05, com a presença de sete conselheiros.»",
+            "expected": "serve",
+            "cartao": "lg-4-2-c03",
+            "why": "Horário e número de presentes são fatos observáveis e precisos: é o que a ata consigna."
+          },
+          {
+            "id": "arrastou",
+            "label": "Ata: «Lamentavelmente, o debate arrastou-se por tempo demais.»",
+            "expected": "reformular",
+            "cartao": "lg-4-2-c03",
+            "why": "«Lamentavelmente» é apreciação do redator e «tempo demais» é vago. A duração registrada do debate informaria o mesmo com precisão."
+          },
+          {
+            "id": "galera",
+            "label": "Corpo do e-mail: «Galera, manda aí a planilha rapidinho, valeu!»",
+            "expected": "reformular",
+            "cartao": "lg-4-2-c04",
+            "why": "O corpo da mensagem exige linguagem formal, mesmo quando a saudação e o fecho são menos formais."
+          },
+          {
+            "id": "vila",
+            "label": "Primeira linha do corpo do e-mail: «Vila Aurora, 12 de março de 2031.»",
+            "expected": "dispensar",
+            "cartao": "lg-4-2-c05",
+            "why": "Local e data já são informados pelo sistema; o MRPR não os pede no corpo do e-mail."
+          },
+          {
+            "id": "solicito",
+            "label": "Corpo do e-mail: «Solicito o envio da planilha de vazões até sexta-feira, dia 14.»",
+            "expected": "serve",
+            "cartao": "lg-4-2-c04",
+            "why": "Linguagem formal, com o conteúdo do pedido e o prazo explícitos: é o que o corpo da mensagem de serviço requer."
+          },
+          {
+            "id": "produtiva",
+            "label": "Ata: «A reunião foi muito produtiva e todos saíram satisfeitos.»",
+            "expected": "reformular",
+            "cartao": "lg-4-2-c03",
+            "why": "É avaliação do redator, que não se pode verificar. A ata registraria as deliberações tomadas, em vez de julgá-las."
+          }
         ]
       }
     },
@@ -111,23 +357,103 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "explicar", "label": "Manter e explicar", "curto": "Explicar", "desc": "Termo técnico indispensável: designa com precisão um conceito da área e fica no texto, acompanhado de explicação." },
-            { "value": "trocar", "label": "Trocar por palavra corrente", "curto": "Trocar", "desc": "Jargão burocrático, que limita a compreensão sem dar precisão, ou estrangeirismo com equivalente exato em português." },
-            { "value": "italico", "label": "Manter em itálico", "curto": "Itálico", "desc": "Estrangeirismo indispensável (uso consagrado ou falta de tradução exata) ainda não incorporado ao uso comum." },
-            { "value": "semrealce", "label": "Manter sem destaque", "curto": "Sem realce", "desc": "Palavra de origem estrangeira já incorporada ao uso comum: dispensa o destaque." }
+            {
+              "value": "explicar",
+              "label": "Manter e explicar",
+              "curto": "Explicar",
+              "desc": "Termo técnico indispensável: designa com precisão um conceito da área e fica no texto, acompanhado de explicação."
+            },
+            {
+              "value": "trocar",
+              "label": "Trocar por palavra corrente",
+              "curto": "Trocar",
+              "desc": "Jargão burocrático, que limita a compreensão sem dar precisão, ou estrangeirismo com equivalente exato em português."
+            },
+            {
+              "value": "italico",
+              "label": "Manter em itálico",
+              "curto": "Itálico",
+              "desc": "Estrangeirismo indispensável (uso consagrado ou falta de tradução exata) ainda não incorporado ao uso comum."
+            },
+            {
+              "value": "semrealce",
+              "label": "Manter sem destaque",
+              "curto": "Sem realce",
+              "desc": "Palavra de origem estrangeira já incorporada ao uso comum: dispensa o destaque."
+            }
           ],
           "itens": [
-            { "id": "multifator", "label": "Aviso de segurança que precisa do termo «autenticação multifator».", "expected": "explicar", "cartao": "lg-4-2-c07", "why": "O termo técnico não pode ser dispensado, então o MRPR orienta explicá-lo: o aviso o associa a uma descrição curta de como confirmar a identidade." },
-            { "id": "opaca", "label": "Fórmula opaca, preservada só por ser comum entre servidores.", "expected": "trocar", "cartao": "lg-4-2-c06", "why": "É jargão burocrático: tem compreensão limitada e não acrescenta precisão. Ser habitual na repartição não o justifica." },
-            { "id": "deadline", "label": "«Deadline», num comunicado ao público, quando «prazo» cumpre o mesmo papel.", "expected": "trocar", "cartao": "lg-4-2-c09", "why": "Havendo equivalente exato em português, a apostila, com base no MRPR, sugere preferi-lo: ganha-se clareza e some a dúvida sobre o destaque." },
-            { "id": "mouse", "label": "«Mouse», que o MRPR registra entre os termos incorporados ao uso comum.", "expected": "semrealce", "cartao": "lg-4-2-c08", "why": "A origem estrangeira não basta para decidir o destaque: o critério é a incorporação ao uso comum, e o termo incorporado não o recebe." }
+            {
+              "id": "multifator",
+              "label": "Aviso de segurança que precisa do termo «autenticação multifator».",
+              "expected": "explicar",
+              "cartao": "lg-4-2-c07",
+              "why": "O termo técnico não pode ser dispensado, então o MRPR orienta explicá-lo: o aviso o associa a uma descrição curta de como confirmar a identidade."
+            },
+            {
+              "id": "opaca",
+              "label": "Fórmula opaca, preservada só por ser comum entre servidores.",
+              "expected": "trocar",
+              "cartao": "lg-4-2-c06",
+              "why": "É jargão burocrático: tem compreensão limitada e não acrescenta precisão. Ser habitual na repartição não o justifica."
+            },
+            {
+              "id": "deadline",
+              "label": "«Deadline», num comunicado ao público, quando «prazo» cumpre o mesmo papel.",
+              "expected": "trocar",
+              "cartao": "lg-4-2-c09",
+              "why": "Havendo equivalente exato em português, a apostila, com base no MRPR, sugere preferi-lo: ganha-se clareza e some a dúvida sobre o destaque."
+            },
+            {
+              "id": "mouse",
+              "label": "«Mouse», que o MRPR registra entre os termos incorporados ao uso comum.",
+              "expected": "semrealce",
+              "cartao": "lg-4-2-c08",
+              "why": "A origem estrangeira não basta para decidir o destaque: o critério é a incorporação ao uso comum, e o termo incorporado não o recebe."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Duas perguntas", "acao": "Leia as quatro linhas e separe a escolha da palavra do tratamento tipográfico.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "Primeiro se decide se a palavra fica; só depois, se ela leva destaque." },
-          { "titulo": "Técnico ou jargão", "acao": "Etiquete o termo técnico indispensável e a fórmula opaca.", "resposta": { "multifator": "explicar", "opaca": "trocar" }, "efeito": "Aparecem «Explicar» e «Trocar» nas duas primeiras linhas.", "porque": "O termo técnico dá precisão e fica com explicação; o jargão burocrático só limita a compreensão." },
-          { "titulo": "Há equivalente?", "acao": "Etiquete «deadline».", "resposta": { "multifator": "explicar", "opaca": "trocar", "deadline": "trocar" }, "efeito": "A etiqueta «Trocar» aparece na 3ª linha.", "porque": "O estrangeirismo só se admite quando indispensável; «prazo» é equivalente exato e disponível." },
-          { "titulo": "Incorporado", "acao": "Etiquete «mouse».", "resposta": { "multifator": "explicar", "opaca": "trocar", "deadline": "trocar", "mouse": "semrealce" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Os dois manuais indicam itálico para o termo estrangeiro ainda não incorporado e dispensam o destaque no incorporado." }
+          {
+            "titulo": "Duas perguntas",
+            "acao": "Leia as quatro linhas e separe a escolha da palavra do tratamento tipográfico.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Primeiro se decide se a palavra fica; só depois, se ela leva destaque."
+          },
+          {
+            "titulo": "Técnico ou jargão",
+            "acao": "Etiquete o termo técnico indispensável e a fórmula opaca.",
+            "resposta": {
+              "multifator": "explicar",
+              "opaca": "trocar"
+            },
+            "efeito": "Aparecem «Explicar» e «Trocar» nas duas primeiras linhas.",
+            "porque": "O termo técnico dá precisão e fica com explicação; o jargão burocrático só limita a compreensão."
+          },
+          {
+            "titulo": "Há equivalente?",
+            "acao": "Etiquete «deadline».",
+            "resposta": {
+              "multifator": "explicar",
+              "opaca": "trocar",
+              "deadline": "trocar"
+            },
+            "efeito": "A etiqueta «Trocar» aparece na 3ª linha.",
+            "porque": "O estrangeirismo só se admite quando indispensável; «prazo» é equivalente exato e disponível."
+          },
+          {
+            "titulo": "Incorporado",
+            "acao": "Etiquete «mouse».",
+            "resposta": {
+              "multifator": "explicar",
+              "opaca": "trocar",
+              "deadline": "trocar",
+              "mouse": "semrealce"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Os dois manuais indicam itálico para o termo estrangeiro ainda não incorporado e dispensam o destaque no incorporado."
+          }
         ],
         "resumo": "Termo técnico indispensável fica e é explicado; jargão burocrático sai. Estrangeirismo só quando indispensável: em itálico se ainda não incorporado, sem destaque se incorporado. Na dúvida, prefira o equivalente exato em português."
       },
@@ -136,18 +462,74 @@
         "caso": "A Ouvidoria de Valdória, país fictício, revisa um comunicado ao público. Cada linha traz uma palavra ou fórmula e o que o revisor apurou sobre ela. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Decida o destino de cada palavra pelo que o revisor apurou. Toque na linha e depois na etiqueta.",
         "categorias": [
-          { "value": "explicar", "label": "Manter e explicar", "curto": "Explicar", "desc": "Termo técnico indispensável: designa com precisão um conceito da área e fica no texto, acompanhado de explicação." },
-          { "value": "trocar", "label": "Trocar por palavra corrente", "curto": "Trocar", "desc": "Jargão burocrático, que limita a compreensão sem dar precisão, ou estrangeirismo com equivalente exato em português." },
-          { "value": "italico", "label": "Manter em itálico", "curto": "Itálico", "desc": "Estrangeirismo indispensável (uso consagrado ou falta de tradução exata) ainda não incorporado ao uso comum." },
-          { "value": "semrealce", "label": "Manter sem destaque", "curto": "Sem realce", "desc": "Palavra de origem estrangeira já incorporada ao uso comum: dispensa o destaque." }
+          {
+            "value": "explicar",
+            "label": "Manter e explicar",
+            "curto": "Explicar",
+            "desc": "Termo técnico indispensável: designa com precisão um conceito da área e fica no texto, acompanhado de explicação."
+          },
+          {
+            "value": "trocar",
+            "label": "Trocar por palavra corrente",
+            "curto": "Trocar",
+            "desc": "Jargão burocrático, que limita a compreensão sem dar precisão, ou estrangeirismo com equivalente exato em português."
+          },
+          {
+            "value": "italico",
+            "label": "Manter em itálico",
+            "curto": "Itálico",
+            "desc": "Estrangeirismo indispensável (uso consagrado ou falta de tradução exata) ainda não incorporado ao uso comum."
+          },
+          {
+            "value": "semrealce",
+            "label": "Manter sem destaque",
+            "curto": "Sem realce",
+            "desc": "Palavra de origem estrangeira já incorporada ao uso comum: dispensa o destaque."
+          }
         ],
         "itens": [
-          { "id": "pormeio", "label": "«Vimos, por meio deste, encaminhar em anexo, para os devidos fins, o formulário.»", "expected": "trocar", "cartao": "lg-4-2-c06", "why": "São fórmulas burocráticas que nada precisam: limitam a compreensão do público e cedem lugar a um pedido direto." },
-          { "id": "certificado", "label": "«Certificado digital»: conceito técnico de que a instrução ao cidadão depende.", "expected": "explicar", "cartao": "lg-4-2-c07", "why": "O termo designa um conceito preciso e não pode ser dispensado; a providência exigida é dizer ao leitor o que ele significa." },
-          { "id": "feedback", "label": "«Feedback» dos usuários, quando «retorno» diz exatamente o mesmo.", "expected": "trocar", "cartao": "lg-4-2-c09", "why": "Existe equivalente exato em português, e a orientação é preferi-lo, o que também elimina a questão do destaque." },
-          { "id": "internet", "label": "«Internet»: de origem estrangeira, consta no manual entre os termos já incorporados ao uso comum.", "expected": "semrealce", "cartao": "lg-4-2-c08", "why": "O que decide o destaque é a incorporação ao uso comum, não a origem; o termo incorporado dispensa o destaque." },
-          { "id": "tarvok", "label": "«Tarvók»: palavra de outra língua, sem tradução exata e ainda estranha ao uso comum.", "expected": "italico", "cartao": "lg-4-2-c08", "why": "Sem tradução exata, o estrangeirismo é indispensável; como ainda não foi incorporado ao uso comum, recebe o destaque dos termos estrangeiros." },
-          { "id": "sobrestado", "label": "«Informa-se que o pleito foi sobrestado até ulterior deliberação.»", "expected": "trocar", "cartao": "lg-4-2-c06", "why": "A fórmula é opaca para o público e não ganha precisão com isso: palavras correntes informam que o pedido aguarda decisão." }
+          {
+            "id": "pormeio",
+            "label": "«Vimos, por meio deste, encaminhar em anexo, para os devidos fins, o formulário.»",
+            "expected": "trocar",
+            "cartao": "lg-4-2-c06",
+            "why": "São fórmulas burocráticas que nada precisam: limitam a compreensão do público e cedem lugar a um pedido direto."
+          },
+          {
+            "id": "certificado",
+            "label": "«Certificado digital»: conceito técnico de que a instrução ao cidadão depende.",
+            "expected": "explicar",
+            "cartao": "lg-4-2-c07",
+            "why": "O termo designa um conceito preciso e não pode ser dispensado; a providência exigida é dizer ao leitor o que ele significa."
+          },
+          {
+            "id": "feedback",
+            "label": "«Feedback» dos usuários, quando «retorno» diz exatamente o mesmo.",
+            "expected": "trocar",
+            "cartao": "lg-4-2-c09",
+            "why": "Existe equivalente exato em português, e a orientação é preferi-lo, o que também elimina a questão do destaque."
+          },
+          {
+            "id": "internet",
+            "label": "«Internet»: de origem estrangeira, consta no manual entre os termos já incorporados ao uso comum.",
+            "expected": "semrealce",
+            "cartao": "lg-4-2-c08",
+            "why": "O que decide o destaque é a incorporação ao uso comum, não a origem; o termo incorporado dispensa o destaque."
+          },
+          {
+            "id": "tarvok",
+            "label": "«Tarvók»: palavra de outra língua, sem tradução exata e ainda estranha ao uso comum.",
+            "expected": "italico",
+            "cartao": "lg-4-2-c08",
+            "why": "Sem tradução exata, o estrangeirismo é indispensável; como ainda não foi incorporado ao uso comum, recebe o destaque dos termos estrangeiros."
+          },
+          {
+            "id": "sobrestado",
+            "label": "«Informa-se que o pleito foi sobrestado até ulterior deliberação.»",
+            "expected": "trocar",
+            "cartao": "lg-4-2-c06",
+            "why": "A fórmula é opaca para o público e não ganha precisão com isso: palavras correntes informam que o pedido aguarda decisão."
+          }
         ]
       }
     },
@@ -160,21 +542,91 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "geral", "label": "Convenção geral de grafia", "curto": "Grafia geral", "desc": "Vale para toda a escrita em português, antes de qualquer órgão: acentuação, hífen e translineação, fixados pelo Acordo Ortográfico." },
-            { "value": "casa", "label": "Padronização do manual", "curto": "Padrão da casa", "desc": "Escolha editorial de cada manual: destaques e disposição das citações, que podem divergir entre manuais e ter ressalva por gênero." }
+            {
+              "value": "geral",
+              "label": "Convenção geral de grafia",
+              "curto": "Grafia geral",
+              "desc": "Vale para toda a escrita em português, antes de qualquer órgão: acentuação, hífen e translineação, fixados pelo Acordo Ortográfico."
+            },
+            {
+              "value": "casa",
+              "label": "Padronização do manual",
+              "curto": "Padrão da casa",
+              "desc": "Escolha editorial de cada manual: destaques e disposição das citações, que podem divergir entre manuais e ter ressalva por gênero."
+            }
           ],
           "itens": [
-            { "id": "secretaria", "label": "O acento de «secretária», na referência à profissional.", "expected": "geral", "cartao": "lg-4-2-c10", "why": "Acentuação é convenção geral, fixada pelo Acordo Ortográfico: não depende do estilo de órgão algum." },
-            { "id": "hifen", "label": "O emprego do hífen e a translineação.", "expected": "geral", "cartao": "lg-4-2-c10", "why": "São regras válidas para toda a escrita em português, anteriores às padronizações de cada órgão." },
-            { "id": "sublinha", "label": "A sublinha como recurso de destaque.", "expected": "casa", "cartao": "lg-4-2-c11", "why": "Os manuais divergem: o MRPR orienta evitar o sublinhado e o da Câmara o admite com critério. Não é regra geral do português." },
-            { "id": "recuo", "label": "O parágrafo recuado para citações de quatro ou mais linhas.", "expected": "casa", "cartao": "lg-4-2-c12", "why": "É regra do manual da Câmara, com ressalva para os discursos parlamentares, que seguem disposição própria." }
+            {
+              "id": "secretaria",
+              "label": "O acento de «secretária», na referência à profissional.",
+              "expected": "geral",
+              "cartao": "lg-4-2-c10",
+              "why": "Acentuação é convenção geral, fixada pelo Acordo Ortográfico: não depende do estilo de órgão algum."
+            },
+            {
+              "id": "hifen",
+              "label": "O emprego do hífen e a translineação.",
+              "expected": "geral",
+              "cartao": "lg-4-2-c10",
+              "why": "São regras válidas para toda a escrita em português, anteriores às padronizações de cada órgão."
+            },
+            {
+              "id": "sublinha",
+              "label": "A sublinha como recurso de destaque.",
+              "expected": "casa",
+              "cartao": "lg-4-2-c11",
+              "why": "Os manuais divergem: o MRPR orienta evitar o sublinhado e o da Câmara o admite com critério. Não é regra geral do português."
+            },
+            {
+              "id": "recuo",
+              "label": "O parágrafo recuado para citações de quatro ou mais linhas.",
+              "expected": "casa",
+              "cartao": "lg-4-2-c12",
+              "why": "É regra do manual da Câmara, com ressalva para os discursos parlamentares, que seguem disposição própria."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Qual fonte?", "acao": "Leia as quatro linhas e pergunte que fonte fixa cada forma.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A grafia geral e a padronização documental têm autoridades e alcances diferentes." },
-          { "titulo": "Vale para todos", "acao": "Etiquete o acento, o hífen e a translineação.", "resposta": { "secretaria": "geral", "hifen": "geral" }, "efeito": "A etiqueta «Grafia geral» aparece nas duas primeiras linhas.", "porque": "O Acordo Ortográfico fixa essas regras para toda a escrita em português." },
-          { "titulo": "Manuais divergem", "acao": "Etiquete a sublinha.", "resposta": { "secretaria": "geral", "hifen": "geral", "sublinha": "casa" }, "efeito": "A etiqueta «Padrão da casa» aparece na 3ª linha.", "porque": "Se um manual evita e outro admite com critério, trata-se de escolha editorial, não de regra da língua." },
-          { "titulo": "Ressalva de gênero", "acao": "Etiquete o recuo das citações longas.", "resposta": { "secretaria": "geral", "hifen": "geral", "sublinha": "casa", "recuo": "casa" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A regra do recuo é da Câmara e nem ali vale para todo gênero: o discurso parlamentar tem disposição própria." }
+          {
+            "titulo": "Qual fonte?",
+            "acao": "Leia as quatro linhas e pergunte que fonte fixa cada forma.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "A grafia geral e a padronização documental têm autoridades e alcances diferentes."
+          },
+          {
+            "titulo": "Vale para todos",
+            "acao": "Etiquete o acento, o hífen e a translineação.",
+            "resposta": {
+              "secretaria": "geral",
+              "hifen": "geral"
+            },
+            "efeito": "A etiqueta «Grafia geral» aparece nas duas primeiras linhas.",
+            "porque": "O Acordo Ortográfico fixa essas regras para toda a escrita em português."
+          },
+          {
+            "titulo": "Manuais divergem",
+            "acao": "Etiquete a sublinha.",
+            "resposta": {
+              "secretaria": "geral",
+              "hifen": "geral",
+              "sublinha": "casa"
+            },
+            "efeito": "A etiqueta «Padrão da casa» aparece na 3ª linha.",
+            "porque": "Se um manual evita e outro admite com critério, trata-se de escolha editorial, não de regra da língua."
+          },
+          {
+            "titulo": "Ressalva de gênero",
+            "acao": "Etiquete o recuo das citações longas.",
+            "resposta": {
+              "secretaria": "geral",
+              "hifen": "geral",
+              "sublinha": "casa",
+              "recuo": "casa"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A regra do recuo é da Câmara e nem ali vale para todo gênero: o discurso parlamentar tem disposição própria."
+          }
         ],
         "resumo": "Acentuação, hífen e translineação seguem o Acordo Ortográfico, em qualquer texto. Destaques e disposição das citações seguem o manual aplicável: os manuais divergem sobre a sublinha, e o recuo da Câmara excetua os discursos parlamentares."
       },
@@ -183,16 +635,62 @@
         "caso": "Um revisor fictício da Câmara anotou seis dúvidas ao preparar um relatório e um discurso. Diga onde ele deve procurar a resposta de cada uma. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Envie cada dúvida ao lado da fonte que a resolve.",
         "lados": [
-          { "value": "geral", "label": "Convenção geral de grafia", "curto": "Grafia geral", "desc": "Vale para toda a escrita em português, antes de qualquer órgão: acentuação, hífen e translineação, fixados pelo Acordo Ortográfico." },
-          { "value": "casa", "label": "Padronização do manual", "curto": "Padrão da casa", "desc": "Escolha editorial de cada manual: destaques e disposição das citações, que podem divergir entre manuais e ter ressalva por gênero." }
+          {
+            "value": "geral",
+            "label": "Convenção geral de grafia",
+            "curto": "Grafia geral",
+            "desc": "Vale para toda a escrita em português, antes de qualquer órgão: acentuação, hífen e translineação, fixados pelo Acordo Ortográfico."
+          },
+          {
+            "value": "casa",
+            "label": "Padronização do manual",
+            "curto": "Padrão da casa",
+            "desc": "Escolha editorial de cada manual: destaques e disposição das citações, que podem divergir entre manuais e ter ressalva por gênero."
+          }
         ],
         "itens": [
-          { "id": "assembleia", "label": "O rascunho traz «assembléia» e «assembleia»: qual acentuação está certa?", "expected": "geral", "cartao": "lg-4-2-c10", "why": "A dúvida é de acentuação, matéria do Acordo Ortográfico, que vale para todo texto em português." },
-          { "id": "infra", "label": "«Infraestrutura» ou «infra-estrutura»: a palavra leva hífen?", "expected": "geral", "cartao": "lg-4-2-c10", "why": "O emprego do hífen é fixado pelo Acordo Ortográfico, antes de qualquer padronização de órgão." },
-          { "id": "partir", "label": "Onde partir a palavra «sessão» quando ela não cabe no fim da linha?", "expected": "geral", "cartao": "lg-4-2-c10", "why": "Translineação é regra do Acordo Ortográfico: a resposta é a mesma em qualquer documento." },
-          { "id": "titulo", "label": "O título de uma seção do relatório pode vir sublinhado?", "expected": "casa", "cartao": "lg-4-2-c11", "why": "O uso da sublinha é escolha de estilo sobre a qual os manuais divergem: o MRPR orienta evitar e o da Câmara admite com critério." },
-          { "id": "seislinhas", "label": "Como dispor, no relatório, uma citação de seis linhas?", "expected": "casa", "cartao": "lg-4-2-c12", "why": "A disposição da citação longa é padronização documental: o manual da Câmara prevê parágrafo recuado a partir de quatro linhas." },
-          { "id": "discurso", "label": "A mesma citação de seis linhas, dentro do discurso parlamentar, também vai em recuo?", "expected": "casa", "cartao": "lg-4-2-c12", "why": "A resposta está na ressalva do próprio manual: discursos parlamentares seguem disposição própria, e o recuo não se aplica automaticamente." }
+          {
+            "id": "assembleia",
+            "label": "O rascunho traz «assembléia» e «assembleia»: qual acentuação está certa?",
+            "expected": "geral",
+            "cartao": "lg-4-2-c10",
+            "why": "A dúvida é de acentuação, matéria do Acordo Ortográfico, que vale para todo texto em português."
+          },
+          {
+            "id": "infra",
+            "label": "«Infraestrutura» ou «infra-estrutura»: a palavra leva hífen?",
+            "expected": "geral",
+            "cartao": "lg-4-2-c10",
+            "why": "O emprego do hífen é fixado pelo Acordo Ortográfico, antes de qualquer padronização de órgão."
+          },
+          {
+            "id": "partir",
+            "label": "Onde partir a palavra «sessão» quando ela não cabe no fim da linha?",
+            "expected": "geral",
+            "cartao": "lg-4-2-c10",
+            "why": "Translineação é regra do Acordo Ortográfico: a resposta é a mesma em qualquer documento."
+          },
+          {
+            "id": "titulo",
+            "label": "O título de uma seção do relatório pode vir sublinhado?",
+            "expected": "casa",
+            "cartao": "lg-4-2-c11",
+            "why": "O uso da sublinha é escolha de estilo sobre a qual os manuais divergem: o MRPR orienta evitar e o da Câmara admite com critério."
+          },
+          {
+            "id": "seislinhas",
+            "label": "Como dispor, no relatório, uma citação de seis linhas?",
+            "expected": "casa",
+            "cartao": "lg-4-2-c12",
+            "why": "A disposição da citação longa é padronização documental: o manual da Câmara prevê parágrafo recuado a partir de quatro linhas."
+          },
+          {
+            "id": "discurso",
+            "label": "A mesma citação de seis linhas, dentro do discurso parlamentar, também vai em recuo?",
+            "expected": "casa",
+            "cartao": "lg-4-2-c12",
+            "why": "A resposta está na ressalva do próprio manual: discursos parlamentares seguem disposição própria, e o recuo não se aplica automaticamente."
+          }
         ]
       }
     }
