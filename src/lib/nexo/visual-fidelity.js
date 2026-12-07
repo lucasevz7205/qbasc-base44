@@ -7,6 +7,8 @@
 // peças abstratas) e `generica`. Só `tematica` segue para o aluno.
 // Este registro declara o estado de cada kit e é conferido por tests/nexo-visual-fidelity.test.mjs.
 
+import { MASSA_FIDELITY } from './massa/index.js';
+
 export const FIDELITY = Object.freeze({
   TEMATICA: 'tematica',
   PARCIAL: 'parcial',
@@ -164,7 +166,8 @@ export const VISUAL_FIDELITY = Object.freeze({
 });
 
 export function fidelityOf(topicId) {
-  return VISUAL_FIDELITY[topicId] ?? null;
+  // Kits da produção em massa (massa/kit-massa.js): a folha do LG 3.8 com os trechos do próprio caso.
+  return VISUAL_FIDELITY[topicId] ?? MASSA_FIDELITY[topicId] ?? null;
 }
 
 // Um kit só é entregue ao aluno quando a figura for temática (regra para os próximos kits).
