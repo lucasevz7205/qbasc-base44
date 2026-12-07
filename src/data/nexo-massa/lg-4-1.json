@@ -1,0 +1,579 @@
+{
+  "topicId": "lg-4-1",
+  "subjectId": "lg",
+  "rotulo": "LG 4.1",
+  "kitTitulo": "LG 4.1 · Recursos estilísticos e estruturais",
+  "etiqueta": "LG 4.1 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (plano do recurso; paralelismo respeitado ou com defeito)",
+    "trechos de lei, ofício, ata, discurso e texto literário postos em escala de liberdade"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Estilo, escolha e escala dos gêneros",
+      "objetivo": "Ordenar os gêneros pela liberdade de escolha que cada um deixa ao redator, da lei ao texto literário.",
+      "exemplo": {
+        "caso": "Escala didática da apostila (Etapa 16, p. 5), com os exemplos do mesmo conteúdo em três gêneros: o projeto de lei do livro didático, o ofício «Solicito a essa Secretaria…» e o discurso «Não há escola sem livro…».",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "lei",
+              "label": "Projeto de lei: «Art. 1º O livro didático será entregue…», em ordem direta e sem repetição.",
+              "cartao": [
+                "lg-4-1-c01",
+                "lg-4-1-c04"
+              ],
+              "why": "A lei é o ponto de liberdade mínima da escala: a LC nº 95/1998 (art. 11) dita frase, ordem e tempo verbal, e o RICD exige proposição clara, explícita e concisa."
+            },
+            {
+              "id": "oficio",
+              "label": "Ofício e memorando: «Solicito a essa Secretaria…», sob o MRPR e o Manual da Câmara.",
+              "cartao": "lg-4-1-c01",
+              "why": "A liberdade é pequena: os manuais fixam os atributos do expediente, mas o redator ainda escolhe mais do que na lei."
+            },
+            {
+              "id": "ata",
+              "label": "Ata, relatório e parecer, sob o Manual da Câmara e o RICD.",
+              "cartao": "lg-4-1-c01",
+              "why": "A liberdade é moderada: há padrão a seguir, mas o texto relata e opina com mais margem que o expediente."
+            },
+            {
+              "id": "discurso",
+              "label": "Discurso parlamentar: «Não há escola sem livro. Não há livro sem leitor…»",
+              "cartao": [
+                "lg-4-1-c01",
+                "lg-4-1-c03"
+              ],
+              "why": "A liberdade é grande, limitada por decoro e tempo: a repetição em gradação e a exclamação têm lugar no discurso."
+            },
+            {
+              "id": "literario",
+              "label": "Texto literário, sem norma externa que restrinja a escolha.",
+              "cartao": [
+                "lg-4-1-c01",
+                "lg-4-1-c02"
+              ],
+              "why": "É o ponto de liberdade máxima: sem norma externa, a escolha, e até o desvio intencional, fica com o autor."
+            }
+          ],
+          "ordemCorreta": [
+            "lei",
+            "oficio",
+            "ata",
+            "discurso",
+            "literario"
+          ],
+          "ordemInicial": [
+            "discurso",
+            "lei",
+            "literario",
+            "ata",
+            "oficio"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as cinco linhas e pergunte: quanto o gênero deixa o redator escolher?",
+            "resposta": [
+              "discurso",
+              "lei",
+              "literario",
+              "ata",
+              "oficio"
+            ],
+            "efeito": "Os cinco gêneros estão embaralhados na folha.",
+            "porque": "Para Chaves de Melo, a escolha é a alma do estilo; a escala ordena os gêneros pela liberdade crescente de escolha."
+          },
+          {
+            "titulo": "O mínimo",
+            "acao": "Leve a lei para o início da escala.",
+            "resposta": [
+              "lei",
+              "discurso",
+              "literario",
+              "ata",
+              "oficio"
+            ],
+            "efeito": "O projeto de lei passa a ocupar a 1ª linha.",
+            "porque": "Na lei a liberdade é mínima: a LC nº 95/1998 (art. 11) prescreve a forma, e toda proposição deve ser clara, explícita e concisa."
+          },
+          {
+            "titulo": "O máximo",
+            "acao": "Leve o texto literário para o fim da escala.",
+            "resposta": [
+              "lei",
+              "discurso",
+              "ata",
+              "oficio",
+              "literario"
+            ],
+            "efeito": "O texto literário passa a ocupar a última linha.",
+            "porque": "Sem norma externa, a liberdade é máxima; é aí que o estilo pode ser o desvio intencional de que fala Mattoso Câmara."
+          },
+          {
+            "titulo": "O miolo",
+            "acao": "Ordene os três gêneros do meio: expediente, registro e tribuna.",
+            "resposta": [
+              "lei",
+              "oficio",
+              "ata",
+              "discurso",
+              "literario"
+            ],
+            "efeito": "A escala fica completa, da lei ao texto literário.",
+            "porque": "Liberdade pequena no ofício e no memorando, moderada na ata, no relatório e no parecer, grande no discurso, que admite até a exclamação."
+          }
+        ],
+        "resumo": "A liberdade de escolha cresce da lei (mínima) ao ofício e memorando, à ata, relatório e parecer, ao discurso parlamentar e ao texto literário (máxima). O mesmo recurso muda de valor conforme o gênero."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco trechos sobre o transporte escolar no município fictício de Valdária, cada um de um gênero. Reconheça o gênero pelos recursos e monte a escala. Casos inéditos do treino, sem valor de regra.",
+        "etapas": [
+          {
+            "id": "artigo",
+            "label": "«Art. 2º O transporte escolar será gratuito na rede pública de Valdária.»",
+            "cartao": [
+              "lg-4-1-c01",
+              "lg-4-1-c04"
+            ],
+            "why": "É texto de lei, o gênero de liberdade mínima: terceira pessoa, futuro do presente, ordem direta, forma clara, explícita e concisa."
+          },
+          {
+            "id": "pedido",
+            "label": "«Solicito a essa Diretoria o envio da planilha da frota escolar até o dia 10.»",
+            "cartao": "lg-4-1-c01",
+            "why": "É expediente (ofício ou memorando): liberdade pequena, regida pelo MRPR e pelo Manual da Câmara, um degrau acima da lei."
+          },
+          {
+            "id": "registro",
+            "label": "«Às dez horas, a Comissão de Transportes aprovou o requerimento e encerrou a reunião.»",
+            "cartao": "lg-4-1-c01",
+            "why": "É registro de ata: liberdade moderada, entre o expediente e a tribuna."
+          },
+          {
+            "id": "tribuna",
+            "label": "«Quem espera o ônibus espera a escola. Quem espera a escola espera o futuro!»",
+            "cartao": [
+              "lg-4-1-c01",
+              "lg-4-1-c03"
+            ],
+            "why": "A repetição enfática e a exclamação mostram o discurso parlamentar: liberdade grande, limitada por decoro e tempo."
+          },
+          {
+            "id": "conto",
+            "label": "«A estrada, cobra de poeira, engolia devagar os meninos da manhã.»",
+            "cartao": [
+              "lg-4-1-c01",
+              "lg-4-1-c02"
+            ],
+            "why": "A imagem figurada é de texto literário, sem norma externa: é o extremo de liberdade máxima da escala."
+          }
+        ],
+        "ordemCorreta": [
+          "artigo",
+          "pedido",
+          "registro",
+          "tribuna",
+          "conto"
+        ],
+        "ordemInicial": [
+          "tribuna",
+          "registro",
+          "conto",
+          "artigo",
+          "pedido"
+        ],
+        "instrucao": "Mova os trechos até que fiquem do gênero de menor liberdade de escolha ao de maior liberdade."
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Recursos estilísticos nos quatro planos",
+      "objetivo": "Decidir em que plano atua cada recurso expressivo: no som, na escolha do vocábulo, na construção sintática ou na posição de quem diz.",
+      "exemplo": {
+        "caso": "Seis recursos com que a apostila ilustra os quatro planos (Etapa 16, pp. 6 e 7), entre eles «cão» e «cachorro», a voz passiva das atas e o ofício «Solicito a essa Secretaria…».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "som",
+              "label": "Plano do som",
+              "curto": "Som",
+              "desc": "O efeito vem da matéria sonora: ritmo, aliteração, rima, eco."
+            },
+            {
+              "value": "palavra",
+              "label": "Plano da palavra",
+              "curto": "Palavra",
+              "desc": "O efeito vem da escolha do vocábulo: comum ou técnico, neologismo, estrangeirismo, preciosismo, sinônimo."
+            },
+            {
+              "value": "frase",
+              "label": "Plano da frase",
+              "curto": "Frase",
+              "desc": "O efeito vem da construção sintática: ordem direta ou inversa, voz passiva, repetição inicial, fragmentação."
+            },
+            {
+              "value": "enunciacao",
+              "label": "Plano da enunciação",
+              "curto": "Enunciação",
+              "desc": "O efeito vem da posição de quem diz: pessoa do discurso, pontuação expressiva, discurso relatado, modalizadores."
+            }
+          ],
+          "itens": [
+            {
+              "id": "rima",
+              "label": "Aliteração e rima, que favorecem a musicalidade e a memorização em slogan e poesia.",
+              "expected": "som",
+              "cartao": "lg-4-1-c05",
+              "why": "Repetir sons é recurso da estilística fônica: o efeito está na matéria sonora, não na sintaxe."
+            },
+            {
+              "id": "cao",
+              "label": "«Cão» ou «cachorro»: duas opções dentro da norma, com efeitos distintos no romance.",
+              "expected": "palavra",
+              "cartao": "lg-4-1-c05",
+              "why": "A decisão é lexical: escolher entre dois vocábulos possíveis é recurso da estilística léxica."
+            },
+            {
+              "id": "passiva",
+              "label": "«O relatório foi aprovado»: a voz passiva apaga ou adia o agente, como em atas e leis.",
+              "expected": "frase",
+              "cartao": "lg-4-1-c05",
+              "why": "A voz passiva é construção sintática: mexe na armação do período para apagar ou adiar o agente da ação."
+            },
+            {
+              "id": "inversa",
+              "label": "«Na Câmara, foi iniciado o debate sobre drogas»: ordem inversa por necessidade de entendimento.",
+              "expected": "frase",
+              "cartao": "lg-4-1-c06",
+              "why": "Deslocar termos é recurso sintático; o Manual da Câmara aconselha a ordem inversa quando o entendimento a exige."
+            },
+            {
+              "id": "solicito",
+              "label": "«Solicito a essa Secretaria…»: a 1ª pessoa do singular assume a autoria do ato no ofício.",
+              "expected": "enunciacao",
+              "cartao": "lg-4-1-c07",
+              "why": "A pessoa do discurso marca a posição de quem diz; quem assina fala pelo serviço, sem contrariar a impessoalidade."
+            },
+            {
+              "id": "tecnicamente",
+              "label": "«Tecnicamente, a norma aplica-se aos contratos vigentes.»",
+              "expected": "enunciacao",
+              "cartao": "lg-4-1-c08",
+              "why": "O advérbio é modalizador epistêmico delimitador: marca a atitude de quem fala ao fixar o limite em que a afirmação vale."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as seis linhas e pergunte, em cada uma: de onde vem o efeito?",
+            "resposta": {},
+            "efeito": "As seis linhas estão com a etiqueta vazia.",
+            "porque": "A apostila adota quatro planos didáticos: som, palavra, frase e enunciação."
+          },
+          {
+            "titulo": "Som e vocábulo",
+            "acao": "Etiquete a linha dos sons repetidos e a da opção entre dois vocábulos.",
+            "resposta": {
+              "rima": "som",
+              "cao": "palavra"
+            },
+            "efeito": "Aparecem «Som» e «Palavra» nas duas primeiras linhas.",
+            "porque": "Aliteração e rima são estilística fônica; «cão» ou «cachorro» é escolha léxica."
+          },
+          {
+            "titulo": "Sintaxe",
+            "acao": "Etiquete as duas linhas em que o efeito vem da construção do período.",
+            "resposta": {
+              "rima": "som",
+              "cao": "palavra",
+              "passiva": "frase",
+              "inversa": "frase"
+            },
+            "efeito": "A etiqueta «Frase» aparece na 3ª e na 4ª linha.",
+            "porque": "A voz passiva apaga ou adia o agente e a ordem inversa desloca um termo: ambas mexem na sintaxe."
+          },
+          {
+            "titulo": "Quem diz",
+            "acao": "Etiquete as duas linhas em que o efeito vem da posição de quem fala.",
+            "resposta": {
+              "rima": "som",
+              "cao": "palavra",
+              "passiva": "frase",
+              "inversa": "frase",
+              "solicito": "enunciacao",
+              "tecnicamente": "enunciacao"
+            },
+            "efeito": "As seis linhas ficam etiquetadas.",
+            "porque": "A 1ª pessoa do singular assume a autoria do ato; o modalizador marca a avaliação de quem fala sobre o que diz."
+          }
+        ],
+        "resumo": "Som, palavra e frase correspondem à estilística fônica, léxica e sintática; a enunciação cobre a posição de quem diz (pessoa, pontuação expressiva, discurso relatado e modalizadores)."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Seis passagens de documentos e falas da Câmara fictícia de Valdária. Em cada uma, um recurso está em destaque: diga em que plano ele atua. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "som",
+            "label": "Plano do som",
+            "curto": "Som",
+            "desc": "O efeito vem da matéria sonora: ritmo, aliteração, rima, eco."
+          },
+          {
+            "value": "palavra",
+            "label": "Plano da palavra",
+            "curto": "Palavra",
+            "desc": "O efeito vem da escolha do vocábulo: comum ou técnico, neologismo, estrangeirismo, preciosismo, sinônimo."
+          },
+          {
+            "value": "frase",
+            "label": "Plano da frase",
+            "curto": "Frase",
+            "desc": "O efeito vem da construção sintática: ordem direta ou inversa, voz passiva, repetição inicial, fragmentação."
+          },
+          {
+            "value": "enunciacao",
+            "label": "Plano da enunciação",
+            "curto": "Enunciação",
+            "desc": "O efeito vem da posição de quem diz: pessoa do discurso, pontuação expressiva, discurso relatado, modalizadores."
+          }
+        ],
+        "instrucao": "Toque numa linha e depois na etiqueta do plano em que o recurso atua.",
+        "itens": [
+          {
+            "id": "varzea",
+            "label": "«Verba vem, verba vai, e a várzea de Valdária vira vala»: o orador insiste no «v».",
+            "expected": "som",
+            "cartao": "lg-4-1-c05",
+            "why": "É aliteração: a repetição de um fonema cria musicalidade e ajuda a memorizar, efeito da estilística fônica."
+          },
+          {
+            "id": "farmaco",
+            "label": "Em vez de «remédio», a nota técnica registra «fármaco».",
+            "expected": "palavra",
+            "cartao": "lg-4-1-c05",
+            "why": "A opção entre vocábulo comum e termo técnico é decisão léxica, guiada pelo alcance e pela precisão desejados."
+          },
+          {
+            "id": "rejeitadas",
+            "label": "«As emendas foram rejeitadas na reunião de ontem»: a construção não informa quem as rejeitou.",
+            "expected": "frase",
+            "cartao": "lg-4-1-c05",
+            "why": "É voz passiva: a construção sintática apaga o agente da ação, como é frequente em atas e leis."
+          },
+          {
+            "id": "plenario",
+            "label": "«Ao Plenário, a Mesa encaminhou o recurso»: o complemento veio para o início do período.",
+            "expected": "frase",
+            "cartao": "lg-4-1-c06",
+            "why": "É ordem inversa: o deslocamento sintático dá relevo ao termo; no expediente, só se aconselha por necessidade de entendimento."
+          },
+          {
+            "id": "informo",
+            "label": "«Informo a Vossa Senhoria que o prazo se encerra na sexta-feira.»",
+            "expected": "enunciacao",
+            "cartao": "lg-4-1-c07",
+            "why": "A 1ª pessoa do singular marca a posição de quem assina: assume a autoria do ato sem contrariar a impessoalidade."
+          },
+          {
+            "id": "provavel",
+            "label": "«Provavelmente, a votação ficará para a próxima semana.»",
+            "expected": "enunciacao",
+            "cartao": "lg-4-1-c08",
+            "why": "O advérbio é modalizador epistêmico quase asseverativo: marca a avaliação de quem fala e atenua o compromisso com o que diz."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Estrutura e paralelismo",
+      "objetivo": "Decidir se a série apresenta ideias similares em forma gramatical idêntica ou se há quebra ou falso paralelismo.",
+      "exemplo": {
+        "caso": "Cinco construções da apostila (Etapa 16, pp. 10 e 11): as alíneas do art. 11, I, da LC nº 95/1998, a reescrita do ofício da biblioteca e três defeitos apontados pelo MRPR.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "paralelo",
+              "label": "Paralelismo respeitado",
+              "curto": "Paralelo",
+              "desc": "Ideias similares aparecem em forma gramatical idêntica (Moreno e Guedes, adotado pelo MRPR)."
+            },
+            {
+              "value": "defeito",
+              "label": "Paralelismo com defeito",
+              "curto": "Com defeito",
+              "desc": "A forma muda entre ideias similares, ou a forma é igual para ideias de nível diferente (falso paralelismo)."
+            }
+          ],
+          "itens": [
+            {
+              "id": "alineas",
+              "label": "Alíneas do art. 11, I, da LC nº 95/1998, todas iniciadas por infinitivo: «usar», «construir», «buscar».",
+              "expected": "paralelo",
+              "cartao": "lg-4-1-c11",
+              "why": "Os comandos são ideias similares e vêm todos na mesma forma, o infinitivo: é a definição de Moreno e Guedes."
+            },
+            {
+              "id": "obra",
+              "label": "«A obra depende de dotação orçamentária e de projeto executivo.»",
+              "expected": "paralelo",
+              "cartao": "lg-4-1-c11",
+              "why": "Dois complementos de mesma natureza, ambos com «de» e substantivo: a reescrita preserva o paralelismo organizador."
+            },
+            {
+              "id": "economizar",
+              "label": "«economizar… e que elaborassem»: um infinitivo coordenado a uma oração com «que».",
+              "expected": "defeito",
+              "cartao": [
+                "lg-4-1-c11",
+                "lg-4-1-c12"
+              ],
+              "why": "As ideias são paralelas, mas a forma muda no meio da série: forma não paralela para ideias paralelas."
+            },
+            {
+              "id": "ambicao",
+              "label": "«determinação, não ser inseguro, inteligência e ter ambição»",
+              "expected": "defeito",
+              "cartao": [
+                "lg-4-1-c11",
+                "lg-4-1-c12"
+              ],
+              "why": "A série coordena substantivos com orações: a forma gramatical não é idêntica entre os termos."
+            },
+            {
+              "id": "paginas",
+              "label": "«O projeto tem mais de cem páginas e muita complexidade.»",
+              "expected": "defeito",
+              "cartao": "lg-4-1-c12",
+              "why": "É falso paralelismo: dois substantivos, forma igual, mas um é dado objetivo e o outro é avaliação. Corrige-se: «e é muito complexo»."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e localize, em cada uma, os termos postos em série.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "O paralelismo é recurso estrutural da frase: pede forma gramatical idêntica para ideias similares."
+          },
+          {
+            "titulo": "Forma idêntica",
+            "acao": "Etiquete as duas séries em que todos os termos têm a mesma forma.",
+            "resposta": {
+              "alineas": "paralelo",
+              "obra": "paralelo"
+            },
+            "efeito": "A etiqueta «Paralelo» aparece nas duas primeiras linhas.",
+            "porque": "Três infinitivos nas alíneas; dois complementos com «de» na reescrita do ofício."
+          },
+          {
+            "titulo": "Forma que muda",
+            "acao": "Etiquete as duas séries em que a forma muda de um termo para outro.",
+            "resposta": {
+              "alineas": "paralelo",
+              "obra": "paralelo",
+              "economizar": "defeito",
+              "ambicao": "defeito"
+            },
+            "efeito": "A etiqueta «Com defeito» aparece na 3ª e na 4ª linha.",
+            "porque": "Infinitivo com oração em «que» e substantivos com orações: dois dos problemas que o MRPR aponta."
+          },
+          {
+            "titulo": "Forma que engana",
+            "acao": "Etiquete a série em que a forma é igual, mas as ideias não são do mesmo nível.",
+            "resposta": {
+              "alineas": "paralelo",
+              "obra": "paralelo",
+              "economizar": "defeito",
+              "ambicao": "defeito",
+              "paginas": "defeito"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "No falso paralelismo, a simetria gramatical une um dado objetivo e uma avaliação: não basta que os dois termos sejam substantivos."
+          }
+        ],
+        "resumo": "Paralelismo é apresentar ideias similares em forma gramatical idêntica. Há defeito quando a forma muda dentro da série e também quando a forma igual une ideias de nível diferente (falso paralelismo)."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Seis períodos de expedientes e relatórios da Câmara fictícia de Valdária. Examine a série de cada um. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "paralelo",
+            "label": "Paralelismo respeitado",
+            "curto": "Paralelo",
+            "desc": "Ideias similares aparecem em forma gramatical idêntica (Moreno e Guedes, adotado pelo MRPR)."
+          },
+          {
+            "value": "defeito",
+            "label": "Paralelismo com defeito",
+            "curto": "Com defeito",
+            "desc": "A forma muda entre ideias similares, ou a forma é igual para ideias de nível diferente (falso paralelismo)."
+          }
+        ],
+        "instrucao": "Envie cada período ao lado que descreve a construção da série.",
+        "itens": [
+          {
+            "id": "urnas",
+            "label": "«A portaria manda conferir as listas, lacrar as urnas e registrar as ocorrências.»",
+            "expected": "paralelo",
+            "cartao": "lg-4-1-c11",
+            "why": "Três ordens similares, as três em infinitivo com complemento: forma gramatical idêntica."
+          },
+          {
+            "id": "cautela",
+            "label": "«O diretor pediu aos servidores cautela e que revisassem os cálculos.»",
+            "expected": "defeito",
+            "cartao": [
+              "lg-4-1-c11",
+              "lg-4-1-c12"
+            ],
+            "why": "Os dois pedidos são ideias paralelas, mas um vem como substantivo e o outro como oração: a forma não é idêntica."
+          },
+          {
+            "id": "anexos",
+            "label": "«O relatório tem duzentos anexos e enorme relevância.»",
+            "expected": "defeito",
+            "cartao": "lg-4-1-c12",
+            "why": "É falso paralelismo: os dois termos são substantivos, mas um é dado objetivo e o outro é avaliação."
+          },
+          {
+            "id": "tecnicos",
+            "label": "«A comissão não só ouviu os técnicos como também visitou as obras.»",
+            "expected": "paralelo",
+            "cartao": "lg-4-1-c11",
+            "why": "Cada parte da correlação introduz um verbo no mesmo tempo, seguido de complemento: a simetria se mantém."
+          },
+          {
+            "id": "metodo",
+            "label": "«O estagiário precisa de paciência, ser organizado, disciplina e ter método.»",
+            "expected": "defeito",
+            "cartao": [
+              "lg-4-1-c11",
+              "lg-4-1-c12"
+            ],
+            "why": "A enumeração mistura substantivos e orações no infinitivo: as qualidades são similares, mas a forma oscila."
+          },
+          {
+            "id": "merito",
+            "label": "«O parecer examina a competência, a adequação orçamentária e o mérito.»",
+            "expected": "paralelo",
+            "cartao": "lg-4-1-c11",
+            "why": "Três objetos do mesmo verbo, todos substantivos com artigo: ideias similares em forma idêntica."
+          }
+        ]
+      }
+    }
+  ]
+}
