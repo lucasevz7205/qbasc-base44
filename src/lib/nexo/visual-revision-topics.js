@@ -35,6 +35,8 @@ const shortcuts = new Map([
   ['da-8-3', mapped],
   ['ti-6', mapped],
   ['lg-2', mapped],
+  // Produção em massa (dez. 2026): todo kit ligado em massa/index.js ganha atalho sem mapa.
+  ...[...MASSA_TOPIC_IDS].map(topicId => [topicId, contextual]),
 ]);
 
 const withoutMap = [...shortcuts].filter(([, entry]) => !entry.requiresMap).map(([topicId]) => topicId);
