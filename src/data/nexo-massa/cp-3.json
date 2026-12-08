@@ -1,0 +1,368 @@
+{
+  "topicId": "cp-3",
+  "subjectId": "cp",
+  "rotulo": "CP 3",
+  "kitTitulo": "CP 3 · Representação política",
+  "etiqueta": "CP 3 · Ciência Política",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (autor, dimensão, direção do controle, situação do mandato)",
+    "linha do tempo das formas do governo representativo"
+  ],
+  "practices": [
+    {
+      "nodeId": "kit-arr-cp-3-representacao-politica-2026-11-22-r1",
+      "title": "Concepções clássicas da representação",
+      "objetivo": "Decidir a qual autor clássico pertence a ideia: autorização, decisão soberana do povo ou juízo próprio do eleito.",
+      "exemplo": {
+        "caso": "Quatro ideias com que a apostila apresenta as concepções clássicas: a autorização que une a multidão, o deputado como comissário e o discurso aos eleitores de Bristol.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "hobbes", "label": "Hobbes: autorização", "curto": "Hobbes", "desc": "A autorização permite que uma pessoa aja em nome de muitas; o autor dá a autoridade e o ator pratica o ato." },
+            { "value": "rousseau", "label": "Rousseau: decisão soberana do povo", "curto": "Rousseau", "desc": "Os deputados são comissários; a ratificação do próprio povo é que dá força definitiva à lei." },
+            { "value": "burke", "label": "Burke: juízo próprio do eleito", "curto": "Burke", "desc": "O representante deve aos eleitores seu próprio juízo e delibera pelo interesse da nação inteira." }
+          ],
+          "itens": [
+            { "id": "multidao", "label": "A multidão passa a agir como uma só pessoa ao autorizar um representante comum.", "expected": "hobbes", "cartao": "cp-3-c03", "why": "A unidade da multidão vem da autorização de um representante comum: é o mecanismo que o kit atribui a Hobbes." },
+            { "id": "autor", "label": "Quem dá autoridade para que outro aja em seu nome é o autor; quem pratica o ato é o ator.", "expected": "hobbes", "cartao": "cp-3-c04", "why": "O par autor e ator descreve a autorização: o autor confere a autoridade, o ator age em nome dele." },
+            { "id": "comissario", "label": "Os deputados são comissários: só a ratificação do povo dá força definitiva à lei.", "expected": "rousseau", "cartao": "cp-3-c05", "why": "A decisão soberana continua com o povo; o comissário não aprova a lei em caráter definitivo." },
+            { "id": "bristol", "label": "O eleito deve aos eleitores seu próprio juízo e delibera pelo interesse da nação inteira.", "expected": "burke", "cartao": ["cp-3-c02", "cp-3-c07"], "why": "É a autonomia de julgamento do parlamentar, guiada pelo interesse nacional e não pela preferência local." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro ideias e pergunte: quem decide em última instância, e com que título?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Cada autor responde de um jeito: pela autorização recebida, pela ratificação do povo ou pelo juízo do eleito." },
+          { "titulo": "Autorização", "acao": "Etiquete as duas linhas que explicam como alguém recebe autoridade para agir por outros.", "resposta": { "multidao": "hobbes", "autor": "hobbes" }, "efeito": "A etiqueta «Hobbes» aparece nas duas primeiras linhas.", "porque": "Autorização de um representante comum, autor e ator são o vocabulário de Hobbes." },
+          { "titulo": "Povo ratifica", "acao": "Etiquete a linha em que a lei depende da ratificação popular.", "resposta": { "multidao": "hobbes", "autor": "hobbes", "comissario": "rousseau" }, "efeito": "A etiqueta «Rousseau» aparece na 3ª linha.", "porque": "Em Rousseau, o deputado cumpre função confiada pelo povo, que conserva a decisão soberana." },
+          { "titulo": "Juízo do eleito", "acao": "Etiquete a linha em que o parlamentar decide com o próprio discernimento.", "resposta": { "multidao": "hobbes", "autor": "hobbes", "comissario": "rousseau", "bristol": "burke" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Burke defende que o eleito use o próprio juízo pelo interesse da nação inteira, mesmo contra a preferência local." }
+        ],
+        "resumo": "Hobbes explica a representação pela autorização. Rousseau reserva ao povo a decisão soberana. Burke defende o juízo próprio do eleito em favor da nação inteira."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco falas na assembleia fundadora da fictícia Ilha de Marvão. Cada orador defende, sem citar nomes, a concepção de um autor clássico. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada fala ao autor cuja concepção ela reproduz.",
+        "categorias": [
+          { "value": "hobbes", "label": "Hobbes: autorização", "curto": "Hobbes", "desc": "A autorização permite que uma pessoa aja em nome de muitas; o autor dá a autoridade e o ator pratica o ato." },
+          { "value": "rousseau", "label": "Rousseau: decisão soberana do povo", "curto": "Rousseau", "desc": "Os deputados são comissários; a ratificação do próprio povo é que dá força definitiva à lei." },
+          { "value": "burke", "label": "Burke: juízo próprio do eleito", "curto": "Burke", "desc": "O representante deve aos eleitores seu próprio juízo e delibera pelo interesse da nação inteira." }
+        ],
+        "itens": [
+          { "id": "pacto", "label": "«Assinado o pacto, tudo o que o regente fizer valerá como feito por nós.»", "expected": "hobbes", "cartao": ["cp-3-c01", "cp-3-c04"], "why": "Os signatários são os autores e o regente age em nome deles: o que legitima a ação é a autorização dada." },
+          { "id": "praca", "label": "«O texto votado pelos delegados só valerá depois de aprovado pelos cidadãos na praça.»", "expected": "rousseau", "cartao": "cp-3-c05", "why": "A força definitiva da lei depende da ratificação do próprio povo; os delegados apenas preparam o texto." },
+          { "id": "ponte", "label": "«Meu distrito quer a ponte, mas voto contra: a ilha inteira sairia prejudicada.»", "expected": "burke", "cartao": ["cp-3-c02", "cp-3-c07"], "why": "O orador vota contra a preferência local porque delibera pelo interesse do conjunto, com seu próprio juízo." },
+          { "id": "um", "label": "«Somos muitos, mas, com um só procurador autorizado por todos, agimos como um.»", "expected": "hobbes", "cartao": "cp-3-c03", "why": "A multidão ganha unidade ao autorizar um representante comum: é o mecanismo descrito no cartão." },
+          { "id": "recados", "label": "«Fui escolhido para julgar com meu discernimento, não para repetir recados do bairro.»", "expected": "burke", "cartao": "cp-3-c02", "why": "O que o eleito deve aos eleitores é seu próprio juízo; a orientação deles não é ordem vinculante." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-3-representacao-politica-2026-11-22-r2",
+      "title": "Dimensões da representação em Pitkin",
+      "objetivo": "Decidir qual dimensão de Pitkin está em avaliação: o vínculo institucional, a composição, o reconhecimento ou a atuação.",
+      "exemplo": {
+        "caso": "Quatro situações com que a apostila ilustra os critérios de Pitkin: como o poder é conferido e controlado, quem ocupa os cargos, que reconhecimento os representantes despertam e como atuam.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "formal", "label": "Dimensão formalística", "curto": "Formalística", "desc": "Olha o vínculo institucional: a autorização que confere poderes e a prestação de contas que permite cobrá-los." },
+            { "value": "descritiva", "label": "Dimensão descritiva", "curto": "Descritiva", "desc": "Compara características sociais e demográficas dos eleitos com as da população." },
+            { "value": "simbolica", "label": "Dimensão simbólica", "curto": "Simbólica", "desc": "Depende da crença dos representados, que aceitam alguém como expressão da coletividade." },
+            { "value": "substantiva", "label": "Dimensão substantiva", "curto": "Substantiva", "desc": "Avalia o que o representante faz em favor dos interesses dos representados." }
+          ],
+          "itens": [
+            { "id": "poderes", "label": "Avaliar como o representante recebeu poderes e como presta contas.", "expected": "formal", "cartao": ["cp-3-c09", "cp-3-c12"], "why": "Autorização e prestação de contas são os dois componentes do vínculo institucional." },
+            { "id": "mulheres", "label": "Comparar a proporção de mulheres na assembleia com a proporção de mulheres na população.", "expected": "descritiva", "cartao": ["cp-3-c10", "cp-3-c15"], "why": "O critério é a semelhança entre a composição da assembleia e a da população." },
+            { "id": "figura", "label": "Uma figura pública é reconhecida pelos representados como expressão de sua comunidade.", "expected": "simbolica", "cartao": ["cp-3-c14", "cp-3-c16"], "why": "O vínculo nasce da aceitação: os representados creem que aquela figura exprime o grupo." },
+            { "id": "comissao", "label": "Uma comissão ajusta a proposta após ouvir as demandas do grupo afetado.", "expected": "substantiva", "cartao": ["cp-3-c11", "cp-3-c13"], "why": "O que se avalia é a atuação: a decisão leva em conta os interesses de quem é representado." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro situações e pergunte o que cada uma examina no representante.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Pitkin separa quatro critérios; a armadilha é classificar pela composição social uma situação sobre atuação." },
+          { "titulo": "Vínculo institucional", "acao": "Etiquete a linha que trata de receber poderes e prestar contas.", "resposta": { "poderes": "formal" }, "efeito": "A etiqueta «Formalística» aparece na 1ª linha.", "porque": "Autorização e prestação de contas dizem respeito à investidura, não à qualidade da atuação." },
+          { "titulo": "Quem ocupa e quem é aceito", "acao": "Etiquete a linha da proporção de mulheres e a da figura reconhecida pela comunidade.", "resposta": { "poderes": "formal", "mulheres": "descritiva", "figura": "simbolica" }, "efeito": "As etiquetas «Descritiva» e «Simbólica» aparecem na 2ª e na 3ª linha.", "porque": "Uma compara características de eleitos e população; a outra depende da crença dos representados." },
+          { "titulo": "Atuação", "acao": "Etiquete a linha em que a proposta muda por causa das demandas ouvidas.", "resposta": { "poderes": "formal", "mulheres": "descritiva", "figura": "simbolica", "comissao": "substantiva" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Agir em favor dos representados é o critério central para avaliar a qualidade da representação." }
+        ],
+        "resumo": "Formalística: autorização e prestação de contas. Descritiva: semelhança de características. Simbólica: aceitação como expressão do grupo. Substantiva: atuação pelos interesses dos representados."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco trechos de um relatório fictício sobre a Assembleia do Vale Sereno. Cada trecho examina a representação por um dos critérios de Pitkin. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada trecho à dimensão que ele avalia.",
+        "categorias": [
+          { "value": "formal", "label": "Dimensão formalística", "curto": "Formalística", "desc": "Olha o vínculo institucional: a autorização que confere poderes e a prestação de contas que permite cobrá-los." },
+          { "value": "descritiva", "label": "Dimensão descritiva", "curto": "Descritiva", "desc": "Compara características sociais e demográficas dos eleitos com as da população." },
+          { "value": "simbolica", "label": "Dimensão simbólica", "curto": "Simbólica", "desc": "Depende da crença dos representados, que aceitam alguém como expressão da coletividade." },
+          { "value": "substantiva", "label": "Dimensão substantiva", "curto": "Substantiva", "desc": "Avalia o que o representante faz em favor dos interesses dos representados." }
+        ],
+        "itens": [
+          { "id": "idade", "label": "O estudo mede se a idade média dos deputados se aproxima da idade média dos moradores.", "expected": "descritiva", "cartao": "cp-3-c15", "why": "Compara-se uma característica demográfica dos eleitos com a da população: é semelhança de composição." },
+          { "id": "diploma", "label": "A auditoria verifica se a deputada foi investida regularmente e se responde por seus atos.", "expected": "formal", "cartao": ["cp-3-c09", "cp-3-c12"], "why": "Investidura e responsabilização são autorização e prestação de contas: o vínculo institucional." },
+          { "id": "pescadores", "label": "Os pescadores veem no velho senador a própria imagem da vila, embora ele pouco discurse.", "expected": "simbolica", "cartao": ["cp-3-c14", "cp-3-c16"], "why": "O que sustenta o vínculo é a aceitação dos representados, não a atuação nem a semelhança medida." },
+          { "id": "agricultores", "label": "Um deputado sem origem rural altera o projeto para atender ao pleito dos agricultores.", "expected": "substantiva", "cartao": ["cp-3-c11", "cp-3-c13"], "why": "Ele não partilha as características do grupo, mas age em favor de seus interesses: o critério é a atuação." },
+          { "id": "censo", "label": "O relatório conta quantos eleitos são indígenas e confronta o número com o censo.", "expected": "descritiva", "cartao": ["cp-3-c10", "cp-3-c15"], "why": "É a mesma operação do exemplo das mulheres: proporção na assembleia diante da proporção na população." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-3-representacao-politica-2026-11-22-r3",
+      "title": "Governo representativo em Bernard Manin",
+      "objetivo": "Pôr em ordem as formas históricas do governo representativo, reconhecendo cada uma pelo vínculo entre eleitos e eleitores.",
+      "exemplo": {
+        "caso": "As três formas históricas do governo representativo em Manin, como a apostila as descreve, estão fora de ordem na folha.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "parl", "label": "Parlamentarismo: o prestígio local dos notáveis sustenta a confiança pessoal.", "cartao": "cp-3-c21", "why": "É a primeira forma, oitocentista: o vínculo é a confiança pessoal em notáveis. Aqui o termo não designa sistema de governo." },
+            { "id": "partido", "label": "Democracia de partido: programas, partidos de massa e identidade de classe.", "cartao": "cp-3-c21", "why": "É a segunda forma: o vínculo passa a ser organizado por partidos de massa e fidelidade partidária." },
+            { "id": "publico", "label": "Democracia de público: imagem das lideranças, mídia e eleitor flutuante.", "cartao": ["cp-3-c21", "cp-3-c22"], "why": "É a terceira forma: os meios de comunicação de massa ganham destaque e a escolha do eleitor pode mudar entre eleições." }
+          ],
+          "ordemCorreta": ["parl", "partido", "publico"],
+          "ordemInicial": ["publico", "parl", "partido"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as três linhas como estão na folha.", "resposta": ["publico", "parl", "partido"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "A forma marcada pela mídia e pela imagem dos líderes é a mais recente, não a primeira." },
+          { "titulo": "Notáveis", "acao": "Suba a linha dos notáveis de prestígio local para a 1ª posição.", "resposta": ["parl", "publico", "partido"], "efeito": "A 1ª linha ganha ✓.", "porque": "O parlamentarismo dos notáveis abre a sequência de Manin." },
+          { "titulo": "Partido antes de público", "acao": "Ponha os partidos de massa antes da linha da mídia e do eleitor flutuante.", "resposta": ["parl", "partido", "publico"], "efeito": "As três linhas ganham ✓.", "porque": "A identidade de classe organiza o vínculo antes da personalização trazida pelos meios de comunicação de massa." }
+        ],
+        "resumo": "Em Manin, a ordem é parlamentarismo, democracia de partido e democracia de público. Notáveis, depois partidos de massa, depois lideranças na mídia e eleitor flutuante."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Quatro cenas da história política da fictícia República de Aurélia, embaralhadas. A trajetória do país seguiu a sequência que Manin descreve. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Mova as cenas até que fiquem na ordem em que Manin situa cada momento do governo representativo.",
+        "etapas": [
+          { "id": "fundacao", "label": "No século XVIII, os fundadores concebem um regime em que os governantes são escolhidos por eleição.", "cartao": "cp-3-c17", "why": "Manin situa a concepção do governo representativo no século XVIII: é o ponto de partida, anterior às três formas." },
+          { "id": "medico", "label": "O médico da vila é eleito porque todos o conhecem e confiam nele pessoalmente.", "cartao": "cp-3-c21", "why": "Prestígio local e confiança pessoal em um notável caracterizam a primeira forma, o parlamentarismo." },
+          { "id": "operarios", "label": "Operários votam sempre na legenda de sua classe, guiados pelo programa que ela publica.", "cartao": "cp-3-c21", "why": "Programa, identidade de classe e fidelidade estável a um partido de massa marcam a segunda forma." },
+          { "id": "tv", "label": "Uma candidata vence pela imagem na televisão, e muitos eleitores mudam de voto a cada pleito.", "cartao": ["cp-3-c21", "cp-3-c22"], "why": "Liderança que fala pela mídia e eleitor flutuante são a terceira forma, a mais recente." }
+        ],
+        "ordemCorreta": ["fundacao", "medico", "operarios", "tv"],
+        "ordemInicial": ["operarios", "tv", "fundacao", "medico"]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-3-representacao-politica-2026-11-22-r4",
+      "title": "Mandato e fidelidade no Brasil",
+      "objetivo": "Decidir se a conduta do eleito diante do partido o sujeita à perda do mandato ou o mantém no cargo.",
+      "exemplo": {
+        "caso": "Quatro situações de desfiliação tratadas na apostila: o mandato proporcional, a anuência do partido, a janela partidária e o entendimento do STF sobre os cargos majoritários.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "perde", "label": "Sujeito à perda do mandato", "curto": "Perde", "desc": "Mandato proporcional cujo titular deixa o partido pelo qual foi eleito, sem anuência nem justa causa." },
+            { "value": "preserva", "label": "Mandato preservado", "curto": "Preserva", "desc": "Cargo majoritário, anuência do partido, justa causa (como a janela de 30 dias) ou simples divergência sem desfiliação." }
+          ],
+          "itens": [
+            { "id": "federal", "label": "Deputado federal deixa o partido pelo qual foi eleito, sem anuência nem justa causa.", "expected": "perde", "cartao": "cp-3-c27", "why": "O mandato proporcional fica sujeito à perda quando a desfiliação ocorre sem anuência ou justa causa." },
+            { "id": "senador", "label": "Senador se desfilia do partido pelo qual foi eleito.", "expected": "preserva", "cartao": "cp-3-c24", "why": "O STF afastou a perda por desfiliação nas eleições majoritárias, e o senador é eleito pelo princípio majoritário." },
+            { "id": "anuencia", "label": "Vereador sai da legenda com a anuência do partido.", "expected": "preserva", "cartao": "cp-3-c27", "why": "A perda supõe saída sem anuência ou justa causa; havendo anuência partidária, o mandato fica mantido." },
+            { "id": "janela", "label": "Deputado estadual muda de partido dentro da janela partidária de 30 dias.", "expected": "preserva", "cartao": "cp-3-c28", "why": "A mudança dentro da janela permanente é justa causa e mantém o mandato proporcional." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro situações e faça duas perguntas: o cargo é proporcional? Houve anuência ou justa causa?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A consequência da desfiliação depende do sistema pelo qual o cargo é eleito e das exceções." },
+          { "titulo": "Regra", "acao": "Etiquete o deputado federal que sai sem anuência nem justa causa.", "resposta": { "federal": "perde" }, "efeito": "A etiqueta «Perde» aparece na 1ª linha.", "porque": "É o caso típico: mandato proporcional e desfiliação sem nenhuma exceção." },
+          { "titulo": "Majoritário", "acao": "Etiquete o senador.", "resposta": { "federal": "perde", "senador": "preserva" }, "efeito": "A etiqueta «Preserva» aparece na 2ª linha.", "porque": "Segundo o STF, na eleição majoritária a desfiliação deixa de acarretar perda do mandato." },
+          { "titulo": "Exceções", "acao": "Etiquete o vereador com anuência e o deputado estadual que usou a janela.", "resposta": { "federal": "perde", "senador": "preserva", "anuencia": "preserva", "janela": "preserva" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Anuência partidária e janela de 30 dias mantêm o mandato proporcional." }
+        ],
+        "resumo": "A desfiliação sem anuência ou justa causa sujeita à perda o mandato proporcional. Cargo majoritário, anuência do partido e janela partidária de 30 dias mantêm o mandato."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco notas de um boletim político fictício sobre eleitos e seus partidos. Avalie a consequência de cada conduta para o mandato. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada nota à consequência que a conduta traz para o mandato.",
+        "lados": [
+          { "value": "perde", "label": "Sujeito à perda do mandato", "curto": "Perde", "desc": "Mandato proporcional cujo titular deixa o partido pelo qual foi eleito, sem anuência nem justa causa." },
+          { "value": "preserva", "label": "Mandato preservado", "curto": "Preserva", "desc": "Cargo majoritário, anuência do partido, justa causa (como a janela de 30 dias) ou simples divergência sem desfiliação." }
+        ],
+        "itens": [
+          { "id": "lia", "label": "A deputada distrital Lia Torres deixa a legenda por conveniência, sem aval do partido.", "expected": "perde", "cartao": "cp-3-c27", "why": "Deputada distrital tem mandato proporcional; saiu sem anuência e sem justa causa." },
+          { "id": "ivo", "label": "O governador Ivo Brandão troca de partido no meio do mandato.", "expected": "preserva", "cartao": "cp-3-c24", "why": "Governador é eleito pelo sistema majoritário, e o STF afastou a perda por desfiliação nesses cargos." },
+          { "id": "caio", "label": "O vereador Caio Nery muda de sigla nos 30 dias que antecedem o prazo de filiação.", "expected": "preserva", "cartao": "cp-3-c28", "why": "A troca ocorreu dentro da janela partidária, que é justa causa para o mandato proporcional." },
+          { "id": "rosa", "label": "A deputada federal Rosa Lins vota contra a orientação da bancada e segue filiada.", "expected": "preserva", "cartao": ["cp-3-c23", "cp-3-c27"], "why": "Votar com juízo próprio é exercício do mandato livre; não houve desfiliação, que é o fato que gera a perda." },
+          { "id": "davi", "label": "O deputado estadual Davi Prado sai da sigla um ano antes da janela, sem aval nem justa causa.", "expected": "perde", "cartao": ["cp-3-c27", "cp-3-c28"], "why": "Mandato proporcional, saída fora dos 30 dias da janela e sem anuência: nenhuma exceção o protege." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-3-representacao-politica-2026-11-22-r5",
+      "title": "Accountability, responsividade e crise representativa",
+      "objetivo": "Decidir se a situação é controle dos governantes pelos cidadãos, controle entre órgãos estatais ou medida de correspondência com as preferências.",
+      "exemplo": {
+        "caso": "Três situações da apostila: o voto em quem busca a reeleição, o tribunal de contas diante do Executivo e a comparação entre o que os cidadãos preferem e o que os representantes decidem.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "vertical", "label": "Accountability vertical", "curto": "Vertical", "desc": "Os cidadãos controlam os governantes: pelo voto, podem premiar ou punir." },
+            { "value": "horizontal", "label": "Accountability horizontal", "curto": "Horizontal", "desc": "Órgãos estatais fiscalizam outros órgãos ou agentes do Estado." },
+            { "value": "responsividade", "label": "Responsividade", "curto": "Responsividade", "desc": "Correspondência entre as decisões dos representantes e as preferências dos cidadãos." }
+          ],
+          "itens": [
+            { "id": "reeleicao", "label": "Os cidadãos decidem pelo voto se renovam ou retiram o mandato de quem busca a reeleição.", "expected": "vertical", "cartao": ["cp-3-c32", "cp-3-c31"], "why": "Quem cobra são os cidadãos, e a sanção possível é negar o novo mandato nas urnas." },
+            { "id": "tribunal", "label": "Um tribunal de contas fiscaliza despesas do Executivo.", "expected": "horizontal", "cartao": "cp-3-c33", "why": "Um órgão estatal controla outro: o controle corre entre instituições do Estado." },
+            { "id": "comparar", "label": "Comparam-se as preferências dos cidadãos com as decisões dos representantes.", "expected": "responsividade", "cartao": ["cp-3-c30", "cp-3-c34"], "why": "Aqui não se cobra conta nem se aplica sanção: mede-se quanto as decisões correspondem ao que os cidadãos preferem." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três situações e pergunte: alguém fiscaliza alguém, ou comparam-se decisões e preferências?", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "Accountability reúne o dever de prestar contas e a possibilidade de sanção; a correspondência com as demandas é outro conceito." },
+          { "titulo": "Urnas", "acao": "Etiquete a linha em que o controle é exercido pelos eleitores.", "resposta": { "reeleicao": "vertical" }, "efeito": "A etiqueta «Vertical» aparece na 1ª linha.", "porque": "Pelo voto, os cidadãos renovam ou retiram o mandato." },
+          { "titulo": "Entre órgãos", "acao": "Etiquete a linha em que um órgão do Estado fiscaliza outro.", "resposta": { "reeleicao": "vertical", "tribunal": "horizontal" }, "efeito": "A etiqueta «Horizontal» aparece na 2ª linha.", "porque": "O tribunal de contas diante do Executivo é o exemplo da apostila para essa direção." },
+          { "titulo": "Correspondência", "acao": "Etiquete a linha que apenas compara preferências e decisões.", "resposta": { "reeleicao": "vertical", "tribunal": "horizontal", "comparar": "responsividade" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "Prestar contas não prova que as decisões atendem às demandas; essa correspondência se avalia à parte." }
+        ],
+        "resumo": "Accountability é prestar contas e poder sofrer sanção: vertical quando os cidadãos controlam pelo voto, horizontal quando órgãos estatais se fiscalizam. Responsividade é a correspondência entre decisões e preferências."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco registros do anuário político do fictício Estado de Serra Clara. Em cada um, identifique quem controla quem, ou se o que se mede é o atendimento às preferências. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada registro ao conceito que ele ilustra.",
+        "categorias": [
+          { "value": "vertical", "label": "Accountability vertical", "curto": "Vertical", "desc": "Os cidadãos controlam os governantes: pelo voto, podem premiar ou punir." },
+          { "value": "horizontal", "label": "Accountability horizontal", "curto": "Horizontal", "desc": "Órgãos estatais fiscalizam outros órgãos ou agentes do Estado." },
+          { "value": "responsividade", "label": "Responsividade", "curto": "Responsividade", "desc": "Correspondência entre as decisões dos representantes e as preferências dos cidadãos." }
+        ],
+        "itens": [
+          { "id": "prefeita", "label": "Os eleitores negam novo mandato à prefeita que descumpriu o que prometera.", "expected": "vertical", "cartao": ["cp-3-c32", "cp-3-c31"], "why": "A sanção vem dos cidadãos, pelo voto: eles retiram o mandato de quem buscava a reeleição." },
+          { "id": "controladoria", "label": "A controladoria do estado examina os contratos da secretaria de obras.", "expected": "horizontal", "cartao": "cp-3-c33", "why": "Um órgão estatal fiscaliza outro, como o tribunal de contas diante do Executivo." },
+          { "id": "creches", "label": "A maioria dos moradores pedia creches, e a assembleia aprovou a verba para creches.", "expected": "responsividade", "cartao": ["cp-3-c30", "cp-3-c34"], "why": "O registro confronta preferência dos cidadãos e decisão dos representantes: mede a correspondência entre elas." },
+          { "id": "cpi", "label": "Uma comissão da assembleia investiga a conduta de um secretário e pede sua punição.", "expected": "horizontal", "cartao": ["cp-3-c33", "cp-3-c31"], "why": "O Legislativo é órgão do Estado fiscalizando agente de outro órgão, com possibilidade de sanção." },
+          { "id": "consulta", "label": "Um analista confronta o que a população pediu em consulta com o que os deputados votaram.", "expected": "responsividade", "cartao": "cp-3-c34", "why": "Os dois elementos comparados são as preferências dos cidadãos e as decisões dos representantes." }
+        ]
+      }
+    },
+    {
+      "nodeId": "kit-arr-cp-3-representacao-politica-2026-11-22-r6",
+      "title": "Inclusão política e representação territorial",
+      "objetivo": "Decidir se a situação respeita as regras brasileiras de candidaturas, de recursos de campanha e de composição da Câmara.",
+      "exemplo": {
+        "caso": "Cinco situações conferidas com as regras da apostila: faixa de 30% a 70% de candidaturas por sexo, piso de 30% dos recursos para candidatas, lei complementar e limites de 8 a 70 deputados.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "conforme", "label": "Conforme a regra", "curto": "Conforme", "desc": "A situação fica dentro da faixa, do piso, do limite ou da espécie normativa que a regra exige." },
+            { "value": "desacordo", "label": "Em desacordo com a regra", "curto": "Em desacordo", "desc": "A situação fica fora da faixa, abaixo do piso, além dos limites ou usa espécie normativa diversa." }
+          ],
+          "itens": [
+            { "id": "faixa", "label": "Lista proporcional preenchida com 30% de candidaturas de um sexo e 70% do outro.", "expected": "conforme", "cartao": "cp-3-c40", "why": "A faixa vai do mínimo de 30% ao máximo de 70% para cada sexo, e a lista está efetivamente preenchida." },
+            { "id": "reserva", "label": "Partido reserva vagas na lista para um dos sexos, mas não as preenche com candidaturas.", "expected": "desacordo", "cartao": "cp-3-c40", "why": "A exigência incide sobre as candidaturas registradas; reservar nominalmente a vaga não satisfaz o preenchimento." },
+            { "id": "fundo", "label": "As candidatas recebem 30% dos recursos de campanha abrangidos pela regra constitucional.", "expected": "conforme", "cartao": "cp-3-c41", "why": "Trinta por cento é o piso constitucional dos recursos destinados às candidatas, e ele foi atendido." },
+            { "id": "lc", "label": "O total de deputados federais é estabelecido por lei complementar.", "expected": "conforme", "cartao": "cp-3-c42", "why": "É a espécie normativa a que cabe fixar o total de deputados e a representação por estado e pelo DF." },
+            { "id": "seis", "label": "Um estado passa a eleger apenas seis deputados federais.", "expected": "desacordo", "cartao": "cp-3-c43", "why": "Cada estado e o DF elegem no mínimo oito e no máximo setenta deputados; seis fica abaixo do mínimo." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco situações e localize, em cada uma, o número ou a espécie normativa a conferir.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "As regras tratam de candidaturas e de recursos, não de cadeiras reservadas; e a Câmara tem limites por unidade." },
+          { "titulo": "Candidaturas", "acao": "Etiquete a lista de 30% e 70% e a lista com vagas apenas reservadas.", "resposta": { "faixa": "conforme", "reserva": "desacordo" }, "efeito": "As duas primeiras linhas ganham etiqueta.", "porque": "A faixa de 30% a 70% exige preenchimento efetivo com candidaturas registradas." },
+          { "titulo": "Recursos", "acao": "Etiquete a linha dos recursos de campanha das candidatas.", "resposta": { "faixa": "conforme", "reserva": "desacordo", "fundo": "conforme" }, "efeito": "A etiqueta «Conforme» aparece na 3ª linha.", "porque": "O percentual de 30% funciona como piso, não como teto." },
+          { "titulo": "Câmara", "acao": "Etiquete a linha da lei complementar e a do estado com seis deputados.", "resposta": { "faixa": "conforme", "reserva": "desacordo", "fundo": "conforme", "lc": "conforme", "seis": "desacordo" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Lei complementar fixa o total; cada estado e o DF ficam entre oito e setenta deputados." }
+        ],
+        "resumo": "Candidaturas proporcionais: de 30% a 70% para cada sexo, com preenchimento efetivo. Recursos para candidatas: piso de 30%. Total de deputados: lei complementar, com 8 a 70 por estado ou pelo DF."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco anotações de um consultor fictício que revisa listas de partidos inventados e duas propostas sobre a Câmara. Confira cada uma com a regra. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada anotação ao lado que indica se a regra foi respeitada.",
+        "lados": [
+          { "value": "conforme", "label": "Conforme a regra", "curto": "Conforme", "desc": "A situação fica dentro da faixa, do piso, do limite ou da espécie normativa que a regra exige." },
+          { "value": "desacordo", "label": "Em desacordo com a regra", "curto": "Em desacordo", "desc": "A situação fica fora da faixa, abaixo do piso, além dos limites ou usa espécie normativa diversa." }
+        ],
+        "itens": [
+          { "id": "aurora", "label": "O Partido Aurora registra 10 candidaturas a vereador: 8 homens e 2 mulheres.", "expected": "desacordo", "cartao": "cp-3-c40", "why": "Um dos sexos ficou com 20% das candidaturas e o outro com 80%: fora da faixa de 30% a 70%." },
+          { "id": "horizonte", "label": "A Legenda Farol registra 20 candidaturas a deputado estadual: 13 mulheres e 7 homens.", "expected": "conforme", "cartao": "cp-3-c40", "why": "São 65% e 35%: cada sexo fica entre o mínimo de 30% e o máximo de 70%." },
+          { "id": "vinte", "label": "Com 30% de candidatas, o partido destina a elas 20% dos recursos do fundo de campanha.", "expected": "desacordo", "cartao": "cp-3-c41", "why": "O piso constitucional dos recursos destinados às candidatas é de 30%; 20% fica abaixo dele." },
+          { "id": "ordinaria", "label": "Um projeto de lei ordinária pretende alterar o total de deputados federais.", "expected": "desacordo", "cartao": "cp-3-c42", "why": "O total de deputados federais se estabelece por lei complementar, não por lei ordinária." },
+          { "id": "limites", "label": "A proposta dá 8 cadeiras ao estado menos populoso e 70 ao mais populoso.", "expected": "conforme", "cartao": "cp-3-c43", "why": "Oito é o mínimo e setenta é o máximo por estado ou pelo DF; a proposta toca os dois limites sem ultrapassá-los." }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a04-r1",
+      "title": "Representação política: conceito e dimensões",
+      "objetivo": "Decidir se a relação descrita dá autonomia ao representante ou o reduz a executor da vontade dos eleitores.",
+      "exemplo": {
+        "caso": "Quatro formulações da Aula 04 sobre o vínculo entre representante e eleitores: a relação de procuração, o mero executor, a deliberação pela coletividade e a concepção consagrada pela teoria moderna.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "livre", "label": "Mandato livre", "curto": "Livre", "desc": "O representante tem autonomia decisória e atua como agente do interesse público, deliberando pela coletividade." },
+            { "value": "imperativo", "label": "Mandato imperativo (vinculado)", "curto": "Imperativo", "desc": "O representante é mero executor da vontade dos eleitores, como em uma procuração, sem autonomia decisória." }
+          ],
+          "itens": [
+            { "id": "executor", "label": "O representante é mero executor da vontade de seus eleitores.", "expected": "imperativo", "cartao": "cp-e04-c10", "why": "É a definição que a aula dá a esse tipo de mandato: o eleito não decide, apenas cumpre." },
+            { "id": "procuracao", "label": "A representação é tratada como relação de procuração, sem autonomia decisória.", "expected": "imperativo", "cartao": "cp-e04-c02", "why": "A procuração fundamenta o mandato vinculado: o representante fica preso ao que os representados determinam." },
+            { "id": "coletividade", "label": "O representante não é porta-voz de vontades particulares, mas agente que delibera pela coletividade.", "expected": "livre", "cartao": "cp-e04-c03", "why": "É a ideia expressa por Edmund Burke: o eleito delibera com independência em nome do conjunto." },
+            { "id": "moderna", "label": "Concepção que a teoria moderna consagrou como expressão da soberania popular em contextos plurais.", "expected": "livre", "cartao": "cp-e04-c04", "why": "A teoria política moderna consagrou o mandato em que o representante é agente do interesse público." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro formulações e pergunte: o representante decide ou apenas cumpre?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A diferença entre os dois mandatos está na autonomia decisória do representante." },
+          { "titulo": "Quem só cumpre", "acao": "Etiquete o mero executor e a relação de procuração.", "resposta": { "executor": "imperativo", "procuracao": "imperativo" }, "efeito": "A etiqueta «Imperativo» aparece nas duas primeiras linhas.", "porque": "Nos dois casos não há autonomia: o representante fica vinculado à vontade dos eleitores." },
+          { "titulo": "Quem delibera", "acao": "Etiquete a linha do agente que delibera pela coletividade.", "resposta": { "executor": "imperativo", "procuracao": "imperativo", "coletividade": "livre" }, "efeito": "A etiqueta «Livre» aparece na 3ª linha.", "porque": "Não ser porta-voz de vontades particulares é a marca da independência defendida por Burke." },
+          { "titulo": "Concepção consagrada", "acao": "Etiquete a concepção consagrada pela teoria política moderna.", "resposta": { "executor": "imperativo", "procuracao": "imperativo", "coletividade": "livre", "moderna": "livre" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Em contextos plurais, a soberania popular se exprime por representantes com autonomia." }
+        ],
+        "resumo": "No mandato livre, o representante tem autonomia e delibera pela coletividade. No mandato imperativo, é mero executor da vontade dos eleitores."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco trechos de estatutos e discursos da fictícia Assembleia de Monte Claro. Em cada um, observe quanta margem de decisão resta ao eleito. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada trecho ao tipo de mandato que ele descreve.",
+        "lados": [
+          { "value": "livre", "label": "Mandato livre", "curto": "Livre", "desc": "O representante tem autonomia decisória e atua como agente do interesse público, deliberando pela coletividade." },
+          { "value": "imperativo", "label": "Mandato imperativo (vinculado)", "curto": "Imperativo", "desc": "O representante é mero executor da vontade dos eleitores, como em uma procuração, sem autonomia decisória." }
+        ],
+        "itens": [
+          { "id": "estatuto", "label": "O estatuto obriga o delegado a votar exatamente como a reunião do bairro instruiu.", "expected": "imperativo", "cartao": "cp-e04-c10", "why": "O delegado apenas executa a vontade de quem o elegeu; não lhe resta decisão própria." },
+          { "id": "ouve", "label": "A deputada ouve a base, mas decide segundo o que julga melhor para o interesse público.", "expected": "livre", "cartao": ["cp-e04-c04", "cp-e04-c03"], "why": "Ela atua como agente do interesse público, com autonomia para decidir, e não como porta-voz individual." },
+          { "id": "portador", "label": "O conselheiro se apresenta como simples portador da decisão já tomada por seus eleitores.", "expected": "imperativo", "cartao": ["cp-e04-c10", "cp-e04-c02"], "why": "Quem só transmite decisão alheia é executor da vontade dos eleitores, sem autonomia decisória." },
+          { "id": "regiao", "label": "Eleito por uma região, o senador afirma deliberar em nome de toda a coletividade.", "expected": "livre", "cartao": "cp-e04-c03", "why": "Deliberar pela coletividade, e não por vontades particulares, é a concepção do mandato independente." },
+          { "id": "procurador", "label": "O regimento trata o eleito como procurador de seus eleitores, sem margem de decisão própria.", "expected": "imperativo", "cartao": "cp-e04-c02", "why": "A relação de procuração fundamenta o mandato vinculado, em que não há autonomia do representante." }
+        ]
+      }
+    },
+    {
+      "nodeId": "est-a04-r7",
+      "title": "Democracia digital, accountability e redes sociais",
+      "objetivo": "Decidir se o trecho mostra o que as redes acrescentam ao controle social ou um limite desse controle.",
+      "exemplo": {
+        "caso": "Cinco afirmações da Aula 04 sobre redes sociais e controle do poder público: o que elas ampliam e onde esbarram.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "potencial", "label": "Potencial das redes", "curto": "Potencial", "desc": "As redes ampliam o controle social: tornam-no imediato, reduzem a assimetria informacional, criam canais diretos e mobilizam." },
+            { "value": "limite", "label": "Limite das redes", "curto": "Limite", "desc": "A resposta institucional é impermeável ou lenta, a indignação não garante mudança efetiva e a desinformação fragiliza a confiança." }
+          ],
+          "itens": [
+            { "id": "imediato", "label": "O controle social sobre o poder público torna-se imediato, desintermediado e de baixo custo.", "expected": "potencial", "cartao": "cp-e04-c112", "why": "As redes rompem a dependência das instituições tradicionais e da mídia de massa para fiscalizar." },
+            { "id": "assimetria", "label": "A difusão de informação em grande escala diminui a assimetria informacional.", "expected": "potencial", "cartao": "cp-e04-c114", "why": "Reduz-se a distância entre o que o governo sabe e o que o povo sabe: um ganho para o controle." },
+            { "id": "lenta", "label": "A institucionalidade política reage de forma impermeável ou lenta à pressão digital.", "expected": "limite", "cartao": "cp-e04-c115", "why": "A pressão expõe fragilidades, mas a resposta das instituições tarda: o controle não se completa." },
+            { "id": "etica", "label": "A indignação nas redes ainda não garantiu mudanças efetivas de conduta ética institucional.", "expected": "limite", "cartao": "cp-e04-c124", "why": "É o alerta sobre o empoderamento digital: mobilizar não equivale a mudar a conduta das instituições." },
+            { "id": "vesperas", "label": "Fake news difundidas às vésperas das eleições alteram percepções e fragilizam a confiança.", "expected": "limite", "cartao": "cp-e04-c129", "why": "A mesma facilidade de difusão serve à desinformação, que abala o vínculo entre cidadãos e instituições." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco afirmações e pergunte: isto amplia o controle dos cidadãos ou mostra onde ele esbarra?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "A aula descreve as redes como complemento da representação e também como campo de desafios." },
+          { "titulo": "O que amplia", "acao": "Etiquete o controle imediato e a queda da assimetria informacional.", "resposta": { "imediato": "potencial", "assimetria": "potencial" }, "efeito": "A etiqueta «Potencial» aparece nas duas primeiras linhas.", "porque": "Rapidez, baixo custo e mais informação fortalecem a fiscalização feita pela sociedade." },
+          { "titulo": "Resposta que tarda", "acao": "Etiquete a reação das instituições e a indignação sem mudança efetiva.", "resposta": { "imediato": "potencial", "assimetria": "potencial", "lenta": "limite", "etica": "limite" }, "efeito": "A etiqueta «Limite» aparece na 3ª e na 4ª linha.", "porque": "A pressão digital não se converte automaticamente em mudança institucional." },
+          { "titulo": "Desinformação", "acao": "Etiquete a linha das fake news.", "resposta": { "imediato": "potencial", "assimetria": "potencial", "lenta": "limite", "etica": "limite", "vesperas": "limite" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "A desinformação às vésperas do pleito é o desafio que as redes trazem ao processo eleitoral." }
+        ],
+        "resumo": "As redes tornam o controle social imediato, desintermediado e barato e reduzem a assimetria informacional. A resposta institucional, porém, pode ser lenta, e a desinformação fragiliza a confiança."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco registros sobre a vida política do município fictício de Lagoa Verde depois da chegada de um aplicativo de mensagens e de um portal de dados. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada registro ao lado que ele ilustra.",
+        "lados": [
+          { "value": "potencial", "label": "Potencial das redes", "curto": "Potencial", "desc": "As redes ampliam o controle social: tornam-no imediato, reduzem a assimetria informacional, criam canais diretos e mobilizam." },
+          { "value": "limite", "label": "Limite das redes", "curto": "Limite", "desc": "A resposta institucional é impermeável ou lenta, a indignação não garante mudança efetiva e a desinformação fragiliza a confiança." }
+        ],
+        "itens": [
+          { "id": "minutos", "label": "Moradores divulgam em minutos os gastos da prefeitura, sem depender de jornal nem de partido.", "expected": "potencial", "cartao": "cp-e04-c112", "why": "O controle ficou imediato, desintermediado e de baixo custo: é o que as redes acrescentam." },
+          { "id": "meses", "label": "A câmara leva meses para responder à campanha que tomou os grupos de mensagens.", "expected": "limite", "cartao": "cp-e04-c115", "why": "A institucionalidade reage devagar à pressão digital; a cobrança existe, mas a resposta tarda." },
+          { "id": "boato", "label": "Um boato falso sobre uma candidata circula na véspera da votação e muda a opinião de eleitores.", "expected": "limite", "cartao": "cp-e04-c129", "why": "Desinformação às vésperas do pleito altera percepções e fragiliza a confiança." },
+          { "id": "portal", "label": "No portal, o cidadão pergunta diretamente à secretária e acompanha a execução das obras.", "expected": "potencial", "cartao": "cp-e04-c122", "why": "É um canal de interação direta entre governantes e governados, para informar e fiscalizar." },
+          { "id": "iguais", "label": "Passada a onda de protestos online, as práticas do órgão denunciado continuam as mesmas.", "expected": "limite", "cartao": "cp-e04-c124", "why": "A mobilização online não garantiu mudança efetiva de conduta na ordem institucional." }
+        ]
+      }
+    }
+  ]
+}
