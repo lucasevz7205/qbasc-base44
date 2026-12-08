@@ -1,0 +1,229 @@
+{
+  "topicId": "da-8-1",
+  "subjectId": "da",
+  "rotulo": "DA 8.1",
+  "kitTitulo": "DA 8.1 · Nova Governança Pública",
+  "etiqueta": "DA 8.1 · Administração Pública",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (o critério de avaliação, o modelo de gestão ou o conceito que explica a situação)",
+    "linhas de relatórios, planos e notícias sobre programas, consórcios e governos, e etapas de uma trajetória de reformas"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Eficiência, eficácia e efetividade",
+      "objetivo": "Decidir se o trecho avalia os meios e custos, o alcance das metas ou o impacto que transforma a realidade social.",
+      "exemplo": {
+        "caso": "As três fórmulas com que a apostila separa os critérios de avaliação: «fazer bem», «fazer a coisa certa» e alcançar resultados que transformem a realidade social.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "eficiencia", "label": "Eficiência", "curto": "Eficiência", "desc": "Foco interno nos meios e custos: fazer bem, otimizando a utilização dos recursos disponíveis." },
+            { "value": "eficacia", "label": "Eficácia", "curto": "Eficácia", "desc": "Foco externo nos fins: fazer a coisa certa, atingindo os objetivos e metas traçados." },
+            { "value": "efetividade", "label": "Efetividade", "curto": "Efetividade", "desc": "Foco externo nos impactos e benefícios gerados: resultados que transformam a realidade social." }
+          ],
+          "itens": [
+            { "id": "fazerbem", "label": "Fazer bem, otimizando a utilização dos recursos disponíveis.", "expected": "eficiencia", "cartao": "da-8-1-c04", "why": "O olhar está nos meios e nos custos: é o critério de foco interno." },
+            { "id": "coisacerta", "label": "Fazer a coisa certa, atingindo os objetivos e metas traçados.", "expected": "eficacia", "cartao": "da-8-1-c04", "why": "O que se mede é o alcance dos fins propostos, com foco externo." },
+            { "id": "transformar", "label": "Alcançar resultados que transformem a realidade social.", "expected": "efetividade", "cartao": "da-8-1-c04", "why": "Avaliam-se os impactos e benefícios gerados fora da organização, além da meta cumprida." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três fórmulas e pergunte de cada uma: o que ela avalia?", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "Os três critérios se separam pelo foco (interno ou externo) e pelo objeto avaliado." },
+          { "titulo": "Meios", "acao": "Etiquete a fórmula que olha para os recursos usados.", "resposta": { "fazerbem": "eficiencia" }, "efeito": "A etiqueta «Eficiência» aparece na 1ª linha.", "porque": "Otimizar recursos é assunto interno: meios e custos." },
+          { "titulo": "Fins", "acao": "Etiquete a fórmula que olha para os objetivos e metas.", "resposta": { "fazerbem": "eficiencia", "coisacerta": "eficacia" }, "efeito": "A etiqueta «Eficácia» aparece na 2ª linha.", "porque": "Atingir o que foi traçado é foco externo nos fins." },
+          { "titulo": "Impacto", "acao": "Etiquete a fórmula que olha para a mudança na sociedade.", "resposta": { "fazerbem": "eficiencia", "coisacerta": "eficacia", "transformar": "efetividade" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "Transformar a realidade social é o impacto: o critério que a governança contemporânea põe acima da economia de custos." }
+        ],
+        "resumo": "Eficiência olha para dentro, para meios e custos. Eficácia olha para os fins: metas atingidas. Efetividade olha para o impacto que transforma a realidade social."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco linhas do relatório de um programa fictício de alfabetização de adultos, em um município inventado. Diga o que cada linha avalia. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta do critério que ela mede.",
+        "categorias": [
+          { "value": "eficiencia", "label": "Eficiência", "curto": "Eficiência", "desc": "Foco interno nos meios e custos: fazer bem, otimizando a utilização dos recursos disponíveis." },
+          { "value": "eficacia", "label": "Eficácia", "curto": "Eficácia", "desc": "Foco externo nos fins: fazer a coisa certa, atingindo os objetivos e metas traçados." },
+          { "value": "efetividade", "label": "Efetividade", "curto": "Efetividade", "desc": "Foco externo nos impactos e benefícios gerados: resultados que transformam a realidade social." }
+        ],
+        "itens": [
+          { "id": "turmas", "label": "O programa abriu as 40 turmas que o plano previa para o ano.", "expected": "eficacia", "cartao": "da-8-1-c04", "why": "A linha confere se a meta traçada foi atingida; nada diz sobre custo nem sobre a mudança social." },
+          { "id": "custo", "label": "O custo por aluno caiu 15% com o uso de salas que estavam ociosas.", "expected": "eficiencia", "cartao": "da-8-1-c04", "why": "Mede-se o uso dos recursos: gastar menos para fazer o mesmo é foco interno nos meios e custos." },
+          { "id": "analfabetismo", "label": "Dois anos depois, o analfabetismo adulto no município caiu pela metade.", "expected": "efetividade", "cartao": "da-8-1-c04", "why": "É o impacto gerado: a realidade social do município mudou, o que vai além de cumprir a meta de turmas." },
+          { "id": "compra", "label": "A compra de material foi feita com menos servidores e menos papel.", "expected": "eficiencia", "cartao": "da-8-1-c04", "why": "A linha trata só de como os meios foram empregados, sem olhar para fins ou impactos." },
+          { "id": "formacao", "label": "Todos os professores previstos concluíram a formação no prazo fixado.", "expected": "eficacia", "cartao": "da-8-1-c04", "why": "O objetivo fixado foi alcançado: é o critério dos fins, das metas atingidas." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Da hierarquia às redes",
+      "objetivo": "Pôr em ordem histórica os mecanismos de coordenação e os estágios do gerencialismo, da burocracia à Nova Governança Pública.",
+      "exemplo": {
+        "caso": "A sequência histórica dos mecanismos centrais de coordenação, como a apostila a resume: administração tradicional, Nova Gestão Pública e Nova Governança Pública.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "hierarquia", "label": "Hierarquia: administração tradicional, burocrática.", "cartao": "da-8-1-c07", "why": "É o ponto de partida: a burocracia coordena pela estrutura de comando." },
+            { "id": "mercado", "label": "Mercado: Nova Gestão Pública (NPM).", "cartao": "da-8-1-c07", "why": "A NPM vem depois da burocracia e troca a hierarquia pelo mercado como mecanismo central." },
+            { "id": "redes", "label": "Redes: Nova Governança Pública (NPG).", "cartao": "da-8-1-c07", "why": "As redes fecham a sequência: para Miller, citado por Fleury, são um terceiro tipo de estrutura social." }
+          ],
+          "ordemCorreta": ["hierarquia", "mercado", "redes"],
+          "ordemInicial": ["redes", "hierarquia", "mercado"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as três linhas como estão na folha.", "resposta": ["redes", "hierarquia", "mercado"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "As redes aparecem primeiro, mas são o mecanismo mais recente dos três." },
+          { "titulo": "Ponto de partida", "acao": "Suba a hierarquia para a 1ª posição.", "resposta": ["hierarquia", "redes", "mercado"], "efeito": "A 1ª linha ganha ✓.", "porque": "A administração tradicional, burocrática, coordena pela hierarquia e vem antes das demais." },
+          { "titulo": "Mercado antes das redes", "acao": "Ponha o mercado antes das redes.", "resposta": ["hierarquia", "mercado", "redes"], "efeito": "As três linhas ganham ✓.", "porque": "A NPM (mercado) antecede a NPG (redes). A sucessão é de predominância: os modelos coexistem, sem que nenhum seja inteiramente abandonado." }
+        ],
+        "resumo": "Hierarquia (burocracia), depois mercado (NPM), depois redes (NPG). Dentro da NPM: Gerencialismo Puro, Consumerism e PSO. Os modelos se sucedem por predominância e coexistem."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco momentos da administração pública da República de Aurélia, país fictício, embaralhados. Reconstitua a trajetória na ordem em que os modelos e estágios se sucedem. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Mova as linhas até que a trajetória vá do modelo mais antigo ao mais recente.",
+        "etapas": [
+          { "id": "previo", "label": "Normas legais regem tudo, e cada ato depende de controle prévio da chefia.", "cartao": ["da-8-1-c05", "da-8-1-c07"], "why": "Dominação racional-legal, controle a priori e coordenação pela hierarquia: é a burocracia, início da sequência." },
+          { "id": "cortar", "label": "Na crise, o lema é cortar custos em nome de quem financia o sistema com impostos.", "cartao": "da-8-1-c06-a", "why": "Usuário visto como contribuinte e foco em eficiência e redução de custos: é o 1º estágio da Nova Administração Pública." },
+          { "id": "satisfacao", "label": "Depois, pesquisas de satisfação passam a tratar o usuário como cliente.", "cartao": "da-8-1-c06-b", "why": "Cliente-usuário, qualidade e satisfação marcam o 2º estágio, o Consumerism." },
+          { "id": "cidadao", "label": "Mais tarde, o discurso oficial fala em cidadão, equidade e participação popular.", "cartao": "da-8-1-c06-c", "why": "Cidadão titular de direitos e deveres, equidade e participação popular: é o 3º estágio, a Public Service Orientation." },
+          { "id": "rede", "label": "Por fim, governo, empresas e associações passam a coordenar-se em rede.", "cartao": "da-8-1-c07", "why": "A rede como mecanismo central é a Nova Governança Pública, que sucede o mercado da Nova Gestão Pública." }
+        ],
+        "ordemCorreta": ["previo", "cortar", "satisfacao", "cidadao", "rede"],
+        "ordemInicial": ["satisfacao", "rede", "previo", "cidadao", "cortar"]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Redes: marcas e limites",
+      "objetivo": "Decidir se o trecho descreve uma marca que define a rede de políticas públicas ou um limite operacional dela.",
+      "exemplo": {
+        "caso": "As redes de políticas públicas segundo Fleury e Börzel, como a apostila as resume: cinco características e os limites operacionais.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "marca", "label": "Característica da rede", "curto": "Marca da rede", "desc": "Define o que a rede é: interdependência, horizontalidade, policentrismo, confiança e valores compartilhados, flexibilidade." },
+            { "value": "limite", "label": "Limite operacional", "curto": "Limite", "desc": "Dificuldade de funcionamento: accountability difícil, lentidão no consenso, responsabilidade diluída, instabilidade, exclusão, poder desigual." }
+          ],
+          "itens": [
+            { "id": "poli", "label": "Interdependência, horizontalidade e policentrismo.", "expected": "marca", "cartao": "da-8-1-c12", "why": "São três das cinco características: dizem como a rede se estrutura, sem chefe único." },
+            { "id": "capital", "label": "Confiança e valores compartilhados, associados ao capital social.", "expected": "marca", "cartao": "da-8-1-c12-a", "why": "É a característica que se liga ao capital social: sustenta a cooperação entre os membros." },
+            { "id": "lentidao", "label": "Lentidão para construir consenso.", "expected": "limite", "cartao": "da-8-1-c12-b", "why": "Não define a rede: é um custo de decidir entre muitos atores." },
+            { "id": "diluida", "label": "Responsabilidade diluída e accountability difícil.", "expected": "limite", "cartao": "da-8-1-c12-b", "why": "Com muitos participantes, fica difícil dizer quem responde: é dificuldade de operação." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas: todas falam de redes de políticas públicas.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "A pergunta que separa é: a linha diz o que a rede é ou onde ela emperra?" },
+          { "titulo": "Estrutura", "acao": "Etiquete a linha que descreve como a rede se organiza.", "resposta": { "poli": "marca" }, "efeito": "A etiqueta «Marca da rede» aparece na 1ª linha.", "porque": "Interdependência, horizontalidade e policentrismo estão entre as cinco características." },
+          { "titulo": "Capital social", "acao": "Etiquete a linha da confiança e dos valores compartilhados.", "resposta": { "poli": "marca", "capital": "marca" }, "efeito": "A etiqueta «Marca da rede» aparece também na 2ª linha.", "porque": "É a característica associada ao capital social." },
+          { "titulo": "Onde emperra", "acao": "Etiquete as duas linhas que apontam dificuldades.", "resposta": { "poli": "marca", "capital": "marca", "lentidao": "limite", "diluida": "limite" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Consenso lento, responsabilidade diluída e accountability difícil são limites operacionais das redes." }
+        ],
+        "resumo": "Cinco características: interdependência, horizontalidade, policentrismo, confiança e valores compartilhados, flexibilidade. Limites: accountability difícil, consenso lento, responsabilidade diluída, instabilidade, exclusão e poder desigual."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco anotações sobre um consórcio fictício de saneamento, que reúne prefeituras, uma empresa e associações de moradores. Diga o que cada anotação revela sobre a rede. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada anotação ao lado que a explica.",
+        "lados": [
+          { "value": "marca", "label": "Característica da rede", "curto": "Marca da rede", "desc": "Define o que a rede é: interdependência, horizontalidade, policentrismo, confiança e valores compartilhados, flexibilidade." },
+          { "value": "limite", "label": "Limite operacional", "curto": "Limite", "desc": "Dificuldade de funcionamento: accountability difícil, lentidão no consenso, responsabilidade diluída, instabilidade, exclusão, poder desigual." }
+        ],
+        "itens": [
+          { "id": "ordens", "label": "Nenhum integrante dá ordens aos demais, e cada um precisa dos recursos do outro.", "expected": "marca", "cartao": "da-8-1-c12", "why": "Relações sem chefe e dependência mútua de recursos: horizontalidade e interdependência, que definem a rede." },
+          { "id": "atraso", "label": "A obra atrasou, e ninguém sabe qual dos doze parceiros deve responder.", "expected": "limite", "cartao": "da-8-1-c12-b", "why": "Com muitos participantes, a responsabilidade se dilui e a prestação de contas fica difícil." },
+          { "id": "tarifa", "label": "A decisão sobre a tarifa levou oito meses, até que todos concordassem.", "expected": "limite", "cartao": "da-8-1-c12-b", "why": "Decidir por acordo de todos custa tempo: é a lentidão para construir consenso." },
+          { "id": "palavra", "label": "Os parceiros cumprem o combinado por acreditarem uns nos outros e nos mesmos valores.", "expected": "marca", "cartao": "da-8-1-c12-a", "why": "Confiança e valores compartilhados são a característica associada ao capital social." },
+          { "id": "pauta", "label": "A empresa, maior financiadora, impõe sua pauta às associações menores.", "expected": "limite", "cartao": "da-8-1-c12", "why": "A estrutura sem centro único não impede o poder desigual entre os membros, um dos limites das redes." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Governabilidade e governança",
+      "objetivo": "Decidir se a situação diz respeito ao apoio político do governo ou à sua capacidade técnica, financeira e gerencial.",
+      "exemplo": {
+        "caso": "A relação que a apostila traça: um governo pode ter apoio político e governar mal por falta de capacidade técnica, financeira e gerencial; e a governança fraca aumenta a resistência da população e do Poder Legislativo.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "governabilidade", "label": "Governabilidade", "curto": "Governabilid.", "desc": "Diz respeito ao apoio político de que o governo dispõe, da população e do Poder Legislativo." },
+            { "value": "governanca", "label": "Governança pública", "curto": "Governança", "desc": "Diz respeito à capacidade técnica, financeira e gerencial de governar bem." }
+          ],
+          "itens": [
+            { "id": "apoio", "label": "O governo dispõe de apoio político.", "expected": "governabilidade", "cartao": "da-8-1-c16-a", "why": "Apoio político é o que a apostila identifica com este conceito; ele pode existir mesmo quando se governa mal." },
+            { "id": "capacidade", "label": "Falta capacidade técnica, financeira e gerencial para governar bem.", "expected": "governanca", "cartao": "da-8-1-c16-a", "why": "A capacidade de fazer é o outro conceito: sua falta explica o governo que tem apoio e governa mal." },
+            { "id": "resistencia", "label": "Cresce a resistência da população e do Poder Legislativo.", "expected": "governabilidade", "cartao": "da-8-1-c16-b", "why": "É o apoio que se perde: a insatisfação e a desconfiança geradas pelo mau governo atingem a sustentação política." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três linhas e pergunte: fala de apoio ou de capacidade?", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "Os dois conceitos são distintos, embora inter-relacionados." },
+          { "titulo": "Apoio", "acao": "Etiquete a linha do apoio político.", "resposta": { "apoio": "governabilidade" }, "efeito": "A etiqueta «Governabilid.» aparece na 1ª linha.", "porque": "Ter apoio político é ter governabilidade." },
+          { "titulo": "Capacidade", "acao": "Etiquete a linha da capacidade técnica, financeira e gerencial.", "resposta": { "apoio": "governabilidade", "capacidade": "governanca" }, "efeito": "A etiqueta «Governança» aparece na 2ª linha.", "porque": "Um governo pode ter a primeira sem a segunda, e por isso governar mal." },
+          { "titulo": "O que se perde", "acao": "Etiquete a linha da resistência popular e legislativa.", "resposta": { "apoio": "governabilidade", "capacidade": "governanca", "resistencia": "governabilidade" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "A governança fraca gera insatisfação e desconfiança, e o que fica comprometido é a governabilidade." }
+        ],
+        "resumo": "Governabilidade é apoio político; governança é capacidade técnica, financeira e gerencial. São distintas e inter-relacionadas: a governança fraca pode comprometer a governabilidade."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco notícias sobre o governo de Valdória, país fictício. Diga de qual dos dois conceitos cada notícia trata. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada notícia ao conceito a que ela se refere.",
+        "lados": [
+          { "value": "governabilidade", "label": "Governabilidade", "curto": "Governabilid.", "desc": "Diz respeito ao apoio político de que o governo dispõe, da população e do Poder Legislativo." },
+          { "value": "governanca", "label": "Governança pública", "curto": "Governança", "desc": "Diz respeito à capacidade técnica, financeira e gerencial de governar bem." }
+        ],
+        "itens": [
+          { "id": "maioria", "label": "A presidente perdeu a maioria no Parlamento e não aprova seus projetos.", "expected": "governabilidade", "cartao": "da-8-1-c16-a", "why": "O que falta é apoio político no Legislativo, e não meios para executar." },
+          { "id": "tecnicos", "label": "A lei foi aprovada com folga, mas faltam técnicos para tirar o programa do papel.", "expected": "governanca", "cartao": "da-8-1-c16-a", "why": "Apoio há; o que falta é capacidade técnica. É o governo que tem sustentação e governa mal." },
+          { "id": "tesouro", "label": "O Tesouro não tem recursos para custear a política que o governo prometeu.", "expected": "governanca", "cartao": "da-8-1-c16-a", "why": "A limitação é financeira: diz respeito à capacidade de governar, não ao apoio." },
+          { "id": "ruas", "label": "Após anos de serviços ruins, eleitores e deputados passaram a resistir ao governo.", "expected": "governabilidade", "cartao": "da-8-1-c16-b", "why": "A insatisfação gerada pelo mau governo aumentou a resistência da população e do Legislativo: perdeu-se sustentação política." },
+          { "id": "gerentes", "label": "Sem gerentes preparados, os órgãos atrasam as entregas previstas.", "expected": "governanca", "cartao": "da-8-1-c16-a", "why": "A deficiência é gerencial: falta capacidade para fazer, ainda que o apoio exista." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Burocracia, NPM e NPG",
+      "objetivo": "Reconhecer, pelo tipo de controle e pelo critério de sucesso, qual dos três modelos de gestão o trecho descreve.",
+      "exemplo": {
+        "caso": "A matriz de síntese da apostila: o tipo de controle e o critério de sucesso predominantes na Burocracia tradicional, na Nova Gestão Pública e na Nova Governança Pública.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "burocracia", "label": "Burocracia tradicional", "curto": "Burocracia", "desc": "Controle a priori dos meios e processos internos; sucesso é a conformidade formal e legal." },
+            { "value": "npm", "label": "Nova Gestão Pública (NPM)", "curto": "NPM", "desc": "Controle a posteriori de metas e resultados; sucesso é eficiência, qualidade e competição administrada." },
+            { "value": "npg", "label": "Nova Governança Pública (NPG)", "curto": "NPG", "desc": "Gestão adaptativa em redes colaborativas; sucesso é efetividade, coordenação e entrega de valor público." }
+          ],
+          "itens": [
+            { "id": "apriori", "label": "Controle a priori dos meios e processos internos, com foco na conformidade formal e legal.", "expected": "burocracia", "cartao": "da-8-1-c17", "why": "Controlar antes do ato e medir pela conformidade é a marca do modelo tradicional." },
+            { "id": "aposteriori", "label": "Controle a posteriori de metas e resultados, com foco em eficiência e competição administrada.", "expected": "npm", "cartao": "da-8-1-c17", "why": "O controle sai dos processos e vai para os resultados, conferidos depois: é a lógica gerencial." },
+            { "id": "adaptativa", "label": "Gestão adaptativa em redes colaborativas, com foco na efetividade e na entrega de valor público.", "expected": "npg", "cartao": "da-8-1-c17", "why": "Coordenar em rede e medir pelo valor público entregue é o critério da governança em rede." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três linhas e observe quando se controla e o que conta como sucesso.", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "A banca costuma misturar as colunas da matriz; o controle e o critério de sucesso separam os três modelos." },
+          { "titulo": "Antes do ato", "acao": "Etiquete a linha do controle prévio dos meios.", "resposta": { "apriori": "burocracia" }, "efeito": "A etiqueta «Burocracia» aparece na 1ª linha.", "porque": "Controle a priori e conformidade formal e legal pertencem ao modelo tradicional." },
+          { "titulo": "Depois do ato", "acao": "Etiquete a linha do controle de metas e resultados.", "resposta": { "apriori": "burocracia", "aposteriori": "npm" }, "efeito": "A etiqueta «NPM» aparece na 2ª linha.", "porque": "Controle a posteriori, eficiência e competição administrada são da Nova Gestão Pública." },
+          { "titulo": "Em rede", "acao": "Etiquete a linha da gestão adaptativa em redes.", "resposta": { "apriori": "burocracia", "aposteriori": "npm", "adaptativa": "npg" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "Redes colaborativas, efetividade e valor público são da Nova Governança Pública." }
+        ],
+        "resumo": "Burocracia: controle a priori e conformidade legal. NPM: controle a posteriori de metas, eficiência e competição administrada. NPG: gestão adaptativa em redes, efetividade e valor público."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco trechos de manuais de gestão de três estados fictícios. Pelo modo de controlar e pelo que conta como sucesso, diga a que modelo cada trecho pertence. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque no trecho e depois na etiqueta do modelo.",
+        "categorias": [
+          { "value": "burocracia", "label": "Burocracia tradicional", "curto": "Burocracia", "desc": "Controle a priori dos meios e processos internos; sucesso é a conformidade formal e legal." },
+          { "value": "npm", "label": "Nova Gestão Pública (NPM)", "curto": "NPM", "desc": "Controle a posteriori de metas e resultados; sucesso é eficiência, qualidade e competição administrada." },
+          { "value": "npg", "label": "Nova Governança Pública (NPG)", "curto": "NPG", "desc": "Gestão adaptativa em redes colaborativas; sucesso é efetividade, coordenação e entrega de valor público." }
+        ],
+        "itens": [
+          { "id": "carimbos", "label": "Nenhuma despesa é liberada antes de três conferências prévias de legalidade.", "expected": "burocracia", "cartao": "da-8-1-c17", "why": "O controle vem antes do ato e recai sobre os meios; o que importa é a conformidade formal e legal." },
+          { "id": "metas", "label": "Ao fim do ano, confere-se quanto cada unidade alcançou das metas pactuadas.", "expected": "npm", "cartao": "da-8-1-c17", "why": "O controle é posterior e recai sobre metas e resultados, não sobre os procedimentos." },
+          { "id": "disputa", "label": "As unidades disputam entre si a verba, repartida conforme o desempenho medido.", "expected": "npm", "cartao": "da-8-1-c17", "why": "É competição administrada em busca de eficiência, critério de sucesso do modelo gerencial." },
+          { "id": "ajuste", "label": "Prefeituras, entidades e empresas ajustam juntas o programa conforme os efeitos aparecem.", "expected": "npg", "cartao": "da-8-1-c17", "why": "Vários atores coordenados que corrigem o rumo em conjunto: gestão adaptativa em redes colaborativas." },
+          { "id": "familias", "label": "O êxito do programa é medido pelo que mudou na vida das famílias atendidas.", "expected": "npg", "cartao": "da-8-1-c17", "why": "O critério é o impacto real e o valor público entregue aos destinatários, não a norma cumprida nem o custo." }
+        ]
+      }
+    }
+  ]
+}
