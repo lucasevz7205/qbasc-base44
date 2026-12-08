@@ -15,7 +15,7 @@ function toneOf(s) {
 }
 
 function LevelCard({ s }) {
-  return <PerformanceMetricCard compact label={NOME_NIVEL[s.level]} icon={s.level === 1 ? 'signal-low' : s.level === 2 ? 'signal-medium' : 'signal-high'}
+  return <PerformanceMetricCard compact label={NOME_NIVEL[s.level]} icon="list-checks"
     tone={toneOf(s)} state={s.n ? 'ok' : 'empty'} stateText="Sem respostas neste nível"
     value={pct(s.accuracy)} detail={s.correct + ' de ' + s.valid + ' válidas · meta ' + pct(s.meta)}
     breakdown={[{ label: 'acertos', value: s.correct, tone: 'correct' }, { label: 'erros', value: s.wrong, tone: 'incorrect' }, ...(s.blank ? [{ label: 'em branco', value: s.blank }] : [])]}
