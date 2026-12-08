@@ -1,0 +1,194 @@
+{
+  "topicId": "lg-7-2",
+  "subjectId": "lg",
+  "rotulo": "LG 7.2",
+  "kitTitulo": "LG 7.2 · Oralidade e escrita, formalidade e normas",
+  "etiqueta": "LG 7.2 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (meio e concepção, grau de formalidade, norma de Faraco)",
+    "linhas do caminho de um discurso, da tribuna ao Diário"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Oralidade e escrita: meio e concepção",
+      "objetivo": "Decidir, em cada texto, por onde ele chega (som ou letra) e como foi pensado (como conversa ou como texto elaborado).",
+      "exemplo": {
+        "caso": "Os quatro quadrantes com que a apostila ilustra Koch e Oesterreicher: a conversa espontânea, o bilhete «Fui ali e já volto. Deixei a chave na portaria.», o discurso lido da tribuna e o ofício.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "fp", "label": "Meio fônico, concepção de proximidade", "curto": "Som próximo", "desc": "Chega pelo som e foi pensado como conversa, na proximidade." },
+            { "value": "gp", "label": "Meio gráfico, concepção de proximidade", "curto": "Letra próxima", "desc": "Chega pela letra, mas foi pensado como conversa, na proximidade." },
+            { "value": "fd", "label": "Meio fônico, concepção de distância", "curto": "Som distante", "desc": "Chega pelo som, mas foi pensado como texto elaborado, na distância." },
+            { "value": "gd", "label": "Meio gráfico, concepção de distância", "curto": "Letra distante", "desc": "Chega pela letra e foi pensado como texto elaborado, na distância." }
+          ],
+          "itens": [
+            { "id": "conversa", "label": "Conversa espontânea entre dois colegas.", "expected": "fp", "cartao": ["lg-7-2-c04", "lg-7-2-c40"], "why": "O meio é o som e a concepção é de conversa: é o quadrante em que meio e concepção coincidem na fala." },
+            { "id": "bilhete", "label": "Bilhete: «Fui ali e já volto. Deixei a chave na portaria.»", "expected": "gp", "cartao": "lg-7-2-c40", "why": "O bilhete chega pela letra, mas foi pensado como fala entre próximos: meio gráfico com concepção de proximidade." },
+            { "id": "tribuna", "label": "Discurso lido da tribuna, como o telejornal lido.", "expected": "fd", "cartao": "lg-7-2-c04", "why": "É falado na forma e escrito na origem: meio fônico com concepção de escrita, na distância." },
+            { "id": "oficio", "label": "Ofício expedido pelo órgão.", "expected": "gd", "cartao": ["lg-7-2-c04", "lg-7-2-c40"], "why": "Chega pela letra e foi pensado como texto elaborado: meio gráfico e concepção de distância." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e faça duas perguntas a cada uma: por onde chega e como foi pensada.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Meio e concepção variam de forma independente; na apostila, «meio é o cano; concepção é a água»." },
+          { "titulo": "Os casos em que coincidem", "acao": "Etiquete a conversa espontânea e o ofício.", "resposta": { "conversa": "fp", "oficio": "gd" }, "efeito": "Aparecem «Som próximo» e «Letra distante».", "porque": "Na conversa, som e proximidade andam juntos; no ofício, letra e distância." },
+          { "titulo": "Letra com cara de fala", "acao": "Etiquete o bilhete.", "resposta": { "conversa": "fp", "oficio": "gd", "bilhete": "gp" }, "efeito": "A etiqueta «Letra próxima» aparece na linha do bilhete.", "porque": "O bilhete é escrito no meio, mas concebido como conversa: a letra não decide a concepção." },
+          { "titulo": "Fala com origem escrita", "acao": "Etiquete o discurso lido da tribuna.", "resposta": { "conversa": "fp", "oficio": "gd", "bilhete": "gp", "tribuna": "fd" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "O discurso lido não é fala espontânea só porque é falado: é fala planejada, com concepção de escrita." }
+        ],
+        "resumo": "Meio é por onde o texto chega (som ou letra); concepção é como foi pensado (proximidade ou distância). Os dois variam de forma independente: o discurso lido é fônico com concepção de escrita, e o bilhete faz o inverso."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco textos que circularam num dia da Assembleia de Lumária, país fictício. Classifique cada um pelo meio e pela concepção. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta.",
+        "categorias": [
+          { "value": "fp", "label": "Meio fônico, concepção de proximidade", "curto": "Som próximo", "desc": "Chega pelo som e foi pensado como conversa, na proximidade." },
+          { "value": "gp", "label": "Meio gráfico, concepção de proximidade", "curto": "Letra próxima", "desc": "Chega pela letra, mas foi pensado como conversa, na proximidade." },
+          { "value": "fd", "label": "Meio fônico, concepção de distância", "curto": "Som distante", "desc": "Chega pelo som, mas foi pensado como texto elaborado, na distância." },
+          { "value": "gd", "label": "Meio gráfico, concepção de distância", "curto": "Letra distante", "desc": "Chega pela letra e foi pensado como texto elaborado, na distância." }
+        ],
+        "itens": [
+          { "id": "audio", "label": "Áudio que a assessora grava de improviso para a irmã, contando como foi o dia.", "expected": "fp", "cartao": ["lg-7-2-c04", "lg-7-2-c40"], "why": "Chega pelo som e é conversa descontraída entre próximas: meio fônico e concepção de proximidade." },
+          { "id": "grupo", "label": "Recado digitado no grupo de amigos: «cheguei, já subo, guarda um lugar».", "expected": "gp", "cartao": "lg-7-2-c40", "why": "É digitado, logo gráfico, mas circula como conversa entre amigos: a concepção é de proximidade." },
+          { "id": "relatorio", "label": "Parecer que o relator lê em voz alta, palavra por palavra, diante da comissão.", "expected": "fd", "cartao": "lg-7-2-c04", "why": "O texto foi elaborado por escrito e só depois dito: meio fônico com concepção de escrita, como o discurso lido." },
+          { "id": "edital", "label": "Edital de licitação publicado no diário oficial de Lumária.", "expected": "gd", "cartao": ["lg-7-2-c04", "lg-7-2-c40"], "why": "Chega pela letra e foi pensado como texto elaborado, para leitores distantes: gráfico e distância." },
+          { "id": "posse", "label": "Mensagem de posse que a Presidente lê no teleprompter, em rede de rádio.", "expected": "fd", "cartao": "lg-7-2-c04", "why": "O ouvinte recebe som, mas o texto nasceu escrito e planejado: fônico no meio, distância na concepção." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Formalidade e informalidade",
+      "objetivo": "Decidir o grau de monitoração de um trecho pelas marcas da linguagem, sem deixar que o meio ou a correção decidam por você.",
+      "exemplo": {
+        "caso": "As quatro casas que a apostila preenche: «Senhor Presidente, senhoras e senhores, é com respeito que me dirijo a esta Casa», «E aí, tudo certo?», «Solicito a Vossa Senhoria o envio dos documentos» e «Fui ali e já volto».",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "formal", "label": "Registro formal", "curto": "Formal", "desc": "Linguagem mais monitorada: tratamento cerimonioso e escolhas como «solicitar», pedidas pelo ouvinte, pela situação, pelo assunto e pelo gênero." },
+            { "value": "informal", "label": "Registro informal", "curto": "Informal", "desc": "Linguagem menos monitorada, adequada à proximidade; não é erro nem desrespeito." }
+          ],
+          "itens": [
+            { "id": "casa", "label": "Dito da tribuna: «Senhor Presidente, senhoras e senhores, é com respeito que me dirijo a esta Casa.»", "expected": "formal", "cartao": "lg-7-2-c11", "why": "É fala, mas muito monitorada: os graus oratório e deliberativo, em que se situa a fala de tribuna, são fala formal." },
+            { "id": "eai", "label": "Dito no corredor: «E aí, tudo certo?»", "expected": "informal", "cartao": "lg-7-2-c10", "why": "Pouca monitoração, entre próximos: no contínuo de Bortoni-Ricardo, o trecho fica perto do polo menos monitorado." },
+            { "id": "solicito", "label": "Escrito num ofício: «Solicito a Vossa Senhoria o envio dos documentos.»", "expected": "formal", "cartao": ["lg-7-2-c41", "lg-7-2-c16"], "why": "«Solicitar» é o equivalente de «pedir» no polo mais monitorado, e a comunicação oficial deve seguir sempre esse registro." },
+            { "id": "volto", "label": "Escrito num bilhete: «Fui ali e já volto.»", "expected": "informal", "cartao": ["lg-7-2-c14", "lg-7-2-c15"], "why": "O bilhete é o exemplo de escrita pouco monitorada. A frase segue a norma-padrão, mas correção e formalidade são eixos diferentes." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas: duas foram ditas e duas foram escritas.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "O texto formal não se confunde com escrito, correto ou rebuscado: é preciso procurar a marca de monitoração." },
+          { "titulo": "As duas falas", "acao": "Etiquete a fala de tribuna e a fala de corredor.", "resposta": { "casa": "formal", "eai": "informal" }, "efeito": "As duas linhas faladas recebem etiquetas diferentes.", "porque": "O meio é o mesmo, e o grau muda: há fala formal, nos graus oratório e deliberativo." },
+          { "titulo": "O ofício", "acao": "Etiquete a linha do ofício.", "resposta": { "casa": "formal", "eai": "informal", "solicito": "formal" }, "efeito": "A etiqueta «Formal» aparece na linha do ofício.", "porque": "«Solicitar» e o tratamento cerimonioso tendem ao polo formal, e a redação oficial é sempre formal." },
+          { "titulo": "O bilhete", "acao": "Etiquete a linha do bilhete, que não tem nenhum desvio.", "resposta": { "casa": "formal", "eai": "informal", "solicito": "formal", "volto": "informal" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "«Fui ali e já volto» é informal e conforme à norma-padrão: escrita não é sinônimo de formalidade, nem correção." }
+        ],
+        "resumo": "Formalidade é grau de monitoração da linguagem. Não é sinônimo de escrito, de correto nem de rebuscado: há fala formal e escrita informal, e o informal pode seguir toda a norma-padrão."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco trechos de um dia de trabalho numa Câmara Municipal fictícia. Uns foram ditos, outros escritos; decida o grau de cada um pelas marcas da linguagem. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada trecho ao registro em que ele foi produzido.",
+        "lados": [
+          { "value": "formal", "label": "Registro formal", "curto": "Formal", "desc": "Linguagem mais monitorada: tratamento cerimonioso e escolhas como «solicitar», pedidas pelo ouvinte, pela situação, pelo assunto e pelo gênero." },
+          { "value": "informal", "label": "Registro informal", "curto": "Informal", "desc": "Linguagem menos monitorada, adequada à proximidade; não é erro nem desrespeito." }
+        ],
+        "itens": [
+          { "id": "ordem", "label": "Dito ao microfone: «Senhora Presidente, solicito a palavra para uma questão de ordem.»", "expected": "formal", "cartao": ["lg-7-2-c11", "lg-7-2-c41"], "why": "É fala, mas no grau deliberativo: o tratamento e o verbo «solicitar» mostram monitoração alta." },
+          { "id": "celular", "label": "Digitado no celular: «Tô saindo, me espera aí.»", "expected": "informal", "cartao": ["lg-7-2-c13", "lg-7-2-c14"], "why": "A forma reduzida e o «aí» tendem ao polo menos monitorado. Estar escrito não muda o grau." },
+          { "id": "cafe", "label": "Dito no cafezinho: «Tipo, a gente fecha isso amanhã, né?»", "expected": "informal", "cartao": "lg-7-2-c10", "why": "«Tipo», «a gente» e «né» são marcas de baixa monitoração, adequadas à conversa entre próximos." },
+          { "id": "gaveta", "label": "Bilhete deixado na mesa: «Volto às três. A pasta está na gaveta.»", "expected": "informal", "cartao": ["lg-7-2-c14", "lg-7-2-c15"], "why": "O bilhete é escrita de proximidade. Não há desvio algum, mas seguir a norma-padrão não torna o texto cerimonioso." },
+          { "id": "email", "label": "E-mail da Secretaria a outro órgão: «Encaminho a Vossa Senhoria o relatório anexo.»", "expected": "formal", "cartao": "lg-7-2-c16", "why": "É comunicação oficial, que deve manter o registro monitorado inclusive em meio eletrônico." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Normas linguísticas em Faraco",
+      "objetivo": "Decidir de qual das quatro normas de Faraco se fala: o uso real, o modelo idealizado, a prescrição flexibilizada ou o purismo do «certo ou errado».",
+      "exemplo": {
+        "caso": "As quatro definições de Faraco, como a apostila as apresenta, com o par «os recursos que o Estado dispõe» e «os recursos de que o Estado dispõe».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "culta", "label": "Norma culta", "curto": "Culta", "desc": "Uso real: o que é habitual na fala e na escrita de falantes letrados, em situações monitoradas." },
+            { "value": "padrao", "label": "Norma-padrão", "curto": "Padrão", "desc": "Modelo idealizado: codificação abstrata, separada do uso real." },
+            { "value": "gramatical", "label": "Norma gramatical", "curto": "Gramatical", "desc": "Prescrições de gramáticos da segunda metade do século XX, que flexibilizaram o modelo para acolher traços brasileiros." },
+            { "value": "curta", "label": "Norma curta", "curto": "Curta", "desc": "Discurso normativo estreito e categórico do «certo ou errado»." }
+          ],
+          "itens": [
+            { "id": "uso", "label": "O que falantes letrados fazem de fato, em situações monitoradas: «os recursos que o Estado dispõe».", "expected": "culta", "cartao": ["lg-7-2-c25", "lg-7-2-c27"], "why": "É uso real e habitual de falantes letrados; a relativa sem preposição é quase universal na fala desses falantes." },
+            { "id": "modelo", "label": "Codificação abstrata, separada do uso real: «os recursos de que o Estado dispõe».", "expected": "padrao", "cartao": "lg-7-2-c26", "why": "A forma com «de que» é a prescrita pelo modelo idealizado, que não se confunde com o que se observa no uso." },
+            { "id": "flex", "label": "Prescrições de gramáticos da segunda metade do século XX, que acolhem traços do português brasileiro.", "expected": "gramatical", "cartao": "lg-7-2-c29", "why": "Continua sendo prescrição, mas atualizada: os gramáticos flexibilizaram o modelo para acolher o português brasileiro." },
+            { "id": "certo", "label": "Discurso estreito e categórico do «certo ou errado», de consultórios e concursos.", "expected": "curta", "cartao": "lg-7-2-c28", "why": "É o purismo, que reduz a questão a um veredicto categórico; não é o modelo idealizado." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e separe: o que descreve uso e o que prescreve.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Em Faraco, uso real e modelo prescrito não são a mesma coisa, embora no uso comum apareçam como equivalentes." },
+          { "titulo": "Uso real", "acao": "Etiquete a linha que mostra o que os falantes letrados fazem.", "resposta": { "uso": "culta" }, "efeito": "A etiqueta «Culta» aparece na 1ª linha.", "porque": "Essa norma é uso efetivo, não homogêneo, e pode diferir entre fala e escrita." },
+          { "titulo": "Modelo", "acao": "Etiquete a linha da codificação abstrata.", "resposta": { "uso": "culta", "modelo": "padrao" }, "efeito": "A etiqueta «Padrão» aparece na 2ª linha.", "porque": "O modelo é separado do uso real: prescreve «de que» mesmo quando a fala letrada corta a preposição." },
+          { "titulo": "Duas prescrições", "acao": "Separe a prescrição flexibilizada do purismo categórico.", "resposta": { "uso": "culta", "modelo": "padrao", "flex": "gramatical", "certo": "curta" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Os gramáticos do século XX flexibilizaram o modelo; o discurso do «certo ou errado» é estreito e categórico." }
+        ],
+        "resumo": "Em Faraco, norma culta é o uso real de falantes letrados em situações monitoradas; norma-padrão é o modelo idealizado; norma gramatical é a prescrição flexibilizada; norma curta é o purismo do «certo ou errado»."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco registros sobre a língua de Lumária, país fictício. Classifique cada um pela distinção de Faraco. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta.",
+        "categorias": [
+          { "value": "culta", "label": "Norma culta", "curto": "Culta", "desc": "Uso real: o que é habitual na fala e na escrita de falantes letrados, em situações monitoradas." },
+          { "value": "padrao", "label": "Norma-padrão", "curto": "Padrão", "desc": "Modelo idealizado: codificação abstrata, separada do uso real." },
+          { "value": "gramatical", "label": "Norma gramatical", "curto": "Gramatical", "desc": "Prescrições de gramáticos da segunda metade do século XX, que flexibilizaram o modelo para acolher traços brasileiros." },
+          { "value": "curta", "label": "Norma curta", "curto": "Curta", "desc": "Discurso normativo estreito e categórico do «certo ou errado»." }
+        ],
+        "itens": [
+          { "id": "palestras", "label": "Pesquisa grava palestras de professores e descreve como eles de fato falam em público.", "expected": "culta", "cartao": "lg-7-2-c25", "why": "Descreve o uso efetivo de falantes letrados em situação monitorada, sem recomendar nada." },
+          { "id": "codigo", "label": "Código abstrato fixado há mais de um século, que não corresponde ao uso real de ninguém.", "expected": "padrao", "cartao": "lg-7-2-c26", "why": "É codificação abstrata, separada do uso real: o modelo idealizado." },
+          { "id": "coluna", "label": "Coluna de jornal: «Dizer assim é erro. Só existe uma forma certa, e ponto final.»", "expected": "curta", "cartao": "lg-7-2-c28", "why": "É o veredicto categórico e estreito do «certo ou errado», típico de consultórios gramaticais e da mídia." },
+          { "id": "compendio", "label": "Compêndio de um gramático de 1975 passa a admitir construções correntes no país.", "expected": "gramatical", "cartao": "lg-7-2-c29", "why": "É prescrição de gramático da segunda metade do século XX que flexibiliza o modelo para acolher o uso do país." },
+          { "id": "juizes", "label": "Levantamento mostra que juízes usam uma construção ao falar em audiência e outra ao escrever.", "expected": "culta", "cartao": ["lg-7-2-c25", "lg-7-2-c27"], "why": "São usos reais de falantes letrados, e Faraco admite que eles difiram entre fala e escrita." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Do discurso ao Diário da Câmara",
+      "objetivo": "Pôr em ordem o caminho de um discurso: registro taquigráfico, revisão pelo orador, publicação por extenso e correção posterior.",
+      "exemplo": {
+        "caso": "O caminho que a apostila monta com o RICD (arts. 73 e 98): o registro taquigráfico vai da concessão da palavra até o Presidente dar o discurso por findo; o orador pode retirar o texto para revisão; os discursos saem por extenso; correções posteriores vão para a «Errata».",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "palavra", "label": "Concedida a palavra, o registro taquigráfico começa e vai até o Presidente dar o discurso por findo.", "cartao": "lg-7-2-c47", "why": "Tudo começa na fala: a concessão da palavra abre o registro, e o Presidente o encerra ao dar o discurso por findo." },
+            { "id": "revisao", "label": "Antes da publicação, o orador pode retirar o discurso na Taquigrafia para revisão.", "cartao": ["lg-7-2-c48", "lg-7-2-c32"], "why": "A revisão é facultativa e vem antes de publicar; se o texto não voltar em cinco sessões, sai sem revisão do orador." },
+            { "id": "extenso", "label": "O discurso é publicado por extenso na ata impressa, salvo restrição regimental expressa.", "cartao": "lg-7-2-c30", "why": "Só depois da etapa de revisão vem a publicação, e os discursos saem por extenso." },
+            { "id": "errata", "label": "Erros e omissões do discurso já publicado são corrigidos na seção «Errata».", "cartao": ["lg-7-2-c31", "lg-7-2-c48"], "why": "A Errata é posterior à publicação: não se reproduz o discurso para corrigi-lo." }
+          ],
+          "ordemCorreta": ["palavra", "revisao", "extenso", "errata"],
+          "ordemInicial": ["errata", "extenso", "palavra", "revisao"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as quatro linhas como estão na folha.", "resposta": ["errata", "extenso", "palavra", "revisao"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "Não há errata sem discurso publicado, nem publicação antes de haver fala registrada." },
+          { "titulo": "A fala primeiro", "acao": "Suba a linha do registro taquigráfico para a 1ª posição.", "resposta": ["palavra", "errata", "extenso", "revisao"], "efeito": "A 1ª linha ganha ✓.", "porque": "O registro vai da concessão da palavra até o Presidente dar o discurso por findo." },
+          { "titulo": "Revisão antes de publicar", "acao": "Ponha a retirada para revisão logo depois do registro.", "resposta": ["palavra", "revisao", "errata", "extenso"], "efeito": "A 2ª linha ganha ✓.", "porque": "A revisão pelo orador é facultativa e acontece antes da publicação, com prazo de cinco sessões." },
+          { "titulo": "Publicação e Errata", "acao": "Ponha a publicação por extenso antes da Errata.", "resposta": ["palavra", "revisao", "extenso", "errata"], "efeito": "As quatro linhas ganham ✓.", "porque": "A Errata só corrige o que já foi publicado; não se confunde com a revisão anterior." }
+        ],
+        "resumo": "Antes de publicar, o orador pode retirar o discurso para revisão, com devolução em cinco sessões. Os discursos saem por extenso, e o erro do texto já publicado vai para a «Errata», sem republicação."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "O percurso de um pronunciamento da Deputada Lia Moura, personagem fictícia, sobre merenda escolar. As cinco linhas estão embaralhadas. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Arraste as linhas até que fiquem na ordem em que os fatos podem acontecer.",
+        "etapas": [
+          { "id": "concede", "label": "O Presidente concede a palavra à Deputada, e a taquigrafia passa a registrar a fala.", "cartao": "lg-7-2-c47", "why": "O registro taquigráfico começa com a concessão da palavra." },
+          { "id": "findo", "label": "O Presidente dá o discurso por findo, e o registro da fala se encerra.", "cartao": "lg-7-2-c47", "why": "O registro termina quando o Presidente dá o discurso por findo; só então há um texto completo a rever." },
+          { "id": "retira", "label": "A Deputada retira o discurso na Taquigrafia para revê-lo.", "cartao": ["lg-7-2-c48", "lg-7-2-c32"], "why": "A retirada para revisão cabe ao orador e acontece antes da publicação." },
+          { "id": "publica", "label": "Passadas cinco sessões sem devolução, o texto sai por extenso, sem a revisão dela.", "cartao": ["lg-7-2-c32", "lg-7-2-c30"], "why": "Vencido o prazo de cinco sessões, a Taquigrafia publica sem revisão do orador, e o discurso sai por extenso." },
+          { "id": "corrige", "label": "Dias depois, ela nota uma data trocada no texto do Diário, e a correção vai para a Errata.", "cartao": ["lg-7-2-c31", "lg-7-2-c48"], "why": "Com o discurso já publicado, o erro não leva a nova publicação: a correção consta da Errata." }
+        ],
+        "ordemCorreta": ["concede", "findo", "retira", "publica", "corrige"],
+        "ordemInicial": ["publica", "corrige", "concede", "retira", "findo"]
+      }
+    }
+  ]
+}
