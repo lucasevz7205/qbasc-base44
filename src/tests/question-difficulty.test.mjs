@@ -57,3 +57,24 @@ test('confronto GAN preserva dificuldade (priorizando auditoria cega) e grava no
   const approved = approveGanReview(questoes[0], { ...draft, dificuldade: '3' });
   assert.equal(approved.dificuldade, 3);
 });
+test('regra 3-2-1: metas, sequência intercalada e divisão em lotes de até 4', async () => {
+  const { difficultyTargets, difficultySequence, splitDifficultyMix, resolveDifficultyMix, remainingDifficultyMix } = await import('../src/lib/question-difficulty.js');
+  assert.deepEqual(difficultyTargets(20), { 1: 10, 2: 7, 3: 3 });
+  assert.deepEqual(difficultyTargets(24), { 1: 12, 2: 8, 3: 4 });
+  assert.deepEqual(difficultyTargets(6), { 1: 3, 2: 2, 3: 1 });
+  assert.deepEqual(difficultyTargets(4), { 1: 2, 2: 1, 3: 1 });
+  const seq = difficultySequence(20);
+  assert.equal(seq.filter(level => level === 1).length, 10);
+  assert.equal(seq.filter(level => level === 3).length, 3);
+  assert.deepEqual(difficultySequence(3, '3'), [3, 3, 3]);
+  const mixes = splitDifficultyMix('321', [4, 4, 4, 4, 4]);
+  assert.equal(mixes.reduce((sum, mix) => sum + mix.facil, 0), 10);
+  assert.equal(mixes.reduce((sum, mix) => sum + mix.medio, 0), 7);
+  assert.equal(mixes.reduce((sum, mix) => sum + mix.dificil, 0), 3);
+  assert.ok(mixes.every(mix => mix.facil + mix.medio + mix.dificil === 4));
+  assert.deepEqual(splitDifficultyMix('2', [2, 1]), [{ facil: 0, medio: 2, dificil: 0 }, { facil: 0, medio: 1, dificil: 0 }]);
+  assert.deepEqual(resolveDifficultyMix(undefined, 4), { facil: 2, medio: 1, dificil: 1 });
+  assert.deepEqual(resolveDifficultyMix({ facil: 0, medio: 0, dificil: 4 }, 4), { facil: 0, medio: 0, dificil: 4 });
+  assert.deepEqual(resolveDifficultyMix({ facil: 1, medio: 0, dificil: 0 }, 4), { facil: 2, medio: 1, dificil: 1 });
+  assert.deepEqual(remainingDifficultyMix({ facil: 2, medio: 1, dificil: 1 }, [1, 3], 2), { facil: 1, medio: 1, dificil: 0 });
+});
