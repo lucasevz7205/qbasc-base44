@@ -2,6 +2,7 @@ import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node
 const ROOT='src/data/kits'; const apply=process.argv.includes('--write');
 const digits=fs.readFileSync('.tmp-dificuldade/kitdigits.txt','utf8').replace(/\s/g,'');
 const todo=[]; const files={};
+{ const f=path.join(ROOT,'da-10-1','itens.json'); const text=fs.readFileSync(f,'utf8'); const arr=JSON.parse(text); const p='kits/da-10-1'; files[p]={f,text,arr}; arr.forEach((it,idx)=>{ if(it.dificuldade===undefined||it.dificuldade===null||it.dificuldade==='') todo.push([p,it.id,idx]); }); }
 for (const m of fs.readdirSync(ROOT)) { const md=path.join(ROOT,m); if(!fs.statSync(md).isDirectory()) continue;
   for (const k of fs.readdirSync(md)) { const f=path.join(md,k,'itens.json'); if(!fs.existsSync(f)) continue;
     const text=fs.readFileSync(f,'utf8'); const arr=JSON.parse(text); const p=`${m}/${k}`;
