@@ -1,0 +1,19 @@
+import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
+const ROOT='src/data/kits'; const apply=process.argv.includes('--write');
+const digits=fs.readFileSync('.tmp-dificuldade/kitdigits.txt','utf8').replace(/\s/g,'');
+const todo=[]; const files={};
+for (const m of fs.readdirSync(ROOT)) { const md=path.join(ROOT,m); if(!fs.statSync(md).isDirectory()) continue;
+  for (const k of fs.readdirSync(md)) { const f=path.join(md,k,'itens.json'); if(!fs.existsSync(f)) continue;
+    const text=fs.readFileSync(f,'utf8'); const arr=JSON.parse(text); const p=`${m}/${k}`;
+    files[p]={f,text,arr};
+    arr.forEach((it,idx)=>{ if(it.dificuldade===undefined||it.dificuldade===null||it.dificuldade==='') todo.push([p,it.id,idx]); }); } }
+const cmp=(a,b)=>a<b?-1:a>b?1:0; todo.sort((a,b)=>cmp(a[0],b[0])||cmp(a[1],b[1]));
+console.log('todo',todo.length,'digits',digits.length);
+if(todo.length!==digits.length) process.exit(2);
+let fmtOk=0,fmtBad=[];
+for (const [p,{text,arr}] of Object.entries(files)) { const re=JSON.stringify(arr,null,2); if(re===text||re+'\n'===text) fmtOk++; else fmtBad.push(p); }
+console.log('format-preserving',fmtOk,'bad',fmtBad.length,fmtBad.slice(0,5));
+todo.forEach(([p,id,idx],n)=>{ const it=files[p].arr[idx]; it.dificuldade=Number(digits[n]); it.dificuldadeOrigem='classificacao-lote-2026-12-08'; });
+const touched=new Set(todo.map(t=>t[0]));
+if(apply) for(const p of touched){ const {f,text,arr}=files[p]; fs.writeFileSync(f, JSON.stringify(arr,null,2)+(text.endsWith('\n')?'\n':'')); }
+console.log('files touched',touched.size, apply?'WRITTEN':'dry-run');
