@@ -7,6 +7,7 @@ import { Badge } from '@/components/qb/core/Badge';
 import { assessQuestionMechanism } from '@/lib/architect-mechanism';
 import { recordedMechanism } from '@/lib/mechanism-comparison';
 import { mechanismDetail } from '@/lib/cebraspe-v1-taxonomy';
+import { TrapConceptHighlight, trapConceptHighlight } from '@/components/qb/questions/TrapConceptHighlight';
 
 function Section({ title, icon, heading: Heading = 'h3', children }) {
   return (
@@ -29,6 +30,9 @@ export function QuestionFeedback({ statement, answerKey, generatorName, generato
   const reference = recordedMechanism(trap, answerKey, generatorName);
   const comparison = reference || assessment;
   const aligned = comparison?.code && identifiedMechanism && comparison.code === identifiedMechanism.value;
+  const highlight = React.useMemo(() => trapConceptHighlight({ statement, answerKey, trap }), [statement, answerKey, trap]);
+  // A correção já aparece marcada no destaque; a descrição só some quando é o mesmo texto.
+  const descriptionShown = trap?.description && !(highlight?.type === 'diff' && trap.description.trim() === highlight.correction);
 
   const evaluate = async () => {
     if (requestLock.current) return;
@@ -61,7 +65,8 @@ export function QuestionFeedback({ statement, answerKey, generatorName, generato
           {trap ? (
             <div style={{ display: 'grid', gap: 6, overflowWrap: 'anywhere' }}>
               <strong>{generatorReference ? 'Registro do gerador' : trap.source || 'Classificação registrada'} · {trap.name}</strong>
-              {trap.description && <span>{trap.description}</span>}
+              <TrapConceptHighlight highlight={highlight} />
+              {descriptionShown && <span>{trap.description}</span>}
               {trap.linkedRule && <span><strong>Regra no acervo</strong> · {trap.linkedRule}</span>}
               {trap.linkedSignal && <span><strong>Sinal no acervo</strong> · {trap.linkedSignal}</span>}
               {trap.keyConflict && <span role="note">O código registrado diverge do gabarito desta versão e precisa de conferência.</span>}
