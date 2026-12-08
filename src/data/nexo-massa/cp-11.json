@@ -1,0 +1,148 @@
+{
+  "topicId": "cp-11",
+  "subjectId": "cp",
+  "rotulo": "CP 11",
+  "kitTitulo": "CP 11 · História do voto e dos partidos no Brasil",
+  "etiqueta": "CP 11 · Ciência Política",
+  "inedito": "Pessoas, lugares e países inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (norma eleitoral do Império ou sentido da medida no regime militar)",
+    "regra de voto, exigência a partidos ou medida de governo em uma linha da folha",
+    "linha do tempo de 1932 a 1964, para pôr em ordem"
+  ],
+  "practices": [
+    {
+      "nodeId": "r2",
+      "title": "Voto e partidos no Império",
+      "objetivo": "Decidir a qual norma eleitoral do Império pertence cada regra: à Carta de 1824, à Lei dos Círculos ou à Lei Saraiva.",
+      "exemplo": {
+        "caso": "Cinco regras eleitorais do Império, como a apostila as descreve: o voto censitário e indireto de 1824 e as duas reformas, de 1855 e de 1881.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "carta", "label": "Carta de 1824", "curto": "Carta de 1824", "desc": "Eleições indiretas e censitárias: a renda define quem vota e quem pode ser votado." },
+            { "value": "circulos", "label": "Lei dos Círculos (1855)", "curto": "Lei Círculos", "desc": "Voto distrital: um representante por distrito, eleito por maioria absoluta." },
+            { "value": "saraiva", "label": "Lei Saraiva (1881)", "curto": "Lei Saraiva", "desc": "Eleições diretas, com exclusão dos analfabetos e eleitorado mais restrito." }
+          ],
+          "itens": [
+            { "id": "indir", "label": "Eleições indiretas e censitárias, limitadas a uma pequena parcela da população.", "expected": "carta", "cartao": "cp-e05-c13", "why": "É o desenho de 1824: o eleitor de paróquia escolhia os eleitores de província, que votavam em deputados e senadores." },
+            { "id": "renda", "label": "Renda mínima de 400 mil réis para ser candidato a Deputado e de 800 mil réis para o Senado.", "expected": "carta", "cartao": "cp-e05-c14", "why": "A exigência de renda é a marca do voto censitário, e os valores são os do regime de 1824." },
+            { "id": "distrito", "label": "Províncias divididas em distritos, cada um elegendo um representante.", "expected": "circulos", "cartao": "cp-e05-c17", "why": "A reforma de 1855 criou o voto distrital; os distritos eram os «círculos»." },
+            { "id": "maioria", "label": "Sem 50% mais 1 dos votos, nova disputa no dia seguinte entre os mais votados.", "expected": "circulos", "cartao": "cp-e05-c18", "why": "O sistema adotado no distrito foi o de maioria absoluta, com nova disputa quando ninguém a alcançava." },
+            { "id": "analf", "label": "Analfabetos proibidos de participar, como eleitores ou como candidatos.", "expected": "saraiva", "cartao": "cp-e05-c19", "why": "A lei de 1881 instituiu eleições diretas e excluiu os analfabetos, o que encolheu o eleitorado." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco regras e pergunte o que cada uma define: renda, distrito ou exclusão.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Cada norma tem uma marca própria: a renda em 1824, o distrito em 1855, a eleição direta sem analfabetos em 1881." },
+          { "titulo": "Renda e dois graus", "acao": "Etiquete as duas linhas que falam de eleição indireta, censitária e de renda mínima.", "resposta": { "indir": "carta", "renda": "carta" }, "efeito": "A etiqueta «Carta de 1824» aparece nas duas primeiras linhas.", "porque": "Eleição indireta e censitária, com renda para votar e para ser votado, é o regime da Carta de 1824." },
+          { "titulo": "O distrito", "acao": "Etiquete as linhas do distrito e da maioria de 50% mais 1.", "resposta": { "indir": "carta", "renda": "carta", "distrito": "circulos", "maioria": "circulos" }, "efeito": "A etiqueta «Lei Círculos» aparece na 3ª e na 4ª linha.", "porque": "A Lei dos Círculos criou o voto distrital e adotou a maioria absoluta; não é representação proporcional." },
+          { "titulo": "A exclusão", "acao": "Etiquete a linha que proíbe a participação dos analfabetos.", "resposta": { "indir": "carta", "renda": "carta", "distrito": "circulos", "maioria": "circulos", "analf": "saraiva" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "A Lei Saraiva trouxe eleições diretas, mas excluiu os analfabetos: o eleitorado ficou mais restrito, não mais amplo." }
+        ],
+        "resumo": "A Carta de 1824 fez eleições indiretas e censitárias. A Lei dos Círculos (1855) criou o voto distrital com maioria absoluta. A Lei Saraiva (1881) instituiu eleições diretas e excluiu os analfabetos."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco anotações do livro de um cartório eleitoral fictício do Império, sem data e sem o nome da norma. Em cada uma, reconheça a regra que está sendo aplicada. Pessoas, lugares e países inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada anotação à norma eleitoral que ela aplica.",
+        "categorias": [
+          { "value": "carta", "label": "Carta de 1824", "curto": "Carta de 1824", "desc": "Eleições indiretas e censitárias: a renda define quem vota e quem pode ser votado." },
+          { "value": "circulos", "label": "Lei dos Círculos (1855)", "curto": "Lei Círculos", "desc": "Voto distrital: um representante por distrito, eleito por maioria absoluta." },
+          { "value": "saraiva", "label": "Lei Saraiva (1881)", "curto": "Lei Saraiva", "desc": "Eleições diretas, com exclusão dos analfabetos e eleitorado mais restrito." }
+        ],
+        "itens": [
+          { "id": "lavrador", "label": "Um lavrador vota em eleitores de província, e são eles que escolhem os deputados.", "expected": "carta", "cartao": "cp-e05-c13", "why": "Votar em quem depois vota nos deputados é eleição indireta, o modelo previsto em 1824." },
+          { "id": "riofundo", "label": "Em Rio Fundo, ninguém passa da metade dos votos e há nova disputa no dia seguinte.", "expected": "circulos", "cartao": "cp-e05-c18", "why": "Exigir 50% mais 1 e repetir a disputa entre os mais votados é o sistema de maioria absoluta da reforma de 1855." },
+          { "id": "valealto", "label": "A província do Vale Alto é repartida em circunscrições, e cada uma manda um só deputado.", "expected": "circulos", "cartao": "cp-e05-c17", "why": "Dividir a província em distritos com um representante cada é o voto distrital criado em 1855." },
+          { "id": "ferreiro", "label": "Um ferreiro que não sabe ler tem o alistamento negado e também não pode candidatar-se.", "expected": "saraiva", "cartao": "cp-e05-c19", "why": "A lei de 1881 proibiu a participação de analfabetos, como eleitores e como candidatos." },
+          { "id": "direto", "label": "O eleitor passa a escolher o deputado sem intermediários, e o número de votantes despenca.", "expected": "saraiva", "cartao": "cp-e05-c19", "why": "Eleição direta com eleitorado menor é o efeito da reforma de 1881: de mais de um milhão de votantes para pouco mais de cem mil eleitores." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Partidos e voto de 1930 a 1964",
+      "objetivo": "Pôr em ordem os marcos que levam do Código Eleitoral de 1932 aos partidos nacionais do período de 1946 a 1964.",
+      "exemplo": {
+        "caso": "Cinco marcos da apostila, fora de ordem: o Código Eleitoral de 1932, o Estado Novo, a Lei Agamenon, a Constituição de 1946 e o crescimento do PTB.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "codigo", "label": "Código Eleitoral de 1932: voto secreto, voto feminino e criação da Justiça Eleitoral.", "cartao": "cp-e05-c32", "why": "É o marco inicial do período, promulgado pelo Governo Provisório." },
+            { "id": "novo", "label": "Estado Novo: extinção temporária de todos os partidos; a Legião Cívica Brasileira não prospera.", "cartao": "cp-e05-c36", "why": "O Estado Novo (1937-1945) vem depois do Código e interrompe a vida partidária." },
+            { "id": "agamenon", "label": "Lei Agamenon (1945): candidatura partidária obrigatória e partido de âmbito nacional.", "cartao": ["cp-e05-c33", "cp-e05-c37"], "why": "A lei de 1945 reconstrói o sistema ao fim do Estado Novo e dá aos partidos o monopólio da representação." },
+            { "id": "c1946", "label": "Constituição de 1946: reconhece explicitamente os partidos políticos nacionais.", "cartao": "cp-e05-c34", "why": "A Constituição de 1946 é outra norma, promulgada depois da Lei Agamenon." },
+            { "id": "ptb", "label": "Entre 1946 e 1964, o PTB é o partido que mais cresce e mais se nacionaliza.", "cartao": "cp-e05-c38", "why": "O crescimento do PTB acontece já dentro do sistema de partidos nacionais." }
+          ],
+          "ordemCorreta": ["codigo", "novo", "agamenon", "c1946", "ptb"],
+          "ordemInicial": ["c1946", "codigo", "ptb", "novo", "agamenon"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as cinco linhas como estão na folha.", "resposta": ["c1946", "codigo", "ptb", "novo", "agamenon"], "efeito": "As linhas fora do lugar ficam marcadas com ✕.", "porque": "A Constituição de 1946 não pode abrir a sequência, e o PTB não cresce antes de existirem partidos nacionais." },
+          { "titulo": "O marco inicial", "acao": "Suba o Código Eleitoral de 1932 para a 1ª posição.", "resposta": ["codigo", "c1946", "ptb", "novo", "agamenon"], "efeito": "A 1ª linha ganha ✓.", "porque": "O Código de 1932 é o marco inicial: trouxe voto secreto, voto feminino e Justiça Eleitoral, mas ainda não criou partido nacional." },
+          { "titulo": "A interrupção", "acao": "Ponha o Estado Novo logo depois do Código.", "resposta": ["codigo", "novo", "c1946", "ptb", "agamenon"], "efeito": "A 2ª linha ganha ✓.", "porque": "O Estado Novo extinguiu temporariamente os partidos, e o partido único tentado não teve sucesso." },
+          { "titulo": "A reconstrução", "acao": "Ponha a Lei Agamenon antes da Constituição de 1946 e deixe o PTB por último.", "resposta": ["codigo", "novo", "agamenon", "c1946", "ptb"], "efeito": "As cinco linhas ganham ✓.", "porque": "A Lei Agamenon é de 1945; a Constituição de 1946 vem depois e reconhece os partidos nacionais, entre os quais o PTB cresce." }
+        ],
+        "resumo": "Código de 1932, Estado Novo sem partidos, Lei Agamenon em 1945 e Constituição de 1946: só com as duas últimas o Brasil passa a ter partidos nacionais, e o PTB é o que mais cresce."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco trechos, sem data, do diário do fictício deputado Anselmo Queiroga, embaralhados. Reconstitua a carreira dele pelos marcos eleitorais que cada trecho revela. Pessoas, lugares e países inéditos do treino, sem valor de regra.",
+        "instrucao": "Mova os trechos até que o diário fique na ordem em que os fatos aconteceram.",
+        "etapas": [
+          { "id": "irma", "label": "Minha irmã vota pela primeira vez, em segredo, e um juiz eleitoral conduz a apuração.", "cartao": "cp-e05-c32", "why": "Voto feminino, voto secreto e Justiça Eleitoral chegam juntos com o Código de 1932, o marco inicial." },
+          { "id": "estadual", "label": "Com a nova Constituição, sigo candidato por um partido que só existe no meu estado.", "cartao": ["cp-e05-c35", "cp-e05-c37"], "why": "A Constituição de 1934 manteve eleições disputadas por partidos estaduais; vem depois do Código e antes do golpe." },
+          { "id": "golpe", "label": "Um golpe fecha o meu partido e todos os outros; o partido único prometido não vinga.", "cartao": "cp-e05-c36", "why": "É o Estado Novo: extinção temporária de todos os partidos e fracasso do partido único." },
+          { "id": "assinaturas", "label": "Colho assinaturas em cinco estados: sem legenda nacional, ninguém mais se candidata.", "cartao": ["cp-e05-c37", "cp-e05-c33"], "why": "Assinaturas em pelo menos cinco estados e candidatura partidária obrigatória são exigências da Lei Agamenon, de 1945." },
+          { "id": "reconhece", "label": "A Constituição recém-promulgada reconhece expressamente os partidos nacionais.", "cartao": "cp-e05-c34", "why": "O reconhecimento explícito dos partidos nacionais é da Constituição de 1946, posterior à Lei Agamenon." }
+        ],
+        "ordemCorreta": ["irma", "estadual", "golpe", "assinaturas", "reconhece"],
+        "ordemInicial": ["golpe", "reconhece", "irma", "assinaturas", "estadual"]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Regime militar (1964-1985)",
+      "objetivo": "Decidir se a medida pertence às restrições que o regime impôs a partidos, voto e propaganda ou à abertura partidária de 1979.",
+      "exemplo": {
+        "caso": "Cinco fatos do período, como a apostila os descreve: três normas do regime e dois resultados do fim do bipartidarismo.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "restricao", "label": "Restrição imposta pelo regime", "curto": "Restrição", "desc": "Ato ou reforma do regime que limita os partidos, o voto do eleitor ou a propaganda eleitoral." },
+            { "value": "abertura", "label": "Abertura e fim do bipartidarismo", "curto": "Abertura", "desc": "Fato de 1979 em diante: ARENA e MDB dissolvidos e novos partidos criados de forma autônoma do Estado." }
+          ],
+          "itens": [
+            { "id": "ai2", "label": "AI-2: «Ficam extintos os atuais partidos políticos».", "expected": "restricao", "cartao": "cp-e05-c55", "why": "O AI-2 foi o instrumento que extinguiu todos os partidos, de onde saiu o bipartidarismo de ARENA e MDB." },
+            { "id": "vinculado", "label": "Código Eleitoral de 1965: voto vinculado para deputado federal e estadual.", "expected": "restricao", "cartao": "cp-e05-c53", "why": "O voto vinculado obrigava o eleitor a votar em candidatos do mesmo partido: limita a escolha." },
+            { "id": "falcao", "label": "Lei Falcão (1976): no rádio, só um resumo da biografia do candidato.", "expected": "restricao", "cartao": "cp-e05-c54", "why": "A lei vedava posições políticas e propostas na propaganda: não era simples limite de tempo." },
+            { "id": "seis", "label": "1979: ARENA e MDB dissolvidos; seis novos partidos, criados de forma autônoma do Estado.", "expected": "abertura", "cartao": "cp-e05-c57", "why": "A Lei Orgânica dos Partidos de 1979 encerra o bipartidarismo: surgem PDS, PP, PMDB, PTB, PDT e PT." },
+            { "id": "pt", "label": "PT: fundado por sindicalistas, ativistas de movimentos sociais e intelectuais.", "expected": "abertura", "cartao": "cp-e05-c58", "why": "Para Raquel Meneguello, o PT é o primeiro partido de massas, de formação exógena; nasce com o fim do bipartidarismo." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte: a medida fecha ou devolve espaço aos partidos e ao eleitor?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "O regime privilegiou o Executivo e controlou as eleições; a mudança vem em 1979, com a dissolução de ARENA e MDB." },
+          { "titulo": "Partidos extintos", "acao": "Etiquete a linha do AI-2.", "resposta": { "ai2": "restricao" }, "efeito": "A etiqueta «Restrição» aparece na 1ª linha.", "porque": "Extinguir todos os partidos é a restrição de origem: dela resultam apenas ARENA, de apoio, e MDB, de oposição controlada." },
+          { "titulo": "Voto e propaganda", "acao": "Etiquete as linhas do voto vinculado e da Lei Falcão.", "resposta": { "ai2": "restricao", "vinculado": "restricao", "falcao": "restricao" }, "efeito": "A etiqueta «Restrição» aparece também na 2ª e na 3ª linha.", "porque": "Uma limita a escolha do eleitor; a outra tira as propostas da campanha no rádio." },
+          { "titulo": "Novos partidos", "acao": "Etiquete as duas linhas que falam dos partidos criados a partir de 1979.", "resposta": { "ai2": "restricao", "vinculado": "restricao", "falcao": "restricao", "seis": "abertura", "pt": "abertura" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Com ARENA e MDB dissolvidos, os partidos passam a ser criados de forma independente do Estado; o PT é a principal novidade." }
+        ],
+        "resumo": "O regime restringiu partidos (AI-2), voto (voto vinculado) e propaganda (Lei Falcão). Em 1979, a dissolução de ARENA e MDB abriu espaço a seis novos partidos, entre eles o PT, de massas e de formação exógena."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco notícias da fictícia República de Tavira, que viveu um regime nos moldes do que a apostila descreve para o Brasil de 1964 a 1985. Pessoas, lugares e países inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada notícia ao lado que corresponde ao sentido da medida.",
+        "lados": [
+          { "value": "restricao", "label": "Restrição imposta pelo regime", "curto": "Restrição", "desc": "Ato ou reforma do regime que limita os partidos, o voto do eleitor ou a propaganda eleitoral." },
+          { "value": "abertura", "label": "Abertura e fim do bipartidarismo", "curto": "Abertura", "desc": "Fato de 1979 em diante: ARENA e MDB dissolvidos e novos partidos criados de forma autônoma do Estado." }
+        ],
+        "itens": [
+          { "id": "extingue", "label": "Um ato do governo extingue, de uma só vez, todas as legendas existentes no país.", "expected": "restricao", "cartao": "cp-e05-c55", "why": "É o que fez o AI-2 no Brasil: extinguir todos os partidos por ato do regime." },
+          { "id": "mesma", "label": "O eleitor fica obrigado a escolher deputado federal e estadual da mesma legenda.", "expected": "restricao", "cartao": "cp-e05-c53", "why": "É o voto vinculado do Código Eleitoral de 1965, que limita a escolha do eleitor." },
+          { "id": "siglas", "label": "As duas legendas oficiais são dissolvidas e seis siglas nascem, autônomas do Estado.", "expected": "abertura", "cartao": "cp-e05-c57", "why": "Reproduz 1979: fim das duas legendas do bipartidarismo e seis novos partidos criados de forma independente." },
+          { "id": "radio", "label": "No rádio, o candidato só pode apresentar um resumo de sua biografia, sem propostas.", "expected": "restricao", "cartao": "cp-e05-c54", "why": "É a regra da Lei Falcão: propaganda reduzida à biografia, sem posições políticas nem programas." },
+          { "id": "massas", "label": "Sindicalistas e ativistas de movimentos sociais fundam, fora do Parlamento, um partido de massas.", "expected": "abertura", "cartao": "cp-e05-c58", "why": "Partido de massas, de formação exógena, é a novidade que o fim do bipartidarismo permitiu, como o PT." }
+        ]
+      }
+    }
+  ]
+}
