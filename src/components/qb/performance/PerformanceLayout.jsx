@@ -10,6 +10,7 @@ const METHOD = [
   ['book-open', 'Status de estudo', 'Não iniciado · Em estudo · Revisando · Dominado. Informação de progresso, independente da faixa de acertos do mapa de calor.'],
   ['grid-3x3', 'Faixas do mapa de calor', '< 60% · 60–74% · 75–84% · 85–89% · ≥ 90% · sem respostas. Calculadas pela taxa de acertos do tópico.'],
   ['circle-help', 'Calibração da confiança', 'Acertos nas respostas com confiança 3 (certeza) ÷ respostas válidas com essa confiança. Usa o acerto registrado na tentativa e mostra a amostra junto ao percentual.'],
+  ['list-checks', 'Erro por nível de dificuldade', 'Acerto = acertos ÷ válidas em cada nível do item (fácil, médio, difícil). Metas: fácil 90%, médio 75%, difícil 60%. Índice de erro ponderado = (3·erros fáceis + 2·médios + 1·difíceis) ÷ (3·válidas fáceis + 2·médias + 1·difíceis): errar uma fácil pesa mais. Itens sem nível ficam fora.'],
   ['split', 'Limites das comparações', 'Treino, revisão e simulado são séries separadas. Amostras com menos de 10 (gráficos) ou 20 (tabelas) respostas são sinalizadas. Indicadores de estudo não são diagnósticos.'],
 ];
 
