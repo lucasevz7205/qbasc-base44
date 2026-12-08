@@ -50,6 +50,22 @@ export function flashcardWasRated(review) {
   return Boolean(review?.ult || reviewDay(review?.prox) || history(review).length);
 }
 
+const MISSED_CARD = new Set(['errei', 'n', 'novamente']);
+
+// Repescagem do dia: cartões cuja última avaliação, feita hoje na Revisão Espaçada, foi Errei.
+// Deriva do histórico salvo em cartoes_aval, então sobrevive a sair da sessão ou recarregar a página.
+// Sai da lista quando o cartão recebe outra nota hoje (Difícil, Bom ou Fácil) ou quando o dia vira.
+export function pendingFlashcardRepescagem(flashcards, reviews, today) {
+  const rows = [];
+  for (const card of flashcards || []) {
+    const last = history(reviews?.[card.id]).at(-1);
+    if (!last?.revisaoEspacada || reviewDay(last.em) !== today) continue;
+    if (!MISSED_CARD.has(String(last.v || '').toLowerCase())) continue;
+    rows.push({ id: card.id, em: String(last.em || '') });
+  }
+  return [...new Set(rows.sort((a, b) => a.em.localeCompare(b.em)).map(row => row.id))];
+}
+
 export function flashcardIsDue(review, today) {
   if (!flashcardWasRated(review)) return false;
   const next = reviewDay(review.prox);
@@ -161,6 +177,10 @@ export function scheduledReviewQueues({ questions, flashcards, reviews, rounds =
 
   return {
     questions: selectReviewItems(questionRows.filter(row => !reviewedQuestions.has(row.id)), reviewedQuestions, questions, focusSubjectIds),
-    flashcards: selectReviewItems(cardRows, reviewedCards, flashcards, focusSubjectIds),
+    flashcards: {
+      ...selectReviewItems(cardRows, reviewedCards, flashcards, focusSubjectIds),
+      repescagem: pendingFlashcardRepescagem(flashcards.filter(card => !(subjectId && card.subjectId !== subjectId) &&
+        !(topicId && card.topicId !== topicId) && !(cardTopicIds && !cardTopicIds.has(card.topicId))), reviews, today),
+    },
   };
 }
