@@ -1,0 +1,238 @@
+{
+  "topicId": "lg-3-1",
+  "subjectId": "lg",
+  "rotulo": "LG 3.1",
+  "kitTitulo": "LG 3.1 · Compreensão literal, coesão e coerência",
+  "etiqueta": "LG 3.1 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (classe do modalizador, tipo de paráfrase, mecanismo coesivo, nível da falha)",
+    "frases de pareceres, avisos e redações conferidas linha a linha"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Modalizadores e intencionalidade",
+      "objetivo": "Decidir se o modalizador avalia a verdade do que se diz, impõe ou permite uma conduta, ou verbaliza uma reação emotiva.",
+      "exemplo": {
+        "caso": "Quatro modalizadores com que a apostila ilustra a intencionalidade, um dos cinco fatores de textualidade centrados nos usuários: «evidentemente», «talvez», «deve apresentar» e «infelizmente».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "epistemica", "label": "Modalização epistêmica", "curto": "Epistêmica", "desc": "Avalia o valor ou a condição de verdade do que se diz: certeza, dúvida ou limite." },
+            { "value": "deontica", "label": "Modalização deôntica", "curto": "Deôntica", "desc": "Expressa obrigação ou permissão." },
+            { "value": "afetiva", "label": "Modalização afetiva", "curto": "Afetiva", "desc": "Verbaliza uma reação emotiva do produtor do texto." }
+          ],
+          "itens": [
+            { "id": "evidente", "label": "«Evidentemente»: o autor dá o conteúdo como certo.", "expected": "epistemica", "cartao": ["lg-3-1-c03", "lg-3-1-c03-b"], "why": "Avalia o valor de verdade com certeza: é o modalizador asseverativo." },
+            { "id": "talvez", "label": "«Talvez»: o autor põe o conteúdo em dúvida.", "expected": "epistemica", "cartao": ["lg-3-1-c03", "lg-3-1-c03-b"], "why": "Também trata do valor de verdade, agora com dúvida: é o modalizador dubitável." },
+            { "id": "deve", "label": "«Deve apresentar»: o autor impõe uma conduta.", "expected": "deontica", "cartao": ["lg-3-1-c03", "lg-3-1-c03-b"], "why": "Não discute se algo é verdadeiro; estabelece uma obrigação." },
+            { "id": "infeliz", "label": "«Infelizmente»: o autor lamenta o que relata.", "expected": "afetiva", "cartao": ["lg-3-1-c03", "lg-3-1-c03-b"], "why": "A palavra registra a reação emotiva de quem escreve diante do fato." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte o que cada palavra revela sobre a atitude do autor.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A intencionalidade manifesta-se pelos modalizadores, que se dividem em três classes." },
+          { "titulo": "Verdade", "acao": "Etiquete as duas linhas em que o autor mede a certeza do que afirma.", "resposta": { "evidente": "epistemica", "talvez": "epistemica" }, "efeito": "A mesma etiqueta aparece na 1ª e na 2ª linha.", "porque": "Certeza e dúvida são graus do mesmo eixo: o valor de verdade." },
+          { "titulo": "Conduta", "acao": "Etiquete a linha em que o autor impõe um comportamento.", "resposta": { "evidente": "epistemica", "talvez": "epistemica", "deve": "deontica" }, "efeito": "A 3ª linha recebe a etiqueta da obrigação.", "porque": "«Deve apresentar» expressa obrigação, não avaliação de verdade." },
+          { "titulo": "Emoção", "acao": "Etiquete a linha em que o autor reage ao fato.", "resposta": { "evidente": "epistemica", "talvez": "epistemica", "deve": "deontica", "infeliz": "afetiva" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "«Infelizmente» verbaliza uma reação emotiva." }
+        ],
+        "resumo": "A modalização epistêmica avalia o valor de verdade (certeza ou dúvida), a deôntica expressa obrigação ou permissão e a afetiva verbaliza reação emotiva. Opinião modalizada não se lê como fato categórico."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco frases do parecer fictício de uma comissão de patrimônio. Em cada uma, observe a expressão que revela a atitude do autor. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada frase à classe de modalização que ela apresenta.",
+        "categorias": [
+          { "value": "epistemica", "label": "Modalização epistêmica", "curto": "Epistêmica", "desc": "Avalia o valor ou a condição de verdade do que se diz: certeza, dúvida ou limite." },
+          { "value": "deontica", "label": "Modalização deôntica", "curto": "Deôntica", "desc": "Expressa obrigação ou permissão." },
+          { "value": "afetiva", "label": "Modalização afetiva", "curto": "Afetiva", "desc": "Verbaliza uma reação emotiva do produtor do texto." }
+        ],
+        "itens": [
+          { "id": "certamente", "label": "«Certamente o prazo de entrega será cumprido.»", "expected": "epistemica", "cartao": "lg-3-1-c03-b", "why": "«Certamente» apresenta o conteúdo como certo: mede o valor de verdade." },
+          { "id": "precisa", "label": "«O servidor precisa registrar a ocorrência no mesmo dia.»", "expected": "deontica", "cartao": "lg-3-1-c03-b", "why": "«Precisa registrar» impõe uma obrigação ao servidor." },
+          { "id": "felizmente", "label": "«Felizmente, nenhuma ata se perdeu na mudança.»", "expected": "afetiva", "cartao": "lg-3-1-c03-b", "why": "«Felizmente» registra o alívio do autor: é reação emotiva, não juízo de verdade." },
+          { "id": "provavel", "label": "«É provável que a sessão termine antes das seis.»", "expected": "epistemica", "cartao": "lg-3-1-c03-b", "why": "«É provável» apresenta o conteúdo sem certeza: ainda é avaliação do valor de verdade." },
+          { "id": "permitido", "label": "«É permitido aos visitantes fotografar o salão.»", "expected": "deontica", "cartao": "lg-3-1-c03-b", "why": "A frase concede uma permissão, que pertence ao mesmo eixo da obrigação." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Paráfrase fiel, extrapolação e redução",
+      "objetivo": "Decidir se a reescrita conserva o conteúdo do trecho, vai além do que ele sustenta ou corta parte do seu alcance.",
+      "exemplo": {
+        "caso": "Trecho da apostila: a comissão «aprovou três das cinco emendas». Três reescritas desse trecho e uma leitura de «a maioria», conferidas ponto a ponto.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "fiel", "label": "Paráfrase fiel", "curto": "Fiel", "desc": "Muda as palavras e conserva o conteúdo, com os mesmos referentes, quantificadores, restrições e relações." },
+            { "value": "extrapolacao", "label": "Extrapolação", "curto": "Extrapolação", "desc": "Vai além do que o texto sustenta: acrescenta dado que ele não traz." },
+            { "value": "reducao", "label": "Redução", "curto": "Redução", "desc": "Corta restrição essencial ou toma a parte pelo todo." }
+          ],
+          "itens": [
+            { "id": "duas", "label": "«Duas emendas não foram aprovadas.»", "expected": "fiel", "cartao": ["lg-3-1-c05", "lg-3-1-c05-a"], "why": "Se três das cinco foram aprovadas, duas não foram: o quantificador foi conservado com outras palavras." },
+            { "id": "inconst", "label": "«As outras duas foram rejeitadas por inconstitucionalidade.»", "expected": "extrapolacao", "cartao": "lg-3-1-c06", "why": "O trecho não informa o motivo: a reescrita acrescenta um dado que o texto não sustenta." },
+            { "id": "asemendas", "label": "«A comissão aprovou as emendas.»", "expected": "reducao", "cartao": "lg-3-1-c06", "why": "Sem «três das cinco», a parte é tomada pelo todo: o alcance do que foi dito se perdeu." },
+            { "id": "maioria", "label": "«A maioria dos membros apoiou» lido como «mais da metade apoiou».", "expected": "fiel", "cartao": "lg-3-1-c07", "why": "«A maioria» significa mais da metade: não é unanimidade nem simples parcela." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Localize o trecho e confira cada linha contra ele, sem confiar na memória.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "O item literal certo quase nunca é cópia: é paráfrase, e cada ponto precisa ser conferido." },
+          { "titulo": "Mesmo conteúdo", "acao": "Etiquete as linhas que mudam as palavras e mantêm o alcance.", "resposta": { "duas": "fiel", "maioria": "fiel" }, "efeito": "A 1ª e a 4ª linha recebem a mesma etiqueta.", "porque": "Os quantificadores foram conservados: três de cinco deixam duas, e maioria é mais da metade." },
+          { "titulo": "Diz mais", "acao": "Etiquete a linha que traz um dado ausente do trecho.", "resposta": { "duas": "fiel", "maioria": "fiel", "inconst": "extrapolacao" }, "efeito": "A 2ª linha recebe a etiqueta do acréscimo.", "porque": "O motivo da rejeição pode ser plausível, mas não está no texto." },
+          { "titulo": "Diz menos", "acao": "Etiquete a linha que apaga o quantificador.", "resposta": { "duas": "fiel", "maioria": "fiel", "inconst": "extrapolacao", "asemendas": "reducao" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Cortar «três das cinco» não é síntese: a síntese conserva o alcance do que foi dito." }
+        ],
+        "resumo": "Extrapolação vai além do que o texto sustenta; redução corta restrição essencial ou toma a parte pelo todo. A paráfrase fiel conserva referentes, quantificadores, tempo e modalidade, restrições e relações lógicas."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Ata fictícia: «A maioria dos membros apoiou o parecer, que só vale para escolas rurais; a comissão ouviu cerca de trinta professores.» Confira cinco reescritas. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada reescrita ao resultado da conferência com o trecho da ata.",
+        "categorias": [
+          { "value": "fiel", "label": "Paráfrase fiel", "curto": "Fiel", "desc": "Muda as palavras e conserva o conteúdo, com os mesmos referentes, quantificadores, restrições e relações." },
+          { "value": "extrapolacao", "label": "Extrapolação", "curto": "Extrapolação", "desc": "Vai além do que o texto sustenta: acrescenta dado que ele não traz." },
+          { "value": "reducao", "label": "Redução", "curto": "Redução", "desc": "Corta restrição essencial ou toma a parte pelo todo." }
+        ],
+        "itens": [
+          { "id": "metade", "label": "«Mais da metade dos membros apoiou o parecer.»", "expected": "fiel", "cartao": "lg-3-1-c07", "why": "«A maioria» equivale a mais da metade: o quantificador foi mantido com outras palavras." },
+          { "id": "escolas", "label": "«O parecer vale para as escolas.»", "expected": "reducao", "cartao": ["lg-3-1-c06", "lg-3-1-c05-b"], "why": "A restrição «só para escolas rurais» foi cortada, e a parte passou a valer pelo todo." },
+          { "id": "greve", "label": "«Os membros apoiaram o parecer por receio de greve.»", "expected": "extrapolacao", "cartao": "lg-3-1-c06", "why": "A ata não dá motivo algum para o apoio: a causa foi acrescentada." },
+          { "id": "aprox", "label": "«A comissão ouviu aproximadamente trinta professores.»", "expected": "fiel", "cartao": "lg-3-1-c07", "why": "«Cerca de» indica valor aproximado, exatamente o que a reescrita conserva." },
+          { "id": "elogio", "label": "«Os professores ouvidos elogiaram o parecer.»", "expected": "extrapolacao", "cartao": "lg-3-1-c06", "why": "A ata diz que os professores foram ouvidos, não o que disseram: o elogio não tem apoio no trecho." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Referência, substituição e elipse",
+      "objetivo": "Decidir se o elo entre as frases é um termo que remete a outro, um item posto no lugar de outro ou uma omissão recuperável.",
+      "exemplo": {
+        "caso": "Exemplos da apostila: «O Deputado... Ele»; «Os governadores acataram; os prefeitos fizeram o mesmo»; «FNDE» retomado por «autarquia»; «O decreto regulamenta os casos gerais; a portaria, os particulares».",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "referencia", "label": "Referência", "curto": "Referência", "desc": "Um termo, como o pronome, remete a outro elemento necessário à sua interpretação." },
+            { "value": "substituicao", "label": "Substituição", "curto": "Substituição", "desc": "Um item ou hiperônimo ocupa o lugar de outro termo ou de uma oração." },
+            { "value": "elipse", "label": "Elipse", "curto": "Elipse", "desc": "Um termo é omitido e recuperado pelo contexto, muitas vezes com vírgula no lugar." }
+          ],
+          "itens": [
+            { "id": "ele", "label": "«O Deputado...» retomado adiante por «Ele».", "expected": "referencia", "cartao": "lg-3-1-c11", "why": "O pronome só se interpreta remetendo ao termo já citado." },
+            { "id": "mesmo", "label": "«Os governadores acataram; os prefeitos fizeram o mesmo.»", "expected": "substituicao", "cartao": "lg-3-1-c11", "why": "«Fizeram o mesmo» ocupa o lugar da oração anterior, em vez de repeti-la." },
+            { "id": "autarquia", "label": "«FNDE» retomado adiante por «autarquia».", "expected": "substituicao", "cartao": "lg-3-1-c11", "why": "Um hiperônimo ocupa o lugar do nome: é a troca lexical, que a apostila enquadra aqui." },
+            { "id": "portaria", "label": "«O decreto regulamenta os casos gerais; a portaria, os particulares.»", "expected": "elipse", "cartao": "lg-3-1-c11", "why": "O verbo «regulamenta» foi omitido na segunda oração, e a vírgula marca o lugar dele." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Em cada linha, localize o elo que evita repetir o que já foi dito.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Há coesão quando a interpretação de um elemento depende da de outro." },
+          { "titulo": "Pronome", "acao": "Etiquete a linha em que um pronome remete ao termo anterior.", "resposta": { "ele": "referencia" }, "efeito": "A 1ª linha recebe a etiqueta.", "porque": "«Ele» nada significa sozinho: remete a «O Deputado»." },
+          { "titulo": "Outro no lugar", "acao": "Etiquete as linhas em que uma expressão ocupa o lugar de outra.", "resposta": { "ele": "referencia", "mesmo": "substituicao", "autarquia": "substituicao" }, "efeito": "A 2ª e a 3ª linha recebem a mesma etiqueta.", "porque": "«Fizeram o mesmo» vale por uma oração; «autarquia» vale pelo nome do órgão." },
+          { "titulo": "Vírgula", "acao": "Etiquete a linha em que falta um verbo que o leitor recupera.", "resposta": { "ele": "referencia", "mesmo": "substituicao", "autarquia": "substituicao", "portaria": "elipse" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A omissão recuperável pelo contexto não é erro: dá concisão sem perda de sentido." }
+        ],
+        "resumo": "Na referência, um termo remete a outro necessário à sua interpretação. Na substituição, um item ou hiperônimo ocupa o lugar de outro termo ou oração. Na elipse, o termo é omitido e recuperado pelo contexto."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco períodos do relatório fictício de uma ouvidoria. Em cada um, identifique o elo que liga a segunda parte à primeira. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada período ao mecanismo coesivo que liga suas partes.",
+        "categorias": [
+          { "value": "referencia", "label": "Referência", "curto": "Referência", "desc": "Um termo, como o pronome, remete a outro elemento necessário à sua interpretação." },
+          { "value": "substituicao", "label": "Substituição", "curto": "Substituição", "desc": "Um item ou hiperônimo ocupa o lugar de outro termo ou de uma oração." },
+          { "value": "elipse", "label": "Elipse", "curto": "Elipse", "desc": "Um termo é omitido e recuperado pelo contexto, muitas vezes com vírgula no lugar." }
+        ],
+        "itens": [
+          { "id": "ouvidora", "label": "«A ouvidora chegou cedo. Ela abriu a sala.»", "expected": "referencia", "cartao": "lg-3-1-c11", "why": "«Ela» só se interpreta remetendo a «a ouvidora»." },
+          { "id": "arquivo", "label": "«O arquivo guarda as atas; a biblioteca, os relatórios.»", "expected": "elipse", "cartao": "lg-3-1-c11", "why": "O verbo «guarda» foi omitido na segunda oração; a vírgula marca a omissão, e o contexto a recupera." },
+          { "id": "anatur", "label": "«A Anatur publicou a regra; a agência dará prazo de adaptação.»", "expected": "substituicao", "cartao": "lg-3-1-c11", "why": "O hiperônimo «a agência» ocupa o lugar do nome do órgão." },
+          { "id": "vista", "label": "«O relator pediu vista, e a revisora fez o mesmo.»", "expected": "substituicao", "cartao": "lg-3-1-c11", "why": "«Fez o mesmo» ocupa o lugar da oração «pediu vista»." },
+          { "id": "que", "label": "«A servidora que redigiu o ofício já saiu.»", "expected": "referencia", "cartao": "lg-3-1-c11", "why": "O pronome relativo «que» remete a «a servidora», sem a qual não se interpreta." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Coerência local e coerência global",
+      "objetivo": "Decidir se a falha de coerência está entre frases vizinhas ou no texto inteiro.",
+      "exemplo": {
+        "caso": "As quatro falhas típicas que a apostila associa aos dois níveis de coerência de Teun van Dijk: a microestrutura e a macroestrutura.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "local", "label": "Coerência local (microestrutura)", "curto": "Local", "desc": "Verifica-se entre frases ou sequências vizinhas: esta frase decorre da anterior?" },
+            { "value": "global", "label": "Coerência global (macroestrutura)", "curto": "Global", "desc": "Verifica-se no texto inteiro: tudo serve ao mesmo tema e à mesma finalidade?" }
+          ],
+          "itens": [
+            { "id": "conector", "label": "Conector errado entre duas frases vizinhas.", "expected": "local", "cartao": ["lg-3-1-c15", "lg-3-1-c15-b"], "why": "O nexo falha no ponto em que uma frase se liga à seguinte." },
+            { "id": "salto", "label": "Salto sem ponte de uma frase para a seguinte.", "expected": "local", "cartao": "lg-3-1-c15", "why": "Falta a articulação entre frases vizinhas, que é o plano da microestrutura." },
+            { "id": "fuga", "label": "Fuga do tema ao longo do texto.", "expected": "global", "cartao": ["lg-3-1-c15", "lg-3-1-c15-b"], "why": "Só se percebe olhando o texto inteiro: ele deixa de servir a um mesmo tema." },
+            { "id": "conclusao", "label": "Conclusão desconexa do desenvolvimento.", "expected": "global", "cartao": "lg-3-1-c15", "why": "O fecho não decorre do conjunto: a unidade de sentido do todo se rompe." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Para cada falha, pergunte de onde é preciso olhar para percebê-la.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Van Dijk distingue a articulação entre frases vizinhas da unidade de sentido do texto inteiro." },
+          { "titulo": "De perto", "acao": "Etiquete as falhas que aparecem na passagem de uma frase à outra.", "resposta": { "conector": "local", "salto": "local" }, "efeito": "A 1ª e a 2ª linha recebem a mesma etiqueta.", "porque": "Conector errado e salto sem ponte quebram o elo entre vizinhas." },
+          { "titulo": "De longe", "acao": "Etiquete as falhas que só aparecem com o texto todo à vista.", "resposta": { "conector": "local", "salto": "local", "fuga": "global", "conclusao": "global" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Fuga do tema e conclusão desconexa atingem a macroestrutura, mesmo que cada período esteja bem ligado ao vizinho." }
+        ],
+        "resumo": "A coerência local é a articulação entre frases vizinhas e falha por conector errado ou salto sem ponte. A coerência global é a unidade de sentido do texto inteiro e falha por fuga do tema ou conclusão desconexa."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Anotações de uma banca fictícia sobre cinco redações de um concurso municipal. Cada anotação descreve uma falha de coerência. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada anotação ao nível de coerência que a falha compromete.",
+        "lados": [
+          { "value": "local", "label": "Coerência local (microestrutura)", "curto": "Local", "desc": "Verifica-se entre frases ou sequências vizinhas: esta frase decorre da anterior?" },
+          { "value": "global", "label": "Coerência global (macroestrutura)", "curto": "Global", "desc": "Verifica-se no texto inteiro: tudo serve ao mesmo tema e à mesma finalidade?" }
+        ],
+        "itens": [
+          { "id": "verba", "label": "«Faltou verba; portanto, a obra foi entregue antes do prazo.»", "expected": "local", "cartao": "lg-3-1-c15-b", "why": "O conector conclusivo liga mal duas orações vizinhas: o defeito está nesse elo." },
+          { "id": "merenda", "label": "A redação anuncia que tratará de merenda escolar e passa a discutir futebol até o fim.", "expected": "global", "cartao": "lg-3-1-c15", "why": "É fuga do tema: só o conjunto do texto revela que ele abandonou o assunto." },
+          { "id": "creches", "label": "O último parágrafo pede mais creches, mas todo o desenvolvimento falou de estradas.", "expected": "global", "cartao": "lg-3-1-c15", "why": "A conclusão não decorre do desenvolvimento: falha a unidade do texto inteiro." },
+          { "id": "coral", "label": "Duas frases seguidas: «A ponte caiu. O coral ensaia às terças.»", "expected": "local", "cartao": ["lg-3-1-c15", "lg-3-1-c15-a"], "why": "Há um salto sem ponte: a segunda frase não se articula com a que a antecede." },
+          { "id": "plano", "label": "Cada período liga-se bem ao anterior, mas o conjunto não serve a um mesmo tema.", "expected": "global", "cartao": "lg-3-1-c15-a", "why": "A articulação entre vizinhas está preservada; o que falta é a unidade de sentido do todo." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Coesão não garante coerência",
+      "objetivo": "Decidir se a sequência tem marcas coesivas e ainda assim se contradiz, ou se faz sentido mesmo sem conectores explícitos.",
+      "exemplo": {
+        "caso": "Quatro sequências com que a apostila ilustra a tese de Beaugrande e Dressler: a coesão não é condição necessária nem suficiente para a coerência.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "coeso-incoerente", "label": "Coeso, mas incoerente", "curto": "Coeso sem nexo", "desc": "Tem conectores e retomadas corretos na superfície, mas há contradição interna ou nexo incompatível com as ideias." },
+            { "value": "coerente-sem", "label": "Coerente sem conectores", "curto": "Sem conectores", "desc": "Não traz conector explícito, e mesmo assim o leitor constrói o nexo e o sentido se mantém." }
+          ],
+          "itens": [
+            { "id": "unanimidade", "label": "«O Plenário aprovou o projeto por unanimidade. Por isso, a maioria votou contra.»", "expected": "coeso-incoerente", "cartao": "lg-3-1-c17", "why": "«Por isso» liga as frases, mas a segunda nega a primeira: a coesão não bastou." },
+            { "id": "chovia", "label": "«Chovia; portanto, a sessão começou no horário.»", "expected": "coeso-incoerente", "cartao": "lg-3-1-c17", "why": "O conector está no lugar, mas a conclusão não decorre da chuva: o nexo é incompatível com as ideias." },
+            { "id": "chuva", "label": "«Chuva forte. Acesso bloqueado. Sessão adiada.»", "expected": "coerente-sem", "cartao": "lg-3-1-c17", "why": "Não há conjunção nem pronome, e o leitor infere a cadeia de causas: a coesão não foi necessária." },
+            { "id": "energia", "label": "«Sessão suspensa. Falta de energia.»", "expected": "coerente-sem", "cartao": "lg-3-1-c17", "why": "O leitor entende a segunda frase como causa da primeira, sem marca explícita." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Em cada linha, verifique duas coisas: há conector? O sentido se sustenta?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Coesão e coerência são conceitos distintos, com independência relativa." },
+          { "titulo": "Não suficiente", "acao": "Etiquete as linhas que têm conector e mesmo assim não fazem sentido.", "resposta": { "unanimidade": "coeso-incoerente", "chovia": "coeso-incoerente" }, "efeito": "A 1ª e a 2ª linha recebem a mesma etiqueta.", "porque": "A presença de «por isso» ou «portanto» não impede a contradição interna." },
+          { "titulo": "Não necessária", "acao": "Etiquete as linhas que dispensam o conector e continuam claras.", "resposta": { "unanimidade": "coeso-incoerente", "chovia": "coeso-incoerente", "chuva": "coerente-sem", "energia": "coerente-sem" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "O leitor constrói o nexo de causa pelo contexto, sem marca explícita." }
+        ],
+        "resumo": "A coesão não é necessária à coerência, pois há textos sem conectores explícitos que são coerentes, nem suficiente, pois há textos com conectores e retomadas que são incoerentes por contradição interna."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco recados afixados no mural de uma repartição fictícia. Uns trazem conector e se contradizem; outros não trazem e se entendem. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada recado ao lado que descreve sua relação entre coesão e coerência.",
+        "lados": [
+          { "value": "coeso-incoerente", "label": "Coeso, mas incoerente", "curto": "Coeso sem nexo", "desc": "Tem conectores e retomadas corretos na superfície, mas há contradição interna ou nexo incompatível com as ideias." },
+          { "value": "coerente-sem", "label": "Coerente sem conectores", "curto": "Sem conectores", "desc": "Não traz conector explícito, e mesmo assim o leitor constrói o nexo e o sentido se mantém." }
+        ],
+        "itens": [
+          { "id": "elevador", "label": "«Elevador parado. Peças em falta. Use a escada.»", "expected": "coerente-sem", "cartao": "lg-3-1-c17", "why": "Nenhuma marca liga as frases, e o leitor reconstrói causa e consequência sem esforço." },
+          { "id": "auditorio", "label": "«O auditório estava vazio; por isso, não havia lugar para sentar.»", "expected": "coeso-incoerente", "cartao": "lg-3-1-c17", "why": "«Por isso» costura as orações, mas auditório vazio e falta de lugar se contradizem." },
+          { "id": "faltaram", "label": "«Todos faltaram à reunião. Assim, ela teve presença completa.»", "expected": "coeso-incoerente", "cartao": "lg-3-1-c17", "why": "Há conector e pronome de retomada, e a segunda frase nega a primeira." },
+          { "id": "prova", "label": "«Prova amanhã. Biblioteca cheia.»", "expected": "coerente-sem", "cartao": "lg-3-1-c17", "why": "O leitor infere que a prova explica a lotação, embora nada na superfície o diga." },
+          { "id": "edital", "label": "«O edital saiu ontem; logo, ele ainda não foi publicado.»", "expected": "coeso-incoerente", "cartao": "lg-3-1-c17", "why": "«Logo» e «ele» dão coesão, mas sair ontem e não ter sido publicado é contradição interna." }
+        ]
+      }
+    }
+  ]
+}
