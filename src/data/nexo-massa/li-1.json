@@ -261,7 +261,7 @@
       },
       "treino": {
         "mecanica": "comparar",
-        "caso": "Seis frases de avisos e notas de uma cidade fictícia, cada uma seguida de uma leitura proposta (frase → leitura). Teste a leitura na frase. Casos inéditos do treino, sem valor de regra.",
+        "caso": "Cinco frases de avisos e notas de uma cidade fictícia, cada uma seguida de uma leitura proposta (frase → leitura). Teste a leitura na frase. Casos inéditos do treino, sem valor de regra.",
         "lados": [
           {
             "value": "cabe",

@@ -120,7 +120,7 @@
       },
       "treino": {
         "mecanica": "classificar",
-        "caso": "Num seminário sobre a política da fictícia República de Aldara, cinco falas descrevem legendas do país. Cada uma segue a ênfase de um dos quatro autores. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "caso": "Num seminário sobre a política da fictícia República de Aldara, quatro falas descrevem legendas do país. Cada uma segue a ênfase de um dos quatro autores. Países, legendas e números inéditos do treino, sem valor de regra.",
         "categorias": [
           {
             "value": "burke",
@@ -290,7 +290,7 @@
       },
       "treino": {
         "mecanica": "classificar",
-        "caso": "Um relatório sobre as legendas da fictícia República de Cendra descreve cinco mudanças recentes. Diga qual modelo de partido cada mudança revela. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "caso": "Um relatório sobre as legendas da fictícia República de Cendra descreve quatro mudanças recentes. Diga qual modelo de partido cada mudança revela. Países, legendas e números inéditos do treino, sem valor de regra.",
         "categorias": [
           {
             "value": "pegatudo",
@@ -441,7 +441,7 @@
       },
       "treino": {
         "mecanica": "comparar",
-        "caso": "Seis observações de um pesquisador sobre os partidos do fictício Reino de Mirante. Diga qual dos dois clássicos explica cada uma. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "caso": "Cinco observações de um pesquisador sobre os partidos do fictício Reino de Mirante. Diga qual dos dois clássicos explica cada uma. Países, legendas e números inéditos do treino, sem valor de regra.",
         "lados": [
           {
             "value": "oligarquia",
@@ -611,7 +611,7 @@
       },
       "treino": {
         "mecanica": "classificar",
-        "caso": "Um atlas político descreve seis países fictícios. Classifique o sistema partidário de cada um pela tipologia de Sartori. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "caso": "Um atlas político descreve quatro países fictícios. Classifique o sistema partidário de cada um pela tipologia de Sartori. Países, legendas e números inéditos do treino, sem valor de regra.",
         "categorias": [
           {
             "value": "hegemonico",
@@ -785,7 +785,7 @@
       },
       "treino": {
         "mecanica": "comparar",
-        "caso": "Seis consultas chegam à assessoria jurídica de legendas brasileiras fictícias (Aurora, Litoral e Serra). Responda a cada uma pela regra que a apostila ensina. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "caso": "Cinco consultas chegam à assessoria jurídica de legendas brasileiras fictícias (Aurora, Litoral e Serra). Responda a cada uma pela regra que a apostila ensina. Países, legendas e números inéditos do treino, sem valor de regra.",
         "lados": [
           {
             "value": "admite",
@@ -1093,7 +1093,7 @@
       },
       "treino": {
         "mecanica": "classificar",
-        "caso": "Seis analistas explicam por que há muitos ou poucos partidos em países fictícios. Diga em qual das abordagens de Nicolau cada explicação se apoia. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "caso": "Cinco analistas explicam por que há muitos ou poucos partidos em países fictícios. Diga em qual das abordagens de Nicolau cada explicação se apoia. Países, legendas e números inéditos do treino, sem valor de regra.",
         "categorias": [
           {
             "value": "ideologica",
@@ -1411,7 +1411,7 @@
       },
       "treino": {
         "mecanica": "comparar",
-        "caso": "Seis notas de um observador sobre as legendas da fictícia República de Dravena. Diga qual dos dois modelos contemporâneos cada nota retrata. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "caso": "Cinco notas de um observador sobre as legendas da fictícia República de Dravena. Diga qual dos dois modelos contemporâneos cada nota retrata. Países, legendas e números inéditos do treino, sem valor de regra.",
         "lados": [
           {
             "value": "catchall",
@@ -1576,7 +1576,7 @@
       },
       "treino": {
         "mecanica": "comparar",
-        "caso": "Seis frases de uma nota técnica sobre o Parlamento da fictícia Ilha de Elmar. Diga qual critério de análise cada frase aplica. Países, legendas e números inéditos do treino, sem valor de regra.",
+        "caso": "Cinco frases de uma nota técnica sobre o Parlamento da fictícia Ilha de Elmar. Diga qual critério de análise cada frase aplica. Países, legendas e números inéditos do treino, sem valor de regra.",
         "lados": [
           {
             "value": "duverger",

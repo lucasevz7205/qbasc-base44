@@ -714,7 +714,7 @@
       },
       "treino": {
         "mecanica": "classificar",
-        "caso": "Sete pares de frases de um relatório fictício: a original e, depois do ×, a versão proposta por um assessor. Diga que relação a segunda mantém com a primeira. Casos inéditos do treino, sem valor de regra.",
+        "caso": "Seis pares de frases de um relatório fictício: a original e, depois do ×, a versão proposta por um assessor. Diga que relação a segunda mantém com a primeira. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Compare os valores possíveis das duas frases de cada par e toque na etiqueta da relação.",
         "categorias": [
           {
@@ -894,7 +894,7 @@
       },
       "treino": {
         "mecanica": "comparar",
-        "caso": "Seis argumentos ouvidos em debates de uma assembleia fictícia. Não importa se as premissas são verdadeiras: julgue apenas o desenho de cada um. Casos inéditos do treino, sem valor de regra.",
+        "caso": "Cinco argumentos ouvidos em debates de uma assembleia fictícia. Não importa se as premissas são verdadeiras: julgue apenas o desenho de cada um. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Ache a condicional ou a alternativa, veja o que a segunda premissa faz com ela e envie o argumento ao lado certo.",
         "lados": [
           {
