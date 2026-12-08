@@ -9,7 +9,7 @@ for (const m of fs.readdirSync(ROOT)) { const md=path.join(ROOT,m); if(!fs.statS
     files[p]={f,text,arr};
     arr.forEach((it,idx)=>{ if(it.dificuldade===undefined||it.dificuldade===null||it.dificuldade==='') todo.push([p,it.id,idx]); }); } }
 const cmp=(a,b)=>a<b?-1:a>b?1:0; todo.sort((a,b)=>cmp(a[0],b[0])||cmp(a[1],b[1]));
-console.log('todo',todo.length,'digits',digits.length);
+console.log('idsha',crypto.createHash('sha256').update(todo.map(t=>t[1]).join('\n')).digest('hex'));console.log('todo',todo.length,'digits',digits.length);
 if(todo.length!==digits.length) process.exit(2);
 let fmtOk=0,fmtBad=[];
 for (const [p,{text,arr}] of Object.entries(files)) { const re=JSON.stringify(arr,null,2); if(re===text||re+'\n'===text) fmtOk++; else fmtBad.push(p); }
