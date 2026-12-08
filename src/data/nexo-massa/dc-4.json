@@ -1,0 +1,318 @@
+{
+  "topicId": "dc-4",
+  "subjectId": "dc",
+  "rotulo": "DC 4",
+  "kitTitulo": "DC 4 · Servidores públicos e remuneração (jurisprudência do STF)",
+  "etiqueta": "DC 4 · Direito Constitucional",
+  "inedito": "Estados, leis e servidores fictícios do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (validade da norma, direito à verba, condição do ressarcimento ou perfil da parcela)",
+    "cláusula de lei, pedido de servidor ou linha de folha de pagamento descritos em uma linha da folha"
+  ],
+  "practices": [
+    {
+      "nodeId": "r2",
+      "title": "Tribunais de Contas",
+      "objetivo": "Separar, numa lei sobre cargo de Tribunal de Contas, a alteração que o STF derruba da alteração que ele mantém.",
+      "exemplo": {
+        "caso": "ADI 7.388/BA, julgada parcialmente procedente: a lei baiana alterou o cargo de Agente de Controle Externo em três pontos, e o STF anulou só um deles.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "valida", "label": "Alteração válida", "curto": "Válida", "desc": "Só muda requisitos para futuros ingressos ou restabelece cargo: não há provimento derivado nem nome em desacordo com as atribuições." },
+            { "value": "invalida", "label": "Alteração inconstitucional", "curto": "Cai", "desc": "O nome do cargo não corresponde à natureza das atribuições, ou o servidor passa a cargo de outra carreira sem concurso." }
+          ],
+          "itens": [
+            { "id": "nome", "label": "Trocar o nome de Agente de Controle Externo para «Auditor de Contas Públicas».", "expected": "invalida", "cartao": ["KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c13", "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c12"], "why": "Havia no quadro carreira própria de auditoria, e «auditor» é reservado a cargo de atividades técnicas de alta complexidade: rompe a simetria com o modelo federal." },
+            { "id": "escolaridade", "label": "Elevar a escolaridade exigida para ingresso, sem mudar as atribuições.", "expected": "valida", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c14", "why": "Só mudam os requisitos para futuros ingressos; não há provimento derivado, que é o que a Súmula Vinculante 43 proíbe." },
+            { "id": "restabelece", "label": "Restabelecer o cargo que estava em extinção.", "expected": "valida", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c14", "why": "O restabelecimento também foi considerado válido: por isso a ADI foi apenas parcialmente procedente." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três alterações da lei baiana, ainda sem etiqueta.", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "A ação foi parcialmente procedente: uma parte caiu e outra ficou. A banca costuma misturar as duas." },
+          { "titulo": "O nome", "acao": "Etiquete a alteração que dá ao cargo um nome de outra carreira.", "resposta": { "nome": "invalida" }, "efeito": "A etiqueta «Cai» aparece na 1ª linha.", "porque": "O nome do cargo tem de corresponder à natureza e à responsabilidade das atribuições; o quadro já tinha carreira de auditoria." },
+          { "titulo": "Escolaridade", "acao": "Etiquete a alteração que só mexe no requisito de ingresso.", "resposta": { "nome": "invalida", "escolaridade": "valida" }, "efeito": "A etiqueta «Válida» aparece na 2ª linha.", "porque": "Sem mudança de atribuições e sem deslocar servidor de carreira, não há provimento derivado." },
+          { "titulo": "Cargo em extinção", "acao": "Etiquete o restabelecimento do cargo.", "resposta": { "nome": "invalida", "escolaridade": "valida", "restabelece": "valida" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "O STF anulou só a mudança de nome e manteve as demais alterações." }
+        ],
+        "resumo": "Na ADI 7.388/BA caiu só a denominação «Auditor» dada a cargo que não é de auditoria. Elevar a escolaridade de ingresso e restabelecer cargo em extinção são válidos: não há provimento derivado."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Lei do estado fictício de Vale Dourado reorganiza o quadro do seu Tribunal de Contas, que já tem carreira própria de auditoria. Julgue cada cláusula pelo que o STF decidiu. Estados, leis e servidores fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada cláusula ao lado que diz o destino dela num julgamento como o da lei baiana.",
+        "lados": [
+          { "value": "valida", "label": "Alteração válida", "curto": "Válida", "desc": "Só muda requisitos para futuros ingressos ou restabelece cargo: não há provimento derivado nem nome em desacordo com as atribuições." },
+          { "value": "invalida", "label": "Alteração inconstitucional", "curto": "Cai", "desc": "O nome do cargo não corresponde à natureza das atribuições, ou o servidor passa a cargo de outra carreira sem concurso." }
+        ],
+        "itens": [
+          { "id": "fiscal", "label": "O Técnico de Fiscalização passa a se chamar «Auditor Fiscal de Contas».", "expected": "invalida", "cartao": ["KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c13", "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c12"], "why": "Com carreira própria de auditoria no quadro, dar esse nome a outro cargo sugere função que ele não exerce e rompe a simetria com o modelo federal." },
+          { "id": "diploma", "label": "Os próximos concursos do cargo exigirão nível superior, mantidas as atribuições.", "expected": "valida", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c14", "why": "Só mudam os requisitos para futuros ingressos, sem alterar atribuições: não há provimento derivado." },
+          { "id": "assistente", "label": "Volta a existir o cargo de Assistente de Contas, que estava em extinção.", "expected": "valida", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c14", "why": "Restabelecer cargo em extinção foi tido como válido no julgado: ninguém muda de carreira sem concurso." },
+          { "id": "transfere", "label": "Os atuais técnicos são transferidos, sem concurso, para o cargo da carreira de auditoria.", "expected": "invalida", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c14", "why": "Aqui há provimento derivado: servidor colocado em cargo de outra carreira sem concurso, justamente o que a Súmula Vinculante 43 proíbe." },
+          { "id": "adjunto", "label": "O cargo de apoio administrativo, de tarefas simples, recebe o nome de «Auditor Adjunto».", "expected": "invalida", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c12", "why": "No modelo federal, «auditor» fica reservado a cargo de atividades técnicas de alta complexidade; o nome tem de corresponder às atribuições." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Servidores e remuneração",
+      "objetivo": "Decidir se a parcela pedida é ou não devida, conforme os julgados sobre piso do magistério, hora extra de quem recebe subsídio e teto estadual.",
+      "exemplo": {
+        "caso": "Três julgados do bloco: o Tema 1.308 (piso do magistério para temporários, com modulação), a ADI 7.469/SC (hora extra do policial penal pago por subsídio) e a ADI 7.937 MC-Ref/PE (teto único estadual).",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "devido", "label": "A parcela é devida", "curto": "Devida", "desc": "O julgado reconhece o direito e ele já é exigível: piso alcançado pela decisão ou serviço extraordinário que não pôde ser compensado." },
+            { "value": "nao", "label": "A parcela não é devida", "curto": "Indevida", "desc": "A modulação ainda não tornou o piso exigível, o subsídio veda o adicional pelo trabalho ordinário ou o valor supera o limite mantido." }
+          ],
+          "itens": [
+            { "id": "piso", "label": "Piso nacional do magistério ao professor temporário da educação básica pública.", "expected": "devido", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c19", "why": "O Tema 1.308 estendeu o piso, além dos efetivos, aos contratados temporariamente na educação básica pública." },
+            { "id": "retro", "label": "Piso cobrado, por período anterior a 01.01.2027, do ente que ainda não o pagava aos temporários.", "expected": "nao", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c20", "why": "Para quem não pagava, a obrigação vale a partir de 01.01.2027. A modulação não retira o direito; define desde quando é exigível." },
+            { "id": "extra", "label": "Hora extra do policial penal que a Administração impediu de folgar no prazo legal.", "expected": "devido", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c22", "why": "O subsídio não impede pagar o trabalho extraordinário; se a folga não saiu por interesse da Administração, o serviço não pode ficar gratuito." },
+            { "id": "adicional", "label": "Adicional pelo trabalho ordinário do cargo, somado ao subsídio.", "expected": "nao", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c22", "why": "O subsídio veda adicionais pelo trabalho ordinário; a exceção reconhecida é só o extraordinário." },
+            { "id": "acima", "label": "Remuneração de servidor de Pernambuco acima do subsídio dos desembargadores do TJ.", "expected": "nao", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c23", "why": "O subsídio dos desembargadores foi mantido, por ora, como limite único. É cautelar referendada, não julgamento de mérito." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco parcelas e pergunte, em cada uma, o que o julgado garantiu e desde quando.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Nos três julgados a resposta depende de um detalhe: a data da modulação, o tipo de trabalho ou o limite mantido." },
+          { "titulo": "Piso e data", "acao": "Etiquete as duas linhas do piso do magistério.", "resposta": { "piso": "devido", "retro": "nao" }, "efeito": "Aparecem «Devida» na 1ª linha e «Indevida» na 2ª.", "porque": "O direito alcança os temporários, mas quem não pagava só passa a dever a partir de 01.01.2027." },
+          { "titulo": "Subsídio", "acao": "Etiquete as duas linhas do policial penal.", "resposta": { "piso": "devido", "retro": "nao", "extra": "devido", "adicional": "nao" }, "efeito": "Aparecem «Devida» na 3ª linha e «Indevida» na 4ª.", "porque": "O subsídio veda adicionais pelo trabalho ordinário, não pelo extraordinário." },
+          { "titulo": "Teto", "acao": "Etiquete a linha do servidor de Pernambuco.", "resposta": { "piso": "devido", "retro": "nao", "extra": "devido", "adicional": "nao", "acima": "nao" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "O limite único estadual foi mantido em cognição sumária: o que passa dele não é devido, por ora." }
+        ],
+        "resumo": "Piso do magistério: vale para temporários, exigível desde 01.01.2027 de quem não pagava. Subsídio: sem adicional pelo trabalho ordinário, mas com hora extra quando a folga não sai no prazo. Teto único de Pernambuco: mantido, por ora."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco pedidos chegam à procuradoria do estado fictício de Serra Azul e de um de seus municípios, que nunca pagou o piso aos professores temporários. Diga o destino de cada pedido. Estados, leis e servidores fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada pedido ao lado que os julgados do bloco indicam.",
+        "lados": [
+          { "value": "devido", "label": "A parcela é devida", "curto": "Devida", "desc": "O julgado reconhece o direito e ele já é exigível: piso alcançado pela decisão ou serviço extraordinário que não pôde ser compensado." },
+          { "value": "nao", "label": "A parcela não é devida", "curto": "Indevida", "desc": "A modulação ainda não tornou o piso exigível, o subsídio veda o adicional pelo trabalho ordinário ou a folga já compensou o serviço." }
+        ],
+        "itens": [
+          { "id": "diferencas", "label": "Professora temporária, sem nunca ter ido à Justiça, cobra do município o piso de 2025.", "expected": "nao", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c20", "why": "O município não pagava o piso aos temporários: para ele a obrigação só vale a partir de 01.01.2027, e não há ação em curso a ressalvar." },
+          { "id": "marco", "label": "A mesma professora pede o piso no contracheque de março de 2027.", "expected": "devido", "cartao": ["KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c19", "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c20"], "why": "O piso alcança os temporários da educação básica pública e, depois de 01.01.2027, é exigível também de quem antes não pagava." },
+          { "id": "plantoes", "label": "Policial penal fez plantões extras; a direção negou as folgas nos três meses seguintes.", "expected": "devido", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c22", "why": "A folga compensatória não saiu no prazo legal por interesse da Administração: o serviço extraordinário tem de ser pago, mesmo no regime de subsídio." },
+          { "id": "escala", "label": "Policial penal pago por subsídio pede um adicional pelo serviço normal de sua escala.", "expected": "nao", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c22", "why": "É trabalho ordinário do cargo, e o subsídio veda adicionais por ele." },
+          { "id": "folgou", "label": "Policial penal tirou a folga compensatória no prazo e ainda pede o pagamento das mesmas horas.", "expected": "nao", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c22", "why": "A compensação por folga em 3 meses continua válida; o pagamento só cabe quando a Administração impede a folga." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Ministério Público e polícias",
+      "objetivo": "Decidir se uma regra sobre a carreira de policial penal fica dentro do que o STF validou na lei paulista ou passa do limite que ele fixou.",
+      "exemplo": {
+        "caso": "ADI 7.781/SP: o STF validou quase toda a lei complementar paulista (LC 1.416/2024) sobre a carreira de policial penal, com condições para as infrações disciplinares, e não conheceu da ação em um ponto.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "validado", "label": "Dentro do que o STF validou", "curto": "Validado", "desc": "Subordinação a secretaria, progressão e promoção por decreto, infrações proporcionais que não impedem reivindicações de trabalho nem direitos sindicais." },
+            { "value": "fora", "label": "Fora do que o STF validou", "curto": "Fora do limite", "desc": "A regra impede reivindicações de trabalho ou direitos sindicais e associativos, ou o ponto nem chegou a ser examinado." }
+          ],
+          "itens": [
+            { "id": "sap", "label": "Carreira subordinada à Secretaria da Administração Penitenciária.", "expected": "validado", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "A Constituição não exige que as polícias respondam diretamente ao governador." },
+            { "id": "decreto", "label": "Progressão e promoção da carreira reguladas por decreto.", "expected": "validado", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "É um dos pontos válidos da lei paulista, ao lado do limite de até 70% da última categoria nas promoções." },
+            { "id": "critica", "label": "Infração por críticas a superiores, proporcional e sem atingir direitos sindicais.", "expected": "validado", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "As infrações sobre críticas e manifestações públicas valem se proporcionais e sem impedir reivindicações de trabalho." },
+            { "id": "impede", "label": "Infração aplicada de modo a impedir reivindicações de trabalho da categoria.", "expected": "fora", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "A validade das infrações ficou condicionada: não podem impedir reivindicações de trabalho nem direitos sindicais e associativos." },
+            { "id": "par4", "label": "§ 4º do art. 34 da lei paulista.", "expected": "fora", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "Nesse ponto a ação não foi conhecida, por falta de interesse de agir: o dispositivo não foi examinado, logo não entra na lista do que foi validado." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia os cinco pontos da lei paulista, ainda sem etiqueta.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "O STF validou quase toda a lei; a pergunta é o que ficou de fora e em que condições o resto vale." },
+          { "titulo": "Estrutura", "acao": "Etiquete a subordinação à Secretaria e a regulação por decreto.", "resposta": { "sap": "validado", "decreto": "validado" }, "efeito": "A etiqueta «Validado» aparece nas duas primeiras linhas.", "porque": "A Constituição não exige subordinação direta ao governador, e progressão e promoção podem ser reguladas por decreto." },
+          { "titulo": "Disciplina", "acao": "Etiquete as duas linhas sobre infrações disciplinares.", "resposta": { "sap": "validado", "decreto": "validado", "critica": "validado", "impede": "fora" }, "efeito": "Aparecem «Validado» na 3ª linha e «Fora do limite» na 4ª.", "porque": "A infração vale se proporcional e sem impedir reivindicações de trabalho nem direitos sindicais e associativos." },
+          { "titulo": "Não conhecido", "acao": "Etiquete o dispositivo de que o STF não conheceu.", "resposta": { "sap": "validado", "decreto": "validado", "critica": "validado", "impede": "fora", "par4": "fora" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Sem interesse de agir, não há exame do dispositivo: não conhecer não é validar." }
+        ],
+        "resumo": "Na ADI 7.781/SP valem a subordinação à Secretaria da Administração Penitenciária, a progressão e promoção por decreto e as infrações proporcionais que não impeçam reivindicações de trabalho nem direitos sindicais. Do § 4º do art. 34 a ação não foi conhecida."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "O estado fictício de Monte Claro aprova lei sobre a carreira de seus policiais penais. Confira cada cláusula com o que o STF admitiu na lei paulista. Estados, leis e servidores fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada cláusula ao lado que corresponde ao que o julgado admite.",
+        "lados": [
+          { "value": "validado", "label": "Dentro do que o STF validou", "curto": "Validado", "desc": "Subordinação a secretaria, progressão e promoção por decreto, infrações proporcionais que não impedem reivindicações de trabalho nem direitos sindicais." },
+          { "value": "fora", "label": "Fora do que o STF validou", "curto": "Fora do limite", "desc": "A regra impede reivindicações de trabalho ou direitos sindicais e associativos." }
+        ],
+        "itens": [
+          { "id": "secretaria", "label": "A carreira responde à Secretaria de Assuntos Prisionais, e não diretamente ao governador.", "expected": "validado", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "A Constituição não exige que as polícias respondam diretamente ao governador: a subordinação a uma secretaria é admitida." },
+          { "id": "regulamento", "label": "Decreto do Executivo disciplinará a progressão e a promoção dos policiais.", "expected": "validado", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "Progressão e promoção reguladas por decreto estão entre os pontos válidos da lei paulista." },
+          { "id": "assembleia", "label": "Suspensão para o policial que participar de assembleia do sindicato da categoria.", "expected": "fora", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "A infração atinge direito sindical, e a validade das regras disciplinares foi condicionada a não impedir esses direitos." },
+          { "id": "ofensa", "label": "Sanção proporcional à ofensa pública a superior, preservadas as reivindicações de trabalho.", "expected": "validado", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "Reúne as duas condições do julgado: proporcionalidade e respeito às reivindicações de trabalho." },
+          { "id": "pedido", "label": "Falta grave: qualquer pedido coletivo de melhores condições de trabalho.", "expected": "fora", "cartao": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-c28", "why": "Punir o próprio pedido impede reivindicações de trabalho, exatamente o que a infração disciplinar não pode fazer." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Natureza jurídica das parcelas",
+      "objetivo": "Separar, na descrição de uma verba, o que revela sua natureza (as condições efetivas do pagamento) do que não a altera (o nome dado pela lei).",
+      "exemplo": {
+        "caso": "ADIs 6.329 e 6.364: a lei chamava de indenizações parcelas pagas todo mês, automaticamente, pelo exercício do cargo e sem despesa efetiva. O STF as considerou remuneratórias.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "condicao", "label": "Condição efetiva do pagamento", "curto": "Condição real", "desc": "Descreve como, quando e por que a verba é paga de fato: é isso que o STF examina para definir a natureza." },
+            { "value": "rotulo", "label": "Denominação dada pela lei", "curto": "Rótulo legal", "desc": "Apenas dá nome ou classificação formal à verba: não teve efeito algum sobre a natureza jurídica." }
+          ],
+          "itens": [
+            { "id": "mensal", "label": "As parcelas eram pagas mensalmente.", "expected": "condicao", "cartao": "dc-4-c32", "why": "A periodicidade é um dos elementos do pagamento que o recorte descreve em conjunto; sozinha, não classifica a verba." },
+            { "id": "automatica", "label": "A concessão ocorria automaticamente.", "expected": "condicao", "cartao": "dc-4-c31", "why": "O automatismo é modo de pagar, verificado nos fatos, e integra as condições efetivas examinadas." },
+            { "id": "cargo", "label": "O exercício do cargo dava direito à parcela, mesmo sem gasto efetivo.", "expected": "condicao", "cartao": ["dc-4-c33", "dc-4-c29"], "why": "É o fato gerador: a verba retribuía o cargo e independia de despesa, o que revela natureza remuneratória." },
+            { "id": "nome", "label": "A lei atribuía às parcelas natureza indenizatória.", "expected": "rotulo", "cartao": ["dc-4-c35", "dc-4-c34"], "why": "É só a classificação adotada pela lei. Seu efeito sobre a natureza jurídica das parcelas foi nenhum." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: isto descreve o pagamento ou só lhe dá nome?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Para classificar as parcelas, o STF examinou as condições efetivas do pagamento." },
+          { "titulo": "Como se paga", "acao": "Etiquete a frequência e a forma de concessão.", "resposta": { "mensal": "condicao", "automatica": "condicao" }, "efeito": "A etiqueta «Condição real» aparece nas duas primeiras linhas.", "porque": "Mensalidade e automatismo são fatos do pagamento, registrados em conjunto pelo recorte." },
+          { "titulo": "Por que se paga", "acao": "Etiquete a linha que diz o que dá origem à parcela.", "resposta": { "mensal": "condicao", "automatica": "condicao", "cargo": "condicao" }, "efeito": "A etiqueta «Condição real» aparece na 3ª linha.", "porque": "O exercício do cargo era o fato gerador; a realização de um gasto era dispensável." },
+          { "titulo": "O nome", "acao": "Etiquete a linha que traz a classificação feita pela lei.", "resposta": { "mensal": "condicao", "automatica": "condicao", "cargo": "condicao", "nome": "rotulo" }, "efeito": "A etiqueta «Rótulo legal» aparece na 4ª linha.", "porque": "Chamar a parcela de indenização deixou intacta a natureza remuneratória evidenciada pelas condições do pagamento." }
+        ],
+        "resumo": "A natureza da verba depende das condições efetivas em que é paga, não do nome que a lei lhe dá. Paga pelo exercício do cargo, de forma automática e sem despesa efetiva, a parcela é remuneratória."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Lei do município fictício de Porto Sereno cria uma «verba de representação» para seus procuradores. Cinco trechos da lei e do contracheque: diga o que cada um oferece a quem vai definir a natureza da verba. Estados, leis e servidores fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada trecho ao lado que diz o papel dele na classificação da verba.",
+        "lados": [
+          { "value": "condicao", "label": "Condição efetiva do pagamento", "curto": "Condição real", "desc": "Descreve como, quando e por que a verba é paga de fato: é isso que se examina para definir a natureza." },
+          { "value": "rotulo", "label": "Denominação dada pela lei", "curto": "Rótulo legal", "desc": "Apenas dá nome ou classificação formal à verba: não tem efeito sobre a natureza jurídica." }
+        ],
+        "itens": [
+          { "id": "art1", "label": "«Art. 1º A verba de representação tem caráter indenizatório.»", "expected": "rotulo", "cartao": ["dc-4-c35", "dc-4-c34"], "why": "O artigo só classifica formalmente a verba. Tomar o nome dado pela lei como critério suficiente é o erro que o julgado afasta." },
+          { "id": "folha", "label": "O contracheque mostra o crédito da verba em todos os meses do ano.", "expected": "condicao", "cartao": "dc-4-c32", "why": "É a periodicidade do pagamento, um fato verificável. Entra no exame, embora não decida sozinha a natureza." },
+          { "id": "semrecibo", "label": "«Art. 3º O crédito independe de requerimento ou de comprovante.»", "expected": "condicao", "cartao": "dc-4-c31", "why": "Descreve a forma de concessão: o pagamento é automático, um dos elementos que caracterizaram as parcelas julgadas." },
+          { "id": "fazjus", "label": "«Art. 2º Faz jus à verba o procurador em exercício, tenha ou não realizado gasto.»", "expected": "condicao", "cartao": ["dc-4-c33", "dc-4-c30"], "why": "Indica o fato gerador: o exercício do cargo, sem despesa efetiva. É o tipo de dado que o STF examinou para classificar." },
+          { "id": "ementa", "label": "«Ementa: institui a indenização de representação dos procuradores.»", "expected": "rotulo", "cartao": ["dc-4-c35", "dc-4-c34"], "why": "A ementa repete a denominação escolhida pelo legislador, que não muda a natureza revelada pelas condições do pagamento." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Condições do ressarcimento",
+      "objetivo": "Verificar se a despesa reúne as duas condições do ressarcimento, gasto efetivamente realizado e nexo com a função, e apontar qual delas falta.",
+      "exemplo": {
+        "caso": "As três situações com que o kit explica o ressarcimento no recorte das ADIs 6.329 e 6.364: a despesa efetiva ligada à função, a despesa apenas estimada e o gasto estritamente pessoal.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "ok", "label": "Pode ser ressarcida", "curto": "Ressarcível", "desc": "O gasto ocorreu e decorreu do exercício da função pública: as duas condições estão presentes." },
+            { "value": "semgasto", "label": "Falta o desembolso efetivo", "curto": "Sem desembolso", "desc": "O gasto é só previsto, estimado ou presumido: nada foi efetivamente despendido." },
+            { "value": "semnexo", "label": "Falta o nexo funcional", "curto": "Sem nexo", "desc": "O gasto ocorreu, mas a função pública não lhe deu causa: o motivo é pessoal." }
+          ],
+          "itens": [
+            { "id": "efetiva", "label": "Despesa efetiva, decorrente do exercício da função pública.", "expected": "ok", "cartao": ["dc-4-c36", "dc-4-c38"], "why": "Ressarcir é recompor despesa efetivamente realizada em razão da função: existência do gasto e causa funcional estão reunidas." },
+            { "id": "estimada", "label": "Despesa apenas estimada.", "expected": "semgasto", "cartao": "dc-4-c39", "why": "A previsão de um gasto não basta: falta o desembolso que o ressarcimento recompõe." },
+            { "id": "pessoal", "label": "Gasto efetivo feito por motivo estritamente pessoal.", "expected": "semnexo", "cartao": "dc-4-c40", "why": "O desembolso ocorreu, mas a função não lhe deu causa. A ocorrência do gasto não prova o vínculo com a função." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Duas perguntas", "acao": "Leia as três despesas e faça duas perguntas: o gasto ocorreu? A função lhe deu causa?", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "A primeira condição diz respeito à existência do gasto; a segunda, à sua causa." },
+          { "titulo": "As duas presentes", "acao": "Etiquete a despesa que ocorreu e decorreu da função.", "resposta": { "efetiva": "ok" }, "efeito": "A etiqueta «Ressarcível» aparece na 1ª linha.", "porque": "Despesa efetiva ligada à função é o que justifica ressarcimento." },
+          { "titulo": "Gasto que não houve", "acao": "Etiquete a despesa que é só estimativa.", "resposta": { "efetiva": "ok", "estimada": "semgasto" }, "efeito": "A etiqueta «Sem desembolso» aparece na 2ª linha.", "porque": "Gasto presumido não se equipara a gasto realizado." },
+          { "titulo": "Causa pessoal", "acao": "Etiquete o gasto que ocorreu por motivo pessoal.", "resposta": { "efetiva": "ok", "estimada": "semgasto", "pessoal": "semnexo" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "Não se presume o vínculo com a função só porque quem gastou ocupa cargo público." }
+        ],
+        "resumo": "O ressarcimento exige despesa efetivamente realizada e decorrente do exercício da função, concedida por critérios objetivos e sujeita a controle. Gasto estimado não tem desembolso; gasto pessoal não tem nexo funcional."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco pedidos de reembolso chegam ao setor de controle de uma autarquia fictícia. Aplique as duas condições a cada um. Estados, leis e servidores fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque no pedido e depois na etiqueta que diz se ele reúne as duas condições ou qual delas falta.",
+        "categorias": [
+          { "value": "ok", "label": "Pode ser ressarcida", "curto": "Ressarcível", "desc": "O gasto ocorreu e decorreu do exercício da função pública: as duas condições estão presentes." },
+          { "value": "semgasto", "label": "Falta o desembolso efetivo", "curto": "Sem desembolso", "desc": "O gasto é só previsto, estimado ou presumido: nada foi efetivamente despendido." },
+          { "value": "semnexo", "label": "Falta o nexo funcional", "curto": "Sem nexo", "desc": "O gasto ocorreu, mas a função pública não lhe deu causa: o motivo é pessoal." }
+        ],
+        "itens": [
+          { "id": "passagem", "label": "Passagem que a servidora pagou, com bilhete, para a inspeção a que foi designada.", "expected": "ok", "cartao": ["dc-4-c36", "dc-4-c38"], "why": "O gasto foi realizado e decorreu do exercício da função: é a despesa efetiva ligada à função." },
+          { "id": "previsao", "label": "Valor previsto para o combustível de uma viagem oficial que ainda não aconteceu.", "expected": "semgasto", "cartao": "dc-4-c39", "why": "Há vínculo com a função, mas nenhum gasto ocorreu ainda: a previsão, por si só, não caracteriza ressarcimento." },
+          { "id": "jantar", "label": "Jantar de aniversário da família do diretor, pago por ele e com nota fiscal.", "expected": "semnexo", "cartao": "dc-4-c40", "why": "O desembolso está comprovado, mas a causa é estritamente pessoal: ocupar cargo público não cria o vínculo." },
+          { "id": "fixo", "label": "Quantia fixa mensal «para eventuais gastos do cargo», sem nenhum gasto apontado.", "expected": "semgasto", "cartao": ["dc-4-c39", "dc-4-c36"], "why": "Paga-se por um gasto presumido. Sem despesa efetivamente realizada, não há o que recompor." },
+          { "id": "academia", "label": "Mensalidade da academia que o procurador frequenta, paga por ele, com recibo.", "expected": "semnexo", "cartao": "dc-4-c40", "why": "O gasto existiu, mas não decorre da atividade pública do agente: falta a relação entre a despesa e a função." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r7",
+      "title": "Teto remuneratório e subsídio",
+      "objetivo": "Encadear o raciocínio que leva uma parcela paga à parte até o teto: das condições do pagamento à natureza, da natureza à soma e da soma ao limite.",
+      "exemplo": {
+        "caso": "O caminho das parcelas das ADIs 6.329 e 6.364 até o teto, como o kit o descreve com remissão à CF, art. 37, XI e § 11.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "natureza", "label": "As parcelas julgadas têm natureza remuneratória.", "cartao": "dc-4-c46", "why": "É o ponto de partida: a natureza remuneratória é o atributo que fundamenta a inclusão no cálculo do teto." },
+            { "id": "rotulo", "label": "Por isso, a denominação de indenização não basta para excluí-las do teto.", "cartao": "dc-4-c48", "why": "Fixada a natureza pelas condições reais do pagamento, o argumento tirado da redação da lei é insuficiente." },
+            { "id": "soma", "label": "Seu valor é somado às demais verbas sujeitas ao limite.", "cartao": "dc-4-c47", "why": "Computar no teto é incluir o valor na soma; isso só se faz depois de afastada a exclusão pelo nome." },
+            { "id": "limite", "label": "A soma é comparada com o teto remuneratório.", "cartao": "dc-4-c44", "why": "O último passo é a comparação com o limite constitucional a que as parcelas se submetem." }
+          ],
+          "ordemCorreta": ["natureza", "rotulo", "soma", "limite"],
+          "ordemInicial": ["soma", "limite", "rotulo", "natureza"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as quatro linhas como estão na folha.", "resposta": ["soma", "limite", "rotulo", "natureza"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "Não se soma uma parcela ao teto antes de saber que natureza ela tem." },
+          { "titulo": "Natureza primeiro", "acao": "Suba a linha da natureza remuneratória para a 1ª posição.", "resposta": ["natureza", "soma", "limite", "rotulo"], "efeito": "A 1ª linha ganha ✓.", "porque": "A natureza remuneratória fundamenta todo o resto: é ela que leva a parcela ao cálculo." },
+          { "titulo": "O nome não exclui", "acao": "Ponha logo depois a linha sobre a denominação de indenização.", "resposta": ["natureza", "rotulo", "soma", "limite"], "efeito": "As quatro linhas ganham ✓.", "porque": "Afastado o rótulo, o valor entra na soma, e só então a soma é comparada com o limite." }
+        ],
+        "resumo": "Parcela de natureza remuneratória entra no teto: o nome de indenização não a exclui, seu valor é somado às demais verbas e a soma é comparada com o limite. Paga além do subsídio, é acréscimo remuneratório a uma remuneração fixada em parcela única."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Uma auditora fictícia examina a folha de um conselheiro que recebe subsídio e, à parte, um «auxílio de gabinete». As cinco anotações do relatório dela estão embaralhadas. Estados, leis e servidores fictícios do treino, sem valor de regra.",
+        "instrucao": "Mova as anotações até que o relatório siga a ordem do raciocínio: do que a folha mostra até a comparação com o limite.",
+        "etapas": [
+          { "id": "folha", "label": "A folha mostra o subsídio e, pago à parte, um «auxílio de gabinete».", "cartao": ["dc-4-c45", "dc-4-c50"], "why": "O exame começa pelo fato: há um pagamento além do subsídio, que a Constituição fixa em parcela única." },
+          { "id": "constata", "label": "A auditora constata que o auxílio é pago pelo exercício do cargo, sem gasto algum.", "cartao": "dc-4-c49", "why": "Antes de qualificar a verba é preciso ver em que condições ela é paga: aqui, em adição ao subsídio e pelo cargo." },
+          { "id": "qualifica", "label": "Conclui que o auxílio retribui o cargo, embora a lei o chame de indenização.", "cartao": ["dc-4-c46", "dc-4-c48"], "why": "Das condições do pagamento sai a natureza; a denominação da lei é insuficiente para afastá-la." },
+          { "id": "adiciona", "label": "Junta o valor do auxílio ao do subsídio e ao das outras verbas sujeitas ao limite.", "cartao": "dc-4-c47", "why": "Só depois de qualificada a verba seu valor entra na soma das parcelas que contam para o limite." },
+          { "id": "compara", "label": "Confronta o total obtido com o limite constitucional de remuneração.", "cartao": "dc-4-c44", "why": "A comparação com o limite fecha o raciocínio: ela depende de a soma estar completa." }
+        ],
+        "ordemCorreta": ["folha", "constata", "qualifica", "adiciona", "compara"],
+        "ordemInicial": ["adiciona", "qualifica", "compara", "folha", "constata"]
+      }
+    },
+    {
+      "nodeId": "r8",
+      "title": "Efeito da EC 135/2024 no caso",
+      "objetivo": "Reconhecer a que pagamentos se refere a conclusão de que a EC 135/2024 não convalidou as parcelas, sem estendê-la a toda verba chamada de indenização.",
+      "exemplo": {
+        "caso": "Nas ADIs 6.329 e 6.364, o STF concluiu que a EC 135/2024 não convalidou as parcelas examinadas: elas permaneceram inválidas. O kit delimita o objeto dessa conclusão.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "caso", "label": "Parcela com o perfil das julgadas", "curto": "Perfil do caso", "desc": "Parcela remuneratória rotulada como indenização: paga pelo exercício do cargo, sem vínculo com despesa efetiva. É a ela que a conclusão se refere." },
+            { "value": "outro", "label": "Pagamento de outro perfil", "curto": "Outro perfil", "desc": "Verba ligada a despesa efetiva, ou identificada apenas pelo nome: a conclusão do caso não se estende diretamente a ela." }
+          ],
+          "itens": [
+            { "id": "julgadas", "label": "Parcelas mensais e automáticas, pagas pelo exercício do cargo, sem despesa efetiva.", "expected": "caso", "cartao": ["dc-4-c55", "dc-4-c56"], "why": "São as «parcelas desse caso»: remuneratórias, rotuladas como indenizações. Sua invalidade subsistiu após a emenda." },
+            { "id": "reembolso", "label": "Reembolsos de despesas funcionais efetivas.", "expected": "outro", "cartao": "dc-4-c56", "why": "Às parcelas julgadas faltava justamente o vínculo com despesa efetiva; identificá-las como reembolsos é o erro apontado pelo kit." },
+            { "id": "todas", "label": "Toda e qualquer verba que uma lei denomine indenização.", "expected": "outro", "cartao": "dc-4-c55", "why": "A conclusão se referiu às parcelas remuneratórias rotuladas como indenizações, não a tudo o que leva esse nome." }
+          ]
+        },
+        "passos": [
+          { "titulo": "A conclusão", "acao": "Leia as três linhas tendo em mente o resultado: a emenda não sanou a invalidade.", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "Convalidar seria sanar a invalidade. A EC 135/2024 não o fez, e resta saber quanto a quais pagamentos." },
+          { "titulo": "O objeto", "acao": "Etiquete a linha que descreve os pagamentos examinados nas duas ADIs.", "resposta": { "julgadas": "caso" }, "efeito": "A etiqueta «Perfil do caso» aparece na 1ª linha.", "porque": "A conclusão sobre a emenda está vinculada às parcelas que o recorte acabara de descrever." },
+          { "titulo": "O que não era", "acao": "Etiquete a linha dos reembolsos de despesas efetivas.", "resposta": { "julgadas": "caso", "reembolso": "outro" }, "efeito": "A etiqueta «Outro perfil» aparece na 2ª linha.", "porque": "As parcelas inválidas não tinham vínculo com despesa efetiva: não eram reembolsos." },
+          { "titulo": "Sem generalizar", "acao": "Etiquete a linha que fala de toda verba chamada de indenização.", "resposta": { "julgadas": "caso", "reembolso": "outro", "todas": "outro" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "Estender diretamente o desfecho do caso a toda verba com esse nome é a armadilha que o kit registra." }
+        ],
+        "resumo": "A EC 135/2024 não convalidou as parcelas das ADIs 6.329 e 6.364: elas permaneceram inválidas. A conclusão alcança parcelas remuneratórias rotuladas como indenizações, pagas pelo cargo e sem vínculo com despesa efetiva."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Depois da emenda, a assessoria de uma assembleia fictícia lista cinco pagamentos e quer saber quais têm o mesmo perfil das parcelas julgadas pelo STF. Estados, leis e servidores fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada pagamento ao lado que descreve o seu perfil.",
+        "lados": [
+          { "value": "caso", "label": "Parcela com o perfil das julgadas", "curto": "Perfil do caso", "desc": "Parcela remuneratória rotulada como indenização: paga pelo exercício do cargo, sem vínculo com despesa efetiva." },
+          { "value": "outro", "label": "Pagamento de outro perfil", "curto": "Outro perfil", "desc": "Verba ligada a uma despesa efetivamente realizada: a conclusão do caso não se estende diretamente a ela." }
+        ],
+        "itens": [
+          { "id": "gabinete", "label": "«Indenização de gabinete»: valor fixo a todo ocupante do cargo, sem recibo.", "expected": "caso", "cartao": ["dc-4-c55", "dc-4-c56"], "why": "O nome é de indenização, mas o pagamento decorre do cargo e não tem vínculo com despesa efetiva." },
+          { "id": "bilhete", "label": "Devolução do preço da passagem que o servidor comprou para missão oficial, com bilhete.", "expected": "outro", "cartao": "dc-4-c56", "why": "Aqui existe o vínculo com despesa efetiva, exatamente o que faltava às parcelas cuja invalidade subsistiu." },
+          { "id": "chefia", "label": "«Verba indenizatória de função»: crédito automático a quem exerce a chefia.", "expected": "caso", "cartao": "dc-4-c55", "why": "É pagamento pelo exercício do cargo com rótulo de indenização, como as parcelas a que a conclusão se referiu." },
+          { "id": "curso", "label": "Devolução da taxa de curso exigido pelo órgão, paga pela servidora, mediante nota.", "expected": "outro", "cartao": "dc-4-c56", "why": "O pagamento recompõe um gasto que de fato ocorreu: não coincide com as parcelas descritas no julgamento." },
+          { "id": "todos", "label": "«Auxílio indenizatório» creditado a todos os membros, tenham ou não gasto algum.", "expected": "caso", "cartao": ["dc-4-c55", "dc-4-c56"], "why": "Independe de despesa e decorre do cargo: é parcela remuneratória com nome de indenização." }
+        ]
+      }
+    }
+  ]
+}
