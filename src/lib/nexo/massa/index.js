@@ -99,6 +99,26 @@ import defLg52 from '../../../data/nexo-massa/lg-5-2.json' with { type: 'json' }
 import mapaLg52 from '../../../data/kits/lg/lg-5-2/mapa.json' with { type: 'json' };
 import cartoesLg52 from '../../../data/kits/lg/lg-5-2/cartoes.json' with { type: 'json' };
 
+// Onda 2, parte 4: RF 1.4, DA 8.2, LG 3.1, DC 6, CP 7, CP 8.
+import defRf14 from '../../../data/nexo-massa/rf-1-4.json' with { type: 'json' };
+import mapaRf14 from '../../../data/kits/rf/rf-1-4/mapa.json' with { type: 'json' };
+import cartoesRf14 from '../../../data/kits/rf/rf-1-4/cartoes.json' with { type: 'json' };
+import defDa82 from '../../../data/nexo-massa/da-8-2.json' with { type: 'json' };
+import mapaDa82 from '../../../data/kits/da/da-8-2/mapa.json' with { type: 'json' };
+import cartoesDa82 from '../../../data/kits/da/da-8-2/cartoes.json' with { type: 'json' };
+import defLg31 from '../../../data/nexo-massa/lg-3-1.json' with { type: 'json' };
+import mapaLg31 from '../../../data/kits/lg/lg-3-1/mapa.json' with { type: 'json' };
+import cartoesLg31 from '../../../data/kits/lg/lg-3-1/cartoes.json' with { type: 'json' };
+import defDc6 from '../../../data/nexo-massa/dc-6.json' with { type: 'json' };
+import mapaDc6 from '../../../data/kits/dc/dc-6/mapa.json' with { type: 'json' };
+import cartoesDc6 from '../../../data/kits/dc/dc-6/cartoes.json' with { type: 'json' };
+import defCp7 from '../../../data/nexo-massa/cp-7.json' with { type: 'json' };
+import mapaCp7 from '../../../data/kits/cp/cp-7/mapa.json' with { type: 'json' };
+import cartoesCp7 from '../../../data/kits/cp/cp-7/cartoes.json' with { type: 'json' };
+import defCp8 from '../../../data/nexo-massa/cp-8.json' with { type: 'json' };
+import mapaCp8 from '../../../data/kits/cp/cp-8/mapa.json' with { type: 'json' };
+import cartoesCp8 from '../../../data/kits/cp/cp-8/cartoes.json' with { type: 'json' };
+
 export const MASSA_KITS = Object.freeze([
   montarKitMassa(defLg41, mapaLg41, cartoesLg41),
   montarKitMassa(defLg42, mapaLg42, cartoesLg42),
@@ -129,6 +149,12 @@ export const MASSA_KITS = Object.freeze([
   montarKitMassa(defDa81, mapaDa81, cartoesDa81),
   montarKitMassa(defCp4, mapaCp4, cartoesCp4),
   montarKitMassa(defLg52, mapaLg52, cartoesLg52),
+  montarKitMassa(defRf14, mapaRf14, cartoesRf14),
+  montarKitMassa(defDa82, mapaDa82, cartoesDa82),
+  montarKitMassa(defLg31, mapaLg31, cartoesLg31),
+  montarKitMassa(defDc6, mapaDc6, cartoesDc6),
+  montarKitMassa(defCp7, mapaCp7, cartoesCp7),
+  montarKitMassa(defCp8, mapaCp8, cartoesCp8),
 ]);
 
 export const MASSA_TOPIC_IDS = new Set(MASSA_KITS.map(kit => kit.topicId));
