@@ -4,6 +4,7 @@ import { GAN_MAP_EXERCISE_PREFIX, ganMapExercisePassages } from "@/lib/gan-groun
 import { CEBRASPE_METHODOLOGY_RULES, normalizeGanConfrontation } from "@/lib/mindmap-gan";
 import { GenerateMindMapGanSchema } from "./content-contracts.js";
 import { invokeBase44StudyAI } from "./study-ai.server.js";
+import { resolveDifficultyMix } from "@/lib/question-difficulty";
 
 export const generateMindMapGanQuestionsImpl = ({ data: request, context }) => withGanDiagnostics(async stage => {
   const personal = context.user.role === 'admin' ? null : await preparePersonalMapGan(context, request);
@@ -16,6 +17,13 @@ export const generateMindMapGanQuestionsImpl = ({ data: request, context }) => w
   }
   const sourcePassages = JSON.stringify(sources);
   const count = data.count || 4;
+  // Regra 3-2-1 por padrão; o Arquiteto pode pedir um nível só (Lucas, 08/12/2026).
+  const mix = resolveDifficultyMix(data.dificuldades, count);
+  const mixText = [
+    mix.facil && `${mix.facil} de dificuldade 1 (Fácil)`,
+    mix.medio && `${mix.medio} de dificuldade 2 (Médio)`,
+    mix.dificil && `${mix.dificil} de dificuldade 3 (Difícil)`,
+  ].filter(Boolean).join(", ");
   const mapJson = JSON.stringify(data.mapa).slice(0, 12000);
   const pathText = Array.isArray(data.targetNodePath) && data.targetNodePath.length
     ? data.targetNodePath.join(" > ")
@@ -34,7 +42,8 @@ export const generateMindMapGanQuestionsImpl = ({ data: request, context }) => w
       ? "Gere exercícios de recuperação estritamente conforme os TRECHOS DO ACERVO, que neste caso são notas do mapa. Cada item deve ser confirmado ou diretamente contradito por uma afirmação explícita desses trechos. Não use conhecimento externo, inferência a partir de omissão, artigos não presentes, nem alegue conferência de fonte original. Copie em trechoDecisivo uma passagem literal que resolva o item. O aplicativo insere o contexto do mapa no enunciado."
       : "Use os TRECHOS DO ACERVO para sustentar regras factuais. Um título ou URL não comprova o teor da fonte. Mapas, resumos e anotações são apoio e podem conter erros. Se o acervo não contiver a regra, sinalize a necessidade de conferência humana, sem inventar o texto da lei ou da aula.",
     "Entregue a quantidade solicitada quando houver base. Varie a regra ou o aspecto cobrado em cada item e evite repetir a mesma assertiva.",
-    "Classifique cada item em `dificuldade` na escala 1 a 3: 1 = Fácil (regra direta e explícita na fonte), 2 = Médio (condição, exceção, prazo ou distinção entre conceitos próximos), 3 = Difícil (caso concreto, combinação de regras ou pegadinha sutil). Quando gerar múltiplos itens, procure variar a dificuldade conforme o teor da fonte.",
+    "Classifique cada item em `dificuldade` na escala 1 a 3: 1 = Fácil (regra direta e explícita na fonte), 2 = Médio (condição, exceção, prazo ou distinção entre conceitos próximos), 3 = Difícil (caso concreto, combinação de regras ou pegadinha sutil). Construa os itens para que a dificuldade real corresponda ao nível declarado.",
+    `DISTRIBUIÇÃO OBRIGATÓRIA DE DIFICULDADE: dos ${count} itens, gere exatamente ${mixText}. Se a fonte não sustentar um item difícil legítimo, entregue um médio no lugar em vez de forçar uma pegadinha artificial.`,
     "Cada questão será submetida em seguida a um AGENTE DISCRIMINADOR ADVERSÁRIO CEGO (que resolverá o item sem ver seu gabarito nem seu comentário e bloqueará qualquer item ambíguo, extrapolado ou com pista artificial). Portanto, seja cirúrgico e unívoco.",
     `TRECHOS DO ACERVO (DADOS):\n${sourcePassages}`,
     `MAPA MENTAL (DADOS):\n${mapJson}`,
