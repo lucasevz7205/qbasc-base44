@@ -131,7 +131,8 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
     };
   };
 
-  const dueTotal = reviews.questions.ids.length + reviews.flashcards.ids.length;
+  const cardRepescagem = reviews.flashcards.repescagem?.length || 0;
+  const dueTotal = reviews.questions.ids.length + reviews.flashcards.ids.length + cardRepescagem;
   const weakTop = weak.slice(0, 3);
 
   return (
@@ -140,7 +141,7 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
 
       <section className="qb-train__stats" aria-label={'Resumo · ' + scopeLabel}>
         <StatCard icon="calendar-days" label="A revisar" value={dueTotal} unit={dueTotal === 1 ? 'item' : 'itens'}
-          detail={reviews.questions.ids.length + ' questões · ' + reviews.flashcards.ids.length + ' flashcards'} />
+          detail={reviews.questions.ids.length + ' questões · ' + (reviews.flashcards.ids.length + cardRepescagem) + ' flashcards'} />
         <StatCard icon="target" label="Acertos" value={accuracy === null ? '—' : Math.round(100 * accuracy)} unit={accuracy === null ? undefined : '%'}
           detail={accuracy === null ? 'Sem respostas válidas' : correct + ' de ' + stats.valid + ' válidas'} />
         <StatCard icon="list-checks" label="Concluídas" value={stats.completed} unit={'de ' + stats.total} detail={scopeLabel} />
@@ -177,11 +178,12 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
             ].map(([label, icon, queue, start]) => (
               <div key={label} className="qb-train__row">
                 <span className="qb-train__rowtext">
-                  <span className="qb-train__num">{queue.ids.length}</span>
+                  <span className="qb-train__num">{queue.ids.length + (queue.repescagem?.length || 0)}</span>
                   <span>{label}</span>
                   {queue.postponed > 0 && <small>{queue.postponed} ficaram para depois</small>}
+                  {queue.repescagem?.length > 0 && <small>{queue.repescagem.length} na repescagem de hoje</small>}
                 </span>
-                <Button size="sm" variant="secondary" icon={icon} disabled={!queue.ids.length} onClick={start}>Revisar</Button>
+                <Button size="sm" variant="secondary" icon={icon} disabled={!queue.ids.length && !queue.repescagem?.length} onClick={start}>Revisar</Button>
               </div>
             ))}
           </Panel>
