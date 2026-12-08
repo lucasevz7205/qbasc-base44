@@ -1,0 +1,234 @@
+{
+  "topicId": "da-8-2",
+  "subjectId": "da",
+  "rotulo": "DA 8.2",
+  "kitTitulo": "DA 8.2 · Redes de cooperação, articulação e parcerias",
+  "etiqueta": "DA 8.2 · Administração Pública",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (a característica da rede, o saldo da rede, a espécie de contrato ou o regime da entidade parceira)",
+    "linhas de relatórios, contratos e pareceres sobre redes, consórcios e parcerias, e etapas da constituição de um consórcio público"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Redes de cooperação: características",
+      "objetivo": "Decidir qual característica da rede o trecho descreve: a identidade preservada dos membros, os vários centros de decisão ou o formar e desfazer constante.",
+      "exemplo": {
+        "caso": "Três das características com que a apostila descreve a rede de políticas, que Fleury define como estrutura policêntrica, sem chefe único, de atores ligados por objetivos comuns.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "horizontal", "label": "Horizontalidade", "curto": "Horizontal", "desc": "Os membros são semiautônomos e mantêm a própria identidade, sem subordinação entre eles." },
+            { "value": "policentrismo", "label": "Policentrismo", "curto": "Policentrismo", "desc": "Há vários centros de decisão: a gestão não é papel exclusivo de um ator." },
+            { "value": "flexibilidade", "label": "Flexibilidade", "curto": "Flexibilidade", "desc": "As redes se formam e se desfazem constantemente." }
+          ],
+          "itens": [
+            { "id": "identidade", "label": "Membros semiautônomos, que mantêm a própria identidade.", "expected": "horizontal", "cartao": "da-8-2-c06", "why": "Quem entra na rede não se dissolve nela nem se subordina: conserva autonomia e identidade." },
+            { "id": "centros", "label": "Vários centros de decisão: nenhum ator manda sozinho.", "expected": "policentrismo", "cartao": "da-8-2-c02", "why": "É o adjetivo de Fleury para a estrutura da rede: sem chefe único, com a gestão distribuída." },
+            { "id": "desfaz", "label": "Redes que se formam e se desfazem constantemente.", "expected": "flexibilidade", "cartao": "da-8-2-c05", "why": "O traço descrito é a duração variável do arranjo, e não a posição dos membros ou o comando." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três linhas e pergunte de cada uma: ela fala dos membros, do comando ou da duração da rede?", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "A banca costuma atribuir a uma característica a definição de outra; a pergunta separa as três." },
+          { "titulo": "Membros", "acao": "Etiquete a linha que descreve como cada participante permanece dentro da rede.", "resposta": { "identidade": "horizontal" }, "efeito": "A etiqueta «Horizontal» aparece na 1ª linha.", "porque": "Membros semiautônomos com identidade própria: é a horizontalidade, e não a flexibilidade." },
+          { "titulo": "Comando", "acao": "Etiquete a linha que diz quem decide.", "resposta": { "identidade": "horizontal", "centros": "policentrismo" }, "efeito": "A etiqueta «Policentrismo» aparece na 2ª linha.", "porque": "Policêntrica quer dizer com vários centros de decisão, sem chefe único." },
+          { "titulo": "Duração", "acao": "Etiquete a linha que fala do nascer e do acabar das redes.", "resposta": { "identidade": "horizontal", "centros": "policentrismo", "desfaz": "flexibilidade" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "Formar-se e desfazer-se constantemente é a flexibilidade." }
+        ],
+        "resumo": "Horizontalidade é a identidade preservada de membros semiautônomos. Policentrismo é a gestão sem chefe único. Flexibilidade é a rede que se forma e se desfaz constantemente."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco linhas do relato de uma rede fictícia de bancos de alimentos, no vale inventado de Vale Sereno. Diga que característica da rede cada linha mostra. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta da característica que ela descreve.",
+        "categorias": [
+          { "value": "horizontal", "label": "Horizontalidade", "curto": "Horizontal", "desc": "Os membros são semiautônomos e mantêm a própria identidade, sem subordinação entre eles." },
+          { "value": "policentrismo", "label": "Policentrismo", "curto": "Policentrismo", "desc": "Há vários centros de decisão: a gestão não é papel exclusivo de um ator." },
+          { "value": "flexibilidade", "label": "Flexibilidade", "curto": "Flexibilidade", "desc": "As redes se formam e se desfazem constantemente." }
+        ],
+        "itens": [
+          { "id": "estatuto", "label": "Cada cooperativa da rede conserva o seu estatuto, a sua marca e a sua direção.", "expected": "horizontal", "cartao": "da-8-2-c06", "why": "A cooperativa continua sendo ela mesma dentro da rede: membro semiautônomo, com identidade própria." },
+          { "id": "divide", "label": "Nenhuma entidade dirige a rede sozinha: prefeituras e associações dividem a gestão.", "expected": "policentrismo", "cartao": "da-8-2-c02", "why": "A gestão não cabe a um ator só; a estrutura não tem chefe único." },
+          { "id": "inverno", "label": "Encerrada a campanha de inverno, o grupo se dissolveu; outro surgiu para a safra.", "expected": "flexibilidade", "cartao": "da-8-2-c05", "why": "A linha mostra uma rede que se desfaz e outra que se forma, conforme a necessidade." },
+          { "id": "universidade", "label": "A universidade aderiu sem abrir mão das suas regras internas nem do seu nome.", "expected": "horizontal", "cartao": "da-8-2-c06", "why": "O que se descreve é a identidade mantida por quem participa, e não o tempo de vida da rede." },
+          { "id": "nucleos", "label": "As decisões saem de três núcleos, e nenhum tem a palavra final sobre os demais.", "expected": "policentrismo", "cartao": "da-8-2-c02", "why": "Três núcleos de decisão sem comando central: vários centros, nenhum chefe." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Vantagens e limites das redes",
+      "objetivo": "Decidir se o trecho registra um ganho que a rede traz ou um problema que ela carrega.",
+      "exemplo": {
+        "caso": "Cinco afirmações do balanço que a apostila faz das redes: o que elas ganham e o que perdem.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "vantagem", "label": "Vantagem da rede", "curto": "Vantagem", "desc": "Ganho de recursos, de democracia, de compromisso ou de presença pública sem burocracia." },
+            { "value": "limite", "label": "Limite da rede", "curto": "Limite", "desc": "Problema que a rede carrega: prestação de contas difícil, lentidão, exclusão, poder desigual." }
+          ],
+          "itens": [
+            { "id": "democratica", "label": "Define prioridades de forma mais democrática, com organizações próximas dos problemas.", "expected": "vantagem", "cartao": "da-8-2-c13", "why": "Reunir quem está perto dos problemas é o que torna a definição de prioridades mais democrática." },
+            { "id": "metas", "label": "Metas negociadas geram compromisso e sustentabilidade.", "expected": "vantagem", "cartao": "da-8-2-c14", "why": "São os dois efeitos que a rede obtém ao definir metas por negociação." },
+            { "id": "consenso", "label": "Construir consenso leva tempo e pode não servir a questões urgentes.", "expected": "limite", "cartao": "da-8-2-c19", "why": "É a lentidão: o mesmo consenso que legitima a decisão atrasa a resposta." },
+            { "id": "contas", "label": "Com muitos participantes públicos e privados, é difícil prestar contas do recurso público.", "expected": "limite", "cartao": "da-8-2-c18", "why": "A rede torna a accountability mais difícil, e não mais clara." },
+            { "id": "poder", "label": "A estrutura policêntrica não elimina a desigualdade de poder entre os membros.", "expected": "limite", "cartao": "da-8-2-c20", "why": "A gestão é distribuída, mas a desigualdade de poder persiste." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte de cada uma: a rede ganha ou perde com isso?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "O ramo é um balanço: de um lado os ganhos, do outro os problemas." },
+          { "titulo": "Ganhos", "acao": "Etiquete as duas linhas que falam de democracia e de compromisso.", "resposta": { "democratica": "vantagem", "metas": "vantagem" }, "efeito": "A etiqueta «Vantagem» aparece nas duas primeiras linhas.", "porque": "Proximidade dos problemas e metas negociadas são ganhos da rede." },
+          { "titulo": "Tempo e contas", "acao": "Etiquete as linhas da demora e da prestação de contas.", "resposta": { "democratica": "vantagem", "metas": "vantagem", "consenso": "limite", "contas": "limite" }, "efeito": "A etiqueta «Limite» aparece na 3ª e na 4ª linhas.", "porque": "Lentidão e accountability difícil são desvantagens listadas no material." },
+          { "titulo": "Poder", "acao": "Etiquete a linha da desigualdade entre os membros.", "resposta": { "democratica": "vantagem", "metas": "vantagem", "consenso": "limite", "contas": "limite", "poder": "limite" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Dizer que a rede elimina a desigualdade de poder é a afirmação absoluta que a banca arma: ela persiste." }
+        ],
+        "resumo": "A rede ganha recursos, democracia, compromisso e presença pública sem burocracia. Em troca, a prestação de contas fica difícil, o consenso demora, grupos podem ficar de fora e o poder desigual persiste."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco linhas do relatório de uma rede fictícia de saúde mental, formada por municípios inventados da Serra Clara. Diga se cada linha mostra um ganho ou um problema da rede. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Envie cada linha ao lado do balanço a que ela pertence.",
+        "lados": [
+          { "value": "vantagem", "label": "Vantagem da rede", "curto": "Vantagem", "desc": "Ganho de recursos, de democracia, de compromisso ou de presença pública sem burocracia." },
+          { "value": "limite", "label": "Limite da rede", "curto": "Limite", "desc": "Problema que a rede carrega: prestação de contas difícil, lentidão, exclusão, poder desigual." }
+        ],
+        "itens": [
+          { "id": "enchente", "label": "Com a enchente à porta, a rede levou três semanas para fechar acordo sobre o abrigo.", "expected": "limite", "cartao": "da-8-2-c19", "why": "Construir consenso leva tempo; diante de questão urgente, a demora é problema." },
+          { "id": "bairro", "label": "As associações de bairro apontaram as urgências, e a pauta saiu do que elas vivem.", "expected": "vantagem", "cartao": "da-8-2-c13", "why": "Organizações próximas dos problemas definiram as prioridades: escolha mais democrática." },
+          { "id": "auditor", "label": "Ninguém soube dizer ao auditor qual das quinze entidades gastou a verba pública.", "expected": "limite", "cartao": "da-8-2-c18", "why": "Com muitos participantes, fica difícil prestar contas do recurso público." },
+          { "id": "rural", "label": "O distrito rural ficou de fora: ninguém definiu quem podia aderir à rede.", "expected": "limite", "cartao": "da-8-2-c17", "why": "Critérios de participação pouco claros deixam grupos ou regiões excluídos." },
+          { "id": "indicadores", "label": "Os indicadores mensais serviram para ajustar as ações, e não para punir quem atrasou.", "expected": "vantagem", "cartao": "da-8-2-c16", "why": "É a gestão adaptativa: o monitoramento funciona como instrumento de gestão, e não de controle." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Consórcio público: da intenção ao repasse",
+      "objetivo": "Pôr em ordem os atos que constituem um consórcio público e o instrumento pelo qual ele recebe recursos dos entes.",
+      "exemplo": {
+        "caso": "A constituição do consórcio público na Lei 11.107/2005, no resumo da apostila: «constitui-se por contrato, precedido de protocolo de intenções ratificado por lei»; o contrato de rateio é o meio de os entes repassarem recursos ao consórcio.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "protocolo", "label": "Os entes da Federação subscrevem o protocolo de intenções.", "cartao": ["da-8-2-c28", "da-8-2-c31"], "why": "É o documento que precede o contrato: tudo começa por ele, e só entes da Federação formam consórcio." },
+            { "id": "lei", "label": "O protocolo de intenções é ratificado por lei.", "cartao": "da-8-2-c31", "why": "O protocolo precisa de ratificação por lei antes de o contrato existir." },
+            { "id": "contrato", "label": "Celebra-se o contrato, que constitui o consórcio público.", "cartao": "da-8-2-c31", "why": "O consórcio constitui-se por contrato, e o contrato vem depois do protocolo ratificado." },
+            { "id": "rateio", "label": "Pelo contrato de rateio, os entes repassam recursos ao consórcio.", "cartao": "da-8-2-c32", "why": "Só se repassam recursos a um consórcio já constituído, e o instrumento é o contrato de rateio." }
+          ],
+          "ordemCorreta": ["protocolo", "lei", "contrato", "rateio"],
+          "ordemInicial": ["contrato", "rateio", "protocolo", "lei"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as quatro linhas como estão na folha.", "resposta": ["contrato", "rateio", "protocolo", "lei"], "efeito": "O contrato aparece antes do documento que o precede.", "porque": "A apostila dá a ordem numa frase: contrato precedido de protocolo de intenções ratificado por lei." },
+          { "titulo": "O que precede", "acao": "Leve o protocolo de intenções para o início.", "resposta": ["protocolo", "contrato", "rateio", "lei"], "efeito": "O protocolo abre a sequência.", "porque": "O protocolo de intenções é o documento que antecede o contrato de consórcio." },
+          { "titulo": "A lei", "acao": "Ponha a ratificação logo depois do protocolo.", "resposta": ["protocolo", "lei", "contrato", "rateio"], "efeito": "As quatro linhas ficam na ordem certa.", "porque": "Ratificado o protocolo por lei, celebra-se o contrato; constituído o consórcio, o contrato de rateio leva os recursos até ele." }
+        ],
+        "resumo": "Primeiro o protocolo de intenções, depois a lei que o ratifica, depois o contrato que constitui o consórcio. O repasse de recursos ao consórcio se faz por contrato de rateio."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Quatro momentos da história de um consórcio fictício de três municípios inventados, criado para tratar o lixo da região do rio Jacuri. Ponha os momentos na ordem em que podem acontecer. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Arraste as linhas até que fiquem na ordem em que os atos se sucedem.",
+        "etapas": [
+          { "id": "assinam", "label": "Os três prefeitos assinam o documento que fixa as bases do futuro consórcio.", "cartao": "da-8-2-c31", "why": "É o protocolo de intenções: o documento que precede o contrato de consórcio." },
+          { "id": "camaras", "label": "Cada câmara municipal aprova a lei que ratifica o documento assinado.", "cartao": "da-8-2-c31", "why": "O protocolo de intenções precisa ser ratificado por lei antes do contrato." },
+          { "id": "nasce", "label": "Os municípios celebram o contrato, e nasce a associação pública.", "cartao": ["da-8-2-c30", "da-8-2-c31"], "why": "O consórcio constitui-se por contrato; sendo de direito público, passa a integrar a administração indireta dos três municípios." },
+          { "id": "cotas", "label": "Já constituído, o consórcio recebe as cotas dos municípios pelo contrato de rateio.", "cartao": "da-8-2-c32", "why": "O contrato de rateio é o instrumento do repasse de recursos, e supõe o consórcio já existente." }
+        ],
+        "ordemCorreta": ["assinam", "camaras", "nasce", "cotas"],
+        "ordemInicial": ["nasce", "cotas", "camaras", "assinam"]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Concessão comum e PPP: quem paga o parceiro",
+      "objetivo": "Decidir, por quem remunera o parceiro privado, se o contrato é concessão comum, PPP patrocinada ou PPP administrativa.",
+      "exemplo": {
+        "caso": "A diferença central da apostila: na concessão comum, só o usuário paga; na PPP, o Estado também paga, ou paga tudo. Os exemplos da rodovia e do hospital vêm da doutrina, não do texto da lei.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "comum", "label": "Concessão comum", "curto": "Comum", "desc": "O concessionário é remunerado só pelo usuário, por meio da tarifa. Não é PPP." },
+            { "value": "patrocinada", "label": "PPP patrocinada", "curto": "Patrocinada", "desc": "Duas fontes: a tarifa do usuário e a contraprestação do parceiro público." },
+            { "value": "administrativa", "label": "PPP administrativa", "curto": "Administrativa", "desc": "A administração é a usuária, direta ou indireta, e a remuneração vem da contraprestação do parceiro público." }
+          ],
+          "itens": [
+            { "id": "tarifa", "label": "Serviço delegado em que só o usuário remunera a empresa, pela tarifa.", "expected": "comum", "cartao": "da-8-2-c34", "why": "Sem pagamento do Estado, não há PPP: é a concessão da Lei 8.987/1995." },
+            { "id": "rodovia", "label": "Rodovia com pedágio insuficiente: tarifa do usuário mais contraprestação do parceiro público.", "expected": "patrocinada", "cartao": "da-8-2-c38", "why": "As duas fontes somadas, tarifa e contraprestação, definem esta modalidade." },
+            { "id": "hospital", "label": "Hospital: serviço de que a administração é usuária, pago pela contraprestação pública.", "expected": "administrativa", "cartao": "da-8-2-c37", "why": "Não há tarifa do usuário: a administração usa o serviço e paga por ele." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três linhas e pergunte de cada uma: quem paga o parceiro privado?", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "A fonte da remuneração é o critério que separa as três espécies." },
+          { "titulo": "Só o usuário", "acao": "Etiquete a linha em que o Estado nada paga.", "resposta": { "tarifa": "comum" }, "efeito": "A etiqueta «Comum» aparece na 1ª linha.", "porque": "Paga só pela tarifa, a concessão comum não é PPP." },
+          { "titulo": "Usuário e Estado", "acao": "Etiquete a linha em que a tarifa não basta e o Estado completa.", "resposta": { "tarifa": "comum", "rodovia": "patrocinada" }, "efeito": "A etiqueta «Patrocinada» aparece na 2ª linha.", "porque": "Tarifa do usuário mais contraprestação do parceiro público." },
+          { "titulo": "Só o Estado", "acao": "Etiquete a linha em que a administração é a usuária do serviço.", "resposta": { "tarifa": "comum", "rodovia": "patrocinada", "hospital": "administrativa" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "As duas modalidades de PPP são a patrocinada e a administrativa; nesta, a remuneração é a contraprestação pública." }
+        ],
+        "resumo": "Só tarifa do usuário: concessão comum, que não é PPP. Tarifa mais contraprestação pública: PPP patrocinada. Administração usuária, paga pela contraprestação: PPP administrativa."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco contratos de longo prazo do Estado fictício de Aruanã, resumidos numa linha cada. Diga a espécie de cada um por quem remunera a empresa. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta da espécie de contrato.",
+        "categorias": [
+          { "value": "comum", "label": "Concessão comum", "curto": "Comum", "desc": "O concessionário é remunerado só pelo usuário, por meio da tarifa. Não é PPP." },
+          { "value": "patrocinada", "label": "PPP patrocinada", "curto": "Patrocinada", "desc": "Duas fontes: a tarifa do usuário e a contraprestação do parceiro público." },
+          { "value": "administrativa", "label": "PPP administrativa", "curto": "Administrativa", "desc": "A administração é a usuária, direta ou indireta, e a remuneração vem da contraprestação do parceiro público." }
+        ],
+        "itens": [
+          { "id": "metro", "label": "Metrô: a passagem não cobre o custo, e o Estado completa com pagamento mensal.", "expected": "patrocinada", "cartao": "da-8-2-c38", "why": "O parceiro recebe do passageiro e também do parceiro público: duas fontes." },
+          { "id": "terminal", "label": "Terminal de ônibus: a empresa vive apenas do que os passageiros pagam.", "expected": "comum", "cartao": "da-8-2-c34", "why": "Só o usuário remunera, pela tarifa; sem contraprestação pública não há PPP." },
+          { "id": "dados", "label": "Centro de dados do governo: só os órgãos estaduais usam o serviço, e só o Estado paga.", "expected": "administrativa", "cartao": "da-8-2-c37", "why": "A administração é a usuária direta e a única fonte de remuneração." },
+          { "id": "ponte", "label": "Ponte com pedágio: a cobrança dos motoristas é a única receita do contrato.", "expected": "comum", "cartao": "da-8-2-c34", "why": "A tarifa do usuário basta e o Estado nada paga: não é PPP." },
+          { "id": "balsa", "label": "Balsa: o morador paga meia tarifa, e o Estado cobre o restante do custo da travessia.", "expected": "patrocinada", "cartao": "da-8-2-c38", "why": "Tarifa do usuário somada à contraprestação do parceiro público." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Terceiro setor: OS, OSCIP e OSC",
+      "objetivo": "Decidir a que regime de parceria com o terceiro setor o trecho pertence: o da OS, o da OSCIP ou o das OSC no MROSC.",
+      "exemplo": {
+        "caso": "O par que a apostila manda gravar, título mais instrumento: cada regime de parceria com o terceiro setor tem o seu instrumento de vínculo com o Poder Público.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "os", "label": "Organização social (OS)", "curto": "Org. social", "desc": "Qualificação discricionária, contrato de gestão, conselho com representantes do Poder Público e servidores cedidos." },
+            { "value": "oscip", "label": "OSCIP", "curto": "OSCIP", "desc": "Qualificação concedida pelo Ministério da Justiça, termo de parceria e consulta aos Conselhos de Políticas Públicas." },
+            { "value": "osc", "label": "OSC no MROSC", "curto": "OSC do MROSC", "desc": "Sem título de qualificação: termo de colaboração, termo de fomento ou acordo de cooperação." }
+          ],
+          "itens": [
+            { "id": "gestao", "label": "Vincula-se ao Poder Público por contrato de gestão.", "expected": "os", "cartao": "da-8-2-c49", "why": "Contrato de gestão é o instrumento próprio deste regime; trocá-lo por termo de parceria é a pegadinha." },
+            { "id": "parceria", "label": "Vincula-se ao Poder Público por termo de parceria.", "expected": "oscip", "cartao": "da-8-2-c56", "why": "Termo de parceria é o instrumento da entidade qualificada pela Lei 9.790/1999." },
+            { "id": "colaboracao", "label": "Parceria com repasse proposta pela administração: termo de colaboração.", "expected": "osc", "cartao": "da-8-2-c65", "why": "É instrumento da Lei 13.019/2014: quem propõe é a administração, e há repasse." },
+            { "id": "fomento", "label": "Parceria com repasse proposta pela própria entidade: termo de fomento.", "expected": "osc", "cartao": "da-8-2-c64", "why": "No mesmo marco, muda quem propõe: a entidade, e não a administração." },
+            { "id": "cooperacao", "label": "Parceria sem repasse de recursos: acordo de cooperação.", "expected": "osc", "cartao": "da-8-2-c63", "why": "É o terceiro instrumento do marco regulatório, celebrado sem transferência de recursos." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e localize em cada uma o nome do instrumento.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Cada regime tem instrumento próprio, e a banca troca um pelo outro." },
+          { "titulo": "Gestão", "acao": "Etiquete a linha do contrato de gestão.", "resposta": { "gestao": "os" }, "efeito": "A etiqueta «Org. social» aparece na 1ª linha.", "porque": "O contrato de gestão é o vínculo da organização social com o Poder Público." },
+          { "titulo": "Parceria", "acao": "Etiquete a linha do termo de parceria.", "resposta": { "gestao": "os", "parceria": "oscip" }, "efeito": "A etiqueta «OSCIP» aparece na 2ª linha.", "porque": "Termo de parceria é só deste regime; contrato de gestão e termo de parceria ficam fora do alcance do MROSC." },
+          { "titulo": "Três do marco", "acao": "Etiquete as três linhas restantes.", "resposta": { "gestao": "os", "parceria": "oscip", "colaboracao": "osc", "fomento": "osc", "cooperacao": "osc" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Colaboração (propõe a administração), fomento (propõe a entidade) e acordo de cooperação (sem repasse) são os instrumentos do MROSC." }
+        ],
+        "resumo": "OS: contrato de gestão. OSCIP: termo de parceria. OSC no MROSC: termo de colaboração, termo de fomento ou acordo de cooperação, este sem repasse de recursos."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco anotações de um parecer fictício sobre três entidades sem fins lucrativos que atuam na cidade inventada de Porto Azul. Diga a que regime cada anotação se refere. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa anotação e depois na etiqueta do regime.",
+        "categorias": [
+          { "value": "os", "label": "Organização social (OS)", "curto": "Org. social", "desc": "Qualificação discricionária, contrato de gestão, conselho com representantes do Poder Público e servidores cedidos." },
+          { "value": "oscip", "label": "OSCIP", "curto": "OSCIP", "desc": "Qualificação concedida pelo Ministério da Justiça, termo de parceria e consulta aos Conselhos de Políticas Públicas." },
+          { "value": "osc", "label": "OSC no MROSC", "curto": "OSC do MROSC", "desc": "Sem título de qualificação: termo de colaboração, termo de fomento ou acordo de cooperação." }
+        ],
+        "itens": [
+          { "id": "cedidos", "label": "Dois servidores foram cedidos à entidade, com ônus para o órgão de origem.", "expected": "os", "cartao": "da-8-2-c53", "why": "A cessão de servidores com ônus para a origem é fomento próprio deste regime." },
+          { "id": "justica", "label": "O título veio do Ministério da Justiça, após três anos de funcionamento regular.", "expected": "oscip", "cartao": ["da-8-2-c57", "da-8-2-c58"], "why": "O órgão que concede a qualificação e o tempo mínimo de funcionamento regular identificam o regime." },
+          { "id": "conselhos", "label": "Antes de assinar o instrumento, ouviu-se o Conselho de Políticas Públicas da área.", "expected": "oscip", "cartao": "da-8-2-c60", "why": "A consulta aos Conselhos de Políticas Públicas precede o termo de parceria." },
+          { "id": "prefeitura", "label": "A prefeitura propôs a parceria, com repasse, por termo de colaboração.", "expected": "osc", "cartao": "da-8-2-c65", "why": "Parceria com repasse proposta pela administração formaliza-se por instrumento do marco regulatório." },
+          { "id": "cadeiras", "label": "No conselho de administração da entidade, 30% das cadeiras cabem ao Poder Público.", "expected": "os", "cartao": "da-8-2-c51", "why": "A faixa de 20% a 40% de representantes do Poder Público no conselho é exigência deste regime." }
+        ]
+      }
+    }
+  ]
+}
