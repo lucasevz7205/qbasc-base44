@@ -1,4 +1,4 @@
-export function buildGanSource({ chosen, nodes, concepts, node, subjectName, count = 4 }) {
+export function buildGanSource({ chosen, nodes, concepts, node, subjectName, count = 4, dificuldades }) {
   const byId = new Map(nodes.map(entry => [entry.id, entry]));
   const lineage = new Set([node.id]);
   const path = [node.label];
@@ -23,6 +23,7 @@ export function buildGanSource({ chosen, nodes, concepts, node, subjectName, cou
     targetNodeLabel: node.label.slice(0, 240),
     targetNodePath: path.slice(-12).map(label => label.slice(0, 240)),
     count,
+    ...(dificuldades ? { dificuldades } : {}),
     mapa: {
       id: chosen.id,
       title: chosen.title.slice(0, 300),
