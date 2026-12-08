@@ -18,7 +18,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "reúne quatro tarefas tecnicamente distintas: diarização, identificação de locutor, verificação de locutor e separação de fala"
+    ]
   },
   {
     "id": "rf-1-4-q002",
@@ -39,7 +42,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "trata de uma única tarefa, a de atribuir nome a cada orador da gravação"
+    ]
   },
   {
     "id": "rf-1-4-q003",
@@ -60,7 +66,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "As quatro tarefas reunidas no subitem 1.4 são equivalentes"
+    ]
   },
   {
     "id": "rf-1-4-q004",
@@ -103,7 +112,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas). Divergência D2: as datas de consulta (5/10/2026) seguem o formato dd/mm assumido.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "está identificando nominalmente os dois oradores"
+    ]
   },
   {
     "id": "rf-1-4-q006",
@@ -125,7 +137,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "comparação de um para muitos"
+    ]
   },
   {
     "id": "rf-1-4-q008",
@@ -147,7 +162,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "comparação de um para um"
+    ]
   },
   {
     "id": "rf-1-4-q009",
@@ -168,7 +186,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "pessoa alega ser alguém e o sistema aceita ou rejeita a alegação"
+    ]
   },
   {
     "id": "rf-1-4-q010",
@@ -189,7 +210,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "compara a voz recebida com todas as vozes cadastradas"
+    ]
   },
   {
     "id": "rf-1-4-q011",
@@ -210,7 +234,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "sua saída é áudio, um sinal para cada voz"
+    ]
   },
   {
     "id": "rf-1-4-q012",
@@ -231,7 +258,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "saída típica da separação de fala é uma lista de intervalos de tempo"
+    ]
   },
   {
     "id": "rf-1-4-q013",
@@ -252,7 +282,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "identificação e separação aparecem em sentido amplo"
+    ]
   },
   {
     "id": "rf-1-4-q014",
@@ -273,7 +306,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Em sentido estrito, identificar é dar nome ao orador, e separar é isolar sinais sobrepostos."
+    ]
   },
   {
     "id": "rf-1-4-q015",
@@ -295,7 +331,10 @@
     "fonteVerificada": false,
     "ressalva": "Hipótese H2: a regra sobre como a banca tende a julgar é previsão do autor, sem dados no material.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o item que apenas repete a ideia geral do subitem do edital está sempre certo."
+    ]
   },
   {
     "id": "rf-1-4-q016",
@@ -316,7 +355,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Identificação e verificação de locutor formam, juntas, o reconhecimento de locutor"
+    ]
   },
   {
     "id": "rf-1-4-q017",
@@ -337,7 +379,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O reconhecimento de locutor é o termo que engloba a diarização, a identificação, a verificação e a separação de fala."
+    ]
   },
   {
     "id": "rf-1-4-q018",
@@ -358,7 +403,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a tarefa que responde a quem falou quando"
+    ]
   },
   {
     "id": "rf-1-4-q019",
@@ -379,7 +427,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A diarização por agrupamento é a forma mais difundida de diarizar"
+    ]
   },
   {
     "id": "rf-1-4-q020",
@@ -400,7 +451,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O pipeline por agrupamento é a única forma de diarizar descrita na apostila."
+    ]
   },
   {
     "id": "rf-1-4-q021",
@@ -421,7 +475,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "detecção de atividade de voz precede a segmentação, e a extração de embeddings de locutor precede o agrupamento."
+    ]
   },
   {
     "id": "rf-1-4-q022",
@@ -442,7 +499,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o agrupamento dos vetores ocorre antes da extração dos embeddings"
+    ]
   },
   {
     "id": "rf-1-4-q023",
@@ -463,7 +523,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A ressegmentação, que refina as fronteiras, integra o pós-processamento"
+    ]
   },
   {
     "id": "rf-1-4-q024",
@@ -484,7 +547,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "resultado do pipeline de diarização é uma lista de intervalos de tempo"
+    ]
   },
   {
     "id": "rf-1-4-q025",
@@ -505,7 +571,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "trata-se necessariamente de duas pessoas diferentes"
+    ]
   },
   {
     "id": "rf-1-4-q026",
@@ -526,7 +595,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O agrupamento na diarização é não supervisionado"
+    ]
   },
   {
     "id": "rf-1-4-q027",
@@ -547,7 +619,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "cruza-se a saída do reconhecedor, que traz as palavras e seus tempos, com a saída da diarização"
+    ]
   },
   {
     "id": "rf-1-4-q028",
@@ -568,7 +643,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Um mesmo orador recebe, em gravações diferentes, o mesmo rótulo de falante"
+    ]
   },
   {
     "id": "rf-1-4-q029",
@@ -590,7 +668,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "vetor de tamanho fixo que representa as características de quem fala."
+    ]
   },
   {
     "id": "rf-1-4-q030",
@@ -611,7 +692,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "primeira geração de embeddings de locutor foi neural e a segunda foi estatística."
+    ]
   },
   {
     "id": "rf-1-4-q031",
@@ -632,7 +716,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o parente do i-vector é o HMM-GMM, e o do x-vector, o híbrido DNN-HMM e modelos neurais."
+    ]
   },
   {
     "id": "rf-1-4-q032",
@@ -654,7 +741,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "dois trechos do mesmo falante devem gerar vetores próximos, e trechos de falantes diferentes, vetores distantes."
+    ]
   },
   {
     "id": "rf-1-4-q033",
@@ -676,7 +766,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O embedding de locutor tem tamanho variável"
+    ]
   },
   {
     "id": "rf-1-4-q034",
@@ -697,7 +790,11 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O x-vector é produzido por rede neural profunda",
+      "i-vector resulta da projeção de estatísticas extraídas de modelo de misturas de gaussianas."
+    ]
   },
   {
     "id": "rf-1-4-q035",
@@ -718,7 +815,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "é o sucessor neural do x-vector"
+    ]
   },
   {
     "id": "rf-1-4-q036",
@@ -740,7 +840,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência D4: a apostila afirma desempenho superior do x-vector em trechos curtos e longos e, na mesma seção, instabilidade em trechos curtos; a tensão não é resolvida.",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "trechos curtos não prejudicam a qualidade do vetor"
+    ]
   },
   {
     "id": "rf-1-4-q037",
@@ -762,7 +865,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "cita o d-vector como outro embedding neural presente na literatura"
+    ]
   },
   {
     "id": "rf-1-4-q038",
@@ -784,7 +890,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "com ruído e reverberação adicionados, para dar robustez ao modelo"
+    ]
   },
   {
     "id": "rf-1-4-q039",
@@ -806,7 +915,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "consiste em retirar ruído e reverberação"
+    ]
   },
   {
     "id": "rf-1-4-q040",
@@ -828,7 +940,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "guardam também informação do canal e do que foi dito"
+    ]
   },
   {
     "id": "rf-1-4-q041",
@@ -850,7 +965,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência D4: a apostila afirma desempenho superior do x-vector em trechos curtos e longos e, na mesma seção, instabilidade em trechos curtos; a tensão não é resolvida.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "um aparte de dois segundos, tendem a dar vetores instáveis"
+    ]
   },
   {
     "id": "rf-1-4-q042",
@@ -871,7 +989,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "servem para comparar trechos de uma mesma gravação e não precisam ser guardados"
+    ]
   },
   {
     "id": "rf-1-4-q043",
@@ -892,7 +1013,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "passa a funcionar como impressão vocal"
+    ]
   },
   {
     "id": "rf-1-4-q044",
@@ -913,7 +1037,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "os vetores são descartados após cada comparação"
+    ]
   },
   {
     "id": "rf-1-4-q045",
@@ -934,7 +1061,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O agrupamento (clustering) reúne os embeddings de locutor por semelhança"
+    ]
   },
   {
     "id": "rf-1-4-q046",
@@ -955,7 +1085,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "conhece de antemão quantas pessoas falaram"
+    ]
   },
   {
     "id": "rf-1-4-q047",
@@ -976,7 +1109,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ponto em que o agrupamento deixa de fundir grupos"
+    ]
   },
   {
     "id": "rf-1-4-q048",
@@ -997,7 +1133,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "k-means, o agrupamento espectral e o agrupamento hierárquico aglomerativo"
+    ]
   },
   {
     "id": "rf-1-4-q049",
@@ -1018,7 +1157,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "todos os trechos começam em um único grupo"
+    ]
   },
   {
     "id": "rf-1-4-q050",
@@ -1039,7 +1181,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o processo para quando os grupos restantes são diferentes demais para se juntar"
+    ]
   },
   {
     "id": "rf-1-4-q051",
@@ -1061,7 +1206,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas). Divergência D2: as datas de consulta (5/10/2026) seguem o formato dd/mm assumido.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a AWS, por exemplo, permite informá-lo"
+    ]
   },
   {
     "id": "rf-1-4-q052",
@@ -1083,7 +1231,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência D7: a apostila não diz se uma sessão real excede o limite de 30 vozes da AWS.",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ultrapassa o limite de 30 vozes por transcrição da AWS"
+    ]
   },
   {
     "id": "rf-1-4-q053",
@@ -1105,7 +1256,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "é regra geral de todos os sistemas de diarização"
+    ]
   },
   {
     "id": "rf-1-4-q054",
@@ -1126,7 +1280,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "divide uma mesma pessoa em dois rótulos ocorre o defeito de grupos de mais"
+    ]
   },
   {
     "id": "rf-1-4-q055",
@@ -1147,7 +1304,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ocorre quando o mesmo deputado aparece no texto como falante 2 e falante 5"
+    ]
   },
   {
     "id": "rf-1-4-q056",
@@ -1168,7 +1328,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "entram na métrica de avaliação como confusão de falante"
+    ]
   },
   {
     "id": "rf-1-4-q057",
@@ -1189,7 +1352,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "é o trecho em que pelo menos duas pessoas falam ao mesmo tempo"
+    ]
   },
   {
     "id": "rf-1-4-q058",
@@ -1210,7 +1376,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "é o ponto em que a máquina menos erra"
+    ]
   },
   {
     "id": "rf-1-4-q059",
@@ -1231,7 +1400,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "apresenta três linhas de solução para a fala sobreposta"
+    ]
   },
   {
     "id": "rf-1-4-q060",
@@ -1252,7 +1424,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "se duas pessoas falam juntas, uma delas some do resultado"
+    ]
   },
   {
     "id": "rf-1-4-q061",
@@ -1273,7 +1448,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "atribui o trecho a todos os falantes envolvidos"
+    ]
   },
   {
     "id": "rf-1-4-q062",
@@ -1294,7 +1472,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "associa cada trecho a um só grupo"
+    ]
   },
   {
     "id": "rf-1-4-q063",
@@ -1315,7 +1496,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "podendo vários estar ativos ao mesmo tempo"
+    ]
   },
   {
     "id": "rf-1-4-q064",
@@ -1336,7 +1520,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a separação de fala isola as vozes para o pipeline comum"
+    ]
   },
   {
     "id": "rf-1-4-q065",
@@ -1357,7 +1544,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a separação de fala, tarefa distinta, entra a serviço da diarização"
+    ]
   },
   {
     "id": "rf-1-4-q066",
@@ -1399,7 +1589,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "aparece, no texto final, simultaneamente à frase interrompida, em colunas paralelas."
+    ]
   },
   {
     "id": "rf-1-4-q068",
@@ -1421,7 +1614,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas). Divergência D2: as datas de consulta (5/10/2026) seguem o formato dd/mm assumido.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "falas simultâneas são ordenadas pelo horário de início e deixam de se sobrepor na saída."
+    ]
   },
   {
     "id": "rf-1-4-q069",
@@ -1442,7 +1638,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O denominador da DER é o tempo total de fala na referência"
+    ]
   },
   {
     "id": "rf-1-4-q070",
@@ -1463,7 +1662,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A DER mede apenas a confusão de falante"
+    ]
   },
   {
     "id": "rf-1-4-q071",
@@ -1505,7 +1707,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a DER é de 10%."
+    ]
   },
   {
     "id": "rf-1-4-q073",
@@ -1526,7 +1731,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a DER é de 4%."
+    ]
   },
   {
     "id": "rf-1-4-q074",
@@ -1547,7 +1755,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Palmas ou campainha tratadas como fala pelo sistema configuram falso alarme"
+    ]
   },
   {
     "id": "rf-1-4-q075",
@@ -1568,7 +1779,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A confusão de falante tem como etapa causadora mais comum a detecção de atividade de voz."
+    ]
   },
   {
     "id": "rf-1-4-q076",
@@ -1590,7 +1804,11 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a avaliação procura a melhor correspondência entre os rótulos do sistema",
+      "e os falantes da referência."
+    ]
   },
   {
     "id": "rf-1-4-q077",
@@ -1612,7 +1830,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Se o sistema chama de falante 1 quem a referência chama de Deputado A, a DER registra confusão de falante."
+    ]
   },
   {
     "id": "rf-1-4-q078",
@@ -1656,7 +1877,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência D3: o collar de 0,25 s vem da avaliação de 2006, citada e não conferida.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "adotou margem de tolerância de 1 segundo em torno de cada fronteira de turno."
+    ]
   },
   {
     "id": "rf-1-4-q080",
@@ -1677,7 +1901,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A DER mede tempo, e não palavras"
+    ]
   },
   {
     "id": "rf-1-4-q081",
@@ -1698,7 +1925,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A DER informa se o nome atribuído a cada trecho está correto"
+    ]
   },
   {
     "id": "rf-1-4-q082",
@@ -1720,7 +1950,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a DER pode ultrapassar 100%."
+    ]
   },
   {
     "id": "rf-1-4-q083",
@@ -1762,7 +1995,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a pista para atribuir a fala são as características da voz, e no áudio mixado, o canal de origem."
+    ]
   },
   {
     "id": "rf-1-4-q085",
@@ -1805,7 +2041,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas). Divergência D2: as datas de consulta (5/10/2026) seguem o formato dd/mm assumido.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a identificação de canal transcreve cada canal de forma independente"
+    ]
   },
   {
     "id": "rf-1-4-q087",
@@ -1827,7 +2066,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o recurso típico do áudio multicanal é a diarização, e o do áudio mixado é a identificação de canal."
+    ]
   },
   {
     "id": "rf-1-4-q088",
@@ -1849,7 +2091,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o multicanal exige infraestrutura de captação e gravação."
+    ]
   },
   {
     "id": "rf-1-4-q089",
@@ -1892,7 +2137,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o canal identifica a pessoa que fala"
+    ]
   },
   {
     "id": "rf-1-4-q091",
@@ -1913,7 +2161,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Os canais vazam"
+    ]
   },
   {
     "id": "rf-1-4-q092",
@@ -1935,7 +2186,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência D6: a fusão de canais pela API do Gemini remete ao Cap. 1.3, seção 1.3.4, não lido nesta etapa. Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "todos os serviços de nuvem preservam a vantagem do áudio multicanal"
+    ]
   },
   {
     "id": "rf-1-4-q093",
@@ -1977,7 +2231,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o nome do orador é obtido pelo próprio agrupamento dos vetores de voz"
+    ]
   },
   {
     "id": "rf-1-4-q095",
@@ -1998,7 +2255,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A apostila indica três fontes possíveis para o nome do orador"
+    ]
   },
   {
     "id": "rf-1-4-q096",
@@ -2019,7 +2279,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "dependem de registros confiáveis e de microfone individual"
+    ]
   },
   {
     "id": "rf-1-4-q097",
@@ -2040,7 +2303,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "compara cada grupo de voz com metadados"
+    ]
   },
   {
     "id": "rf-1-4-q098",
@@ -2061,7 +2327,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a fonte do nome é a pessoa"
+    ]
   },
   {
     "id": "rf-1-4-q099",
@@ -2083,7 +2352,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas). Divergência D2: as datas de consulta (5/10/2026) seguem o formato dd/mm assumido.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "devolve candidatos com nota de semelhança"
+    ]
   },
   {
     "id": "rf-1-4-q100",
@@ -2105,7 +2377,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "afirma com certeza a identidade do orador"
+    ]
   },
   {
     "id": "rf-1-4-q101",
@@ -2127,7 +2402,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a fornecedora o retirou em 30 de setembro de 2025"
+    ]
   },
   {
     "id": "rf-1-4-q102",
@@ -2149,7 +2427,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a máquina propõe os turnos e, quando possível, os nomes, e a pessoa confirma"
+    ]
   },
   {
     "id": "rf-1-4-q103",
@@ -2171,7 +2452,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "os profissionais só revisam a transcrição preliminar quando a máquina sinaliza baixa confiança"
+    ]
   },
   {
     "id": "rf-1-4-q104",
@@ -2193,7 +2477,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "atribuir a um deputado o que outro disse é erro grave"
+    ]
   },
   {
     "id": "rf-1-4-q105",
@@ -2235,7 +2522,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "continua apoiada em pessoas e em roteiros"
+    ]
   },
   {
     "id": "rf-1-4-q107",
@@ -2256,7 +2546,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a Câmara usa diarização automática em produção"
+    ]
   },
   {
     "id": "rf-1-4-q108",
@@ -2300,7 +2593,10 @@
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o Whisper large-v3 é modelo de reconhecimento de fala"
+    ]
   },
   {
     "id": "rf-1-4-q110",
@@ -2322,7 +2618,10 @@
     "fonteVerificada": false,
     "ressalva": "Hipótese H3: a identificação do 'problema' com a diarização é leitura 'ao que tudo indica' da própria apostila.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o 'problema' listado pelo departamento entre os pontos de teste designa a diarização"
+    ]
   },
   {
     "id": "rf-1-4-q111",
@@ -2343,7 +2642,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "se as sessões da Câmara são gravadas com um canal por microfone"
+    ]
   },
   {
     "id": "rf-1-4-q112",
@@ -2364,7 +2666,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "qualquer uso de identificação de locutor por impressão vocal na Câmara"
+    ]
   },
   {
     "id": "rf-1-4-q113",
@@ -2385,7 +2690,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "conclui-se que a Câmara não a utiliza"
+    ]
   },
   {
     "id": "rf-1-4-q114",
@@ -2406,7 +2714,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "diarização × identificação de locutor e DER × WER"
+    ]
   },
   {
     "id": "rf-1-4-q115",
@@ -2427,7 +2738,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a diarização trata de quem fala e não produz palavras"
+    ]
   },
   {
     "id": "rf-1-4-q116",
@@ -2448,7 +2762,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a detecção de atividade de voz e a diarização distinguem os falantes entre si"
+    ]
   },
   {
     "id": "rf-1-4-q117",
@@ -2469,7 +2786,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Na diarização, a saída é em intervalos de tempo com rótulo"
+    ]
   },
   {
     "id": "rf-1-4-q118",
@@ -2490,7 +2810,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A segmentação reúne os trechos do mesmo falante, e o agrupamento corta o áudio em trechos"
+    ]
   },
   {
     "id": "rf-1-4-q119",
@@ -2511,7 +2834,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Troca de turno é quando um falante para de falar e outro começa"
+    ]
   },
   {
     "id": "rf-1-4-q120",
@@ -2532,7 +2858,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Falso alarme é fala existente que não foi marcada, e fala perdida é fala marcada onde não havia"
+    ]
   },
   {
     "id": "rf-1-4-q121",
@@ -2553,7 +2882,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O i-vector é embedding estatístico, derivado de misturas de gaussianas"
+    ]
   },
   {
     "id": "rf-1-4-q122",
@@ -2574,7 +2906,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "pipeline por agrupamento tem rede única e vários falantes ativos"
+    ]
   },
   {
     "id": "rf-1-4-q123",
@@ -2595,7 +2930,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A DER é erro de atribuição medido em tempo, ao passo que a WER é erro de palavras"
+    ]
   },
   {
     "id": "rf-1-4-q124",
@@ -2616,7 +2954,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A identificação de canal atribui a fala pelas características da voz"
+    ]
   },
   {
     "id": "rf-1-4-q125",
@@ -2637,7 +2978,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "VSEA resume a ordem do pipeline"
+    ]
   },
   {
     "id": "rf-1-4-q126",
@@ -2658,7 +3002,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o i-vector é neural e sucedeu o x-vector, que é estatístico"
+    ]
   },
   {
     "id": "rf-1-4-q127",
@@ -2679,7 +3026,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a DER conta relógio, não palavras"
+    ]
   },
   {
     "id": "rf-1-4-q128",
@@ -2700,7 +3050,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "diarizar é separar turnos, identificar é dar nomes"
+    ]
   },
   {
     "id": "rf-1-4-q129",
@@ -2722,7 +3075,10 @@
     "fonteVerificada": false,
     "ressalva": "Hipótese H1: a incidência alta é estimativa do autor da apostila, não verificável no material.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "subitem 1.4 tem incidência alta"
+    ]
   },
   {
     "id": "rf-1-4-q130",
@@ -2766,7 +3122,10 @@
     "fonteVerificada": false,
     "ressalva": "Hipótese H1: a incidência alta é estimativa do autor da apostila, não verificável no material. Hipótese H2: a regra sobre como a banca tende a julgar é previsão do autor, sem dados no material.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "cinco ângulos de cobrança do capítulo são leitura do autor da apostila"
+    ]
   },
   {
     "id": "rf-1-4-q132",
@@ -2787,7 +3146,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "quatro tarefas, as etapas do pipeline, a natureza do agrupamento"
+    ]
   },
   {
     "id": "rf-1-4-q133",
@@ -2808,7 +3170,10 @@
     "origem": "inédito Claude",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "conclusão exagerada costuma usar termos como dispensa e garante"
+    ]
   },
   {
     "id": "rf-1-4-q135",
@@ -2830,7 +3195,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência D5: a leitura de voz como dado biométrico e sensível é da apostila; art. 5º, II, da LGPD e Cap. 4.1 não verificados.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "algo que ele sabe, algo que possui ou algo que ele é, categoria na qual entra a biometria"
+    ]
   },
   {
     "id": "rf-1-4-q136",
@@ -2852,7 +3220,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência D5: a leitura de voz como dado biométrico e sensível é da apostila; art. 5º, II, da LGPD e Cap. 4.1 não verificados.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "decide por um limiar de similaridade"
+    ]
   },
   {
     "id": "rf-1-4-q137",
@@ -2874,6 +3245,9 @@
     "fonteVerificada": false,
     "ressalva": "Divergência D5: a leitura de voz como dado biométrico e sensível é da apostila; art. 5º, II, da LGPD e Cap. 4.1 não verificados.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A voz gravada é sempre dado biométrico e sensível, independentemente de como seja tratada"
+    ]
   }
 ]

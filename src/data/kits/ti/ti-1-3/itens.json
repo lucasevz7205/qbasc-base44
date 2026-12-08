@@ -53,7 +53,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "dificuldadeAutor": 3,
-    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2"
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "trecho_decisivo_item": [
+      "chegam em pacotes lançados a cada três anos"
+    ]
   },
   {
     "id": "ti-1-3-q03",
@@ -107,7 +110,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "dificuldadeAutor": 1,
-    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1"
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "trecho_decisivo_item": [
+      "utilizem exclusivamente a versão online do PowerPoint"
+    ]
   },
   {
     "id": "ti-1-3-q05",
@@ -325,7 +331,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "dificuldadeAutor": 3,
-    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2"
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
+    "trecho_decisivo_item": [
+      "passará a ser exibida também no Word e no Excel"
+    ]
   },
   {
     "id": "ti-1-3-q13",
@@ -459,7 +468,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=2;E3=1",
     "dificuldadeAutor": 2,
-    "dificuldadeCriteriosAutor": "E1=1;E2=3;E3=1"
+    "dificuldadeCriteriosAutor": "E1=1;E2=3;E3=1",
+    "trecho_decisivo_item": [
+      "em conjunto fixo de informações que não admite personalização"
+    ]
   },
   {
     "id": "ti-1-3-q18",
@@ -515,7 +527,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "dificuldadeAutor": 3,
-    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2"
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
+    "trecho_decisivo_item": [
+      "imprimir só uma seleção de slides, em várias cópias"
+    ]
   },
   {
     "id": "ti-1-3-q20",
@@ -569,7 +584,10 @@
     "correcaoMinima": "Acrescentar \"apenas\" antes da lista tornaria o item errado (F2).",
     "trechoDecisivo": "é possível obter informações sobre o seu arquivo; criar um novo arquivo; abrir um arquivo pré-existente; salvar, imprimir, compartilhar, exportar, publicar ou fechar um arquivo",
     "dificuldade": 2,
-    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "trecho_decisivo_item": [
+      "opções para criar, abrir, salvar, imprimir, compartilhar e exportar"
+    ]
   },
   {
     "id": "ti-1-3-q22",
@@ -597,7 +615,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "dificuldadeAutor": 3,
-    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2"
+    "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
+    "trecho_decisivo_item": [
+      "é nele também que a servidora, antes de imprimir os slides, altera a fonte e o alinhamento"
+    ]
   },
   {
     "id": "ti-1-3-q23",
@@ -731,7 +752,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "dificuldadeAutor": 1,
-    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1"
+    "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
+    "trecho_decisivo_item": [
+      "modelo, arquivo com layout predefinido"
+    ]
   },
   {
     "id": "ti-1-3-q28",
@@ -783,7 +807,10 @@
     "correcaoMinima": "Acrescentar \"exclusivamente na guia Inserir\" tornaria o item errado (F2).",
     "trechoDecisivo": "Guia Inserir ... Grupo Slides ... Novo Slide CTRL + M Adicionar um slide à apresentação",
     "dificuldade": 2,
-    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "trecho_decisivo_item": [
+      "Novo Slide tanto no grupo Slides da guia Página Inicial quanto na guia Inserir"
+    ]
   },
   {
     "id": "ti-1-3-q30",
@@ -1079,7 +1106,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "dificuldadeAutor": 3,
-    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2"
+    "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=2",
+    "trecho_decisivo_item": [
+      "não possui o recurso Controlar Alterações"
+    ]
   },
   {
     "id": "ti-1-3-q41",
@@ -1185,7 +1215,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "dificuldadeAutor": 1,
-    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1"
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "trecho_decisivo_item": [
+      "Ilustrações, Links, Texto, Mídia e Slides"
+    ]
   },
   {
     "id": "ti-1-3-q45",
@@ -1212,7 +1245,10 @@
     "trechoDecisivo": "Converte em SmartArt - Converter o texto do seu slide em um elemento gráfico com SmartArt, como um diagrama ou um fluxograma.",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
-    "revisaoCega": "reescrito após r1; aguarda nova revisão"
+    "revisaoCega": "reescrito após r1; aguarda nova revisão",
+    "trecho_decisivo_item": [
+      "só consegue obter o diagrama em SmartArt pelo grupo Ilustrações"
+    ]
   },
   {
     "id": "ti-1-3-q46",
@@ -1294,7 +1330,11 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "dificuldadeAutor": 3,
-    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2"
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
+    "trecho_decisivo_item": [
+      "trilha sonora escolhida pela servidora pode ser aplicada a apenas uma parte da apresentação",
+      "o áudio pode vir do computador, de fontes online ou de uma gravação feita com microfone"
+    ]
   },
   {
     "id": "ti-1-3-q49",
@@ -1539,7 +1579,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "dificuldadeAutor": 1,
-    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1"
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "trecho_decisivo_item": [
+      "comando Opções de Efeito permite ao servidor definir por quantos segundos o efeito de passagem será executado"
+    ]
   },
   {
     "id": "ti-1-3-q58",
@@ -1592,7 +1635,10 @@
     "trechoDecisivo": "Aplicar a Todos - Aplicar as configurações de transição, efeitos e intervalo do slide atual a toda apresentação.",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
-    "revisaoCega": "reescrito após r1; aguarda nova revisão"
+    "revisaoCega": "reescrito após r1; aguarda nova revisão",
+    "trecho_decisivo_item": [
+      "sem levar a ela o intervalo nele configurado"
+    ]
   },
   {
     "id": "ti-1-3-q60",
@@ -1619,7 +1665,10 @@
     "trechoDecisivo": "Visualizar - Reproduzir a transição deste slide. ... Visualizar - Reproduzir a animação do slide selecionado.",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
-    "revisaoCega": "reescrito após r1; aguarda nova revisão"
+    "revisaoCega": "reescrito após r1; aguarda nova revisão",
+    "trecho_decisivo_item": [
+      "grupo Visualização, cujo comando Visualizar reproduz, na primeira, a transição deste slide e, na segunda, a animação"
+    ]
   },
   {
     "id": "ti-1-3-q61",
@@ -1837,7 +1886,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "dificuldadeAutor": 3,
-    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2"
+    "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
+    "trecho_decisivo_item": [
+      "esse modo não exige mais de um monitor"
+    ]
   },
   {
     "id": "ti-1-3-q69",
@@ -2053,7 +2105,10 @@
     "correcaoMinima": "Inverter a ordem para \"Modos de Exibição e Modos de Exibição Mestres, respectivamente\" tornaria o item errado (F3).",
     "trechoDecisivo": "GRUPO: MODOS DE EXIBIÇÃO ... Modo de Exibição de Leitura ... GRUPO: MODOS DE EXIBIÇÃO MESTRES ... Slide Mestre",
     "dificuldade": 2,
-    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "trecho_decisivo_item": [
+      "recursos de grupos distintos da guia Exibir: Modos de Exibição Mestres e Modos de Exibição"
+    ]
   },
   {
     "id": "ti-1-3-q77",
@@ -2081,7 +2136,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "dificuldadeAutor": 1,
-    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1"
+    "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
+    "trecho_decisivo_item": [
+      "o grupo Modos de Exibição da guia Exibir, a servidora encontra, entre outros, os modos Normal"
+    ]
   },
   {
     "id": "ti-1-3-q78",
@@ -2161,7 +2219,10 @@
     "correcaoMinima": "Para visualizar como as páginas impressas com as anotações chegarão aos deputados, a servidora deve recorrer ao modo de exibição Anotações, do grupo Modos de Exibição da guia Exibir.",
     "trechoDecisivo": "Anotações - Permite visualizar como sua apresentação ficará quando impressa com as anotações.",
     "dificuldade": 2,
-    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "trecho_decisivo_item": [
+      "deve recorrer ao Painel de Anotações"
+    ]
   },
   {
     "id": "ti-1-3-q81",

@@ -17,7 +17,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39–40",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "aprende em conjunto todos os componentes",
+      "prevê diretamente a sequência de caracteres"
+    ]
   },
   {
     "id": "rf-1-2-q02",
@@ -37,7 +41,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39–40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "insere-se entre os modelos end-to-end"
+    ]
   },
   {
     "id": "rf-1-2-q03",
@@ -57,7 +64,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39–40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "treino conjunto",
+      "ausência de léxico de pronúncia feito à mão"
+    ]
   },
   {
     "id": "rf-1-2-q04",
@@ -77,7 +88,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "saída em caracteres ou pedaços de palavra",
+      "ausência de léxico de pronúncia feito à mão"
+    ]
   },
   {
     "id": "rf-1-2-q05",
@@ -97,7 +112,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "mantendo, porém, para cada componente do reconhecedor seu próprio objetivo"
+    ]
   },
   {
     "id": "rf-1-2-q06",
@@ -137,7 +155,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "áudio chega à rede sem qualquer pré-processamento"
+    ]
   },
   {
     "id": "rf-1-2-q08",
@@ -157,7 +178,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "reavaliação por ele"
+    ]
   },
   {
     "id": "rf-1-2-q09",
@@ -177,7 +201,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "12,3% com reavaliação por modelo de linguagem"
+    ]
   },
   {
     "id": "rf-1-2-q10",
@@ -197,7 +224,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "cada família end-to-end precisa decidir qual quadro corresponde a qual símbolo"
+    ]
   },
   {
     "id": "rf-1-2-q11",
@@ -237,7 +267,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelo end-to-end elimina o problema do alinhamento"
+    ]
   },
   {
     "id": "rf-1-2-q13",
@@ -257,7 +290,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "emite, a cada quadro, um símbolo do alfabeto ou um branco",
+      "dispensa dados de treino previamente segmentados"
+    ]
   },
   {
     "id": "rf-1-2-q14",
@@ -277,7 +314,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "CTC foi a segunda resposta"
+    ]
   },
   {
     "id": "rf-1-2-q15",
@@ -297,7 +337,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "supõe rótulos de saída condicionalmente independentes"
+    ]
   },
   {
     "id": "rf-1-2-q16",
@@ -317,7 +360,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "exigiam dados de treino já segmentados",
+      "a CTC permitiu treinar com sequências não segmentadas"
+    ]
   },
   {
     "id": "rf-1-2-q17",
@@ -337,7 +384,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "considera apenas o caminho de maior probabilidade"
+    ]
   },
   {
     "id": "rf-1-2-q18",
@@ -357,7 +407,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A CTC resolveu o alinhamento por meio de uma rede de predição"
+    ]
   },
   {
     "id": "rf-1-2-q19",
@@ -377,7 +430,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O branco da CTC é um símbolo técnico que significa nenhum rótulo agora e também funciona como separador"
+    ]
   },
   {
     "id": "rf-1-2-q20",
@@ -397,7 +453,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "indicando, além disso, os trechos de silêncio e de pausa"
+    ]
   },
   {
     "id": "rf-1-2-q21",
@@ -437,7 +496,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a fusão das repetições seguida da remoção dos brancos preserva as duas letras s do meio"
+    ]
   },
   {
     "id": "rf-1-2-q23",
@@ -457,7 +519,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "primeiro removem-se os brancos e, em seguida, fundem-se os símbolos repetidos"
+    ]
   },
   {
     "id": "rf-1-2-q24",
@@ -477,7 +542,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "impedem que elas sejam fundidas em uma só durante a primeira etapa da redução"
+    ]
   },
   {
     "id": "rf-1-2-q25",
@@ -497,7 +565,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40; 1.2.9, p. 44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a CTC pura não tem modelo de linguagem interno"
+    ]
   },
   {
     "id": "rf-1-2-q26",
@@ -517,7 +588,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40; 1.2.9, p. 44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "emprega a CTC na etapa de pré-treinamento com áudio não rotulado, e não na etapa de ajuste fino"
+    ]
   },
   {
     "id": "rf-1-2-q27",
@@ -537,7 +611,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40; 1.2.9, p. 44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Cada símbolo emitido pela CTC fica preso a um quadro de áudio"
+    ]
   },
   {
     "id": "rf-1-2-q28",
@@ -557,7 +634,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O transdutor acrescenta ao codificador acústico uma rede de predição",
+      "uma rede conjunta, que combina áudio e contexto linguístico"
+    ]
   },
   {
     "id": "rf-1-2-q29",
@@ -577,7 +658,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a rede conjunta modela as dependências linguísticas e recebe o símbolo emitido anteriormente"
+    ]
   },
   {
     "id": "rf-1-2-q30",
@@ -597,7 +681,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "consegue produzir texto enquanto o áudio ainda está chegando"
+    ]
   },
   {
     "id": "rf-1-2-q31",
@@ -617,7 +704,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "rede de predição, que lembra o que já foi emitido, tem como parente no sistema clássico o modelo de linguagem"
+    ]
   },
   {
     "id": "rf-1-2-q32",
@@ -657,7 +747,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "expressa uma equivalência entre eles"
+    ]
   },
   {
     "id": "rf-1-2-q34",
@@ -677,7 +770,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41; 1.2.9, p. 44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O que o transdutor mantém da CTC é o ritmo"
+    ]
   },
   {
     "id": "rf-1-2-q35",
@@ -697,7 +793,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41; 1.2.9, p. 44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "hipótese de independência condicional entre as saídas, dado o áudio, é herdada pelo transdutor da CTC"
+    ]
   },
   {
     "id": "rf-1-2-q36",
@@ -717,7 +816,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41; 1.2.9, p. 44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a saída do transdutor depende do que já foi emitido"
+    ]
   },
   {
     "id": "rf-1-2-q37",
@@ -737,7 +839,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "transdutor superou um modelo convencional baseado em CTC tanto em latência quanto em precisão"
+    ]
   },
   {
     "id": "rf-1-2-q38",
@@ -757,7 +862,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "mas não em latência"
+    ]
   },
   {
     "id": "rf-1-2-q39",
@@ -777,7 +885,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o codificador do transdutor deve necessariamente ser uma rede recorrente, sendo vedado o uso de outros tipos"
+    ]
   },
   {
     "id": "rf-1-2-q40",
@@ -797,7 +908,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "uma rede de atenção liga o codificador acústico ao decodificador sobre a sequência inteira"
+    ]
   },
   {
     "id": "rf-1-2-q41",
@@ -817,7 +931,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o codificador é uma rede recorrente"
+    ]
   },
   {
     "id": "rf-1-2-q42",
@@ -837,7 +954,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "levando em conta somente o áudio, e não o que já escreveu"
+    ]
   },
   {
     "id": "rf-1-2-q43",
@@ -857,7 +977,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "produzindo o texto sem supor independência entre os caracteres"
+    ]
   },
   {
     "id": "rf-1-2-q44",
@@ -877,7 +1000,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "O soletrador do Listen, Attend and Spell é o codificador acústico"
+    ]
   },
   {
     "id": "rf-1-2-q45",
@@ -897,7 +1023,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "produzir o texto sem supor independência entre os caracteres"
+    ]
   },
   {
     "id": "rf-1-2-q46",
@@ -917,7 +1046,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "cada token é escrito com base nos anteriores"
+    ]
   },
   {
     "id": "rf-1-2-q47",
@@ -937,7 +1069,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "processa janelas de 60 segundos"
+    ]
   },
   {
     "id": "rf-1-2-q48",
@@ -957,7 +1092,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "alinhamento do texto ao áudio não é feito quadro a quadro"
+    ]
   },
   {
     "id": "rf-1-2-q49",
@@ -977,7 +1115,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "decodificador age como modelo de linguagem embutido",
+      "atenção não obrigue o texto a acompanhar o áudio"
+    ]
   },
   {
     "id": "rf-1-2-q50",
@@ -997,7 +1139,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "torna o tempo real mais natural"
+    ]
   },
   {
     "id": "rf-1-2-q51",
@@ -1017,7 +1162,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "fluência de uma frase transcrita pelo modelo garante sua correspondência"
+    ]
   },
   {
     "id": "rf-1-2-q52",
@@ -1037,7 +1185,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41; 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Conformer não constitui uma quarta família"
+    ]
   },
   {
     "id": "rf-1-2-q53",
@@ -1057,7 +1208,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41; 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "quarta família de saída"
+    ]
   },
   {
     "id": "rf-1-2-q54",
@@ -1077,7 +1231,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41; 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ambos respondem ao custo da transcrição cuidadosa pela via autossupervisionada"
+    ]
   },
   {
     "id": "rf-1-2-q55",
@@ -1097,7 +1254,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "combina convolução e autoatenção para modelar dependências locais e globais"
+    ]
   },
   {
     "id": "rf-1-2-q56",
@@ -1117,7 +1277,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "capta apenas dependências locais"
+    ]
   },
   {
     "id": "rf-1-2-q57",
@@ -1137,7 +1300,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Whisper obteve o melhor resultado"
+    ]
   },
   {
     "id": "rf-1-2-q58",
@@ -1157,7 +1323,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "wav2vec 2.0 usa como entrada a forma de onda bruta",
+      "Whisper recebe espectrograma log-Mel"
+    ]
   },
   {
     "id": "rf-1-2-q59",
@@ -1177,7 +1347,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "usando CTC"
+    ]
   },
   {
     "id": "rf-1-2-q60",
@@ -1197,7 +1370,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "fala transcrita só é necessária na etapa de ajuste fino",
+      "aprende a produzir texto com CTC"
+    ]
   },
   {
     "id": "rf-1-2-q61",
@@ -1217,7 +1394,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "mascara trechos das representações da fala",
+      "aprende a identificar o trecho correto entre alternativas"
+    ]
   },
   {
     "id": "rf-1-2-q62",
@@ -1237,7 +1418,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "68.000 horas"
+    ]
   },
   {
     "id": "rf-1-2-q63",
@@ -1257,7 +1441,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
     "origem": "inédito Claude",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "refletissem o efeito do modelo, e não o dos dados"
+    ]
   },
   {
     "id": "rf-1-2-q64",
@@ -1277,7 +1464,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "limites, como fome de dados, adaptação mais difícil e alucinação"
+    ]
   },
   {
     "id": "rf-1-2-q65",
@@ -1297,7 +1487,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "e não do modo de gerar o texto"
+    ]
   },
   {
     "id": "rf-1-2-q66",
@@ -1317,7 +1510,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "basta editar o léxico de pronúncia do modelo"
+    ]
   },
   {
     "id": "rf-1-2-q67",
@@ -1337,7 +1533,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "dispensa léxico feito à mão"
+    ]
   },
   {
     "id": "rf-1-2-q68",
@@ -1357,7 +1556,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Câmara faz a correção de nomes antes da transcrição"
+    ]
   },
   {
     "id": "rf-1-2-q69",
@@ -1377,7 +1579,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "observada exclusivamente no Whisper"
+    ]
   },
   {
     "id": "rf-1-2-q70",
@@ -1397,7 +1602,11 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "texto que ele mesmo já produziu",
+      "quando o áudio traz pouca evidência, a segunda fonte domina"
+    ]
   },
   {
     "id": "rf-1-2-q71",
@@ -1417,7 +1626,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ao passo que a decodificação gulosa, que sempre escolhe o token mais provável, reduz esse tipo de falha"
+    ]
   },
   {
     "id": "rf-1-2-q72",
@@ -1477,7 +1689,10 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43–44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "busca em feixe elimina os laços de repetição e, por conseguinte, a alucinação"
+    ]
   },
   {
     "id": "rf-1-2-q75",
@@ -1497,6 +1712,9 @@
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43–44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "reduziu em cerca de metade"
+    ]
   }
 ]

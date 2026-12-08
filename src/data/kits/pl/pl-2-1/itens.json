@@ -489,7 +489,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Subcomissões, Turmas e campos temáticos"
+    "tema": "Subcomissões, Turmas e campos temáticos",
+    "trecho_decisivo_item": [
+      "pode constituir Subcomissões Especiais, mediante proposta de qualquer de seus membros"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q08",
@@ -532,7 +535,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Subcomissões, Turmas e campos temáticos"
+    "tema": "Subcomissões, Turmas e campos temáticos",
+    "trecho_decisivo_item": [
+      "concluirá por um relatório, que fica sujeito à deliberação do Plenário"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q10",
@@ -595,7 +601,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Comissões Temporárias"
+    "tema": "Comissões Temporárias",
+    "trecho_decisivo_item": [
+      "o Presidente designará os membros independentemente de indicação"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q13",
@@ -659,7 +668,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
-    "tema": "Comissões Temporárias"
+    "tema": "Comissões Temporárias",
+    "trecho_decisivo_item": [
+      "admite-se a criação de outra, desde que mediante projeto de resolução"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q16",
@@ -681,7 +693,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
-    "tema": "Comissões Temporárias"
+    "tema": "Comissões Temporárias",
+    "trecho_decisivo_item": [
+      "prerrogativa que não alcança providência da alçada de autoridade judiciária"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q17",
@@ -725,7 +740,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Direção, impedimentos e vagas"
+    "tema": "Direção, impedimentos e vagas",
+    "trecho_decisivo_item": [
+      "será presidida pelo Deputado mais idoso, dentre os de maior número de legislaturas"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q19",
@@ -789,7 +807,10 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=2;E3=3",
     "gabaritoDiscriminador": "C",
-    "tema": "Direção, impedimentos e vagas"
+    "tema": "Direção, impedimentos e vagas",
+    "trecho_decisivo_item": [
+      "o Presidente não poderá presidir a reunião em que se votar o projeto"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q22",
@@ -832,7 +853,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=3;E2=1;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Direção, impedimentos e vagas"
+    "tema": "Direção, impedimentos e vagas",
+    "trecho_decisivo_item": [
+      "perderá automaticamente o lugar na Comissão"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q24",
@@ -875,7 +899,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=1;E2=3;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Reuniões, trabalhos e prazos"
+    "tema": "Reuniões, trabalhos e prazos",
+    "trecho_decisivo_item": [
+      "destinam-se exclusivamente à discussão e à votação de proposições"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q26",
@@ -918,7 +945,10 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Reuniões, trabalhos e prazos"
+    "tema": "Reuniões, trabalhos e prazos",
+    "trecho_decisivo_item": [
+      "os trabalhos da reunião poderão ser iniciados"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q28",
@@ -960,7 +990,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=3",
-    "tema": "Reuniões, trabalhos e prazos"
+    "tema": "Reuniões, trabalhos e prazos",
+    "trecho_decisivo_item": [
+      "o Presidente da Comissão designará Relator para proferir o parecer oralmente"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q30",
@@ -981,7 +1014,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "gabaritoDiscriminador": "E",
-    "tema": "Apreciação, parecer, fiscalização e apoio"
+    "tema": "Apreciação, parecer, fiscalização e apoio",
+    "trecho_decisivo_item": [
+      "quanto à constitucionalidade, juridicidade e técnica legislativa"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q31",
@@ -1130,7 +1166,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "I1-q01",
     "gabaritoDiscriminador": "C",
-    "tema": "Questão de ordem e reclamação"
+    "tema": "Questão de ordem e reclamação",
+    "trecho_decisivo_item": [
+      "só poderá ser levantada questão de ordem atinente diretamente à matéria"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q02",
@@ -1173,7 +1212,10 @@
     "dificuldadeCriterios": "E1=3;E2=2;E3=3",
     "idOrigemAutor": "I1-q03",
     "gabaritoDiscriminador": "C",
-    "tema": "Questão de ordem e reclamação"
+    "tema": "Questão de ordem e reclamação",
+    "trecho_decisivo_item": [
+      "sem suspender a decisão do Presidente"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q04",
@@ -1311,7 +1353,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=3",
-    "tema": "Ata e publicidade dos trabalhos"
+    "tema": "Ata e publicidade dos trabalhos",
+    "trecho_decisivo_item": [
+      "serão fechadas em invólucro lacrado, rubricado por dois Secretários, e arquivadas"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q10",
@@ -1422,7 +1467,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=2",
-    "tema": "Proposições: disposições gerais"
+    "tema": "Proposições: disposições gerais",
+    "trecho_decisivo_item": [
+      "Não serão arquivadas, ao término da legislatura"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q15",
@@ -1510,7 +1558,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "I1-q18",
     "gabaritoDiscriminador": "C",
-    "tema": "Projetos e indicações"
+    "tema": "Projetos e indicações",
+    "trecho_decisivo_item": [
+      "O projeto de resolução destina-se a regular, com eficácia de lei ordinária"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q19",
@@ -1531,7 +1582,11 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=1",
     "idOrigemAutor": "I1-q19",
     "gabaritoDiscriminador": "C",
-    "tema": "Projetos e indicações"
+    "tema": "Projetos e indicações",
+    "trecho_decisivo_item": [
+      "a iniciativa de projetos de lei na Câmara não se restringe aos Deputados",
+      "cabendo também, entre outros legitimados, ao Procurador-Geral da República."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q20",
@@ -1554,7 +1609,11 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=3;E2=1;E3=2",
-    "tema": "Projetos e indicações"
+    "tema": "Projetos e indicações",
+    "trecho_decisivo_item": [
+      "a apresentação do novo projeto é regimentalmente admitida",
+      "por ter resultado de proposta da maioria absoluta dos membros da Câmara dos Deputados."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q21",
@@ -1619,7 +1678,11 @@
     "dificuldadeCriterios": "E1=3;E2=1;E3=2",
     "idOrigemAutor": "I1-q23",
     "gabaritoDiscriminador": "C",
-    "tema": "Requerimentos e quem os decide"
+    "tema": "Requerimentos e quem os decide",
+    "trecho_decisivo_item": [
+      "a consulta ao Plenário sobre o indeferimento será feita sem discussão nem encaminhamento de votação",
+      "a votação se dará pelo processo simbólico."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q24",
@@ -1666,7 +1729,11 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Requerimentos e quem os decide"
+    "tema": "Requerimentos e quem os decide",
+    "trecho_decisivo_item": [
+      "Os pedidos escritos de informação a Ministro de Estado serão encaminhados pelo Primeiro-Secretário da Câmara",
+      "importando crime de responsabilidade a recusa ou o não atendimento no prazo de trinta dias."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q26",
@@ -1735,7 +1802,11 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "idOrigemAutor": "I2-q01",
     "gabaritoDiscriminador": "C",
-    "tema": "Emendas às proposições"
+    "tema": "Emendas às proposições",
+    "trecho_decisivo_item": [
+      "passa a denominar-se substitutivo quando altera a proposição em seu conjunto",
+      "com vistas exclusivamente ao aperfeiçoamento da técnica legislativa."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q29",
@@ -1756,7 +1827,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "I2-q02",
     "gabaritoDiscriminador": "E",
-    "tema": "Emendas às proposições"
+    "tema": "Emendas às proposições",
+    "trecho_decisivo_item": [
+      "Denomina-se subemenda a emenda apresentada em Plenário a outra emenda"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q30",
@@ -1777,7 +1851,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "idOrigemAutor": "I2-q03",
     "gabaritoDiscriminador": "E",
-    "tema": "Emendas às proposições"
+    "tema": "Emendas às proposições",
+    "trecho_decisivo_item": [
+      "O Deputado Y poderá apresentar, individualmente, emenda ao substitutivo oferecido pelo Relator"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q31",
@@ -1819,7 +1896,10 @@
     "dificuldadeCriterios": "E1=3;E2=2;E3=1",
     "idOrigemAutor": "I2-q05",
     "gabaritoDiscriminador": "E",
-    "tema": "Emendas às proposições"
+    "tema": "Emendas às proposições",
+    "trecho_decisivo_item": [
+      "a emenda do Deputado W deverá estar subscrita por um décimo dos membros da Câmara"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q33",
@@ -1842,7 +1922,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
-    "tema": "Emendas às proposições"
+    "tema": "Emendas às proposições",
+    "trecho_decisivo_item": [
+      "o Presidente da Câmara poderá adiar a votação da matéria por uma sessão"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q34",
@@ -1886,7 +1969,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "trecho_decisivo_item": [
+      "Cada proposição terá parecer independente, ressalvadas as proposições apensadas"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q36",
@@ -1907,7 +1993,10 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "idOrigemAutor": "I2-q13",
     "gabaritoDiscriminador": "E",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "trecho_decisivo_item": [
+      "desde que a matéria já esteja objetivada em proposição."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q37",
@@ -1930,7 +2019,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "trecho_decisivo_item": [
+      "podendo o parecer a emenda constar apenas do relatório e do parecer da Comissão, dispensado o voto do Relator."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q38",
@@ -1953,7 +2045,11 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "trecho_decisivo_item": [
+      "decidida pelas Comissões, se for projeto de lei que dispense a competência do Plenário",
+      "pelo Plenário, nos casos não atribuídos ao Presidente ou à Mesa."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q39",
@@ -1974,7 +2070,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=3",
     "idOrigemAutor": "I2-q11",
     "gabaritoDiscriminador": "E",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "trecho_decisivo_item": [
+      "a só apresentação do recurso restabelece a competência do Plenário"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q40",
@@ -1995,7 +2094,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "idOrigemAutor": "I2-q12",
     "gabaritoDiscriminador": "E",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "trecho_decisivo_item": [
+      "arquivada definitivamente por deliberação do Plenário."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q41",
@@ -2018,7 +2120,11 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=3",
-    "tema": "Recebimento, distribuição e apensação"
+    "tema": "Recebimento, distribuição e apensação",
+    "trecho_decisivo_item": [
+      "Z poderá recorrer ao Plenário no prazo de cinco sessões da publicação do despacho",
+      "ouvindo-se, em igual prazo, a Comissão de Constituição e Justiça e de Cidadania."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q42",
@@ -2041,7 +2147,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Recebimento, distribuição e apensação"
+    "tema": "Recebimento, distribuição e apensação",
+    "trecho_decisivo_item": [
+      "ao número correspondente a cada emenda de Comissão acrescentar-se-á o nome do respectivo Relator."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q43",
@@ -2062,7 +2171,11 @@
     "dificuldadeCriterios": "E1=3;E2=1;E3=2",
     "idOrigemAutor": "I2-q16",
     "gabaritoDiscriminador": "C",
-    "tema": "Recebimento, distribuição e apensação"
+    "tema": "Recebimento, distribuição e apensação",
+    "trecho_decisivo_item": [
+      "deverá ser distribuído à Comissão de Finanças e Tributação",
+      "e, obrigatoriamente, à Comissão de Constituição e Justiça e de Cidadania."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q44",
@@ -2085,7 +2198,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Recebimento, distribuição e apensação"
+    "tema": "Recebimento, distribuição e apensação",
+    "trecho_decisivo_item": [
+      "Nenhuma proposição será distribuída a mais de três Comissões de mérito"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q45",
@@ -2127,7 +2243,10 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "idOrigemAutor": "I2-q19",
     "gabaritoDiscriminador": "E",
-    "tema": "Recebimento, distribuição e apensação"
+    "tema": "Recebimento, distribuição e apensação",
+    "trecho_decisivo_item": [
+      "mediante requerimento de qualquer Comissão ou Deputado ao Presidente da Câmara."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q47",
@@ -2150,7 +2269,11 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
-    "tema": "Apreciação preliminar, turnos e interstício"
+    "tema": "Apreciação preliminar, turnos e interstício",
+    "trecho_decisivo_item": [
+      "a matéria prosseguirá o seu curso nas demais Comissões constantes do despacho inicial",
+      "a apreciação preliminar em Plenário far-se-á após a manifestação dessas Comissões."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q48",
@@ -2171,7 +2294,10 @@
     "dificuldadeCriterios": "E1=1;E2=3;E3=2",
     "idOrigemAutor": "I2-q21",
     "gabaritoDiscriminador": "C",
-    "tema": "Apreciação preliminar, turnos e interstício"
+    "tema": "Apreciação preliminar, turnos e interstício",
+    "trecho_decisivo_item": [
+      "sem votação, salvo se algum Líder requerer que seja submetida a votos."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q49",
@@ -2192,7 +2318,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "I2-q20",
     "gabaritoDiscriminador": "E",
-    "tema": "Apreciação preliminar, turnos e interstício"
+    "tema": "Apreciação preliminar, turnos e interstício",
+    "trecho_decisivo_item": [
+      "é de cinco sessões o interstício entre a distribuição de avulsos dos pareceres das Comissões"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q50",
@@ -2213,7 +2342,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "idOrigemAutor": "I2-q22",
     "gabaritoDiscriminador": "C",
-    "tema": "Apreciação preliminar, turnos e interstício"
+    "tema": "Apreciação preliminar, turnos e interstício",
+    "trecho_decisivo_item": [
+      "a requerimento de um décimo da Câmara ou por acordo de Lideranças, se distribuídos os avulsos quatro horas antes."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q51",
@@ -2234,7 +2366,10 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "idOrigemAutor": "I3-q01",
     "gabaritoDiscriminador": "E",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "são urgentes, independentemente de prévia aprovação pelo órgão técnico específico."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q52",
@@ -2255,7 +2390,10 @@
     "dificuldadeCriterios": "E1=3;E2=1;E3=2",
     "idOrigemAutor": "I3-q02",
     "gabaritoDiscriminador": "C",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "enquadra-se, quanto à natureza de sua tramitação, entre os projetos de tramitação com prioridade."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q53",
@@ -2299,7 +2437,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "idOrigemAutor": "I3-q04",
     "gabaritoDiscriminador": "E",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "quando apresentado por um décimo dos membros da Câmara"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q55",
@@ -2320,7 +2461,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=3",
     "idOrigemAutor": "I3-q05",
     "gabaritoDiscriminador": "C",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "não constituindo impedimento a existência das duas matérias que já tramitam em regime de urgência."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q56",
@@ -2341,7 +2485,11 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "I3-q06",
     "gabaritoDiscriminador": "C",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "o prazo conjunto, não excedente de duas sessões, concedido pelo Presidente às Comissões",
+      "a proposição urgente será incluída na Ordem do Dia para imediata discussão e votação, com parecer ou sem ele."
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q57",
@@ -2362,7 +2510,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=3",
     "idOrigemAutor": "I3-q07",
     "gabaritoDiscriminador": "E",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "o requerimento de adiamento da votação apresentado pelo Deputado fica prejudicado"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q58",
@@ -2385,7 +2536,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "as proposições de iniciativa da Mesa ou do Senado Federal têm preferência sobre as demais proposições prioritárias"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q59",
@@ -2408,7 +2562,11 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "Se os requerimentos de preferência excederem a cinco",
+      "todos eles serão considerados prejudicados, sem que outro seja recebido na mesma sessão"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q60",
@@ -2454,7 +2612,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Destaque e prejudicialidade"
+    "tema": "Destaque e prejudicialidade",
+    "trecho_decisivo_item": [
+      "cabendo dois destaques à bancada que conte de 50 a 74 Deputados"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q62",
@@ -2477,7 +2638,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
-    "tema": "Destaque e prejudicialidade"
+    "tema": "Destaque e prejudicialidade",
+    "trecho_decisivo_item": [
+      "votação que, por se tratar de destaque para votação em separado, precederá a da matéria principal"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q63",
@@ -2498,7 +2662,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "idOrigemAutor": "I3-q13",
     "gabaritoDiscriminador": "E",
-    "tema": "Destaque e prejudicialidade"
+    "tema": "Destaque e prejudicialidade",
+    "trecho_decisivo_item": [
+      "consideram-se prejudicadas a discussão e a votação do Projeto A, apensado, visto que este tem finalidade oposta"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q64",
@@ -2519,7 +2686,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "idOrigemAutor": "I3-q14",
     "gabaritoDiscriminador": "C",
-    "tema": "Destaque e prejudicialidade"
+    "tema": "Destaque e prejudicialidade",
+    "trecho_decisivo_item": [
+      "Rejeitado o requerimento de retirada da proposição da Ordem do Dia, ficam prejudicados os requerimentos que a ele se seguirem"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q65",
@@ -2540,7 +2710,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "I3-q15",
     "gabaritoDiscriminador": "E",
-    "tema": "Destaque e prejudicialidade"
+    "tema": "Destaque e prejudicialidade",
+    "trecho_decisivo_item": [
+      "o Plenário deliberará ouvida a Mesa"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q66",
@@ -2603,7 +2776,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "idOrigemAutor": "I4-q03",
     "gabaritoDiscriminador": "C",
-    "tema": "Discussão em Plenário"
+    "tema": "Discussão em Plenário",
+    "trecho_decisivo_item": [
+      "vedada, porém, a prorrogação em proposição sob regime de urgência ou em segundo turno"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q69",
@@ -2626,7 +2802,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Discussão em Plenário"
+    "tema": "Discussão em Plenário",
+    "trecho_decisivo_item": [
+      "depende de permissão do Presidente da sessão"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q70",
@@ -2670,7 +2849,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Discussão em Plenário"
+    "tema": "Discussão em Plenário",
+    "trecho_decisivo_item": [
+      "submetido a votação se discutida a proposição por pelo menos dez oradores"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q72",
@@ -2691,7 +2873,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "idOrigemAutor": "I4-q07",
     "gabaritoDiscriminador": "E",
-    "tema": "Discussão em Plenário"
+    "tema": "Discussão em Plenário",
+    "trecho_decisivo_item": [
+      "o requerimento de adiamento da votação pode ser apresentado e apreciado na mesma sessão"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q73",
@@ -2712,7 +2897,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "I4-q08",
     "gabaritoDiscriminador": "C",
-    "tema": "Votação em Plenário"
+    "tema": "Votação em Plenário",
+    "trecho_decisivo_item": [
+      "cabe ao Presidente desempatá-la, e, se ele se abstiver de fazê-lo, o desempate ficará a cargo do substituto"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q74",
@@ -2755,7 +2943,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "idOrigemAutor": "I4-q10",
     "gabaritoDiscriminador": "E",
-    "tema": "Votação em Plenário"
+    "tema": "Votação em Plenário",
+    "trecho_decisivo_item": [
+      "maioria absoluta dos votos dos Deputados presentes à sessão"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q76",
@@ -2776,7 +2967,10 @@
     "dificuldadeCriterios": "E1=3;E2=2;E3=1",
     "idOrigemAutor": "I4-q11",
     "gabaritoDiscriminador": "E",
-    "tema": "Votação em Plenário"
+    "tema": "Votação em Plenário",
+    "trecho_decisivo_item": [
+      "apoiado, naquela votação, por Líderes que representavam cinco centésimos dos membros da Casa"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q77",
@@ -2818,7 +3012,11 @@
     "dificuldadeCriterios": "E1=3;E2=2;E3=3",
     "idOrigemAutor": "I4-q13",
     "gabaritoDiscriminador": "C",
-    "tema": "Votação em Plenário"
+    "tema": "Votação em Plenário",
+    "trecho_decisivo_item": [
+      "o substitutivo apresentado por último obedeceu à preferência regimental",
+      "sua aprovação prejudicou o projeto e as emendas a este oferecidas"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q79",
@@ -2841,7 +3039,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=1",
-    "tema": "Votação em Plenário"
+    "tema": "Votação em Plenário",
+    "trecho_decisivo_item": [
+      "é lícito aos quatro Deputados usar da palavra para encaminhar a sua votação"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q80",
@@ -2864,7 +3065,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Votação em Plenário"
+    "tema": "Votação em Plenário",
+    "trecho_decisivo_item": [
+      "mediante requerimento assinado por qualquer Deputado presente à sessão"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q81",
@@ -2885,7 +3089,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=1",
     "idOrigemAutor": "I4-q16",
     "gabaritoDiscriminador": "E",
-    "tema": "Redação do vencido, redação final e autógrafos"
+    "tema": "Redação do vencido, redação final e autógrafos",
+    "trecho_decisivo_item": [
+      "Comissão Permanente que tiver examinado o mérito da matéria, à qual caberá redigir o vencido"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q82",
@@ -2906,7 +3113,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "idOrigemAutor": "I4-q17",
     "gabaritoDiscriminador": "E",
-    "tema": "Redação do vencido, redação final e autógrafos"
+    "tema": "Redação do vencido, redação final e autógrafos",
+    "trecho_decisivo_item": [
+      "a redação final da matéria será dispensada"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q83",
@@ -2929,7 +3139,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
-    "tema": "Redação do vencido, redação final e autógrafos"
+    "tema": "Redação do vencido, redação final e autógrafos",
+    "trecho_decisivo_item": [
+      "A redação do vencido ou a redação final de proposta de emenda à Constituição será elaborada dentro de uma sessão"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q84",
@@ -2950,7 +3163,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "idOrigemAutor": "I4-q19",
     "gabaritoDiscriminador": "E",
-    "tema": "Redação do vencido, redação final e autógrafos"
+    "tema": "Redação do vencido, redação final e autógrafos",
+    "trecho_decisivo_item": [
+      "projeto de lei complementar"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q85",
@@ -2973,7 +3189,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=1;E2=3;E3=2",
-    "tema": "Redação do vencido, redação final e autógrafos"
+    "tema": "Redação do vencido, redação final e autógrafos",
+    "trecho_decisivo_item": [
+      "será considerada definitivamente aprovada, sem votação"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q86",
@@ -2994,7 +3213,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "I4-q21",
     "gabaritoDiscriminador": "C",
-    "tema": "Redação do vencido, redação final e autógrafos"
+    "tema": "Redação do vencido, redação final e autógrafos",
+    "trecho_decisivo_item": [
+      "a Mesa procederá à respectiva correção, a qual, não havendo impugnação, considerar-se-á aceita"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q87",
@@ -3015,7 +3237,10 @@
     "dificuldadeCriterios": "E1=1;E2=2;E3=1",
     "idOrigemAutor": "IB-q10",
     "gabaritoDiscriminador": "C",
-    "tema": "Votação em Plenário"
+    "tema": "Votação em Plenário",
+    "trecho_decisivo_item": [
+      "ficará vedado requerê-la outra vez para a mesma proposição"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q88",
@@ -3036,7 +3261,10 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=2",
     "idOrigemAutor": "IA-q16",
     "gabaritoDiscriminador": "C",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "trecho_decisivo_item": [
+      "as deliberações dos órgãos técnicos não tiverem eficácia conclusiva, cabendo ao Plenário decidi-la"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q89",
@@ -3144,7 +3372,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "IA-q02",
     "gabaritoDiscriminador": "C",
-    "tema": "Emendas às proposições"
+    "tema": "Emendas às proposições",
+    "trecho_decisivo_item": [
+      "dá origem à emenda denominada aglutinativa"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q94",
@@ -3165,7 +3396,10 @@
     "dificuldadeCriterios": "E1=3;E2=2;E3=2",
     "idOrigemAutor": "IB-q19",
     "gabaritoDiscriminador": "C",
-    "tema": "Questão de ordem e reclamação"
+    "tema": "Questão de ordem e reclamação",
+    "trecho_decisivo_item": [
+      "o Presidente não deverá conceder ao Deputado J nova palavra sobre a mesma reclamação"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q95",
@@ -3208,7 +3442,11 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "IA-q11",
     "gabaritoDiscriminador": "C",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "trecho_decisivo_item": [
+      "Nenhuma proposição será submetida a discussão e votação sem parecer escrito da Comissão competente",
+      "admite, excepcionalmente, o parecer verbal"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q97",
@@ -3251,7 +3489,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "idOrigemAutor": "IB-q18",
     "gabaritoDiscriminador": "C",
-    "tema": "Apreciação preliminar, turnos e interstício"
+    "tema": "Apreciação preliminar, turnos e interstício",
+    "trecho_decisivo_item": [
+      "início do turno seguinte devem ser separados por interstício de duas sessões"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q99",
@@ -3338,7 +3579,11 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "idOrigemAutor": "IB-q01",
     "gabaritoDiscriminador": "C",
-    "tema": "Regimes de tramitação: urgência, prioridade, preferência"
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "trecho_decisivo_item": [
+      "não afasta a publicação e a distribuição",
+      "da proposição principal e, se houver, das acessórias"
+    ]
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q103",

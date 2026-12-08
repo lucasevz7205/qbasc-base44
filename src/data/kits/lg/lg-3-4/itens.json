@@ -17,7 +17,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=2;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Referência: direção e formas"
+    "tema": "Referência: direção e formas",
+    "trecho_decisivo_item": [
+      "Encaminho a Vossa Senhoria este relatório"
+    ]
   },
   {
     "id": "lg-3-4-q02",
@@ -81,7 +84,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
-    "tema": "Referência: direção e formas"
+    "tema": "Referência: direção e formas",
+    "trecho_decisivo_item": [
+      "Esta Coordenação"
+    ]
   },
   {
     "id": "lg-3-4-q05",
@@ -101,7 +107,11 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Substituição: um item no lugar de outro"
+    "tema": "Substituição: um item no lugar de outro",
+    "trecho_decisivo_item": [
+      "este relatório",
+      "O documento"
+    ]
   },
   {
     "id": "lg-3-4-q06",
@@ -141,7 +151,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=3;E2=2;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Antecedente e retomadas não literais"
+    "tema": "Antecedente e retomadas não literais",
+    "trecho_decisivo_item": [
+      "a secretária de Atenção Especializada"
+    ]
   },
   {
     "id": "lg-3-4-q08",
@@ -162,7 +175,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "gabaritoDiscriminador": "E",
-    "tema": "Antecedente e retomadas não literais"
+    "tema": "Antecedente e retomadas não literais",
+    "trecho_decisivo_item": [
+      "“O deputado”"
+    ]
   },
   {
     "id": "lg-3-4-q09",
@@ -206,7 +222,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Antecedente e retomadas não literais"
+    "tema": "Antecedente e retomadas não literais",
+    "trecho_decisivo_item": [
+      "“O auditório”"
+    ]
   },
   {
     "id": "lg-3-4-q11",
@@ -228,7 +247,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Antecedente e retomadas não literais"
+    "tema": "Antecedente e retomadas não literais",
+    "trecho_decisivo_item": [
+      "“Esse descaso com os pacientes”"
+    ]
   },
   {
     "id": "lg-3-4-q12",
@@ -289,7 +311,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=1;E3=3",
     "gabaritoDiscriminador": "C",
-    "tema": "Elipse: omissão recuperável"
+    "tema": "Elipse: omissão recuperável",
+    "trecho_decisivo_item": [
+      "“o Senado Federal”"
+    ]
   },
   {
     "id": "lg-3-4-q15",
@@ -311,7 +336,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
-    "tema": "Elipse: omissão recuperável"
+    "tema": "Elipse: omissão recuperável",
+    "trecho_decisivo_item": [
+      "“os da oposição, não”"
+    ]
   },
   {
     "id": "lg-3-4-q16",
@@ -400,7 +428,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Repetição: retomada pela mesma palavra"
+    "tema": "Repetição: retomada pela mesma palavra",
+    "trecho_decisivo_item": [
+      "primeira referência a uma sigla no texto deve vir acompanhada da explicitação"
+    ]
   },
   {
     "id": "lg-3-4-q20",
@@ -443,7 +474,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
-    "tema": "Substituição: um item no lugar de outro"
+    "tema": "Substituição: um item no lugar de outro",
+    "trecho_decisivo_item": [
+      "alternância entre “servidor” e “funcionário”"
+    ]
   },
   {
     "id": "lg-3-4-q22",
@@ -484,7 +518,11 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Cadeia referencial e ambiguidade"
+    "tema": "Cadeia referencial e ambiguidade",
+    "trecho_decisivo_item": [
+      "“no qual”",
+      "“em que”"
+    ]
   },
   {
     "id": "lg-3-4-q24",
@@ -590,7 +628,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Repetição: retomada pela mesma palavra"
+    "tema": "Repetição: retomada pela mesma palavra",
+    "trecho_decisivo_item": [
+      "repetição de “transparência” no início de segmentos sucessivos"
+    ]
   },
   {
     "id": "lg-3-4-q29",

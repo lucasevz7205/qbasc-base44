@@ -17,7 +17,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Grupos vocálicos (encontros vocálicos)"
+    "tema": "Grupos vocálicos (encontros vocálicos)",
+    "trecho_decisivo_item": [
+      "Em meu, o u ocupa a margem da sílaba"
+    ]
   },
   {
     "id": "lg-3-5-q02",
@@ -40,7 +43,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
-    "tema": "Grupos vocálicos (encontros vocálicos)"
+    "tema": "Grupos vocálicos (encontros vocálicos)",
+    "trecho_decisivo_item": [
+      "Ocorre hiato"
+    ]
   },
   {
     "id": "lg-3-5-q03",
@@ -60,7 +66,11 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=3",
     "gabaritoDiscriminador": "C",
-    "tema": "Grupos vocálicos (encontros vocálicos)"
+    "tema": "Grupos vocálicos (encontros vocálicos)",
+    "trecho_decisivo_item": [
+      "o de quase",
+      "em quero o qu é dígrafo"
+    ]
   },
   {
     "id": "lg-3-5-q04",
@@ -82,7 +92,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=2",
-    "tema": "Grupos vocálicos (encontros vocálicos)"
+    "tema": "Grupos vocálicos (encontros vocálicos)",
+    "trecho_decisivo_item": [
+      "redução dos ditongos de ouro e caixa"
+    ]
   },
   {
     "id": "lg-3-5-q05",
@@ -164,7 +177,11 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=3",
     "gabaritoDiscriminador": "C",
-    "tema": "Do encontro vocálico ao acento gráfico"
+    "tema": "Do encontro vocálico ao acento gráfico",
+    "trecho_decisivo_item": [
+      "O i tônico de moinho",
+      "seguido de nh"
+    ]
   },
   {
     "id": "lg-3-5-q09",
@@ -229,7 +246,11 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "gabaritoDiscriminador": "E",
-    "tema": "Do encontro vocálico ao acento gráfico"
+    "tema": "Do encontro vocálico ao acento gráfico",
+    "trecho_decisivo_item": [
+      "papéis e tênue",
+      "mesma regra do Acordo"
+    ]
   },
   {
     "id": "lg-3-5-q12",
@@ -269,7 +290,11 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Estrutura da palavra: morfemas"
+    "tema": "Estrutura da palavra: morfemas",
+    "trecho_decisivo_item": [
+      "Em água, o radical na língua atual é agu-",
+      "raiz histórica, aqu-"
+    ]
   },
   {
     "id": "lg-3-5-q14",
@@ -289,7 +314,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Estrutura da palavra: morfemas"
+    "tema": "Estrutura da palavra: morfemas",
+    "trecho_decisivo_item": [
+      "-a e -s de alunas"
+    ]
   },
   {
     "id": "lg-3-5-q15",
@@ -527,7 +555,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Relações de forma: homônimas, parônimas, cognatas"
+    "tema": "Relações de forma: homônimas, parônimas, cognatas",
+    "trecho_decisivo_item": [
+      "As duas ocorrências de plenário"
+    ]
   },
   {
     "id": "lg-3-5-q26",
@@ -570,7 +601,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=3;E2=1;E3=2",
-    "tema": "Relações de sentido entre palavras"
+    "tema": "Relações de sentido entre palavras",
+    "trecho_decisivo_item": [
+      "troca feita pelo redator contraria a técnica legislativa"
+    ]
   },
   {
     "id": "lg-3-5-q28",
@@ -591,7 +625,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "gabaritoDiscriminador": "E",
-    "tema": "Relações de sentido entre palavras"
+    "tema": "Relações de sentido entre palavras",
+    "trecho_decisivo_item": [
+      "Infere-se da fala do deputado que o índice de presença foi baixo"
+    ]
   },
   {
     "id": "lg-3-5-q29",
@@ -613,7 +650,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Relações de sentido entre palavras"
+    "tema": "Relações de sentido entre palavras",
+    "trecho_decisivo_item": [
+      "esse documento retoma ofício por meio de hiperônimo"
+    ]
   },
   {
     "id": "lg-3-5-q30",

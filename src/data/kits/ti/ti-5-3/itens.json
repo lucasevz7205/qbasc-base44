@@ -25,7 +25,10 @@
     "mecanismo_original": "V0",
     "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "aprende padrões de conjuntos de dados existentes para gerar dados semelhantes"
+    ]
   },
   {
     "id": "ti-5-3-q02",
@@ -51,7 +54,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (registrado F6; divergência só de mecanismo, anotada). Revisor: contradição direta num único qualificador; aceitável.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "resulta necessariamente em respostas idênticas."
+    ]
   },
   {
     "id": "ti-5-3-q03",
@@ -77,7 +83,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "retirou essa tecnologia do círculo restrito de especialistas e a tornou amplamente acessível"
+    ]
   },
   {
     "id": "ti-5-3-q04",
@@ -103,7 +112,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "por meio de ajuste fino (fine-tuning) para a redação de documentos legislativos"
+    ]
   },
   {
     "id": "ti-5-3-q05",
@@ -129,7 +141,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "regras sintáticas explícitas cadastradas por especialistas"
+    ]
   },
   {
     "id": "ti-5-3-q06",
@@ -157,7 +172,10 @@
     "mecanismo_original": "V0",
     "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "etapas de fine-tuning e de alinhamento sucedem o treinamento"
+    ]
   },
   {
     "id": "ti-5-3-q07",
@@ -183,7 +201,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o assistente passa à fase de treinamento"
+    ]
   },
   {
     "id": "ti-5-3-q08",
@@ -209,7 +230,11 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (registrado F6; divergência só de mecanismo, anotada).",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelar a distribuição conjunta das entradas e dos rótulos",
+      "enquadra-se entre os modelos discriminativos"
+    ]
   },
   {
     "id": "ti-5-3-q09",
@@ -235,7 +260,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelar a distribuição conjunta P(X,Y)"
+    ]
   },
   {
     "id": "ti-5-3-q10",
@@ -261,7 +289,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "tende a apresentar maior precisão e eficiência que o classificador"
+    ]
   },
   {
     "id": "ti-5-3-q11",
@@ -287,7 +318,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "permite ao assistente focar informações relevantes surgidas anteriormente"
+    ]
   },
   {
     "id": "ti-5-3-q12",
@@ -313,7 +347,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F6 (registrado F7; divergência só de mecanismo, anotada). Revisor: apêndice causal próximo de absurdo causal; gabarito mantido.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "decorre da compreensão real do conteúdo dos discursos"
+    ]
   },
   {
     "id": "ti-5-3-q13",
@@ -339,7 +376,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda). Revisor sugeriu trocar \"unimodais\"; não acatado: a p. 59 traz literalmente \"Diferentemente de modelos unimodais, que operam sobre apenas um tipo de informação\".",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "lidar de forma integrada com múltiplos tipos de dados"
+    ]
   },
   {
     "id": "ti-5-3-q14",
@@ -365,7 +405,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a rede discriminadora passa a produzir um número restrito"
+    ]
   },
   {
     "id": "ti-5-3-q15",
@@ -391,7 +434,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelam a representação interna como distribuição de probabilidade"
+    ]
   },
   {
     "id": "ti-5-3-q16",
@@ -419,7 +465,10 @@
     "mecanismo_original": "V0",
     "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "geram imagens por processos graduais de refinamento"
+    ]
   },
   {
     "id": "ti-5-3-q17",
@@ -445,7 +494,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "mas pode alucinar, o que exige a conferência do conteúdo gerado"
+    ]
   },
   {
     "id": "ti-5-3-q18",
@@ -471,7 +523,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F4 (registrado F9; divergência só de mecanismo, anotada).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "integrada a aplicativos como Word, Excel, PowerPoint e Gmail"
+    ]
   },
   {
     "id": "ti-5-3-q19",
@@ -499,7 +554,10 @@
     "mecanismo_original": "V0",
     "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "destaca-se pelo contexto longo, que pode chegar a milhões de tokens"
+    ]
   },
   {
     "id": "ti-5-3-q20",
@@ -525,7 +583,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "remover ou substituir elementos de uma imagem já existente"
+    ]
   },
   {
     "id": "ti-5-3-q21",
@@ -553,7 +614,10 @@
     "mecanismo_original": "V0",
     "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "classificar automaticamente documentos, extrair informações importantes, sugerir encaminhamentos e redigir minutas"
+    ]
   },
   {
     "id": "ti-5-3-q22",
@@ -579,7 +643,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F2 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "apenas nos pagamentos já efetuados"
+    ]
   },
   {
     "id": "ti-5-3-q23",
@@ -605,7 +672,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F2 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "bastando ao auditor registrar que a ferramenta foi usada"
+    ]
   },
   {
     "id": "ti-5-3-q24",
@@ -631,7 +701,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "vão além da busca por palavras-chave"
+    ]
   },
   {
     "id": "ti-5-3-q25",
@@ -657,7 +730,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "parte de informações estruturadas para gerar os textos"
+    ]
   },
   {
     "id": "ti-5-3-q26",
@@ -683,7 +759,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "sem compreensão real do conteúdo produzido"
+    ]
   },
   {
     "id": "ti-5-3-q27",
@@ -709,7 +788,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (registrado F7; divergência só de mecanismo, anotada). Revisor: contradição quase frontal, erro único; aceitável.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "as respostas sobre legislação recente passam a ser plenamente confiáveis"
+    ]
   },
   {
     "id": "ti-5-3-q28",
@@ -735,7 +817,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (registrado F9; divergência só de mecanismo, anotada).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "uso de criptografia de ponta a ponta para identificar conteúdos"
+    ]
   },
   {
     "id": "ti-5-3-q29",
@@ -761,7 +846,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "assume que a autoria pode ser atribuída ao próprio sistema"
+    ]
   },
   {
     "id": "ti-5-3-q30",
@@ -787,7 +875,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o modelo poderá reproduzir de forma automatizada desigualdades sociais"
+    ]
   },
   {
     "id": "ti-5-3-q31",
@@ -813,7 +904,10 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o princípio da transparência exige que os sistemas evitem discriminação"
+    ]
   },
   {
     "id": "ti-5-3-q32",
@@ -839,6 +933,9 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (concorda). Revisor: contradição direta na cláusula M3, padrão típico; aceitável.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "são escolhidas independentemente do grau de risco da tarefa"
+    ]
   }
 ]

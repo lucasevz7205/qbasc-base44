@@ -15,7 +15,10 @@
     "dificuldadeCriterios": "E1=1;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "podem funcionar como variantes"
+    ]
   },
   {
     "id": "lg-7-1-q02",
@@ -33,7 +36,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "reunindo-se, nesse conjunto, realizações que constituem uma variante"
+    ]
   },
   {
     "id": "lg-7-1-q03",
@@ -51,7 +57,10 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "depende de sua convergência no uso das formas"
+    ]
   },
   {
     "id": "lg-7-1-q04",
@@ -71,7 +80,10 @@
     "gabaritoDiscriminador": "C",
     "mecanismoRevisor": "V1",
     "dificuldadeAutor": 2,
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "A ciência da gravação pode levar os participantes a monitorar suas escolhas linguísticas"
+    ]
   },
   {
     "id": "lg-7-1-q05",
@@ -89,7 +101,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "pode ser descrita como variação diastrática"
+    ]
   },
   {
     "id": "lg-7-1-q06",
@@ -107,7 +122,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "oferece indício de variação diastrática"
+    ]
   },
   {
     "id": "lg-7-1-q07",
@@ -125,7 +143,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "permite investigar variação diacrônica"
+    ]
   },
   {
     "id": "lg-7-1-q08",
@@ -145,7 +166,11 @@
     "gabaritoDiscriminador": "E",
     "mecanismoRevisor": "F2",
     "dificuldadeAutor": 2,
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "mudança de meio",
+      "fator suficiente para caracterizar todas as diferenças"
+    ]
   },
   {
     "id": "lg-7-1-q09",
@@ -163,7 +188,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Dialeto × registro"
+    "tema": "Dialeto × registro",
+    "trecho_decisivo_item": [
+      "altera o tratamento dado aos interlocutores"
+    ]
   },
   {
     "id": "lg-7-1-q10",
@@ -181,7 +209,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Dialeto × registro"
+    "tema": "Dialeto × registro",
+    "trecho_decisivo_item": [
+      "traço idioletal"
+    ]
   },
   {
     "id": "lg-7-1-q11",
@@ -199,7 +230,10 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Dialeto × registro"
+    "tema": "Dialeto × registro",
+    "trecho_decisivo_item": [
+      "socialmente avaliado como pouco prestigiado"
+    ]
   },
   {
     "id": "lg-7-1-q12",
@@ -219,7 +253,10 @@
     "gabaritoDiscriminador": "C",
     "mecanismoRevisor": "V3",
     "dificuldadeAutor": 3,
-    "tema": "Dialeto × registro"
+    "tema": "Dialeto × registro",
+    "trecho_decisivo_item": [
+      "circulação da expressão entre motoristas de regiões distintas"
+    ]
   },
   {
     "id": "lg-7-1-q13",
@@ -237,7 +274,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Registro: formalismo e contínuos"
+    "tema": "Registro: formalismo e contínuos",
+    "trecho_decisivo_item": [
+      "supressão de abreviações técnicas na explicação aos visitantes"
+    ]
   },
   {
     "id": "lg-7-1-q14",
@@ -255,7 +295,10 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Registro: formalismo e contínuos"
+    "tema": "Registro: formalismo e contínuos",
+    "trecho_decisivo_item": [
+      "contínuo de oralidade e letramento põe os dois eventos no mesmo ponto"
+    ]
   },
   {
     "id": "lg-7-1-q15",
@@ -273,7 +316,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "variação diamésica"
+    ]
   },
   {
     "id": "lg-7-1-q16",
@@ -293,7 +339,10 @@
     "gabaritoDiscriminador": "C",
     "mecanismoRevisor": "V3",
     "dificuldadeAutor": 2,
-    "tema": "Registro: formalismo e contínuos"
+    "tema": "Registro: formalismo e contínuos",
+    "trecho_decisivo_item": [
+      "registro deliberativo"
+    ]
   },
   {
     "id": "lg-7-1-q17",
@@ -311,7 +360,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Do conceito ao texto"
+    "tema": "Do conceito ao texto",
+    "trecho_decisivo_item": [
+      "eixo de variação seja geográfico"
+    ]
   },
   {
     "id": "lg-7-1-q18",
@@ -331,7 +383,10 @@
     "gabaritoDiscriminador": "E",
     "mecanismoRevisor": "F2",
     "dificuldadeAutor": 1,
-    "tema": "Registro: formalismo e contínuos"
+    "tema": "Registro: formalismo e contínuos",
+    "trecho_decisivo_item": [
+      "exclusivamente pelo grau de formalidade"
+    ]
   },
   {
     "id": "lg-7-1-q19",
@@ -351,7 +406,10 @@
     "gabaritoDiscriminador": "E",
     "mecanismoRevisor": "F3",
     "dificuldadeAutor": 3,
-    "tema": "Do conceito ao texto"
+    "tema": "Do conceito ao texto",
+    "trecho_decisivo_item": [
+      "justifica a retirada da expressão regional preservada"
+    ]
   },
   {
     "id": "lg-7-1-q20",
@@ -369,7 +427,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "plano morfossintático"
+    ]
   },
   {
     "id": "lg-7-1-q21",
@@ -387,7 +448,10 @@
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Na prática da Câmara"
+    "tema": "Na prática da Câmara",
+    "trecho_decisivo_item": [
+      "termo que os responsáveis constataram ter significados diferentes"
+    ]
   },
   {
     "id": "lg-7-1-q22",
@@ -405,7 +469,10 @@
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Na prática da Câmara"
+    "tema": "Na prática da Câmara",
+    "trecho_decisivo_item": [
+      "se limite, segundo a orientação discutida na aula, às inovações surgidas em documentos da administração"
+    ]
   },
   {
     "id": "lg-7-1-q23",
@@ -423,7 +490,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "C",
-    "tema": "Na prática da Câmara"
+    "tema": "Na prática da Câmara",
+    "trecho_decisivo_item": [
+      "traço de pronúncia é pertinente ao estudo dos sotaques"
+    ]
   },
   {
     "id": "lg-7-1-q24",
@@ -441,7 +511,10 @@
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 24, capítulo 7.1",
     "gabaritoDiscriminador": "E",
-    "tema": "Na prática da Câmara"
+    "tema": "Na prática da Câmara",
+    "trecho_decisivo_item": [
+      "melhor visualização pelo destinatário que consultar o registro publicado"
+    ]
   },
   {
     "id": "lg-7-1-q25",
@@ -461,7 +534,10 @@
     "gabaritoDiscriminador": "E",
     "mecanismoRevisor": "F1",
     "dificuldadeAutor": 1,
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "cada forma registrada para a primeira pessoa do plural constitui uma variável"
+    ]
   },
   {
     "id": "lg-7-1-q26",
@@ -481,7 +557,10 @@
     "gabaritoDiscriminador": "C",
     "mecanismoRevisor": "V1",
     "dificuldadeAutor": 2,
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "por si, não determina sua inclusão no padrão"
+    ]
   },
   {
     "id": "lg-7-1-q27",
@@ -501,7 +580,10 @@
     "gabaritoDiscriminador": "E",
     "mecanismoRevisor": "F1",
     "dificuldadeAutor": 1,
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "fator extralinguístico"
+    ]
   },
   {
     "id": "lg-7-1-q28",
@@ -521,7 +603,10 @@
     "gabaritoDiscriminador": "E",
     "mecanismoRevisor": "F7",
     "dificuldadeAutor": 2,
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "constitui um erro linguístico"
+    ]
   },
   {
     "id": "lg-7-1-q29",
@@ -541,7 +626,10 @@
     "gabaritoDiscriminador": "C",
     "mecanismoRevisor": "V1",
     "dificuldadeAutor": 2,
-    "tema": "Variação, variável e variante"
+    "tema": "Variação, variável e variante",
+    "trecho_decisivo_item": [
+      "alternativa à exigência de identidade de significado"
+    ]
   },
   {
     "id": "lg-7-1-q30",
@@ -561,7 +649,10 @@
     "gabaritoDiscriminador": "C",
     "mecanismoRevisor": "V3",
     "dificuldadeAutor": 3,
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "condicionamento territorial e situacional"
+    ]
   },
   {
     "id": "lg-7-1-q31",
@@ -581,7 +672,10 @@
     "gabaritoDiscriminador": "C",
     "mecanismoRevisor": "V1",
     "dificuldadeAutor": 1,
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "apresentam sotaque"
+    ]
   },
   {
     "id": "lg-7-1-q32",
@@ -601,6 +695,9 @@
     "gabaritoDiscriminador": "E",
     "mecanismoRevisor": "F2",
     "dificuldadeAutor": 3,
-    "tema": "Tipos de variação"
+    "tema": "Tipos de variação",
+    "trecho_decisivo_item": [
+      "permite demonstrar que a forma A vem substituindo a forma B"
+    ]
   }
 ]

@@ -17,7 +17,10 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.1 (p. 25–26); Apostila Prof. Vinicius Borges, seção 1.1 (p. 4 e 55)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "mapeia um sinal acústico na sequência de palavras mais provável"
+    ]
   },
   {
     "id": "rf-1-1-q02",
@@ -37,7 +40,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.1 (p. 25); Apostila Prof. Vinicius Borges, seção 1.1 (p. 4–5) e seção 1.2 (p. 54)",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "diarização de falantes responde ao que foi dito",
+      "reconhecimento automático de fala segmenta o áudio por turnos"
+    ]
   },
   {
     "id": "rf-1-1-q03",
@@ -57,7 +64,10 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.2 (p. 26) e Gabarito Comentado item 13 (p. 36–37)",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "reconhecimento de dígitos isolados, tendem a registrar taxas de erro inferiores"
+    ]
   },
   {
     "id": "rf-1-1-q04",
@@ -77,7 +87,10 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seções 1.1.2 (p. 26), 1.1.8 (p. 30), Na prática da Câmara (p. 32) e item 14 (p. 36–37)",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "WER tende a ser inferior à registrada em discursos lidos na tribuna"
+    ]
   },
   {
     "id": "rf-1-1-q05",
@@ -97,7 +110,11 @@
     "ref": "Apostila Prof. Vinicius Borges, seção 1.1 — Do som ao número (p. 5) e seção 1.3 — Questões comentadas (p. 65–66)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "telefonia tradicional é amostrado tipicamente a 16 kHz",
+      "taxa superior aos 8 kHz adotados como padrão"
+    ]
   },
   {
     "id": "rf-1-1-q06",
@@ -117,7 +134,10 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.2 (p. 26), seção 1.1.10 (p. 32) e item 16 (p. 36–37)",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "independente de locutor"
+    ]
   },
   {
     "id": "rf-1-1-q07",
@@ -137,7 +157,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.3 (p. 26–27) e Gabarito Comentado item 12 (p. 36–37)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelo acústico",
+      "modelo de linguagem"
+    ]
   },
   {
     "id": "rf-1-1-q08",
@@ -157,7 +181,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seções 1.1.3 (p. 27), 1.1.4 (p. 27–28) e 1.1.7 (p. 29)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "dependem de gravações de áudio",
+      "retreinar ambos os modelos"
+    ]
   },
   {
     "id": "rf-1-1-q09",
@@ -177,7 +205,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.4 (p. 27); Apostila Prof. Vinicius Borges, seção 1.1 (p. 5–6)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "quadros de cerca de 25 milissegundos",
+      "tomados a cada 10 milissegundos"
+    ]
   },
   {
     "id": "rf-1-1-q10",
@@ -197,7 +229,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.4 (p. 27), seção 1.1.10 (p. 31) e Pegadinha 3 (p. 33)",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "léxico de pronúncia estimar a probabilidade",
+      "modelo de linguagem decompõe cada vocábulo"
+    ]
   },
   {
     "id": "rf-1-1-q11",
@@ -217,7 +253,10 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.4 — A busca e O que o decodificador entrega além do texto (p. 28)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "algoritmo de Viterbi com poda em busca em feixe"
+    ]
   },
   {
     "id": "rf-1-1-q12",
@@ -237,7 +276,10 @@
     "ref": "Apostila Prof. Vinicius Borges, seção 1.1 — Uma linha do tempo resumida (p. 8)",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "reconhecimento contínuo independente de locutor"
+    ]
   },
   {
     "id": "rf-1-1-q13",
@@ -257,7 +299,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.5 — O HMM cuida do tempo (p. 28)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "representado por três estados",
+      "ocultos porque o sistema observa somente os vetores"
+    ]
   },
   {
     "id": "rf-1-1-q14",
@@ -277,7 +323,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.5 (p. 28), Pegadinha 5 (p. 33) e item 6 (p. 35, 37)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "misturas de gaussianas modelam a sucessão temporal",
+      "treinamento do modelo acústico exige a marcação manual"
+    ]
   },
   {
     "id": "rf-1-1-q15",
@@ -297,7 +347,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.6 (p. 29) e Gabarito Comentado item 7 (p. 35, 37)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "rede neural profunda substitui as misturas de gaussianas",
+      "HMM para a estrutura temporal"
+    ]
   },
   {
     "id": "rf-1-1-q16",
@@ -317,7 +371,10 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seções 1.1.7 (p. 29), 1.1.10 (p. 31–32) e Na prática da Câmara (p. 32)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "eliminam a ocorrência de erros em nomes próprios raros"
+    ]
   },
   {
     "id": "rf-1-1-q17",
@@ -337,7 +394,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.7 — Palavras fora do vocabulário (OOV) (p. 29)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "substitui por vocábulos conhecidos de som semelhante",
+      "contaminar as palavras vizinhas"
+    ]
   },
   {
     "id": "rf-1-1-q18",
@@ -357,7 +418,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.7 (p. 29–30), Pegadinha 8 (p. 33) e item 11 (p. 36–37)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "palavra fora do vocabulário (OOV)",
+      "embora conste do léxico de pronúncia do sistema"
+    ]
   },
   {
     "id": "rf-1-1-q19",
@@ -377,7 +442,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.8 — Fontes de erro (p. 30)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "causas de erro em ASR",
+      "manifestando-se na saída como substituições, omissões ou inserções"
+    ]
   },
   {
     "id": "rf-1-1-q20",
@@ -397,7 +466,11 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.9 (p. 30) e Mnemônicos (p. 34); Apostila Prof. Vinicius Borges, seção 1.1 (p. 9–10)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "divide-se a soma de substituições, omissões e inserções",
+      "pelo total de palavras geradas na hipótese"
+    ]
   },
   {
     "id": "rf-1-1-q21",
@@ -417,7 +490,10 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.9 — Por que a WER pode passar de 100% (p. 30–31); Apostila Prof. Vinicius Borges, seção 1.1 (p. 9–11)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "taxa de erro de palavras não possui teto de 100%"
+    ]
   },
   {
     "id": "rf-1-1-q22",
@@ -437,6 +513,10 @@
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.9 — Cinco limites da WER e WER não é escore de confiança (p. 31) e itens 19 e 20 (p. 36–37)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "WER pondera a gravidade semântica",
+      "escore de confiança exige transcrição de referência"
+    ]
   }
 ]

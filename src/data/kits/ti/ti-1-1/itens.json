@@ -141,7 +141,10 @@
     "trechoDecisivo": "Você pode usar esses novos recursos com qualquer fonte OpenType",
     "tema": "Formatação de texto e objetos",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "possível apenas em fontes OpenType fornecidas com o próprio aplicativo"
+    ]
   },
   {
     "id": "ti-1-q09",
@@ -375,7 +378,10 @@
     "trechoDecisivo": "Definir, Traduzir e Pesquisar na Web",
     "tema": "Exibição, estrutura e navegação",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ficando a consulta restrita ao recurso Definir"
+    ]
   },
   {
     "id": "ti-1-q22",
@@ -447,7 +453,10 @@
     "trechoDecisivo": "promover ou rebaixar um título específico, ou um título e todos os seus títulos aninhados",
     "tema": "Exibição, estrutura e navegação",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "pode ser estendida aos títulos nele aninhados por meio do comando destinado a recolher a estrutura"
+    ]
   },
   {
     "id": "ti-1-q26",
@@ -483,7 +492,10 @@
     "trechoDecisivo": "você ainda pode executar a verificação ortográfica",
     "tema": "Revisão, comentários e tabelas",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "equipe pode aplicar sombra à fotografia e ao parágrafo"
+    ]
   },
   {
     "id": "ti-1-q28",
@@ -501,7 +513,10 @@
     "trechoDecisivo": "Texto alternativo em tabelas",
     "tema": "Revisão, comentários e tabelas",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ambos registrados como propriedades gerais do documento"
+    ]
   },
   {
     "id": "ti-1-q29",
@@ -519,7 +534,10 @@
     "trechoDecisivo": "quando aplica os efeitos ao texto, você ainda pode executar a verificação ortográfica",
     "tema": "Revisão, comentários e tabelas",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "abrangendo também as palavras impressas na placa fotografada"
+    ]
   },
   {
     "id": "ti-1-q30",
@@ -537,7 +555,10 @@
     "trechoDecisivo": "No Word 2010, você pode adicionar um título a uma tabela",
     "tema": "Revisão, comentários e tabelas",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "pode integrar o texto alternativo da própria tabela"
+    ]
   },
   {
     "id": "ti-1-q31",
@@ -645,6 +666,9 @@
     "trechoDecisivo": "mas a conversa ainda estará lá se você precisar consultá-la posteriormente",
     "tema": "Revisão, comentários e tabelas",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "apenas a mensagem que deu início à discussão"
+    ]
   }
 ]

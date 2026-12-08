@@ -23,7 +23,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
     "mecanismoRevisor": "V1",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO.",
+    "trecho_decisivo_item": [
+      "reconhecem-se por aspectos lexicais e sintáticos, por tempos verbais e por relações lógicas presentes na superfície do texto."
+    ]
   },
   {
     "id": "lg-6-1-q02",
@@ -49,7 +52,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
     "mecanismoRevisor": "F3",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "correspondem ao que Bakhtin denomina tipos textuais"
+    ]
   },
   {
     "id": "lg-6-1-q03",
@@ -75,7 +81,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
     "mecanismoRevisor": "F6",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Mecanismo atribuído às cegas: F6 (autor: F7). Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Mecanismo atribuído às cegas: F6 (autor: F7). Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "pertencem a um único domínio discursivo"
+    ]
   },
   {
     "id": "lg-6-1-q04",
@@ -127,7 +136,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
     "mecanismoRevisor": "F3",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO.",
+    "trecho_decisivo_item": [
+      "figuram como gêneros distintos"
+    ]
   },
   {
     "id": "lg-6-1-q06",
@@ -153,7 +165,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
     "mecanismoRevisor": "V0",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Mecanismo atribuído às cegas: V0 (autor: V1). Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Mecanismo atribuído às cegas: V0 (autor: V1). Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "traços próprios da descrição."
+    ]
   },
   {
     "id": "lg-6-1-q07",
@@ -179,7 +194,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
     "mecanismoRevisor": "F2",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "sem que as formas verbais contribuam para essa marcação."
+    ]
   },
   {
     "id": "lg-6-1-q08",
@@ -205,7 +223,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
     "mecanismoRevisor": "F3",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO.",
+    "trecho_decisivo_item": [
+      "o que confere ao trecho caráter predominantemente descritivo."
+    ]
   },
   {
     "id": "lg-6-1-q09",
@@ -231,7 +252,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "mecanismoRevisor": "V1",
     "status_revisao": "corrigido",
-    "nota_revisao": "Revisão cega Sonnet (rodada 2): julgou C; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 2): julgou C; APROVADO.",
+    "trecho_decisivo_item": [
+      "constituem marcas típicas da injunção."
+    ]
   },
   {
     "id": "lg-6-1-q10",
@@ -257,7 +281,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "mecanismoRevisor": "F6",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO.",
+    "trecho_decisivo_item": [
+      "a expressão 'por isso' introduz a concessão feita a esse opositor"
+    ]
   },
   {
     "id": "lg-6-1-q11",
@@ -283,7 +310,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=3",
     "mecanismoRevisor": "V1",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 3 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 3 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "o texto é predominantemente argumentativo, pois o relato da trajetória do programa e a apresentação de seu funcionamento"
+    ]
   },
   {
     "id": "lg-6-1-q12",
@@ -309,7 +339,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
     "mecanismoRevisor": "V1",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "Quatro projetos sobre transporte escolar rural divergem quanto à fonte dos recursos, e a nota recomenda sua tramitação conjunta"
+    ]
   },
   {
     "id": "lg-6-1-q13",
@@ -335,7 +368,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "mecanismoRevisor": "F3",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "situam-se no nível da microestrutura, responsável pela coerência global do texto"
+    ]
   },
   {
     "id": "lg-6-1-q14",
@@ -361,7 +397,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "mecanismoRevisor": "V1",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO.",
+    "trecho_decisivo_item": [
+      "configura o esquema formal em que o conteúdo da nota se encaixa, nível que van Dijk denomina superestrutura"
+    ]
   },
   {
     "id": "lg-6-1-q15",
@@ -413,7 +452,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "mecanismoRevisor": "F1",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Mecanismo atribuído às cegas: F1 (autor: F7). Nível do autor 3 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Mecanismo atribuído às cegas: F1 (autor: F7). Nível do autor 3 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "o sumário continuaria fiel ao pronunciamento, por se tratar de generalização legítima dos três nomes citados"
+    ]
   },
   {
     "id": "lg-6-1-q17",
@@ -439,7 +481,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
     "mecanismoRevisor": "V0",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Mecanismo atribuído às cegas: V0 (autor: V1)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Mecanismo atribuído às cegas: V0 (autor: V1).",
+    "trecho_decisivo_item": [
+      "A divisão do texto em relatório, voto do Relator e parecer da Comissão"
+    ]
   },
   {
     "id": "lg-6-1-q18",
@@ -465,7 +510,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
     "mecanismoRevisor": "V4",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 2 → vale o do revisor (3)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 2 → vale o do revisor (3).",
+    "trecho_decisivo_item": [
+      "o parecer poderia dispensar a primeira das três partes que o compõem, conforme admite o Regimento Interno"
+    ]
   },
   {
     "id": "lg-6-1-q19",
@@ -491,7 +539,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "mecanismoRevisor": "F3",
     "status_revisao": "corrigido",
-    "nota_revisao": "Revisão cega Sonnet (rodada 2): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 2): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "a organização do texto em partes numeradas e intituladas, que se sucedem em ordem fixa, constitui traço do estilo"
+    ]
   },
   {
     "id": "lg-6-1-q20",
@@ -517,7 +568,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=3",
     "mecanismoRevisor": "F9",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 3 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 3 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "o vocabulário técnico, como 'prazo regimental', o estilo; e a eventual publicação no Diário da Câmara, a construção composicional"
+    ]
   },
   {
     "id": "lg-6-1-q21",
@@ -543,7 +597,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
     "mecanismoRevisor": "V1",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "O texto do ofício apresenta o objetivo da comunicação logo no início, detalha o assunto em parágrafos distintos"
+    ]
   },
   {
     "id": "lg-6-1-q22",
@@ -569,7 +626,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "mecanismoRevisor": "F3",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 2 → vale o do revisor (3)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 2 → vale o do revisor (3).",
+    "trecho_decisivo_item": [
+      "o vocativo arrolado entre o assunto e o texto, reproduz a lista de partes do ofício prevista no Manual"
+    ]
   },
   {
     "id": "lg-6-1-q23",
@@ -595,7 +655,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "mecanismoRevisor": "V1",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 2 → vale o do revisor (1)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 2 → vale o do revisor (1).",
+    "trecho_decisivo_item": [
+      "A cessão de dados climáticos é o assunto deste ofício em particular, mais restrito que o conteúdo temático"
+    ]
   },
   {
     "id": "lg-6-1-q24",
@@ -621,7 +684,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=1",
     "mecanismoRevisor": "F6",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO.",
+    "trecho_decisivo_item": [
+      "embora contrarie a orientação do Manual de Redação da Presidência da República"
+    ]
   },
   {
     "id": "lg-6-1-q25",
@@ -647,7 +713,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "mecanismoRevisor": "F3",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO.",
+    "trecho_decisivo_item": [
+      "As disposições transitórias, quando for o caso, integram a parte normativa da lei"
+    ]
   },
   {
     "id": "lg-6-1-q26",
@@ -673,7 +742,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=2",
     "mecanismoRevisor": "V2",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 2 → vale o do revisor (1)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO. Nível do autor 2 → vale o do revisor (1).",
+    "trecho_decisivo_item": [
+      "figuram a ementa e o enunciado do objeto, e, entre os que situa na parte final, a cláusula de revogação"
+    ]
   },
   {
     "id": "lg-6-1-q27",
@@ -699,7 +771,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
     "mecanismoRevisor": "F3",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 1 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "atribui à ementa a função de identificar a lei por sua espécie, seu número e seu ano"
+    ]
   },
   {
     "id": "lg-6-1-q28",
@@ -725,7 +800,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=3;E3=3",
     "mecanismoRevisor": "F5",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 3 → vale o do revisor (2)."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO. Nível do autor 3 → vale o do revisor (2).",
+    "trecho_decisivo_item": [
+      "toda lei, inclusive a resultante de codificação, deve tratar de um único objeto"
+    ]
   },
   {
     "id": "lg-6-1-q29",
@@ -803,7 +881,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "mecanismoRevisor": "F7",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou E; APROVADO.",
+    "trecho_decisivo_item": [
+      "o edital deixa de considerar, na correção, a organização global do texto"
+    ]
   },
   {
     "id": "lg-6-1-q32",
@@ -829,7 +910,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "mecanismoRevisor": "V1",
     "status_revisao": "ok",
-    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO."
+    "nota_revisao": "Revisão cega Sonnet (rodada 1): julgou C; APROVADO.",
+    "trecho_decisivo_item": [
+      "a organização formal caberia à superestrutura, e não à macroestrutura"
+    ]
   },
   {
     "id": "lg-6-1-q43",
@@ -848,7 +932,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 3,
     "mecanismoRevisor": "F4",
-    "tema": "Gêneros da Câmara pelos três elementos"
+    "tema": "Gêneros da Câmara pelos três elementos",
+    "trecho_decisivo_item": [
+      "pode integrar a parte normativa sem alteração da composição exigida para o texto legal"
+    ]
   },
   {
     "id": "lg-6-1-q44",
@@ -867,6 +954,9 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 3,
     "mecanismoRevisor": "F5",
-    "tema": "Gêneros da Câmara pelos três elementos"
+    "tema": "Gêneros da Câmara pelos três elementos",
+    "trecho_decisivo_item": [
+      "constitui também exigência do mesmo trecho do manual para o ofício destinado exclusivamente ao encaminhamento do relatório"
+    ]
   }
 ]

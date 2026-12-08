@@ -17,7 +17,10 @@
     "gabaritoDiscriminador": "C",
     "tema": "Aplicações de IA em parlamentos",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "IA aparece como apoio, com a decisão humana ao final, e não substitui o servidor, conforme o princípio da complementaridade."
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i02",
@@ -57,7 +60,10 @@
     "gabaritoDiscriminador": "C",
     "tema": "Aplicações de IA em parlamentos",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o modo extrativo seleciona frases do próprio texto de origem, enquanto o modo abstrativo gera texto novo, com outras palavras."
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i04",
@@ -157,7 +163,10 @@
     "gabaritoDiscriminador": "E",
     "tema": "Sistemas de busca semântica em acervos parlamentares",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "preparo do índice vetorial acontece na própria busca"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i09",
@@ -177,7 +186,11 @@
     "gabaritoDiscriminador": "C",
     "tema": "Sistemas de busca semântica em acervos parlamentares",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "vetor é quase todo preenchido",
+      "quase todas as posições do vetor são zeros"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i12",
@@ -237,7 +250,10 @@
     "gabaritoDiscriminador": "E",
     "tema": "Geração automática de atas e resumos de sessões",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A minuta produzida por modelo de linguagem é a ata oficial"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i15",
@@ -257,7 +273,10 @@
     "gabaritoDiscriminador": "C",
     "tema": "Geração automática de atas e resumos de sessões",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Ancorar o texto gerado nos trechos da fonte"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i16",
@@ -277,7 +296,10 @@
     "gabaritoDiscriminador": "C",
     "tema": "Geração automática de atas e resumos de sessões",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Fidelidade e cobertura são critérios distintos"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i17",
@@ -317,7 +339,10 @@
     "gabaritoDiscriminador": "C",
     "tema": "Modelos de IA multilíngues e especializados em português",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelo de texto pré-treinado para o português do Brasil"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i19",
@@ -337,7 +362,10 @@
     "gabaritoDiscriminador": "E",
     "tema": "Modelos de IA multilíngues e especializados em português",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "não depende da quantidade de português em seu treino"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i20",
@@ -357,7 +385,10 @@
     "gabaritoDiscriminador": "C",
     "tema": "Modelos de IA multilíngues e especializados em português",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Continuar o pré-treino de um modelo já existente"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i21",
@@ -377,7 +408,10 @@
     "gabaritoDiscriminador": "C",
     "tema": "Modelos de IA multilíngues e especializados em português",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "só o teste no próprio acervo responde"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i22",
@@ -441,7 +475,10 @@
     "gabaritoDiscriminador": "E",
     "tema": "Aplicações de IA em parlamentos",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "contabiliza a troca de orador como uma substituição"
+    ]
   },
   {
     "id": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-i25",
@@ -485,6 +522,9 @@
     "gabaritoDiscriminador": "E",
     "tema": "Aplicações de IA em parlamentos",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A retificação na íntegra basta para corrigir a atribuição"
+    ]
   }
 ]

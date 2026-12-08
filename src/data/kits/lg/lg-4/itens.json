@@ -188,7 +188,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "idCandidato": "lg-4-r2-i5",
-    "tema": "Explicar o efeito de uma escolha"
+    "tema": "Explicar o efeito de uma escolha",
+    "trecho_decisivo_item": [
+      "sinaliza a certeza da secretaria quanto ao prazo indicado na mensagem."
+    ]
   },
   {
     "id": "lg-4-q10",
@@ -208,7 +211,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=1",
     "idCandidato": "lg-4-r2-i7",
-    "tema": "Organizar e revisar a peça"
+    "tema": "Organizar e revisar a peça",
+    "trecho_decisivo_item": [
+      "caracteriza, no material que servirá de base à ata, a sequência narrativa"
+    ]
   },
   {
     "id": "lg-4-q11",
@@ -249,7 +255,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=3",
     "dificuldadeAutor": 2,
     "idCandidato": "lg-4-r2-i10",
-    "tema": "Reconstruir a situação"
+    "tema": "Reconstruir a situação",
+    "trecho_decisivo_item": [
+      "a grafia em itálico tornaria adequado o emprego de “batch upload”"
+    ]
   },
   {
     "id": "lg-4-q13",
@@ -293,7 +302,10 @@
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "dificuldadeAutor": 2,
     "idCandidato": "lg-4-r3-i7",
-    "tema": "Organizar e revisar a peça"
+    "tema": "Organizar e revisar a peça",
+    "trecho_decisivo_item": [
+      "a introdução e o desenvolvimento"
+    ]
   },
   {
     "id": "lg-4-q15",
@@ -357,7 +369,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "idCandidato": "lg-4-r3-i12",
-    "tema": "Organizar e revisar a peça"
+    "tema": "Organizar e revisar a peça",
+    "trecho_decisivo_item": [
+      "“às 8h00”"
+    ]
   },
   {
     "id": "lg-4-q18",
@@ -421,7 +436,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=1",
     "idCandidato": "lg-4-r4-i5",
-    "tema": "Reconstruir a situação"
+    "tema": "Reconstruir a situação",
+    "trecho_decisivo_item": [
+      "“A gravação da audiência será divulgada na página publica da Comissão”"
+    ]
   },
   {
     "id": "lg-4-q21",

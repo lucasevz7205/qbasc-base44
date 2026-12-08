@@ -19,7 +19,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Proposições"
+    "tema": "Proposições",
+    "trecho_decisivo_item": [
+      "A frase \"Os deputados aprovaram o projeto?\" constitui proposição simples"
+    ]
   },
   {
     "id": "lg-12-q02",
@@ -41,7 +44,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Proposições"
+    "tema": "Proposições",
+    "trecho_decisivo_item": [
+      "A sentença \"Ele votou contra o projeto\", sem indicação de quem seja o referente do pronome, não é proposição"
+    ]
   },
   {
     "id": "lg-12-q03",
@@ -63,7 +69,11 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Proposições"
+    "tema": "Proposições",
+    "trecho_decisivo_item": [
+      "Pelo princípio do terceiro excluído, toda proposição é verdadeira ou falsa",
+      "pelo da não contradição, nenhuma proposição é verdadeira e falsa ao mesmo tempo."
+    ]
   },
   {
     "id": "lg-12-q04",
@@ -85,7 +95,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Proposições"
+    "tema": "Proposições",
+    "trecho_decisivo_item": [
+      "Classifica-se como composta a proposição \"O relatório foi aprovado e o parecer foi publicado\""
+    ]
   },
   {
     "id": "lg-12-q05",
@@ -129,7 +142,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Conectivos e tabelas-verdade"
+    "tema": "Conectivos e tabelas-verdade",
+    "trecho_decisivo_item": [
+      "a conjunção adversativa \"mas\" não tem valor lógico de conjunção."
+    ]
   },
   {
     "id": "lg-12-q07",
@@ -151,7 +167,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Conectivos e tabelas-verdade"
+    "tema": "Conectivos e tabelas-verdade",
+    "trecho_decisivo_item": [
+      "a disjunção inclusiva só é falsa quando as duas partes são falsas."
+    ]
   },
   {
     "id": "lg-12-q08",
@@ -173,7 +192,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Conectivos e tabelas-verdade"
+    "tema": "Conectivos e tabelas-verdade",
+    "trecho_decisivo_item": [
+      "a proposição \"Ou a comissão aprovou o parecer, ou o plenário votou a matéria\", entendida como disjunção exclusiva, será verdadeira."
+    ]
   },
   {
     "id": "lg-12-q09",
@@ -217,7 +239,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Conectivos e tabelas-verdade"
+    "tema": "Conectivos e tabelas-verdade",
+    "trecho_decisivo_item": [
+      "a proposição \"A comissão aprovou o parecer se, e somente se, o plenário votou a matéria\" seria verdadeira"
+    ]
   },
   {
     "id": "lg-12-q11",
@@ -239,7 +264,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Conectivos e tabelas-verdade"
+    "tema": "Conectivos e tabelas-verdade",
+    "trecho_decisivo_item": [
+      "A tabela-verdade da proposição (P ∧ Q) → (P ∨ R) possui 16 linhas"
+    ]
   },
   {
     "id": "lg-12-q12",
@@ -261,7 +289,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Condicional em português"
+    "tema": "Condicional em português",
+    "trecho_decisivo_item": [
+      "ser aprovado é condição suficiente para a publicação, e ser publicado é condição necessária para a aprovação."
+    ]
   },
   {
     "id": "lg-12-q13",
@@ -283,7 +314,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=3",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Condicional em português"
+    "tema": "Condicional em português",
+    "trecho_decisivo_item": [
+      "tem a mesma estrutura lógica da proposição \"Se a comissão rejeitar o projeto, então ele será arquivado\""
+    ]
   },
   {
     "id": "lg-12-q14",
@@ -305,7 +339,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 36, capítulo 12-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Condicional em português"
+    "tema": "Condicional em português",
+    "trecho_decisivo_item": [
+      "o conector \"porque\" não funciona como conectivo lógico da tabela-verdade"
+    ]
   },
   {
     "id": "lg-12-q15",
@@ -327,7 +364,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 37, capítulo 12-B",
     "gabaritoDiscriminador": "E",
-    "tema": "Equivalências e negações"
+    "tema": "Equivalências e negações",
+    "trecho_decisivo_item": [
+      "Constitui contingência a proposição \"O parecer foi aprovado ou o parecer não foi aprovado\""
+    ]
   },
   {
     "id": "lg-12-q16",
@@ -349,7 +389,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 37, capítulo 12-B",
     "gabaritoDiscriminador": "C",
-    "tema": "Equivalências e negações"
+    "tema": "Equivalências e negações",
+    "trecho_decisivo_item": [
+      "a condicional \"Se P, então Q\" equivale a \"Se não Q, então não P\" e a \"não P ou Q\""
+    ]
   },
   {
     "id": "lg-12-q17",
@@ -371,7 +414,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 37, capítulo 12-B",
     "gabaritoDiscriminador": "E",
-    "tema": "Equivalências e negações"
+    "tema": "Equivalências e negações",
+    "trecho_decisivo_item": [
+      "é equivalente a \"Se o parecer é aprovado, então a matéria vai a plenário\""
+    ]
   },
   {
     "id": "lg-12-q18",
@@ -393,7 +439,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 37, capítulo 12-B",
     "gabaritoDiscriminador": "E",
-    "tema": "Equivalências e negações"
+    "tema": "Equivalências e negações",
+    "trecho_decisivo_item": [
+      "pode ser corretamente expressa por \"O relator não leu o parecer e a comissão não votou a matéria\""
+    ]
   },
   {
     "id": "lg-12-q19",
@@ -415,7 +464,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 37, capítulo 12-B",
     "gabaritoDiscriminador": "C",
-    "tema": "Equivalências e negações"
+    "tema": "Equivalências e negações",
+    "trecho_decisivo_item": [
+      "pode ser corretamente expressa por \"O parecer é aprovado e a matéria não vai a plenário\""
+    ]
   },
   {
     "id": "lg-12-q20",
@@ -437,7 +489,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 37, capítulo 12-B",
     "gabaritoDiscriminador": "E",
-    "tema": "Equivalências e negações"
+    "tema": "Equivalências e negações",
+    "trecho_decisivo_item": [
+      "pode ser corretamente expressa por \"Nenhum parecer da comissão foi aprovado\""
+    ]
   },
   {
     "id": "lg-12-q21",
@@ -459,7 +514,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 37, capítulo 12-B",
     "gabaritoDiscriminador": "C",
-    "tema": "Equivalências e negações"
+    "tema": "Equivalências e negações",
+    "trecho_decisivo_item": [
+      "não constitui dupla negação lógica equivalente a uma afirmação"
+    ]
   },
   {
     "id": "lg-12-q22",
@@ -481,7 +539,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 38, capítulo 12-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Argumentos"
+    "tema": "Argumentos",
+    "trecho_decisivo_item": [
+      "O primeiro argumento depende de premissa não declarada"
+    ]
   },
   {
     "id": "lg-12-q23",
@@ -503,7 +564,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 38, capítulo 12-C",
     "gabaritoDiscriminador": "E",
-    "tema": "Argumentos"
+    "tema": "Argumentos",
+    "trecho_decisivo_item": [
+      "o primeiro argumento deixaria de ser válido, pois a validade depende da verdade das premissas"
+    ]
   },
   {
     "id": "lg-12-q24",
@@ -525,7 +589,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 38, capítulo 12-C",
     "gabaritoDiscriminador": "E",
-    "tema": "Argumentos"
+    "tema": "Argumentos",
+    "trecho_decisivo_item": [
+      "que o próximo também será aprovado é dedução"
+    ]
   },
   {
     "id": "lg-12-q25",
@@ -547,7 +614,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 38, capítulo 12-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Argumentos"
+    "tema": "Argumentos",
+    "trecho_decisivo_item": [
+      "pois apresenta a forma do modus tollens"
+    ]
   },
   {
     "id": "lg-12-q26",
@@ -569,7 +639,11 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 38, capítulo 12-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Argumentos"
+    "tema": "Argumentos",
+    "trecho_decisivo_item": [
+      "Tem forma válida o argumento",
+      "o \"ou\" da primeira premissa seja inclusivo"
+    ]
   },
   {
     "id": "lg-12-q27",
@@ -591,7 +665,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 38, capítulo 12-C",
     "gabaritoDiscriminador": "E",
-    "tema": "Argumentos"
+    "tema": "Argumentos",
+    "trecho_decisivo_item": [
+      "O segundo argumento do trecho é válido"
+    ]
   },
   {
     "id": "lg-12-q28",
@@ -635,6 +712,9 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 38, capítulo 12-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Argumentos"
+    "tema": "Argumentos",
+    "trecho_decisivo_item": [
+      "O argumento ad hominem constitui falácia informal"
+    ]
   }
 ]

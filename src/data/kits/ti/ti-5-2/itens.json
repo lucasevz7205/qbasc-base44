@@ -17,7 +17,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelos de aprendizado de máquina extraem padrões dos dados, sem instruções explícitas"
+    ]
   },
   {
     "id": "ti-5-2-q02",
@@ -37,7 +40,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "com base em regras lógicas explícitas"
+    ]
   },
   {
     "id": "ti-5-2-q03",
@@ -57,7 +63,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "apoiam-se em regularidades estatísticas presentes em pequenos conjuntos de dados"
+    ]
   },
   {
     "id": "ti-5-2-q04",
@@ -77,7 +86,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "supervisionado utiliza dados rotulados, o não supervisionado trabalha com dados não rotulados"
+    ]
   },
   {
     "id": "ti-5-2-q05",
@@ -97,7 +109,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "aprendizado supervisionado, aprendizado por regras fixas e aprendizado por reforço"
+    ]
   },
   {
     "id": "ti-5-2-q06",
@@ -117,7 +132,10 @@
     "ref": "Aula 02 · quadro de características da IA generativa, p. 43-44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "pré-treinamento não supervisionado e o reforço para alinhamento comportamental são elementos centrais do processo"
+    ]
   },
   {
     "id": "ti-5-2-q07",
@@ -157,7 +175,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "treinamento com mensagens já classificadas por servidores caracteriza aprendizado por reforço"
+    ]
   },
   {
     "id": "ti-5-2-q09",
@@ -177,7 +198,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "não alcançando tarefas de previsão de valores numéricos."
+    ]
   },
   {
     "id": "ti-5-2-q10",
@@ -197,7 +221,11 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "identificação de mensagens como spam ou não spam é tarefa de classificação",
+      "previsão de valores numéricos, como o preço de um imóvel, é tarefa de regressão"
+    ]
   },
   {
     "id": "ti-5-2-q11",
@@ -217,7 +245,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "cada entrada precisa estar associada a uma saída conhecida durante o treinamento."
+    ]
   },
   {
     "id": "ti-5-2-q12",
@@ -237,7 +268,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "constitui tarefa de classificação do aprendizado supervisionado"
+    ]
   },
   {
     "id": "ti-5-2-q13",
@@ -277,7 +311,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "reproduzirá a divisão temática que os servidores da unidade fariam manualmente."
+    ]
   },
   {
     "id": "ti-5-2-q15",
@@ -297,7 +334,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "exige que uma amostra inicial receba indicações explícitas da saída correta"
+    ]
   },
   {
     "id": "ti-5-2-q16",
@@ -337,7 +377,11 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "não recebe indicação explícita da saída correta",
+      "busca por conta própria agrupamentos e estruturas latentes"
+    ]
   },
   {
     "id": "ti-5-2-q18",
@@ -357,7 +401,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "limitando-se, porém, a padrões que a percepção humana já consegue perceber"
+    ]
   },
   {
     "id": "ti-5-2-q19",
@@ -377,7 +424,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o aprendizado não supervisionado é central, pois os modelos aprendem a gerar texto"
+    ]
   },
   {
     "id": "ti-5-2-q20",
@@ -397,7 +447,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "são tarefas aplicadas no aprendizado supervisionado"
+    ]
   },
   {
     "id": "ti-5-2-q21",
@@ -417,7 +470,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "especialmente útil quando se lida com bases de dados pequenas"
+    ]
   },
   {
     "id": "ti-5-2-q22",
@@ -457,7 +513,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o aprendizado é do tipo não supervisionado"
+    ]
   },
   {
     "id": "ti-5-2-q24",
@@ -477,7 +536,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "aprende apenas com recompensas, sem que penalizações integrem o sinal"
+    ]
   },
   {
     "id": "ti-5-2-q25",
@@ -497,7 +559,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "desenvolve uma política de ação que maximiza as recompensas acumuladas ao longo do tempo."
+    ]
   },
   {
     "id": "ti-5-2-q26",
@@ -517,7 +582,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 41; questão 20 Cebraspe/Embrapa 2025 (questões comentadas)",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o agente busca maximizar o retorno cumulativo ao longo do tempo"
+    ]
   },
   {
     "id": "ti-5-2-q27",
@@ -537,7 +605,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "busca desenvolver, para o agente, um rótulo de saída"
+    ]
   },
   {
     "id": "ti-5-2-q28",
@@ -577,7 +648,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40; quadro de características da IA generativa, p. 43-44",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o que torna dispensável o pré-treinamento não supervisionado"
+    ]
   },
   {
     "id": "ti-5-2-q30",
@@ -597,7 +671,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "exclusivamente em jogos e robótica"
+    ]
   },
   {
     "id": "ti-5-2-q31",
@@ -637,7 +714,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "aprendizado por reforço aprende com a comparação de cada resultado com um modelo ideal"
+    ]
   },
   {
     "id": "ti-5-2-q33",
@@ -657,7 +737,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "qualquer um deles é igualmente apropriado a todos os contextos"
+    ]
   },
   {
     "id": "ti-5-2-q34",
@@ -677,7 +760,11 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "supervisionado usa dados rotulados",
+      "não supervisionado usa dados não rotulados"
+    ]
   },
   {
     "id": "ti-5-2-q35",
@@ -697,7 +784,11 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "provém das recompensas ou penalizações decorrentes das ações",
+      "provém do erro entre previsão e valor real."
+    ]
   },
   {
     "id": "ti-5-2-q36",
@@ -717,7 +808,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ajusta seus parâmetros com base no erro entre a previsão gerada e o valor real."
+    ]
   },
   {
     "id": "ti-5-2-q37",
@@ -737,7 +831,11 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "segue uma receita completa com prato de referência pronto",
+      "alguém compara cada prato feito com o modelo ideal"
+    ]
   },
   {
     "id": "ti-5-2-q38",
@@ -757,7 +855,10 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ajusta temperos conforme elogios, reclamações ou gorjetas"
+    ]
   },
   {
     "id": "ti-5-2-q39",
@@ -777,6 +878,9 @@
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ilustra o aprendizado por reforço."
+    ]
   }
 ]

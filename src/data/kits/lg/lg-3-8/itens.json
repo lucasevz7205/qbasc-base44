@@ -19,7 +19,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+    "tema": "Organização retórica e Teoria da Estrutura Retórica",
+    "trecho_decisivo_item": [
+      "é possível descrever sua organização retórica"
+    ]
   },
   {
     "id": "lg-3-8-q02",
@@ -130,7 +133,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=2",
-    "tema": "Generalização × especificação"
+    "tema": "Generalização × especificação",
+    "trecho_decisivo_item": [
+      "“Em geral” marca uma generalização com ressalva"
+    ]
   },
   {
     "id": "lg-3-8-q07",
@@ -258,7 +264,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "gabaritoDiscriminador": "E",
-    "tema": "Exemplificação, definição e descrição"
+    "tema": "Exemplificação, definição e descrição",
+    "trecho_decisivo_item": [
+      "apenas as normas sobre benefícios sociais, tributos e direitos do consumidor interessam diretamente ao cidadão comum."
+    ]
   },
   {
     "id": "lg-3-8-q13",
@@ -304,7 +313,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Testes para discriminar as funções"
+    "tema": "Testes para discriminar as funções",
+    "trecho_decisivo_item": [
+      "estabelece relação de comparação entre os termos técnicos mencionados e as expressões mais familiares ao público"
+    ]
   },
   {
     "id": "lg-3-8-q15",
@@ -371,7 +383,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=2",
-    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+    "tema": "Organização retórica e Teoria da Estrutura Retórica",
+    "trecho_decisivo_item": [
+      "sem que a ausência de conectivo comprometa a coerência do texto."
+    ]
   },
   {
     "id": "lg-3-8-q18",
@@ -391,7 +406,11 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=2;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+    "tema": "Organização retórica e Teoria da Estrutura Retórica",
+    "trecho_decisivo_item": [
+      "exemplifica a afirmação ali feita",
+      "é mais geral"
+    ]
   },
   {
     "id": "lg-3-8-q19",
@@ -411,7 +430,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+    "tema": "Organização retórica e Teoria da Estrutura Retórica",
+    "trecho_decisivo_item": [
+      "relação de generalização e especificação"
+    ]
   },
   {
     "id": "lg-3-8-q20",
@@ -452,7 +474,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=3;E2=2;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Exemplificação, definição e descrição"
+    "tema": "Exemplificação, definição e descrição",
+    "trecho_decisivo_item": [
+      "podem funcionar como evidência"
+    ]
   },
   {
     "id": "lg-3-8-q22",
@@ -495,7 +520,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=1",
-    "tema": "Organização retórica e Teoria da Estrutura Retórica"
+    "tema": "Organização retórica e Teoria da Estrutura Retórica",
+    "trecho_decisivo_item": [
+      "mantêm relação multinuclear"
+    ]
   },
   {
     "id": "lg-3-8-q24",
@@ -517,7 +545,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Generalização × especificação"
+    "tema": "Generalização × especificação",
+    "trecho_decisivo_item": [
+      "atende à forma prevista na referida lei complementar para as discriminações e enumerações."
+    ]
   },
   {
     "id": "lg-3-8-q25",
@@ -540,7 +571,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Generalização × especificação"
+    "tema": "Generalização × especificação",
+    "trecho_decisivo_item": [
+      "A vedação de cessão durante a votação do projeto de lei orçamentária constitui, na minuta, a regra geral"
+    ]
   },
   {
     "id": "lg-3-8-q26",
@@ -585,7 +619,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
-    "tema": "Exemplificação, definição e descrição"
+    "tema": "Exemplificação, definição e descrição",
+    "trecho_decisivo_item": [
+      "forma uma cadeia de definições no Regimento."
+    ]
   },
   {
     "id": "lg-3-8-q28",
@@ -652,6 +689,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
-    "tema": "Organização retórica na Câmara e na prova"
+    "tema": "Organização retórica na Câmara e na prova",
+    "trecho_decisivo_item": [
+      "A resposta abre-se com uma generalização",
+      "encerra-se com uma exemplificação"
+    ]
   }
 ]

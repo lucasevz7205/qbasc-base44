@@ -105,7 +105,10 @@
     "trechoDecisivo": "Resultado final é a versão fechada de um segmento. Não muda mais.",
     "tema": "Resultados parciais e finais",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "atestando a exatidão das palavras reconhecidas naquele trecho da fala."
+    ]
   },
   {
     "id": "rf-1-7-q07",
@@ -177,7 +180,10 @@
     "trechoDecisivo": "O Google devolve, para cada resultado intermediário, uma estimativa da chance de aquele trecho não mudar.",
     "tema": "Resultados parciais e finais",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "fornece à interface uma estimativa da probabilidade de o trecho já corresponder ao que foi dito pelo orador."
+    ]
   },
   {
     "id": "rf-1-7-q11",
@@ -231,7 +237,10 @@
     "trechoDecisivo": "declara-se o fim assim que se observa fala seguida de um intervalo fixo de silêncio",
     "tema": "Detecção de fim de fala",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "cuja presença é assinalada por um detector de troca de locutor."
+    ]
   },
   {
     "id": "rf-1-7-q14",
@@ -267,7 +276,10 @@
     "trechoDecisivo": "Fim precoce O sistema fecha o segmento em uma pausa de hesitação ou de respiração",
     "tema": "Detecção de fim de fala",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "efeito associado, nesse caso, ao fechamento tardio do segmento."
+    ]
   },
   {
     "id": "rf-1-7-q16",
@@ -303,7 +315,10 @@
     "trechoDecisivo": "Fim tardio O sistema espera demais para fechar A latência aumenta",
     "tema": "Detecção de fim de fala",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o que permite atribuir a espera adicional a uma queda na velocidade de processamento do áudio."
+    ]
   },
   {
     "id": "rf-1-7-q18",
@@ -429,7 +444,10 @@
     "trechoDecisivo": "enquanto a pessoa fala, e os resultados voltam ao mesmo tempo",
     "tema": "Troca de dados em streaming",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ficando o envio dos blocos seguintes condicionado à devolução do texto correspondente ao bloco anterior."
+    ]
   },
   {
     "id": "rf-1-7-q25",
@@ -519,7 +537,10 @@
     "trechoDecisivo": "A interface pode optar por exibir só os trechos de alta estabilidade",
     "tema": "Legendagem e registro parlamentar",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "exige que a interface aguarde o fechamento do segmento antes de exibi-las ao público."
+    ]
   },
   {
     "id": "rf-1-7-q30",
@@ -555,7 +576,10 @@
     "trechoDecisivo": "É o arranjo que a Câmara descreve para seu fluxo",
     "tema": "Legendagem e registro parlamentar",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "permite inferir que o mesmo procedimento rege a legendagem ao vivo da instituição."
+    ]
   },
   {
     "id": "rf-1-7-q32",

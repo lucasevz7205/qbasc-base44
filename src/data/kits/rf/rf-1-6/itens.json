@@ -17,7 +17,10 @@
     "ref": "Aula 1. Reconhecimento de Fala e Transcrição de Áudio (Prof. Vinícius Borges), seção Desafios do ASR em Português Brasileiro (Como reduzir os erros: a escada de adaptação), p. 37-39",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "esse acervo não poderá alimentar modelo de linguagem personalizado"
+    ]
   },
   {
     "id": "rf-1-6-q01",
@@ -51,7 +54,10 @@
     "correcaoMinima": "Para estimar o desempenho nas sessões da Câmara, é preciso medir a taxa de erro em um conjunto de teste representativo da fala em plenário.",
     "trechoDecisivo": "com áudios representativos (oradores variados, sessões tranquilas e tumultuadas, termos técnicos) e transcrições de referência revisadas",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "que a taxa de erro nele medida se reproduzirá nas sessões da Câmara"
+    ]
   },
   {
     "id": "rf-1-6-q03",
@@ -102,7 +108,10 @@
     "correcaoMinima": "A diversidade dos exemplos empregados no treinamento original do Whisper, aliada ao volume de dados, compensou as imperfeições das transcrições e contribuiu para a robustez a sotaques e ruídos.",
     "trechoDecisivo": "O volume e a diversidade compensaram as imperfeições",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "viabilizar a eliminação das imperfeições das transcrições"
+    ]
   },
   {
     "id": "rf-1-6-q06",
@@ -136,7 +145,10 @@
     "correcaoMinima": "A representatividade regional de um acervo de treinamento para reconhecimento de fala no plenário é aferida pela cobertura das variedades de pronúncia presentes entre os oradores.",
     "trechoDecisivo": "a fala se parece com a dos dados em que foi treinado",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "aferida exclusivamente pela duração total das gravações nele reunidas"
+    ]
   },
   {
     "id": "rf-1-6-q08",
@@ -272,7 +284,10 @@
     "correcaoMinima": "A mistura das vozes registradas nos apartes e nas interrupções do plenário pode comprometer tanto o reconhecimento automático das palavras quanto a atribuição das falas aos respectivos oradores.",
     "trechoDecisivo": "fala sobreposta, que prejudica tanto o ASR quanto a diarização",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "apenas quanto à atribuição das falas aos respectivos oradores."
+    ]
   },
   {
     "id": "rf-1-6-q16",
@@ -340,7 +355,10 @@
     "correcaoMinima": "A baixa probabilidade atribuída aos termos especializados decorre de sua raridade nos textos de treinamento. Diante de hipóteses de som parecido, essa probabilidade pode favorecer a escolha de uma palavra comum.",
     "trechoDecisivo": "Na hora da dúvida, o sistema prefere a palavra comum.",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "decorre da preferência do reconhecedor por palavras comuns de som semelhante."
+    ]
   },
   {
     "id": "rf-1-6-q20",
@@ -357,7 +375,10 @@
     "correcaoMinima": "No reconhecimento automático de fala clássico, um termo técnico é classificado como palavra fora do vocabulário se estiver ausente do léxico de pronúncia.",
     "trechoDecisivo": "Uma palavra ausente desse dicionário é chamada de OOV",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "decorre de sua ausência dos textos usados para treinar o modelo de linguagem."
+    ]
   },
   {
     "id": "rf-1-6-q21",
@@ -374,7 +395,10 @@
     "correcaoMinima": "O sistema obteve WER aceitável nas reuniões de comissão do Parlamento Europeu, mas reconheceu mal nomes e termos específicos do domínio. Os pesquisadores julgaram o resultado insuficiente para a finalidade pretendida.",
     "trechoDecisivo": "Os autores concluíram que o resultado não bastava para o fim pretendido",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "permite estender essa avaliação favorável aos nomes do domínio."
+    ]
   },
   {
     "id": "rf-1-6-q22",
@@ -442,7 +466,10 @@
     "correcaoMinima": "Listas lexicais ajudam a tratar erros recorrentes em nomes de parlamentares, cuja grafia deve corresponder à da pessoa mencionada.",
     "trechoDecisivo": "a grafia correta depende da pessoa citada",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "sendo a grafia do nome ditada pela frequência das variantes nos dados de treino."
+    ]
   },
   {
     "id": "rf-1-6-q26",
@@ -510,7 +537,10 @@
     "correcaoMinima": "Os modelos multilíngues podem decidir em que idioma escrever uma intervenção parlamentar e alterar a grafia de um latinismo inserido em uma frase em português.",
     "trechoDecisivo": "pode modificar a grafia dessas expressões",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "preservando necessariamente a grafia de um latinismo quando ele ocorre no interior de frase em português."
+    ]
   },
   {
     "id": "rf-1-6-q30",
@@ -544,7 +574,10 @@
     "correcaoMinima": "A taxa geral de erro de palavras resume o desempenho no conjunto avaliado. A identificação do grupo pior transcrito requer a comparação das taxas por grupo.",
     "trechoDecisivo": "Uma WER agrupada pode ocultar esse padrão.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o que permite determinar qual grupo de oradores foi pior transcrito."
+    ]
   },
   {
     "id": "rf-1-6-q32",
@@ -561,7 +594,10 @@
     "correcaoMinima": "Na comparação da WER entre grupos de falantes, devem-se examinar as condições de gravação, pois elas podem influenciar a disparidade observada.",
     "trechoDecisivo": "diferenças no equipamento ou no áudio podem influenciar a taxa de erro observada",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "sendo o efeito dessas condições inferido do balanceamento do treinamento."
+    ]
   },
   {
     "id": "rf-1-6-q33",
@@ -646,7 +682,10 @@
     "correcaoMinima": "A adoção de regras comuns de normalização permite comparar as taxas de erro dos reconhecedores avaliados no mesmo conjunto, desde que se padronizem as hipóteses e as referências antes do cálculo.",
     "trechoDecisivo": "A WER é calculada, em regra, sem pontuação e maiúsculas",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "desde que a padronização seja feita após o cálculo."
+    ]
   },
   {
     "id": "rf-1-6-q38",
@@ -663,7 +702,10 @@
     "correcaoMinima": "A troca de um sobrenome pode contar como uma substituição na WER. A relevância desse erro para a fidelidade do registro deve ser examinada separadamente.",
     "trechoDecisivo": "a WER trata os dois erros como iguais",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "permite inferir, pelo índice obtido, a relevância desse erro para a fidelidade do registro oficial."
+    ]
   },
   {
     "id": "rf-1-6-q39",
@@ -697,7 +739,10 @@
     "correcaoMinima": "O treinamento original do Whisper usou gravações da internet em várias línguas acompanhadas de transcrições imperfeitas, em um procedimento de supervisão fraca em larga escala.",
     "trechoDecisivo": "A segunda estratégia é a supervisão fraca em larga escala",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "enquadra como aprendizado autossupervisionado."
+    ]
   },
   {
     "id": "rf-1-6-q41",

@@ -19,7 +19,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 32, capítulo 11-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Comunicações oficiais, introduções e fechos"
+    "tema": "Comunicações oficiais, introduções e fechos",
+    "trecho_decisivo_item": [
+      "impede que o documento seja assinado por pessoa determinada"
+    ]
   },
   {
     "id": "lg-11-q02",
@@ -41,7 +44,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 32, capítulo 11-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Comunicações oficiais, introduções e fechos"
+    "tema": "Comunicações oficiais, introduções e fechos",
+    "trecho_decisivo_item": [
+      "Harmonia e uniformidade figuram entre os atributos da redação oficial listados no MRPR"
+    ]
   },
   {
     "id": "lg-11-q03",
@@ -63,7 +69,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 32, capítulo 11-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Comunicações oficiais, introduções e fechos"
+    "tema": "Comunicações oficiais, introduções e fechos",
+    "trecho_decisivo_item": [
+      "toda autoridade com esse tratamento recebe \"Excelentíssimo Senhor\" seguido do cargo"
+    ]
   },
   {
     "id": "lg-11-q04",
@@ -85,7 +94,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 32, capítulo 11-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Comunicações oficiais, introduções e fechos"
+    "tema": "Comunicações oficiais, introduções e fechos",
+    "trecho_decisivo_item": [
+      "A abertura \"Tenho a honra de informar\" deveria ser substituída por forma direta"
+    ]
   },
   {
     "id": "lg-11-q05",
@@ -107,7 +119,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 32, capítulo 11-A",
     "gabaritoDiscriminador": "C",
-    "tema": "Comunicações oficiais, introduções e fechos"
+    "tema": "Comunicações oficiais, introduções e fechos",
+    "trecho_decisivo_item": [
+      "o fecho adequado é Respeitosamente, que não constitui fórmula especial para essa autoridade"
+    ]
   },
   {
     "id": "lg-11-q06",
@@ -129,7 +144,11 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 32, capítulo 11-A",
     "gabaritoDiscriminador": "E",
-    "tema": "Comunicações oficiais, introduções e fechos"
+    "tema": "Comunicações oficiais, introduções e fechos",
+    "trecho_decisivo_item": [
+      "o fecho da comunicação é centralizado na página",
+      "ambos admitem, no correio eletrônico, a forma abreviada Att."
+    ]
   },
   {
     "id": "lg-11-q07",
@@ -151,7 +170,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 33, capítulo 11-B",
     "gabaritoDiscriminador": "E",
-    "tema": "Pronomes de tratamento"
+    "tema": "Pronomes de tratamento",
+    "trecho_decisivo_item": [
+      "A substituição de \"seu representante\" por \"vosso representante\" tornaria o trecho mais adequado"
+    ]
   },
   {
     "id": "lg-11-q08",
@@ -173,7 +195,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 33, capítulo 11-B",
     "gabaritoDiscriminador": "C",
-    "tema": "Pronomes de tratamento"
+    "tema": "Pronomes de tratamento",
+    "trecho_decisivo_item": [
+      "ao mencioná-lo em comunicação dirigida a terceiro, emprega-se Sua Excelência"
+    ]
   },
   {
     "id": "lg-11-q09",
@@ -195,7 +220,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 33, capítulo 11-B",
     "gabaritoDiscriminador": "C",
-    "tema": "Pronomes de tratamento"
+    "tema": "Pronomes de tratamento",
+    "trecho_decisivo_item": [
+      "\"Vossa Excelência está atarefado\" é correta, pois o adjetivo concorda com o sexo da pessoa"
+    ]
   },
   {
     "id": "lg-11-q10",
@@ -217,7 +245,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 33, capítulo 11-B",
     "gabaritoDiscriminador": "E",
-    "tema": "Pronomes de tratamento"
+    "tema": "Pronomes de tratamento",
+    "trecho_decisivo_item": [
+      "O pronome de tratamento escolhe-se pela posição hierárquica do destinatário"
+    ]
   },
   {
     "id": "lg-11-q11",
@@ -239,7 +270,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 33, capítulo 11-B",
     "gabaritoDiscriminador": "C",
-    "tema": "Pronomes de tratamento"
+    "tema": "Pronomes de tratamento",
+    "trecho_decisivo_item": [
+      "não se abrevia o pronome de tratamento destinado a Chefe de Poder"
+    ]
   },
   {
     "id": "lg-11-q12",
@@ -261,7 +295,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 33, capítulo 11-B",
     "gabaritoDiscriminador": "E",
-    "tema": "Pronomes de tratamento"
+    "tema": "Pronomes de tratamento",
+    "trecho_decisivo_item": [
+      "aplica-se a todas as comunicações oficiais, inclusive aos documentos expedidos pela Câmara dos Deputados."
+    ]
   },
   {
     "id": "lg-11-q13",
@@ -283,7 +320,10 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 33, capítulo 11-B",
     "gabaritoDiscriminador": "C",
-    "tema": "Pronomes de tratamento"
+    "tema": "Pronomes de tratamento",
+    "trecho_decisivo_item": [
+      "reservando o tratamento Vossa Excelência para quando se dirige diretamente ao colega."
+    ]
   },
   {
     "id": "lg-11-q14",
@@ -305,7 +345,11 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 34, capítulo 11-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Reduções ortográficas"
+    "tema": "Reduções ortográficas",
+    "trecho_decisivo_item": [
+      "a primeira é abreviação, que existe na fala e virou palavra,",
+      "a segunda é abreviatura, que só existe na escrita."
+    ]
   },
   {
     "id": "lg-11-q15",
@@ -327,7 +371,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 34, capítulo 11-C",
     "gabaritoDiscriminador": "E",
-    "tema": "Reduções ortográficas"
+    "tema": "Reduções ortográficas",
+    "trecho_decisivo_item": [
+      "reservando este último termo para as reduções formadas por sílabas ou partes de vocábulos, como Anvisa."
+    ]
   },
   {
     "id": "lg-11-q16",
@@ -349,7 +396,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 34, capítulo 11-C",
     "gabaritoDiscriminador": "E",
-    "tema": "Reduções ortográficas"
+    "tema": "Reduções ortográficas",
+    "trecho_decisivo_item": [
+      "Toda sigla deve ser grafada integralmente em letras maiúsculas"
+    ]
   },
   {
     "id": "lg-11-q17",
@@ -371,7 +421,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 34, capítulo 11-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Reduções ortográficas"
+    "tema": "Reduções ortográficas",
+    "trecho_decisivo_item": [
+      "o MRPR separa por travessão, ao passo que o manual da Câmara apresenta a sigla entre parênteses."
+    ]
   },
   {
     "id": "lg-11-q18",
@@ -393,7 +446,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 34, capítulo 11-C",
     "gabaritoDiscriminador": "E",
-    "tema": "Reduções ortográficas"
+    "tema": "Reduções ortográficas",
+    "trecho_decisivo_item": [
+      "O plural da sigla de Tribunal Regional Eleitoral grafa-se TRE's"
+    ]
   },
   {
     "id": "lg-11-q19",
@@ -415,7 +471,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=1;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 34, capítulo 11-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Reduções ortográficas"
+    "tema": "Reduções ortográficas",
+    "trecho_decisivo_item": [
+      "os símbolos não levam ponto nem plural"
+    ]
   },
   {
     "id": "lg-11-q20",
@@ -437,7 +496,11 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 34, capítulo 11-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Reduções ortográficas"
+    "tema": "Reduções ortográficas",
+    "trecho_decisivo_item": [
+      "escreve-se \"às 14 horas\", por extenso, quando não há minutos a indicar",
+      "\"16h32\", com o símbolo colado aos números"
+    ]
   },
   {
     "id": "lg-11-q21",
@@ -459,7 +522,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 34, capítulo 11-C",
     "gabaritoDiscriminador": "C",
-    "tema": "Reduções ortográficas"
+    "tema": "Reduções ortográficas",
+    "trecho_decisivo_item": [
+      "admite, no texto da lei, o emprego de siglas consagradas pelo uso"
+    ]
   },
   {
     "id": "lg-11-q22",
@@ -481,7 +547,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 35, capítulo 11-D",
     "gabaritoDiscriminador": "C",
-    "tema": "Conceitos e estrutura de documentos oficiais"
+    "tema": "Conceitos e estrutura de documentos oficiais",
+    "trecho_decisivo_item": [
+      "aviso, ofício e memorando deixaram de ser expedientes distintos e passaram a ser tratados como um só"
+    ]
   },
   {
     "id": "lg-11-q23",
@@ -503,7 +572,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 35, capítulo 11-D",
     "gabaritoDiscriminador": "C",
-    "tema": "Conceitos e estrutura de documentos oficiais"
+    "tema": "Conceitos e estrutura de documentos oficiais",
+    "trecho_decisivo_item": [
+      "o memorando continua a ser empregado na comunicação entre unidades da Casa"
+    ]
   },
   {
     "id": "lg-11-q24",
@@ -525,7 +597,10 @@
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 35, capítulo 11-D",
     "gabaritoDiscriminador": "E",
-    "tema": "Conceitos e estrutura de documentos oficiais"
+    "tema": "Conceitos e estrutura de documentos oficiais",
+    "trecho_decisivo_item": [
+      "não se incluem a identificação do signatário e a numeração das páginas"
+    ]
   },
   {
     "id": "lg-11-q25",
@@ -547,7 +622,11 @@
     "dificuldadeCriteriosAutor": "E1=3;E2=3;E3=3",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 35, capítulo 11-D",
     "gabaritoDiscriminador": "E",
-    "tema": "Conceitos e estrutura de documentos oficiais"
+    "tema": "Conceitos e estrutura de documentos oficiais",
+    "trecho_decisivo_item": [
+      "os parágrafos do texto são numerados sempre a partir do segundo,",
+      "o cabeçalho, com os órgãos em ordem hierárquica, deve constar de todas as páginas"
+    ]
   },
   {
     "id": "lg-11-q26",
@@ -569,7 +648,10 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 35, capítulo 11-D",
     "gabaritoDiscriminador": "C",
-    "tema": "Conceitos e estrutura de documentos oficiais"
+    "tema": "Conceitos e estrutura de documentos oficiais",
+    "trecho_decisivo_item": [
+      "a ata de CPI e a ata da comissão de licitação podem ter o mesmo formato e naturezas diferentes"
+    ]
   },
   {
     "id": "lg-11-q27",
@@ -591,7 +673,11 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 35, capítulo 11-D",
     "gabaritoDiscriminador": "E",
-    "tema": "Conceitos e estrutura de documentos oficiais"
+    "tema": "Conceitos e estrutura de documentos oficiais",
+    "trecho_decisivo_item": [
+      "Expediente circular é aquele em que vários remetentes se dirigem a um único receptor,",
+      "o expediente conjunto é enviado por um único remetente a vários receptores."
+    ]
   },
   {
     "id": "lg-11-q28",
@@ -613,7 +699,11 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 35, capítulo 11-D",
     "gabaritoDiscriminador": "E",
-    "tema": "Conceitos e estrutura de documentos oficiais"
+    "tema": "Conceitos e estrutura de documentos oficiais",
+    "trecho_decisivo_item": [
+      "O parecer administrativo decide a questão",
+      "o despacho limita-se a opinar e a instruir o processo"
+    ]
   },
   {
     "id": "lg-11-q29",
@@ -635,6 +725,9 @@
     "dificuldadeCriteriosAutor": "E1=1;E2=2;E3=1",
     "fonte": "Legislativo Facilitado, Linguística, Etapa 35, capítulo 11-D",
     "gabaritoDiscriminador": "C",
-    "tema": "Conceitos e estrutura de documentos oficiais"
+    "tema": "Conceitos e estrutura de documentos oficiais",
+    "trecho_decisivo_item": [
+      "o fecho adequado é a fórmula \"Nestes termos, pede deferimento\", e não o fecho Atenciosamente."
+    ]
   }
 ]

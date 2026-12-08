@@ -19,7 +19,11 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "áudio entra no próprio modelo",
+      "sem ser antes convertido em texto"
+    ]
   },
   {
     "id": "rf-1-3-q02",
@@ -41,7 +45,11 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelo especializado",
+      "não conversa nem segue instruções livres"
+    ]
   },
   {
     "id": "rf-1-3-q03",
@@ -63,7 +71,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "indica que o modelo processa vários idiomas"
+    ]
   },
   {
     "id": "rf-1-3-q04",
@@ -85,7 +96,11 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modalidade refere-se ao tipo de dado",
+      "e não ao idioma"
+    ]
   },
   {
     "id": "rf-1-3-q05",
@@ -107,7 +122,11 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "adaptador transforma o som",
+      "codificador de áudio reduz e ajusta"
+    ]
   },
   {
     "id": "rf-1-3-q06",
@@ -151,7 +170,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "gera antes, obrigatoriamente, um texto"
+    ]
   },
   {
     "id": "rf-1-3-q08",
@@ -173,7 +195,11 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Whisper é um modelo especializado",
+      "treinado para transcrever, traduzir e identificar o idioma"
+    ]
   },
   {
     "id": "rf-1-3-q09",
@@ -195,7 +221,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Whisper é um LLM multimodal de uso geral"
+    ]
   },
   {
     "id": "rf-1-3-q10",
@@ -218,7 +247,10 @@
     "fonteVerificada": false,
     "ressalva": "Nó tratado como estimativa pelo mapa: as duas definições vêm de levantamento e de estudo citados pela apostila, não verificados nesta etapa. O item julga o que a apostila diz, e não a literatura original.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "recebem áudio, fala e texto ao mesmo tempo"
+    ]
   },
   {
     "id": "rf-1-3-q11",
@@ -241,7 +273,11 @@
     "fonteVerificada": false,
     "ressalva": "Nó tratado como estimativa pelo mapa: as duas definições vêm de levantamento e de estudo citados pela apostila, não verificados nesta etapa. O item julga o que a apostila diz, e não a literatura original.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelos de linguagem de fala",
+      "codificam a fala diretamente em tokens"
+    ]
   },
   {
     "id": "rf-1-3-q12",
@@ -263,7 +299,11 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "um reconhecedor de fala transcreve o áudio",
+      "o LLM trabalha sobre o texto"
+    ]
   },
   {
     "id": "rf-1-3-q13",
@@ -285,7 +325,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "há sempre um texto intermediário obrigatório"
+    ]
   },
   {
     "id": "rf-1-3-q14",
@@ -307,7 +350,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "perda de informação paralinguística"
+    ]
   },
   {
     "id": "rf-1-3-q15",
@@ -329,7 +375,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o que o reconhecedor erra não é herdado pelo LLM"
+    ]
   },
   {
     "id": "rf-1-3-q16",
@@ -373,7 +422,10 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "áudio nativo é superior à cascata em qualquer caso"
+    ]
   },
   {
     "id": "rf-1-3-q18",
@@ -395,7 +447,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "continua sendo integração por texto e, portanto, cascata"
+    ]
   },
   {
     "id": "rf-1-3-q19",
@@ -417,7 +472,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "troca de componentes é simples no áudio nativo"
+    ]
   },
   {
     "id": "rf-1-3-q20",
@@ -461,7 +519,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "único ganho do áudio nativo a redução da latência"
+    ]
   },
   {
     "id": "rf-1-3-q22",
@@ -483,7 +544,11 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Prosódia é a melodia da fala",
+      "informação paralinguística é o que a voz comunica"
+    ]
   },
   {
     "id": "rf-1-3-q23",
@@ -505,7 +570,11 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "palavras diferentes",
+      "transcrição preserva a diferença entre afirmação e pergunta"
+    ]
   },
   {
     "id": "rf-1-3-q24",
@@ -527,7 +596,10 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "modelo de ponta a ponta como caminho para reduzir a latência"
+    ]
   },
   {
     "id": "rf-1-3-q25",
@@ -550,7 +622,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência interna da fonte, não resolvida: frase geral de 1.3.3 (modelos baseados em LLM aceitam texto de contexto) x quadro 1.3.5 (diarize não aceita prompt). O gabarito segue só o quadro; não há como dizer, pela apostila, qual leitura vale para os modelos em geral.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "gpt-4o-transcribe-diarize não aceita prompt de contexto"
+    ]
   },
   {
     "id": "rf-1-3-q26",
@@ -572,7 +647,11 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "transcrever, resumir e responder a perguntas sobre o áudio",
+      "pedidos ao mesmo modelo"
+    ]
   },
   {
     "id": "rf-1-3-q27",
@@ -594,7 +673,10 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "é fato consolidado"
+    ]
   },
   {
     "id": "rf-1-3-q28",
@@ -616,7 +698,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "tudo o que o LLM sabe do áudio passa pela transcrição"
+    ]
   },
   {
     "id": "rf-1-3-q29",
@@ -638,7 +723,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "deixa de cometer erros ao tratar nomes próprios e não alucina"
+    ]
   },
   {
     "id": "rf-1-3-q31",
@@ -660,7 +748,11 @@
     "natureza": "classificação analítica da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "seis riscos do áudio nativo",
+      "decorrem todos de uma única causa"
+    ]
   },
   {
     "id": "rf-1-3-q32",
@@ -682,7 +774,10 @@
     "natureza": "classificação analítica da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "completando ou \"corrigindo\" o que o orador disse"
+    ]
   },
   {
     "id": "rf-1-3-q33",
@@ -705,7 +800,10 @@
     "fonteVerificada": true,
     "ressalva": "Troca de idioma sustentada só por estudos citados pela apostila (levantamento e estudo do Google DeepMind, Kim et al., 2026, ↻ 10/10/2026), não verificados nesta etapa.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "podem errar o idioma de saída, fenômeno chamado confusão de idioma"
+    ]
   },
   {
     "id": "rf-1-3-q34",
@@ -728,7 +826,10 @@
     "fonteVerificada": true,
     "ressalva": "Troca de idioma sustentada só por estudos citados pela apostila (levantamento e estudo do Google DeepMind, Kim et al., 2026, ↻ 10/10/2026), não verificados nesta etapa.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a troca de idioma na saída é risco inofensivo ao registro"
+    ]
   },
   {
     "id": "rf-1-3-q35",
@@ -751,7 +852,10 @@
     "fonteVerificada": true,
     "ressalva": "Fato atribuído à documentação da OpenAI e do Google (↻ 5/10/2026 e 10/10/2026), volátil e não verificado nesta etapa. A hipótese de que a falta de marcas de tempo \"pode justificar a manutenção de um sistema especializado\" vem só do item inédito 13 da apostila (p. 59), não do texto teórico, e não foi usada como gabarito.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "só é oferecida pelo modelo whisper-1, e não pelos modelos de transcrição baseados em GPT-4o"
+    ]
   },
   {
     "id": "rf-1-3-q36",
@@ -774,7 +878,10 @@
     "fonteVerificada": true,
     "ressalva": "Fato atribuído à documentação da OpenAI e do Google (↻ 5/10/2026 e 10/10/2026), volátil e não verificado nesta etapa. A hipótese de que a falta de marcas de tempo \"pode justificar a manutenção de um sistema especializado\" vem só do item inédito 13 da apostila (p. 59), não do texto teórico, e não foi usada como gabarito.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Todo modelo de transcrição baseado em LLM fornece marcas de tempo por palavra"
+    ]
   },
   {
     "id": "rf-1-3-q37",
@@ -796,7 +903,11 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "A 32 tokens por segundo",
+      "uma hora de sessão ocupa 115.200 tokens só de entrada"
+    ]
   },
   {
     "id": "rf-1-3-q39",
@@ -818,7 +929,11 @@
     "natureza": "classificação analítica da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o que segue para o fornecedor é a própria voz",
+      "só o texto sairia de casa"
+    ]
   },
   {
     "id": "rf-1-3-q40",
@@ -840,7 +955,10 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "é questão apenas de qualidade sonora e não afeta a atribuição das falas"
+    ]
   },
   {
     "id": "rf-1-3-q41",
@@ -863,7 +981,11 @@
     "fonteVerificada": false,
     "ressalva": "A Portaria DG nº 227/2025 é citada pela apostila (↻ 10/10/2026); o texto da norma não foi lido nesta etapa. O item julga o que a apostila diz da norma, e não o teor da própria portaria.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "distingue nuvem pública, de provedor externo e infraestrutura compartilhada",
+      "de nuvem privada, ambiente dedicado e isolado"
+    ]
   },
   {
     "id": "rf-1-3-q42",
@@ -886,7 +1008,10 @@
     "fonteVerificada": false,
     "ressalva": "A Portaria DG nº 227/2025 é citada pela apostila (↻ 10/10/2026); o texto da norma não foi lido nesta etapa. O item julga o que a apostila diz da norma, e não o teor da própria portaria.",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "veda o tratamento em nuvem pública apenas de dados pessoais"
+    ]
   },
   {
     "id": "rf-1-3-q43",
@@ -908,7 +1033,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a apostila manda guardar a natureza de cada exemplo de modelo"
+    ]
   },
   {
     "id": "rf-1-3-q44",
@@ -930,7 +1058,10 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o Gemini e os modelos de transcrição baseados em GPT-4o são de pesos abertos"
+    ]
   },
   {
     "id": "rf-1-3-q45",
@@ -953,7 +1084,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência interna de datas, não resolvida: o texto se declara \"fechado e revisado em 10/10/2026\" e o quadro \"verificado em 5/10/2026\", mas a linha do diarize traz marca ↻ 10/10/2026. O quadro pode estar desatualizado, e a própria fonte manda reconferir. O item julga só o que o quadro registra.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "Voxtral Mini e o Voxtral Small (Mistral) aparecem como modelos de pesos abertos"
+    ]
   },
   {
     "id": "rf-1-3-q46",
@@ -976,7 +1110,10 @@
     "fonteVerificada": false,
     "ressalva": "Divergência interna de datas, não resolvida: o texto se declara \"fechado e revisado em 10/10/2026\" e o quadro \"verificado em 5/10/2026\", mas a linha do diarize traz marca ↻ 10/10/2026. O quadro pode estar desatualizado, e a própria fonte manda reconferir. O item julga só o que o quadro registra.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o mesmo modelo pode ser oferecido por mais de um provedor de nuvem"
+    ]
   },
   {
     "id": "rf-1-3-q47",
@@ -1020,7 +1157,10 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o identificador whisper-1 corresponde, segundo a apostila, a um modelo proprietário baseado em GPT-4o"
+    ]
   },
   {
     "id": "rf-1-3-q49",
@@ -1043,7 +1183,10 @@
     "fonteVerificada": false,
     "ressalva": "Estimativa e hipótese da própria apostila (ficha do capítulo, p. 51, e \"Como a Cebraspe pode cobrar\", p. 57). Não há dado de frequência em prova; o item julga o que a apostila prevê, sem afirmar que a banca cobrará dessa forma.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a cobrança provável se dá por contraste entre duas arquiteturas"
+    ]
   },
   {
     "id": "rf-1-3-q50",
@@ -1066,7 +1209,10 @@
     "fonteVerificada": false,
     "ressalva": "Estimativa e hipótese da própria apostila (ficha do capítulo, p. 51, e \"Como a Cebraspe pode cobrar\", p. 57). Não há dado de frequência em prova; o item julga o que a apostila prevê, sem afirmar que a banca cobrará dessa forma.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a banca dificilmente cobrará o contraste entre as arquiteturas"
+    ]
   },
   {
     "id": "rf-1-3-q51",
@@ -1088,7 +1234,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "prosódia é a entonação, o ritmo, o acento e as pausas"
+    ]
   },
   {
     "id": "rf-1-3-q52",
@@ -1110,7 +1259,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a fidelidade da transcrição preserva a informação paralinguística"
+    ]
   },
   {
     "id": "rf-1-3-q53",
@@ -1132,7 +1284,10 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "o LLM recebe a transcrição e, para conferi-la, consulta o áudio original"
+    ]
   },
   {
     "id": "rf-1-3-q54",
@@ -1155,7 +1310,10 @@
     "fonteVerificada": false,
     "ressalva": "Hipótese de banca da própria apostila, não verificada. O item julga o que a apostila prevê, e não o que a Cebraspe de fato cobra.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "atribuir ao lado errado um ganho"
+    ]
   },
   {
     "id": "rf-1-3-q55",
@@ -1178,7 +1336,10 @@
     "fonteVerificada": false,
     "ressalva": "Nó tratado como estimativa pelo mapa: as definições vêm de levantamento e de estudo citados pela apostila, não verificados nesta etapa. O item julga o que a apostila diz, e não a literatura original.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "um LALM é um modelo especializado de reconhecimento de fala que não aceita instruções em texto"
+    ]
   },
   {
     "id": "rf-1-3-q56",
@@ -1201,7 +1362,10 @@
     "fonteVerificada": false,
     "ressalva": "Nó tratado como estimativa pelo mapa: as definições vêm de levantamento e de estudo citados pela apostila, não verificados nesta etapa. O item julga o que a apostila diz, e não a literatura original.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "a literatura usa dois rótulos para a mesma categoria de modelos"
+    ]
   },
   {
     "id": "rf-1-3-q57",
@@ -1224,7 +1388,10 @@
     "fonteVerificada": false,
     "ressalva": "Nó tratado como estimativa pelo mapa: as definições vêm de levantamento e de estudo citados pela apostila, não verificados nesta etapa. O item julga o que a apostila diz, e não a literatura original.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "um LALM recebe apenas o áudio, sem instrução em texto"
+    ]
   },
   {
     "id": "rf-1-3-q58",
@@ -1246,7 +1413,10 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "alucinação, risco central dos LLMs de áudio nativo"
+    ]
   },
   {
     "id": "rf-1-3-q59",
@@ -1269,6 +1439,9 @@
     "fonteVerificada": false,
     "ressalva": "O valor de 32 tokens/s é atribuído à documentação do Google, com marca ↻ 10/10/2026, e não foi reconferido nesta etapa. A conta depende desse valor.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "uma sessão de quatro horas ocupa, só de entrada, 115.200 tokens"
+    ]
   }
 ]

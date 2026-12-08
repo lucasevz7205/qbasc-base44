@@ -56,7 +56,10 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "gabaritoDiscriminador": "E",
-    "tema": "Distinção entre fato e opinião"
+    "tema": "Distinção entre fato e opinião",
+    "trecho_decisivo_item": [
+      "apresenta constatação factual"
+    ]
   },
   {
     "id": "lg-3-6-q04",
@@ -115,7 +118,10 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Distinção entre fato e opinião"
+    "tema": "Distinção entre fato e opinião",
+    "trecho_decisivo_item": [
+      "a seleção e a ordem desses dados servem à crítica"
+    ]
   },
   {
     "id": "lg-3-6-q07",
@@ -176,7 +182,11 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
     "gabaritoDiscriminador": "C",
-    "tema": "Posto e pressuposto (Ducrot)"
+    "tema": "Posto e pressuposto (Ducrot)",
+    "trecho_decisivo_item": [
+      "o presidente poderia negar",
+      "o que não ocorreria quanto ao recebimento"
+    ]
   },
   {
     "id": "lg-3-6-q10",
@@ -195,7 +205,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=3;E2=1;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Posto e pressuposto (Ducrot)"
+    "tema": "Posto e pressuposto (Ducrot)",
+    "trecho_decisivo_item": [
+      "o atraso do parecer"
+    ]
   },
   {
     "id": "lg-3-6-q11",
@@ -216,7 +229,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Subentendido, implicatura e limite do implícito"
+    "tema": "Subentendido, implicatura e limite do implícito",
+    "trecho_decisivo_item": [
+      "alguns membros"
+    ]
   },
   {
     "id": "lg-3-6-q12",
@@ -312,7 +328,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
     "gabaritoDiscriminador": "E",
-    "tema": "Do literal ao interpretativo: propósito do autor"
+    "tema": "Do literal ao interpretativo: propósito do autor",
+    "trecho_decisivo_item": [
+      "o item 3, ao empregar “recomenda-se” e “evite”, apenas reitera o pedido formulado no item 1."
+    ]
   },
   {
     "id": "lg-3-6-q17",
@@ -352,7 +371,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
-    "tema": "Atos de fala: forma × função"
+    "tema": "Atos de fala: forma × função",
+    "trecho_decisivo_item": [
+      "intencionalidade, critério de textualidade centrado no produtor do texto."
+    ]
   },
   {
     "id": "lg-3-6-q19",
@@ -393,7 +415,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Subentendido, implicatura e limite do implícito"
+    "tema": "Subentendido, implicatura e limite do implícito",
+    "trecho_decisivo_item": [
+      "conclusão que o leitor não precisa extrair por conta própria."
+    ]
   },
   {
     "id": "lg-3-6-q21",

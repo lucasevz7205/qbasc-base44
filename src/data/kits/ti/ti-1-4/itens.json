@@ -33,7 +33,10 @@
     "trechoDecisivo": "Pessoas específicas limita o uso aos destinatários definidos",
     "tema": "Compartilhamento e permissões",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "identificado, nessa opção, pelo vínculo com a organização de quem criou o link"
+    ]
   },
   {
     "id": "ti-1-4-q03",
@@ -69,7 +72,10 @@
     "trechoDecisivo": "o escopo do link e o nível de permissão são decisões distintas",
     "tema": "Compartilhamento e permissões",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "determinada, para o destinatário que o utiliza, pelo escopo escolhido no compartilhamento"
+    ]
   },
   {
     "id": "ti-1-4-q05",
@@ -105,7 +111,10 @@
     "trechoDecisivo": "Opções disponíveis dependem da conta e da política da organização",
     "tema": "Compartilhamento e permissões",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "independentemente da política da organização"
+    ]
   },
   {
     "id": "ti-1-4-q07",
@@ -141,7 +150,10 @@
     "trechoDecisivo": "acesso apenas online depende da rede até baixar o conteúdo",
     "tema": "Arquivos Sob Demanda",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "bastando que a transferência do conteúdo tenha sido iniciada antes da interrupção da rede"
+    ]
   },
   {
     "id": "ti-1-4-q09",
@@ -195,7 +207,10 @@
     "trechoDecisivo": "um arquivo marcado para permanecer sempre no dispositivo ocupa espaço e fica disponível sem conexão",
     "tema": "Arquivos Sob Demanda",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "sendo o espaço adicional exigido pelo download debitado da cota da conta do OneDrive"
+    ]
   },
   {
     "id": "ti-1-4-q12",
@@ -231,7 +246,10 @@
     "trechoDecisivo": "um arquivo marcado para permanecer sempre no dispositivo ocupa espaço e fica disponível sem conexão",
     "tema": "Arquivos Sob Demanda",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ficando esse acesso condicionado à conclusão da transferência dos demais arquivos"
+    ]
   },
   {
     "id": "ti-1-4-q14",
@@ -375,7 +393,10 @@
     "trechoDecisivo": "Não confundir as duas operações nem presumir prazo universal.",
     "tema": "Recuperação de arquivos e versões",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "aplicável de maneira uniforme às contas de Raul e Elisa"
+    ]
   },
   {
     "id": "ti-1-4-q22",
@@ -447,7 +468,10 @@
     "trechoDecisivo": "salvar arquivo compatível no OneDrive ou SharePoint",
     "tema": "Coautoria e salvamento",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "sendo o OneDrive o único local admitido para esse fim no Microsoft 365"
+    ]
   },
   {
     "id": "ti-1-4-q26",
@@ -483,7 +507,10 @@
     "trechoDecisivo": "salvar arquivo compatível no OneDrive ou SharePoint e dar acesso de edição é a base para edição compartilhada",
     "tema": "Coautoria e salvamento",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "tendo como unidade de edição uma cópia distinta para cada participante"
+    ]
   },
   {
     "id": "ti-1-4-q28",
@@ -501,7 +528,10 @@
     "trechoDecisivo": "salvar arquivo compatível no OneDrive ou SharePoint",
     "tema": "Coautoria e salvamento",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ficando esse requisito satisfeito quando o documento é salvo em uma biblioteca do SharePoint"
+    ]
   },
   {
     "id": "ti-1-4-q29",
@@ -555,7 +585,10 @@
     "trechoDecisivo": "Excluir um arquivo sincronizado pode propagar a exclusão",
     "tema": "Coautoria e salvamento",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "sendo a função que propaga a exclusão identificada no Microsoft 365 como AutoSave"
+    ]
   },
   {
     "id": "ti-1-4-q32",
@@ -573,7 +606,10 @@
     "trechoDecisivo": "Excluir um arquivo sincronizado pode propagar a exclusão",
     "tema": "Coautoria e salvamento",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "ficando essa propagação condicionada ao compartilhamento do arquivo com outro usuário"
+    ]
   },
   {
     "id": "ti-1-4-q33",
@@ -591,7 +627,10 @@
     "trechoDecisivo": "visualizar não concede edição",
     "tema": "Coautoria e salvamento",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "depende de uma autorização para editar o documento, identificada no Word pelo controle AutoSave"
+    ]
   },
   {
     "id": "ti-1-4-q34",

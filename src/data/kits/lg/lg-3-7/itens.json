@@ -79,7 +79,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=3;E2=1;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Tipos de inferência"
+    "tema": "Tipos de inferência",
+    "trecho_decisivo_item": [
+      "Os cinco restantes"
+    ]
   },
   {
     "id": "lg-3-7-q05",
@@ -101,7 +104,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=1",
-    "tema": "Tipos de inferência"
+    "tema": "Tipos de inferência",
+    "trecho_decisivo_item": [
+      "constitui inferência conectiva"
+    ]
   },
   {
     "id": "lg-3-7-q06",
@@ -191,7 +197,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
-    "tema": "Horizontes de compreensão (Marcuschi)"
+    "tema": "Horizontes de compreensão (Marcuschi)",
+    "trecho_decisivo_item": [
+      "a rejeição das seis emendas não resultou de decisão isolada do relator"
+    ]
   },
   {
     "id": "lg-3-7-q10",
@@ -232,7 +241,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Horizontes de compreensão (Marcuschi)"
+    "tema": "Horizontes de compreensão (Marcuschi)",
+    "trecho_decisivo_item": [
+      "maior parte das emendas apresentadas ao projeto na comissão foi acolhida pelo relator"
+    ]
   },
   {
     "id": "lg-3-7-q12",
@@ -253,7 +265,10 @@
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
     "gabaritoDiscriminador": "E",
-    "tema": "Como validar: âncora, ponte, força"
+    "tema": "Como validar: âncora, ponte, força",
+    "trecho_decisivo_item": [
+      "também comprometeu as votações realizadas no plenário da Casa."
+    ]
   },
   {
     "id": "lg-3-7-q13",
@@ -273,7 +288,10 @@
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=3;E2=2;E3=1",
     "gabaritoDiscriminador": "C",
-    "tema": "Como validar: âncora, ponte, força"
+    "tema": "Como validar: âncora, ponte, força",
+    "trecho_decisivo_item": [
+      "não foram votados na reunião de ontem"
+    ]
   },
   {
     "id": "lg-3-7-q14",
@@ -338,7 +356,10 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 2,
     "dificuldadeCriteriosAutor": "E1=2;E2=2;E3=2",
-    "tema": "Como validar: âncora, ponte, força"
+    "tema": "Como validar: âncora, ponte, força",
+    "trecho_decisivo_item": [
+      "de preferência"
+    ]
   },
   {
     "id": "lg-3-7-q17",
@@ -404,7 +425,10 @@
     "gabaritoDiscriminador": "E",
     "dificuldadeAutor": 1,
     "dificuldadeCriteriosAutor": "E1=2;E2=1;E3=1",
-    "tema": "Inferências inválidas e pegadinhas"
+    "tema": "Inferências inválidas e pegadinhas",
+    "trecho_decisivo_item": [
+      "com o objetivo de responsabilizar os gestores pela paralisação."
+    ]
   },
   {
     "id": "lg-3-7-q20",
@@ -513,6 +537,9 @@
     "gabaritoDiscriminador": "C",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=3",
-    "tema": "Inferências inválidas e pegadinhas"
+    "tema": "Inferências inválidas e pegadinhas",
+    "trecho_decisivo_item": [
+      "não acrescenta conclusão do redator."
+    ]
   }
 ]
