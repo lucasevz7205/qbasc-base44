@@ -1,0 +1,195 @@
+{
+  "topicId": "lg-6-1",
+  "subjectId": "lg",
+  "rotulo": "LG 6.1",
+  "kitTitulo": "LG 6.1 · Gêneros do discurso e tipos textuais",
+  "etiqueta": "LG 6.1 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (noção de Marcuschi, macrorregra ou elemento do gênero)",
+    "partes de uma lei postas na ordem da LC nº 95/1998"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Gêneros do discurso e tipos textuais",
+      "objetivo": "Decidir se o que a linha nomeia é um modo de organizar a linguagem, um texto que circula, o campo de onde ele vem ou o lugar em que ele se fixa.",
+      "exemplo": {
+        "caso": "Quatro nomes que a apostila separa com o mnemônico «tipo é como; gênero é o quê; domínio é onde», mais o lugar em que o texto circula.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "tipo", "label": "Tipo textual", "curto": "Tipo", "desc": "Modo de organizar a linguagem, definido por marcas (léxico, sintaxe, tempos verbais, relações lógicas). São poucos: a aula lista cinco." },
+            { "value": "genero", "label": "Gênero", "curto": "Gênero", "desc": "Texto concreto da vida diária, definido por função, circulação e forma. O conjunto é aberto." },
+            { "value": "dominio", "label": "Domínio discursivo", "curto": "Domínio", "desc": "Campo social ou atividade humana de onde o texto vem; corresponde à esfera de Bakhtin." },
+            { "value": "suporte", "label": "Suporte", "curto": "Suporte", "desc": "Lugar físico ou virtual em que o texto se fixa e circula. Muda o veículo, não o que nele se publica." }
+          ],
+          "itens": [
+            { "id": "narracao", "label": "Narração: relato de fatos em sequência, com pretérito perfeito e marcadores de tempo.", "expected": "tipo", "cartao": ["lg-6-1-c01", "lg-6-1-c06"], "why": "Ninguém escreve «uma narração»: ela é um dos cinco modos de compor, reconhecido por marcas como o pretérito perfeito." },
+            { "id": "parecer", "label": "Parecer: texto concreto que se encontra na vida diária da Câmara.", "expected": "genero", "cartao": ["lg-6-1-c02", "lg-6-1-c03"], "why": "É o «quê»: um enunciado relativamente estável, que circula e tem função própria. A lista desses textos é aberta." },
+            { "id": "legislativo", "label": "Legislativo: o campo de atividade de onde o parecer vem.", "expected": "dominio", "cartao": "lg-6-1-c04", "why": "É o «onde»: jurídico, jornalístico e legislativo são campos de atividade, equivalentes à esfera de Bakhtin." },
+            { "id": "diario", "label": "Diário da Câmara dos Deputados: onde se publicam atas, discursos e pareceres.", "expected": "suporte", "cartao": "lg-6-1-c16", "why": "O Diário é o lugar em que os textos se fixam e circulam. Publicado ali ou no portal, o parecer continua sendo parecer." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte de cada uma: é um «como», um «quê» ou um «onde»?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A prova mistura as quatro noções; cada uma tem seu critério e sua contagem." },
+          { "titulo": "Como", "acao": "Etiquete a linha que nomeia um modo de compor, reconhecido por marcas.", "resposta": { "narracao": "tipo" }, "efeito": "A etiqueta «Tipo» aparece na 1ª linha.", "porque": "Narração é um dos cinco de Marcuschi (N-D-E-A-I). Dizer «gênero narrativo» é a Pegadinha 1." },
+          { "titulo": "O quê", "acao": "Etiquete a linha que nomeia um texto concreto.", "resposta": { "narracao": "tipo", "parecer": "genero" }, "efeito": "A etiqueta «Gênero» aparece na 2ª linha.", "porque": "Ata, parecer, ofício, notícia e lei são textos que circulam; em Bakhtin, tipos relativamente estáveis de enunciado." },
+          { "titulo": "Onde", "acao": "Separe o campo de atividade do lugar de publicação.", "resposta": { "narracao": "tipo", "parecer": "genero", "legislativo": "dominio", "diario": "suporte" }, "efeito": "Aparecem «Domínio» e «Suporte»: as quatro linhas ficam etiquetadas.", "porque": "O legislativo é a esfera de onde o parecer vem; o Diário é só o veículo em que ele se fixa." }
+        ],
+        "resumo": "Tipo é como (poucos, definidos por marcas); gênero é o quê (texto concreto, conjunto aberto); domínio é onde (a esfera). O suporte é o lugar em que o gênero circula, e não é gênero."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco nomes tirados do dia a dia da Assembleia fictícia de Porto Lume. Diga o que cada linha nomeia. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque numa linha e depois na etiqueta que diz o que ela nomeia.",
+        "categorias": [
+          { "value": "tipo", "label": "Tipo textual", "curto": "Tipo", "desc": "Modo de organizar a linguagem, definido por marcas (léxico, sintaxe, tempos verbais, relações lógicas). São poucos: a aula lista cinco." },
+          { "value": "genero", "label": "Gênero", "curto": "Gênero", "desc": "Texto concreto da vida diária, definido por função, circulação e forma. O conjunto é aberto." },
+          { "value": "dominio", "label": "Domínio discursivo", "curto": "Domínio", "desc": "Campo social ou atividade humana de onde o texto vem; corresponde à esfera de Bakhtin." },
+          { "value": "suporte", "label": "Suporte", "curto": "Suporte", "desc": "Lugar físico ou virtual em que o texto se fixa e circula. Muda o veículo, não o que nele se publica." }
+        ],
+        "itens": [
+          { "id": "portal", "label": "O portal da Assembleia de Porto Lume, em que as atas ficam disponíveis.", "expected": "suporte", "cartao": "lg-6-1-c16", "why": "O portal é lugar virtual em que os textos se fixam e circulam, como o Diário da Câmara: é veículo, não texto." },
+          { "id": "ata", "label": "A ata da 12ª sessão, que registra os trabalhos daquela tarde.", "expected": "genero", "cartao": ["lg-6-1-c02", "lg-6-1-c03"], "why": "A ata é texto concreto, com função e forma estáveis: é o «quê», um dos muitos do conjunto aberto." },
+          { "id": "campo", "label": "A atividade legislativa, de onde vêm a ata e o regimento.", "expected": "dominio", "cartao": "lg-6-1-c04", "why": "É o «onde»: o campo de atividade humana em que esses textos nascem, a esfera de Bakhtin." },
+          { "id": "injuncao", "label": "A injunção, que predomina no regimento e determina conduta.", "expected": "tipo", "cartao": ["lg-6-1-c11", "lg-6-1-c01"], "why": "Injunção é um dos cinco modos de compor (N-D-E-A-I): reconhece-se por marcas, e o regimento é que é o texto concreto." },
+          { "id": "reportagem", "label": "A reportagem sobre a sessão, lida por milhares de moradores.", "expected": "genero", "cartao": "lg-6-1-c03", "why": "Reportagem é texto que circula na vida diária. Pode narrar e descrever, mas não é modo de compor nem veículo." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Macro, micro e superestrutura",
+      "objetivo": "Reconhecer, na passagem do texto ao resumo, qual macrorregra de van Dijk foi aplicada.",
+      "exemplo": {
+        "caso": "Os quatro exemplos com que a apostila ilustra as macrorregras, as operações que levam das frases à macroestrutura que o resumo expressa.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "apagar", "label": "Apagamento", "curto": "Apagamento", "desc": "Sai o que não é necessário ao conteúdo global: o detalhe acessório." },
+            { "value": "selecionar", "label": "Seleção", "curto": "Seleção", "desc": "Fica a proposição de que as outras se inferem, como o ato principal de uma sequência de atos preparatórios." },
+            { "value": "generalizar", "label": "Generalização", "curto": "Generalização", "desc": "Uma série é trocada por um termo que a abrange." },
+            { "value": "construir", "label": "Construção", "curto": "Construção", "desc": "Uma sequência é substituída por uma proposição nova, que não estava escrita e que a sequência implica." }
+          ],
+          "itens": [
+            { "id": "gravata", "label": "«O relator, que usava gravata azul, leu o voto» → «O relator leu o voto».", "expected": "apagar", "cartao": ["lg-6-1-c22", "lg-6-1-c20"], "why": "A gravata azul não é necessária ao conteúdo global: o detalhe sai e o resto fica como estava." },
+            { "id": "atos", "label": "De uma sequência de atos preparatórios, o resumo guarda só o ato principal.", "expected": "selecionar", "cartao": "lg-6-1-c20", "why": "Fica a proposição de que as demais se inferem. Muitos manuais omitem esta regra e a tratam como variante da anterior." },
+            { "id": "lideres", "label": "«Líderes do bloco A, B e C» → «os líderes».", "expected": "generalizar", "cartao": "lg-6-1-c21", "why": "A série foi trocada por um termo que a abrange. O limite é não afirmar de todos o que o texto diz de um." },
+            { "id": "painel", "label": "«Abriu-se o painel, os deputados digitaram, o resultado foi proclamado» → «Houve votação nominal».", "expected": "construir", "cartao": "lg-6-1-c22", "why": "«Votação nominal» não estava no texto: é proposição nova, que sintetiza a sequência e que ela implica." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro passagens: em todas, o texto encurtou.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "O resumo expressa a macroestrutura; as macrorregras são as operações que levam das frases a ela." },
+          { "titulo": "O que saiu", "acao": "Etiquete a linha em que só um detalhe acessório foi retirado.", "resposta": { "gravata": "apagar" }, "efeito": "A etiqueta «Apagamento» aparece na 1ª linha.", "porque": "Nada foi trocado nem criado: saiu apenas o que não era necessário." },
+          { "titulo": "O que ficou", "acao": "Etiquete a linha em que, de vários atos, ficou o principal.", "resposta": { "gravata": "apagar", "atos": "selecionar" }, "efeito": "A etiqueta «Seleção» aparece na 2ª linha.", "porque": "A fonte lista quatro operações; item que negue a existência de alguma delas está errado." },
+          { "titulo": "Troca ou criação", "acao": "Separe a série trocada por um termo abrangente da sequência trocada por uma frase nova.", "resposta": { "gravata": "apagar", "atos": "selecionar", "lideres": "generalizar", "painel": "construir" }, "efeito": "Aparecem «Generalização» e «Construção»: as quatro linhas ficam etiquetadas.", "porque": "«Os líderes» abrange a série; «houve votação nominal» é proposição que o leitor constrói a partir da sequência." }
+        ],
+        "resumo": "Das frases ao conteúdo global: apagar o desnecessário, selecionar o principal, generalizar a série e construir a proposição que a sequência implica (A-S-G-C), sem afirmar de todos o que o texto diz de um."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco passagens (texto → resumo) do sumário de uma sessão do Senado fictício de Aruanã. Diga que operação produziu cada resumo. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Compare o texto com o resumo e envie cada linha à operação que explica a mudança.",
+        "categorias": [
+          { "value": "apagar", "label": "Apagamento", "curto": "Apagamento", "desc": "Sai o que não é necessário ao conteúdo global: o detalhe acessório." },
+          { "value": "selecionar", "label": "Seleção", "curto": "Seleção", "desc": "Fica a proposição de que as outras se inferem, como o ato principal de uma sequência de atos preparatórios." },
+          { "value": "generalizar", "label": "Generalização", "curto": "Generalização", "desc": "Uma série é trocada por um termo que a abrange." },
+          { "value": "construir", "label": "Construção", "curto": "Construção", "desc": "Uma sequência é substituída por uma proposição nova, que não estava escrita e que a sequência implica." }
+        ],
+        "itens": [
+          { "id": "casaco", "label": "«A senadora, de casaco verde, pediu vista» → «A senadora pediu vista.»", "expected": "apagar", "cartao": ["lg-6-1-c22", "lg-6-1-c20"], "why": "O casaco verde é detalhe desnecessário ao conteúdo global. Saiu, e nada foi trocado nem criado." },
+          { "id": "material", "label": "«Faltam lápis, cadernos e réguas» → «Falta material escolar.»", "expected": "generalizar", "cartao": "lg-6-1-c21", "why": "A série de três objetos deu lugar a um termo que abrange todos, sem dizer mais do que o texto dizia." },
+          { "id": "campainha", "label": "«Soou a campainha, todos se sentaram, o presidente saudou a Casa» → «A sessão foi aberta.»", "expected": "construir", "cartao": "lg-6-1-c22", "why": "A abertura da sessão não estava escrita: é proposição nova, que a sequência de três fatos implica." },
+          { "id": "tribuna", "label": "«Pediu a palavra, subiu à tribuna e anunciou voto contrário» → «Anunciou voto contrário.»", "expected": "selecionar", "cartao": "lg-6-1-c20", "why": "Pedir a palavra e subir à tribuna são atos preparatórios, que se inferem do ato principal: ficou a proposição de que as outras decorrem." },
+          { "id": "papel", "label": "«O parecer, impresso em papel reciclado, foi lido» → «O parecer foi lido.»", "expected": "apagar", "cartao": ["lg-6-1-c22", "lg-6-1-c20"], "why": "O tipo de papel não faz falta ao conteúdo global. É simples retirada de detalhe acessório." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Três elementos do gênero (Bakhtin)",
+      "objetivo": "Decidir se o traço descrito diz o que o gênero comporta, como ele se organiza ou que linguagem ele usa.",
+      "exemplo": {
+        "caso": "Traços do ofício, do parecer e da lei, como a apostila os distribui pelos três elementos de Bakhtin (C-E-C).",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "conteudo", "label": "Conteúdo temático", "curto": "Conteúdo", "desc": "O que no gênero se pode dizer: o campo de assuntos que ele comporta, não o assunto de um exemplar." },
+            { "value": "composicao", "label": "Construção composicional", "curto": "Composição", "desc": "Como o gênero se estrutura: quais são as partes e em que ordem vêm. Não é formatação." },
+            { "value": "estilo", "label": "Estilo", "curto": "Estilo", "desc": "Que linguagem o gênero usa: seleção de vocabulário, frases e construções gramaticais." }
+          ],
+          "itens": [
+            { "id": "oficiais", "label": "Ofício: assuntos oficiais entre órgãos ou entre o órgão e particulares, jamais declaração de amor.", "expected": "conteudo", "cartao": "lg-6-1-c25", "why": "Diz o que o ofício comporta. A compra de computadores seria o assunto de um exemplar, não o campo do gênero." },
+            { "id": "rvp", "label": "Parecer de comissão: relatório, voto do Relator e parecer da Comissão, nessa ordem.", "expected": "composicao", "cartao": "lg-6-1-c26", "why": "São as partes do texto e a ordem delas. Nada tem a ver com fonte, margem ou espaçamento." },
+            { "id": "informo", "label": "Ofício: «Informo» e «Solicito» em lugar de «Tenho a honra de».", "expected": "estilo", "cartao": "lg-6-1-c27", "why": "É seleção de vocabulário e de construção: responde a «que linguagem este gênero usa?»." },
+            { "id": "frases", "label": "Lei: frases curtas, ordem direta e tempo verbal uniforme.", "expected": "estilo", "cartao": ["lg-6-1-c27", "lg-6-1-c28"], "why": "São os recursos da língua esperados na lei, onde não há lugar para a marca pessoal de quem escreve." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Três perguntas", "acao": "Leia as quatro linhas com três perguntas na mão: o que comporta, como se estrutura, que linguagem usa.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Os três elementos são ligados entre si e determinados pela esfera em que o gênero circula." },
+          { "titulo": "O que comporta", "acao": "Etiquete a linha que delimita o que se pode dizer num ofício.", "resposta": { "oficiais": "conteudo" }, "efeito": "A etiqueta «Conteúdo» aparece na 1ª linha.", "porque": "O elemento é o campo de assuntos do gênero, mais amplo que o assunto de um ofício em particular." },
+          { "titulo": "Partes e ordem", "acao": "Etiquete a linha que enumera as partes do parecer.", "resposta": { "oficiais": "conteudo", "rvp": "composicao" }, "efeito": "A etiqueta «Composição» aparece na 2ª linha.", "porque": "Relatório, voto e parecer da Comissão: é a estrutura do gênero, não a sua aparência gráfica." },
+          { "titulo": "Linguagem", "acao": "Etiquete as duas linhas que falam de palavras e frases.", "resposta": { "oficiais": "conteudo", "rvp": "composicao", "informo": "estilo", "frases": "estilo" }, "efeito": "A etiqueta «Estilo» aparece nas duas últimas linhas.", "porque": "A forma direta do ofício e as frases curtas da lei são escolhas de recursos da língua esperadas em cada gênero." }
+        ],
+        "resumo": "Todo gênero se descreve por conteúdo temático (o que comporta), construção composicional (partes e ordem) e estilo (recursos da língua), os três determinados pela esfera. Suporte, tipo e esfera não estão na lista."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco traços do «aviso de convocação» usado pelo conselho de moradores da fictícia Vila Aurora. Diga de que elemento do gênero cada traço trata. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Toque no traço e depois na etiqueta do elemento a que ele pertence.",
+        "categorias": [
+          { "value": "conteudo", "label": "Conteúdo temático", "curto": "Conteúdo", "desc": "O que no gênero se pode dizer: o campo de assuntos que ele comporta, não o assunto de um exemplar." },
+          { "value": "composicao", "label": "Construção composicional", "curto": "Composição", "desc": "Como o gênero se estrutura: quais são as partes e em que ordem vêm. Não é formatação." },
+          { "value": "estilo", "label": "Estilo", "curto": "Estilo", "desc": "Que linguagem o gênero usa: seleção de vocabulário, frases e construções gramaticais." }
+        ],
+        "itens": [
+          { "id": "reunioes", "label": "Trata de reuniões do conselho; nele não cabem recados pessoais nem poemas.", "expected": "conteudo", "cartao": "lg-6-1-c25", "why": "Delimita o campo do que se pode dizer no aviso, e não o assunto de uma convocação em particular." },
+          { "id": "abre", "label": "Abre com o número, segue com data, local e pauta, e termina com a assinatura.", "expected": "composicao", "cartao": "lg-6-1-c26", "why": "Enumera as partes do texto e a ordem em que aparecem: é a estrutura do aviso." },
+          { "id": "convoco", "label": "Prefere «Convoco os moradores» a «Tenho o prazer de convocar».", "expected": "estilo", "cartao": "lg-6-1-c27", "why": "É escolha de vocabulário e de construção da frase, a linguagem que o aviso usa." },
+          { "id": "servico", "label": "Comporta comunicações de serviço entre o conselho e os moradores.", "expected": "conteudo", "cartao": "lg-6-1-c25", "why": "Diz que assuntos o aviso admite, como os «assuntos oficiais» do ofício: é o domínio de sentido dele." },
+          { "id": "curtas", "label": "Usa frases curtas, em ordem direta, sem adjetivos nem marca pessoal.", "expected": "estilo", "cartao": ["lg-6-1-c27", "lg-6-1-c28"], "why": "São recursos da língua esperados num texto padronizado, que dá pouco espaço à marca de quem escreve." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Gêneros da Câmara pelos três elementos",
+      "objetivo": "Pôr na ordem as partes da lei: o que abre o texto na parte preliminar, o que vem na normativa e o que fica para a final.",
+      "exemplo": {
+        "caso": "A composição da lei fixada na LC nº 95/1998, art. 3º, como a apostila a resume: parte preliminar, parte normativa e parte final (P-N-F).",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "epigrafe", "label": "Epígrafe: identifica a lei por espécie, número e ano.", "cartao": ["lg-6-1-c32", "lg-6-1-c29"], "why": "A parte preliminar abre o texto, e a epígrafe é o primeiro elemento da enumeração: só identifica a lei." },
+            { "id": "ementa", "label": "Ementa: explicita o objeto da lei, de modo conciso e sob a forma de título.", "cartao": ["lg-6-1-c31", "lg-6-1-c30"], "why": "Ainda na parte preliminar, depois da epígrafe: identificada a lei, a ementa diz de que ela trata." },
+            { "id": "normas", "label": "Parte normativa: as normas de conteúdo substantivo.", "cartao": "lg-6-1-c29", "why": "É o bloco do meio de P-N-F: vem depois de tudo o que a preliminar reúne." },
+            { "id": "vigencia", "label": "Cláusula de vigência.", "cartao": "lg-6-1-c30", "why": "Fica na parte final, não na preliminar. Trocar a parte é a Pegadinha 12." }
+          ],
+          "ordemCorreta": ["epigrafe", "ementa", "normas", "vigencia"],
+          "ordemInicial": ["vigencia", "ementa", "epigrafe", "normas"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as quatro linhas como estão na folha.", "resposta": ["vigencia", "ementa", "epigrafe", "normas"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "A cláusula de vigência não abre a lei: ela pertence à parte final." },
+          { "titulo": "Preliminar", "acao": "Suba a epígrafe para a 1ª posição e deixe a ementa logo depois.", "resposta": ["epigrafe", "ementa", "vigencia", "normas"], "efeito": "As duas primeiras linhas ganham ✓.", "porque": "A parte preliminar reúne epígrafe, ementa, preâmbulo, objeto e âmbito de aplicação; a epígrafe identifica, a ementa explicita o objeto." },
+          { "titulo": "Normativa e final", "acao": "Ponha as normas de conteúdo substantivo antes da cláusula de vigência.", "resposta": ["epigrafe", "ementa", "normas", "vigencia"], "efeito": "As quatro linhas ganham ✓.", "porque": "P-N-F: depois da preliminar vem a normativa, e a vigência fica para a parte final." }
+        ],
+        "resumo": "A lei tem três partes, nesta ordem: preliminar (epígrafe, ementa, preâmbulo, objeto e âmbito), normativa e final. A cláusula de vigência fica na parte final."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco trechos de uma lei da República fictícia de Aruanã, embaralhados e sem a numeração dos artigos. Reconstitua a ordem em que aparecem no texto. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Mova os trechos até que a lei fique montada: parte preliminar, parte normativa e parte final.",
+        "etapas": [
+          { "id": "lei48", "label": "LEI Nº 48, DE 9 DE MAIO DE 2031", "cartao": "lg-6-1-c32", "why": "Espécie, número e ano: é a epígrafe, que identifica a lei e abre a parte preliminar." },
+          { "id": "institui", "label": "Institui o Programa Barcos-Escola nos rios de Aruanã.", "cartao": ["lg-6-1-c31", "lg-6-1-c30"], "why": "Frase concisa, em forma de título, que explicita o objeto: é a ementa, logo depois da epígrafe." },
+          { "id": "objeto", "label": "Esta Lei institui o Programa Barcos-Escola e se aplica às escolas ribeirinhas.", "cartao": "lg-6-1-c30", "why": "Enuncia o objeto e o âmbito de aplicação: fecha a parte preliminar, depois da epígrafe e da ementa." },
+          { "id": "cadastro", "label": "As prefeituras cadastrarão as escolas e manterão um barco por rio.", "cartao": "lg-6-1-c29", "why": "É norma de conteúdo substantivo, matéria da parte normativa, que vem depois da preliminar." },
+          { "id": "vigor", "label": "Esta Lei entra em vigor na data de sua publicação.", "cartao": "lg-6-1-c30", "why": "É a cláusula de vigência, que fica na parte final: o último dos cinco trechos." }
+        ],
+        "ordemCorreta": ["lei48", "institui", "objeto", "cadastro", "vigor"],
+        "ordemInicial": ["cadastro", "vigor", "lei48", "objeto", "institui"]
+      }
+    }
+  ]
+}
