@@ -1,7 +1,7 @@
 import { ganFailureLabel } from './gan-diagnostics.js';
 import { mechanismDetail } from './cebraspe-v1-taxonomy.js';
 import { questionQualityProblems } from './item-quality.js';
-import { normalizeDifficultyLevel } from './question-difficulty.js';
+import { normalizeDifficultyLevel, remainingDifficultyMix } from './question-difficulty.js';
 
 const text = value => typeof value === 'string' ? value.trim() : '';
 const statementKey = value => text(value).normalize('NFC').replace(/\s+/g, ' ').toLowerCase();
@@ -97,13 +97,14 @@ export async function runGanRound(parts, generateNode, isDiscarded, { targetSave
 
   for (let pass = 0; pass < maxPasses && queued.length; pass++) {
     const replacements = [];
-    for (const { target, count } of queued) {
+    for (const { target, count, mix } of queued) {
       if (isDiscarded()) return null;
       if (sourceUnavailable.has(target.id)) continue;
 
       let received = 0;
+      const receivedLevels = [];
       try {
-        const result = await generateNode(target, count);
+        const result = await generateNode(target, count, mix);
         if (isDiscarded()) return null;
         if (result?.falha) {
           failure = ganFailureLabel(result.falha);
@@ -117,7 +118,9 @@ export async function runGanRound(parts, generateNode, isDiscarded, { targetSave
             seenIds.add(item.id);
             return true;
           }) : candidates.slice(0, count);
-          received = targetSaved ? batchEntries.filter(entry => entry.status === 'saved').length : batchEntries.length;
+          const counted = targetSaved ? batchEntries.filter(entry => entry.status === 'saved') : batchEntries;
+          received = counted.length;
+          receivedLevels.push(...counted.map(entry => entry.record?.dificuldade ?? entry.item?.dificuldade));
           entries.push(...batchEntries);
           saveFailures += result?.falhasGravacao || 0;
         }
@@ -125,7 +128,8 @@ export async function runGanRound(parts, generateNode, isDiscarded, { targetSave
         failure = err?.message || 'Falha na geração.';
       }
       if (received < count && !sourceUnavailable.has(target.id)) {
-        replacements.push({ target, count: count - received });
+        const needed = count - received;
+        replacements.push({ target, count: needed, ...(mix ? { mix: remainingDifficultyMix(mix, receivedLevels, needed) } : {}) });
       }
     }
     queued = replacements;
