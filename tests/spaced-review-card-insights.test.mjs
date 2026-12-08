@@ -38,3 +38,22 @@ test('sem avaliações na fila, o desempenho fica vazio', () => {
   assert.equal(r.attempts, 0);
   assert.equal(r.first.taxa, null);
 });
+
+test('análise de um dia passado conta só aquele dia', () => {
+  const reviews = {
+    a: { k: 'a', hist: [
+      { em: '2026-12-06T12:00:00-03:00', v: 'bom', revisaoEspacada: true },
+      { em: '2026-12-07T09:00:00-03:00', v: 'errei', revisaoEspacada: true },
+      { em: '2026-12-07T09:10:00-03:00', v: 'facil', revisaoEspacada: true },
+      { em: '2026-12-08T09:00:00-03:00', v: 'errei', revisaoEspacada: true },
+    ] },
+  };
+  const r = spacedReviewCardInsights({ reviews, cards: [{ id: 'a', subjectId: 's1' }], today: '2026-12-07', days: 1 });
+  assert.equal(r.attempts, 2);
+  assert.equal(r.errei, 1);
+  assert.equal(r.facil, 1);
+  assert.equal(r.first.n, 1);
+  assert.equal(r.first.lembrou, 0);
+  assert.equal(r.repescagem.recuperados, 1);
+  assert.equal(r.bySubject.get('s1').entraram, 1);
+});
