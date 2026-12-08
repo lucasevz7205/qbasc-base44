@@ -1,0 +1,192 @@
+{
+  "topicId": "rf-3",
+  "subjectId": "rf",
+  "rotulo": "RF 3",
+  "kitTitulo": "RF 3 · IA aplicada no contexto parlamentar",
+  "etiqueta": "RF 3 · Reconhecimento de Fala",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (aplicação da fila; critério de avaliação da minuta; eixo de especialização do modelo)",
+    "passos da busca semântica e da geração aumentada por recuperação postos em ordem",
+    "achados da conferência entre a minuta gerada e a íntegra da reunião"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Aplicações de IA em parlamentos",
+      "objetivo": "Decidir a qual das quatro aplicações da fila (transcrever, sumarizar, indexar, buscar) pertence cada tarefa ou cada falha.",
+      "exemplo": {
+        "caso": "As quatro aplicações como a apostila as descreve: uma fila em que cada etapa herda os acertos e os erros da anterior. O exemplo do resumo com frases copiadas dos discursos é dela.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "transcricao", "label": "Transcrição de sessões", "curto": "Transcrição", "desc": "Transforma a fala em texto, com marcação de orador e de tempo; mede-se por WER e por acurácia da diarização." },
+            { "value": "sumarizacao", "label": "Sumarização", "curto": "Sumarização", "desc": "Produz texto curto que conserva o essencial de um texto longo, copiando frases (extrativa) ou gerando texto novo (abstrativa)." },
+            { "value": "indexacao", "label": "Indexação", "curto": "Indexação", "desc": "Atribui ao documento rótulos (assunto, orador, tipo de fala, data) que permitem achá-lo depois." },
+            { "value": "busca", "label": "Busca", "curto": "Busca", "desc": "Recupera documentos ou trechos que respondem a uma consulta: por metadados, pelas palavras ou pelo sentido." }
+          ],
+          "itens": [
+            { "id": "fala", "label": "Transforma a fala em texto, com marcação de orador e de tempo; mede-se por WER.", "expected": "transcricao", "cartao": "@@c02", "why": "A entrada é a fala e a saída é texto com orador e tempo; a WER e a acurácia da diarização medem justamente essa etapa." },
+            { "id": "copiadas", "label": "Resumo de sessão feito com frases copiadas dos próprios discursos.", "expected": "sumarizacao", "cartao": "@@c03", "why": "É o modo extrativo: o texto curto seleciona frases do próprio texto longo. A entrada é texto, não áudio." },
+            { "id": "rotulos", "label": "Atribui ao documento rótulos de assunto, orador, tipo de fala e data.", "expected": "indexacao", "cartao": "@@c04", "why": "Rotular o documento para que ele possa ser encontrado depois é o papel do índice; localizar é outra etapa." },
+            { "id": "consulta", "label": "Filtra pelos rótulos, procura palavras no texto integral ou procura pelo sentido.", "expected": "busca", "cartao": "@@c05", "why": "São os três modos de recuperar o que responde a uma consulta: por metadados, lexical e semântico." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte, em cada uma, o que entra e o que sai.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "As aplicações formam uma fila; o que distingue cada etapa é a entrada que recebe e o produto que entrega." },
+          { "titulo": "Da fala ao texto", "acao": "Etiquete a linha em que a entrada é a fala.", "resposta": { "fala": "transcricao" }, "efeito": "A etiqueta «Transcrição» aparece na 1ª linha.", "porque": "Só a primeira etapa recebe fala; as demais já trabalham sobre texto." },
+          { "titulo": "Texto mais curto", "acao": "Etiquete a linha que entrega um texto curto a partir de um longo.", "resposta": { "fala": "transcricao", "copiadas": "sumarizacao" }, "efeito": "A etiqueta «Sumarização» aparece na 2ª linha.", "porque": "Copiar frases do próprio texto é o modo extrativo; gerar texto novo seria o abstrativo." },
+          { "titulo": "Rotular e localizar", "acao": "Separe a linha que põe rótulos no documento da linha que responde a uma consulta.", "resposta": { "fala": "transcricao", "copiadas": "sumarizacao", "rotulos": "indexacao", "consulta": "busca" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "O índice rotula o documento; a recuperação o localiza. São etapas distintas, e a segunda depende da primeira." }
+        ],
+        "resumo": "Transcrever, sumarizar, indexar e buscar formam uma fila: cada etapa herda os erros da anterior, e resumo, índice e busca devem partir do texto com redação final."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco registros do setor de documentação de uma assembleia fictícia que usa IA no apoio aos trabalhos. Diga a que aplicação da fila cada registro se refere. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Pergunte o que entra e o que sai em cada registro. Toque na linha e depois na etiqueta.",
+        "categorias": [
+          { "value": "transcricao", "label": "Transcrição de sessões", "curto": "Transcrição", "desc": "Transforma a fala em texto, com marcação de orador e de tempo; mede-se por WER e por acurácia da diarização." },
+          { "value": "sumarizacao", "label": "Sumarização", "curto": "Sumarização", "desc": "Produz texto curto que conserva o essencial de um texto longo, copiando frases (extrativa) ou gerando texto novo (abstrativa)." },
+          { "value": "indexacao", "label": "Indexação", "curto": "Indexação", "desc": "Atribui ao documento rótulos (assunto, orador, tipo de fala, data) que permitem achá-lo depois." },
+          { "value": "busca", "label": "Busca", "curto": "Busca", "desc": "Recupera documentos ou trechos que respondem a uma consulta: por metadados, pelas palavras ou pelo sentido." }
+        ],
+        "itens": [
+          { "id": "adiou", "label": "A íntegra diz «adiou a votação»; o texto curto gerado a partir dela diz «cancelou».", "expected": "sumarizacao", "cartao": "@@c23", "why": "O texto de origem está certo; o sentido mudou quando o texto longo foi reduzido. Conferir a íntegra não dispensa rever a saída gerada." },
+          { "id": "relatora", "label": "As palavras do áudio saíram certas, mas a fala da relatora veio com o nome do presidente.", "expected": "transcricao", "cartao": ["@@c24", "@@c02"], "why": "Marcar quem fala faz parte da passagem da fala ao texto. A WER não acusa a troca; é preciso conferir o vínculo entre a fala e o orador." },
+          { "id": "assunto", "label": "O discurso está no acervo, mas ninguém preencheu os campos «assunto» e «tipo de fala».", "expected": "indexacao", "cartao": "@@c04", "why": "Faltam os rótulos que permitem achar o documento depois. Sem eles, o acervo existe, mas não se acha nada nele." },
+          { "id": "merenda", "label": "A servidora filtra por orador e data e depois procura «merenda» no texto integral.", "expected": "busca", "cartao": "@@c05", "why": "Ela responde a uma consulta combinando dois modos: por metadados (orador e data) e lexical (a palavra no texto integral)." },
+          { "id": "boletim", "label": "O sistema escolhe seis frases dos próprios discursos para compor o boletim do dia.", "expected": "sumarizacao", "cartao": "@@c03", "why": "Selecionar frases do próprio texto para obter um texto curto é o modo extrativo." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Busca semântica em acervos parlamentares",
+      "objetivo": "Pôr em ordem o caminho da busca por sentido: o preparo do acervo, a consulta e, na RAG, a geração da resposta a partir dos trechos.",
+      "exemplo": {
+        "caso": "Como funciona a busca semântica, segundo a apostila: o preparo do acervo é feito antes, em três etapas; a consulta acontece a cada busca.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "dividir", "label": "Dividir os documentos em trechos (chunking).", "cartao": "@@c08", "why": "É a primeira etapa do preparo: o vetor é gerado por trecho, então os trechos precisam existir antes." },
+            { "id": "vetor", "label": "Gerar um vetor por trecho.", "cartao": "@@c08", "why": "Cada trecho ganha o vetor numérico que representa o seu significado; só depois há o que guardar." },
+            { "id": "indice", "label": "Guardar os vetores em índice vetorial.", "cartao": "@@c08", "why": "Fecha o preparo. Documento novo não aparece na busca semântica enquanto não for vetorizado e indexado." },
+            { "id": "pergunta", "label": "A cada busca, gerar o vetor da pergunta e pegar os trechos mais próximos.", "cartao": ["@@c08", "@@c07"], "why": "A consulta vem depois do preparo: compara o vetor da pergunta com os que já estão no índice, por similaridade de sentido." }
+          ],
+          "ordemCorreta": ["dividir", "vetor", "indice", "pergunta"],
+          "ordemInicial": ["pergunta", "indice", "dividir", "vetor"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as quatro linhas como estão na folha.", "resposta": ["pergunta", "indice", "dividir", "vetor"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "Não há como comparar a pergunta com o acervo antes de o acervo ter sido preparado." },
+          { "titulo": "Trechos", "acao": "Suba a divisão em trechos para a 1ª posição.", "resposta": ["dividir", "pergunta", "indice", "vetor"], "efeito": "A 1ª linha ganha ✓.", "porque": "O preparo começa por dividir os documentos: o vetor é gerado para cada trecho." },
+          { "titulo": "Vetor e índice", "acao": "Ponha a geração dos vetores antes da guarda no índice vetorial.", "resposta": ["dividir", "vetor", "indice", "pergunta"], "efeito": "As quatro linhas ganham ✓.", "porque": "Só se guarda o vetor depois de gerado; com o índice pronto, a consulta fica no fim, repetida a cada busca." }
+        ],
+        "resumo": "Preparo, feito antes: dividir em trechos, gerar um vetor por trecho e guardar em índice vetorial. Consulta, a cada busca: vetor da pergunta e trechos mais próximos."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco frases do relatório de uso de um assistente com RAG, numa câmara municipal fictícia, estão embaralhadas. Reconstitua o caminho da pergunta de uma assessora até a resposta. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Mova as frases até que o relatório conte os passos na ordem em que o sistema os executa.",
+        "etapas": [
+          { "id": "acervo", "label": "O acervo de discursos já havia sido dividido em trechos, vetorizado e indexado.", "cartao": "@@c08", "why": "O preparo do acervo é feito antes de qualquer consulta; sem ele, nada há para recuperar." },
+          { "id": "seca", "label": "A assessora perguntou o que os vereadores disseram sobre a seca em março.", "cartao": "@@c10", "why": "A consulta dispara o processo: é a partir da pergunta que o sistema recupera os trechos." },
+          { "id": "proximos", "label": "O sistema localizou os trechos de discurso mais próximos da pergunta.", "cartao": "@@c10", "why": "Recuperar é a primeira das três etapas da RAG; até aqui, é o que a busca semântica já faz." },
+          { "id": "contexto", "label": "Esses trechos foram colocados no contexto do modelo, junto com a pergunta.", "cartao": "@@c10", "why": "Aumentar o contexto com os trechos vem entre a recuperação e a geração: o modelo só escreve com base no que recebeu." },
+          { "id": "resposta", "label": "O modelo redigiu a resposta, citando sessão, data e orador de cada trecho.", "cartao": ["@@c10", "@@c11"], "why": "Gerar é a última etapa e é o que distingue a RAG da busca, que só devolve trechos. Em acervo parlamentar, a resposta cita a origem para conferência." }
+        ],
+        "ordemCorreta": ["acervo", "seca", "proximos", "contexto", "resposta"],
+        "ordemInicial": ["contexto", "resposta", "acervo", "proximos", "seca"]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Atas e resumos gerados por IA",
+      "objetivo": "Decidir, diante de um achado na minuta gerada, se o critério de avaliação em jogo é a fidelidade ou a cobertura.",
+      "exemplo": {
+        "caso": "Dois critérios com que a apostila avalia o texto gerado e que puxam para lados opostos, mais o controle da ancoragem. O produto da IA é minuta, validada por servidor.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "fidelidade", "label": "Fidelidade", "curto": "Fidelidade", "desc": "O que o texto afirma está na fonte: cada afirmação tem um trecho que a sustenta." },
+            { "value": "cobertura", "label": "Cobertura", "curto": "Cobertura", "desc": "O essencial da fonte está no texto: não falta nada importante." }
+          ],
+          "itens": [
+            { "id": "afirma", "label": "Pergunta do avaliador: o que o texto gerado afirma está na fonte?", "expected": "fidelidade", "cartao": "@@c15", "why": "Olha do texto para a fonte: toda afirmação precisa de um trecho de origem que a sustente." },
+            { "id": "falta", "label": "Pergunta do avaliador: falta algo importante no resumo?", "expected": "cobertura", "cartao": "@@c16", "why": "Olha da fonte para o texto: o essencial do que foi dito precisa aparecer no resumo." },
+            { "id": "ancoragem", "label": "Ancoragem: ligar cada afirmação do texto gerado ao trecho da fonte que a sustenta.", "expected": "fidelidade", "cartao": "@@c15", "why": "A ancoragem controla o que o texto afirma: afirmação sem trecho de origem aparece na conferência. Ela não mostra o que ficou de fora." },
+            { "id": "essencial", "label": "Tudo o que o resumo diz está certo, mas o essencial de uma fala não entrou nele.", "expected": "cobertura", "cartao": "@@c16", "why": "Nenhuma afirmação é falsa; o defeito é de omissão. Por isso os dois critérios são avaliados em separado." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e veja em que sentido cada uma faz a conferência.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Um critério parte do texto gerado e vai à fonte; o outro parte da fonte e vai ao texto." },
+          { "titulo": "Do texto à fonte", "acao": "Etiquete a pergunta que confere se o que foi afirmado tem origem.", "resposta": { "afirma": "fidelidade" }, "efeito": "A etiqueta «Fidelidade» aparece na 1ª linha.", "porque": "Se o que o texto afirma está na fonte, ele é fiel, ainda que seja incompleto." },
+          { "titulo": "Da fonte ao texto", "acao": "Etiquete a pergunta que procura o que ficou de fora.", "resposta": { "afirma": "fidelidade", "falta": "cobertura" }, "efeito": "A etiqueta «Cobertura» aparece na 2ª linha.", "porque": "«Falta algo importante no resumo?» é a pergunta própria deste critério." },
+          { "titulo": "Controle e defeito", "acao": "Etiquete a ancoragem e o resumo exato que omite o essencial.", "resposta": { "afirma": "fidelidade", "falta": "cobertura", "ancoragem": "fidelidade", "essencial": "cobertura" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A ancoragem prende cada afirmação a um trecho; a omissão só aparece quando se volta à fonte para ver o que faltou." }
+        ],
+        "resumo": "Fidelidade: o que o texto afirma está na fonte. Cobertura: o essencial está no texto. Os dois puxam para lados opostos, e a validação pelo servidor não se dispensa."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Uma servidora valida a minuta que a IA gerou para a reunião de uma comissão de saúde fictícia, comparando-a com a íntegra. Para cada achado, diga qual critério de avaliação a minuta deixou de atender. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Veja se sobra na minuta algo sem origem ou se falta nela algo essencial. Envie cada achado ao critério atingido.",
+        "lados": [
+          { "value": "fidelidade", "label": "Fidelidade", "curto": "Fidelidade", "desc": "O que o texto afirma está na fonte: cada afirmação tem um trecho que a sustenta." },
+          { "value": "cobertura", "label": "Cobertura", "curto": "Cobertura", "desc": "O essencial da fonte está no texto: não falta nada importante." }
+        ],
+        "itens": [
+          { "id": "lido", "label": "A minuta diz que o parecer foi lido; nenhum trecho da íntegra sustenta essa afirmação.", "expected": "fidelidade", "cartao": "@@c15", "why": "A afirmação não se liga a trecho algum da fonte: o texto diz mais do que a origem permite." },
+          { "id": "vista", "label": "A íntegra traz o pedido de vista que encerrou o debate; a minuta não o menciona.", "expected": "cobertura", "cartao": "@@c16", "why": "Nada do que a minuta diz é falso, mas falta nela um fato importante da reunião." },
+          { "id": "acordo", "label": "A minuta registra um acordo entre os líderes; na íntegra, ninguém fala em acordo.", "expected": "fidelidade", "cartao": "@@c15", "why": "É afirmação sem trecho de origem. A ancoragem serve para apanhar esse tipo de acréscimo." },
+          { "id": "verbas", "label": "Três oradores trataram do corte de verbas, tema central; o resumo silencia sobre ele.", "expected": "cobertura", "cartao": "@@c16", "why": "O essencial do que foi dito não chegou ao texto: a pergunta «falta algo importante?» tem resposta afirmativa." },
+          { "id": "data", "label": "A minuta informa a data da próxima audiência; a íntegra não traz data alguma.", "expected": "fidelidade", "cartao": "@@c15", "why": "O dado não está na fonte. Um texto pode ser completo e, ainda assim, afirmar o que a origem não sustenta." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Modelos multilíngues e especializados em português",
+      "objetivo": "Decidir de qual dos três eixos independentes de um modelo trata cada descrição: a língua, a variante ou o domínio.",
+      "exemplo": {
+        "caso": "Os três eixos de um modelo, como a apostila os apresenta, e a prática declarada da Câmara com o Whisper large-v3.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "lingua", "label": "Eixo da língua", "curto": "Língua", "desc": "Com quantos e quais idiomas o modelo foi treinado: muitos (multilíngue) ou um só (monolíngue)." },
+            { "value": "variante", "label": "Eixo da variante", "curto": "Variante", "desc": "Qual variedade do idioma os dados trazem: português do Brasil, português europeu ou ambos." },
+            { "value": "dominio", "label": "Eixo do domínio", "curto": "Domínio", "desc": "De que assunto são os dados usados para especializar o modelo, como o legislativo." }
+          ],
+          "itens": [
+            { "id": "idiomas", "label": "Multilíngue é o modelo treinado com muitos idiomas; monolíngue, com um só.", "expected": "lingua", "cartao": "@@c17", "why": "A distinção está em quantos idiomas entraram no treino. O Whisper, com quase cem, não é modelo só de português." },
+            { "id": "europeu", "label": "Dados de português do Brasil, de português europeu ou de ambos.", "expected": "variante", "cartao": "@@c17", "why": "O idioma é o mesmo; o que muda é a variedade dele representada nos dados." },
+            { "id": "assunto", "label": "Especializar o modelo com dados de um assunto, como o legislativo.", "expected": "dominio", "cartao": "@@c17", "why": "Aqui o recorte é temático. Especializar no assunto e especializar no idioma são coisas distintas." },
+            { "id": "camara", "label": "A Câmara usa o Whisper large-v3 e lista a adaptação ao campo legislativo como projeto.", "expected": "dominio", "cartao": "@@c22", "why": "O modelo já atende ao português; o projeto declarado é aproximá-lo do assunto da Casa." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte o que varia em cada uma.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Os três eixos são independentes: um modelo pode ser especializado em um deles e não nos outros." },
+          { "titulo": "Quantos idiomas", "acao": "Etiquete a linha que conta os idiomas do treino.", "resposta": { "idiomas": "lingua" }, "efeito": "A etiqueta «Língua» aparece na 1ª linha.", "porque": "Multilíngue e monolíngue diferem pelo número de idiomas com que o modelo foi treinado." },
+          { "titulo": "Qual português", "acao": "Etiquete a linha que distingue o português do Brasil do europeu.", "resposta": { "idiomas": "lingua", "europeu": "variante" }, "efeito": "A etiqueta «Variante» aparece na 2ª linha.", "porque": "Dentro do mesmo idioma, o terceiro eixo é a variedade representada nos dados." },
+          { "titulo": "Qual assunto", "acao": "Etiquete as duas linhas em que o recorte é o assunto legislativo.", "resposta": { "idiomas": "lingua", "europeu": "variante", "assunto": "dominio", "camara": "dominio" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Dados de um assunto especializam o modelo nesse campo, seja qual for o idioma em que ele já opera." }
+        ],
+        "resumo": "Língua, variante e domínio são eixos independentes. Especializado não é sempre melhor: o que vale para um acervo específico só o teste nesse acervo responde."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "A equipe técnica de uma assembleia fictícia anota os requisitos e os testes para escolher seus modelos de texto e de fala. Diga de qual eixo cada anotação trata. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Pergunte o que varia: o idioma, a variedade do idioma ou o assunto dos dados. Toque na linha e depois na etiqueta.",
+        "categorias": [
+          { "value": "lingua", "label": "Eixo da língua", "curto": "Língua", "desc": "Com quantos e quais idiomas o modelo foi treinado: muitos (multilíngue) ou um só (monolíngue)." },
+          { "value": "variante", "label": "Eixo da variante", "curto": "Variante", "desc": "Qual variedade do idioma os dados trazem: português do Brasil, português europeu ou ambos." },
+          { "value": "dominio", "label": "Eixo do domínio", "curto": "Domínio", "desc": "De que assunto são os dados usados para especializar o modelo, como o legislativo." }
+        ],
+        "itens": [
+          { "id": "so", "label": "Requisito: modelo de texto treinado só com português, e não com dezenas de idiomas.", "expected": "lingua", "cartao": "@@c17", "why": "A exigência opõe o treino com um só idioma ao treino com muitos: monolíngue contra multilíngue." },
+          { "id": "pareceres", "label": "O modelo, que já é de português, recebe ajuste com pareceres e atas de comissão.", "expected": "dominio", "cartao": ["@@c17", "@@c20"], "why": "O idioma não muda; os dados novos são de um assunto, o legislativo. O pré-treino continua sobre um modelo pronto." },
+          { "id": "portugal", "label": "O teste mede em separado os áudios de falantes do Brasil e os de Portugal.", "expected": "variante", "cartao": ["@@c17", "@@c21"], "why": "Todos os áudios são do mesmo idioma; separam-se as variedades dele. E a medida é feita no próprio material." },
+          { "id": "cem", "label": "O modelo de fala em exame reconhece quase cem idiomas, entre eles o português.", "expected": "lingua", "cartao": ["@@c19", "@@c17"], "why": "A descrição conta idiomas: é um modelo multilíngue, como o Whisper, e não um modelo só de português." },
+          { "id": "glossario", "label": "Um glossário de termos regimentais entra nos dados de adaptação do modelo.", "expected": "dominio", "cartao": "@@c17", "why": "Termos regimentais são vocabulário de um assunto: a adaptação é temática, não de idioma nem de variedade." }
+        ]
+      }
+    }
+  ]
+}
