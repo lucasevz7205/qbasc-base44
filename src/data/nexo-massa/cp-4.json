@@ -1,0 +1,237 @@
+{
+  "topicId": "cp-4",
+  "subjectId": "cp",
+  "rotulo": "CP 4",
+  "kitTitulo": "CP 4 · Poderes e relações entre poderes",
+  "etiqueta": "CP 4 · Ciência Política",
+  "inedito": "Países, órgãos e personagens fictícios do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (pensador, tipo de controle, fenômeno ou dimensão da capacidade estatal)",
+    "tese, emenda ou notícia sobre a relação entre os Poderes, em uma linha da folha",
+    "linhas de uma crônica política a pôr em ordem"
+  ],
+  "practices": [
+    {
+      "nodeId": "r2",
+      "title": "Separação dos poderes: de Aristóteles a Montesquieu",
+      "objetivo": "Atribuir cada ideia sobre a divisão das funções do Estado ao pensador que a formulou.",
+      "exemplo": {
+        "caso": "Cinco ideias com que a apostila conta a evolução da teoria: da Antiguidade grega, passando por Locke, até a forma «mais acabada» da separação dos Poderes.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "aristoteles", "label": "Aristóteles", "curto": "Aristóteles", "desc": "Marco inicial: em «A Política», distingue três partes do governo (deliberativa, magistratura e jurisdição)." },
+            { "value": "locke", "label": "Locke", "curto": "Locke", "desc": "Teoria bipartite: Legislativo supremo, Executivo subordinado, e o poder federativo inserido no Executivo." },
+            { "value": "montesquieu", "label": "Montesquieu", "curto": "Montesquieu", "desc": "Teoria mais acabada: três funções em poderes diferentes e equivalentes (equipotência), em «Do Espírito das Leis»." }
+          ],
+          "itens": [
+            { "id": "partes", "label": "O governo tem três partes: a deliberativa, a magistratura e a jurisdição.", "expected": "aristoteles", "cartao": ["cp-e03-c12", "cp-e03-c09"], "why": "É a distinção feita em «A Política»: nela já se nota o embrião das funções deliberativa, executiva e judicial." },
+            { "id": "supremo", "label": "O Legislativo é o poder supremo em toda comunidade civil.", "expected": "locke", "cartao": "cp-e03-c13", "why": "Quem aponta um poder supremo não busca equilíbrio: a teoria tende à subordinação do Executivo ao Legislativo." },
+            { "id": "federativo", "label": "O poder federativo, de guerra e paz, não é terceiro poder: está inserido no Executivo.", "expected": "locke", "cartao": ["cp-e03-c14", "cp-e03-c15"], "why": "O federativo cuida das questões externas e fica dentro do Executivo; por isso a teoria é, a rigor, bipartite." },
+            { "id": "espirito", "label": "«Do Espírito das Leis» (1748): as três funções cabem a poderes diferentes.", "expected": "montesquieu", "cartao": ["cp-e03-c16", "cp-e03-c10"], "why": "É a obra em que a teoria chega à forma mais acabada, com a separação como condição da liberdade." },
+            { "id": "equipotencia", "label": "A teoria é conhecida como separação ou equipotência dos poderes.", "expected": "montesquieu", "cartao": "cp-e03-c17", "why": "Equipotência é equivalência: cada poder é independente e nenhum se subordina aos demais." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco ideias e pergunte, em cada uma: quantos poderes há e qual é a relação entre eles?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "A teoria evoluiu por etapas; o número de poderes e a relação entre eles denunciam o autor." },
+          { "titulo": "Marco inicial", "acao": "Etiquete a linha que apenas distingue partes do governo.", "resposta": { "partes": "aristoteles" }, "efeito": "A etiqueta «Aristóteles» aparece na 1ª linha.", "porque": "Na Antiguidade grega demonstrou-se a existência de funções distintas no governo, ainda sem teoria da separação." },
+          { "titulo": "Um poder acima", "acao": "Etiquete as duas linhas em que há um poder supremo e apenas dois poderes a rigor.", "resposta": { "partes": "aristoteles", "supremo": "locke", "federativo": "locke" }, "efeito": "A etiqueta «Locke» aparece na 2ª e na 3ª linha.", "porque": "Legislativo supremo e federativo dentro do Executivo: teoria bipartite, que tende à subordinação, e não ao equilíbrio." },
+          { "titulo": "Equivalência", "acao": "Etiquete a obra de 1748 e o nome pelo qual a teoria ficou conhecida.", "resposta": { "partes": "aristoteles", "supremo": "locke", "federativo": "locke", "espirito": "montesquieu", "equipotencia": "montesquieu" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Três funções em poderes diferentes, independentes e equivalentes entre si: é a forma mais acabada da teoria." }
+        ],
+        "resumo": "Aristóteles distingue as partes do governo; Locke põe o Legislativo como supremo e guarda o federativo no Executivo (teoria bipartite); Montesquieu separa três funções em poderes equivalentes."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Num seminário fictício de Ciência Política, cinco alunos resumem, com as próprias palavras, a tese de um pensador sem dizer o nome dele. Países, órgãos e personagens fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque em cada resumo e depois na etiqueta do pensador a que a tese pertence.",
+        "categorias": [
+          { "value": "aristoteles", "label": "Aristóteles", "curto": "Aristóteles", "desc": "Marco inicial: em «A Política», distingue três partes do governo (deliberativa, magistratura e jurisdição)." },
+          { "value": "locke", "label": "Locke", "curto": "Locke", "desc": "Teoria bipartite: Legislativo supremo, Executivo subordinado, e o poder federativo inserido no Executivo." },
+          { "value": "montesquieu", "label": "Montesquieu", "curto": "Montesquieu", "desc": "Teoria mais acabada: três funções em poderes diferentes e equivalentes (equipotência), em «Do Espírito das Leis»." }
+        ],
+        "itens": [
+          { "id": "manda", "label": "Bia: «Quem faz as leis está acima de todos; quem as executa lhe deve obediência.»", "expected": "locke", "cartao": "cp-e03-c13", "why": "Um poder supremo e outro subordinado: a tese não tende ao equilíbrio, mas à subordinação do Executivo ao Legislativo." },
+          { "id": "equivalem", "label": "Caio: «Os três poderes se equivalem; nenhum deles fica acima dos outros dois.»", "expected": "montesquieu", "cartao": "cp-e03-c17", "why": "Independência de cada poder e equivalência aos demais é a equipotência." },
+          { "id": "tratados", "label": "Dora: «Decidir sobre guerra e paz é tarefa que fica dentro do poder que executa.»", "expected": "locke", "cartao": ["cp-e03-c14", "cp-e03-c15"], "why": "As questões externas formam o poder federativo, que não é terceiro poder: está inserido no Executivo." },
+          { "id": "delibera", "label": "Enzo: «Num governo, uns deliberam sobre os negócios, outros são magistrados, outros julgam.»", "expected": "aristoteles", "cartao": "cp-e03-c12", "why": "São as três partes do governo: deliberativa, magistratura e jurisdição, ainda sem falar em poderes separados." },
+          { "id": "acusa", "label": "Fabi: «A câmara do povo só pode acusar; a acusação é feita perante a câmara dos nobres.»", "expected": "montesquieu", "cartao": ["cp-e03-c18", "cp-e03-c19"], "why": "É o impeachment como ele o descreve: o legislativo não julga, só acusa, e o faz perante a parte legislativa dos nobres." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Freios e contrapesos",
+      "objetivo": "Decidir se a proposta controla o poder por meio de instituições, como querem os Federalistas, ou aposta na virtude das pessoas.",
+      "exemplo": {
+        "caso": "Quatro ideias que a apostila atribui aos Federalistas e à doutrina norte-americana, e a leitura que ela aponta como engano: a de que a separação dependeria de um povo virtuoso.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "institucional", "label": "Controle institucional", "curto": "Institucional", "desc": "O poder é contido por mecanismos entre os órgãos (freio, contrapeso, veto), porque não se conta com a bondade de quem governa." },
+            { "value": "moral", "label": "Controle moral", "curto": "Moral", "desc": "A contenção do poder é confiada à virtude do povo ou dos governantes, sem mecanismo que a garanta." }
+          ],
+          "itens": [
+            { "id": "anjos", "label": "«Os seres humanos não são governados por anjos, mas sim por seus semelhantes» (Madison).", "expected": "institucional", "cartao": "cp-e03-c28", "why": "Se quem governa é um semelhante, e não um anjo, o controle sobre quem detém o poder é essencial." },
+            { "id": "avidos", "label": "Os seres humanos são, por natureza, «ambiciosos, vingativos e ávidos» (Hamilton).", "expected": "institucional", "cartao": "cp-e03-c29", "why": "A visão realista da natureza humana é a premissa: o poder tende ao arbítrio e precisa de mecanismos que o contenham." },
+            { "id": "contraste", "label": "Um Poder exerce contraste constitucional para conter o outro ou restabelecer o equilíbrio.", "expected": "institucional", "cartao": "cp-e03-c23", "why": "Conter é o freio; restabelecer o equilíbrio é o contrapeso. Ambos são mecanismos previstos na Constituição." },
+            { "id": "veto", "label": "O Judiciário veta atos dos outros poderes ao declarar a inconstitucionalidade.", "expected": "institucional", "cartao": "cp-e03-c25", "why": "Na doutrina norte-americana o Judiciário pesa mais do que em Montesquieu: tem um veto próprio, exercido por esse mecanismo." },
+            { "id": "virtuoso", "label": "A liberdade só está garantida onde o povo é virtuoso.", "expected": "moral", "cartao": "cp-e03-c27", "why": "É o que os Federalistas recusam: para eles, o controle que evita a tirania não depende da virtude do povo." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte: o que segura o poder, um mecanismo ou a bondade de alguém?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Os Federalistas foram além de Montesquieu com um sistema de controles recíprocos, de objetivo liberal: evitar a tirania." },
+          { "titulo": "Premissa realista", "acao": "Etiquete as duas frases sobre a natureza de quem governa.", "resposta": { "anjos": "institucional", "avidos": "institucional" }, "efeito": "A etiqueta «Institucional» aparece nas duas primeiras linhas.", "porque": "Madison e Hamilton partem de uma visão realista: como não há anjos no governo, é preciso controlar quem detém o poder." },
+          { "titulo": "Mecanismos", "acao": "Etiquete o contraste entre os Poderes e o veto do Judiciário.", "resposta": { "anjos": "institucional", "avidos": "institucional", "contraste": "institucional", "veto": "institucional" }, "efeito": "A mesma etiqueta aparece na 3ª e na 4ª linha.", "porque": "Freio, contrapeso e declaração de inconstitucionalidade são mecanismos: funcionam seja quem for o governante." },
+          { "titulo": "Engano", "acao": "Etiquete a frase que confia a liberdade à virtude do povo.", "resposta": { "anjos": "institucional", "avidos": "institucional", "contraste": "institucional", "veto": "institucional", "virtuoso": "moral" }, "efeito": "A etiqueta «Moral» aparece na última linha.", "porque": "É a leitura a evitar: o controle sobre os poderes, para os Federalistas, é de outra ordem." }
+        ],
+        "resumo": "Para os Federalistas, o controle sobre os poderes não é de ordem moral, mas institucional: cada poder contém os outros (freio) e restabelece o equilíbrio (contrapeso), para evitar a tirania, limitar a autoridade e preservar a liberdade."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Na assembleia constituinte do país fictício de Aldora, cinco emendas tratam de como evitar o abuso do poder. Diga em que cada uma aposta. Países, órgãos e personagens fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada emenda ao tipo de controle em que ela se apoia.",
+        "lados": [
+          { "value": "institucional", "label": "Controle institucional", "curto": "Institucional", "desc": "O poder é contido por mecanismos entre os órgãos (freio, contrapeso, veto), porque não se conta com a bondade de quem governa." },
+          { "value": "moral", "label": "Controle moral", "curto": "Moral", "desc": "A contenção do poder é confiada à virtude do povo ou dos governantes, sem mecanismo que a garanta." }
+        ],
+        "itens": [
+          { "id": "tribunal", "label": "Emenda 1: o tribunal de Aldora poderá invalidar leis contrárias à Constituição.", "expected": "institucional", "cartao": "cp-e03-c25", "why": "É o veto do Judiciário pela declaração de inconstitucionalidade: um mecanismo de um órgão sobre outro." },
+          { "id": "homensdebem", "label": "Emenda 2: dispensa-se o veto, pois os eleitos de Aldora serão sempre pessoas de bem.", "expected": "moral", "cartao": ["cp-e03-c27", "cp-e03-c28"], "why": "Retira o mecanismo e confia na bondade dos governantes, como se fossem anjos: o contrário da lição de Madison." },
+          { "id": "conter", "label": "Emenda 3: cada ramo do governo poderá conter os excessos dos outros dois.", "expected": "institucional", "cartao": ["cp-e03-c23", "cp-e03-c21"], "why": "Conter o outro Poder é o freio: controle recíproco entre os órgãos, como na teoria dos freios e contrapesos." },
+          { "id": "educar", "label": "Emenda 4: basta educar o povo na virtude para que nunca haja tirania em Aldora.", "expected": "moral", "cartao": "cp-e03-c27", "why": "Faz a liberdade depender de um povo virtuoso, sem nenhum mecanismo entre os órgãos que contenha o poder." },
+          { "id": "ambicao", "label": "Emenda 5: como todo governante é ambicioso, nenhum órgão decidirá sozinho.", "expected": "institucional", "cartao": ["cp-e03-c29", "cp-e03-c24"], "why": "Parte da natureza humana ambiciosa e responde com desenho dos órgãos, para limitar a autoridade e evitar a tirania." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Executivo, Legislativo e governabilidade",
+      "objetivo": "Pôr em ordem o encadeamento do presidencialismo de coalizão: das regras eleitorais à coalizão, à instabilidade e às saídas de crise.",
+      "exemplo": {
+        "caso": "O raciocínio de Sérgio Abranches (1988), no resumo da apostila: por que a governabilidade passa «a depender da formação de uma coalizão majoritária no Congresso» e por que isso traz instabilidade.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "regras", "label": "O presidente é eleito por voto majoritário nacional; a Câmara, por voto proporcional.", "cartao": ["cp-e03-c65", "cp-e03-c64"], "why": "É o ponto de partida: Executivo e Legislativo nascem de regras eleitorais diferentes, e os parlamentares têm nos estados o seu colégio eleitoral." },
+            { "id": "semmaioria", "label": "Por isso, é improvável que o partido do presidente tenha maioria no Congresso.", "cartao": "cp-e03-c61", "why": "A falta de maioria é consequência das regras diferentes: o partido do presidente dificilmente a alcança sozinho." },
+            { "id": "coalizao", "label": "A governabilidade passa a depender de uma coalizão majoritária de partidos.", "cartao": ["cp-e03-c61", "cp-e03-c62"], "why": "Sem maioria própria, o presidente precisa de um acordo em que partidos compartilham recursos políticos para metas comuns." },
+            { "id": "instavel", "label": "Coalizões grandes em sistema partidário fragmentado tornam a governança instável.", "cartao": "cp-e03-c66", "why": "É o desfecho: a dependência de coalizões grandes, com tendência à fragmentação, é elemento estrutural de instabilidade." }
+          ],
+          "ordemCorreta": ["regras", "semmaioria", "coalizao", "instavel"],
+          "ordemInicial": ["coalizao", "instavel", "regras", "semmaioria"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as quatro linhas como estão na folha.", "resposta": ["coalizao", "instavel", "regras", "semmaioria"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "A coalizão aparece antes da causa que a torna necessária: o raciocínio começa nas regras eleitorais." },
+          { "titulo": "Causa", "acao": "Suba a linha das regras eleitorais para a 1ª posição.", "resposta": ["regras", "coalizao", "instavel", "semmaioria"], "efeito": "A 1ª linha ganha ✓.", "porque": "Tudo parte de o presidente e os parlamentares serem eleitos por votos de tipos diferentes." },
+          { "titulo": "Sem maioria", "acao": "Ponha em 2º lugar a linha sobre o partido do presidente.", "resposta": ["regras", "semmaioria", "coalizao", "instavel"], "efeito": "As quatro linhas ganham ✓.", "porque": "Só depois de faltar a maioria é que a coalizão se torna necessária; a instabilidade vem do tamanho dela e da fragmentação." }
+        ],
+        "resumo": "Regras eleitorais diferentes tornam improvável a maioria do partido do presidente; a governabilidade passa a depender de coalizão majoritária; coalizões grandes em sistema fragmentado geram instabilidade. Coalizão não é traço só brasileiro nem só presidencialista."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Cinco frases de uma crônica política da república presidencialista fictícia de Tamoré, embaralhadas. Reconstitua o que aconteceu no mandato da presidente Lia Monteiro. Países, órgãos e personagens fictícios do treino, sem valor de regra.",
+        "instrucao": "Mova as frases até que a crônica siga o encadeamento que o presidencialismo de coalizão explica.",
+        "etapas": [
+          { "id": "posse", "label": "Lia Monteiro vence a eleição nacional, mas seu partido elege só 15% do Congresso.", "cartao": ["cp-e03-c65", "cp-e03-c64"], "why": "É o começo: presidente e parlamentares são eleitos por regras diferentes, e a vitória dela não traz maioria ao seu partido." },
+          { "id": "ministerios", "label": "Para aprovar sua agenda, ela reparte ministérios entre seis partidos.", "cartao": ["cp-e03-c61", "cp-e03-c62"], "why": "Sem maioria própria, a governabilidade depende de coalizão: os partidos compartilham recursos políticos para metas comuns." },
+          { "id": "racha", "label": "Com tantas siglas na base, o apoio se desfaz e as votações do governo travam.", "cartao": "cp-e03-c66", "why": "Só há base para se desfazer depois de formada: coalizão grande em sistema fragmentado é elemento estrutural de instabilidade." },
+          { "id": "processo", "label": "Instalada a crise, a oposição abre um processo de impeachment, longo e paralisante.", "cartao": ["cp-e03-c67", "cp-e03-c55"], "why": "No presidencialismo rígido descrito por Linz, a crise tem só duas saídas; a primeira tentada aqui é o impeachment." },
+          { "id": "espera", "label": "Rejeitado o pedido, resta ao país esperar a eleição seguinte.", "cartao": "cp-e03-c67", "why": "Fechada uma das duas saídas, sobra a outra: a eleição periódica. Não há voto de desconfiança que derrube o governo." }
+        ],
+        "ordemCorreta": ["posse", "ministerios", "racha", "processo", "espera"],
+        "ordemInicial": ["racha", "espera", "posse", "processo", "ministerios"]
+      }
+    },
+    {
+      "nodeId": "r7",
+      "title": "Judicialização e ativismo judicial",
+      "objetivo": "Separar o fenômeno de os conflitos políticos chegarem ao Judiciário da postura proativa do juiz ao decidir.",
+      "exemplo": {
+        "caso": "Cinco afirmações da apostila sobre dois termos que ela manda não tratar como sinônimos; o enquadramento da homofobia e da transfobia pelo STF (ADO 26 e MI 4733) é exemplo dela.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "judicializacao", "label": "Judicialização", "curto": "Judicialização", "desc": "Fenômeno: conflitos políticos e de políticas públicas chegam ao Judiciário e são decididos por ele, por condições institucionais e sociais." },
+            { "value": "ativismo", "label": "Ativismo judicial", "curto": "Ativismo", "desc": "Postura: o juiz intervém de modo proativo e interpretativo, além dos limites tradicionais de sua função." }
+          ],
+          "itens": [
+            { "id": "chegam", "label": "Conflitos políticos chegam ao Judiciário e são decididos por ele.", "expected": "judicializacao", "cartao": "cp-e03-c76", "why": "Descreve um fato sobre onde os conflitos são resolvidos, e não o modo como o juiz interpreta." },
+            { "id": "proativa", "label": "Postura proativa e interpretativa dos juízes, além dos limites tradicionais.", "expected": "ativismo", "cartao": "cp-e03-c75", "why": "O foco está na conduta de quem julga: ir além dos limites tradicionais da função." },
+            { "id": "extensas", "label": "É característica de sociedades com constituições extensas e programáticas.", "expected": "judicializacao", "cartao": "cp-e03-c72", "why": "A causa é o desenho da constituição, como a brasileira, que leva muitas matérias à apreciação judicial." },
+            { "id": "racismo", "label": "O STF enquadra a homofobia na Lei do Racismo até que o Congresso edite lei.", "expected": "ativismo", "cartao": "cp-e03-c87", "why": "A apostila cita o caso como exemplo de intervenção do tribunal diante da mora do Congresso, na visão dos defensores." },
+            { "id": "crise", "label": "A crise de legitimidade do Legislativo leva a sociedade a recorrer ao Judiciário.", "expected": "judicializacao", "cartao": ["cp-e03-c73", "cp-e03-c74"], "why": "É condição social do fenômeno: reflexo das tensões e lacunas da democracia, e não escolha interpretativa do juiz." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte: fala-se de onde o conflito vai parar ou de como o juiz decide?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Um termo nomeia um fenômeno; o outro, uma postura. Confundi-los é o engano clássico." },
+          { "titulo": "Fenômeno", "acao": "Etiquete a linha em que os conflitos chegam ao Judiciário e são decididos por ele.", "resposta": { "chegam": "judicializacao" }, "efeito": "A etiqueta «Judicialização» aparece na 1ª linha.", "porque": "É a própria definição: o conflito político passa a ser decidido em juízo." },
+          { "titulo": "Postura", "acao": "Etiquete a definição centrada na conduta dos juízes e o caso do STF.", "resposta": { "chegam": "judicializacao", "proativa": "ativismo", "racismo": "ativismo" }, "efeito": "A etiqueta «Ativismo» aparece na 2ª e na 4ª linha.", "porque": "Nos dois casos, o que se descreve é o juiz indo além dos limites tradicionais, para suprir omissão do Legislativo." },
+          { "titulo": "Condições", "acao": "Etiquete as duas linhas que apontam causas ligadas à constituição e ao Legislativo.", "resposta": { "chegam": "judicializacao", "proativa": "ativismo", "racismo": "ativismo", "extensas": "judicializacao", "crise": "judicializacao" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Constituição extensa e crise de legitimidade do Legislativo são condições que levam os conflitos ao Judiciário, qualquer que seja a postura do juiz." }
+        ],
+        "resumo": "Judicialização é o fenômeno de conflitos políticos chegarem ao Judiciário e serem decididos por ele; ativismo é a postura proativa do juiz além dos limites tradicionais. O oposto do ativismo é a autocontenção judicial."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco notícias do país fictício de Aruna sobre a sua Corte Constitucional. Em cada uma, diga se o que se relata é o fenômeno ou a postura. Países, órgãos e personagens fictícios do treino, sem valor de regra.",
+        "instrucao": "Envie cada notícia ao termo que descreve o que nela acontece.",
+        "lados": [
+          { "value": "judicializacao", "label": "Judicialização", "curto": "Judicialização", "desc": "Fenômeno: conflitos políticos e de políticas públicas chegam ao Judiciário e são decididos por ele, por condições institucionais e sociais." },
+          { "value": "ativismo", "label": "Ativismo judicial", "curto": "Ativismo", "desc": "Postura: o juiz intervém de modo proativo e interpretativo, além dos limites tradicionais de sua função." }
+        ],
+        "itens": [
+          { "id": "partido", "label": "Derrotado em plenário, um partido leva à Corte a disputa sobre a reforma agrária.", "expected": "judicializacao", "cartao": "cp-e03-c76", "why": "Um conflito político sai do Parlamento e vai ser decidido em juízo: relata-se o caminho do conflito, não o modo de julgar." },
+          { "id": "regra", "label": "A Corte cria, por interpretação, uma regra que a lei não previa, até o Congresso legislar.", "expected": "ativismo", "cartao": ["cp-e03-c75", "cp-e03-c87"], "why": "O tribunal vai além dos limites tradicionais para suprir a mora do Congresso, como no exemplo que a apostila cita." },
+          { "id": "remedios", "label": "Associações de pacientes passam a pedir remédios em juízo, invocando seus direitos.", "expected": "judicializacao", "cartao": ["cp-e03-c78", "cp-e03-c76"], "why": "A expansão da cultura dos direitos fortalece a busca por soluções judiciais: a demanda migra para o Judiciário." },
+          { "id": "principios", "label": "O relator afirma que princípios valem mais que regras e redesenha a rede de creches.", "expected": "ativismo", "cartao": ["cp-e03-c86", "cp-e03-c75"], "why": "Predominância dos princípios sobre as regras é a base neoconstitucionalista de quem defende a intervenção proativa do juiz." },
+          { "id": "descredito", "label": "Com o Congresso desacreditado, os cidadãos de Aruna trocam a pressão política por ações.", "expected": "judicializacao", "cartao": "cp-e03-c73", "why": "A crise de legitimidade do Legislativo leva a sociedade a recorrer ao Judiciário: é condição do fenômeno." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r8",
+      "title": "Capacidades estatais e democracia",
+      "objetivo": "Reconhecer qual das três dimensões das capacidades estatais está em jogo: a administrativa, a política ou a relacional.",
+      "exemplo": {
+        "caso": "As três dimensões interdependentes das capacidades estatais, com as palavras que a apostila usa para descrever cada uma.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "administrativa", "label": "Capacidade administrativa", "curto": "Administrativa", "desc": "Meios para executar: infraestrutura organizacional, recursos humanos e instrumentos técnicos." },
+            { "value": "politica", "label": "Capacidade política", "curto": "Política", "desc": "Articular interesses, construir consensos e exercer liderança legítima nas arenas institucionais e sociais." },
+            { "value": "relacional", "label": "Capacidade relacional", "curto": "Relacional", "desc": "Qualidade da interação entre Estado e sociedade civil: responsividade, confiança e accountability." }
+          ],
+          "itens": [
+            { "id": "infra", "label": "Infraestrutura organizacional, recursos humanos e instrumentos técnicos.", "expected": "administrativa", "cartao": "cp-e03-c94", "why": "São os meios que permitem ao Estado executar tarefas com competência." },
+            { "id": "consensos", "label": "Articular interesses, construir consensos e exercer liderança legítima.", "expected": "politica", "cartao": "cp-e03-c95", "why": "Trata-se de negociar e liderar nas arenas institucionais e sociais, e não de execução técnica." },
+            { "id": "interacao", "label": "Qualidade da interação entre Estado e sociedade civil.", "expected": "relacional", "cartao": "cp-e03-c96", "why": "O foco é o vínculo com a sociedade, medido por responsividade, confiança e accountability." },
+            { "id": "confianca", "label": "Responsividade, confiança e accountability.", "expected": "relacional", "cartao": "cp-e03-c96", "why": "São os três atributos com que a apostila descreve a interação entre Estado e sociedade civil." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: fala-se de meios, de acordos ou do vínculo com a sociedade?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "O conceito de capacidades estatais abrange três dimensões interdependentes; cada uma responde a uma dessas perguntas." },
+          { "titulo": "Meios", "acao": "Etiquete a linha que lista estrutura, pessoal e instrumentos.", "resposta": { "infra": "administrativa" }, "efeito": "A etiqueta «Administrativa» aparece na 1ª linha.", "porque": "É a dimensão que dá ao Estado condições de executar tarefas com competência." },
+          { "titulo": "Acordos", "acao": "Etiquete a linha sobre interesses, consensos e liderança.", "resposta": { "infra": "administrativa", "consensos": "politica" }, "efeito": "A etiqueta «Política» aparece na 2ª linha.", "porque": "Articular e construir consensos é habilidade de negociação; trocá-la pela execução técnica é o engano comum." },
+          { "titulo": "Vínculo", "acao": "Etiquete as duas linhas sobre a interação entre Estado e sociedade civil.", "resposta": { "infra": "administrativa", "consensos": "politica", "interacao": "relacional", "confianca": "relacional" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Responsividade, confiança e accountability qualificam a relação do Estado com a sociedade." }
+        ],
+        "resumo": "Capacidades estatais têm três dimensões: a administrativa (estrutura, pessoal e instrumentos técnicos), a política (interesses, consensos e liderança legítima) e a relacional (responsividade, confiança e accountability)."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco trechos de um relatório fictício sobre o estado de Vale Claro e seus municípios. Em cada um, identifique a dimensão das capacidades estatais que falta ou que foi reforçada. Países, órgãos e personagens fictícios do treino, sem valor de regra.",
+        "instrucao": "Toque em cada trecho e depois na etiqueta da dimensão que ele descreve.",
+        "categorias": [
+          { "value": "administrativa", "label": "Capacidade administrativa", "curto": "Administrativa", "desc": "Meios para executar: infraestrutura organizacional, recursos humanos e instrumentos técnicos." },
+          { "value": "politica", "label": "Capacidade política", "curto": "Política", "desc": "Articular interesses, construir consensos e exercer liderança legítima nas arenas institucionais e sociais." },
+          { "value": "relacional", "label": "Capacidade relacional", "curto": "Relacional", "desc": "Qualidade da interação entre Estado e sociedade civil: responsividade, confiança e accountability." }
+        ],
+        "itens": [
+          { "id": "tecnicos", "label": "A secretaria de saúde não tem técnicos nem sistema para pagar o benefício em dia.", "expected": "administrativa", "cartao": "cp-e03-c94", "why": "Faltam recursos humanos e instrumentos técnicos: o Estado não consegue executar a tarefa com competência." },
+          { "id": "plano", "label": "O prefeito de Brejo Alto não consegue unir a Câmara e os sindicatos em torno do plano.", "expected": "politica", "cartao": "cp-e03-c95", "why": "O problema está em articular interesses e construir consensos, e não nos meios de execução." },
+          { "id": "queixas", "label": "Os moradores não confiam na prefeitura, que não presta contas nem responde às queixas.", "expected": "relacional", "cartao": "cp-e03-c96", "why": "Faltam confiança, accountability e responsividade: é a interação entre Estado e sociedade civil que está comprometida." },
+          { "id": "concurso", "label": "Com concurso e formação continuada, o órgão ganhou quadros capazes de executar o programa.", "expected": "administrativa", "cartao": ["cp-e03-c94", "cp-e03-c101"], "why": "A profissionalização da burocracia reforça os recursos humanos com que o Estado executa suas tarefas." },
+          { "id": "bancadas", "label": "A governadora costurou um acordo entre bancadas rivais e conduziu a reforma até o fim.", "expected": "politica", "cartao": "cp-e03-c95", "why": "Construir consenso entre interesses opostos e exercer liderança legítima nas arenas institucionais é a marca desta dimensão." }
+        ]
+      }
+    }
+  ]
+}
