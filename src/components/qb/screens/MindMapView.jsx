@@ -26,6 +26,7 @@ import { approvePersonalMapGan } from '@/lib/study-accounts';
 import { buildNodeFlashcardRecord, canPersistFlashcardCandidate } from '@/lib/node-flashcards';
 import { approveGanReview, runGanRound } from '@/lib/gan-review';
 import { centralGanRound, buildGanSource, buildGanQuestionRecord } from '@/lib/gan-queue';
+import { splitDifficultyMix } from '@/lib/question-difficulty';
 import { QUESTION_FILTERS, pickQuestionRound } from '@/lib/study-session-rules';
 
 export default function MindMapView({
