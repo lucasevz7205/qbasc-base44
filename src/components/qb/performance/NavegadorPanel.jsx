@@ -13,6 +13,7 @@ import { NavCartaoAcao, NavCartaoMateria, NavForma, NavTendencia, SELOS } from '
 import NavegadorPrioridades from '@/components/qb/performance/NavegadorPrioridades';
 import NavegadorPareto from '@/components/qb/performance/NavegadorPareto';
 import NavegadorConferencia from '@/components/qb/performance/NavegadorConferencia';
+import NavegadorNiveis from '@/components/qb/performance/NavegadorNiveis';
 import { NavegadorRelatorio, NavListaAssuntos, NavResumoNumeros, pct, periodoNumeros, tituloRelatorio } from '@/components/qb/performance/NavegadorRelatorio';
 import { marcarVisto, useNavegadorRelatorios } from '@/components/qb/performance/useNavegadorRelatorios';
 
@@ -173,6 +174,7 @@ export default function NavegadorPanel() {
           janelaNumeros={subject ? undefined : dataBR(semanal.atual.de) + ' a ' + dataBR(semanal.atual.ate)}
           legendaMedidor={`Faixa = intervalo de 95% · ${statsResumo.validas || 0} respostas válidas em 14 dias.`} />}
         {!!analise.geral.n && <p className="nv-note"><Icon name="info" size={13} style={{ display: 'inline', verticalAlign: '-2px' }} /> O Desempenho conta todas as tentativas, inclusive repetições e o dia de hoje. O Navegador conta só a primeira tentativa de cada item, até ontem; por isso os totais diferem.</p>}
+        {!!analise.geral.n && <NavegadorNiveis respostas={payload.respostas} today={today} subjectId={subject?.id} titles={titles} donoDe={donoDe} />}
         {navegadorScope?.topicId && subject && <section className="nv-stack" aria-label="Assunto escolhido">
           {focoTopico
             ? <div className="nv-acoes"><NavCartaoAcao stats={focoTopico} titulo={titles.get(focoTopico.topico) || focoTopico.topico} destaque="Assunto escolhido" /></div>
