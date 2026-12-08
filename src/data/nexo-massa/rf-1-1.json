@@ -1,0 +1,240 @@
+{
+  "topicId": "rf-1-1",
+  "subjectId": "rf",
+  "rotulo": "RF 1.1",
+  "kitTitulo": "RF 1.1 · Reconhecimento Automático de Fala (ASR)",
+  "etiqueta": "RF 1.1 · Reconhecimento de Fala",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (tarefa de fala; geração do sistema; forma do erro na saída; métrica ou escore)",
+    "blocos do pipeline clássico postos em ordem, do áudio à melhor frase",
+    "pares «dito» e «saída» de uma transcrição automática, para dizer que erro houve"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "ASR e tarefas vizinhas",
+      "objetivo": "Decidir, pela pergunta que cada tarefa responde, se a demanda é de ASR, de diarização, de reconhecimento de locutor ou de síntese de fala.",
+      "exemplo": {
+        "caso": "Situação da apostila: numa sessão da Câmara, o ASR gera as palavras do discurso, enquanto a diarização marca onde termina a fala de um parlamentar e começa a de outro. As outras duas tarefas respondem a perguntas diferentes.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "asr", "label": "ASR (reconhecimento automático de fala)", "curto": "ASR", "desc": "Responde «o que foi dito?»: converte o sinal de fala em sequência de palavras." },
+            { "value": "diarizacao", "label": "Diarização de falantes", "curto": "Diarização", "desc": "Responde «quem falou quando?», separando os turnos com rótulos anônimos." },
+            { "value": "locutor", "label": "Reconhecimento de locutor", "curto": "Locutor", "desc": "Responde «de quem é esta voz?» (1:N) ou «é quem diz ser?» (1:1)." },
+            { "value": "tts", "label": "Síntese de fala (TTS)", "curto": "TTS", "desc": "Faz o caminho inverso: responde «como transformar texto em voz?»." }
+          ],
+          "itens": [
+            { "id": "palavras", "label": "Gerar as palavras do discurso proferido na sessão.", "expected": "asr", "cartao": "rf-1-1-c02-a", "why": "Devolver as palavras é responder «o que foi dito?», e só isso: a definição da tarefa é estreita de propósito." },
+            { "id": "turnos", "label": "Marcar onde termina a fala de um parlamentar e começa a de outro.", "expected": "diarizacao", "cartao": "rf-1-1-c02-a", "why": "Separar os turnos é responder «quem falou quando?»; os rótulos são anônimos, sem dizer o nome de ninguém." },
+            { "id": "voz", "label": "Dizer de quem é esta voz (1:N) ou se ela é de quem diz ser (1:1).", "expected": "locutor", "cartao": "rf-1-1-c02-b", "why": "Identificar (1:N) ou verificar (1:1) uma voz é pergunta sobre a pessoa, não sobre as palavras ditas." },
+            { "id": "leitor", "label": "Transformar texto em voz, como faz um leitor de tela.", "expected": "tts", "cartao": "rf-1-1-c02-b", "why": "O trajeto vai do texto para a voz: é o inverso do reconhecimento." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro demandas e pergunte, em cada uma: que pergunta ela responde?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Cada tarefa responde a uma pergunta específica; trocar uma pela outra é a confusão típica." },
+          { "titulo": "O que foi dito?", "acao": "Etiquete a linha que só devolve as palavras do discurso.", "resposta": { "palavras": "asr" }, "efeito": "A etiqueta «ASR» aparece na 1ª linha.", "porque": "O reconhecimento de fala responde apenas «o que foi dito?»." },
+          { "titulo": "Quem, quando e de quem", "acao": "Etiquete a linha dos turnos e a linha que pergunta pelo dono da voz.", "resposta": { "palavras": "asr", "turnos": "diarizacao", "voz": "locutor" }, "efeito": "Aparecem «Diarização» e «Locutor».", "porque": "Separar turnos com rótulos anônimos é uma tarefa; dizer de quem é a voz, ou se é de quem diz ser, é outra." },
+          { "titulo": "Caminho inverso", "acao": "Etiquete a linha em que o texto vira voz.", "resposta": { "palavras": "asr", "turnos": "diarizacao", "voz": "locutor", "leitor": "tts" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A síntese de fala parte do texto e chega à voz." }
+        ],
+        "resumo": "ASR: o que foi dito? Diarização: quem falou quando, com rótulos anônimos. Reconhecimento de locutor: de quem é a voz (1:N) ou se é quem diz ser (1:1). TTS: texto em voz."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco pedidos que chegaram ao setor de registro da Câmara Municipal fictícia de Vale Verde. Em cada um, descubra a pergunta que precisa ser respondida. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          { "value": "asr", "label": "ASR (reconhecimento automático de fala)", "curto": "ASR", "desc": "Responde «o que foi dito?»: converte o sinal de fala em sequência de palavras." },
+          { "value": "diarizacao", "label": "Diarização de falantes", "curto": "Diarização", "desc": "Responde «quem falou quando?», separando os turnos com rótulos anônimos." },
+          { "value": "locutor", "label": "Reconhecimento de locutor", "curto": "Locutor", "desc": "Responde «de quem é esta voz?» (1:N) ou «é quem diz ser?» (1:1)." },
+          { "value": "tts", "label": "Síntese de fala (TTS)", "curto": "TTS", "desc": "Faz o caminho inverso: responde «como transformar texto em voz?»." }
+        ],
+        "instrucao": "Toque num pedido e depois na etiqueta da tarefa que o atende.",
+        "itens": [
+          { "id": "audiencia", "label": "Converter a gravação da audiência pública na sequência de palavras ditas.", "expected": "asr", "cartao": "rf-1-1-c02-a", "why": "O pedido quer saber o que foi dito na audiência, sem perguntar por quem." },
+          { "id": "falantes", "label": "Indicar em que minuto um falante para e outro começa, como «Falante 1» e «Falante 2».", "expected": "diarizacao", "cartao": "rf-1-1-c02-a", "why": "A pergunta é «quem falou quando?», e a resposta usa rótulos anônimos." },
+          { "id": "telefone", "label": "Conferir se a voz ao telefone é mesmo a do vereador que afirma estar na linha.", "expected": "locutor", "cartao": "rf-1-1-c02-b", "why": "É a verificação 1:1: a voz é de quem diz ser?" },
+          { "id": "ata", "label": "Fazer o computador ler em voz alta a ata pronta para um servidor cego.", "expected": "tts", "cartao": "rf-1-1-c02-b", "why": "O ponto de partida é o texto e o de chegada é a voz: trajeto inverso ao do reconhecimento." },
+          { "id": "anonima", "label": "Descobrir, entre as vozes cadastradas, a quem pertence uma gravação sem nome.", "expected": "locutor", "cartao": "rf-1-1-c02-b", "why": "É a identificação 1:N: de quem é esta voz, entre várias possíveis?" }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Pipeline clássico em cinco blocos",
+      "objetivo": "Pôr em ordem os blocos do pipeline clássico, da extração de características à busca do decodificador.",
+      "exemplo": {
+        "caso": "Linha de montagem clássica da apostila: extração de características, modelo acústico, léxico de pronúncia, modelo de linguagem e decodificador. Na regra de Bayes, o acústico calcula P(O|W) e o modelo de linguagem calcula P(W).",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            { "id": "extracao", "label": "Extração de características: fatia o áudio em quadros de 25 ms a cada 10 ms.", "cartao": "rf-1-1-c08-a", "why": "É o primeiro bloco: antes de qualquer modelo, o sinal precisa virar uma série de quadros." },
+            { "id": "acustico", "label": "Modelo acústico: calcula P(O|W), a verossimilhança acústica.", "cartao": ["rf-1-1-c07-a", "rf-1-1-c09-a"], "why": "Trabalha sobre os quadros já extraídos e responde se a hipótese soa como o áudio." },
+            { "id": "lexico", "label": "Léxico de pronúncia: lista as palavras com seus fones e delimita o vocabulário.", "cartao": "rf-1-1-c09-b", "why": "Liga os sons avaliados pelo acústico às palavras que o sistema admite." },
+            { "id": "linguagem", "label": "Modelo de linguagem: calcula P(W), a probabilidade da sequência de palavras.", "cartao": ["rf-1-1-c07-a", "rf-1-1-c09-a"], "why": "Só se aplica quando já há palavras: avalia a sequência e desempata homófonos pelo contexto." },
+            { "id": "decodificador", "label": "Decodificador: busca a melhor frase com Viterbi e poda (busca em feixe).", "cartao": "rf-1-1-c10-a", "why": "É o último bloco: combina os anteriores e procura a melhor frase, descartando hipóteses muito piores." }
+          ],
+          "ordemCorreta": ["extracao", "acustico", "lexico", "linguagem", "decodificador"],
+          "ordemInicial": ["decodificador", "linguagem", "extracao", "lexico", "acustico"]
+        },
+        "passos": [
+          { "titulo": "Fora de ordem", "acao": "Leia as cinco linhas como estão na folha.", "resposta": ["decodificador", "linguagem", "extracao", "lexico", "acustico"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "Não há busca da melhor frase antes de o áudio ser fatiado e avaliado." },
+          { "titulo": "Extração", "acao": "Suba a extração de características para a 1ª posição.", "resposta": ["extracao", "decodificador", "linguagem", "lexico", "acustico"], "efeito": "A 1ª linha ganha ✓.", "porque": "O sinal é fatiado em quadros de cerca de 25 ms, com novo quadro a cada 10 ms, antes de tudo." },
+          { "titulo": "Som e palavras", "acao": "Ponha o modelo acústico em 2º lugar e o léxico de pronúncia em 3º.", "resposta": ["extracao", "acustico", "lexico", "decodificador", "linguagem"], "efeito": "As três primeiras linhas ganham ✓.", "porque": "O acústico mede P(O|W) sobre os quadros; o léxico lista as palavras com seus fones e delimita o vocabulário." },
+          { "titulo": "Linguagem e busca", "acao": "Ponha o modelo de linguagem antes do decodificador.", "resposta": ["extracao", "acustico", "lexico", "linguagem", "decodificador"], "efeito": "As cinco linhas ganham ✓.", "porque": "P(W) avalia a sequência de palavras; o decodificador fecha a linha, buscando com poda a melhor frase." }
+        ],
+        "resumo": "Extração (quadros), modelo acústico (P(O|W)), léxico (palavras e fones), modelo de linguagem (P(W)) e decodificador (Viterbi com poda). A poda pode eliminar a hipótese correta."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "O sistema clássico fictício «Escriba», da Assembleia de Vale Verde, recebe o áudio da frase «está aberta a sessão». As cinco anotações do técnico estão embaralhadas. Casos inéditos do treino, sem valor de regra.",
+        "etapas": [
+          { "id": "quadros", "label": "O áudio é cortado em trechos de 25 ms, um novo a cada 10 ms.", "cartao": "rf-1-1-c08-a", "why": "É a extração de características: o fatiamento em quadros vem antes de qualquer avaliação." },
+          { "id": "som", "label": "Para cada trecho, o sistema mede se a hipótese soa como o áudio.", "cartao": "rf-1-1-c07-a", "why": "É a verossimilhança acústica, P(O|W), calculada sobre os quadros já extraídos." },
+          { "id": "lista", "label": "A lista de pronúncias liga os fones a «sessão» e a «cessão», ambas no vocabulário.", "cartao": "rf-1-1-c09-b", "why": "O léxico lista as palavras com seus fones: só depois de avaliado o som se chega às palavras candidatas." },
+          { "id": "contexto", "label": "O contexto «está aberta a» dá mais probabilidade a «sessão» que a «cessão».", "cartao": ["rf-1-1-c07-a", "rf-1-1-c07-b"], "why": "Com as candidatas na mesa, o modelo de linguagem desempata os homófonos pelo contexto, via P(W)." },
+          { "id": "busca", "label": "A busca com poda descarta as hipóteses piores e entrega «está aberta a sessão».", "cartao": "rf-1-1-c10-a", "why": "O decodificador encerra o trabalho: Viterbi com poda escolhe a melhor frase." }
+        ],
+        "ordemCorreta": ["quadros", "som", "lista", "contexto", "busca"],
+        "ordemInicial": ["contexto", "busca", "quadros", "lista", "som"],
+        "instrucao": "Mova as anotações até que sigam a ordem dos blocos da linha de montagem clássica."
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Três gerações de arquitetura",
+      "objetivo": "Decidir, pelo que avalia o som e pelo que continua separado, se o sistema é HMM-GMM, híbrido DNN-HMM ou End-to-End.",
+      "exemplo": {
+        "caso": "Comparativo da apostila entre as gerações: no HMM-GMM, a GMM avalia o quadro e o HMM cuida do tempo; no híbrido, a rede neural profunda substitui a GMM; no End-to-End, uma única rede vai do áudio ao texto.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "hmmgmm", "label": "1ª geração: HMM-GMM", "curto": "HMM-GMM", "desc": "Mistura de gaussianas mede o ajuste do quadro a um estado; o modelo de Markov cuida da sucessão e da duração dos fones." },
+            { "value": "hibrido", "label": "2ª geração: híbrido DNN-HMM", "curto": "Híbrido", "desc": "Rede neural profunda no lugar da mistura de gaussianas; modelo de Markov, léxico, modelo de linguagem e decodificador permanecem." },
+            { "value": "e2e", "label": "3ª geração: End-to-End", "curto": "End-to-End", "desc": "Uma única rede vai do áudio ao texto com tokens de subpalavra; somem o léxico separado e o decodificador de três fontes." }
+          ],
+          "itens": [
+            { "id": "gauss", "label": "Mistura de gaussianas mede o ajuste entre o quadro de áudio e um estado.", "expected": "hmmgmm", "cartao": "rf-1-1-c11-a", "why": "Na 1ª geração, a GMM avalia o quadro, e o modelo de Markov modela a sucessão e a duração dos fones." },
+            { "id": "troca", "label": "A rede neural profunda substitui a mistura de gaussianas na avaliação acústica.", "expected": "hibrido", "cartao": "rf-1-1-c13-a", "why": "Só a GMM é substituída: a rede entra na avaliação acústica dos estados, e o resto continua." },
+            { "id": "separados", "label": "Rede neural no som, mas léxico, modelo de linguagem e decodificador seguem separados.", "expected": "hibrido", "cartao": "rf-1-1-c13-b", "why": "Usar rede neural não basta para mudar de geração: com os blocos clássicos ainda separados, o sistema é o da 2ª." },
+            { "id": "unica", "label": "Uma única rede vai do áudio ao texto, com tokens de subpalavra.", "expected": "e2e", "cartao": "rf-1-1-c14-a", "why": "Desaparecem o léxico de pronúncia separado e o decodificador clássico de três fontes." },
+            { "id": "whisper", "label": "Whisper large-v3, adotado pela Câmara dos Deputados desde 2026.", "expected": "e2e", "cartao": "rf-1-1-c14-b", "why": "O modelo adotado pela Câmara pertence à geração da rede única." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte: o que avalia o som e o que continua separado?", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "As gerações se distinguem pela peça que avalia o quadro e pelos blocos que sobrevivem." },
+          { "titulo": "Gaussianas", "acao": "Etiquete a linha em que a mistura de gaussianas avalia o quadro.", "resposta": { "gauss": "hmmgmm" }, "efeito": "A etiqueta «HMM-GMM» aparece na 1ª linha.", "porque": "GMM para o ajuste do quadro e modelo de Markov para o tempo formam a 1ª geração." },
+          { "titulo": "Rede no som", "acao": "Etiquete as duas linhas em que a rede neural entra, mas os blocos clássicos ficam.", "resposta": { "gauss": "hmmgmm", "troca": "hibrido", "separados": "hibrido" }, "efeito": "A etiqueta «Híbrido» aparece na 2ª e na 3ª linhas.", "porque": "A rede profunda substitui só a GMM; modelo de Markov, léxico, modelo de linguagem e decodificador permanecem." },
+          { "titulo": "Rede única", "acao": "Etiquete as duas linhas em que uma só rede faz o caminho do áudio ao texto.", "resposta": { "gauss": "hmmgmm", "troca": "hibrido", "separados": "hibrido", "unica": "e2e", "whisper": "e2e" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Sem léxico separado e sem decodificador de três fontes, a geração é a 3ª; é a do Whisper large-v3." }
+        ],
+        "resumo": "HMM-GMM: gaussianas no quadro, Markov no tempo. Híbrido: a rede profunda troca só a GMM e os demais blocos ficam. End-to-End: rede única, do áudio ao texto, com subpalavras."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco fichas técnicas de sistemas fictícios oferecidos à Assembleia de Vale Verde. Pela descrição das peças, diga a que geração cada sistema pertence. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          { "value": "hmmgmm", "label": "1ª geração: HMM-GMM", "curto": "HMM-GMM", "desc": "Mistura de gaussianas mede o ajuste do quadro a um estado; o modelo de Markov cuida da sucessão e da duração dos fones." },
+          { "value": "hibrido", "label": "2ª geração: híbrido DNN-HMM", "curto": "Híbrido", "desc": "Rede neural profunda no lugar da mistura de gaussianas; modelo de Markov, léxico, modelo de linguagem e decodificador permanecem." },
+          { "value": "e2e", "label": "3ª geração: End-to-End", "curto": "End-to-End", "desc": "Uma única rede vai do áudio ao texto com tokens de subpalavra; somem o léxico separado e o decodificador de três fontes." }
+        ],
+        "instrucao": "Toque numa ficha e depois na etiqueta da geração.",
+        "itens": [
+          { "id": "aurora", "label": "Aurora: curvas gaussianas pontuam cada quadro; estados de Markov dão a duração dos fones.", "expected": "hmmgmm", "cartao": "rf-1-1-c11-a", "why": "Gaussianas no ajuste do quadro e Markov na sucessão e duração dos fones: é a dupla da 1ª geração." },
+          { "id": "brisa", "label": "Brisa: rede profunda pontua os quadros; Markov segue cuidando do tempo.", "expected": "hibrido", "cartao": ["rf-1-1-c13-a", "rf-1-1-c13-b"], "why": "A rede substituiu a mistura de gaussianas, mas a estrutura temporal continua com o modelo de Markov." },
+          { "id": "cais", "label": "Cais: uma só rede recebe o áudio e emite pedaços de palavra; não há léxico à parte.", "expected": "e2e", "cartao": "rf-1-1-c14-a", "why": "Rede única, tokens de subpalavra e ausência de léxico separado marcam a 3ª geração." },
+          { "id": "duna", "label": "Duna: trocou as gaussianas por rede neural e manteve o decodificador clássico.", "expected": "hibrido", "cartao": ["rf-1-1-c13-a", "rf-1-1-c13-b"], "why": "Só a GMM saiu; com o decodificador clássico preservado, o sistema não é de rede única." },
+          { "id": "eco", "label": "Eco: do som ao texto numa rede só, sem o decodificador de três fontes.", "expected": "e2e", "cartao": "rf-1-1-c14-a", "why": "O decodificador clássico de três fontes desaparece quando uma única rede vai do áudio ao texto." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "As três formas do erro na saída",
+      "objetivo": "Decidir, comparando o que foi dito com o que saiu, se o erro é substituição, omissão ou inserção.",
+      "exemplo": {
+        "caso": "Apostila: as causas de erro se agrupam em cinco famílias, mas na saída todo erro aparece de uma de três formas. Exemplos: o sobrenome fora do vocabulário que vira palavra de som parecido e a alucinação em trecho de silêncio.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "substituicao", "label": "Substituição (S)", "curto": "Substituição", "desc": "A palavra dita aparece trocada por outra na saída." },
+            { "value": "omissao", "label": "Omissão ou deleção (D)", "curto": "Omissão", "desc": "A palavra foi dita, mas não aparece na saída." },
+            { "value": "insercao", "label": "Inserção (I)", "curto": "Inserção", "desc": "A saída traz palavra que ninguém disse." }
+          ],
+          "itens": [
+            { "id": "oov", "label": "Sobrenome fora do vocabulário sai como palavra conhecida de som parecido.", "expected": "substituicao", "cartao": ["rf-1-1-c15", "rf-1-1-c17-b"], "why": "A palavra fora do vocabulário não pode ser escrita: no lugar dela entra outra, conhecida e de som parecido. É troca." },
+            { "id": "falta", "label": "Uma palavra dita pelo orador não aparece na saída.", "expected": "omissao", "cartao": "rf-1-1-c17-b", "why": "Havia palavra na fala e nada no lugar dela na transcrição: é a deleção." },
+            { "id": "silencio", "label": "Num trecho de silêncio, o sistema escreve palavras que ninguém disse.", "expected": "insercao", "cartao": "rf-1-1-c17-b", "why": "Palavra escrita sem ter sido dita, como na alucinação em silêncio, é acréscimo à saída." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as três linhas comparando, em cada uma, o que foi dito com o que saiu.", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "Seja qual for a família da causa, o erro só aparece na saída de três formas." },
+          { "titulo": "Trocou", "acao": "Etiquete a linha em que uma palavra entra no lugar de outra.", "resposta": { "oov": "substituicao" }, "efeito": "A etiqueta «Substituição» aparece na 1ª linha.", "porque": "A palavra ausente do vocabulário é trocada por palavra conhecida de som parecido." },
+          { "titulo": "Sumiu", "acao": "Etiquete a linha em que a palavra dita não chegou à saída.", "resposta": { "oov": "substituicao", "falta": "omissao" }, "efeito": "A etiqueta «Omissão» aparece na 2ª linha.", "porque": "Palavra dita e não escrita é deleção." },
+          { "titulo": "Sobrou", "acao": "Etiquete a linha em que a saída tem palavras a mais.", "resposta": { "oov": "substituicao", "falta": "omissao", "silencio": "insercao" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "Palavra escrita sem ter sido dita é a terceira forma do erro." }
+        ],
+        "resumo": "Cinco famílias de causas (acústica, do falante, de estilo, linguística e do sistema), três formas na saída: substituição (troca), omissão ou deleção e inserção. Uma única OOV costuma causar mais de um erro."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco conferências entre a fala e a saída automática numa reunião fictícia da Comissão de Obras de Vale Verde. Em cada par, compare palavra por palavra. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          { "value": "substituicao", "label": "Substituição (S)", "curto": "Substituição", "desc": "A palavra dita aparece trocada por outra na saída." },
+          { "value": "omissao", "label": "Omissão ou deleção (D)", "curto": "Omissão", "desc": "A palavra foi dita, mas não aparece na saída." },
+          { "value": "insercao", "label": "Inserção (I)", "curto": "Inserção", "desc": "A saída traz palavra que ninguém disse." }
+        ],
+        "instrucao": "Compare o dito com a saída e envie cada par à forma de erro que ele mostra.",
+        "itens": [
+          { "id": "relator", "label": "Dito: «voto com o relator». Saída: «voto com o redator».", "expected": "substituicao", "cartao": "rf-1-1-c17-b", "why": "O número de palavras é o mesmo; uma delas saiu trocada por outra." },
+          { "id": "aberta", "label": "Dito: «declaro aberta a reunião». Saída: «declaro aberta reunião».", "expected": "omissao", "cartao": "rf-1-1-c17-b", "why": "O artigo «a» foi dito e não aparece na saída: falta uma palavra." },
+          { "id": "calado", "label": "O orador se cala; a saída traz «muito obrigado a todos», que ninguém disse.", "expected": "insercao", "cartao": "rf-1-1-c17-b", "why": "A saída tem palavras sem correspondente na fala, escritas durante o silêncio." },
+          { "id": "zuriel", "label": "Dito: «requerimento do senhor Zuriel». Saída: «requerimento do senhor Muriel».", "expected": "substituicao", "cartao": ["rf-1-1-c15", "rf-1-1-c17-b"], "why": "O nome raro deu lugar a outro, conhecido e de som parecido: uma palavra por outra." },
+          { "id": "quorum", "label": "Dito: «não há quórum». Saída: «há quórum».", "expected": "omissao", "cartao": "rf-1-1-c17-b", "why": "O «não» foi dito e sumiu da saída; é uma palavra a menos, ainda que o sentido se inverta." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "WER e escore de confiança",
+      "objetivo": "Decidir se a medida em jogo é a WER, que exige referência e avalia o sistema depois, ou o escore de confiança, que o próprio sistema gera na hora.",
+      "exemplo": {
+        "caso": "Quadro da apostila que opõe a WER ao escore de confiança por quatro critérios: quem calcula, se precisa de referência, quando existe e para que serve.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "wer", "label": "WER (taxa de erro de palavras)", "curto": "WER", "desc": "Calculada depois, por avaliador externo, contra uma transcrição de referência; mede a qualidade do sistema." },
+            { "value": "confianca", "label": "Escore de confiança", "curto": "Confiança", "desc": "Calculado na hora pelo próprio sistema, a partir da treliça, sem referência; aponta trechos duvidosos ao revisor." }
+          ],
+          "itens": [
+            { "id": "externo", "label": "É calculada depois, por um avaliador externo.", "expected": "wer", "cartao": "rf-1-1-c20", "why": "A taxa de erro não nasce com a transcrição: alguém de fora a calcula depois, em testes e auditorias." },
+            { "id": "referencia", "label": "Exige uma transcrição de referência.", "expected": "wer", "cartao": ["rf-1-1-c20", "rf-1-1-c18-a"], "why": "O divisor N é o número de palavras da referência: sem ela não há conta." },
+            { "id": "nahora", "label": "É calculado na hora, pelo próprio sistema, a partir da treliça.", "expected": "confianca", "cartao": "rf-1-1-c20", "why": "O escore sai junto com a transcrição e dispensa referência." },
+            { "id": "revisor", "label": "Serve para apontar trechos duvidosos ao revisor.", "expected": "confianca", "cartao": "rf-1-1-c20", "why": "A finalidade prática é orientar a revisão; medir a qualidade do sistema é papel da outra medida." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: quem calcula e com que material?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "As duas medidas se separam por quem calcula, pela exigência de referência e pela finalidade." },
+          { "titulo": "De fora e depois", "acao": "Etiquete as duas linhas que dependem de avaliador externo e de referência.", "resposta": { "externo": "wer", "referencia": "wer" }, "efeito": "A etiqueta «WER» aparece na 1ª e na 2ª linhas.", "porque": "A fórmula é (S + D + I) ÷ N, e N vem da transcrição de referência." },
+          { "titulo": "De dentro e na hora", "acao": "Etiquete a linha em que o próprio sistema produz o número.", "resposta": { "externo": "wer", "referencia": "wer", "nahora": "confianca" }, "efeito": "A etiqueta «Confiança» aparece na 3ª linha.", "porque": "O escore vem da treliça, na hora, sem referência alguma." },
+          { "titulo": "Para quê", "acao": "Etiquete a linha que fala em orientar o revisor.", "resposta": { "externo": "wer", "referencia": "wer", "nahora": "confianca", "revisor": "confianca" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Apontar trechos duvidosos é a finalidade do escore; a qualidade do sistema é medida pela taxa de erro." }
+        ],
+        "resumo": "WER: avaliador externo, depois, com referência, para medir a qualidade do sistema. Escore de confiança: o próprio sistema, na hora, sem referência, para apontar trechos duvidosos ao revisor."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco cenas do setor de registro da Assembleia fictícia de Vale Verde, que usa transcrição automática. Em cada cena, diga qual das duas medidas está em uso. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          { "value": "wer", "label": "WER (taxa de erro de palavras)", "curto": "WER", "desc": "Calculada depois, por avaliador externo, contra uma transcrição de referência; mede a qualidade do sistema." },
+          { "value": "confianca", "label": "Escore de confiança", "curto": "Confiança", "desc": "Calculado na hora pelo próprio sistema, a partir da treliça, sem referência; aponta trechos duvidosos ao revisor." }
+        ],
+        "instrucao": "Envie cada cena à medida que ela descreve.",
+        "itens": [
+          { "id": "auditoria", "label": "A auditoria confrontou a saída de março com a transcrição humana e chegou a 18%.", "expected": "wer", "cartao": "rf-1-1-c20", "why": "Há avaliador externo, cálculo posterior e comparação com uma referência humana." },
+          { "id": "numero", "label": "Ao lado de cada palavra, a tela mostra um número que o sistema gerou junto com o texto.", "expected": "confianca", "cartao": "rf-1-1-c20", "why": "O número nasce na hora, do próprio sistema, sem nenhuma referência." },
+          { "id": "edital", "label": "O edital manda medir cada fornecedor contra o mesmo texto feito por taquígrafos.", "expected": "wer", "cartao": "rf-1-1-c20", "why": "Medir a qualidade de sistemas contra um texto humano é avaliação com referência." },
+          { "id": "amarelo", "label": "Sem texto humano à mão, o revisor confere primeiro as palavras marcadas em amarelo.", "expected": "confianca", "cartao": "rf-1-1-c20", "why": "Não há referência, e a marca serve para apontar ao revisor os trechos duvidosos." },
+          { "id": "laudo", "label": "O laudo conta 6 palavras inventadas para 4 palavras do texto humano: 150%.", "expected": "wer", "cartao": ["rf-1-1-c18-b", "rf-1-1-c20"], "why": "Palavras a mais aumentam o numerador sem aumentar N; por isso a taxa passa de 100%. A conta parte de uma referência." }
+        ]
+      }
+    }
+  ]
+}
