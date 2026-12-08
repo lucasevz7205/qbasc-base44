@@ -3,6 +3,7 @@ import { useNavigate, useLocation } from '@tanstack/react-router';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { distinctRoundQuestions, pickQuestionRound } from '@/lib/study-session-rules';
 import { filterFlashcardDeck } from '@/lib/flashcard-review';
+import { pendingFlashcardRepescagem, reviewDay } from '@/lib/spaced-review';
 import { StudyClockProvider } from '@/lib/StudyClockContext';
 
 import { STUDY_PREFS_KEY, STUDY_THEME_VERSION, resolveStudyTheme } from '@/lib/qb-study-theme';
@@ -362,12 +363,18 @@ export function QBStudyProvider({ children }) {
           QB_DATA.reviews,
           'unseen',
         ).map(card => card.id) : arg?.cardIds;
+        // Revisão espaçada: os Errei de hoje voltam como repescagem, mesmo depois de sair e voltar.
+        const repescagem = arg?.scheduledReview ? pendingFlashcardRepescagem(QB_DATA.flashcards, QB_DATA.reviews, reviewDay(new Date())) : [];
+        const mainQueue = arg?.scheduledReview ? [...new Set(initialQueue || [])].filter(id => !repescagem.includes(id)) : null;
         setCards({
           idx: 0, flipped: false, ratings: [], topicId: arg?.topicId, sessionId: crypto.randomUUID(),
           ...(arg?.scheduledReview ? { scheduledReview: true } : {}),
           ...(arg?.concept ? { concept: arg.concept, scopeCardIds: [...new Set(arg.cardIds || [])] } : {}),
           ...(unseen ? { filter: 'unseen' } : {}),
           ...(arg?.scheduledReview || Array.isArray(initialQueue) ? { queue: [...new Set(initialQueue || [])] } : {}),
+          ...(arg?.scheduledReview && repescagem.length ? (mainQueue.length
+            ? { queue: mainQueue, errados: repescagem }
+            : { queue: repescagem, errados: [], repescagem: true }) : {}),
         });
       }
       if (nextView === 'study' && (arg === 'mapa' || (!arg && !['questions', 'flashcards'].includes(activeView)))) {
