@@ -59,6 +59,26 @@ import defLg9 from '../../../data/nexo-massa/lg-9.json' with { type: 'json' };
 import mapaLg9 from '../../../data/kits/lg/lg-9/mapa.json' with { type: 'json' };
 import cartoesLg9 from '../../../data/kits/lg/lg-9/cartoes.json' with { type: 'json' };
 
+// Onda 2, parte 2 (08/12/2026), em rodízio pela agenda da reta final.
+import defDa11 from '../../../data/nexo-massa/da-1-1.json' with { type: 'json' };
+import mapaDa11 from '../../../data/kits/da/da-1-1/mapa.json' with { type: 'json' };
+import cartoesDa11 from '../../../data/kits/da/da-1-1/cartoes.json' with { type: 'json' };
+import defDc4 from '../../../data/nexo-massa/dc-4.json' with { type: 'json' };
+import mapaDc4 from '../../../data/kits/dc/dc-4/mapa.json' with { type: 'json' };
+import cartoesDc4 from '../../../data/kits/dc/dc-4/cartoes.json' with { type: 'json' };
+import defLg61 from '../../../data/nexo-massa/lg-6-1.json' with { type: 'json' };
+import mapaLg61 from '../../../data/kits/lg/lg-6-1/mapa.json' with { type: 'json' };
+import cartoesLg61 from '../../../data/kits/lg/lg-6-1/cartoes.json' with { type: 'json' };
+import defRf11 from '../../../data/nexo-massa/rf-1-1.json' with { type: 'json' };
+import mapaRf11 from '../../../data/kits/rf/rf-1-1/mapa.json' with { type: 'json' };
+import cartoesRf11 from '../../../data/kits/rf/rf-1-1/cartoes.json' with { type: 'json' };
+import defCp11 from '../../../data/nexo-massa/cp-11.json' with { type: 'json' };
+import mapaCp11 from '../../../data/kits/cp/cp-11/mapa.json' with { type: 'json' };
+import cartoesCp11 from '../../../data/kits/cp/cp-11/cartoes.json' with { type: 'json' };
+import defLg72 from '../../../data/nexo-massa/lg-7-2.json' with { type: 'json' };
+import mapaLg72 from '../../../data/kits/lg/lg-7-2/mapa.json' with { type: 'json' };
+import cartoesLg72 from '../../../data/kits/lg/lg-7-2/cartoes.json' with { type: 'json' };
+
 export const MASSA_KITS = Object.freeze([
   montarKitMassa(defLg41, mapaLg41, cartoesLg41),
   montarKitMassa(defLg42, mapaLg42, cartoesLg42),
@@ -77,6 +97,12 @@ export const MASSA_KITS = Object.freeze([
   montarKitMassa(defLg8, mapaLg8, cartoesLg8),
   montarKitMassa(defLg73, mapaLg73, cartoesLg73),
   montarKitMassa(defLg9, mapaLg9, cartoesLg9),
+  montarKitMassa(defDa11, mapaDa11, cartoesDa11),
+  montarKitMassa(defDc4, mapaDc4, cartoesDc4),
+  montarKitMassa(defLg61, mapaLg61, cartoesLg61),
+  montarKitMassa(defRf11, mapaRf11, cartoesRf11),
+  montarKitMassa(defCp11, mapaCp11, cartoesCp11),
+  montarKitMassa(defLg72, mapaLg72, cartoesLg72),
 ]);
 
 export const MASSA_TOPIC_IDS = new Set(MASSA_KITS.map(kit => kit.topicId));
