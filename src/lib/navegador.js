@@ -136,7 +136,7 @@ function summary(rows) {
 }
 
 // Primeira tentativa de cada item nos 14 dias que terminam ontem. Repetições são só contadas.
-function primeiras(respostas, today, janela = janelaDe(today)) {
+export function primeiras(respostas, today, janela = janelaDe(today)) {
   const { start, cut } = janela;
   const seen = new Set();
   const current = [], previous = [];
