@@ -135,10 +135,10 @@ export default function MindMapView({
 
   }, [mapId, isRadialOpen]);
 
-  const generateNode = async (target, count, extraContext) => {
+  const generateNode = async (target, count, extraContext, dificuldades) => {
     const data = isAdmin
-      ? buildGanSource({ chosen, nodes, concepts: D.concepts, node: target, count, subjectName: subj?.name })
-      : { topicId: chosen.topicId, targetNodeId: target.id, count };
+      ? buildGanSource({ chosen, nodes, concepts: D.concepts, node: target, count, subjectName: subj?.name, dificuldades })
+      : { topicId: chosen.topicId, targetNodeId: target.id, count, ...(dificuldades ? { dificuldades } : {}) };
     if (isAdmin && extraContext) data.sourceContext = [data.sourceContext, extraContext].filter(Boolean).join('\n\n').slice(0, 7500);
     const result = await generateGanFn({ data });
     if (result?.registros?.length) await cacheGanQuestions(result.registros);
@@ -483,7 +483,7 @@ export default function MindMapView({
     setGanPackageNode(node);
   };
 
-  const handleGenerateGan = async batches => {
+  const handleGenerateGan = async (batches, difficulty = '321') => {
     if (ganTask.current) return;
     setGanPackageNode(null);
     const task = { discard: false };
@@ -514,10 +514,13 @@ export default function MindMapView({
         ].filter(Boolean).join('\n\n');
       }
       const requested = batches.reduce((sum, batch) => sum + batch.count, 0);
-      const parts = batches.flatMap(({ target, count }) => Array.from({length: Math.ceil(count / 4)}, (_, i) => ({ target, count: Math.min(4, count - 4 * i) })));
+      const rawParts = batches.flatMap(({ target, count }) => Array.from({length: Math.ceil(count / 4)}, (_, i) => ({ target, count: Math.min(4, count - 4 * i) })));
+      // Regra 3-2-1 (ou nível único) planejada no pacote inteiro e repartida entre os lotes de até 4.
+      const mixes = splitDifficultyMix(difficulty, rawParts.map(part => part.count));
+      const parts = rawParts.map((part, index) => ({ ...part, mix: mixes[index] }));
       const result = await runGanRound(
         parts,
-        (target, count) => generateNode(target, count, additionalContext),
+        (target, count, mix) => generateNode(target, count, additionalContext, mix),
         () => task.discard,
         { targetSaved: !isAdmin },
       );
@@ -710,7 +713,7 @@ export default function MindMapView({
           onStudy={cardIds => { setFlashcardReviewOpen(false); go('flashcards', { topicId: chosen.topicId, cardIds }); }} />}
         {ganPackageNode && <GanPackageDialog key={ganPackageNode.id} nodes={nodes} initialNode={ganPackageNode}
           open onOpenChange={open => { if (!open) setGanPackageNode(null); }} onGenerate={handleGenerateGan}
-          onDistribute={ganPackageNode.id === chosen.id ? () => handleGenerateGan(centralGanRound(nodes, chosen.id, D.questionBank || [])) : undefined} />}
+          onDistribute={ganPackageNode.id === chosen.id ? difficulty => handleGenerateGan(centralGanRound(nodes, chosen.id, D.questionBank || []), difficulty) : undefined} />}
         {ganReview && <GanReviewDialog key={ganReview.id} review={ganReview} open={ganReviewOpen} onOpenChange={setGanReviewOpen}
           returnFocus={ganReviewFocus} fallbackFocus={ganReviewButton} questionBank={D.questionBank} onApprove={approveGanEntry}
           onDiscard={entry => setReviewEntry(entry, { status: 'discarded' })} onTrain={trainGanReview} />}
