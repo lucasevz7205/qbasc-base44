@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { difficultyDetail, normalizeDifficultyLevel } from '../src/lib/question-difficulty.js';
-import { normalizeGanConfrontation } from '../src/lib/mindmap-gan.js';
-import { buildGanQuestionRecord } from '../src/lib/gan-queue.js';
-import { approveGanReview, ganReviewDraft } from '../src/lib/gan-review.js';
+import { difficultyDetail, normalizeDifficultyLevel } from '../lib/question-difficulty.js';
+import { normalizeGanConfrontation } from '../lib/mindmap-gan.js';
+import { buildGanQuestionRecord } from '../lib/gan-queue.js';
+import { approveGanReview, ganReviewDraft } from '../lib/gan-review.js';
 
 test('normaliza níveis de dificuldade numéricos e textuais para os selos do DS', () => {
   assert.equal(normalizeDifficultyLevel(1), 1);
@@ -58,7 +58,7 @@ test('confronto GAN preserva dificuldade (priorizando auditoria cega) e grava no
   assert.equal(approved.dificuldade, 3);
 });
 test('regra 3-2-1: metas, sequência intercalada e divisão em lotes de até 4', async () => {
-  const { difficultyTargets, difficultySequence, splitDifficultyMix, resolveDifficultyMix, remainingDifficultyMix } = await import('../src/lib/question-difficulty.js');
+  const { difficultyTargets, difficultySequence, splitDifficultyMix, resolveDifficultyMix, remainingDifficultyMix } = await import('../lib/question-difficulty.js');
   assert.deepEqual(difficultyTargets(20), { 1: 10, 2: 7, 3: 3 });
   assert.deepEqual(difficultyTargets(24), { 1: 12, 2: 8, 3: 4 });
   assert.deepEqual(difficultyTargets(6), { 1: 3, 2: 2, 3: 1 });
