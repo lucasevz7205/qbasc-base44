@@ -1,0 +1,151 @@
+{
+  "topicId": "lg-5-1",
+  "subjectId": "lg",
+  "rotulo": "LG 5.1",
+  "kitTitulo": "LG 5.1 · Situação de comunicação, enunciação e enunciado",
+  "etiqueta": "LG 5.1 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (onde está a pista; como a expressão acha o referente; o que rever no registro)",
+    "linhas de ata, ofício e fala de sessão com expressões como «ontem», «aqui» e «esse»"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Situação de comunicação",
+      "objetivo": "Decidir se a pista que resolve o trecho está nas palavras vizinhas ou na ocasião e nos papéis de quem participa.",
+      "exemplo": {
+        "caso": "Exemplos da apostila: a frase «Está encerrada a sessão», dita pelo Presidente, da Mesa, ao fim dos trabalhos, ou por um visitante na galeria; as palavras e passagens vizinhas de um trecho; as expectativas de fala de uma sessão.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "cotexto", "label": "Cotexto", "curto": "Cotexto", "desc": "A pista está no material verbal vizinho: as palavras e passagens que cercam o trecho." },
+            { "value": "situacao", "label": "Contexto situacional", "curto": "Situação", "desc": "A pista está fora do texto: participantes, papéis sociais, lugar, momento, finalidade e meio." }
+          ],
+          "itens": [
+            { "id": "mesa", "label": "«Está encerrada a sessão» encerra os trabalhos quando dita pelo Presidente, da Mesa.", "expected": "situacao", "cartao": "lg-5-1-c03", "why": "O efeito real do ato vem de quem fala, de onde e em que momento: a posição institucional integra as condições de realização." },
+            { "id": "galeria", "label": "A mesma frase, dita por um visitante na galeria, não encerra sessão alguma.", "expected": "situacao", "cartao": "lg-5-1-c03", "why": "As palavras são idênticas; o que mudou foi o papel de quem as disse. Só o que está fora do texto explica a diferença." },
+            { "id": "vizinhas", "label": "O sentido de um trecho é fixado pelas palavras e passagens que o cercam.", "expected": "cotexto", "cartao": "lg-5-1-c04", "why": "O conjunto das palavras e passagens vizinhas é material verbal: a pista está dentro do próprio texto." },
+            { "id": "contrato", "label": "Os papéis e a finalidade de uma sessão delimitam o que cada participante pode dizer.", "expected": "situacao", "cartao": ["lg-5-1-c02", "lg-5-1-c13"], "why": "São as expectativas do contrato de comunicação de Charaudeau: dependem dos papéis e do «para quê» da troca, não das palavras ao lado." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: a pista está no texto ou fora dele?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Localizar uma referência exige decidir qual conjunto de informações a resolve: o material verbal vizinho ou a ocasião e os papéis." },
+          { "titulo": "Mesma frase", "acao": "Etiquete as duas linhas da frase «Está encerrada a sessão».", "resposta": { "mesa": "situacao", "galeria": "situacao" }, "efeito": "A etiqueta «Situação» aparece nas duas primeiras linhas.", "porque": "Dita pelo Presidente ou por um visitante, a sequência de palavras é a mesma; o efeito depende de quem diz, onde e quando." },
+          { "titulo": "Vizinhança", "acao": "Etiquete a linha das palavras e passagens que cercam o trecho.", "resposta": { "mesa": "situacao", "galeria": "situacao", "vizinhas": "cotexto" }, "efeito": "A etiqueta «Cotexto» aparece na 3ª linha.", "porque": "O que está escrito ao lado do trecho é material verbal: recebe o nome de cotexto." },
+          { "titulo": "Expectativas", "acao": "Etiquete a linha dos papéis e da finalidade da sessão.", "resposta": { "mesa": "situacao", "galeria": "situacao", "vizinhas": "cotexto", "contrato": "situacao" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Papéis e finalidade compõem a situação de comunicação; deles sai o contrato que delimita as escolhas dos falantes." }
+        ],
+        "resumo": "O cotexto reúne o material verbal vizinho; o contexto situacional inclui a ocasião, os papéis e a finalidade. A mesma fórmula produz efeitos distintos conforme quem a diz e em que condições."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco dúvidas de leitura surgidas numa reunião da comissão de obras de uma assembleia fictícia. Em cada uma, diga onde está a pista que a resolve. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          { "value": "cotexto", "label": "Cotexto", "curto": "Cotexto", "desc": "A pista está no material verbal vizinho: as palavras e passagens que cercam o trecho." },
+          { "value": "situacao", "label": "Contexto situacional", "curto": "Situação", "desc": "A pista está fora do texto: participantes, papéis sociais, lugar, momento, finalidade e meio." }
+        ],
+        "instrucao": "Envie cada dúvida ao lugar em que se encontra a informação que a resolve.",
+        "itens": [
+          { "id": "ele", "label": "«Chegou o ofício. Ele será lido amanhã»: saber o que «ele» retoma.", "expected": "cotexto", "cartao": "lg-5-1-c04", "why": "A resposta está na frase vizinha, que menciona o ofício: basta o material verbal ao redor." },
+          { "id": "aberta", "label": "«Declaro aberta a reunião», dito pela presidente da comissão: saber se a reunião começou.", "expected": "situacao", "cartao": "lg-5-1-c03", "why": "A frase só abre a reunião porque quem a diz ocupa a presidência, no lugar e na hora devidos." },
+          { "id": "microfone", "label": "A mesma frase, dita por um técnico ao testar o microfone: saber por que nada se abriu.", "expected": "situacao", "cartao": "lg-5-1-c03", "why": "As palavras se repetem, mas falta a posição institucional: o papel de quem fala, e não o texto, explica o efeito nulo." },
+          { "id": "medida", "label": "«A medida citada no parágrafo acima»: saber de que medida se trata.", "expected": "cotexto", "cartao": "lg-5-1-c04", "why": "A própria expressão manda voltar à passagem anterior: a pista está nas palavras que cercam o trecho." },
+          { "id": "palavra", "label": "«Peço a palavra»: saber se quem pede pode falar naquela reunião e para quê.", "expected": "situacao", "cartao": ["lg-5-1-c02", "lg-5-1-c13"], "why": "Quem pode falar e com que finalidade são expectativas ligadas aos papéis e ao propósito da reunião, fora do texto." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Ato, produto e centro de referência",
+      "objetivo": "Decidir se a expressão encontra o referente nas coordenadas do ato de dizer ou em algo já mencionado no texto.",
+      "exemplo": {
+        "caso": "Exemplos da apostila: «Enviei o parecer. Esse documento segue assinado»; «Chegou um projeto. Esse documento tem três páginas»; as palavras «eu», «aqui» e «hoje»; e «esse Ministério» em um ofício.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            { "value": "deixis", "label": "Dêixis", "curto": "Dêixis", "desc": "O referente depende de quem enuncia, onde e quando: pessoa, espaço e tempo do ato." },
+            { "value": "anafora", "label": "Anáfora", "curto": "Anáfora", "desc": "A expressão retoma um elemento já mencionado no texto." }
+          ],
+          "itens": [
+            { "id": "parecer", "label": "«Enviei o parecer. Esse documento segue assinado»: o demonstrativo «esse».", "expected": "anafora", "cartao": "lg-5-1-c07", "why": "«Esse documento» retoma o parecer mencionado na frase anterior: o referente está no próprio texto." },
+            { "id": "projeto", "label": "«Chegou um projeto. Esse documento tem três páginas»: a expressão «esse documento».", "expected": "anafora", "cartao": "lg-5-1-c07", "why": "O demonstrativo retoma o projeto já mencionado; não é preciso saber quem fala, onde ou quando." },
+            { "id": "eu", "label": "«Eu», «aqui» e «hoje»: o referente muda quando muda quem fala, onde e quando.", "expected": "deixis", "cartao": "lg-5-1-c08", "why": "Pessoa, espaço e tempo do ato orientam a interpretação: mudar as coordenadas altera o referente sem mudar as palavras." },
+            { "id": "ministerio", "label": "Em um ofício, «esse Ministério» identifica o órgão destinatário da correspondência.", "expected": "deixis", "cartao": ["lg-5-1-c07", "lg-5-1-c08"], "why": "Nada foi mencionado antes: o órgão é identificado pela posição que ocupa na correspondência, a de destinatário." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: o referente foi mencionado antes?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "A pergunta que separa os dois mecanismos é que informação permite identificar o referente: o texto anterior ou as coordenadas do ato." },
+          { "titulo": "Retomada", "acao": "Etiquete as duas linhas em que «esse» aponta para algo dito na frase anterior.", "resposta": { "parecer": "anafora", "projeto": "anafora" }, "efeito": "A etiqueta «Anáfora» aparece nas duas primeiras linhas.", "porque": "O parecer e o projeto já estavam no texto; o demonstrativo apenas os retoma." },
+          { "titulo": "Coordenadas", "acao": "Etiquete a linha de «eu», «aqui» e «hoje».", "resposta": { "parecer": "anafora", "projeto": "anafora", "eu": "deixis" }, "efeito": "A etiqueta «Dêixis» aparece na 3ª linha.", "porque": "A referência dessas palavras depende de quem enuncia, onde e quando." },
+          { "titulo": "Mesmo pronome", "acao": "Etiquete a linha de «esse Ministério» no ofício.", "resposta": { "parecer": "anafora", "projeto": "anafora", "eu": "deixis", "ministerio": "deixis" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "O mesmo demonstrativo pode retomar o que foi dito ou apontar para um participante do ato; aqui aponta para o destinatário." }
+        ],
+        "resumo": "Na dêixis, o referente depende das coordenadas de pessoa, espaço e tempo do ato de enunciação. Na anáfora, a expressão retoma elemento já mencionado no texto."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco expressões colhidas em falas e papéis de uma comissão fictícia. Em cada uma, verifique de onde vem a informação que identifica o referente. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          { "value": "deixis", "label": "Dêixis", "curto": "Dêixis", "desc": "O referente depende de quem enuncia, onde e quando: pessoa, espaço e tempo do ato." },
+          { "value": "anafora", "label": "Anáfora", "curto": "Anáfora", "desc": "A expressão retoma um elemento já mencionado no texto." }
+        ],
+        "instrucao": "Envie cada expressão destacada ao mecanismo que a liga ao referente.",
+        "itens": [
+          { "id": "assumo", "label": "«Eu assumo a relatoria», diz a Deputada Lívia Prado: o pronome «eu».", "expected": "deixis", "cartao": "lg-5-1-c08", "why": "«Eu» designa quem enuncia; se outro deputado dissesse a mesma frase, o referente seria outro." },
+          { "id": "proposta", "label": "«Recebi a emenda. Essa proposta chegou sem assinatura»: «essa proposta».", "expected": "anafora", "cartao": "lg-5-1-c07", "why": "A expressão retoma a emenda mencionada na frase anterior: o referente está no texto." },
+          { "id": "bilhete", "label": "Bilhete sem data na porta da comissão, «Volto amanhã»: o advérbio «amanhã».", "expected": "deixis", "cartao": "lg-5-1-c08", "why": "Sem saber quando o bilhete foi escrito, não se sabe que dia é «amanhã»: o referente depende do momento do ato." },
+          { "id": "ato", "label": "«O ofício citou um decreto. Tal ato foi revogado»: a expressão «tal ato».", "expected": "anafora", "cartao": "lg-5-1-c07", "why": "«Tal ato» só se entende pelo decreto já mencionado: é retomada de elemento do texto." },
+          { "id": "corredor", "label": "«Reúnam-se aqui às dez», diz o presidente no corredor: o advérbio «aqui».", "expected": "deixis", "cartao": "lg-5-1-c08", "why": "«Aqui» é o lugar em que o presidente fala; dito em outra sala, indicaria outro lugar com as mesmas palavras." }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Reancoragem da fala na escrita",
+      "objetivo": "Diagnosticar, em cada linha de um registro, se há coordenada a reancorar, verbo que interpreta, avaliação do enunciador ou relato distanciado.",
+      "exemplo": {
+        "caso": "Exemplos da apostila: a remissão ao «artigo anterior» em projeto de lei; o «ontem» de uma fala de terça relatada na quinta; a troca de «disse» por «admitiu»; «a medida lamentavelmente fracassou»; e o relato em terceira pessoa.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            { "value": "ancorar", "label": "Coordenada a reancorar", "curto": "Reancorar", "desc": "A expressão depende de um marco que o novo leitor não tem: pede data, marco ou indicação expressa." },
+            { "value": "verbo", "label": "Verbo introdutor que interpreta", "curto": "Interpreta", "desc": "O verbo que introduz a fala acrescenta uma atitude que o orador não declarou." },
+            { "value": "avalia", "label": "Avaliação do enunciador", "curto": "Avaliação", "desc": "Um advérbio ou adjetivo exprime apreciação, mesmo em terceira pessoa." },
+            { "value": "distante", "label": "Relato distanciado", "curto": "Distanciado", "desc": "Terceira pessoa, com «ele, lá, então», sem marcas de eu, aqui e agora nem juízo de quem relata." }
+          ],
+          "itens": [
+            { "id": "artigo", "label": "Projeto de lei remete ao «artigo anterior», por posição relativa.", "expected": "ancorar", "cartao": "lg-5-1-c18", "why": "A LC nº 95/1998, art. 11, II, g, exige a indicação expressa do dispositivo objeto da remissão no lugar da posição relativa." },
+            { "id": "ontem", "label": "Relato indireto, feito na quinta, de fala de terça conserva «ontem» sem marco.", "expected": "ancorar", "cartao": "lg-5-1-c11", "why": "O «ontem» da oradora era a segunda-feira. No relato indireto, o redator ajusta a coordenada, com a data ou com «na véspera» de um marco indicado." },
+            { "id": "admitiu", "label": "Registro que se pretende fiel troca «disse» por «admitiu».", "expected": "verbo", "cartao": "lg-5-1-c12", "why": "«Admitiu» acrescenta às palavras do orador a interpretação do redator, elemento estranho ao que foi dito." },
+            { "id": "fracassou", "label": "Relatório em terceira pessoa: «a medida lamentavelmente fracassou».", "expected": "avalia", "cartao": "lg-5-1-c19", "why": "O advérbio revela a apreciação do enunciador, ainda que o redator não se nomeie." },
+            { "id": "terceira", "label": "Relato em terceira pessoa, sem marcas de eu, aqui e agora.", "expected": "distante", "cartao": ["lg-5-1-c09", "lg-5-1-c10"], "why": "É a debreagem enunciva, que projeta «ele, lá, então» e produz efeito de objetividade." }
+          ]
+        },
+        "passos": [
+          { "titulo": "Folha", "acao": "Leia as cinco linhas e pergunte o que o novo leitor precisa recuperar em cada uma.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Quem registra uma fala para outro público conserva a atribuição ao orador e escolhe as marcas de pessoa, tempo e espaço adequadas ao novo relato." },
+          { "titulo": "Marco perdido", "acao": "Etiquete as duas linhas cuja expressão depende de um ponto de referência ausente.", "resposta": { "artigo": "ancorar", "ontem": "ancorar" }, "efeito": "A etiqueta «Reancorar» aparece nas duas primeiras linhas.", "porque": "Uma data ou a indicação expressa identifica o fato ou o dispositivo independentemente do dia e do lugar da leitura." },
+          { "titulo": "Verbo de dizer", "acao": "Etiquete a linha em que o verbo introdutor foi trocado.", "resposta": { "artigo": "ancorar", "ontem": "ancorar", "admitiu": "verbo" }, "efeito": "A etiqueta «Interpreta» aparece na 3ª linha.", "porque": "O verbo introdutor pode acrescentar uma atitude atribuída ao orador; em registro fiel, isso é interpretação do redator." },
+          { "titulo": "Juízo e distância", "acao": "Etiquete a linha do advérbio e a linha sem marca alguma de quem relata.", "resposta": { "artigo": "ancorar", "ontem": "ancorar", "admitiu": "verbo", "fracassou": "avalia", "terceira": "distante" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "A terceira pessoa produz efeito de objetividade, mas um advérbio como «lamentavelmente» ainda revela avaliação." }
+        ],
+        "resumo": "No relato para outro leitor, dêiticos viram data, marco ou indicação expressa; o verbo introdutor não deve acrescentar interpretação; a terceira pessoa distancia, mas advérbios e adjetivos ainda revelam avaliação."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco linhas da minuta de ata de uma sessão da assembleia fictícia de Lindária, que será lida semanas depois e se pretende fiel. Diagnostique cada linha. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          { "value": "ancorar", "label": "Coordenada a reancorar", "curto": "Reancorar", "desc": "A expressão depende de um marco que o novo leitor não tem: pede data, marco ou indicação expressa." },
+          { "value": "verbo", "label": "Verbo introdutor que interpreta", "curto": "Interpreta", "desc": "O verbo que introduz a fala acrescenta uma atitude que o orador não declarou." },
+          { "value": "avalia", "label": "Avaliação do enunciador", "curto": "Avaliação", "desc": "Um advérbio ou adjetivo exprime apreciação, mesmo em terceira pessoa." },
+          { "value": "distante", "label": "Relato distanciado", "curto": "Distanciado", "desc": "Terceira pessoa, com «ele, lá, então», sem marcas de eu, aqui e agora nem juízo de quem relata." }
+        ],
+        "instrucao": "Toque numa linha e depois na etiqueta que diz o que há nela.",
+        "itens": [
+          { "id": "emendas", "label": "A relatora informou que recebeu as emendas ontem.", "expected": "ancorar", "cartao": "lg-5-1-c11", "why": "O «ontem» era o dia anterior ao da fala; lido semanas depois, sem data nem marco, o leitor não localiza o recebimento." },
+          { "id": "confessou", "label": "O Deputado Breno Alvim confessou que faltou à votação.", "expected": "verbo", "cartao": "lg-5-1-c12", "why": "«Confessou» atribui culpa que o orador não declarou: é o redator interpretando, como na troca de «disse» por «admitiu»." },
+          { "id": "retirada", "label": "A proposta foi, felizmente, retirada de pauta pela autora.", "expected": "avalia", "cartao": "lg-5-1-c19", "why": "A linha está em terceira pessoa, mas «felizmente» mostra a apreciação de quem relata." },
+          { "id": "marco", "label": "Em 9 de março, a Deputada Nara Teles disse que votaria contra a emenda.", "expected": "distante", "cartao": ["lg-5-1-c09", "lg-5-1-c10"], "why": "Terceira pessoa, data expressa e verbo «disse»: coordenadas de «ele, lá, então», sem juízo do redator." },
+          { "id": "prazo", "label": "O presidente avisou que o prazo de emendas termina amanhã.", "expected": "ancorar", "cartao": "lg-5-1-c11", "why": "«Amanhã» só se resolve pelo dia da fala. O relato precisa da data ou de um marco, como a data da sessão." }
+        ]
+      }
+    }
+  ]
+}
