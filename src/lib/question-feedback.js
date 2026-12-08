@@ -66,6 +66,7 @@ export function questionTrap(question = {}, legacy, key) {
       name: code + ' · ' + named + ' (classificação de versão anterior)',
       code: undefined, legacyCode: code, legacyConflict: true,
       description: clean(question.trap?.description) || clean(question.correcaoMinima),
+      correction: clean(question.correcaoMinima),
       evidence: clean(question.evidencia) || clean(question.trechoDecisivo) || clean(legacy?.evidencia),
       vaccine: 'Classificação antiga incompatível com o catálogo QB V1. Confira a fundamentação e identifique novamente; nenhum rótulo foi convertido automaticamente.',
     };
@@ -73,11 +74,14 @@ export function questionTrap(question = {}, legacy, key) {
   if (entry && key && !mechanismForKey(code, key)) return { name: code + ' · ' + entry.n, keyConflict: true };
   if (!entry) return {
     name: suppliedName, code: undefined, description: clean(question.trap?.description),
+    correction: clean(question.correcaoMinima),
     evidence: clean(question.evidencia), vaccine: clean(question.vacina),
   };
   return {
     name: code + ' · ' + entry.n, code,
     description: clean(question.trap?.description) || clean(question.correcaoMinima) || entry.o,
+    // Correção mínima registrada no item: usada só para destacar o trecho alterado na tela.
+    correction: clean(question.correcaoMinima),
     vaccine: clean(question.vacina) || clean(legacy?.vacina) || entry.v,
     evidence: clean(question.evidencia) || clean(question.trechoDecisivo) || clean(legacy?.evidencia),
     source: legacy?.source,
