@@ -22,6 +22,7 @@ import { buildDailyReviewQueue } from '@/lib/daily-review-queue';
 import { spacedReviewPerformance } from '@/lib/spaced-review-insights';
 import { spacedReviewCardInsights } from '@/lib/spaced-review-card-insights';
 import { SpacedReviewCardsPanel } from '@/components/qb/performance/SpacedReviewCardsPanel';
+import { SpacedReviewDayPanel } from '@/components/qb/performance/SpacedReviewDayPanel';
 
 function DailyQuestionLinks({ responses, data, edital, activeIds, go, title = 'Questões do dia' }) {
   const [open, setOpen] = React.useState(false);
@@ -126,7 +127,7 @@ function Daily({ go }) {
         <PerformancePeriodSelector mode="day" value={{ date }} min={firstDate} max={today} today={today} onChange={value => setDate(value.date)} />
         {scopeFilters(QB_EDITAL.subjects, subjectId, topicId, setSubjectId, setTopicId)}
       </Panel>
-      <PerformanceMetrics stats={d} tasks={tasks} cards={PF.cardsByDay[date] || 0} go={go}
+      <PerformanceMetrics stats={d} tasks={tasks} cards={PF.cardsByDay[date] || 0} grades={PF.cardGradesByDay?.[date]} go={go}
         calibration={certaintyAccuracy(responses)} studyTime={studyTime} from={date}
         comparison={delta !== null ? { delta, label: formatDelta(delta) + ' p.p. vs. ' + M.fmtDate(prev.date) } : null} />
       <div className="qb-performance-v4-panes">
@@ -172,7 +173,22 @@ const formatDelta = delta => (delta > 0 ? '+' : '') + delta;
 
 const calibrationValue = ({ correct, total, rate }) => total ? QB_METRICS.pct(rate) + ' (' + correct + ' de ' + total + ')' : '—';
 
-function PerformanceMetrics({ stats, tasks, cards, go, comparison, calibration, studyTime, from, to }) {
+const CARD_GRADES = [['errei', 'errei', 'incorrect'], ['dificil', 'difícil'], ['bom', 'bom'], ['facil', 'fácil', 'correct']];
+
+function sumCardGrades(rows) {
+  const total = { errei: 0, dificil: 0, bom: 0, facil: 0, outros: 0 };
+  for (const row of rows) if (row) for (const key in total) total[key] += row[key] || 0;
+  return total;
+}
+
+function cardGradeBreakdown(grades) {
+  if (!grades) return null;
+  const items = CARD_GRADES.map(([key, label, tone]) => ({ label, value: grades[key] || 0, tone }));
+  if (grades.outros) items.push({ label: 'sem julgamento', value: grades.outros });
+  return items;
+}
+
+function PerformanceMetrics({ stats, tasks, cards, grades, go, comparison, calibration, studyTime, from, to }) {
   const { n, correct, wrong, blank, valid, accuracy, net } = stats;
   const done = tasks.filter(task => task.status === 'done').length;
   return <div className="qb-performance-v4-grid">
@@ -190,7 +206,8 @@ function PerformanceMetrics({ stats, tasks, cards, go, comparison, calibration, 
     <PerformanceMetricCard label="Tarefas concluídas" icon="calendar" state={tasks.length ? 'ok' : 'empty'} stateText="Sem tarefas planejadas"
       value={done} unit={'de ' + tasks.length} formula="Planejamento do período · todas as matérias" action={{ label: 'Abrir planejamento', onClick: () => go('plan', 'semana') }} />
     <PerformanceMetricCard label="Flashcards avaliados" icon="layers" state={cards ? 'ok' : 'empty'} stateText="Sem avaliações registradas"
-      value={cards} formula="Avaliações no período · todas as matérias" />
+      value={cards} formula="Avaliações no período · todas as matérias" breakdown={cardGradeBreakdown(grades)}
+      method="Errei, difícil, bom e fácil somam todas as avaliações de flashcards do período, de qualquer tela, repescagem incluída." />
   </div>;
 }
 
@@ -261,6 +278,7 @@ function Historic({ go }) {
   const tasks = P.tasks.filter(task => task.date >= start && task.date <= end);
   const extraPriorities = priorityItems(days, D, E.subjects, records, today, go);
   const cards = days.reduce((count, day) => count + (PF.cardsByDay[day.date] || 0), 0);
+  const cardGrades = sumCardGrades(days.map(day => PF.cardGradesByDay?.[day.date]));
   const wrongIds = [...new Set(responses.filter(row => row.result === 'wrong' && activeIds.has(row.qid)).map(row => row.qid))];
   const sim = S.history.filter(h => h.correct != null).reduce((a, h) => ({ c: a.c + h.correct, v: a.v + h.correct + h.wrong }), { c: 0, v: 0 });
   const delta = current.valid && prior.valid ? Math.round(current.accuracy - prior.accuracy) : null;
@@ -273,7 +291,7 @@ function Historic({ go }) {
         {scopeFilters(E.subjects, subjectId, topicId, setSubjectId, setTopicId)}
       </Panel>
       {!validRange ? <EmptyState compact title="Intervalo inválido" description="Selecione de 1 a 90 dias, até a data de hoje." /> : <>
-        <PerformanceMetrics stats={current} tasks={tasks} cards={cards} go={go}
+        <PerformanceMetrics stats={current} tasks={tasks} cards={cards} grades={cardGrades} go={go}
           calibration={calibration} studyTime={studyTime} from={start} to={end}
           comparison={delta !== null ? { delta, label: formatDelta(delta) + ' p.p. vs. período anterior' } : null} />
         <div className="qb-performance-v4-panes">
@@ -318,10 +336,17 @@ function Historic({ go }) {
 function SpacedReviewPerformancePanel() {
   const { QB_DATA, QB_EDITAL, records } = useRealStudy();
   const today = reviewDay(new Date());
+  const [date, setDate] = React.useState(today);
+  const dayQuestions = spacedReviewPerformance({ questions: QB_DATA.questionBank, rounds: records.rodadas, today: date, days: 1 });
+  const dayCards = spacedReviewCardInsights({ reviews: QB_DATA.reviews, cards: QB_DATA.flashcards, today: date, days: 1 });
   const data = spacedReviewPerformance({ questions: QB_DATA.questionBank, rounds: records.rodadas, today });
   const cards = spacedReviewCardInsights({ reviews: QB_DATA.reviews, cards: QB_DATA.flashcards, today });
   return (
     <div role="tabpanel" aria-label="Revisão Espaçada" style={{ display: 'grid', gap: 16 }}>
+      <Panel className="qb-performance-v4-filters" padding={14}>
+        <PerformancePeriodSelector mode="day" value={{ date }} max={today} today={today} onChange={value => setDate(value.date)} />
+      </Panel>
+      <SpacedReviewDayPanel date={date} today={today} questions={dayQuestions} cards={dayCards} subjects={QB_EDITAL.subjects} />
       <Panel style={{ display: 'grid', gap: 12 }}>
         <h2 className="qb-overline">Questões da Revisão Espaçada · últimos 7 dias</h2>
         {!data.attempts ? <EmptyState compact title="Nenhuma questão revisada" description="Treinos comuns não entram nesta análise." /> : <>
