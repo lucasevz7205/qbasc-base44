@@ -78,3 +78,16 @@ test('regra 3-2-1: metas, sequência intercalada e divisão em lotes de até 4',
   assert.deepEqual(resolveDifficultyMix({ facil: 1, medio: 0, dificil: 0 }, 4), { facil: 2, medio: 1, dificil: 1 });
   assert.deepEqual(remainingDifficultyMix({ facil: 2, medio: 1, dificil: 1 }, [1, 3], 2), { facil: 1, medio: 1, dificil: 0 });
 });
+
+test('rodada GAN repassa a mistura de dificuldade e repõe só os níveis que faltaram', async () => {
+  const { runGanRound } = await import('../lib/gan-review.js');
+  const calls = [];
+  await runGanRound([{ target: { id: 'n1' }, count: 4, mix: { facil: 2, medio: 1, dificil: 1 } }], async (target, count, mix) => {
+    calls.push({ count, mix });
+    return calls.length === 1
+      ? { questoes: [{ id: 'a', enunciado: 'A', dificuldade: 1 }, { id: 'b', enunciado: 'B', dificuldade: 3 }] }
+      : { questoes: [] };
+  }, () => false);
+  assert.deepEqual(calls[0], { count: 4, mix: { facil: 2, medio: 1, dificil: 1 } });
+  assert.deepEqual(calls[1], { count: 2, mix: { facil: 1, medio: 1, dificil: 0 } });
+});
