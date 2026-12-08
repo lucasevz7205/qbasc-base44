@@ -164,13 +164,6 @@
             "why": "Poder para os líderes e vantagens materiais para os membros, dentro de uma organização: é a definição de Weber."
           },
           {
-            "id": "pesquisa",
-            "label": "A Frente do Vale reescreve as propostas a cada pesquisa: para ela, programa serve para ganhar o pleito.",
-            "expected": "downs",
-            "cartao": "cp-6-c01",
-            "why": "As políticas são meio para vencer eleições e chegar ao governo, e não o contrário: é a lógica de Downs."
-          },
-          {
             "id": "sigla",
             "label": "Para o analista, basta ao Bloco Azul ter sigla registrada, disputar o pleito e conseguir eleger nomes.",
             "expected": "sartori",
@@ -326,13 +319,6 @@
             "expected": "pegatudo",
             "cartao": "cp-6-c13",
             "why": "Menos bagagem ideológica para alcançar eleitores de todas as classes: é a mudança descrita por Kirchheimer."
-          },
-          {
-            "id": "consultores",
-            "label": "Na Aliança Norte, a campanha é decidida por consultores de marketing contratados, não pela velha burocracia.",
-            "expected": "profissional",
-            "cartao": "cp-6-c14",
-            "why": "Especialistas no lugar da burocracia de massa: é a oposição com que Panebianco define o modelo."
           },
           {
             "id": "registro",
@@ -506,13 +492,6 @@
             "expected": "clivagens",
             "cartao": "cp-6-c20",
             "why": "O conflito que origina a legenda é centro × periferia: a explicação está na sociedade, não na organização."
-          },
-          {
-            "id": "mapa",
-            "label": "Quarenta anos depois, o quadro das legendas ainda repete as divisões sociais da época em que surgiram.",
-            "expected": "clivagens",
-            "cartao": "cp-6-c21",
-            "why": "É o raciocínio da tese do congelamento: o sistema partidário reflete divisões sociais de décadas antes."
           }
         ]
       }
@@ -679,28 +658,11 @@
             "why": "Os outros partidos são satélites e não há alternância possível: sistema não competitivo."
           },
           {
-            "id": "cendra",
-            "label": "Cendra: quatro partidos relevantes, próximos nas ideias, disputam o centro e governam em coalizão.",
-            "expected": "moderado",
-            "cartao": [
-              "cp-6-c26",
-              "cp-6-c27"
-            ],
-            "why": "Entre três e cinco partidos relevantes, com disputa que converge para o centro."
-          },
-          {
             "id": "dravena",
             "label": "Dravena: oito partidos relevantes e oposições antissistema nas duas pontas, cada vez mais longe do centro.",
             "expected": "polarizado",
             "cartao": "cp-6-c27",
             "why": "Mais de cinco partidos e competição que foge do centro, com oposições bilaterais antissistema."
-          },
-          {
-            "id": "elmar",
-            "label": "Elmar: a oposição governa cidades e disputa de igual para igual, mas o Partido Verde tem maioria absoluta há 20 anos.",
-            "expected": "predominante",
-            "cartao": "cp-6-c25",
-            "why": "A oposição compete livremente e poderia vencer; o que há é um partido que ganha seguidamente com maioria absoluta."
           },
           {
             "id": "faria",
@@ -846,13 +808,6 @@
             "expected": "veda",
             "cartao": "cp-6-c31",
             "why": "Recurso de entidade ou governo estrangeiros é proibido pela Constituição."
-          },
-          {
-            "id": "chapa",
-            "label": "Três legendas querem chapa única de candidatos a vereador, só para esta eleição, sem formar federação.",
-            "expected": "veda",
-            "cartao": "cp-6-c33",
-            "why": "União que vale só para uma eleição proporcional é coligação, e a Constituição não a permite nessas eleições."
           },
           {
             "id": "governadora",
@@ -1010,13 +965,6 @@
             "why": "Onze UFs com 1,5% superam as nove exigidas: foi justamente o que faltou à federação do exemplo, que ficou em oito."
           },
           {
-            "id": "litoral",
-            "label": "Federação Litoral: 6% dos votos e 16 eleitos, mas 1,5% em só sete UFs e eleitos de seis UFs. Em jogo: a cláusula.",
-            "expected": "nao",
-            "cartao": "cp-6-c44",
-            "why": "Nem os votos nem os eleitos se distribuem por nove UFs: é o mesmo caso da federação PSOL-Rede."
-          },
-          {
             "id": "serra",
             "label": "Partido Serra: 1,5% em só oito UFs, mas 15 eleitos espalhados por dez UFs. Em jogo: a cláusula.",
             "expected": "atinge",
@@ -1168,13 +1116,6 @@
         ],
         "instrucao": "Toque em cada explicação e depois na abordagem que ela adota.",
         "itens": [
-          {
-            "id": "barreira",
-            "label": "«Aldara tem doze partidos porque a regra de voto proporcional, sem barreira, premia legendas pequenas.»",
-            "expected": "institucional",
-            "cartao": "cp-e04-c29",
-            "why": "A causa apontada é o sistema eleitoral, uma das estruturas que moldam o sistema partidário."
-          },
           {
             "id": "correntes",
             "label": "«Há tantas siglas quantas correntes de pensamento: liberais, verdes, socialistas e conservadores.»",
@@ -1509,13 +1450,6 @@
             "why": "Reformas e melhorias graduais, em vez de transformações radicais."
           },
           {
-            "id": "governo",
-            "label": "As siglas no poder já não levam demandas da sociedade ao governo: falam do governo para a sociedade.",
-            "expected": "cartel",
-            "cartao": "cp-e04-c47",
-            "why": "A relação com a sociedade se inverteu: os partidos operam a partir do Estado."
-          },
-          {
             "id": "novatos",
             "label": "As legendas antigas combinam entre si regras que reduzem a competição e fecham a porta a novatos.",
             "expected": "cartel",
@@ -1668,13 +1602,6 @@
               "cp-e04-c58"
             ],
             "why": "A frase classifica pela simples contagem, o critério numérico das três categorias."
-          },
-          {
-            "id": "liga",
-            "label": "«A Liga Insular tem só duas cadeiras, mas sem ela nenhuma maioria se forma: precisa entrar na conta.»",
-            "expected": "sartori",
-            "cartao": "cp-e04-c66",
-            "why": "O partido pequeno conta porque pode determinar uma maioria parlamentar: é o potencial de coalizão."
           },
           {
             "id": "coral",

@@ -20,18 +20,84 @@
         "modelo": {
           "mecanica": "ordenar",
           "etapas": [
-            { "id": "assertiva", "label": "Ler primeiro a assertiva: ela indica a informação a procurar.", "cartao": "li-1-c03", "why": "A assertiva vem antes de tudo porque diz o que procurar e reduz a área da busca no texto." },
-            { "id": "pistas", "label": "Separar nomes, datas, expressões-chave e o tipo de relação que a assertiva exige.", "cartao": "li-1-c04", "why": "As pistas saem da própria assertiva; só depois de lê-la é possível escolhê-las." },
-            { "id": "localizar", "label": "Usar a palavra-chave «domingo» como pista para localizar a linha da tabela.", "cartao": "li-1-c01", "why": "Com a pista em mãos, a busca vai direto à linha, sem leitura integral da tabela extensa." },
-            { "id": "conferir", "label": "Ler o valor indicado e conferir a relação exigida antes de julgar.", "cartao": ["li-1-c01", "li-1-c04"], "why": "Localizar a palavra não confirma o julgamento: o último passo é ler o valor e conferir a relação que a assertiva exige." }
+            {
+              "id": "assertiva",
+              "label": "Ler primeiro a assertiva: ela indica a informação a procurar.",
+              "cartao": "li-1-c03",
+              "why": "A assertiva vem antes de tudo porque diz o que procurar e reduz a área da busca no texto."
+            },
+            {
+              "id": "pistas",
+              "label": "Separar nomes, datas, expressões-chave e o tipo de relação que a assertiva exige.",
+              "cartao": "li-1-c04",
+              "why": "As pistas saem da própria assertiva; só depois de lê-la é possível escolhê-las."
+            },
+            {
+              "id": "localizar",
+              "label": "Usar a palavra-chave «domingo» como pista para localizar a linha da tabela.",
+              "cartao": "li-1-c01",
+              "why": "Com a pista em mãos, a busca vai direto à linha, sem leitura integral da tabela extensa."
+            },
+            {
+              "id": "conferir",
+              "label": "Ler o valor indicado e conferir a relação exigida antes de julgar.",
+              "cartao": [
+                "li-1-c01",
+                "li-1-c04"
+              ],
+              "why": "Localizar a palavra não confirma o julgamento: o último passo é ler o valor e conferir a relação que a assertiva exige."
+            }
           ],
-          "ordemCorreta": ["assertiva", "pistas", "localizar", "conferir"],
-          "ordemInicial": ["localizar", "conferir", "assertiva", "pistas"]
+          "ordemCorreta": [
+            "assertiva",
+            "pistas",
+            "localizar",
+            "conferir"
+          ],
+          "ordemInicial": [
+            "localizar",
+            "conferir",
+            "assertiva",
+            "pistas"
+          ]
         },
         "passos": [
-          { "titulo": "Fora de ordem", "acao": "Leia as quatro linhas como estão na folha.", "resposta": ["localizar", "conferir", "assertiva", "pistas"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "Ninguém localiza um dado antes de saber qual dado a assertiva pede." },
-          { "titulo": "Assertiva", "acao": "Suba a leitura da assertiva para a 1ª posição.", "resposta": ["assertiva", "localizar", "conferir", "pistas"], "efeito": "A 1ª linha ganha ✓.", "porque": "Ler primeiro a assertiva indica a informação a procurar e reduz a busca." },
-          { "titulo": "Pistas", "acao": "Ponha a separação das pistas logo depois da assertiva.", "resposta": ["assertiva", "pistas", "localizar", "conferir"], "efeito": "As quatro linhas ganham ✓.", "porque": "Nomes, datas e expressões-chave guiam a busca; a palavra-chave leva à linha, e o valor lido ainda passa pela conferência da relação." }
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as quatro linhas como estão na folha.",
+            "resposta": [
+              "localizar",
+              "conferir",
+              "assertiva",
+              "pistas"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "Ninguém localiza um dado antes de saber qual dado a assertiva pede."
+          },
+          {
+            "titulo": "Assertiva",
+            "acao": "Suba a leitura da assertiva para a 1ª posição.",
+            "resposta": [
+              "assertiva",
+              "localizar",
+              "conferir",
+              "pistas"
+            ],
+            "efeito": "A 1ª linha ganha ✓.",
+            "porque": "Ler primeiro a assertiva indica a informação a procurar e reduz a busca."
+          },
+          {
+            "titulo": "Pistas",
+            "acao": "Ponha a separação das pistas logo depois da assertiva.",
+            "resposta": [
+              "assertiva",
+              "pistas",
+              "localizar",
+              "conferir"
+            ],
+            "efeito": "As quatro linhas ganham ✓.",
+            "porque": "Nomes, datas e expressões-chave guiam a busca; a palavra-chave leva à linha, e o valor lido ainda passa pela conferência da relação."
+          }
         ],
         "resumo": "Busca pontual: assertiva primeiro, pistas tiradas dela, palavra-chave para achar a linha e, por fim, leitura do valor com conferência da relação. Localizar a palavra não confirma o julgamento."
       },
@@ -39,14 +105,54 @@
         "mecanica": "ordenar",
         "caso": "Folheto fictício do Museu do Vale, com uma tabela de horários (Day, Opening, Closing). A assertiva a julgar é: «On Sundays, the museum closes at 5 p.m.». Reconstitua a ordem do trabalho do leitor. Casos inéditos do treino, sem valor de regra.",
         "etapas": [
-          { "id": "ler", "label": "Ler a assertiva: «On Sundays, the museum closes at 5 p.m.».", "cartao": "li-1-c03", "why": "A assertiva é lida antes do folheto: ela mostra que a busca é por um dado pontual de horário." },
-          { "id": "marcar", "label": "Marcar na assertiva as pistas «Sundays», «closes» e «5 p.m.».", "cartao": "li-1-c04", "why": "Dia, expressão-chave e horário são as pistas; a relação a conferir é a do dia com a hora de fechamento." },
-          { "id": "linha", "label": "Correr a tabela do folheto até achar a linha «Sunday».", "cartao": "li-1-c01", "why": "A palavra-chave serve de pista para localizar a linha, sem ler a tabela inteira." },
-          { "id": "coluna", "label": "Ler, nessa linha, o valor que está na coluna «Closing».", "cartao": ["li-1-c01", "li-1-c06"], "why": "Achada a linha, falta a coluna certa: o dado pedido é o do fechamento, e a coluna «Opening» traz outra informação." },
-          { "id": "julgar", "label": "Comparar o horário lido com «5 p.m.» e só então julgar a assertiva.", "cartao": "li-1-c04", "why": "Ter encontrado «Sunday» não basta: o julgamento depende de conferir a relação que a assertiva afirma." }
+          {
+            "id": "ler",
+            "label": "Ler a assertiva: «On Sundays, the museum closes at 5 p.m.».",
+            "cartao": "li-1-c03",
+            "why": "A assertiva é lida antes do folheto: ela mostra que a busca é por um dado pontual de horário."
+          },
+          {
+            "id": "marcar",
+            "label": "Marcar na assertiva as pistas «Sundays», «closes» e «5 p.m.».",
+            "cartao": "li-1-c04",
+            "why": "Dia, expressão-chave e horário são as pistas; a relação a conferir é a do dia com a hora de fechamento."
+          },
+          {
+            "id": "linha",
+            "label": "Correr a tabela do folheto até achar a linha «Sunday».",
+            "cartao": "li-1-c01",
+            "why": "A palavra-chave serve de pista para localizar a linha, sem ler a tabela inteira."
+          },
+          {
+            "id": "coluna",
+            "label": "Ler, nessa linha, o valor que está na coluna «Closing».",
+            "cartao": [
+              "li-1-c01",
+              "li-1-c06"
+            ],
+            "why": "Achada a linha, falta a coluna certa: o dado pedido é o do fechamento, e a coluna «Opening» traz outra informação."
+          },
+          {
+            "id": "julgar",
+            "label": "Comparar o horário lido com «5 p.m.» e só então julgar a assertiva.",
+            "cartao": "li-1-c04",
+            "why": "Ter encontrado «Sunday» não basta: o julgamento depende de conferir a relação que a assertiva afirma."
+          }
         ],
-        "ordemCorreta": ["ler", "marcar", "linha", "coluna", "julgar"],
-        "ordemInicial": ["coluna", "julgar", "linha", "ler", "marcar"],
+        "ordemCorreta": [
+          "ler",
+          "marcar",
+          "linha",
+          "coluna",
+          "julgar"
+        ],
+        "ordemInicial": [
+          "coluna",
+          "julgar",
+          "linha",
+          "ler",
+          "marcar"
+        ],
         "instrucao": "Mova as linhas até que a busca siga a ordem que a apostila recomenda, da assertiva ao julgamento."
       }
     },
@@ -59,22 +165,97 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "cabe", "label": "Leitura que o contexto sustenta", "curto": "Sustentada", "desc": "Testada na frase, a tradução preserva a ação e a relação com o restante do texto." },
-            { "value": "falha", "label": "Leitura que o contexto derruba", "curto": "Derrubada", "desc": "A tradução se apoia só na semelhança com o português ou diz mais do que a palavra ou expressão afirma." }
+            {
+              "value": "cabe",
+              "label": "Leitura que o contexto sustenta",
+              "curto": "Sustentada",
+              "desc": "Testada na frase, a tradução preserva a ação e a relação com o restante do texto."
+            },
+            {
+              "value": "falha",
+              "label": "Leitura que o contexto derruba",
+              "curto": "Derrubada",
+              "desc": "A tradução se apoia só na semelhança com o português ou diz mais do que a palavra ou expressão afirma."
+            }
           ],
           "itens": [
-            { "id": "lev", "label": "«The team leveraged its noticeboard to reach visitors.» → A equipe aproveitou o quadro de avisos.", "expected": "cabe", "cartao": "li-1-c07", "why": "«Leveraged» descreve usar ou aproveitar um recurso: a equipe aproveitou o quadro para alcançar visitantes." },
-            { "id": "lib", "label": "«The library opens at noon.» → A livraria abre ao meio-dia.", "expected": "falha", "cartao": "li-1-c09", "why": "«Library» é falso cognato: significa biblioteca, não livraria." },
-            { "id": "know", "label": "«No certificate is needed, but practical know-how is.» → Exige-se conhecimento prático.", "expected": "cabe", "cartao": "li-1-c10", "why": "«Know-how» indica conhecimento prático; a frase dispensa a certificação formal." },
-            { "id": "board", "label": "Redução «across the board» → Todos os setores perderam a mesma porcentagem.", "expected": "falha", "cartao": "li-1-c13", "why": "A expressão indica abrangência; não obriga taxa uniforme." },
-            { "id": "hook", "label": "«Their show was off the hook.» (elogio informal) → O espetáculo foi fora de série.", "expected": "cabe", "cartao": "li-1-c08", "why": "No elogio informal, o contexto escolhe o sentido de «fora de série» entre os usos da expressão." }
+            {
+              "id": "lev",
+              "label": "«The team leveraged its noticeboard to reach visitors.» → A equipe aproveitou o quadro de avisos.",
+              "expected": "cabe",
+              "cartao": "li-1-c07",
+              "why": "«Leveraged» descreve usar ou aproveitar um recurso: a equipe aproveitou o quadro para alcançar visitantes."
+            },
+            {
+              "id": "lib",
+              "label": "«The library opens at noon.» → A livraria abre ao meio-dia.",
+              "expected": "falha",
+              "cartao": "li-1-c09",
+              "why": "«Library» é falso cognato: significa biblioteca, não livraria."
+            },
+            {
+              "id": "know",
+              "label": "«No certificate is needed, but practical know-how is.» → Exige-se conhecimento prático.",
+              "expected": "cabe",
+              "cartao": "li-1-c10",
+              "why": "«Know-how» indica conhecimento prático; a frase dispensa a certificação formal."
+            },
+            {
+              "id": "board",
+              "label": "Redução «across the board» → Todos os setores perderam a mesma porcentagem.",
+              "expected": "falha",
+              "cartao": "li-1-c13",
+              "why": "A expressão indica abrangência; não obriga taxa uniforme."
+            },
+            {
+              "id": "hook",
+              "label": "«Their show was off the hook.» (elogio informal) → O espetáculo foi fora de série.",
+              "expected": "cabe",
+              "cartao": "li-1-c08",
+              "why": "No elogio informal, o contexto escolhe o sentido de «fora de série» entre os usos da expressão."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as cinco linhas e teste cada leitura dentro da frase.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "O sentido adequado deve preservar a ação e sua relação com o restante do texto." },
-          { "titulo": "Parece português", "acao": "Etiquete a linha em que a tradução foi feita pela semelhança da palavra.", "resposta": { "lib": "falha" }, "efeito": "A etiqueta «Derrubada» aparece na 2ª linha.", "porque": "A semelhança ajuda a formular hipóteses, mas «library» é biblioteca." },
-          { "titulo": "Diz mais do que diz", "acao": "Etiquete a linha em que a leitura acrescenta uma exigência que a expressão não traz.", "resposta": { "lib": "falha", "board": "falha" }, "efeito": "A etiqueta «Derrubada» aparece na 4ª linha.", "porque": "«Across the board» expressa abrangência, não uniformidade." },
-          { "titulo": "Leituras que cabem", "acao": "Etiquete as três linhas em que a tradução preserva a ação da frase.", "resposta": { "lib": "falha", "board": "falha", "lev": "cabe", "know": "cabe", "hook": "cabe" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Aproveitar o quadro, exigir conhecimento prático e elogiar o espetáculo são leituras que o contexto confirma." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e teste cada leitura dentro da frase.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "O sentido adequado deve preservar a ação e sua relação com o restante do texto."
+          },
+          {
+            "titulo": "Parece português",
+            "acao": "Etiquete a linha em que a tradução foi feita pela semelhança da palavra.",
+            "resposta": {
+              "lib": "falha"
+            },
+            "efeito": "A etiqueta «Derrubada» aparece na 2ª linha.",
+            "porque": "A semelhança ajuda a formular hipóteses, mas «library» é biblioteca."
+          },
+          {
+            "titulo": "Diz mais do que diz",
+            "acao": "Etiquete a linha em que a leitura acrescenta uma exigência que a expressão não traz.",
+            "resposta": {
+              "lib": "falha",
+              "board": "falha"
+            },
+            "efeito": "A etiqueta «Derrubada» aparece na 4ª linha.",
+            "porque": "«Across the board» expressa abrangência, não uniformidade."
+          },
+          {
+            "titulo": "Leituras que cabem",
+            "acao": "Etiquete as três linhas em que a tradução preserva a ação da frase.",
+            "resposta": {
+              "lib": "falha",
+              "board": "falha",
+              "lev": "cabe",
+              "know": "cabe",
+              "hook": "cabe"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Aproveitar o quadro, exigir conhecimento prático e elogiar o espetáculo são leituras que o contexto confirma."
+          }
         ],
         "resumo": "Teste a tradução na frase. A semelhança com o português só levanta hipóteses, e expressões fixas têm o alcance que o contexto dá, sem acréscimos."
       },
@@ -82,17 +263,56 @@
         "mecanica": "comparar",
         "caso": "Seis frases de avisos e notas de uma cidade fictícia, cada uma seguida de uma leitura proposta (frase → leitura). Teste a leitura na frase. Casos inéditos do treino, sem valor de regra.",
         "lados": [
-          { "value": "cabe", "label": "Leitura que o contexto sustenta", "curto": "Sustentada", "desc": "Testada na frase, a tradução preserva a ação e a relação com o restante do texto." },
-          { "value": "falha", "label": "Leitura que o contexto derruba", "curto": "Derrubada", "desc": "A tradução se apoia só na semelhança com o português ou diz mais do que a palavra ou expressão afirma." }
+          {
+            "value": "cabe",
+            "label": "Leitura que o contexto sustenta",
+            "curto": "Sustentada",
+            "desc": "Testada na frase, a tradução preserva a ação e a relação com o restante do texto."
+          },
+          {
+            "value": "falha",
+            "label": "Leitura que o contexto derruba",
+            "curto": "Derrubada",
+            "desc": "A tradução se apoia só na semelhança com o português ou diz mais do que a palavra ou expressão afirma."
+          }
         ],
         "instrucao": "Envie cada linha ao lado que descreve a leitura proposta depois da seta.",
         "itens": [
-          { "id": "arquivo", "label": "«The archive will eventually open a reading room.» → A sala abrirá de vez em quando.", "expected": "falha", "cartao": "li-1-c11", "why": "«Eventually» situa a abertura mais adiante, sem data exata; não quer dizer que ela ocorra de modo ocasional." },
-          { "id": "escola", "label": "«The school library lends tablets to pupils.» → A biblioteca da escola empresta tablets.", "expected": "cabe", "cartao": "li-1-c09", "why": "«Library» é biblioteca: a leitura evitou o falso cognato e manteve a ação de emprestar." },
-          { "id": "taxas", "label": "«Fees rose across the board.» → Cada taxa subiu exatamente o mesmo percentual.", "expected": "falha", "cartao": "li-1-c13", "why": "A expressão diz que o aumento foi abrangente; não afirma que a taxa de aumento foi uniforme." },
-          { "id": "oficina", "label": "«The workshop asks for know-how, not a diploma.» → A oficina exige autorização oficial.", "expected": "falha", "cartao": "li-1-c10", "why": "«Know-how» é conhecimento prático; não implica diploma nem autorização oficial." },
-          { "id": "lab", "label": "«The lab pushed the envelope with a new method.» → O laboratório foi além do habitual e inovou.", "expected": "cabe", "cartao": "li-1-c12", "why": "«Push the envelope» tem sentido figurado: ir além dos limites habituais, experimentar ou inovar." },
-          { "id": "ong", "label": "«The NGO leveraged its radio show to find donors.» → A ONG usou seu programa de rádio para achar doadores.", "expected": "cabe", "cartao": "li-1-c07", "why": "«Leveraged» descreve usar ou aproveitar um recurso para um fim, e a leitura preserva essa ação." }
+          {
+            "id": "arquivo",
+            "label": "«The archive will eventually open a reading room.» → A sala abrirá de vez em quando.",
+            "expected": "falha",
+            "cartao": "li-1-c11",
+            "why": "«Eventually» situa a abertura mais adiante, sem data exata; não quer dizer que ela ocorra de modo ocasional."
+          },
+          {
+            "id": "escola",
+            "label": "«The school library lends tablets to pupils.» → A biblioteca da escola empresta tablets.",
+            "expected": "cabe",
+            "cartao": "li-1-c09",
+            "why": "«Library» é biblioteca: a leitura evitou o falso cognato e manteve a ação de emprestar."
+          },
+          {
+            "id": "taxas",
+            "label": "«Fees rose across the board.» → Cada taxa subiu exatamente o mesmo percentual.",
+            "expected": "falha",
+            "cartao": "li-1-c13",
+            "why": "A expressão diz que o aumento foi abrangente; não afirma que a taxa de aumento foi uniforme."
+          },
+          {
+            "id": "oficina",
+            "label": "«The workshop asks for know-how, not a diploma.» → A oficina exige autorização oficial.",
+            "expected": "falha",
+            "cartao": "li-1-c10",
+            "why": "«Know-how» é conhecimento prático; não implica diploma nem autorização oficial."
+          },
+          {
+            "id": "lab",
+            "label": "«The lab pushed the envelope with a new method.» → O laboratório foi além do habitual e inovou.",
+            "expected": "cabe",
+            "cartao": "li-1-c12",
+            "why": "«Push the envelope» tem sentido figurado: ir além dos limites habituais, experimentar ou inovar."
+          }
         ]
       }
     },
@@ -105,23 +325,105 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "declarado", "label": "O texto declara", "curto": "Declarado", "desc": "A afirmação repete o que o texto diz, com o mesmo alcance e o mesmo grau de certeza." },
-            { "value": "inferivel", "label": "O texto permite inferir", "curto": "Inferível", "desc": "O texto não diz com essas palavras, mas a conclusão decorre do que ele afirma ou cabe na margem que ele deixa." },
-            { "value": "semapoio", "label": "O texto não sustenta", "curto": "Sem apoio", "desc": "A afirmação troca as entidades comparadas, o intervalo ou o grau de certeza, ou acrescenta um dado que o texto não traz." }
+            {
+              "value": "declarado",
+              "label": "O texto declara",
+              "curto": "Declarado",
+              "desc": "A afirmação repete o que o texto diz, com o mesmo alcance e o mesmo grau de certeza."
+            },
+            {
+              "value": "inferivel",
+              "label": "O texto permite inferir",
+              "curto": "Inferível",
+              "desc": "O texto não diz com essas palavras, mas a conclusão decorre do que ele afirma ou cabe na margem que ele deixa."
+            },
+            {
+              "value": "semapoio",
+              "label": "O texto não sustenta",
+              "curto": "Sem apoio",
+              "desc": "A afirmação troca as entidades comparadas, o intervalo ou o grau de certeza, ou acrescenta um dado que o texto não traz."
+            }
           ],
           "itens": [
-            { "id": "base", "label": "O engenheiro tem base em Recife.", "expected": "declarado", "cartao": "li-1-c14", "why": "«Recife-based» afirma exatamente isto: a base da pessoa é Recife." },
-            { "id": "nasc", "label": "O engenheiro nasceu em Recife.", "expected": "semapoio", "cartao": "li-1-c14", "why": "A expressão informa a base; só por ela, nada se sabe do local de nascimento." },
-            { "id": "aprox", "label": "A proporção entre os pedidos das duas clínicas é dada como aproximada.", "expected": "declarado", "cartao": "li-1-c16", "why": "«Roughly» está no texto e é o termo que torna a proporção aproximada." },
-            { "id": "umnove", "label": "Uma proporção de 1,9 para 1 cabe no que o trecho informa.", "expected": "inferivel", "cartao": "li-1-c18", "why": "O texto não dá o número, mas «roughly twice as many» aceita valores próximos de dois, acima ou abaixo." },
-            { "id": "mes", "label": "Os pedidos da clínica aumentaram em relação ao mês anterior.", "expected": "semapoio", "cartao": "li-1-c15", "why": "A comparação é entre clínicas, no mesmo mês; nada se diz sobre meses diferentes." }
+            {
+              "id": "base",
+              "label": "O engenheiro tem base em Recife.",
+              "expected": "declarado",
+              "cartao": "li-1-c14",
+              "why": "«Recife-based» afirma exatamente isto: a base da pessoa é Recife."
+            },
+            {
+              "id": "nasc",
+              "label": "O engenheiro nasceu em Recife.",
+              "expected": "semapoio",
+              "cartao": "li-1-c14",
+              "why": "A expressão informa a base; só por ela, nada se sabe do local de nascimento."
+            },
+            {
+              "id": "aprox",
+              "label": "A proporção entre os pedidos das duas clínicas é dada como aproximada.",
+              "expected": "declarado",
+              "cartao": "li-1-c16",
+              "why": "«Roughly» está no texto e é o termo que torna a proporção aproximada."
+            },
+            {
+              "id": "umnove",
+              "label": "Uma proporção de 1,9 para 1 cabe no que o trecho informa.",
+              "expected": "inferivel",
+              "cartao": "li-1-c18",
+              "why": "O texto não dá o número, mas «roughly twice as many» aceita valores próximos de dois, acima ou abaixo."
+            },
+            {
+              "id": "mes",
+              "label": "Os pedidos da clínica aumentaram em relação ao mês anterior.",
+              "expected": "semapoio",
+              "cartao": "li-1-c15",
+              "why": "A comparação é entre clínicas, no mesmo mês; nada se diz sobre meses diferentes."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as cinco afirmações e volte aos dois trechos.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "A tarefa é separar o que o texto declara, o que permite inferir e o que não sustenta." },
-          { "titulo": "Está dito", "acao": "Etiquete as duas afirmações que apenas repetem o texto.", "resposta": { "base": "declarado", "aprox": "declarado" }, "efeito": "A etiqueta «Declarado» aparece em duas linhas.", "porque": "«Based» indica onde alguém tem base, e «roughly» marca a aproximação." },
-          { "titulo": "Decorre", "acao": "Etiquete a afirmação que o texto não traz, mas que cabe na margem que ele deixa.", "resposta": { "base": "declarado", "aprox": "declarado", "umnove": "inferivel" }, "efeito": "A etiqueta «Inferível» aparece na 4ª linha.", "porque": "A aproximação admite números próximos de dois; 1,9 é um deles." },
-          { "titulo": "Vai além", "acao": "Etiquete as duas afirmações que trazem um dado ausente.", "resposta": { "base": "declarado", "aprox": "declarado", "umnove": "inferivel", "nasc": "semapoio", "mes": "semapoio" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Base não prova nascimento, e comparar clínicas não é comparar meses." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco afirmações e volte aos dois trechos.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "A tarefa é separar o que o texto declara, o que permite inferir e o que não sustenta."
+          },
+          {
+            "titulo": "Está dito",
+            "acao": "Etiquete as duas afirmações que apenas repetem o texto.",
+            "resposta": {
+              "base": "declarado",
+              "aprox": "declarado"
+            },
+            "efeito": "A etiqueta «Declarado» aparece em duas linhas.",
+            "porque": "«Based» indica onde alguém tem base, e «roughly» marca a aproximação."
+          },
+          {
+            "titulo": "Decorre",
+            "acao": "Etiquete a afirmação que o texto não traz, mas que cabe na margem que ele deixa.",
+            "resposta": {
+              "base": "declarado",
+              "aprox": "declarado",
+              "umnove": "inferivel"
+            },
+            "efeito": "A etiqueta «Inferível» aparece na 4ª linha.",
+            "porque": "A aproximação admite números próximos de dois; 1,9 é um deles."
+          },
+          {
+            "titulo": "Vai além",
+            "acao": "Etiquete as duas afirmações que trazem um dado ausente.",
+            "resposta": {
+              "base": "declarado",
+              "aprox": "declarado",
+              "umnove": "inferivel",
+              "nasc": "semapoio",
+              "mes": "semapoio"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Base não prova nascimento, e comparar clínicas não é comparar meses."
+          }
         ],
         "resumo": "Identifique as entidades comparadas, o intervalo e as marcas de cautela ou aproximação. «Based» indica a base, não o nascimento; «roughly» e «appears» limitam a precisão e a certeza."
       },
@@ -129,18 +431,75 @@
         "mecanica": "classificar",
         "caso": "Nota fictícia: «Lia Prado, a Belém-based designer, runs a small studio. In May, it appears to have received roughly twice as many orders as its rival.» Julgue seis afirmações sobre a nota. Casos inéditos do treino, sem valor de regra.",
         "categorias": [
-          { "value": "declarado", "label": "O texto declara", "curto": "Declarado", "desc": "A afirmação repete o que o texto diz, com o mesmo alcance e o mesmo grau de certeza." },
-          { "value": "inferivel", "label": "O texto permite inferir", "curto": "Inferível", "desc": "O texto não diz com essas palavras, mas a conclusão decorre do que ele afirma ou cabe na margem que ele deixa." },
-          { "value": "semapoio", "label": "O texto não sustenta", "curto": "Sem apoio", "desc": "A afirmação troca as entidades comparadas, o intervalo ou o grau de certeza, ou acrescenta um dado que o texto não traz." }
+          {
+            "value": "declarado",
+            "label": "O texto declara",
+            "curto": "Declarado",
+            "desc": "A afirmação repete o que o texto diz, com o mesmo alcance e o mesmo grau de certeza."
+          },
+          {
+            "value": "inferivel",
+            "label": "O texto permite inferir",
+            "curto": "Inferível",
+            "desc": "O texto não diz com essas palavras, mas a conclusão decorre do que ele afirma ou cabe na margem que ele deixa."
+          },
+          {
+            "value": "semapoio",
+            "label": "O texto não sustenta",
+            "curto": "Sem apoio",
+            "desc": "A afirmação troca as entidades comparadas, o intervalo ou o grau de certeza, ou acrescenta um dado que o texto não traz."
+          }
         ],
         "instrucao": "Toque numa afirmação e depois na etiqueta que diz a relação dela com a nota.",
         "itens": [
-          { "id": "belem", "label": "Lia Prado tem base em Belém.", "expected": "declarado", "cartao": "li-1-c14", "why": "«Belém-based» afirma a base da designer, e a afirmação não vai além disso." },
-          { "id": "criada", "label": "Lia Prado nasceu e foi criada em Belém.", "expected": "semapoio", "cartao": "li-1-c19", "why": "De «based» não se pode inferir que a pessoa nasceu ou foi criada na cidade." },
-          { "id": "parece", "label": "Em maio, o estúdio parece ter recebido cerca do dobro das encomendas do rival.", "expected": "declarado", "cartao": ["li-1-c16", "li-1-c17"], "why": "A afirmação mantém as duas marcas da nota: «appears» (provável, não certo) e «roughly» (aproximado)." },
-          { "id": "exato", "label": "Em maio, o estúdio recebeu, com certeza, exatamente o dobro das encomendas do rival.", "expected": "semapoio", "cartao": ["li-1-c17", "li-1-c18"], "why": "«Appears» apresenta a conclusão como provável, e «roughly» não exige o dobro exato: a afirmação apaga as duas marcas." },
-          { "id": "cento", "label": "Se o rival teve 100 encomendas em maio, cerca de 190 no estúdio cabem na nota.", "expected": "inferivel", "cartao": "li-1-c18", "why": "A nota não traz números, mas a expressão aceita proporções próximas de dois, como 1,9 para 1." },
-          { "id": "abril", "label": "As encomendas do estúdio aumentaram de abril para maio.", "expected": "semapoio", "cartao": "li-1-c15", "why": "A comparação da nota é entre o estúdio e o rival, no mesmo mês; não há comparação entre meses." }
+          {
+            "id": "belem",
+            "label": "Lia Prado tem base em Belém.",
+            "expected": "declarado",
+            "cartao": "li-1-c14",
+            "why": "«Belém-based» afirma a base da designer, e a afirmação não vai além disso."
+          },
+          {
+            "id": "criada",
+            "label": "Lia Prado nasceu e foi criada em Belém.",
+            "expected": "semapoio",
+            "cartao": "li-1-c19",
+            "why": "De «based» não se pode inferir que a pessoa nasceu ou foi criada na cidade."
+          },
+          {
+            "id": "parece",
+            "label": "Em maio, o estúdio parece ter recebido cerca do dobro das encomendas do rival.",
+            "expected": "declarado",
+            "cartao": [
+              "li-1-c16",
+              "li-1-c17"
+            ],
+            "why": "A afirmação mantém as duas marcas da nota: «appears» (provável, não certo) e «roughly» (aproximado)."
+          },
+          {
+            "id": "exato",
+            "label": "Em maio, o estúdio recebeu, com certeza, exatamente o dobro das encomendas do rival.",
+            "expected": "semapoio",
+            "cartao": [
+              "li-1-c17",
+              "li-1-c18"
+            ],
+            "why": "«Appears» apresenta a conclusão como provável, e «roughly» não exige o dobro exato: a afirmação apaga as duas marcas."
+          },
+          {
+            "id": "cento",
+            "label": "Se o rival teve 100 encomendas em maio, cerca de 190 no estúdio cabem na nota.",
+            "expected": "inferivel",
+            "cartao": "li-1-c18",
+            "why": "A nota não traz números, mas a expressão aceita proporções próximas de dois, como 1,9 para 1."
+          },
+          {
+            "id": "abril",
+            "label": "As encomendas do estúdio aumentaram de abril para maio.",
+            "expected": "semapoio",
+            "cartao": "li-1-c15",
+            "why": "A comparação da nota é entre o estúdio e o rival, no mesmo mês; não há comparação entre meses."
+          }
         ]
       }
     },
@@ -153,21 +512,87 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "conexao", "label": "Disponibilidade de conexão", "curto": "Conexão", "desc": "O dado diz quem pode contratar ou ter o serviço, e não quem de fato o usa." },
-            { "value": "uso", "label": "Uso efetivo", "curto": "Uso efetivo", "desc": "O dado diz quem realmente usa a internet." },
-            { "value": "habilidade", "label": "Habilidades de uso", "curto": "Habilidade", "desc": "O dado diz o que as pessoas sabem fazer quando estão conectadas." }
+            {
+              "value": "conexao",
+              "label": "Disponibilidade de conexão",
+              "curto": "Conexão",
+              "desc": "O dado diz quem pode contratar ou ter o serviço, e não quem de fato o usa."
+            },
+            {
+              "value": "uso",
+              "label": "Uso efetivo",
+              "curto": "Uso efetivo",
+              "desc": "O dado diz quem realmente usa a internet."
+            },
+            {
+              "value": "habilidade",
+              "label": "Habilidades de uso",
+              "curto": "Habilidade",
+              "desc": "O dado diz o que as pessoas sabem fazer quando estão conectadas."
+            }
           ],
           "itens": [
-            { "id": "contratar", "label": "88% podem contratar internet.", "expected": "conexao", "cartao": "li-1-c21", "why": "Os 88% medem a disponibilidade de contratação, não o uso." },
-            { "id": "usam", "label": "69% usam a internet.", "expected": "uso", "cartao": "li-1-c21", "why": "É a taxa que mede uso efetivo; por isso é menor que a de disponibilidade." },
-            { "id": "saber", "label": "Terceira dimensão: o que a pessoa conectada consegue fazer na rede.", "expected": "habilidade", "cartao": "li-1-c25", "why": "Além de disponibilidade e uso, a apostila separa as habilidades de uso como dimensão própria." }
+            {
+              "id": "contratar",
+              "label": "88% podem contratar internet.",
+              "expected": "conexao",
+              "cartao": "li-1-c21",
+              "why": "Os 88% medem a disponibilidade de contratação, não o uso."
+            },
+            {
+              "id": "usam",
+              "label": "69% usam a internet.",
+              "expected": "uso",
+              "cartao": "li-1-c21",
+              "why": "É a taxa que mede uso efetivo; por isso é menor que a de disponibilidade."
+            },
+            {
+              "id": "saber",
+              "label": "Terceira dimensão: o que a pessoa conectada consegue fazer na rede.",
+              "expected": "habilidade",
+              "cartao": "li-1-c25",
+              "why": "Além de disponibilidade e uso, a apostila separa as habilidades de uso como dimensão própria."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as três linhas: todas falam de internet, mas não medem a mesma coisa.", "resposta": {}, "efeito": "As três linhas estão com a etiqueta vazia.", "porque": "Disponibilidade, uso e habilidade são medidas distintas, com universos distintos." },
-          { "titulo": "Poder contratar", "acao": "Etiquete a taxa de quem pode contratar o serviço.", "resposta": { "contratar": "conexao" }, "efeito": "A etiqueta «Conexão» aparece na 1ª linha.", "porque": "Poder contratar é disponibilidade; não diz se a pessoa usa." },
-          { "titulo": "Usar de fato", "acao": "Etiquete a taxa de quem usa.", "resposta": { "contratar": "conexao", "usam": "uso" }, "efeito": "A etiqueta «Uso efetivo» aparece na 2ª linha.", "porque": "Dos 88% e 69%, a taxa que mede uso efetivo é a de 69%." },
-          { "titulo": "Saber usar", "acao": "Etiquete a dimensão que resta.", "resposta": { "contratar": "conexao", "usam": "uso", "saber": "habilidade" }, "efeito": "As três linhas ficam etiquetadas.", "porque": "As habilidades de uso fecham as três dimensões da exclusão digital." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três linhas: todas falam de internet, mas não medem a mesma coisa.",
+            "resposta": {},
+            "efeito": "As três linhas estão com a etiqueta vazia.",
+            "porque": "Disponibilidade, uso e habilidade são medidas distintas, com universos distintos."
+          },
+          {
+            "titulo": "Poder contratar",
+            "acao": "Etiquete a taxa de quem pode contratar o serviço.",
+            "resposta": {
+              "contratar": "conexao"
+            },
+            "efeito": "A etiqueta «Conexão» aparece na 1ª linha.",
+            "porque": "Poder contratar é disponibilidade; não diz se a pessoa usa."
+          },
+          {
+            "titulo": "Usar de fato",
+            "acao": "Etiquete a taxa de quem usa.",
+            "resposta": {
+              "contratar": "conexao",
+              "usam": "uso"
+            },
+            "efeito": "A etiqueta «Uso efetivo» aparece na 2ª linha.",
+            "porque": "Dos 88% e 69%, a taxa que mede uso efetivo é a de 69%."
+          },
+          {
+            "titulo": "Saber usar",
+            "acao": "Etiquete a dimensão que resta.",
+            "resposta": {
+              "contratar": "conexao",
+              "usam": "uso",
+              "saber": "habilidade"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "As habilidades de uso fecham as três dimensões da exclusão digital."
+          }
         ],
         "resumo": "Ao ler sobre exclusão digital, diferencie disponibilidade de conexão, uso efetivo e habilidades de uso. Cada taxa tem o seu universo: 88% que podem contratar não são 69% que usam."
       },
@@ -175,18 +600,75 @@
         "mecanica": "classificar",
         "caso": "Seis frases de uma pesquisa fictícia sobre a internet no país de Norvale. Diga o que cada dado mede. Casos inéditos do treino, sem valor de regra.",
         "categorias": [
-          { "value": "conexao", "label": "Disponibilidade de conexão", "curto": "Conexão", "desc": "O dado diz quem pode contratar ou ter o serviço, e não quem de fato o usa." },
-          { "value": "uso", "label": "Uso efetivo", "curto": "Uso efetivo", "desc": "O dado diz quem realmente usa a internet." },
-          { "value": "habilidade", "label": "Habilidades de uso", "curto": "Habilidade", "desc": "O dado diz o que as pessoas sabem fazer quando estão conectadas." }
+          {
+            "value": "conexao",
+            "label": "Disponibilidade de conexão",
+            "curto": "Conexão",
+            "desc": "O dado diz quem pode contratar ou ter o serviço, e não quem de fato o usa."
+          },
+          {
+            "value": "uso",
+            "label": "Uso efetivo",
+            "curto": "Uso efetivo",
+            "desc": "O dado diz quem realmente usa a internet."
+          },
+          {
+            "value": "habilidade",
+            "label": "Habilidades de uso",
+            "curto": "Habilidade",
+            "desc": "O dado diz o que as pessoas sabem fazer quando estão conectadas."
+          }
         ],
         "instrucao": "Toque numa frase e depois na etiqueta da dimensão que o dado mede.",
         "itens": [
-          { "id": "planos", "label": "«Fibre plans are on sale in nine out of ten Norvale districts.»", "expected": "conexao", "cartao": ["li-1-c21", "li-1-c25"], "why": "Planos à venda mostram onde se pode contratar o serviço; a frase não diz quantos o usam." },
-          { "id": "mes", "label": "«61% of residents went online last month.»", "expected": "uso", "cartao": "li-1-c21", "why": "Quem esteve na rede no mês é quem de fato usou: a taxa mede uso efetivo." },
-          { "id": "anexo", "label": "«Only three in ten adults can attach a file to an email.»", "expected": "habilidade", "cartao": "li-1-c25", "why": "«Can attach» fala do que a pessoa sabe fazer, não de ter acesso nem de frequência de uso." },
-          { "id": "capital", "label": "«Broadband can be ordered at any address in the capital.»", "expected": "conexao", "cartao": ["li-1-c21", "li-1-c25"], "why": "Poder pedir o serviço em qualquer endereço é disponibilidade de contratação." },
-          { "id": "jovens", "label": "«Among teenagers, eight in ten browse the web every day.»", "expected": "uso", "cartao": "li-1-c21", "why": "Navegar todos os dias descreve a prática real, que é o que a taxa de uso registra." },
-          { "id": "idosos", "label": "«Few seniors know how to fill in an online form.»", "expected": "habilidade", "cartao": "li-1-c25", "why": "«Know how to» mede saber fazer: é a terceira dimensão, distinta de ter conexão e de usar." }
+          {
+            "id": "planos",
+            "label": "«Fibre plans are on sale in nine out of ten Norvale districts.»",
+            "expected": "conexao",
+            "cartao": [
+              "li-1-c21",
+              "li-1-c25"
+            ],
+            "why": "Planos à venda mostram onde se pode contratar o serviço; a frase não diz quantos o usam."
+          },
+          {
+            "id": "mes",
+            "label": "«61% of residents went online last month.»",
+            "expected": "uso",
+            "cartao": "li-1-c21",
+            "why": "Quem esteve na rede no mês é quem de fato usou: a taxa mede uso efetivo."
+          },
+          {
+            "id": "anexo",
+            "label": "«Only three in ten adults can attach a file to an email.»",
+            "expected": "habilidade",
+            "cartao": "li-1-c25",
+            "why": "«Can attach» fala do que a pessoa sabe fazer, não de ter acesso nem de frequência de uso."
+          },
+          {
+            "id": "capital",
+            "label": "«Broadband can be ordered at any address in the capital.»",
+            "expected": "conexao",
+            "cartao": [
+              "li-1-c21",
+              "li-1-c25"
+            ],
+            "why": "Poder pedir o serviço em qualquer endereço é disponibilidade de contratação."
+          },
+          {
+            "id": "jovens",
+            "label": "«Among teenagers, eight in ten browse the web every day.»",
+            "expected": "uso",
+            "cartao": "li-1-c21",
+            "why": "Navegar todos os dias descreve a prática real, que é o que a taxa de uso registra."
+          },
+          {
+            "id": "idosos",
+            "label": "«Few seniors know how to fill in an online form.»",
+            "expected": "habilidade",
+            "cartao": "li-1-c25",
+            "why": "«Know how to» mede saber fazer: é a terceira dimensão, distinta de ter conexão e de usar."
+          }
         ]
       }
     },
@@ -199,23 +681,102 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "maya", "label": "Maya", "curto": "Maya", "desc": "A pessoa que a coerência da frase aponta como quem recebeu a ajuda." },
-            { "value": "relatorio", "label": "O relatório (the report)", "curto": "Relatório", "desc": "A coisa citada na frase anterior, que a gramática e o sentido permitem retomar." },
-            { "value": "editor", "label": "O editor (the editor)", "curto": "Editor", "desc": "O antecedente a que o relativo liga o substantivo seguinte." },
-            { "value": "soma", "label": "Não retoma: só soma", "curto": "Só soma", "desc": "A palavra não recupera referente algum; acrescenta uma informação à anterior." }
+            {
+              "value": "maya",
+              "label": "Maya",
+              "curto": "Maya",
+              "desc": "A pessoa que a coerência da frase aponta como quem recebeu a ajuda."
+            },
+            {
+              "value": "relatorio",
+              "label": "O relatório (the report)",
+              "curto": "Relatório",
+              "desc": "A coisa citada na frase anterior, que a gramática e o sentido permitem retomar."
+            },
+            {
+              "value": "editor",
+              "label": "O editor (the editor)",
+              "curto": "Editor",
+              "desc": "O antecedente a que o relativo liga o substantivo seguinte."
+            },
+            {
+              "value": "soma",
+              "label": "Não retoma: só soma",
+              "curto": "Só soma",
+              "desc": "A palavra não recupera referente algum; acrescenta uma informação à anterior."
+            }
           ],
           "itens": [
-            { "id": "her", "label": "«Maya thanked Jo because Jo had helped her.» Quem é «her»?", "expected": "maya", "cartao": "li-1-c28", "why": "Na leitura natural, «her» é quem recebeu a ajuda e por isso agradeceu, embora «Jo» esteja mais perto." },
-            { "id": "it", "label": "«The club wrote a report. It was sent to two advisers.» O que é «It»?", "expected": "relatorio", "cartao": "li-1-c29", "why": "O que foi enviado aos assessores é o que o clube escreveu." },
-            { "id": "whose", "label": "«the editor whose draft won»: de quem é «draft»?", "expected": "editor", "cartao": "li-1-c30", "why": "«Whose» liga «draft» ao antecedente: o rascunho pertence a ele." },
-            { "id": "also", "label": "«She took notes. She also drew a diagram.» O que faz «also»?", "expected": "soma", "cartao": "li-1-c27", "why": "«Also» sinaliza adição; a frase não afirma que uma ação causou a outra." }
+            {
+              "id": "her",
+              "label": "«Maya thanked Jo because Jo had helped her.» Quem é «her»?",
+              "expected": "maya",
+              "cartao": "li-1-c28",
+              "why": "Na leitura natural, «her» é quem recebeu a ajuda e por isso agradeceu, embora «Jo» esteja mais perto."
+            },
+            {
+              "id": "it",
+              "label": "«The club wrote a report. It was sent to two advisers.» O que é «It»?",
+              "expected": "relatorio",
+              "cartao": "li-1-c29",
+              "why": "O que foi enviado aos assessores é o que o clube escreveu."
+            },
+            {
+              "id": "whose",
+              "label": "«the editor whose draft won»: de quem é «draft»?",
+              "expected": "editor",
+              "cartao": "li-1-c30",
+              "why": "«Whose» liga «draft» ao antecedente: o rascunho pertence a ele."
+            },
+            {
+              "id": "also",
+              "label": "«She took notes. She also drew a diagram.» O que faz «also»?",
+              "expected": "soma",
+              "cartao": "li-1-c27",
+              "why": "«Also» sinaliza adição; a frase não afirma que uma ação causou a outra."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro perguntas sobre as palavras destacadas.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Pronomes recuperam referentes e conectores sinalizam relações entre informações." },
-          { "titulo": "Coerência", "acao": "Etiquete «her» pela pessoa que faz sentido ter sido ajudada.", "resposta": { "her": "maya" }, "efeito": "A etiqueta «Maya» aparece na 1ª linha.", "porque": "A referência se resolve pela gramática e pela coerência, não pela proximidade do substantivo." },
-          { "titulo": "Coisa e dono", "acao": "Etiquete «It» e o dono de «draft».", "resposta": { "her": "maya", "it": "relatorio", "whose": "editor" }, "efeito": "Aparecem «Relatório» e «Editor».", "porque": "«It» retoma o que foi escrito e enviado; «whose» prende o rascunho ao seu antecedente." },
-          { "titulo": "Sem referente", "acao": "Etiquete a palavra que não retoma nada.", "resposta": { "her": "maya", "it": "relatorio", "whose": "editor", "also": "soma" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "«Also» soma uma informação; não estabelece causa, contraste ou condição." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro perguntas sobre as palavras destacadas.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Pronomes recuperam referentes e conectores sinalizam relações entre informações."
+          },
+          {
+            "titulo": "Coerência",
+            "acao": "Etiquete «her» pela pessoa que faz sentido ter sido ajudada.",
+            "resposta": {
+              "her": "maya"
+            },
+            "efeito": "A etiqueta «Maya» aparece na 1ª linha.",
+            "porque": "A referência se resolve pela gramática e pela coerência, não pela proximidade do substantivo."
+          },
+          {
+            "titulo": "Coisa e dono",
+            "acao": "Etiquete «It» e o dono de «draft».",
+            "resposta": {
+              "her": "maya",
+              "it": "relatorio",
+              "whose": "editor"
+            },
+            "efeito": "Aparecem «Relatório» e «Editor».",
+            "porque": "«It» retoma o que foi escrito e enviado; «whose» prende o rascunho ao seu antecedente."
+          },
+          {
+            "titulo": "Sem referente",
+            "acao": "Etiquete a palavra que não retoma nada.",
+            "resposta": {
+              "her": "maya",
+              "it": "relatorio",
+              "whose": "editor",
+              "also": "soma"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "«Also» soma uma informação; não estabelece causa, contraste ou condição."
+          }
         ],
         "resumo": "Resolva a referência pela gramática e pela coerência, não pela proximidade. «Whose» liga o substantivo ao antecedente, e «also» apenas soma."
       },
@@ -223,18 +784,71 @@
         "mecanica": "classificar",
         "caso": "Nota fictícia de um festival: «Dora thanked Lia because Lia had helped her. The choir wrote a song. It was sung to the judge whose vote decides. The judge praised the song and kept it. The choir will also sing in June.» Casos inéditos do treino, sem valor de regra.",
         "categorias": [
-          { "value": "dora", "label": "Dora", "curto": "Dora", "desc": "A pessoa que a coerência da frase aponta como quem recebeu a ajuda." },
-          { "value": "cancao", "label": "A canção (the song)", "curto": "A canção", "desc": "A coisa já citada, que a gramática e o sentido permitem retomar." },
-          { "value": "jurado", "label": "O jurado (the judge)", "curto": "O jurado", "desc": "O antecedente a que o relativo liga o substantivo seguinte." },
-          { "value": "soma", "label": "Não retoma: só soma", "curto": "Só soma", "desc": "A palavra não recupera referente algum; acrescenta uma informação à anterior." }
+          {
+            "value": "dora",
+            "label": "Dora",
+            "curto": "Dora",
+            "desc": "A pessoa que a coerência da frase aponta como quem recebeu a ajuda."
+          },
+          {
+            "value": "cancao",
+            "label": "A canção (the song)",
+            "curto": "A canção",
+            "desc": "A coisa já citada, que a gramática e o sentido permitem retomar."
+          },
+          {
+            "value": "jurado",
+            "label": "O jurado (the judge)",
+            "curto": "O jurado",
+            "desc": "O antecedente a que o relativo liga o substantivo seguinte."
+          },
+          {
+            "value": "soma",
+            "label": "Não retoma: só soma",
+            "curto": "Só soma",
+            "desc": "A palavra não recupera referente algum; acrescenta uma informação à anterior."
+          }
         ],
         "instrucao": "Toque numa pergunta e depois na etiqueta do referente, ou em «Só soma» quando a palavra não retoma nada.",
         "itens": [
-          { "id": "her", "label": "«…because Lia had helped her.» Quem é «her»?", "expected": "dora", "cartao": "li-1-c28", "why": "Quem agradece é quem recebeu a ajuda: a coerência decide, embora «Lia» seja o nome mais próximo." },
-          { "id": "it1", "label": "«It was sung to the judge…» O que é «It»?", "expected": "cancao", "cartao": "li-1-c29", "why": "O que foi cantado é o que o coro escreveu na frase anterior." },
-          { "id": "whose", "label": "«…the judge whose vote decides.» De quem é «vote»?", "expected": "jurado", "cartao": "li-1-c30", "why": "«Whose» liga «vote» ao antecedente imediato: o voto pertence a ele." },
-          { "id": "it2", "label": "«The judge praised the song and kept it.» O que é «it»?", "expected": "cancao", "cartao": "li-1-c29", "why": "O pronome retoma a coisa elogiada na mesma frase; pessoa não é retomada por «it»." },
-          { "id": "also", "label": "«The choir will also sing in June.» O que faz «also»?", "expected": "soma", "cartao": ["li-1-c27", "li-1-c31"], "why": "«Also» equivale a «também»: acrescenta uma apresentação, sem indicar causa nem retomar referente." }
+          {
+            "id": "her",
+            "label": "«…because Lia had helped her.» Quem é «her»?",
+            "expected": "dora",
+            "cartao": "li-1-c28",
+            "why": "Quem agradece é quem recebeu a ajuda: a coerência decide, embora «Lia» seja o nome mais próximo."
+          },
+          {
+            "id": "it1",
+            "label": "«It was sung to the judge…» O que é «It»?",
+            "expected": "cancao",
+            "cartao": "li-1-c29",
+            "why": "O que foi cantado é o que o coro escreveu na frase anterior."
+          },
+          {
+            "id": "whose",
+            "label": "«…the judge whose vote decides.» De quem é «vote»?",
+            "expected": "jurado",
+            "cartao": "li-1-c30",
+            "why": "«Whose» liga «vote» ao antecedente imediato: o voto pertence a ele."
+          },
+          {
+            "id": "it2",
+            "label": "«The judge praised the song and kept it.» O que é «it»?",
+            "expected": "cancao",
+            "cartao": "li-1-c29",
+            "why": "O pronome retoma a coisa elogiada na mesma frase; pessoa não é retomada por «it»."
+          },
+          {
+            "id": "also",
+            "label": "«The choir will also sing in June.» O que faz «also»?",
+            "expected": "soma",
+            "cartao": [
+              "li-1-c27",
+              "li-1-c31"
+            ],
+            "why": "«Also» equivale a «também»: acrescenta uma apresentação, sem indicar causa nem retomar referente."
+          }
         ]
       }
     },
@@ -247,22 +861,97 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "preserva", "label": "Preserva o sentido", "curto": "Preserva", "desc": "Participantes, quantidade, restrições e grau de certeza continuam os mesmos." },
-            { "value": "altera", "label": "Altera o sentido", "curto": "Altera", "desc": "A reescrita elimina ou acrescenta uma condição decisiva, ou troca um termo por seu oposto." }
+            {
+              "value": "preserva",
+              "label": "Preserva o sentido",
+              "curto": "Preserva",
+              "desc": "Participantes, quantidade, restrições e grau de certeza continuam os mesmos."
+            },
+            {
+              "value": "altera",
+              "label": "Altera o sentido",
+              "curto": "Altera",
+              "desc": "A reescrita elimina ou acrescenta uma condição decisiva, ou troca um termo por seu oposto."
+            }
           ],
           "itens": [
-            { "id": "further", "label": "«a further two sessions» → «two additional sessions»", "expected": "preserva", "cartao": "li-1-c32", "why": "A quantidade não muda: são duas sessões a mais nas duas versões." },
-            { "id": "picture", "label": "«The data paint a picture of rising demand.» → «The data describe rising demand.»", "expected": "preserva", "cartao": "li-1-c33", "why": "«Paint a picture» não é pintar literalmente: os dados descrevem o aumento da demanda." },
-            { "id": "range", "label": "«uses reused batteries within a tested temperature range» → «uses reused batteries»", "expected": "altera", "cartao": "li-1-c34", "why": "Sumiu a faixa de temperatura testada, detalhe que não pode desaparecer na paráfrase." },
-            { "id": "passiva", "label": "«how you store the spare batteries» → «how the spare batteries are stored»", "expected": "preserva", "cartao": "li-1-c35", "why": "É a passagem à voz passiva sem explicitar o agente: o paciente vira sujeito e nada é acrescentado." },
-            { "id": "oposto", "label": "«The room is available.» → «The room is unavailable.»", "expected": "altera", "cartao": "li-1-c36", "why": "Os dois termos indicam estados opostos: disponível e indisponível." }
+            {
+              "id": "further",
+              "label": "«a further two sessions» → «two additional sessions»",
+              "expected": "preserva",
+              "cartao": "li-1-c32",
+              "why": "A quantidade não muda: são duas sessões a mais nas duas versões."
+            },
+            {
+              "id": "picture",
+              "label": "«The data paint a picture of rising demand.» → «The data describe rising demand.»",
+              "expected": "preserva",
+              "cartao": "li-1-c33",
+              "why": "«Paint a picture» não é pintar literalmente: os dados descrevem o aumento da demanda."
+            },
+            {
+              "id": "range",
+              "label": "«uses reused batteries within a tested temperature range» → «uses reused batteries»",
+              "expected": "altera",
+              "cartao": "li-1-c34",
+              "why": "Sumiu a faixa de temperatura testada, detalhe que não pode desaparecer na paráfrase."
+            },
+            {
+              "id": "passiva",
+              "label": "«how you store the spare batteries» → «how the spare batteries are stored»",
+              "expected": "preserva",
+              "cartao": "li-1-c35",
+              "why": "É a passagem à voz passiva sem explicitar o agente: o paciente vira sujeito e nada é acrescentado."
+            },
+            {
+              "id": "oposto",
+              "label": "«The room is available.» → «The room is unavailable.»",
+              "expected": "altera",
+              "cartao": "li-1-c36",
+              "why": "Os dois termos indicam estados opostos: disponível e indisponível."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia os cinco pares e compare o significado, não só as palavras.", "resposta": {}, "efeito": "As cinco linhas estão com a etiqueta vazia.", "porque": "Participantes, quantidade, restrições e grau de certeza precisam permanecer." },
-          { "titulo": "Sumiu algo?", "acao": "Etiquete o par em que uma restrição do original desapareceu.", "resposta": { "range": "altera" }, "efeito": "A etiqueta «Altera» aparece na 3ª linha.", "porque": "Nenhuma condição decisiva pode ser eliminada: a faixa de temperatura testada tinha de ficar." },
-          { "titulo": "Virou o contrário?", "acao": "Etiquete o par em que um termo foi trocado pelo oposto.", "resposta": { "range": "altera", "oposto": "altera" }, "efeito": "A etiqueta «Altera» aparece na 5ª linha.", "porque": "«Available» e «unavailable» indicam estados opostos." },
-          { "titulo": "Mesma informação", "acao": "Etiquete os três pares em que só a forma mudou.", "resposta": { "range": "altera", "oposto": "altera", "further": "preserva", "picture": "preserva", "passiva": "preserva" }, "efeito": "As cinco linhas ficam etiquetadas.", "porque": "Mesma quantidade, mesmo sentido figurado desfeito e mesma ação na voz passiva." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia os cinco pares e compare o significado, não só as palavras.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "Participantes, quantidade, restrições e grau de certeza precisam permanecer."
+          },
+          {
+            "titulo": "Sumiu algo?",
+            "acao": "Etiquete o par em que uma restrição do original desapareceu.",
+            "resposta": {
+              "range": "altera"
+            },
+            "efeito": "A etiqueta «Altera» aparece na 3ª linha.",
+            "porque": "Nenhuma condição decisiva pode ser eliminada: a faixa de temperatura testada tinha de ficar."
+          },
+          {
+            "titulo": "Virou o contrário?",
+            "acao": "Etiquete o par em que um termo foi trocado pelo oposto.",
+            "resposta": {
+              "range": "altera",
+              "oposto": "altera"
+            },
+            "efeito": "A etiqueta «Altera» aparece na 5ª linha.",
+            "porque": "«Available» e «unavailable» indicam estados opostos."
+          },
+          {
+            "titulo": "Mesma informação",
+            "acao": "Etiquete os três pares em que só a forma mudou.",
+            "resposta": {
+              "range": "altera",
+              "oposto": "altera",
+              "further": "preserva",
+              "picture": "preserva",
+              "passiva": "preserva"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Mesma quantidade, mesmo sentido figurado desfeito e mesma ação na voz passiva."
+          }
         ],
         "resumo": "Na paráfrase, nenhuma condição decisiva pode ser eliminada ou acrescentada. Mudar a voz verbal ou trocar a expressão por outra equivalente preserva o sentido; o termo oposto não."
       },
@@ -270,17 +959,66 @@
         "mecanica": "comparar",
         "caso": "Seis reescritas de frases do manual fictício de um posto de coleta (original → reescrita). Compare o significado das duas versões. Casos inéditos do treino, sem valor de regra.",
         "lados": [
-          { "value": "preserva", "label": "Preserva o sentido", "curto": "Preserva", "desc": "Participantes, quantidade, restrições e grau de certeza continuam os mesmos." },
-          { "value": "altera", "label": "Altera o sentido", "curto": "Altera", "desc": "A reescrita elimina ou acrescenta uma condição decisiva, ou troca um termo por seu oposto." }
+          {
+            "value": "preserva",
+            "label": "Preserva o sentido",
+            "curto": "Preserva",
+            "desc": "Participantes, quantidade, restrições e grau de certeza continuam os mesmos."
+          },
+          {
+            "value": "altera",
+            "label": "Altera o sentido",
+            "curto": "Altera",
+            "desc": "A reescrita elimina ou acrescenta uma condição decisiva, ou troca um termo por seu oposto."
+          }
         ],
         "instrucao": "Envie cada par ao lado que diz o que a reescrita fez com o sentido do original.",
         "itens": [
-          { "id": "onibus", "label": "«a further three buses» → «three additional buses»", "expected": "preserva", "cartao": "li-1-c32", "why": "«Further» e «additional» dizem o mesmo aqui: três ônibus a mais, sem mudar a quantidade." },
-          { "id": "bomba", "label": "«The pump runs on solar power within a tested pressure range.» → «The pump runs on solar power.»", "expected": "altera", "cartao": "li-1-c34", "why": "A reescrita eliminou o limite testado, que é condição decisiva do original." },
-          { "id": "amostras", "label": "«how you label the samples» → «how the samples are labelled»", "expected": "preserva", "cartao": "li-1-c35", "why": "A voz passiva põe o paciente como sujeito e deixa o agente implícito, sem mudar a ação." },
-          { "id": "formulario", "label": "«The form is unavailable online.» → «The form can be found online.»", "expected": "altera", "cartao": "li-1-c36", "why": "«Unavailable» indica que o formulário está indisponível; a reescrita afirma o estado oposto." },
-          { "id": "pesquisa", "label": "«The survey paints a picture of falling sales.» → «The survey shows falling sales.»", "expected": "preserva", "cartao": "li-1-c33", "why": "A expressão figurada equivale a descrever ou ajudar a visualizar; ninguém pinta literalmente." },
-          { "id": "gerente", "label": "«how you store the files» → «how the manager stores the files»", "expected": "altera", "cartao": ["li-1-c34", "li-1-c35"], "why": "A reescrita acrescenta um agente que o original não identifica; na paráfrase, nada decisivo pode ser acrescentado." }
+          {
+            "id": "onibus",
+            "label": "«a further three buses» → «three additional buses»",
+            "expected": "preserva",
+            "cartao": "li-1-c32",
+            "why": "«Further» e «additional» dizem o mesmo aqui: três ônibus a mais, sem mudar a quantidade."
+          },
+          {
+            "id": "bomba",
+            "label": "«The pump runs on solar power within a tested pressure range.» → «The pump runs on solar power.»",
+            "expected": "altera",
+            "cartao": "li-1-c34",
+            "why": "A reescrita eliminou o limite testado, que é condição decisiva do original."
+          },
+          {
+            "id": "amostras",
+            "label": "«how you label the samples» → «how the samples are labelled»",
+            "expected": "preserva",
+            "cartao": "li-1-c35",
+            "why": "A voz passiva põe o paciente como sujeito e deixa o agente implícito, sem mudar a ação."
+          },
+          {
+            "id": "formulario",
+            "label": "«The form is unavailable online.» → «The form can be found online.»",
+            "expected": "altera",
+            "cartao": "li-1-c36",
+            "why": "«Unavailable» indica que o formulário está indisponível; a reescrita afirma o estado oposto."
+          },
+          {
+            "id": "pesquisa",
+            "label": "«The survey paints a picture of falling sales.» → «The survey shows falling sales.»",
+            "expected": "preserva",
+            "cartao": "li-1-c33",
+            "why": "A expressão figurada equivale a descrever ou ajudar a visualizar; ninguém pinta literalmente."
+          },
+          {
+            "id": "gerente",
+            "label": "«how you store the files» → «how the manager stores the files»",
+            "expected": "altera",
+            "cartao": [
+              "li-1-c34",
+              "li-1-c35"
+            ],
+            "why": "A reescrita acrescenta um agente que o original não identifica; na paráfrase, nada decisivo pode ser acrescentado."
+          }
         ]
       }
     }

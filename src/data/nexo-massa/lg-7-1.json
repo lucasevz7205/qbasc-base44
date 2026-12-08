@@ -19,23 +19,105 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "variacao", "label": "Variação", "curto": "Variação", "desc": "O fenômeno: duas ou mais formas ocupam o mesmo contexto com o mesmo valor de verdade." },
-            { "value": "variavel", "label": "Variável", "curto": "Variável", "desc": "O ponto do sistema linguístico em que as formas alternam; é o que o estudo quer explicar." },
-            { "value": "variante", "label": "Variante", "curto": "Variante", "desc": "Cada forma que realiza aquele ponto do sistema." },
-            { "value": "variedade", "label": "Variedade", "curto": "Variedade", "desc": "O modo de falar de um grupo ou de uma comunidade: um falar inteiro, e não uma forma isolada." }
+            {
+              "value": "variacao",
+              "label": "Variação",
+              "curto": "Variação",
+              "desc": "O fenômeno: duas ou mais formas ocupam o mesmo contexto com o mesmo valor de verdade."
+            },
+            {
+              "value": "variavel",
+              "label": "Variável",
+              "curto": "Variável",
+              "desc": "O ponto do sistema linguístico em que as formas alternam; é o que o estudo quer explicar."
+            },
+            {
+              "value": "variante",
+              "label": "Variante",
+              "curto": "Variante",
+              "desc": "Cada forma que realiza aquele ponto do sistema."
+            },
+            {
+              "value": "variedade",
+              "label": "Variedade",
+              "curto": "Variedade",
+              "desc": "O modo de falar de um grupo ou de uma comunidade: um falar inteiro, e não uma forma isolada."
+            }
           ],
           "itens": [
-            { "id": "fenomeno", "label": "Há duas maneiras de expressar a primeira pessoa do plural, no mesmo contexto e com o mesmo valor de verdade.", "expected": "variacao", "cartao": "lg-7-1-c01", "why": "A existência de alternativas com o mesmo valor de verdade no mesmo contexto é o próprio fenômeno, na definição variacionista ligada a Labov." },
-            { "id": "ponto", "label": "A expressão da primeira pessoa do plural, ponto do sistema em que as formas alternam.", "expected": "variavel", "cartao": ["lg-7-1-c02", "lg-7-1-c03"], "why": "O lugar da alternância é uma coisa; as formas que alternam nele são outra. Aqui se nomeia o lugar." },
-            { "id": "formas", "label": "«Nós», tomada como uma das formas que realizam esse ponto.", "expected": "variante", "cartao": "lg-7-1-c03", "why": "Cada realização da primeira pessoa do plural, como «nós» ou «a gente», é uma das formas em alternância." },
-            { "id": "falar", "label": "A fala de uma região ou de uma profissão.", "expected": "variedade", "cartao": "lg-7-1-c04", "why": "É o modo de falar de um grupo: um falar inteiro, que não entra no par «nós» e «a gente» como terceira opção." }
+            {
+              "id": "fenomeno",
+              "label": "Há duas maneiras de expressar a primeira pessoa do plural, no mesmo contexto e com o mesmo valor de verdade.",
+              "expected": "variacao",
+              "cartao": "lg-7-1-c01",
+              "why": "A existência de alternativas com o mesmo valor de verdade no mesmo contexto é o próprio fenômeno, na definição variacionista ligada a Labov."
+            },
+            {
+              "id": "ponto",
+              "label": "A expressão da primeira pessoa do plural, ponto do sistema em que as formas alternam.",
+              "expected": "variavel",
+              "cartao": [
+                "lg-7-1-c02",
+                "lg-7-1-c03"
+              ],
+              "why": "O lugar da alternância é uma coisa; as formas que alternam nele são outra. Aqui se nomeia o lugar."
+            },
+            {
+              "id": "formas",
+              "label": "«Nós», tomada como uma das formas que realizam esse ponto.",
+              "expected": "variante",
+              "cartao": "lg-7-1-c03",
+              "why": "Cada realização da primeira pessoa do plural, como «nós» ou «a gente», é uma das formas em alternância."
+            },
+            {
+              "id": "falar",
+              "label": "A fala de uma região ou de uma profissão.",
+              "expected": "variedade",
+              "cartao": "lg-7-1-c04",
+              "why": "É o modo de falar de um grupo: um falar inteiro, que não entra no par «nós» e «a gente» como terceira opção."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro linhas e separe o fenômeno, o que se mede e o que efetivamente se diz.", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Os quatro termos são parecidos, e a prova os troca; cada um nomeia uma coisa diferente." },
-          { "titulo": "O fenômeno", "acao": "Etiquete a linha que só afirma a existência de alternativas equivalentes.", "resposta": { "fenomeno": "variacao" }, "efeito": "A etiqueta «Variação» aparece na 1ª linha.", "porque": "Duas ou mais formas no mesmo contexto, com o mesmo valor de verdade: é a definição do fenômeno." },
-          { "titulo": "Lugar e forma", "acao": "Etiquete o ponto do sistema e, depois, a forma que o realiza.", "resposta": { "fenomeno": "variacao", "ponto": "variavel", "formas": "variante" }, "efeito": "Aparecem «Variável» na 2ª linha e «Variante» na 3ª.", "porque": "A expressão da primeira pessoa do plural é o lugar da alternância; «nós» é uma das formas que alternam nele." },
-          { "titulo": "O falar inteiro", "acao": "Etiquete a linha que descreve o modo de falar de um grupo.", "resposta": { "fenomeno": "variacao", "ponto": "variavel", "formas": "variante", "falar": "variedade" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A fala de uma região ou de uma profissão é um conjunto de traços, e não uma forma isolada." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e separe o fenômeno, o que se mede e o que efetivamente se diz.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Os quatro termos são parecidos, e a prova os troca; cada um nomeia uma coisa diferente."
+          },
+          {
+            "titulo": "O fenômeno",
+            "acao": "Etiquete a linha que só afirma a existência de alternativas equivalentes.",
+            "resposta": {
+              "fenomeno": "variacao"
+            },
+            "efeito": "A etiqueta «Variação» aparece na 1ª linha.",
+            "porque": "Duas ou mais formas no mesmo contexto, com o mesmo valor de verdade: é a definição do fenômeno."
+          },
+          {
+            "titulo": "Lugar e forma",
+            "acao": "Etiquete o ponto do sistema e, depois, a forma que o realiza.",
+            "resposta": {
+              "fenomeno": "variacao",
+              "ponto": "variavel",
+              "formas": "variante"
+            },
+            "efeito": "Aparecem «Variável» na 2ª linha e «Variante» na 3ª.",
+            "porque": "A expressão da primeira pessoa do plural é o lugar da alternância; «nós» é uma das formas que alternam nele."
+          },
+          {
+            "titulo": "O falar inteiro",
+            "acao": "Etiquete a linha que descreve o modo de falar de um grupo.",
+            "resposta": {
+              "fenomeno": "variacao",
+              "ponto": "variavel",
+              "formas": "variante",
+              "falar": "variedade"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A fala de uma região ou de uma profissão é um conjunto de traços, e não uma forma isolada."
+          }
         ],
         "resumo": "Variação é o fenômeno; variável é o lugar da alternância; variante é cada forma que alterna; variedade é o falar inteiro de um grupo."
       },
@@ -44,18 +126,80 @@
         "caso": "Anotações de uma pesquisadora fictícia sobre a fala dos servidores de uma assembleia, em que convivem «tu vais» e «você vai». Dê a cada anotação o termo técnico que lhe cabe. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Toque numa anotação e depois na etiqueta do termo que ela descreve.",
         "categorias": [
-          { "value": "variacao", "label": "Variação", "curto": "Variação", "desc": "O fenômeno: duas ou mais formas ocupam o mesmo contexto com o mesmo valor de verdade." },
-          { "value": "variavel", "label": "Variável", "curto": "Variável", "desc": "O ponto do sistema linguístico em que as formas alternam; é o que o estudo quer explicar." },
-          { "value": "variante", "label": "Variante", "curto": "Variante", "desc": "Cada forma que realiza aquele ponto do sistema." },
-          { "value": "variedade", "label": "Variedade", "curto": "Variedade", "desc": "O modo de falar de um grupo ou de uma comunidade: um falar inteiro, e não uma forma isolada." }
+          {
+            "value": "variacao",
+            "label": "Variação",
+            "curto": "Variação",
+            "desc": "O fenômeno: duas ou mais formas ocupam o mesmo contexto com o mesmo valor de verdade."
+          },
+          {
+            "value": "variavel",
+            "label": "Variável",
+            "curto": "Variável",
+            "desc": "O ponto do sistema linguístico em que as formas alternam; é o que o estudo quer explicar."
+          },
+          {
+            "value": "variante",
+            "label": "Variante",
+            "curto": "Variante",
+            "desc": "Cada forma que realiza aquele ponto do sistema."
+          },
+          {
+            "value": "variedade",
+            "label": "Variedade",
+            "curto": "Variedade",
+            "desc": "O modo de falar de um grupo ou de uma comunidade: um falar inteiro, e não uma forma isolada."
+          }
         ],
         "itens": [
-          { "id": "convivem", "label": "Na mesma pergunta ao colega, há mais de um modo de dizer, sem mudar o que se afirma.", "expected": "variacao", "cartao": "lg-7-1-c01", "why": "A anotação registra só que existem alternativas equivalentes no mesmo contexto: é o fenômeno, antes de qualquer medida." },
-          { "id": "segunda", "label": "O ponto estudado: a expressão da segunda pessoa do singular.", "expected": "variavel", "cartao": ["lg-7-1-c02", "lg-7-1-c03"], "why": "A segunda pessoa do singular é o lugar do sistema em que as formas alternam, como a primeira do plural em «nós» e «a gente»." },
-          { "id": "tuvais", "label": "«Tu vais», tomada como uma das realizações desse ponto.", "expected": "variante", "cartao": "lg-7-1-c03", "why": "É uma das formas que realizam o ponto em alternância, e não o ponto em si." },
-          { "id": "pescadores", "label": "O modo de falar dos servidores vindos do litoral, com seus sons, palavras e construções.", "expected": "variedade", "cartao": "lg-7-1-c04", "why": "Sons, palavras e construções de um grupo formam um falar inteiro; uma forma isolada não o descreve." },
-          { "id": "vocevai", "label": "«Você vai», a outra forma em uso para a mesma pessoa gramatical.", "expected": "variante", "cartao": "lg-7-1-c03", "why": "A segunda forma do par é tão realização do mesmo ponto quanto a primeira." },
-          { "id": "dependente", "label": "Aquilo que a idade e a escolaridade dos servidores ajudam a explicar no estudo.", "expected": "variavel", "cartao": ["lg-7-1-c37", "lg-7-1-c02"], "why": "O que os fatores condicionadores ajudam a explicar é o ponto sob investigação, que ocupa o papel de dependente na análise." }
+          {
+            "id": "convivem",
+            "label": "Na mesma pergunta ao colega, há mais de um modo de dizer, sem mudar o que se afirma.",
+            "expected": "variacao",
+            "cartao": "lg-7-1-c01",
+            "why": "A anotação registra só que existem alternativas equivalentes no mesmo contexto: é o fenômeno, antes de qualquer medida."
+          },
+          {
+            "id": "segunda",
+            "label": "O ponto estudado: a expressão da segunda pessoa do singular.",
+            "expected": "variavel",
+            "cartao": [
+              "lg-7-1-c02",
+              "lg-7-1-c03"
+            ],
+            "why": "A segunda pessoa do singular é o lugar do sistema em que as formas alternam, como a primeira do plural em «nós» e «a gente»."
+          },
+          {
+            "id": "tuvais",
+            "label": "«Tu vais», tomada como uma das realizações desse ponto.",
+            "expected": "variante",
+            "cartao": "lg-7-1-c03",
+            "why": "É uma das formas que realizam o ponto em alternância, e não o ponto em si."
+          },
+          {
+            "id": "pescadores",
+            "label": "O modo de falar dos servidores vindos do litoral, com seus sons, palavras e construções.",
+            "expected": "variedade",
+            "cartao": "lg-7-1-c04",
+            "why": "Sons, palavras e construções de um grupo formam um falar inteiro; uma forma isolada não o descreve."
+          },
+          {
+            "id": "vocevai",
+            "label": "«Você vai», a outra forma em uso para a mesma pessoa gramatical.",
+            "expected": "variante",
+            "cartao": "lg-7-1-c03",
+            "why": "A segunda forma do par é tão realização do mesmo ponto quanto a primeira."
+          },
+          {
+            "id": "dependente",
+            "label": "Aquilo que a idade e a escolaridade dos servidores ajudam a explicar no estudo.",
+            "expected": "variavel",
+            "cartao": [
+              "lg-7-1-c37",
+              "lg-7-1-c02"
+            ],
+            "why": "O que os fatores condicionadores ajudam a explicar é o ponto sob investigação, que ocupa o papel de dependente na análise."
+          }
         ]
       }
     },
@@ -68,23 +212,102 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "diatopica", "label": "Diatópica (regional)", "curto": "Diatópica", "desc": "O que explica a diferença é o lugar de origem do falante: região, estado, cidade, zona rural ou urbana." },
-            { "value": "diastratica", "label": "Diastrática (social)", "curto": "Diastrática", "desc": "O que explica a diferença é o grupo social: escolaridade, faixa etária, sexo, profissão." },
-            { "value": "diafasica", "label": "Diafásica (de registro)", "curto": "Diafásica", "desc": "O que explica a diferença é a situação de uso e o grau de formalidade do contexto." },
-            { "value": "diamesica", "label": "Diamésica (de modalidade)", "curto": "Diamésica", "desc": "O que explica a diferença é o meio: fala ou escrita." }
+            {
+              "value": "diatopica",
+              "label": "Diatópica (regional)",
+              "curto": "Diatópica",
+              "desc": "O que explica a diferença é o lugar de origem do falante: região, estado, cidade, zona rural ou urbana."
+            },
+            {
+              "value": "diastratica",
+              "label": "Diastrática (social)",
+              "curto": "Diastrática",
+              "desc": "O que explica a diferença é o grupo social: escolaridade, faixa etária, sexo, profissão."
+            },
+            {
+              "value": "diafasica",
+              "label": "Diafásica (de registro)",
+              "curto": "Diafásica",
+              "desc": "O que explica a diferença é a situação de uso e o grau de formalidade do contexto."
+            },
+            {
+              "value": "diamesica",
+              "label": "Diamésica (de modalidade)",
+              "curto": "Diamésica",
+              "desc": "O que explica a diferença é o meio: fala ou escrita."
+            }
           ],
           "itens": [
-            { "id": "macaxeira", "label": "«Macaxeira» numa região e «aipim» em outra.", "expected": "diatopica", "cartao": "lg-7-1-c12", "why": "As formas se distribuem conforme o lugar de origem do falante; «topos» quer dizer lugar." },
-            { "id": "grupos", "label": "Formas que se distribuem conforme a escolaridade, a faixa etária ou a profissão.", "expected": "diastratica", "cartao": "lg-7-1-c13", "why": "O fator é o grupo social do falante; o estrato é a camada social." },
-            { "id": "relatorio", "label": "«Solicito o envio do relatório» diante de «Me manda o relatório?».", "expected": "diafasica", "cartao": "lg-7-1-c14", "why": "O pedido é o mesmo; muda o grau de formalidade conforme a situação comunicativa." },
-            { "id": "ata", "label": "«Aí ele falou que não ia, né» diante do texto da ata.", "expected": "diamesica", "cartao": "lg-7-1-c16", "why": "O contraste está entre fala e escrita. Não se reduz à formalidade, pois há fala formal e escrita informal." }
+            {
+              "id": "macaxeira",
+              "label": "«Macaxeira» numa região e «aipim» em outra.",
+              "expected": "diatopica",
+              "cartao": "lg-7-1-c12",
+              "why": "As formas se distribuem conforme o lugar de origem do falante; «topos» quer dizer lugar."
+            },
+            {
+              "id": "grupos",
+              "label": "Formas que se distribuem conforme a escolaridade, a faixa etária ou a profissão.",
+              "expected": "diastratica",
+              "cartao": "lg-7-1-c13",
+              "why": "O fator é o grupo social do falante; o estrato é a camada social."
+            },
+            {
+              "id": "relatorio",
+              "label": "«Solicito o envio do relatório» diante de «Me manda o relatório?».",
+              "expected": "diafasica",
+              "cartao": "lg-7-1-c14",
+              "why": "O pedido é o mesmo; muda o grau de formalidade conforme a situação comunicativa."
+            },
+            {
+              "id": "ata",
+              "label": "«Aí ele falou que não ia, né» diante do texto da ata.",
+              "expected": "diamesica",
+              "cartao": "lg-7-1-c16",
+              "why": "O contraste está entre fala e escrita. Não se reduz à formalidade, pois há fala formal e escrita informal."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia os quatro pares e pergunte, em cada um, que fator explica a diferença.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "Na fala real os eixos coexistem; classifica-se pelo fator que explica a diferença naquele contexto." },
-          { "titulo": "Lugar", "acao": "Etiquete o par em que a palavra muda de uma região para outra.", "resposta": { "macaxeira": "diatopica" }, "efeito": "A etiqueta «Diatópica» aparece na 1ª linha.", "porque": "A variação ligada ao lugar de origem é a regional, geográfica ou territorial." },
-          { "titulo": "Grupo e situação", "acao": "Etiquete a linha dos grupos sociais e a do pedido do relatório.", "resposta": { "macaxeira": "diatopica", "grupos": "diastratica", "relatorio": "diafasica" }, "efeito": "Aparecem «Diastrática» e «Diafásica».", "porque": "Escolaridade, idade e profissão são do grupo social; o grau de formalidade é da situação de uso." },
-          { "titulo": "Meio", "acao": "Etiquete o par que opõe a fala ao texto escrito.", "resposta": { "macaxeira": "diatopica", "grupos": "diastratica", "relatorio": "diafasica", "ata": "diamesica" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A oposição entre fala e escrita é a variação de modalidade, acrescentada à lista de três de Coseriu e de Tarallo." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia os quatro pares e pergunte, em cada um, que fator explica a diferença.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Na fala real os eixos coexistem; classifica-se pelo fator que explica a diferença naquele contexto."
+          },
+          {
+            "titulo": "Lugar",
+            "acao": "Etiquete o par em que a palavra muda de uma região para outra.",
+            "resposta": {
+              "macaxeira": "diatopica"
+            },
+            "efeito": "A etiqueta «Diatópica» aparece na 1ª linha.",
+            "porque": "A variação ligada ao lugar de origem é a regional, geográfica ou territorial."
+          },
+          {
+            "titulo": "Grupo e situação",
+            "acao": "Etiquete a linha dos grupos sociais e a do pedido do relatório.",
+            "resposta": {
+              "macaxeira": "diatopica",
+              "grupos": "diastratica",
+              "relatorio": "diafasica"
+            },
+            "efeito": "Aparecem «Diastrática» e «Diafásica».",
+            "porque": "Escolaridade, idade e profissão são do grupo social; o grau de formalidade é da situação de uso."
+          },
+          {
+            "titulo": "Meio",
+            "acao": "Etiquete o par que opõe a fala ao texto escrito.",
+            "resposta": {
+              "macaxeira": "diatopica",
+              "grupos": "diastratica",
+              "relatorio": "diafasica",
+              "ata": "diamesica"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A oposição entre fala e escrita é a variação de modalidade, acrescentada à lista de três de Coseriu e de Tarallo."
+          }
         ],
         "resumo": "Lugar, diatópica; grupo social, diastrática; situação, diafásica; meio, diamésica. O que classifica o caso é o fator que explica a diferença naquele contexto."
       },
@@ -93,18 +316,86 @@
         "caso": "Seis observações do relatório de uma comissão de Arvânia, país fictício, sobre a língua usada no Parlamento. Em cada uma, identifique o fator que o contraste põe em foco. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Pergunte o que mudou de um lado para o outro do contraste. Toque na linha e depois na etiqueta.",
         "categorias": [
-          { "value": "diatopica", "label": "Diatópica (regional)", "curto": "Diatópica", "desc": "O que explica a diferença é o lugar de origem do falante: região, estado, cidade, zona rural ou urbana." },
-          { "value": "diastratica", "label": "Diastrática (social)", "curto": "Diastrática", "desc": "O que explica a diferença é o grupo social: escolaridade, faixa etária, sexo, profissão." },
-          { "value": "diafasica", "label": "Diafásica (de registro)", "curto": "Diafásica", "desc": "O que explica a diferença é a situação de uso e o grau de formalidade do contexto." },
-          { "value": "diamesica", "label": "Diamésica (de modalidade)", "curto": "Diamésica", "desc": "O que explica a diferença é o meio: fala ou escrita." }
+          {
+            "value": "diatopica",
+            "label": "Diatópica (regional)",
+            "curto": "Diatópica",
+            "desc": "O que explica a diferença é o lugar de origem do falante: região, estado, cidade, zona rural ou urbana."
+          },
+          {
+            "value": "diastratica",
+            "label": "Diastrática (social)",
+            "curto": "Diastrática",
+            "desc": "O que explica a diferença é o grupo social: escolaridade, faixa etária, sexo, profissão."
+          },
+          {
+            "value": "diafasica",
+            "label": "Diafásica (de registro)",
+            "curto": "Diafásica",
+            "desc": "O que explica a diferença é a situação de uso e o grau de formalidade do contexto."
+          },
+          {
+            "value": "diamesica",
+            "label": "Diamésica (de modalidade)",
+            "curto": "Diamésica",
+            "desc": "O que explica a diferença é o meio: fala ou escrita."
+          }
         ],
         "itens": [
-          { "id": "jerimum", "label": "No norte de Arvânia diz-se «jerimum»; no sul, «abóbora», para o mesmo legume.", "expected": "diatopica", "cartao": ["lg-7-1-c12", "lg-7-1-c15"], "why": "O contraste é entre norte e sul: o fator que explica a diferença é o lugar." },
-          { "id": "retrato", "label": "Os entrevistados com mais de 60 anos dizem «retrato»; os de menos de 20, «foto».", "expected": "diastratica", "cartao": ["lg-7-1-c13", "lg-7-1-c43"], "why": "Gerações observadas no mesmo momento contrastam pela faixa etária, que é fator social; não se prova aí mudança histórica." },
-          { "id": "tribuna", "label": "Na roda de café, o deputado diz «a gente resolve»; na tribuna, «nós resolveremos».", "expected": "diafasica", "cartao": ["lg-7-1-c14", "lg-7-1-c15"], "why": "O falante e o meio são os mesmos, pois as duas frases são faladas; o que muda é a formalidade da situação." },
-          { "id": "depoente", "label": "O depoente diz «aí eu fui lá, né»; o termo escrito registra «em seguida, dirigiu-se ao local».", "expected": "diamesica", "cartao": "lg-7-1-c16", "why": "O contraste posto em foco é entre o que se fala e o que se escreve sobre o mesmo fato." },
-          { "id": "jardineira", "label": "Só os moradores da fronteira oeste chamam o ônibus de «jardineira».", "expected": "diatopica", "cartao": "lg-7-1-c12", "why": "A palavra identifica quem vem de certa parte do território: é a distribuição geográfica das formas." },
-          { "id": "bilhetes", "label": "A assessora escreve «encaminho o parecer» ao diretor e «te mando já» à colega de sala.", "expected": "diafasica", "cartao": ["lg-7-1-c14", "lg-7-1-c16"], "why": "As duas frases são escritas, de modo que o meio não explica nada; o que muda é o grau de formalidade com cada interlocutor." }
+          {
+            "id": "jerimum",
+            "label": "No norte de Arvânia diz-se «jerimum»; no sul, «abóbora», para o mesmo legume.",
+            "expected": "diatopica",
+            "cartao": [
+              "lg-7-1-c12",
+              "lg-7-1-c15"
+            ],
+            "why": "O contraste é entre norte e sul: o fator que explica a diferença é o lugar."
+          },
+          {
+            "id": "retrato",
+            "label": "Os entrevistados com mais de 60 anos dizem «retrato»; os de menos de 20, «foto».",
+            "expected": "diastratica",
+            "cartao": [
+              "lg-7-1-c13",
+              "lg-7-1-c43"
+            ],
+            "why": "Gerações observadas no mesmo momento contrastam pela faixa etária, que é fator social; não se prova aí mudança histórica."
+          },
+          {
+            "id": "tribuna",
+            "label": "Na roda de café, o deputado diz «a gente resolve»; na tribuna, «nós resolveremos».",
+            "expected": "diafasica",
+            "cartao": [
+              "lg-7-1-c14",
+              "lg-7-1-c15"
+            ],
+            "why": "O falante e o meio são os mesmos, pois as duas frases são faladas; o que muda é a formalidade da situação."
+          },
+          {
+            "id": "depoente",
+            "label": "O depoente diz «aí eu fui lá, né»; o termo escrito registra «em seguida, dirigiu-se ao local».",
+            "expected": "diamesica",
+            "cartao": "lg-7-1-c16",
+            "why": "O contraste posto em foco é entre o que se fala e o que se escreve sobre o mesmo fato."
+          },
+          {
+            "id": "jardineira",
+            "label": "Só os moradores da fronteira oeste chamam o ônibus de «jardineira».",
+            "expected": "diatopica",
+            "cartao": "lg-7-1-c12",
+            "why": "A palavra identifica quem vem de certa parte do território: é a distribuição geográfica das formas."
+          },
+          {
+            "id": "bilhetes",
+            "label": "A assessora escreve «encaminho o parecer» ao diretor e «te mando já» à colega de sala.",
+            "expected": "diafasica",
+            "cartao": [
+              "lg-7-1-c14",
+              "lg-7-1-c16"
+            ],
+            "why": "As duas frases são escritas, de modo que o meio não explica nada; o que muda é o grau de formalidade com cada interlocutor."
+          }
         ]
       }
     },
@@ -117,21 +408,92 @@
         "modelo": {
           "mecanica": "comparar",
           "lados": [
-            { "value": "dialeto", "label": "Dialeto", "curto": "Dialeto", "desc": "Variedade que ocorre em função das pessoas que usam a língua: tende a acompanhar o falante de uma situação a outra." },
-            { "value": "registro", "label": "Registro", "curto": "Registro", "desc": "Variedade que ocorre em função do uso que se faz da língua: muda quando a situação muda." }
+            {
+              "value": "dialeto",
+              "label": "Dialeto",
+              "curto": "Dialeto",
+              "desc": "Variedade que ocorre em função das pessoas que usam a língua: tende a acompanhar o falante de uma situação a outra."
+            },
+            {
+              "value": "registro",
+              "label": "Registro",
+              "curto": "Registro",
+              "desc": "Variedade que ocorre em função do uso que se faz da língua: muda quando a situação muda."
+            }
           ],
           "itens": [
-            { "id": "sotaque", "label": "O sotaque que a servidora mantém ao sair da reunião e conversar com a irmã.", "expected": "dialeto", "cartao": ["lg-7-1-c22", "lg-7-1-c21"], "why": "O traço de pronúncia permanece quando a situação muda: está ligado a quem fala, e não ao uso." },
-            { "id": "formalidade", "label": "O vocabulário e o grau de formalidade que ela muda nessa passagem.", "expected": "registro", "cartao": "lg-7-1-c22", "why": "São escolhas situacionais: a mesma pessoa as ajusta ao trocar a reunião pela conversa em família." },
-            { "id": "inventario", "label": "As palavras regionais reunidas num inventário.", "expected": "dialeto", "cartao": "lg-7-1-c44", "why": "O inventário documenta a dimensão lexical de uma variedade regional, que é mais ampla que o sotaque." },
-            { "id": "grupo", "label": "Formas que sinalizam pertencimento a um grupo social.", "expected": "dialeto", "cartao": "lg-7-1-c45", "why": "As variedades sociais exercem função de identificação grupal: dizem quem é o falante." }
+            {
+              "id": "sotaque",
+              "label": "O sotaque que a servidora mantém ao sair da reunião e conversar com a irmã.",
+              "expected": "dialeto",
+              "cartao": [
+                "lg-7-1-c22",
+                "lg-7-1-c21"
+              ],
+              "why": "O traço de pronúncia permanece quando a situação muda: está ligado a quem fala, e não ao uso."
+            },
+            {
+              "id": "formalidade",
+              "label": "O vocabulário e o grau de formalidade que ela muda nessa passagem.",
+              "expected": "registro",
+              "cartao": "lg-7-1-c22",
+              "why": "São escolhas situacionais: a mesma pessoa as ajusta ao trocar a reunião pela conversa em família."
+            },
+            {
+              "id": "inventario",
+              "label": "As palavras regionais reunidas num inventário.",
+              "expected": "dialeto",
+              "cartao": "lg-7-1-c44",
+              "why": "O inventário documenta a dimensão lexical de uma variedade regional, que é mais ampla que o sotaque."
+            },
+            {
+              "id": "grupo",
+              "label": "Formas que sinalizam pertencimento a um grupo social.",
+              "expected": "dialeto",
+              "cartao": "lg-7-1-c45",
+              "why": "As variedades sociais exercem função de identificação grupal: dizem quem é o falante."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro linhas e pergunte: isso acompanha a pessoa ou muda com a situação?", "resposta": {}, "efeito": "As quatro linhas estão com a etiqueta vazia.", "porque": "Na formulação de Travaglia, uma variedade ocorre em função das pessoas; a outra, em função do uso." },
-          { "titulo": "O que fica", "acao": "Etiquete o traço que a servidora mantém nas duas conversas.", "resposta": { "sotaque": "dialeto" }, "efeito": "A etiqueta «Dialeto» aparece na 1ª linha.", "porque": "O sotaque não se altera quando ela troca de interlocutor." },
-          { "titulo": "O que muda", "acao": "Etiquete as escolhas que ela ajusta à nova situação.", "resposta": { "sotaque": "dialeto", "formalidade": "registro" }, "efeito": "A etiqueta «Registro» aparece na 2ª linha.", "porque": "Vocabulário e formalidade respondem à situação. As duas variedades coexistem na mesma fala." },
-          { "titulo": "Região e grupo", "acao": "Etiquete o inventário de palavras regionais e as formas de pertencimento.", "resposta": { "sotaque": "dialeto", "formalidade": "registro", "inventario": "dialeto", "grupo": "dialeto" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "Palavras de uma região e marcas de um grupo social dizem respeito a quem fala, em qualquer situação." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: isso acompanha a pessoa ou muda com a situação?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Na formulação de Travaglia, uma variedade ocorre em função das pessoas; a outra, em função do uso."
+          },
+          {
+            "titulo": "O que fica",
+            "acao": "Etiquete o traço que a servidora mantém nas duas conversas.",
+            "resposta": {
+              "sotaque": "dialeto"
+            },
+            "efeito": "A etiqueta «Dialeto» aparece na 1ª linha.",
+            "porque": "O sotaque não se altera quando ela troca de interlocutor."
+          },
+          {
+            "titulo": "O que muda",
+            "acao": "Etiquete as escolhas que ela ajusta à nova situação.",
+            "resposta": {
+              "sotaque": "dialeto",
+              "formalidade": "registro"
+            },
+            "efeito": "A etiqueta «Registro» aparece na 2ª linha.",
+            "porque": "Vocabulário e formalidade respondem à situação. As duas variedades coexistem na mesma fala."
+          },
+          {
+            "titulo": "Região e grupo",
+            "acao": "Etiquete o inventário de palavras regionais e as formas de pertencimento.",
+            "resposta": {
+              "sotaque": "dialeto",
+              "formalidade": "registro",
+              "inventario": "dialeto",
+              "grupo": "dialeto"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Palavras de uma região e marcas de um grupo social dizem respeito a quem fala, em qualquer situação."
+          }
         ],
         "resumo": "O dialeto ocorre em função das pessoas que usam a língua; o registro, em função do uso. Todo falante tem um dialeto e maneja vários registros."
       },
@@ -140,16 +502,74 @@
         "caso": "Um dia de trabalho de Tibério, assessor fictício, natural do sertão. Seis marcas da fala e da escrita dele foram anotadas: diga de que tipo de variedade é cada uma. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Verifique se a marca segue Tibério por todas as situações ou se ele a troca conforme a ocasião.",
         "lados": [
-          { "value": "dialeto", "label": "Dialeto", "curto": "Dialeto", "desc": "Variedade que ocorre em função das pessoas que usam a língua: tende a acompanhar o falante de uma situação a outra." },
-          { "value": "registro", "label": "Registro", "curto": "Registro", "desc": "Variedade que ocorre em função do uso que se faz da língua: muda quando a situação muda." }
+          {
+            "value": "dialeto",
+            "label": "Dialeto",
+            "curto": "Dialeto",
+            "desc": "Variedade que ocorre em função das pessoas que usam a língua: tende a acompanhar o falante de uma situação a outra."
+          },
+          {
+            "value": "registro",
+            "label": "Registro",
+            "curto": "Registro",
+            "desc": "Variedade que ocorre em função do uso que se faz da língua: muda quando a situação muda."
+          }
         ],
         "itens": [
-          { "id": "tia", "label": "Em todas as conversas do dia, pronuncia o «t» de «tia» como na sua cidade natal.", "expected": "dialeto", "cartao": ["lg-7-1-c22", "lg-7-1-c21"], "why": "A pronúncia de origem não muda de uma conversa para outra: está ligada à pessoa." },
-          { "id": "ministro", "label": "Ao ministro pergunta «Vossa Excelência permite?»; ao motorista, «posso entrar?».", "expected": "registro", "cartao": "lg-7-1-c22", "why": "A mesma pessoa troca o grau de formalidade conforme o interlocutor e a ocasião." },
-          { "id": "pandorga", "label": "Chama a pipa de «pandorga», como todos da sua região, fale com quem falar.", "expected": "dialeto", "cartao": ["lg-7-1-c44", "lg-7-1-c21"], "why": "É palavra regional que o acompanha em qualquer situação: dimensão lexical da variedade de origem." },
-          { "id": "solicito", "label": "Na audiência diz «solicito a palavra»; no corredor, logo depois, «deixa eu falar».", "expected": "registro", "cartao": "lg-7-1-c22", "why": "O pedido é o mesmo; a forma mudou porque a situação mudou." },
-          { "id": "geracao", "label": "Ele e os colegas da mesma idade dizem «bacana», em casa ou no trabalho.", "expected": "dialeto", "cartao": ["lg-7-1-c45", "lg-7-1-c23"], "why": "A forma marca o grupo de idade e não varia com a ocasião; em sentido largo, a variedade ligada às pessoas abrange a idade." },
-          { "id": "bilhete", "label": "No bilhete para a filha, abandona as fórmulas de cortesia que usou no ofício.", "expected": "registro", "cartao": ["lg-7-1-c22", "lg-7-1-c21"], "why": "As escolhas respondem ao uso que ele faz da língua em cada texto, e não a quem ele é." }
+          {
+            "id": "tia",
+            "label": "Em todas as conversas do dia, pronuncia o «t» de «tia» como na sua cidade natal.",
+            "expected": "dialeto",
+            "cartao": [
+              "lg-7-1-c22",
+              "lg-7-1-c21"
+            ],
+            "why": "A pronúncia de origem não muda de uma conversa para outra: está ligada à pessoa."
+          },
+          {
+            "id": "ministro",
+            "label": "Ao ministro pergunta «Vossa Excelência permite?»; ao motorista, «posso entrar?».",
+            "expected": "registro",
+            "cartao": "lg-7-1-c22",
+            "why": "A mesma pessoa troca o grau de formalidade conforme o interlocutor e a ocasião."
+          },
+          {
+            "id": "pandorga",
+            "label": "Chama a pipa de «pandorga», como todos da sua região, fale com quem falar.",
+            "expected": "dialeto",
+            "cartao": [
+              "lg-7-1-c44",
+              "lg-7-1-c21"
+            ],
+            "why": "É palavra regional que o acompanha em qualquer situação: dimensão lexical da variedade de origem."
+          },
+          {
+            "id": "solicito",
+            "label": "Na audiência diz «solicito a palavra»; no corredor, logo depois, «deixa eu falar».",
+            "expected": "registro",
+            "cartao": "lg-7-1-c22",
+            "why": "O pedido é o mesmo; a forma mudou porque a situação mudou."
+          },
+          {
+            "id": "geracao",
+            "label": "Ele e os colegas da mesma idade dizem «bacana», em casa ou no trabalho.",
+            "expected": "dialeto",
+            "cartao": [
+              "lg-7-1-c45",
+              "lg-7-1-c23"
+            ],
+            "why": "A forma marca o grupo de idade e não varia com a ocasião; em sentido largo, a variedade ligada às pessoas abrange a idade."
+          },
+          {
+            "id": "bilhete",
+            "label": "No bilhete para a filha, abandona as fórmulas de cortesia que usou no ofício.",
+            "expected": "registro",
+            "cartao": [
+              "lg-7-1-c22",
+              "lg-7-1-c21"
+            ],
+            "why": "As escolhas respondem ao uso que ele faz da língua em cada texto, e não a quem ele é."
+          }
         ]
       }
     },
@@ -162,19 +582,95 @@
         "modelo": {
           "mecanica": "ordenar",
           "etapas": [
-            { "id": "orat", "label": "Oratório: texto elaborado, de situação muito formal.", "cartao": "lg-7-1-c26", "why": "É o grau mais formal da escala e abre a ordem decrescente." },
-            { "id": "delib", "label": "Deliberativo: preparado para público médio ou grande.", "cartao": "lg-7-1-c27", "why": "É o primeiro dos três graus intermediários: ainda há preparo, mas a formalidade já é menor que a do oratório." },
-            { "id": "coloq", "label": "Coloquial: diálogo cotidiano, sem preparo.", "cartao": "lg-7-1-c27", "why": "Fica no centro da escala, depois do deliberativo e antes do coloquial distenso." },
-            { "id": "casual", "label": "Coloquial distenso ou casual: integração total, omissões e gíria.", "cartao": "lg-7-1-c27", "why": "É o último dos graus intermediários, imediatamente antes do polo menos formal." },
-            { "id": "intimo", "label": "Íntimo ou familiar: privado e afetivo.", "cartao": ["lg-7-1-c26", "lg-7-1-c27"], "why": "É o grau menos formal e fecha a escala." }
+            {
+              "id": "orat",
+              "label": "Oratório: texto elaborado, de situação muito formal.",
+              "cartao": "lg-7-1-c26",
+              "why": "É o grau mais formal da escala e abre a ordem decrescente."
+            },
+            {
+              "id": "delib",
+              "label": "Deliberativo: preparado para público médio ou grande.",
+              "cartao": "lg-7-1-c27",
+              "why": "É o primeiro dos três graus intermediários: ainda há preparo, mas a formalidade já é menor que a do oratório."
+            },
+            {
+              "id": "coloq",
+              "label": "Coloquial: diálogo cotidiano, sem preparo.",
+              "cartao": "lg-7-1-c27",
+              "why": "Fica no centro da escala, depois do deliberativo e antes do coloquial distenso."
+            },
+            {
+              "id": "casual",
+              "label": "Coloquial distenso ou casual: integração total, omissões e gíria.",
+              "cartao": "lg-7-1-c27",
+              "why": "É o último dos graus intermediários, imediatamente antes do polo menos formal."
+            },
+            {
+              "id": "intimo",
+              "label": "Íntimo ou familiar: privado e afetivo.",
+              "cartao": [
+                "lg-7-1-c26",
+                "lg-7-1-c27"
+              ],
+              "why": "É o grau menos formal e fecha a escala."
+            }
           ],
-          "ordemCorreta": ["orat", "delib", "coloq", "casual", "intimo"],
-          "ordemInicial": ["coloq", "intimo", "orat", "casual", "delib"]
+          "ordemCorreta": [
+            "orat",
+            "delib",
+            "coloq",
+            "casual",
+            "intimo"
+          ],
+          "ordemInicial": [
+            "coloq",
+            "intimo",
+            "orat",
+            "casual",
+            "delib"
+          ]
         },
         "passos": [
-          { "titulo": "Fora de ordem", "acao": "Leia as cinco linhas como estão na folha.", "resposta": ["coloq", "intimo", "orat", "casual", "delib"], "efeito": "As linhas ficam marcadas com ✕.", "porque": "A escala é decrescente: começa no grau mais formal e termina no menos formal." },
-          { "titulo": "Os dois polos", "acao": "Leve o oratório para a 1ª posição e o familiar para a última.", "resposta": ["orat", "coloq", "casual", "delib", "intimo"], "efeito": "A 1ª e a 5ª linhas ganham ✓.", "porque": "O oratório é o grau mais formal; o íntimo ou familiar, o menos formal." },
-          { "titulo": "Os três do meio", "acao": "Ponha o deliberativo antes do coloquial e deixe o casual por último entre os três.", "resposta": ["orat", "delib", "coloq", "casual", "intimo"], "efeito": "As cinco linhas ganham ✓.", "porque": "Entre os polos ficam, nesta ordem, deliberativo, coloquial e coloquial distenso. Inverter a escala é pegadinha registrada." }
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as cinco linhas como estão na folha.",
+            "resposta": [
+              "coloq",
+              "intimo",
+              "orat",
+              "casual",
+              "delib"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "A escala é decrescente: começa no grau mais formal e termina no menos formal."
+          },
+          {
+            "titulo": "Os dois polos",
+            "acao": "Leve o oratório para a 1ª posição e o familiar para a última.",
+            "resposta": [
+              "orat",
+              "coloq",
+              "casual",
+              "delib",
+              "intimo"
+            ],
+            "efeito": "A 1ª e a 5ª linhas ganham ✓.",
+            "porque": "O oratório é o grau mais formal; o íntimo ou familiar, o menos formal."
+          },
+          {
+            "titulo": "Os três do meio",
+            "acao": "Ponha o deliberativo antes do coloquial e deixe o casual por último entre os três.",
+            "resposta": [
+              "orat",
+              "delib",
+              "coloq",
+              "casual",
+              "intimo"
+            ],
+            "efeito": "As cinco linhas ganham ✓.",
+            "porque": "Entre os polos ficam, nesta ordem, deliberativo, coloquial e coloquial distenso. Inverter a escala é pegadinha registrada."
+          }
         ],
         "resumo": "Do mais ao menos formal: oratório, deliberativo, coloquial, coloquial distenso (casual) e íntimo (familiar). O mnemônico é O-D-C-C-F."
       },
@@ -183,14 +679,54 @@
         "caso": "Cinco momentos de um mesmo dia da Deputada Lívia Sarmento, parlamentar fictícia de Arvânia, embaralhados. Disponha-os conforme a escala de formalismo. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Mova as linhas até que fiquem do momento mais formal ao menos formal.",
         "etapas": [
-          { "id": "solene", "label": "Discurso longamente elaborado, proferido na sessão solene de posse da Assembleia.", "cartao": "lg-7-1-c26", "why": "Texto elaborado em situação muito formal: corresponde ao grau oratório, o primeiro da escala." },
-          { "id": "audiencia", "label": "Exposição preparada na véspera para os duzentos moradores presentes à audiência.", "cartao": "lg-7-1-c27", "why": "Fala preparada para público grande, sem a elaboração da sessão solene: é o grau deliberativo, o segundo." },
-          { "id": "protocolo", "label": "Diálogo sem preparo com o atendente do protocolo sobre o horário de entrega.", "cartao": "lg-7-1-c27", "why": "Diálogo cotidiano, não preparado: é o grau coloquial, no centro da escala." },
-          { "id": "intervalo", "label": "Papo com colegas de longa data no intervalo, com gírias e frases pela metade.", "cartao": "lg-7-1-c27", "why": "Integração total, omissões e gíria caracterizam o coloquial distenso ou casual, o quarto grau." },
-          { "id": "casa", "label": "Recado afetuoso, em casa, ao filho pequeno antes de dormir.", "cartao": ["lg-7-1-c26", "lg-7-1-c27"], "why": "Uso privado e afetivo: é o grau íntimo ou familiar, o menos formal de todos." }
+          {
+            "id": "solene",
+            "label": "Discurso longamente elaborado, proferido na sessão solene de posse da Assembleia.",
+            "cartao": "lg-7-1-c26",
+            "why": "Texto elaborado em situação muito formal: corresponde ao grau oratório, o primeiro da escala."
+          },
+          {
+            "id": "audiencia",
+            "label": "Exposição preparada na véspera para os duzentos moradores presentes à audiência.",
+            "cartao": "lg-7-1-c27",
+            "why": "Fala preparada para público grande, sem a elaboração da sessão solene: é o grau deliberativo, o segundo."
+          },
+          {
+            "id": "protocolo",
+            "label": "Diálogo sem preparo com o atendente do protocolo sobre o horário de entrega.",
+            "cartao": "lg-7-1-c27",
+            "why": "Diálogo cotidiano, não preparado: é o grau coloquial, no centro da escala."
+          },
+          {
+            "id": "intervalo",
+            "label": "Papo com colegas de longa data no intervalo, com gírias e frases pela metade.",
+            "cartao": "lg-7-1-c27",
+            "why": "Integração total, omissões e gíria caracterizam o coloquial distenso ou casual, o quarto grau."
+          },
+          {
+            "id": "casa",
+            "label": "Recado afetuoso, em casa, ao filho pequeno antes de dormir.",
+            "cartao": [
+              "lg-7-1-c26",
+              "lg-7-1-c27"
+            ],
+            "why": "Uso privado e afetivo: é o grau íntimo ou familiar, o menos formal de todos."
+          }
         ],
-        "ordemCorreta": ["solene", "audiencia", "protocolo", "intervalo", "casa"],
-        "ordemInicial": ["protocolo", "casa", "solene", "intervalo", "audiencia"]
+        "ordemCorreta": [
+          "solene",
+          "audiencia",
+          "protocolo",
+          "intervalo",
+          "casa"
+        ],
+        "ordemInicial": [
+          "protocolo",
+          "casa",
+          "solene",
+          "intervalo",
+          "audiencia"
+        ]
       }
     },
     {
@@ -202,23 +738,104 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "fonetico", "label": "Fonético", "curto": "Fonético", "desc": "A marca está na pronúncia: o modo como a palavra soa." },
-            { "value": "morfo", "label": "Morfológico e sintático", "curto": "Morfossintát.", "desc": "A marca está na forma das palavras ou na construção da frase." },
-            { "value": "lexical", "label": "Lexical", "curto": "Lexical", "desc": "A marca está na palavra escolhida para nomear a coisa." },
-            { "value": "pragmatico", "label": "Pragmático", "curto": "Pragmático", "desc": "A marca está no trato com o interlocutor: formas de tratamento e fórmulas de cortesia." }
+            {
+              "value": "fonetico",
+              "label": "Fonético",
+              "curto": "Fonético",
+              "desc": "A marca está na pronúncia: o modo como a palavra soa."
+            },
+            {
+              "value": "morfo",
+              "label": "Morfológico e sintático",
+              "curto": "Morfossintát.",
+              "desc": "A marca está na forma das palavras ou na construção da frase."
+            },
+            {
+              "value": "lexical",
+              "label": "Lexical",
+              "curto": "Lexical",
+              "desc": "A marca está na palavra escolhida para nomear a coisa."
+            },
+            {
+              "value": "pragmatico",
+              "label": "Pragmático",
+              "curto": "Pragmático",
+              "desc": "A marca está no trato com o interlocutor: formas de tratamento e fórmulas de cortesia."
+            }
           ],
           "itens": [
-            { "id": "presidente", "label": "«Senhor Presidente», a forma de tratamento que abre a fala.", "expected": "pragmatico", "cartao": "lg-7-1-c51", "why": "A forma de tratamento regula a relação com o interlocutor; na análise da apostila, liga-se ao registro." },
-            { "id": "agente", "label": "«a gente veio», a construção escolhida para a primeira pessoa do plural.", "expected": "morfo", "cartao": "lg-7-1-c51", "why": "A alternância mexe na forma do pronome e na concordância do verbo: está na construção, e não no som ou no vocabulário." },
-            { "id": "ta", "label": "«tá», redução de «está» típica da fala.", "expected": "fonetico", "cartao": ["lg-7-1-c32", "lg-7-1-c50"], "why": "A palavra é a mesma; o que se reduz é a sua realização sonora. O fator em jogo, no quadro da aula, é o meio." },
-            { "id": "guris", "label": "«guris», palavra de uso regional para os meninos.", "expected": "lexical", "cartao": "lg-7-1-c51", "why": "A marca está na palavra escolhida; por ser forma regional, é o exemplo de dialeto da fala." }
+            {
+              "id": "presidente",
+              "label": "«Senhor Presidente», a forma de tratamento que abre a fala.",
+              "expected": "pragmatico",
+              "cartao": "lg-7-1-c51",
+              "why": "A forma de tratamento regula a relação com o interlocutor; na análise da apostila, liga-se ao registro."
+            },
+            {
+              "id": "agente",
+              "label": "«a gente veio», a construção escolhida para a primeira pessoa do plural.",
+              "expected": "morfo",
+              "cartao": "lg-7-1-c51",
+              "why": "A alternância mexe na forma do pronome e na concordância do verbo: está na construção, e não no som ou no vocabulário."
+            },
+            {
+              "id": "ta",
+              "label": "«tá», redução de «está» típica da fala.",
+              "expected": "fonetico",
+              "cartao": [
+                "lg-7-1-c32",
+                "lg-7-1-c50"
+              ],
+              "why": "A palavra é a mesma; o que se reduz é a sua realização sonora. O fator em jogo, no quadro da aula, é o meio."
+            },
+            {
+              "id": "guris",
+              "label": "«guris», palavra de uso regional para os meninos.",
+              "expected": "lexical",
+              "cartao": "lg-7-1-c51",
+              "why": "A marca está na palavra escolhida; por ser forma regional, é o exemplo de dialeto da fala."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro marcas e pergunte, em cada uma, onde a alternância se manifesta.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "O tipo de variação diz por que a língua varia; o nível diz onde. São perguntas separadas." },
-          { "titulo": "O trato", "acao": "Etiquete a forma de tratamento dirigida a quem preside.", "resposta": { "presidente": "pragmatico" }, "efeito": "A etiqueta «Pragmático» aparece na 1ª linha.", "porque": "Tratamento e cortesia pertencem ao uso da língua na relação com o interlocutor." },
-          { "titulo": "A construção", "acao": "Etiquete a marca que altera pronome e verbo.", "resposta": { "presidente": "pragmatico", "agente": "morfo" }, "efeito": "A etiqueta «Morfossintát.» aparece na 2ª linha.", "porque": "«a gente veio» é escolha de forma e de construção." },
-          { "titulo": "Som e palavra", "acao": "Etiquete a redução de «está» e a palavra regional.", "resposta": { "presidente": "pragmatico", "agente": "morfo", "ta": "fonetico", "guris": "lexical" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "«tá» é questão de pronúncia; «guris», de vocabulário. Nenhuma das quatro marcas é erro por si." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro marcas e pergunte, em cada uma, onde a alternância se manifesta.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "O tipo de variação diz por que a língua varia; o nível diz onde. São perguntas separadas."
+          },
+          {
+            "titulo": "O trato",
+            "acao": "Etiquete a forma de tratamento dirigida a quem preside.",
+            "resposta": {
+              "presidente": "pragmatico"
+            },
+            "efeito": "A etiqueta «Pragmático» aparece na 1ª linha.",
+            "porque": "Tratamento e cortesia pertencem ao uso da língua na relação com o interlocutor."
+          },
+          {
+            "titulo": "A construção",
+            "acao": "Etiquete a marca que altera pronome e verbo.",
+            "resposta": {
+              "presidente": "pragmatico",
+              "agente": "morfo"
+            },
+            "efeito": "A etiqueta «Morfossintát.» aparece na 2ª linha.",
+            "porque": "«a gente veio» é escolha de forma e de construção."
+          },
+          {
+            "titulo": "Som e palavra",
+            "acao": "Etiquete a redução de «está» e a palavra regional.",
+            "resposta": {
+              "presidente": "pragmatico",
+              "agente": "morfo",
+              "ta": "fonetico",
+              "guris": "lexical"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "«tá» é questão de pronúncia; «guris», de vocabulário. Nenhuma das quatro marcas é erro por si."
+          }
         ],
         "resumo": "Além do eixo, que diz por que a língua varia, identifica-se o nível, que diz onde: pronúncia, morfossintaxe, léxico ou pragmática."
       },
@@ -227,18 +844,83 @@
         "caso": "Em audiência fictícia, uma moradora disse: «Vossa Senhoria me desculpe, mas tu disse que os piás iam ter merenda. Tamo esperando. Vi eles na fila ontem. Por gentileza, resolvam.» Localize cada marca. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Pergunte onde a marca se manifesta: no som, na forma e construção, na palavra ou no trato. Toque na linha e depois na etiqueta.",
         "categorias": [
-          { "value": "fonetico", "label": "Fonético", "curto": "Fonético", "desc": "A marca está na pronúncia: o modo como a palavra soa." },
-          { "value": "morfo", "label": "Morfológico e sintático", "curto": "Morfossintát.", "desc": "A marca está na forma das palavras ou na construção da frase." },
-          { "value": "lexical", "label": "Lexical", "curto": "Lexical", "desc": "A marca está na palavra escolhida para nomear a coisa." },
-          { "value": "pragmatico", "label": "Pragmático", "curto": "Pragmático", "desc": "A marca está no trato com o interlocutor: formas de tratamento e fórmulas de cortesia." }
+          {
+            "value": "fonetico",
+            "label": "Fonético",
+            "curto": "Fonético",
+            "desc": "A marca está na pronúncia: o modo como a palavra soa."
+          },
+          {
+            "value": "morfo",
+            "label": "Morfológico e sintático",
+            "curto": "Morfossintát.",
+            "desc": "A marca está na forma das palavras ou na construção da frase."
+          },
+          {
+            "value": "lexical",
+            "label": "Lexical",
+            "curto": "Lexical",
+            "desc": "A marca está na palavra escolhida para nomear a coisa."
+          },
+          {
+            "value": "pragmatico",
+            "label": "Pragmático",
+            "curto": "Pragmático",
+            "desc": "A marca está no trato com o interlocutor: formas de tratamento e fórmulas de cortesia."
+          }
         ],
         "itens": [
-          { "id": "senhoria", "label": "«Vossa Senhoria me desculpe», com que ela se dirige a quem preside.", "expected": "pragmatico", "cartao": "lg-7-1-c51", "why": "É forma de tratamento, como «Senhor Presidente» na fala da apostila: regula a relação com o interlocutor." },
-          { "id": "tudisse", "label": "«tu disse», em que o verbo não segue a flexão da segunda pessoa.", "expected": "morfo", "cartao": ["lg-7-1-c51", "lg-7-1-c50"], "why": "A alternância está na flexão do verbo e na sua combinação com o pronome, como em «a gente veio»." },
-          { "id": "pias", "label": "«os piás», para falar dos meninos.", "expected": "lexical", "cartao": "lg-7-1-c51", "why": "O que distingue a fala é a palavra escolhida para nomear os meninos, como «guris» no exemplo da apostila." },
-          { "id": "tamo", "label": "«Tamo», como ela diz «estamos».", "expected": "fonetico", "cartao": ["lg-7-1-c32", "lg-7-1-c50"], "why": "A palavra é a mesma, reduzida na realização oral, como «está» em «tá»." },
-          { "id": "vieles", "label": "«Vi eles na fila», em vez de «vi-os na fila».", "expected": "morfo", "cartao": "lg-7-1-c50", "why": "Muda a forma do pronome e a sua colocação junto ao verbo: a marca está na construção da frase." },
-          { "id": "gentileza", "label": "«Por gentileza», a fórmula que antecede o pedido final.", "expected": "pragmatico", "cartao": ["lg-7-1-c50", "lg-7-1-c51"], "why": "É fórmula de cortesia: não muda o som nem a construção, e sim o modo de tratar quem ouve." }
+          {
+            "id": "senhoria",
+            "label": "«Vossa Senhoria me desculpe», com que ela se dirige a quem preside.",
+            "expected": "pragmatico",
+            "cartao": "lg-7-1-c51",
+            "why": "É forma de tratamento, como «Senhor Presidente» na fala da apostila: regula a relação com o interlocutor."
+          },
+          {
+            "id": "tudisse",
+            "label": "«tu disse», em que o verbo não segue a flexão da segunda pessoa.",
+            "expected": "morfo",
+            "cartao": [
+              "lg-7-1-c51",
+              "lg-7-1-c50"
+            ],
+            "why": "A alternância está na flexão do verbo e na sua combinação com o pronome, como em «a gente veio»."
+          },
+          {
+            "id": "pias",
+            "label": "«os piás», para falar dos meninos.",
+            "expected": "lexical",
+            "cartao": "lg-7-1-c51",
+            "why": "O que distingue a fala é a palavra escolhida para nomear os meninos, como «guris» no exemplo da apostila."
+          },
+          {
+            "id": "tamo",
+            "label": "«Tamo», como ela diz «estamos».",
+            "expected": "fonetico",
+            "cartao": [
+              "lg-7-1-c32",
+              "lg-7-1-c50"
+            ],
+            "why": "A palavra é a mesma, reduzida na realização oral, como «está» em «tá»."
+          },
+          {
+            "id": "vieles",
+            "label": "«Vi eles na fila», em vez de «vi-os na fila».",
+            "expected": "morfo",
+            "cartao": "lg-7-1-c50",
+            "why": "Muda a forma do pronome e a sua colocação junto ao verbo: a marca está na construção da frase."
+          },
+          {
+            "id": "gentileza",
+            "label": "«Por gentileza», a fórmula que antecede o pedido final.",
+            "expected": "pragmatico",
+            "cartao": [
+              "lg-7-1-c50",
+              "lg-7-1-c51"
+            ],
+            "why": "É fórmula de cortesia: não muda o som nem a construção, e sim o modo de tratar quem ouve."
+          }
         ]
       }
     },
@@ -251,22 +933,103 @@
         "modelo": {
           "mecanica": "classificar",
           "categorias": [
-            { "value": "alcance", "label": "Alcance do texto", "curto": "Alcance", "desc": "A escolha busca compreensão para além de particularidades regionais e de grupo, em todo o território." },
-            { "value": "situacao", "label": "Situação de uso", "curto": "Situação", "desc": "A escolha depende do que o orador faz naquele momento, como dirigir-se a um colega ou referir-se a ele." },
-            { "value": "meio", "label": "Meio (leitura em voz alta)", "curto": "Meio", "desc": "A escolha responde ao fato de o texto escrito ser feito para a leitura em voz alta." }
+            {
+              "value": "alcance",
+              "label": "Alcance do texto",
+              "curto": "Alcance",
+              "desc": "A escolha busca compreensão para além de particularidades regionais e de grupo, em todo o território."
+            },
+            {
+              "value": "situacao",
+              "label": "Situação de uso",
+              "curto": "Situação",
+              "desc": "A escolha depende do que o orador faz naquele momento, como dirigir-se a um colega ou referir-se a ele."
+            },
+            {
+              "value": "meio",
+              "label": "Meio (leitura em voz alta)",
+              "curto": "Meio",
+              "desc": "A escolha responde ao fato de o texto escrito ser feito para a leitura em voz alta."
+            }
           ],
           "itens": [
-            { "id": "lc95", "label": "A LC nº 95/1998 manda usar termos de mesmo sentido na maior parte do território nacional.", "expected": "alcance", "cartao": "lg-7-1-c33", "why": "A lei vale para o país todo; evitar a expressão local é exigência de precisão, e não defeito do regionalismo." },
-            { "id": "mrpr", "label": "O MRPR recomenda não utilizar regionalismos e neologismos nos expedientes.", "expected": "alcance", "cartao": ["lg-7-1-c55", "lg-7-1-c54"], "why": "A variedade comum favorece a compreensão para além de particularidades regionais e de grupo." },
-            { "id": "ricd", "label": "O Regimento prevê «Excelência» ao dirigir-se ao colega e «Senhor» ou «Deputado» ao referir-se a ele.", "expected": "situacao", "cartao": ["lg-7-1-c35", "lg-7-1-c52"], "why": "A forma muda conforme o orador fala ao colega ou fala dele; a origem do orador não interfere." },
-            { "id": "numeros", "label": "O manual da Câmara grafa números pela melhor visualização para o orador, em textos lidos em voz alta.", "expected": "meio", "cartao": "lg-7-1-c53", "why": "O critério responde à finalidade de leitura em voz alta, e não à origem regional de quem fala." }
+            {
+              "id": "lc95",
+              "label": "A LC nº 95/1998 manda usar termos de mesmo sentido na maior parte do território nacional.",
+              "expected": "alcance",
+              "cartao": "lg-7-1-c33",
+              "why": "A lei vale para o país todo; evitar a expressão local é exigência de precisão, e não defeito do regionalismo."
+            },
+            {
+              "id": "mrpr",
+              "label": "O MRPR recomenda não utilizar regionalismos e neologismos nos expedientes.",
+              "expected": "alcance",
+              "cartao": [
+                "lg-7-1-c55",
+                "lg-7-1-c54"
+              ],
+              "why": "A variedade comum favorece a compreensão para além de particularidades regionais e de grupo."
+            },
+            {
+              "id": "ricd",
+              "label": "O Regimento prevê «Excelência» ao dirigir-se ao colega e «Senhor» ou «Deputado» ao referir-se a ele.",
+              "expected": "situacao",
+              "cartao": [
+                "lg-7-1-c35",
+                "lg-7-1-c52"
+              ],
+              "why": "A forma muda conforme o orador fala ao colega ou fala dele; a origem do orador não interfere."
+            },
+            {
+              "id": "numeros",
+              "label": "O manual da Câmara grafa números pela melhor visualização para o orador, em textos lidos em voz alta.",
+              "expected": "meio",
+              "cartao": "lg-7-1-c53",
+              "why": "O critério responde à finalidade de leitura em voz alta, e não à origem regional de quem fala."
+            }
           ]
         },
         "passos": [
-          { "titulo": "Folha", "acao": "Leia as quatro normas e pergunte o que cada escolha quer garantir.", "resposta": {}, "efeito": "As quatro linhas estão sem etiqueta.", "porque": "O texto oficial escolhe variedades e convenções por função, sem tratar as demais como erro." },
-          { "titulo": "Lei e expediente", "acao": "Etiquete as duas normas que evitam o que é local.", "resposta": { "lc95": "alcance", "mrpr": "alcance" }, "efeito": "A etiqueta «Alcance» aparece nas duas primeiras linhas.", "porque": "A razão é o texto ser compreendido em todo o território, além de particularidades regionais e de grupo." },
-          { "titulo": "Tratamento", "acao": "Etiquete a norma que distingue falar ao colega de falar do colega.", "resposta": { "lc95": "alcance", "mrpr": "alcance", "ricd": "situacao" }, "efeito": "A etiqueta «Situação» aparece na 3ª linha.", "porque": "O Regimento prescreve o tratamento conforme o ato do orador naquele momento." },
-          { "titulo": "Números", "acao": "Etiquete a norma dos textos destinados à leitura em voz alta.", "resposta": { "lc95": "alcance", "mrpr": "alcance", "ricd": "situacao", "numeros": "meio" }, "efeito": "As quatro linhas ficam etiquetadas.", "porque": "A grafia serve ao orador que vai ler: a escolha decorre do modo como o texto será usado." }
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro normas e pergunte o que cada escolha quer garantir.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "O texto oficial escolhe variedades e convenções por função, sem tratar as demais como erro."
+          },
+          {
+            "titulo": "Lei e expediente",
+            "acao": "Etiquete as duas normas que evitam o que é local.",
+            "resposta": {
+              "lc95": "alcance",
+              "mrpr": "alcance"
+            },
+            "efeito": "A etiqueta «Alcance» aparece nas duas primeiras linhas.",
+            "porque": "A razão é o texto ser compreendido em todo o território, além de particularidades regionais e de grupo."
+          },
+          {
+            "titulo": "Tratamento",
+            "acao": "Etiquete a norma que distingue falar ao colega de falar do colega.",
+            "resposta": {
+              "lc95": "alcance",
+              "mrpr": "alcance",
+              "ricd": "situacao"
+            },
+            "efeito": "A etiqueta «Situação» aparece na 3ª linha.",
+            "porque": "O Regimento prescreve o tratamento conforme o ato do orador naquele momento."
+          },
+          {
+            "titulo": "Números",
+            "acao": "Etiquete a norma dos textos destinados à leitura em voz alta.",
+            "resposta": {
+              "lc95": "alcance",
+              "mrpr": "alcance",
+              "ricd": "situacao",
+              "numeros": "meio"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A grafia serve ao orador que vai ler: a escolha decorre do modo como o texto será usado."
+          }
         ],
         "resumo": "Lei e expediente evitam o regional pelo alcance nacional; o tratamento no debate segue a situação; a grafia dos números segue a leitura em voz alta. Nenhuma das escolhas trata outras variedades como erro."
       },
@@ -275,17 +1038,61 @@
         "caso": "Seis decisões tomadas num dia de trabalho no Parlamento de Arvânia, país fictício, que adota regras iguais às estudadas. Diga que razão explica cada uma. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Pergunte o que a decisão quer garantir. Toque na linha e depois na etiqueta.",
         "categorias": [
-          { "value": "alcance", "label": "Alcance do texto", "curto": "Alcance", "desc": "A escolha busca compreensão para além de particularidades regionais e de grupo, em todo o território." },
-          { "value": "situacao", "label": "Situação de uso", "curto": "Situação", "desc": "A escolha depende do que o orador faz naquele momento, como dirigir-se a um colega ou referir-se a ele." },
-          { "value": "meio", "label": "Meio (leitura em voz alta)", "curto": "Meio", "desc": "A escolha responde ao fato de o texto escrito ser feito para a leitura em voz alta." }
+          {
+            "value": "alcance",
+            "label": "Alcance do texto",
+            "curto": "Alcance",
+            "desc": "A escolha busca compreensão para além de particularidades regionais e de grupo, em todo o território."
+          },
+          {
+            "value": "situacao",
+            "label": "Situação de uso",
+            "curto": "Situação",
+            "desc": "A escolha depende do que o orador faz naquele momento, como dirigir-se a um colega ou referir-se a ele."
+          },
+          {
+            "value": "meio",
+            "label": "Meio (leitura em voz alta)",
+            "curto": "Meio",
+            "desc": "A escolha responde ao fato de o texto escrito ser feito para a leitura em voz alta."
+          }
         ],
         "itens": [
-          { "id": "sanga", "label": "Na minuta de lei, a consultora troca «sanga» por «córrego», que o país inteiro entende.", "expected": "alcance", "cartao": "lg-7-1-c33", "why": "O texto legal emprega termos de mesmo sentido na maior parte do território; a palavra local não é errada, apenas não chega a todos." },
-          { "id": "aparte", "label": "No aparte, o Deputado Ulisses diz ao colega: «Vossa Excelência me permite?».", "expected": "situacao", "cartao": "lg-7-1-c35", "why": "Ele se dirige diretamente ao colega, e é esse ato que impõe a forma de tratamento." },
-          { "id": "leitura", "label": "No discurso a ser lido da tribuna, o redator escolhe a grafia do número que o orador enxerga melhor.", "expected": "meio", "cartao": "lg-7-1-c53", "why": "O critério é a melhor visualização para quem vai ler em voz alta." },
-          { "id": "ausente", "label": "Ao citar o colega ausente, a oradora diz: «o Deputado Ramiro votou contra».", "expected": "situacao", "cartao": "lg-7-1-c52", "why": "Ela se refere ao colega em terceira pessoa; para esse ato, as formas previstas são «Senhor» e «Deputado»." },
-          { "id": "oficio", "label": "O ofício da diretoria evita uma palavra recém-inventada e uma expressão só usada na serra.", "expected": "alcance", "cartao": ["lg-7-1-c55", "lg-7-1-c54"], "why": "Neologismos e regionalismos ficam fora do expediente para que ele seja compreendido além de uma região ou de um grupo." },
-          { "id": "comum", "label": "O memorando adota a variedade comum, e não o falar do setor que o redigiu.", "expected": "alcance", "cartao": "lg-7-1-c54", "why": "A variedade comum favorece a compreensão para além de particularidades de grupo; é escolha de função, e não negação da variação." }
+          {
+            "id": "sanga",
+            "label": "Na minuta de lei, a consultora troca «sanga» por «córrego», que o país inteiro entende.",
+            "expected": "alcance",
+            "cartao": "lg-7-1-c33",
+            "why": "O texto legal emprega termos de mesmo sentido na maior parte do território; a palavra local não é errada, apenas não chega a todos."
+          },
+          {
+            "id": "aparte",
+            "label": "No aparte, o Deputado Ulisses diz ao colega: «Vossa Excelência me permite?».",
+            "expected": "situacao",
+            "cartao": "lg-7-1-c35",
+            "why": "Ele se dirige diretamente ao colega, e é esse ato que impõe a forma de tratamento."
+          },
+          {
+            "id": "leitura",
+            "label": "No discurso a ser lido da tribuna, o redator escolhe a grafia do número que o orador enxerga melhor.",
+            "expected": "meio",
+            "cartao": "lg-7-1-c53",
+            "why": "O critério é a melhor visualização para quem vai ler em voz alta."
+          },
+          {
+            "id": "ausente",
+            "label": "Ao citar o colega ausente, a oradora diz: «o Deputado Ramiro votou contra».",
+            "expected": "situacao",
+            "cartao": "lg-7-1-c52",
+            "why": "Ela se refere ao colega em terceira pessoa; para esse ato, as formas previstas são «Senhor» e «Deputado»."
+          },
+          {
+            "id": "comum",
+            "label": "O memorando adota a variedade comum, e não o falar do setor que o redigiu.",
+            "expected": "alcance",
+            "cartao": "lg-7-1-c54",
+            "why": "A variedade comum favorece a compreensão para além de particularidades de grupo; é escolha de função, e não negação da variação."
+          }
         ]
       }
     }

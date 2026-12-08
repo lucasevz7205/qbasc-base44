@@ -338,13 +338,6 @@
         "instrucao": "Toque numa cena e depois na etiqueta da concepção de gramática.",
         "itens": [
           {
-            "id": "revisora",
-            "label": "A revisora risca «a gente fomos» no relatório e anota: «proibido; use a forma que o manual manda».",
-            "expected": "normativa",
-            "cartao": "lg-8-c11",
-            "why": "A revisora aplica regras que devem ser seguidas e trata como erro o que foge a elas."
-          },
-          {
             "id": "feirantes",
             "label": "A pesquisadora grava feirantes e anota em que contextos eles dizem «os menino chegou».",
             "expected": "descritiva",
@@ -563,13 +556,6 @@
             "why": "Regras relativizadas pelos objetivos comunicativos são a marca do funcionalismo."
           },
           {
-            "id": "naturais",
-            "label": "Curso 5: frases bem formadas que, no uso efetivo, soam pouco naturais e custam a ser entendidas.",
-            "expected": "gerativa",
-            "cartao": "lg-8-c17",
-            "why": "É a distinção entre gramaticalidade (competência) e aceitabilidade (desempenho): a frase pode ser gramatical e pouco aceitável."
-          },
-          {
             "id": "sociedade",
             "label": "Curso 6: a língua vista, antes de tudo, como fato da vida em sociedade.",
             "expected": "funcional",
@@ -728,13 +714,6 @@
             "expected": "ngb",
             "cartao": "lg-8-c25",
             "why": "Escolher o rótulo de uma função é questão de terminologia."
-          },
-          {
-            "id": "trinta",
-            "label": "A banca cita um ato de 1959, de número 36, que «recomenda a adoção». Leo quer saber de que trata.",
-            "expected": "ngb",
-            "cartao": "lg-8-c27",
-            "why": "O ato de 1959 é a portaria ministerial que aprovou a nomenclatura e recomendou a sua adoção."
           },
           {
             "id": "concord",
@@ -917,16 +896,6 @@
             "why": "A forma ocorre no uso, mas na escrita formal cobrada no edital o desvio do padrão conta como erro."
           },
           {
-            "id": "senhoria",
-            "label": "No bar, entre amigos, Ivo diz «queira Vossa Senhoria sentar-se»: impecável, mas fora de lugar.",
-            "expected": "situacao",
-            "cartao": [
-              "lg-8-c31",
-              "lg-8-c36"
-            ],
-            "why": "A forma é correta; o juízo é de inadequação ao interlocutor, o par que Bortoni-Ricardo propõe para a fala."
-          },
-          {
             "id": "tratam",
             "label": "Querendo caprichar, Lia escreveu «tratam-se de casos graves» no parecer; a revisora descontou.",
             "expected": "norma",
@@ -1077,13 +1046,6 @@
         ],
         "instrucao": "Envie cada trecho ao lado que descreve a escolha da palavra.",
         "itens": [
-          {
-            "id": "eminente",
-            "label": "«O eminente relator apresentou o parecer», para dizer que o relator é pessoa de posição elevada.",
-            "expected": "propria",
-            "cartao": "lg-8-c45",
-            "why": "Eminente significa «elevado»; é a palavra que diz o que o redator quer."
-          },
           {
             "id": "infringida",
             "label": "«A multa foi infringida ao motorista», para dizer que a pena lhe foi aplicada.",
