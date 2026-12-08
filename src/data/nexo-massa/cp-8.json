@@ -1,0 +1,1419 @@
+{
+  "topicId": "cp-8",
+  "subjectId": "cp",
+  "rotulo": "CP 8",
+  "kitTitulo": "CP 8 · Política internacional e brasileira contemporânea",
+  "etiqueta": "CP 8 · Ciência Política",
+  "inedito": "Países, pessoas e casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (corrente teórica, conceito, tipo de membro, instituição ou dispositivo da Constituição)",
+    "tese, manchete, ficha ou fala em uma linha da folha",
+    "etapas do caminho de um veto, para pôr em ordem"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Teorias para julgar a atualidade",
+      "objetivo": "Reconhecer, pela explicação dada a um fato, a corrente de Relações Internacionais que está falando.",
+      "exemplo": {
+        "caso": "As cinco teses com que a apostila apresenta as correntes. A armadilha apontada por ela é trocar o autor ou a corrente: dar a Waltz a natureza humana, ou a Bull a frase de Wendt.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "realismo",
+              "label": "Realismo (neorrealismo e realismo ofensivo)",
+              "curto": "Realismo",
+              "desc": "A anarquia e a distribuição de capacidades explicam o comportamento dos Estados, que buscam segurança ou poder."
+            },
+            {
+              "value": "liberal",
+              "label": "Liberalismo (interdependência complexa)",
+              "curto": "Liberalismo",
+              "desc": "Há múltiplos canais de contato entre sociedades, e a força militar perde utilidade (Keohane e Nye)."
+            },
+            {
+              "value": "construt",
+              "label": "Construtivismo",
+              "curto": "Construtivismo",
+              "desc": "Interesses e identidades são construídos socialmente; a anarquia é o que os Estados fazem dela (Wendt)."
+            },
+            {
+              "value": "inglesa",
+              "label": "Escola Inglesa",
+              "curto": "Escola Inglesa",
+              "desc": "Mesmo sem governo mundial, existe uma sociedade internacional com regras e instituições comuns (Bull)."
+            }
+          ],
+          "itens": [
+            {
+              "id": "waltz",
+              "label": "Waltz: a anarquia e a distribuição de capacidades explicam o comportamento dos Estados.",
+              "expected": "realismo",
+              "cartao": "cp-8-c01",
+              "why": "É o neorrealismo: a causa está na estrutura anárquica, e não na natureza humana, que é o foco de Morgenthau."
+            },
+            {
+              "id": "mearsheimer",
+              "label": "Mearsheimer: sob a anarquia, os Estados buscam maximizar poder.",
+              "expected": "realismo",
+              "cartao": "cp-8-c02",
+              "why": "É o realismo ofensivo. O defensivo, derivado de Waltz, busca segurança, não o máximo de poder."
+            },
+            {
+              "id": "canais",
+              "label": "Keohane e Nye: múltiplos canais de contato entre sociedades e menor utilidade da força militar.",
+              "expected": "liberal",
+              "cartao": "cp-8-c03",
+              "why": "São os dois traços da interdependência complexa, conceito do campo liberal."
+            },
+            {
+              "id": "wendt",
+              "label": "Wendt: «a anarquia é o que os Estados fazem dela».",
+              "expected": "construt",
+              "cartao": "cp-8-c04",
+              "why": "Se a anarquia depende do que os Estados fazem dela, interesses e identidades são construídos: é a tese de 1992."
+            },
+            {
+              "id": "bull",
+              "label": "Bull: sem governo mundial, há uma sociedade internacional com regras comuns.",
+              "expected": "inglesa",
+              "cartao": "cp-8-c05",
+              "why": "É a tese de «A sociedade anárquica» (1977). A armadilha é atribuir a Bull a frase de Wendt."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco teses e pergunte, em cada uma, o que explica a conduta dos Estados.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "O fato do noticiário muda, mas o conceito não: é ele que decide o item."
+          },
+          {
+            "titulo": "Estrutura e poder",
+            "acao": "Etiquete as duas teses em que a anarquia empurra os Estados para a segurança ou para o poder.",
+            "resposta": {
+              "waltz": "realismo",
+              "mearsheimer": "realismo"
+            },
+            "efeito": "A etiqueta «Realismo» aparece nas duas primeiras linhas.",
+            "porque": "Waltz explica pela estrutura anárquica e pela distribuição de capacidades; Mearsheimer acrescenta a busca do máximo de poder."
+          },
+          {
+            "titulo": "Canais e força",
+            "acao": "Etiquete a tese que fala de muitos canais de contato e de força militar menos útil.",
+            "resposta": {
+              "waltz": "realismo",
+              "mearsheimer": "realismo",
+              "canais": "liberal"
+            },
+            "efeito": "A etiqueta «Liberalismo» aparece na 3ª linha.",
+            "porque": "São os dois traços da interdependência complexa de Keohane e Nye."
+          },
+          {
+            "titulo": "Duas leituras da anarquia",
+            "acao": "Separe a frase de Wendt da sociedade internacional de Bull.",
+            "resposta": {
+              "waltz": "realismo",
+              "mearsheimer": "realismo",
+              "canais": "liberal",
+              "wendt": "construt",
+              "bull": "inglesa"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Wendt diz que a anarquia é construída pelos Estados; Bull diz que, mesmo sem governo mundial, há regras comuns."
+          }
+        ],
+        "resumo": "Realismo: anarquia, capacidades e poder. Liberalismo: múltiplos canais e força menos útil. Construtivismo: a anarquia é o que os Estados fazem dela (Wendt). Escola Inglesa: sociedade internacional com regras comuns (Bull)."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco analistas comentam, num jornal fictício, a crise entre Aldara e Brunávia, dois países inventados. Cada comentário raciocina como uma das correntes. Países, pessoas e casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "realismo",
+            "label": "Realismo (neorrealismo e realismo ofensivo)",
+            "curto": "Realismo",
+            "desc": "A anarquia e a distribuição de capacidades explicam o comportamento dos Estados, que buscam segurança ou poder."
+          },
+          {
+            "value": "liberal",
+            "label": "Liberalismo (interdependência complexa)",
+            "curto": "Liberalismo",
+            "desc": "Há múltiplos canais de contato entre sociedades, e a força militar perde utilidade (Keohane e Nye)."
+          },
+          {
+            "value": "construt",
+            "label": "Construtivismo",
+            "curto": "Construtivismo",
+            "desc": "Interesses e identidades são construídos socialmente; a anarquia é o que os Estados fazem dela (Wendt)."
+          },
+          {
+            "value": "inglesa",
+            "label": "Escola Inglesa",
+            "curto": "Escola Inglesa",
+            "desc": "Mesmo sem governo mundial, existe uma sociedade internacional com regras e instituições comuns (Bull)."
+          }
+        ],
+        "instrucao": "Envie cada comentário à corrente que explica a crise daquele modo.",
+        "itens": [
+          {
+            "id": "armas",
+            "label": "Os dois se armam porque nenhuma autoridade acima deles garante a segurança de ninguém.",
+            "expected": "realismo",
+            "cartao": "cp-8-c01",
+            "why": "A explicação está na ausência de autoridade acima dos Estados, a anarquia, como no neorrealismo de Waltz."
+          },
+          {
+            "id": "lacos",
+            "label": "Com tantos laços entre empresas, cidades e universidades, usar tropas renderia pouco.",
+            "expected": "liberal",
+            "cartao": "cp-8-c03",
+            "why": "Muitos canais de contato entre as sociedades e força militar menos útil: são os dois traços da interdependência complexa."
+          },
+          {
+            "id": "inimigos",
+            "label": "Nada obriga os vizinhos à rivalidade: ela existe porque eles passaram a se ver como inimigos.",
+            "expected": "construt",
+            "cartao": "cp-8-c04",
+            "why": "A rivalidade não decorre da anarquia em si, mas do que os Estados fazem dela: identidades e interesses são construídos."
+          },
+          {
+            "id": "regras",
+            "label": "Mesmo em crise e sem governo acima deles, os dois seguem regras e instituições comuns.",
+            "expected": "inglesa",
+            "cartao": "cp-8-c05",
+            "why": "Regras e instituições comuns sem governo mundial formam a sociedade internacional descrita por Bull."
+          },
+          {
+            "id": "maximo",
+            "label": "Aldara vai acumular todo o poder que puder enquanto puder, pois não há a quem recorrer.",
+            "expected": "realismo",
+            "cartao": "cp-8-c02",
+            "why": "Maximizar poder sob a anarquia é a tese do realismo ofensivo de Mearsheimer."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Conceitos e teses do pós-Guerra Fria",
+      "objetivo": "Decidir qual conceito ou tese do pós-Guerra Fria classifica o fato descrito, sem trocar o autor.",
+      "exemplo": {
+        "caso": "Cinco formulações do vocabulário que a apostila reúne: o poder de atração de Nye, a coordenação entre vários Estados e as duas teses dos anos 1990. A armadilha é o conceito certo com o autor ou o exemplo errado.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "soft",
+              "label": "Soft power (Nye)",
+              "curto": "Soft power",
+              "desc": "Obter resultados pela atração de cultura, valores e políticas, e não pela coerção."
+            },
+            {
+              "value": "multi",
+              "label": "Multilateralismo",
+              "curto": "Multilateral",
+              "desc": "Coordenação entre três ou mais Estados com base em princípios gerais de conduta."
+            },
+            {
+              "value": "fim",
+              "label": "Fim da história (Fukuyama)",
+              "curto": "Fim história",
+              "desc": "A democracia liberal seria o ponto final da evolução ideológica."
+            },
+            {
+              "value": "choque",
+              "label": "Choque de civilizações (Huntington)",
+              "curto": "Choque civiliz.",
+              "desc": "Os conflitos seriam travados sobretudo entre civilizações."
+            }
+          ],
+          "itens": [
+            {
+              "id": "atracao",
+              "label": "Obter resultados pela atração de cultura, valores e políticas, sem coerção.",
+              "expected": "soft",
+              "cartao": "cp-8-c07",
+              "why": "É a definição de Joseph Nye (1990). Coerção militar ou econômica, como sanções e ameaças, é hard power."
+            },
+            {
+              "id": "tres",
+              "label": "Três ou mais Estados coordenados por princípios gerais de conduta, como nas regras da OMC.",
+              "expected": "multi",
+              "cartao": "cp-8-c08",
+              "why": "O conceito exige ao menos três Estados e princípios gerais de conduta; as regras da OMC são o exemplo da apostila."
+            },
+            {
+              "id": "cop",
+              "label": "COP30: decisões que dependem do consenso das partes.",
+              "expected": "multi",
+              "cartao": "cp-8-c08",
+              "why": "A apostila cita a COP30 como coordenação ambiental entre muitos Estados, sob regras comuns."
+            },
+            {
+              "id": "ponto",
+              "label": "A democracia liberal seria o ponto final da evolução ideológica.",
+              "expected": "fim",
+              "cartao": "cp-8-c11",
+              "why": "É a tese de Fukuyama (artigo de 1989, livro de 1992). A armadilha é trocá-lo por Huntington."
+            },
+            {
+              "id": "conflitos",
+              "label": "Os conflitos passariam a ser travados sobretudo entre grandes culturas, e não entre ideologias.",
+              "expected": "choque",
+              "cartao": "cp-8-c11",
+              "why": "É a tese de Huntington (artigo de 1993, livro de 1996)."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e separe o que descreve um modo de agir do que é uma tese sobre o mundo.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "A banca descreve um fato e pede a classificação correta; o conceito decide."
+          },
+          {
+            "titulo": "Atração",
+            "acao": "Etiquete a linha em que o resultado vem da atração, sem coerção.",
+            "resposta": {
+              "atracao": "soft"
+            },
+            "efeito": "A etiqueta «Soft power» aparece na 1ª linha.",
+            "porque": "Para Nye, cultura, valores e políticas atraem; sanções e ameaças já seriam hard power."
+          },
+          {
+            "titulo": "Vários Estados",
+            "acao": "Etiquete as duas linhas em que muitos Estados se coordenam por regras gerais.",
+            "resposta": {
+              "atracao": "soft",
+              "tres": "multi",
+              "cop": "multi"
+            },
+            "efeito": "A etiqueta «Multilateral» aparece na 2ª e na 3ª linha.",
+            "porque": "O mínimo são três Estados, e a base são princípios gerais de conduta."
+          },
+          {
+            "titulo": "Duas teses",
+            "acao": "Separe a tese do ponto final ideológico da tese dos conflitos entre culturas.",
+            "resposta": {
+              "atracao": "soft",
+              "tres": "multi",
+              "cop": "multi",
+              "ponto": "fim",
+              "conflitos": "choque"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Fukuyama fala da democracia liberal como ponto final; Huntington, de conflitos entre civilizações."
+          }
+        ],
+        "resumo": "Soft power é atração, não coerção (Nye). Multilateralismo exige três ou mais Estados e princípios gerais. Fim da história é de Fukuyama; choque de civilizações, de Huntington."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco falas de um debate na universidade de Aldara, país fictício, sobre o lugar dele no mundo. Diga que conceito ou tese cada fala põe em cena. Países, pessoas e casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "soft",
+            "label": "Soft power (Nye)",
+            "curto": "Soft power",
+            "desc": "Obter resultados pela atração de cultura, valores e políticas, e não pela coerção."
+          },
+          {
+            "value": "multi",
+            "label": "Multilateralismo",
+            "curto": "Multilateral",
+            "desc": "Coordenação entre três ou mais Estados com base em princípios gerais de conduta."
+          },
+          {
+            "value": "fim",
+            "label": "Fim da história (Fukuyama)",
+            "curto": "Fim história",
+            "desc": "A democracia liberal seria o ponto final da evolução ideológica."
+          },
+          {
+            "value": "choque",
+            "label": "Choque de civilizações (Huntington)",
+            "curto": "Choque civiliz.",
+            "desc": "Os conflitos seriam travados sobretudo entre civilizações."
+          }
+        ],
+        "instrucao": "Envie cada fala ao conceito ou à tese que ela ilustra.",
+        "itens": [
+          {
+            "id": "novelas",
+            "label": "Aldara ganha aliados com suas novelas e suas bolsas de estudo, sem ameaçar ninguém.",
+            "expected": "soft",
+            "cartao": "cp-8-c07",
+            "why": "O resultado vem da atração exercida pela cultura e pelas políticas do país, sem coerção."
+          },
+          {
+            "id": "pesca",
+            "label": "Doze países fixaram juntos regras gerais de pesca, válidas igualmente para todos.",
+            "expected": "multi",
+            "cartao": "cp-8-c08",
+            "why": "Mais de três Estados coordenados por princípios gerais de conduta: é a definição do conceito."
+          },
+          {
+            "id": "alternativa",
+            "label": "Com a queda do regime vizinho, já não resta alternativa de ideias à democracia liberal.",
+            "expected": "fim",
+            "cartao": "cp-8-c11",
+            "why": "Tratar a democracia liberal como ponto final da evolução ideológica é a tese de Fukuyama."
+          },
+          {
+            "id": "fronteira",
+            "label": "As guerras deste século virão do encontro entre grandes culturas, não de ideologias.",
+            "expected": "choque",
+            "cartao": "cp-8-c11",
+            "why": "Conflitos travados sobretudo entre civilizações são a tese de Huntington."
+          },
+          {
+            "id": "admirar",
+            "label": "Jovens de toda a região querem viver como em Aldara, e seus governos acabam seguindo o país.",
+            "expected": "soft",
+            "cartao": "cp-8-c07",
+            "why": "Valores que atraem e levam os outros a seguir o país, sem sanção nem ameaça."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "ONU e Conselho de Segurança",
+      "objetivo": "Decidir, pelos sinais do caso, se o membro do Conselho de Segurança tem veto ou cumpre mandato de dois anos sem veto.",
+      "exemplo": {
+        "caso": "A composição do Conselho de Segurança como a apostila a apresenta: cinco membros com veto e dez com mandato de dois anos. A armadilha é dar veto a todos os membros ou ao Brasil.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "perm",
+              "label": "Membro permanente",
+              "curto": "Permanente",
+              "desc": "Um dos cinco com veto: EUA, China, Rússia, França e Reino Unido. O voto contrário de um só impede a resolução não procedimental."
+            },
+            {
+              "value": "elet",
+              "label": "Membro eletivo",
+              "curto": "Eletivo",
+              "desc": "Um dos dez com mandato de dois anos e sem veto."
+            }
+          ],
+          "itens": [
+            {
+              "id": "tres",
+              "label": "EUA, China e Rússia.",
+              "expected": "perm",
+              "cartao": "cp-8-c12",
+              "why": "Estão entre os cinco que têm veto no Conselho de Segurança."
+            },
+            {
+              "id": "europeus",
+              "label": "França e Reino Unido, os dois europeus ocidentais.",
+              "expected": "perm",
+              "cartao": "cp-8-c12b",
+              "why": "Completam a lista dos cinco com veto."
+            },
+            {
+              "id": "doisanos",
+              "label": "Mandato de dois anos.",
+              "expected": "elet",
+              "cartao": "cp-8-c13",
+              "why": "O mandato com prazo é a marca dos dez membros que não têm veto."
+            },
+            {
+              "id": "contrario",
+              "label": "Seu voto contrário, sozinho, impede a resolução sobre questão não procedimental.",
+              "expected": "perm",
+              "cartao": "cp-8-c12",
+              "why": "Isso é o veto, e só cinco membros o têm. Dizer que todos os membros do Conselho têm veto é errado."
+            },
+            {
+              "id": "brasil",
+              "label": "O Brasil, que pleiteia outro tipo de assento no G4, com Alemanha, Índia e Japão.",
+              "expected": "elet",
+              "cartao": "cp-8-c14",
+              "why": "O Brasil não está entre os cinco com veto: integrar o G4 é pleitear o assento, não tê-lo."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: este membro pode barrar sozinho uma resolução?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "O critério é o veto: só cinco membros o têm."
+          },
+          {
+            "titulo": "Os cinco",
+            "acao": "Etiquete as duas linhas com os nomes dos países que têm veto.",
+            "resposta": {
+              "tres": "perm",
+              "europeus": "perm"
+            },
+            "efeito": "A etiqueta «Permanente» aparece nas duas primeiras linhas.",
+            "porque": "EUA, China, Rússia, França e Reino Unido formam a lista completa."
+          },
+          {
+            "titulo": "Prazo e veto",
+            "acao": "Etiquete o mandato de dois anos e o voto que barra sozinho.",
+            "resposta": {
+              "tres": "perm",
+              "europeus": "perm",
+              "doisanos": "elet",
+              "contrario": "perm"
+            },
+            "efeito": "A 3ª linha recebe «Eletivo» e a 4ª, «Permanente».",
+            "porque": "Mandato com prazo é dos dez; barrar sozinho uma resolução não procedimental é dos cinco."
+          },
+          {
+            "titulo": "O Brasil",
+            "acao": "Etiquete a linha do Brasil.",
+            "resposta": {
+              "tres": "perm",
+              "europeus": "perm",
+              "doisanos": "elet",
+              "contrario": "perm",
+              "brasil": "elet"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Quem pleiteia o assento ainda não o tem: o Brasil só entra no Conselho com mandato, sem veto."
+          }
+        ],
+        "resumo": "Cinco membros têm veto (EUA, China, Rússia, França e Reino Unido). Os outros dez têm mandato de dois anos e não têm veto. O Brasil pleiteia o assento no G4, com Alemanha, Índia e Japão."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Numa simulação estudantil do Conselho de Segurança, cinco delegações se manifestam; Aldara e Brunávia são países fictícios. Pelo que cada uma diz ou faz, descubra que tipo de membro ela é. Países, pessoas e casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "perm",
+            "label": "Membro permanente",
+            "curto": "Permanente",
+            "desc": "Um dos cinco com veto: EUA, China, Rússia, França e Reino Unido. O voto contrário de um só impede a resolução não procedimental."
+          },
+          {
+            "value": "elet",
+            "label": "Membro eletivo",
+            "curto": "Eletivo",
+            "desc": "Um dos dez com mandato de dois anos e sem veto."
+          }
+        ],
+        "instrucao": "Envie cada delegação ao tipo de membro que ela revela ser.",
+        "itens": [
+          {
+            "id": "francesa",
+            "label": "A delegação francesa vota contra, e só por isso a resolução de mérito não passa.",
+            "expected": "perm",
+            "cartao": [
+              "cp-8-c12",
+              "cp-8-c12b"
+            ],
+            "why": "A França é um dos cinco com veto: seu voto contrário basta para impedir a resolução não procedimental."
+          },
+          {
+            "id": "aldara",
+            "label": "A delegação de Aldara lembra que deixará o Conselho ao fim de seus dois anos.",
+            "expected": "elet",
+            "cartao": "cp-8-c13",
+            "why": "Mandato de dois anos é o dos dez membros sem veto."
+          },
+          {
+            "id": "brunavia",
+            "label": "A delegação de Brunávia vota contra, mas a resolução de mérito é aprovada mesmo assim.",
+            "expected": "elet",
+            "cartao": "cp-8-c13",
+            "why": "Se o voto contrário não impediu a resolução, a delegação não tem veto."
+          },
+          {
+            "id": "chinesa",
+            "label": "A delegação chinesa avisa que barrará sozinha qualquer texto sobre a crise.",
+            "expected": "perm",
+            "cartao": "cp-8-c12",
+            "why": "A China está entre os cinco com veto, e barrar sozinha é exercê-lo."
+          },
+          {
+            "id": "brasileira",
+            "label": "A delegação brasileira, com Alemanha, Índia e Japão, pede reforma para ter cadeira fixa.",
+            "expected": "elet",
+            "cartao": [
+              "cp-8-c13",
+              "cp-8-c14"
+            ],
+            "why": "Quem ainda pede a cadeira fixa não a tem: o Brasil do G4 participa do Conselho com mandato e sem veto."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "OMC, G20, BRICS e Mercosul",
+      "objetivo": "Reconhecer a instituição pelo detalhe que decide o item: etapa, data, membro ou situação de um país.",
+      "exemplo": {
+        "caso": "Cinco descrições tiradas do quadro de instituições da apostila, sem o nome de cada uma. Muitos itens se decidem por um nome ou por uma data.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "omc",
+              "label": "OMC",
+              "curto": "OMC",
+              "desc": "Solução de controvérsias comerciais: consultas obrigatórias antes do painel; Órgão de Apelação paralisado desde dezembro de 2019."
+            },
+            {
+              "value": "g20",
+              "label": "G20",
+              "curto": "G20",
+              "desc": "Foro de coordenação econômica: ministros de finanças desde 1999 e cúpulas de líderes desde 2008."
+            },
+            {
+              "value": "brics",
+              "label": "BRICS e Novo Banco de Desenvolvimento",
+              "curto": "BRICS",
+              "desc": "Agrupamento informal, ampliado em 2024 e 2025; seu banco, o NBD, admite qualquer membro da ONU."
+            },
+            {
+              "value": "mercosul",
+              "label": "Mercosul",
+              "curto": "Mercosul",
+              "desc": "Bloco do Tratado de Assunção: Venezuela suspensa desde 2016 e Bolívia como Estado Parte desde julho de 2024."
+            }
+          ],
+          "itens": [
+            {
+              "id": "consultas",
+              "label": "A solução de controvérsias começa por consultas, antes do eventual painel.",
+              "expected": "omc",
+              "cartao": "cp-8-c17",
+              "why": "As consultas são a etapa inicial e obrigatória; o painel, que julga a controvérsia, vem depois."
+            },
+            {
+              "id": "apelacao",
+              "label": "Seu Órgão de Apelação está paralisado desde dezembro de 2019.",
+              "expected": "omc",
+              "cartao": "cp-8-c18",
+              "why": "Só o Órgão de Apelação parou; consultas e painéis continuam funcionando."
+            },
+            {
+              "id": "lideres",
+              "label": "Reúne ministros de finanças desde 1999 e cúpulas de líderes desde 2008.",
+              "expected": "g20",
+              "cartao": "cp-8-c19",
+              "why": "A armadilha é trocar as datas: 1999 é dos ministros, 2008 é das cúpulas de líderes."
+            },
+            {
+              "id": "ampliacao",
+              "label": "Recebeu Egito, Etiópia, Irã e Emirados Árabes Unidos em 2024 e a Indonésia em 2025.",
+              "expected": "brics",
+              "cartao": [
+                "cp-8-c20",
+                "cp-8-c20b"
+              ],
+              "why": "É a ampliação do agrupamento: quatro entradas em 2024 e a Indonésia em 2025."
+            },
+            {
+              "id": "suspensa",
+              "label": "Tem a Venezuela suspensa desde 2016 e a Bolívia como Estado Parte desde julho de 2024.",
+              "expected": "mercosul",
+              "cartao": [
+                "cp-8-c22",
+                "cp-8-c23"
+              ],
+              "why": "A armadilha é tratar a Venezuela como membro pleno e a Bolívia como país ainda em adesão."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco descrições e procure, em cada uma, o detalhe que só uma instituição tem.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "A prova cobra cada instituição por origem, composição e regra decisiva."
+          },
+          {
+            "titulo": "Controvérsias",
+            "acao": "Etiquete as duas linhas que falam de consultas, painel e apelação.",
+            "resposta": {
+              "consultas": "omc",
+              "apelacao": "omc"
+            },
+            "efeito": "A etiqueta «OMC» aparece nas duas primeiras linhas.",
+            "porque": "Consultas antes do painel e Órgão de Apelação parado desde 2019 são marcas do sistema de solução de controvérsias."
+          },
+          {
+            "titulo": "Duas datas",
+            "acao": "Etiquete a linha de 1999 e 2008.",
+            "resposta": {
+              "consultas": "omc",
+              "apelacao": "omc",
+              "lideres": "g20"
+            },
+            "efeito": "A etiqueta «G20» aparece na 3ª linha.",
+            "porque": "Ministros de finanças desde 1999; cúpulas de líderes desde 2008."
+          },
+          {
+            "titulo": "Quem entrou e quem está suspenso",
+            "acao": "Separe a ampliação de 2024 e 2025 do bloco que tem um membro suspenso.",
+            "resposta": {
+              "consultas": "omc",
+              "apelacao": "omc",
+              "lideres": "g20",
+              "ampliacao": "brics",
+              "suspensa": "mercosul"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "A Indonésia entrou no BRICS em 2025; no Mercosul, a Venezuela está suspensa e a Bolívia já é Estado Parte."
+          }
+        ],
+        "resumo": "OMC: consultas antes do painel, Órgão de Apelação parado desde dezembro de 2019. G20: ministros em 1999, líderes em 2008. BRICS: Indonésia em 2025, NBD aberto a membros da ONU. Mercosul: Venezuela suspensa, Bolívia Estado Parte."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "A chancelaria de Aldara, país fictício, prepara cinco fichas com dúvidas e pedidos do governo. Cada ficha diz respeito a uma das instituições reais do quadro. Países, pessoas e casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "omc",
+            "label": "OMC",
+            "curto": "OMC",
+            "desc": "Solução de controvérsias comerciais: consultas obrigatórias antes do painel; Órgão de Apelação paralisado desde dezembro de 2019."
+          },
+          {
+            "value": "g20",
+            "label": "G20",
+            "curto": "G20",
+            "desc": "Foro de coordenação econômica: ministros de finanças desde 1999 e cúpulas de líderes desde 2008."
+          },
+          {
+            "value": "brics",
+            "label": "BRICS e Novo Banco de Desenvolvimento",
+            "curto": "BRICS",
+            "desc": "Agrupamento informal, ampliado em 2024 e 2025; seu banco, o NBD, admite qualquer membro da ONU."
+          },
+          {
+            "value": "mercosul",
+            "label": "Mercosul",
+            "curto": "Mercosul",
+            "desc": "Bloco do Tratado de Assunção: Venezuela suspensa desde 2016 e Bolívia como Estado Parte desde julho de 2024."
+          }
+        ],
+        "instrucao": "Envie cada ficha à instituição de que ela trata.",
+        "itens": [
+          {
+            "id": "sobretaxa",
+            "label": "Aldara quer contestar a sobretaxa de um parceiro e, antes de tudo, terá de pedir consultas a ele.",
+            "expected": "omc",
+            "cartao": "cp-8-c17",
+            "why": "Consultas são a etapa inicial obrigatória da solução de controvérsias comerciais, antes do eventual painel."
+          },
+          {
+            "id": "banco",
+            "label": "Membro da ONU, Aldara quer ser sócia do banco de Xangai sem aderir ao agrupamento que o criou.",
+            "expected": "brics",
+            "cartao": "cp-8-c21",
+            "why": "O Novo Banco de Desenvolvimento admite qualquer membro da ONU, e não só os integrantes do agrupamento."
+          },
+          {
+            "id": "vizinho",
+            "label": "Aldara pergunta se o país suspenso em 2016 já voltou a participar do bloco de Assunção.",
+            "expected": "mercosul",
+            "cartao": "cp-8-c22",
+            "why": "A Venezuela está suspensa desde 2016 do bloco criado pelo Tratado de Assunção."
+          },
+          {
+            "id": "cupula",
+            "label": "Aldara quer ser convidada à cúpula de líderes do foro, formato que existe desde 2008.",
+            "expected": "g20",
+            "cartao": "cp-8-c19",
+            "why": "Cúpulas de líderes desde 2008 identificam o foro que antes reunia só ministros de finanças."
+          },
+          {
+            "id": "recurso",
+            "label": "Aldara perdeu no painel e quer recorrer, mas o órgão de recursos está parado desde 2019.",
+            "expected": "omc",
+            "cartao": "cp-8-c18",
+            "why": "O Órgão de Apelação está paralisado desde dezembro de 2019; painéis e consultas seguem funcionando."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "O Brasil e o art. 4º da Constituição",
+      "objetivo": "Localizar o conteúdo: princípio dos incisos do art. 4º, parágrafo único do art. 4º ou outro dispositivo da Constituição.",
+      "exemplo": {
+        "caso": "Cinco conteúdos verdadeiros da Constituição que a apostila usa para mostrar a pegadinha de localização: o item acerta o conteúdo e erra o dispositivo.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "inciso",
+              "label": "Princípio do art. 4º (incisos I a X)",
+              "curto": "Art. 4º inciso",
+              "desc": "Um dos dez princípios das relações internacionais: independência nacional, direitos humanos, autodeterminação, não intervenção, igualdade, paz, solução pacífica, repúdio ao terrorismo e ao racismo, cooperação e asilo político."
+            },
+            {
+              "value": "par",
+              "label": "Parágrafo único do art. 4º",
+              "curto": "Parág. único",
+              "desc": "Integração econômica, política, social e cultural dos povos da América Latina, visando a uma comunidade latino-americana de nações."
+            },
+            {
+              "value": "fora",
+              "label": "Outro dispositivo da Constituição",
+              "curto": "Outro artigo",
+              "desc": "Conteúdo verdadeiro, mas situado fora do art. 4º: art. 5º, LII e § 3º; art. 84, VIII; art. 49, I."
+            }
+          ],
+          "itens": [
+            {
+              "id": "naointerv",
+              "label": "Não intervenção.",
+              "expected": "inciso",
+              "cartao": [
+                "cp-8-c24",
+                "cp-8-c25"
+              ],
+              "why": "É princípio das relações internacionais, e não objetivo fundamental da República (art. 3º)."
+            },
+            {
+              "id": "asilo",
+              "label": "Concessão de asilo político.",
+              "expected": "inciso",
+              "cartao": "cp-8-c27",
+              "why": "É o inciso X: o princípio que protege o estrangeiro perseguido por crime político."
+            },
+            {
+              "id": "integracao",
+              "label": "Buscar a integração dos povos da América Latina, visando a uma comunidade de nações.",
+              "expected": "par",
+              "cartao": "cp-8-c26",
+              "why": "A integração latino-americana não está entre os dez incisos: vem no parágrafo único."
+            },
+            {
+              "id": "extradicao",
+              "label": "Vedação de extraditar estrangeiro por crime político ou de opinião.",
+              "expected": "fora",
+              "cartao": "cp-8-c27",
+              "why": "A vedação existe, mas está no art. 5º, LII, entre os direitos individuais. No art. 4º, o tema próximo é o asilo."
+            },
+            {
+              "id": "celebrar",
+              "label": "O Presidente celebra tratados, sujeitos a referendo do Congresso Nacional.",
+              "expected": "fora",
+              "cartao": "cp-8-c29",
+              "why": "É regra de competência (art. 84, VIII, e art. 49, I), não princípio das relações internacionais."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas: todas são verdadeiras. A pergunta é onde cada uma está.",
+            "resposta": {},
+            "efeito": "As cinco linhas estão com a etiqueta vazia.",
+            "porque": "A banca troca o dispositivo, e não o conteúdo: conteúdo verdadeiro, enquadramento falso."
+          },
+          {
+            "titulo": "Os dez princípios",
+            "acao": "Etiquete as duas linhas que estão na lista dos incisos I a X.",
+            "resposta": {
+              "naointerv": "inciso",
+              "asilo": "inciso"
+            },
+            "efeito": "A etiqueta «Art. 4º inciso» aparece nas duas primeiras linhas.",
+            "porque": "Não intervenção e asilo político estão entre os dez princípios das relações internacionais."
+          },
+          {
+            "titulo": "Integração",
+            "acao": "Etiquete a linha da América Latina.",
+            "resposta": {
+              "naointerv": "inciso",
+              "asilo": "inciso",
+              "integracao": "par"
+            },
+            "efeito": "A etiqueta «Parág. único» aparece na 3ª linha.",
+            "porque": "A comunidade latino-americana de nações vem no parágrafo único, fora da lista de dez."
+          },
+          {
+            "titulo": "Fora do art. 4º",
+            "acao": "Etiquete a extradição e a celebração de tratados.",
+            "resposta": {
+              "naointerv": "inciso",
+              "asilo": "inciso",
+              "integracao": "par",
+              "extradicao": "fora",
+              "celebrar": "fora"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "A vedação de extraditar é direito individual (art. 5º, LII); celebrar tratados é competência do Presidente (art. 84, VIII)."
+          }
+        ],
+        "resumo": "O art. 4º tem dez princípios nos incisos e a integração latino-americana no parágrafo único. Vedação de extradição por crime político (art. 5º, LII) e regras sobre tratados (arts. 84, 49 e 5º, § 3º) ficam fora dele."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Um parecer fictício sobre as relações do Brasil com Aldara, país inventado, atribui cinco afirmações aos «princípios das relações internacionais». Confira onde a Constituição trata de cada uma. Países, pessoas e casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "inciso",
+            "label": "Princípio do art. 4º (incisos I a X)",
+            "curto": "Art. 4º inciso",
+            "desc": "Um dos dez princípios das relações internacionais: independência nacional, direitos humanos, autodeterminação, não intervenção, igualdade, paz, solução pacífica, repúdio ao terrorismo e ao racismo, cooperação e asilo político."
+          },
+          {
+            "value": "par",
+            "label": "Parágrafo único do art. 4º",
+            "curto": "Parág. único",
+            "desc": "Integração econômica, política, social e cultural dos povos da América Latina, visando a uma comunidade latino-americana de nações."
+          },
+          {
+            "value": "fora",
+            "label": "Outro dispositivo da Constituição",
+            "curto": "Outro artigo",
+            "desc": "Conteúdo verdadeiro, mas situado fora do art. 4º: art. 5º, LII e § 3º; art. 84, VIII; art. 49, I."
+          }
+        ],
+        "instrucao": "Envie cada afirmação ao lugar da Constituição em que ela realmente está.",
+        "itens": [
+          {
+            "id": "iguais",
+            "label": "O Brasil trata a pequena Aldara e a potência vizinha dela como Estados iguais.",
+            "expected": "inciso",
+            "cartao": "cp-8-c24",
+            "why": "Igualdade entre os Estados é um dos dez princípios listados nos incisos."
+          },
+          {
+            "id": "abrigo",
+            "label": "O Brasil dá abrigo ao jornalista de Aldara perseguido por crime político.",
+            "expected": "inciso",
+            "cartao": "cp-8-c27",
+            "why": "Acolher o estrangeiro perseguido por crime político é a concessão de asilo político, inciso X."
+          },
+          {
+            "id": "entrega",
+            "label": "O Brasil não entregará a Aldara o opositor que ela reclama por crime de opinião.",
+            "expected": "fora",
+            "cartao": "cp-8-c27",
+            "why": "Não extraditar por crime político ou de opinião é direito individual do art. 5º, LII, e não princípio do art. 4º."
+          },
+          {
+            "id": "comunidade",
+            "label": "O Brasil busca formar com os vizinhos uma comunidade latino-americana de nações.",
+            "expected": "par",
+            "cartao": "cp-8-c26",
+            "why": "A integração da América Latina está no parágrafo único, e não nos incisos."
+          },
+          {
+            "id": "emenda",
+            "label": "O acordo de direitos humanos com Aldara valerá como emenda: três quintos, em dois turnos.",
+            "expected": "fora",
+            "cartao": [
+              "cp-8-c30",
+              "cp-8-c30b"
+            ],
+            "why": "A equivalência a emenda constitucional é regra do art. 5º, § 3º."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Fatos internacionais de 2025 e 2026",
+      "objetivo": "Ligar o fato ao conceito que a banca associa a ele, sem se perder nos detalhes do noticiário.",
+      "exemplo": {
+        "caso": "Quatro fatos datados da apostila, com data de corte em 15/10/2026: as tarifas dos EUA, a captura de Maduro, o Grupo de Amigos da Paz e o acordo Mercosul-UE.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "uni",
+              "label": "Unilateralismo",
+              "curto": "Unilateralismo",
+              "desc": "Um Estado impõe medida por conta própria, fora da coordenação por regras comuns: é o conceito que a apostila associa às tarifas dos EUA."
+            },
+            {
+              "value": "sob",
+              "label": "Soberania e não intervenção",
+              "curto": "Soberania",
+              "desc": "Um Estado usa a força no território de outro ou contra o governo dele: entram em jogo soberania, não intervenção e autodeterminação."
+            },
+            {
+              "value": "paz",
+              "label": "Solução pacífica dos conflitos",
+              "curto": "Solução pacíf.",
+              "desc": "Proposta de cessar-fogo, negociação com as partes e solução política para uma guerra (art. 4º, VII)."
+            },
+            {
+              "value": "prov",
+              "label": "Aplicação provisória",
+              "curto": "Aplic. provis.",
+              "desc": "Execução antecipada de parte de um acordo antes de concluídos os procedimentos internos; não é ratificação plena."
+            }
+          ],
+          "itens": [
+            {
+              "id": "tarifa",
+              "label": "Em 2025, os EUA elevam para até 50% a tarifa sobre produtos brasileiros, com base na IEEPA.",
+              "expected": "uni",
+              "cartao": "cp-8-c31",
+              "why": "A medida foi imposta por um só Estado, com base em lei interna de emergência; em 2026 a Suprema Corte negou ao presidente essa autoridade."
+            },
+            {
+              "id": "maduro",
+              "label": "Em 3/1/2026, forças dos EUA capturam Maduro em Caracas; Delcy Rodríguez assume como interina.",
+              "expected": "sob",
+              "cartao": "cp-8-c34",
+              "why": "A apostila associa o fato a soberania, não intervenção e autodeterminação, princípios do art. 4º."
+            },
+            {
+              "id": "amigos",
+              "label": "Brasil e China lançam o Grupo de Amigos da Paz, com seis pontos sobre a guerra na Ucrânia.",
+              "expected": "paz",
+              "cartao": "cp-8-c38",
+              "why": "Cessar-fogo, negociação com todas as partes e solução política: é a posição brasileira de solução pacífica dos conflitos."
+            },
+            {
+              "id": "acordo",
+              "label": "Desde 1º/5/2026, o acordo Mercosul-UE é executado em parte, sem ratificação plena.",
+              "expected": "prov",
+              "cartao": "cp-8-c35",
+              "why": "Execução antecipada antes do fim de todos os procedimentos internos. Dizer que entrou em vigor de forma definitiva é errado."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia os quatro fatos e pergunte, em cada um, que conceito a banca cobraria a partir dele.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "O item de atualidade junta um fato do noticiário a um conceito que não muda."
+          },
+          {
+            "titulo": "Medida de um só",
+            "acao": "Etiquete o fato em que um Estado impõe sozinho uma medida comercial.",
+            "resposta": {
+              "tarifa": "uni"
+            },
+            "efeito": "A etiqueta «Unilateralismo» aparece na 1ª linha.",
+            "porque": "A tarifa veio de lei interna dos EUA, e não de regra acordada entre os Estados."
+          },
+          {
+            "titulo": "Força e negociação",
+            "acao": "Separe o uso da força no território de outro Estado da proposta de paz.",
+            "resposta": {
+              "tarifa": "uni",
+              "maduro": "sob",
+              "amigos": "paz"
+            },
+            "efeito": "A 2ª linha recebe «Soberania» e a 3ª, «Solução pacíf.».",
+            "porque": "A captura de um governante põe em jogo a não intervenção; os seis pontos pedem cessar-fogo e negociação."
+          },
+          {
+            "titulo": "Antes do fim",
+            "acao": "Etiquete o acordo que já se executa sem ter concluído todos os procedimentos.",
+            "resposta": {
+              "tarifa": "uni",
+              "maduro": "sob",
+              "amigos": "paz",
+              "acordo": "prov"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Aplicação provisória não é ratificação plena."
+          }
+        ],
+        "resumo": "Tarifas dos EUA: unilateralismo. Captura de Maduro: soberania, não intervenção e autodeterminação. Grupo de Amigos da Paz: solução pacífica dos conflitos. Acordo Mercosul-UE: aplicação provisória, não ratificação plena."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco manchetes de um jornal fictício sobre Aldara, Brunávia e Valdória, países inventados. Diga a que conceito cada manchete levaria num item de prova. Países, pessoas e casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "uni",
+            "label": "Unilateralismo",
+            "curto": "Unilateralismo",
+            "desc": "Um Estado impõe medida por conta própria, fora da coordenação por regras comuns: é o conceito que a apostila associa às tarifas dos EUA."
+          },
+          {
+            "value": "sob",
+            "label": "Soberania e não intervenção",
+            "curto": "Soberania",
+            "desc": "Um Estado usa a força no território de outro ou contra o governo dele: entram em jogo soberania, não intervenção e autodeterminação."
+          },
+          {
+            "value": "paz",
+            "label": "Solução pacífica dos conflitos",
+            "curto": "Solução pacíf.",
+            "desc": "Proposta de cessar-fogo, negociação com as partes e solução política para uma guerra (art. 4º, VII)."
+          },
+          {
+            "value": "prov",
+            "label": "Aplicação provisória",
+            "curto": "Aplic. provis.",
+            "desc": "Execução antecipada de parte de um acordo antes de concluídos os procedimentos internos; não é ratificação plena."
+          }
+        ],
+        "instrucao": "Envie cada manchete ao conceito que ela põe em jogo.",
+        "itens": [
+          {
+            "id": "aco",
+            "label": "Sem negociar com ninguém, Valdória sobretaxa em 40% o aço de Aldara, com base em lei de emergência.",
+            "expected": "uni",
+            "cartao": "cp-8-c31",
+            "why": "Um Estado impõe sozinho a medida, com base em lei interna, como nas tarifas que a apostila descreve."
+          },
+          {
+            "id": "tropas",
+            "label": "Tropas de Valdória entram na capital de Brunávia e levam preso o presidente do país.",
+            "expected": "sob",
+            "cartao": "cp-8-c34",
+            "why": "O uso da força contra o governo de outro Estado põe em jogo soberania, não intervenção e autodeterminação."
+          },
+          {
+            "id": "neutros",
+            "label": "Dois países neutros propõem cessar-fogo e negociação com todas as partes da guerra.",
+            "expected": "paz",
+            "cartao": "cp-8-c38",
+            "why": "Cessar-fogo e negociação com participação de todas as partes são a via da solução pacífica."
+          },
+          {
+            "id": "pacto",
+            "label": "O pacto comercial começa a valer em parte, antes de os parlamentos terminarem de examiná-lo.",
+            "expected": "prov",
+            "cartao": "cp-8-c35",
+            "why": "Execução antecipada de parte do acordo, com procedimentos internos ainda em curso."
+          },
+          {
+            "id": "carta",
+            "label": "Aldara oferece mediação e pede solução política para a guerra, com base na Carta da ONU.",
+            "expected": "paz",
+            "cartao": "cp-8-c38",
+            "why": "Solução política com base na Carta da ONU é um dos pontos da via pacífica descrita na apostila."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r7",
+      "title": "Eleições e relações entre Poderes",
+      "objetivo": "Reconstituir o caminho de um veto presidencial derrubado, com a regra constitucional por trás de cada passo.",
+      "exemplo": {
+        "caso": "O caso do PL da Dosimetria, que reduz penas de crimes contra o Estado Democrático de Direito, como a apostila o narra: do veto à suspensão da lei pelo STF.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "veto",
+              "label": "O Presidente veta o PL da Dosimetria.",
+              "cartao": "cp-8-c45",
+              "why": "O veto foi aposto em 8/1/2026; é o ponto de partida do rito."
+            },
+            {
+              "id": "derruba",
+              "label": "O Congresso, em sessão conjunta, derruba o veto pela maioria absoluta de deputados e senadores.",
+              "cartao": "cp-8-c45",
+              "why": "Em 30/4/2026: Câmara 318 a 144, Senado 49 a 24. Dois terços ou votação separada por Casa seriam erro."
+            },
+            {
+              "id": "promulga",
+              "label": "O presidente do Senado promulga a Lei nº 15.402/2026.",
+              "cartao": "cp-8-c46",
+              "why": "A promulgação veio em 8 de maio, depois de derrubado o veto."
+            },
+            {
+              "id": "cautelar",
+              "label": "Cautelar do ministro Alexandre de Moraes suspende a aplicação às execuções do 8 de janeiro.",
+              "cartao": "cp-8-c46",
+              "why": "Em 9 de maio, nas ADIs 7.966 e 7.967, até o julgamento do Plenário do STF."
+            }
+          ],
+          "ordemCorreta": [
+            "veto",
+            "derruba",
+            "promulga",
+            "cautelar"
+          ],
+          "ordemInicial": [
+            "promulga",
+            "cautelar",
+            "veto",
+            "derruba"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro etapas embaralhadas e identifique qual Poder age em cada uma.",
+            "resposta": [
+              "promulga",
+              "cautelar",
+              "veto",
+              "derruba"
+            ],
+            "efeito": "As quatro etapas estão fora de ordem.",
+            "porque": "O episódio passa pelos três Poderes: Executivo, Legislativo e Judiciário."
+          },
+          {
+            "titulo": "O veto",
+            "acao": "Leve o veto do Presidente para o começo.",
+            "resposta": [
+              "veto",
+              "promulga",
+              "cautelar",
+              "derruba"
+            ],
+            "efeito": "O veto sobe para a 1ª posição.",
+            "porque": "Só há veto a derrubar depois que o Presidente veta."
+          },
+          {
+            "titulo": "A derrubada",
+            "acao": "Ponha a sessão conjunta logo depois do veto.",
+            "resposta": [
+              "veto",
+              "derruba",
+              "promulga",
+              "cautelar"
+            ],
+            "efeito": "A sessão conjunta fica em 2º lugar, e as quatro etapas ficam em ordem.",
+            "porque": "A lei só é promulgada depois de derrubado o veto pela maioria absoluta de deputados e senadores, e só pode ser suspensa depois de existir."
+          }
+        ],
+        "resumo": "Veto do Presidente, derrubada pela maioria absoluta de deputados e senadores em sessão conjunta (art. 66, § 4º), promulgação pelo presidente do Senado e, por fim, suspensão por cautelar no STF."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "Na fictícia República de Aldara, cujas regras sobre veto copiam as que a apostila descreve, uma lei de multas ambientais percorre o mesmo caminho. As cinco etapas estão embaralhadas. Países, pessoas e casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Ponha as etapas na ordem em que precisam acontecer.",
+        "etapas": [
+          {
+            "id": "recusa",
+            "label": "A Presidente de Aldara recusa a sanção ao projeto que reduz multas ambientais.",
+            "cartao": "cp-8-c45",
+            "why": "Sem a recusa da Presidente, não há o que o Parlamento derrubar."
+          },
+          {
+            "id": "conjunta",
+            "label": "Reunidos em sessão conjunta, deputados e senadores rejeitam a recusa por maioria absoluta.",
+            "cartao": "cp-8-c45",
+            "why": "A derrubada exige a maioria absoluta dos deputados e dos senadores, em sessão conjunta."
+          },
+          {
+            "id": "senado",
+            "label": "O presidente do Senado promulga a lei.",
+            "cartao": "cp-8-c46",
+            "why": "A promulgação só vem depois de superada a recusa da Presidente."
+          },
+          {
+            "id": "liminar",
+            "label": "Um ministro da Corte Suprema suspende a aplicação da lei por decisão cautelar.",
+            "cartao": "cp-8-c46",
+            "why": "Só se suspende a aplicação de lei que já foi promulgada."
+          },
+          {
+            "id": "plenario",
+            "label": "O Plenário da Corte julga as ações e decide se a suspensão se mantém.",
+            "cartao": "cp-8-c46",
+            "why": "A cautelar vale até o julgamento do Plenário, que vem por último."
+          }
+        ],
+        "ordemCorreta": [
+          "recusa",
+          "conjunta",
+          "senado",
+          "liminar",
+          "plenario"
+        ],
+        "ordemInicial": [
+          "liminar",
+          "senado",
+          "plenario",
+          "recusa",
+          "conjunta"
+        ]
+      }
+    },
+    {
+      "nodeId": "r8",
+      "title": "Agenda do Congresso e conceitos",
+      "objetivo": "Dar a cada situação política o conceito certo da ciência política, com o autor certo.",
+      "exemplo": {
+        "caso": "Quatro conceitos do vocabulário que a apostila reúne para julgar a atualidade, cada um com sua definição ou seu autor.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "polar",
+              "label": "Polarização afetiva",
+              "curto": "Polariz. afet.",
+              "desc": "Antipatia entre eleitores de grupos políticos rivais, que vai além da divergência de ideias."
+            },
+            {
+              "value": "erosao",
+              "label": "Erosão democrática",
+              "curto": "Erosão democr.",
+              "desc": "Enfraquecimento gradual das instituições por governantes eleitos, sem ruptura aberta; cedem a tolerância mútua e a reserva institucional."
+            },
+            {
+              "value": "popul",
+              "label": "Populismo",
+              "curto": "Populismo",
+              "desc": "Discurso que opõe um povo virtuoso a uma elite corrupta; ideologia «fina», para Cas Mudde."
+            },
+            {
+              "value": "coal",
+              "label": "Presidencialismo de coalizão",
+              "curto": "Coalizão",
+              "desc": "Governo sustentado por aliança de vários partidos (Abranches, 1988)."
+            }
+          ],
+          "itens": [
+            {
+              "id": "antipatia",
+              "label": "Antipatia entre eleitores de grupos políticos rivais, além da divergência de ideias.",
+              "expected": "polar",
+              "cartao": "cp-8-c53",
+              "why": "O que define o conceito é o afeto negativo entre os eleitores, e não a distância entre as propostas."
+            },
+            {
+              "id": "grades",
+              "label": "Levitsky e Ziblatt: tolerância mútua e reserva institucional são as «grades de proteção» contra ela.",
+              "expected": "erosao",
+              "cartao": "cp-8-c52",
+              "why": "As duas normas informais protegem a democracia do enfraquecimento gradual promovido por governantes eleitos."
+            },
+            {
+              "id": "povo",
+              "label": "Um povo virtuoso contra uma elite corrupta: ideologia «fina», segundo Cas Mudde (2004).",
+              "expected": "popul",
+              "cartao": "cp-8-c54",
+              "why": "A armadilha é atribuir a ideologia fina a Laclau."
+            },
+            {
+              "id": "abranches",
+              "label": "Abranches (1988): governo sustentado por aliança de vários partidos.",
+              "expected": "coal",
+              "cartao": "cp-8-c55",
+              "why": "É o conceito com que Abranches descreve o governo que depende de apoio multipartidário."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte de quem cada uma fala: eleitores, governantes, um discurso ou um governo.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "A banca cobra o conceito certo com o autor certo."
+          },
+          {
+            "titulo": "Eleitores",
+            "acao": "Etiquete a linha da antipatia entre eleitores rivais.",
+            "resposta": {
+              "antipatia": "polar"
+            },
+            "efeito": "A etiqueta «Polariz. afet.» aparece na 1ª linha.",
+            "porque": "A antipatia vai além da divergência de ideias: é afeto, e não programa."
+          },
+          {
+            "titulo": "Grades de proteção",
+            "acao": "Etiquete a linha das duas normas informais.",
+            "resposta": {
+              "antipatia": "polar",
+              "grades": "erosao"
+            },
+            "efeito": "A etiqueta «Erosão democr.» aparece na 2ª linha.",
+            "porque": "Tolerância mútua e reserva institucional protegem a democracia do desgaste sem ruptura aberta."
+          },
+          {
+            "titulo": "Discurso e governo",
+            "acao": "Separe o discurso do povo contra a elite do governo que depende de vários partidos.",
+            "resposta": {
+              "antipatia": "polar",
+              "grades": "erosao",
+              "povo": "popul",
+              "abranches": "coal"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Mudde trata do discurso; Abranches, do modo de sustentar o governo."
+          }
+        ],
+        "resumo": "Polarização afetiva: antipatia entre eleitores rivais. Erosão democrática: desgaste gradual, contido pela tolerância mútua e pela reserva institucional (Levitsky e Ziblatt). Populismo: ideologia «fina» (Mudde). Presidencialismo de coalizão: Abranches."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco notícias da política de Aldara, país fictício de regime presidencialista. Diga que conceito a ciência política usaria para cada uma. Países, pessoas e casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "polar",
+            "label": "Polarização afetiva",
+            "curto": "Polariz. afet.",
+            "desc": "Antipatia entre eleitores de grupos políticos rivais, que vai além da divergência de ideias."
+          },
+          {
+            "value": "erosao",
+            "label": "Erosão democrática",
+            "curto": "Erosão democr.",
+            "desc": "Enfraquecimento gradual das instituições por governantes eleitos, sem ruptura aberta; cedem a tolerância mútua e a reserva institucional."
+          },
+          {
+            "value": "popul",
+            "label": "Populismo",
+            "curto": "Populismo",
+            "desc": "Discurso que opõe um povo virtuoso a uma elite corrupta; ideologia «fina», para Cas Mudde."
+          },
+          {
+            "value": "coal",
+            "label": "Presidencialismo de coalizão",
+            "curto": "Coalizão",
+            "desc": "Governo sustentado por aliança de vários partidos (Abranches, 1988)."
+          }
+        ],
+        "instrucao": "Envie cada notícia ao conceito que a descreve.",
+        "itens": [
+          {
+            "id": "vizinhos",
+            "label": "Pesquisa mostra que eleitores de um lado não aceitariam ter por vizinho quem vota no outro.",
+            "expected": "polar",
+            "cartao": "cp-8-c53",
+            "why": "A rejeição recai sobre as pessoas do grupo rival, e não sobre suas ideias."
+          },
+          {
+            "id": "puros",
+            "label": "O candidato promete devolver o país à «gente pura», roubada pelos «poderosos corruptos».",
+            "expected": "popul",
+            "cartao": "cp-8-c54",
+            "why": "O discurso opõe um povo virtuoso a uma elite corrupta."
+          },
+          {
+            "id": "ministerios",
+            "label": "Sem maioria própria, a presidente entrega ministérios a seis partidos para aprovar projetos.",
+            "expected": "coal",
+            "cartao": "cp-8-c55",
+            "why": "O governo se sustenta pelo apoio de vários partidos no parlamento."
+          },
+          {
+            "id": "aospoucos",
+            "label": "Eleito, o governo esvazia aos poucos os órgãos de controle e muda regras a seu favor, sem golpe.",
+            "expected": "erosao",
+            "cartao": "cp-8-c52",
+            "why": "Enfraquecimento gradual das instituições por governante eleito, sem ruptura aberta."
+          },
+          {
+            "id": "saida",
+            "label": "Um dos partidos aliados deixa o governo, e a base no parlamento cai abaixo da metade.",
+            "expected": "coal",
+            "cartao": "cp-8-c55",
+            "why": "A perda de um aliado abala o governo porque ele depende do apoio multipartidário."
+          }
+        ]
+      }
+    }
+  ]
+}
