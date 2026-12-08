@@ -27,6 +27,38 @@ import defCp1 from '../../../data/nexo-massa/cp-1.json' with { type: 'json' };
 import mapaCp1 from '../../../data/kits/cp/cp-1/mapa.json' with { type: 'json' };
 import cartoesCp1 from '../../../data/kits/cp/cp-1/cartoes.json' with { type: 'json' };
 
+// Onda 2 (08/12/2026): Tópicos que já tinham kit de estudo.
+import defDc3 from '../../../data/nexo-massa/dc-3.json' with { type: 'json' };
+import mapaDc3 from '../../../data/kits/dc/dc-3/mapa.json' with { type: 'json' };
+import cartoesDc3 from '../../../data/kits/dc/dc-3/cartoes.json' with { type: 'json' };
+import defLg10 from '../../../data/nexo-massa/lg-10.json' with { type: 'json' };
+import mapaLg10 from '../../../data/kits/lg/lg-10/mapa.json' with { type: 'json' };
+import cartoesLg10 from '../../../data/kits/lg/lg-10/cartoes.json' with { type: 'json' };
+import defCp2 from '../../../data/nexo-massa/cp-2.json' with { type: 'json' };
+import mapaCp2 from '../../../data/kits/cp/cp-2/mapa.json' with { type: 'json' };
+import cartoesCp2 from '../../../data/kits/cp/cp-2/cartoes.json' with { type: 'json' };
+import defLg12 from '../../../data/nexo-massa/lg-12.json' with { type: 'json' };
+import mapaLg12 from '../../../data/kits/lg/lg-12/mapa.json' with { type: 'json' };
+import cartoesLg12 from '../../../data/kits/lg/lg-12/cartoes.json' with { type: 'json' };
+import defLg71 from '../../../data/nexo-massa/lg-7-1.json' with { type: 'json' };
+import mapaLg71 from '../../../data/kits/lg/lg-7-1/mapa.json' with { type: 'json' };
+import cartoesLg71 from '../../../data/kits/lg/lg-7-1/cartoes.json' with { type: 'json' };
+import defLi1 from '../../../data/nexo-massa/li-1.json' with { type: 'json' };
+import mapaLi1 from '../../../data/kits/li/li-1/mapa.json' with { type: 'json' };
+import cartoesLi1 from '../../../data/kits/li/li-1/cartoes.json' with { type: 'json' };
+import defCp6 from '../../../data/nexo-massa/cp-6.json' with { type: 'json' };
+import mapaCp6 from '../../../data/kits/cp/cp-6/mapa.json' with { type: 'json' };
+import cartoesCp6 from '../../../data/kits/cp/cp-6/cartoes.json' with { type: 'json' };
+import defLg8 from '../../../data/nexo-massa/lg-8.json' with { type: 'json' };
+import mapaLg8 from '../../../data/kits/lg/lg-8/mapa.json' with { type: 'json' };
+import cartoesLg8 from '../../../data/kits/lg/lg-8/cartoes.json' with { type: 'json' };
+import defLg73 from '../../../data/nexo-massa/lg-7-3.json' with { type: 'json' };
+import mapaLg73 from '../../../data/kits/lg/lg-7-3/mapa.json' with { type: 'json' };
+import cartoesLg73 from '../../../data/kits/lg/lg-7-3/cartoes.json' with { type: 'json' };
+import defLg9 from '../../../data/nexo-massa/lg-9.json' with { type: 'json' };
+import mapaLg9 from '../../../data/kits/lg/lg-9/mapa.json' with { type: 'json' };
+import cartoesLg9 from '../../../data/kits/lg/lg-9/cartoes.json' with { type: 'json' };
+
 export const MASSA_KITS = Object.freeze([
   montarKitMassa(defLg41, mapaLg41, cartoesLg41),
   montarKitMassa(defLg42, mapaLg42, cartoesLg42),
@@ -35,6 +67,16 @@ export const MASSA_KITS = Object.freeze([
   montarKitMassa(defLg33, mapaLg33, cartoesLg33),
   montarKitMassa(defCp5, mapaCp5, cartoesCp5),
   montarKitMassa(defCp1, mapaCp1, cartoesCp1),
+  montarKitMassa(defDc3, mapaDc3, cartoesDc3),
+  montarKitMassa(defLg10, mapaLg10, cartoesLg10),
+  montarKitMassa(defCp2, mapaCp2, cartoesCp2),
+  montarKitMassa(defLg12, mapaLg12, cartoesLg12),
+  montarKitMassa(defLg71, mapaLg71, cartoesLg71),
+  montarKitMassa(defLi1, mapaLi1, cartoesLi1),
+  montarKitMassa(defCp6, mapaCp6, cartoesCp6),
+  montarKitMassa(defLg8, mapaLg8, cartoesLg8),
+  montarKitMassa(defLg73, mapaLg73, cartoesLg73),
+  montarKitMassa(defLg9, mapaLg9, cartoesLg9),
 ]);
 
 export const MASSA_TOPIC_IDS = new Set(MASSA_KITS.map(kit => kit.topicId));
