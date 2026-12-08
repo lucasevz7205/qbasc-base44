@@ -6,6 +6,7 @@ import {parseImport,importResult} from './map-import.js';
 import { applyEditorialOverlays } from '@/lib/editorial-overrides';
 import { indexQuestionMechanisms, resolveQuestionTrap } from '@/lib/question-feedback';
 import { normalizeDifficultyLevel } from '@/lib/question-difficulty';
+import DIFICULDADE_BANCO from '../data/dificuldade-banco.json' with { type: 'json' };
 import { dailyQuestionPerformance } from '@/lib/daily-question-performance';
 import { applyDayOrders } from '@/lib/plan-day-order';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
@@ -262,7 +263,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     const tags = Array.isArray(q.tags)&&q.tags.length ? q.tags : [q.tema||q.capNome, trap?.code ? trap.name : null].filter(Boolean);
     const relatedTopicIds = [...new Set(arr(q.topicosRelacionados).filter(id => typeof id === 'string' && id !== topic?.id && topics[id]))];
     const relatedSubjectIds = [...new Set(relatedTopicIds.map(id => topics[id]?.subjectId).filter(sid => sid && sid !== topic?.subjectId))];
-    questionBank.push({id:q.id,code:q.code||q.id,year:q.ano,tags,key:keyOf(q.gabarito),difficulty:normalizeDifficultyLevel(q.dificuldade),statement:q.enunciado,explanation:firstText(q.comentario,q.justificativa,q.explicacao),basis:str(q.ref),trap,origin:q.origem,topicId:topic?.id,subjectId:topic?.subjectId,subject:subjects[topic?.subjectId]?.name,subjectIcon:subjectIconName(topic?.subjectId),...(relatedTopicIds.length?{relatedTopicIds}:{}),...(relatedSubjectIds.length?{relatedSubjectIds}:{}),chapter:stripLeadingEmoji(q.capNome||q.cap),node:resolvedNode,response:r,raw:q,editorial:q.reformuladaPeloArquiteto?{version:num(q.versaoCuradoriaDireta),status:'sobrescrita',editedAt:q.curadoriaDiretaEm}:undefined});
+    questionBank.push({id:q.id,code:q.code||q.id,year:q.ano,tags,key:keyOf(q.gabarito),difficulty:normalizeDifficultyLevel(q.dificuldade??DIFICULDADE_BANCO[q.id]),statement:q.enunciado,explanation:firstText(q.comentario,q.justificativa,q.explicacao),basis:str(q.ref),trap,origin:q.origem,topicId:topic?.id,subjectId:topic?.subjectId,subject:subjects[topic?.subjectId]?.name,subjectIcon:subjectIconName(topic?.subjectId),...(relatedTopicIds.length?{relatedTopicIds}:{}),...(relatedSubjectIds.length?{relatedSubjectIds}:{}),chapter:stripLeadingEmoji(q.capNome||q.cap),node:resolvedNode,response:r,raw:q,editorial:q.reformuladaPeloArquiteto?{version:num(q.versaoCuradoriaDireta),status:'sobrescrita',editedAt:q.curadoriaDiretaEm}:undefined});
   }
   // Curadoria só muda a apresentação/futuras tentativas. Histórico acima continua intacto.
   const curated = applyEditorialOverlays(questionBank, uniqueCards, source('curadoria'));
