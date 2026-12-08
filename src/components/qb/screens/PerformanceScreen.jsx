@@ -23,6 +23,7 @@ import { spacedReviewPerformance } from '@/lib/spaced-review-insights';
 import { spacedReviewCardInsights } from '@/lib/spaced-review-card-insights';
 import { SpacedReviewCardsPanel } from '@/components/qb/performance/SpacedReviewCardsPanel';
 import { SpacedReviewDayPanel } from '@/components/qb/performance/SpacedReviewDayPanel';
+import { DifficultyPerformancePanel } from '@/components/qb/performance/DifficultyPerformancePanel';
 
 function DailyQuestionLinks({ responses, data, edital, activeIds, go, title = 'Questões do dia' }) {
   const [open, setOpen] = React.useState(false);
@@ -139,6 +140,7 @@ function Daily({ go }) {
           ...(tiers && subjectId === 'all' ? [{ id: 'heat', kind: 'Baixa precisão', tone: 'attention', title: tiers + ' tópicos abaixo de 60%', reason: 'Cada tópico tem pelo menos 20 respostas válidas no acumulado.', action: { label: 'Mapa de calor', run: () => go('edital', 'calor') } }] : []),
         ]} onAction={item => item.action.run()} />
       </div>
+      <DifficultyPerformancePanel responses={responses} questions={QB_DATA.questions} subjects={QB_EDITAL.subjects} scopeLabel={'Todas as tentativas de ' + M.fmtDate(date)} />
       <DailySubjectBreakdown date={date} total={d.n} responses={responses} data={QB_DATA} subjects={QB_EDITAL.subjects} go={go} />
       {!!responses.length && <DailyQuestionLinks responses={responses} data={QB_DATA} edital={QB_EDITAL} activeIds={activeIds} go={go} />}
     </div>
@@ -326,6 +328,7 @@ function Historic({ go }) {
             <PerformanceMetricCard compact label="Simulados" icon="graduation-cap" value={M.pct(sim.v ? sim.c / sim.v * 100 : null)} />
           </div>
         </div>
+        <DifficultyPerformancePanel responses={responses} questions={D.questions} subjects={E.subjects} scopeLabel={'Todas as tentativas de ' + M.fmtDate(start) + ' a ' + M.fmtDate(end)} />
         <DailySubjectBreakdown scopeLabel={M.fmtDate(start) + ' a ' + M.fmtDate(end)} total={current.n} responses={responses} data={D} subjects={E.subjects} go={go} />
         {!!responses.length && <DailyQuestionLinks responses={responses} data={D} edital={E} activeIds={activeIds} go={go} title="Questões do período" />}
       </>}
