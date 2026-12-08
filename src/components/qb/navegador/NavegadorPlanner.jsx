@@ -11,16 +11,17 @@ import { useQBStudy } from '@/lib/QBStudyContext';
 import { askNavegadorPlanner } from '@/lib/server-fns';
 import { obterAnaliseNavegadorCache } from '@/lib/navegador-cache';
 import {
-  atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, registroConcluida, respostaAgenteLocal, resumoParaPlanner,
+  ajusteMetaRecord, atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, podeRemoverTarefaNoAjuste, registroArquivada, registroConcluida, registroRestaurada, respostaAgenteLocal, resumoParaPlanner, validarAjustePlano,
 } from '@/lib/navegador-planner';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
 import { posicaoAtalhoNavegador, posicaoInicialNavegador } from '@/lib/navegador-launcher-position';
 import { BussolaDirecao, CartaoProposta, CartaoAtrasadas, CartaoHoras, CartaoPlanoPrioridades, CartaoAcoesAgente } from '@/components/qb/navegador/NavegadorPlannerCards';
+import { CartaoAjustePlano } from '@/components/qb/navegador/CartaoAjustePlano';
 import './navegador-launcher.css';
 
 const POS_KEY = 'qbasc-navegador-planner-position-v1';
 const HIST_KEY = 'qbasc-navegador-planner-history:v1:';
-const SUGESTOES = ['Montar plano no tempo livre', 'Analisar minha semana', 'Como usar Feynman e Cornell hoje?', 'Onde estou errando mais?', 'Definir minhas horas de estudo', 'Ver metas atrasadas'];
+const SUGESTOES = ['Ajustar meu planejamento da semana', 'Montar plano no tempo livre', 'Analisar minha semana', 'Onde estou errando mais?', 'Definir minhas horas de estudo', 'Ver metas atrasadas'];
 
 const isMensagemFalhaAntiga = m =>
   typeof m?.text === 'string' && m.text.startsWith('O chat não conseguiu responder agora.');
@@ -32,7 +33,7 @@ function lerHistorico(account) {
     return v
       .filter(m => m && !isMensagemFalhaAntiga(m))
       .slice(-30)
-      .map(m => (m?.grupo?.estado === 'pendente' ? { ...m, grupo: { ...m.grupo, estado: 'ignorada' } } : m?.plano?.estado === 'pendente' ? { ...m, plano: { ...m.plano, estado: 'cancelada' } } : m?.atrasadas?.estado === 'pendente' ? { ...m, atrasadas: { ...m.atrasadas, estado: 'cancelada' } } : m?.horas?.estado === 'pendente' ? { ...m, horas: { ...m.horas, estado: 'cancelada' } } : m));
+      .map(m => (m?.grupo?.estado === 'pendente' ? { ...m, grupo: { ...m.grupo, estado: 'ignorada' } } : m?.plano?.estado === 'pendente' ? { ...m, plano: { ...m.plano, estado: 'cancelada' } } : m?.ajuste?.estado === 'pendente' ? { ...m, ajuste: { ...m.ajuste, estado: 'cancelada' } } : m?.atrasadas?.estado === 'pendente' ? { ...m, atrasadas: { ...m.atrasadas, estado: 'cancelada' } } : m?.horas?.estado === 'pendente' ? { ...m, horas: { ...m.horas, estado: 'cancelada' } } : m));
   } catch { return []; }
 }
 function gravarHistorico(account, msgs) {
@@ -93,7 +94,7 @@ function Painel({ onClose, onOpenPrioridades }) {
   const [erro, setErro] = React.useState('');
   const fim = React.useRef(null);
   const today = QB_PLAN.today;
-  React.useEffect(() => { gravarHistorico(accountId, msgs.map(({ role, text, acoes, grupo, plano, atrasadas, horas }) => ({ role, text, acoes, grupo, plano, atrasadas, horas }))); fim.current?.scrollIntoView?.({ block: 'end' }); }, [msgs, accountId]);
+  React.useEffect(() => { gravarHistorico(accountId, msgs.map(({ role, text, acoes, grupo, plano, ajuste, atrasadas, horas }) => ({ role, text, acoes, grupo, plano, ajuste, atrasadas, horas }))); fim.current?.scrollIntoView?.({ block: 'end' }); }, [msgs, accountId]);
   React.useEffect(() => {
     const k = e => {
       if (e.key !== 'Escape' || e.defaultPrevented || document.querySelector('[role=alertdialog]')) return;
@@ -121,7 +122,7 @@ function Painel({ onClose, onOpenPrioridades }) {
     const diagnostico = diagnosticarMomentoEstudo({
       topicos, erros, cartoes, tasks: QB_PLAN.tasks, today, horas: QB_PLAN.hours, prioridades,
     });
-    return { payload, topicos, erros, cartoes, prioridades, diagnostico };
+    return { payload, topicos, erros, cartoes, prioridades, diagnostico, nexoTopics };
   }, [records, QB_DATA.questions, QB_DATA.questionBank, QB_DATA.mindMaps, QB_DATA.flashcards, QB_EDITAL.subjects, QB_PLAN.tasks, QB_PLAN.hours, today, podeNexo]);
 
   const iniciarAcaoPrioridade = p => {
@@ -154,8 +155,8 @@ function Painel({ onClose, onOpenPrioridades }) {
   };
 
   const contexto = () => {
-    const { topicos, erros, cartoes, prioridades } = analiseViva;
-    const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, cartoes });
+    const { topicos, erros, cartoes, prioridades, nexoTopics } = analiseViva;
+    const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, cartoes, nexoTopics });
     const prioridadesCalculadas = prioridades.map(({ topicId, titulo, materia, tipo, motivo, evidencias, orientacao, acao, medicao }) => ({
       topicId, titulo, materia, tipo, motivo, evidencias,
       metodoEstudo: orientacao?.estudo?.metodo || null,
@@ -167,7 +168,7 @@ function Painel({ onClose, onOpenPrioridades }) {
       estudoAtual: { subjectId: studyState?.subjectId || null, topicId: studyState?.topicId || null },
       prioridadesCalculadas,
     };
-    if (JSON.stringify(payload).length > 18000) {
+    if (JSON.stringify(payload).length > 48000) {
       payload.proximasTarefas = (payload.proximasTarefas || []).slice(0, 6);
       payload.assuntosComSinal = (payload.assuntosComSinal || []).slice(0, 5);
       payload.foco80 = (payload.foco80 || []).slice(0, 5);
@@ -279,7 +280,8 @@ function Painel({ onClose, onOpenPrioridades }) {
       setBusy(false);
       return;
     }
-    if (pedidoDeAtrasadas(t) || t === 'Ver metas atrasadas') {
+    const querTambemAcrescentar = /(acrescent|adicion|coloc|cri[ae]|agend|troc|substitu|mapa|card|cart[aã]o|cart[oõ]es|iten|quest|tutor|feynman|nexo|visual)/i.test(t);
+    if ((pedidoDeAtrasadas(t) && !querTambemAcrescentar) || t === 'Ver metas atrasadas') {
       const a = atrasadasParaConfirmar(QB_PLAN.tasks);
       setMsgs(m => [...m, { role: 'tutor', text: a.itens.length ? 'Estas são as metas atrasadas. Confirme abaixo se já foram cumpridas; eu não altero nada antes disso.' : 'Não há metas atrasadas no momento.', atrasadas: { ...a, estado: 'pendente' } }]);
       setBusy(false);
@@ -299,13 +301,25 @@ function Painel({ onClose, onOpenPrioridades }) {
         .map(m => ({ role: m.role, text: m.text.slice(0, 2500) }));
       const r = await ask({ data: { resumo, userMessage: t, history: historyLimpo } });
       const acoes = Array.isArray(r.acoes) ? r.acoes : [];
-      const querPlano = pedidoDePlano(t);
+      const ajusteValidado = r.ajustePlano
+        ? validarAjustePlano(r.ajustePlano, {
+            today,
+            subjects: QB_EDITAL.subjects,
+            horas: QB_PLAN.hours,
+            tasks: QB_PLAN.tasks,
+            archivedTasks: QB_PLAN.archivedTasks,
+            nexoTopics: analiseViva.nexoTopics,
+          })
+        : null;
+      const temAjuste = !!(ajusteValidado && (ajusteValidado.adicionar.length || ajusteValidado.remover.length || ajusteValidado.descartadas.length));
+      const querPlano = pedidoDePlano(t) && !temAjuste;
       const querHoras = /\bhoras?\b/i.test(t) && /(defin|configur|escolh|mud|ajust|alter)/i.test(t) && !/\?/.test(t);
       const acoesBotoes = acoes.filter(a => !(querPlano && a.tipo === 'montar_plano') && !(querHoras && a.tipo === 'configurar_horas'));
       setMsgs(m => [...m, {
         role: 'tutor',
         text: r.resposta || 'Aqui está minha análise com base no seu momento de estudo.',
         ...(acoesBotoes.length ? { acoes: acoesBotoes } : {}),
+        ...(temAjuste ? { ajuste: { ...ajusteValidado, estado: 'pendente' } } : {}),
         ...(querPlano && analiseViva.prioridades.length ? { plano: criarDadosPlano() } : {}),
         ...(querHoras ? { horas: { hours: Array.from({ length: 7 }, (_, i) => Number(QB_PLAN.hours?.[i]) || 0), estado: 'pendente' } } : {}),
       }]);
@@ -398,6 +412,49 @@ function Painel({ onClose, onOpenPrioridades }) {
     } finally { setBusy(false); }
   };
 
+  const mudarAjuste = (i, estado, extra = {}) => setMsgs(m => m.map((x, j) => (j === i ? { ...x, ajuste: { ...x.ajuste, estado, ...extra } } : x)));
+  const confirmarAjuste = async i => {
+    const aj = msgs[i]?.ajuste;
+    if (!aj || (!aj.adicionar?.length && !aj.remover?.length)) return;
+    setBusy(true); setErro('');
+    try {
+      const ts = new Date().toISOString();
+      const removidasOriginais = {};
+      for (const r of aj.remover || []) {
+        const task = QB_PLAN.tasks.find(t => t.id === r.id);
+        if (!task || !podeRemoverTarefaNoAjuste(task)) continue;
+        removidasOriginais[task.id] = task.raw;
+        await save('planejamento', task.id, registroArquivada(task, ts));
+      }
+      const criadasIds = [];
+      for (const a of aj.adicionar || []) {
+        await save('planejamento', a.id, ajusteMetaRecord(a, today, ts));
+        criadasIds.push(a.id);
+      }
+      mudarAjuste(i, 'confirmada', { removidasOriginais, criadasIds });
+    } catch {
+      setErro('Não foi possível aplicar o ajuste no Base44. Tente novamente.');
+    } finally { setBusy(false); }
+  };
+  const desfazerAjuste = async i => {
+    const aj = msgs[i]?.ajuste;
+    if (!aj) return;
+    setBusy(true); setErro('');
+    try {
+      const ts = new Date().toISOString();
+      for (const id of aj.criadasIds || []) {
+        const task = QB_PLAN.tasks.find(t => t.id === id);
+        if (task && podeAlterarTarefa(task)) await save('planejamento', id, registroArquivada(task, ts));
+      }
+      for (const [id, raw] of Object.entries(aj.removidasOriginais || {})) {
+        await save('planejamento', id, registroRestaurada(raw, ts));
+      }
+      mudarAjuste(i, 'desfeita');
+    } catch {
+      setErro('Não foi possível desfazer o ajuste agora.');
+    } finally { setBusy(false); }
+  };
+
   const { diagnostico } = analiseViva;
 
   return (
@@ -435,6 +492,7 @@ function Painel({ onClose, onOpenPrioridades }) {
             {m.acoes && <CartaoAcoesAgente acoes={m.acoes} busy={busy} onExecutar={executarAcaoAgente} />}
             {m.horas && <CartaoHoras grupo={m.horas} busy={busy} onSalvar={h => salvarHoras(i, h)} onCancelar={() => setMsgs(x => x.map((y, j) => (j === i ? { ...y, horas: { ...y.horas, estado: 'cancelada' } } : y)))} />}
             {m.atrasadas && <CartaoAtrasadas grupo={m.atrasadas} busy={busy} onConfirmar={() => concluirAtrasadas(i)} onCancelar={() => mudarAtrasadas(i, 'cancelada')} onDesfazer={() => desfazerAtrasadas(i)} />}
+            {m.ajuste && <CartaoAjustePlano ajuste={m.ajuste} busy={busy} onConfirmar={() => confirmarAjuste(i)} onCancelar={() => mudarAjuste(i, 'cancelada')} onDesfazer={() => desfazerAjuste(i)} />}
             {m.plano && <CartaoPlanoPrioridades plano={m.plano} busy={busy} onConfirmar={() => confirmarPlano(i)} onCancelar={() => mudarPlano(i, 'cancelada')} onDesfazer={() => desfazerPlano(i)} onPedirHoras={() => { mudarPlano(i, 'cancelada'); abrirCartaoHoras(); }} />}
             {m.grupo && <CartaoProposta grupo={m.grupo} busy={busy} onDesfazer={() => desfazer(i)} />}
           </div>

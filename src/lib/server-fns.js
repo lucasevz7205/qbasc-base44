@@ -60,7 +60,7 @@ export const askArchitectTutor = createServerFn({ method: "POST" })
   .handler(async args => askArchitectTutorImpl(args));
 
 const PlannerInputSchema = z.object({
-  resumo: z.record(z.string(), z.any()).refine(v => JSON.stringify(v).length <= 24000, "Resumo grande demais."),
+  resumo: z.record(z.string(), z.any()).refine(v => JSON.stringify(v).length <= 60000, "Resumo grande demais."),
   userMessage: z.string().trim().min(1).max(1500),
   history: z.array(z.object({ role: z.enum(["user", "tutor"]), text: z.string().max(3000) })).max(16).optional(),
 });

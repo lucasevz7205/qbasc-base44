@@ -13,9 +13,12 @@ export const TASK_FAMILIES = [
 
 export const TASK_TYPES = {
   estudo: { label: 'Estudo', icon: 'book-open', family: 'estudo' },
+  mapa: { label: 'Mapa mental', icon: 'map', family: 'estudo' },
+  tutor: { label: 'Tutor', icon: 'message-circle', family: 'estudo' },
   revisao: { label: 'Revisão', icon: 'repeat', family: 'revisao' },
-  questoes: { label: 'Questões', icon: 'target', family: 'exercicios' },
   flashcards: { label: 'Flashcards', icon: 'layers', family: 'revisao' },
+  feynman: { label: 'Laboratório Feynman', icon: 'brain', family: 'revisao' },
+  questoes: { label: 'Questões', icon: 'target', family: 'exercicios' },
   simulado: { label: 'Simulado', icon: 'graduation-cap', family: 'exercicios' },
   discursiva: { label: 'Discursiva', icon: 'square-pen', family: 'exercicios' },
   pratica: { label: 'Prática NEXO', icon: 'network', family: 'pratica' },

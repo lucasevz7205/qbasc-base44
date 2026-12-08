@@ -213,3 +213,71 @@ test('diagnóstico cognitivo e resumo integram causas de erro, cartões atrasado
   assert.equal(localPareto.acoes[0].tipo, 'abrir_tutor');
   assert.equal(localPareto.acoes[0].modoTutor, 'armadilhas');
 });
+
+import {
+  ajusteMetaRecord, normalizarPraticaNavegador, podeRemoverTarefaNoAjuste, registroArquivada, registroRestaurada, validarAjustePlano,
+} from '../src/lib/navegador-planner.js';
+
+test('ajuste de planejamento valida remoções e os 6 tipos de prática (mapa, cards, itens, tutor, feynman, nexo)', () => {
+  assert.equal(normalizarPraticaNavegador('mapa mental'), 'mapa');
+  assert.equal(normalizarPraticaNavegador('cards'), 'flashcards');
+  assert.equal(normalizarPraticaNavegador('itens'), 'questoes');
+  assert.equal(normalizarPraticaNavegador('conversa com o tutor'), 'tutor');
+  assert.equal(normalizarPraticaNavegador('Laboratório Feynman'), 'feynman');
+  assert.equal(normalizarPraticaNavegador('prática no laboratório visual'), 'nexo');
+
+  const tasks = [
+    { id: 't-pend', date: '2026-11-30', title: 'Estudo antigo', subject: 'Direito Administrativo', minutes: 90, type: 'estudo', status: 'pending', auto: false, raw: { titulo: 'Estudo antigo' } },
+    { id: 't-done', date: '2026-11-30', title: 'Já feita', subject: 'Direito Administrativo', minutes: 30, type: 'estudo', status: 'done', auto: false, raw: {} },
+    { id: 't-auto', date: '2026-11-30', title: 'Auto', subject: 'Direito Administrativo', minutes: 20, type: 'revisao', status: 'pending', auto: true, raw: {} },
+  ];
+  assert.equal(podeRemoverTarefaNoAjuste(tasks[0]), true);
+  assert.equal(podeRemoverTarefaNoAjuste(tasks[1]), false);
+  assert.equal(podeRemoverTarefaNoAjuste(tasks[2]), false);
+
+  const validado = validarAjustePlano({
+    remover: [
+      { taskId: 't-pend', motivo: 'Substituir por práticas ativas' },
+      { taskId: 't-done', motivo: 'Tentar apagar concluída' },
+      { taskId: 't-auto', motivo: 'Tentar apagar automática' },
+    ],
+    adicionar: [
+      { topicId: 'da-1', pratica: 'mapa', data: '2026-11-30', minutos: 20, motivo: 'Estruturar atos' },
+      { topicId: 'da-1', pratica: 'flashcards', data: '2026-11-30', minutos: 15, motivo: 'Fixar atributos' },
+      { topicId: 'da-1', pratica: 'questoes', data: '2026-12-01', minutos: 25, motivo: 'Aferir em itens C/E' },
+      { topicId: 'da-2', pratica: 'tutor', data: '2026-12-01', minutos: 20, modoTutor: 'armadilhas', motivo: 'Treinar pegadinhas' },
+      { topicId: 'da-2', pratica: 'feynman', data: '2026-12-02', minutos: 20, motivo: 'Autoexplicar poderes' },
+      { topicId: 'da-1', pratica: 'nexo', data: '2026-12-02', minutos: 20, motivo: 'Bancada visual' },
+      { topicId: 'da-3', pratica: 'nexo', data: '2026-12-02', minutos: 20, motivo: 'Sem bancada NEXO' },
+    ],
+  }, { today, subjects, horas, tasks, nexoTopics: ['da-1'] });
+
+  assert.equal(validado.remover.length, 1);
+  assert.equal(validado.remover[0].id, 't-pend');
+  assert.equal(validado.adicionar.length, 6);
+  assert.deepEqual(validado.adicionar.map(a => a.tipoTarefa), ['mapa', 'flashcards', 'questoes', 'tutor', 'feynman', 'pratica']);
+  assert.equal(validado.descartadas.length, 3); // t-done, t-auto e da-3 sem NEXO
+
+  const recTutor = ajusteMetaRecord(validado.adicionar.find(a => a.pratica === 'tutor'), today, '2026-11-27T12:00:00Z');
+  assert.equal(recTutor.tipo, 'tutor');
+  assert.equal(recTutor.modoTutor, 'armadilhas');
+  assert.equal(recTutor.origem, 'navegador');
+  assert.match(recTutor.titulo, /^Tutor: /);
+
+  const recNexo = ajusteMetaRecord(validado.adicionar.find(a => a.pratica === 'nexo'), today, '2026-11-27T12:00:00Z');
+  assert.equal(recNexo.tipo, 'pratica');
+  assert.match(recNexo.titulo, /^Prática NEXO: /);
+
+  const arq = registroArquivada(tasks[0], '2026-11-27T12:00:00Z');
+  assert.equal(arq.arquivadaEm, '2026-11-27T12:00:00Z');
+  const rest = registroRestaurada(tasks[0].raw, '2026-11-27T12:05:00Z');
+  assert.equal(rest.arquivadaEm, null);
+
+  const lido = lerRespostaPlanner({
+    resposta: 'Ajustei sua semana.',
+    propostas: [],
+    ajustePlano: { adicionar: [{ topicId: 'da-1', pratica: 'feynman', data: '2026-11-30', minutos: 20, motivo: 'ok' }], remover: [{ taskId: 't-pend', motivo: 'troca' }] },
+  }, { somenteExplicacao: true });
+  assert.equal(lido.ajustePlano.adicionar.length, 1);
+  assert.equal(lido.ajustePlano.remover.length, 1);
+});

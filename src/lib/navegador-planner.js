@@ -8,14 +8,72 @@ export const DATA_PROVA = '2027-01-17';
 export const MAX_REVISOES_SEMANA = 5;
 export const MIN_MINUTOS = 15;
 export const MAX_MINUTOS = 45;
+export const MIN_MINUTOS_AJUSTE = 10;
+export const MAX_MINUTOS_AJUSTE = 120;
+export const MAX_AJUSTE_ADICOES = 12;
+export const MAX_AJUSTE_REMOCOES = 20;
 export const ORIGEM_NAVEGADOR = 'navegador';
+
+export const PRATICAS_NAVEGADOR = ['mapa', 'flashcards', 'questoes', 'tutor', 'feynman', 'nexo'];
+
+export const DETALHES_PRATICA_NAVEGADOR = {
+  mapa: { tipoTarefa: 'mapa', rotulo: 'Mapa mental', prefixo: 'Mapa mental', minutosPadrao: 25, icone: 'map' },
+  flashcards: { tipoTarefa: 'flashcards', rotulo: 'Flashcards', prefixo: 'Flashcards', minutosPadrao: 20, icone: 'layers' },
+  questoes: { tipoTarefa: 'questoes', rotulo: 'Itens C/E', prefixo: 'Itens C/E', minutosPadrao: 25, icone: 'target' },
+  tutor: { tipoTarefa: 'tutor', rotulo: 'Conversa com o tutor', prefixo: 'Tutor', minutosPadrao: 20, icone: 'message-circle' },
+  feynman: { tipoTarefa: 'feynman', rotulo: 'Laboratório Feynman', prefixo: 'Laboratório Feynman', minutosPadrao: 20, icone: 'brain' },
+  nexo: { tipoTarefa: 'pratica', rotulo: 'Prática no Laboratório Visual', prefixo: 'Prática NEXO', minutosPadrao: 20, icone: 'network' },
+};
+
+const SINONIMOS_PRATICA = {
+  mapa: 'mapa',
+  mapa_mental: 'mapa',
+  'mapa mental': 'mapa',
+  mapas: 'mapa',
+  flashcards: 'flashcards',
+  flashcard: 'flashcards',
+  cards: 'flashcards',
+  card: 'flashcards',
+  cartoes: 'flashcards',
+  cartao: 'flashcards',
+  questoes: 'questoes',
+  questao: 'questoes',
+  itens: 'questoes',
+  item: 'questoes',
+  exercicios: 'questoes',
+  exercicio: 'questoes',
+  tutor: 'tutor',
+  conversa_tutor: 'tutor',
+  'conversa com o tutor': 'tutor',
+  'conversa com tutor': 'tutor',
+  feynman: 'feynman',
+  laboratorio_feynman: 'feynman',
+  'laboratorio feynman': 'feynman',
+  nexo: 'nexo',
+  pratica: 'nexo',
+  pratica_nexo: 'nexo',
+  laboratorio_visual: 'nexo',
+  'laboratorio visual': 'nexo',
+  'pratica no laboratorio visual': 'nexo',
+  'pratica visual': 'nexo',
+};
+
+export function normalizarPraticaNavegador(valor) {
+  const chave = String(valor || '')
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .trim()
+    .replace(/\s+/g, ' ');
+  return SINONIMOS_PRATICA[chave] || null;
+}
 
 const iso = /^\d{4}-\d{2}-\d{2}$/;
 const addDays = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + 86400000 * n).toISOString().slice(0, 10);
 const pct = v => (v === null || v === undefined ? null : Math.round(v * 100));
 
 /** Resumo compacto enviado à IA: só números, códigos e títulos de assuntos do edital. Sem texto de questões. */
-export function resumoParaPlanner({ topicos, erros, tasks = [], today, subjects = [], horas = [], cartoes = null }) {
+export function resumoParaPlanner({ topicos, erros, tasks = [], today, subjects = [], horas = [], cartoes = null, nexoTopics = [] }) {
   const dono = new Map(subjects.flatMap(s => s.topics.map(t => [t.id, { materia: s.name, titulo: t.title || '' }])));
   const nomeDe = id => ({ id, ...(dono.get(id) || { materia: '', titulo: '' }) });
   const fracos = topicos.topicos.filter(t => t.sinal === 'fraco' || t.sinal === 'sem-sinal').slice(0, 12).map(t => {
@@ -101,6 +159,25 @@ export function resumoParaPlanner({ topicos, erros, tasks = [], today, subjects 
     agendaResumo: { atrasadasManuais, minutosHoje: ocupHoje, disponivelHojeMin: dispHoje, minutosLivres7d },
     proximasTarefas: tasks.filter(t => t.date >= today && t.date <= addDays(today, 14)).slice(0, 12)
       .map(t => ({ data: t.date, materia: t.subject, titulo: t.title, minutos: t.minutes, tipo: t.type })),
+    agendaTarefas: tasks
+      .filter(t => !t.raw?.arquivadaEm && t.status !== 'done' && (t.status === 'late' || (t.date >= today && t.date <= addDays(today, 14))))
+      .slice(0, 30)
+      .map(t => ({
+        id: t.id,
+        data: t.date,
+        materia: t.subject || '',
+        topicId: t.topicId || t.raw?.topicId || t.raw?.topico || null,
+        titulo: String(t.title || '').slice(0, 90),
+        minutos: t.minutes || 0,
+        tipo: t.type || 'estudo',
+        status: t.status,
+        auto: !!t.auto,
+      })),
+    assuntosNexo: Array.from(nexoTopics || []).slice(0, 80),
+    editalAssuntos: subjects.map(s => ({
+      materia: s.name,
+      topicos: (s.topics || []).map(t => [t.id, String(t.title || '').slice(0, 64)]),
+    })),
     revisoesDoNavegadorNaSemana: tasks.filter(t => t.raw?.origem === ORIGEM_NAVEGADOR && t.raw?.semanaRef === referenciaDe(today)).length,
   };
 }
@@ -145,6 +222,37 @@ export const PLANNER_SCHEMA = {
         required: ['tipo', 'rotulo'],
       },
     },
+    ajustePlano: {
+      type: 'object',
+      properties: {
+        adicionar: {
+          type: 'array',
+          items: {
+            type: 'object',
+            properties: {
+              topicId: { type: 'string' },
+              pratica: { type: 'string', enum: PRATICAS_NAVEGADOR },
+              data: { type: 'string' },
+              minutos: { type: 'integer' },
+              motivo: { type: 'string' },
+              modoTutor: { type: 'string' },
+            },
+            required: ['topicId', 'pratica', 'data', 'minutos', 'motivo'],
+          },
+        },
+        remover: {
+          type: 'array',
+          items: {
+            type: 'object',
+            properties: {
+              taskId: { type: 'string' },
+              motivo: { type: 'string' },
+            },
+            required: ['taskId', 'motivo'],
+          },
+        },
+      },
+    },
   },
   required: ['resposta', 'propostas'],
 };
@@ -155,15 +263,16 @@ export function plannerPrompt({ resumo, history = [], userMessage }) {
     "Você é 'O Navegador', agente autônomo de direção estratégica, cognitiva e metodológica de estudos do Quebrando a Banca — A Ascensão (foco: Câmara dos Deputados · banca CEBRASPE).",
     "Postura de Agente Completo: você responde com fluidez, profundidade e precisão a QUALQUER pergunta do estudante — incluindo perguntas genéricas sobre técnicas de estudo (Feynman, Cornell, revisão espaçada, evocação ativa, ciclo de estudos, práticas visuais NEXO), estratégia de prova CEBRASPE (nota líquida C − E, quando deixar em branco, gestão de tempo e ansiedade/procrastinação), dúvidas conceituais sobre matérias do concurso, funcionamento dos módulos do aplicativo ou análise do desempenho atual. Sempre responda diretamente ao que foi perguntado, mesmo que o estudante ainda tenha poucos dados ou que `prioridadesCalculadas` esteja vazio.",
     "Ações de Agente (`acoes`): além de responder no campo `resposta`, atue proativamente sugerindo de 1 a 3 botões de ação em `acoes` sempre que puder conduzir o estudante ao próximo passo prático no aplicativo. Tipos disponíveis: `iniciar_questoes` (bateria de questões inéditas/prioritárias), `abrir_flashcards` (revisão de cartões), `abrir_mapa` (mapa mental do assunto), `abrir_feynman` (laboratório de autoexplicação Feynman no Arquiteto), `abrir_cornell` (caderno Cornell no Arquiteto), `abrir_nexo` (prática visual NEXO no Arquiteto), `abrir_tutor` (tutoria socrática/banca no Arquiteto; informe `modoTutor`: socratico, banca, armadilhas, oral, retencao ou analogia), `montar_plano` (abre a prévia interativa do plano no tempo livre), `configurar_horas` (abre o seletor de horas por dia), `revisar_atrasadas` (abre a conferência de metas atrasadas), `navegar` (informe `destino`: treinar, planejamento, desempenho, edital ou simulado). Se a ação for sobre um assunto específico, informe o código em `topicId`.",
+    `Ajuste interativo do planejamento (\`ajustePlano\`): quando o estudante pedir para ajustar o planejamento — acrescentar, criar, agendar, trocar, substituir, reorganizar ou apagar/remover metas — preencha \`ajustePlano\` com \`remover\` e/ou \`adicionar\`. Tudo só entra no planejamento depois que o estudante confirmar no cartão.\n- Em \`remover\`: informe \`taskId\` exatamente igual ao campo \`id\` de uma tarefa listada em \`agendaTarefas\` (nunca remova tarefas com \`auto: true\` nem já concluídas) e um \`motivo\` curto.\n- Em \`adicionar\`: proponha até ${MAX_AJUSTE_ADICOES} metas, escolhendo o campo \`pratica\` exclusivamente entre: \`mapa\` (mapa mental), \`flashcards\` (cards/flashcards), \`questoes\` (itens C/E), \`tutor\` (conversa com o tutor; opcionalmente informe \`modoTutor\`: socratico, banca, armadilhas, oral, retencao ou analogia), \`feynman\` (laboratório Feynman) e \`nexo\` (prática no laboratório visual NEXO — use \`nexo\` SOMENTE para assuntos listados em \`assuntosNexo\`). Informe \`topicId\` exatamente como aparece em \`editalAssuntos\` ou nos dados, \`data\` em AAAA-MM-DD (a partir de \`hoje\` e antes de ${DATA_PROVA}), \`minutos\` entre ${MIN_MINUTOS_AJUSTE} e ${MAX_MINUTOS_AJUSTE}, e \`motivo\`.\n- Combine práticas complementares conforme o objetivo do pedido e os erros do estudante (ex: \`mapa\` ou \`feynman\` para compreensão, \`flashcards\` para retenção, \`questoes\` para aferição em itens C/E, \`tutor\` para destravar dúvidas/armadilhas, \`nexo\` para prática visual quando disponível em \`assuntosNexo\`).\n- Se o estudante NÃO pediu para alterar, adicionar ou apagar metas no planejamento, devolva \`ajustePlano\`: {"adicionar": [], "remover": []}.`,
     'Seja preciso, empático, tático e direto, em português (pt-BR), em 2 a 4 parágrafos curtos ou tópicos objetivos. Separe fato dos dados, inferência e orientação metodológica. Quando citar estatísticas pessoais do estudante, Nunca invente números, fontes, artigos ou assuntos: use só os dados abaixo.',
     `Só trate um assunto do estudante como estatisticamente fraco se ele tiver ao menos ${MIN_RESPOSTAS_TOPICO} respostas válidas; com menos, diga que a amostra é insuficiente. Confiança e chute exigem ${MIN_RESPOSTAS_CONFIANCA} respostas.`,
     'Raciocínio cognitivo quando analisar desempenho: (1) Cruze erros com alta confiança (ilusão de competência, crítica na nota líquida C − E do CEBRASPE) com a causa dominante do erro (recuperacao → Flashcards/evocação; compreensao → Autoexplicação Feynman; interferencia → estudo por contraste; leitura → marcação da assertiva); (2) Aponte a postura tática de prova (marcar quando o limite inferior > 50%, deixar em branco quando o superior < 50%); (3) Mencione atrasos de flashcards ou metas quando afetarem a retenção.',
     'Faça no máximo uma pergunta por vez ao final se quiser continuar o diálogo. Pule saudações repetitivas quando já houver histórico.',
     Array.isArray(resumo.prioridadesCalculadas)
-      ? 'As prioridades em prioridadesCalculadas foram calculadas pelo aplicativo e são a fonte de verdade para o ranking estatístico. Quando o estudante perguntar sobre suas prioridades, explique quais são os dados e por que a próxima ação ajuda; se o array vier vazio e a pergunta for especificamente sobre prioridades dos dados, diga que não há recomendação acionável com os dados disponíveis, sem inventar uma, e ofereça `iniciar_questoes` em `acoes`. O chat não monta datas ou metas brutas em `propostas`: direcione pedidos de agenda para “O que estudar agora” ou inclua `montar_plano` em `acoes`. Devolva sempre propostas: [].'
+      ? 'As prioridades em prioridadesCalculadas foram calculadas pelo aplicativo e são a fonte de verdade para o ranking estatístico. Quando o estudante perguntar sobre suas prioridades, explique quais são os dados e por que a próxima ação ajuda; se o array vier vazio e a pergunta for especificamente sobre prioridades dos dados, diga que não há recomendação acionável com os dados disponíveis, sem inventar uma, e ofereça `iniciar_questoes` em `acoes`. O chat não monta datas ou metas brutas em `propostas`: para ajustes de agenda use `ajustePlano` quando solicitado (ou inclua `montar_plano` em `acoes`). Devolva sempre propostas: [].'
       : `Você pode propor revisões em "propostas" (no máximo ${MAX_REVISOES_SEMANA}, de ${MIN_MINUTOS} a ${MAX_MINUTOS} minutos, datas futuras AAAA-MM-DD antes de ${DATA_PROVA}, topicId exatamente como aparece nos dados). Elas só valem depois que o estudante confirmar. Só proponha quando houver sinal nos dados ou o estudante pedir; caso contrário devolva "propostas": [].`,
     'Você não altera respostas, status do edital, flashcards, revisão espaçada nem tarefas do estudante sem confirmação, e não registra nada no Tutory.',
-    'Responda SOMENTE em JSON no formato {"resposta": string, "propostas": [{"topicId","data","minutos","motivo"}], "acoes": [{"tipo","rotulo","topicId","destino","modoTutor"}]}.',
+    'Responda SOMENTE em JSON no formato {"resposta": string, "propostas": [{"topicId","data","minutos","motivo"}], "acoes": [{"tipo","rotulo","topicId","destino","modoTutor"}], "ajustePlano": {"adicionar": [{"topicId","pratica","data","minutos","motivo","modoTutor"}], "remover": [{"taskId","motivo"}]}}.',
     `Dados calculados do estudante:\n${JSON.stringify(resumo)}`,
     hist ? `Histórico recente:\n${hist}` : '',
     `Mensagem atual do estudante:\n${userMessage}`,
@@ -194,16 +303,26 @@ export function normalizarAcoesAgente(acoes) {
   return out;
 }
 
+function extrairAjustePlano(raw) {
+  if (!raw || typeof raw !== 'object') return null;
+  const adicionar = Array.isArray(raw.adicionar) ? raw.adicionar.filter(x => x && typeof x === 'object') : [];
+  const remover = Array.isArray(raw.remover) ? raw.remover.filter(x => x && typeof x === 'object') : [];
+  if (!adicionar.length && !remover.length) return null;
+  return { adicionar, remover };
+}
+
 /** Lê a resposta bruta da IA; nunca lança. */
 export function lerRespostaPlanner(reply, { somenteExplicacao = false } = {}) {
   let obj;
   try { obj = typeof reply === 'string' ? JSON.parse(reply.replace(/^```(?:json)?\s*|\s*```$/g, '')) : reply; } catch { obj = null; }
   if (!obj || typeof obj !== 'object') return { resposta: typeof reply === 'string' ? reply.slice(0, 2000) : '', propostas: [] };
   const acoes = normalizarAcoesAgente(obj.acoes);
+  const ajustePlano = extrairAjustePlano(obj.ajustePlano);
   return {
     resposta: typeof obj.resposta === 'string' ? obj.resposta.slice(0, 3000) : '',
     propostas: !somenteExplicacao && Array.isArray(obj.propostas) ? obj.propostas : [],
     ...(acoes.length ? { acoes } : {}),
+    ...(ajustePlano ? { ajustePlano } : {}),
   };
 }
 
@@ -251,6 +370,159 @@ export function revisaoRecord(proposta, today, timestamp) {
 
 /** Só tarefas criadas pelo Navegador podem ser alteradas por ele (e nunca as já concluídas). */
 export const podeAlterarTarefa = task => task?.raw?.origem === ORIGEM_NAVEGADOR && task.status !== 'done';
+
+/** Em ajuste explícito confirmado pelo estudante, pode apagar metas pendentes/atrasadas manuais (nunca concluídas nem automáticas). */
+export const podeRemoverTarefaNoAjuste = task => !!task && task.status !== 'done' && !task.auto && !task.raw?.arquivadaEm;
+
+const MODOS_TUTOR_VALIDOS = new Set(['socratico', 'banca', 'armadilhas', 'oral', 'retencao', 'analogia']);
+
+/**
+ * Valida um ajuste de planejamento (`adicionar` + `remover`) proposto pela IA antes de mostrar no cartão de confirmação.
+ * Remoções válidas liberam carga do dia antes da checagem de capacidade das adições.
+ */
+export function validarAjustePlano(ajustePlano, {
+  today, subjects = [], horas = [], tasks = [], archivedTasks = [], nexoTopics = null,
+}) {
+  const remover = [];
+  const adicionar = [];
+  const descartadas = [];
+  if (!ajustePlano || typeof ajustePlano !== 'object') return { adicionar, remover, descartadas };
+
+  const taskById = new Map((Array.isArray(tasks) ? tasks : []).map(t => [t.id, t]));
+  const idsRemovidos = new Set();
+  for (const r of Array.isArray(ajustePlano.remover) ? ajustePlano.remover : []) {
+    const taskId = typeof r?.taskId === 'string' ? r.taskId.trim() : '';
+    if (!taskId || idsRemovidos.has(taskId)) continue;
+    if (remover.length >= MAX_AJUSTE_REMOCOES) {
+      descartadas.push({ item: r, tipo: 'remover', motivo: `limite de ${MAX_AJUSTE_REMOCOES} remoções por ajuste` });
+      continue;
+    }
+    const task = taskById.get(taskId);
+    if (!task || task.raw?.arquivadaEm) {
+      descartadas.push({ item: r, tipo: 'remover', motivo: `meta "${taskId}" não encontrada na agenda ativa` });
+      continue;
+    }
+    if (task.status === 'done') {
+      descartadas.push({ item: r, tipo: 'remover', motivo: `"${task.title}" já foi concluída e não é apagada` });
+      continue;
+    }
+    if (task.auto) {
+      descartadas.push({ item: r, tipo: 'remover', motivo: `"${task.title}" é revisão automática e não é removida por aqui` });
+      continue;
+    }
+    idsRemovidos.add(taskId);
+    remover.push({
+      id: task.id,
+      data: task.date,
+      titulo: task.title || '',
+      materia: task.subject || '',
+      minutos: task.minutes || 0,
+      tipo: task.type || 'estudo',
+      motivo: String(r?.motivo || 'Ajuste solicitado pelo estudante').trim().slice(0, 240),
+    });
+  }
+
+  const dono = new Map();
+  for (const s of Array.isArray(subjects) ? subjects : []) {
+    for (const t of s.topics || []) {
+      dono.set(t.id, { s, t });
+      if (t.code && !dono.has(t.code)) dono.set(t.code, { s, t });
+    }
+  }
+  const nexoSet = nexoTopics ? new Set(nexoTopics) : null;
+  const reservados = new Set([...(Array.isArray(tasks) ? tasks : []), ...(Array.isArray(archivedTasks) ? archivedTasks : [])].map(t => t.id));
+  const cargaDia = d => (Array.isArray(tasks) ? tasks : [])
+    .filter(t => !t.raw?.arquivadaEm && !idsRemovidos.has(t.id) && t.date === d)
+    .reduce((acc, t) => acc + (Number(t.minutes) || 0), 0)
+    + adicionar.filter(a => a.data === d).reduce((acc, a) => acc + a.minutos, 0);
+
+  for (const a of Array.isArray(ajustePlano.adicionar) ? ajustePlano.adicionar : []) {
+    const falha = motivo => descartadas.push({ item: a, tipo: 'adicionar', motivo });
+    if (adicionar.length >= MAX_AJUSTE_ADICOES) {
+      falha(`limite de ${MAX_AJUSTE_ADICOES} novas metas por ajuste`);
+      continue;
+    }
+    const topicKey = typeof a?.topicId === 'string' ? a.topicId.trim() : '';
+    const info = dono.get(topicKey);
+    if (!info) { falha(`assunto "${topicKey || '?'}" fora do edital`); continue; }
+    const pratica = normalizarPraticaNavegador(a?.pratica);
+    if (!pratica) { falha(`tipo de prática "${a?.pratica || '?'}" não suportado`); continue; }
+    if (pratica === 'nexo' && nexoSet && !nexoSet.has(info.t.id)) {
+      falha(`"${info.t.title || info.t.id}" ainda não tem prática no Laboratório Visual NEXO`);
+      continue;
+    }
+    if (typeof a?.data !== 'string' || !iso.test(a.data) || Number.isNaN(Date.parse(a.data + 'T12:00:00Z'))) {
+      falha('data inválida');
+      continue;
+    }
+    if (today && a.data < today) { falha('data no passado'); continue; }
+    if (a.data >= DATA_PROVA) { falha('data após a prova'); continue; }
+    const detalhe = DETALHES_PRATICA_NAVEGADOR[pratica];
+    const minutosRaw = a?.minutos == null ? detalhe.minutosPadrao : Math.round(Number(a.minutos));
+    if (!Number.isFinite(minutosRaw) || minutosRaw < MIN_MINUTOS_AJUSTE || minutosRaw > MAX_MINUTOS_AJUSTE) {
+      falha(`duração fora de ${MIN_MINUTOS_AJUSTE}–${MAX_MINUTOS_AJUSTE} min`);
+      continue;
+    }
+    const baseId = `qbasc-nav-adj-${a.data}-${info.t.id}-${pratica}`;
+    let id = baseId;
+    for (let n = 2; reservados.has(id); n++) id = `${baseId}-${n}`;
+    reservados.add(id);
+    const disponivel = (Number(horas[new Date(a.data + 'T12:00:00Z').getUTCDay()]) || 0) * 60;
+    const excedeHoras = disponivel > 0 && cargaDia(a.data) + minutosRaw > disponivel;
+    const modoTutor = pratica === 'tutor' && MODOS_TUTOR_VALIDOS.has(a?.modoTutor) ? a.modoTutor : undefined;
+    adicionar.push({
+      id,
+      subjectId: info.s.id,
+      topicId: info.t.id,
+      materia: info.s.name,
+      titulo: info.t.title || info.t.id,
+      pratica,
+      tipoTarefa: detalhe.tipoTarefa,
+      rotuloPratica: detalhe.rotulo,
+      prefixo: detalhe.prefixo,
+      icone: detalhe.icone,
+      data: a.data,
+      minutos: minutosRaw,
+      motivo: String(a?.motivo || 'Ajuste solicitado pelo estudante').trim().slice(0, 240),
+      ...(modoTutor ? { modoTutor } : {}),
+      ...(excedeHoras ? { excedeHoras: true } : {}),
+    });
+  }
+
+  return {
+    adicionar: adicionar.sort((x, y) => x.data.localeCompare(y.data)),
+    remover: remover.sort((x, y) => x.data.localeCompare(y.data)),
+    descartadas,
+  };
+}
+
+/** Documento de `planejamento` para uma meta criada via ajuste do Navegador. */
+export function ajusteMetaRecord(item, today, timestamp) {
+  const detalhe = DETALHES_PRATICA_NAVEGADOR[item.pratica] || DETALHES_PRATICA_NAVEGADOR.questoes;
+  return {
+    status: 'planejada',
+    origem: ORIGEM_NAVEGADOR,
+    praticaNavegador: item.pratica,
+    criadoEm: timestamp,
+    atualizadoEm: timestamp,
+    titulo: `${detalhe.prefixo}: ${item.titulo || item.topicId}`,
+    materia: item.materia,
+    tipo: detalhe.tipoTarefa,
+    data: item.data,
+    minutos: item.minutos,
+    topicId: item.topicId,
+    topico: item.topicId,
+    motivo: item.motivo,
+    ...(item.modoTutor ? { modoTutor: item.modoTutor } : {}),
+    ...(today ? { semanaRef: referenciaDe(today) } : {}),
+  };
+}
+
+/** Arquiva uma meta existente (tira do calendário ativo e permite desfazer). */
+export const registroArquivada = (task, timestamp) => ({ ...task.raw, arquivadaEm: timestamp, atualizadoEm: timestamp });
+
+/** Restaura uma meta arquivada no Desfazer. */
+export const registroRestaurada = (raw, timestamp) => ({ ...raw, arquivadaEm: null, atualizadoEm: timestamp });
 
 /** Tarefas do estudante em atraso que podem ir a um cartão de confirmação. Revisões automáticas ficam de fora. */
 export function atrasadasParaConfirmar(tasks = []) {

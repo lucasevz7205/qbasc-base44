@@ -201,6 +201,15 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const nexoAllowed = useAccountPilotAccess(Boolean(nexo.shortcut));
   const startsInNexo = nexo.isPractice && nexoAllowed;
   const openNexo = () => openArchitect?.(nexoPracticeContext(sel, selectedTopicId, nexo.shortcut, 'tarefa de ' + dl(sel.date)), 'visual-lab');
+  const startAction = (() => {
+    if (!sel) return null;
+    if (startsInNexo) return { label: 'Iniciar prática', icon: 'network', disabled: false, run: openNexo };
+    if (sel.type === 'flashcards') return { label: 'Iniciar flashcards', icon: 'layers', disabled: false, run: () => go('flashcards', selectedTopicId ? { subjectId: sel.subjectId, topicId: selectedTopicId } : undefined) };
+    if (sel.type === 'questoes') return { label: 'Iniciar itens', icon: 'target', disabled: false, run: () => go('questions', selectedTopicId ? { subjectId: sel.subjectId, topicId: selectedTopicId } : undefined) };
+    if (sel.type === 'tutor') return { label: 'Conversar com o tutor', icon: 'message-circle', disabled: false, run: () => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date), tutorMode: sel.raw?.modoTutor || 'socratico' }, 'tutor') };
+    if (sel.type === 'feynman') return { label: 'Abrir Feynman', icon: 'brain', disabled: false, run: () => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date) }, 'feynman') };
+    return { label: sel.type === 'mapa' ? 'Abrir mapa mental' : 'Iniciar', icon: sel.type === 'mapa' ? 'map' : 'play', disabled: !selectedTopicId, run: () => go('map', { topicId: selectedTopicId, node: selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } }) };
+  })();
 
   const reschedule = (
     <RescheduleActions dayLabel={dl(selDate)} quantity={qty} onQuantity={setQty} counts={{ late: late.filter(t => !t.auto).length, day: dayMovable.length, week: weekPending.length + late.filter(t => !t.auto).length }}
@@ -224,9 +233,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         <TaskStrength strength={selStrength} />{describeStrength(selStrength).detail}
       </span>}
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-        {startsInNexo
-          ? <Button icon="network" onClick={openNexo}>Iniciar prática</Button>
-          : <Button icon="play" disabled={!selectedTopicId} onClick={() => go('map', { topicId: selectedTopicId, node: selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } })}>Iniciar</Button>}
+        {startAction && <Button icon={startAction.icon} disabled={startAction.disabled} onClick={startAction.run}>{startAction.label}</Button>}
         {nexoAllowed && !nexo.isPractice && <Button variant="secondary" icon="network" onClick={openNexo}>Prática visual NEXO</Button>}
         <Button variant="secondary" icon="check" disabled={saving || sel.status === 'done'} onClick={async () => { if (await updateTasks([[sel, { status: 'concluida', concluidaEm: new Date().toISOString() }]])) toast?.({ tone: 'success', title: 'Tarefa concluída' }); }}>Marcar concluída</Button>
         <Button variant="ghost" icon="astrolabe" onClick={() => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date) })}>O Arquiteto</Button>
