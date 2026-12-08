@@ -199,3 +199,24 @@ export function decisiveExcerptInStatement(statement, candidates) {
   }
   return null;
 }
+
+/**
+ * Destaca de 1 a 2 pedaços do campo `trecho_decisivo_item`, exigindo cópia literal
+ * no enunciado e no máximo 20 palavras por pedaço.
+ */
+export function decisiveItemExcerptsInStatement(statement, excerpts) {
+  const source = String(statement || '');
+  if (!source) return null;
+  const list = Array.isArray(excerpts) ? excerpts : (typeof excerpts === 'string' ? [excerpts] : []);
+  const valid = [];
+  for (const raw of list) {
+    if (valid.length >= 2) break;
+    const piece = typeof raw === 'string' ? raw.trim() : '';
+    if (!piece || !source.includes(piece)) continue;
+    const wc = tokenize(piece).filter(t => t.word).length;
+    if (wc < 2 || wc > 20) continue;
+    valid.push(piece);
+  }
+  if (!valid.length) return null;
+  return markPhrases(source, valid);
+}

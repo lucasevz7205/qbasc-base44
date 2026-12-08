@@ -1,6 +1,6 @@
 import React from 'react';
 import { Icon } from '@/components/qb/core/Icon';
-import { correctionText, decisiveExcerptInStatement, excerpt, trapConceptDiff, tokenize } from '@/lib/trap-concept-diff';
+import { correctionText, decisiveExcerptInStatement, decisiveItemExcerptsInStatement, excerpt, trapConceptDiff, tokenize } from '@/lib/trap-concept-diff';
 
 // Cores por papel: o que está errado (incorreto), o que é o certo (correto) e o trecho decisivo (dourado).
 const TONES = {
@@ -66,8 +66,10 @@ export function trapConceptHighlight({ statement, answerKey, trap }) {
   const correction = correctionText(trap);
   const diff = correction ? trapConceptDiff(statement, correction) : null;
   if (diff) return { type: 'diff', diff, correction, isCorrectItem: answerKey === 'C' };
+  const itemDecisive = decisiveItemExcerptsInStatement(statement, trap.itemExcerpts);
+  if (itemDecisive) return { type: 'decisive', source: 'item', parts: itemDecisive, isCorrectItem: answerKey === 'C' };
   const decisive = decisiveExcerptInStatement(statement, [trap.evidence]);
-  return decisive ? { type: 'decisive', parts: decisive } : null;
+  return decisive ? { type: 'decisive', source: 'evidence', parts: decisive, isCorrectItem: answerKey === 'C' } : null;
 }
 
 export function TrapConceptHighlight({ highlight }) {
@@ -76,9 +78,17 @@ export function TrapConceptHighlight({ highlight }) {
 
   if (highlight.type === 'decisive') {
     const cut = excerpt(highlight.parts, 10);
+    const fromItem = highlight.source === 'item';
+    const tone = fromItem ? (highlight.isCorrectItem ? 'right' : 'wrong') : 'decisive';
     return (
       <div style={box} data-qb-trap-highlight="decisive">
-        <Passage label="Trecho decisivo no item" parts={cut.parts} tone="decisive" cutStart={cut.cutStart} cutEnd={cut.cutEnd} />
+        {fromItem && (
+          <span style={{ display: 'flex', alignItems: 'center', gap: 6, font: '600 13px/1.3 var(--font-body)', color: 'var(--text-primary)' }}>
+            <Icon name="search" size={15} />
+            {highlight.isCorrectItem ? 'Onde está o conceito certo' : 'Onde está o conceito alterado'}
+          </span>
+        )}
+        <Passage label={fromItem ? 'Trecho decisivo no enunciado' : 'Trecho decisivo no item'} parts={cut.parts} tone={tone} cutStart={cut.cutStart} cutEnd={cut.cutEnd} />
       </div>
     );
   }

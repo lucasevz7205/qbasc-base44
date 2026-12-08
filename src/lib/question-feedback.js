@@ -9,6 +9,11 @@ export const ERROR_ORIGINS = {
 
 const clean = value => typeof value === 'string' ? value.trim() : '';
 const simple = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ');
+const cleanExcerpts = value => {
+  if (Array.isArray(value)) return value.map(clean).filter(Boolean);
+  const single = clean(value);
+  return single ? [single] : [];
+};
 
 export function mechanismOptions(answer) {
   return mechanismOptionList(answer);
@@ -61,6 +66,7 @@ export function questionTrap(question = {}, legacy, key) {
     !simple(named).includes(simple(entry.n)) && !simple(entry.n).includes(simple(named)));
   const suppliedName = named || clean(question.trap?.name);
   if (!entry && !suppliedName) return undefined;
+  const itemExcerpts = cleanExcerpts(question.trecho_decisivo_item);
   if (hasConflict) {
     return {
       name: code + ' · ' + named + ' (classificação de versão anterior)',
@@ -68,6 +74,7 @@ export function questionTrap(question = {}, legacy, key) {
       description: clean(question.trap?.description) || clean(question.correcaoMinima),
       correction: clean(question.correcaoMinima),
       evidence: clean(question.evidencia) || clean(question.trechoDecisivo) || clean(legacy?.evidencia),
+      ...(itemExcerpts.length ? { itemExcerpts } : {}),
       vaccine: 'Classificação antiga incompatível com o catálogo QB V1. Confira a fundamentação e identifique novamente; nenhum rótulo foi convertido automaticamente.',
     };
   }
@@ -75,7 +82,9 @@ export function questionTrap(question = {}, legacy, key) {
   if (!entry) return {
     name: suppliedName, code: undefined, description: clean(question.trap?.description),
     correction: clean(question.correcaoMinima),
-    evidence: clean(question.evidencia), vaccine: clean(question.vacina),
+    evidence: clean(question.evidencia),
+    ...(itemExcerpts.length ? { itemExcerpts } : {}),
+    vaccine: clean(question.vacina),
   };
   return {
     name: code + ' · ' + entry.n, code,
@@ -84,6 +93,7 @@ export function questionTrap(question = {}, legacy, key) {
     correction: clean(question.correcaoMinima),
     vaccine: clean(question.vacina) || clean(legacy?.vacina) || entry.v,
     evidence: clean(question.evidencia) || clean(question.trechoDecisivo) || clean(legacy?.evidencia),
+    ...(itemExcerpts.length ? { itemExcerpts } : {}),
     source: legacy?.source,
     linkedRule: clean(legacy?.linkedRule),
     linkedSignal: clean(legacy?.linkedSignal),
