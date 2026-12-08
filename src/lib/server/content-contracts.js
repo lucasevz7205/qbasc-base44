@@ -46,6 +46,13 @@ const GanNodeSchema = z.object({
   example: z.string().max(1000).optional(),
 });
 
+// Quantos itens de cada nível o lote deve trazer (regra 3-2-1 ou um nível só, escolhido no Arquiteto).
+export const DifficultyMixSchema = z.object({
+  facil: z.number().int().min(0).max(6),
+  medio: z.number().int().min(0).max(6),
+  dificil: z.number().int().min(0).max(6),
+}).strict();
+
 export const GenerateMindMapGanSchema = z.object({
   topicId: z.string().min(1).max(160),
   topicTitle: z.string().min(1).max(300),
@@ -54,6 +61,7 @@ export const GenerateMindMapGanSchema = z.object({
   targetNodeLabel: z.string().min(1).max(240),
   targetNodePath: z.array(z.string().max(240)).max(12).optional(),
   count: z.number().int().min(1).max(6).optional(),
+  dificuldades: DifficultyMixSchema.optional(),
   provider: z.enum(["base44", "gemini"]).optional(),
   existingCards: z.array(ExistingCardPeerSchema).max(200).optional().default([]),
   mapa: z.object({
@@ -64,6 +72,6 @@ export const GenerateMindMapGanSchema = z.object({
   sourceContext: z.string().max(8000).optional(),
 });
 
-export const PersonalMapGanSchema = GenerateMindMapGanSchema.pick({ topicId: true, count: true })
+export const PersonalMapGanSchema = GenerateMindMapGanSchema.pick({ topicId: true, count: true, dificuldades: true })
   .extend({ targetNodeId: z.string().min(1).max(250) })
   .extend({ queue: z.boolean().optional() }).strict();
