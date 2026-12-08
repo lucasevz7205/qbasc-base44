@@ -110,7 +110,9 @@ const SWAP = new RegExp(`(?:trocar|substituir|troca de|troque|substitua)\\s+(?:o
 
 /** Tira o rótulo que alguns registros põem antes da frase ("Menor alteração que o tornaria Errado (F3): ..."). */
 export function stripCorrectionLabel(text) {
-  return String(text || '').trim().replace(/^(?:menor altera[çc][ãa]o|altera[çc][ãa]o m[íi]nima|corre[çc][ãa]o m[íi]nima|vers[ãa]o correta|reda[çc][ãa]o correta|forma correta|item corrigido)[^:]{0,80}:\s*/i, '').trim();
+  return String(text || '').trim().replace(/^(?:menor altera[çc][ãa]o|altera[çc][ãa]o m[íi]nima|corre[çc][ãa]o m[íi]nima|vers[ãa]o correta|reda[çc][ãa]o correta|forma correta|item corrigido)[^:]{0,80}:\s*/i, '')
+    // Rótulos de mecanismo como "(F3)" ou "(F3: Troca de conceito)" não fazem parte da frase.
+    .replace(/\s*\((?:F|V)\d{1,2}\b[^)]*\)/g, '').trim();
 }
 
 /** Marca no texto a primeira ocorrência de cada trecho (sem diferenciar acento ou caixa). */
