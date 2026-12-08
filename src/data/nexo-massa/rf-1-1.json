@@ -232,7 +232,7 @@
           { "id": "numero", "label": "Ao lado de cada palavra, a tela mostra um número que o sistema gerou junto com o texto.", "expected": "confianca", "cartao": "rf-1-1-c20", "why": "O número nasce na hora, do próprio sistema, sem nenhuma referência." },
           { "id": "edital", "label": "O edital manda medir cada fornecedor contra o mesmo texto feito por taquígrafos.", "expected": "wer", "cartao": "rf-1-1-c20", "why": "Medir a qualidade de sistemas contra um texto humano é avaliação com referência." },
           { "id": "amarelo", "label": "Sem texto humano à mão, o revisor confere primeiro as palavras marcadas em amarelo.", "expected": "confianca", "cartao": "rf-1-1-c20", "why": "Não há referência, e a marca serve para apontar ao revisor os trechos duvidosos." },
-          { "id": "laudo", "label": "O laudo conta 6 palavras inventadas para 4 palavras do texto humano: 150%.", "expected": "wer", "cartao": ["rf-1-1-c18-b", "rf-1-1-c20"], "why": "Palavras a mais aumentam o numerador sem aumentar N; por isso a taxa passa de 100%. A conta parte de uma referência." }
+          { "id": "laudo", "label": "O laudo conta 9 palavras inventadas para 6 palavras do texto humano: 150%.", "expected": "wer", "cartao": ["rf-1-1-c18-b", "rf-1-1-c20"], "why": "Palavras a mais aumentam o numerador sem aumentar N; por isso a taxa passa de 100%. A conta parte de uma referência." }
         ]
       }
     }
