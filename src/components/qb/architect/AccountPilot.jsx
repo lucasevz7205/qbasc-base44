@@ -14,6 +14,7 @@ import cp7Kit from '@/data/kits/cp/cp-7/mapa.json';
 import ti53Kit from '@/data/kits/ti/ti-5-3/mapa.json';
 import {kitVisualSources} from '@/lib/nexo/kit-visuals';
 import NexoKitPuzzle from './NexoKitPuzzle';
+import NexoQuemDisse from './NexoQuemDisse';
 import cp8Kit from '@/data/kits/cp/cp-8/mapa.json';
 import lg32Kit from '@/data/kits/lg/lg-3-2/mapa.json';
 import { PILOT_BINDINGS } from '@/lib/nexo/controlled-pilot';
@@ -95,7 +96,14 @@ export default function AccountPilot({accountId,subjects,context}) {
     ? revisionTaskId(context.topicId, rfAsrBoardNode(context.nodeId, QB_DATA) ?? 'r1')
     : context?.visualLabEntry && context.topicId === 'rf-1-3'
       ? revisionTaskId(context.topicId, rf13VisualTopic(context.nodeId, QB_DATA)) : undefined;
-  return <NexoControlledPilot key={accountId + ':' + entryKey}
+  // Quem disse o quê (CP), pedido do Lucas em 08/12/2026: alterna com o piloto curado, que segue como padrão.
+  const [view, setView] = React.useState('piloto');
+  const viewToggle = <div className="qb-seg" role="group" aria-label="Prática do laboratório" style={{ flexWrap: 'wrap', marginBottom: 12 }}>
+    <button type="button" className="qb-seg__opt" aria-pressed={view === 'piloto'} onClick={() => setView('piloto')}>Piloto curado</button>
+    <button type="button" className="qb-seg__opt" aria-pressed={view === 'quem-disse'} onClick={() => setView('quem-disse')}>Quem disse o quê (CP)</button>
+  </div>;
+  if (view === 'quem-disse') return <>{viewToggle}<NexoQuemDisse accountId={accountId}/></>;
+  return <>{viewToggle}<NexoControlledPilot key={accountId + ':' + entryKey}
     accountId={accountId} context={{ ...context, initialTask }} subjects={QB_DATA.studySubjects ?? subjects}
     syllabus={QB_EDITAL.subjects} onOpenTarget={openStudyTarget} today={today}
     getLp2BoardNode={node => lp2BoardNode(node, QB_DATA)}
@@ -141,5 +149,5 @@ export default function AccountPilot({accountId,subjects,context}) {
       return { ...result,
         orientation: result.model ? topicOrientation(QB_DATA, effectiveSources, { subjectId, topicId, nodeId }) : null,
         assembly: topicId === 'lg-3-2' ? verifiedTopicAssembly(topicId, nodeId, effectiveSources) : null };
-    }} renderers={pilotRenderers} sources={pilotSources}/>;
+    }} renderers={pilotRenderers} sources={pilotSources}/></>;
 }
