@@ -308,9 +308,15 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     answers, questions: rawQuestions, rounds: source('rodadas'), day,
   });
   const cardsByDay = {};
+  // Julgamentos dos flashcards por dia (errei/difícil/bom/fácil), mesma contagem de cardsByDay.
+  const cardGradesByDay = {};
   const stat = date => dates[date] ??= {date,n:0,...zero()};
   for(const c of Object.values(reviews))for(const h of arr(c.hist)){
-    const date=day(h.em);if(date)cardsByDay[date]=(cardsByDay[date]??0)+1;
+    const date=day(h.em);if(!date)continue;
+    cardsByDay[date]=(cardsByDay[date]??0)+1;
+    const grades=cardGradesByDay[date]??={errei:0,dificil:0,bom:0,facil:0,outros:0};
+    const v=String(h.v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+    grades[v in grades && v!=='outros'?v:'outros']++;
   }
   const first=Object.keys(dates).sort()[0]||today;
   for(let i=0,d=first;d<=today&&i<3700;i++,d=shift(d,1))stat(d);
@@ -339,5 +345,5 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   const displayName=user?.full_name||user?.name||'Conta administradora';
   const displaySubjects=Object.values(subjects);
   const QB_DATA={user:{name:displayName,initials:displayName.split(/\s+/).slice(0,2).map(s=>s[0]).join('')},exam,questions:curated.questions,flashcards:cleanCards,questionBank:activeQuestions,excludedQuestionIds,mapNodes,mindMaps,concepts,studySubjects:displaySubjects,roots,masteryText:{},answers,reviews};
-  return {QB_DATA,QB_EDITAL:{subjects:displaySubjects.map(s=>({...s,topics:s.topics.filter(t=>!t.foraEdital&&!t.studyOnly)})).filter(s=>s.topics.length),groupTitles:{},blocks},QB_PLAN:{today,weekday,weekStart,addDays:shift,weeks,tasks,archivedTasks,...settings},QB_PERF:{attemptsByDay,days:Object.values(dates).sort((a,b)=>a.date.localeCompare(b.date)),today:{flashcards:cardsByDay[today]??0,rounds:roundsByDay[today]??0},cardsByDay,roundsByDay,review:{...review,n:review.correct+review.wrong+review.blank}},QB_SIM:{profile:exam,next:{date:next?.date||'',label:next?next.date.split('-').reverse().join('/'):'Sem data agendada'},objective:{items:examBlocks.flatMap(b=>b.subjects).reduce((n,s)=>n+s.planned,0),minutes:num(config.obj?.min)},discursive:{minutes:num(config.disc?.min),minLines:20,maxLines:50},scoring:{correct:1,wrong:-1,blank:0},blocks:examBlocks,items:examItems,history},records};
+  return {QB_DATA,QB_EDITAL:{subjects:displaySubjects.map(s=>({...s,topics:s.topics.filter(t=>!t.foraEdital&&!t.studyOnly)})).filter(s=>s.topics.length),groupTitles:{},blocks},QB_PLAN:{today,weekday,weekStart,addDays:shift,weeks,tasks,archivedTasks,...settings},QB_PERF:{attemptsByDay,days:Object.values(dates).sort((a,b)=>a.date.localeCompare(b.date)),today:{flashcards:cardsByDay[today]??0,rounds:roundsByDay[today]??0},cardsByDay,cardGradesByDay,roundsByDay,review:{...review,n:review.correct+review.wrong+review.blank}},QB_SIM:{profile:exam,next:{date:next?.date||'',label:next?next.date.split('-').reverse().join('/'):'Sem data agendada'},objective:{items:examBlocks.flatMap(b=>b.subjects).reduce((n,s)=>n+s.planned,0),minutes:num(config.obj?.min)},discursive:{minutes:num(config.disc?.min),minLines:20,maxLines:50},scoring:{correct:1,wrong:-1,blank:0},blocks:examBlocks,items:examItems,history},records};
 }
