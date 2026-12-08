@@ -15,7 +15,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.1, p. 39–40): \"O modelo end-to-end (de ponta a ponta, E2E) aprende todos os componentes do reconhecedor em conjunto (Chan et al., Listen, Attend and Spell). Ele prevê diretamente a sequência de caracteres a partir da fala (He et al.).\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 39–40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39–40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q02",
@@ -33,7 +35,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.1, p. 39–40): \"Híbrido × end-to-end: \"Rede neural só na peça acústica; léxico e modelo de linguagem separados\" × \"Uma rede única, treinada em conjunto\".\" O item trata o híbrido como E2E. A versão correta: o híbrido DNN-HMM não é end-to-end, pois mantém léxico, modelo de linguagem e HMM; E2E é uma rede única treinada em conjunto.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 39–40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39–40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q03",
@@ -51,7 +55,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.1, p. 39–40): \"Treino conjunto. Um único objetivo, aprendido com pares de áudio e texto. [...] Sem léxico de pronúncia feito à mão. A saída são caracteres ou pedaços de palavra, não palavras de uma lista fechada.\" O item cita duas das três marcas (omite a rede única), mas nada afirma de errado.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 39–40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39–40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q04",
@@ -69,7 +75,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.1, p. 39): \"Sem léxico de pronúncia feito à mão. A saída são caracteres ou pedaços de palavra, não palavras de uma lista fechada.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 39",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q05",
@@ -87,7 +95,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.1, p. 39): \"Treino conjunto. Um único objetivo, aprendido com pares de áudio e texto.\" O item atribui ao E2E o traço do sistema clássico. A versão correta: no E2E há um único objetivo; no sistema clássico, modelo acústico, léxico e modelo de linguagem eram treinados em separado, cada um com seu próprio objetivo.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 39",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q06",
@@ -105,7 +115,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.1, p. 39): \"Uma rede só. Do áudio ao texto, sem peças estatísticas intermediárias. [...] Desde 2015, a área migrou dos híbridos para os modelos E2E.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 39",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 39",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q07",
@@ -123,7 +135,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.1, p. 40): \"Não significa ausência de pré-processamento. O Whisper, por exemplo, continua a converter o áudio em espectrograma log-Mel antes da rede.\" O item generaliza a ausência de pré-processamento. A versão correta: o Whisper converte o áudio em espectrograma log-Mel antes da rede, e a geração ainda usa busca em feixe.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q08",
@@ -141,7 +155,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.1, p. 40): \"Não proíbe modelo de linguagem externo. O modelo de Chan et al. obteve WER de 14,1% sem dicionário nem modelo de linguagem, e de 10,3% com reavaliação por modelo de linguagem. O externo é opcional e pode ajudar.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q09",
@@ -159,7 +175,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.1, p. 40): \"O modelo de Chan et al. obteve WER de 14,1% sem dicionário nem modelo de linguagem, e de 10,3% com reavaliação por modelo de linguagem.\" O item altera o WER com reavaliação. A versão correta: 10,3% com reavaliação por modelo de linguagem.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q10",
@@ -177,7 +195,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.1, p. 40): \"A sequência de rótulos é bem mais curta que a de entrada. [...] No sistema clássico, o HMM cuidava desse alinhamento. Sem HMM, cada família dá sua resposta.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q11",
@@ -195,7 +215,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.1, p. 40): \"No sistema clássico, o HMM cuidava desse alinhamento. Sem HMM, cada família dá sua resposta.\" O item troca o HMM pelo modelo de linguagem. A versão correta: o alinhamento cabia ao HMM.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q12",
@@ -213,7 +235,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.1, p. 40): \"Um segundo de fala gera cem quadros e talvez quinze letras. Qual quadro corresponde a qual letra? [...] Sem HMM, cada família dá sua resposta.\" O item extrapola. A versão correta: o problema do alinhamento persiste no E2E; cada família o resolve de modo próprio (branco, branco com memória, atenção).",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.1, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.1, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q13",
@@ -231,7 +255,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40): \"A CTC permitiu treinar a rede com sequências não segmentadas: basta o áudio e a transcrição (Graves et al., 2006).\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q14",
@@ -249,7 +275,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.2, p. 40): \"A CTC (connectionist temporal classification, classificação temporal conexionista) foi a primeira resposta ao problema do alinhamento.\" O item troca a ordem. A versão correta: a CTC foi a primeira resposta ao problema do alinhamento.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q15",
@@ -267,7 +295,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40): \"A CTC supõe que os rótulos de saída são condicionalmente independentes entre si, dado o áudio (Chan et al., Listen, Attend and Spell).\" O quadro das três famílias (1.2.9, p. 44) informa que a saída depende do que já foi emitido no transdutor (\"Sim, pela rede de predição\") e no AED (\"Sim; é autorregressivo\").",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q16",
@@ -285,7 +315,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40): \"Antes dela, as redes recorrentes exigiam dados de treino já segmentados, com cada trecho de áudio marcado. A CTC permitiu treinar a rede com sequências não segmentadas: basta o áudio e a transcrição (Graves et al., 2006).\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q17",
@@ -303,7 +335,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.2, p. 40): \"No treino, a CTC soma a probabilidade de todos os caminhos que, depois da redução, resultam na transcrição correta.\" O item restringe a um único caminho. A versão correta: a CTC soma a probabilidade de todos os caminhos que resultam na transcrição correta.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q18",
@@ -321,7 +355,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.3, p. 40): \"Ele acrescenta ao codificador acústico uma segunda rede, a rede de predição (prediction network). Essa rede modela as dependências linguísticas e recebe como entrada o símbolo emitido anteriormente.\" O item atribui à CTC a rede de predição. A versão correta: a rede de predição é peça do transdutor; a CTC descobre onde cada letra cai somando a probabilidade de todos os caminhos.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q19",
@@ -339,7 +375,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40): \"O branco, portanto, não é sinônimo de silêncio: é um separador que também permite letras dobradas.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q20",
@@ -357,7 +395,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.2, p. 40): \"O branco, portanto, não é sinônimo de silêncio: é um separador que também permite letras dobradas.\" A primeira parte é correta; a segunda, não. A versão correta: o branco não indica silêncio; é símbolo técnico que significa nenhum rótulo agora.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q21",
@@ -375,7 +415,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40): \"Só continuam sendo dois porque há um branco entre eles. Sem o branco, seriam fundidos em um.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q22",
@@ -393,7 +435,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40): \"1. fundir repetições: \"s – e – s – s – ã – o\"; 2. remover brancos: \"sessão\".\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q23",
@@ -411,7 +455,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.2, p. 40): \"A sequência de quadros é depois reduzida ao texto em dois passos: primeiro se fundem os símbolos repetidos; depois se removem os brancos.\" O item inverte a ordem. A versão correta: primeiro fundem-se os símbolos repetidos; depois removem-se os brancos.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q24",
@@ -429,7 +475,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40): \"Só continuam sendo dois porque há um branco entre eles. Sem o branco, seriam fundidos em um.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q25",
@@ -447,7 +495,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40; 1.2.9, p. 44): \"Ao decidir o símbolo de um quadro, o modelo não consulta os símbolos que já emitiu. [...] A CTC pura não tem \"modelo de linguagem interno\". Por isso costuma ser combinada com um modelo de linguagem externo.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40; 1.2.9, p. 44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40; 1.2.9, p. 44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q26",
@@ -465,7 +515,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.2, p. 40; 1.2.9, p. 44): \"O wav2vec 2.0 usa a CTC na etapa de ajuste fino (catálogo da NVIDIA).\" O item troca a etapa. A versão correta: o wav2vec 2.0 usa a CTC na etapa de ajuste fino com fala transcrita.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40; 1.2.9, p. 44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40; 1.2.9, p. 44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q27",
@@ -483,7 +535,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.2, p. 40; 1.2.9, p. 44): \"Cada símbolo fica preso a um quadro de áudio. Não há um redator livre para continuar escrevendo por conta própria.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.2, p. 40; 1.2.9, p. 44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.2, p. 40; 1.2.9, p. 44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q28",
@@ -501,7 +555,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.3, p. 40–41): \"Ele acrescenta ao codificador acústico uma segunda rede, a rede de predição (prediction network). Essa rede modela as dependências linguísticas e recebe como entrada o símbolo emitido anteriormente. Uma terceira peça, a rede conjunta, combina as duas para prever o próximo símbolo.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 40–41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q29",
@@ -519,7 +575,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.3, p. 40–41): \"Essa rede modela as dependências linguísticas e recebe como entrada o símbolo emitido anteriormente. Uma terceira peça, a rede conjunta, combina as duas para prever o próximo símbolo.\" O item troca os papéis. A versão correta: a rede de predição recebe o símbolo anterior; a rede conjunta combina as peças e prevê o próximo símbolo.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 40–41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q30",
@@ -537,7 +595,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.3, p. 40–41): \"Ele também percorre o áudio quadro a quadro e pode emitir um branco. Por isso consegue produzir texto enquanto o áudio ainda está chegando.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 40–41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q31",
@@ -555,7 +615,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.3, p. 40–41): \"Codificador acústico | Representa o áudio | Modelo acústico; Rede de predição | Lembra o que já foi emitido | Modelo de linguagem.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 40–41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q32",
@@ -573,7 +635,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.3, p. 40–41): \"Rede conjunta | Decide o próximo símbolo | Decodificador.\" O item troca o parente. A versão correta: o parente da rede conjunta no sistema clássico é o decodificador.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 40–41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q33",
@@ -591,7 +655,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.3, p. 40–41): \"A tabela é uma analogia, não uma equivalência: no transdutor, as três peças são treinadas juntas.\" O item troca analogia por equivalência. A versão correta: a tabela é uma analogia, não uma equivalência.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 40–41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 40–41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q34",
@@ -609,7 +675,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.3, p. 41; 1.2.9, p. 44): \"O que o transdutor mantém da CTC é o ritmo. Ele também percorre o áudio quadro a quadro e pode emitir um branco.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 41; 1.2.9, p. 44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41; 1.2.9, p. 44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q35",
@@ -627,7 +695,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.3, p. 41; 1.2.9, p. 44): \"A CTC supõe que os rótulos de saída são condicionalmente independentes entre si, dado o áudio (Chan et al., Listen, Attend and Spell).\" O item atribui ao transdutor a hipótese da CTC. A versão correta: a saída do transdutor depende do que já foi emitido, pela rede de predição (quadro das três famílias, 1.2.9, p. 44: \"Sim, pela rede de predição\").",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 41; 1.2.9, p. 44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41; 1.2.9, p. 44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q36",
@@ -645,7 +715,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.3, p. 41; 1.2.9, p. 44): \"O que o transdutor mantém da CTC é o ritmo. Ele também percorre o áudio quadro a quadro e pode emitir um branco.\" No quadro das três famílias (1.2.9, p. 44), a saída do transdutor depende do que já foi emitido: \"Sim, pela rede de predição\".",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 41; 1.2.9, p. 44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41; 1.2.9, p. 44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q37",
@@ -663,7 +735,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.3, p. 41): \"Em avaliação feita para uso em celulares, superou um modelo convencional baseado em CTC em latência e em precisão (He et al.).\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q38",
@@ -681,7 +755,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.3, p. 41): \"Em avaliação feita para uso em celulares, superou um modelo convencional baseado em CTC em latência e em precisão (He et al.).\" O item retira a latência. A versão correta: superou o modelo baseado em CTC em latência e em precisão.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q39",
@@ -699,7 +775,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.3, p. 41): \"O nome guarda a origem em redes recorrentes. Hoje o codificador pode ser de outro tipo, e é comum falar apenas em transdutor.\" O item torna absoluto o que é origem histórica. A versão correta: hoje o codificador pode ser de outro tipo.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.3, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.3, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q40",
@@ -717,7 +795,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.4, p. 41): \"Aqui o alinhamento não segue o áudio quadro a quadro. Uma rede de atenção faz a ponte entre o codificador acústico e o decodificador, e opera sobre a sequência inteira de representações do enunciado.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q41",
@@ -735,7 +815,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.4, p. 41): \"O Whisper pertence a esta família, com Transformer no codificador e no decodificador (Radford et al., seção 2.2).\" O item troca o tipo do codificador. A versão correta: Transformer no codificador e no decodificador.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q42",
@@ -753,7 +835,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.4, p. 41): \"o decodificador escreve um token por vez, consulta o áudio por atenção e leva em conta o que já escreveu. É autorregressivo.\" O item restringe ao áudio. A versão correta: o decodificador leva em conta também o que já escreveu (é autorregressivo).",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q43",
@@ -771,7 +855,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.4, p. 41): \"O \"ouvinte\" é o codificador. O \"soletrador\" é um decodificador com atenção que emite caracteres. A rede produz o texto sem supor independência entre os caracteres.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q44",
@@ -789,7 +875,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.4, p. 41): \"O \"ouvinte\" é o codificador. O \"soletrador\" é um decodificador com atenção que emite caracteres.\" O item troca os papéis. A versão correta: o ouvinte é o codificador; o soletrador é o decodificador.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q45",
@@ -807,7 +895,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.4, p. 41): \"O modelo de referência, Listen, Attend and Spell, tem duas partes. [...] A rede produz o texto sem supor independência entre os caracteres, e esse foi o avanço sobre a CTC (Chan et al.).\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q46",
@@ -825,7 +915,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.4, p. 41): \"o decodificador escreve um token por vez, consulta o áudio por atenção e leva em conta o que já escreveu. É autorregressivo.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q47",
@@ -843,7 +935,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.4, p. 41): \"O Whisper processa janelas de 30 segundos e usa marcas de tempo previstas pelo próprio modelo para avançar a janela (Radford et al., seção 4.5).\" O item altera a duração. A versão correta: janelas de 30 segundos.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q48",
@@ -861,7 +955,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.4, p. 41): \"O Whisper processa janelas de 30 segundos e usa marcas de tempo previstas pelo próprio modelo para avançar a janela. [...] Aqui o alinhamento não segue o áudio quadro a quadro.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q49",
@@ -879,7 +975,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.4, p. 41): \"O decodificador age como um modelo de linguagem embutido. Sai texto bem formado, inclusive com pontuação, quando o treino a contém. [...] A atenção não obriga o texto a acompanhar o áudio passo a passo.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q50",
@@ -897,7 +995,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.4, p. 41): \"Tempo real menos natural. O modelo precisa de um trecho inteiro para trabalhar.\" O item inverte a consequência. A versão correta: precisar de um trecho inteiro torna o tempo real menos natural.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q51",
@@ -915,7 +1015,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.4, p. 41): \"A atenção não obriga o texto a acompanhar o áudio passo a passo. É a porta de entrada da alucinação e dos laços de repetição.\" O item extrapola. A versão correta: a fluência não garante correspondência com o áudio; segundo a fonte (1.2.8), \"o texto inventado é fluente\".",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.4, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.4, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q52",
@@ -933,7 +1035,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.5, p. 41; 1.2.6, p. 42): \"O Conformer não é uma quarta família. É um tipo de codificador. [...] o Conformer pode alimentar qualquer das três famílias de saída.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.5, p. 41; 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41; 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q53",
@@ -951,7 +1055,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.5, p. 41; 1.2.6, p. 42): \"O Conformer não é uma quarta família. É um tipo de codificador.\" O item trata o codificador como família. A versão correta: o Conformer é um tipo de codificador, não uma quarta família.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.5, p. 41; 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41; 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q54",
@@ -969,7 +1075,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.5, p. 41; 1.2.6, p. 42): \"Autossupervisionado, seguido de ajuste fino (wav2vec 2.0) | Fracamente supervisionado (Whisper).\" A primeira parte é correta; a segunda, não. A versão correta: o Whisper é fracamente supervisionado; só o wav2vec 2.0 é autossupervisionado.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.5, p. 41; 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41; 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q55",
@@ -987,7 +1095,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.5, p. 41): \"O Conformer combina convolução e autoatenção para modelar dependências locais e globais do áudio, com economia de parâmetros (Gulati et al.).\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.5, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q56",
@@ -1005,7 +1115,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.5, p. 41): \"O Conformer combina convolução e autoatenção para modelar dependências locais e globais do áudio. [...] A escolha entre \"sessão\" e \"cessão\" depende da frase: isso é global.\" O item restringe ao local. A versão correta: o Conformer modela dependências locais e globais.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.5, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q57",
@@ -1023,7 +1135,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.5, p. 41): \"um modelo Conformer adaptado obteve o melhor resultado, com o Whisper como referência de comparação (artigo da SBC).\" O item troca os papéis. A versão correta: o Conformer adaptado obteve o melhor resultado, com o Whisper como referência.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.5, p. 41",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.5, p. 41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q58",
@@ -1041,7 +1155,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.6, p. 42): \"Entrada | Forma de onda bruta | Espectrograma log-Mel; Arquitetura | Extrator convolucional e codificador Transformer | Codificador e decodificador Transformer.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q59",
@@ -1059,7 +1175,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.6, p. 42): \"Como chega ao texto: Ajuste fino com fala transcrita, usando CTC (wav2vec 2.0); Decodificador autorregressivo, token a token (Whisper).\" O item atribui ao Whisper o que é do wav2vec 2.0. A versão correta: o Whisper chega ao texto por decodificador autorregressivo, token a token.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q60",
@@ -1077,7 +1195,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.6, p. 42): \"O pré-treino dispensa; o ajuste fino precisa deles.\" Pegadinha 8 da fonte (p. 45), sobre o wav2vec 2.0 e dados transcritos; ver também a tabela (p. 42): \"Ajuste fino com fala transcrita, usando CTC\".",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q61",
@@ -1095,7 +1215,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.6, p. 42): \"No pré-treino, ele mascara trechos das representações da fala e aprende a identificar o trecho correto entre alternativas. Com isso, obteve bons resultados com apenas dez minutos de fala transcrita (Baevski et al.).\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q62",
@@ -1113,7 +1235,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.6, p. 42): \"680.000 horas de áudio pareado com transcrições da internet.\" O item altera a escala. A versão correta: 680.000 horas.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q63",
@@ -1131,7 +1255,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.6, p. 42): \"Os autores escolheram uma arquitetura já conhecida, sem inovações, para que os resultados refletissem o efeito dos dados, e não do modelo (Radford et al., seção 2.2).\" O item inverte a finalidade. A versão correta: a arquitetura conhecida foi escolhida para que os resultados refletissem o efeito dos dados, e não do modelo.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.6, p. 42",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.6, p. 42",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q64",
@@ -1149,7 +1275,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.7, p. 42–43; 1.2.8, p. 43): \"Vantagens: simplicidade, otimização conjunta, ausência de léxico manual, vários idiomas em um modelo. Limites: fome de dados, adaptação mais difícil, palavras raras, tempo real nos modelos com atenção, alucinação.\" Em 1.2.8: \"o texto inventado é fluente\".",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q65",
@@ -1167,7 +1295,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.7, p. 42–43; 1.2.8, p. 43): \"A alucinação decorre do modo de gerar texto; o silêncio e as pausas são gatilhos. [...] No parlamento, os gatilhos têm nome: sessão suspensa, espera por quórum, aplausos, microfone aberto sem orador, fim de reunião.\" O item troca a causa. A versão correta: a alucinação decorre do modo de gerar texto; silêncio e pausas são gatilhos.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q66",
@@ -1185,7 +1315,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.7, p. 42–43; 1.2.8, p. 43): \"No modelo E2E não existe esse arquivo. A adaptação passa por outras técnicas.\" O item aplica ao E2E a solução do sistema clássico. A versão correta: não há léxico de pronúncia separado para editar no E2E; na Câmara, a adaptação é feita no pós-processamento, com listas lexicais e vocabulários especializados.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; 1.2.8, p. 43",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q67",
@@ -1203,7 +1335,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.7, p. 42–43; Na prática da Câmara, p. 45): \"Sem léxico feito à mão. A saída em caracteres ou subpalavras permite compor palavras novas [...] Palavras raras. Nomes próprios e termos específicos continuam sendo ponto fraco.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q68",
@@ -1221,7 +1355,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.7, p. 42–43; Na prática da Câmara, p. 45): \"Sem léxico para editar, a correção de nomes e termos acontece depois da transcrição.\" O item inverte a ordem. A versão correta: a correção acontece depois da transcrição, no pós-processamento.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q69",
@@ -1239,7 +1375,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.7, p. 42–43; Na prática da Câmara, p. 45): \"Vários idiomas e tarefas em um só modelo, como no Whisper.\" O item restringe ao Whisper. A versão correta: o Whisper é um exemplo (\"como no Whisper\"), não o único.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.7, p. 42–43; Na prática da Câmara, p. 45",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q70",
@@ -1257,7 +1395,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.8, p. 43): \"O decodificador autorregressivo escreve cada token com base em duas fontes: o áudio, consultado por atenção, e o texto que ele mesmo já produziu. [...] Quando o áudio traz pouca evidência, a segunda fonte domina.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.8, p. 43",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q71",
@@ -1275,7 +1415,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.8, p. 43): \"É mais frequente na decodificação gulosa, que sempre escolhe o token mais provável.\" O item troca os métodos. A versão correta: o laço é mais frequente na decodificação gulosa; a busca em feixe o reduz em relação a ela.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.8, p. 43",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q72",
@@ -1293,7 +1435,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.8, p. 43), na falha \"Texto sem fala correspondente\": \"Um estudo dedicado submeteu ao Whisper mais de 300 mil arquivos sem fala (301.317 arquivos, reunidos de bases como AudioSet, MUSAN, UrbanSound8K e FSD50K); todo texto devolvido era, por definição, alucinação.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.8, p. 43",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q73",
@@ -1311,7 +1455,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 03 (1.2.8, p. 43–44): \"Detecção de atividade de voz: Corta os trechos sem fala, que são o gatilho antes da transcrição. Revisão humana: Confere o texto contra o áudio.\"",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.8, p. 43–44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43–44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q74",
@@ -1329,7 +1475,9 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.8, p. 43–44): \"Busca em feixe: Reduz os laços de repetição em relação à decodificação gulosa. [...] Nenhuma defesa automática é completa.\" O item generaliza. A versão correta: a busca em feixe apenas reduz os laços de repetição; nenhuma defesa automática é completa.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.8, p. 43–44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43–44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-2-q75",
@@ -1347,6 +1495,8 @@
     "comentario": "A assertiva está errada. Conforme a Etapa 03 (1.2.8, p. 43–44), tabela de defesas: \"Ajuste fino voltado ao problema | Redução superior a 80% das alucinações em áudio sem fala, com perda mínima de precisão | Calm-Whisper\". O item altera o percentual. A versão correta: redução superior a 80%, e não de cerca de metade.",
     "fonte": "Etapa 03 — Cap. 1.2, seção 1.2.8, p. 43–44",
     "ref": "Etapa 03 · 1.2 Modelos de fala end-to-end, seção 1.2.8, p. 43–44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

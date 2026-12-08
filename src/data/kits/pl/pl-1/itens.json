@@ -14,7 +14,9 @@
     "origem": "inédito Claude",
     "fonte": "resumo Legislativo Facilitado (Informativo STF nº 1237) — fonte secundária; conferir inteiro teor",
     "ref": "ADI 2.039/RS (vício formal, não material) · resumo Legislativo Facilitado (Informativo STF nº 1237) — fonte secundária; conferir inteiro teor",
-    "tema": "Ministério Público e polícias"
+    "tema": "Ministério Público e polícias",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "KIT-ARR-JUR-2-jurisprudencia-facilitada-informativos-s-2026-11-22-i29",
@@ -31,7 +33,9 @@
     "origem": "inédito Claude",
     "fonte": "resumo Legislativo Facilitado (Informativo STF nº 1235) — fonte secundária; conferir inteiro teor",
     "ref": "ADI 7.635/MA (interna corporis) · resumo Legislativo Facilitado (Informativo STF nº 1235) — fonte secundária; conferir inteiro teor",
-    "tema": "Processo legislativo e competência"
+    "tema": "Processo legislativo e competência",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q01",
@@ -47,7 +51,9 @@
     "vacina": "Ao ver reserva de iniciativa, confira a espécie legislativa à qual ela se aplica.",
     "correcaoMinima": "Trocar “sem que sua incidência se transfira automaticamente” por “e sua incidência se transfere automaticamente” tornaria o item errado (F1)",
     "trechoDecisivo": "não se estende automaticamente às PECs",
-    "tema": "Iniciativa de PEC e matéria estatutária"
+    "tema": "Iniciativa de PEC e matéria estatutária",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q02",
@@ -63,7 +69,9 @@
     "vacina": "Ao ver projeto sobre o Estatuto da Magistratura, confira a quem cabe a iniciativa da lei complementar.",
     "correcaoMinima": "A iniciativa para apresentar projeto de lei complementar sobre o Estatuto da Magistratura, inclusive na parte referente à escolha dos dirigentes dos tribunais, cabe ao Supremo Tribunal Federal.",
     "trechoDecisivo": "a EC esvaziou a iniciativa do STF",
-    "tema": "Iniciativa de PEC e matéria estatutária"
+    "tema": "Iniciativa de PEC e matéria estatutária",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q03",
@@ -79,7 +87,9 @@
     "vacina": "Ao ver uma emenda disciplinar matéria estatutária, confira se essa matéria já era regulada pela legislação anterior.",
     "correcaoMinima": "Trocar “já figurava” por “só passou a figurar após a promulgação da emenda” tornaria o item errado (F6)",
     "trechoDecisivo": "CF art. 93; LOMAN art. 102",
-    "tema": "Iniciativa de PEC e matéria estatutária"
+    "tema": "Iniciativa de PEC e matéria estatutária",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q04",
@@ -95,7 +105,9 @@
     "vacina": "Ao ver atribuição de escolher a direção de um tribunal, confira qual órgão exerce essa competência.",
     "correcaoMinima": "A eleição dos órgãos diretivos dos tribunais, como atribuição compreendida na organização interna do Poder Judiciário, insere-se na competência dos próprios tribunais.",
     "trechoDecisivo": "A escolha dos diretores integra o autogoverno",
-    "tema": "Autogoverno judicial e reforma constitucional"
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q05",
@@ -111,7 +123,9 @@
     "vacina": "Ao ver mudança na eleição da direção de um tribunal, confira qual garantia constitucional protege essa escolha.",
     "correcaoMinima": "Trocar “separação dos Poderes” por “princípio federativo” tornaria o item errado (F3)",
     "trechoDecisivo": "houve também violação da separação dos Poderes",
-    "tema": "Autogoverno judicial e reforma constitucional"
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q06",
@@ -127,7 +141,9 @@
     "vacina": "Ao ver cláusula pétrea, confira em que etapa a Constituição veda o prosseguimento da proposta.",
     "correcaoMinima": "A proposta de emenda tendente a abolir a separação dos Poderes submete-se a uma vedação constitucional que impede sua deliberação.",
     "trechoDecisivo": "houve também violação da separação dos Poderes",
-    "tema": "Autogoverno judicial e reforma constitucional"
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q07",
@@ -143,7 +159,9 @@
     "vacina": "Ao ver esvaziamento de iniciativa estatutária, confira qual matéria a emenda passou a disciplinar.",
     "correcaoMinima": "A disciplina da escolha dos dirigentes dos tribunais, introduzida pela emenda no texto constitucional, esvaziou a iniciativa do Supremo Tribunal Federal quanto à legislação estatutária sobre essa escolha.",
     "trechoDecisivo": "a EC esvaziou a iniciativa do STF sobre tema do Estatuto",
-    "tema": "Iniciativa de PEC e matéria estatutária"
+    "tema": "Iniciativa de PEC e matéria estatutária",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q08",
@@ -159,7 +177,9 @@
     "vacina": "Ao ver vícios formal e material no mesmo julgamento, confira o fundamento de cada um.",
     "correcaoMinima": "Trocar “pela interferência no autogoverno dos tribunais” por “por afronta à autonomia dos entes federativos” tornaria o item errado (F3)",
     "trechoDecisivo": "EC 134/2024 declarada formal e materialmente inconstitucional",
-    "tema": "Autogoverno judicial e reforma constitucional"
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q09",
@@ -175,7 +195,9 @@
     "vacina": "Ao ver “somente quando” em afirmação sobre autogoverno judicial, confira se a violação à separação dos Poderes depende de transferência da competência.",
     "correcaoMinima": "A interferência na eleição dos dirigentes, matéria que integra o autogoverno dos tribunais, pode violar a separação dos Poderes mesmo quando a eleição permanece a cargo do próprio tribunal.",
     "trechoDecisivo": "A escolha dos diretores integra o autogoverno",
-    "tema": "Autogoverno judicial e reforma constitucional"
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q10",
@@ -191,7 +213,9 @@
     "vacina": "Ao ver matéria estatutária regulada em emenda, confira o efeito dessa disciplina sobre a iniciativa reservada.",
     "correcaoMinima": "Trocar “legislação estatutária” por “emenda constitucional” tornaria o item errado (F3)",
     "trechoDecisivo": "a EC esvaziou a iniciativa do STF",
-    "tema": "Iniciativa de PEC e matéria estatutária"
+    "tema": "Iniciativa de PEC e matéria estatutária",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q11",
@@ -207,7 +231,9 @@
     "vacina": "Ao ver vício material apresentado como consequência de vício de iniciativa, confira se o julgamento atribuiu fundamento próprio a cada um.",
     "correcaoMinima": "A declaração de inconstitucionalidade da emenda alcançou seu conteúdo, tendo o vício material decorrido da interferência no autogoverno dos tribunais, que violou a separação dos Poderes.",
     "trechoDecisivo": "houve também violação da separação dos Poderes",
-    "tema": "Autogoverno judicial e reforma constitucional"
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q12",
@@ -223,7 +249,9 @@
     "vacina": "Ao ver um precedente estendido a qualquer PEC sobre o Judiciário, confira quais interferências fundamentaram a decisão.",
     "correcaoMinima": "A conclusão do julgamento sobre a escolha dos dirigentes dos tribunais diz respeito à EC 134/2024 e depende, em outros casos, do exame da matéria e dos efeitos da proposta.",
     "trechoDecisivo": "Não generalizar a toda PEC parlamentar relativa ao Judiciário",
-    "tema": "Autogoverno judicial e reforma constitucional"
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q13",
@@ -239,7 +267,9 @@
     "vacina": "Ao ver emenda promulgada submetida a controle de constitucionalidade, confira qual parâmetro material foi aplicado ao seu conteúdo.",
     "correcaoMinima": "Trocar “foi seguida de” por “foi precedida de” tornaria o item errado (F6)",
     "trechoDecisivo": "houve também violação da separação dos Poderes",
-    "tema": "Autogoverno judicial e reforma constitucional"
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q14",
@@ -255,7 +285,9 @@
     "vacina": "Ao ver referência ao vínculo temático da emenda, confira a relação entre a matéria acrescentada e o objeto do projeto.",
     "correcaoMinima": "Trocar «ausência» por «existência» tornaria o item errado (F6)",
     "trechoDecisivo": "emendas parlamentares sem pertinência temática, com aumento de despesa e afronta à autonomia do TCE",
-    "tema": "Pertinência temática e despesa"
+    "tema": "Pertinência temática e despesa",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q15",
@@ -271,7 +303,9 @@
     "vacina": "Ao ver um efeito financeiro citado entre os fundamentos do julgamento, confira se ele consta do recorte.",
     "correcaoMinima": "Trocar «acréscimo» por «redução» tornaria o item errado (F4)",
     "trechoDecisivo": "emendas parlamentares sem pertinência temática, com aumento de despesa",
-    "tema": "Pertinência temática e despesa"
+    "tema": "Pertinência temática e despesa",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q16",
@@ -287,7 +321,9 @@
     "vacina": "Ao ver o mesmo órgão mencionado no projeto e na emenda, confira se os assuntos tratados guardam relação.",
     "correcaoMinima": "A pertinência temática das alterações introduzidas por emenda parlamentar deve ser aferida pelo vínculo entre a matéria acrescentada e o objeto do projeto.",
     "trechoDecisivo": "das emendas parlamentares sem pertinência temática",
-    "tema": "Pertinência temática e despesa"
+    "tema": "Pertinência temática e despesa",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q17",
@@ -303,7 +339,9 @@
     "vacina": "Ao ver que uma emenda preservou o montante da despesa, confira o efeito financeiro atribuído à alteração no julgamento.",
     "correcaoMinima": "A avaliação das alterações introduzidas no curso da tramitação abrangeu o efeito financeiro das emendas parlamentares, tendo essas modificações aumentado a despesa.",
     "trechoDecisivo": "emendas parlamentares sem pertinência temática, com aumento de despesa",
-    "tema": "Pertinência temática e despesa"
+    "tema": "Pertinência temática e despesa",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q18",
@@ -319,7 +357,9 @@
     "vacina": "Ao ver uma enumeração parcial dos problemas nas emendas, confira se cada aspecto mencionado está efetivamente registrado.",
     "correcaoMinima": "Trocar «externo» por «interno» tornaria o item errado (F3)",
     "trechoDecisivo": "com aumento de despesa e afronta à autonomia do TCE",
-    "tema": "Autonomia do Tribunal de Contas"
+    "tema": "Autonomia do Tribunal de Contas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q19",
@@ -335,7 +375,9 @@
     "vacina": "Ao ver referência à autonomia de um tribunal, confira qual instituição foi atingida no caso.",
     "correcaoMinima": "A introdução de disposições por emendas parlamentares, examinada no julgamento das ações diretas, revelou também afronta à autonomia institucional do Tribunal de Contas do Estado.",
     "trechoDecisivo": "com aumento de despesa e afronta à autonomia do TCE",
-    "tema": "Autonomia do Tribunal de Contas"
+    "tema": "Autonomia do Tribunal de Contas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q20",
@@ -351,7 +393,9 @@
     "vacina": "Ao ver referência a emendas parlamentares, confira qual espécie de proposição recebeu as alterações.",
     "correcaoMinima": "O controle das emendas parlamentares nas ações diretas abrangeu o vínculo temático entre a matéria acrescentada e o objeto do projeto de lei em tramitação.",
     "trechoDecisivo": "das emendas parlamentares sem pertinência temática, com aumento de despesa e afronta à autonomia do TCE",
-    "tema": "Autonomia do Tribunal de Contas"
+    "tema": "Autonomia do Tribunal de Contas",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q21",
@@ -367,7 +411,9 @@
     "vacina": "Ao ver controvérsia sobre pagamentos em uma ação direta, confira se o julgamento também apreciou como as regras ingressaram no texto.",
     "correcaoMinima": "Trocar «exame do processo legislativo» por «classificação jurídica dos pagamentos» tornaria o item errado (F3)",
     "trechoDecisivo": "PL concentra o aspecto das emendas.",
-    "tema": "Autonomia do Tribunal de Contas"
+    "tema": "Autonomia do Tribunal de Contas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q22",
@@ -383,7 +429,9 @@
     "vacina": "Ao ver uma emenda constitucional invocada para validar pagamentos, confira o efeito que o STF lhe atribuiu no caso.",
     "correcaoMinima": "Suprimir «não» antes de «conferiu» tornaria o item errado (F6)",
     "trechoDecisivo": "A EC 135/2024 não convalidou as parcelas desse caso.",
-    "tema": "Autonomia do Tribunal de Contas"
+    "tema": "Autonomia do Tribunal de Contas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "pl-1-q23",
@@ -399,6 +447,8 @@
     "vacina": "Ao ver verba denominada indenizatória pela lei, confira se o pagamento se vincula a uma despesa efetiva.",
     "correcaoMinima": "O exame da natureza jurídica das parcelas pagas pelo exercício do cargo envolveu verificar seu eventual caráter indenizatório considerando a existência de uma despesa efetivamente realizada a ressarcir.",
     "trechoDecisivo": "parcelas mensais, automáticas e desvinculadas de despesa efetiva, pagas pelo exercício do cargo, não se tornam indenizatórias pelo rótulo da lei.",
-    "tema": "Autonomia do Tribunal de Contas"
+    "tema": "Autonomia do Tribunal de Contas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

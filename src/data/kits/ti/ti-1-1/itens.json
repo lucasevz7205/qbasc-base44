@@ -13,7 +13,9 @@
     "vacina": "Ao ver o Word classificado como editor, confira se a classificação admite também os recursos de processamento de texto.",
     "correcaoMinima": "Trocar “classificado como editor” por “classificado como editor de texto simples” tornaria o item errado (F3)",
     "trechoDecisivo": "todo processador de texto é um editor de texto",
-    "tema": "Word, interface e arquivos"
+    "tema": "Word, interface e arquivos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q02",
@@ -29,7 +31,9 @@
     "vacina": "Ao ver a edição de código num aplicativo simples, confira se a assertiva classificou corretamente o tipo de editor.",
     "correcaoMinima": "O Bloco de Notas do Windows, classificado como editor de texto simples, pode ser utilizado para escrever código de programação em um arquivo com pouca ou nenhuma formatação.",
     "trechoDecisivo": "Ele é bastante simples e permite pouquíssimas possibilidades de formatação.",
-    "tema": "Word, interface e arquivos"
+    "tema": "Word, interface e arquivos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q03",
@@ -45,7 +49,9 @@
     "vacina": "Ao ver a gravação periódica de versões de recuperação, confira se o recurso está habilitado.",
     "correcaoMinima": "A criação periódica de versões de recuperação, pelo Word 2010, durante a edição do relatório, ocorre no intervalo selecionado pelo usuário, desde que a AutoRecuperação esteja habilitada.",
     "trechoDecisivo": "a habilitação de AutoRecuperação salvará versões enquanto você estiver trabalhando no arquivo, no intervalo que você selecionar.",
-    "tema": "Word, interface e arquivos"
+    "tema": "Word, interface e arquivos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q04",
@@ -61,7 +67,9 @@
     "vacina": "Ao ver uma consulta a versões salvas automaticamente, confira em que modo de exibição a lista fica disponível.",
     "correcaoMinima": "Trocar “Microsoft Office Backstage” por “Painel de Navegação” tornaria o item errado (F3)",
     "trechoDecisivo": "acessar uma lista de arquivos salvos automaticamente no modo de exibição Microsoft Office Backstage",
-    "tema": "Word, interface e arquivos"
+    "tema": "Word, interface e arquivos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q05",
@@ -77,7 +85,9 @@
     "vacina": "Ao ver atalhos de gravação, confira a configuração de idioma e o comando associado a cada tecla.",
     "correcaoMinima": "Trocar “F12” por “F2” tornaria o item errado (F4)",
     "trechoDecisivo": "A Opção Salvar (CTRL + B) permite salvar modificações em um documento já existente. A opção Salvar Como (F12) permite salvar um novo documento em diretórios recentes",
-    "tema": "Word, interface e arquivos"
+    "tema": "Word, interface e arquivos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q06",
@@ -93,7 +103,9 @@
     "vacina": "Ao ver uma exigência de intercâmbio entre programas, confira se o arquivo precisa transportar a formatação do texto.",
     "correcaoMinima": "A preparação de uma cópia da minuta para intercâmbio com outro programa pode ser feita por meio de Salvar Como, usando-se o formato RTF para conservar a formatação do texto.",
     "trechoDecisivo": "esse formato é o RTF!",
-    "tema": "Word, interface e arquivos"
+    "tema": "Word, interface e arquivos",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q07",
@@ -109,7 +121,9 @@
     "vacina": "Ao ver efeitos aplicados a texto editável, confira se a revisão ortográfica continua disponível.",
     "correcaoMinima": "Trocar “preservando” por “suspendendo” tornaria o item errado (F6)",
     "trechoDecisivo": "quando aplica os efeitos ao texto, você ainda pode executar a verificação ortográfica.",
-    "tema": "Formatação de texto e objetos"
+    "tema": "Formatação de texto e objetos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q08",
@@ -125,7 +139,9 @@
     "vacina": "Ao ver ligaduras limitadas a fontes fornecidas com o programa, confira se a procedência da fonte é uma condição do recurso.",
     "correcaoMinima": "No Word 2010, os recursos tipográficos de ligaduras e conjuntos estilísticos podem ser usados com fontes OpenType que os ofereçam, inclusive as instaladas separadamente.",
     "trechoDecisivo": "Você pode usar esses novos recursos com qualquer fonte OpenType",
-    "tema": "Formatação de texto e objetos"
+    "tema": "Formatação de texto e objetos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q09",
@@ -141,7 +157,9 @@
     "vacina": "Ao ver uma novidade associada a uma versão, confira em que edição o recurso foi reunido na guia mencionada.",
     "correcaoMinima": "A reunião, na guia Design do Word, de recursos de formatação antes distribuídos pela interface tornou esses comandos mais fáceis de encontrar, tendo sido introduzida na versão 2013.",
     "trechoDecisivo": "o Word 2013 trouxe uma nova guia chamada de Guia Design",
-    "tema": "Formatação de texto e objetos"
+    "tema": "Formatação de texto e objetos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q10",
@@ -157,7 +175,9 @@
     "vacina": "Ao ver o deslocamento de uma foto, confira quando aparece a prévia e qual referência as guias usam para o alinhamento.",
     "correcaoMinima": "Trocar “durante o deslocamento” por “apenas após o deslocamento” tornaria o item errado (F6)",
     "trechoDecisivo": "As novas guias de alinhamento facilitam o alinhamento de gráficos, fotos e diagramas com o texto.",
-    "tema": "Formatação de texto e objetos"
+    "tema": "Formatação de texto e objetos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q11",
@@ -173,7 +193,9 @@
     "vacina": "Ao ver a mudança de cor entre os ajustes de um SVG, confira se a assertiva a apresenta como uma possibilidade ou como um rol completo.",
     "correcaoMinima": "Trocar “no próprio aplicativo” por “apenas em um editor gráfico externo” tornaria o item errado (F2)",
     "trechoDecisivo": "Altere as cores, aplique efeitos e altere-os para atender às suas necessidades.",
-    "tema": "Formatação de texto e objetos"
+    "tema": "Formatação de texto e objetos",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q12",
@@ -189,7 +211,9 @@
     "vacina": "Ao ver a guia Página Inicial associada ao Pincel de Formatação, confira o grupo em que o comando aparece.",
     "correcaoMinima": "A equipe pode acionar o Pincel de Formatação para padronizar os títulos do boletim a partir da guia Página Inicial, em que o comando integra o grupo Área de Transferência.",
     "trechoDecisivo": "Grupo Área de Transferência, há funcionalidades como Copiar, Colar, Recortar e Pincel de Formatação",
-    "tema": "Formatação de texto e objetos"
+    "tema": "Formatação de texto e objetos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q13",
@@ -205,7 +229,9 @@
     "vacina": "Ao ver um comando acompanhado do caminho para acessá-lo, confira a guia em que o caminho começa.",
     "correcaoMinima": "A inserção de uma fórmula manuscrita no Word 2016 pode ser iniciada pelo comando Equação à Tinta, acessível a partir do menu Equação na guia Inserir.",
     "trechoDecisivo": "Inserir > Equação > Equação à Tinta",
-    "tema": "Inserção e elementos da página"
+    "tema": "Inserção e elementos da página",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q14",
@@ -221,7 +247,9 @@
     "vacina": "Ao ver vídeo online inserido em um documento, confira em que ambiente o leitor pode assisti-lo.",
     "correcaoMinima": "Trocar “sem sair do próprio documento” por “somente após sair do documento para abrir o vídeo” tornaria o item errado (F6)",
     "trechoDecisivo": "assistir diretamente no Word, sem ter que sair do documento",
-    "tema": "Inserção e elementos da página"
+    "tema": "Inserção e elementos da página",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q15",
@@ -237,7 +265,9 @@
     "vacina": "Ao ver um limite de rotação para um modelo 3D, confira se o valor corresponde a uma volta completa.",
     "correcaoMinima": "A inserção de um modelo tridimensional no Word 2019 permite que o leitor examine o equipamento representado, podendo girar o modelo em um ângulo máximo de 360 graus.",
     "trechoDecisivo": "um modelo 3D e rode-o até 360 graus",
-    "tema": "Inserção e elementos da página"
+    "tema": "Inserção e elementos da página",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q16",
@@ -253,7 +283,9 @@
     "vacina": "Ao ver a menção a LaTeX no Word, confira em que guia se seleciona o formato de entrada da equação.",
     "correcaoMinima": "Trocar “guia Equações” por “guia Revisão” tornaria o item errado (F3)",
     "trechoDecisivo": "Escreva equações selecionando o formato LaTeX na guia Equações.",
-    "tema": "Inserção e elementos da página"
+    "tema": "Inserção e elementos da página",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q17",
@@ -269,7 +301,9 @@
     "vacina": "Ao ver uma captura reaproveitada em outro arquivo, confira o que a Visualização de Colagem mostra antes da inserção.",
     "correcaoMinima": "Trocar “previamente” por “somente após concluir a colagem” tornaria o item errado (F6)",
     "trechoDecisivo": "Visualização de Colagem para ver a aparência das adições antes de soltá-las",
-    "tema": "Inserção e elementos da página"
+    "tema": "Inserção e elementos da página",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q18",
@@ -285,7 +319,9 @@
     "vacina": "Ao ver cabeçalho e rodapé acompanhados de “respectivamente”, confira a ordem das áreas da página.",
     "correcaoMinima": "Trocar “superior e inferior” por “inferior e superior” tornaria o item errado (F3)",
     "trechoDecisivo": "tabelas, cabeçalhos e rodapés e conjuntos de estilos",
-    "tema": "Inserção e elementos da página"
+    "tema": "Inserção e elementos da página",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q19",
@@ -301,7 +337,9 @@
     "vacina": "Ao ver um modo de exibição associado à barra de status, confira o nome do modo e a posição do botão.",
     "correcaoMinima": "A visualização do documento com a aparência de uma página da internet pode ser acionada pelo terceiro botão de modo de exibição da barra de status, correspondente ao Layout da Web.",
     "trechoDecisivo": "O terceiro exibe o Layout da Web",
-    "tema": "Exibição, estrutura e navegação"
+    "tema": "Exibição, estrutura e navegação",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q20",
@@ -317,7 +355,9 @@
     "vacina": "Ao ver uma conferência na tela antes da impressão, confira qual layout reproduz a disposição do conteúdo no papel.",
     "correcaoMinima": "Trocar “Layout de Impressão” por “Layout da Web” tornaria o item errado (F3)",
     "trechoDecisivo": "exibe o documento como ficará se impresso",
-    "tema": "Exibição, estrutura e navegação"
+    "tema": "Exibição, estrutura e navegação",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q21",
@@ -333,7 +373,9 @@
     "vacina": "Ao ver que o Modo de Leitura recolhe ferramentas de edição, confira quais comandos de consulta continuam disponíveis.",
     "correcaoMinima": "A exibição em colunas, no Modo de Leitura do Word 2013, é acompanhada da remoção das ferramentas de edição, mantendo-se disponíveis os recursos Definir, Traduzir e Pesquisar na Web.",
     "trechoDecisivo": "Definir, Traduzir e Pesquisar na Web",
-    "tema": "Exibição, estrutura e navegação"
+    "tema": "Exibição, estrutura e navegação",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q22",
@@ -349,7 +391,9 @@
     "vacina": "Ao ver pesquisa incremental, confira em que momento os resultados começam a aparecer.",
     "correcaoMinima": "Trocar “à medida que se digita” por “somente depois de concluída a digitação” tornaria o item errado (F6)",
     "trechoDecisivo": "Digitar texto na caixa de pesquisa para encontrar o lugar instantaneamente",
-    "tema": "Exibição, estrutura e navegação"
+    "tema": "Exibição, estrutura e navegação",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q23",
@@ -365,7 +409,9 @@
     "vacina": "Ao ver a criação de títulos pelo Painel de Navegação, confira se a operação exige deslocamento prévio pelo documento.",
     "correcaoMinima": "A inserção de novos títulos pelo painel do Word 2010 é possível para ampliar a estrutura de tópicos, sem que seja necessário percorrer previamente o documento até o ponto de inserção.",
     "trechoDecisivo": "inserir novos títulos sem ter que percorrer o documento",
-    "tema": "Exibição, estrutura e navegação"
+    "tema": "Exibição, estrutura e navegação",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q24",
@@ -381,7 +427,9 @@
     "vacina": "Ao ver uma exigência de tela sensível ao toque, confira quais controles permitem percorrer as páginas em um computador convencional.",
     "correcaoMinima": "A navegação Lado a Lado no Word 2019 pode ser feita pela barra de rolagem horizontal mesmo que o equipamento usado pelo leitor dispense uma tela sensível ao toque.",
     "trechoDecisivo": "Não tem uma tela touch? A barra de rolagem horizontal ou a roda do mouse",
-    "tema": "Exibição, estrutura e navegação"
+    "tema": "Exibição, estrutura e navegação",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q25",
@@ -397,7 +445,9 @@
     "vacina": "Ao ver um comando aplicado a títulos subordinados, confira se ele altera o nível hierárquico ou a visibilidade.",
     "correcaoMinima": "A alteração de nível de um título específico, no Word 2010, pode ser estendida aos títulos nele aninhados por meio dos comandos de promoção ou rebaixamento de título.",
     "trechoDecisivo": "promover ou rebaixar um título específico, ou um título e todos os seus títulos aninhados",
-    "tema": "Exibição, estrutura e navegação"
+    "tema": "Exibição, estrutura e navegação",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q26",
@@ -413,7 +463,9 @@
     "vacina": "Ao ver miniaturas no Painel de Navegação, confira a qual parte do documento o clique conduz.",
     "correcaoMinima": "Trocar “Painel de Navegação” por “barra de status” tornaria o item errado (F3)",
     "trechoDecisivo": "clicar nelas para me mover pelo documento",
-    "tema": "Exibição, estrutura e navegação"
+    "tema": "Exibição, estrutura e navegação",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q27",
@@ -429,7 +481,9 @@
     "vacina": "Ao ver um efeito visual aplicado ao texto, confira se as palavras continuam disponíveis para verificação.",
     "correcaoMinima": "Exigir a remoção da sombra antes da conferência ortográfica tornaria o item errado (F6)",
     "trechoDecisivo": "você ainda pode executar a verificação ortográfica",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q28",
@@ -445,7 +499,9 @@
     "vacina": "Ao ver título e resumo associados a uma tabela, confira a que objeto pertencem esses dados.",
     "correcaoMinima": "Durante a preparação do guia no Word 2010, a equipe pode acrescentar um título e um resumo como texto alternativo da própria tabela.",
     "trechoDecisivo": "Texto alternativo em tabelas",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q29",
@@ -461,7 +517,9 @@
     "vacina": "Ao ver palavras reproduzidas em uma fotografia, confira se elas fazem parte do texto editável.",
     "correcaoMinima": "No Word 2010, a conferência ortográfica pode ser executada após a aplicação de sombra ao parágrafo e examina as palavras do texto editável, deixando de fora os dizeres que compõem a fotografia.",
     "trechoDecisivo": "quando aplica os efeitos ao texto, você ainda pode executar a verificação ortográfica",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q30",
@@ -477,7 +535,9 @@
     "vacina": "Ao ver apenas um campo citado em uma assertiva, confira se a redação deixa os demais em aberto.",
     "correcaoMinima": "Acrescentar que o título é a única informação admitida no texto alternativo da tabela tornaria o item errado (F2)",
     "trechoDecisivo": "No Word 2010, você pode adicionar um título a uma tabela",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q31",
@@ -493,7 +553,9 @@
     "vacina": "Ao ver uma discussão sobre uma edição, confira se a resposta pode ser vinculada ao comentário original.",
     "correcaoMinima": "Trocar «ao lado do trecho pertinente» por «no Painel de Navegação» tornaria o item errado (F3)",
     "trechoDecisivo": "Você pode discutir e controlar facilmente os comentários ao lado do texto relevante.",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q32",
@@ -509,7 +571,9 @@
     "vacina": "Ao ver a aceitação de uma edição como condição para concluir um comentário, confira se os dois comandos dependem um do outro.",
     "correcaoMinima": "No Word 2013, o comentário sobre um trecho da minuta pode ser marcado como concluído quando resolvido, inclusive enquanto a alteração controlada nesse trecho estiver pendente de aceitação.",
     "trechoDecisivo": "Quando um comentário for resolvido e não precisar mais de atenção, você poderá marcá-lo como concluído.",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q33",
@@ -525,7 +589,9 @@
     "vacina": "Ao ver uma exibição simplificada da revisão, confira quais sinais de edição continuam visíveis.",
     "correcaoMinima": "Trocar «alterações controladas» por «alterações já aceitas» tornaria o item errado (F3)",
     "trechoDecisivo": "você ainda vê os indicadores onde as alterações controladas foram feitas",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q34",
@@ -541,7 +607,9 @@
     "vacina": "Ao ver indicadores de alteração na Marcação Simples, confira o que eles assinalam no documento.",
     "correcaoMinima": "A apresentação da minuta em Marcação Simples, no Word 2013, simplifica a revisão, com indicadores que assinalam os trechos em que foram feitas alterações controladas.",
     "trechoDecisivo": "você ainda vê os indicadores onde as alterações controladas foram feitas",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q35",
@@ -557,7 +625,9 @@
     "vacina": "Ao ver um comentário marcado como concluído, confira como o Word 2013 representa esse estado na tela.",
     "correcaoMinima": "Trocar «atenuado em cinza» por «imediatamente oculto» tornaria o item errado (F3)",
     "trechoDecisivo": "Ele ficará esmaecido em cinza para não atrapalhar",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-q36",
@@ -573,6 +643,8 @@
     "vacina": "Ao ver uma limitação à consulta de um comentário concluído, confira se o histórico preserva também as respostas.",
     "correcaoMinima": "A marcação, no Word 2013, de um comentário como concluído deixa-o esmaecido em cinza e preserva para consulta posterior a mensagem inicial e as respostas.",
     "trechoDecisivo": "mas a conversa ainda estará lá se você precisar consultá-la posteriormente",
-    "tema": "Revisão, comentários e tabelas"
+    "tema": "Revisão, comentários e tabelas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

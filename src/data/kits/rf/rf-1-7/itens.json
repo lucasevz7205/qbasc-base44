@@ -13,7 +13,9 @@
     "vacina": "Ao ver processamento em lote, confira quando o arquivo é enviado e quando a transcrição é devolvida.",
     "correcaoMinima": "Trocar “após a análise integral do áudio” por “durante a análise do áudio” tornaria o item errado (F6)",
     "trechoDecisivo": "O áudio já está gravado. É enviado como arquivo, processado por inteiro, e o texto volta ao final.",
-    "tema": "Modos de processamento"
+    "tema": "Modos de processamento",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q02",
@@ -29,7 +31,9 @@
     "vacina": "Ao ver uma razão entre tempo de processamento e duração do áudio, confira se o nome atribuído à medida é fator de tempo real.",
     "correcaoMinima": "No processamento em lote da gravação destinada ao acervo, a velocidade pode ser expressa pela razão entre o tempo de processamento e a duração do áudio, denominada fator de tempo real (RTF).",
     "trechoDecisivo": "RTF: quanto demora em relação à duração",
-    "tema": "Modos de processamento"
+    "tema": "Modos de processamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q03",
@@ -45,7 +49,9 @@
     "vacina": "Ao ver quase tempo real, confira se cada lote curto já foi gravado quando começa o processamento.",
     "correcaoMinima": "No fluxo de quase tempo real, a transcrição é obtida em lote para cada trecho curto, iniciando-se o processamento logo depois de concluída a gravação do trecho.",
     "trechoDecisivo": "O áudio é cortado em trechos curtos, e cada trecho é processado em lote logo depois de gravado.",
-    "tema": "Modos de processamento"
+    "tema": "Modos de processamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q04",
@@ -61,7 +67,9 @@
     "vacina": "Ao ver transcrição em tempo real, confira se a redação admite algum atraso entre a fala e a legenda.",
     "correcaoMinima": "Trocar “sempre” por “raramente” tornaria o item errado (F2)",
     "trechoDecisivo": "Sempre há algum atraso.",
-    "tema": "Modos de processamento"
+    "tema": "Modos de processamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q05",
@@ -77,7 +85,9 @@
     "vacina": "Ao ver uma hipótese intermediária, confira se o áudio que chega depois pode levar à revisão de palavras já emitidas.",
     "correcaoMinima": "Trocar “antes do fechamento de um segmento” por “depois do fechamento do próprio segmento” tornaria o item errado (F6)",
     "trechoDecisivo": "Ele devolve hipóteses provisórias e as corrige à medida que ouve mais.",
-    "tema": "Resultados parciais e finais"
+    "tema": "Resultados parciais e finais",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q06",
@@ -93,7 +103,9 @@
     "vacina": "Ao ver resultado final, confira se a afirmação cobra o encerramento das revisões ou atribui ao fechamento uma garantia de exatidão.",
     "correcaoMinima": "O resultado final da abertura da sessão fecha a transcrição do segmento correspondente, mantendo o texto fixo mesmo quando alguma palavra tiver sido reconhecida incorretamente.",
     "trechoDecisivo": "Resultado final é a versão fechada de um segmento. Não muda mais.",
-    "tema": "Resultados parciais e finais"
+    "tema": "Resultados parciais e finais",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q07",
@@ -109,7 +121,9 @@
     "vacina": "Ao ver um resultado final da AWS, confira qual unidade foi encerrada e quais eventos podem delimitá-la.",
     "correcaoMinima": "Trocar “segmento natural de fala” por “fluxo inteiro de áudio” tornaria o item errado (F3)",
     "trechoDecisivo": "O resultado final é gerado no nível de um segmento natural de fala, isto é, um trecho contínuo delimitado por pausa ou por troca de falante",
-    "tema": "Resultados parciais e finais"
+    "tema": "Resultados parciais e finais",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q08",
@@ -125,7 +139,9 @@
     "vacina": "Ao ver recursos de estabilidade em legendas, confira como as revisões na tela afetam a leitura.",
     "correcaoMinima": "Acrescentar “apenas quando o trecho é finalizado” ao fim da primeira oração tornaria o item errado (F2)",
     "trechoDecisivo": "Palavra que muda na tela incomoda o leitor",
-    "tema": "Resultados parciais e finais"
+    "tema": "Resultados parciais e finais",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q09",
@@ -141,7 +157,9 @@
     "vacina": "Ao ver uma restrição de exibição por estabilidade, confira se ela decorre de uma escolha da interface ou de uma exigência do serviço.",
     "correcaoMinima": "A interface do painel pode recorrer à estimativa de estabilidade do Google para decidir quando exibir hipóteses intermediárias e pode optar por mostrar só as de alta estabilidade.",
     "trechoDecisivo": "A interface pode optar por exibir só os trechos de alta estabilidade",
-    "tema": "Resultados parciais e finais"
+    "tema": "Resultados parciais e finais",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q10",
@@ -157,7 +175,9 @@
     "vacina": "Ao ver o indicador de estabilidade do Google, confira qual evento está sendo estimado para a hipótese intermediária.",
     "correcaoMinima": "Em cada resultado intermediário do Google, o indicador de estabilidade fornece à interface uma estimativa da chance de o trecho permanecer igual nas atualizações posteriores.",
     "trechoDecisivo": "O Google devolve, para cada resultado intermediário, uma estimativa da chance de aquele trecho não mudar.",
-    "tema": "Resultados parciais e finais"
+    "tema": "Resultados parciais e finais",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q11",
@@ -173,7 +193,9 @@
     "vacina": "Ao ver uma palavra estável na AWS, confira se ela já está fixa enquanto o restante do segmento ainda pode mudar.",
     "correcaoMinima": "Trocar “enquanto o segmento ainda está aberto” por “apenas depois que o segmento é fechado” tornaria o item errado (F6)",
     "trechoDecisivo": "Na AWS, o recurso marca palavras como estáveis antes do fim do segmento; as marcadas não mudam mais.",
-    "tema": "Resultados parciais e finais"
+    "tema": "Resultados parciais e finais",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q12",
@@ -189,7 +211,9 @@
     "vacina": "Ao ver uma lista de pistas introduzida por «como», confira se a enumeração é exemplificativa.",
     "correcaoMinima": "Trocar «pode levar em conta» por «deve necessariamente levar em conta» tornaria o item errado (F1)",
     "trechoDecisivo": "modelos mais recentes somam ao silêncio outras pistas, como ritmo da fala, entonação e duração das vogais",
-    "tema": "Detecção de fim de fala"
+    "tema": "Detecção de fim de fala",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q13",
@@ -205,7 +229,9 @@
     "vacina": "Ao ver um detector associado à segmentação, confira se ele identifica presença de fala ou mudança de locutor.",
     "correcaoMinima": "A detecção de fim de fala pelo método mais simples declara o encerramento após um intervalo fixo de silêncio precedido de fala identificada pelo detector de atividade de voz.",
     "trechoDecisivo": "declara-se o fim assim que se observa fala seguida de um intervalo fixo de silêncio",
-    "tema": "Detecção de fim de fala"
+    "tema": "Detecção de fim de fala",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q14",
@@ -221,7 +247,9 @@
     "vacina": "Ao ver um corte durante a respiração, confira se a oradora ainda tinha algo a dizer no mesmo enunciado.",
     "correcaoMinima": "Trocar «uma pausa para respirar» por «o silêncio posterior ao fim da fala» tornaria o item errado (F6)",
     "trechoDecisivo": "O sistema fecha o segmento em uma pausa de hesitação ou de respiração",
-    "tema": "Detecção de fim de fala"
+    "tema": "Detecção de fim de fala",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q15",
@@ -237,7 +265,9 @@
     "vacina": "Ao ver a classificação de uma falha de fechamento, confira se o orador ainda falava quando o sistema encerrou o trecho.",
     "correcaoMinima": "A segmentação automática pode partir a frase quando interpreta uma hesitação do orador como pausa final, efeito associado ao fechamento precoce do segmento.",
     "trechoDecisivo": "Fim precoce O sistema fecha o segmento em uma pausa de hesitação ou de respiração",
-    "tema": "Detecção de fim de fala"
+    "tema": "Detecção de fim de fala",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q16",
@@ -253,7 +283,9 @@
     "vacina": "Ao ver um desvio no horário de fechamento, confira onde a fala realmente terminou.",
     "correcaoMinima": "Trocar «após a conclusão da fala» por «antes da conclusão da fala» tornaria o item errado (F6)",
     "trechoDecisivo": "O sistema espera demais para fechar",
-    "tema": "Detecção de fim de fala"
+    "tema": "Detecção de fim de fala",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q17",
@@ -269,7 +301,9 @@
     "vacina": "Ao ver demora no fechamento de um trecho, confira em que etapa ocorreu a espera.",
     "correcaoMinima": "O fechamento tardio aumenta a latência do resultado final porque o sistema demora a confirmar que a fala terminou, mesmo que a velocidade de processamento do áudio se mantenha.",
     "trechoDecisivo": "Fim tardio O sistema espera demais para fechar A latência aumenta",
-    "tema": "Detecção de fim de fala"
+    "tema": "Detecção de fim de fala",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q18",
@@ -285,7 +319,9 @@
     "vacina": "Ao ver um cálculo do atraso até o resultado final, confira se ele inclui a espera pela decisão de encerramento.",
     "correcaoMinima": "Acrescentar «apenas» após «incluir» tornaria o item errado (F2)",
     "trechoDecisivo": "Fim tardio O sistema espera demais para fechar A latência aumenta",
-    "tema": "Latência e precisão"
+    "tema": "Latência e precisão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q19",
@@ -301,7 +337,9 @@
     "vacina": "Ao ver um limite de RTF, confira se o tempo de processamento é igual ou inferior à duração do áudio.",
     "correcaoMinima": "A comparação entre o tempo de processamento e a duração do áudio permite avaliar se o processamento acompanha a entrada, o que ocorre com fator de tempo real de até 1.",
     "trechoDecisivo": "é o tempo de processamento dividido pela duração do áudio",
-    "tema": "Latência e precisão"
+    "tema": "Latência e precisão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q20",
@@ -317,7 +355,9 @@
     "vacina": "Ao ver uma estratégia que aguarda o restante da fala, confira o efeito da espera sobre o acerto e a entrega do texto.",
     "correcaoMinima": "Trocar «retardar» por «antecipar» tornaria o item errado (F6)",
     "trechoDecisivo": "Quem espera mais contexto acerta mais e atrasa mais.",
-    "tema": "Latência e precisão"
+    "tema": "Latência e precisão",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q21",
@@ -333,7 +373,9 @@
     "vacina": "Ao ver que um ganho de velocidade sempre implica perda de precisão, confira se a fonte descreve uma possibilidade ou uma consequência necessária.",
     "correcaoMinima": "A estabilização dos resultados parciais pode antecipar a entrega do texto durante a sessão, e esse ganho pode vir acompanhado de perda de precisão.",
     "trechoDecisivo": "O texto chega mais rápido, mas a precisão pode ser afetada",
-    "tema": "Latência e precisão"
+    "tema": "Latência e precisão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q22",
@@ -349,7 +391,9 @@
     "vacina": "Ao ver uma arquitetura em duas passagens, confira qual delas produz a legenda inicial e qual reexamina o áudio com mais contexto.",
     "correcaoMinima": "Trocar «da etapa que dispõe de mais contexto» por «exclusivo da primeira etapa» tornaria o item errado (F2)",
     "trechoDecisivo": "O segundo passo usa o áudio já disponível e mais contexto para reavaliar o reconhecimento",
-    "tema": "Latência e precisão"
+    "tema": "Latência e precisão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q23",
@@ -365,7 +409,9 @@
     "vacina": "Ao ver envio e retorno em streaming, confira se o aplicativo pode receber texto enquanto continua a transmitir áudio.",
     "correcaoMinima": "Trocar «enquanto transmite» por «somente depois de transmitir» tornaria o item errado (F6)",
     "trechoDecisivo": "os resultados voltam ao mesmo tempo",
-    "tema": "Troca de dados em streaming"
+    "tema": "Troca de dados em streaming",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q24",
@@ -381,7 +427,9 @@
     "vacina": "Ao ver uma dependência entre blocos de áudio e respostas de texto, confira se o serviço exige a espera indicada.",
     "correcaoMinima": "No reconhecimento em fluxo contínuo, o programa pode receber resultados sobre trechos já ouvidos enquanto envia os blocos seguintes, sem aguardar uma resposta para cada bloco.",
     "trechoDecisivo": "enquanto a pessoa fala, e os resultados voltam ao mesmo tempo",
-    "tema": "Troca de dados em streaming"
+    "tema": "Troca de dados em streaming",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q25",
@@ -397,7 +445,9 @@
     "vacina": "Ao ver a primeira resposta da AWS em streaming, confira se a entrega pode começar antes do último bloco de áudio.",
     "correcaoMinima": "Trocar «antes que» por «somente depois que» tornaria o item errado (F6)",
     "trechoDecisivo": "assim que o áudio começa a chegar",
-    "tema": "Troca de dados em streaming"
+    "tema": "Troca de dados em streaming",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q26",
@@ -413,7 +463,9 @@
     "vacina": "Ao ver um indicador na resposta do reconhecedor, confira se ele descreve o estado do texto ou um evento no áudio.",
     "correcaoMinima": "O Google devolve hipóteses intermediárias durante o reconhecimento em streaming, identificando-as, na resposta enviada à aplicação, por uma indicação de que o resultado ainda não é final.",
     "trechoDecisivo": "hipóteses tentativas, marcadas como não finais",
-    "tema": "Troca de dados em streaming"
+    "tema": "Troca de dados em streaming",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q27",
@@ -429,7 +481,9 @@
     "vacina": "Ao ver uma hipótese exibida na legenda, confira se o retorno que a originou foi marcado como final.",
     "correcaoMinima": "Trocar «pode» por «deve» tornaria o item errado (F4)",
     "trechoDecisivo": "resultados intermediários são hipóteses tentativas, marcadas como não finais",
-    "tema": "Troca de dados em streaming"
+    "tema": "Troca de dados em streaming",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q28",
@@ -445,7 +499,9 @@
     "vacina": "Ao ver uma legenda ao vivo, confira se o público pode acompanhar a fala por escrito durante a transmissão.",
     "correcaoMinima": "Inserir «apenas para quem ouve o áudio» após «acessibilidade» tornaria o item errado (F2)",
     "trechoDecisivo": "legenda ao vivo, recurso de acessibilidade",
-    "tema": "Legendagem e registro parlamentar"
+    "tema": "Legendagem e registro parlamentar",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q29",
@@ -461,7 +517,9 @@
     "vacina": "Ao ver uma hipótese de alta estabilidade, confira se a interface já pode mostrá-la enquanto o segmento está aberto.",
     "correcaoMinima": "A seleção de hipóteses de alta estabilidade pode reduzir as revisões visíveis na legenda enquanto o segmento ainda está aberto, com a exibição de resultados intermediários.",
     "trechoDecisivo": "A interface pode optar por exibir só os trechos de alta estabilidade",
-    "tema": "Legendagem e registro parlamentar"
+    "tema": "Legendagem e registro parlamentar",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q30",
@@ -477,7 +535,9 @@
     "vacina": "Ao ver estenotipia e reconhecimento em fluxo contínuo na mesma assertiva, confira qual é o parâmetro comum de comparação.",
     "correcaoMinima": "Trocar «processamento em fluxo contínuo» por «processamento em lote» tornaria o item errado (F3)",
     "trechoDecisivo": "A referência humana de velocidade é a estenotipia.",
-    "tema": "Legendagem e registro parlamentar"
+    "tema": "Legendagem e registro parlamentar",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q31",
@@ -493,7 +553,9 @@
     "vacina": "Ao ver uma inferência sobre a legenda da Câmara, confira qual fluxo institucional a fonte descreve.",
     "correcaoMinima": "No fluxo de registro descrito para a Câmara, dividir o áudio em trechos curtos e processar cada trecho em lote após a gravação caracteriza a transcrição em quase tempo real.",
     "trechoDecisivo": "É o arranjo que a Câmara descreve para seu fluxo",
-    "tema": "Legendagem e registro parlamentar"
+    "tema": "Legendagem e registro parlamentar",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-7-q32",
@@ -509,6 +571,8 @@
     "vacina": "Ao ver retorno em minutos no fluxo de registro da Câmara, confira qual unidade é processada e em que estado seu texto é entregue.",
     "correcaoMinima": "Trocar «concluído» por «provisório» tornaria o item errado (F3)",
     "trechoDecisivo": "O texto sai minutos depois da fala, não segundos. Não há resultados parciais.",
-    "tema": "Legendagem e registro parlamentar"
+    "tema": "Legendagem e registro parlamentar",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

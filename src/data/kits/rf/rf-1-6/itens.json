@@ -15,7 +15,9 @@
     "comentario": "O item está errado. A adaptação de um modelo de linguagem personalizado (3º degrau da escada de adaptação) requer apenas acervos de texto, sem necessidade de áudio. Conforme a Aula do Bloco 1 (seção Como reduzir os erros: a escada de adaptação, p. 37-38): \"O terceiro degrau é o modelo de linguagem personalizado: o sistema é ajustado com grandes volumes de texto do domínio, como notas taquigráficas antigas, regimentos e projetos de lei. Não é preciso áudio, só texto. (...) O quarto degrau é o ajuste fino acústico (fine-tuning) com pares de áudio e transcrição do próprio ambiente.\" Versão correta da assertiva: \"Caso uma casa legislativa disponha apenas de acervos textuais de notas taquigráficas e regimentos, sem os respectivos áudios pareados, esse material poderá ser aproveitado diretamente para treinar ou ajustar um modelo de linguagem personalizado do domínio.\"",
     "fonte": "Aula Bloco 1, p. 37-39",
     "ref": "Aula 1. Reconhecimento de Fala e Transcrição de Áudio (Prof. Vinícius Borges), seção Desafios do ASR em Português Brasileiro (Como reduzir os erros: a escada de adaptação), p. 37-39",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q01",
@@ -30,7 +32,9 @@
     "evidencia": "Bases em PT-BR: CORAA, Common Voice, Multilingual LibriSpeech.",
     "vacina": "Ao ver uma enumeração de exemplos, confira se ela pretende esgotar a lista.",
     "correcaoMinima": "Trocar «português brasileiro» por «inglês» tornaria o item errado (F3)",
-    "trechoDecisivo": "Bases em PT-BR: CORAA, Common Voice, Multilingual LibriSpeech."
+    "trechoDecisivo": "Bases em PT-BR: CORAA, Common Voice, Multilingual LibriSpeech.",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q02",
@@ -45,7 +49,9 @@
     "evidencia": "Os números de WER divulgados por fornecedores são medidos em bases de teste específicas, muitas vezes em inglês e com fala lida, e dizem pouco sobre o desempenho em uma sessão plenária brasileira.",
     "vacina": "Ao ver uma taxa de erro extrapolada para outro ambiente, confira se os áudios do teste representam as condições de uso.",
     "correcaoMinima": "Para estimar o desempenho nas sessões da Câmara, é preciso medir a taxa de erro em um conjunto de teste representativo da fala em plenário.",
-    "trechoDecisivo": "com áudios representativos (oradores variados, sessões tranquilas e tumultuadas, termos técnicos) e transcrições de referência revisadas"
+    "trechoDecisivo": "com áudios representativos (oradores variados, sessões tranquilas e tumultuadas, termos técnicos) e transcrições de referência revisadas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q03",
@@ -60,7 +66,9 @@
     "evidencia": "montar um conjunto de teste próprio, com áudios representativos (oradores variados, sessões tranquilas e tumultuadas, termos técnicos) e transcrições de referência revisadas",
     "vacina": "Ao ver uma avaliação de transcrição automática, confira qual texto serve de referência para medir os erros.",
     "correcaoMinima": "Trocar «transcrições de referência revisadas» por «saídas brutas do próprio reconhecedor» tornaria o item errado (F3)",
-    "trechoDecisivo": "áudios representativos (oradores variados, sessões tranquilas e tumultuadas, termos técnicos) e transcrições de referência revisadas"
+    "trechoDecisivo": "áudios representativos (oradores variados, sessões tranquilas e tumultuadas, termos técnicos) e transcrições de referência revisadas",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q04",
@@ -75,7 +83,9 @@
     "evidencia": "O caso do Whisper ilustra bem: das 680 mil horas usadas no treinamento original, cerca de 438 mil horas (aproximadamente dois terços) eram de inglês. O português, apesar de ser uma das línguas mais faladas do mundo, contava com algo em torno de 8,5 mil horas de áudio transcrito.",
     "vacina": "Ao ver horas de treinamento por idioma, confira o total usado no cálculo e se a fonte distingue variedades do idioma.",
     "correcaoMinima": "Trocar «dois terços» por «três quartos» tornaria o item errado (F4)",
-    "trechoDecisivo": "cerca de 438 mil horas (aproximadamente dois terços) eram de inglês"
+    "trechoDecisivo": "cerca de 438 mil horas (aproximadamente dois terços) eram de inglês",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q05",
@@ -90,7 +100,9 @@
     "evidencia": "Em vez de poucos dados perfeitos, a OpenAI reuniu 680 mil horas de áudio da internet acompanhado de transcrições imperfeitas, em diversas línguas. O volume e a diversidade compensaram as imperfeições, e o modelo ficou robusto a sotaques, ruído e vocabulário variado.",
     "vacina": "Ao ver robustez atribuída à escala da supervisão fraca, confira se os dados compensaram as imperfeições dos rótulos ou se houve correção desses rótulos.",
     "correcaoMinima": "A diversidade dos exemplos empregados no treinamento original do Whisper, aliada ao volume de dados, compensou as imperfeições das transcrições e contribuiu para a robustez a sotaques e ruídos.",
-    "trechoDecisivo": "O volume e a diversidade compensaram as imperfeições"
+    "trechoDecisivo": "O volume e a diversidade compensaram as imperfeições",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q06",
@@ -105,7 +117,9 @@
     "evidencia": "Um reconhecedor acerta mais quando a fala se parece com a dos seus dados de treino. O plenário da Câmara testa esse limite por três lados.",
     "vacina": "Ao ver uma previsão de acerto por sotaque, confira a semelhança entre as pronúncias do ambiente de uso e as presentes no treino.",
     "correcaoMinima": "Trocar «favorece» por «prejudica» tornaria o item errado (F6)",
-    "trechoDecisivo": "Um reconhecedor acerta mais quando a fala se parece com a dos seus dados de treino."
+    "trechoDecisivo": "Um reconhecedor acerta mais quando a fala se parece com a dos seus dados de treino.",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q07",
@@ -120,7 +134,9 @@
     "evidencia": "o reconhecedor acerta mais quando a fala se parece com a dos dados em que foi treinado",
     "vacina": "Ao ver a representatividade reduzida ao total de horas, confira quais variedades de fala estão efetivamente presentes no acervo.",
     "correcaoMinima": "A representatividade regional de um acervo de treinamento para reconhecimento de fala no plenário é aferida pela cobertura das variedades de pronúncia presentes entre os oradores.",
-    "trechoDecisivo": "a fala se parece com a dos dados em que foi treinado"
+    "trechoDecisivo": "a fala se parece com a dos dados em que foi treinado",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q08",
@@ -135,7 +151,9 @@
     "evidencia": "Sotaques: deputados de todas as unidades da Federação, cada um com sua pronúncia.",
     "vacina": "Ao ver um único idioma no registro de uma sessão, confira se o reconhecedor ainda precisa lidar com variedades regionais de pronúncia.",
     "correcaoMinima": "Trocar «diferentes pronúncias» por «uma única variedade de pronúncia» tornaria o item errado (F2)",
-    "trechoDecisivo": "deputados de todas as unidades da Federação, cada um com sua pronúncia"
+    "trechoDecisivo": "deputados de todas as unidades da Federação, cada um com sua pronúncia",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q09",
@@ -150,7 +168,9 @@
     "evidencia": "O quarto degrau é o ajuste fino acústico (fine-tuning) com pares de áudio e transcrição do próprio ambiente.",
     "vacina": "Ao ver ajuste fino acústico, confira se o insumo inclui o áudio do ambiente e a transcrição correspondente.",
     "correcaoMinima": "A adaptação acústica do reconhecedor às condições de gravação e aos sotaques do plenário pode ser realizada por ajuste fino com pares de áudio e transcrição do próprio ambiente.",
-    "trechoDecisivo": "pares de áudio e transcrição do próprio ambiente"
+    "trechoDecisivo": "pares de áudio e transcrição do próprio ambiente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q10",
@@ -165,7 +185,9 @@
     "evidencia": "Exposição de relator com base em anotações",
     "vacina": "Ao ver uma exposição apoiada em anotações, confira como o orador preparou a intervenção.",
     "correcaoMinima": "A exposição do relator, que se apoia em anotações e se enquadra como fala preparada, apresenta dificuldade intermediária para o reconhecedor na comparação entre os estilos de fala.",
-    "trechoDecisivo": "Exposição de relator com base em anotações"
+    "trechoDecisivo": "Exposição de relator com base em anotações",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q11",
@@ -180,7 +202,9 @@
     "evidencia": "A menor: frases completas, ritmo regular",
     "vacina": "Ao ver uma comparação entre leitura e improviso, confira a regularidade atribuída a cada estilo.",
     "correcaoMinima": "Trocar “mais regular” por “mais irregular” tornaria o item errado (F3)",
-    "trechoDecisivo": "A menor: frases completas, ritmo regular"
+    "trechoDecisivo": "A menor: frases completas, ritmo regular",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q12",
@@ -195,7 +219,9 @@
     "evidencia": "Transcrição literal (verbatim) mantém hesitações e repetições",
     "vacina": "Ao ver a retirada de hesitações e repetições, confira qual modalidade de transcrição adota esse procedimento.",
     "correcaoMinima": "A supressão, na revisão de uma intervenção improvisada, de hesitações e repetições que constam da gravação insere-se entre os procedimentos próprios de uma transcrição limpa.",
-    "trechoDecisivo": "transcrição limpa as remove"
+    "trechoDecisivo": "transcrição limpa as remove",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q13",
@@ -210,7 +236,9 @@
     "evidencia": "WER de 24,18% no conjunto com fala espontânea e de 20,08% em fala lida",
     "vacina": "Ao ver uma diferença entre taxas obtidas em conjuntos distintos, confira quais fatores a comparação permite isolar.",
     "correcaoMinima": "No experimento do CORAA, o mesmo modelo obteve WER de 24,18% no conjunto com fala espontânea e de 20,08% no conjunto de fala lida. Esses resultados comparam as duas amostras e, por si sós, não isolam o efeito do estilo de fala.",
-    "trechoDecisivo": "o mesmo modelo teve WER de 24,18% no conjunto com fala espontânea e de 20,08% em fala lida"
+    "trechoDecisivo": "o mesmo modelo teve WER de 24,18% no conjunto com fala espontânea e de 20,08% em fala lida",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q14",
@@ -225,7 +253,9 @@
     "evidencia": "com duas vozes misturadas, o sinal de cada uma fica contaminado pela outra",
     "vacina": "Ao ver vozes simultâneas na mesma gravação, confira como a mistura afeta o sinal de cada falante.",
     "correcaoMinima": "Trocar “da outra” por “da reverberação” tornaria o item errado (F6)",
-    "trechoDecisivo": "com duas vozes misturadas, o sinal de cada uma fica contaminado pela outra"
+    "trechoDecisivo": "com duas vozes misturadas, o sinal de cada uma fica contaminado pela outra",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q15",
@@ -240,7 +270,9 @@
     "evidencia": "fala sobreposta, que prejudica tanto o ASR quanto a diarização",
     "vacina": "Ao ver um efeito da sobreposição limitado a uma tarefa, confira o impacto no conteúdo e na atribuição.",
     "correcaoMinima": "A mistura das vozes registradas nos apartes e nas interrupções do plenário pode comprometer tanto o reconhecimento automático das palavras quanto a atribuição das falas aos respectivos oradores.",
-    "trechoDecisivo": "fala sobreposta, que prejudica tanto o ASR quanto a diarização"
+    "trechoDecisivo": "fala sobreposta, que prejudica tanto o ASR quanto a diarização",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q16",
@@ -255,7 +287,9 @@
     "evidencia": "Os apartes e as interrupções criam fala sobreposta, que prejudica tanto o ASR quanto a diarização.",
     "vacina": "Ao ver palavras corretas em um trecho com falas simultâneas, confira a quem o sistema atribuiu cada intervenção.",
     "correcaoMinima": "Trocar “ainda que” por “apenas se” tornaria o item errado (F2)",
-    "trechoDecisivo": "fala sobreposta, que prejudica tanto o ASR quanto a diarização"
+    "trechoDecisivo": "fala sobreposta, que prejudica tanto o ASR quanto a diarização",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q17",
@@ -270,7 +304,9 @@
     "evidencia": "microfones cortados interrompem frases no meio",
     "vacina": "Ao ver uma frase interrompida no áudio, confira se houve perda de captação naquele instante.",
     "correcaoMinima": "Trocar “mesmo que” por “somente se” tornaria o item errado (F2)",
-    "trechoDecisivo": "microfones cortados interrompem frases no meio"
+    "trechoDecisivo": "microfones cortados interrompem frases no meio",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q18",
@@ -285,7 +321,9 @@
     "evidencia": "Termos muito específicos de um órgão ou de uma área técnica aparecem pouco nesses textos e, por isso, recebem probabilidade baixa.",
     "vacina": "Ao ver um termo técnico substituído por uma palavra parecida, confira a frequência das duas formas nos dados de treino.",
     "correcaoMinima": "Trocar “desse termo” por “da palavra comum” tornaria o item errado (F6)",
-    "trechoDecisivo": "aparecem pouco nesses textos e, por isso, recebem probabilidade baixa"
+    "trechoDecisivo": "aparecem pouco nesses textos e, por isso, recebem probabilidade baixa",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q19",
@@ -300,7 +338,9 @@
     "evidencia": "aparecem pouco nesses textos e, por isso, recebem probabilidade baixa",
     "vacina": "Ao ver uma explicação para a troca de um termo especializado, confira se a causa está nos dados de treino ou na saída do sistema.",
     "correcaoMinima": "A baixa probabilidade atribuída aos termos especializados decorre de sua raridade nos textos de treinamento. Diante de hipóteses de som parecido, essa probabilidade pode favorecer a escolha de uma palavra comum.",
-    "trechoDecisivo": "Na hora da dúvida, o sistema prefere a palavra comum."
+    "trechoDecisivo": "Na hora da dúvida, o sistema prefere a palavra comum.",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q20",
@@ -315,7 +355,9 @@
     "evidencia": "Uma palavra ausente desse dicionário é chamada de OOV",
     "vacina": "Ao ver a classificação OOV no ASR clássico, confira se existe uma entrada no léxico de pronúncia.",
     "correcaoMinima": "No reconhecimento automático de fala clássico, um termo técnico é classificado como palavra fora do vocabulário se estiver ausente do léxico de pronúncia.",
-    "trechoDecisivo": "Uma palavra ausente desse dicionário é chamada de OOV"
+    "trechoDecisivo": "Uma palavra ausente desse dicionário é chamada de OOV",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q21",
@@ -330,7 +372,9 @@
     "evidencia": "não reconheceu bem termos e nomes específicos do domínio",
     "vacina": "Ao ver uma WER global aceitável, confira o desempenho nas palavras decisivas para a tarefa.",
     "correcaoMinima": "O sistema obteve WER aceitável nas reuniões de comissão do Parlamento Europeu, mas reconheceu mal nomes e termos específicos do domínio. Os pesquisadores julgaram o resultado insuficiente para a finalidade pretendida.",
-    "trechoDecisivo": "Os autores concluíram que o resultado não bastava para o fim pretendido"
+    "trechoDecisivo": "Os autores concluíram que o resultado não bastava para o fim pretendido",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q22",
@@ -345,7 +389,9 @@
     "evidencia": "como notas taquigráficas antigas, regimentos e projetos de lei",
     "vacina": "Ao ver um tipo de documento indicado para adaptação, confira se a fonte o apresenta como exemplo e se exige áudio associado.",
     "correcaoMinima": "Trocar “sem” por “somente com” tornaria o item errado (F2)",
-    "trechoDecisivo": "Não é preciso áudio, só texto."
+    "trechoDecisivo": "Não é preciso áudio, só texto.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q23",
@@ -360,7 +406,9 @@
     "evidencia": "parlamentares, autoridades, convidados, municípios",
     "vacina": "Ao ver exemplos de uma família, confira se a enumeração se apresenta como exaustiva.",
     "correcaoMinima": "Trocar «nomes próprios» por «siglas» tornaria o item errado (F3)",
-    "trechoDecisivo": "parlamentares, autoridades, convidados, municípios"
+    "trechoDecisivo": "parlamentares, autoridades, convidados, municípios",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q24",
@@ -375,7 +423,9 @@
     "evidencia": "PEC, PLP, CCJC, LDO, siglas de partidos",
     "vacina": "Ao ver exemplos reunidos em uma família, confira a classificação de cada um.",
     "correcaoMinima": "Valores orçamentários e referências a artigos integram a família dos números e remissões normativas. As siglas de partidos integram a família das siglas.",
-    "trechoDecisivo": "PEC, PLP, CCJC, LDO, siglas de partidos"
+    "trechoDecisivo": "PEC, PLP, CCJC, LDO, siglas de partidos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q25",
@@ -390,7 +440,9 @@
     "evidencia": "os combate com roteiros, retrancas e listas lexicais",
     "vacina": "Ao ver grafias concorrentes de um nome, confira qual delas pertence à pessoa mencionada.",
     "correcaoMinima": "Listas lexicais ajudam a tratar erros recorrentes em nomes de parlamentares, cuja grafia deve corresponder à da pessoa mencionada.",
-    "trechoDecisivo": "a grafia correta depende da pessoa citada"
+    "trechoDecisivo": "a grafia correta depende da pessoa citada",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q26",
@@ -405,7 +457,9 @@
     "evidencia": "Ora são soletradas, ora lidas como palavra",
     "vacina": "Ao ver uma sigla pronunciada na gravação, confira como ela pode aparecer na saída bruta.",
     "correcaoMinima": "Trocar «pode» por «deve sempre» tornaria o item errado (F1)",
-    "trechoDecisivo": "a saída pode vir como letras soltas ou como palavras comuns"
+    "trechoDecisivo": "a saída pode vir como letras soltas ou como palavras comuns",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q27",
@@ -420,7 +474,9 @@
     "evidencia": "Expressões fixas, de sentido técnico",
     "vacina": "Ao ver fórmulas regimentais parecidas, confira o sentido técnico de cada uma.",
     "correcaoMinima": "O jargão do plenário compreende fórmulas fixas de sentido técnico, entre as quais se incluem «questão de ordem» e «pela ordem», que são expressões regimentais distintas.",
-    "trechoDecisivo": "formas próximas com sentidos diferentes"
+    "trechoDecisivo": "formas próximas com sentidos diferentes",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q28",
@@ -435,7 +491,9 @@
     "evidencia": "o desafio combina o reconhecimento correto dos números",
     "vacina": "Ao ver normalização inversa de texto, confira qual é a forma de entrada e qual é a forma de saída.",
     "correcaoMinima": "Trocar «normalização inversa de texto» por «normalização para síntese de fala» tornaria o item errado (F3)",
-    "trechoDecisivo": "normalização inversa para o formato padronizado"
+    "trechoDecisivo": "normalização inversa para o formato padronizado",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q29",
@@ -450,7 +508,9 @@
     "evidencia": "Modelos multilíngues decidem em que idioma escrever",
     "vacina": "Ao ver uma garantia de preservação da grafia, confira o tratamento dado aos termos de outro idioma.",
     "correcaoMinima": "Os modelos multilíngues podem decidir em que idioma escrever uma intervenção parlamentar e alterar a grafia de um latinismo inserido em uma frase em português.",
-    "trechoDecisivo": "pode modificar a grafia dessas expressões"
+    "trechoDecisivo": "pode modificar a grafia dessas expressões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q30",
@@ -465,7 +525,9 @@
     "evidencia": "Medir por região, gênero e tipo de sessão permite observar em quais recortes os erros se concentram.",
     "vacina": "Ao ver taxas calculadas por grupo, confira se elas revelam diferenças ocultas no resultado geral.",
     "correcaoMinima": "Trocar «identificar disparidades sistemáticas» por «identificar a causa das disparidades sistemáticas» tornaria o item errado (F7)",
-    "trechoDecisivo": "Uma WER agrupada pode ocultar esse padrão."
+    "trechoDecisivo": "Uma WER agrupada pode ocultar esse padrão.",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q31",
@@ -480,7 +542,9 @@
     "evidencia": "alguns grupos de falantes são transcritos pior que outros",
     "vacina": "Ao ver uma conclusão sobre um grupo a partir da WER geral, confira se a avaliação apresenta resultados separados.",
     "correcaoMinima": "A taxa geral de erro de palavras resume o desempenho no conjunto avaliado. A identificação do grupo pior transcrito requer a comparação das taxas por grupo.",
-    "trechoDecisivo": "Uma WER agrupada pode ocultar esse padrão."
+    "trechoDecisivo": "Uma WER agrupada pode ocultar esse padrão.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q32",
@@ -495,7 +559,9 @@
     "evidencia": "Grupos pouco representados no treino tendem a ser transcritos pior",
     "vacina": "Ao ver uma causa atribuída à disparidade entre grupos, confira quais dados sustentam essa atribuição.",
     "correcaoMinima": "Na comparação da WER entre grupos de falantes, devem-se examinar as condições de gravação, pois elas podem influenciar a disparidade observada.",
-    "trechoDecisivo": "diferenças no equipamento ou no áudio podem influenciar a taxa de erro observada"
+    "trechoDecisivo": "diferenças no equipamento ou no áudio podem influenciar a taxa de erro observada",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q33",
@@ -510,7 +576,9 @@
     "evidencia": "Quando os erros se concentram nas falas de alguns oradores, essas falas exigem mais revisão.",
     "vacina": "Ao ver um erro mantido no registro final, confira seu efeito sobre a recuperação do texto pela busca.",
     "correcaoMinima": "Trocar «mais difíceis» por «mais fáceis» tornaria o item errado (F6)",
-    "trechoDecisivo": "Um erro que passa para o texto final também pode afetar a indexação, que alimenta a busca."
+    "trechoDecisivo": "Um erro que passa para o texto final também pode afetar a indexação, que alimenta a busca.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q34",
@@ -525,7 +593,9 @@
     "evidencia": "montar um conjunto de teste próprio, com áudios representativos",
     "vacina": "Ao ver uma comparação de WER, confira se os sistemas foram avaliados com os mesmos dados e critérios de normalização.",
     "correcaoMinima": "Trocar «critérios comuns» por «critérios próprios de cada fornecedor» tornaria o item errado (F3)",
-    "trechoDecisivo": "medir todos os candidatos com a mesma normalização"
+    "trechoDecisivo": "medir todos os candidatos com a mesma normalização",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q35",
@@ -540,7 +610,9 @@
     "evidencia": "A WER divulgada pelo departamento varia de 8% a 50% conforme o contexto",
     "vacina": "Ao ver uma faixa de WER associada a um fator, confira os limites e os demais fatores citados.",
     "correcaoMinima": "Trocar «50%» por «40%» tornaria o item errado (F4)",
-    "trechoDecisivo": "entre os fatores estão o tipo de órgão, a fase da sessão ou reunião e as audiências públicas"
+    "trechoDecisivo": "entre os fatores estão o tipo de órgão, a fase da sessão ou reunião e as audiências públicas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q36",
@@ -555,7 +627,9 @@
     "evidencia": "o mesmo modelo teve WER de 24,18% no conjunto com fala espontânea e de 20,08% em fala lida",
     "vacina": "Ao ver uma comparação de WER por estilo de fala, confira qual conjunto registrou a taxa mais alta e se o modelo foi mantido.",
     "correcaoMinima": "Trocar «fala lida» por «fala preparada» tornaria o item errado (F3)",
-    "trechoDecisivo": "o mesmo modelo teve WER de 24,18% no conjunto com fala espontânea e de 20,08% em fala lida"
+    "trechoDecisivo": "o mesmo modelo teve WER de 24,18% no conjunto com fala espontânea e de 20,08% em fala lida",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q37",
@@ -570,7 +644,9 @@
     "evidencia": "medir todos os candidatos com a mesma normalização",
     "vacina": "Ao ver normalização em um teste de ASR, confira em que etapa o critério comum é aplicado.",
     "correcaoMinima": "A adoção de regras comuns de normalização permite comparar as taxas de erro dos reconhecedores avaliados no mesmo conjunto, desde que se padronizem as hipóteses e as referências antes do cálculo.",
-    "trechoDecisivo": "A WER é calculada, em regra, sem pontuação e maiúsculas"
+    "trechoDecisivo": "A WER é calculada, em regra, sem pontuação e maiúsculas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q38",
@@ -585,7 +661,9 @@
     "evidencia": "Errar o nome de um deputado no registro é mais grave do que errar uma preposição, e a WER trata os dois erros como iguais.",
     "vacina": "Ao ver uma inferência sobre gravidade baseada na WER, confira como a métrica pesa cada substituição.",
     "correcaoMinima": "A troca de um sobrenome pode contar como uma substituição na WER. A relevância desse erro para a fidelidade do registro deve ser examinada separadamente.",
-    "trechoDecisivo": "a WER trata os dois erros como iguais"
+    "trechoDecisivo": "a WER trata os dois erros como iguais",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q39",
@@ -600,7 +678,9 @@
     "evidencia": "das 680 mil horas usadas no treinamento original, cerca de 438 mil horas (aproximadamente dois terços) eram de inglês",
     "vacina": "Ao ver uma proporção de horas por idioma, confira qual acervo corresponde ao total usado no cálculo.",
     "correcaoMinima": "Trocar «dois terços» por «um terço» tornaria o item errado (F4)",
-    "trechoDecisivo": "cerca de 438 mil horas (aproximadamente dois terços) eram de inglês"
+    "trechoDecisivo": "cerca de 438 mil horas (aproximadamente dois terços) eram de inglês",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q40",
@@ -615,7 +695,9 @@
     "evidencia": "áudio da internet acompanhado de transcrições imperfeitas, em diversas línguas",
     "vacina": "Ao ver supervisão fraca ou autossupervisão, confira se as gravações estão acompanhadas de transcrições usadas como rótulos.",
     "correcaoMinima": "O treinamento original do Whisper usou gravações da internet em várias línguas acompanhadas de transcrições imperfeitas, em um procedimento de supervisão fraca em larga escala.",
-    "trechoDecisivo": "A segunda estratégia é a supervisão fraca em larga escala"
+    "trechoDecisivo": "A segunda estratégia é a supervisão fraca em larga escala",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q41",
@@ -630,7 +712,9 @@
     "evidencia": "\"cassar\" (anular um mandato) e \"caçar\" (perseguir animais)",
     "vacina": "Ao ver duas grafias de mesma pronúncia, confira qual sentido as palavras vizinhas sustentam.",
     "correcaoMinima": "Trocar «contexto» por «sinal acústico» tornaria o item errado (F3)",
-    "trechoDecisivo": "Só o contexto permite escolher a grafia correta"
+    "trechoDecisivo": "Só o contexto permite escolher a grafia correta",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q42",
@@ -645,7 +729,9 @@
     "evidencia": "uma palavra nunca vista pode ser montada a partir de pedaços conhecidos",
     "vacina": "Ao ver um nome ausente dos dados de treino, confira quais unidades o reconhecedor pode combinar na saída.",
     "correcaoMinima": "Trocar «subpalavras conhecidas da rede» por «entradas de um léxico de pronúncia» tornaria o item errado (F3)",
-    "trechoDecisivo": "uma palavra nunca vista pode ser montada a partir de pedaços conhecidos"
+    "trechoDecisivo": "uma palavra nunca vista pode ser montada a partir de pedaços conhecidos",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-6-q43",
@@ -660,6 +746,8 @@
     "evidencia": "A diarização responde \"quem falou quando?\". O reconhecimento de locutor responde \"de quem é esta voz?\".",
     "vacina": "Ao ver intervalos atribuídos a participantes, confira se a tarefa marca quem falou quando ou identifica o dono da voz.",
     "correcaoMinima": "A identificação dos intervalos de fala dos participantes, em uma gravação de debate com intervenções simultâneas, integra o processamento automatizado do áudio na etapa de diarização de falantes.",
-    "trechoDecisivo": "A diarização responde \"quem falou quando?\""
+    "trechoDecisivo": "A diarização responde \"quem falou quando?\"",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

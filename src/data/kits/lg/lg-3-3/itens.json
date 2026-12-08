@@ -16,7 +16,9 @@
     "vacina": "Ao ver períodos justapostos sem conjunção, confira se o sentido já articula causa, consequência ou contraste antes de negar a relação.",
     "correcaoMinima": "Trocar 'causa e consequência' por 'oposição contrastiva' ao classificar o vínculo entre os períodos (F3)",
     "trechoDecisivo": "é possível perguntar pela relação entre dois períodos sem conector",
-    "tema": "Relações lógicas e coesão sequencial"
+    "tema": "Relações lógicas e coesão sequencial",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q02",
@@ -35,7 +37,9 @@
     "vacina": "Ao ver 'menor', 'pior' ou 'inferior' em questão gramatical, confira a regra sintática de que são comparativos de superioridade.",
     "correcaoMinima": "Trocar 'comparativo de superioridade' por 'comparativo de inferioridade' na classificação gramatical do adjetivo (F3)",
     "trechoDecisivo": "menor, pior e inferior são comparativos de superioridade",
-    "tema": "Relações de comparação e valores de como"
+    "tema": "Relações de comparação e valores de como",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q03",
@@ -54,7 +58,9 @@
     "vacina": "Ao ver o conector 'como', confira se equivale a 'conforme', 'já que' ou 'do mesmo modo que' antes de rotular seu valor.",
     "correcaoMinima": "No segmento 'como recomenda a Lei Complementar n.º 95/1998' (segundo período do segundo parágrafo), a conjunção 'como' estabelece uma relação de conformidade entre a regra enunciada para os artigos e a prescrição legal vigente.",
     "trechoDecisivo": "Conformativo | troca-se por conforme",
-    "tema": "Relações de comparação e valores de como"
+    "tema": "Relações de comparação e valores de como",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q04",
@@ -73,7 +79,9 @@
     "vacina": "Ao ver 'decorrer de', 'resultar de' ou 'acarretar', confira a direção da seta perguntando 'o que causou o quê?'.",
     "correcaoMinima": "A instituição de revisões linguísticas prévias nas propostas, segundo a relação causal estabelecida pelo verbo empregado no período (primeiro período do terceiro parágrafo), acarretou a queda acentuada de emendas saneadoras nas comissões.",
     "trechoDecisivo": "em X causou Y, a causa vem antes; em X decorreu de Y, X resultou de Y, X deve-se a Y, a causa vem depois",
-    "tema": "Relações de causa e efeito"
+    "tema": "Relações de causa e efeito",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q05",
@@ -92,7 +100,9 @@
     "vacina": "Ao ver dois-pontos separando orações, confira se o segmento posterior apresenta a causa do anterior sem uso de conjunção.",
     "correcaoMinima": "Trocar 'relação semântica de causa' por 'relação de finalidade pretendida' ao descrever o nexo dos dois-pontos (F3)",
     "trechoDecisivo": "A sessão foi suspensa: faltou energia.",
-    "tema": "Relações lógicas e coesão sequencial"
+    "tema": "Relações lógicas e coesão sequencial",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q06",
@@ -111,7 +121,9 @@
     "vacina": "Ao ver proposta de apagar 'o de' ou 'a de' em estrutura comparativa, confira se os dois termos comparados permanecem da mesma natureza.",
     "correcaoMinima": "A supressão da sequência 'o de' na passagem 'maior do que o de uma consulta interativa' (primeiro período do segundo parágrafo) prejudicaria a propriedade da comparação estabelecida no período, gerando confronto indevido entre termos distintos.",
     "trechoDecisivo": "condena a omissão que gera comparação indevida",
-    "tema": "Relações de comparação e valores de como"
+    "tema": "Relações de comparação e valores de como",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q07",
@@ -131,7 +143,9 @@
     "correcaoMinima": "Trocar 'exprime a causa da suspensão dos trabalhos' por 'estabelece comparação de semelhança entre os procedimentos' (F3)",
     "trechoDecisivo": "vem antes da oração principal; troca-se por já que",
     "nota_revisao": "Classificação cega apontou V1 (autor: V4); gabarito concordante (C).",
-    "tema": "Relações de comparação e valores de como"
+    "tema": "Relações de comparação e valores de como",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q08",
@@ -150,7 +164,9 @@
     "vacina": "Ao ver 'na medida em que' trocada por 'à medida que', confira se o texto exprime causa ('uma vez que') ou proporção ('à proporção que').",
     "correcaoMinima": "Na abertura do último parágrafo (primeiro período do terceiro parágrafo), a locução 'Na medida em que' poderia ser substituída por 'Uma vez que', mantendo-se a correção formal e a relação de sentido causal.",
     "trechoDecisivo": "À medida que é locução proporcional; na medida em que é locução causal",
-    "tema": "Relações de causa e efeito"
+    "tema": "Relações de causa e efeito",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q09",
@@ -169,7 +185,9 @@
     "vacina": "Ao encontrar expressões como 'mas não se restringiu a esse ganho' articuladas a 'também', confira se promovem acréscimo gradativo em vez de causalidade ou oposição.",
     "correcaoMinima": "A expressão 'Mas não se restringiu a esse ganho' (segundo período do primeiro parágrafo) estabelece relação de adição com gradação entre a redução de conflitos interpretativos e a identificação de dispositivos revogados.",
     "trechoDecisivo": "relação de adição com gradação, não de causa e consequência",
-    "tema": "Relações lógicas e coesão sequencial"
+    "tema": "Relações lógicas e coesão sequencial",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q10",
@@ -188,7 +206,9 @@
     "vacina": "Ao ver a locução 'como se', confira se exprime comparação hipotética e se o verbo está flexionado no subjuntivo.",
     "correcaoMinima": "Trocar 'comparação de natureza hipotética' por 'relação de conformidade normativa' na descrição da oração (F3)",
     "trechoDecisivo": "Comparação hipotética | como se + subjuntivo",
-    "tema": "Relações de comparação e valores de como"
+    "tema": "Relações de comparação e valores de como",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q11",
@@ -208,7 +228,9 @@
     "correcaoMinima": "Trocar 'papel coordenativo aditivo' por 'função subordinativa comparativa' ao classificar a locução (F3)",
     "trechoDecisivo": "Aditivas | Expressam adição | também; e; bem como",
     "nota_revisao": "Classificação cega apontou V1 (autor: V4); gabarito concordante (C).",
-    "tema": "Relações de comparação e valores de como"
+    "tema": "Relações de comparação e valores de como",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q12",
@@ -227,7 +249,9 @@
     "vacina": "Ao ver 'tão', 'tanto', 'tal' ou 'tamanho' seguidos de 'que', confira se o 'que' é conjunção consecutiva em vez de pronome relativo.",
     "correcaoMinima": "Na passagem 'atingiu tamanha extensão que os próprios órgãos executores passaram a aplicar orientações conflitantes' (segundo período do segundo parágrafo), o termo 'que' atua como conjunção subordinativa consecutiva, introduzindo o efeito da intensidade expressa antes.",
     "trechoDecisivo": "É oração subordinada adverbial consecutiva",
-    "tema": "Relações de causa e efeito"
+    "tema": "Relações de causa e efeito",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q13",
@@ -246,7 +270,9 @@
     "vacina": "Ao ver verbo subentendido após 'mais do que' ou 'menos do que', confira se o segundo termo admite leitura como sujeito e como objeto.",
     "correcaoMinima": "Trocar 'gera ambiguidade quanto à função do segundo termo' por 'garante univocidade sintática ao período' na análise da elipse (F3)",
     "trechoDecisivo": "Às vezes a elipse deixa duas leituras",
-    "tema": "Relações de comparação e valores de como"
+    "tema": "Relações de comparação e valores de como",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q14",
@@ -265,7 +291,9 @@
     "vacina": "Ao ver 'Como' no início do período, teste 'Já que' contra 'Conforme' para não confundir causa com conformidade.",
     "correcaoMinima": "No segmento 'Como a versão consolidada incorporou sugestões apresentadas pelas entidades federativas' (primeiro período do segundo parágrafo), a conjunção 'Como' introduz noção de causa para o apoio suprapartidário recebido pelo texto substitutivo.",
     "trechoDecisivo": "Causal | vem antes da oração principal; troca-se por já que",
-    "tema": "Relações de comparação e valores de como"
+    "tema": "Relações de comparação e valores de como",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q15",
@@ -284,7 +312,9 @@
     "vacina": "Ao ver troca entre 'provocou' e 'resultou de', confira se os termos também foram invertidos para conservar a mesma causa.",
     "correcaoMinima": "Manter a ordem dos termos do original ao trocar 'provocou' por 'resultou da', invertendo causa e efeito (F6)",
     "trechoDecisivo": "em X causou Y, a causa vem antes; em X decorreu de Y, X resultou de Y",
-    "tema": "Relações de causa e efeito"
+    "tema": "Relações de causa e efeito",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q16",
@@ -303,7 +333,9 @@
     "vacina": "Ao ver 'uma vez que' ou 'já que', confira que a oração por ela iniciada traz a causa, e não a consequência.",
     "correcaoMinima": "Na relação causal articulada na abertura do texto (primeiro período do primeiro parágrafo), o crescimento contínuo do volume de sessões gravadas figura como a causa que tornou indispensável a revisão dos protocolos de indexação automática.",
     "trechoDecisivo": "Em toda relação de causa e efeito há dois fatos e uma direção",
-    "tema": "Relações de causa e efeito"
+    "tema": "Relações de causa e efeito",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q17",
@@ -322,7 +354,9 @@
     "vacina": "Ao ver 'de modo que' seguido de verbo no indicativo, confira que indica consequência real e aceita troca por 'de sorte que'.",
     "correcaoMinima": "Trocar 'de valor consecutivo' por 'de finalidade pretendida' na classificação da oração subordinada (F3)",
     "trechoDecisivo": "de modo que, de sorte que, de forma que",
-    "tema": "Relações de causa e efeito"
+    "tema": "Relações de causa e efeito",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q18",
@@ -341,7 +375,9 @@
     "vacina": "Ao ver atribuição de causa única pelo texto, confira se ela pertence a voz citada de terceiros ou vem atenuada por 'contribuiu para'.",
     "correcaoMinima": "Parte dos coordenadores do departamento aponta o uso de ferramentas de transcrição assistida como um dos fatores que contribuíram para reduzir as inconsistências ortográficas nos pronunciamentos (primeiro período do terceiro parágrafo).",
     "trechoDecisivo": "A causa pode estar na voz de um terceiro, e o texto não a assume",
-    "tema": "Relações de causa e efeito"
+    "tema": "Relações de causa e efeito",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q19",
@@ -360,7 +396,9 @@
     "vacina": "Ao ver \"pois\" entre vírgulas, confira se vem antes ou depois do verbo: posposto ao verbo equivale a \"portanto\".",
     "correcaoMinima": "A conjunção \"pois\", empregada em \"Torna-se oportuno, pois, substituir construções prolixas\" (terceiro período do primeiro parágrafo), exprime conclusão decorrente das premissas anteriores, equivalendo a \"portanto\" e assumindo valor distinto do que teria anteposta ao verbo.",
     "trechoDecisivo": "Entre vírgulas, depois do verbo, vale portanto.",
-    "tema": "Distinções fronteiriças da causalidade"
+    "tema": "Distinções fronteiriças da causalidade",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q20",
@@ -379,7 +417,9 @@
     "vacina": "Ao ver troca entre \"mas\" e \"embora\", confira qual oração domina na principal e se o verbo após \"embora\" foi para o subjuntivo.",
     "correcaoMinima": "Seriam mantidas a correção gramatical e a orientação argumentativa do segundo período do primeiro parágrafo caso fosse reescrito como: Embora preserve integralmente o rigor jurídico, a técnica exige frase direta. (F6)",
     "trechoDecisivo": "No mas, é a que vem depois dele. No embora, é a da outra oração.",
-    "tema": "Relações de contraste: oposição e concessão"
+    "tema": "Relações de contraste: oposição e concessão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q21",
@@ -398,7 +438,9 @@
     "vacina": "Ao ver \"para que\" ou \"a fim de que\" com subjuntivo, confira se o fato é objetivo futuro pretendido e não motivo prévio.",
     "correcaoMinima": "A oração iniciada por \"para que\" (primeiro período do segundo parágrafo) indica motivo preexistente à revisão dos manuais, admitindo substituição por \"porque\" sem prejuízo semântico ou gramatical. (F3)",
     "trechoDecisivo": "o efeito que se quer obter",
-    "tema": "Distinções fronteiriças da causalidade"
+    "tema": "Distinções fronteiriças da causalidade",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q22",
@@ -417,7 +459,9 @@
     "vacina": "Ao ver \"uma vez que\", \"já que\" ou \"visto que\" no indicativo, confira se o item não transformou o fato dado em mera hipótese condicional.",
     "correcaoMinima": "No primeiro período do terceiro parágrafo, a oração subordinada iniciada por \"Uma vez que\" apresenta a afetação de direitos cotidianos como fato real que serve de causa ao fortalecimento do controle social.",
     "trechoDecisivo": "Fato dado × fato suposto. Já que × se.",
-    "tema": "Distinções fronteiriças da causalidade"
+    "tema": "Distinções fronteiriças da causalidade",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q23",
@@ -437,7 +481,9 @@
     "correcaoMinima": "Na oração iniciada por \"pois\" (primeiro período do segundo parágrafo), aponta-se o fator físico que provocou a interrupção do serviço, configurando causa material da falha e não simples explicação do dizer. (F3)",
     "trechoDecisivo": "a explicação justifica o ato de dizer",
     "nota_revisao": "Classificação cega apontou V1 (autor: V4); gabarito concordante (C).",
-    "tema": "Distinções fronteiriças da causalidade"
+    "tema": "Distinções fronteiriças da causalidade",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q24",
@@ -456,7 +502,9 @@
     "vacina": "Ao ver atribuição de valor retificativo ao \"mas\", confira se existe negação explícita antes do conector (\"não X, mas Y\").",
     "correcaoMinima": "No segundo período do primeiro parágrafo, a conjunção \"mas\" funciona como operador de argumentação, contrapondo à amplitude do acervo um argumento contrário prevalecente, sem negar o fato inicial.",
     "trechoDecisivo": "O segundo vem sempre depois de negação e pode ser trocado por e sim. O primeiro não.",
-    "tema": "Relações de contraste: oposição e concessão"
+    "tema": "Relações de contraste: oposição e concessão",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q25",
@@ -476,7 +524,9 @@
     "correcaoMinima": "A preposição \"Após\", no início do terceiro período do primeiro parágrafo, estabelece relação estritamente temporal de anterioridade entre a publicação dos painéis e a queda registrada.",
     "trechoDecisivo": "vir depois não é vir por causa",
     "nota_revisao": "Classificação cega apontou F6 (autor: F3); gabarito concordante (E).",
-    "tema": "Distinções fronteiriças da causalidade"
+    "tema": "Distinções fronteiriças da causalidade",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q26",
@@ -495,7 +545,9 @@
     "vacina": "Ao ver \"ao passo que\" ou \"enquanto\", confira se há progressão conjunta (proporção) ou dois sujeitos em posições contrárias (contraste).",
     "correcaoMinima": "No segundo período do segundo parágrafo, a locução conjuntiva \"ao passo que\" exprime proporcionalidade simultânea e progressiva entre o ritmo semanal dos boletins administrativos e os relatórios dos gabinetes. (F3)",
     "trechoDecisivo": "Se há dois sujeitos em situações opostas, é contraste.",
-    "tema": "Relações de contraste: oposição e concessão"
+    "tema": "Relações de contraste: oposição e concessão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q27",
@@ -514,7 +566,9 @@
     "vacina": "Ao ver item dizendo que a oração com \"mas\" cede à anterior, confira: no \"mas\" prevalece o que vem depois dele; só no \"embora\" a marcada cede.",
     "correcaoMinima": "No segundo período do primeiro parágrafo, a oração introduzida por \"mas\" carrega a orientação argumentativa dominante, prevalecendo a restrição às emendas sobre o reconhecimento da relevância social.",
     "trechoDecisivo": "No mas, é a que vem depois dele.",
-    "tema": "Relações de contraste: oposição e concessão"
+    "tema": "Relações de contraste: oposição e concessão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q28",
@@ -533,7 +587,9 @@
     "vacina": "Ao ver \"conquanto\", confira se a troca proposta mantém conjunção concessiva com subjuntivo (\"embora\", \"ainda que\") e não causal (\"porquanto\").",
     "correcaoMinima": "A substituição do vocábulo \"conquanto\" (primeiro período do primeiro parágrafo) pela conjunção \"porquanto\" manteria a correção gramatical do período e preservaria a relação concessiva originalmente estabelecida. (F10)",
     "trechoDecisivo": "Embora e conquanto são conjunções subordinativas concessivas",
-    "tema": "Relações de contraste: oposição e concessão"
+    "tema": "Relações de contraste: oposição e concessão",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q29",
@@ -552,7 +608,9 @@
     "vacina": "Ao ver \"porquanto\", não o confunda com \"conquanto\": \"porquanto\" equivale a \"porque\" (causa/explicação, indicativo), nunca a \"embora\".",
     "correcaoMinima": "No primeiro período do segundo parágrafo, a conjunção \"porquanto\" introduz oração de valor causal, indicando a razão pela qual sugestões da sociedade civil foram incorporadas ao texto substitutivo.",
     "trechoDecisivo": "porque, já que, visto que, uma vez que, porquanto",
-    "tema": "Relações de contraste: oposição e concessão"
+    "tema": "Relações de contraste: oposição e concessão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q30",
@@ -571,7 +629,9 @@
     "vacina": "Ao ver troca de \"embora\" por \"apesar de\", confira se o verbo mudou do subjuntivo para o infinitivo e se \"de + o(s)\" ficou separado.",
     "correcaoMinima": "A troca do trecho \"Embora os prazos regimentais fossem bastante exíguos\" (segundo período do segundo parágrafo) por Apesar de os prazos regimentais serem bastante exíguos manteria a correção gramatical e o valor concessivo original.",
     "trechoDecisivo": "subjuntivo (com conjunção); infinitivo (com apesar de)",
-    "tema": "Reescritura, padrão oficial e armadilhas"
+    "tema": "Reescritura, padrão oficial e armadilhas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q31",
@@ -591,7 +651,9 @@
     "correcaoMinima": "Emprega-se com valor causal, no segundo período do primeiro parágrafo, a locução conjuntiva \"posto que\", a qual admite substituição por \"porque\" em conformidade com a redação oficial e sem alteração do sentido. (F3)",
     "trechoDecisivo": "é conjunção concessiva (sinônimo de embora, apesar de que, ainda que, se bem que)",
     "nota_revisao": "Classificação cega apontou V1 (autor: V4); gabarito concordante (C).",
-    "tema": "Reescritura, padrão oficial e armadilhas"
+    "tema": "Reescritura, padrão oficial e armadilhas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q32",
@@ -611,7 +673,9 @@
     "correcaoMinima": "A substituição da locução \"À medida que\" (primeiro período do primeiro parágrafo) por À proporção que preservaria a conformidade com o padrão oficial e conservaria a ideia de variação proporcional entre os fatos.",
     "trechoDecisivo": "À medida que é locução proporcional; na medida em que é locução causal.",
     "nota_revisao": "Classificação cega apontou F3 (autor: F10); gabarito concordante (E).",
-    "tema": "Reescritura, padrão oficial e armadilhas"
+    "tema": "Reescritura, padrão oficial e armadilhas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q33",
@@ -631,7 +695,9 @@
     "correcaoMinima": "No primeiro período do segundo parágrafo, a conjunção \"mas\" soma uma segunda causa complementar à complexidade do tema, podendo ser substituída por \"além disso\" sem prejuízo da correção gramatical nem do sentido textual. (F3)",
     "trechoDecisivo": "O segundo vem sempre depois de negação e pode ser trocado por e sim. O primeiro não.",
     "nota_revisao": "Classificação cega apontou V1 (autor: V4); gabarito concordante (C).",
-    "tema": "Relações de contraste: oposição e concessão"
+    "tema": "Relações de contraste: oposição e concessão",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q34",
@@ -650,7 +716,9 @@
     "vacina": "Ao ver troca de \"por isso\" por \"portanto\", confira se a seta causal se mantém; o erro real só ocorre ao trocar por causa ou contraste.",
     "correcaoMinima": "No segundo período do primeiro parágrafo, a expressão \"por isso\" poderia ser substituída pelo conectivo \"porquanto\", mantendo-se a correção gramatical e o nexo de decorrência entre os obstáculos da fala parlamentar e a revisão. (F10)",
     "trechoDecisivo": "a troca de por isso por portanto costuma manter o sentido",
-    "tema": "Distinções fronteiriças da causalidade"
+    "tema": "Distinções fronteiriças da causalidade",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q35",
@@ -669,7 +737,9 @@
     "vacina": "Ao ver conjunção adversativa deslocada após o sujeito, confira se há dupla vírgula obrigatória e ponto e vírgula ou ponto separando as coordenadas.",
     "correcaoMinima": "Seriam preservados o sentido e a correção gramatical caso o trecho \"notas taquigráficas, mas a revisão humana permanece\" (primeiro período do primeiro parágrafo) fosse reescrito como notas taquigráficas; a revisão humana, conquanto, permanece. (F10)",
     "trechoDecisivo": "Conjunções coordenativas intercaladas ou pospostas devem ser colocadas entre vírgulas",
-    "tema": "Reescritura, padrão oficial e armadilhas"
+    "tema": "Reescritura, padrão oficial e armadilhas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "lg-3-3-q36",
@@ -688,6 +758,8 @@
     "vacina": "Ao ver afirmação causal categórica extraída de trecho com \"alguns defendem\" ou futuro do pretérito, confira quem assume a razão.",
     "correcaoMinima": "Infere-se da leitura do primeiro período do segundo parágrafo que alguns analistas externos sustentam a hipótese de que o texto revisado retardaria o acesso público aos pronunciamentos.",
     "trechoDecisivo": "A causa pode estar na voz de um terceiro, e o texto não a assume.",
-    "tema": "Reescritura, padrão oficial e armadilhas"
+    "tema": "Reescritura, padrão oficial e armadilhas",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

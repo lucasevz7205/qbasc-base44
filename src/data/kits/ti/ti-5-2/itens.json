@@ -15,7 +15,9 @@
     "comentario": "A assertiva está correta. A fonte define: \"O aprendizado de máquina refere-se ao processo por meio do qual modelos computacionais extraem padrões a partir de dados, sem a necessidade de instruções explícitas\" e acrescenta que, \"Diferentemente de sistemas programados com regras fixas, os modelos de machine learning aprendem a tomar decisões ou realizar previsões com base em regularidades estatísticas presentes em grandes volumes de dados\". O item é paráfrase fiel desse trecho.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q02",
@@ -33,7 +35,9 @@
     "comentario": "A assertiva está errada. O texto diz que os modelos decidem ou preveem \"com base em regularidades estatísticas presentes em grandes volumes de dados\"; o item troca esse termo por \"regras lógicas explícitas\", que é o traço dos sistemas programados com regras fixas. Versão correta: os modelos de aprendizado de máquina decidem ou preveem com base em regularidades estatísticas presentes em grandes volumes de dados, sem instruções explícitas para cada caso.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q03",
@@ -51,7 +55,9 @@
     "comentario": "A assertiva está errada. A fonte diz que os modelos aprendem \"com base em regularidades estatísticas presentes em grandes volumes de dados\"; o item altera o porte para \"pequenos conjuntos\" e afirma que grandes volumes são dispensados. Versão correta: as decisões ou previsões apoiam-se em regularidades estatísticas presentes em grandes volumes de dados, sem instruções explícitas.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q04",
@@ -69,7 +75,9 @@
     "comentario": "A assertiva está correta. A fonte descreve que, no supervisionado, \"o modelo é treinado com conjuntos de dados rotulados\"; o não supervisionado \"opera sobre dados não rotulados\"; e, no reforço, \"o modelo aprende por meio da interação com um ambiente\", sendo \"recompensado ou penalizado com base nos resultados\". O item sintetiza os três sinais sem alterá-los.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q05",
@@ -87,7 +95,9 @@
     "comentario": "A assertiva está errada. A fonte diz: \"Esse campo se divide, essencialmente, em três categorias: aprendizado supervisionado, não supervisionado e por reforço\". O item troca a categoria \"não supervisionado\" por \"regras fixas\", que o texto usa como contraste com o aprendizado de máquina. Versão correta: supervisionado, não supervisionado e por reforço.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q06",
@@ -105,7 +115,9 @@
     "comentario": "A assertiva está correta. O quadro de características da IA generativa afirma que ela \"Fundamenta-se em técnicas de aprendizado supervisionado, não supervisionado e por reforço para extrair padrões de grandes volumes de dados\" e que, \"Na IA generativa, o pré-treinamento não supervisionado e o reforço para alinhamento comportamental são elementos centrais do processo\". O item reproduz as duas afirmações sem alterá-las.",
     "fonte": "Aula 02, quadro de características da IA generativa, p. 43-44 (Estratégia Concursos)",
     "ref": "Aula 02 · quadro de características da IA generativa, p. 43-44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q07",
@@ -123,7 +135,9 @@
     "comentario": "A assertiva está correta. Conforme a fonte: \"No aprendizado supervisionado, o modelo é treinado com conjuntos de dados rotulados, isto é, cada entrada está associada a uma saída conhecida. O objetivo é fazer com que o sistema aprenda a mapear corretamente os pares entrada-saída\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q08",
@@ -141,7 +155,9 @@
     "comentario": "A assertiva está errada. Entrada associada a saída conhecida é o traço do supervisionado: \"cada entrada está associada a uma saída conhecida\", com ajuste \"com base no erro entre a previsão gerada e o valor real\". No reforço, \"em vez de receber pares de entrada e saída, o sistema executa ações\". Versão correta: o treinamento caracteriza aprendizado supervisionado.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q09",
@@ -159,7 +175,9 @@
     "comentario": "A assertiva está errada. A fonte diz que a abordagem \"é amplamente utilizada em tarefas de classificação (como identificar e-mails como spam ou não spam) e regressão (como prever valores numéricos, como o preço de um imóvel)\". O item restringe o supervisionado à classificação. Versão correta: o modelo realiza tarefas de classificação e de regressão.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q10",
@@ -177,7 +195,9 @@
     "comentario": "A assertiva está correta. A fonte cita \"classificação (como identificar e-mails como spam ou não spam) e regressão (como prever valores numéricos, como o preço de um imóvel)\" como tarefas amplamente usadas no aprendizado supervisionado.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q11",
@@ -195,7 +215,9 @@
     "comentario": "A assertiva está correta. A fonte diz que o sistema aprende a mapear os pares entrada-saída, \"ajustando seus parâmetros com base no erro entre a previsão gerada e o valor real\", e que \"cada entrada está associada a uma saída conhecida\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q12",
@@ -213,7 +235,9 @@
     "comentario": "A assertiva está errada. O texto separa \"classificação (como identificar e-mails como spam ou não spam)\" de \"regressão (como prever valores numéricos, como o preço de um imóvel)\". O item chama de classificação a previsão numérica. Versão correta: a previsão de valores numéricos é tarefa de regressão.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q13",
@@ -231,7 +255,9 @@
     "comentario": "A assertiva está correta. A fonte diz: \"O aprendizado não supervisionado, por sua vez, opera sobre dados não rotulados. O modelo não recebe indicações explícitas de qual seria a saída correta, sendo orientado a descobrir autonomamente padrões, agrupamentos ou estruturas latentes nos dados\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q14",
@@ -249,7 +275,9 @@
     "comentario": "A assertiva está errada. A primeira parte é correta: no não supervisionado, o modelo \"não recebe indicações explícitas de qual seria a saída correta, sendo orientado a descobrir autonomamente padrões, agrupamentos ou estruturas latentes nos dados\". O erro está na conclusão: o texto não autoriza afirmar que os agrupamentos coincidirão com a divisão feita por servidores; ao contrário, diz que os modelos identificam \"padrões que muitas vezes escapam à percepção humana\". Versão correta: o modelo descobre autonomamente agrupamentos, que podem não coincidir com a classificação que os servidores fariam.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q15",
@@ -267,7 +295,9 @@
     "comentario": "A assertiva está errada. O texto afirma que, no aprendizado não supervisionado, \"O modelo não recebe indicações explícitas de qual seria a saída correta\". O item cria uma condição (amostra com saída indicada) que o texto não prevê. Versão correta: o modelo descobre os agrupamentos sem indicações explícitas da saída correta.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q16",
@@ -285,7 +315,9 @@
     "comentario": "A assertiva está correta. A fonte diz: \"Mesmo sem uma resposta “certa”, os modelos são capazes de identificar estruturas ocultas, organização interna e padrões que muitas vezes escapam à percepção humana\". O item reproduz o trecho.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q17",
@@ -303,7 +335,9 @@
     "comentario": "A assertiva está correta. A fonte descreve que o modelo \"não recebe indicações explícitas de qual seria a saída correta, sendo orientado a descobrir autonomamente padrões, agrupamentos ou estruturas latentes nos dados\". O item parafraseia esse trecho.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q18",
@@ -321,7 +355,9 @@
     "comentario": "A assertiva está errada. O texto diz que, \"Mesmo sem uma resposta “certa”, os modelos são capazes de identificar estruturas ocultas, organização interna e padrões que muitas vezes escapam à percepção humana\". O item restringe o alcance a padrões já perceptíveis ao humano. Versão correta: o modelo identifica estruturas ocultas, organização interna e padrões que muitas vezes escapam à percepção humana.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q19",
@@ -339,7 +375,9 @@
     "comentario": "A assertiva está correta. A fonte diz: \"o aprendizado não supervisionado é central no pré-treinamento de modelos de linguagem, que aprendem a gerar texto ao reconhecer regularidades sintáticas e semânticas em grandes corpora\" e cita \"a dispensabilidade de rotulagem manual\" como vantagem.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q20",
@@ -357,7 +395,9 @@
     "comentario": "A assertiva está errada. A fonte diz que o aprendizado não supervisionado \"é aplicado em tarefas como detecção de anomalias, redução de dimensionalidade e análise de agrupamentos (clustering)\". O supervisionado aparece com classificação e regressão. Versão correta: essas tarefas são do aprendizado não supervisionado.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q21",
@@ -375,7 +415,9 @@
     "comentario": "A assertiva está errada. O texto afirma: \"Uma vantagem dessa abordagem é a dispensabilidade de rotulagem manual, especialmente útil quando se lida com bases de dados extensas\". O item troca \"extensas\" por \"pequenas\". Versão correta: a vantagem é especialmente útil em bases de dados extensas.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q22",
@@ -393,7 +435,9 @@
     "comentario": "A assertiva está correta. A fonte diz: \"Em vez de receber pares de entrada e saída, o sistema executa ações, observa os efeitos e é recompensado ou penalizado com base nos resultados\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q23",
@@ -411,7 +455,9 @@
     "comentario": "A assertiva está errada. Interagir com um ambiente e ser \"recompensado ou penalizado com base nos resultados\" caracteriza o terceiro tipo, \"o aprendizado por reforço\". O não supervisionado \"opera sobre dados não rotulados\". Versão correta: o aprendizado é por reforço.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q24",
@@ -429,7 +475,9 @@
     "comentario": "A assertiva está errada. A fonte diz que o sistema \"é recompensado ou penalizado com base nos resultados\". O item exclui a penalização. Versão correta: o sistema aprende com recompensas ou penalizações recebidas conforme os resultados das ações.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q25",
@@ -447,7 +495,9 @@
     "comentario": "A assertiva está correta. A fonte diz: \"O objetivo é desenvolver uma política de ação que maximize recompensas acumuladas ao longo do tempo\", e o item parafraseia o trecho junto com o sinal de recompensa ou penalização.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q26",
@@ -465,7 +515,9 @@
     "comentario": "A assertiva está correta. Na analogia do texto, o aluno busca \"maximizar a satisfação ao longo do tempo, mesmo errando algumas vezes no processo\"; a fonte também fala em \"maximizar o retorno cumulativo ao longo do tempo\". O item alinha as duas ideias.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 41; questão 20 Cebraspe/Embrapa 2025 (questões comentadas)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q27",
@@ -483,7 +535,9 @@
     "comentario": "A assertiva está errada. O texto diz: \"O objetivo é desenvolver uma política de ação que maximize recompensas acumuladas ao longo do tempo\". O item troca \"política de ação\" por \"rótulo de saída\", conceito do supervisionado. Versão correta: desenvolver uma política de ação.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q28",
@@ -501,7 +555,9 @@
     "comentario": "A assertiva está correta. A fonte diz: \"Essa forma de aprendizado é empregada em áreas como jogos, robótica, controle de sistemas e ajuste fino de modelos generativos, especialmente em etapas de alinhamento ao comportamento humano\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q29",
@@ -519,7 +575,9 @@
     "comentario": "A assertiva está errada. A primeira parte é correta: o reforço é empregado no \"ajuste fino de modelos generativos, especialmente em etapas de alinhamento ao comportamento humano\". O erro está na consequência: o texto diz que o não supervisionado \"é central no pré-treinamento de modelos de linguagem\" e que, \"Na IA generativa, o pré-treinamento não supervisionado e o reforço para alinhamento comportamental são elementos centrais do processo\". Versão correta: o reforço é usado no alinhamento, e o pré-treinamento não supervisionado continua central.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40; quadro de características da IA generativa, p. 43-44",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q30",
@@ -537,7 +595,9 @@
     "comentario": "A assertiva está errada. O texto lista \"jogos, robótica, controle de sistemas e ajuste fino de modelos generativos\". O item restringe a jogos e robótica com \"exclusivamente\". Versão correta: o reforço também é empregado em controle de sistemas e no ajuste fino de modelos generativos.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q31",
@@ -555,7 +615,9 @@
     "comentario": "A assertiva está correta. A fonte conclui: \"enquanto o aprendizado supervisionado aprende com respostas certas, o não supervisionado aprende com padrões escondidos, e o aprendizado por reforço aprende com tentativa, erro e recompensa\", e que os paradigmas são \"formas complementares de aprendizado\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q32",
@@ -573,7 +635,9 @@
     "comentario": "A assertiva está errada. O texto diz que \"o aprendizado por reforço aprende com tentativa, erro e recompensa\"; a comparação com um prato de referência ideal pertence ao supervisionado. Versão correta: o reforço aprende com tentativa, erro e recompensa.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q33",
@@ -591,7 +655,9 @@
     "comentario": "A assertiva está errada. A fonte diz: \"Os três paradigmas representam formas complementares de aprendizado, cada qual apropriada a diferentes contextos e objetivos\". O item generaliza para todos os contextos. Versão correta: cada paradigma é apropriado a contextos e objetivos diferentes.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q34",
@@ -609,7 +675,9 @@
     "comentario": "A assertiva está correta. A fonte atribui ao supervisionado \"tarefas de classificação [...] e regressão\" com dados rotulados, e ao não supervisionado \"detecção de anomalias, redução de dimensionalidade e análise de agrupamentos (clustering)\" sobre dados não rotulados.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q35",
@@ -627,7 +695,9 @@
     "comentario": "A assertiva está correta. A fonte indica que, no supervisionado, o ajuste ocorre \"com base no erro entre a previsão gerada e o valor real\" e que, no reforço, o sistema \"é recompensado ou penalizado com base nos resultados\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q36",
@@ -645,7 +715,9 @@
     "comentario": "A assertiva está errada. A primeira parte é correta: o não supervisionado \"opera sobre dados não rotulados\" e aplica-se a \"detecção de anomalias, redução de dimensionalidade e análise de agrupamentos (clustering)\". A segunda parte é falsa: ajustar parâmetros \"com base no erro entre a previsão gerada e o valor real\" é o sinal do supervisionado, em que \"cada entrada está associada a uma saída conhecida\"; no não supervisionado, o modelo \"não recebe indicações explícitas de qual seria a saída correta\". Versão correta: o não supervisionado descobre padrões, agrupamentos ou estruturas latentes sem saída correta indicada.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q37",
@@ -663,7 +735,9 @@
     "comentario": "A assertiva está correta. A fonte descreve: \"o aluno cozinha seguindo uma receita completa, com instruções claras e um prato de referência pronto ao lado. A cada tentativa, alguém compara o prato feito com o modelo ideal, aponta erros e acertos e orienta ajustes\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q38",
@@ -681,7 +755,9 @@
     "comentario": "A assertiva está correta. A fonte diz: \"o aluno aprende cozinhando para clientes reais. Cada prato servido gera uma reação: elogios, reclamações ou gorjetas\", buscando \"maximizar a satisfação ao longo do tempo\".",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-2-q39",
@@ -699,6 +775,8 @@
     "comentario": "A assertiva está errada. A fonte diz: \"No aprendizado não supervisionado, não há receita nem prato final para comparar. O aluno entra em uma cozinha cheia de ingredientes desconhecidos [...] criando grupos e padrões por conta própria\". Versão correta: a cena ilustra o aprendizado não supervisionado.",
     "fonte": "Aula 02, seção 5.2, p. 40-41 (Estratégia Concursos); Caderno 15, seção 5.2",
     "ref": "Aula 02 · 5.2 Aprendizado de Máquina, p. 40-41",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

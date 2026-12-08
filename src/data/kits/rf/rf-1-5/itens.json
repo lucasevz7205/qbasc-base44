@@ -15,7 +15,9 @@
     "comentario": "A assertiva está errada porque inverteu o sentido da conversão realizada pela ITN. Segundo a Aula do Bloco 1 (seção Normalização inversa de texto, p. 31): \"A normalização inversa de texto (ITN, Inverse Text Normalization) converte a forma falada em forma escrita padronizada. O nome 'inversa' se explica pelo contraste com a síntese de voz: um sistema de TTS faz a normalização (lê 'R$ 50' como 'cinquenta reais'); o ASR precisa fazer o caminho contrário (transformar 'cinquenta reais' em 'R$ 50').\" Versão correta da assertiva: \"No pós-processamento de transcrições, a normalização inversa de texto (ITN) tem por finalidade converter expressões reconhecidas na forma falada por extenso, como 'artigo quinto' e 'cinquenta reais', para suas respectivas formas escritas padronizadas, como 'art. 5º' e 'R$ 50'.\"",
     "fonte": "Aula Bloco 1, p. 31-32",
     "ref": "Aula 1. Reconhecimento de Fala e Transcrição de Áudio (Prof. Vinícius Borges), seção Pontuação Automática e Capitalização (Normalização inversa de texto - ITN), p. 31-32",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q01",
@@ -30,7 +32,9 @@
     "evidencia": "em minúsculas, sem pontuação e com números por extenso",
     "vacina": "Ao ver a saída crua do ASR clássico, confira a grafia dos números e a presença de marcas de formatação.",
     "correcaoMinima": "Trocar “por extenso” por “já normalizado em algarismos” tornaria o item errado (F3)",
-    "trechoDecisivo": "A saída crua do ASR clássico vem em minúsculas, sem pontuação e com números por extenso."
+    "trechoDecisivo": "A saída crua do ASR clássico vem em minúsculas, sem pontuação e com números por extenso.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q02",
@@ -45,7 +49,9 @@
     "evidencia": "Senhor Presidente, peço a palavra pela ordem.",
     "vacina": "Ao ver uma vírgula junto ao vocativo, confira se a operação acrescentou um sinal à sequência reconhecida.",
     "correcaoMinima": "Trocar “conserva” por “reordena” tornaria o item errado (F3)",
-    "trechoDecisivo": "Senhor Presidente, peço a palavra pela ordem."
+    "trechoDecisivo": "Senhor Presidente, peço a palavra pela ordem.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q03",
@@ -60,7 +66,9 @@
     "evidencia": "Trocar por “nº 12” é normalização de texto",
     "vacina": "Ao ver uma expressão falada convertida em algarismos ou abreviaturas, confira se a mudança é de normalização de texto.",
     "correcaoMinima": "A conversão de “número doze” em “nº 12” integra o tratamento da transcrição do requerimento, cabendo à normalização de texto adequar a grafia da expressão numérica.",
-    "trechoDecisivo": "Trocar por “nº 12” é normalização de texto, assunto do Capítulo 2.5."
+    "trechoDecisivo": "Trocar por “nº 12” é normalização de texto, assunto do Capítulo 2.5.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q04",
@@ -75,7 +83,9 @@
     "evidencia": "o áudio é a leitura de um texto escrito, que tinha pontuação original",
     "vacina": "Ao ver restauração em sentido estrito, confira se havia sinais no texto lido em voz alta.",
     "correcaoMinima": "Trocar “restauração” por “predição” tornaria o item errado (F3)",
-    "trechoDecisivo": "Fala-se em restauração quando o áudio é a leitura de um texto escrito, que tinha pontuação original."
+    "trechoDecisivo": "Fala-se em restauração quando o áudio é a leitura de um texto escrito, que tinha pontuação original.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q05",
@@ -90,7 +100,9 @@
     "evidencia": "a fala é espontânea e nunca houve pontuação a recuperar",
     "vacina": "Ao ver predição na fala espontânea, confira se o item converte uma pista acústica em requisito da tarefa.",
     "correcaoMinima": "Na distinção adotada por alguns autores, a inserção de sinais na transcrição da intervenção improvisada é predição porque o enunciado não tinha pontuação original, haja ou não pausas entre as sentenças.",
-    "trechoDecisivo": "Fala-se em predição quando a fala é espontânea e nunca houve pontuação a recuperar"
+    "trechoDecisivo": "Fala-se em predição quando a fala é espontânea e nunca houve pontuação a recuperar",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q06",
@@ -105,7 +117,9 @@
     "evidencia": "acertam mais, sobretudo na distinção entre afirmação e pergunta",
     "vacina": "Ao ver texto e áudio combinados, confira em que distinção a aula destaca o ganho de desempenho.",
     "correcaoMinima": "Trocar “sobretudo quando” por “salvo quando” tornaria o item errado (F5)",
-    "trechoDecisivo": "Modelos que usam texto e prosódia juntos acertam mais, sobretudo na distinção entre afirmação e pergunta."
+    "trechoDecisivo": "Modelos que usam texto e prosódia juntos acertam mais, sobretudo na distinção entre afirmação e pergunta.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q07",
@@ -120,7 +134,9 @@
     "evidencia": "a prosódia, as palavras ou a combinação das duas",
     "vacina": "Ao ver “apenas” associado à combinação das pistas, confira se o método também pode usar uma fonte isolada.",
     "correcaoMinima": "A inserção de sinais na transcrição pode apoiar-se nas propriedades do áudio, na sequência de palavras reconhecidas ou na combinação dessas duas fontes.",
-    "trechoDecisivo": "Os métodos se dividem em três grupos, conforme a pista que usam: a prosódia, as palavras ou a combinação das duas"
+    "trechoDecisivo": "Os métodos se dividem em três grupos, conforme a pista que usam: a prosódia, as palavras ou a combinação das duas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q08",
@@ -135,7 +151,9 @@
     "evidencia": "só o léxico deixa o sistema vulnerável aos erros de reconhecimento",
     "vacina": "Ao ver uma pista lexical no início da frase, confira se ela chegou intacta ao modelo de pontuação.",
     "correcaoMinima": "Trocar “lexical” por “prosódica” tornaria o item errado (F3)",
-    "trechoDecisivo": "só o léxico deixa o sistema vulnerável aos erros de reconhecimento"
+    "trechoDecisivo": "só o léxico deixa o sistema vulnerável aos erros de reconhecimento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q09",
@@ -150,7 +168,9 @@
     "evidencia": "Uma pergunta pode terminar com entonação ascendente (\"Você vem?\") ou não (\"Quem vem?\").",
     "vacina": "Ao ver a subida do tom como condição para a interrogação, confira se a pergunta pode terminar sem elevação da voz.",
     "correcaoMinima": "A variação de tom é uma pista prosódica, e o segundo trecho pode receber ponto de interrogação mesmo sem subida da entonação.",
-    "trechoDecisivo": "Uma pergunta pode terminar com entonação ascendente (\"Você vem?\") ou não (\"Quem vem?\")."
+    "trechoDecisivo": "Uma pergunta pode terminar com entonação ascendente (\"Você vem?\") ou não (\"Quem vem?\").",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q10",
@@ -165,7 +185,9 @@
     "evidencia": "O próprio reconhecedor escreve formatado",
     "vacina": "Ao ver que o próprio reconhecedor entrega o texto pontuado, confira em que etapa os sinais são gerados.",
     "correcaoMinima": "Trocar “prescinde de” por “depende de” tornaria o item errado (F6)",
-    "trechoDecisivo": "O próprio reconhecedor escreve formatado"
+    "trechoDecisivo": "O próprio reconhecedor escreve formatado",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q11",
@@ -180,7 +202,9 @@
     "evidencia": "muitos serviços comerciais oferecem a pontuação automática como opção que pode ser ligada ou desligada",
     "vacina": "Ao ver uma opção de pontuação no painel, confira se há evidência sobre o componente que gera os sinais.",
     "correcaoMinima": "A possibilidade de desativar a pontuação automática informa o que o usuário pode configurar. Identificar se há um modelo posterior ao reconhecedor exige conhecer a arquitetura do serviço.",
-    "trechoDecisivo": "eles geram o texto formatado diretamente, sem um modelo separado. Ainda assim, muitos serviços comerciais oferecem a pontuação automática como opção que pode ser ligada ou desligada."
+    "trechoDecisivo": "eles geram o texto formatado diretamente, sem um modelo separado. Ainda assim, muitos serviços comerciais oferecem a pontuação automática como opção que pode ser ligada ou desligada.",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q12",
@@ -195,7 +219,9 @@
     "evidencia": "nada, vírgula, ponto ou ponto de interrogação",
     "vacina": "Ao ver a lista de classes de um pontuador, confira se cada rótulo indica um sinal ou a ausência dele.",
     "correcaoMinima": "Na classificação de tokens para pontuação com modelos da família BERT, o contexto dos dois lados da palavra orienta a escolha do rótulo, sendo a ausência de sinal uma das classes previstas.",
-    "trechoDecisivo": "nada, vírgula, ponto ou ponto de interrogação"
+    "trechoDecisivo": "nada, vírgula, ponto ou ponto de interrogação",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q13",
@@ -210,7 +236,9 @@
     "evidencia": "foram treinados com transcrições que já tinham pontuação e maiúsculas",
     "vacina": "Ao ver a saída formatada do Whisper, confira quais marcas já estavam presentes nas transcrições de treinamento.",
     "correcaoMinima": "Trocar “na própria saída” por “na saída de um pontuador separado” tornaria o item errado (F3)",
-    "trechoDecisivo": "como foram treinados com transcrições que já tinham pontuação e maiúsculas, eles geram o texto formatado diretamente, sem um modelo separado."
+    "trechoDecisivo": "como foram treinados com transcrições que já tinham pontuação e maiúsculas, eles geram o texto formatado diretamente, sem um modelo separado.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q14",
@@ -225,7 +253,9 @@
     "evidencia": "para cada palavra: tudo minúsculo, primeira letra maiúscula ou tudo maiúsculo",
     "vacina": "Ao ver um rótulo de caixa por palavra, confira se ele descreve a inicial ou a palavra inteira.",
     "correcaoMinima": "Acrescentar «apenas» depois de «feita» tornaria o item errado (F2)",
-    "trechoDecisivo": "tudo minúsculo, primeira letra maiúscula ou tudo maiúsculo"
+    "trechoDecisivo": "tudo minúsculo, primeira letra maiúscula ou tudo maiúsculo",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q15",
@@ -240,7 +270,9 @@
     "evidencia": "a capitalização pode ser feita por um modelo de classificação",
     "vacina": "Ao ver uma tarefa de formatação reservada a um classificador, confira se o reconhecedor de ponta a ponta pode executá-la diretamente.",
     "correcaoMinima": "A atribuição de maiúsculas pode ser feita por um modelo de classificação ou diretamente pelo modelo de ponta a ponta.",
-    "trechoDecisivo": "ou gerada diretamente pelo modelo end-to-end"
+    "trechoDecisivo": "ou gerada diretamente pelo modelo end-to-end",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q16",
@@ -255,7 +287,9 @@
     "evidencia": "Parte das regras é mecânica, como a letra inicial depois de um ponto final.",
     "vacina": "Ao ver dois exemplos de uso de maiúsculas, confira se o item os apresenta como casos de um conjunto maior.",
     "correcaoMinima": "Trocar «TCU» por «Maria» no exemplo de sigla tornaria o item errado (F3)",
-    "trechoDecisivo": "nomes próprios (\"Brasília\", \"Maria\"), siglas (\"TCU\", \"STF\", \"PEC\")"
+    "trechoDecisivo": "nomes próprios (\"Brasília\", \"Maria\"), siglas (\"TCU\", \"STF\", \"PEC\")",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q17",
@@ -270,7 +304,9 @@
     "evidencia": "Erros de capitalização parecem pequenos, mas afetam a leitura e a análise automática do texto.",
     "vacina": "Ao ver um nome de instituição corretamente transcrito em minúsculas, confira se a extração depende de pistas de caixa.",
     "correcaoMinima": "Trocar «pode prejudicar» por «sempre inviabiliza» tornaria o item errado (F1)",
-    "trechoDecisivo": "pode deixar de reconhecer \"senado federal\" escrito em minúsculas"
+    "trechoDecisivo": "pode deixar de reconhecer \"senado federal\" escrito em minúsculas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q18",
@@ -285,7 +321,9 @@
     "evidencia": "o ASR precisa fazer o caminho contrário (transformar \"cinquenta reais\" em \"R$ 50\")",
     "vacina": "Ao ver uma conversão entre símbolo monetário e pronúncia, confira qual forma é a entrada e qual é a saída.",
     "correcaoMinima": "Trocar «oposta» por «idêntica» tornaria o item errado (F6)",
-    "trechoDecisivo": "um sistema de TTS faz a normalização (lê \"R$ 50\" como \"cinquenta reais\")"
+    "trechoDecisivo": "um sistema de TTS faz a normalização (lê \"R$ 50\" como \"cinquenta reais\")",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q19",
@@ -300,7 +338,9 @@
     "evidencia": "A normalização inversa de texto (ITN, Inverse Text Normalization ) converte a forma falada em forma escrita padronizada.",
     "vacina": "Ao ver um número por extenso convertido em algarismo romano, confira qual operação transforma a forma falada em grafia convencional.",
     "correcaoMinima": "A padronização preserva o artigo e o inciso citados, e a normalização inversa de texto converte «inciso dois» em «inciso II».",
-    "trechoDecisivo": "algarismos romanos em incisos"
+    "trechoDecisivo": "algarismos romanos em incisos",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q20",
@@ -315,7 +355,9 @@
     "evidencia": "peço a palavra pela ordem. O PL 2.338/2023 não foi incluído na pauta de hoje.",
     "vacina": "Ao ver uma fronteira na transcrição, confira se ela delimita uma sentença ou marca uma mudança de orador.",
     "correcaoMinima": "A delimitação, na ata, do pedido de palavra e da observação subsequente sobre a pauta explicita uma fronteira textual, cuja identificação cabe à segmentação em sentenças.",
-    "trechoDecisivo": "peço a palavra pela ordem. O PL 2.338/2023 não foi incluído na pauta de hoje."
+    "trechoDecisivo": "peço a palavra pela ordem. O PL 2.338/2023 não foi incluído na pauta de hoje.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q21",
@@ -330,7 +372,9 @@
     "evidencia": "Na fala, o que temos são pistas: pausas, mudanças na melodia da voz (entonação), alongamento de sílabas no fim das frases.",
     "vacina": "Ao ver uma pausa apresentada como prova de fim de sentença, confira quais outras funções ela pode desempenhar.",
     "correcaoMinima": "A pausa registrada na intervenção é uma pista de possível fronteira de sentença e deve ser interpretada em contexto para decidir se cabe ponto final.",
-    "trechoDecisivo": "Uma pausa pode indicar vírgula, ponto, hesitação ou simplesmente uma respiração"
+    "trechoDecisivo": "Uma pausa pode indicar vírgula, ponto, hesitação ou simplesmente uma respiração",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q22",
@@ -345,7 +389,9 @@
     "evidencia": "E a pontuação muda o sentido: \"Não, espere.\" e \"Não espere.\" dizem coisas opostas.",
     "vacina": "Ao ver uma vírgula depois de «não», confira se a ordem que vem a seguir tem sentido afirmativo.",
     "correcaoMinima": "Trocar «afirmativa» por «negativa» tornaria o item errado (F3)",
-    "trechoDecisivo": "\"Não, espere.\" e \"Não espere.\" dizem coisas opostas"
+    "trechoDecisivo": "\"Não, espere.\" e \"Não espere.\" dizem coisas opostas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q23",
@@ -360,7 +406,9 @@
     "evidencia": "E a pontuação muda o sentido: \"Não, espere.\" e \"Não espere.\" dizem coisas opostas.",
     "vacina": "Ao ver «não» seguido diretamente de um verbo, confira sobre qual ação recai a negação.",
     "correcaoMinima": "A ausência de vírgula na segunda versão preserva a sequência de palavras e faz a negação incidir diretamente sobre o verbo «espere».",
-    "trechoDecisivo": "\"Não, espere.\" e \"Não espere.\" dizem coisas opostas"
+    "trechoDecisivo": "\"Não, espere.\" e \"Não espere.\" dizem coisas opostas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q24",
@@ -375,7 +423,9 @@
     "evidencia": "se a WER média de 25% divulgada pela Câmara foi calculada sobre texto bruto ou normalizado.",
     "vacina": "Ao ver um percentual de WER divulgado, confira como os textos foram preparados antes da comparação.",
     "correcaoMinima": "A WER média de 25% divulgada pela Câmara pode ter sido calculada sobre texto bruto ou normalizado, pois o percentual isolado é insuficiente para identificar o tratamento aplicado.",
-    "trechoDecisivo": "sobre texto bruto ou normalizado"
+    "trechoDecisivo": "sobre texto bruto ou normalizado",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q25",
@@ -390,7 +440,9 @@
     "evidencia": "Algumas avaliações calculam também uma WER \"formatada\", que conta como erro qualquer diferença de pontuação ou de maiúsculas.",
     "vacina": "Ao ver duas transcrições com as mesmas palavras, confira se a WER adotada considera sinais e maiúsculas.",
     "correcaoMinima": "Trocar «WER formatada» por «WER normalizada» tornaria o item errado (F3)",
-    "trechoDecisivo": "conta como erro qualquer diferença de pontuação ou de maiúsculas"
+    "trechoDecisivo": "conta como erro qualquer diferença de pontuação ou de maiúsculas",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q26",
@@ -405,7 +457,9 @@
     "evidencia": "Para medir a qualidade da pontuação, usam-se métricas de classificação, como precisão, revocação e F1 por sinal de pontuação.",
     "vacina": "Ao ver o F1 calculado para uma classe de pontuação, confira qual sinal está sendo avaliado.",
     "correcaoMinima": "Trocar «métricas de classificação» por «métricas de reconhecimento de palavras» tornaria o item errado (F3)",
-    "trechoDecisivo": "F1 por sinal de pontuação"
+    "trechoDecisivo": "F1 por sinal de pontuação",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q27",
@@ -420,7 +474,9 @@
     "evidencia": "o F1 é uma média que equilibra as duas",
     "vacina": "Ao ver dois sistemas com a mesma precisão, confira a revocação de cada um antes de comparar os valores de F1.",
     "correcaoMinima": "O F1 por sinal combina precisão e revocação. No teste, os sistemas têm a mesma precisão e o segundo obtém F1 maior por apresentar revocação mais alta.",
-    "trechoDecisivo": "o F1 é uma média que equilibra as duas"
+    "trechoDecisivo": "o F1 é uma média que equilibra as duas",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q28",
@@ -435,7 +491,9 @@
     "evidencia": "das vírgulas que o sistema colocou, quantas estavam certas?",
     "vacina": "Ao ver a precisão de um sinal, confira o total de inserções feitas pelo sistema.",
     "correcaoMinima": "Trocar «precisão» por «revocação» tornaria o item errado (F3)",
-    "trechoDecisivo": "das vírgulas que o sistema colocou, quantas estavam certas?"
+    "trechoDecisivo": "das vírgulas que o sistema colocou, quantas estavam certas?",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q29",
@@ -450,7 +508,9 @@
     "evidencia": "das vírgulas que deveriam existir, quantas o sistema colocou?",
     "vacina": "Ao ver a revocação de um sinal, confira o total esperado no texto de referência.",
     "correcaoMinima": "A revocação do segundo sistema na avaliação das vírgulas corresponde a nove inserções corretas divididas pelas dez vírgulas esperadas na referência, o que resulta em 90%.",
-    "trechoDecisivo": "das vírgulas que deveriam existir, quantas o sistema colocou?"
+    "trechoDecisivo": "das vírgulas que deveriam existir, quantas o sistema colocou?",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q30",
@@ -465,7 +525,9 @@
     "evidencia": "A pontuação que sai da máquina é uma proposta. No registro oficial, quem pontua é quem assina a redação final.",
     "vacina": "Ao ver uma proposta automática já formatada, confira quem a revisa e decide a redação oficial.",
     "correcaoMinima": "Trocar «obrigatoriamente» por «facultativamente» tornaria o item errado (F4)",
-    "trechoDecisivo": "final, com revisão obrigatória"
+    "trechoDecisivo": "final, com revisão obrigatória",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q31",
@@ -480,7 +542,9 @@
     "evidencia": "Alterações indesejadas no texto, contrações e",
     "vacina": "Ao ver «apenas» em uma lista de falhas da transcrição, confira se o relato apresenta outros problemas.",
     "correcaoMinima": "A descrição dos problemas observados na transcrição automática da Câmara inclui alterações indesejadas no texto, contrações e repetições, entre outros problemas.",
-    "trechoDecisivo": "repetições, entre outros"
+    "trechoDecisivo": "repetições, entre outros",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q32",
@@ -495,7 +559,9 @@
     "evidencia": "A transcrição literal (verbatim) registra tudo, inclusive hesitações, e é útil em contextos jurídicos, linguísticos ou periciais, em que cada detalhe pode importar.",
     "vacina": "Ao ver uma perícia que exige o registro das disfluências, confira qual modalidade preserva essas marcas da fala.",
     "correcaoMinima": "O registro integral das hesitações e das frases interrompidas atende a demandas periciais em que cada detalhe da fala pode importar e é próprio da transcrição literal.",
-    "trechoDecisivo": "A transcrição literal (verbatim) registra tudo, inclusive hesitações"
+    "trechoDecisivo": "A transcrição literal (verbatim) registra tudo, inclusive hesitações",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-5-q33",
@@ -510,6 +576,8 @@
     "evidencia": "preserva o conteúdo e o estilo do orador, mas elimina vícios da oralidade para tornar o texto adequado ao registro oficial, o que as aproxima da transcrição limpa.",
     "vacina": "Ao ver a eliminação de vícios da oralidade nas notas taquigráficas, confira quais aspectos do pronunciamento a edição preserva.",
     "correcaoMinima": "Trocar «transcrição limpa» por «transcrição literal» tornaria o item errado (F3)",
-    "trechoDecisivo": "preserva o conteúdo e o estilo do orador, mas elimina vícios da oralidade"
+    "trechoDecisivo": "preserva o conteúdo e o estilo do orador, mas elimina vícios da oralidade",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

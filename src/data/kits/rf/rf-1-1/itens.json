@@ -15,7 +15,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 02 (seção 1.1.1, p. 25–26): \"Reconhecimento automático de fala (automatic speech recognition, ASR) é a tarefa de mapear um sinal acústico em uma sequência de palavras (Jurafsky e Martin, rascunho de 2007)\" e \"Nos sistemas clássicos, a palavra é definida pela grafia, depois de tudo ser posto em minúsculas (Jurafsky e Martin). Pontuação e maiúsculas são etapas próprias, tema do Capítulo 1.5.\" O Prof. Vinicius Borges (seção 1.1, p. 4) reforça que \"O reconhecimento de fala é um problema probabilístico. O sistema não tem certeza absoluta de nada; ele compara hipóteses e escolhe a mais provável.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.1 (p. 25–26); Prof. Vinicius Borges, seção 1.1 (p. 4)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.1 (p. 25–26); Apostila Prof. Vinicius Borges, seção 1.1 (p. 4 e 55)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q02",
@@ -33,7 +35,9 @@
     "comentario": "A assertiva está errada por inverter os conceitos de ASR e diarização e extrapolar o escopo da diarização. Segundo o Prof. Vinicius Borges (seção 1.1, p. 4 e 54): \"O ASR responde à pergunta 'o que foi dito?'. A diarização responde 'quem falou quando?'. O reconhecimento de locutor responde 'de quem é esta voz?'\" e a diarização entrega \"Segmentos com rótulos anônimos (Falante 1, 2...)\". Na Etapa 02 (seção 1.1.1, p. 25), confirma-se que a diarização e o reconhecimento de locutor ficam fora da definição estrita de ASR. Versão correta da assertiva: \"Enquanto o reconhecimento automático de fala responde ao que foi dito ao converter o sinal sonoro em palavras, a diarização de falantes segmenta o áudio por turnos utilizando rótulos anônimos.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.1 (p. 25); Prof. Vinicius Borges, seção 1.1 e resumo (p. 4–5, 54)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.1 (p. 25); Apostila Prof. Vinicius Borges, seção 1.1 (p. 4–5) e seção 1.2 (p. 54)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q03",
@@ -51,7 +55,9 @@
     "comentario": "A assertiva está correta. De acordo com a Etapa 02 (seção 1.1.2, p. 26, e item 13, p. 36–37), o tamanho do vocabulário e o estilo de fala são dimensões determinantes de dificuldade: \"Tamanho do vocabulário — Mais fácil: Poucas palavras, como dígitos / Mais difícil: Dezenas de milhares de palavras\". Na tabela comparativa de Jurafsky e Martin (p. 26), a tarefa de dígitos (11 palavras) apresenta WER aproximada de 0,5%, ao passo que a conversa telefônica (64.000 palavras ou mais) atinge cerca de 20%.",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.2 (p. 26) e item 13 (p. 36–37)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.2 (p. 26) e Gabarito Comentado item 13 (p. 36–37)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q04",
@@ -69,7 +75,9 @@
     "comentario": "A assertiva está errada por inverter a relação entre estilo de fala e taxa de erro. Conforme a Etapa 02 (seção 1.1.2, p. 26, e Na prática da Câmara, p. 32): \"Um discurso lido na tribuna, com microfone próximo, é o caso fácil. Um debate acalorado em comissão, com apartes e falas sobrepostas, é o caso difícil\" e, nos dados divulgados pela Câmara, a WER tem \"Média de 25%; de 8% a 50% conforme o contexto\", explicando que \"A variação de 8% a 50% é a seção 1.1.2 em números: fala lida e ambiente controlado de um lado, debate espontâneo do outro.\" Versão correta da assertiva: \"Em reuniões de comissão com debates espontâneos e apartes simultâneos, a taxa de erro de palavras tende a ser superior à registrada em discursos lidos na tribuna, devido a hesitações, frases truncadas e falas sobrepostas.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seções 1.1.2, 1.1.8 e Na prática da Câmara (p. 26, 30, 32)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seções 1.1.2 (p. 26), 1.1.8 (p. 30), Na prática da Câmara (p. 32) e item 14 (p. 36–37)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q05",
@@ -87,7 +95,9 @@
     "comentario": "A assertiva está errada porque inverteu os valores da taxa de amostragem entre o padrão de ASR e a telefonia tradicional. Segundo o Prof. Vinicius Borges (seção 1.1, p. 5, e questão comentada, p. 65–66): \"Para reconhecimento de fala, o padrão mais comum é 16 kHz, ou seja, 16 mil medições a cada segundo. Ligações telefônicas tradicionais usam 8 kHz, e isso ajuda a explicar por que transcrever áudio de telefone é mais difícil: há menos informação presente ali\", acrescentando que nos 8 kHz \"parte das frequências da voz não chega ao sistema, o que prejudica a distinção de alguns sons, como as consoantes fricativas.\" Versão correta da assertiva: \"O áudio em sistemas de reconhecimento de fala é amostrado tipicamente a 16 kHz, taxa superior aos 8 kHz adotados na telefonia tradicional, cuja menor amostragem perde frequências agudas e prejudica a distinção de consoantes fricativas.\"",
     "fonte": "Prof. Vinicius Borges, seção 1.1 (p. 5) e seção 1.3 (p. 65–66)",
     "ref": "Apostila Prof. Vinicius Borges, seção 1.1 — Do som ao número (p. 5) e seção 1.3 — Questões comentadas (p. 65–66)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q06",
@@ -105,7 +115,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 02 (seção 1.1.2, p. 26): \"Sistema independente de locutor (speaker-independent) é o que reconhece a fala de pessoas às quais nunca foi exposto (Jurafsky e Martin). É o que um parlamento precisa: os oradores mudam a cada legislatura.\" Na tabela da seção 1.1.10 (p. 32), reforça-se o contraste: \"Independente × dependente de locutor: Reconhece quem nunca ouviu × Ajustado a um falante específico, como em ditado.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seções 1.1.2 e 1.1.10 (p. 26, 32)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.2 (p. 26), seção 1.1.10 (p. 32) e item 16 (p. 36–37)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q07",
@@ -123,7 +135,9 @@
     "comentario": "A assertiva está correta. De acordo com a Etapa 02 (seção 1.1.3, p. 26–27): \"A regra de Bayes transforma essa busca em um produto de dois termos: Ŵ = arg max_W P(O | W) × P(W)\", onde P(O|W) é a verossimilhança acústica calculada pelo modelo acústico e P(W) é a probabilidade a priori calculada pelo modelo de linguagem. A fonte exemplifica: \"As palavras 'sessão', 'cessão' e 'seção' têm a mesma pronúncia. Para o modelo acústico, empatam. Quem desempata é o modelo de linguagem: 'está aberta a ___ deliberativa' pede 'sessão'\".",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.3 (p. 26–27) e item 12 (p. 36–37)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.3 (p. 26–27) e Gabarito Comentado item 12 (p. 36–37)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q08",
@@ -141,7 +155,9 @@
     "comentario": "A assertiva está errada em suas duas afirmações: o modelo de linguagem aprende apenas com texto puro (sem áudio), e a modularidade permite atualizar o léxico e o modelo de linguagem sem refazer o modelo acústico. Conforme a Etapa 02 (seções 1.1.3 e 1.1.4, p. 27–28): \"O acústico aprende com áudio transcrito. O de linguagem aprende com texto\" e \"Os blocos são independentes. É possível trocar o léxico e o modelo de linguagem sem refazer o modelo acústico.\" Versão correta da assertiva: \"No pipeline clássico, o modelo acústico aprende com gravações de áudio acompanhadas de transcrição, enquanto o modelo de linguagem aprende apenas com texto, razão pela qual uma atualização lexical pode ser feita sem retreinar o modelo acústico.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seções 1.1.3, 1.1.4 e 1.1.7 (p. 27–29)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seções 1.1.3 (p. 27), 1.1.4 (p. 27–28) e 1.1.7 (p. 29)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q09",
@@ -159,7 +175,9 @@
     "comentario": "A assertiva está correta. Segundo a Etapa 02 (seção 1.1.4, p. 27): \"Extração de características (feature extraction). O áudio é fatiado em quadros: janelas de cerca de 25 milissegundos, tomadas a cada 10 milissegundos. Cada quadro vira um vetor de cerca de 39 números, com os MFCC e medidas de energia e de variação.\" O Prof. Vinicius Borges (seção 1.1, p. 5–6) complementa: \"o sistema recorta o áudio em pequenas janelas, chamadas quadros (frames), de cerca de 25 milissegundos, com um novo quadro a cada 10 milissegundos\" e \"o áudio vira uma sequência de vetores de características (features) e que o espectrograma log-Mel é a entrada típica dos modelos neurais atuais.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.4 (p. 27); Prof. Vinicius Borges, seção 1.1 (p. 5–6)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.4 (p. 27); Apostila Prof. Vinicius Borges, seção 1.1 (p. 5–6)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q10",
@@ -177,7 +195,9 @@
     "comentario": "A assertiva está errada por inverter os papéis do léxico de pronúncia e do modelo de linguagem. Conforme a Etapa 02 (seção 1.1.4, p. 27): \"3. Léxico de pronúncia (pronunciation lexicon). É uma lista de palavras, cada uma com sua pronúncia escrita como sequência de fones. Liga os sons às palavras e delimita o vocabulário do sistema. 4. Modelo de linguagem (language model). Estima a probabilidade de sequências de palavras. O tipo tradicional é o N-grama: a chance de uma palavra é calculada a partir das N−1 anteriores.\" Versão correta da assertiva: \"No pipeline clássico, cabe ao modelo de linguagem estimar a probabilidade de ocorrência de uma palavra a partir das N−1 palavras anteriores, enquanto o léxico de pronúncia decompõe cada vocábulo em sequências de fones.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seções 1.1.4 e 1.1.10 (p. 27, 31)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.4 (p. 27), seção 1.1.10 (p. 31) e Pegadinha 3 (p. 33)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q11",
@@ -195,7 +215,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 02 (seção 1.1.4, p. 28): \"O número de frases possíveis é imenso. O decodificador não testa todas. O algoritmo usual é o de Viterbi, acelerado por poda (pruning): a cada instante, as hipóteses muito piores que a melhor são descartadas. A variante mais comum se chama busca em feixe (beam search)\" e \"O sistema pode devolver mais do que a melhor frase: uma lista das N melhores hipóteses ou uma treliça de palavras (word lattice), que resume as alternativas. Delas se extrai a probabilidade posterior de cada palavra, usada como escore de confiança (confidence score)\".",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.4 (p. 28)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.4 — A busca e O que o decodificador entrega além do texto (p. 28)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q12",
@@ -213,7 +235,9 @@
     "comentario": "A assertiva está errada por extrapolar drasticamente a capacidade dos sistemas pioneiros da década de 1950. Segundo o Prof. Vinicius Borges (seção 1.1 — Uma linha do tempo resumida, p. 8): \"observe a progressão de sistemas que reconheciam poucas palavras de um único locutor até modelos que entendem dezenas de línguas. 1952 | Audrey (Bell Labs) | Reconhecia dígitos falados por um único locutor. 1962 | IBM Shoebox | Reconhecia 16 palavras, entre dígitos e comandos aritméticos.\" Versão correta da assertiva: \"Os primeiros sistemas da década de 1950, exemplificados pelo protótipo Audrey do Bell Labs, eram altamente restritos e reconheciam apenas dígitos pronunciados por um único locutor.\"",
     "fonte": "Prof. Vinicius Borges, seção 1.1 — Uma linha do tempo resumida (p. 8)",
     "ref": "Apostila Prof. Vinicius Borges, seção 1.1 — Uma linha do tempo resumida (p. 8)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q13",
@@ -231,7 +255,9 @@
     "comentario": "A assertiva está correta. De acordo com a Etapa 02 (seção 1.1.5, p. 28): \"Na fala, os estados representam partes de fones. O arranjo típico usa três estados por fone: início, meio e fim. As transições só andam para a frente ou repetem o mesmo estado. A repetição permite que um fone dure mais ou menos, como ocorre na fala real. Por que 'oculto'? Porque o sistema não vê os estados. Vê apenas o áudio, isto é, os vetores de características. Os fones precisam ser inferidos.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.5 (p. 28)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.5 — O HMM cuida do tempo (p. 28)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q14",
@@ -249,7 +275,9 @@
     "comentario": "A assertiva está errada por duas razões: primeiro, quem modela a sucessão temporal é o HMM (a GMM mede o ajuste acústico entre um quadro e um estado); segundo, o treinamento não exige marcação manual dos limites de cada fone. Conforme a Etapa 02 (seção 1.1.5, p. 28): \"HMM: Modelar a sucessão dos sons no tempo e sua duração variável / GMM: Medir o ajuste entre um quadro de áudio e um estado\" e \"Não é preciso marcar à mão onde começa cada fone. O treino embutido (embedded training) faz o alinhamento automaticamente.\" Versão correta da assertiva: \"Em um sistema HMM-GMM, o modelo oculto de Markov modela a sucessão temporal dos fones, enquanto as misturas de gaussianas medem o ajuste acústico de cada quadro, realizando-se o alinhamento automaticamente por treino embutido sem marcação manual de fones.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.5 (p. 28) e Mnemônicos (p. 34)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.5 (p. 28), Pegadinha 5 (p. 33) e item 6 (p. 35, 37)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q15",
@@ -267,7 +295,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 02 (seção 1.1.6, p. 29): \"A segunda geração mudou uma peça. Em vez de GMM, uma rede neural profunda (deep neural network, DNN) passou a avaliar o ajuste entre áudio e estados. A rede recebe vários quadros de coeficientes e devolve probabilidades sobre os estados do HMM\" e \"O híbrido conserva o léxico, o modelo de linguagem separado e o decodificador. Só a peça acústica virou rede neural.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.6 (p. 29) e item 7 (p. 35, 37)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.6 (p. 29) e Gabarito Comentado item 7 (p. 35, 37)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q16",
@@ -285,7 +315,9 @@
     "comentario": "A assertiva está errada na conclusão final: o uso de subpalavras nos modelos end-to-end reduz o problema das palavras fora do vocabulário, mas não elimina os erros em nomes próprios raros. De acordo com a Etapa 02 (seções 1.1.7, 1.1.10 e Na prática da Câmara, p. 29, 31–32): \"Os modelos end-to-end com tokens de subpalavra seguem essa linha (Capítulo 1.2). Isso reduz o problema, mas não o elimina: nomes raros continuam sujeitos a erro\", \"A OOV muda de forma. Com tokens de subpalavra, o modelo pode compor palavras novas, mas erra mais nas raras\" e, na Câmara (que usa Whisper large-v3), nomes próprios apresentam \"Erros sistemáticos, tratados com roteiros e com listas lexicais e vocabulários do domínio legislativo\". Versão correta da assertiva: \"Nos modelos end-to-end de terceira geração, uma única rede neural mapeia o áudio em texto sem léxico de pronúncia separado e utilizando tokens de subpalavra, o que reduz o problema de palavras fora do vocabulário, embora nomes próprios raros continuem sujeitos a erro.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seções 1.1.7, 1.1.10 e Na prática da Câmara (p. 29, 31–32); Prof. Vinicius Borges, seção 1.2 (p. 11)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seções 1.1.7 (p. 29), 1.1.10 (p. 31–32) e Na prática da Câmara (p. 32)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q17",
@@ -303,7 +335,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 02 (seção 1.1.7, p. 29): \"O que acontece quando alguém diz uma OOV? Duas coisas. 1. Substituição por palavra parecida. O sistema troca a OOV por uma palavra do vocabulário de som semelhante, ou por uma sequência delas. 2. Contaminação dos vizinhos. O erro tende a se espalhar para as palavras ao redor (resumo de artigo do IEICE; tese do MIT). O modelo de linguagem passa a prever a partir de um contexto errado. Uma OOV, portanto, costuma custar mais de um erro na WER.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.7 (p. 29)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.7 — Palavras fora do vocabulário (OOV) (p. 29)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q18",
@@ -321,7 +355,9 @@
     "comentario": "A assertiva está errada porque confunde palavra fora do vocabulário (OOV) com palavra de baixa confiança. De acordo com o quadro \"Não confunda\" da Etapa 02 (seção 1.1.7, p. 29–30, e item 11, p. 36–37): \"OOV: Palavra ausente do vocabulário do sistema / Palavra de baixa confiança: Palavra que está no vocabulário, mas foi reconhecida com escore baixo / Trecho inaudível: Áudio em que nem um ouvinte humano distingue o que foi dito.\" Versão correta da assertiva: \"Define-se tecnicamente como palavra de baixa confiança aquela que, embora conste do léxico de pronúncia do sistema, é reconhecida com escore reduzido na decodificação, ao passo que a palavra fora do vocabulário (OOV) é aquela ausente do vocabulário do sistema.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.7 (p. 29–30) e item 11 (p. 36–37)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.7 (p. 29–30), Pegadinha 8 (p. 33) e item 11 (p. 36–37)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q19",
@@ -339,7 +375,9 @@
     "comentario": "A assertiva está correta. Conforme a Etapa 02 (seção 1.1.8, p. 30), as causas de erro agrupam-se em cinco famílias: \"Acústica\", \"Do falante\", \"De estilo\", \"Linguística\" e \"Do sistema\" — sendo exemplos desta última \"Descompasso entre os dados de treino e o uso real; poda que descarta a hipótese certa; alucinação nos modelos autorregressivos\" — e \"Na saída, tudo isso aparece sob três formas, as mesmas que a WER conta: palavra trocada, palavra omitida e palavra inserida.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.8 (p. 30)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.8 — Fontes de erro (p. 30)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q20",
@@ -357,7 +395,9 @@
     "comentario": "A assertiva está errada na definição do denominador da fórmula: a divisão é feita pelo número de palavras da transcrição de referência (N), e não pelo total de palavras da hipótese do sistema. Conforme a Etapa 02 (seção 1.1.9, p. 30): \"WER = (S + D + I) / N\" e \"5. Dividir a soma por N, o número de palavras da referência.\" O Prof. Vinicius Borges (seção 1.1, p. 9 e 11) reforça que \"a WER é dada por (S + D + I) / N, em que N é o número de palavras da referência\" e que \"o denominador é o número de palavras da referência [...], e não o da hipótese\". Versão correta da assertiva: \"No cálculo da WER, após normalizar a hipótese e a referência de modo idêntico e alinhá-las pela distância mínima de edição, divide-se a soma de substituições, omissões e inserções pelo total de palavras da transcrição de referência.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.9 (p. 30); Prof. Vinicius Borges, seção 1.1 (p. 9–10)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.9 (p. 30) e Mnemônicos (p. 34); Apostila Prof. Vinicius Borges, seção 1.1 (p. 9–10)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q21",
@@ -375,7 +415,9 @@
     "comentario": "A assertiva está correta. Segundo a Etapa 02 (seção 1.1.9, p. 30–31): \"Por que a WER pode passar de 100%: O numerador conta três tipos de erro. O denominador conta só as palavras da referência. As inserções aumentam o numerador sem aumentar o denominador (Jurafsky e Martin, seção 9.8).\" No exemplo da fonte, uma referência de 4 palavras (\"declaro encerrada a sessão\") seguida de 6 palavras alucinadas no silêncio gera 6 inserções e WER = 6 ÷ 4 = 150%. O Prof. Vinicius Borges (seção 1.1, p. 9–11) confirma: \"Como as inserções entram no numerador e não no denominador, um sistema que 'inventa' muitas palavras pode ultrapassar 100% de taxa de erro. A WER não tem, portanto, teto em 100%.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.9 (p. 30–31); Prof. Vinicius Borges, seção 1.1 (p. 9–11)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.9 — Por que a WER pode passar de 100% (p. 30–31); Apostila Prof. Vinicius Borges, seção 1.1 (p. 9–11)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "rf-1-1-q22",
@@ -393,6 +435,8 @@
     "comentario": "A assertiva está errada em ambas as partes: a WER atribui exatamente o mesmo peso a qualquer palavra errada (um de seus principais limites), e o escore de confiança é calculado pelo próprio sistema no momento da transcrição, dispensando transcrição de referência. Conforme a Etapa 02 (seção 1.1.9, p. 31): \"Cinco limites da WER: 1. Todos os erros pesam igual. Errar 'não' e errar 'de' custam o mesmo\" e, na tabela \"WER não é escore de confiança\" (p. 31): a WER exige referência e é calculada depois por um avaliador, ao passo que o escore de confiança é calculado pelo \"próprio sistema\", \"Precisa de referência? Não\", existe \"Na hora, junto com a transcrição\" e serve para \"Apontar ao revisor os trechos duvidosos\". Versão correta da assertiva: \"A WER atribui o mesmo peso a todos os erros, independentemente de ocorrerem em preposições, no advérbio 'não' ou em nomes de parlamentares, enquanto o escore de confiança é estimado na hora pelo próprio sistema sem necessidade de transcrição de referência para apontar trechos duvidosos ao revisor.\"",
     "fonte": "Etapa 02 — Cap. 1.1, seção 1.1.9 (p. 31) e itens 19 e 20 (p. 36–37)",
     "ref": "Etapa 02 · 1.1 Reconhecimento automático de fala (ASR), seção 1.1.9 — Cinco limites da WER e WER não é escore de confiança (p. 31) e itens 19 e 20 (p. 36–37)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

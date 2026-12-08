@@ -13,7 +13,9 @@
     "vacina": "Ao ver um link encaminhado, confira o público autorizado pelo escopo original.",
     "correcaoMinima": "Trocar “na criação do endereço” por “a cada encaminhamento” tornaria o item errado (F6)",
     "trechoDecisivo": "Pessoas específicas limita o uso aos destinatários definidos",
-    "tema": "Compartilhamento e permissões"
+    "tema": "Compartilhamento e permissões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q02",
@@ -29,7 +31,9 @@
     "vacina": "Ao ver vínculo com a organização como critério de acesso, confira a modalidade do link.",
     "correcaoMinima": "O link para pessoas específicas restringe o acesso por aquele endereço aos destinatários selecionados no compartilhamento.",
     "trechoDecisivo": "Pessoas específicas limita o uso aos destinatários definidos",
-    "tema": "Compartilhamento e permissões"
+    "tema": "Compartilhamento e permissões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q03",
@@ -45,7 +49,9 @@
     "vacina": "Ao ver que o destinatário consegue consultar o arquivo, confira se ele recebeu permissão de edição.",
     "correcaoMinima": "Trocar “permissão de edição” por “permissão de visualização” tornaria o item errado (F3)",
     "trechoDecisivo": "visualizar não concede edição",
-    "tema": "Compartilhamento e permissões"
+    "tema": "Compartilhamento e permissões",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q04",
@@ -61,7 +67,9 @@
     "vacina": "Ao ver uma ação atribuída ao escopo do link, confira o nível de permissão concedido.",
     "correcaoMinima": "A autorização concedida pelo link para alterar o arquivo decorre do nível de permissão escolhido para o compartilhamento.",
     "trechoDecisivo": "o escopo do link e o nível de permissão são decisões distintas",
-    "tema": "Compartilhamento e permissões"
+    "tema": "Compartilhamento e permissões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q05",
@@ -77,7 +85,9 @@
     "vacina": "Ao ver que os destinatários já foram definidos, confira quais ações o link autoriza.",
     "correcaoMinima": "Trocar “nível de permissão” por “permissão obrigatória de edição” tornaria o item errado (F1)",
     "trechoDecisivo": "o escopo do link e o nível de permissão são decisões distintas",
-    "tema": "Compartilhamento e permissões"
+    "tema": "Compartilhamento e permissões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q06",
@@ -93,7 +103,9 @@
     "vacina": "Ao ver contas do mesmo tipo, confira se as organizações aplicam a mesma política de compartilhamento.",
     "correcaoMinima": "As opções apresentadas no painel de compartilhamento do OneDrive dependem da conta utilizada e da política de compartilhamento da organização.",
     "trechoDecisivo": "Opções disponíveis dependem da conta e da política da organização",
-    "tema": "Compartilhamento e permissões"
+    "tema": "Compartilhamento e permissões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q07",
@@ -109,7 +121,9 @@
     "vacina": "Ao ver o nome de um arquivo na pasta sincronizada, confira se o conteúdo já foi baixado.",
     "correcaoMinima": "Trocar “pendente de download” por “baixado e mantido no dispositivo” tornaria o item errado (F6)",
     "trechoDecisivo": "acesso apenas online depende da rede até baixar o conteúdo",
-    "tema": "Arquivos Sob Demanda"
+    "tema": "Arquivos Sob Demanda",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q08",
@@ -125,7 +139,9 @@
     "vacina": "Ao ver uma transferência iniciada antes de uma queda de rede, confira se o download foi concluído.",
     "correcaoMinima": "A abertura sem conexão de um arquivo originalmente somente online depende de o download ter sido concluído antes da interrupção da rede e de o conteúdo permanecer no dispositivo.",
     "trechoDecisivo": "acesso apenas online depende da rede até baixar o conteúdo",
-    "tema": "Arquivos Sob Demanda"
+    "tema": "Arquivos Sob Demanda",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q09",
@@ -141,7 +157,9 @@
     "vacina": "Ao ver uma queda de conexão, confira quais arquivos ainda têm o conteúdo armazenado no dispositivo.",
     "correcaoMinima": "Trocar “no armazenamento local do notebook” por “somente na nuvem” tornaria o item errado (F3)",
     "trechoDecisivo": "acesso apenas online depende da rede até baixar o conteúdo",
-    "tema": "Arquivos Sob Demanda"
+    "tema": "Arquivos Sob Demanda",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q10",
@@ -157,7 +175,9 @@
     "vacina": "Ao ver a opção de manter sempre no dispositivo, confira se o conteúdo já chegou ao armazenamento local.",
     "correcaoMinima": "Trocar “os dados que já foram baixados” por “somente o nome do arquivo” tornaria o item errado (F3)",
     "trechoDecisivo": "um arquivo marcado para permanecer sempre no dispositivo ocupa espaço e fica disponível sem conexão",
-    "tema": "Arquivos Sob Demanda"
+    "tema": "Arquivos Sob Demanda",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q11",
@@ -173,7 +193,9 @@
     "vacina": "Ao ver espaço consumido por um download para uso offline, confira onde a cópia é gravada.",
     "correcaoMinima": "A conservação da primeira planilha para acesso sem conexão ocupa espaço no armazenamento local do notebook onde o conteúdo foi baixado.",
     "trechoDecisivo": "um arquivo marcado para permanecer sempre no dispositivo ocupa espaço e fica disponível sem conexão",
-    "tema": "Arquivos Sob Demanda"
+    "tema": "Arquivos Sob Demanda",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q12",
@@ -189,7 +211,9 @@
     "vacina": "Ao ver arquivos mantidos no dispositivo, confira o efeito dos dados baixados sobre o espaço livre.",
     "correcaoMinima": "Trocar “espaço local” por “espaço adicional na nuvem” tornaria o item errado (F3)",
     "trechoDecisivo": "um arquivo marcado para permanecer sempre no dispositivo ocupa espaço e fica disponível sem conexão",
-    "tema": "Arquivos Sob Demanda"
+    "tema": "Arquivos Sob Demanda",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q13",
@@ -205,7 +229,9 @@
     "vacina": "Ao ver vários downloads em andamento, confira se o arquivo que você pretende abrir já está disponível localmente.",
     "correcaoMinima": "A primeira planilha pode ser aberta sem conexão após a conclusão do download de seu próprio conteúdo, independentemente da transferência dos demais arquivos marcados.",
     "trechoDecisivo": "um arquivo marcado para permanecer sempre no dispositivo ocupa espaço e fica disponível sem conexão",
-    "tema": "Arquivos Sob Demanda"
+    "tema": "Arquivos Sob Demanda",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q14",
@@ -221,7 +247,9 @@
     "vacina": "Ao ver a exclusão de um arquivo na pasta do computador, confira se ela está sincronizada com o OneDrive.",
     "correcaoMinima": "Trocar “pode estender” por “sempre estende” tornaria o item errado (F1)",
     "trechoDecisivo": "Excluir um arquivo sincronizado pode propagar a exclusão",
-    "tema": "Sincronização e espaço local"
+    "tema": "Sincronização e espaço local",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q15",
@@ -237,7 +265,9 @@
     "vacina": "Ao ver a intenção de recuperar espaço em disco, confira se a ação escolhida foi Liberar espaço.",
     "correcaoMinima": "Para recuperar o espaço ocupado no computador, Marta pode alterar a disponibilidade local do relatório sem removê-lo do OneDrive, usando para esse fim o comando Liberar espaço.",
     "trechoDecisivo": "Excluir um arquivo sincronizado pode propagar a exclusão",
-    "tema": "Sincronização e espaço local"
+    "tema": "Sincronização e espaço local",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q16",
@@ -253,7 +283,9 @@
     "vacina": "Ao ver o comando Liberar espaço, confira em qual armazenamento o espaço é recuperado.",
     "correcaoMinima": "Trocar “no próprio computador” por “na nuvem do OneDrive” tornaria o item errado (F3)",
     "trechoDecisivo": "liberar espaço local",
-    "tema": "Sincronização e espaço local"
+    "tema": "Sincronização e espaço local",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q17",
@@ -269,7 +301,9 @@
     "vacina": "Ao ver uma segunda exclusão apresentada como condição, confira se a sincronização pode propagar a primeira.",
     "correcaoMinima": "A exclusão da planilha na pasta sincronizada pode alcançar o arquivo mantido no OneDrive pela própria sincronização, sem que Helena precise solicitar a remoção na interface da nuvem.",
     "trechoDecisivo": "Excluir um arquivo sincronizado pode propagar a exclusão",
-    "tema": "Sincronização e espaço local"
+    "tema": "Sincronização e espaço local",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q18",
@@ -285,7 +319,9 @@
     "vacina": "Ao ver a promessa de abertura sem conexão após a liberação de espaço, confira se o conteúdo continua armazenado no dispositivo.",
     "correcaoMinima": "Marta pode usar o comando Liberar espaço para recuperar o espaço ocupado pelo relatório no computador. Para abri-lo depois disso, precisará de conexão até que seu conteúdo seja baixado novamente.",
     "trechoDecisivo": "acesso apenas online depende da rede até baixar o conteúdo",
-    "tema": "Sincronização e espaço local"
+    "tema": "Sincronização e espaço local",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q19",
@@ -301,7 +337,9 @@
     "vacina": "Ao ver uma passagem sobrescrita em um documento, confira se uma versão anterior ainda contém o trecho.",
     "correcaoMinima": "A recuperação da redação anterior da nota ainda armazenada no OneDrive, havendo uma versão disponível com o trecho sobrescrito, pode ser realizada por meio do histórico de versões.",
     "trechoDecisivo": "Histórico de versões recupera conteúdo anterior do arquivo",
-    "tema": "Recuperação de arquivos e versões"
+    "tema": "Recuperação de arquivos e versões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q20",
@@ -317,7 +355,9 @@
     "vacina": "Ao ver a exclusão do arquivo inteiro, confira se ele ainda está disponível na lixeira.",
     "correcaoMinima": "Trocar “pela lixeira” por “pelo histórico de versões” tornaria o item errado (F3)",
     "trechoDecisivo": "lixeira permite recuperar um arquivo excluído, nos limites da conta",
-    "tema": "Recuperação de arquivos e versões"
+    "tema": "Recuperação de arquivos e versões",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q21",
@@ -333,7 +373,9 @@
     "vacina": "Ao ver um prazo de lixeira tratado como uniforme, confira o limite de retenção da conta envolvida.",
     "correcaoMinima": "A restauração da planilha pela lixeira do OneDrive está sujeita ao prazo de retenção aplicável à conta de Raul, que pode diferir do prazo observado na conta de Elisa.",
     "trechoDecisivo": "Não confundir as duas operações nem presumir prazo universal.",
-    "tema": "Recuperação de arquivos e versões"
+    "tema": "Recuperação de arquivos e versões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q22",
@@ -349,7 +391,9 @@
     "vacina": "Ao ver uma alteração de conteúdo, confira se o histórico conserva um estado do arquivo anterior à edição.",
     "correcaoMinima": "Trocar “uma vez que a nota ainda dispõe de uma versão com o texto anterior” por “mesmo que nenhuma versão contenha o texto anterior” tornaria o item errado (F1)",
     "trechoDecisivo": "Histórico de versões recupera conteúdo anterior do arquivo",
-    "tema": "Recuperação de arquivos e versões"
+    "tema": "Recuperação de arquivos e versões",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q23",
@@ -365,7 +409,9 @@
     "vacina": "Ao ver um prazo conhecido em outra conta, confira se ele também se aplica à conta em que ocorreu a exclusão.",
     "correcaoMinima": "Trocar “pressupõe que” por “dispensa que” tornaria o item errado (F6)",
     "trechoDecisivo": "Não confundir as duas operações nem presumir prazo universal.",
-    "tema": "Recuperação de arquivos e versões"
+    "tema": "Recuperação de arquivos e versões",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q24",
@@ -381,7 +427,9 @@
     "vacina": "Ao ver coautoria, confira se os participantes trabalham sobre o mesmo arquivo.",
     "correcaoMinima": "Trocar “no mesmo arquivo” por “em arquivos individuais” tornaria o item errado (F3)",
     "trechoDecisivo": "salvar arquivo compatível no OneDrive ou SharePoint e dar acesso de edição é a base para edição compartilhada",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q25",
@@ -397,7 +445,9 @@
     "vacina": "Ao ver um único local admitido para coautoria, confira se a fonte também prevê o SharePoint.",
     "correcaoMinima": "A preparação do parecer para edição compartilhada admite o armazenamento do arquivo compatível no OneDrive ou no SharePoint.",
     "trechoDecisivo": "salvar arquivo compatível no OneDrive ou SharePoint",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q26",
@@ -413,7 +463,9 @@
     "vacina": "Ao ver que alguém já consegue abrir o arquivo compartilhado, confira se a permissão também autoriza gravar alterações.",
     "correcaoMinima": "Trocar “acesso de edição” por “acesso de visualização” tornaria o item errado (F3)",
     "trechoDecisivo": "visualizar não concede edição",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q27",
@@ -429,7 +481,9 @@
     "vacina": "Ao ver cópias individuais em um fluxo de revisão, confira qual arquivo recebe as alterações dos coautores.",
     "correcaoMinima": "A coautoria da minuta pode ser realizada no SharePoint sobre um único arquivo compatível compartilhado com acesso de edição para os participantes.",
     "trechoDecisivo": "salvar arquivo compatível no OneDrive ou SharePoint e dar acesso de edição é a base para edição compartilhada",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q28",
@@ -445,7 +499,9 @@
     "vacina": "Ao ver um documento salvo no SharePoint, confira se o próprio arquivo admite coautoria.",
     "correcaoMinima": "A revisão compartilhada da memória de reunião requer um arquivo compatível, condição a ser verificada ainda que o documento esteja salvo no SharePoint.",
     "trechoDecisivo": "salvar arquivo compatível no OneDrive ou SharePoint",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q29",
@@ -461,7 +517,9 @@
     "vacina": "Ao ver um requisito apresentado como parte da preparação da coautoria, confira se ele integra as condições descritas pela fonte.",
     "correcaoMinima": "Trocar “acesso de edição” por “acesso apenas de visualização” tornaria o item errado (F3)",
     "trechoDecisivo": "salvar arquivo compatível no OneDrive ou SharePoint e dar acesso de edição é a base para edição compartilhada",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q30",
@@ -477,7 +535,9 @@
     "vacina": "Ao ver uma exclusão e um pedido de edição no mesmo caso, confira o vínculo da pasta e a permissão atribuída ao documento.",
     "correcaoMinima": "Trocar “pasta sincronizada” por “pasta local sem sincronização” tornaria o item errado (F3)",
     "trechoDecisivo": "visualizar não concede edição",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q31",
@@ -493,7 +553,9 @@
     "vacina": "Ao ver uma exclusão replicada na nuvem, confira se a função citada é a sincronização.",
     "correcaoMinima": "A remoção da pauta na pasta sincronizada pode alcançar o arquivo armazenado no OneDrive por meio da sincronização.",
     "trechoDecisivo": "Excluir um arquivo sincronizado pode propagar a exclusão",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q32",
@@ -509,7 +571,9 @@
     "vacina": "Ao ver a propagação de uma exclusão condicionada ao compartilhamento, confira se o vínculo relevante é o da pasta com o OneDrive.",
     "correcaoMinima": "A exclusão do anexo na pasta sincronizada pode repercutir no OneDrive mesmo que o arquivo seja de uso individual e nunca tenha sido compartilhado.",
     "trechoDecisivo": "Excluir um arquivo sincronizado pode propagar a exclusão",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q33",
@@ -525,7 +589,9 @@
     "vacina": "Ao ver o controle AutoSave em um caso de compartilhamento, confira a permissão concedida a cada participante.",
     "correcaoMinima": "Para inserir emendas na minuta, André precisa receber acesso de edição. O controle AutoSave indica o estado do salvamento automático.",
     "trechoDecisivo": "visualizar não concede edição",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-1-4-q34",
@@ -541,6 +607,8 @@
     "vacina": "Ao ver uma redação sobrescrita pelo AutoSave, confira se o histórico contém uma versão com o conteúdo que se deseja restaurar.",
     "correcaoMinima": "Trocar “histórico de versões” por “lixeira do OneDrive” tornaria o item errado (F3)",
     "trechoDecisivo": "Histórico de versões recupera conteúdo anterior do arquivo",
-    "tema": "Coautoria e salvamento"
+    "tema": "Coautoria e salvamento",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]

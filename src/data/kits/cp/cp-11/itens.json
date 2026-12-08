@@ -19,7 +19,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q12",
@@ -42,7 +44,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q13",
@@ -64,7 +68,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": false,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q14",
@@ -87,7 +93,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q15",
@@ -110,7 +118,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q16",
@@ -132,7 +142,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q17",
@@ -154,7 +166,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q18",
@@ -177,7 +191,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 3,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q19",
@@ -199,7 +215,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q32",
@@ -221,7 +239,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q33",
@@ -245,7 +265,9 @@
   "concorda_mecanismo": false,
   "status_revisao": "ok",
   "topicoOriginal": "cp-10",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q34",
@@ -268,7 +290,9 @@
   "concorda_mecanismo": true,
   "status_revisao": "ok",
   "topicoOriginal": "cp-10",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q35",
@@ -291,7 +315,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q36",
@@ -313,7 +339,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": false,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q37",
@@ -336,7 +364,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q38",
@@ -360,7 +390,9 @@
   "concorda_mecanismo": true,
   "status_revisao": "corrigido",
   "nota_revisao": "Dois pontos falsos: o período (1964 x 1985) e a conclusão causal 'razão pela qual não participou da Constituinte' — a fonte (p. 54) diz que a Carta de 1946 foi fruto dos trabalhos dos 4 partidos, incluindo o PCB. O próprio comentário perpetua o erro na 'versão correta'. Removida a conclusão.",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q48",
@@ -383,7 +415,9 @@
   "concorda_mecanismo": true,
   "status_revisao": "ok",
   "topicoOriginal": "cp-10",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q49",
@@ -407,7 +441,9 @@
   "concorda_mecanismo": true,
   "status_revisao": "ok",
   "topicoOriginal": "cp-10",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q50",
@@ -429,7 +465,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q51",
@@ -451,7 +489,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q52",
@@ -474,7 +514,9 @@
   "concorda_mecanismo": false,
   "status_revisao": "ok",
   "topicoOriginal": "cp-7",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q53",
@@ -497,7 +539,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": false,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q54",
@@ -519,7 +563,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q55",
@@ -542,7 +588,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q56",
@@ -564,7 +612,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q57",
@@ -589,7 +639,9 @@
   "status_revisao": "corrigido",
   "nota_revisao": "E frágil: a fonte diz que a emenda revogou 'alguns Atos Institucionais, COMO o de nº 5' — exemplo não exaustivo, que não exclui o AI-2; além disso o número 'EC 13' da fonte é historicamente impreciso (foi a EC 11/1978). Ponto de alteração movido para o presidente (Geisel x Figueiredo, que só assumiu em 15/3/1979, p. 80) e número da emenda retirado.",
   "topicoOriginal": "cp-10",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q58",
@@ -612,7 +664,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q59",
@@ -634,7 +688,9 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": false,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 1,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  },
  {
   "id": "cp-e05-q60",
@@ -657,6 +713,8 @@
   "concorda_gabarito": true,
   "concorda_mecanismo": true,
   "status_revisao": "ok",
-  "aulaOrigem": "05"
+  "aulaOrigem": "05",
+  "dificuldade": 2,
+  "dificuldadeOrigem": "classificacao-lote-2026-12-08"
  }
 ]

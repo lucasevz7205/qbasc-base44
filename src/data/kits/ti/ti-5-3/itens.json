@@ -23,7 +23,9 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (registrado V0; divergência só de mecanismo, anotada). Revisor: definição próxima de manual, mantida (contexto de capacitação).",
     "mecanismo_original": "V0",
-    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026"
+    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q02",
@@ -47,7 +49,9 @@
     "ref": "Aula 15, p. 54; Mapa IA, p. 6",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (registrado F6; divergência só de mecanismo, anotada). Revisor: contradição direta num único qualificador; aceitável."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (registrado F6; divergência só de mecanismo, anotada). Revisor: contradição direta num único qualificador; aceitável.",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q03",
@@ -71,7 +75,9 @@
     "ref": "Aula 15, p. 51; Mapa IA, p. 6",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q04",
@@ -95,7 +101,9 @@
     "ref": "Aula 15, p. 57-58",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q05",
@@ -119,7 +127,9 @@
     "ref": "Aula 15, p. 51 e 67",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q06",
@@ -145,7 +155,9 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (registrado V0; divergência só de mecanismo, anotada).",
     "mecanismo_original": "V0",
-    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026"
+    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q07",
@@ -169,7 +181,9 @@
     "ref": "Aula 15, p. 52; Mapa IA, p. 6",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q08",
@@ -193,7 +207,9 @@
     "ref": "Aula 15, p. 62",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (registrado F6; divergência só de mecanismo, anotada)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (registrado F6; divergência só de mecanismo, anotada).",
+    "dificuldade": 3,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q09",
@@ -217,7 +233,9 @@
     "ref": "Aula 15, p. 62 e 172",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q10",
@@ -241,7 +259,9 @@
     "ref": "Aula 15, p. 63",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q11",
@@ -265,7 +285,9 @@
     "ref": "Aula 15, p. 66-67",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q12",
@@ -289,7 +311,9 @@
     "ref": "Aula 15, p. 67-68",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F6 (registrado F7; divergência só de mecanismo, anotada). Revisor: apêndice causal próximo de absurdo causal; gabarito mantido."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F6 (registrado F7; divergência só de mecanismo, anotada). Revisor: apêndice causal próximo de absurdo causal; gabarito mantido.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q13",
@@ -313,7 +337,9 @@
     "ref": "Aula 15, p. 59",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda). Revisor sugeriu trocar \"unimodais\"; não acatado: a p. 59 traz literalmente \"Diferentemente de modelos unimodais, que operam sobre apenas um tipo de informação\"."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda). Revisor sugeriu trocar \"unimodais\"; não acatado: a p. 59 traz literalmente \"Diferentemente de modelos unimodais, que operam sobre apenas um tipo de informação\".",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q14",
@@ -337,7 +363,9 @@
     "ref": "Aula 15, p. 76-77",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q15",
@@ -361,7 +389,9 @@
     "ref": "Aula 15, p. 78",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q16",
@@ -387,7 +417,9 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (registrado V0; divergência só de mecanismo, anotada).",
     "mecanismo_original": "V0",
-    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026"
+    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q17",
@@ -411,7 +443,9 @@
     "ref": "Aula 15, p. 100 e 36",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q18",
@@ -435,7 +469,9 @@
     "ref": "Aula 15, p. 100",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F4 (registrado F9; divergência só de mecanismo, anotada)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F4 (registrado F9; divergência só de mecanismo, anotada).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q19",
@@ -461,7 +497,9 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (registrado V0; divergência só de mecanismo, anotada).",
     "mecanismo_original": "V0",
-    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026"
+    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q20",
@@ -485,7 +523,9 @@
     "ref": "Aula 15, p. 96",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q21",
@@ -511,7 +551,9 @@
     "status_revisao": "ok",
     "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (registrado V0; divergência só de mecanismo, anotada).",
     "mecanismo_original": "V0",
-    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026"
+    "reclassificado": "V0 -> V1 aprovado pelo Lucas em 25/11/2026",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q22",
@@ -535,7 +577,9 @@
     "ref": "Aula 15, p. 127",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F2 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F2 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q23",
@@ -559,7 +603,9 @@
     "ref": "Aula 15, p. 110-112",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F2 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F2 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q24",
@@ -583,7 +629,9 @@
     "ref": "Aula 15, p. 114",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q25",
@@ -607,7 +655,9 @@
     "ref": "Aula 15, p. 117",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q26",
@@ -631,7 +681,9 @@
     "ref": "Aula 15, p. 35-37; Mapa IA, p. 3",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q27",
@@ -655,7 +707,9 @@
     "ref": "Aula 15, p. 36",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (registrado F7; divergência só de mecanismo, anotada). Revisor: contradição quase frontal, erro único; aceitável."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (registrado F7; divergência só de mecanismo, anotada). Revisor: contradição quase frontal, erro único; aceitável.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q28",
@@ -679,7 +733,9 @@
     "ref": "Aula 15, p. 28; Mapa IA, p. 3",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (registrado F9; divergência só de mecanismo, anotada)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (registrado F9; divergência só de mecanismo, anotada).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q29",
@@ -703,7 +759,9 @@
     "ref": "Aula 15, p. 29; Mapa IA, p. 3",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q30",
@@ -727,7 +785,9 @@
     "ref": "Aula 15, p. 26 e 113; Mapa IA, p. 3",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito C confirmado; mecanismo atribuído às cegas V1 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q31",
@@ -751,7 +811,9 @@
     "ref": "Aula 15, p. 26",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda)."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F3 (concorda).",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   },
   {
     "id": "ti-5-3-q32",
@@ -775,6 +837,8 @@
     "ref": "Aula 15, p. 37; Mapa IA, p. 4",
     "origem": "inédito Claude",
     "status_revisao": "ok",
-    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (concorda). Revisor: contradição direta na cláusula M3, padrão típico; aceitável."
+    "nota_revisao": "Conferência cega (Sonnet, revisor-gabarito): gabarito E confirmado; mecanismo atribuído às cegas F1 (concorda). Revisor: contradição direta na cláusula M3, padrão típico; aceitável.",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
   }
 ]
