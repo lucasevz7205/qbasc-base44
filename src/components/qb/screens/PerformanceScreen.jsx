@@ -19,7 +19,9 @@ import { certaintyAccuracy, groupResponsesByTopic } from '@/lib/daily-question-p
 import { buildPerformanceNodes, calendarBuckets, recurringTopicErrors } from '@/lib/performance-v4';
 import { reviewDay } from '@/lib/spaced-review';
 import { buildDailyReviewQueue } from '@/lib/daily-review-queue';
-import { spacedReviewPerformance, spacedReviewCardPerformance } from '@/lib/spaced-review-insights';
+import { spacedReviewPerformance } from '@/lib/spaced-review-insights';
+import { spacedReviewCardInsights } from '@/lib/spaced-review-card-insights';
+import { SpacedReviewCardsPanel } from '@/components/qb/performance/SpacedReviewCardsPanel';
 
 function DailyQuestionLinks({ responses, data, edital, activeIds, go, title = 'Questões do dia' }) {
   const [open, setOpen] = React.useState(false);
@@ -317,7 +319,7 @@ function SpacedReviewPerformancePanel() {
   const { QB_DATA, QB_EDITAL, records } = useRealStudy();
   const today = reviewDay(new Date());
   const data = spacedReviewPerformance({ questions: QB_DATA.questionBank, rounds: records.rodadas, today });
-  const cards = spacedReviewCardPerformance(QB_DATA.reviews, today);
+  const cards = spacedReviewCardInsights({ reviews: QB_DATA.reviews, cards: QB_DATA.flashcards, today });
   return (
     <div role="tabpanel" aria-label="Revisão Espaçada" style={{ display: 'grid', gap: 16 }}>
       <Panel style={{ display: 'grid', gap: 12 }}>
@@ -343,19 +345,7 @@ function SpacedReviewPerformancePanel() {
           </table></div>
         </>}
       </Panel>
-      <Panel style={{ display: 'grid', gap: 12 }}>
-        <h2 className="qb-overline">Flashcards da Revisão Espaçada · últimos 7 dias</h2>
-        {!cards.attempts ? <EmptyState compact title="Nenhum flashcard registrado nesta fila"
-          description="Só contam as avaliações feitas na fila automática a partir desta atualização." /> :
-          <div className="qb-performance-v4-panes">
-            <PerformanceMetricCard compact label="Cartões distintos" icon="layers" value={cards.distinct} />
-            <PerformanceMetricCard compact label="Avaliações" icon="repeat" value={cards.attempts} />
-            <PerformanceMetricCard compact label="Errei" icon="circle-x" value={cards.errei} />
-            <PerformanceMetricCard compact label="Difícil" icon="triangle-alert" value={cards.dificil} />
-            <PerformanceMetricCard compact label="Bom" icon="circle-check" value={cards.bom} />
-            <PerformanceMetricCard compact label="Fácil" icon="check" value={cards.facil} />
-          </div>}
-      </Panel>
+      <SpacedReviewCardsPanel data={cards} subjects={QB_EDITAL.subjects} />
     </div>
   );
 }
