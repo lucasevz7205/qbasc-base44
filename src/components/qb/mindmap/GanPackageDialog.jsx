@@ -1,15 +1,21 @@
 import React from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
 import { Button } from '@/components/qb/core/Button';
+import { GAN_DIFFICULTY_MODES, difficultyTargets } from '@/lib/question-difficulty';
 
 const PACKAGE_LIMIT = 20;
 const NODE_LIMIT = 20;
 
 export function GanPackageDialog({ nodes, initialNode, open, onOpenChange, onGenerate, onDistribute }) {
   const [counts, setCounts] = React.useState(() => ({ [initialNode.id]: 4 }));
+  const [difficulty, setDifficulty] = React.useState('321');
   const allocations = nodes.flatMap(target => counts[target.id] ? [{ target, count: counts[target.id] }] : []);
   const total = allocations.reduce((sum, row) => sum + row.count, 0);
   const exceedsLimit = total > PACKAGE_LIMIT;
+  const targets = difficultyTargets(total);
+  const difficultyHint = difficulty === '321'
+    ? `${targets[1]} fáceis, ${targets[2]} médias e ${targets[3]} difíceis`
+    : `todas ${GAN_DIFFICULTY_MODES.find(mode => mode.value === difficulty)?.label.replace('Só ', '')}`;
 
   function changeCount(nodeId, delta) {
     setCounts(current => ({
@@ -46,13 +52,19 @@ export function GanPackageDialog({ nodes, initialNode, open, onOpenChange, onGen
               );
             })}
           </div>
+          <label className="qb-gan-package__difficulty">Dificuldade
+            <select value={difficulty} onChange={event => setDifficulty(event.target.value)}>
+              {GAN_DIFFICULTY_MODES.map(mode => <option key={mode.value} value={mode.value}>{mode.label}</option>)}
+            </select>
+            {total > 0 && <span className="qb-gan-package__difficulty-hint">{difficultyHint}</span>}
+          </label>
           <footer className="qb-gan-review__footer qb-gan-package__footer">
             <span className="qb-gan-package__total" role="status" data-over-limit={exceedsLimit}>
               <strong>{total} / {PACKAGE_LIMIT}</strong> questões no pacote
             </span>
             <div className="qb-gan-package__actions">
-              {onDistribute && <Button variant="secondary" onClick={onDistribute}>Distribuir 20 pelos ramos</Button>}
-              <Button disabled={!total || exceedsLimit} onClick={() => onGenerate(allocations)}>
+              {onDistribute && <Button variant="secondary" onClick={() => onDistribute(difficulty)}>Distribuir 20 pelos ramos</Button>}
+              <Button disabled={!total || exceedsLimit} onClick={() => onGenerate(allocations, difficulty)}>
                 Gerar pacote
               </Button>
             </div>
