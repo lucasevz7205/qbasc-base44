@@ -33,14 +33,14 @@ export function spacedReviewCardInsights({ reviews, cards, today, days = 7 }) {
       .sort((a, b) => a.date.localeCompare(b.date) || a.t - b.t || a.order - b.order);
     if (!rows.length) continue;
     distinct++;
-    const days = new Map();
+    const perDay = new Map();
     for (const row of rows) {
       counts[row.v]++;
-      days.set(row.date, [...(days.get(row.date) || []), row]);
+      perDay.set(row.date, [...(perDay.get(row.date) || []), row]);
     }
     const subjectId = subjectOf.get(id) || '';
     const subject = bySubject.get(subjectId) || blankSubject();
-    for (const [date, dayRows] of days) {
+    for (const [date, dayRows] of perDay) {
       const [head, ...rest] = dayRows;
       const lembrou = head.v !== 'errei';
       first.n++;
