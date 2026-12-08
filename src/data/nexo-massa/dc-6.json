@@ -1,0 +1,1167 @@
+{
+ "topicId": "dc-6",
+ "subjectId": "dc",
+ "rotulo": "DC 6",
+ "kitTitulo": "DC 6 · Estatuto dos Congressistas",
+ "etiqueta": "DC 6 · Direito Constitucional",
+ "inedito": "Parlamentares, sessões e processos fictícios do treino, sem valor de regra.",
+ "objetosReais": [
+  "etiqueta na margem do trecho (alcance da garantia, imunidade em jogo, destino da medida, foro, desfecho da perda ou respeito à regra)",
+  "pedido, decisão judicial ou registro de ata descrito em uma linha da folha, e linhas de um rito a pôr em ordem"
+ ],
+ "practices": [
+  {
+   "nodeId": "r1",
+   "title": "Natureza, alcance e marcos",
+   "objetivo": "Decidir se a garantia do Estatuto alcança a pessoa e o momento descritos, olhando o mandato, o território e o marco do diploma.",
+   "exemplo": {
+    "caso": "Quatro situações com que o kit delimita o Estatuto dos Congressistas: a quem ele se aplica e desde quando vale.",
+    "modelo": {
+     "mecanica": "comparar",
+     "lados": [
+      {
+       "value": "alcanca",
+       "label": "Alcançado pela garantia",
+       "curto": "Alcançado",
+       "desc": "Quem exerce o mandato, dentro do limite territorial e depois do marco do diploma; a garantia é do Legislativo e não se perde por renúncia isolada."
+      },
+      {
+       "value": "nao",
+       "label": "Fora do alcance da garantia",
+       "curto": "Não alcançado",
+       "desc": "Quem não tem mandato, quem age fora do limite territorial ou quem ainda não chegou ao marco do diploma."
+      }
+     ],
+     "itens": [
+      {
+       "id": "correu",
+       "label": "Coautor sem mandato do crime atribuído ao parlamentar invoca a imunidade dele.",
+       "expected": "nao",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c03",
+       "why": "A Súmula 245 do STF é direta: a imunidade parlamentar não se estende ao corréu sem essa prerrogativa."
+      },
+      {
+       "id": "vereador",
+       "label": "Vereador responde por opinião dada no mandato, na circunscrição do Município.",
+       "expected": "alcanca",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c04",
+       "why": "O vereador tem imunidade material, limitada à circunscrição do Município (CF, art. 29, VIII); aqui ele está dentro do limite."
+      },
+      {
+       "id": "diploma",
+       "label": "Deputado diplomado, antes da posse, é denunciado: discute-se o foro no STF.",
+       "expected": "alcanca",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c05",
+       "why": "O foro no STF e a imunidade à prisão valem desde a expedição do diploma (CF, art. 53, §§ 1º e 2º), e não desde a posse."
+      },
+      {
+       "id": "renuncia",
+       "label": "Parlamentar declara, sozinho, que renuncia às imunidades.",
+       "expected": "alcanca",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c02",
+       "why": "A prerrogativa é institucional (ratione muneris): pertence ao Legislativo, não à pessoa, e por isso a renúncia isolada não a afasta."
+      }
+     ]
+    },
+    "passos": [
+     {
+      "titulo": "Folha",
+      "acao": "Leia as quatro linhas e pergunte, em cada uma: há mandato, o lugar é o certo e o diploma já saiu?",
+      "resposta": {},
+      "efeito": "As quatro linhas estão com a etiqueta vazia.",
+      "porque": "O ramo responde a três perguntas: o que o Estatuto é, a quem se aplica e desde quando vale."
+     },
+     {
+      "titulo": "Quem não tem mandato",
+      "acao": "Etiquete a linha do coautor sem mandato.",
+      "resposta": {
+       "correu": "nao"
+      },
+      "efeito": "A etiqueta «Não alcançado» aparece na 1ª linha.",
+      "porque": "A imunidade protege o mandato; quem pratica o crime junto com o parlamentar não a herda (Súmula 245)."
+     },
+     {
+      "titulo": "Território e marco",
+      "acao": "Etiquete o vereador que fala no seu Município e o deputado já diplomado.",
+      "resposta": {
+       "correu": "nao",
+       "vereador": "alcanca",
+       "diploma": "alcanca"
+      },
+      "efeito": "A etiqueta «Alcançado» aparece na 2ª e na 3ª linha.",
+      "porque": "O limite do vereador é a circunscrição do Município; o marco do foro e da imunidade à prisão é a expedição do diploma."
+     },
+     {
+      "titulo": "Renúncia isolada",
+      "acao": "Etiquete a linha do parlamentar que diz abrir mão das imunidades.",
+      "resposta": {
+       "correu": "nao",
+       "vereador": "alcanca",
+       "diploma": "alcanca",
+       "renuncia": "alcanca"
+      },
+      "efeito": "As quatro linhas ficam etiquetadas.",
+      "porque": "Como a garantia pertence ao Legislativo, a declaração individual não a retira: ele continua protegido."
+     }
+    ],
+    "resumo": "O Estatuto protege o mandato, não a pessoa: não se estende ao corréu, não se perde por renúncia isolada, vale para o vereador só na circunscrição do Município e, quanto ao foro e à prisão, começa na expedição do diploma."
+   },
+   "treino": {
+    "mecanica": "comparar",
+    "caso": "Cinco pedidos chegam à assessoria jurídica de uma Casa legislativa. Em cada um, alguém invoca uma garantia do Estatuto dos Congressistas. Parlamentares, sessões e processos fictícios do treino, sem valor de regra.",
+    "lados": [
+     {
+      "value": "alcanca",
+      "label": "Alcançado pela garantia",
+      "curto": "Alcançado",
+      "desc": "Quem exerce o mandato, dentro do limite territorial e depois do marco do diploma; a garantia é do Legislativo e não se perde por renúncia isolada."
+     },
+     {
+      "value": "nao",
+      "label": "Fora do alcance da garantia",
+      "curto": "Não alcançado",
+      "desc": "Quem não tem mandato, quem age fora do limite territorial ou quem ainda não chegou ao marco do diploma."
+     }
+    ],
+    "instrucao": "Envie cada pedido ao lado que diz se a garantia invocada alcança a pessoa e o momento descritos.",
+    "itens": [
+     {
+      "id": "assessor",
+      "label": "Assessor sem mandato é acusado de cometer o crime em conjunto com uma senadora.",
+      "expected": "nao",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c03",
+      "why": "A imunidade não se estende ao corréu: quem age junto com a parlamentar, sem mandato, fica fora (Súmula 245 do STF)."
+     },
+     {
+      "id": "comicio",
+      "label": "Vereador é processado por discurso feito em comício em outro Município.",
+      "expected": "nao",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c04",
+      "why": "A imunidade material do vereador é limitada à circunscrição do seu Município; fora dela, não há proteção."
+     },
+     {
+      "id": "diplomada",
+      "label": "Deputada com diploma expedido, ainda não empossada, invoca a imunidade à prisão.",
+      "expected": "alcanca",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c05",
+      "why": "A imunidade à prisão vale desde a expedição do diploma; a posse não é o marco dessa garantia."
+     },
+     {
+      "id": "termo",
+      "label": "Senador assina termo abrindo mão, por conta própria, das imunidades e depois as invoca.",
+      "expected": "alcanca",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c02",
+      "why": "A prerrogativa é institucional e pertence ao Legislativo: o termo individual não vale como renúncia, e a garantia permanece."
+     },
+     {
+      "id": "eleito",
+      "label": "Candidato eleito, com o diploma ainda não expedido, pede para ser julgado no Supremo.",
+      "expected": "nao",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c05",
+      "why": "O foro no STF começa na expedição do diploma; antes dela, a eleição sozinha não traz a prerrogativa."
+     }
+    ]
+   }
+  },
+  {
+   "nodeId": "r2",
+   "title": "Imunidade material e outras imunidades",
+   "objetivo": "Reconhecer, diante de um fato, qual das garantias do art. 53 está em jogo: a inviolabilidade, o sigilo da fonte, a regra das Forças Armadas ou a do estado de sítio.",
+   "exemplo": {
+    "caso": "Cinco regras do art. 53 da Constituição, como os cartões do kit as enunciam (caput e §§ 6º a 8º).",
+    "modelo": {
+     "mecanica": "classificar",
+     "categorias": [
+      {
+       "value": "inviol",
+       "label": "Inviolabilidade por opiniões, palavras e votos",
+       "curto": "Inviolável",
+       "desc": "O parlamentar não responde, civil nem penalmente, pelo que disse ou votou no mandato; dentro da Casa, o nexo com o mandato é presumido."
+      },
+      {
+       "value": "fonte",
+       "label": "Dispensa de testemunhar (sigilo da fonte)",
+       "curto": "Sigilo",
+       "desc": "Não é obrigado a testemunhar sobre informações recebidas ou prestadas em razão do mandato, nem sobre quem as confiou ou recebeu."
+      },
+      {
+       "value": "fa",
+       "label": "Incorporação às Forças Armadas",
+       "curto": "Forças Armadas",
+       "desc": "A convocação depende de prévia licença da Casa respectiva, mesmo que o parlamentar seja militar e ainda que em tempo de guerra."
+      },
+      {
+       "value": "sitio",
+       "label": "Suspensão por dois terços no estado de sítio",
+       "curto": "Suspensão 2/3",
+       "desc": "No estado de sítio as imunidades subsistem; só o voto de dois terços dos membros da Casa pode afastá-las."
+      }
+     ],
+     "itens": [
+      {
+       "id": "votos",
+       "label": "O parlamentar não responde, civil nem penalmente, por opiniões, palavras e votos.",
+       "expected": "inviol",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c06",
+       "why": "É o caput do art. 53: a proteção cobre as esferas civil e penal."
+      },
+      {
+       "id": "cpi",
+       "label": "Fala em plenário, comissão ou CPI: o nexo com o mandato é presumido.",
+       "expected": "inviol",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c07",
+       "why": "O nexo é requisito da imunidade material; dentro da Casa ele se presume, fora dela precisa de conexão com o mandato."
+      },
+      {
+       "id": "informacoes",
+       "label": "Não é obrigado a depor sobre informações recebidas em razão do mandato.",
+       "expected": "fonte",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c09",
+       "why": "É o art. 53, § 6º: a dispensa alcança as informações e as pessoas que as confiaram ou receberam."
+      },
+      {
+       "id": "guerra",
+       "label": "Parlamentar militar só é convocado, mesmo em guerra, com prévia licença da Casa.",
+       "expected": "fa",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c10",
+       "why": "É o art. 53, § 7º: a licença é da Casa respectiva e vale ainda que em tempo de guerra."
+      },
+      {
+       "id": "doistercos",
+       "label": "No estado de sítio, as imunidades subsistem, salvo voto de dois terços da Casa.",
+       "expected": "sitio",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c11",
+       "why": "É o art. 53, § 8º: o quórum para afastar imunidades no estado de sítio é de dois terços dos membros da Casa."
+      }
+     ]
+    },
+    "passos": [
+     {
+      "titulo": "Folha",
+      "acao": "Leia as cinco linhas: todas são garantias do art. 53, mas de natureza diferente.",
+      "resposta": {},
+      "efeito": "As cinco linhas estão sem etiqueta.",
+      "porque": "O ramo reúne a imunidade material e três imunidades curtas: sigilo da fonte, Forças Armadas e estado de sítio."
+     },
+     {
+      "titulo": "O que foi dito",
+      "acao": "Etiquete as duas linhas que tratam de opiniões, palavras e votos.",
+      "resposta": {
+       "votos": "inviol",
+       "cpi": "inviol"
+      },
+      "efeito": "A etiqueta «Inviolável» aparece nas duas primeiras linhas.",
+      "porque": "A inviolabilidade é civil e penal, e o nexo com o mandato é presumido dentro da Casa."
+     },
+     {
+      "titulo": "O que foi ouvido",
+      "acao": "Etiquete a linha sobre o dever de depor.",
+      "resposta": {
+       "votos": "inviol",
+       "cpi": "inviol",
+       "informacoes": "fonte"
+      },
+      "efeito": "A etiqueta «Sigilo» aparece na 3ª linha.",
+      "porque": "Aqui não se discute a fala do parlamentar, e sim a informação que chegou a ele em razão do mandato."
+     },
+     {
+      "titulo": "Licença e quórum",
+      "acao": "Etiquete a convocação militar e a regra do estado de sítio.",
+      "resposta": {
+       "votos": "inviol",
+       "cpi": "inviol",
+       "informacoes": "fonte",
+       "guerra": "fa",
+       "doistercos": "sitio"
+      },
+      "efeito": "As cinco linhas ficam etiquetadas.",
+      "porque": "A incorporação depende de prévia licença da Casa; no estado de sítio, só dois terços dos membros afastam as imunidades."
+     }
+    ],
+    "resumo": "A inviolabilidade cobre opiniões, palavras e votos, nas esferas civil e penal, com nexo presumido dentro da Casa. O art. 53 traz ainda o sigilo da fonte (§ 6º), a licença prévia da Casa para incorporação às Forças Armadas (§ 7º) e os dois terços para suspender imunidades no estado de sítio (§ 8º)."
+   },
+   "treino": {
+    "mecanica": "classificar",
+    "caso": "Cinco ocorrências registradas pela Procuradoria Parlamentar de uma Casa fictícia. Cada uma se resolve por uma garantia diferente do art. 53. Parlamentares, sessões e processos fictícios do treino, sem valor de regra.",
+    "categorias": [
+     {
+      "value": "inviol",
+      "label": "Inviolabilidade por opiniões, palavras e votos",
+      "curto": "Inviolável",
+      "desc": "O parlamentar não responde, civil nem penalmente, pelo que disse ou votou no mandato; dentro da Casa, o nexo com o mandato é presumido."
+     },
+     {
+      "value": "fonte",
+      "label": "Dispensa de testemunhar (sigilo da fonte)",
+      "curto": "Sigilo",
+      "desc": "Não é obrigado a testemunhar sobre informações recebidas ou prestadas em razão do mandato, nem sobre quem as confiou ou recebeu."
+     },
+     {
+      "value": "fa",
+      "label": "Incorporação às Forças Armadas",
+      "curto": "Forças Armadas",
+      "desc": "A convocação depende de prévia licença da Casa respectiva, mesmo que o parlamentar seja militar e ainda que em tempo de guerra."
+     },
+     {
+      "value": "sitio",
+      "label": "Suspensão por dois terços no estado de sítio",
+      "curto": "Suspensão 2/3",
+      "desc": "No estado de sítio as imunidades subsistem; só o voto de dois terços dos membros da Casa pode afastá-las."
+     }
+    ],
+    "instrucao": "Envie cada ocorrência à garantia que a resolve.",
+    "itens": [
+     {
+      "id": "papeis",
+      "label": "Juiz intima deputada a dizer quem lhe passou, em razão do mandato, os papéis de uma denúncia.",
+      "expected": "fonte",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c09",
+      "why": "Ela não é obrigada a testemunhar sobre as pessoas que lhe confiaram informações em razão do mandato."
+     },
+     {
+      "id": "coronel",
+      "label": "Em tempo de guerra, o Exército convoca um senador que é coronel.",
+      "expected": "fa",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c10",
+      "why": "A incorporação depende de prévia licença da Casa, mesmo sendo ele militar e ainda que em tempo de guerra."
+     },
+     {
+      "id": "tribuna",
+      "label": "Empresário cobra indenização por discurso que um deputado fez na tribuna do plenário.",
+      "expected": "inviol",
+      "cartao": [
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c06",
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c07"
+      ],
+      "why": "A proteção alcança a esfera civil, e a fala em plenário tem nexo presumido com o mandato."
+     },
+     {
+      "id": "excecao",
+      "label": "Decretado o estado de sítio, quer-se afastar as garantias de dois deputados.",
+      "expected": "sitio",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c11",
+      "why": "As imunidades só podem ser afastadas, no estado de sítio, pelo voto de dois terços dos membros da Casa."
+     },
+     {
+      "id": "comissao",
+      "label": "Promotor quer denunciar uma senadora pelo voto que ela proferiu em comissão.",
+      "expected": "inviol",
+      "cartao": [
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c06",
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c07"
+      ],
+      "why": "O voto é protegido também na esfera penal, e o que se passa em comissão tem nexo presumido com o mandato."
+     }
+    ]
+   }
+  },
+  {
+   "nodeId": "r3",
+   "title": "Imunidade formal: prisão e sustação",
+   "objetivo": "Decidir, diante de uma medida contra o parlamentar, se ela é prisão não admitida, se vai à deliberação da Casa ou se vale sem passar por ela.",
+   "exemplo": {
+    "caso": "Quatro medidas que o kit examina ao tratar do art. 53, § 2º, e da ADI 5.526: a prisão preventiva, o flagrante e duas cautelares do art. 319 do CPP.",
+    "modelo": {
+     "mecanica": "classificar",
+     "categorias": [
+      {
+       "value": "vedada",
+       "label": "Prisão que a Constituição não admite",
+       "curto": "Vedada",
+       "desc": "Desde o diploma, toda prisão que não seja em flagrante de crime inafiançável."
+      },
+      {
+       "value": "casa",
+       "label": "Medida submetida à deliberação da Casa",
+       "curto": "Casa resolve",
+       "desc": "Flagrante de crime inafiançável e cautelar que impede, direta ou indiretamente, o exercício do mandato: a Casa resolve por maioria absoluta."
+      },
+      {
+       "value": "segue",
+       "label": "Medida que vale sem ir à Casa",
+       "curto": "Sem a Casa",
+       "desc": "Cautelar diversa da prisão que não impede o exercício do mandato."
+      }
+     ],
+     "itens": [
+      {
+       "id": "preventiva",
+       "label": "Prisão preventiva de parlamentar já diplomado.",
+       "expected": "vedada",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c12",
+       "why": "A única hipótese de prisão desde o diploma é o flagrante de crime inafiançável; a preventiva fica de fora."
+      },
+      {
+       "id": "flagrante",
+       "label": "Prisão em flagrante de crime inafiançável.",
+       "expected": "casa",
+       "cartao": [
+        "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c12",
+        "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c13"
+       ],
+       "why": "É a hipótese admitida, mas a Casa resolve sobre a prisão pelo voto da maioria de seus membros."
+      },
+      {
+       "id": "impede",
+       "label": "Cautelar do art. 319 do CPP que impede o exercício do mandato.",
+       "expected": "casa",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c14",
+       "why": "Na ADI 5.526, a cautelar que impede, direta ou indiretamente, o exercício do mandato é submetida à Casa."
+      },
+      {
+       "id": "multa",
+       "label": "Multa ou bloqueio de bens imposto como cautelar.",
+       "expected": "segue",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c14",
+       "why": "Só vai à Casa a cautelar que impede o exercício do mandato; multa e bloqueio não o impedem."
+      }
+     ]
+    },
+    "passos": [
+     {
+      "titulo": "Folha",
+      "acao": "Leia as quatro medidas e separe, antes de tudo, o que é prisão do que é cautelar diversa.",
+      "resposta": {},
+      "efeito": "As quatro linhas estão sem etiqueta.",
+      "porque": "A imunidade formal protege quanto à prisão e ao andamento do processo, não quanto ao mérito do crime."
+     },
+     {
+      "titulo": "Única hipótese",
+      "acao": "Etiquete a prisão que não é em flagrante de crime inafiançável.",
+      "resposta": {
+       "preventiva": "vedada"
+      },
+      "efeito": "A etiqueta «Vedada» aparece na 1ª linha.",
+      "porque": "Desde o diploma, só o flagrante de crime inafiançável permite prender o parlamentar."
+     },
+     {
+      "titulo": "A Casa resolve",
+      "acao": "Etiquete o flagrante e a cautelar que impede o mandato.",
+      "resposta": {
+       "preventiva": "vedada",
+       "flagrante": "casa",
+       "impede": "casa"
+      },
+      "efeito": "A etiqueta «Casa resolve» aparece na 2ª e na 3ª linha.",
+      "porque": "No flagrante, a Casa resolve por maioria absoluta; a cautelar que impede o mandato também lhe é submetida."
+     },
+     {
+      "titulo": "O que não vai",
+      "acao": "Etiquete a cautelar que deixa o mandato intacto.",
+      "resposta": {
+       "preventiva": "vedada",
+       "flagrante": "casa",
+       "impede": "casa",
+       "multa": "segue"
+      },
+      "efeito": "As quatro linhas ficam etiquetadas.",
+      "porque": "O critério da ADI 5.526 é o impedimento do mandato: sem ele, a cautelar não é levada à Casa."
+     }
+    ],
+    "resumo": "Desde o diploma, o parlamentar só pode ser preso em flagrante de crime inafiançável, e a Casa resolve sobre a prisão por maioria absoluta. Cautelar diversa da prisão só é submetida à Casa quando impede, direta ou indiretamente, o exercício do mandato."
+   },
+   "treino": {
+    "mecanica": "classificar",
+    "caso": "Cinco decisões e ocorrências envolvendo parlamentares federais fictícios, todos já diplomados, chegam à Secretaria-Geral da Mesa. Parlamentares, sessões e processos fictícios do treino, sem valor de regra.",
+    "categorias": [
+     {
+      "value": "vedada",
+      "label": "Prisão que a Constituição não admite",
+      "curto": "Vedada",
+      "desc": "Desde o diploma, toda prisão que não seja em flagrante de crime inafiançável."
+     },
+     {
+      "value": "casa",
+      "label": "Medida submetida à deliberação da Casa",
+      "curto": "Casa resolve",
+      "desc": "Flagrante de crime inafiançável e cautelar que impede, direta ou indiretamente, o exercício do mandato: a Casa resolve por maioria absoluta."
+     },
+     {
+      "value": "segue",
+      "label": "Medida que vale sem ir à Casa",
+      "curto": "Sem a Casa",
+      "desc": "Cautelar diversa da prisão que não impede o exercício do mandato."
+     }
+    ],
+    "instrucao": "Envie cada medida ao tratamento que a Constituição e o STF lhe dão.",
+    "itens": [
+     {
+      "id": "temporaria",
+      "label": "Juiz decreta a prisão temporária de uma deputada.",
+      "expected": "vedada",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c12",
+      "why": "Prisão temporária não é flagrante de crime inafiançável, única hipótese em que o parlamentar pode ser preso."
+     },
+     {
+      "id": "afiancavel",
+      "label": "Senador é detido em flagrante de crime afiançável.",
+      "expected": "vedada",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c12",
+      "why": "O flagrante só autoriza a prisão quando o crime é inafiançável; sendo afiançável, a prisão não é admitida."
+     },
+     {
+      "id": "tortura",
+      "label": "Deputado é surpreendido cometendo tortura, crime inafiançável.",
+      "expected": "casa",
+      "cartao": [
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c12",
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c13"
+      ],
+      "why": "É flagrante de crime inafiançável: a prisão é possível, e a Casa resolve sobre ela por maioria absoluta."
+     },
+     {
+      "id": "afastamento",
+      "label": "O Supremo afasta uma senadora do mandato, como medida diversa da prisão.",
+      "expected": "casa",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c14",
+      "why": "O afastamento impede diretamente o exercício do mandato; por isso a cautelar é submetida à Casa."
+     },
+     {
+      "id": "testemunhas",
+      "label": "O Supremo proíbe um deputado de contatar testemunhas, sem afetar sessões nem votos.",
+      "expected": "segue",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c14",
+      "why": "A cautelar não impede, direta nem indiretamente, o exercício do mandato; não há o que submeter à Casa."
+     }
+    ]
+   }
+  },
+  {
+   "nodeId": "r4",
+   "title": "Foro por prerrogativa de função",
+   "objetivo": "Decidir se o caso vai ao Supremo, olhando a natureza da ação, o vínculo do crime com o cargo e o lugar da diligência.",
+   "exemplo": {
+    "caso": "Quatro situações com que o kit recorta o foro dos parlamentares federais: o texto do art. 53, § 1º, a AP 937 QO (2018) e a ADPF 424 (2025).",
+    "modelo": {
+     "mecanica": "comparar",
+     "lados": [
+      {
+       "value": "stf",
+       "label": "Compete ao STF julgar ou autorizar",
+       "curto": "Vai ao STF",
+       "desc": "Infração penal comum cometida no cargo e em razão dele; busca e apreensão nas dependências do Congresso Nacional."
+      },
+      {
+       "value": "fora",
+       "label": "Não é da competência do STF",
+       "curto": "Fora do STF",
+       "desc": "Ação que não é penal (popular, improbidade, ações civis) e crime que não foi cometido no cargo e em razão dele."
+      }
+     ],
+     "itens": [
+      {
+       "id": "penal",
+       "label": "Infração penal comum de parlamentar federal, cometida no cargo e em razão dele.",
+       "expected": "stf",
+       "cartao": [
+        "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c17",
+        "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c18"
+       ],
+       "why": "É o núcleo do foro: ação penal por infração comum, com o crime praticado no cargo e em razão dele."
+      },
+      {
+       "id": "popular",
+       "label": "Ação popular ou de improbidade proposta contra o parlamentar.",
+       "expected": "fora",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c17",
+       "why": "O foro alcança só infrações penais comuns; ação popular, improbidade e ações civis ficam fora."
+      },
+      {
+       "id": "semvinculo",
+       "label": "Crime comum que não foi cometido em razão do cargo.",
+       "expected": "fora",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c18",
+       "why": "Desde a AP 937 QO, o foro se limita aos crimes cometidos no cargo e em razão dele."
+      },
+      {
+       "id": "busca",
+       "label": "Busca e apreensão nas dependências do Congresso, mesmo sem parlamentar investigado.",
+       "expected": "stf",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c19",
+       "why": "Na ADPF 424, a autorização é exclusiva do Supremo, ainda que o investigado não seja parlamentar."
+      }
+     ]
+    },
+    "passos": [
+     {
+      "titulo": "Folha",
+      "acao": "Leia as quatro linhas e pergunte primeiro: a ação é penal?",
+      "resposta": {},
+      "efeito": "As quatro linhas estão com a etiqueta vazia.",
+      "porque": "O foro é o direito de ser julgado originariamente por um tribunal em razão do cargo, e a Constituição o restringe às infrações penais comuns."
+     },
+     {
+      "titulo": "Natureza da ação",
+      "acao": "Etiquete a linha das ações que não são penais.",
+      "resposta": {
+       "popular": "fora"
+      },
+      "efeito": "A etiqueta «Fora do STF» aparece na 2ª linha.",
+      "porque": "Ação popular, improbidade e ações civis não são infração penal comum."
+     },
+     {
+      "titulo": "Vínculo com o cargo",
+      "acao": "Etiquete os dois crimes: o que tem e o que não tem vínculo com o cargo.",
+      "resposta": {
+       "popular": "fora",
+       "penal": "stf",
+       "semvinculo": "fora"
+      },
+      "efeito": "Aparecem «Vai ao STF» na 1ª linha e «Fora do STF» na 3ª.",
+      "porque": "Desde 2018, só o crime cometido no cargo e em razão dele mantém o foro."
+     },
+     {
+      "titulo": "Lugar da diligência",
+      "acao": "Etiquete a busca dentro do Congresso.",
+      "resposta": {
+       "popular": "fora",
+       "penal": "stf",
+       "semvinculo": "fora",
+       "busca": "stf"
+      },
+      "efeito": "As quatro linhas ficam etiquetadas.",
+      "porque": "Aqui o que decide é o lugar: nas dependências do Congresso, só o Supremo autoriza a busca."
+     }
+    ],
+    "resumo": "O foro no STF alcança só infrações penais comuns e, desde a AP 937 QO, só os crimes cometidos no cargo e em razão dele. Busca e apreensão nas dependências do Congresso depende de autorização exclusiva do STF, mesmo que o investigado não seja parlamentar."
+   },
+   "treino": {
+    "mecanica": "comparar",
+    "caso": "Cinco processos e pedidos envolvendo parlamentares federais fictícios aguardam distribuição. Decida o destino de cada um. Parlamentares, sessões e processos fictícios do treino, sem valor de regra.",
+    "lados": [
+     {
+      "value": "stf",
+      "label": "Compete ao STF julgar ou autorizar",
+      "curto": "Vai ao STF",
+      "desc": "Infração penal comum cometida no cargo e em razão dele; busca e apreensão nas dependências do Congresso Nacional."
+     },
+     {
+      "value": "fora",
+      "label": "Não é da competência do STF",
+      "curto": "Fora do STF",
+      "desc": "Ação que não é penal (popular, improbidade, ações civis) e crime que não foi cometido no cargo e em razão dele."
+     }
+    ],
+    "instrucao": "Envie cada caso ao lado que diz se ele vai ou não ao Supremo.",
+    "itens": [
+     {
+      "id": "relator",
+      "label": "Senador é denunciado por vender o voto em projeto de que era relator.",
+      "expected": "stf",
+      "cartao": [
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c17",
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c18"
+      ],
+      "why": "É infração penal comum, cometida no cargo e em razão dele: está dentro do foro."
+     },
+     {
+      "id": "transito",
+      "label": "Deputado responde por lesão corporal em briga de trânsito anterior à eleição.",
+      "expected": "fora",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c18",
+      "why": "O crime não foi cometido no cargo nem em razão dele; desde a AP 937 QO, não há foro."
+     },
+     {
+      "id": "cobranca",
+      "label": "Banco move ação civil de cobrança contra uma deputada federal.",
+      "expected": "fora",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c17",
+      "why": "O foro alcança só infrações penais comuns; ações civis ficam fora."
+     },
+     {
+      "id": "sala",
+      "label": "Polícia pede busca na sala de um servidor investigado, dentro do prédio do Congresso.",
+      "expected": "stf",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c19",
+      "why": "A busca nas dependências do Congresso exige autorização exclusiva do Supremo, mesmo sem parlamentar investigado."
+     },
+     {
+      "id": "familia",
+      "label": "Deputada, já no mandato, é acusada de estelionato em negócio particular de família.",
+      "expected": "fora",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c18",
+      "why": "O crime ocorreu durante o mandato, mas não em razão dele; faltando esse vínculo, o foro não se aplica."
+     }
+    ]
+   }
+  },
+  {
+   "nodeId": "r5",
+   "title": "Vedações e perda do mandato",
+   "objetivo": "Decidir, diante de um fato, se ele leva à perda do mandato e, levando, se a Casa decide ou a Mesa apenas declara.",
+   "exemplo": {
+    "caso": "Cinco hipóteses dos arts. 54 e 55 da Constituição, como os cartões do kit as apresentam.",
+    "modelo": {
+     "mecanica": "classificar",
+     "categorias": [
+      {
+       "value": "casa",
+       "label": "A Casa decide a perda",
+       "curto": "Casa decide",
+       "desc": "Infração às vedações do art. 54, quebra de decoro e, pelo texto da CF, condenação criminal transitada em julgado: decisão por maioria absoluta, provocada pela Mesa ou por partido."
+      },
+      {
+       "value": "mesa",
+       "label": "A Mesa declara a perda",
+       "curto": "Mesa declara",
+       "desc": "Faltas à terça parte das sessões ordinárias, perda ou suspensão de direitos políticos e decreto da Justiça Eleitoral."
+      },
+      {
+       "value": "sem",
+       "label": "Não há causa de perda",
+       "curto": "Sem perda",
+       "desc": "A conduta cabe em exceção: contrato de cláusulas uniformes, faltas com licença ou missão autorizada, suplente não convocado."
+      }
+     ],
+     "itens": [
+      {
+       "id": "decoro",
+       "label": "Abuso das prerrogativas ou percepção de vantagens indevidas (quebra de decoro).",
+       "expected": "casa",
+       "cartao": [
+        "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c24",
+        "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c25"
+       ],
+       "why": "São as condutas que o art. 55, § 1º, define como quebra de decoro; a perda é decidida pela Casa, provocada pela Mesa ou por partido."
+      },
+      {
+       "id": "condenacao",
+       "label": "Condenação criminal transitada em julgado, pelo texto da CF.",
+       "expected": "casa",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c27",
+       "why": "A jurisprudência oscilou, mas a letra do art. 55, VI e § 2º, entrega a decisão à Casa, por maioria absoluta."
+      },
+      {
+       "id": "politicos",
+       "label": "Perda ou suspensão dos direitos políticos.",
+       "expected": "mesa",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c26",
+       "why": "Está entre as causas do art. 55, § 3º: a Mesa apenas declara."
+      },
+      {
+       "id": "faltas",
+       "label": "Faltas, sem licença, à terça parte das sessões ordinárias da sessão legislativa.",
+       "expected": "mesa",
+       "cartao": [
+        "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c23",
+        "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c26"
+       ],
+       "why": "A fração é a terça parte, salvo licença ou missão autorizada; verificado o fato, a Mesa declara."
+      },
+      {
+       "id": "uniformes",
+       "label": "Contrato com entidade pública que obedece a cláusulas uniformes.",
+       "expected": "sem",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c20",
+       "why": "É a exceção do art. 54, I, a: esse contrato não infringe a vedação que vale desde o diploma."
+      }
+     ]
+    },
+    "passos": [
+     {
+      "titulo": "Folha",
+      "acao": "Leia as cinco linhas e pergunte primeiro: o fato é mesmo causa de perda?",
+      "resposta": {},
+      "efeito": "As cinco linhas estão sem etiqueta.",
+      "porque": "Vedações são as proibições do art. 54; perda é a extinção do mandato nas causas do art. 55."
+     },
+     {
+      "titulo": "Exceção",
+      "acao": "Etiquete o contrato que a própria Constituição ressalva.",
+      "resposta": {
+       "uniformes": "sem"
+      },
+      "efeito": "A etiqueta «Sem perda» aparece na última linha.",
+      "porque": "O contrato de cláusulas uniformes é a exceção à proibição de contratar com entidades públicas."
+     },
+     {
+      "titulo": "Fato objetivo",
+      "acao": "Etiquete as duas causas em que basta verificar o fato.",
+      "resposta": {
+       "uniformes": "sem",
+       "politicos": "mesa",
+       "faltas": "mesa"
+      },
+      "efeito": "A etiqueta «Mesa declara» aparece na 3ª e na 4ª linha.",
+      "porque": "Faltas e direitos políticos estão no art. 55, III a V e § 3º: a Mesa apenas declara."
+     },
+     {
+      "titulo": "Julgamento",
+      "acao": "Etiquete o decoro e a condenação criminal.",
+      "resposta": {
+       "uniformes": "sem",
+       "politicos": "mesa",
+       "faltas": "mesa",
+       "decoro": "casa",
+       "condenacao": "casa"
+      },
+      "efeito": "As cinco linhas ficam etiquetadas.",
+      "porque": "Nesses casos a perda depende de decisão da Casa, por maioria absoluta, provocada pela Mesa ou por partido representado no Congresso."
+     }
+    ],
+    "resumo": "Nas faltas à terça parte das sessões, na perda ou suspensão de direitos políticos e no decreto da Justiça Eleitoral, a Mesa apenas declara. Na quebra de decoro e, pelo texto da CF, na condenação criminal transitada em julgado, a Casa decide por maioria absoluta. Contrato de cláusulas uniformes e suplente não convocado ficam fora das vedações."
+   },
+   "treino": {
+    "mecanica": "classificar",
+    "caso": "Cinco representações chegam à Mesa de uma Casa do Congresso contra parlamentares fictícios. A prova pede a letra da Constituição. Parlamentares, sessões e processos fictícios do treino, sem valor de regra.",
+    "categorias": [
+     {
+      "value": "casa",
+      "label": "A Casa decide a perda",
+      "curto": "Casa decide",
+      "desc": "Infração às vedações do art. 54, quebra de decoro e, pelo texto da CF, condenação criminal transitada em julgado: decisão por maioria absoluta, provocada pela Mesa ou por partido."
+     },
+     {
+      "value": "mesa",
+      "label": "A Mesa declara a perda",
+      "curto": "Mesa declara",
+      "desc": "Faltas à terça parte das sessões ordinárias, perda ou suspensão de direitos políticos e decreto da Justiça Eleitoral."
+     },
+     {
+      "value": "sem",
+      "label": "Não há causa de perda",
+      "curto": "Sem perda",
+      "desc": "A conduta cabe em exceção: contrato de cláusulas uniformes, faltas com licença ou missão autorizada, suplente não convocado."
+     }
+    ],
+    "instrucao": "Envie cada representação ao desfecho que a Constituição lhe dá.",
+    "itens": [
+     {
+      "id": "ausente",
+      "label": "Deputada faltou, sem licença nem missão, a metade das sessões ordinárias da sessão legislativa.",
+      "expected": "mesa",
+      "cartao": [
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c23",
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c26"
+      ],
+      "why": "A metade supera a terça parte e não há licença nem missão autorizada: verificado o fato, a Mesa apenas declara."
+     },
+     {
+      "id": "eleitoral",
+      "label": "A Justiça Eleitoral decretou que um senador deve deixar o mandato.",
+      "expected": "mesa",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c26",
+      "why": "O decreto da Justiça Eleitoral está entre as causas em que a Mesa apenas declara."
+     },
+     {
+      "id": "transito",
+      "label": "Senadora sofreu condenação criminal definitiva, já sem recurso possível.",
+      "expected": "casa",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c27",
+      "why": "Pelo texto da CF, a condenação criminal transitada em julgado é decidida pela Casa, por maioria absoluta."
+     },
+     {
+      "id": "emenda",
+      "label": "Deputado recebeu vantagem indevida para apresentar uma emenda.",
+      "expected": "casa",
+      "cartao": [
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c24",
+       "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c25"
+      ],
+      "why": "A percepção de vantagens indevidas é quebra de decoro pela própria Constituição; a perda depende de decisão da Casa."
+     },
+     {
+      "id": "suplente",
+      "label": "Suplente ainda não convocado mantém contrato com uma empresa pública.",
+      "expected": "sem",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c22",
+      "why": "As vedações não alcançam o suplente não convocado, porque ele não está no exercício do mandato."
+     }
+    ]
+   }
+  },
+  {
+   "nodeId": "r6",
+   "title": "Licenças, suplência e afastamento",
+   "objetivo": "Encadear o caminho de uma vaga na Câmara: da convocação do suplente à eleição, quando não há suplente e o tempo que resta o exige.",
+   "exemplo": {
+    "caso": "O caminho da vaga, como o kit o descreve a partir do art. 56, § 2º, da Constituição e do art. 241 do RICD.",
+    "modelo": {
+     "mecanica": "ordenar",
+     "etapas": [
+      {
+       "id": "vaga",
+       "label": "Ocorre a vaga na Câmara dos Deputados.",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c32",
+       "why": "É o ponto de partida: a vaga é um dos casos em que se convoca o suplente."
+      },
+      {
+       "id": "convoca",
+       "label": "A Mesa tem 48 horas para convocar o suplente.",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c32",
+       "why": "Aberta a vaga, a primeira providência é a convocação, no prazo do art. 241 do RICD."
+      },
+      {
+       "id": "falta",
+       "label": "Não havendo suplente, confere-se o tempo que resta de mandato.",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c33",
+       "why": "Só quando a convocação não é possível surge a pergunta do art. 56, § 2º: quanto falta para o fim do mandato."
+      },
+      {
+       "id": "eleicao",
+       "label": "Se faltarem mais de 15 meses, faz-se eleição para preencher a vaga.",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c33",
+       "why": "A eleição é o desfecho, e depende de faltarem mais de quinze meses para o término do mandato."
+      }
+     ],
+     "ordemCorreta": [
+      "vaga",
+      "convoca",
+      "falta",
+      "eleicao"
+     ],
+     "ordemInicial": [
+      "falta",
+      "eleicao",
+      "vaga",
+      "convoca"
+     ]
+    },
+    "passos": [
+     {
+      "titulo": "Fora de ordem",
+      "acao": "Leia as quatro linhas como estão na folha.",
+      "resposta": [
+       "falta",
+       "eleicao",
+       "vaga",
+       "convoca"
+      ],
+      "efeito": "As linhas ficam marcadas com ✕.",
+      "porque": "Não se fala em eleição antes de haver vaga, nem antes de saber se há suplente a convocar."
+     },
+     {
+      "titulo": "Vaga e convocação",
+      "acao": "Suba a vaga para a 1ª posição e, logo abaixo, a convocação pela Mesa.",
+      "resposta": [
+       "vaga",
+       "convoca",
+       "falta",
+       "eleicao"
+      ],
+      "efeito": "As quatro linhas ganham ✓.",
+      "porque": "A regra é convocar o suplente em 48 horas; a conta dos 15 meses só aparece quando não há suplente."
+     },
+     {
+      "titulo": "Conferência",
+      "acao": "Releia o fim da folha: a conta do tempo vem antes da eleição.",
+      "resposta": [
+       "vaga",
+       "convoca",
+       "falta",
+       "eleicao"
+      ],
+      "efeito": "A ordem fica confirmada, com as quatro linhas em ✓.",
+      "porque": "A eleição depende do resultado da conta: só se faz se faltarem mais de 15 meses."
+     }
+    ],
+    "resumo": "Aberta a vaga, a Mesa convoca o suplente em 48 horas. Se não houver suplente, só se faz eleição quando faltam mais de 15 meses para o fim do mandato."
+   },
+   "treino": {
+    "mecanica": "ordenar",
+    "caso": "A ata de uma Câmara fictícia registra, fora de ordem, o que aconteceu com a cadeira da deputada Lia. Parlamentares, sessões e processos fictícios do treino, sem valor de regra.",
+    "instrucao": "Mova os registros até que a ata conte os fatos na ordem em que as regras os fazem acontecer.",
+    "etapas": [
+     {
+      "id": "renuncia",
+      "label": "A deputada Lia renuncia ao mandato, e sua cadeira fica sem titular.",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c32",
+      "why": "A renúncia abre a vaga; sem vaga, não há suplente a chamar."
+     },
+     {
+      "id": "chama",
+      "label": "Dentro de 48 horas, a Mesa chama Otto, o único nome da lista de substitutos.",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c32",
+      "why": "A convocação é a primeira providência depois da vaga e cabe à Mesa, em 48 horas."
+     },
+     {
+      "id": "recusa",
+      "label": "Otto recusa a convocação por escrito.",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c32",
+      "why": "A recusa só pode vir depois da convocação; como Otto era o único da lista, não resta quem chamar."
+     },
+     {
+      "id": "apura",
+      "label": "Sem substituto a chamar, a Secretaria apura que restam 20 meses de mandato.",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c33",
+      "why": "A conta do tempo só é feita quando a vaga fica sem suplente."
+     },
+     {
+      "id": "urnas",
+      "label": "Como o tempo restante supera 15 meses, é marcada eleição para a cadeira.",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c33",
+      "why": "Vinte meses são mais de quinze: a Constituição manda fazer eleição para preencher a vaga."
+     }
+    ],
+    "ordemCorreta": [
+     "renuncia",
+     "chama",
+     "recusa",
+     "apura",
+     "urnas"
+    ],
+    "ordemInicial": [
+     "apura",
+     "recusa",
+     "urnas",
+     "renuncia",
+     "chama"
+    ]
+   }
+  },
+  {
+   "nodeId": "r7",
+   "title": "RICD arts. 226 a 251 e comparação",
+   "objetivo": "Conferir se um ato praticado na Câmara respeita o prazo, o quórum, a autorização ou o rito que o Regimento e a Constituição fixam.",
+   "exemplo": {
+    "caso": "Quatro atos conferidos com regras do Título VII do RICD e com o art. 55, § 2º, da Constituição, tal como os cartões do kit as trazem.",
+    "modelo": {
+     "mecanica": "comparar",
+     "lados": [
+      {
+       "value": "conforme",
+       "label": "De acordo com a regra aplicável",
+       "curto": "Conforme",
+       "desc": "O ato respeita o prazo, o quórum, a autorização ou o rito que o RICD ou a Constituição fixam."
+      },
+      {
+       "value": "contraria",
+       "label": "Em desacordo com a regra aplicável",
+       "curto": "Contraria",
+       "desc": "O ato passa do prazo, dispensa a autorização exigida, desfaz o que é irretratável ou troca o rito."
+      }
+     ],
+     "itens": [
+      {
+       "id": "quinze",
+       "label": "Deputado exonerado do cargo de Ministro reassume o mandato em até 15 dias.",
+       "expected": "conforme",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c35",
+       "why": "O art. 230, § 3º, do RICD dá 15 dias; não reassumir é falta de decoro."
+      },
+      {
+       "id": "reprografia",
+       "label": "Ex-deputado usa a reprografia sem autorização prévia do Presidente.",
+       "expected": "contraria",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c37",
+       "why": "Pelo art. 234 do RICD, reprografia e processamento de dados exigem prévia autorização do Presidente."
+      },
+      {
+       "id": "retirada",
+       "label": "Renúncia já lida no expediente é retirada pelo deputado no dia seguinte.",
+       "expected": "contraria",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c38",
+       "why": "Lida no expediente ou disponibilizada no Diário da Câmara, o que ocorrer primeiro, a renúncia é efetiva e irretratável (art. 239)."
+      },
+      {
+       "id": "ostensiva",
+       "label": "Perda do mandato por decoro decidida por maioria absoluta, em votação ostensiva.",
+       "expected": "conforme",
+       "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c41",
+       "why": "É o quórum do art. 55, § 2º, da CF, com a votação ostensiva trazida pela EC 76/2013."
+      }
+     ]
+    },
+    "passos": [
+     {
+      "titulo": "Folha",
+      "acao": "Leia os quatro atos e localize, em cada um, o prazo, o quórum ou a autorização em jogo.",
+      "resposta": {},
+      "efeito": "As quatro linhas estão com a etiqueta vazia.",
+      "porque": "O Título VII do RICD repete, completa ou desatualiza a Constituição; conferir um ato é achar a regra que o mede."
+     },
+     {
+      "titulo": "Prazo e quórum",
+      "acao": "Etiquete o retorno do ex-Ministro e a votação por decoro.",
+      "resposta": {
+       "quinze": "conforme",
+       "ostensiva": "conforme"
+      },
+      "efeito": "A etiqueta «Conforme» aparece na 1ª e na 4ª linha.",
+      "porque": "Quinze dias para reassumir e maioria absoluta em votação ostensiva são exatamente o que as regras pedem."
+     },
+     {
+      "titulo": "Autorização",
+      "acao": "Etiquete o uso da reprografia pelo ex-deputado.",
+      "resposta": {
+       "quinze": "conforme",
+       "ostensiva": "conforme",
+       "reprografia": "contraria"
+      },
+      "efeito": "A etiqueta «Contraria» aparece na 2ª linha.",
+      "porque": "O ex-deputado precisa de prévia autorização do Presidente justamente para reprografia e processamento de dados."
+     },
+     {
+      "titulo": "Irretratável",
+      "acao": "Etiquete a retirada da renúncia depois da leitura.",
+      "resposta": {
+       "quinze": "conforme",
+       "ostensiva": "conforme",
+       "reprografia": "contraria",
+       "retirada": "contraria"
+      },
+      "efeito": "As quatro linhas ficam etiquetadas.",
+      "porque": "Depois de lida no expediente, a renúncia expressa não admite volta."
+     }
+    ],
+    "resumo": "No RICD: 15 dias para o ex-Ministro reassumir (art. 230, § 3º), autorização do Presidente para reprografia e processamento de dados do ex-deputado (art. 234), renúncia irretratável depois de lida ou publicada (art. 239) e 72 horas para o parecer da CCJC no flagrante (art. 251). Na CF, a perda por decoro exige maioria absoluta em votação ostensiva."
+   },
+   "treino": {
+    "mecanica": "comparar",
+    "caso": "Uma consultora fictícia revisa cinco registros da ata de uma semana na Câmara dos Deputados e confere cada um com o Regimento. Parlamentares, sessões e processos fictícios do treino, sem valor de regra.",
+    "lados": [
+     {
+      "value": "conforme",
+      "label": "De acordo com a regra aplicável",
+      "curto": "Conforme",
+      "desc": "O ato respeita o prazo, o quórum, a autorização ou o rito que o RICD ou a Constituição fixam."
+     },
+     {
+      "value": "contraria",
+      "label": "Em desacordo com a regra aplicável",
+      "curto": "Contraria",
+      "desc": "O ato passa do prazo, dispensa a autorização exigida, desfaz o que é irretratável ou troca o rito."
+     }
+    ],
+    "instrucao": "Envie cada registro ao lado que diz se o ato respeitou a regra.",
+    "itens": [
+     {
+      "id": "ines",
+      "label": "A deputada Inês, exonerada do ministério no dia 1º, reassumiu a cadeira no dia 25.",
+      "expected": "contraria",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c35",
+      "why": "O prazo para reassumir é de 15 dias; no dia 25 ele já havia passado."
+     },
+     {
+      "id": "dados",
+      "label": "Ex-deputado só usou o processamento de dados depois de autorizado pelo Presidente.",
+      "expected": "conforme",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c37",
+      "why": "Para o processamento de dados, o ex-deputado depende de prévia autorização do Presidente, e ela foi obtida."
+     },
+     {
+      "id": "diario",
+      "label": "A renúncia saiu no Diário da Câmara antes da leitura, e a Mesa já a tratou como efetiva.",
+      "expected": "conforme",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c38",
+      "why": "A renúncia se torna efetiva com a leitura no expediente ou a disponibilização no Diário, o que ocorrer primeiro."
+     },
+     {
+      "id": "parecer",
+      "label": "A CCJC entregou o parecer sobre o flagrante cinco dias após receber os autos.",
+      "expected": "contraria",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c40",
+      "why": "O prazo da CCJC para o parecer sobre a prisão em flagrante é de 72 horas; cinco dias o excedem."
+     },
+     {
+      "id": "rito",
+      "label": "A representação por quebra de decoro tramitou sem seguir o Código de Ética.",
+      "expected": "contraria",
+      "cartao": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c39",
+      "why": "O art. 244 do RICD remete o processo por decoro ao Código de Ética e Decoro Parlamentar (Res. 25/2001)."
+     }
+    ]
+   }
+  }
+ ]
+}

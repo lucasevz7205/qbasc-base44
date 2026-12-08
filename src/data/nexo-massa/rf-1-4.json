@@ -1,0 +1,1884 @@
+{
+  "topicId": "rf-1-4",
+  "subjectId": "rf",
+  "rotulo": "RF 1.4",
+  "kitTitulo": "RF 1.4 · Diarização de falantes",
+  "etiqueta": "RF 1.4 · Reconhecimento de Fala",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (tarefa de voz; geração do embedding; linha de solução; parcela da DER; captação; fonte do nome)",
+    "etapas do pipeline de diarização e do agrupamento hierárquico, postas em ordem",
+    "linhas de saída de sistemas fictícios, com intervalos de tempo e rótulos anônimos"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "As quatro tarefas que o edital junta",
+      "objetivo": "Decidir, pela pergunta respondida e pela saída, qual das quatro tarefas de voz está em jogo.",
+      "exemplo": {
+        "caso": "O subitem «identificação e separação de múltiplos oradores» junta quatro tarefas tecnicamente distintas. A apostila define cada uma pela pergunta que responde e pelo que devolve.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "diar",
+              "label": "Diarização de falantes",
+              "curto": "Diarização",
+              "desc": "Responde a «quem falou quando»: segmentos de tempo com rótulos anônimos, sem cadastro de vozes."
+            },
+            {
+              "value": "ident",
+              "label": "Identificação de locutor",
+              "curto": "Identificação",
+              "desc": "Determina de quem é uma voz desconhecida, entre falantes cadastrados: comparação de um para muitos."
+            },
+            {
+              "value": "verif",
+              "label": "Verificação de locutor",
+              "curto": "Verificação",
+              "desc": "Confirma se a voz é de quem diz ser: comparação de um para um, com cadastro; a resposta é aceitar ou rejeitar."
+            },
+            {
+              "value": "sep",
+              "label": "Separação de fala",
+              "curto": "Separação",
+              "desc": "Isola os sinais misturados e sobrepostos: a saída é áudio, um sinal para cada voz."
+            }
+          ],
+          "itens": [
+            {
+              "id": "quando",
+              "label": "Indica quem falou quando e devolve rótulos anônimos, como spk_0 e spk_1, sem cadastro prévio.",
+              "expected": "diar",
+              "cartao": [
+                "rf-1-4-c004",
+                "rf-1-4-c005",
+                "rf-1-4-c006"
+              ],
+              "why": "Segmentos de tempo com rótulos anônimos e sem cadastro: o sistema não sabe o nome de ninguém."
+            },
+            {
+              "id": "muitos",
+              "label": "Determina a identidade de uma voz desconhecida, entre falantes cadastrados: um para muitos.",
+              "expected": "ident",
+              "cartao": [
+                "rf-1-4-c008",
+                "rf-1-4-c009",
+                "rf-1-4-c010"
+              ],
+              "why": "Compara-se uma voz com muitos cadastros para lhe dar nome; sem cadastro prévio, não há como."
+            },
+            {
+              "id": "alega",
+              "label": "A pessoa alega ser alguém, e o sistema aceita ou rejeita: comparação de um para um.",
+              "expected": "verif",
+              "cartao": [
+                "rf-1-4-c011",
+                "rf-1-4-c012"
+              ],
+              "why": "Confere-se uma voz contra um único cadastro: é o uso típico de biometria."
+            },
+            {
+              "id": "sinais",
+              "label": "Estima os sinais individuais misturados numa gravação; a saída é áudio, um sinal para cada voz.",
+              "expected": "sep",
+              "cartao": [
+                "rf-1-4-c015",
+                "rf-1-4-c017"
+              ],
+              "why": "É o «problema do coquetel»: a saída é áudio, e não intervalos de tempo com rótulo."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte, em cada uma: há cadastro de vozes? O que sai?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Cadastro e tipo de saída são os dois critérios que distinguem as tarefas."
+          },
+          {
+            "titulo": "Sem cadastro",
+            "acao": "Etiquete a linha dos rótulos anônimos.",
+            "resposta": {
+              "quando": "diar"
+            },
+            "efeito": "A etiqueta «Diarização» aparece na 1ª linha.",
+            "porque": "A diarização responde a «quem falou quando» e não exige cadastro prévio."
+          },
+          {
+            "titulo": "Com cadastro",
+            "acao": "Etiquete as duas linhas que partem de vozes cadastradas.",
+            "resposta": {
+              "quando": "diar",
+              "muitos": "ident",
+              "alega": "verif"
+            },
+            "efeito": "Aparecem «Identificação» e «Verificação».",
+            "porque": "As duas exigem cadastro: uma compara de um para muitos, a outra de um para um."
+          },
+          {
+            "titulo": "Saída em áudio",
+            "acao": "Etiquete a linha cuja saída é um sinal para cada voz.",
+            "resposta": {
+              "quando": "diar",
+              "muitos": "ident",
+              "alega": "verif",
+              "sinais": "sep"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A separação de fala isola sinais sobrepostos; não indica quem falou quando."
+          }
+        ],
+        "resumo": "Diarizar é separar turnos; identificar é dar nomes; verificar é conferir um nome; separar é desembaraçar vozes. Só a diarização dispensa cadastro, e só a separação devolve áudio."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco anotações sobre o sistema de voz da Câmara Municipal fictícia de Porto Azul. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "diar",
+            "label": "Diarização de falantes",
+            "curto": "Diarização",
+            "desc": "Responde a «quem falou quando»: segmentos de tempo com rótulos anônimos, sem cadastro de vozes."
+          },
+          {
+            "value": "ident",
+            "label": "Identificação de locutor",
+            "curto": "Identificação",
+            "desc": "Determina de quem é uma voz desconhecida, entre falantes cadastrados: comparação de um para muitos."
+          },
+          {
+            "value": "verif",
+            "label": "Verificação de locutor",
+            "curto": "Verificação",
+            "desc": "Confirma se a voz é de quem diz ser: comparação de um para um, com cadastro; a resposta é aceitar ou rejeitar."
+          },
+          {
+            "value": "sep",
+            "label": "Separação de fala",
+            "curto": "Separação",
+            "desc": "Isola os sinais misturados e sobrepostos: a saída é áudio, um sinal para cada voz."
+          }
+        ],
+        "instrucao": "Envie cada anotação à tarefa que ela descreve.",
+        "itens": [
+          {
+            "id": "volta",
+            "label": "O sistema marca que a voz das 9h05 voltou às 9h40, sem saber de quem ela é.",
+            "expected": "diar",
+            "cartao": "rf-1-4-c007",
+            "why": "Saber apenas que dois trechos são do mesmo falante, sem nome, é tudo o que a diarização sabe."
+          },
+          {
+            "id": "quarenta",
+            "label": "Uma voz desconhecida é comparada com as amostras dos 40 vereadores cadastrados.",
+            "expected": "ident",
+            "cartao": [
+              "rf-1-4-c008",
+              "rf-1-4-c009",
+              "rf-1-4-c010"
+            ],
+            "why": "Uma voz contra muitos cadastros, para descobrir de quem é: comparação de um para muitos."
+          },
+          {
+            "id": "remoto",
+            "label": "No voto remoto, a vereadora diz quem é, e o sistema aceita ou rejeita pela voz.",
+            "expected": "verif",
+            "cartao": [
+              "rf-1-4-c011",
+              "rf-1-4-c012"
+            ],
+            "why": "Há uma alegação de identidade conferida contra um único cadastro: um para um."
+          },
+          {
+            "id": "arquivos",
+            "label": "Do tumulto, o programa devolve três arquivos de áudio, um para cada voz misturada.",
+            "expected": "sep",
+            "cartao": [
+              "rf-1-4-c015",
+              "rf-1-4-c017",
+              "rf-1-4-c018"
+            ],
+            "why": "A saída é áudio, um sinal por voz; nada se diz sobre quem falou quando."
+          },
+          {
+            "id": "horarios",
+            "label": "A saída traz «Falante A» e «Falante B» com seus horários; nenhuma voz foi cadastrada.",
+            "expected": "diar",
+            "cartao": [
+              "rf-1-4-c005",
+              "rf-1-4-c006"
+            ],
+            "why": "Rótulos anônimos com intervalos de tempo, sem cadastro prévio de vozes."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Pipeline de diarização",
+      "objetivo": "Pôr em ordem as etapas do pipeline por agrupamento, da detecção de voz ao pós-processamento.",
+      "exemplo": {
+        "caso": "O caminho clássico da apostila tem quatro passos principais e mais um pós-processamento. O resultado é uma lista de intervalos com rótulo, como «00:00–00:42 Falante 1».",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "vad",
+              "label": "Detecção de atividade de voz: separa os trechos com fala dos trechos sem fala.",
+              "cartao": [
+                "rf-1-4-c029",
+                "rf-1-4-c025"
+              ],
+              "why": "É o primeiro passo: antes de tudo, descartam-se silêncio, ruído e música."
+            },
+            {
+              "id": "seg",
+              "label": "Segmentação: corta a fala em trechos curtos, nos pontos de troca de falante.",
+              "cartao": [
+                "rf-1-4-c030",
+                "rf-1-4-c027"
+              ],
+              "why": "Só se corta o que já foi marcado como fala; cada trecho deve ter um só falante."
+            },
+            {
+              "id": "emb",
+              "label": "Extração de embeddings de locutor: cada trecho vira um vetor.",
+              "cartao": [
+                "rf-1-4-c026",
+                "rf-1-4-c025"
+              ],
+              "why": "Os vetores são extraídos dos trechos já cortados."
+            },
+            {
+              "id": "agr",
+              "label": "Agrupamento: reúne os vetores parecidos; cada grupo é um falante e recebe um rótulo.",
+              "cartao": "rf-1-4-c031",
+              "why": "Só há o que agrupar depois de existirem os vetores."
+            },
+            {
+              "id": "pos",
+              "label": "Pós-processamento: refina as fronteiras pela ressegmentação.",
+              "cartao": [
+                "rf-1-4-c032",
+                "rf-1-4-c027"
+              ],
+              "why": "É o quinto passo: ajusta o resultado dos quatro passos principais."
+            }
+          ],
+          "ordemCorreta": [
+            "vad",
+            "seg",
+            "emb",
+            "agr",
+            "pos"
+          ],
+          "ordemInicial": [
+            "agr",
+            "pos",
+            "vad",
+            "emb",
+            "seg"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as cinco linhas como estão na folha.",
+            "resposta": [
+              "agr",
+              "pos",
+              "vad",
+              "emb",
+              "seg"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "Não se agrupam vetores que ainda não foram extraídos."
+          },
+          {
+            "titulo": "Fala ou não fala",
+            "acao": "Suba a detecção de atividade de voz para a 1ª posição.",
+            "resposta": [
+              "vad",
+              "agr",
+              "pos",
+              "emb",
+              "seg"
+            ],
+            "efeito": "A 1ª linha ganha ✓.",
+            "porque": "A detecção só distingue fala de não fala; ela não distingue um falante do outro."
+          },
+          {
+            "titulo": "Cortar e medir",
+            "acao": "Ponha a segmentação em 2º lugar e a extração de embeddings em 3º.",
+            "resposta": [
+              "vad",
+              "seg",
+              "emb",
+              "agr",
+              "pos"
+            ],
+            "efeito": "As cinco linhas ganham ✓.",
+            "porque": "Primeiro se corta nos pontos de troca de falante; depois cada trecho vira vetor. Agrupamento e pós-processamento já ficam nos dois últimos lugares."
+          }
+        ],
+        "resumo": "Detecção de atividade de voz, segmentação, embeddings, agrupamento e pós-processamento. A saída é uma lista de intervalos com rótulo; a diarização não produz palavras."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "A gravação de uma reunião da Comissão de Orçamento fictícia de Serra Clara passa por um diarizador clássico, e depois se monta o texto. As anotações do técnico estão embaralhadas. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Ponha as anotações na ordem em que as etapas acontecem.",
+        "etapas": [
+          {
+            "id": "campainha",
+            "label": "O sistema descarta a campainha e o silêncio e fica só com os trechos de fala.",
+            "cartao": "rf-1-4-c029",
+            "why": "É a detecção de atividade de voz, primeiro passo: distingue fala de não fala."
+          },
+          {
+            "id": "cortes",
+            "label": "A fala é cortada nos pontos em que um orador para e outro começa.",
+            "cartao": "rf-1-4-c030",
+            "why": "É a segmentação: busca os pontos de troca de falante na fala já detectada."
+          },
+          {
+            "id": "vetores",
+            "label": "Cada trecho curto é transformado em um vetor.",
+            "cartao": [
+              "rf-1-4-c026",
+              "rf-1-4-c025"
+            ],
+            "why": "É a extração de embeddings de locutor, feita sobre os trechos já cortados."
+          },
+          {
+            "id": "grupos",
+            "label": "Os vetores parecidos são reunidos, e cada grupo ganha um rótulo: A, B, C.",
+            "cartao": "rf-1-4-c031",
+            "why": "É o agrupamento: cada grupo corresponde a um falante e recebe um rótulo."
+          },
+          {
+            "id": "fronteiras",
+            "label": "As fronteiras dos turnos são refinadas pela ressegmentação.",
+            "cartao": "rf-1-4-c032",
+            "why": "É o pós-processamento, que fecha o caminho clássico."
+          },
+          {
+            "id": "cruza",
+            "label": "A lista de turnos é cruzada com as palavras e os tempos do reconhecedor.",
+            "cartao": [
+              "rf-1-4-c035",
+              "rf-1-4-c034"
+            ],
+            "why": "O texto com falas atribuídas só nasce depois de pronta a diarização, pelo cruzamento das duas saídas."
+          }
+        ],
+        "ordemCorreta": [
+          "campainha",
+          "cortes",
+          "vetores",
+          "grupos",
+          "fronteiras",
+          "cruza"
+        ],
+        "ordemInicial": [
+          "grupos",
+          "cruza",
+          "campainha",
+          "fronteiras",
+          "cortes",
+          "vetores"
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Embeddings de locutor: duas gerações",
+      "objetivo": "Decidir se a descrição é do embedding estatístico ou do embedding neural.",
+      "exemplo": {
+        "caso": "O embedding de locutor é um vetor de tamanho fixo que representa quem fala. A apostila compara as duas gerações em tabela: como cada uma é obtida e que papel histórico teve.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "ivec",
+              "label": "i-vector (geração estatística)",
+              "curto": "i-vector",
+              "desc": "Embedding estatístico: projeção de estatísticas de um modelo de misturas de gaussianas; base dos sistemas até cerca de 2018."
+            },
+            {
+              "value": "xvec",
+              "label": "x-vector (geração neural)",
+              "curto": "x-vector",
+              "desc": "Embedding neural: rede profunda treinada para discriminar falantes; é o sucessor."
+            }
+          ],
+          "itens": [
+            {
+              "id": "estat",
+              "label": "Geração estatística: base da maioria dos sistemas de reconhecimento de locutor até cerca de 2018.",
+              "expected": "ivec",
+              "cartao": [
+                "rf-1-4-c049",
+                "rf-1-4-c052"
+              ],
+              "why": "A primeira geração é a estatística e dominou até cerca de 2018."
+            },
+            {
+              "id": "proj",
+              "label": "Projeção de estatísticas de alta dimensão, de um modelo de misturas de gaussianas, em baixa dimensão.",
+              "expected": "ivec",
+              "cartao": "rf-1-4-c050",
+              "why": "É assim que o vetor estatístico é obtido: a partir de misturas de gaussianas."
+            },
+            {
+              "id": "rede",
+              "label": "Rede neural profunda treinada para discriminar falantes, com saída de dimensão fixa.",
+              "expected": "xvec",
+              "cartao": "rf-1-4-c051",
+              "why": "O vetor neural sai de uma rede que mapeia enunciados de duração variável em vetores de dimensão fixa."
+            },
+            {
+              "id": "aumento",
+              "label": "Treino com aumento de dados: ruído e reverberação adicionados ao áudio.",
+              "expected": "xvec",
+              "cartao": [
+                "rf-1-4-c056",
+                "rf-1-4-c057"
+              ],
+              "why": "O artigo da geração neural destaca o aumento de dados, para dar robustez ao modelo."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: aqui há estatística ou rede neural?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "As duas gerações repetem o paralelo com o reconhecimento de fala: primeiro a estatística, depois a rede."
+          },
+          {
+            "titulo": "A primeira geração",
+            "acao": "Etiquete as duas linhas da geração estatística.",
+            "resposta": {
+              "estat": "ivec",
+              "proj": "ivec"
+            },
+            "efeito": "A etiqueta «i-vector» aparece nas duas primeiras linhas.",
+            "porque": "Misturas de gaussianas e domínio até cerca de 2018 são do vetor estatístico."
+          },
+          {
+            "titulo": "A sucessora",
+            "acao": "Etiquete as duas linhas da rede neural.",
+            "resposta": {
+              "estat": "ivec",
+              "proj": "ivec",
+              "rede": "xvec",
+              "aumento": "xvec"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A rede treinada para discriminar falantes, com aumento de dados no treino, é a geração neural."
+          }
+        ],
+        "resumo": "«I de início, X de sucessor»: o i-vector veio antes e é estatístico; o x-vector veio depois e é neural. Os dois são vetores de tamanho fixo, qualquer que seja a duração do trecho."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Um laboratório fictício descreve dois extratores de vetores de voz, o Aurora e o Boreal. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "ivec",
+            "label": "i-vector (geração estatística)",
+            "curto": "i-vector",
+            "desc": "Embedding estatístico: projeção de estatísticas de um modelo de misturas de gaussianas; base dos sistemas até cerca de 2018."
+          },
+          {
+            "value": "xvec",
+            "label": "x-vector (geração neural)",
+            "curto": "x-vector",
+            "desc": "Embedding neural: rede profunda treinada para discriminar falantes; é o sucessor."
+          }
+        ],
+        "instrucao": "Envie cada descrição à geração de embedding a que ela pertence.",
+        "itens": [
+          {
+            "id": "aurora",
+            "label": "O sistema Aurora resume a voz a partir de um modelo de misturas de gaussianas.",
+            "expected": "ivec",
+            "cartao": "rf-1-4-c050",
+            "why": "Misturas de gaussianas são a marca do vetor estatístico."
+          },
+          {
+            "id": "boreal",
+            "label": "O sistema Boreal usa rede profunda treinada para distinguir um falante de outro.",
+            "expected": "xvec",
+            "cartao": "rf-1-4-c051",
+            "why": "Rede neural treinada para discriminar falantes é a origem do vetor neural."
+          },
+          {
+            "id": "parente",
+            "label": "No reconhecimento de fala, o parente do Aurora é o HMM-GMM.",
+            "expected": "ivec",
+            "cartao": "rf-1-4-c053",
+            "why": "O paralelo da apostila liga a geração estatística de embeddings ao HMM-GMM."
+          },
+          {
+            "id": "ruido",
+            "label": "No treino do Boreal, somaram-se ruído e reverberação às gravações limpas.",
+            "expected": "xvec",
+            "cartao": [
+              "rf-1-4-c056",
+              "rf-1-4-c057"
+            ],
+            "why": "Aumento de dados com ruído e reverberação é a técnica destacada no artigo da geração neural."
+          },
+          {
+            "id": "sucessor",
+            "label": "O Boreal veio depois e vai melhor em enunciados curtos e longos.",
+            "expected": "xvec",
+            "cartao": [
+              "rf-1-4-c054",
+              "rf-1-4-c043"
+            ],
+            "why": "A geração neural é a sucessora, com desempenho superior em enunciados curtos e longos."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Agrupamento e número de falantes",
+      "objetivo": "Pôr em ordem o agrupamento hierárquico aglomerativo, dos grupos isolados à estimativa do número de falantes.",
+      "exemplo": {
+        "caso": "Dos algoritmos mais citados (k-means, agrupamento espectral e hierárquico aglomerativo), a apostila descreve o último, por ser o mais fácil de visualizar.",
+        "modelo": {
+          "mecanica": "ordenar",
+          "etapas": [
+            {
+              "id": "isolado",
+              "label": "No início, cada trecho é um grupo isolado.",
+              "cartao": "rf-1-4-c069",
+              "why": "O hierárquico aglomerativo parte de muitos grupos, um por trecho."
+            },
+            {
+              "id": "funde",
+              "label": "A cada passo, os dois grupos mais parecidos se fundem.",
+              "cartao": "rf-1-4-c070",
+              "why": "A fusão só faz sentido depois de existirem os grupos isolados."
+            },
+            {
+              "id": "para",
+              "label": "O processo para quando os grupos restantes são diferentes demais para se juntar.",
+              "cartao": "rf-1-4-c071",
+              "why": "A parada vem depois das fusões possíveis."
+            },
+            {
+              "id": "numero",
+              "label": "O número de falantes é estimado pelo ponto em que as fusões pararam.",
+              "cartao": [
+                "rf-1-4-c065",
+                "rf-1-4-c066"
+              ],
+              "why": "Em regra o sistema não sabe quantos falaram: o número resulta do ponto de parada."
+            }
+          ],
+          "ordemCorreta": [
+            "isolado",
+            "funde",
+            "para",
+            "numero"
+          ],
+          "ordemInicial": [
+            "para",
+            "numero",
+            "isolado",
+            "funde"
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Fora de ordem",
+            "acao": "Leia as quatro linhas como estão na folha.",
+            "resposta": [
+              "para",
+              "numero",
+              "isolado",
+              "funde"
+            ],
+            "efeito": "As linhas ficam marcadas com ✕.",
+            "porque": "Não há como parar de fundir antes de ter começado."
+          },
+          {
+            "titulo": "Ponto de partida",
+            "acao": "Suba os grupos isolados para a 1ª posição.",
+            "resposta": [
+              "isolado",
+              "para",
+              "numero",
+              "funde"
+            ],
+            "efeito": "A 1ª linha ganha ✓.",
+            "porque": "O algoritmo é aglomerativo: começa com um grupo por trecho e vai juntando."
+          },
+          {
+            "titulo": "Fundir",
+            "acao": "Ponha a fusão dos dois grupos mais parecidos em 2º lugar.",
+            "resposta": [
+              "isolado",
+              "funde",
+              "para",
+              "numero"
+            ],
+            "efeito": "As quatro linhas ganham ✓.",
+            "porque": "As fusões se repetem até que os grupos restantes sejam diferentes demais; o número de falantes sai desse ponto."
+          }
+        ],
+        "resumo": "Cada trecho começa isolado, os dois grupos mais parecidos se fundem e a fusão para quando os restantes são diferentes demais. Errar o ponto de parada divide uma pessoa em dois rótulos ou funde duas em um; os dois defeitos contam como confusão de falante."
+      },
+      "treino": {
+        "mecanica": "ordenar",
+        "caso": "O diarizador fictício «Colmeia» agrupa os seis trechos de fala de uma reunião curta da Comissão de Saúde de Monte Alvo. As linhas do registro estão embaralhadas. Casos inéditos do treino, sem valor de regra.",
+        "instrucao": "Ponha as linhas do registro na ordem em que ocorreram.",
+        "etapas": [
+          {
+            "id": "seis",
+            "label": "Seis trechos de fala, seis grupos: cada trecho começa sozinho.",
+            "cartao": "rf-1-4-c069",
+            "why": "O ponto de partida é um grupo isolado por trecho."
+          },
+          {
+            "id": "cinco",
+            "label": "Os dois grupos mais parecidos se juntam: restam cinco.",
+            "cartao": "rf-1-4-c070",
+            "why": "Primeira fusão: de seis grupos passa-se a cinco."
+          },
+          {
+            "id": "quatro",
+            "label": "Nova junção dos dois mais parecidos: restam quatro.",
+            "cartao": "rf-1-4-c070",
+            "why": "A cada passo há uma fusão; de cinco grupos passa-se a quatro."
+          },
+          {
+            "id": "basta",
+            "label": "Os quatro grupos que sobraram são diferentes demais: o processo para.",
+            "cartao": "rf-1-4-c071",
+            "why": "A parada ocorre quando os grupos restantes já não se parecem."
+          },
+          {
+            "id": "estima",
+            "label": "O sistema estima que quatro pessoas falaram na reunião.",
+            "cartao": "rf-1-4-c065",
+            "why": "O número de falantes sai do ponto em que o sistema parou de fundir grupos."
+          }
+        ],
+        "ordemCorreta": [
+          "seis",
+          "cinco",
+          "quatro",
+          "basta",
+          "estima"
+        ],
+        "ordemInicial": [
+          "basta",
+          "seis",
+          "estima",
+          "quatro",
+          "cinco"
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Fala sobreposta: três linhas de solução",
+      "objetivo": "Decidir a que linha de solução pertence cada modo de tratar a fala sobreposta.",
+      "exemplo": {
+        "caso": "O agrupamento simples atribui cada trecho a um único grupo: se dois falam juntos, um deles some. A apostila apresenta três linhas de solução para a fala sobreposta.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "depois",
+              "label": "Detectar e corrigir depois",
+              "curto": "Corrige depois",
+              "desc": "Um detector de sobreposição marca os trechos, e a ressegmentação atribui a eles um segundo falante."
+            },
+            {
+              "value": "eend",
+              "label": "Diarização neural de ponta a ponta (EEND)",
+              "curto": "EEND",
+              "desc": "Uma única rede devolve, quadro a quadro, a atividade de cada falante; vários podem estar ativos ao mesmo tempo."
+            },
+            {
+              "value": "antes",
+              "label": "Separar antes de diarizar",
+              "curto": "Separa antes",
+              "desc": "A separação de fala isola as vozes, e o pipeline comum trabalha sobre os sinais isolados."
+            }
+          ],
+          "itens": [
+            {
+              "id": "detector",
+              "label": "Um detector de sobreposição marca os trechos, e a ressegmentação lhes atribui um segundo falante.",
+              "expected": "depois",
+              "cartao": [
+                "rf-1-4-c086",
+                "rf-1-4-c087"
+              ],
+              "why": "O pipeline roda primeiro; a sobreposição é marcada e tratada em seguida, na ressegmentação."
+            },
+            {
+              "id": "quadro",
+              "label": "Uma única rede devolve, quadro a quadro, a atividade de cada falante; vários podem estar ativos.",
+              "expected": "eend",
+              "cartao": [
+                "rf-1-4-c086",
+                "rf-1-4-c088"
+              ],
+              "why": "Rede única, com vários falantes ativos ao mesmo tempo: é a diarização neural de ponta a ponta."
+            },
+            {
+              "id": "hibrido",
+              "label": "Modelos híbridos combinam a rede única com agrupamento, para número arbitrário de falantes.",
+              "expected": "eend",
+              "cartao": "rf-1-4-c089",
+              "why": "Os híbridos partem da rede de ponta a ponta e lhe somam o agrupamento."
+            },
+            {
+              "id": "isola",
+              "label": "A separação de fala isola as vozes, e o pipeline comum trabalha sobre os sinais isolados.",
+              "expected": "antes",
+              "cartao": [
+                "rf-1-4-c086",
+                "rf-1-4-c090"
+              ],
+              "why": "Aqui a separação de fala entra a serviço da diarização, como primeira providência."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: em que momento a sobreposição é tratada?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "As três linhas diferem pelo momento e pelo modo de tratar os trechos em que dois falam juntos."
+          },
+          {
+            "titulo": "Conserto posterior",
+            "acao": "Etiquete a linha do detector com ressegmentação.",
+            "resposta": {
+              "detector": "depois"
+            },
+            "efeito": "A etiqueta «Corrige depois» aparece na 1ª linha.",
+            "porque": "A ressegmentação atribui um segundo falante aos trechos marcados pelo detector."
+          },
+          {
+            "titulo": "Rede única",
+            "acao": "Etiquete as duas linhas da rede que trabalha quadro a quadro.",
+            "resposta": {
+              "detector": "depois",
+              "quadro": "eend",
+              "hibrido": "eend"
+            },
+            "efeito": "A etiqueta «EEND» aparece na 2ª e na 3ª linha.",
+            "porque": "A rede de ponta a ponta admite vários falantes ativos; os híbridos a combinam com agrupamento."
+          },
+          {
+            "titulo": "Vozes isoladas",
+            "acao": "Etiquete a linha em que as vozes são isoladas logo de início.",
+            "resposta": {
+              "detector": "depois",
+              "quadro": "eend",
+              "hibrido": "eend",
+              "isola": "antes"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Na terceira linha, a separação de fala vem primeiro e o pipeline comum vem depois."
+          }
+        ],
+        "resumo": "Três linhas: detectar e corrigir depois (detector e ressegmentação), diarização neural de ponta a ponta e separar antes de diarizar. Em qualquer delas, o texto final continua linear."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "A Assembleia fictícia de Rio Dourado recebe cinco propostas para lidar com apartes e tumultos na gravação das sessões. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "depois",
+            "label": "Detectar e corrigir depois",
+            "curto": "Corrige depois",
+            "desc": "Um detector de sobreposição marca os trechos, e a ressegmentação atribui a eles um segundo falante."
+          },
+          {
+            "value": "eend",
+            "label": "Diarização neural de ponta a ponta (EEND)",
+            "curto": "EEND",
+            "desc": "Uma única rede devolve, quadro a quadro, a atividade de cada falante; vários podem estar ativos ao mesmo tempo."
+          },
+          {
+            "value": "antes",
+            "label": "Separar antes de diarizar",
+            "curto": "Separa antes",
+            "desc": "A separação de fala isola as vozes, e o pipeline comum trabalha sobre os sinais isolados."
+          }
+        ],
+        "instrucao": "Envie cada proposta à linha de solução que ela segue.",
+        "itens": [
+          {
+            "id": "pa",
+            "label": "Proposta A: primeiro desembaraça as vozes do tumulto em sinais de áudio; só então diariza.",
+            "expected": "antes",
+            "cartao": "rf-1-4-c090",
+            "why": "A separação de fala vem em primeiro lugar, e a diarização trabalha sobre os sinais isolados."
+          },
+          {
+            "id": "pb",
+            "label": "Proposta B: uma rede só recebe a gravação e diz, a cada quadro, quem está ativo.",
+            "expected": "eend",
+            "cartao": "rf-1-4-c088",
+            "why": "Rede única com atividade por falante, quadro a quadro: diarização neural de ponta a ponta."
+          },
+          {
+            "id": "pc",
+            "label": "Proposta C: roda o pipeline, marca onde dois falaram juntos e acrescenta o segundo falante.",
+            "expected": "depois",
+            "cartao": "rf-1-4-c087",
+            "why": "Detecta-se a sobreposição e a ressegmentação atribui o segundo falante ao trecho marcado."
+          },
+          {
+            "id": "pd",
+            "label": "Proposta D: junta a rede única ao agrupamento, para lidar com qualquer número de oradores.",
+            "expected": "eend",
+            "cartao": "rf-1-4-c089",
+            "why": "É o modelo híbrido: rede de ponta a ponta combinada com agrupamento."
+          },
+          {
+            "id": "pe",
+            "label": "Proposta E: um detector aponta os apartes simultâneos, e a ressegmentação os reatribui.",
+            "expected": "depois",
+            "cartao": [
+              "rf-1-4-c086",
+              "rf-1-4-c087"
+            ],
+            "why": "Detector de sobreposição mais ressegmentação: a correção vem depois do pipeline."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "DER: os três erros",
+      "objetivo": "Decidir em qual das três parcelas da DER entra cada erro de atribuição.",
+      "exemplo": {
+        "caso": "A DER soma três erros, medidos em tempo, e divide pelo tempo total de fala na referência. A tabela da apostila dá um exemplo de sessão para cada erro.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "fa",
+              "label": "Falso alarme",
+              "curto": "Falso alarme",
+              "desc": "O sistema marca fala onde não há; costuma nascer na detecção de atividade de voz."
+            },
+            {
+              "value": "fp",
+              "label": "Fala perdida",
+              "curto": "Fala perdida",
+              "desc": "Há fala e o sistema não marca; costuma nascer na detecção de atividade de voz e na sobreposição."
+            },
+            {
+              "value": "conf",
+              "label": "Confusão de falante",
+              "curto": "Confusão",
+              "desc": "Há fala, mas atribuída ao falante errado; costuma nascer nos embeddings e no agrupamento."
+            }
+          ],
+          "itens": [
+            {
+              "id": "palmas",
+              "label": "Palmas ou campainha tratadas como fala.",
+              "expected": "fa",
+              "cartao": "rf-1-4-c098",
+              "why": "Não havia fala, e o sistema marcou: o erro costuma vir da detecção de atividade de voz."
+            },
+            {
+              "id": "aparte",
+              "label": "Aparte fora do microfone ignorado pelo sistema.",
+              "expected": "fp",
+              "cartao": "rf-1-4-c099",
+              "why": "Havia fala, e o sistema não a marcou."
+            },
+            {
+              "id": "juntas",
+              "label": "Duas pessoas falam juntas, e só uma é detectada.",
+              "expected": "fp",
+              "cartao": "rf-1-4-c101",
+              "why": "O segundo falante do trecho sobreposto é fala que existia e não foi marcada."
+            },
+            {
+              "id": "fundidos",
+              "label": "Dois deputados fundidos em um rótulo, ou um deputado dividido em dois.",
+              "expected": "conf",
+              "cartao": "rf-1-4-c100",
+              "why": "A fala foi marcada, mas atribuída ao falante errado: erro de embeddings e de agrupamento."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: havia fala? Ela foi marcada? Foi dada a quem falou?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "As três perguntas, nessa ordem, separam os três erros."
+          },
+          {
+            "titulo": "Não havia fala",
+            "acao": "Etiquete a linha em que o sistema marcou fala inexistente.",
+            "resposta": {
+              "palmas": "fa"
+            },
+            "efeito": "A etiqueta «Falso alarme» aparece na 1ª linha.",
+            "porque": "Palmas e campainha não são fala; marcá-las é erro típico da detecção de atividade de voz."
+          },
+          {
+            "titulo": "Havia, e não foi marcada",
+            "acao": "Etiquete as duas linhas em que a fala ficou de fora.",
+            "resposta": {
+              "palmas": "fa",
+              "aparte": "fp",
+              "juntas": "fp"
+            },
+            "efeito": "A etiqueta «Fala perdida» aparece na 2ª e na 3ª linha.",
+            "porque": "O aparte ignorado e o segundo falante da sobreposição são fala que o sistema não marcou."
+          },
+          {
+            "titulo": "Marcada para o falante errado",
+            "acao": "Etiquete a linha dos rótulos fundidos ou divididos.",
+            "resposta": {
+              "palmas": "fa",
+              "aparte": "fp",
+              "juntas": "fp",
+              "fundidos": "conf"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Fundir dois deputados ou dividir um é atribuir fala ao falante errado."
+          }
+        ],
+        "resumo": "DER = (falso alarme + fala perdida + confusão de falante) ÷ tempo total de fala na referência. Com 2.000 s de fala e erros de 30 s, 70 s e 100 s, a DER é 10%. A DER conta relógio, não palavras."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Um avaliador compara a saída do diarizador com a referência de uma sessão do Senado fictício de Ilha Bela e anota cinco diferenças. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "fa",
+            "label": "Falso alarme",
+            "curto": "Falso alarme",
+            "desc": "O sistema marca fala onde não há; costuma nascer na detecção de atividade de voz."
+          },
+          {
+            "value": "fp",
+            "label": "Fala perdida",
+            "curto": "Fala perdida",
+            "desc": "Há fala e o sistema não marca; costuma nascer na detecção de atividade de voz e na sobreposição."
+          },
+          {
+            "value": "conf",
+            "label": "Confusão de falante",
+            "curto": "Confusão",
+            "desc": "Há fala, mas atribuída ao falante errado; costuma nascer nos embeddings e no agrupamento."
+          }
+        ],
+        "instrucao": "Envie cada diferença à parcela da DER em que ela entra.",
+        "itens": [
+          {
+            "id": "telefone",
+            "label": "O sistema marcou 20 s de fala enquanto só tocava o telefone do plenário.",
+            "expected": "fa",
+            "cartao": "rf-1-4-c098",
+            "why": "Marcou-se fala onde não havia nenhuma."
+          },
+          {
+            "id": "replica",
+            "label": "A réplica de 15 s, dita longe do microfone, ficou sem marcação alguma.",
+            "expected": "fp",
+            "cartao": "rf-1-4-c099",
+            "why": "A fala existiu e o sistema não a marcou."
+          },
+          {
+            "id": "lia",
+            "label": "Os 40 s da senadora Lia saíram no rótulo do senador Caio.",
+            "expected": "conf",
+            "cartao": "rf-1-4-c100",
+            "why": "A fala foi detectada, mas atribuída ao falante errado."
+          },
+          {
+            "id": "simult",
+            "label": "Na discussão simultânea, só a voz do relator foi marcada; a outra ficou de fora.",
+            "expected": "fp",
+            "cartao": "rf-1-4-c101",
+            "why": "Quando dois falam juntos e só um é detectado, o outro conta como fala não marcada."
+          },
+          {
+            "id": "metade",
+            "label": "Metade dos turnos do presidente foi para um rótulo novo, spk_7.",
+            "expected": "conf",
+            "cartao": "rf-1-4-c100",
+            "why": "Uma pessoa dividida em dois rótulos é fala atribuída ao falante errado."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r7",
+      "title": "Captação: áudio mixado e áudio multicanal",
+      "objetivo": "Decidir se a característica é da captação em um só canal ou da captação com um canal por microfone.",
+      "exemplo": {
+        "caso": "Boa parte da dificuldade da diarização nasce na captação. A apostila compara os dois cenários em tabela: pista para atribuir a fala, fala sobreposta e custo.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "mix",
+              "label": "Áudio mixado",
+              "curto": "Mixado",
+              "desc": "Todas as vozes no mesmo canal: a única pista é a voz; o recurso típico é a diarização."
+            },
+            {
+              "value": "multi",
+              "label": "Áudio multicanal",
+              "curto": "Multicanal",
+              "desc": "Um microfone por orador, cada um em canal próprio: a pista é o canal de origem; o recurso típico é a identificação de canal."
+            }
+          ],
+          "itens": [
+            {
+              "id": "voz",
+              "label": "Só as características da voz servem de pista para saber quem falou.",
+              "expected": "mix",
+              "cartao": "rf-1-4-c112",
+              "why": "Com todas as vozes no mesmo canal, não há pista física: resta ouvir a voz."
+            },
+            {
+              "id": "fisica",
+              "label": "Surge uma pista física: de que canal veio o som.",
+              "expected": "multi",
+              "cartao": "rf-1-4-c113",
+              "why": "Com um microfone por orador, cada um em canal próprio, a origem do som já aponta um microfone."
+            },
+            {
+              "id": "central",
+              "label": "A fala sobreposta é o problema central.",
+              "expected": "mix",
+              "cartao": "rf-1-4-c118",
+              "why": "No mesmo canal, as vozes simultâneas se misturam; com canais próprios, cada voz tende a ficar no seu."
+            },
+            {
+              "id": "pipeline",
+              "label": "É o cenário que exige o pipeline de diarização.",
+              "expected": "mix",
+              "cartao": "rf-1-4-c114",
+              "why": "Sem a pista do canal, a atribuição depende de todo o pipeline."
+            },
+            {
+              "id": "infra",
+              "label": "Exige infraestrutura de captação e gravação.",
+              "expected": "multi",
+              "cartao": "rf-1-4-c119",
+              "why": "O custo se desloca para a captação: é preciso gravar cada microfone em seu canal."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: as vozes estão no mesmo canal ou cada uma no seu?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "A pista disponível para atribuir a fala muda conforme a captação."
+          },
+          {
+            "titulo": "A pista",
+            "acao": "Etiquete as duas linhas que dizem qual pista o sistema tem.",
+            "resposta": {
+              "voz": "mix",
+              "fisica": "multi"
+            },
+            "efeito": "Aparecem «Mixado» e «Multicanal».",
+            "porque": "Num só canal, a pista é a voz; com um canal por microfone, a pista é a origem do som."
+          },
+          {
+            "titulo": "O que pesa em um só canal",
+            "acao": "Etiquete as linhas da fala sobreposta e do pipeline.",
+            "resposta": {
+              "voz": "mix",
+              "fisica": "multi",
+              "central": "mix",
+              "pipeline": "mix"
+            },
+            "efeito": "A etiqueta «Mixado» aparece mais duas vezes.",
+            "porque": "Vozes misturadas no mesmo canal tornam a sobreposição o problema central e exigem a diarização."
+          },
+          {
+            "titulo": "O custo",
+            "acao": "Etiquete a linha da infraestrutura.",
+            "resposta": {
+              "voz": "mix",
+              "fisica": "multi",
+              "central": "mix",
+              "pipeline": "mix",
+              "infra": "multi"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Gravar cada microfone em seu canal exige infraestrutura de captação e gravação."
+          }
+        ],
+        "resumo": "Mesmo canal: a pista é a voz, e o recurso é a diarização. Um canal por microfone: a pista é a origem do som, e o recurso é a identificação de canal. Canal não é pessoa: um microfone por orador facilita muito a atribuição, mas não a torna infalível."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Dois plenários fictícios gravam suas sessões de modos diferentes: o de Alvorada e o de Brisamar. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "mix",
+            "label": "Áudio mixado",
+            "curto": "Mixado",
+            "desc": "Todas as vozes no mesmo canal: a única pista é a voz; o recurso típico é a diarização."
+          },
+          {
+            "value": "multi",
+            "label": "Áudio multicanal",
+            "curto": "Multicanal",
+            "desc": "Um microfone por orador, cada um em canal próprio: a pista é o canal de origem; o recurso típico é a identificação de canal."
+          }
+        ],
+        "instrucao": "Envie cada anotação ao tipo de captação que ela descreve.",
+        "itens": [
+          {
+            "id": "teto",
+            "label": "Plenário de Alvorada: um gravador único, no teto, registra todas as vozes juntas.",
+            "expected": "mix",
+            "cartao": "rf-1-4-c112",
+            "why": "Todas as vozes no mesmo canal: só as características da voz servem de pista."
+          },
+          {
+            "id": "trilha",
+            "label": "Plenário de Brisamar: cada microfone de bancada grava em trilha própria.",
+            "expected": "multi",
+            "cartao": "rf-1-4-c113",
+            "why": "Cada microfone em seu canal dá a pista física da origem do som."
+          },
+          {
+            "id": "ouvir",
+            "label": "Em Alvorada, para repartir as falas, o serviço usa a diarização, guiado só pela voz.",
+            "expected": "mix",
+            "cartao": [
+              "rf-1-4-c114",
+              "rf-1-4-c112"
+            ],
+            "why": "Sem pista de canal, é o pipeline de diarização que precisa distinguir as vozes."
+          },
+          {
+            "id": "junta",
+            "label": "Em Brisamar, o serviço transcreve cada trilha em separado e depois junta as saídas.",
+            "expected": "multi",
+            "cartao": "rf-1-4-c116",
+            "why": "É a identificação de canal: transcreve cada canal de forma independente e junta as saídas."
+          },
+          {
+            "id": "gasto",
+            "label": "Em Alvorada, gastou-se pouco na captação e muito no processamento.",
+            "expected": "mix",
+            "cartao": "rf-1-4-c119",
+            "why": "A captação em canal único custa menos, e o trabalho passa para o processamento."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r8",
+      "title": "Do rótulo anônimo ao nome do orador",
+      "objetivo": "Decidir de qual das três fontes veio o nome que substitui o rótulo anônimo.",
+      "exemplo": {
+        "caso": "O registro parlamentar não pode dizer «falante 3»: precisa do nome parlamentar, do partido e do estado. A diarização entrega os turnos; o nome vem de uma de três fontes, que a apostila põe em tabela.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "auto",
+              "label": "Identificação automática de locutor",
+              "curto": "Automática",
+              "desc": "Compara cada grupo de voz com impressões vocais cadastradas; exige cadastro e devolve resultado probabilístico."
+            },
+            {
+              "value": "meta",
+              "label": "Metadados da sessão",
+              "curto": "Metadados",
+              "desc": "Canal do microfone, lista de inscritos, roteiro e o próprio texto; depende de registros confiáveis e de microfone individual."
+            },
+            {
+              "value": "pessoa",
+              "label": "Pessoa",
+              "curto": "Pessoa",
+              "desc": "O profissional ouve, reconhece e atribui: é a garantia final, e custa tempo."
+            }
+          ],
+          "itens": [
+            {
+              "id": "impress",
+              "label": "Compara cada grupo de voz com impressões vocais cadastradas.",
+              "expected": "auto",
+              "cartao": [
+                "rf-1-4-c127",
+                "rf-1-4-c128"
+              ],
+              "why": "O nome vem da comparação da voz com o cadastro; exige cadastro e trata característica biométrica."
+            },
+            {
+              "id": "inscritos",
+              "label": "Canal do microfone, lista de inscritos e roteiro.",
+              "expected": "meta",
+              "cartao": [
+                "rf-1-4-c127",
+                "rf-1-4-c130"
+              ],
+              "why": "São registros da sessão que indicam quem falava, sem ouvir a voz."
+            },
+            {
+              "id": "palavra",
+              "label": "O próprio texto: «com a palavra o Deputado…».",
+              "expected": "meta",
+              "cartao": "rf-1-4-c130",
+              "why": "O anúncio transcrito também é metadado que aponta o orador do turno seguinte."
+            },
+            {
+              "id": "ouve",
+              "label": "O profissional ouve, reconhece e atribui.",
+              "expected": "pessoa",
+              "cartao": [
+                "rf-1-4-c127",
+                "rf-1-4-c132"
+              ],
+              "why": "É a garantia final da atribuição, ao custo de tempo."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: de onde vem o nome?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "A diarização só entrega a primeira metade do caminho, que são os turnos."
+          },
+          {
+            "titulo": "Pela voz cadastrada",
+            "acao": "Etiquete a linha das impressões vocais.",
+            "resposta": {
+              "impress": "auto"
+            },
+            "efeito": "A etiqueta «Automática» aparece na 1ª linha.",
+            "porque": "A máquina compara cada grupo de voz com o cadastro; pode errar entre vozes parecidas."
+          },
+          {
+            "titulo": "Pelos registros",
+            "acao": "Etiquete as duas linhas que usam registros da sessão.",
+            "resposta": {
+              "impress": "auto",
+              "inscritos": "meta",
+              "palavra": "meta"
+            },
+            "efeito": "A etiqueta «Metadados» aparece na 2ª e na 3ª linha.",
+            "porque": "Canal, lista de inscritos, roteiro e o próprio texto indicam o orador, se forem confiáveis."
+          },
+          {
+            "titulo": "Pelo ouvido",
+            "acao": "Etiquete a linha do profissional.",
+            "resposta": {
+              "impress": "auto",
+              "inscritos": "meta",
+              "palavra": "meta",
+              "ouve": "pessoa"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A conferência humana é a garantia final e custa tempo."
+          }
+        ],
+        "resumo": "Três fontes do nome: identificação automática de locutor, metadados da sessão e pessoa. A máquina propõe os turnos e, quando possível, os nomes; a pessoa confirma."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Na Assembleia fictícia de Campo Largo, cinco turnos com rótulo anônimo ganharam nome. Veja como cada nome foi obtido. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "auto",
+            "label": "Identificação automática de locutor",
+            "curto": "Automática",
+            "desc": "Compara cada grupo de voz com impressões vocais cadastradas; exige cadastro e devolve resultado probabilístico."
+          },
+          {
+            "value": "meta",
+            "label": "Metadados da sessão",
+            "curto": "Metadados",
+            "desc": "Canal do microfone, lista de inscritos, roteiro e o próprio texto; depende de registros confiáveis e de microfone individual."
+          },
+          {
+            "value": "pessoa",
+            "label": "Pessoa",
+            "curto": "Pessoa",
+            "desc": "O profissional ouve, reconhece e atribui: é a garantia final, e custa tempo."
+          }
+        ],
+        "instrucao": "Envie cada situação à fonte de onde veio o nome.",
+        "itens": [
+          {
+            "id": "anuncio",
+            "label": "A presidente anuncia «tem a palavra a Deputada Selma Rocha»; o turno seguinte ganha esse nome.",
+            "expected": "meta",
+            "cartao": "rf-1-4-c130",
+            "why": "O nome saiu do próprio texto da sessão, um dos metadados listados."
+          },
+          {
+            "id": "candidatos",
+            "label": "Para a voz do «Falante 3», o sistema devolve três candidatos com nota de semelhança.",
+            "expected": "auto",
+            "cartao": [
+              "rf-1-4-c134",
+              "rf-1-4-c128"
+            ],
+            "why": "Candidatos com nota de semelhança são o resultado probabilístico da comparação com vozes cadastradas."
+          },
+          {
+            "id": "taquigrafa",
+            "label": "A taquígrafa ouve o trecho, reconhece o timbre do líder e escreve o nome dele.",
+            "expected": "pessoa",
+            "cartao": "rf-1-4-c132",
+            "why": "Alguém ouve, reconhece e atribui: é a garantia final."
+          },
+          {
+            "id": "quarto",
+            "label": "A lista de inscritos mostra que o quarto orador da tarde era o Deputado Nuno Paz.",
+            "expected": "meta",
+            "cartao": [
+              "rf-1-4-c130",
+              "rf-1-4-c131"
+            ],
+            "why": "A lista de inscritos é registro da sessão; vale se for confiável."
+          },
+          {
+            "id": "amostras",
+            "label": "A voz do grupo é comparada com as amostras cadastradas dos 24 deputados.",
+            "expected": "auto",
+            "cartao": [
+              "rf-1-4-c128",
+              "rf-1-4-c133"
+            ],
+            "why": "Comparação com uma lista limitada de vozes cadastradas."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r9",
+      "title": "Na prática da Câmara",
+      "objetivo": "Decidir se a afirmação sobre a Câmara tem apoio em material público ou é ponto que a apostila registra como lacuna.",
+      "exemplo": {
+        "caso": "Há pouco material público sobre diarização na Câmara. O que existe indica que a atribuição das falas continua apoiada em pessoas e em roteiros; três pontos ficam registrados como falta.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "pub",
+              "label": "Consta de material público",
+              "curto": "Público",
+              "desc": "A apostila aponta material público que sustenta a afirmação, como a apresentação do Derep na ParlAmericas."
+            },
+            {
+              "value": "nl",
+              "label": "Não localizado em fonte confiável",
+              "curto": "Não localizado",
+              "desc": "A apostila registra o ponto como lacuna e não o preenche por suposição."
+            }
+          ],
+          "itens": [
+            {
+              "id": "whisper",
+              "label": "Whisper large-v3 como modelo de transcrição, na apresentação do Derep.",
+              "expected": "pub",
+              "cartao": "rf-1-4-c143",
+              "why": "O modelo aparece na apresentação do Derep na ParlAmericas."
+            },
+            {
+              "id": "roteiros",
+              "label": "Roteiros e retrancas para reduzir erros sistemáticos em nomes próprios.",
+              "expected": "pub",
+              "cartao": "rf-1-4-c145",
+              "why": "É o uso que a apresentação indica para roteiros e retrancas."
+            },
+            {
+              "id": "revisao",
+              "label": "Redação final e revisão obrigatória pelos analistas.",
+              "expected": "pub",
+              "cartao": "rf-1-4-c147",
+              "why": "É o papel humano que a apresentação registra."
+            },
+            {
+              "id": "canal",
+              "label": "Sessões gravadas com um canal por microfone.",
+              "expected": "nl",
+              "cartao": "rf-1-4-c149",
+              "why": "É um dos três pontos que a apostila registra como lacuna."
+            },
+            {
+              "id": "producao",
+              "label": "Diarização automática em produção.",
+              "expected": "nl",
+              "cartao": "rf-1-4-c150",
+              "why": "Nenhuma fonte confiável confirma o uso em produção."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as cinco linhas e pergunte: a apostila aponta fonte para isto?",
+            "resposta": {},
+            "efeito": "As cinco linhas estão sem etiqueta.",
+            "porque": "O critério é a fonte: o que a apostila localizou e o que ela registra como lacuna."
+          },
+          {
+            "titulo": "O que a apresentação traz",
+            "acao": "Etiquete as três linhas apoiadas na apresentação do Derep.",
+            "resposta": {
+              "whisper": "pub",
+              "roteiros": "pub",
+              "revisao": "pub"
+            },
+            "efeito": "A etiqueta «Público» aparece nas três primeiras linhas.",
+            "porque": "Modelo de transcrição, roteiros e revisão humana constam do material público."
+          },
+          {
+            "titulo": "As lacunas",
+            "acao": "Etiquete as duas linhas sem fonte confiável.",
+            "resposta": {
+              "whisper": "pub",
+              "roteiros": "pub",
+              "revisao": "pub",
+              "canal": "nl",
+              "producao": "nl"
+            },
+            "efeito": "As cinco linhas ficam etiquetadas.",
+            "porque": "Canal por microfone e diarização em produção não foram confirmados; a terceira lacuna é a identificação por impressão vocal."
+          }
+        ],
+        "resumo": "O material público mostra Whisper large-v3, roteiros e retrancas e revisão obrigatória pelos analistas. Três pontos não foram localizados: canal por microfone, diarização automática em produção e identificação por impressão vocal."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Uma colega fictícia de estudos escreveu cinco frases sobre a Câmara no resumo dela. Confira cada uma com o que a apostila registra. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "pub",
+            "label": "Consta de material público",
+            "curto": "Público",
+            "desc": "A apostila aponta material público que sustenta a afirmação, como a apresentação do Derep na ParlAmericas."
+          },
+          {
+            "value": "nl",
+            "label": "Não localizado em fonte confiável",
+            "curto": "Não localizado",
+            "desc": "A apostila registra o ponto como lacuna e não o preenche por suposição."
+          }
+        ],
+        "instrucao": "Envie cada frase ao lado que diz que apoio ela tem.",
+        "itens": [
+          {
+            "id": "voiceprint",
+            "label": "«A Câmara identifica os deputados por impressão vocal.»",
+            "expected": "nl",
+            "cartao": "rf-1-4-c151",
+            "why": "O uso de identificação de locutor por impressão vocal é uma das três lacunas registradas."
+          },
+          {
+            "id": "distinto",
+            "label": "«Na API da OpenAI, a marcação de falantes cabe a um modelo distinto do Whisper.»",
+            "expected": "pub",
+            "cartao": "rf-1-4-c144",
+            "why": "O guia citado atribui a marcação de falantes ao gpt-4o-transcribe-diarize."
+          },
+          {
+            "id": "secao",
+            "label": "«A estrutura anterior do departamento tinha uma Seção de Roteiros Taquigráficos.»",
+            "expected": "pub",
+            "cartao": "rf-1-4-c146",
+            "why": "Consta do Ato da Mesa nº 138/2014, citado pela apostila."
+          },
+          {
+            "id": "trilhas",
+            "label": "«Cada microfone do Plenário grava em trilha própria.»",
+            "expected": "nl",
+            "cartao": "rf-1-4-c149",
+            "why": "A gravação com um canal por microfone não foi confirmada em fonte confiável."
+          },
+          {
+            "id": "corrente",
+            "label": "«Os turnos das sessões já saem de um diarizador em uso corrente.»",
+            "expected": "nl",
+            "cartao": "rf-1-4-c150",
+            "why": "O uso de diarização automática em produção é lacuna registrada, e não fato."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r10",
+      "title": "Não confunda",
+      "objetivo": "Decidir qual dos termos vizinhos da diarização corresponde ao que o módulo faz.",
+      "exemplo": {
+        "caso": "A tabela «Não confunda» contrapõe a diarização a termos próximos. Três pares têm a diarização de um lado: com o reconhecimento de fala, com a detecção de atividade de voz e com a identificação de canal.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "diar",
+              "label": "Diarização",
+              "curto": "Diarização",
+              "desc": "Distingue os falantes entre si, pelas características da voz; não produz palavras."
+            },
+            {
+              "value": "asr",
+              "label": "Reconhecimento de fala",
+              "curto": "Reconhec. fala",
+              "desc": "Trata do que é dito e produz palavras; não atribui falas."
+            },
+            {
+              "value": "vad",
+              "label": "Detecção de atividade de voz",
+              "curto": "Detecção voz",
+              "desc": "Distingue fala de não fala; não distingue um falante do outro."
+            },
+            {
+              "value": "canal",
+              "label": "Identificação de canal",
+              "curto": "Ident. canal",
+              "desc": "Atribui a fala pela origem física do som: identifica o microfone, não o orador."
+            }
+          ],
+          "itens": [
+            {
+              "id": "dito",
+              "label": "Trata do que é dito e produz palavras; não atribui falas.",
+              "expected": "asr",
+              "cartao": "rf-1-4-c154",
+              "why": "Produzir palavras sem dizer quem falou é o que a diarização deixa de fazer e o reconhecedor faz."
+            },
+            {
+              "id": "naofala",
+              "label": "Distingue fala de não fala.",
+              "expected": "vad",
+              "cartao": "rf-1-4-c158",
+              "why": "É só a primeira triagem: não separa um falante do outro."
+            },
+            {
+              "id": "origem",
+              "label": "Atribui a fala pela origem física do som.",
+              "expected": "canal",
+              "cartao": [
+                "rf-1-4-c160",
+                "rf-1-4-c172"
+              ],
+              "why": "A pista é o microfone de onde veio o som; canal não é pessoa."
+            },
+            {
+              "id": "entre",
+              "label": "Distingue os falantes entre si, pelas características da voz, sem produzir palavras.",
+              "expected": "diar",
+              "cartao": [
+                "rf-1-4-c154",
+                "rf-1-4-c158",
+                "rf-1-4-c160"
+              ],
+              "why": "Reúne os três contrastes: a pista é a voz, o alvo são os falantes, e a saída não tem palavras."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: o que isto distingue, e por qual pista?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "A tabela serve para evitar trocas de conceito entre termos próximos."
+          },
+          {
+            "titulo": "Palavras",
+            "acao": "Etiquete a linha que trata do que é dito.",
+            "resposta": {
+              "dito": "asr"
+            },
+            "efeito": "A etiqueta «Reconhec. fala» aparece na 1ª linha.",
+            "porque": "O reconhecimento de fala produz palavras e não atribui falas."
+          },
+          {
+            "titulo": "Fala ou silêncio, e de onde veio",
+            "acao": "Etiquete a linha da fala e não fala e a linha da origem física.",
+            "resposta": {
+              "dito": "asr",
+              "naofala": "vad",
+              "origem": "canal"
+            },
+            "efeito": "Aparecem «Detecção voz» e «Ident. canal».",
+            "porque": "Uma só distingue fala de não fala; a outra usa o canal de origem, não a voz."
+          },
+          {
+            "titulo": "Falantes entre si",
+            "acao": "Etiquete a linha que distingue os falantes pela voz.",
+            "resposta": {
+              "dito": "asr",
+              "naofala": "vad",
+              "origem": "canal",
+              "entre": "diar"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Só a diarização distingue os falantes entre si pelas características da voz."
+          }
+        ],
+        "resumo": "A diarização distingue os falantes entre si, pela voz, e não produz palavras. O reconhecimento de fala produz palavras e não atribui falas; a detecção de atividade de voz só distingue fala de não fala; a identificação de canal usa a origem física do som."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "O sistema fictício «Tribuna», da Assembleia de Vila Serena, tem módulos separados. Veja o que cada um entrega. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "diar",
+            "label": "Diarização",
+            "curto": "Diarização",
+            "desc": "Distingue os falantes entre si, pelas características da voz; não produz palavras."
+          },
+          {
+            "value": "asr",
+            "label": "Reconhecimento de fala",
+            "curto": "Reconhec. fala",
+            "desc": "Trata do que é dito e produz palavras; não atribui falas."
+          },
+          {
+            "value": "vad",
+            "label": "Detecção de atividade de voz",
+            "curto": "Detecção voz",
+            "desc": "Distingue fala de não fala; não distingue um falante do outro."
+          },
+          {
+            "value": "canal",
+            "label": "Identificação de canal",
+            "curto": "Ident. canal",
+            "desc": "Atribui a fala pela origem física do som: identifica o microfone, não o orador."
+          }
+        ],
+        "instrucao": "Envie cada módulo ao termo que corresponde ao que ele faz.",
+        "itens": [
+          {
+            "id": "m1",
+            "label": "Módulo 1 entrega o texto «declaro aberta a sessão», sem dizer quem falou.",
+            "expected": "asr",
+            "cartao": "rf-1-4-c154",
+            "why": "Produz palavras e não atribui falas."
+          },
+          {
+            "id": "m2",
+            "label": "Módulo 2 marca: há voz de 0:05 a 0:50; de 0:50 a 1:10, só ruído.",
+            "expected": "vad",
+            "cartao": "rf-1-4-c158",
+            "why": "Só separa fala de não fala, sem distinguir falantes."
+          },
+          {
+            "id": "m3",
+            "label": "Módulo 3 informa: o som de 1:10 a 2:00 veio do microfone 4.",
+            "expected": "canal",
+            "cartao": [
+              "rf-1-4-c160",
+              "rf-1-4-c172"
+            ],
+            "why": "A atribuição é pela origem física do som: aponta o microfone, não o orador."
+          },
+          {
+            "id": "m4",
+            "label": "Módulo 4 informa: de 1:10 a 2:00 falou a voz A; de 2:00 a 2:30, a voz B.",
+            "expected": "diar",
+            "cartao": [
+              "rf-1-4-c158",
+              "rf-1-4-c155"
+            ],
+            "why": "Distingue os falantes entre si e devolve intervalos com rótulos anônimos."
+          },
+          {
+            "id": "m5",
+            "label": "Módulo 5 devolve as palavras do aparte com seus tempos, sem atribuí-las a ninguém.",
+            "expected": "asr",
+            "cartao": "rf-1-4-c154",
+            "why": "Palavras sem atribuição de falas: trata do que é dito, não de quem fala."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r11",
+      "title": "Como a Cebraspe pode cobrar",
+      "objetivo": "Reconhecer, num item de prova, se a armadilha é a definição de uma tarefa com o nome de outra ou a conclusão exagerada sobre a captação.",
+      "exemplo": {
+        "caso": "A apostila lista cinco ângulos de cobrança: as quatro tarefas, as etapas do pipeline, a natureza do agrupamento, a DER e a captação. Os quatro itens abaixo ilustram o primeiro e o último; todos tendem a estar errados.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "troca",
+              "label": "Definição de uma tarefa com o nome de outra",
+              "curto": "Troca",
+              "desc": "O item dá a uma tarefa a definição de outra; o par mais provável é diarização e identificação de locutor."
+            },
+            {
+              "value": "exagero",
+              "label": "Conclusão exagerada sobre a captação",
+              "curto": "Exagero",
+              "desc": "O item parte da captação e conclui demais, com palavras como «dispensa» e «garante»."
+            }
+          ],
+          "itens": [
+            {
+              "id": "nome",
+              "label": "«A diarização informa o nome do orador.»",
+              "expected": "troca",
+              "cartao": [
+                "rf-1-4-c179",
+                "rf-1-4-c177"
+              ],
+              "why": "Dar nome é identificação de locutor: em sentido estrito, o item tende a estar errado."
+            },
+            {
+              "id": "audio",
+              "label": "«A diarização gera um áudio para cada voz.»",
+              "expected": "troca",
+              "cartao": "rf-1-4-c179",
+              "why": "Um sinal de áudio por voz é saída de outra tarefa; o item contrapõe os termos e exige o sentido estrito."
+            },
+            {
+              "id": "dispensa",
+              "label": "«Um microfone por orador dispensa a conferência da atribuição.»",
+              "expected": "exagero",
+              "cartao": [
+                "rf-1-4-c178",
+                "rf-1-4-c176"
+              ],
+              "why": "«Dispensa» marca a conclusão exagerada no ângulo da captação."
+            },
+            {
+              "id": "garante",
+              "label": "«O áudio multicanal garante a atribuição correta de todas as falas.»",
+              "expected": "exagero",
+              "cartao": [
+                "rf-1-4-c178",
+                "rf-1-4-c176"
+              ],
+              "why": "«Garante» é a outra palavra que marca o exagero no ângulo da captação."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia os quatro itens e pergunte: o erro está no nome da tarefa ou no tamanho da conclusão?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Os ângulos são leitura do autor da apostila, e não previsão confirmada de prova."
+          },
+          {
+            "titulo": "Nome de uma, definição de outra",
+            "acao": "Etiquete os dois itens que atribuem à diarização o que é de outra tarefa.",
+            "resposta": {
+              "nome": "troca",
+              "audio": "troca"
+            },
+            "efeito": "A etiqueta «Troca» aparece nas duas primeiras linhas.",
+            "porque": "Quando o item contrapõe os termos, vale o sentido estrito: dar nome e isolar sinais não são diarização."
+          },
+          {
+            "titulo": "Conclui demais",
+            "acao": "Etiquete os dois itens que partem da captação.",
+            "resposta": {
+              "nome": "troca",
+              "audio": "troca",
+              "dispensa": "exagero",
+              "garante": "exagero"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "«Dispensa» e «garante» marcam a conclusão exagerada no ângulo da captação."
+          }
+        ],
+        "resumo": "O capítulo é o de maior potencial de troca de conceitos do bloco 1, segundo o autor da apostila. O par mais provável é diarização e identificação de locutor; na captação, desconfie de «dispensa» e «garante»."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco itens fictícios, no estilo certo ou errado, todos com armadilha. Diga qual é a armadilha de cada um. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "troca",
+            "label": "Definição de uma tarefa com o nome de outra",
+            "curto": "Troca",
+            "desc": "O item dá a uma tarefa a definição de outra; o par mais provável é diarização e identificação de locutor."
+          },
+          {
+            "value": "exagero",
+            "label": "Conclusão exagerada sobre a captação",
+            "curto": "Exagero",
+            "desc": "O item parte da captação e conclui demais, com palavras como «dispensa» e «garante»."
+          }
+        ],
+        "instrucao": "Envie cada item ao tipo de armadilha que ele contém.",
+        "itens": [
+          {
+            "id": "cadastro",
+            "label": "«A diarização compara a voz com amostras cadastradas e devolve a identidade.»",
+            "expected": "troca",
+            "cartao": [
+              "rf-1-4-c176",
+              "rf-1-4-c177"
+            ],
+            "why": "O item descreve a identificação de locutor e a chama de diarização: é o par mais provável."
+          },
+          {
+            "id": "trilhas",
+            "label": "«Gravar em trilhas separadas garante que nenhuma fala seja atribuída errado.»",
+            "expected": "exagero",
+            "cartao": "rf-1-4-c178",
+            "why": "Parte da captação e conclui com «garante»."
+          },
+          {
+            "id": "anonimos",
+            "label": "«A identificação de locutor devolve rótulos anônimos, sem cadastro de vozes.»",
+            "expected": "troca",
+            "cartao": [
+              "rf-1-4-c176",
+              "rf-1-4-c177"
+            ],
+            "why": "O item dá à identificação a definição da diarização."
+          },
+          {
+            "id": "revisor",
+            "label": "«Com um microfone por orador, a revisão humana da atribuição é dispensável.»",
+            "expected": "exagero",
+            "cartao": "rf-1-4-c178",
+            "why": "Parte da captação e conclui que algo se dispensa."
+          },
+          {
+            "id": "verif",
+            "label": "«A verificação de locutor responde a \"quem falou quando\".»",
+            "expected": "troca",
+            "cartao": "rf-1-4-c176",
+            "why": "A pergunta é de uma tarefa e o nome é de outra: ângulo das quatro tarefas."
+          }
+        ]
+      }
+    }
+  ]
+}
