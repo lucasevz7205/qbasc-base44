@@ -1,0 +1,2516 @@
+{
+  "topicId": "da-1-1",
+  "subjectId": "da",
+  "rotulo": "DA 1.1",
+  "kitTitulo": "DA 1.1 · Princípios da Administração Pública",
+  "etiqueta": "DA 1.1 · Direito Administrativo",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (o princípio, a face, o teste ou o lado que decide o caso)",
+    "situações de órgãos e servidores, nomeações, decretos e decisões descritas em uma linha"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Expressos e implícitos",
+      "objetivo": "Decidir onde o princípio está escrito: no caput do art. 37 da CF, no art. 2º da Lei 9.784/1999 ou em nenhum dos dois.",
+      "exemplo": {
+        "caso": "Três princípios que a apostila usa para separar expressos de implícitos: a eficiência, a segurança jurídica e a supremacia do interesse público.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "cf",
+              "label": "Caput do art. 37 da CF",
+              "curto": "Art. 37, caput",
+              "desc": "Está escrito no caput do art. 37 da CF: legalidade, impessoalidade, moralidade, publicidade e eficiência."
+            },
+            {
+              "value": "lei",
+              "label": "Art. 2º da Lei 9.784/1999",
+              "curto": "Lei 9.784",
+              "desc": "Não consta do caput do art. 37, mas está expresso no art. 2º, caput, da Lei 9.784/1999."
+            },
+            {
+              "value": "impl",
+              "label": "Princípio implícito",
+              "curto": "Implícito",
+              "desc": "Não está escrito em nenhum dos dois róis: é extraído do sistema pela doutrina e pela jurisprudência."
+            }
+          ],
+          "itens": [
+            {
+              "id": "efic",
+              "label": "Eficiência: a última letra do LIMPE.",
+              "expected": "cf",
+              "cartao": "da-1-1-c004",
+              "why": "O caput do art. 37 lista legalidade, impessoalidade, moralidade, publicidade e eficiência."
+            },
+            {
+              "id": "seg",
+              "label": "Segurança jurídica: o caput do art. 37 não a menciona.",
+              "expected": "lei",
+              "cartao": "da-1-1-c008",
+              "why": "Segurança jurídica, motivação, razoabilidade e proporcionalidade não estão no caput do art. 37; são expressas na Lei 9.784/1999, art. 2º."
+            },
+            {
+              "id": "sup",
+              "label": "Supremacia do interesse público: vincula a Administração mesmo sem texto.",
+              "expected": "impl",
+              "cartao": [
+                "da-1-1-c003",
+                "da-1-1-c002"
+              ],
+              "why": "A Administração também se submete aos implícitos, como supremacia, autotutela e continuidade, que valem tanto quanto os expressos."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia os três princípios e pergunte: em que texto cada um está escrito?",
+            "resposta": {},
+            "efeito": "As três linhas estão com a etiqueta vazia.",
+            "porque": "Expresso é o princípio escrito na CF ou na lei; implícito é o extraído do sistema."
+          },
+          {
+            "titulo": "LIMPE",
+            "acao": "Etiquete o princípio que integra o caput do art. 37.",
+            "resposta": {
+              "efic": "cf"
+            },
+            "efeito": "A etiqueta «Art. 37, caput» aparece na 1ª linha.",
+            "porque": "A eficiência é um dos cinco princípios do caput."
+          },
+          {
+            "titulo": "Lei do processo",
+            "acao": "Etiquete o princípio que só aparece escrito no art. 2º da Lei 9.784/1999.",
+            "resposta": {
+              "efic": "cf",
+              "seg": "lei"
+            },
+            "efeito": "A etiqueta «Lei 9.784» aparece na 2ª linha.",
+            "porque": "O caput do art. 37 não é o único rol de princípios expressos."
+          },
+          {
+            "titulo": "Sem texto",
+            "acao": "Etiquete o princípio que não consta de nenhum dos dois róis.",
+            "resposta": {
+              "efic": "cf",
+              "seg": "lei",
+              "sup": "impl"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "O implícito decorre de elaboração doutrinária e jurisprudencial e vincula tanto quanto o expresso."
+          }
+        ],
+        "resumo": "O caput do art. 37 traz o LIMPE; o art. 2º da Lei 9.784/1999 expressa outros, como motivação e segurança jurídica. Os implícitos vinculam a Administração tanto quanto os expressos."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Um parecer da Procuradoria do Município fictício de Vila Aurora invoca cinco princípios. Localize onde cada um está escrito. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "cf",
+            "label": "Caput do art. 37 da CF",
+            "curto": "Art. 37, caput",
+            "desc": "Está escrito no caput do art. 37 da CF: legalidade, impessoalidade, moralidade, publicidade e eficiência."
+          },
+          {
+            "value": "lei",
+            "label": "Art. 2º da Lei 9.784/1999",
+            "curto": "Lei 9.784",
+            "desc": "Não consta do caput do art. 37, mas está expresso no art. 2º, caput, da Lei 9.784/1999."
+          },
+          {
+            "value": "impl",
+            "label": "Princípio implícito",
+            "curto": "Implícito",
+            "desc": "Não está escrito em nenhum dos dois róis: é extraído do sistema pela doutrina e pela jurisprudência."
+          }
+        ],
+        "instrucao": "Toque numa linha e depois na etiqueta do lugar em que o princípio está escrito.",
+        "itens": [
+          {
+            "id": "publ",
+            "label": "O parecer cobra a publicidade do contrato firmado pela Secretaria.",
+            "expected": "cf",
+            "cartao": "da-1-1-c004",
+            "why": "A publicidade é um dos cinco princípios do caput do art. 37 (LIMPE)."
+          },
+          {
+            "id": "razo",
+            "label": "O parecer afasta a multa com base na razoabilidade.",
+            "expected": "lei",
+            "cartao": "da-1-1-c008",
+            "why": "A razoabilidade não está no caput do art. 37; é expressa no art. 2º da Lei 9.784/1999."
+          },
+          {
+            "id": "cont",
+            "label": "O parecer lembra a continuidade do serviço de coleta de lixo.",
+            "expected": "impl",
+            "cartao": "da-1-1-c003",
+            "why": "A continuidade é dada como exemplo de princípio implícito, a que a Administração também se submete."
+          },
+          {
+            "id": "impe",
+            "label": "O parecer exige impessoalidade na escolha dos bolsistas.",
+            "expected": "cf",
+            "cartao": "da-1-1-c004",
+            "why": "A impessoalidade é a segunda letra do LIMPE, no caput do art. 37."
+          },
+          {
+            "id": "moti",
+            "label": "O parecer aponta falta de motivação na portaria do prefeito.",
+            "expected": "lei",
+            "cartao": [
+              "da-1-1-c007",
+              "da-1-1-c008"
+            ],
+            "why": "A motivação não consta do caput do art. 37; está no rol do art. 2º, caput, da Lei 9.784/1999."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Legalidade",
+      "objetivo": "Decidir se a conduta cabe na legalidade: o particular faz o que a lei não proíbe; a Administração, só o que a lei permite ou determina.",
+      "exemplo": {
+        "caso": "Quatro situações da apostila sobre o silêncio da lei e sobre o decreto autônomo (CF, art. 84, VI).",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "sim",
+              "label": "Conduta permitida",
+              "curto": "Permitido",
+              "desc": "Particular diante do silêncio da lei, ou Administração amparada em lei ou na própria CF."
+            },
+            {
+              "value": "nao",
+              "label": "Conduta vedada",
+              "curto": "Vedado",
+              "desc": "Administração sem lei que autorize, matéria de reserva legal ou decreto fora dos limites da CF."
+            }
+          ],
+          "itens": [
+            {
+              "id": "part",
+              "label": "O particular age onde a lei nada diz.",
+              "expected": "sim",
+              "cartao": [
+                "da-1-1-c018",
+                "da-1-1-c023"
+              ],
+              "why": "Para o particular, o silêncio da lei é liberdade: ele pode tudo o que a lei não proíbe (CF, art. 5º, II)."
+            },
+            {
+              "id": "adm",
+              "label": "O administrador, sem lei sobre a atividade, age por conveniência própria.",
+              "expected": "nao",
+              "cartao": [
+                "da-1-1-c022",
+                "da-1-1-c024"
+              ],
+              "why": "Para a Administração, o silêncio da lei é proibição de agir: na falta de lei, o administrador não age."
+            },
+            {
+              "id": "vago",
+              "label": "Decreto autônomo extingue cargo público vago.",
+              "expected": "sim",
+              "cartao": "da-1-1-c026",
+              "why": "O art. 84, VI, da CF admite extinguir funções ou cargos públicos, quando vagos."
+            },
+            {
+              "id": "ocup",
+              "label": "Decreto autônomo extingue cargo público ocupado.",
+              "expected": "nao",
+              "cartao": "da-1-1-c028",
+              "why": "O art. 84, VI, só alcança funções ou cargos vagos."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte em cada uma: quem age e com que amparo?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "A legalidade tem sentidos opostos para o particular e para a Administração."
+          },
+          {
+            "titulo": "Silêncio da lei",
+            "acao": "Etiquete as duas linhas em que a lei nada diz.",
+            "resposta": {
+              "part": "sim",
+              "adm": "nao"
+            },
+            "efeito": "Aparecem «Permitido» na 1ª linha e «Vedado» na 2ª.",
+            "porque": "O mesmo silêncio é liberdade para o particular e proibição de agir para a Administração."
+          },
+          {
+            "titulo": "Cargo vago",
+            "acao": "Etiquete o decreto que extingue cargo vago.",
+            "resposta": {
+              "part": "sim",
+              "adm": "nao",
+              "vago": "sim"
+            },
+            "efeito": "A etiqueta «Permitido» aparece na 3ª linha.",
+            "porque": "É uma das hipóteses que a própria CF abre ao decreto autônomo."
+          },
+          {
+            "titulo": "Cargo ocupado",
+            "acao": "Etiquete o decreto que extingue cargo ocupado.",
+            "resposta": {
+              "part": "sim",
+              "adm": "nao",
+              "vago": "sim",
+              "ocup": "nao"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Fora dos limites do art. 84, VI, o decreto não inova: serve à fiel execução da lei."
+          }
+        ],
+        "resumo": "O particular pode o que a lei não proíbe; a Administração só faz o que a lei permite ou determina. O decreto autônomo organiza a administração sem aumentar despesa nem criar ou extinguir órgãos e extingue cargos vagos."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco condutas na República fictícia de Serra Azul, que adota as mesmas regras da CF. Julgue cada uma. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "sim",
+            "label": "Conduta permitida",
+            "curto": "Permitido",
+            "desc": "Particular diante do silêncio da lei, ou Administração amparada em lei ou na própria CF."
+          },
+          {
+            "value": "nao",
+            "label": "Conduta vedada",
+            "curto": "Vedado",
+            "desc": "Administração sem lei que autorize, matéria de reserva legal ou decreto fora dos limites da CF."
+          }
+        ],
+        "instrucao": "Envie cada conduta ao lado que a legalidade lhe reserva.",
+        "itens": [
+          {
+            "id": "livr",
+            "label": "Sem lei que trate do assunto, a livraria decide abrir aos domingos.",
+            "expected": "sim",
+            "cartao": [
+              "da-1-1-c018",
+              "da-1-1-c023"
+            ],
+            "why": "Para o particular, o silêncio da lei significa liberdade."
+          },
+          {
+            "id": "bonus",
+            "label": "Sem lei que preveja o bônus, o secretário o concede por achar conveniente.",
+            "expected": "nao",
+            "cartao": [
+              "da-1-1-c022",
+              "da-1-1-c024"
+            ],
+            "why": "Na falta de lei, o administrador não age: o silêncio é proibição."
+          },
+          {
+            "id": "quar",
+            "label": "O Presidente extingue por decreto quarenta cargos que estavam vagos.",
+            "expected": "sim",
+            "cartao": "da-1-1-c026",
+            "why": "O decreto autônomo pode extinguir funções ou cargos públicos, quando vagos."
+          },
+          {
+            "id": "porto",
+            "label": "Um decreto, sem lei, cria uma autarquia para gerir o porto.",
+            "expected": "nao",
+            "cartao": [
+              "da-1-1-c020",
+              "da-1-1-c025"
+            ],
+            "why": "Criar autarquia é matéria de reserva legal: exige lei em sentido formal, e o decreto, em regra, não inova."
+          },
+          {
+            "id": "reorg",
+            "label": "Um decreto reorganiza a administração federal, sem aumentar despesa nem criar órgão.",
+            "expected": "sim",
+            "cartao": "da-1-1-c026",
+            "why": "É a outra hipótese do art. 84, VI: organizar a administração federal sem aumento de despesa nem criação ou extinção de órgãos."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Impessoalidade",
+      "objetivo": "Decidir qual das três faces da impessoalidade, segundo a Etapa 02, está em jogo: finalidade pública, isonomia ou vedação de promoção pessoal.",
+      "exemplo": {
+        "caso": "Três situações da apostila: o desvio de poder, o concurso público e a licitação, e a placa de obra com o nome e a foto do prefeito.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "fin",
+              "label": "Finalidade pública",
+              "curto": "Finalidade",
+              "desc": "O ato deve buscar o fim público; desviá-lo é desvio de poder."
+            },
+            {
+              "value": "iso",
+              "label": "Isonomia",
+              "curto": "Isonomia",
+              "desc": "Tratar os administrados sem favorecer nem perseguir: é a face do concurso público e da licitação."
+            },
+            {
+              "value": "pro",
+              "label": "Vedação de promoção pessoal",
+              "curto": "Promoção",
+              "desc": "A publicidade oficial não traz nomes, símbolos ou imagens de autoridades ou servidores (CF, art. 37, § 1º)."
+            }
+          ],
+          "itens": [
+            {
+              "id": "desvio",
+              "label": "O agente desvia a finalidade do ato: é o desvio de poder.",
+              "expected": "fin",
+              "cartao": [
+                "da-1-1-c029",
+                "da-1-1-c033"
+              ],
+              "why": "A finalidade pública é uma das faces da impessoalidade; desviar o fim do ato chama-se desvio de poder."
+            },
+            {
+              "id": "conc",
+              "label": "Concurso público e licitação.",
+              "expected": "iso",
+              "cartao": "da-1-1-c030",
+              "why": "Concurso e licitação aplicam a face da isonomia."
+            },
+            {
+              "id": "placa",
+              "label": "Placa de obra com nome e foto do prefeito e o slogan da gestão.",
+              "expected": "pro",
+              "cartao": [
+                "da-1-1-c039",
+                "da-1-1-c038"
+              ],
+              "why": "Ofende a impessoalidade: a obra é do Estado, não do prefeito, e o § 1º veda nomes e imagens de promoção pessoal."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três linhas: todas tratam da impessoalidade. Falta dizer qual face.",
+            "resposta": {},
+            "efeito": "As três linhas estão sem etiqueta.",
+            "porque": "A Etapa 02 fala em três faces: finalidade pública, isonomia e vedação de promoção pessoal."
+          },
+          {
+            "titulo": "Fim do ato",
+            "acao": "Etiquete a linha em que o problema é o fim buscado pelo ato.",
+            "resposta": {
+              "desvio": "fin"
+            },
+            "efeito": "A etiqueta «Finalidade» aparece na 1ª linha.",
+            "porque": "O ato deve servir ao interesse público; desviá-lo é desvio de poder."
+          },
+          {
+            "titulo": "Disputa igual",
+            "acao": "Etiquete a linha dos procedimentos de seleção.",
+            "resposta": {
+              "desvio": "fin",
+              "conc": "iso"
+            },
+            "efeito": "A etiqueta «Isonomia» aparece na 2ª linha.",
+            "porque": "Concurso e licitação garantem igualdade entre os interessados."
+          },
+          {
+            "titulo": "Nome e foto",
+            "acao": "Etiquete a placa de obra.",
+            "resposta": {
+              "desvio": "fin",
+              "conc": "iso",
+              "placa": "pro"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "A publicidade oficial tem caráter educativo, informativo ou de orientação social."
+          }
+        ],
+        "resumo": "Para a Etapa 02, a impessoalidade tem três faces: finalidade pública, isonomia e vedação de promoção pessoal. A publicidade oficial é educativa, informativa ou de orientação social, sem nomes, símbolos ou imagens."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco episódios na Prefeitura fictícia de Porto das Garças. Diga qual face da impessoalidade cada um ofende. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "fin",
+            "label": "Finalidade pública",
+            "curto": "Finalidade",
+            "desc": "O ato deve buscar o fim público; desviá-lo é desvio de poder."
+          },
+          {
+            "value": "iso",
+            "label": "Isonomia",
+            "curto": "Isonomia",
+            "desc": "Tratar os administrados sem favorecer nem perseguir: é a face do concurso público e da licitação."
+          },
+          {
+            "value": "pro",
+            "label": "Vedação de promoção pessoal",
+            "curto": "Promoção",
+            "desc": "A publicidade oficial não traz nomes, símbolos ou imagens de autoridades ou servidores (CF, art. 37, § 1º)."
+          }
+        ],
+        "instrucao": "Toque numa linha e depois na face da impessoalidade atingida.",
+        "itens": [
+          {
+            "id": "fiscal",
+            "label": "A prefeita remove o fiscal para longe só porque ele multou um aliado dela.",
+            "expected": "fin",
+            "cartao": [
+              "da-1-1-c029",
+              "da-1-1-c033"
+            ],
+            "why": "O ato de remoção é usado para fim que não é o público: desviar o fim do ato é desvio de poder."
+          },
+          {
+            "id": "vaga",
+            "label": "O edital entrega a vaga ao indicado do vereador, sem seleção alguma.",
+            "expected": "iso",
+            "cartao": "da-1-1-c030",
+            "why": "O concurso público existe para tratar igualmente os candidatos; reservar a vaga a um indicado quebra essa igualdade."
+          },
+          {
+            "id": "foto",
+            "label": "O informativo da Secretaria traz a foto do secretário em todas as páginas.",
+            "expected": "pro",
+            "cartao": [
+              "da-1-1-c037",
+              "da-1-1-c038"
+            ],
+            "why": "A publicidade oficial não pode trazer imagens que caracterizem promoção pessoal de autoridades."
+          },
+          {
+            "id": "chapa",
+            "label": "A campanha de vacinação usa o símbolo da chapa que elegeu a prefeita.",
+            "expected": "pro",
+            "cartao": "da-1-1-c038",
+            "why": "O § 1º do art. 37 veda símbolos que caracterizem promoção pessoal na publicidade oficial."
+          },
+          {
+            "id": "cunh",
+            "label": "Na licitação, só a empresa do cunhado do pregoeiro é dispensada dos documentos.",
+            "expected": "iso",
+            "cartao": "da-1-1-c030",
+            "why": "A licitação aplica a igualdade entre os concorrentes; a exigência vale para todos."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Moralidade e nepotismo",
+      "objetivo": "Decidir se a nomeação cai na vedação da Súmula Vinculante 13, pelo grau de parentesco e pelo tipo de cargo.",
+      "exemplo": {
+        "caso": "Quatro casos com que a apostila delimita a SV 13: o sobrinho, o primo, o cargo efetivo e o nepotismo cruzado.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "sim",
+              "label": "A SV 13 alcança",
+              "curto": "Alcança",
+              "desc": "Cônjuge, companheiro ou parente até o 3º grau, em cargo em comissão, de confiança ou função gratificada, inclusive por designações recíprocas."
+            },
+            {
+              "value": "nao",
+              "label": "A SV 13 não alcança",
+              "curto": "Fora da SV 13",
+              "desc": "Parente além do 3º grau ou cargo efetivo provido por concurso."
+            }
+          ],
+          "itens": [
+            {
+              "id": "sobr",
+              "label": "Sobrinho da autoridade nomeante em cargo em comissão.",
+              "expected": "sim",
+              "cartao": [
+                "da-1-1-c052",
+                "da-1-1-c053"
+              ],
+              "why": "O sobrinho é parente de 3º grau, e a SV 13 vai até o 3º grau, inclusive, nos cargos em comissão."
+            },
+            {
+              "id": "primo",
+              "label": "Primo da autoridade nomeante em cargo em comissão.",
+              "expected": "nao",
+              "cartao": "da-1-1-c052",
+              "why": "O primo é parente de 4º grau: fica além do limite da súmula."
+            },
+            {
+              "id": "efet",
+              "label": "Parente da autoridade em cargo efetivo provido por concurso.",
+              "expected": "nao",
+              "cartao": "da-1-1-c053",
+              "why": "A SV 13 alcança cargo em comissão, de confiança e função gratificada; não o cargo efetivo provido por concurso."
+            },
+            {
+              "id": "cruz",
+              "label": "«Eu nomeio o seu parente, você nomeia o meu.»",
+              "expected": "sim",
+              "cartao": "da-1-1-c054",
+              "why": "É o nepotismo cruzado: a súmula veda o ajuste mediante designações recíprocas."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro nomeações e confira duas coisas: o grau de parentesco e o tipo de cargo.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "A vedação decorre diretamente da CF (moralidade e impessoalidade) e não depende de lei."
+          },
+          {
+            "titulo": "Grau",
+            "acao": "Etiquete o sobrinho e o primo.",
+            "resposta": {
+              "sobr": "sim",
+              "primo": "nao"
+            },
+            "efeito": "Aparecem «Alcança» na 1ª linha e «Fora da SV 13» na 2ª.",
+            "porque": "O limite é o 3º grau, inclusive: sobrinho entra, primo fica fora."
+          },
+          {
+            "titulo": "Cargo",
+            "acao": "Etiquete o cargo efetivo provido por concurso.",
+            "resposta": {
+              "sobr": "sim",
+              "primo": "nao",
+              "efet": "nao"
+            },
+            "efeito": "A etiqueta «Fora da SV 13» aparece na 3ª linha.",
+            "porque": "A súmula trata de cargos em comissão, de confiança e funções gratificadas."
+          },
+          {
+            "titulo": "Troca",
+            "acao": "Etiquete as designações recíprocas.",
+            "resposta": {
+              "sobr": "sim",
+              "primo": "nao",
+              "efet": "nao",
+              "cruz": "sim"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "O ajuste entre autoridades não escapa da vedação."
+          }
+        ],
+        "resumo": "A SV 13 alcança cônjuge, companheiro e parentes até o 3º grau em cargo em comissão, de confiança ou função gratificada, inclusive no nepotismo cruzado. Não alcança o cargo efetivo provido por concurso."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco nomeações no Município fictício de Pedra Clara. Verifique, em cada uma, o parentesco e o cargo. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "sim",
+            "label": "A SV 13 alcança",
+            "curto": "Alcança",
+            "desc": "Cônjuge, companheiro ou parente até o 3º grau, em cargo em comissão, de confiança ou função gratificada, inclusive por designações recíprocas."
+          },
+          {
+            "value": "nao",
+            "label": "A SV 13 não alcança",
+            "curto": "Fora da SV 13",
+            "desc": "Parente além do 3º grau ou cargo efetivo provido por concurso."
+          }
+        ],
+        "instrucao": "Envie cada nomeação ao lado que lhe cabe diante da SV 13.",
+        "itens": [
+          {
+            "id": "esposa",
+            "label": "O prefeito nomeia a esposa para um cargo em comissão do gabinete.",
+            "expected": "sim",
+            "cartao": [
+              "da-1-1-c051",
+              "da-1-1-c053"
+            ],
+            "why": "O cônjuge da autoridade nomeante está na súmula, e o cargo é em comissão."
+          },
+          {
+            "id": "filha",
+            "label": "A filha do secretário passa no concurso e toma posse no cargo efetivo.",
+            "expected": "nao",
+            "cartao": "da-1-1-c053",
+            "why": "A súmula não atinge o cargo efetivo provido por concurso."
+          },
+          {
+            "id": "primo2",
+            "label": "A diretora nomeia o primo para chefiar, em comissão, o setor de compras.",
+            "expected": "nao",
+            "cartao": "da-1-1-c052",
+            "why": "O primo é parente de 4º grau, além do limite de 3º grau da súmula."
+          },
+          {
+            "id": "troca",
+            "label": "Dois secretários combinam: cada um nomeia o sobrinho do outro como assessor.",
+            "expected": "sim",
+            "cartao": [
+              "da-1-1-c054",
+              "da-1-1-c052"
+            ],
+            "why": "São designações recíprocas de parentes de 3º grau: é o nepotismo cruzado."
+          },
+          {
+            "id": "comp",
+            "label": "O presidente da autarquia dá função gratificada à própria companheira.",
+            "expected": "sim",
+            "cartao": [
+              "da-1-1-c051",
+              "da-1-1-c053"
+            ],
+            "why": "A súmula inclui o companheiro e as funções gratificadas."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Publicidade",
+      "objetivo": "Decidir se a divulgação ou a restrição de informação é compatível com a publicidade: a regra é publicar, e o sigilo exige motivação objetiva e específica.",
+      "exemplo": {
+        "caso": "Três situações da apostila: o Portal da Câmara, que divulga a remuneração dos servidores; a negativa que alega só «segurança»; e o sigilo que a CF admite.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "ok",
+              "label": "Compatível com a publicidade",
+              "curto": "Legítimo",
+              "desc": "Divulgação de nomes e remunerações, transparência ativa ou passiva, ou sigilo nas hipóteses da CF com motivação objetiva e específica."
+            },
+            {
+              "value": "no",
+              "label": "Incompatível com a publicidade",
+              "curto": "Indevido",
+              "desc": "Restrição genérica, sem fundamentação específica, ou exposição de dados meramente pessoais."
+            }
+          ],
+          "itens": [
+            {
+              "id": "portal",
+              "label": "O Portal da Câmara divulga a remuneração dos servidores.",
+              "expected": "ok",
+              "cartao": [
+                "da-1-1-c073",
+                "da-1-1-c072"
+              ],
+              "why": "Segue o Tema 483 do STF: é legítima a publicação, inclusive em sítio eletrônico, dos nomes dos servidores e de seus vencimentos."
+            },
+            {
+              "id": "gener",
+              "label": "O órgão nega a informação alegando só «segurança», sem especificar.",
+              "expected": "no",
+              "cartao": [
+                "da-1-1-c077",
+                "da-1-1-c076"
+              ],
+              "why": "Restrição genérica é nula; a motivação precisa ser objetiva e específica."
+            },
+            {
+              "id": "sigilo",
+              "label": "Sigilo imprescindível à segurança da sociedade e do Estado.",
+              "expected": "ok",
+              "cartao": [
+                "da-1-1-c070",
+                "da-1-1-c071"
+              ],
+              "why": "A publicidade é a regra, mas não é absoluta: a CF admite sigilo nessa hipótese (art. 5º, XXXIII)."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três linhas: duas restringem a informação e uma a divulga.",
+            "resposta": {},
+            "efeito": "As três linhas estão sem etiqueta.",
+            "porque": "Publicidade é preceito geral e o sigilo, exceção (Lei 12.527/2011, art. 3º, I)."
+          },
+          {
+            "titulo": "Divulgar",
+            "acao": "Etiquete a divulgação das remunerações.",
+            "resposta": {
+              "portal": "ok"
+            },
+            "efeito": "A etiqueta «Legítimo» aparece na 1ª linha.",
+            "porque": "O STF decidiu assim no Tema 483 (ARE 652.777)."
+          },
+          {
+            "titulo": "Negar sem dizer por quê",
+            "acao": "Etiquete a negativa que não especifica o motivo.",
+            "resposta": {
+              "portal": "ok",
+              "gener": "no"
+            },
+            "efeito": "A etiqueta «Indevido» aparece na 2ª linha.",
+            "porque": "A restrição só vale com motivação objetiva e específica."
+          },
+          {
+            "titulo": "Sigilo previsto",
+            "acao": "Etiquete o sigilo que a própria CF admite.",
+            "resposta": {
+              "portal": "ok",
+              "gener": "no",
+              "sigilo": "ok"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "Segurança da sociedade e do Estado, intimidade e interesse social são as hipóteses constitucionais."
+          }
+        ],
+        "resumo": "Publicar é a regra: nomes e remunerações de servidores podem ser divulgados (Tema 483). O sigilo é exceção e exige motivação objetiva e específica; a restrição genérica é nula."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco atos da Assembleia fictícia de Monte Verde sobre o que divulgar e o que reservar. Julgue cada um. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "ok",
+            "label": "Compatível com a publicidade",
+            "curto": "Legítimo",
+            "desc": "Divulgação de nomes e remunerações, transparência ativa ou passiva, ou sigilo nas hipóteses da CF com motivação objetiva e específica."
+          },
+          {
+            "value": "no",
+            "label": "Incompatível com a publicidade",
+            "curto": "Indevido",
+            "desc": "Restrição genérica, sem fundamentação específica, ou exposição de dados meramente pessoais."
+          }
+        ],
+        "instrucao": "Envie cada ato ao lado que lhe cabe diante da publicidade.",
+        "itens": [
+          {
+            "id": "lista",
+            "label": "O portal lista o nome e o salário de cada servidor da Assembleia.",
+            "expected": "ok",
+            "cartao": "da-1-1-c072",
+            "why": "O Tema 483 considera legítima a publicação dos nomes dos servidores e de seus vencimentos e vantagens."
+          },
+          {
+            "id": "razoes",
+            "label": "O órgão nega o pedido de acesso dizendo apenas «por razões de sigilo».",
+            "expected": "no",
+            "cartao": [
+              "da-1-1-c076",
+              "da-1-1-c077"
+            ],
+            "why": "Sem fundamentação específica, a restrição ao direito à informação é nula."
+          },
+          {
+            "id": "cpf",
+            "label": "O site publica o CPF completo e o endereço residencial dos servidores.",
+            "expected": "no",
+            "cartao": "da-1-1-c081",
+            "why": "Segundo o material, o Tema 483 não cobre dados meramente pessoais."
+          },
+          {
+            "id": "risco",
+            "label": "A decisão de reserva aponta, de modo objetivo e específico, o risco ao Estado.",
+            "expected": "ok",
+            "cartao": [
+              "da-1-1-c075",
+              "da-1-1-c070"
+            ],
+            "why": "A CF admite sigilo pela segurança da sociedade e do Estado, e a motivação aqui é objetiva e específica."
+          },
+          {
+            "id": "oficio",
+            "label": "A Casa divulga seus contratos de ofício, sem esperar pedido de ninguém.",
+            "expected": "ok",
+            "cartao": "da-1-1-c079",
+            "why": "É transparência ativa: divulgação de ofício, independentemente de solicitação."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r6",
+      "title": "Eficiência",
+      "objetivo": "Decidir, nos dois aspectos de Di Pietro, se a medida de eficiência recai sobre o modo de atuação do agente ou sobre o modo de organizar a Administração.",
+      "exemplo": {
+        "caso": "Quatro institutos da CF que a apostila distribui pelos dois aspectos da eficiência em Di Pietro.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "ag",
+              "label": "Modo de atuação do agente",
+              "curto": "Agente",
+              "desc": "A medida mede ou cobra o desempenho de quem exerce a função."
+            },
+            {
+              "value": "org",
+              "label": "Modo de organizar a Administração",
+              "curto": "Organização",
+              "desc": "A medida estrutura, disciplina ou avalia a Administração e suas políticas."
+            }
+          ],
+          "itens": [
+            {
+              "id": "estag",
+              "label": "Estágio probatório e avaliação de desempenho (art. 41, § 1º, III).",
+              "expected": "ag",
+              "cartao": "da-1-1-c087",
+              "why": "Os dois medem como o servidor atua: é o modo de atuação do agente."
+            },
+            {
+              "id": "contr",
+              "label": "Contrato de desempenho (art. 37, § 8º).",
+              "expected": "org",
+              "cartao": "da-1-1-c088",
+              "why": "O contrato de desempenho pertence ao modo de organizar a Administração."
+            },
+            {
+              "id": "escola",
+              "label": "Escolas de governo (art. 39, § 2º).",
+              "expected": "org",
+              "cartao": "da-1-1-c088",
+              "why": "As escolas de governo também ficam no modo de organizar a Administração."
+            },
+            {
+              "id": "polit",
+              "label": "Avaliação das políticas públicas (art. 37, § 16).",
+              "expected": "org",
+              "cartao": [
+                "da-1-1-c091",
+                "da-1-1-c089"
+              ],
+              "why": "A avaliação de políticas públicas liga-se à eficiência e, no quadro de Di Pietro, fica no modo de organizar a Administração."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia os quatro institutos e pergunte: a medida olha para a pessoa ou para a estrutura?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Di Pietro vê dois aspectos na eficiência: o modo de atuação do agente e o modo de organizar a Administração."
+          },
+          {
+            "titulo": "Quem atua",
+            "acao": "Etiquete a linha que mede o desempenho do servidor.",
+            "resposta": {
+              "estag": "ag"
+            },
+            "efeito": "A etiqueta «Agente» aparece na 1ª linha.",
+            "porque": "Estágio probatório e avaliação de desempenho recaem sobre a atuação do agente."
+          },
+          {
+            "titulo": "Estrutura",
+            "acao": "Etiquete o contrato de desempenho e as escolas de governo.",
+            "resposta": {
+              "estag": "ag",
+              "contr": "org",
+              "escola": "org"
+            },
+            "efeito": "A etiqueta «Organização» aparece na 2ª e na 3ª linha.",
+            "porque": "São instrumentos de estruturação da Administração."
+          },
+          {
+            "titulo": "Políticas",
+            "acao": "Etiquete a avaliação das políticas públicas.",
+            "resposta": {
+              "estag": "ag",
+              "contr": "org",
+              "escola": "org",
+              "polit": "org"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "O § 16 do art. 37, incluído pela EC 109/2021, exige avaliar as políticas e divulgar objeto e resultados."
+          }
+        ],
+        "resumo": "A eficiência (EC 19/1998) pede melhores resultados com os recursos disponíveis, sem afastar a legalidade. Em Di Pietro, tem dois aspectos: o modo de atuação do agente e o modo de organizar a Administração."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco medidas adotadas no Estado fictício de Campo Largo, que reproduz os institutos da CF. Diga em qual aspecto da eficiência cada uma se encaixa. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "ag",
+            "label": "Modo de atuação do agente",
+            "curto": "Agente",
+            "desc": "A medida mede ou cobra o desempenho de quem exerce a função."
+          },
+          {
+            "value": "org",
+            "label": "Modo de organizar a Administração",
+            "curto": "Organização",
+            "desc": "A medida estrutura, disciplina ou avalia a Administração e suas políticas."
+          }
+        ],
+        "instrucao": "Envie cada medida ao aspecto da eficiência que ela concretiza.",
+        "itens": [
+          {
+            "id": "novata",
+            "label": "A servidora recém-empossada tem o estágio probatório acompanhado por comissão.",
+            "expected": "ag",
+            "cartao": "da-1-1-c087",
+            "why": "O estágio probatório mede como o servidor atua."
+          },
+          {
+            "id": "metas",
+            "label": "A autarquia firma contrato de desempenho, com metas, para ampliar sua autonomia.",
+            "expected": "org",
+            "cartao": "da-1-1-c088",
+            "why": "O contrato de desempenho do art. 37, § 8º, fica no modo de organizar a Administração."
+          },
+          {
+            "id": "esc",
+            "label": "O Estado cria uma escola de governo para formar e aperfeiçoar seus quadros.",
+            "expected": "org",
+            "cartao": "da-1-1-c088",
+            "why": "As escolas de governo do art. 39, § 2º, são instrumento de organização da Administração."
+          },
+          {
+            "id": "estavel",
+            "label": "O servidor estável passa por avaliação periódica de desempenho.",
+            "expected": "ag",
+            "cartao": "da-1-1-c087",
+            "why": "A avaliação de desempenho do art. 41, § 1º, III, recai sobre a atuação de quem exerce a função."
+          },
+          {
+            "id": "merenda",
+            "label": "A Secretaria avalia o programa de merenda e divulga o objeto e os resultados.",
+            "expected": "org",
+            "cartao": [
+              "da-1-1-c089",
+              "da-1-1-c091"
+            ],
+            "why": "É a avaliação de políticas públicas do art. 37, § 16, que o quadro de Di Pietro põe no modo de organizar a Administração."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r7",
+      "title": "Razoabilidade e proporcionalidade",
+      "objetivo": "Decidir qual dos três testes da proporcionalidade a crítica ao ato aplica: adequação, necessidade ou proporcionalidade em sentido estrito.",
+      "exemplo": {
+        "caso": "As três perguntas com que a apostila apresenta os testes da proporcionalidade, quando a doutrina a separa da razoabilidade.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "ade",
+              "label": "Adequação",
+              "curto": "Adequação",
+              "desc": "Pergunta se o meio escolhido serve para atingir o fim."
+            },
+            {
+              "value": "nec",
+              "label": "Necessidade (exigibilidade)",
+              "curto": "Necessidade",
+              "desc": "Pergunta se havia meio menos gravoso igualmente eficaz."
+            },
+            {
+              "value": "est",
+              "label": "Proporcionalidade em sentido estrito",
+              "curto": "Prop. estrita",
+              "desc": "Pergunta se o benefício compensa o sacrifício imposto."
+            }
+          ],
+          "itens": [
+            {
+              "id": "serve",
+              "label": "«O meio escolhido serve para atingir o fim?»",
+              "expected": "ade",
+              "cartao": [
+                "da-1-1-c099",
+                "da-1-1-c098"
+              ],
+              "why": "É o primeiro teste: a aptidão do meio para alcançar o fim."
+            },
+            {
+              "id": "menos",
+              "label": "«Havia meio menos gravoso igualmente eficaz?»",
+              "expected": "nec",
+              "cartao": [
+                "da-1-1-c100",
+                "da-1-1-c098"
+              ],
+              "why": "É o teste da necessidade, também chamado de exigibilidade."
+            },
+            {
+              "id": "compensa",
+              "label": "«O benefício compensa o sacrifício imposto?»",
+              "expected": "est",
+              "cartao": [
+                "da-1-1-c101",
+                "da-1-1-c098"
+              ],
+              "why": "É a proporcionalidade em sentido estrito: pesa ganho e sacrifício."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três perguntas: cada uma é um teste diferente.",
+            "resposta": {},
+            "efeito": "As três linhas estão sem etiqueta.",
+            "porque": "Razoabilidade e proporcionalidade limitam a discricionariedade: o ato precisa ser sensato e na medida certa."
+          },
+          {
+            "titulo": "O meio serve?",
+            "acao": "Etiquete a pergunta sobre a aptidão do meio.",
+            "resposta": {
+              "serve": "ade"
+            },
+            "efeito": "A etiqueta «Adequação» aparece na 1ª linha.",
+            "porque": "Se o meio não leva ao fim, o ato já falha no primeiro teste."
+          },
+          {
+            "titulo": "Havia outro?",
+            "acao": "Etiquete a pergunta sobre a alternativa menos gravosa.",
+            "resposta": {
+              "serve": "ade",
+              "menos": "nec"
+            },
+            "efeito": "A etiqueta «Necessidade» aparece na 2ª linha.",
+            "porque": "O meio só é necessário se não houver outro, igualmente eficaz, que pese menos."
+          },
+          {
+            "titulo": "Vale o custo?",
+            "acao": "Etiquete a pergunta que pesa benefício e sacrifício.",
+            "resposta": {
+              "serve": "ade",
+              "menos": "nec",
+              "compensa": "est"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "Reprovado o ato, o Judiciário o anula por ilegalidade; não revoga nem substitui o mérito."
+          }
+        ],
+        "resumo": "Os três testes são da proporcionalidade: adequação (o meio serve ao fim), necessidade (não há meio menos gravoso igualmente eficaz) e sentido estrito (o benefício compensa o sacrifício). O ato desproporcional é anulado, não revogado."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "A vigilância sanitária do Município fictício de Porto Lume fechou uma padaria por 90 dias porque faltava um cartaz informativo na parede. Cinco críticas ao ato: diga que teste cada uma aplica. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "ade",
+            "label": "Adequação",
+            "curto": "Adequação",
+            "desc": "Pergunta se o meio escolhido serve para atingir o fim."
+          },
+          {
+            "value": "nec",
+            "label": "Necessidade (exigibilidade)",
+            "curto": "Necessidade",
+            "desc": "Pergunta se havia meio menos gravoso igualmente eficaz."
+          },
+          {
+            "value": "est",
+            "label": "Proporcionalidade em sentido estrito",
+            "curto": "Prop. estrita",
+            "desc": "Pergunta se o benefício compensa o sacrifício imposto."
+          }
+        ],
+        "instrucao": "Toque numa crítica e depois no teste que ela aplica.",
+        "itens": [
+          {
+            "id": "forno",
+            "label": "Lacrar o forno em nada ajuda a informar o consumidor.",
+            "expected": "ade",
+            "cartao": "da-1-1-c099",
+            "why": "A crítica diz que o meio não serve para atingir o fim."
+          },
+          {
+            "id": "adv",
+            "label": "Uma advertência com prazo resolveria o problema do mesmo jeito.",
+            "expected": "nec",
+            "cartao": "da-1-1-c100",
+            "why": "A crítica aponta um meio menos gravoso e igualmente eficaz."
+          },
+          {
+            "id": "renda",
+            "label": "Noventa dias sem renda pesam muito mais que o ganho de um cartaz afixado.",
+            "expected": "est",
+            "cartao": "da-1-1-c101",
+            "why": "A crítica compara o benefício obtido com o sacrifício imposto."
+          },
+          {
+            "id": "portas",
+            "label": "Portas fechadas não fazem o cartaz aparecer na parede.",
+            "expected": "ade",
+            "cartao": "da-1-1-c099",
+            "why": "De novo se discute se o meio escolhido leva ao fim pretendido."
+          },
+          {
+            "id": "leve",
+            "label": "Havia a multa leve, tão eficaz quanto o fechamento e bem menos dura.",
+            "expected": "nec",
+            "cartao": "da-1-1-c100",
+            "why": "Existindo alternativa menos gravosa com a mesma eficácia, o meio escolhido não era exigível."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r8",
+      "title": "Motivação",
+      "objetivo": "Decidir se a motivação do ato atende à Lei 9.784/1999 ou se o vicia, inclusive pela teoria dos motivos determinantes.",
+      "exemplo": {
+        "caso": "Quatro situações da apostila sobre o art. 50 da Lei 9.784/1999 e a teoria dos motivos determinantes.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "ok",
+              "label": "Motivação regular",
+              "curto": "Regular",
+              "desc": "Explícita, clara e congruente, ainda que remeta a parecer ou conste de ata; forma solene não é exigida."
+            },
+            {
+              "value": "vic",
+              "label": "Ato viciado",
+              "curto": "Viciado",
+              "desc": "Falta a motivação exigida, ou o motivo declarado é falso ou inexistente."
+            }
+          ],
+          "itens": [
+            {
+              "id": "aliunde",
+              "label": "A decisão remete a parecer anterior, que passa a integrar o ato.",
+              "expected": "ok",
+              "cartao": "da-1-1-c109",
+              "why": "É a motivação aliunde, admitida pelo art. 50, § 1º."
+            },
+            {
+              "id": "simples",
+              "label": "A motivação não tem forma solene, mas é explícita, clara e congruente.",
+              "expected": "ok",
+              "cartao": "da-1-1-c111",
+              "why": "Basta ser explícita, clara e congruente."
+            },
+            {
+              "id": "falso",
+              "label": "O motivo declarado pela autoridade é falso.",
+              "expected": "vic",
+              "cartao": [
+                "da-1-1-c112",
+                "da-1-1-c113"
+              ],
+              "why": "O motivo declarado vincula a Administração; sendo falso ou inexistente, o ato é inválido."
+            },
+            {
+              "id": "dispens",
+              "label": "O ato dispensava motivação, mas o motivo declarado se provou inexistente.",
+              "expected": "vic",
+              "cartao": "da-1-1-c114",
+              "why": "Mesmo dispensada a motivação, o motivo declarado vincula e, inexistente, invalida o ato."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: há motivo declarado e ele se sustenta?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Motivar é indicar os fundamentos de fato e de direito da decisão."
+          },
+          {
+            "titulo": "Forma",
+            "acao": "Etiquete as duas linhas que tratam só da forma de motivar.",
+            "resposta": {
+              "aliunde": "ok",
+              "simples": "ok"
+            },
+            "efeito": "A etiqueta «Regular» aparece na 1ª e na 2ª linha.",
+            "porque": "A lei admite a remissão a pareceres e não exige forma solene."
+          },
+          {
+            "titulo": "Motivo falso",
+            "acao": "Etiquete a linha do motivo falso.",
+            "resposta": {
+              "aliunde": "ok",
+              "simples": "ok",
+              "falso": "vic"
+            },
+            "efeito": "A etiqueta «Viciado» aparece na 3ª linha.",
+            "porque": "Pela teoria dos motivos determinantes, o motivo declarado vincula a Administração."
+          },
+          {
+            "titulo": "Motivo que não existe",
+            "acao": "Etiquete o ato que nem precisava ser motivado.",
+            "resposta": {
+              "aliunde": "ok",
+              "simples": "ok",
+              "falso": "vic",
+              "dispens": "vic"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Quem declara o motivo fica preso a ele, ainda que pudesse calar."
+          }
+        ],
+        "resumo": "Em regra, atos vinculados e discricionários são motivados, de forma explícita, clara e congruente, admitida a remissão a pareceres. O motivo declarado vincula: se falso ou inexistente, o ato é inválido."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco atos da Câmara Municipal fictícia de Rio Dourado. Verifique a motivação de cada um. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "ok",
+            "label": "Motivação regular",
+            "curto": "Regular",
+            "desc": "Explícita, clara e congruente, ainda que remeta a parecer ou conste de ata; forma solene não é exigida."
+          },
+          {
+            "value": "vic",
+            "label": "Ato viciado",
+            "curto": "Viciado",
+            "desc": "Falta a motivação exigida, ou o motivo declarado é falso ou inexistente."
+          }
+        ],
+        "instrucao": "Envie cada ato ao lado que a motivação lhe reserva.",
+        "itens": [
+          {
+            "id": "adoto",
+            "label": "A decisão nega a licença e declara: «adoto o Parecer nº 12 como razão de decidir».",
+            "expected": "ok",
+            "cartao": "da-1-1-c109",
+            "why": "A remissão a parecer anterior é motivação aliunde: o parecer passa a integrar o ato."
+          },
+          {
+            "id": "setor",
+            "label": "A exoneração alegou a extinção do setor; provou-se que ele nunca foi extinto.",
+            "expected": "vic",
+            "cartao": [
+              "da-1-1-c112",
+              "da-1-1-c114"
+            ],
+            "why": "O motivo declarado vincula a Administração; provado inexistente, invalida o ato."
+          },
+          {
+            "id": "susp",
+            "label": "A autoridade aplica suspensão ao servidor sem indicar fato nem fundamento.",
+            "expected": "vic",
+            "cartao": [
+              "da-1-1-c108",
+              "da-1-1-c111"
+            ],
+            "why": "O art. 50 manda motivar os atos que imponham sanções; quando exigida, a falta de motivação vicia o ato."
+          },
+          {
+            "id": "ata",
+            "label": "A comissão decide oralmente e faz constar os fundamentos na ata da reunião.",
+            "expected": "ok",
+            "cartao": "da-1-1-c118",
+            "why": "O art. 50, § 3º, prevê que a motivação de colegiados e de decisões orais conste de ata ou termo escrito."
+          },
+          {
+            "id": "pad",
+            "label": "O julgamento do processo disciplinar se reporta aos fundamentos do relatório.",
+            "expected": "ok",
+            "cartao": "da-1-1-c119",
+            "why": "A Súmula 674 do STJ admite a fundamentação per relationem nos processos disciplinares."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r9",
+      "title": "Autotutela",
+      "objetivo": "Decidir se o desfazimento do ato é anulação, por ilegalidade, ou revogação, por conveniência.",
+      "exemplo": {
+        "caso": "O quadro da apostila para as Súmulas 346 e 473 do STF: o vício, quem desfaz e com que efeitos.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "anu",
+              "label": "Anulação",
+              "curto": "Anulação",
+              "desc": "Ato ilegal; cabe à Administração ou ao Judiciário; efeitos retroativos."
+            },
+            {
+              "value": "rev",
+              "label": "Revogação",
+              "curto": "Revogação",
+              "desc": "Ato válido, mas inconveniente ou inoportuno; só a Administração; respeita direitos adquiridos."
+            }
+          ],
+          "itens": [
+            {
+              "id": "ilegal",
+              "label": "O ato é ilegal.",
+              "expected": "anu",
+              "cartao": [
+                "da-1-1-c124",
+                "da-1-1-c121"
+              ],
+              "why": "A Administração anula os atos ilegais (Súmula 473)."
+            },
+            {
+              "id": "inconv",
+              "label": "O ato é válido, mas se tornou inconveniente.",
+              "expected": "rev",
+              "cartao": [
+                "da-1-1-c125",
+                "da-1-1-c120"
+              ],
+              "why": "Ato válido e inconveniente ou inoportuno é desfeito por conveniência."
+            },
+            {
+              "id": "retro",
+              "label": "O desfazimento tem efeitos retroativos.",
+              "expected": "anu",
+              "cartao": "da-1-1-c124",
+              "why": "Os efeitos retroativos são próprios do desfazimento do ato ilegal."
+            },
+            {
+              "id": "soadm",
+              "label": "Só a Administração pode fazê-lo; o Judiciário, não.",
+              "expected": "rev",
+              "cartao": [
+                "da-1-1-c125",
+                "da-1-1-c126"
+              ],
+              "why": "O Judiciário apenas anula; desfazer ato por conveniência cabe só à Administração."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas: duas falam do motivo e duas, das consequências.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Autotutela é o poder-dever de rever os próprios atos sem recorrer ao Judiciário."
+          },
+          {
+            "titulo": "Motivo",
+            "acao": "Etiquete o ato ilegal e o ato inconveniente.",
+            "resposta": {
+              "ilegal": "anu",
+              "inconv": "rev"
+            },
+            "efeito": "Aparecem «Anulação» na 1ª linha e «Revogação» na 2ª.",
+            "porque": "A Súmula 473 separa: anula os ilegais e revoga por conveniência."
+          },
+          {
+            "titulo": "Efeitos",
+            "acao": "Etiquete a linha dos efeitos retroativos.",
+            "resposta": {
+              "ilegal": "anu",
+              "inconv": "rev",
+              "retro": "anu"
+            },
+            "efeito": "A etiqueta «Anulação» aparece na 3ª linha.",
+            "porque": "O ato ilegal é desfeito desde a origem."
+          },
+          {
+            "titulo": "Quem pode",
+            "acao": "Etiquete a linha que exclui o Judiciário.",
+            "resposta": {
+              "ilegal": "anu",
+              "inconv": "rev",
+              "retro": "anu",
+              "soadm": "rev"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "O controle judicial é de legalidade: o juiz não avalia conveniência."
+          }
+        ],
+        "resumo": "Anula-se o ato ilegal, pela Administração ou pelo Judiciário, com efeitos retroativos. Revoga-se o ato válido e inconveniente, só pela Administração, respeitados os direitos adquiridos. O poder de rever não é absoluto: há prazo de 5 anos e contraditório."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco episódios na Mesa da Assembleia fictícia de Lagoa Serena. Diga que forma de desfazimento está em cada um. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "anu",
+            "label": "Anulação",
+            "curto": "Anulação",
+            "desc": "Ato ilegal; cabe à Administração ou ao Judiciário; efeitos retroativos."
+          },
+          {
+            "value": "rev",
+            "label": "Revogação",
+            "curto": "Revogação",
+            "desc": "Ato válido, mas inconveniente ou inoportuno; só a Administração; respeita direitos adquiridos."
+          }
+        ],
+        "instrucao": "Envie cada episódio à forma de desfazimento correspondente.",
+        "itens": [
+          {
+            "id": "grat",
+            "label": "A Mesa descobre que a gratificação foi concedida sem base em lei.",
+            "expected": "anu",
+            "cartao": "da-1-1-c124",
+            "why": "O vício é de legalidade: o ato ilegal é desfeito por esse motivo."
+          },
+          {
+            "id": "sala",
+            "label": "A permissão de uso da sala era regular, mas deixou de ser oportuna.",
+            "expected": "rev",
+            "cartao": "da-1-1-c125",
+            "why": "O ato é válido; o que mudou foi a conveniência."
+          },
+          {
+            "id": "juiz",
+            "label": "O juiz, provocado, desfaz a portaria da Mesa por vício de legalidade.",
+            "expected": "anu",
+            "cartao": [
+              "da-1-1-c124",
+              "da-1-1-c126"
+            ],
+            "why": "O Judiciário só desfaz ato administrativo por ilegalidade; nunca por conveniência."
+          },
+          {
+            "id": "origem",
+            "label": "O desfazimento atinge o ato desde a origem, com efeitos retroativos.",
+            "expected": "anu",
+            "cartao": "da-1-1-c124",
+            "why": "Efeitos retroativos acompanham o desfazimento do ato ilegal."
+          },
+          {
+            "id": "escala",
+            "label": "A Casa volta atrás na escala de plantão, válida, por mera conveniência.",
+            "expected": "rev",
+            "cartao": [
+              "da-1-1-c125",
+              "da-1-1-c121"
+            ],
+            "why": "Ato válido desfeito por conveniência, pela própria Administração."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r10",
+      "title": "Segurança jurídica e confiança",
+      "objetivo": "Decidir se a situação fica preservada pela segurança jurídica e pela proteção da confiança, que exige boa-fé.",
+      "exemplo": {
+        "caso": "Três situações da apostila: as parcelas recebidas de boa-fé, o terceiro atingido por ato de agente investido irregularmente e o papel da boa-fé na confiança legítima.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "prot",
+              "label": "Situação preservada",
+              "curto": "Preservada",
+              "desc": "Situação já constituída ou expectativa legítima de quem agiu de boa-fé."
+            },
+            {
+              "value": "sem",
+              "label": "Sem amparo na confiança",
+              "curto": "Sem amparo",
+              "desc": "Falta a boa-fé, elemento essencial da confiança legítima."
+            }
+          ],
+          "itens": [
+            {
+              "id": "parc",
+              "label": "Servidor recebeu parcelas de boa-fé; a interpretação que as fundou é revista.",
+              "expected": "prot",
+              "cartao": [
+                "da-1-1-c145",
+                "da-1-1-c135"
+              ],
+              "why": "Segundo o entendimento do STJ citado no material, ele não devolve; e a nova interpretação não retroage."
+            },
+            {
+              "id": "terc",
+              "label": "Ato de agente investido irregularmente atinge terceiro de boa-fé.",
+              "expected": "prot",
+              "cartao": "da-1-1-c146",
+              "why": "Preservam-se os efeitos do ato perante o terceiro de boa-fé."
+            },
+            {
+              "id": "mafe",
+              "label": "O beneficiário do ato não estava de boa-fé.",
+              "expected": "sem",
+              "cartao": [
+                "da-1-1-c138",
+                "da-1-1-c137"
+              ],
+              "why": "A proteção da confiança ampara a expectativa legítima do cidadão de boa-fé; sem boa-fé, falta o elemento essencial."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as três linhas e procure, em cada uma, a boa-fé de quem seria atingido.",
+            "resposta": {},
+            "efeito": "As três linhas estão sem etiqueta.",
+            "porque": "A face subjetiva da segurança jurídica é a proteção da confiança legítima do cidadão de boa-fé."
+          },
+          {
+            "titulo": "Parcelas",
+            "acao": "Etiquete o servidor que recebeu de boa-fé.",
+            "resposta": {
+              "parc": "prot"
+            },
+            "efeito": "A etiqueta «Preservada» aparece na 1ª linha.",
+            "porque": "É vedada a aplicação retroativa de nova interpretação (Lei 9.784/1999, art. 2º, par. único, XIII)."
+          },
+          {
+            "titulo": "Terceiro",
+            "acao": "Etiquete o terceiro de boa-fé.",
+            "resposta": {
+              "parc": "prot",
+              "terc": "prot"
+            },
+            "efeito": "A etiqueta «Preservada» aparece na 2ª linha.",
+            "porque": "Os efeitos do ato se mantêm perante quem confiou na aparência de regularidade."
+          },
+          {
+            "titulo": "Sem boa-fé",
+            "acao": "Etiquete o beneficiário que não estava de boa-fé.",
+            "resposta": {
+              "parc": "prot",
+              "terc": "prot",
+              "mafe": "sem"
+            },
+            "efeito": "As três linhas ficam etiquetadas.",
+            "porque": "O art. 54 conjuga o tempo e a boa-fé do beneficiário."
+          }
+        ],
+        "resumo": "A segurança jurídica garante estabilidade: direito adquirido, ato jurídico perfeito, coisa julgada, prazo do art. 54 e irretroatividade da nova interpretação. Sua face subjetiva, a proteção da confiança, exige boa-fé."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco casos no Instituto de Previdência fictício de Vale Norte. Verifique se cada situação fica preservada. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "prot",
+            "label": "Situação preservada",
+            "curto": "Preservada",
+            "desc": "Situação já constituída ou expectativa legítima de quem agiu de boa-fé."
+          },
+          {
+            "value": "sem",
+            "label": "Sem amparo na confiança",
+            "curto": "Sem amparo",
+            "desc": "Falta a boa-fé, elemento essencial da confiança legítima."
+          }
+        ],
+        "instrucao": "Envie cada caso ao lado que lhe cabe.",
+        "itens": [
+          {
+            "id": "adic",
+            "label": "A aposentada recebeu o adicional de boa-fé; o Instituto mudou a leitura da norma.",
+            "expected": "prot",
+            "cartao": [
+              "da-1-1-c145",
+              "da-1-1-c135"
+            ],
+            "why": "Quem recebeu de boa-fé não devolve, e a nova interpretação não alcança o passado."
+          },
+          {
+            "id": "pens",
+            "label": "Entendimento novo reduziria pensões concedidas há anos, já constituídas.",
+            "expected": "prot",
+            "cartao": [
+              "da-1-1-c135",
+              "da-1-1-c133"
+            ],
+            "why": "Em regra, a nova interpretação não alcança situações já constituídas."
+          },
+          {
+            "id": "fraude",
+            "label": "O segurado fraudou documentos para obter o benefício e invoca a confiança.",
+            "expected": "sem",
+            "cartao": [
+              "da-1-1-c138",
+              "da-1-1-c137"
+            ],
+            "why": "A confiança legítima pressupõe boa-fé, que a fraude exclui."
+          },
+          {
+            "id": "chefe",
+            "label": "A empresa contratou com chefe investido irregularmente, sem saber do vício.",
+            "expected": "prot",
+            "cartao": "da-1-1-c146",
+            "why": "Os efeitos do ato se preservam perante o terceiro de boa-fé."
+          },
+          {
+            "id": "oculto",
+            "label": "O beneficiário sabia do erro, ocultou-o e pede que nada mude.",
+            "expected": "sem",
+            "cartao": [
+              "da-1-1-c138",
+              "da-1-1-c144"
+            ],
+            "why": "Sem boa-fé do beneficiário, não há confiança legítima a tutelar."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r11",
+      "title": "Demais princípios doutrinários",
+      "objetivo": "Decidir qual princípio doutrinário explica a situação: continuidade, tutela, hierarquia ou presunção de legitimidade e veracidade.",
+      "exemplo": {
+        "caso": "Quatro descrições da Etapa 02 para os princípios que ela lista além dos expressos.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "cont",
+              "label": "Continuidade",
+              "curto": "Continuidade",
+              "desc": "O serviço público não pode parar; a interrupção só é lícita nos casos da lei."
+            },
+            {
+              "value": "tut",
+              "label": "Tutela",
+              "curto": "Tutela",
+              "desc": "Controle finalístico da Administração direta sobre entidades da indireta, sem subordinação."
+            },
+            {
+              "value": "hier",
+              "label": "Hierarquia",
+              "curto": "Hierarquia",
+              "desc": "Coordenação e subordinação entre órgãos da mesma pessoa jurídica: dar ordens, rever, delegar e avocar."
+            },
+            {
+              "value": "pres",
+              "label": "Presunção de legitimidade e veracidade",
+              "curto": "Presunção",
+              "desc": "Os atos se presumem legais e os fatos alegados, verdadeiros, até prova em contrário."
+            }
+          ],
+          "itens": [
+            {
+              "id": "parar",
+              "label": "Suplência, substituição e restrições à greve de servidores.",
+              "expected": "cont",
+              "cartao": [
+                "da-1-1-c152",
+                "da-1-1-c151"
+              ],
+              "why": "São consequências de que o serviço público não pode parar."
+            },
+            {
+              "id": "final",
+              "label": "Controle finalístico sobre entidade da indireta, que depende de lei.",
+              "expected": "tut",
+              "cartao": "da-1-1-c158",
+              "why": "A regra é a autonomia da entidade; o controle é finalístico e não há subordinação."
+            },
+            {
+              "id": "ordens",
+              "label": "Dar ordens, rever, delegar e avocar entre órgãos da mesma pessoa jurídica.",
+              "expected": "hier",
+              "cartao": [
+                "da-1-1-c157",
+                "da-1-1-c150"
+              ],
+              "why": "São os poderes que decorrem da coordenação e subordinação internas."
+            },
+            {
+              "id": "onus",
+              "label": "Execução imediata do ato e inversão do ônus da prova.",
+              "expected": "pres",
+              "cartao": "da-1-1-c161",
+              "why": "O ato vale desde logo, e cabe ao particular provar a ilegalidade."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro descrições: cada uma corresponde a um princípio.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "A Etapa 02 lista continuidade, especialidade, tutela, hierarquia e presunção de legitimidade e veracidade."
+          },
+          {
+            "titulo": "Serviço",
+            "acao": "Etiquete a linha das consequências de o serviço não poder parar.",
+            "resposta": {
+              "parar": "cont"
+            },
+            "efeito": "A etiqueta «Continuidade» aparece na 1ª linha.",
+            "porque": "A interrupção só é lícita nos casos da lei."
+          },
+          {
+            "titulo": "Fora ou dentro?",
+            "acao": "Etiquete o controle sobre outra entidade e os poderes dentro da mesma pessoa jurídica.",
+            "resposta": {
+              "parar": "cont",
+              "final": "tut",
+              "ordens": "hier"
+            },
+            "efeito": "Aparecem «Tutela» e «Hierarquia».",
+            "porque": "A tutela não tem subordinação; a hierarquia é subordinação dentro da mesma pessoa jurídica."
+          },
+          {
+            "titulo": "Até prova em contrário",
+            "acao": "Etiquete a linha da execução imediata.",
+            "resposta": {
+              "parar": "cont",
+              "final": "tut",
+              "ordens": "hier",
+              "onus": "pres"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A presunção é relativa: vale até prova em contrário."
+          }
+        ],
+        "resumo": "Continuidade: o serviço não pode parar. Tutela: controle finalístico sobre a indireta, sem hierarquia. Hierarquia: subordinação dentro da mesma pessoa jurídica. Presunção de legitimidade e veracidade: relativa, com inversão do ônus da prova."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco episódios no Estado fictício de Aurora do Sul. Diga que princípio explica cada um. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "cont",
+            "label": "Continuidade",
+            "curto": "Continuidade",
+            "desc": "O serviço público não pode parar; a interrupção só é lícita nos casos da lei."
+          },
+          {
+            "value": "tut",
+            "label": "Tutela",
+            "curto": "Tutela",
+            "desc": "Controle finalístico da Administração direta sobre entidades da indireta, sem subordinação."
+          },
+          {
+            "value": "hier",
+            "label": "Hierarquia",
+            "curto": "Hierarquia",
+            "desc": "Coordenação e subordinação entre órgãos da mesma pessoa jurídica: dar ordens, rever, delegar e avocar."
+          },
+          {
+            "value": "pres",
+            "label": "Presunção de legitimidade e veracidade",
+            "curto": "Presunção",
+            "desc": "Os atos se presumem legais e os fatos alegados, verdadeiros, até prova em contrário."
+          }
+        ],
+        "instrucao": "Toque numa linha e depois no princípio que a explica.",
+        "itens": [
+          {
+            "id": "ferias",
+            "label": "O hospital designa substituto para a chefe do plantão que saiu de férias.",
+            "expected": "cont",
+            "cartao": "da-1-1-c152",
+            "why": "A substituição existe para que o serviço não seja interrompido."
+          },
+          {
+            "id": "fund",
+            "label": "A Secretaria confere se a autarquia estadual segue os fins da lei que a criou.",
+            "expected": "tut",
+            "cartao": [
+              "da-1-1-c158",
+              "da-1-1-c156"
+            ],
+            "why": "É controle finalístico da Administração direta sobre entidade da indireta, sem subordinação."
+          },
+          {
+            "id": "avoca",
+            "label": "O diretor avoca um processo que estava com a divisão a ele subordinada.",
+            "expected": "hier",
+            "cartao": "da-1-1-c157",
+            "why": "Avocar é poder que existe entre órgãos da mesma pessoa jurídica, em relação de subordinação."
+          },
+          {
+            "id": "auto",
+            "label": "O auto de infração vale de imediato; cabe ao autuado provar que está errado.",
+            "expected": "pres",
+            "cartao": [
+              "da-1-1-c161",
+              "da-1-1-c160"
+            ],
+            "why": "O ato é executado desde logo e o ônus da prova se inverte, até prova em contrário."
+          },
+          {
+            "id": "luz",
+            "label": "A concessionária só corta a luz do devedor depois de aviso prévio.",
+            "expected": "cont",
+            "cartao": "da-1-1-c154",
+            "why": "A Lei 8.987/1995, art. 6º, § 3º, só admite a interrupção por inadimplemento do usuário após aviso prévio."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r12",
+      "title": "LINDB (arts. 20 a 30)",
+      "objetivo": "Decidir se a decisão administrativa, controladora ou judicial segue os arts. 20 a 30 da LINDB ou os contraria.",
+      "exemplo": {
+        "caso": "Quatro condutas descritas pela apostila a partir dos arts. 20, 21, 24 e 28 da LINDB, incluídos pela Lei 13.655/2018.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "ok",
+              "label": "Segue a LINDB",
+              "curto": "Conforme",
+              "desc": "Considera consequências práticas, dificuldades reais do gestor e orientações da época; só responsabiliza por dolo ou erro grosseiro."
+            },
+            {
+              "value": "no",
+              "label": "Contraria a LINDB",
+              "curto": "Contraria",
+              "desc": "Decide por valores abstratos, ignora a realidade do gestor, desfaz situações constituídas ou pune o erro escusável."
+            }
+          ],
+          "itens": [
+            {
+              "id": "abstr",
+              "label": "Decidir com base em valores jurídicos abstratos, sem considerar as consequências práticas.",
+              "expected": "no",
+              "cartao": [
+                "da-1-1-c165",
+                "da-1-1-c164"
+              ],
+              "why": "É exatamente o que o art. 20 veda."
+            },
+            {
+              "id": "inval",
+              "label": "Invalidar o contrato indicando as consequências jurídicas e administrativas.",
+              "expected": "ok",
+              "cartao": "da-1-1-c167",
+              "why": "O art. 21 exige que a decisão que invalida ato, contrato ou processo indique essas consequências."
+            },
+            {
+              "id": "epoca",
+              "label": "Rever ato já completado considerando as orientações gerais da época.",
+              "expected": "ok",
+              "cartao": "da-1-1-c172",
+              "why": "É o que manda o art. 24."
+            },
+            {
+              "id": "leve",
+              "label": "Responsabilizar pessoalmente o agente por erro comum, escusável.",
+              "expected": "no",
+              "cartao": [
+                "da-1-1-c176",
+                "da-1-1-c174"
+              ],
+              "why": "O art. 28 só admite a responsabilidade pessoal em caso de dolo ou erro grosseiro."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro condutas de quem decide.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "Os arts. 20 a 30 se dirigem a quem decide nas esferas administrativa, controladora e judicial."
+          },
+          {
+            "titulo": "Consequências",
+            "acao": "Etiquete as duas linhas que falam das consequências da decisão.",
+            "resposta": {
+              "abstr": "no",
+              "inval": "ok"
+            },
+            "efeito": "Aparecem «Contraria» na 1ª linha e «Conforme» na 2ª.",
+            "porque": "A motivação deve demonstrar necessidade e adequação da medida, diante das alternativas possíveis."
+          },
+          {
+            "titulo": "Ato completado",
+            "acao": "Etiquete a revisão que olha para as orientações da época.",
+            "resposta": {
+              "abstr": "no",
+              "inval": "ok",
+              "epoca": "ok"
+            },
+            "efeito": "A etiqueta «Conforme» aparece na 3ª linha.",
+            "porque": "Não se invalidam situações plenamente constituídas por mudança posterior de orientação."
+          },
+          {
+            "titulo": "Erro do agente",
+            "acao": "Etiquete a responsabilização por erro escusável.",
+            "resposta": {
+              "abstr": "no",
+              "inval": "ok",
+              "epoca": "ok",
+              "leve": "no"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Erro grosseiro é o manifesto, evidente e inescusável, praticado com culpa grave."
+          }
+        ],
+        "resumo": "A LINDB exige decisão atenta às consequências práticas (art. 20), às dificuldades reais do gestor (art. 22) e às orientações da época (art. 24). O agente só responde pessoalmente por dolo ou erro grosseiro (art. 28)."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco decisões do Tribunal de Contas fictício de Porto Belo. Confronte cada uma com os arts. 20 a 30 da LINDB. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "ok",
+            "label": "Segue a LINDB",
+            "curto": "Conforme",
+            "desc": "Considera consequências práticas, dificuldades reais do gestor e orientações da época; só responsabiliza por dolo ou erro grosseiro."
+          },
+          {
+            "value": "no",
+            "label": "Contraria a LINDB",
+            "curto": "Contraria",
+            "desc": "Decide por valores abstratos, ignora a realidade do gestor, desfaz situações constituídas ou pune o erro escusável."
+          }
+        ],
+        "instrucao": "Envie cada decisão ao lado que lhe cabe.",
+        "itens": [
+          {
+            "id": "moral",
+            "label": "O acórdão anula a licitação citando só «o interesse público», sem pesar efeito prático.",
+            "expected": "no",
+            "cartao": "da-1-1-c165",
+            "why": "O art. 20 veda decidir com base em valores jurídicos abstratos sem considerar as consequências práticas."
+          },
+          {
+            "id": "ench",
+            "label": "O Tribunal multa o gestor e ignora a enchente que paralisou a obra.",
+            "expected": "no",
+            "cartao": [
+              "da-1-1-c168",
+              "da-1-1-c170"
+            ],
+            "why": "O art. 22 manda considerar os obstáculos e as dificuldades reais do gestor."
+          },
+          {
+            "id": "regul",
+            "label": "A decisão que invalida o contrato fixa as condições para regularizá-lo.",
+            "expected": "ok",
+            "cartao": "da-1-1-c167",
+            "why": "O art. 21 pede a indicação das consequências e, quando for o caso, das condições de regularização proporcional."
+          },
+          {
+            "id": "parec",
+            "label": "O parecerista errou por descuido leve; o Tribunal não o responsabiliza pessoalmente.",
+            "expected": "ok",
+            "cartao": [
+              "da-1-1-c176",
+              "da-1-1-c174"
+            ],
+            "why": "Sem dolo nem erro grosseiro, o art. 28 afasta a responsabilidade pessoal."
+          },
+          {
+            "id": "apos",
+            "label": "Orientação nova desfaz aposentadorias plenamente constituídas sob a antiga.",
+            "expected": "no",
+            "cartao": "da-1-1-c172",
+            "why": "O art. 24 impede invalidar situações plenamente constituídas por mudança posterior de orientação."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r13",
+      "title": "Supremacia e indisponibilidade do interesse público",
+      "objetivo": "Decidir se a situação mostra uma prerrogativa, fundada na supremacia, ou uma sujeição, fundada na indisponibilidade do interesse público.",
+      "exemplo": {
+        "caso": "Os quatro exemplos com que a apostila separa prerrogativas e sujeições, base do regime jurídico-administrativo.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "sup",
+              "label": "Supremacia (prerrogativas)",
+              "curto": "Supremacia",
+              "desc": "A Administração se impõe ao particular em nome do interesse da coletividade."
+            },
+            {
+              "value": "ind",
+              "label": "Indisponibilidade (sujeições)",
+              "curto": "Indisponib.",
+              "desc": "A Administração é só gestora: não dispõe livremente dos bens e interesses públicos."
+            }
+          ],
+          "itens": [
+            {
+              "id": "desap",
+              "label": "Desapropriação.",
+              "expected": "sup",
+              "cartao": [
+                "da-1-1-c180",
+                "da-1-1-c182"
+              ],
+              "why": "A desapropriação é prerrogativa: o interesse da coletividade prevalece sobre a propriedade particular."
+            },
+            {
+              "id": "licit",
+              "label": "Licitação.",
+              "expected": "ind",
+              "cartao": [
+                "da-1-1-c180",
+                "da-1-1-c187"
+              ],
+              "why": "Licitar é sujeição: a Administração não escolhe livremente com quem contrata."
+            },
+            {
+              "id": "polic",
+              "label": "Poder de polícia.",
+              "expected": "sup",
+              "cartao": [
+                "da-1-1-c180",
+                "da-1-1-c182"
+              ],
+              "why": "O poder de polícia é prerrogativa de restringir a atuação do particular."
+            },
+            {
+              "id": "conc",
+              "label": "Concurso público.",
+              "expected": "ind",
+              "cartao": [
+                "da-1-1-c180",
+                "da-1-1-c187"
+              ],
+              "why": "Fazer concurso é sujeição imposta a quem apenas gere a coisa pública."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia os quatro institutos e pergunte: a Administração se impõe ou se submete?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "O regime jurídico-administrativo combina prerrogativas e sujeições."
+          },
+          {
+            "titulo": "Impor-se",
+            "acao": "Etiquete a desapropriação e o poder de polícia.",
+            "resposta": {
+              "desap": "sup",
+              "polic": "sup"
+            },
+            "efeito": "A etiqueta «Supremacia» aparece na 1ª e na 3ª linha.",
+            "porque": "São prerrogativas, ao lado dos atributos do ato e das cláusulas exorbitantes."
+          },
+          {
+            "titulo": "Submeter-se",
+            "acao": "Etiquete a licitação.",
+            "resposta": {
+              "desap": "sup",
+              "polic": "sup",
+              "licit": "ind"
+            },
+            "efeito": "A etiqueta «Indisponib.» aparece na 2ª linha.",
+            "porque": "A Administração não dispõe livremente do interesse público."
+          },
+          {
+            "titulo": "Mesma lógica",
+            "acao": "Etiquete o concurso público.",
+            "resposta": {
+              "desap": "sup",
+              "polic": "sup",
+              "licit": "ind",
+              "conc": "ind"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A indisponibilidade está em toda atuação administrativa; a supremacia, não."
+          }
+        ],
+        "resumo": "Supremacia: prerrogativas (desapropriação, poder de polícia, atributos do ato, cláusulas exorbitantes). Indisponibilidade: sujeições (licitar, fazer concurso, alienar bens na forma da lei). Ambos são implícitos."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco situações no Município fictício de Santa Rita do Vale. Diga em qual dos dois princípios cada uma se apoia. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "sup",
+            "label": "Supremacia (prerrogativas)",
+            "curto": "Supremacia",
+            "desc": "A Administração se impõe ao particular em nome do interesse da coletividade."
+          },
+          {
+            "value": "ind",
+            "label": "Indisponibilidade (sujeições)",
+            "curto": "Indisponib.",
+            "desc": "A Administração é só gestora: não dispõe livremente dos bens e interesses públicos."
+          }
+        ],
+        "instrucao": "Envie cada situação ao princípio que a fundamenta.",
+        "itens": [
+          {
+            "id": "terreno",
+            "label": "A prefeitura desapropria o terreno particular para abrir a nova avenida.",
+            "expected": "sup",
+            "cartao": [
+              "da-1-1-c180",
+              "da-1-1-c182"
+            ],
+            "why": "A desapropriação é prerrogativa que faz prevalecer o interesse da coletividade."
+          },
+          {
+            "id": "ambul",
+            "label": "Antes de comprar as ambulâncias, o Município abre licitação entre fornecedores.",
+            "expected": "ind",
+            "cartao": [
+              "da-1-1-c180",
+              "da-1-1-c187"
+            ],
+            "why": "A licitação é sujeição: o gestor não escolhe o contratado como quiser."
+          },
+          {
+            "id": "bar",
+            "label": "A fiscalização interdita o bar que funcionava sem alvará.",
+            "expected": "sup",
+            "cartao": "da-1-1-c182",
+            "why": "É exercício do poder de polícia, uma das prerrogativas da Administração."
+          },
+          {
+            "id": "unilat",
+            "label": "Cláusula exorbitante permite ao Município alterar o contrato unilateralmente.",
+            "expected": "sup",
+            "cartao": "da-1-1-c182",
+            "why": "As cláusulas exorbitantes são prerrogativas diante do contratado."
+          },
+          {
+            "id": "doar",
+            "label": "O prefeito não pode doar o prédio público a quem quiser: é apenas gestor.",
+            "expected": "ind",
+            "cartao": [
+              "da-1-1-c186",
+              "da-1-1-c187"
+            ],
+            "why": "A Administração não dispõe livremente dos bens públicos; só os aliena na forma da lei."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r14",
+      "title": "Contraditório, ampla defesa e devido processo legal",
+      "objetivo": "Decidir se a garantia exercida é o contraditório (conhecer e contrapor-se) ou a ampla defesa (alegar e provar).",
+      "exemplo": {
+        "caso": "As duas definições da apostila para as garantias do art. 5º, LV, da CF, repetidas no art. 2º, caput, da Lei 9.784/1999.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "cont",
+              "label": "Contraditório",
+              "curto": "Contraditório",
+              "desc": "Conhecer as alegações da parte contrária e contrapor-se a elas."
+            },
+            {
+              "value": "amp",
+              "label": "Ampla defesa",
+              "curto": "Ampla defesa",
+              "desc": "Alegar e provar com todos os meios válidos."
+            }
+          ],
+          "itens": [
+            {
+              "id": "conhecer",
+              "label": "Conhecer as alegações da parte contrária e contrapor-se.",
+              "expected": "cont",
+              "cartao": [
+                "da-1-1-c192",
+                "da-1-1-c191"
+              ],
+              "why": "É a definição do contraditório: ciência e reação."
+            },
+            {
+              "id": "provar",
+              "label": "Alegar e provar com todos os meios válidos.",
+              "expected": "amp",
+              "cartao": [
+                "da-1-1-c192",
+                "da-1-1-c191"
+              ],
+              "why": "É a definição da ampla defesa: o uso de todos os meios válidos."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as duas linhas: as duas garantias andam juntas, mas não são a mesma coisa.",
+            "resposta": {},
+            "efeito": "As duas linhas estão sem etiqueta.",
+            "porque": "Valem nos processos punitivos e nos não punitivos."
+          },
+          {
+            "titulo": "Saber e reagir",
+            "acao": "Etiquete a linha que fala em conhecer e contrapor-se.",
+            "resposta": {
+              "conhecer": "cont"
+            },
+            "efeito": "A etiqueta «Contraditório» aparece na 1ª linha.",
+            "porque": "O contraditório dá ciência do que a outra parte alegou e chance de resposta."
+          },
+          {
+            "titulo": "Alegar e provar",
+            "acao": "Etiquete a linha dos meios de prova.",
+            "resposta": {
+              "conhecer": "cont",
+              "provar": "amp"
+            },
+            "efeito": "As duas linhas ficam etiquetadas.",
+            "porque": "Alguns autores veem as duas garantias como subprincípios do devido processo legal (CF, art. 5º, LIV)."
+          }
+        ],
+        "resumo": "Contraditório é conhecer as alegações da parte contrária e contrapor-se; ampla defesa é alegar e provar com todos os meios válidos. Ambos valem em processos punitivos e não punitivos."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco momentos de processos administrativos na Agência fictícia de Águas de Bom Retiro. Diga que garantia aparece em cada um. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "cont",
+            "label": "Contraditório",
+            "curto": "Contraditório",
+            "desc": "Conhecer as alegações da parte contrária e contrapor-se a elas."
+          },
+          {
+            "value": "amp",
+            "label": "Ampla defesa",
+            "curto": "Ampla defesa",
+            "desc": "Alegar e provar com todos os meios válidos."
+          }
+        ],
+        "instrucao": "Envie cada momento à garantia exercida.",
+        "itens": [
+          {
+            "id": "laudo",
+            "label": "A servidora é intimada do laudo que a acusa e recebe prazo para rebatê-lo.",
+            "expected": "cont",
+            "cartao": "da-1-1-c192",
+            "why": "Ela toma ciência da alegação contrária e pode contrapor-se."
+          },
+          {
+            "id": "testem",
+            "label": "O interessado junta documentos e pede a oitiva de três testemunhas.",
+            "expected": "amp",
+            "cartao": "da-1-1-c192",
+            "why": "Ele alega e prova com os meios válidos de que dispõe."
+          },
+          {
+            "id": "copia",
+            "label": "A empresa recebe cópia das alegações da concorrente antes da decisão.",
+            "expected": "cont",
+            "cartao": "da-1-1-c192",
+            "why": "Conhecer o que a outra parte alegou é o núcleo dessa garantia."
+          },
+          {
+            "id": "pericia",
+            "label": "O acusado requer perícia para demonstrar a sua versão dos fatos.",
+            "expected": "amp",
+            "cartao": "da-1-1-c192",
+            "why": "Requerer prova é usar um dos meios válidos para sustentar o que se alega."
+          },
+          {
+            "id": "licenca",
+            "label": "Em processo de licença, não punitivo, o vizinho é cientificado e pode responder.",
+            "expected": "cont",
+            "cartao": [
+              "da-1-1-c192",
+              "da-1-1-c193"
+            ],
+            "why": "A garantia de ciência e resposta vale também nos processos não punitivos."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r15",
+      "title": "Outros princípios do material de Regime jurídico-administrativo",
+      "objetivo": "Decidir qual dos princípios que só o material de Regime jurídico-administrativo traz explica a situação.",
+      "exemplo": {
+        "caso": "Quatro definições do material de Regime jurídico-administrativo, fora da Etapa 02.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "sind",
+              "label": "Sindicabilidade",
+              "curto": "Sindicabilid.",
+              "desc": "Todo ato administrativo pode ser submetido a algum tipo de controle."
+            },
+            {
+              "value": "cons",
+              "label": "Consensualidade",
+              "curto": "Consensualid.",
+              "desc": "Medidas participativas, quando possível, no lugar de práticas coercitivas."
+            },
+            {
+              "value": "prec",
+              "label": "Precaução",
+              "curto": "Precaução",
+              "desc": "Conduta preventiva diante da possibilidade de danos de difícil reparação."
+            },
+            {
+              "value": "intr",
+              "label": "Intranscendência subjetiva das sanções",
+              "curto": "Intranscend.",
+              "desc": "Um Poder não sofre sanção por infração de outro Poder ou órgão autônomo."
+            }
+          ],
+          "itens": [
+            {
+              "id": "todo",
+              "label": "Todo ato administrativo pode ser submetido a algum tipo de controle.",
+              "expected": "sind",
+              "cartao": [
+                "da-1-1-c201",
+                "da-1-1-c200"
+              ],
+              "why": "O princípio engloba a autotutela e o controle judicial."
+            },
+            {
+              "id": "tac",
+              "label": "TAC, PPP, conciliação, mediação e arbitragem.",
+              "expected": "cons",
+              "cartao": [
+                "da-1-1-c208",
+                "da-1-1-c207"
+              ],
+              "why": "São os exemplos de administração consensual ou negociada que o material cita."
+            },
+            {
+              "id": "dano",
+              "label": "Conduta preventiva diante da possibilidade de danos de difícil reparação.",
+              "expected": "prec",
+              "cartao": "da-1-1-c209",
+              "why": "É a definição do material para esse princípio."
+            },
+            {
+              "id": "poder",
+              "label": "Um Poder não sofre sanção por infração de outro (ACO 3072).",
+              "expected": "intr",
+              "cartao": "da-1-1-c211",
+              "why": "A sanção não passa do Poder ou órgão que cometeu a infração."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas: são princípios que a Etapa 02 não traz.",
+            "resposta": {},
+            "efeito": "As quatro linhas estão sem etiqueta.",
+            "porque": "O material lista ainda a responsividade e a subsidiariedade; a incidência em prova não foi verificada."
+          },
+          {
+            "titulo": "Controle",
+            "acao": "Etiquete a linha do controle de todo ato.",
+            "resposta": {
+              "todo": "sind"
+            },
+            "efeito": "A etiqueta «Sindicabilid.» aparece na 1ª linha.",
+            "porque": "O material a liga à inafastabilidade da jurisdição (CF, art. 5º, XXXV)."
+          },
+          {
+            "titulo": "Acordo e cautela",
+            "acao": "Etiquete os instrumentos negociados e a conduta preventiva.",
+            "resposta": {
+              "todo": "sind",
+              "tac": "cons",
+              "dano": "prec"
+            },
+            "efeito": "Aparecem «Consensualid.» e «Precaução».",
+            "porque": "Um troca a coerção pela participação; o outro age antes do dano."
+          },
+          {
+            "titulo": "Sanção alheia",
+            "acao": "Etiquete a linha da ACO 3072.",
+            "resposta": {
+              "todo": "sind",
+              "tac": "cons",
+              "dano": "prec",
+              "poder": "intr"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "O STF afastou a sanção a um Poder por infração de outro."
+          }
+        ],
+        "resumo": "Sindicabilidade: todo ato é controlável. Consensualidade: participação no lugar da coerção. Precaução: prevenir danos de difícil reparação, com inversão do ônus da prova. Intranscendência: a sanção não atinge Poder que não cometeu a infração."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco episódios no Estado fictício de Costa Verde. Diga que princípio explica cada um. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "sind",
+            "label": "Sindicabilidade",
+            "curto": "Sindicabilid.",
+            "desc": "Todo ato administrativo pode ser submetido a algum tipo de controle."
+          },
+          {
+            "value": "cons",
+            "label": "Consensualidade",
+            "curto": "Consensualid.",
+            "desc": "Medidas participativas, quando possível, no lugar de práticas coercitivas."
+          },
+          {
+            "value": "prec",
+            "label": "Precaução",
+            "curto": "Precaução",
+            "desc": "Conduta preventiva diante da possibilidade de danos de difícil reparação."
+          },
+          {
+            "value": "intr",
+            "label": "Intranscendência subjetiva das sanções",
+            "curto": "Intranscend.",
+            "desc": "Um Poder não sofre sanção por infração de outro Poder ou órgão autônomo."
+          }
+        ],
+        "instrucao": "Toque numa linha e depois no princípio que a explica.",
+        "itens": [
+          {
+            "id": "discr",
+            "label": "O ato discricionário do secretário é levado ao exame do juiz.",
+            "expected": "sind",
+            "cartao": [
+              "da-1-1-c204",
+              "da-1-1-c202"
+            ],
+            "why": "Nem o ato discricionário fica fora de controle: todos são passíveis dele, inclusive o judicial."
+          },
+          {
+            "id": "ajuste",
+            "label": "Em vez de multar, a agência firma com a empresa um termo de ajustamento de conduta.",
+            "expected": "cons",
+            "cartao": [
+              "da-1-1-c207",
+              "da-1-1-c208"
+            ],
+            "why": "O TAC é exemplo de medida negociada no lugar da prática coercitiva."
+          },
+          {
+            "id": "aterro",
+            "label": "Sem certeza de que o aterro é seguro, o órgão exige essa prova de quem o propõe.",
+            "expected": "prec",
+            "cartao": [
+              "da-1-1-c210",
+              "da-1-1-c209"
+            ],
+            "why": "Diante de risco de dano de difícil reparação, inverte-se o ônus: quem propõe o projeto prova que ele é seguro."
+          },
+          {
+            "id": "credito",
+            "label": "O Executivo não fica sem crédito porque a Assembleia estourou o teto de pessoal.",
+            "expected": "intr",
+            "cartao": [
+              "da-1-1-c211",
+              "da-1-1-c212"
+            ],
+            "why": "Um Poder não sofre sanção por infração de outro Poder ou órgão autônomo (ACO 3072)."
+          },
+          {
+            "id": "audi",
+            "label": "Antes de fixar a tarifa, a agência ouve os usuários em audiência pública.",
+            "expected": "cons",
+            "cartao": "da-1-1-c208",
+            "why": "Audiências e consultas públicas estão entre os exemplos de administração participativa."
+          }
+        ]
+      }
+    }
+  ]
+}
