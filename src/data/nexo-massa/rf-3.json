@@ -26,10 +26,10 @@
             { "value": "busca", "label": "Busca", "curto": "Busca", "desc": "Recupera documentos ou trechos que respondem a uma consulta: por metadados, pelas palavras ou pelo sentido." }
           ],
           "itens": [
-            { "id": "fala", "label": "Transforma a fala em texto, com marcação de orador e de tempo; mede-se por WER.", "expected": "transcricao", "cartao": "@@c02", "why": "A entrada é a fala e a saída é texto com orador e tempo; a WER e a acurácia da diarização medem justamente essa etapa." },
-            { "id": "copiadas", "label": "Resumo de sessão feito com frases copiadas dos próprios discursos.", "expected": "sumarizacao", "cartao": "@@c03", "why": "É o modo extrativo: o texto curto seleciona frases do próprio texto longo. A entrada é texto, não áudio." },
-            { "id": "rotulos", "label": "Atribui ao documento rótulos de assunto, orador, tipo de fala e data.", "expected": "indexacao", "cartao": "@@c04", "why": "Rotular o documento para que ele possa ser encontrado depois é o papel do índice; localizar é outra etapa." },
-            { "id": "consulta", "label": "Filtra pelos rótulos, procura palavras no texto integral ou procura pelo sentido.", "expected": "busca", "cartao": "@@c05", "why": "São os três modos de recuperar o que responde a uma consulta: por metadados, lexical e semântico." }
+            { "id": "fala", "label": "Transforma a fala em texto, com marcação de orador e de tempo; mede-se por WER.", "expected": "transcricao", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c02", "why": "A entrada é a fala e a saída é texto com orador e tempo; a WER e a acurácia da diarização medem justamente essa etapa." },
+            { "id": "copiadas", "label": "Resumo de sessão feito com frases copiadas dos próprios discursos.", "expected": "sumarizacao", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c03", "why": "É o modo extrativo: o texto curto seleciona frases do próprio texto longo. A entrada é texto, não áudio." },
+            { "id": "rotulos", "label": "Atribui ao documento rótulos de assunto, orador, tipo de fala e data.", "expected": "indexacao", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c04", "why": "Rotular o documento para que ele possa ser encontrado depois é o papel do índice; localizar é outra etapa." },
+            { "id": "consulta", "label": "Filtra pelos rótulos, procura palavras no texto integral ou procura pelo sentido.", "expected": "busca", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c05", "why": "São os três modos de recuperar o que responde a uma consulta: por metadados, lexical e semântico." }
           ]
         },
         "passos": [
@@ -51,11 +51,11 @@
           { "value": "busca", "label": "Busca", "curto": "Busca", "desc": "Recupera documentos ou trechos que respondem a uma consulta: por metadados, pelas palavras ou pelo sentido." }
         ],
         "itens": [
-          { "id": "adiou", "label": "A íntegra diz «adiou a votação»; o texto curto gerado a partir dela diz «cancelou».", "expected": "sumarizacao", "cartao": "@@c23", "why": "O texto de origem está certo; o sentido mudou quando o texto longo foi reduzido. Conferir a íntegra não dispensa rever a saída gerada." },
-          { "id": "relatora", "label": "As palavras do áudio saíram certas, mas a fala da relatora veio com o nome do presidente.", "expected": "transcricao", "cartao": ["@@c24", "@@c02"], "why": "Marcar quem fala faz parte da passagem da fala ao texto. A WER não acusa a troca; é preciso conferir o vínculo entre a fala e o orador." },
-          { "id": "assunto", "label": "O discurso está no acervo, mas ninguém preencheu os campos «assunto» e «tipo de fala».", "expected": "indexacao", "cartao": "@@c04", "why": "Faltam os rótulos que permitem achar o documento depois. Sem eles, o acervo existe, mas não se acha nada nele." },
-          { "id": "merenda", "label": "A servidora filtra por orador e data e depois procura «merenda» no texto integral.", "expected": "busca", "cartao": "@@c05", "why": "Ela responde a uma consulta combinando dois modos: por metadados (orador e data) e lexical (a palavra no texto integral)." },
-          { "id": "boletim", "label": "O sistema escolhe seis frases dos próprios discursos para compor o boletim do dia.", "expected": "sumarizacao", "cartao": "@@c03", "why": "Selecionar frases do próprio texto para obter um texto curto é o modo extrativo." }
+          { "id": "adiou", "label": "A íntegra diz «adiou a votação»; o texto curto gerado a partir dela diz «cancelou».", "expected": "sumarizacao", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c23", "why": "O texto de origem está certo; o sentido mudou quando o texto longo foi reduzido. Conferir a íntegra não dispensa rever a saída gerada." },
+          { "id": "relatora", "label": "As palavras do áudio saíram certas, mas a fala da relatora veio com o nome do presidente.", "expected": "transcricao", "cartao": ["KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c24", "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c02"], "why": "Marcar quem fala faz parte da passagem da fala ao texto. A WER não acusa a troca; é preciso conferir o vínculo entre a fala e o orador." },
+          { "id": "assunto", "label": "O discurso está no acervo, mas ninguém preencheu os campos «assunto» e «tipo de fala».", "expected": "indexacao", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c04", "why": "Faltam os rótulos que permitem achar o documento depois. Sem eles, o acervo existe, mas não se acha nada nele." },
+          { "id": "merenda", "label": "A servidora filtra por orador e data e depois procura «merenda» no texto integral.", "expected": "busca", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c05", "why": "Ela responde a uma consulta combinando dois modos: por metadados (orador e data) e lexical (a palavra no texto integral)." },
+          { "id": "boletim", "label": "O sistema escolhe seis frases dos próprios discursos para compor o boletim do dia.", "expected": "sumarizacao", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c03", "why": "Selecionar frases do próprio texto para obter um texto curto é o modo extrativo." }
         ]
       }
     },
@@ -68,10 +68,10 @@
         "modelo": {
           "mecanica": "ordenar",
           "etapas": [
-            { "id": "dividir", "label": "Dividir os documentos em trechos (chunking).", "cartao": "@@c08", "why": "É a primeira etapa do preparo: o vetor é gerado por trecho, então os trechos precisam existir antes." },
-            { "id": "vetor", "label": "Gerar um vetor por trecho.", "cartao": "@@c08", "why": "Cada trecho ganha o vetor numérico que representa o seu significado; só depois há o que guardar." },
-            { "id": "indice", "label": "Guardar os vetores em índice vetorial.", "cartao": "@@c08", "why": "Fecha o preparo. Documento novo não aparece na busca semântica enquanto não for vetorizado e indexado." },
-            { "id": "pergunta", "label": "A cada busca, gerar o vetor da pergunta e pegar os trechos mais próximos.", "cartao": ["@@c08", "@@c07"], "why": "A consulta vem depois do preparo: compara o vetor da pergunta com os que já estão no índice, por similaridade de sentido." }
+            { "id": "dividir", "label": "Dividir os documentos em trechos (chunking).", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c08", "why": "É a primeira etapa do preparo: o vetor é gerado por trecho, então os trechos precisam existir antes." },
+            { "id": "vetor", "label": "Gerar um vetor por trecho.", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c08", "why": "Cada trecho ganha o vetor numérico que representa o seu significado; só depois há o que guardar." },
+            { "id": "indice", "label": "Guardar os vetores em índice vetorial.", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c08", "why": "Fecha o preparo. Documento novo não aparece na busca semântica enquanto não for vetorizado e indexado." },
+            { "id": "pergunta", "label": "A cada busca, gerar o vetor da pergunta e pegar os trechos mais próximos.", "cartao": ["KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c08", "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c07"], "why": "A consulta vem depois do preparo: compara o vetor da pergunta com os que já estão no índice, por similaridade de sentido." }
           ],
           "ordemCorreta": ["dividir", "vetor", "indice", "pergunta"],
           "ordemInicial": ["pergunta", "indice", "dividir", "vetor"]
@@ -88,11 +88,11 @@
         "caso": "Cinco frases do relatório de uso de um assistente com RAG, numa câmara municipal fictícia, estão embaralhadas. Reconstitua o caminho da pergunta de uma assessora até a resposta. Casos inéditos do treino, sem valor de regra.",
         "instrucao": "Mova as frases até que o relatório conte os passos na ordem em que o sistema os executa.",
         "etapas": [
-          { "id": "acervo", "label": "O acervo de discursos já havia sido dividido em trechos, vetorizado e indexado.", "cartao": "@@c08", "why": "O preparo do acervo é feito antes de qualquer consulta; sem ele, nada há para recuperar." },
-          { "id": "seca", "label": "A assessora perguntou o que os vereadores disseram sobre a seca em março.", "cartao": "@@c10", "why": "A consulta dispara o processo: é a partir da pergunta que o sistema recupera os trechos." },
-          { "id": "proximos", "label": "O sistema localizou os trechos de discurso mais próximos da pergunta.", "cartao": "@@c10", "why": "Recuperar é a primeira das três etapas da RAG; até aqui, é o que a busca semântica já faz." },
-          { "id": "contexto", "label": "Esses trechos foram colocados no contexto do modelo, junto com a pergunta.", "cartao": "@@c10", "why": "Aumentar o contexto com os trechos vem entre a recuperação e a geração: o modelo só escreve com base no que recebeu." },
-          { "id": "resposta", "label": "O modelo redigiu a resposta, citando sessão, data e orador de cada trecho.", "cartao": ["@@c10", "@@c11"], "why": "Gerar é a última etapa e é o que distingue a RAG da busca, que só devolve trechos. Em acervo parlamentar, a resposta cita a origem para conferência." }
+          { "id": "acervo", "label": "O acervo de discursos já havia sido dividido em trechos, vetorizado e indexado.", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c08", "why": "O preparo do acervo é feito antes de qualquer consulta; sem ele, nada há para recuperar." },
+          { "id": "seca", "label": "A assessora perguntou o que os vereadores disseram sobre a seca em março.", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c10", "why": "A consulta dispara o processo: é a partir da pergunta que o sistema recupera os trechos." },
+          { "id": "proximos", "label": "O sistema localizou os trechos de discurso mais próximos da pergunta.", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c10", "why": "Recuperar é a primeira das três etapas da RAG; até aqui, é o que a busca semântica já faz." },
+          { "id": "contexto", "label": "Esses trechos foram colocados no contexto do modelo, junto com a pergunta.", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c10", "why": "Aumentar o contexto com os trechos vem entre a recuperação e a geração: o modelo só escreve com base no que recebeu." },
+          { "id": "resposta", "label": "O modelo redigiu a resposta, citando sessão, data e orador de cada trecho.", "cartao": ["KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c10", "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c11"], "why": "Gerar é a última etapa e é o que distingue a RAG da busca, que só devolve trechos. Em acervo parlamentar, a resposta cita a origem para conferência." }
         ],
         "ordemCorreta": ["acervo", "seca", "proximos", "contexto", "resposta"],
         "ordemInicial": ["contexto", "resposta", "acervo", "proximos", "seca"]
@@ -111,10 +111,10 @@
             { "value": "cobertura", "label": "Cobertura", "curto": "Cobertura", "desc": "O essencial da fonte está no texto: não falta nada importante." }
           ],
           "itens": [
-            { "id": "afirma", "label": "Pergunta do avaliador: o que o texto gerado afirma está na fonte?", "expected": "fidelidade", "cartao": "@@c15", "why": "Olha do texto para a fonte: toda afirmação precisa de um trecho de origem que a sustente." },
-            { "id": "falta", "label": "Pergunta do avaliador: falta algo importante no resumo?", "expected": "cobertura", "cartao": "@@c16", "why": "Olha da fonte para o texto: o essencial do que foi dito precisa aparecer no resumo." },
-            { "id": "ancoragem", "label": "Ancoragem: ligar cada afirmação do texto gerado ao trecho da fonte que a sustenta.", "expected": "fidelidade", "cartao": "@@c15", "why": "A ancoragem controla o que o texto afirma: afirmação sem trecho de origem aparece na conferência. Ela não mostra o que ficou de fora." },
-            { "id": "essencial", "label": "Tudo o que o resumo diz está certo, mas o essencial de uma fala não entrou nele.", "expected": "cobertura", "cartao": "@@c16", "why": "Nenhuma afirmação é falsa; o defeito é de omissão. Por isso os dois critérios são avaliados em separado." }
+            { "id": "afirma", "label": "Pergunta do avaliador: o que o texto gerado afirma está na fonte?", "expected": "fidelidade", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c15", "why": "Olha do texto para a fonte: toda afirmação precisa de um trecho de origem que a sustente." },
+            { "id": "falta", "label": "Pergunta do avaliador: falta algo importante no resumo?", "expected": "cobertura", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c16", "why": "Olha da fonte para o texto: o essencial do que foi dito precisa aparecer no resumo." },
+            { "id": "ancoragem", "label": "Ancoragem: ligar cada afirmação do texto gerado ao trecho da fonte que a sustenta.", "expected": "fidelidade", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c15", "why": "A ancoragem controla o que o texto afirma: afirmação sem trecho de origem aparece na conferência. Ela não mostra o que ficou de fora." },
+            { "id": "essencial", "label": "Tudo o que o resumo diz está certo, mas o essencial de uma fala não entrou nele.", "expected": "cobertura", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c16", "why": "Nenhuma afirmação é falsa; o defeito é de omissão. Por isso os dois critérios são avaliados em separado." }
           ]
         },
         "passos": [
@@ -134,11 +134,11 @@
           { "value": "cobertura", "label": "Cobertura", "curto": "Cobertura", "desc": "O essencial da fonte está no texto: não falta nada importante." }
         ],
         "itens": [
-          { "id": "lido", "label": "A minuta diz que o parecer foi lido; nenhum trecho da íntegra sustenta essa afirmação.", "expected": "fidelidade", "cartao": "@@c15", "why": "A afirmação não se liga a trecho algum da fonte: o texto diz mais do que a origem permite." },
-          { "id": "vista", "label": "A íntegra traz o pedido de vista que encerrou o debate; a minuta não o menciona.", "expected": "cobertura", "cartao": "@@c16", "why": "Nada do que a minuta diz é falso, mas falta nela um fato importante da reunião." },
-          { "id": "acordo", "label": "A minuta registra um acordo entre os líderes; na íntegra, ninguém fala em acordo.", "expected": "fidelidade", "cartao": "@@c15", "why": "É afirmação sem trecho de origem. A ancoragem serve para apanhar esse tipo de acréscimo." },
-          { "id": "verbas", "label": "Três oradores trataram do corte de verbas, tema central; o resumo silencia sobre ele.", "expected": "cobertura", "cartao": "@@c16", "why": "O essencial do que foi dito não chegou ao texto: a pergunta «falta algo importante?» tem resposta afirmativa." },
-          { "id": "data", "label": "A minuta informa a data da próxima audiência; a íntegra não traz data alguma.", "expected": "fidelidade", "cartao": "@@c15", "why": "O dado não está na fonte. Um texto pode ser completo e, ainda assim, afirmar o que a origem não sustenta." }
+          { "id": "lido", "label": "A minuta diz que o parecer foi lido; nenhum trecho da íntegra sustenta essa afirmação.", "expected": "fidelidade", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c15", "why": "A afirmação não se liga a trecho algum da fonte: o texto diz mais do que a origem permite." },
+          { "id": "vista", "label": "A íntegra traz o pedido de vista que encerrou o debate; a minuta não o menciona.", "expected": "cobertura", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c16", "why": "Nada do que a minuta diz é falso, mas falta nela um fato importante da reunião." },
+          { "id": "acordo", "label": "A minuta registra um acordo entre os líderes; na íntegra, ninguém fala em acordo.", "expected": "fidelidade", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c15", "why": "É afirmação sem trecho de origem. A ancoragem serve para apanhar esse tipo de acréscimo." },
+          { "id": "verbas", "label": "Três oradores trataram do corte de verbas, tema central; o resumo silencia sobre ele.", "expected": "cobertura", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c16", "why": "O essencial do que foi dito não chegou ao texto: a pergunta «falta algo importante?» tem resposta afirmativa." },
+          { "id": "data", "label": "A minuta informa a data da próxima audiência; a íntegra não traz data alguma.", "expected": "fidelidade", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c15", "why": "O dado não está na fonte. Um texto pode ser completo e, ainda assim, afirmar o que a origem não sustenta." }
         ]
       }
     },
@@ -156,10 +156,10 @@
             { "value": "dominio", "label": "Eixo do domínio", "curto": "Domínio", "desc": "De que assunto são os dados usados para especializar o modelo, como o legislativo." }
           ],
           "itens": [
-            { "id": "idiomas", "label": "Multilíngue é o modelo treinado com muitos idiomas; monolíngue, com um só.", "expected": "lingua", "cartao": "@@c17", "why": "A distinção está em quantos idiomas entraram no treino. O Whisper, com quase cem, não é modelo só de português." },
-            { "id": "europeu", "label": "Dados de português do Brasil, de português europeu ou de ambos.", "expected": "variante", "cartao": "@@c17", "why": "O idioma é o mesmo; o que muda é a variedade dele representada nos dados." },
-            { "id": "assunto", "label": "Especializar o modelo com dados de um assunto, como o legislativo.", "expected": "dominio", "cartao": "@@c17", "why": "Aqui o recorte é temático. Especializar no assunto e especializar no idioma são coisas distintas." },
-            { "id": "camara", "label": "A Câmara usa o Whisper large-v3 e lista a adaptação ao campo legislativo como projeto.", "expected": "dominio", "cartao": "@@c22", "why": "O modelo já atende ao português; o projeto declarado é aproximá-lo do assunto da Casa." }
+            { "id": "idiomas", "label": "Multilíngue é o modelo treinado com muitos idiomas; monolíngue, com um só.", "expected": "lingua", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c17", "why": "A distinção está em quantos idiomas entraram no treino. O Whisper, com quase cem, não é modelo só de português." },
+            { "id": "europeu", "label": "Dados de português do Brasil, de português europeu ou de ambos.", "expected": "variante", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c17", "why": "O idioma é o mesmo; o que muda é a variedade dele representada nos dados." },
+            { "id": "assunto", "label": "Especializar o modelo com dados de um assunto, como o legislativo.", "expected": "dominio", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c17", "why": "Aqui o recorte é temático. Especializar no assunto e especializar no idioma são coisas distintas." },
+            { "id": "camara", "label": "A Câmara usa o Whisper large-v3 e lista a adaptação ao campo legislativo como projeto.", "expected": "dominio", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c22", "why": "O modelo já atende ao português; o projeto declarado é aproximá-lo do assunto da Casa." }
           ]
         },
         "passos": [
@@ -180,11 +180,11 @@
           { "value": "dominio", "label": "Eixo do domínio", "curto": "Domínio", "desc": "De que assunto são os dados usados para especializar o modelo, como o legislativo." }
         ],
         "itens": [
-          { "id": "so", "label": "Requisito: modelo de texto treinado só com português, e não com dezenas de idiomas.", "expected": "lingua", "cartao": "@@c17", "why": "A exigência opõe o treino com um só idioma ao treino com muitos: monolíngue contra multilíngue." },
-          { "id": "pareceres", "label": "O modelo, que já é de português, recebe ajuste com pareceres e atas de comissão.", "expected": "dominio", "cartao": ["@@c17", "@@c20"], "why": "O idioma não muda; os dados novos são de um assunto, o legislativo. O pré-treino continua sobre um modelo pronto." },
-          { "id": "portugal", "label": "O teste mede em separado os áudios de falantes do Brasil e os de Portugal.", "expected": "variante", "cartao": ["@@c17", "@@c21"], "why": "Todos os áudios são do mesmo idioma; separam-se as variedades dele. E a medida é feita no próprio material." },
-          { "id": "cem", "label": "O modelo de fala em exame reconhece quase cem idiomas, entre eles o português.", "expected": "lingua", "cartao": ["@@c19", "@@c17"], "why": "A descrição conta idiomas: é um modelo multilíngue, como o Whisper, e não um modelo só de português." },
-          { "id": "glossario", "label": "Um glossário de termos regimentais entra nos dados de adaptação do modelo.", "expected": "dominio", "cartao": "@@c17", "why": "Termos regimentais são vocabulário de um assunto: a adaptação é temática, não de idioma nem de variedade." }
+          { "id": "so", "label": "Requisito: modelo de texto treinado só com português, e não com dezenas de idiomas.", "expected": "lingua", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c17", "why": "A exigência opõe o treino com um só idioma ao treino com muitos: monolíngue contra multilíngue." },
+          { "id": "pareceres", "label": "O modelo, que já é de português, recebe ajuste com pareceres e atas de comissão.", "expected": "dominio", "cartao": ["KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c17", "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c20"], "why": "O idioma não muda; os dados novos são de um assunto, o legislativo. O pré-treino continua sobre um modelo pronto." },
+          { "id": "portugal", "label": "O teste mede em separado os áudios de falantes do Brasil e os de Portugal.", "expected": "variante", "cartao": ["KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c17", "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c21"], "why": "Todos os áudios são do mesmo idioma; separam-se as variedades dele. E a medida é feita no próprio material." },
+          { "id": "cem", "label": "O modelo de fala em exame reconhece quase cem idiomas, entre eles o português.", "expected": "lingua", "cartao": ["KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c19", "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c17"], "why": "A descrição conta idiomas: é um modelo multilíngue, como o Whisper, e não um modelo só de português." },
+          { "id": "glossario", "label": "Um glossário de termos regimentais entra nos dados de adaptação do modelo.", "expected": "dominio", "cartao": "KIT-ARR-RF-3-ia-aplicada-no-contexto-parlamentar-2026-11-21-c17", "why": "Termos regimentais são vocabulário de um assunto: a adaptação é temática, não de idioma nem de variedade." }
         ]
       }
     }

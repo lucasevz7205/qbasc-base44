@@ -1,0 +1,545 @@
+{
+  "topicId": "lg-5-2",
+  "subjectId": "lg",
+  "rotulo": "LG 5.2",
+  "kitTitulo": "LG 5.2 · Texto, discurso, dialogismo e polifonia",
+  "etiqueta": "LG 5.2 · Linguística",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "etiqueta na margem do trecho (conceito de texto e discurso; atitude diante da voz alheia; esfera do enunciado)",
+    "passagens de parecer, falas de Plenário e manchetes"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "Texto em uso e condições de produção",
+      "objetivo": "Decidir se o trecho mostra o empenho de quem produz, a disposição de quem recebe, o já dito que sustenta a fala ou o limite do que se pode dizer de uma posição.",
+      "exemplo": {
+        "caso": "Quatro situações da apostila. Duas vêm dos critérios de textualidade de Beaugrande e Dressler centrados nos usuários; duas vêm da análise do discurso de Pêcheux e Orlandi, aplicada a um debate orçamentário.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "intencional",
+              "label": "Intencionalidade",
+              "curto": "Intencional",
+              "desc": "A iniciativa parte do produtor, que se empenha em construir um texto coeso e coerente para atingir seus objetivos."
+            },
+            {
+              "value": "aceitab",
+              "label": "Aceitabilidade",
+              "curto": "Aceitabilidade",
+              "desc": "A iniciativa parte do receptor, que se dispõe a tomar o texto como coeso, coerente e relevante e a recuperar os objetivos do produtor."
+            },
+            {
+              "value": "interdisc",
+              "label": "Interdiscurso",
+              "curto": "Interdiscurso",
+              "desc": "O já dito que sustenta um dizer atual."
+            },
+            {
+              "value": "formacao",
+              "label": "Formação discursiva",
+              "curto": "Formação disc.",
+              "desc": "O que pode e deve ser dito a partir de determinada posição."
+            }
+          ],
+          "itens": [
+            {
+              "id": "produtor",
+              "label": "O produtor se empenha em construir um texto coeso e coerente para atingir seus objetivos.",
+              "expected": "intencional",
+              "cartao": "lg-5-2-c01",
+              "why": "O empenho é de quem produz o texto: o critério parte do produtor e de seus objetivos."
+            },
+            {
+              "id": "aviso",
+              "label": "Um leitor se dispõe a recuperar o propósito de um aviso telegráfico, apesar da falta de uma oração completa.",
+              "expected": "aceitab",
+              "cartao": "lg-5-2-c01",
+              "why": "A conduta é do receptor, que toma o aviso como texto relevante e busca os objetivos de quem o escreveu."
+            },
+            {
+              "id": "jadito",
+              "label": "O já dito sustenta o que um orador diz agora no debate.",
+              "expected": "interdisc",
+              "cartao": "lg-5-2-c03",
+              "why": "O que se retoma é a memória do dizer: aquilo que já foi dito e dá base ao dizer atual."
+            },
+            {
+              "id": "bancada",
+              "label": "Uma bancada usa sempre certas expressões e evita outras conforme o lugar social de onde fala.",
+              "expected": "formacao",
+              "cartao": "lg-5-2-c03",
+              "why": "A posição de onde se fala delimita o que pode e deve ser dito: por isso certas palavras entram e outras ficam de fora."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte, em cada uma: a iniciativa é de quem, ou o que explica a escolha das palavras?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Os critérios centrados nos usuários se distinguem por quem toma a iniciativa. As noções de Pêcheux e Orlandi explicam a escolha das palavras num debate."
+          },
+          {
+            "titulo": "Quem produz",
+            "acao": "Etiquete a linha em que alguém se empenha em construir o texto.",
+            "resposta": {
+              "produtor": "intencional"
+            },
+            "efeito": "A etiqueta «Intencional» aparece na 1ª linha.",
+            "porque": "A intencionalidade envolve o empenho do produtor em construir um texto coeso e coerente para atingir seus objetivos."
+          },
+          {
+            "titulo": "Quem recebe",
+            "acao": "Etiquete a linha em que o leitor coopera com um texto incompleto.",
+            "resposta": {
+              "produtor": "intencional",
+              "aviso": "aceitab"
+            },
+            "efeito": "A etiqueta «Aceitabilidade» aparece na 2ª linha.",
+            "porque": "A aceitabilidade se manifesta na disposição do receptor para recuperar os objetivos do produtor."
+          },
+          {
+            "titulo": "Memória do dizer",
+            "acao": "Etiquete a linha em que o dizer atual se apoia no que veio antes.",
+            "resposta": {
+              "produtor": "intencional",
+              "aviso": "aceitab",
+              "jadito": "interdisc"
+            },
+            "efeito": "A etiqueta «Interdiscurso» aparece na 3ª linha.",
+            "porque": "O interdiscurso reúne o já dito que sustenta um dizer atual."
+          },
+          {
+            "titulo": "Limite do dizível",
+            "acao": "Etiquete a linha da bancada que escolhe e evita expressões.",
+            "resposta": {
+              "produtor": "intencional",
+              "aviso": "aceitab",
+              "jadito": "interdisc",
+              "bancada": "formacao"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "A formação discursiva delimita o que pode e deve ser dito a partir de determinada posição."
+          }
+        ],
+        "resumo": "Intencionalidade parte do produtor; aceitabilidade, do receptor. O interdiscurso é o já dito que sustenta o dizer atual; a formação discursiva delimita o que pode e deve ser dito de uma posição."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco cenas de uma sessão fictícia da Câmara Municipal de Porto Azul. Em cada uma, veja de quem parte a iniciativa ou o que explica a escolha das palavras. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "intencional",
+            "label": "Intencionalidade",
+            "curto": "Intencional",
+            "desc": "A iniciativa parte do produtor, que se empenha em construir um texto coeso e coerente para atingir seus objetivos."
+          },
+          {
+            "value": "aceitab",
+            "label": "Aceitabilidade",
+            "curto": "Aceitabilidade",
+            "desc": "A iniciativa parte do receptor, que se dispõe a tomar o texto como coeso, coerente e relevante e a recuperar os objetivos do produtor."
+          },
+          {
+            "value": "interdisc",
+            "label": "Interdiscurso",
+            "curto": "Interdiscurso",
+            "desc": "O já dito que sustenta um dizer atual."
+          },
+          {
+            "value": "formacao",
+            "label": "Formação discursiva",
+            "curto": "Formação disc.",
+            "desc": "O que pode e deve ser dito a partir de determinada posição."
+          }
+        ],
+        "instrucao": "Envie cada cena ao conceito que a explica.",
+        "itens": [
+          {
+            "id": "oficio",
+            "label": "A assessora reescreve o ofício até as partes se ligarem e o pedido de verba ficar claro.",
+            "expected": "intencional",
+            "cartao": "lg-5-2-c01",
+            "why": "Quem age é a autora do ofício, que trabalha a ligação e o sentido do texto para alcançar o que pretende."
+          },
+          {
+            "id": "bilhete",
+            "label": "Diante do bilhete «Sala 3, 14h, pauta», o servidor entende a convocação e comparece.",
+            "expected": "aceitab",
+            "cartao": "lg-5-2-c01",
+            "why": "O bilhete não traz oração completa; é o servidor que o toma como texto e recupera o propósito de quem escreveu."
+          },
+          {
+            "id": "casa",
+            "label": "O vereador apoia sua fala em dizeres antigos da tribuna, que todos ali reconhecem.",
+            "expected": "interdisc",
+            "cartao": "lg-5-2-c03",
+            "why": "A fala de agora se sustenta em algo que já foi dito antes: é a memória do dizer em ação."
+          },
+          {
+            "id": "bloco",
+            "label": "No bloco governista, diz-se «investimento»; a palavra «gasto» não cabe a quem fala dali.",
+            "expected": "formacao",
+            "cartao": [
+              "lg-5-2-c03",
+              "lg-5-2-c04"
+            ],
+            "why": "O lugar de onde o bloco fala define a palavra que pode e deve ser usada e a que precisa ser evitada."
+          },
+          {
+            "id": "painel",
+            "label": "O público toma o aviso truncado do painel como relevante e busca o que a Mesa quis comunicar.",
+            "expected": "aceitab",
+            "cartao": "lg-5-2-c01",
+            "why": "A disposição é de quem recebe: o público trata o aviso como coerente e procura os objetivos de quem o produziu."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Relações dialógicas e pluralidade de vozes",
+      "objetivo": "Decidir, diante de uma voz presente no texto, se o locutor se compromete com ela, se a rejeita ou se apenas a cita.",
+      "exemplo": {
+        "caso": "Quatro situações que a apostila descreve ao tratar de concessão, negação, ironia e aspas. Em Ducrot, o locutor é a figura apresentada como responsável pelo dizer; a simples presença de uma voz no texto não prova adesão.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "aderir",
+              "label": "Aderir",
+              "curto": "Aderir",
+              "desc": "O locutor assume a posição como sua e se compromete com ela."
+            },
+            {
+              "value": "recusar",
+              "label": "Recusar",
+              "curto": "Recusar",
+              "desc": "O locutor põe a voz em cena para refutá-la ou para dela se distanciar."
+            },
+            {
+              "value": "registrar",
+              "label": "Registrar",
+              "curto": "Registrar",
+              "desc": "O locutor apenas cita a voz, sem assumir nem rejeitar o que ela diz."
+            }
+          ],
+          "itens": [
+            {
+              "id": "objecao",
+              "label": "O locutor expõe uma objeção apenas para refutá-la.",
+              "expected": "recusar",
+              "cartao": "lg-5-2-c16",
+              "why": "A objeção entra no texto como voz alheia e sai refutada: o locutor não responde por ela."
+            },
+            {
+              "id": "mas",
+              "label": "Depois de admitir uma razão, o locutor prefere a que vem em seguida a «mas». Voz em exame: a que segue «mas».",
+              "expected": "aderir",
+              "cartao": [
+                "lg-5-2-c16",
+                "lg-5-2-c08"
+              ],
+              "why": "A razão que vem depois de «mas» é a preferida: é com ela que o responsável pelo dizer se compromete."
+            },
+            {
+              "id": "ironia",
+              "label": "Na ironia, o locutor coloca em cena uma apreciação da qual se distancia.",
+              "expected": "recusar",
+              "cartao": [
+                "lg-5-2-c16",
+                "lg-5-2-c07"
+              ],
+              "why": "A apreciação aparece no enunciado, mas o locutor se afasta dela; as aspas podem marcar esse sentido irônico."
+            },
+            {
+              "id": "aspas",
+              "label": "As aspas apenas indicam citação, sem sinal de distanciamento nem de apoio.",
+              "expected": "registrar",
+              "cartao": [
+                "lg-5-2-c16",
+                "lg-5-2-c07"
+              ],
+              "why": "Conforme o contexto, as aspas só delimitam a fala de outro: a voz fica anotada, sem compromisso do locutor."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: quem responde por esta voz?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "Para atribuir uma posição, observa-se quem responde pela fala. Há três atitudes diante da voz alheia."
+          },
+          {
+            "titulo": "Voz rejeitada",
+            "acao": "Etiquete as duas linhas em que a voz aparece para ser refutada ou mantida a distância.",
+            "resposta": {
+              "objecao": "recusar",
+              "ironia": "recusar"
+            },
+            "efeito": "A etiqueta «Recusar» aparece na 1ª e na 3ª linha.",
+            "porque": "Na refutação e na ironia, o locutor mostra a posição alheia sem se comprometer com ela."
+          },
+          {
+            "titulo": "Voz assumida",
+            "acao": "Etiquete a linha em que o locutor prefere uma razão.",
+            "resposta": {
+              "objecao": "recusar",
+              "ironia": "recusar",
+              "mas": "aderir"
+            },
+            "efeito": "A etiqueta «Aderir» aparece na 2ª linha.",
+            "porque": "Na concessão, o locutor admite uma razão e se compromete com a que se segue a «mas»."
+          },
+          {
+            "titulo": "Voz anotada",
+            "acao": "Etiquete a linha em que as aspas só marcam citação.",
+            "resposta": {
+              "objecao": "recusar",
+              "ironia": "recusar",
+              "mas": "aderir",
+              "aspas": "registrar"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "As aspas podem sinalizar distanciamento ou apenas indicar citação; no segundo caso, a voz é somente anotada."
+          }
+        ],
+        "resumo": "Diante de uma voz alheia, o locutor pode aderir, recusar ou registrar. A presença de uma voz no texto não prova adesão: é preciso ver quem responde por ela."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "caso": "Cinco passagens do parecer fictício de um relator na Comissão de Águas de Serra Clara. Cada linha indica a voz em exame. Casos inéditos do treino, sem valor de regra.",
+        "categorias": [
+          {
+            "value": "aderir",
+            "label": "Aderir",
+            "curto": "Aderir",
+            "desc": "O locutor assume a posição como sua e se compromete com ela."
+          },
+          {
+            "value": "recusar",
+            "label": "Recusar",
+            "curto": "Recusar",
+            "desc": "O locutor põe a voz em cena para refutá-la ou para dela se distanciar."
+          },
+          {
+            "value": "registrar",
+            "label": "Registrar",
+            "curto": "Registrar",
+            "desc": "O locutor apenas cita a voz, sem assumir nem rejeitar o que ela diz."
+          }
+        ],
+        "instrucao": "Envie cada passagem à atitude do relator diante da voz em exame.",
+        "itens": [
+          {
+            "id": "taxa",
+            "label": "«Dizem que a taxa afasta empresas. Não afasta.» Voz em exame: a taxa afasta empresas.",
+            "expected": "recusar",
+            "cartao": "lg-5-2-c16",
+            "why": "O relator traz a afirmação de outros e a nega em seguida: a voz entra no texto para ser refutada."
+          },
+          {
+            "id": "seca",
+            "label": "«A obra é cara, mas a seca custa mais; voto pela adutora.» Voz em exame: a seca custa mais.",
+            "expected": "aderir",
+            "cartao": [
+              "lg-5-2-c16",
+              "lg-5-2-c08"
+            ],
+            "why": "A razão vem depois de «mas» e sustenta o voto: é a posição com que o relator se compromete."
+          },
+          {
+            "id": "sindicato",
+            "label": "«O sindicato declarou que a medida é inoportuna.» O texto segue sem avaliá-la. Voz: a do sindicato.",
+            "expected": "registrar",
+            "cartao": "lg-5-2-c16",
+            "why": "O relator informa o que o sindicato disse e não toma partido: a voz fica apenas anotada no parecer."
+          },
+          {
+            "id": "brilhante",
+            "label": "«Que “brilhante” economia, a que deixou três bairros sem água!» Voz em exame: a economia foi brilhante.",
+            "expected": "recusar",
+            "cartao": [
+              "lg-5-2-c16",
+              "lg-5-2-c07"
+            ],
+            "why": "As aspas marcam sentido irônico: o relator põe o elogio em cena e se distancia dele."
+          },
+          {
+            "id": "consultoria",
+            "label": "«Como bem demonstrou a consultoria, a rede perde um terço da água.» Voz: a da consultoria.",
+            "expected": "aderir",
+            "cartao": "lg-5-2-c16",
+            "why": "Ao dizer «como bem demonstrou», o relator assume como sua a conclusão da consultoria."
+          }
+        ]
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Esfera, gênero e circulação",
+      "objetivo": "Decidir a que esfera pertence cada enunciado, observando quem enuncia, a quem se dirige e com que finalidade, e não apenas o tema ou as palavras.",
+      "exemplo": {
+        "caso": "Exemplos da apostila: a questão de ordem, o parecer e a notícia como gêneros de campos diferentes, e a fala de Plenário que um veículo publica como manchete.",
+        "modelo": {
+          "mecanica": "comparar",
+          "lados": [
+            {
+              "value": "parlamentar",
+              "label": "Esfera parlamentar",
+              "curto": "Parlamentar",
+              "desc": "O enunciado é produzido no processo deliberativo da Casa, por quem nela pode falar, com a finalidade própria desse campo."
+            },
+            {
+              "value": "jornalistica",
+              "label": "Esfera jornalística",
+              "curto": "Jornalística",
+              "desc": "O enunciador é o veículo de imprensa, que se dirige a um público próprio, com outra finalidade."
+            }
+          ],
+          "itens": [
+            {
+              "id": "qo",
+              "label": "Questão de ordem: intervenção que esclarece dúvida sobre a interpretação do Regimento.",
+              "expected": "parlamentar",
+              "cartao": "lg-5-2-c12",
+              "why": "A finalidade de esclarecer dúvida regimental define um gênero próprio da sessão."
+            },
+            {
+              "id": "parecer",
+              "label": "Parecer: examina uma matéria e apresenta uma posição no processo deliberativo.",
+              "expected": "parlamentar",
+              "cartao": [
+                "lg-5-2-c10",
+                "lg-5-2-c18"
+              ],
+              "why": "É um tipo relativamente estável de enunciado do campo deliberativo, com relatório, voto do relator e parecer da comissão."
+            },
+            {
+              "id": "noticia",
+              "label": "Notícia: informa sobre uma decisão.",
+              "expected": "jornalistica",
+              "cartao": "lg-5-2-c10",
+              "why": "O mesmo tema circula em outro gênero: informar o público sobre a decisão é finalidade de outro campo."
+            },
+            {
+              "id": "manchete",
+              "label": "Manchete reproduz literalmente um trecho do discurso de Plenário, ainda atribuído ao orador.",
+              "expected": "jornalistica",
+              "cartao": "lg-5-2-c11",
+              "why": "Mesmo literal e atribuído ao orador, o trecho entra em outra situação: mudam o enunciador, o destinatário e a finalidade."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Folha",
+            "acao": "Leia as quatro linhas e pergunte: quem enuncia, para quem e para quê?",
+            "resposta": {},
+            "efeito": "As quatro linhas estão com a etiqueta vazia.",
+            "porque": "A esfera social de comunicação antecede os gêneros e determina quem pode falar, com qual finalidade, sobre o que e de que modo."
+          },
+          {
+            "titulo": "Na sessão",
+            "acao": "Etiquete as duas linhas de gêneros produzidos no processo deliberativo.",
+            "resposta": {
+              "qo": "parlamentar",
+              "parecer": "parlamentar"
+            },
+            "efeito": "A etiqueta «Parlamentar» aparece na 1ª e na 2ª linha.",
+            "porque": "A função social distingue os gêneros do campo: um esclarece dúvida sobre o Regimento, o outro examina a matéria e apresenta posição."
+          },
+          {
+            "titulo": "Informar",
+            "acao": "Etiquete a linha do gênero que informa sobre a decisão.",
+            "resposta": {
+              "qo": "parlamentar",
+              "parecer": "parlamentar",
+              "noticia": "jornalistica"
+            },
+            "efeito": "A etiqueta «Jornalística» aparece na 3ª linha.",
+            "porque": "A notícia tem outra finalidade e outro público: o mesmo tema ganha forma diferente em outro campo."
+          },
+          {
+            "titulo": "Fala recortada",
+            "acao": "Etiquete a linha da manchete, sem se deixar levar pela reprodução literal.",
+            "resposta": {
+              "qo": "parlamentar",
+              "parecer": "parlamentar",
+              "noticia": "jornalistica",
+              "manchete": "jornalistica"
+            },
+            "efeito": "As quatro linhas ficam etiquetadas.",
+            "porque": "Ao selecionar a passagem, o veículo muda seu enquadramento: o enunciador da manchete pertence a outra esfera."
+          }
+        ],
+        "resumo": "A esfera antecede o gênero e define quem fala, com que finalidade, sobre o quê e como. Uma fala de Plenário citada em manchete muda de enunciador, destinatário e finalidade, ainda que reproduzida literalmente."
+      },
+      "treino": {
+        "mecanica": "comparar",
+        "caso": "Cinco enunciados em torno de uma sessão fictícia da Assembleia de Monte Albor, que votou uma emenda sobre transporte. Casos inéditos do treino, sem valor de regra.",
+        "lados": [
+          {
+            "value": "parlamentar",
+            "label": "Esfera parlamentar",
+            "curto": "Parlamentar",
+            "desc": "O enunciado é produzido no processo deliberativo da Casa, por quem nela pode falar, com a finalidade própria desse campo."
+          },
+          {
+            "value": "jornalistica",
+            "label": "Esfera jornalística",
+            "curto": "Jornalística",
+            "desc": "O enunciador é o veículo de imprensa, que se dirige a um público próprio, com outra finalidade."
+          }
+        ],
+        "instrucao": "Envie cada enunciado à esfera em que ele é produzido.",
+        "itens": [
+          {
+            "id": "artigo",
+            "label": "A deputada Lívia Sarmento pergunta à Mesa como se deve interpretar um artigo do Regimento.",
+            "expected": "parlamentar",
+            "cartao": "lg-5-2-c12",
+            "why": "Quem fala é uma deputada, à Mesa, para esclarecer dúvida regimental: a finalidade é a de uma questão de ordem."
+          },
+          {
+            "id": "portal",
+            "label": "O portal Voz do Vale põe no título uma frase literal da deputada, com o nome dela.",
+            "expected": "jornalistica",
+            "cartao": "lg-5-2-c11",
+            "why": "A frase é da deputada, mas quem a enuncia no título é o portal, para seus leitores e com outra finalidade."
+          },
+          {
+            "id": "comissao",
+            "label": "A comissão aprova texto com relatório, voto do relator e posição do colegiado.",
+            "expected": "parlamentar",
+            "cartao": "lg-5-2-c18",
+            "why": "As três partes estruturam o parecer, gênero escrito do processo deliberativo."
+          },
+          {
+            "id": "diario",
+            "label": "O Diário do Vale conta aos leitores, em texto curto, o resultado da votação de ontem.",
+            "expected": "jornalistica",
+            "cartao": [
+              "lg-5-2-c10",
+              "lg-5-2-c17"
+            ],
+            "why": "Informar o público sobre uma decisão é finalidade da notícia: o tema é o mesmo, mas o campo é outro."
+          },
+          {
+            "id": "lider",
+            "label": "Em Plenário, o líder pede aos colegas que rejeitem a emenda antes da votação.",
+            "expected": "parlamentar",
+            "cartao": "lg-5-2-c17",
+            "why": "O líder fala a seus pares para influir na deliberação: quem fala, a quem e para quê são definidos pelo campo da Casa."
+          }
+        ]
+      }
+    }
+  ]
+}
