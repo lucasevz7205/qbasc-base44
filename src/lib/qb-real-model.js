@@ -105,8 +105,20 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
 
   const rawQuestions = Object.fromEntries(source('questoes').map(q=>[q.id,q]));
   for (const q of centralKits.questions) {
-    if (q?.id && !rawQuestions[q.id] && (user?.role === 'admin' || topics[q.topico ?? q.topicId])) {
-      rawQuestions[q.id] = q;
+    const topicId = q?.topico ?? q?.topicId;
+    if (!q?.id || (user?.role !== 'admin' && !topics[topicId])) continue;
+    const stored = rawQuestions[q.id];
+    if (!stored) rawQuestions[q.id] = q;
+    else if (q.arquivadoPorAuditoria && q.preservarNoHistorico) {
+      const storedTopic = stored.topico ?? stored.topicId ?? capTopic[chapterKey(stored.cap)]?.id;
+      if (!storedTopic || storedTopic === topicId) {
+        rawQuestions[q.id] = {
+          ...stored,
+          topico: topicId,
+          arquivadoPorAuditoria: q.arquivadoPorAuditoria,
+          preservarNoHistorico: true,
+        };
+      }
     }
   }
   const excludedQuestionIds = new Set(source('questoes_excluidas').map(q=>q.id));
@@ -245,19 +257,20 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     const topic=topics[q.topico??q.topicId] || capTopic[chapterKey(q.cap)];
     const r=answers[q.id];
 
-    if(!['C','E'].includes(keyOf(q.gabarito))||!q.enunciado||q.statusConfronto==='divergencia_bloqueada'||q.arquivadoPorAuditoria)continue; // arquivado na auditoria: some do banco, o histórico de respostas fica
+    if(!['C','E'].includes(keyOf(q.gabarito))||!q.enunciado||q.statusConfronto==='divergencia_bloqueada')continue;
+    if(q.arquivadoPorAuditoria && !q.preservarNoHistorico)continue;
     if(topic){
-      if(!excludedQuestionIds.has(q.id)) {
+      if(!q.arquivadoPorAuditoria && !excludedQuestionIds.has(q.id)) {
         topic.resources.questions++;
         if (centralQuestions?.has(q)) kitAccess.set(topic.id, true);
       }
       const isTracked = !q.foraNivel&&!/^SIM/i.test(String(q.cap||''));
-      if(isTracked)questionTotals[topic.id]=(questionTotals[topic.id]||0)+1;
+      if(isTracked&&!q.arquivadoPorAuditoria)questionTotals[topic.id]=(questionTotals[topic.id]||0)+1;
       if(r&&isTracked){
         topic.correct+=num(r.acertos);
         topic.wrong+=num(r.erros);
         topic.blank+=num(r.brancos);
-        if(num(r.tentativas)||num(r.acertos)||num(r.erros)||num(r.brancos)){
+        if(!q.arquivadoPorAuditoria&&(num(r.tentativas)||num(r.acertos)||num(r.erros)||num(r.brancos))){
           const p=progress[topic.id];
           p.answered++;
           // Conserve a avaliação histórica mesmo quando a chave da questão é corrigida depois.
@@ -287,7 +300,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     const front = stripFlashcardContext(card.front, subject?.name, [topic?.title, card.tema], card.topicId);
     return front === card.front ? card : { ...card, front };
   });
-  const activeQuestions = curated.questions.filter(q=>!excludedQuestionIds.has(q.id));
+  const activeQuestions = curated.questions.filter(q=>!q.raw.arquivadoPorAuditoria&&!excludedQuestionIds.has(q.id));
   const statusRank={'not-started':0,studying:1,reviewing:2,mastered:3};
   for(const t of Object.values(topics)){
     const b=t.resources, p=progress[t.id], tutory=p.tutory;

@@ -60,6 +60,7 @@ function DailyQuestionLinks({ responses, data, edital, activeIds, go, title = 'Q
                 <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
                   <strong>{q?.code || id}</strong>
                   {q?.chapter && <span style={{ color: 'var(--text-muted)' }}>{q.chapter}</span>}
+                  {q?.raw?.arquivadoPorAuditoria && <Badge tone="neutral">Questão arquivada</Badge>}
                   {counts.correct > 0 && <Badge tone="correct">{counts.correct} {counts.correct === 1 ? 'acerto' : 'acertos'}</Badge>}
                   {counts.wrong > 0 && <Badge tone="incorrect">{counts.wrong} {counts.wrong === 1 ? 'erro' : 'erros'}</Badge>}
                   {counts.blank > 0 && <Badge tone="neutral">{counts.blank} em branco</Badge>}
