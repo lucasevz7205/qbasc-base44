@@ -67,10 +67,11 @@ test('central-kits carrega da-10-1 completo no adaptStudy preservando respostas 
 
   assert.ok(daMap, 'mapa da-10-1 deve ser carregado no QB_DATA.mindMaps');
   assert.equal(daMap.nodes.filter(n => n.parent !== null).length, 124);
-  assert.equal(daCards.length, 83);
-  assert.equal(daBank.length, 100);
-  assert.equal(daTopic.resources.cards, 83);
-  assert.equal(daTopic.resources.questions, 100);
+  // (auditoria 09/12) eram 83 cartões e 100 questões; 112 itens no kit, 5 arquivadoPorAuditoria fora do banco
+  assert.equal(daCards.length, 93);
+  assert.equal(daBank.length, 107);
+  assert.equal(daTopic.resources.cards, 93);
+  assert.equal(daTopic.resources.questions, 107);
   assert.equal(daTopic.correct, 1);
   assert.equal(daBank.find(q => q.id === 'da101-01')?.response?.ultimaMarcada, 'E');
 });
