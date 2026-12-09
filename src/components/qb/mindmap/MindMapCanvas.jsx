@@ -284,18 +284,27 @@ export default function MindMapCanvas({
     onSelect && onSelect(n.id);
   };
 
+  const toggleBranch = (id) => {
+    if (!tree.kids[id]?.length || id === tree.root) return;
+    const willCollapse = expanded.has(id);
+    setExpanded((prev) => {
+      const s = new Set(prev);
+      if (s.has(id)) s.delete(id);
+      else s.add(id);
+      return s;
+    });
+    if (willCollapse && selectedId && selectedId !== id && pathSet.has(id)) {
+      onSelect && onSelect(id);
+    }
+  };
+
   const doubleClick = (n) => {
     if (!tree.kids[n.id]?.length || n.id === tree.root) return;
     if (justExpanded.current.id === n.id && Date.now() - justExpanded.current.at < 450) {
       justExpanded.current = { id: null, at: 0 };
       return;
     }
-    setExpanded((prev) => {
-      const s = new Set(prev);
-      if (s.has(n.id)) s.delete(n.id);
-      else s.add(n.id);
-      return s;
-    });
+    toggleBranch(n.id);
   };
 
   const allExpandableIds = React.useMemo(
@@ -368,7 +377,7 @@ export default function MindMapCanvas({
     }
 
     // Controls stay tappable. Map nodes can be the starting point of a gesture.
-    if (button && !button.classList.contains('qb-mm__node')) {
+    if (button && !button.classList.contains('qb-mm__node-main')) {
       if (!fingers.current.size) suppressTap.current = false;
       return;
     }
@@ -650,7 +659,8 @@ export default function MindMapCanvas({
         {visible.map((n) => {
           const p = pos[n.id];
           const m = n.mastery && MASTERY[n.mastery];
-          const hidden = !expanded.has(n.id) ? tree.kids[n.id].length : 0;
+          const kidCount = tree.kids[n.id]?.length || 0;
+          const isOpen = expanded.has(n.id);
           const cls = [
             'qb-mm__node',
             p.depth === 0 && 'qb-mm__node--root',
@@ -660,43 +670,49 @@ export default function MindMapCanvas({
             .filter(Boolean)
             .join(' ');
           return (
-            <button
+            <div
               key={n.id}
               className={cls}
-              title={n.label}
               data-node={n.id}
               aria-selected={n.id === selectedId}
-              aria-expanded={tree.kids[n.id].length ? expanded.has(n.id) : undefined}
               style={{
                 left: p.x,
                 top: p.y,
                 width: 'max-content',
-                maxWidth: p.depth === 0 ? 340 : 176,
+                maxWidth: p.depth === 0 ? 340 : 196,
                 padding: p.depth === 0 ? '14px 20px' : '8px 12px',
               }}
-              onClick={() => click(n)}
-              onDoubleClick={() => doubleClick(n)}
             >
-              {m && <Icon name={m[0]} size={15} color={m[1]} label={m[2]} />}
-              <span className="qb-mm__node-content">
-                <span className="qb-mm__node-label">{n.label}</span>
-                <NodeRates performance={n.performance} />
-              </span>
-              {hidden > 0 && (
-                <span
-                  style={{
-                    font: '500 11px/1 var(--font-mono)',
-                    flexShrink: 0,
-                    color: 'var(--qb-gold)',
-                    padding: '3px 6px',
-                    borderRadius: 6,
-                    background: 'rgba(208,179,134,.12)',
+              <button
+                type="button"
+                className="qb-mm__node-main"
+                title={n.label}
+                aria-expanded={kidCount ? isOpen : undefined}
+                onClick={() => click(n)}
+                onDoubleClick={() => doubleClick(n)}
+              >
+                {m && <Icon name={m[0]} size={15} color={m[1]} label={m[2]} />}
+                <span className="qb-mm__node-content">
+                  <span className="qb-mm__node-label">{n.label}</span>
+                  <NodeRates performance={n.performance} />
+                </span>
+              </button>
+              {p.depth > 0 && kidCount > 0 && (
+                <button
+                  type="button"
+                  className="qb-mm__toggle"
+                  aria-label={isOpen ? `Recolher subtópicos de ${n.label}` : `Expandir ${kidCount} subtópicos de ${n.label}`}
+                  title={isOpen ? 'Recolher ramo' : `Expandir ${kidCount} subtópico${kidCount > 1 ? 's' : ''}`}
+                  aria-expanded={isOpen}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    toggleBranch(n.id);
                   }}
                 >
-                  +{hidden}
-                </span>
+                  {isOpen ? '−' : `+${kidCount}`}
+                </button>
               )}
-            </button>
+            </div>
           );
         })}
         {focus && pos[focus.nodeId] && isVisible(focus.nodeId) && (
