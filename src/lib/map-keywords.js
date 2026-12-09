@@ -7,9 +7,12 @@ import CP_10 from '../data/mapa-chaves/cp-10.json' with { type: 'json' };
 import DA_10_1 from '../data/mapa-chaves/da-10-1.json' with { type: 'json' };
 import DA_8_3 from '../data/mapa-chaves/da-8-3.json' with { type: 'json' };
 import LG_6_2 from '../data/mapa-chaves/lg-6-2.json' with { type: 'json' };
+import LG_9 from '../data/mapa-chaves/lg-9.json' with { type: 'json' };
+import LG_10 from '../data/mapa-chaves/lg-10.json' with { type: 'json' };
+import LG_11 from '../data/mapa-chaves/lg-11.json' with { type: 'json' };
 import LG_12 from '../data/mapa-chaves/lg-12.json' with { type: 'json' };
 
-const OVERLAYS = Object.fromEntries([CP_10, DA_10_1, DA_8_3, LG_6_2, LG_12].map(o => [o.topico, o]));
+const OVERLAYS = Object.fromEntries([CP_10, DA_10_1, DA_8_3, LG_6_2, LG_9, LG_10, LG_11, LG_12].map(o => [o.topico, o]));
 
 const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const labelKey = s => fold(s).replace(/[^a-z0-9]+/g, ' ').trim();
