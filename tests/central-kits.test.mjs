@@ -38,42 +38,38 @@ function readKitModulesFromDisk() {
   return modules;
 }
 
-test('central-kits carrega da-10-1 completo no adaptStudy preservando respostas existentes', () => {
+// (09/12) Antes: "central-kits carrega da-10-1 completo no adaptStudy preservando respostas existentes"
+// (mapa 124 nós, 93 cartões, 107 questões do kit). Lucas pediu para retirar lg-4, lg-5 e da-10-1 da central
+// ("LG 4 e 5 foram feitos já. DA 10-1 também."). Os arquivos continuam em src/data/kits.
+test('lg-4, lg-5 e da-10-1 saem da central e o que está gravado no banco continua', () => {
   const centralKitModules = readKitModulesFromDisk();
   const loaded = loadCentralKits(centralKitModules);
-  const daRev = loaded.revisions.find(r => r.topico === 'da-10-1');
-  const daQuestions = loaded.questions.filter(q => q.topico === 'da-10-1');
-
-  assert.ok(daRev, 'revisao da-10-1 deve existir');
-  assert.equal(daRev.cartoes.filter(c => !c.arquivadoPorDivisao && !c.arquivadoPorDuplicacao).length, 93); // (auditoria 09/12) era 83
-  assert.equal(daQuestions.length, 112); // (auditoria 09/12) era 100; inclui os 5 arquivadoPorAuditoria, que o adaptStudy tira do banco
+  for (const topico of ['lg-4', 'lg-5', 'da-10-1']) {
+    assert.equal(loaded.revisions.some(r => r.topico === topico), false, `${topico} não deve carregar mapa nem cartões`);
+    assert.equal(loaded.questions.some(q => q.topico === topico), false, `${topico} não deve carregar questões`);
+  }
+  assert.ok(loaded.revisions.some(r => r.topico === 'lg-4-1'), 'os subkits do lg-4 continuam');
+  assert.ok(loaded.revisions.some(r => r.topico === 'lg-5-1'), 'os subkits do lg-5 continuam');
 
   const records = {
     edital: [
       { id: 'da-10-1', sigla: 'DA', materia: 'Direito Administrativo', num: '10.1', titulo: 'Licitação pública', ordem: 1, materiaOrdem: 1, caps: ['da-10-1'] },
     ],
-    questoes: [],
+    questoes: [
+      { id: 'da101-01', topico: 'da-10-1', enunciado: 'Questão gravada no Base44', gabarito: 'E' },
+    ],
     respostas: [
       { qid: 'da101-01', acertos: 1, erros: 0, brancos: 0, tentativas: 1, ultimaMarcada: 'E', gabaritoUsado: 'E', hist: [{ em: '2026-11-21T12:00:00Z', ok: true, c: 3 }] },
     ],
     revisao: [],
   };
-
   const adapted = adaptStudy(records, { role: 'admin', full_name: 'Lucas' }, new Date('2026-11-21T15:00:00Z'), { centralKitModules });
   const daTopic = adapted.QB_EDITAL.subjects.flatMap(s => s.topics).find(t => t.id === 'da-10-1');
-  const daMap = adapted.QB_DATA.mindMaps.find(m => m.topicId === 'da-10-1');
-  const daCards = adapted.QB_DATA.flashcards.filter(c => c.topicId === 'da-10-1');
   const daBank = adapted.QB_DATA.questionBank.filter(q => q.topicId === 'da-10-1');
-
-  assert.ok(daMap, 'mapa da-10-1 deve ser carregado no QB_DATA.mindMaps');
-  assert.equal(daMap.nodes.filter(n => n.parent !== null).length, 124);
-  // (auditoria 09/12) eram 83 cartões e 100 questões; 112 itens no kit, 5 arquivadoPorAuditoria fora do banco
-  assert.equal(daCards.length, 93);
-  assert.equal(daBank.length, 107);
-  assert.equal(daTopic.resources.cards, 93);
-  assert.equal(daTopic.resources.questions, 107);
+  assert.equal(adapted.QB_DATA.flashcards.filter(c => c.topicId === 'da-10-1').length, 0);
+  assert.equal(daBank.length, 1);
   assert.equal(daTopic.correct, 1);
-  assert.equal(daBank.find(q => q.id === 'da101-01')?.response?.ultimaMarcada, 'E');
+  assert.equal(daBank[0].response?.ultimaMarcada, 'E');
 });
 
 test('registros do Base44 têm precedência sobre kits locais e não são sobrescritos', () => {

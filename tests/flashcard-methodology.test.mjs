@@ -172,8 +172,9 @@ test('7. detecta prefixo duplicado de matéria/assunto e limpa via central-kits'
   assert.equal(prefixed.normalizedFront, 'Qual é o prazo de resposta à impugnação ao edital?');
 
   const loaded = loadCentralKits({
-    '../../data/kits/da/da-10-1/mapa.json': { topico: 'da-10-1', materia: 'Direito Administrativo', centro: 'Licitação Pública' },
-    '../../data/kits/da/da-10-1/cartoes.json': [
+    // (09/12) da-10-1 saiu da central; o módulo injetado usa outro capítulo.
+    '../../data/kits/da/da-10-2/mapa.json': { topico: 'da-10-2', materia: 'Direito Administrativo', centro: 'Licitação Pública' },
+    '../../data/kits/da/da-10-2/cartoes.json': [
       { id: 'c1', no: 'r1', pergunta: 'Direito Administrativo · Licitação Pública: Qual é o prazo?', resposta: ['3 dias úteis.'] },
     ],
   });
