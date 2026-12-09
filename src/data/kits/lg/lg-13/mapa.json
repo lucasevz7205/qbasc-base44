@@ -1,0 +1,2062 @@
+{
+ "topico": "lg-13",
+ "materia": "lg",
+ "centro": "Técnica legislativa (LC 95/1998)",
+ "x": {
+  "e": "A LC 95/1998 reúne as regras de elaboração, redação, alteração e consolidação das leis, por mandado do parágrafo único do art. 59 da CF. Foi alterada uma única vez, pela LC 107/2001, e o edital cobra a lei complementar (não o manual nem decretos).",
+  "src": "Etapa-39 p. 3"
+ },
+ "ramos": [
+  {
+   "id": "lg-13-r1",
+   "t": "Origem, objeto e alcance da LC 95/1998 (arts. 1º e 2º)",
+   "src": "Etapa-39 p. 4",
+   "cor": 1,
+   "conceito": "A LC existe por mandado constitucional e define a que atos se aplica e como se numeram as leis.",
+   "x": {
+    "e": "Este ramo diz por que a LC existe (mandado constitucional), a que atos se aplica (art. 1º) e como se numeram as leis (art. 2º, § 2º). Inclui ainda a única lei alteradora e os decretos que a regulamentam no Executivo.",
+    "src": "Etapa-39 p. 4"
+   },
+   "f": [
+    {
+     "id": "lg-13-r1.1",
+     "t": "Fundamento e organização da lei",
+     "src": "Etapa-39 p. 4",
+     "conceito": "O art. 59, parágrafo único, da CF pede lei complementar sobre a técnica das leis.",
+     "x": {
+      "e": "A Constituição mandou (art. 59, parágrafo único) que uma lei complementar tratasse da técnica das leis. A própria ementa da LC conta essa origem e usa quatro substantivos que organizam o item 13 do edital.",
+      "src": "Etapa-39 p. 4"
+     },
+     "f": [
+      {
+       "id": "lg-13-r1.1.1",
+       "t": "Quatro substantivos da ementa (E-R-A-C)",
+       "src": "Etapa-39 p. 4",
+       "conceito": "Elaboração, redação, alteração e consolidação organizam a lei e o item 13 do edital.",
+       "x": {
+        "e": "Elaboração, redação, alteração e consolidação são os quatro substantivos da ementa da LC e do edital. Cada um corresponde a um bloco de artigos: elaboração (arts. 1º a 9º), redação (10 e 11), alteração (12) e consolidação (13 a 17).",
+        "src": "Etapa-39 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r1.1.2",
+       "t": "Mapa da lei: Capítulos I a IV",
+       "src": "Etapa-39 p. 4",
+       "conceito": "Cap. I preliminares (1º-2º); Cap. II técnicas (3º-12, em três seções); Cap. III consolidação (13-17); Cap. IV finais (18-19).",
+       "x": {
+        "e": "A LC tem quatro capítulos: I disposições preliminares (arts. 1º e 2º); II técnicas de elaboração, redação e alteração (arts. 3º a 12, em três seções: estruturação 3º a 9º, articulação e redação 10 e 11, alteração 12); III consolidação (13 a 17); IV disposições finais (18 e 19).",
+        "src": "Etapa-39 p. 4"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r1.2",
+     "t": "Alcance da LC (art. 1º)",
+     "src": "Etapa-39 p. 4-5",
+     "conceito": "O caput submete as leis à LC e o parágrafo único amplia o alcance em dois degraus.",
+     "x": {
+      "e": "O caput do art. 1º submete as leis à LC. O parágrafo único amplia o alcance em dois degraus: aplicação plena às medidas provisórias e demais atos do art. 59 da CF, e aplicação 'no que couber' aos decretos e atos do Executivo.",
+      "src": "Etapa-39 p. 4-5"
+     },
+     "f": [
+      {
+       "id": "lg-13-r1.2.1",
+       "t": "Caput: as leis",
+       "src": "Etapa-39 p. 4",
+       "conceito": "Elaboração, redação, alteração e consolidação das leis obedecem à LC.",
+       "x": {
+        "e": "O caput do art. 1º determina que a elaboração, a redação, a alteração e a consolidação das leis obedecem ao disposto na LC. É a regra geral de alcance sobre as leis.",
+        "src": "Etapa-39 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r1.2.2",
+       "t": "Aplicação plena: MPs e demais atos do art. 59 da CF",
+       "src": "Etapa-39 p. 5",
+       "conceito": "Aplica-se 'ainda' a MPs, emendas, leis, decretos legislativos e resoluções.",
+       "x": {
+        "e": "O parágrafo único aplica a LC 'ainda' às medidas provisórias e aos demais atos normativos do art. 59 da CF (emendas, leis complementares e ordinárias, leis delegadas, decretos legislativos e resoluções). É aplicação plena; decretos legislativos e resoluções, que a Câmara produz, estão neste degrau.",
+        "src": "Etapa-39 p. 5"
+       }
+      },
+      {
+       "id": "lg-13-r1.2.3",
+       "t": "Aplicação 'no que couber': decretos e atos do Executivo",
+       "src": "Etapa-39 p. 5",
+       "conceito": "Decretos e atos de regulamentação seguem a LC naquilo que for compatível com sua natureza (não 'facultativamente').",
+       "x": {
+        "e": "Aos decretos e demais atos de regulamentação do Executivo a LC se aplica 'no que couber', isto é, naquilo que for compatível com a natureza do ato. Não significa 'facultativamente'.",
+        "src": "Etapa-39 p. 5"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r1.3",
+     "t": "Numeração das leis (art. 2º, § 2º)",
+     "src": "Etapa-39 p. 5",
+     "conceito": "Restou só o § 2º, com dois critérios de numeração.",
+     "x": {
+      "e": "Do art. 2º só restou em vigor o § 2º, que fixa dois critérios de numeração das espécies normativas. Por isso as emendas constitucionais têm números baixos e as leis ordinárias já passaram de quinze mil.",
+      "src": "Etapa-39 p. 5"
+     },
+     "f": [
+      {
+       "id": "lg-13-r1.3.1",
+       "t": "Caput e § 1º vetados",
+       "src": "Etapa-39 p. 5",
+       "conceito": "O art. 2º só tem em vigor o § 2º.",
+       "x": {
+        "e": "O caput e o § 1º do art. 2º foram vetados, de modo que só o § 2º está em vigor; é nele que a LC fixa os critérios de numeração.",
+        "src": "Etapa-39 p. 5"
+       }
+      },
+      {
+       "id": "lg-13-r1.3.2",
+       "t": "Emendas à Constituição",
+       "src": "Etapa-39 p. 5",
+       "conceito": "Numeração iniciada a partir da promulgação da Constituição.",
+       "x": {
+        "e": "As emendas à Constituição Federal têm numeração iniciada a partir da promulgação da Constituição. É um critério próprio, diferente do das leis.",
+        "src": "Etapa-39 p. 5"
+       }
+      },
+      {
+       "id": "lg-13-r1.3.3",
+       "t": "Leis complementares, ordinárias e delegadas",
+       "src": "Etapa-39 p. 5",
+       "conceito": "Numeração sequencial em continuidade às séries iniciadas em 1946.",
+       "x": {
+        "e": "As leis complementares, ordinárias e delegadas têm numeração sequencial em continuidade às séries iniciadas em 1946. A pegadinha troca esse critério com o das emendas.",
+        "src": "Etapa-39 p. 5"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r1.4",
+     "t": "Alteração e regulamentação da LC",
+     "src": "Etapa-39 p. 5",
+     "conceito": "A LC teve uma única lei alteradora e é regulamentada por decreto no Executivo.",
+     "x": {
+      "e": "A LC 95 teve uma única lei alteradora (LC 107/2001) e, no Executivo federal, é regulamentada por decreto. O edital pede 'suas alterações', então se estuda o texto compilado.",
+      "src": "Etapa-39 p. 5"
+     },
+     "f": [
+      {
+       "id": "lg-13-r1.4.1",
+       "t": "LC nº 107/2001: a única alteradora",
+       "src": "Etapa-39 p. 5, 10",
+       "conceito": "Deu nova redação e incluiu dispositivos (arts. 8º, 9º, 11, 12, 13, 14, 18-A); estudar o texto compilado.",
+       "x": {
+        "e": "A LC 107, de 26/4/2001, deu nova redação a vários dispositivos e incluiu outros (arts. 8º, 9º, 11, 12, 13, 14 e 18-A, este vetado). Por isso se estuda sempre o texto compilado, não o de 1998.",
+        "src": "Etapa-39 p. 5, 10"
+       }
+      },
+      {
+       "id": "lg-13-r1.4.2",
+       "t": "Decretos regulamentadores do Executivo",
+       "src": "Etapa-39 p. 5",
+       "conceito": "Decreto nº 12.002/2024, em vigor desde 1º/6/2024, revogou o nº 9.191/2017; vale para o Executivo.",
+       "x": {
+        "e": "O texto compilado remete, em ordem, aos Decretos 2.954/1999, 4.176/2002, 9.191/2017 e 12.002/2024. O Decreto 12.002/2024 está em vigor desde 1º/6/2024 e revogou o 9.191/2017; esses decretos valem para o Executivo, e o edital cobra a LC.",
+        "src": "Etapa-39 p. 5"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r2",
+   "t": "Estrutura da lei: três partes (art. 3º)",
+   "src": "Etapa-39 p. 5-6",
+   "cor": 2,
+   "conceito": "Toda lei se estrutura em parte preliminar, normativa e final (P-N-F).",
+   "x": {
+    "e": "O art. 3º diz que toda lei se estrutura em três partes básicas: preliminar, normativa e final (P-N-F). Cada parte tem elementos próprios, e alguns são condicionados ('se for o caso', 'quando couber').",
+    "src": "Etapa-39 p. 5-6"
+   },
+   "f": [
+    {
+     "id": "lg-13-r2.1",
+     "t": "Parte preliminar (art. 3º, I)",
+     "src": "Etapa-39 p. 5-6",
+     "conceito": "Compreende epígrafe, ementa, preâmbulo, enunciado do objeto e indicação do âmbito de aplicação.",
+     "x": {
+      "e": "A parte preliminar (art. 3º, I) compreende epígrafe, ementa, preâmbulo, enunciado do objeto e indicação do âmbito de aplicação das disposições normativas. Não acaba no preâmbulo, pois objeto e âmbito vêm no primeiro artigo.",
+      "src": "Etapa-39 p. 5-6"
+     },
+     "f": [
+      {
+       "id": "lg-13-r2.1.1",
+       "t": "Cinco elementos (E-E-P-O-A)",
+       "src": "Etapa-39 p. 6",
+       "conceito": "Epígrafe, Ementa, Preâmbulo, Objeto e Âmbito.",
+       "x": {
+        "e": "Os cinco elementos da parte preliminar são epígrafe, ementa, preâmbulo, objeto e âmbito (E-E-P-O-A). A própria LC 95 serve de modelo: epígrafe, ementa, preâmbulo e, no art. 1º, objeto e âmbito.",
+        "src": "Etapa-39 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r2.1.2",
+       "t": "O art. 1º pertence à parte preliminar",
+       "src": "Etapa-39 p. 6",
+       "conceito": "Objeto e âmbito vêm no primeiro artigo, que por isso não é parte normativa.",
+       "x": {
+        "e": "O enunciado do objeto e a indicação do âmbito de aplicação vêm no primeiro artigo (art. 7º). Por isso o art. 1º, quando cumpre essa função, pertence à parte preliminar, e não à normativa.",
+        "src": "Etapa-39 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r2.1.3",
+       "t": "Divergência: manual com três elementos",
+       "src": "Etapa-39 p. 10",
+       "conceito": "O manual da Presidência põe objeto e âmbito dentro do preâmbulo; para a prova vale a LC (cinco).",
+       "x": {
+        "e": "No manual da Presidência a parte preliminar tem três elementos, com objeto e âmbito dentro do preâmbulo 'quando couber'. Para a prova vale a LC: cinco elementos, com objeto e âmbito no primeiro artigo.",
+        "src": "Etapa-39 p. 10"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r2.2",
+     "t": "Parte normativa (art. 3º, II)",
+     "src": "Etapa-39 p. 8",
+     "conceito": "Texto das normas de conteúdo substantivo relacionadas com a matéria regulada.",
+     "x": {
+      "e": "A parte normativa (art. 3º, II) é o texto das normas de conteúdo substantivo relacionadas com a matéria regulada. A LC não diz mais nada sobre ela nessa seção; articulação e redação estão nos arts. 10 e 11.",
+      "src": "Etapa-39 p. 8"
+     }
+    },
+    {
+     "id": "lg-13-r2.3",
+     "t": "Parte final (art. 3º, III)",
+     "src": "Etapa-39 p. 6, 8",
+     "conceito": "Medidas de implementação, disposições transitórias, cláusula de vigência e cláusula de revogação (I-T-V-R).",
+     "x": {
+      "e": "A parte final (art. 3º, III) reúne quatro elementos: medidas de implementação, disposições transitórias, cláusula de vigência e cláusula de revogação (I-T-V-R). A presença varia: implementação 'quando necessárias' (a LC não ressalva além disso), transitórias 'se for o caso', vigência sempre expressa (art. 8º) e revogação 'quando couber' (art. 9º).",
+      "src": "Etapa-39 p. 6, 8"
+     },
+     "f": [
+      {
+       "id": "lg-13-r2.3.1",
+       "t": "Medidas de implementação",
+       "src": "Etapa-39 p. 8",
+       "conceito": "Disposições sobre medidas necessárias à implementação das normas substantivas; presentes 'quando necessárias' (a LC não ressalva).",
+       "x": {
+        "e": "São as disposições sobre as medidas necessárias à implementação das normas de conteúdo substantivo. Entram na parte final 'quando necessárias'; a LC não faz ressalva além disso.",
+        "src": "Etapa-39 p. 8"
+       }
+      },
+      {
+       "id": "lg-13-r2.3.2",
+       "t": "Disposições transitórias: 'se for o caso'",
+       "src": "Etapa-39 p. 6",
+       "conceito": "Elemento condicionado da parte final.",
+       "x": {
+        "e": "As disposições transitórias entram na parte final 'se for o caso'. É elemento condicionado: só aparece quando houver necessidade.",
+        "src": "Etapa-39 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r2.3.3",
+       "t": "Cláusula de vigência: sem ressalva",
+       "src": "Etapa-39 p. 6, 8, 11",
+       "conceito": "Sempre presente e expressa (art. 8º).",
+       "x": {
+        "e": "A cláusula de vigência não traz ressalva no art. 3º, III: está sempre presente e deve ser indicada de forma expressa (art. 8º). O manual também a considera essencial.",
+        "src": "Etapa-39 p. 6, 8, 11"
+       }
+      },
+      {
+       "id": "lg-13-r2.3.4",
+       "t": "Cláusula de revogação: 'quando couber'",
+       "src": "Etapa-39 p. 6, 11",
+       "conceito": "Elemento eventual: só existe se houver o que revogar.",
+       "x": {
+        "e": "A cláusula de revogação entra 'quando couber': só existe se houver o que revogar. As duas fontes (LC e manual) concordam que ela é eventual, ao contrário da vigência.",
+        "src": "Etapa-39 p. 6, 11"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r3",
+   "t": "Epígrafe, ementa e preâmbulo (arts. 4º a 6º)",
+   "src": "Etapa-39 p. 6-7",
+   "cor": 3,
+   "conceito": "Os três primeiros elementos da parte preliminar, distintos pela função e pela forma.",
+   "x": {
+    "e": "Epígrafe, ementa e preâmbulo (arts. 4º a 6º) são os três primeiros elementos da parte preliminar. Distinguem-se pela função (que ato é; de que trata; quem edita e com que base) e pela forma de grafia.",
+    "src": "Etapa-39 p. 6-7"
+   },
+   "f": [
+    {
+     "id": "lg-13-r3.1",
+     "t": "Epígrafe (art. 4º)",
+     "src": "Etapa-39 p. 6",
+     "conceito": "Identifica a lei de modo único.",
+     "x": {
+      "e": "A epígrafe (art. 4º) é grafada em caracteres maiúsculos, dá identificação numérica singular à lei e é formada pela espécie normativa, pelo número e pelo ano de promulgação.",
+      "src": "Etapa-39 p. 6"
+     },
+     "f": [
+      {
+       "id": "lg-13-r3.1.1",
+       "t": "Grafia em caracteres maiúsculos",
+       "src": "Etapa-39 p. 6",
+       "conceito": "A epígrafe é toda em maiúsculas.",
+       "x": {
+        "e": "A epígrafe é grafada em caracteres maiúsculos (ex.: LEI COMPLEMENTAR Nº 95, DE 26 DE FEVEREIRO DE 1998). Maiúsculas são da epígrafe; a ementa pede apenas caracteres que a realcem.",
+        "src": "Etapa-39 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r3.1.2",
+       "t": "Identificação numérica singular",
+       "src": "Etapa-39 p. 6",
+       "conceito": "Serve para identificar a lei de modo único.",
+       "x": {
+        "e": "A epígrafe serve para identificar a lei de modo único, o que a LC chama de 'identificação numérica singular'. Distingue a lei das demais da mesma espécie pela numeração.",
+        "src": "Etapa-39 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r3.1.3",
+       "t": "Espécie normativa + número + ano de promulgação",
+       "src": "Etapa-39 p. 6",
+       "conceito": "Composição da epígrafe pela LC; o manual fala em 'data' (na prática, data completa).",
+       "x": {
+        "e": "O art. 4º manda formar a epígrafe pelo título da espécie normativa, pelo número respectivo e pelo ano de promulgação. O manual fala em 'data', e na prática a epígrafe traz a data completa; em item que cite a LC, vale o texto da LC.",
+        "src": "Etapa-39 p. 6"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r3.2",
+     "t": "Ementa (art. 5º)",
+     "src": "Etapa-39 p. 6-7",
+     "conceito": "Explicita o objeto da lei.",
+     "x": {
+      "e": "A ementa (art. 5º) é grafada por caracteres que a realcem e explicita, de modo conciso e sob a forma de título, o objeto da lei. Responde 'de que a lei trata'.",
+      "src": "Etapa-39 p. 6-7"
+     },
+     "f": [
+      {
+       "id": "lg-13-r3.2.1",
+       "t": "Caracteres que a realcem",
+       "src": "Etapa-39 p. 6",
+       "conceito": "A lei não diz quais; maiúsculas são da epígrafe.",
+       "x": {
+        "e": "O art. 5º exige 'caracteres que a realcem' e não diz quais. Dizer que a ementa deve ser em maiúsculas confunde-a com a epígrafe.",
+        "src": "Etapa-39 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r3.2.2",
+       "t": "Objeto, de modo conciso e sob a forma de título",
+       "src": "Etapa-39 p. 6",
+       "conceito": "Resumo do objeto em forma de título.",
+       "x": {
+        "e": "A ementa explicita o objeto da lei de modo conciso e sob a forma de título. É um resumo do objeto, diferente do enunciado normativo do art. 1º.",
+        "src": "Etapa-39 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r3.2.3",
+       "t": "'E dá outras providências': restrição do manual",
+       "src": "Etapa-39 p. 7, 11",
+       "conceito": "O manual recomenda evitar a fórmula; o art. 5º não a veda.",
+       "x": {
+        "e": "O manual recomenda evitar a fórmula 'e dá outras providências', admitida só em atos de extensão excepcional. A restrição está no manual; o art. 5º da LC não a veda.",
+        "src": "Etapa-39 p. 7, 11"
+       }
+      },
+      {
+       "id": "lg-13-r3.2.4",
+       "t": "Ementa como limite no RICD (art. 100, § 3º)",
+       "src": "Etapa-39 p. 7, 13",
+       "conceito": "Nenhuma proposição pode conter matéria estranha ao enunciado da ementa.",
+       "x": {
+        "e": "No Regimento da Câmara, o art. 100, § 3º, veda que a proposição contenha matéria estranha ao enunciado declarado na ementa ou dele decorrente. Dá à ementa força de limite e é o correspondente regimental do art. 7º, II, da LC.",
+        "src": "Etapa-39 p. 7, 13"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r3.3",
+     "t": "Preâmbulo (art. 6º)",
+     "src": "Etapa-39 p. 7",
+     "conceito": "Indica o órgão ou instituição competente para o ato e sua base legal.",
+     "x": {
+      "e": "O preâmbulo (art. 6º) indica o órgão ou instituição competente para a prática do ato e sua base legal. Responde 'quem edita e com que fundamento'.",
+      "src": "Etapa-39 p. 7"
+     },
+     "f": [
+      {
+       "id": "lg-13-r3.3.1",
+       "t": "Órgão competente e base legal",
+       "src": "Etapa-39 p. 7",
+       "conceito": "Conteúdo fixado pela LC.",
+       "x": {
+        "e": "A LC fixa dois conteúdos para o preâmbulo: o órgão ou instituição competente para o ato e a sua base legal. Exemplo da própria LC: 'O Presidente da República, faço saber que o Congresso Nacional decreta e eu sanciono...'.",
+        "src": "Etapa-39 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r3.3.2",
+       "t": "Detalhamento do manual",
+       "src": "Etapa-39 p. 7",
+       "conceito": "Autoridade, cargo, atribuição em que se funda e ordem de execução.",
+       "x": {
+        "e": "O manual detalha o preâmbulo: nome da autoridade, cargo, atribuição constitucional em que se funda (quando for o caso) e ordem de execução. É detalhamento do manual, não do art. 6º.",
+        "src": "Etapa-39 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r3.3.3",
+       "t": "'Considerandos' não admitidos (manual)",
+       "src": "Etapa-39 p. 7",
+       "conceito": "Salvo atos internacionais; justificativas vão para a exposição de motivos.",
+       "x": {
+        "e": "Segundo o manual, salvo em atos internacionais, não se admitem mais 'considerandos' nos atos normativos; as justificativas ficam na exposição de motivos e nos pareceres. É orientação do manual voltada ao Executivo, não regra da LC.",
+        "src": "Etapa-39 p. 7"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r3.4",
+     "t": "Os três lado a lado",
+     "src": "Etapa-39 p. 7",
+     "conceito": "Epígrafe: que ato é? Ementa: de que trata? Preâmbulo: quem edita e com que fundamento?",
+     "x": {
+      "e": "Epígrafe responde 'que ato é este?' (espécie, número, ano; maiúsculas; art. 4º). Ementa responde 'de que trata?' (objeto; caracteres que a realcem; art. 5º). Preâmbulo responde 'quem o edita e com que fundamento?' (órgão e base legal; art. 6º).",
+      "src": "Etapa-39 p. 7"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r4",
+   "t": "Objeto e âmbito de aplicação (art. 7º)",
+   "src": "Etapa-39 p. 7",
+   "cor": 4,
+   "conceito": "O primeiro artigo indica o objeto e o âmbito, observados quatro princípios.",
+   "x": {
+    "e": "O art. 7º manda que o primeiro artigo indique o objeto da lei e o respectivo âmbito de aplicação, observados quatro princípios nos incisos I a IV. O objeto e o âmbito pertencem à parte preliminar.",
+    "src": "Etapa-39 p. 7"
+   },
+   "f": [
+    {
+     "id": "lg-13-r4.1",
+     "t": "Objeto × âmbito de aplicação",
+     "src": "Etapa-39 p. 7",
+     "conceito": "Objeto é a matéria tratada; âmbito é o conjunto de relações e destinatários alcançados.",
+     "x": {
+      "e": "Objeto é a matéria de que a lei trata. Âmbito de aplicação é o conjunto de relações e destinatários a que ela se dirige (por exemplo, esfera federal ou todos os entes; só o Executivo ou também outros Poderes).",
+      "src": "Etapa-39 p. 7"
+     }
+    },
+    {
+     "id": "lg-13-r4.2",
+     "t": "Quatro princípios (incisos I a IV)",
+     "src": "Etapa-39 p. 7",
+     "conceito": "Um objeto; nada estranho; âmbito específico; um assunto, uma lei.",
+     "x": {
+      "e": "Os quatro princípios do art. 7º resumem-se em: um objeto; nada estranho; âmbito específico; um assunto, uma lei. Três incisos trazem ressalva própria (I: codificações; II: matéria vinculada por afinidade, pertinência ou conexão; IV: lei complementadora, com remissão expressa); o inciso III não traz ressalva.",
+      "src": "Etapa-39 p. 7"
+     },
+     "f": [
+      {
+       "id": "lg-13-r4.2.1",
+       "t": "I · Único objeto, salvo codificações",
+       "src": "Etapa-39 p. 7",
+       "conceito": "Cada lei trata de um único objeto, 'excetuadas as codificações'.",
+       "x": {
+        "e": "Cada lei trata de um único objeto, 'excetuadas as codificações'. Dizer 'um único objeto, sem exceção' é pegadinha que apaga a ressalva.",
+        "src": "Etapa-39 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r4.2.2",
+       "t": "II · Sem matéria estranha, salvo conexa",
+       "src": "Etapa-39 p. 7",
+       "conceito": "Admite-se matéria vinculada por afinidade, pertinência ou conexão; barra o 'jabuti' (termo informal).",
+       "x": {
+        "e": "A lei não conterá matéria estranha a seu objeto, ou a este não vinculada por afinidade, pertinência ou conexão. É o inciso que barra o chamado 'jabuti', termo informal que não está na lei.",
+        "src": "Etapa-39 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r4.2.3",
+       "t": "III · Âmbito tão específico quanto possível",
+       "src": "Etapa-39 p. 7",
+       "conceito": "Conforme o conhecimento técnico ou científico da área.",
+       "x": {
+        "e": "O âmbito de aplicação será estabelecido de forma tão específica quanto o possibilite o conhecimento técnico ou científico da área respectiva. Este inciso não traz ressalva.",
+        "src": "Etapa-39 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r4.2.4",
+       "t": "IV · Um assunto, uma lei, salvo complementadora",
+       "src": "Etapa-39 p. 7",
+       "conceito": "Lei subsequente pode complementar a básica, vinculando-se por remissão expressa.",
+       "x": {
+        "e": "O mesmo assunto não pode ser disciplinado por mais de uma lei, exceto quando a subsequente se destine a complementar a lei considerada básica, vinculando-se a esta por remissão expressa.",
+        "src": "Etapa-39 p. 7"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r5",
+   "t": "Cláusula de vigência (art. 8º)",
+   "src": "Etapa-39 p. 8-9",
+   "cor": 5,
+   "conceito": "A vigência é expressa, com prazo razoável; a imediata é exceção.",
+   "x": {
+    "e": "O art. 8º manda indicar a vigência de forma expressa, com prazo razoável para amplo conhecimento. A regra é haver vacância (vacatio legis); a vigência imediata é exceção, e os §§ 1º e 2º (LC 107/2001) tratam da contagem e da fórmula.",
+    "src": "Etapa-39 p. 8-9"
+   },
+   "f": [
+    {
+     "id": "lg-13-r5.1",
+     "t": "Três comandos do caput",
+     "src": "Etapa-39 p. 8",
+     "conceito": "Forma expressa; prazo razoável para amplo conhecimento; vigência imediata reservada.",
+     "x": {
+      "e": "O caput do art. 8º traz três comandos: vigência indicada de forma expressa; prazo razoável para que dela se tenha amplo conhecimento; cláusula 'entra em vigor na data de sua publicação' reservada às leis de pequena repercussão.",
+      "src": "Etapa-39 p. 8"
+     },
+     "f": [
+      {
+       "id": "lg-13-r5.1.1",
+       "t": "Indicação expressa",
+       "src": "Etapa-39 p. 8",
+       "conceito": "A vigência 'será indicada de forma expressa'.",
+       "x": {
+        "e": "A vigência 'será indicada de forma expressa'. Pela LC, o silêncio da lei sobre a vigência já é falha de técnica.",
+        "src": "Etapa-39 p. 8"
+       }
+      },
+      {
+       "id": "lg-13-r5.1.2",
+       "t": "Prazo razoável (vacatio legis)",
+       "src": "Etapa-39 p. 8",
+       "conceito": "A regra é haver intervalo entre publicação e vigência.",
+       "x": {
+        "e": "O prazo razoável gera o período de vacância (vacatio legis) entre a publicação e o início da vigência. A regra é haver esse intervalo.",
+        "src": "Etapa-39 p. 8"
+       }
+      },
+      {
+       "id": "lg-13-r5.1.3",
+       "t": "'Na data de sua publicação': pequena repercussão",
+       "src": "Etapa-39 p. 8",
+       "conceito": "Vigência imediata só para leis de pequena repercussão.",
+       "x": {
+        "e": "A cláusula 'entra em vigor na data de sua publicação' fica reservada às leis de pequena repercussão. Tratar a vigência imediata como regra inverte regra e exceção.",
+        "src": "Etapa-39 p. 8"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r5.2",
+     "t": "Contagem da vacância (§ 1º)",
+     "src": "Etapa-39 p. 8-9",
+     "conceito": "Inclui a data da publicação e o último dia; vigora no dia seguinte à consumação.",
+     "x": {
+      "e": "O § 1º manda contar o prazo de vacância com a inclusão da data da publicação e do último dia do prazo, entrando a lei em vigor no dia seguinte à consumação integral do prazo. Foi incluído pela LC 107/2001.",
+      "src": "Etapa-39 p. 8-9"
+     },
+     "f": [
+      {
+       "id": "lg-13-r5.2.1",
+       "t": "Exemplo: 1º de março + 30 dias",
+       "src": "Etapa-39 p. 9",
+       "conceito": "Dia 1 = publicação; dia 30 = 30/3; vigência em 31/3.",
+       "x": {
+        "e": "Publicada em 1º de março, com vacância de 30 dias: 1º/3 é o dia 1, 30/3 é o dia 30 (também conta) e a lei entra em vigor em 31/3. A conta se resume em: conta o primeiro, conta o último, vale no seguinte.",
+        "src": "Etapa-39 p. 9"
+       }
+      },
+      {
+       "id": "lg-13-r5.2.2",
+       "t": "Leitura do manual: 'dia zero'",
+       "src": "Etapa-39 p. 9",
+       "conceito": "Mesmo resultado; contagem não se interrompe em fins de semana ou feriados.",
+       "x": {
+        "e": "O manual descreve a mesma conta com o dia da publicação como 'dia zero', entrando em vigor no dia em que o prazo se consuma; a contagem não se interrompe em fins de semana ou feriados. No exemplo (1º/3 e 30 dias), o resultado também é 31/3.",
+        "src": "Etapa-39 p. 9"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r5.3",
+     "t": "Fórmula da vacância (§ 2º)",
+     "src": "Etapa-39 p. 9-10",
+     "conceito": "'Esta lei entra em vigor após decorridos (o número de) dias de sua publicação oficial'.",
+     "x": {
+      "e": "O § 2º manda que as leis com vacância utilizem a cláusula 'esta lei entra em vigor após decorridos (o número de) dias de sua publicação oficial'. Foi incluído pela LC 107/2001.",
+      "src": "Etapa-39 p. 9-10"
+     },
+     "f": [
+      {
+       "id": "lg-13-r5.3.1",
+       "t": "Divergência: prática do Executivo",
+       "src": "Etapa-39 p. 11",
+       "conceito": "O manual prefere data certa; para a prova vale o § 2º.",
+       "x": {
+        "e": "O manual informa que, no Executivo, a fórmula do § 2º não é mais a preferencial e que se prefere data certa ou marco como o 1º dia do mês subsequente à publicação. Para a prova vale o § 2º.",
+        "src": "Etapa-39 p. 11"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r5.4",
+     "t": "Silêncio da lei e vigência × publicação",
+     "src": "Etapa-39 p. 9",
+     "conceito": "Sem cláusula, aplica-se a LINDB (45 dias), mas o silêncio já é falha pela LC.",
+     "x": {
+      "e": "Se a lei silencia sobre a vigência, o manual lembra a regra supletiva da LINDB (45 dias), mas pela LC o silêncio já é falha. Além disso, vigência não se confunde com publicação.",
+      "src": "Etapa-39 p. 9"
+     },
+     "f": [
+      {
+       "id": "lg-13-r5.4.1",
+       "t": "LINDB, art. 1º: 45 dias",
+       "src": "Etapa-39 p. 9",
+       "conceito": "Regra supletiva citada pelo manual.",
+       "x": {
+        "e": "O manual cita o art. 1º da LINDB (Decreto-Lei 4.657/1942): sem disposição contrária, a lei começa a vigorar 45 dias depois de publicada. Adverte que não é de boa técnica deixar de prever a data expressamente.",
+        "src": "Etapa-39 p. 9"
+       }
+      },
+      {
+       "id": "lg-13-r5.4.2",
+       "t": "Vigência não é publicação",
+       "src": "Etapa-39 p. 9",
+       "conceito": "Durante a vacância a lei pode ser conhecida, mas ainda não se aplica.",
+       "x": {
+        "e": "A lei publicada só obriga a partir do início da vigência. Durante a vacância ela já pode ser conhecida, mas ainda não se aplica.",
+        "src": "Etapa-39 p. 9"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r6",
+   "t": "Cláusula de revogação (art. 9º)",
+   "src": "Etapa-39 p. 9",
+   "cor": 6,
+   "conceito": "Deve enumerar expressamente as leis ou disposições revogadas.",
+   "x": {
+    "e": "O art. 9º trata da cláusula de revogação, que deve enumerar expressamente as leis ou disposições legais revogadas. A fórmula genérica 'Revogam-se as disposições em contrário' não atende a regra.",
+    "src": "Etapa-39 p. 9"
+   },
+   "f": [
+    {
+     "id": "lg-13-r6.1",
+     "t": "Redação em vigor (LC 107/2001)",
+     "src": "Etapa-39 p. 9",
+     "conceito": "'Deverá enumerar, expressamente, as leis ou disposições legais revogadas'.",
+     "x": {
+      "e": "A redação em vigor, dada pela LC 107/2001, diz: 'A cláusula de revogação deverá enumerar, expressamente, as leis ou disposições legais revogadas.' É o texto a usar na prova.",
+      "src": "Etapa-39 p. 9"
+     }
+    },
+    {
+     "id": "lg-13-r6.2",
+     "t": "Revogação genérica vedada",
+     "src": "Etapa-39 p. 9",
+     "conceito": "'Revogam-se as disposições em contrário' não enumera nada.",
+     "x": {
+      "e": "'Revogam-se as disposições em contrário' não enumera nada e não atende ao art. 9º; o manual admite somente a cláusula específica. Atendem à regra, por exemplo, 'Fica revogada a Lei nº X' e 'Ficam revogados os arts. 3º e 5º da Lei nº X'.",
+      "src": "Etapa-39 p. 9"
+     }
+    },
+    {
+     "id": "lg-13-r6.3",
+     "t": "Redação de 1998 × de 2001",
+     "src": "Etapa-39 p. 9",
+     "conceito": "1998: 'quando necessária' e 'indicar'; 2001: 'enumerar', sem condicional.",
+     "x": {
+      "e": "A redação de 1998 dizia 'Quando necessária a cláusula de revogação, esta deverá indicar expressamente...' (verbo 'indicar' e condicional). A de 2001, em vigor, diz 'enumerar', sem a condicional; a banca pode apresentar a antiga como se vigorasse.",
+      "src": "Etapa-39 p. 9"
+     }
+    },
+    {
+     "id": "lg-13-r6.4",
+     "t": "Leitura conjunta com o art. 3º, III",
+     "src": "Etapa-39 p. 9",
+     "conceito": "A cláusula só existe se houver o que revogar; existindo, enumera.",
+     "x": {
+      "e": "O art. 3º, III, continua dizendo 'cláusula de revogação, quando couber', embora a condicional tenha saído do art. 9º. Leitura conjunta: a cláusula só existe se houver o que revogar; existindo, tem de enumerar.",
+      "src": "Etapa-39 p. 9"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r7",
+   "t": "Articulação do texto legal (art. 10)",
+   "src": "Etapa-40 p. 3-5",
+   "cor": 7,
+   "conceito": "Distribuição da matéria em peças numeradas, segundo oito princípios.",
+   "x": {
+    "e": "O art. 10 articula o texto legal em peças numeradas (artigo, parágrafo, inciso, alínea, item) e em agrupamentos, segundo oito princípios (incisos I a VIII). Articular é distribuir a matéria nessas peças.",
+    "src": "Etapa-40 p. 3-5"
+   },
+   "f": [
+    {
+     "id": "lg-13-r7.1",
+     "t": "Artigo: unidade básica (inciso I)",
+     "src": "Etapa-40 p. 3",
+     "conceito": "Abreviatura 'Art.', ordinal até o nono e cardinal a partir do décimo.",
+     "x": {
+      "e": "O inciso I fixa o artigo como unidade básica de articulação, indicado pela abreviatura 'Art.', com numeração ordinal até o nono e cardinal a partir deste.",
+      "src": "Etapa-40 p. 3"
+     },
+     "f": [
+      {
+       "id": "lg-13-r7.1.1",
+       "t": "Ordinal até o nono, cardinal do décimo",
+       "src": "Etapa-40 p. 3",
+       "conceito": "Art. 9º, mas Art. 10; vale também para parágrafos.",
+       "x": {
+        "e": "Escreve-se Art. 1º a Art. 9º (ordinal) e Art. 10, Art. 25 (cardinal, sem o símbolo º). Art. 1, Art. 9 e Art. 10º estão errados. A mesma regra vale para os parágrafos.",
+        "src": "Etapa-40 p. 3"
+       }
+      },
+      {
+       "id": "lg-13-r7.1.2",
+       "t": "Grafia fina do manual",
+       "src": "Etapa-40 p. 3, 10",
+       "conceito": "Ponto após o número do 10 em diante, 'Art.' maiúsculo no início: regras do manual, não da LC.",
+       "x": {
+        "e": "Ponto-final após o número a partir do 10, 'Art.' com maiúscula no início do dispositivo e 'art.' minúsculo ao longo do texto são regras de grafia do manual da Presidência, não da LC. Atribuí-las ao art. 10 da LC torna o item errado.",
+        "src": "Etapa-40 p. 3, 10"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r7.2",
+     "t": "Escada de desdobramento (inciso II)",
+     "src": "Etapa-40 p. 3",
+     "conceito": "Artigo → parágrafos ou incisos; parágrafo → incisos; inciso → alíneas; alínea → itens.",
+     "x": {
+      "e": "O inciso II fixa a escada de desdobramento: artigos em parágrafos ou incisos; parágrafos em incisos; incisos em alíneas; alíneas em itens (A-P-I-A-I). Cada peça se desdobra na seguinte.",
+      "src": "Etapa-40 p. 3"
+     },
+     "f": [
+      {
+       "id": "lg-13-r7.2.1",
+       "t": "Artigo não se desdobra direto em alíneas",
+       "src": "Etapa-40 p. 3",
+       "conceito": "A alínea vem do inciso.",
+       "x": {
+        "e": "O artigo se desdobra em parágrafos ou incisos, nunca diretamente em alíneas. A alínea vem do inciso.",
+        "src": "Etapa-40 p. 3"
+       }
+      },
+      {
+       "id": "lg-13-r7.2.2",
+       "t": "Item é o último degrau na LC",
+       "src": "Etapa-40 p. 3, 10",
+       "conceito": "Subitens só no manual (excepcionalmente) e no Decreto 12.002/2024.",
+       "x": {
+        "e": "Pela LC a escada termina no item. O manual admite subitens 'excepcionalmente'. A apostila registra que o Decreto 12.002/2024 também os preveria (art. 12, IX e XIII), mas marca 'verificar'. Em todo caso, a possibilidade não está na lei.",
+        "src": "Etapa-40 p. 3, 10"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r7.3",
+     "t": "Representação das peças (incisos III e IV)",
+     "src": "Etapa-40 p. 4",
+     "conceito": "Cada peça tem um tipo de símbolo fixado pela LC.",
+     "x": {
+      "e": "Os incisos III e IV fixam o tipo de símbolo de cada peça: parágrafo com '§' ou 'parágrafo único'; inciso em algarismos romanos; alínea em letras minúsculas; item em algarismos arábicos (R-L-A).",
+      "src": "Etapa-40 p. 4"
+     },
+     "f": [
+      {
+       "id": "lg-13-r7.3.1",
+       "t": "Parágrafo: '§' e 'parágrafo único'",
+       "src": "Etapa-40 p. 4",
+       "conceito": "Ordinal até o nono; quando só há um, 'parágrafo único' por extenso (nunca '§ único').",
+       "x": {
+        "e": "O parágrafo usa o sinal '§', com numeração ordinal até o nono e cardinal a partir deste (§ 1º, § 9º, § 10). Quando há apenas um, escreve-se 'parágrafo único' por extenso, nunca '§ único'.",
+        "src": "Etapa-40 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r7.3.2",
+       "t": "Inciso: algarismos romanos",
+       "src": "Etapa-40 p. 4",
+       "conceito": "I, II, III.",
+       "x": {
+        "e": "Os incisos são indicados por algarismos romanos (I, II, III).",
+        "src": "Etapa-40 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r7.3.3",
+       "t": "Alínea: letras minúsculas",
+       "src": "Etapa-40 p. 4",
+       "conceito": "a), b), c).",
+       "x": {
+        "e": "As alíneas são indicadas por letras minúsculas (a, b, c).",
+        "src": "Etapa-40 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r7.3.4",
+       "t": "Item: algarismos arábicos",
+       "src": "Etapa-40 p. 4",
+       "conceito": "1, 2, 3 (mnemônico R-L-A).",
+       "x": {
+        "e": "Os itens são indicados por algarismos arábicos (1, 2, 3). O mnemônico R-L-A resume: inciso em Romano, alínea em Letra, item em Arábico.",
+        "src": "Etapa-40 p. 4"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r7.4",
+     "t": "Função de cada peça",
+     "src": "Etapa-40 p. 4",
+     "conceito": "Caput enuncia a norma; parágrafo complementa ou excepciona; inciso discrimina; alínea e item desdobram.",
+     "x": {
+      "e": "Cada peça tem a sua função: o caput enuncia a norma geral ou o princípio; o parágrafo complementa ou excepciona o caput; o inciso discrimina e enumera; a alínea desdobra o inciso e o item desdobra a alínea. É a hierarquia de ideias com numeração.",
+      "src": "Etapa-40 p. 4"
+     },
+     "f": [
+      {
+       "id": "lg-13-r7.4.1",
+       "t": "Caput: norma geral ou princípio",
+       "src": "Etapa-40 p. 4",
+       "conceito": "O caput enuncia a norma geral ou o princípio.",
+       "x": {
+        "e": "O caput enuncia a norma geral ou o princípio do artigo; as demais peças se articulam a partir dele.",
+        "src": "Etapa-40 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r7.4.2",
+       "t": "Parágrafo: complementa ou excepciona",
+       "src": "Etapa-40 p. 4",
+       "conceito": "O parágrafo complementa o caput ou estabelece exceção a ele.",
+       "x": {
+        "e": "O parágrafo tem a função de complementar a norma enunciada no caput do artigo ou de estabelecer exceções a ela. Distingue-se do inciso, que discrimina ou enumera.",
+        "src": "Etapa-40 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r7.4.3",
+       "t": "Inciso: discrimina e enumera",
+       "src": "Etapa-40 p. 4",
+       "conceito": "O inciso discrimina e enumera.",
+       "x": {
+        "e": "O inciso discrimina e enumera elementos do caput ou do parágrafo.",
+        "src": "Etapa-40 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r7.4.4",
+       "t": "Alínea e item: desdobram",
+       "src": "Etapa-40 p. 4",
+       "conceito": "A alínea desdobra o inciso e o item desdobra a alínea.",
+       "x": {
+        "e": "A alínea desdobra o inciso e o item desdobra a alínea. É a hierarquia de ideias com numeração.",
+        "src": "Etapa-40 p. 4"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r7.5",
+     "t": "Escada de agrupamento (inciso V)",
+     "src": "Etapa-40 p. 4-5",
+     "conceito": "Artigos → Subseção → Seção → Capítulo → Título → Livro → Parte.",
+     "x": {
+      "e": "O inciso V fixa a escada de agrupamento, do menor para o maior: artigos formam Subseção; Subseções, Seção; Seções, Capítulo; Capítulos, Título; Títulos, Livro; Livros, Parte (S-S-C-T-L-P).",
+      "src": "Etapa-40 p. 4-5"
+     },
+     "f": [
+      {
+       "id": "lg-13-r7.5.1",
+       "t": "Agrupar é faculdade ('poderá')",
+       "src": "Etapa-40 p. 5",
+       "conceito": "Usada conforme a extensão da lei; o manual condena capítulos de um artigo.",
+       "x": {
+        "e": "O verbo do inciso V é 'poderá': agrupar é faculdade, usada conforme a extensão da lei. O manual condena dividir atos pequenos em capítulos de apenas um artigo.",
+        "src": "Etapa-40 p. 5"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r7.6",
+     "t": "Grafia dos agrupamentos (incisos VI e VII)",
+     "src": "Etapa-40 p. 5",
+     "conceito": "Capítulo a Parte em maiúsculas; Seção e Subseção em minúsculas com realce; todos em romanos.",
+     "x": {
+      "e": "Os incisos VI e VII fixam a grafia: Capítulos, Títulos, Livros e Partes em maiúsculas e algarismos romanos; Subseções e Seções em minúsculas, romanos, com negrito ou outro realce.",
+      "src": "Etapa-40 p. 5"
+     },
+     "f": [
+      {
+       "id": "lg-13-r7.6.1",
+       "t": "Capítulos, Títulos, Livros e Partes",
+       "src": "Etapa-40 p. 5",
+       "conceito": "Maiúsculas e romanos; Partes podem ser Geral e Especial ou ordinais por extenso.",
+       "x": {
+        "e": "Capítulos, Títulos, Livros e Partes vão em letras maiúsculas e algarismos romanos (ex.: CAPÍTULO II). As Partes podem desdobrar-se em Parte Geral e Parte Especial, ou em partes com numeral ordinal por extenso.",
+        "src": "Etapa-40 p. 5"
+       }
+      },
+      {
+       "id": "lg-13-r7.6.2",
+       "t": "Seções e Subseções",
+       "src": "Etapa-40 p. 5, 10",
+       "conceito": "Romanos, minúsculas, negrito ou realce (manual: inicial maiúscula; mesmo resultado).",
+       "x": {
+        "e": "Seções e Subseções usam algarismos romanos, letras minúsculas e negrito ou caracteres de realce (ex.: Seção I). O manual descreve com inicial maiúscula e o resto minúsculo em negrito; na prática o resultado é o mesmo, em oposição ao CAPÍTULO todo em maiúsculas.",
+        "src": "Etapa-40 p. 5, 10"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r7.7",
+     "t": "Disposições Preliminares, Gerais, Finais ou Transitórias (inciso VIII)",
+     "src": "Etapa-40 p. 5",
+     "conceito": "Agrupamentos admitidos conforme necessário.",
+     "x": {
+      "e": "O inciso VIII admite agrupamentos em Disposições Preliminares, Gerais, Finais ou Transitórias, conforme necessário. A própria LC usa dois: Disposições Preliminares (Capítulo I) e Disposições Finais (Capítulo IV).",
+      "src": "Etapa-40 p. 5"
+     }
+    },
+    {
+     "id": "lg-13-r7.8",
+     "t": "Conceito de dispositivo (art. 12, parágrafo único)",
+     "src": "Etapa-40 p. 4; Etapa-41 p. 5",
+     "conceito": "Artigos, parágrafos, incisos, alíneas ou itens; agrupamentos não são dispositivos.",
+     "x": {
+      "e": "O parágrafo único do art. 12 define: 'dispositivo' refere-se a artigos, parágrafos, incisos, alíneas ou itens. Seção, Capítulo e demais agrupamentos não são dispositivos.",
+      "src": "Etapa-40 p. 4; Etapa-41 p. 5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r8",
+   "t": "Redação das leis (art. 11)",
+   "src": "Etapa-40 p. 6-9",
+   "cor": 8,
+   "conceito": "Disposições redigidas com clareza, precisão e ordem lógica, cada qual com sua lista.",
+   "x": {
+    "e": "O art. 11 manda redigir as disposições normativas com clareza, precisão e ordem lógica, e cada qualidade tem a sua lista de normas (incisos I, II e III). A banca costuma trocar uma lista pela outra.",
+    "src": "Etapa-40 p. 6-9"
+   },
+   "f": [
+    {
+     "id": "lg-13-r8.1",
+     "t": "Três qualidades, três listas",
+     "src": "Etapa-40 p. 6, 9",
+     "conceito": "Clareza (5 alíneas), precisão (7) e ordem lógica (4): C-P-O = 5-7-4.",
+     "x": {
+      "e": "Clareza tem cinco normas (alíneas a a e), precisão tem sete (a a g) e ordem lógica tem quatro (a a d): C-P-O = 5-7-4. Total de dezesseis normas, e cada uma deve ser estudada com a sua etiqueta.",
+      "src": "Etapa-40 p. 6, 9"
+     },
+     "f": [
+      {
+       "id": "lg-13-r8.1.1",
+       "t": "Critério para não trocar as listas",
+       "src": "Etapa-40 p. 9",
+       "conceito": "Clareza trata da frase; precisão, do sentido único; ordem lógica, do lugar (critério da apostila).",
+       "x": {
+        "e": "Critério da apostila (não da LC): clareza trata da frase (palavras, tamanho, ordem, tempo, pontuação); precisão trata do sentido único; ordem lógica trata do lugar de cada coisa. Na dúvida, vale a lista decorada.",
+        "src": "Etapa-40 p. 9"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r8.2",
+     "t": "Clareza (inciso I)",
+     "src": "Etapa-40 p. 6-7",
+     "conceito": "Cinco normas sobre a frase.",
+     "x": {
+      "e": "O inciso I do art. 11 traz cinco normas sobre a frase: sentido comum das palavras, frases curtas e concisas, ordem direta, uniformidade do tempo verbal e pontuação judiciosa.",
+      "src": "Etapa-40 p. 6-7"
+     },
+     "f": [
+      {
+       "id": "lg-13-r8.2.1",
+       "t": "a · Sentido comum, salvo assunto técnico",
+       "src": "Etapa-40 p. 6",
+       "conceito": "Em assunto técnico, usa-se a nomenclatura da área.",
+       "x": {
+        "e": "A regra é usar as palavras e expressões em seu sentido comum. A exceção é o assunto técnico, em que se emprega a nomenclatura própria da área legislada (uma lei sobre aviação usa os termos da aviação).",
+        "src": "Etapa-40 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r8.2.2",
+       "t": "b · Frases curtas e concisas",
+       "src": "Etapa-40 p. 6",
+       "conceito": "Concisão.",
+       "x": {
+        "e": "A norma manda usar frases curtas e concisas, isto é, concisão.",
+        "src": "Etapa-40 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r8.2.3",
+       "t": "c · Ordem direta, sem preciosismo, neologismo ou adjetivação dispensável",
+       "src": "Etapa-40 p. 6-7",
+       "conceito": "Três excessos condenados.",
+       "x": {
+        "e": "Manda construir as orações na ordem direta (sujeito, verbo, complemento), evitando três excessos: preciosismo (vocabulário rebuscado), neologismo (palavra nova, ainda não assentada) e adjetivação dispensável (adjetivo que não acrescenta norma).",
+        "src": "Etapa-40 p. 6-7"
+       }
+      },
+      {
+       "id": "lg-13-r8.2.4",
+       "t": "d · Uniformidade do tempo verbal",
+       "src": "Etapa-40 p. 6-7",
+       "conceito": "Preferência pelo presente ou futuro simples do presente; não impõe tempo único.",
+       "x": {
+        "e": "Manda buscar a uniformidade do tempo verbal em todo o texto, com preferência pelo presente ou pelo futuro simples do presente. Não impõe um tempo único; a própria LC usa os dois.",
+        "src": "Etapa-40 p. 6-7"
+       }
+      },
+      {
+       "id": "lg-13-r8.2.5",
+       "t": "e · Pontuação judiciosa",
+       "src": "Etapa-40 p. 6",
+       "conceito": "Evitar abusos de caráter estilístico.",
+       "x": {
+        "e": "Manda usar os recursos de pontuação de forma judiciosa, evitando os abusos de caráter estilístico. A pontuação serve ao sentido.",
+        "src": "Etapa-40 p. 6"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r8.3",
+     "t": "Precisão (inciso II)",
+     "src": "Etapa-40 p. 7-8",
+     "conceito": "Sete normas sobre o sentido único.",
+     "x": {
+      "e": "O inciso II do art. 11 traz sete normas sobre o sentido único: linguagem que evidencie conteúdo e alcance, mesmas palavras para a mesma ideia, sem duplo sentido, sem regionalismos, siglas consagradas, números por extenso e remissão expressa.",
+      "src": "Etapa-40 p. 7-8"
+     },
+     "f": [
+      {
+       "id": "lg-13-r8.3.1",
+       "t": "a · Linguagem que evidencie conteúdo e alcance",
+       "src": "Etapa-40 p. 7",
+       "conceito": "Perfeita compreensão do objetivo da lei.",
+       "x": {
+        "e": "Manda articular a linguagem, técnica ou comum, de modo a ensejar perfeita compreensão do objetivo da lei e a permitir que o texto evidencie com clareza o conteúdo e o alcance que o legislador pretende dar à norma.",
+        "src": "Etapa-40 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r8.3.2",
+       "t": "b · Mesmas palavras para a mesma ideia",
+       "src": "Etapa-40 p. 7-8",
+       "conceito": "Evitar sinonímia com propósito meramente estilístico; na lei, repetir é virtude.",
+       "x": {
+        "e": "Manda expressar a ideia repetida no texto pelas mesmas palavras, evitando a sinonímia com propósito meramente estilístico. Na lei repetir é virtude: se o art. 2º diz 'programa' e o art. 5º 'plano', o intérprete pode supor que são coisas diferentes.",
+        "src": "Etapa-40 p. 7-8"
+       }
+      },
+      {
+       "id": "lg-13-r8.3.3",
+       "t": "c · Sem duplo sentido",
+       "src": "Etapa-40 p. 7",
+       "conceito": "Evitar ambiguidade.",
+       "x": {
+        "e": "Manda evitar palavra ou expressão que confira duplo sentido ao texto, isto é, evitar a ambiguidade.",
+        "src": "Etapa-40 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r8.3.4",
+       "t": "d · Sem expressões locais ou regionais",
+       "src": "Etapa-40 p. 7",
+       "conceito": "Termos com o mesmo sentido na maior parte do território.",
+       "x": {
+        "e": "Manda escolher termos que tenham o mesmo sentido e significado na maior parte do território nacional, evitando expressões locais ou regionais.",
+        "src": "Etapa-40 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r8.3.5",
+       "t": "e · Siglas consagradas e explicitadas",
+       "src": "Etapa-40 p. 7-8",
+       "conceito": "Duas condições: consagrada pelo uso e significado na primeira referência.",
+       "x": {
+        "e": "Só se usam siglas consagradas pelo uso, e a primeira referência no texto deve vir acompanhada da explicitação do significado. São duas condições somadas.",
+        "src": "Etapa-40 p. 7-8"
+       }
+      },
+      {
+       "id": "lg-13-r8.3.6",
+       "t": "f · Números e percentuais por extenso",
+       "src": "Etapa-40 p. 7-8",
+       "conceito": "Exceções (LC 107/2001): data, número de lei e prejuízo à compreensão (D-L-P).",
+       "x": {
+        "e": "Referências a números e percentuais são grafadas por extenso, exceto data, número de lei e casos em que houver prejuízo para a compreensão do texto (D-L-P). Redação dada pela LC 107/2001; a de 1998 não tinha exceções.",
+        "src": "Etapa-40 p. 7-8"
+       }
+      },
+      {
+       "id": "lg-13-r8.3.7",
+       "t": "g · Remissão expressa ao dispositivo",
+       "src": "Etapa-40 p. 7-8",
+       "conceito": "Em vez de 'anterior', 'seguinte' ou equivalentes (incluída em 2001).",
+       "x": {
+        "e": "Manda indicar expressamente o dispositivo objeto de remissão, em vez de 'anterior', 'seguinte' ou equivalentes (art. 4º, não 'artigo anterior'). Foi incluída pela LC 107/2001; é a diferença entre dar o endereço e apontar com o dedo.",
+        "src": "Etapa-40 p. 7-8"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r8.4",
+     "t": "Ordem lógica (inciso III)",
+     "src": "Etapa-40 p. 8-9",
+     "conceito": "Quatro normas sobre o lugar de cada coisa.",
+     "x": {
+      "e": "O inciso III do art. 11 traz quatro normas sobre o lugar de cada coisa: agrupar só o relacionado ao objeto, um assunto por artigo, parágrafos para complementos e exceções, incisos, alíneas e itens para discriminações e enumerações.",
+      "src": "Etapa-40 p. 8-9"
+     },
+     "f": [
+      {
+       "id": "lg-13-r8.4.1",
+       "t": "a · Agrupar só o relacionado com o objeto",
+       "src": "Etapa-40 p. 8",
+       "conceito": "Subseção a livro reúnem apenas disposições ligadas ao objeto.",
+       "x": {
+        "e": "Manda reunir sob as categorias de agregação (subseção, seção, capítulo, título e livro) apenas as disposições relacionadas com o objeto da lei. Liga-se ao art. 10, V, e ao art. 7º, II (matéria estranha).",
+        "src": "Etapa-40 p. 8"
+       }
+      },
+      {
+       "id": "lg-13-r8.4.2",
+       "t": "b · Um assunto ou princípio por artigo",
+       "src": "Etapa-40 p. 8, 13",
+       "conceito": "Restringe o conteúdo de cada artigo.",
+       "x": {
+        "e": "Manda restringir o conteúdo de cada artigo a um único assunto ou princípio. Aumentar o número de artigos não é defeito; juntar assuntos é.",
+        "src": "Etapa-40 p. 8, 13"
+       }
+      },
+      {
+       "id": "lg-13-r8.4.3",
+       "t": "c · Parágrafos: complementos e exceções",
+       "src": "Etapa-40 p. 8",
+       "conceito": "Aspectos complementares ao caput e exceções à regra.",
+       "x": {
+        "e": "Manda expressar por meio dos parágrafos os aspectos complementares à norma enunciada no caput e as exceções à regra por este estabelecida. Exceção no inciso é pegadinha.",
+        "src": "Etapa-40 p. 8"
+       }
+      },
+      {
+       "id": "lg-13-r8.4.4",
+       "t": "d · Incisos, alíneas e itens: discriminações e enumerações",
+       "src": "Etapa-40 p. 8",
+       "conceito": "Enumerar por desdobramentos.",
+       "x": {
+        "e": "Manda promover as discriminações e enumerações por meio dos incisos, alíneas e itens. Os incisos discriminam e enumeram; não trazem exceções.",
+        "src": "Etapa-40 p. 8"
+       }
+      },
+      {
+       "id": "lg-13-r8.4.5",
+       "t": "Critérios de sistematização do manual",
+       "src": "Etapa-40 p. 9-10",
+       "conceito": "Afinidade, ordem cronológica, resposta à questão jurídica, institutos separados; preferência por artigos curtos (não é LC).",
+       "x": {
+        "e": "A LC não diz em que ordem dispor os assuntos. O manual oferece quatro critérios: afinidade objetiva no mesmo contexto, ordem cronológica dos procedimentos, resposta à questão jurídica, institutos diversos tratados separadamente; recomenda ainda artigos de caput curto. São orientações do manual, não texto da LC. A LC também não limita o número de parágrafos: exige apenas que cada um complemente ou excepcione o caput (art. 11, III, c).",
+        "src": "Etapa-40 p. 9-10"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r8.5",
+     "t": "Revisão de forma sem mudar o conteúdo",
+     "src": "Etapa-40 p. 11-13",
+     "conceito": "Corrigir a técnica preserva o comando; o revisor não adivinha nem legisla.",
+     "x": {
+      "e": "Quem revisa a técnica muda a forma e preserva o comando. No exemplo da apostila, a reescrita separou assuntos, uniformizou termos e tornou a remissão expressa, mas não inventou o significado de uma sigla nem alterou vedação, exceção, multa ou órgão; o revisor não adivinha nem legisla.",
+      "src": "Etapa-40 p. 11-13"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r9",
+   "t": "Alteração das leis (art. 12)",
+   "src": "Etapa-41 p. 3-5",
+   "cor": 1,
+   "conceito": "Três modos de alterar e regras para que os números não mudem de dono.",
+   "x": {
+    "e": "O art. 12 trata da alteração das leis: três modos de alterar (incisos I a III) e regras para que os números dos dispositivos não mudem de dono (alíneas do inciso III). Na alteração o conteúdo muda e os números ficam.",
+    "src": "Etapa-41 p. 3-5"
+   },
+   "f": [
+    {
+     "id": "lg-13-r9.1",
+     "t": "Três modos de alteração",
+     "src": "Etapa-41 p. 3",
+     "conceito": "Reprodução integral, revogação parcial, substituição ou acréscimo (I-R-S).",
+     "x": {
+      "e": "A alteração da lei é feita por reprodução integral em novo texto, por revogação parcial ou por substituição ou acréscimo no próprio texto (I-R-S). Cada modo tem o seu caso.",
+      "src": "Etapa-41 p. 3"
+     },
+     "f": [
+      {
+       "id": "lg-13-r9.1.1",
+       "t": "I · Reprodução integral em novo texto",
+       "src": "Etapa-41 p. 3",
+       "conceito": "Quando se tratar de alteração considerável.",
+       "x": {
+        "e": "Faz-se mediante reprodução integral em novo texto quando se tratar de alteração considerável. Alteração considerável por remendo é pegadinha.",
+        "src": "Etapa-41 p. 3"
+       }
+      },
+      {
+       "id": "lg-13-r9.1.2",
+       "t": "II · Revogação parcial",
+       "src": "Etapa-41 p. 3",
+       "conceito": "Redação da LC 107/2001.",
+       "x": {
+        "e": "Faz-se mediante revogação parcial, na redação da LC 107/2001. Aplica-se quando basta suprimir parte da lei.",
+        "src": "Etapa-41 p. 3"
+       }
+      },
+      {
+       "id": "lg-13-r9.1.3",
+       "t": "III · Substituição ou acréscimo no próprio texto",
+       "src": "Etapa-41 p. 3",
+       "conceito": "Nos demais casos; é a lei alteradora do dia a dia.",
+       "x": {
+        "e": "Nos demais casos, a alteração é feita por substituição, no próprio texto, do dispositivo alterado, ou por acréscimo de dispositivo novo. É a lei alteradora do dia a dia ('passa a vigorar com as seguintes alterações'), e é o inciso que contém as regras das alíneas.",
+        "src": "Etapa-41 p. 3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r9.2",
+     "t": "Alínea b: vedada a renumeração",
+     "src": "Etapa-41 p. 3-4",
+     "conceito": "Vedada 'mesmo quando recomendável' para artigos e unidades superiores.",
+     "x": {
+      "e": "A alínea b veda qualquer renumeração de artigos e de unidades superiores ao artigo, 'mesmo quando recomendável'. O acréscimo usa o número do artigo ou unidade imediatamente anterior seguido de letras maiúsculas em ordem alfabética.",
+      "src": "Etapa-41 p. 3-4"
+     },
+     "f": [
+      {
+       "id": "lg-13-r9.2.1",
+       "t": "Número anterior + letra maiúscula",
+       "src": "Etapa-41 p. 4",
+       "conceito": "Art. 7º-A, 7º-B; Capítulo II-A; em ordem alfabética.",
+       "x": {
+        "e": "Um artigo novo depois do art. 7º é o Art. 7º-A; três artigos novos viram 7º-A, 7º-B e 7º-C; um capítulo novo depois do Capítulo II é o Capítulo II-A. As letras são maiúsculas e em ordem alfabética (a LC não menciona o hífen; a grafia 7º-A é a que se vê nas leis).",
+        "src": "Etapa-41 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r9.2.2",
+       "t": "Alcance: artigos e unidades superiores",
+       "src": "Etapa-41 p. 4",
+       "conceito": "Abaixo do artigo vale a alínea d.",
+       "x": {
+        "e": "A vedação atinge artigos e unidades superiores ao artigo (Subseção, Seção, Capítulo, Título, Livro, Parte). Para o que está abaixo do artigo vale a alínea d, que admite reordenar.",
+        "src": "Etapa-41 p. 4"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r9.3",
+     "t": "Alínea c: vedado reaproveitar número",
+     "src": "Etapa-41 p. 4",
+     "conceito": "O número fica com a indicação do que ocorreu (R-V-I-S).",
+     "x": {
+      "e": "A alínea c veda o aproveitamento do número de dispositivo revogado, vetado, declarado inconstitucional pelo STF ou de execução suspensa pelo Senado. A lei alterada mantém o número com a indicação do que ocorreu (R-V-I-S).",
+      "src": "Etapa-41 p. 4"
+     },
+     "f": [
+      {
+       "id": "lg-13-r9.3.1",
+       "t": "Revogado",
+       "src": "Etapa-41 p. 4",
+       "conceito": "Mantém-se 'revogado'.",
+       "x": {
+        "e": "O número do dispositivo revogado fica vago para sempre, com a indicação 'revogado'. A LC mostra o uso em 'III – revogado' (art. 14).",
+        "src": "Etapa-41 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r9.3.2",
+       "t": "Vetado",
+       "src": "Etapa-41 p. 4",
+       "conceito": "Mantém-se 'vetado'.",
+       "x": {
+        "e": "O número do dispositivo vetado não é reaproveitado e mantém a indicação 'vetado'. A LC mostra o uso em 'Art. 2º (VETADO)'.",
+        "src": "Etapa-41 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r9.3.3",
+       "t": "Declarado inconstitucional pelo STF",
+       "src": "Etapa-41 p. 4",
+       "conceito": "Indicação 'declarado inconstitucional, em controle concentrado, pelo STF'.",
+       "x": {
+        "e": "O número de dispositivo declarado inconstitucional pelo STF não é reaproveitado e fica com a indicação 'declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal'.",
+        "src": "Etapa-41 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r9.3.4",
+       "t": "Execução suspensa pelo Senado",
+       "src": "Etapa-41 p. 4",
+       "conceito": "Na forma do art. 52, X, da CF.",
+       "x": {
+        "e": "O número de dispositivo de execução suspensa pelo Senado Federal em face de decisão do STF não é reaproveitado e fica com a indicação 'execução suspensa pelo Senado Federal, na forma do art. 52, X, da Constituição Federal'.",
+        "src": "Etapa-41 p. 4"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r9.4",
+     "t": "Alínea d: reordenação interna e (NR)",
+     "src": "Etapa-41 p. 3, 4",
+     "conceito": "Admite reordenar dentro do artigo, que recebe a marca (NR).",
+     "x": {
+      "e": "A alínea d admite a reordenação interna das unidades em que se desdobra o artigo, identificando-se o artigo assim modificado, por alteração de redação, supressão ou acréscimo, com a marca (NR). Reordenar dentro do artigo é permitido; renumerar artigos não é.",
+      "src": "Etapa-41 p. 3, 4"
+     },
+     "f": [
+      {
+       "id": "lg-13-r9.4.1",
+       "t": "(NR): maiúsculas, parênteses, uma vez ao final",
+       "src": "Etapa-41 p. 4",
+       "conceito": "Por alteração de redação, supressão ou acréscimo; manual: 'nova redação'.",
+       "x": {
+        "e": "A marca são as letras NR, em maiúsculas, entre parênteses, uma única vez, ao final do artigo modificado, ainda que vários parágrafos ou incisos tenham mudado. A LC não explica a sigla; o manual a lê como 'nova redação'. Não é 'norma revogada'.",
+        "src": "Etapa-41 p. 4"
+       }
+      },
+      {
+       "id": "lg-13-r9.4.2",
+       "t": "Divergência: (NR) no artigo novo",
+       "src": "Etapa-41 p. 10, 13",
+       "conceito": "LC fala em artigo modificado; uso federal não marca o artigo com letra; sem base segura para item.",
+       "x": {
+        "e": "A LC manda marcar com (NR) o artigo modificado, isto é, o que já existia e mudou por dentro. O manual e o Decreto 12.002/2024 põem (NR) também no artigo acrescido, mas a leitura corrente das leis federais não marca o artigo novo com letra. Para a prova, fique com a letra da LC; a apostila não vê base segura para item sobre o artigo inteiramente novo. ◐ (confiança parcial, marca da apostila)",
+        "src": "Etapa-41 p. 10, 13"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r9.5",
+     "t": "Redação de 1998 × de 2001",
+     "src": "Etapa-41 p. 4-5",
+     "conceito": "Alínea a revogada; b restrita a artigos e superiores; c ampliada; d com (NR) por artigo.",
+     "x": {
+      "e": "A LC 107/2001 mudou quase tudo no inciso III do art. 12. Alínea a: revogada. Alínea b: vedação restrita a artigos e unidades superiores. Alínea c: ampliada além do 'revogado'. Alínea d: (NR) por artigo, uma vez, ao final, com reordenação interna admitida. A banca pode apresentar a redação de 1998 como se estivesse em vigor.",
+      "src": "Etapa-41 p. 4-5"
+     },
+     "f": [
+      {
+       "id": "lg-13-r9.5.1",
+       "t": "Alínea a: revogada",
+       "src": "Etapa-41 p. 4-5",
+       "conceito": "Em 1998, vedava modificar a numeração dos dispositivos alterados; hoje está revogada.",
+       "x": {
+        "e": "Na redação de 1998, a alínea a dizia que 'não poderá ser modificada a numeração dos dispositivos alterados'. A LC 107/2001 a revogou.",
+        "src": "Etapa-41 p. 4-5"
+       }
+      },
+      {
+       "id": "lg-13-r9.5.2",
+       "t": "Alínea b: só artigos e unidades superiores",
+       "src": "Etapa-41 p. 4-5",
+       "conceito": "Em 1998, vedava renumeração no acréscimo entre preceitos em vigor; hoje a vedação é de artigos e unidades superiores.",
+       "x": {
+        "e": "Em 1998, a alínea b vedava a renumeração 'no acréscimo de dispositivos novos entre preceitos legais em vigor'. Hoje restringe a vedação a artigos e unidades superiores ao artigo.",
+        "src": "Etapa-41 p. 4-5"
+       }
+      },
+      {
+       "id": "lg-13-r9.5.3",
+       "t": "Alínea c: ampliada além do 'revogado'",
+       "src": "Etapa-41 p. 4-5",
+       "conceito": "Em 1998, só dispositivo revogado; hoje revogado, vetado, declarado inconstitucional ou de execução suspensa.",
+       "x": {
+        "e": "Em 1998, a alínea c tratava só do dispositivo revogado. Na redação em vigor, o número não é reaproveitado se o dispositivo foi revogado, vetado, declarado inconstitucional ou teve a execução suspensa.",
+        "src": "Etapa-41 p. 4-5"
+       }
+      },
+      {
+       "id": "lg-13-r9.5.4",
+       "t": "Alínea d: (NR) uma única vez, por artigo",
+       "src": "Etapa-41 p. 4-5",
+       "conceito": "Em 1998, (NR) em cada dispositivo modificado; hoje uma única vez, ao final do artigo, com reordenação interna.",
+       "x": {
+        "e": "Em 1998, o (NR) ia no 'dispositivo que sofrer modificação de redação'. Hoje vai uma única vez, ao final do artigo, e se admite a reordenação interna. O sinal útil: o (NR) é do artigo, não de cada parágrafo.",
+        "src": "Etapa-41 p. 4-5"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r9.6",
+     "t": "Lei alteradora segundo o manual",
+     "src": "Etapa-41 p. 5",
+     "conceito": "Nomeia o ato alterado; uma norma por artigo; texto entre aspas; linha pontilhada (não é LC).",
+     "x": {
+      "e": "A LC não traz modelo de lei alteradora. O manual orienta: o artigo de alteração nomeia o ato alterado; não se alteram duas normas no mesmo artigo; o texto alterado vai entre aspas, com (NR); o que não muda é substituído por linha pontilhada. Não são regras da LC.",
+      "src": "Etapa-41 p. 5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r10",
+   "t": "Consolidação das leis (arts. 13 a 15)",
+   "src": "Etapa-41 p. 5-8",
+   "cor": 2,
+   "conceito": "Reunião das leis de uma matéria em diploma único, sem mudar o conteúdo.",
+   "x": {
+    "e": "Os arts. 13 a 15 tratam da consolidação das leis: integrar todas as leis de uma matéria num único diploma, sem modificar o conteúdo normativo. Na consolidação os números mudam e o conteúdo fica.",
+    "src": "Etapa-41 p. 5-8"
+   },
+   "f": [
+    {
+     "id": "lg-13-r10.1",
+     "t": "Codificações e consolidações (art. 13, caput)",
+     "src": "Etapa-41 p. 6",
+     "conceito": "Leis federais reunidas em volumes de matérias conexas: a Consolidação da Legislação Federal.",
+     "x": {
+      "e": "O art. 13, caput, determina que as leis federais sejam reunidas em codificações e consolidações, integradas por volumes de matérias conexas ou afins, constituindo em seu todo a Consolidação da Legislação Federal (redação da LC 107/2001).",
+      "src": "Etapa-41 p. 6"
+     },
+     "f": [
+      {
+       "id": "lg-13-r10.1.1",
+       "t": "Codificação × consolidação",
+       "src": "Etapa-41 p. 11",
+       "conceito": "A LC só define consolidação; código inova, consolidação reúne (distinção habitual ◐).",
+       "x": {
+        "e": "A LC usa os dois termos (art. 7º, I e art. 13), mas só define a consolidação. A distinção habitual (◐, confiança parcial na apostila) é que o código disciplina de modo novo e sistemático um ramo do direito, e a consolidação reúne o que já existe, sem inovar.",
+        "src": "Etapa-41 p. 11"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r10.2",
+     "t": "Conceito de consolidação (art. 13, § 1º)",
+     "src": "Etapa-41 p. 6",
+     "conceito": "Integração de todas as leis da matéria num único diploma.",
+     "x": {
+      "e": "Pelo art. 13, § 1º, a consolidação consiste na integração de todas as leis pertinentes a determinada matéria num único diploma legal, revogando-se formalmente as leis incorporadas, sem modificação do alcance nem interrupção da força normativa dos dispositivos.",
+      "src": "Etapa-41 p. 6"
+     },
+     "f": [
+      {
+       "id": "lg-13-r10.2.1",
+       "t": "Revogação formal das leis incorporadas",
+       "src": "Etapa-41 p. 6",
+       "conceito": "Some o diploma antigo; a norma segue no novo.",
+       "x": {
+        "e": "A palavra-chave é 'formalmente': a revogação atinge os diplomas, não as normas. As leis de origem deixam de existir como diplomas, e as normas seguem em vigor dentro do diploma novo.",
+        "src": "Etapa-41 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r10.2.2",
+       "t": "Sem modificar alcance nem interromper força normativa",
+       "src": "Etapa-41 p. 6",
+       "conceito": "Limite da consolidação.",
+       "x": {
+        "e": "Os dispositivos consolidados continuam valendo, sem intervalo e com o mesmo alcance. O limite é não modificar o alcance nem interromper a força normativa.",
+        "src": "Etapa-41 p. 6"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r10.3",
+     "t": "Alterações admitidas no projeto (art. 13, § 2º)",
+     "src": "Etapa-41 p. 6-7",
+     "conceito": "Onze alterações, preservado o conteúdo normativo original.",
+     "x": {
+      "e": "O art. 13, § 2º, admite onze alterações nos projetos de consolidação, preservado o conteúdo normativo original. Didaticamente: arrumação (I a III), atualização (IV a VI), linguagem (VII e VIII) e depuração (IX a XI).",
+      "src": "Etapa-41 p. 6-7"
+     },
+     "f": [
+      {
+       "id": "lg-13-r10.3.1",
+       "t": "Arrumação (I a III)",
+       "src": "Etapa-41 p. 6-7",
+       "conceito": "Novas divisões; outra colocação e numeração (renumerar é permitido); fusão de repetições.",
+       "x": {
+        "e": "Os incisos I a III admitem novas divisões do texto legal base, diferente colocação e numeração dos artigos consolidados e fusão de disposições repetitivas ou de valor normativo idêntico. Aqui a renumeração é permitida, porque se cria um diploma novo (na alteração, art. 12, III, b, é vedada).",
+        "src": "Etapa-41 p. 6-7"
+       }
+      },
+      {
+       "id": "lg-13-r10.3.2",
+       "t": "Atualização (IV a VI)",
+       "src": "Etapa-41 p. 6",
+       "conceito": "Denominação de órgãos, termos antiquados, valor de penas pecuniárias.",
+       "x": {
+        "e": "Os incisos IV a VI admitem atualizar a denominação de órgãos e entidades da administração pública, termos antiquados e modos de escrita ultrapassados, e o valor de penas pecuniárias com base em indexação padrão.",
+        "src": "Etapa-41 p. 6"
+       }
+      },
+      {
+       "id": "lg-13-r10.3.3",
+       "t": "Linguagem (VII e VIII)",
+       "src": "Etapa-41 p. 6-7",
+       "conceito": "Eliminar ambiguidades e homogeneizar a terminologia.",
+       "x": {
+        "e": "Os incisos VII e VIII admitem eliminar ambiguidades decorrentes do mau uso do vernáculo e homogeneizar a terminologia do texto. São tarefas de revisão de texto, feitas sem tocar no conteúdo.",
+        "src": "Etapa-41 p. 6-7"
+       }
+      },
+      {
+       "id": "lg-13-r10.3.4",
+       "t": "Depuração (IX a XI)",
+       "src": "Etapa-41 p. 6",
+       "conceito": "Suprimir inconstitucional, indicar não recepcionado, declarar revogação implícita.",
+       "x": {
+        "e": "Os incisos IX a XI admitem suprimir dispositivos declarados inconstitucionais pelo STF (observada a suspensão pelo Senado, art. 52, X, da CF), indicar dispositivos não recepcionados pela CF e declarar expressamente a revogação de dispositivos implicitamente revogados por leis posteriores. Envolvem juízo sobre a validade da norma.",
+        "src": "Etapa-41 p. 6"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r10.4",
+     "t": "Justificativa obrigatória (art. 13, § 3º)",
+     "src": "Etapa-41 p. 7",
+     "conceito": "Só IX, X e XI exigem justificativa expressa e fundamentada, com fontes.",
+     "x": {
+      "e": "Pelo art. 13, § 3º, as providências dos incisos IX, X e XI do § 2º devem ser expressa e fundadamente justificadas, com indicação precisa das fontes de informação. Os incisos I a VIII não têm essa exigência (nove, dez, onze: justifique).",
+      "src": "Etapa-41 p. 7"
+     }
+    },
+    {
+     "id": "lg-13-r10.5",
+     "t": "Procedimento (art. 14)",
+     "src": "Etapa-41 p. 7",
+     "conceito": "Levantamento e projeto; apreciação simplificada; exclusões e iniciativa.",
+     "x": {
+      "e": "O art. 14 trata do procedimento: levantamento da legislação e projeto de consolidação (inciso I), apreciação em procedimento simplificado (inciso II), exclusões e iniciativa (§§ 1º e 2º) e projetos de finalidade exclusiva (§ 3º). O inciso III foi revogado e o § 4º vetado.",
+      "src": "Etapa-41 p. 7"
+     },
+     "f": [
+      {
+       "id": "lg-13-r10.5.1",
+       "t": "Executivo ou Legislativo faz o levantamento",
+       "src": "Etapa-41 p. 7",
+       "conceito": "Formula projeto com indicação dos diplomas revogados (inciso I).",
+       "x": {
+        "e": "O Poder Executivo ou o Poder Legislativo procede ao levantamento da legislação federal em vigor e formula projeto de lei de consolidação de normas da mesma matéria ou vinculadas, com a indicação precisa dos diplomas legais expressa ou implicitamente revogados. Dizer que só o Executivo pode é pegadinha.",
+        "src": "Etapa-41 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r10.5.2",
+       "t": "Procedimento simplificado no Legislativo",
+       "src": "Etapa-41 p. 7",
+       "conceito": "Na forma do regimento de cada Casa (inciso II).",
+       "x": {
+        "e": "A apreciação pelo Legislativo é feita na forma do Regimento Interno de cada Casa, em procedimento simplificado, visando a dar celeridade aos trabalhos.",
+        "src": "Etapa-41 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r10.5.3",
+       "t": "MPs não convertidas excluídas (§ 1º)",
+       "src": "Etapa-41 p. 7",
+       "conceito": "Não são objeto de consolidação.",
+       "x": {
+        "e": "Pelo § 1º, não são objeto de consolidação as medidas provisórias ainda não convertidas em lei. Item que as inclua está errado.",
+        "src": "Etapa-41 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r10.5.4",
+       "t": "Iniciativa ampla (§ 2º)",
+       "src": "Etapa-41 p. 7",
+       "conceito": "Mesas do CN e das Casas e qualquer membro ou comissão.",
+       "x": {
+        "e": "Pelo § 2º, podem formular projeto de lei de consolidação a Mesa Diretora do Congresso Nacional ou de qualquer de suas Casas e qualquer membro ou Comissão da Câmara, do Senado ou do Congresso.",
+        "src": "Etapa-41 p. 7"
+       }
+      },
+      {
+       "id": "lg-13-r10.5.5",
+       "t": "Projetos de finalidade exclusiva (§ 3º)",
+       "src": "Etapa-41 p. 7",
+       "conceito": "Declarar revogação implícita ou incluir dispositivos esparsos em leis preexistentes.",
+       "x": {
+        "e": "O § 3º admite projeto de consolidação destinado exclusivamente a: (I) declarar a revogação de leis e dispositivos implicitamente revogados ou cuja eficácia ou validade esteja completamente prejudicada; (II) incluir dispositivos ou diplomas esparsos em leis preexistentes, revogando-se as disposições assim consolidadas nos termos do § 1º do art. 13.",
+        "src": "Etapa-41 p. 7"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r10.6",
+     "t": "Atualização periódica (art. 15)",
+     "src": "Etapa-41 p. 7-8",
+     "conceito": "Mesa do CN, na 1ª sessão legislativa de cada legislatura, incorpora o promulgado na anterior.",
+     "x": {
+      "e": "Pelo art. 15, na primeira sessão legislativa de cada legislatura a Mesa do Congresso Nacional promove a atualização da Consolidação das Leis Federais Brasileiras, incorporando emendas constitucionais, leis, decretos legislativos e resoluções promulgados na legislatura imediatamente anterior, ordenados e indexados sistematicamente.",
+      "src": "Etapa-41 p. 7-8"
+     },
+     "f": [
+      {
+       "id": "lg-13-r10.6.1",
+       "t": "Dois nomes para a mesma obra",
+       "src": "Etapa-41 p. 8, 11",
+       "conceito": "Art. 13: 'Consolidação da Legislação Federal'; art. 15: 'Consolidação das Leis Federais Brasileiras'.",
+       "x": {
+        "e": "O art. 13 (redação de 2001) fala em 'Consolidação da Legislação Federal'; o art. 15 conserva a redação de 1998 e fala em 'Consolidação das Leis Federais Brasileiras'. Os dois nomes convivem no texto compilado; item que atribua ao art. 13 o nome antigo erra quanto à redação atual.",
+        "src": "Etapa-41 p. 8, 11"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r11",
+   "t": "Consolidação de outros atos normativos (arts. 16 e 17)",
+   "src": "Etapa-41 p. 8",
+   "cor": 3,
+   "conceito": "Decretos e atos inferiores são consolidados pelo Executivo.",
+   "x": {
+    "e": "Os arts. 16 e 17 (Seção II do Capítulo III) tratam de decretos de conteúdo normativo e geral e demais atos normativos inferiores em vigor, consolidados pelo Poder Executivo, ao contrário das leis, cuja atualização cabe à Mesa do Congresso.",
+    "src": "Etapa-41 p. 8"
+   },
+   "f": [
+    {
+     "id": "lg-13-r11.1",
+     "t": "Art. 16: triagem e coletâneas",
+     "src": "Etapa-41 p. 8",
+     "conceito": "Órgãos e entidades examinam e consolidam; a Presidência reúne em coletâneas, em prazo fixado por decreto.",
+     "x": {
+      "e": "Pelo art. 16, órgãos diretamente subordinados à Presidência da República, Ministérios e entidades da administração indireta examinam e consolidam os decretos e atos inferiores de suas áreas, remetendo à Presidência, que os reúne em coletâneas para publicação, em prazo estabelecido em decreto.",
+      "src": "Etapa-41 p. 8"
+     }
+    },
+    {
+     "id": "lg-13-r11.2",
+     "t": "Art. 17: atualização pelo Executivo",
+     "src": "Etapa-41 p. 8",
+     "conceito": "Até 180 dias do início do mandato presidencial, com atos do último quadriênio.",
+     "x": {
+      "e": "Pelo art. 17, o Poder Executivo atualiza as coletâneas, com os decretos e atos editados no último quadriênio, até cento e oitenta dias do início do primeiro ano do mandato presidencial.",
+      "src": "Etapa-41 p. 8"
+     }
+    },
+    {
+     "id": "lg-13-r11.3",
+     "t": "Paralelo leis × decretos",
+     "src": "Etapa-41 p. 8",
+     "conceito": "Mesa do CN por legislatura × Executivo por mandato presidencial.",
+     "x": {
+      "e": "Leis (arts. 13 a 15): projeto de lei de consolidação; a Mesa do Congresso atualiza a cada legislatura, na primeira sessão legislativa, com o promulgado na legislatura anterior. Decretos (arts. 16 e 17): coletâneas reunidas pela Presidência; o Executivo atualiza até 180 dias do início do mandato, com o último quadriênio.",
+      "src": "Etapa-41 p. 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r12",
+   "t": "Disposições finais (arts. 18 e 19)",
+   "src": "Etapa-41 p. 8-9",
+   "cor": 4,
+   "conceito": "Defeito de forma não libera do cumprimento; a LC vigorou em noventa dias.",
+   "x": {
+    "e": "Os arts. 18 e 19 fecham a LC: o defeito formal de lei regularmente aprovada não libera do cumprimento (art. 18) e a LC entrou em vigor noventa dias após a publicação (art. 19). O art. 18-A foi vetado.",
+    "src": "Etapa-41 p. 8-9"
+   },
+   "f": [
+    {
+     "id": "lg-13-r12.1",
+     "t": "Art. 18: inexatidão formal não é escusa",
+     "src": "Etapa-41 p. 8-9",
+     "conceito": "Lei regularmente aprovada com defeito de técnica vale e obriga.",
+     "x": {
+      "e": "Pelo art. 18, eventual inexatidão formal de norma elaborada mediante processo legislativo regular não constitui escusa válida para o seu descumprimento. As regras da LC dirigem-se a quem elabora a lei; descumpridas, a lei sai malfeita, mas vale e obriga.",
+      "src": "Etapa-41 p. 8-9"
+     },
+     "f": [
+      {
+       "id": "lg-13-r12.1.1",
+       "t": "Só processo legislativo regular",
+       "src": "Etapa-41 p. 9",
+       "conceito": "Não cobre vícios do próprio processo legislativo.",
+       "x": {
+        "e": "O art. 18 só vale para norma elaborada por processo legislativo regular. Não cobre vícios do próprio processo legislativo, e o defeito de técnica (ex.: revogação genérica) não permite descumprir os demais artigos.",
+        "src": "Etapa-41 p. 9"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r12.2",
+     "t": "Art. 18-A vetado",
+     "src": "Etapa-41 p. 4, 9",
+     "conceito": "Incluído pela LC 107/2001 e vetado.",
+     "x": {
+      "e": "O art. 18-A foi incluído pela LC 107/2001 e vetado, e a lei registra '(VETADO)'. É caso de dispositivo vetado, que a alínea c do art. 12, III, manda manter com a indicação 'vetado', sem reaproveitar o número. A fonte enuncia essa regra em geral; não trata expressamente do número do art. 18-A.",
+      "src": "Etapa-41 p. 4, 9"
+     }
+    },
+    {
+     "id": "lg-13-r12.3",
+     "t": "Art. 19: vigência em noventa dias",
+     "src": "Etapa-39 p. 9, 13; Etapa-41 p. 9",
+     "conceito": "Prazo razoável aplicado a si mesma; sem a fórmula do § 2º (de 2001) e sem cláusula de revogação.",
+     "x": {
+      "e": "O art. 19 é a cláusula de vigência da LC: entra em vigor no prazo de noventa dias, a partir da data de sua publicação. Aplicou a si mesma a regra do prazo razoável, não usa a fórmula do art. 8º, § 2º (incluído só em 2001) e não traz cláusula de revogação.",
+      "src": "Etapa-39 p. 9, 13; Etapa-41 p. 9"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r13",
+   "t": "Técnica legislativa no Regimento da Câmara",
+   "src": "Etapa-39 p. 13-14; Etapa-40 p. 13; Etapa-41 p. 13",
+   "cor": 5,
+   "conceito": "Fatos regimentais que aplicam a LC na Casa.",
+   "x": {
+    "e": "Este ramo reúne fatos do Regimento Interno da Câmara que aplicam a técnica da LC na Casa: forma das proposições, exame pela CCJC, emenda de redação, redação do vencido e final, correção posterior, projetos de consolidação e citação de dispositivos.",
+    "src": "Etapa-39 p. 13-14; Etapa-40 p. 13; Etapa-41 p. 13"
+   },
+   "f": [
+    {
+     "id": "lg-13-r13.1",
+     "t": "Espécies e forma das proposições",
+     "src": "Etapa-39 p. 13",
+     "conceito": "Câmara legisla por projetos (art. 108); proposição clara, explícita e concisa (art. 100, § 2º).",
+     "x": {
+      "e": "O RICD, art. 108, diz que a Câmara exerce a função legislativa por projeto de lei ordinária ou complementar, de decreto legislativo ou de resolução, além de proposta de emenda à Constituição. O art. 100, § 2º, exige proposição redigida com clareza, em termos explícitos e concisos.",
+      "src": "Etapa-39 p. 13"
+     }
+    },
+    {
+     "id": "lg-13-r13.2",
+     "t": "Exame de técnica pela CCJC (art. 32, IV, a e q)",
+     "src": "Etapa-39 p. 13; Etapa-40 p. 13",
+     "conceito": "Técnica legislativa de projetos e redação do vencido e final.",
+     "x": {
+      "e": "O art. 32, IV, do RICD atribui à CCJC examinar os aspectos constitucional, legal, jurídico, regimental e de técnica legislativa de projetos, emendas ou substitutivos (alínea a) e a redação do vencido em Plenário e a redação final das proposições em geral (alínea q).",
+      "src": "Etapa-39 p. 13; Etapa-40 p. 13"
+     }
+    },
+    {
+     "id": "lg-13-r13.3",
+     "t": "Emenda de redação (art. 118, § 8º)",
+     "src": "Etapa-39 p. 13",
+     "conceito": "Sana vício de linguagem, incorreção de técnica ou lapso manifesto; substitutivo formal (§ 4º).",
+     "x": {
+      "e": "Pelo art. 118, § 8º, emenda de redação é a modificativa que visa a sanar vício de linguagem, incorreção de técnica legislativa ou lapso manifesto. Pelo § 4º, o substitutivo é formal quando a alteração visa exclusivamente ao aperfeiçoamento da técnica legislativa.",
+      "src": "Etapa-39 p. 13"
+     }
+    },
+    {
+     "id": "lg-13-r13.4",
+     "t": "Redação do vencido e redação final (arts. 194 e 195)",
+     "src": "Etapa-39 p. 13; Etapa-40 p. 13",
+     "conceito": "Dispensável salvo vício de linguagem, defeito ou erro manifesto; correção sem atingir a substância (§ 4º).",
+     "x": {
+      "e": "Os arts. 194 e 195 do RICD tratam dos dois momentos de redação depois da votação: a redação do vencido e a redação final. Em ambos, nas hipóteses que o Regimento enumera, a redação pode ser dispensada, salvo vício de linguagem, defeito ou erro manifesto a corrigir. O art. 195, § 4º, trata das propostas de emenda à Constituição e dos projetos do Senado emendados pela Câmara e limita a correção à forma, sem atingir a substância.",
+      "src": "Etapa-39 p. 13; Etapa-40 p. 13"
+     },
+     "f": [
+      {
+       "id": "lg-13-r13.4.1",
+       "t": "Art. 194: redação do vencido",
+       "src": "Etapa-40 p. 13",
+       "conceito": "Terminada a votação em primeiro turno, o projeto vai à comissão 'para redigir o vencido'.",
+       "x": {
+        "e": "Pelo art. 194 do RICD, terminada a votação em primeiro turno, os projetos vão à comissão 'para redigir o vencido'. É o primeiro dos dois momentos de redação depois da votação.",
+        "src": "Etapa-40 p. 13"
+       }
+      },
+      {
+       "id": "lg-13-r13.4.2",
+       "t": "Art. 195: redação final",
+       "src": "Etapa-40 p. 13",
+       "conceito": "Ultimada a votação, em turno único ou segundo turno, vai 'para a redação final, na conformidade do vencido'.",
+       "x": {
+        "e": "Pelo art. 195, ultimada a votação, em turno único ou em segundo turno, o projeto vai à comissão competente 'para a redação final, na conformidade do vencido'. É o segundo momento de redação.",
+        "src": "Etapa-40 p. 13"
+       }
+      },
+      {
+       "id": "lg-13-r13.4.3",
+       "t": "Dispensa nas hipóteses do Regimento",
+       "src": "Etapa-40 p. 13",
+       "conceito": "Nas hipóteses que o Regimento enumera (ex.: projeto aprovado sem emendas), a redação pode ser dispensada, salvo vício de linguagem, defeito ou erro manifesto.",
+       "x": {
+        "e": "Em ambos os casos (arts. 194 e 195), nas hipóteses que o Regimento enumera (por exemplo, projeto aprovado sem emendas), a redação pode ser dispensada, 'salvo se houver vício de linguagem, defeito ou erro manifesto a corrigir'.",
+        "src": "Etapa-40 p. 13"
+       }
+      },
+      {
+       "id": "lg-13-r13.4.4",
+       "t": "Art. 195, § 4º: só forma, sem atingir a substância",
+       "src": "Etapa-40 p. 13",
+       "conceito": "Vale para PECs e projetos do Senado emendados pela Câmara; só se incorporam emendas que corrijam defeitos evidentes de forma.",
+       "x": {
+        "e": "O art. 195, § 4º, ao tratar das propostas de emenda à Constituição e dos projetos do Senado emendados pela Câmara, só admite incorporar as emendas ao texto quando 'apenas corrijam defeitos evidentes de forma, sem atingir de qualquer maneira a substância do projeto'. Forma de um lado, substância de outro.",
+        "src": "Etapa-40 p. 13"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r13.5",
+     "t": "Inexatidão após a redação final (art. 199)",
+     "src": "Etapa-39 p. 14",
+     "conceito": "A Mesa corrige, com ciência do Plenário.",
+     "x": {
+      "e": "Pelo art. 199, verificada inexatidão do texto após a aprovação da redação final, a Mesa procede à correção, com conhecimento do Plenário e comunicação ao Senado ou ao Presidente da República, conforme o caso.",
+      "src": "Etapa-39 p. 14"
+     }
+    },
+    {
+     "id": "lg-13-r13.6",
+     "t": "Projetos de consolidação (arts. 212 e 213)",
+     "src": "Etapa-41 p. 13",
+     "conceito": "Capítulo III-A; iniciativa ampla; GT e CCJC; mérito vira projeto autônomo; preferência na Ordem do Dia.",
+     "x": {
+      "e": "O Capítulo III-A do RICD (arts. 212 e 213, acrescido pela Resolução 33/1999) trata dos projetos de consolidação, cuja elaboração cingir-se-á aos aspectos formais, resguardada a matéria de mérito. Reúne quem propõe, quem examina, o destino da matéria de mérito e o procedimento abreviado. Os arts. 212 e 213 estão fora das faixas do RICD listadas no edital e servem para ilustrar a LC.",
+      "src": "Etapa-41 p. 13"
+     },
+     "f": [
+      {
+       "id": "lg-13-r13.6.1",
+       "t": "Capítulo III-A (arts. 212 e 213)",
+       "src": "Etapa-41 p. 13",
+       "conceito": "Capítulo 'Dos Projetos de Consolidação', acrescido pela Resolução 33/1999.",
+       "x": {
+        "e": "O RICD tem um capítulo para os projetos de consolidação: o Capítulo III-A, 'Dos Projetos de Consolidação', acrescido pela Resolução nº 33, de 1999 (arts. 212 e 213). O nome aplica o art. 12, III, b, da LC: unidade nova recebe o número da anterior mais letra maiúscula.",
+        "src": "Etapa-41 p. 13"
+       }
+      },
+      {
+       "id": "lg-13-r13.6.2",
+       "t": "Quem propõe (art. 212)",
+       "src": "Etapa-41 p. 13",
+       "conceito": "Mesa Diretora, qualquer membro ou Comissão; elaboração só de aspectos formais, resguardada a matéria de mérito.",
+       "x": {
+        "e": "Pelo art. 212, a Mesa Diretora, qualquer membro ou Comissão da Câmara poderá formular projeto de consolidação, visando à sistematização, à correção, ao aditamento, à supressão e à conjugação de textos legais, 'cuja elaboração cingir-se-á aos aspectos formais, resguardada a matéria de mérito'. Corresponde ao art. 14, § 2º, da LC e ao limite do art. 13, § 2º.",
+        "src": "Etapa-41 p. 13"
+       }
+      },
+      {
+       "id": "lg-13-r13.6.3",
+       "t": "Quem examina (art. 212, §§ 1º e 2º)",
+       "src": "Etapa-41 p. 13",
+       "conceito": "Grupo de Trabalho de Consolidação das Leis e CCJC, 'vedadas as alterações de mérito'; sugestões em trinta dias.",
+       "x": {
+        "e": "O projeto vai ao Grupo de Trabalho de Consolidação das Leis e à Comissão de Constituição e Justiça e de Cidadania, 'vedadas as alterações de mérito' (art. 212, § 1º). O Grupo o publica para receber sugestões no prazo de trinta dias (§ 2º).",
+        "src": "Etapa-41 p. 13"
+       }
+      },
+      {
+       "id": "lg-13-r13.6.4",
+       "t": "Mérito escondido (art. 213, §§ 1º e 4º)",
+       "src": "Etapa-41 p. 13",
+       "conceito": "Emendas mantêm o texto da consolidação; as de mérito são destacadas em projeto autônomo.",
+       "x": {
+        "e": "Verificados dispositivos que alterem ou suprimam matéria de mérito, formulam-se emendas para manter o texto da consolidação (art. 213, § 1º). As emendas consideradas de mérito são destacadas 'para fins de constituírem projeto autônomo', que tramita como os demais projetos de lei (§ 4º).",
+        "src": "Etapa-41 p. 13"
+       }
+      },
+      {
+       "id": "lg-13-r13.6.5",
+       "t": "Preferência na Ordem do Dia (art. 213, § 6º)",
+       "src": "Etapa-41 p. 13",
+       "conceito": "Depois do pronunciamento definitivo da Comissão, vai ao Plenário com preferência para inclusão em Ordem do Dia.",
+       "x": {
+        "e": "Depois do pronunciamento definitivo da Comissão, o projeto vai ao Plenário, 'tendo preferência para inclusão em Ordem do Dia' (art. 213, § 6º). É o 'procedimento simplificado' que a LC pede no art. 14, II.",
+        "src": "Etapa-41 p. 13"
+       }
+      },
+      {
+       "id": "lg-13-r13.6.6",
+       "t": "Fora das faixas do edital",
+       "src": "Etapa-41 p. 13",
+       "conceito": "Arts. 212 e 213 não estão nas faixas do RICD do edital; servem para ilustrar a LC.",
+       "x": {
+        "e": "Os arts. 212 e 213 estão fora das faixas do Regimento Interno listadas no edital para o cargo (em Processo Legislativo, arts. 25 a 64 e 95 a 200). Servem para ilustrar a LC, que é o conteúdo cobrado no item.",
+        "src": "Etapa-41 p. 13"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r13.7",
+     "t": "Citação de dispositivos no registro de debates",
+     "src": "Etapa-40 p. 13",
+     "conceito": "'Artigo quinto, parágrafo segundo, inciso três' escreve-se art. 5º, § 2º, III.",
+     "x": {
+      "e": "No registro de debates, o orador diz 'artigo quinto, parágrafo segundo, inciso três', e isso se escreve art. 5º, § 2º, III: ordinal até o nono, sinal de parágrafo, algarismo romano. A apostila não localizou as regras da própria Câmara para essa grafia.",
+      "src": "Etapa-40 p. 13"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lg-13-r14",
+   "t": "Fontes normativas e divergências",
+   "src": "Etapa-39 p. 10-11; Etapa-40 p. 10; Etapa-41 p. 10-11",
+   "cor": 6,
+   "conceito": "O edital cobra a LC; manual e decretos detalham para o Executivo.",
+   "x": {
+    "e": "O edital cobra a LC 95/1998; o manual da Presidência e os decretos detalham a técnica para o Executivo e divergem em pontos. Este ramo separa o que é da lei do que é de manual, decreto ou outra lei.",
+    "src": "Etapa-39 p. 10-11; Etapa-40 p. 10; Etapa-41 p. 10-11"
+   },
+   "f": [
+    {
+     "id": "lg-13-r14.1",
+     "t": "LC × manual da Presidência × decreto",
+     "src": "Etapa-39 p. 10, 15; Etapa-40 p. 10",
+     "conceito": "Regra do manual ou de decreto atribuída à LC torna o item errado.",
+     "x": {
+      "e": "Regra do manual ou de decreto atribuída à LC torna o item errado; o inverso, atribuir ao manual o que ele diz, está certo. Em caso de dúvida entre lei e manual, o edital cobra a lei. Os exemplos vão dos subnós: 'e dá outras providências', 'considerandos', subitens, ponto após 'Art. 10' e travessão após inciso.",
+      "src": "Etapa-39 p. 10, 15; Etapa-40 p. 10"
+     },
+     "f": [
+      {
+       "id": "lg-13-r14.1.1",
+       "t": "Regra de manual ou decreto atribuída à LC: item errado",
+       "src": "Etapa-39 p. 15",
+       "conceito": "Atribuir à LC o que é do manual ou de decreto torna o item errado.",
+       "x": {
+        "e": "Item que atribua à LC uma regra que está no manual da Presidência ou em decreto está errado. A pegadinha 'manual por lei' apresenta regra do manual ou de decreto como texto da LC.",
+        "src": "Etapa-39 p. 15"
+       }
+      },
+      {
+       "id": "lg-13-r14.1.2",
+       "t": "Exemplos: 'e dá outras providências' e 'considerandos'",
+       "src": "Etapa-39 p. 7, 11, 15",
+       "conceito": "A restrição à fórmula e aos considerandos é do manual, não da LC.",
+       "x": {
+        "e": "A restrição a 'e dá outras providências' (o art. 5º não menciona a fórmula) e a vedação dos 'considerandos' são orientações do manual, voltadas ao Executivo. Item que atribua ao art. 5º uma vedação expressa está errado; item que diga que o manual recomenda evitar a fórmula está certo.",
+        "src": "Etapa-39 p. 7, 11, 15"
+       }
+      },
+      {
+       "id": "lg-13-r14.1.3",
+       "t": "Exemplos: subitens, ponto após 'Art. 10' e travessão após inciso",
+       "src": "Etapa-40 p. 10, 14",
+       "conceito": "Detalhes de grafia e de desdobramento pertencem ao manual, não ao art. 10 da LC.",
+       "x": {
+        "e": "Subitens ('excepcionalmente'), ponto depois do número do artigo a partir do dez, travessão depois do inciso, parêntese depois da alínea e 'Art.' com maiúscula só no início do dispositivo estão no manual, não na LC. Item que os atribua ao art. 10 da LC está errado; item que os atribua ao manual está certo.",
+        "src": "Etapa-40 p. 10, 14"
+       }
+      },
+      {
+       "id": "lg-13-r14.1.4",
+       "t": "Em caso de dúvida, vale a lei",
+       "src": "Etapa-39 p. 10, 15",
+       "conceito": "O inverso (atribuir ao manual o que ele diz) está certo; entre lei e manual, o edital cobra a lei.",
+       "x": {
+        "e": "O inverso, atribuir ao manual o que ele efetivamente diz, está certo. Em caso de dúvida entre a lei e o manual, o edital cobra a lei.",
+        "src": "Etapa-39 p. 10, 15"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lg-13-r14.2",
+     "t": "Manual de 2018 apoiado em decreto revogado",
+     "src": "Etapa-39 p. 11",
+     "conceito": "MRPR cita o Decreto 9.191/2017, substituído pelo 12.002/2024.",
+     "x": {
+      "e": "O manual consultado (3ª ed., 2018) apoia-se no Decreto 9.191/2017, revogado pelo Decreto 12.002/2024 (em vigor desde 1º/6/2024). As passagens que explicam a LC continuam úteis, mas não devem ser tratadas como norma vigente do Executivo sem conferir o decreto novo.",
+      "src": "Etapa-39 p. 11"
+     }
+    },
+    {
+     "id": "lg-13-r14.3",
+     "t": "Lei nº 15.263/2025 (linguagem simples)",
+     "src": "Etapa-40 p. 8",
+     "conceito": "Lei distinta, sobre comunicação com o cidadão; não altera a LC 95.",
+     "x": {
+      "e": "A Lei 15.263/2025 trata da linguagem simples na administração pública e inclui técnicas como redigir o nome completo antes das siglas e frases na voz ativa (art. 5º, VIII e XII). É lei distinta, sobre a comunicação com o cidadão, e não altera a LC 95.",
+      "src": "Etapa-40 p. 8"
+     }
+    },
+    {
+     "id": "lg-13-r14.4",
+     "t": "Retificação × republicação",
+     "src": "Etapa-41 p. 11",
+     "conceito": "Distinção de decreto do Executivo, não da LC.",
+     "x": {
+      "e": "O manual distingue republicação (o texto publicado não corresponde ao original assinado) de retificação (corresponde ao assinado, mas continha lapso manifesto). A distinção vem de decreto do Executivo (Decreto 12.002/2024, arts. 73 e 74) e não está na LC 95. Na Câmara, a correção após a redação final segue o art. 199 do Regimento.",
+      "src": "Etapa-41 p. 11"
+     }
+    },
+    {
+     "id": "lg-13-r14.5",
+     "t": "Elementos essenciais segundo o manual",
+     "src": "Etapa-39 p. 11",
+     "conceito": "Ementa, autoria, parte normativa e vigência; fontes concordam que revogação é eventual.",
+     "x": {
+      "e": "O manual afirma que ementa, autoria, parte normativa e cláusula de vigência são essenciais a todo ato normativo. A LC distingue pelo texto: transitórias 'se for o caso' e revogação 'quando couber'. As duas fontes concordam que a revogação é eventual e a vigência não.",
+      "src": "Etapa-39 p. 11"
+     }
+    }
+   ]
+  }
+ ],
+ "fontesCentral": {
+  "LG-13-central-ia-2026-12-08": {}
+ }
+}
