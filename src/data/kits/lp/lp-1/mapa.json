@@ -1,0 +1,1886 @@
+{
+  "topico": "lp-1",
+  "materia": "lp",
+  "centro": "📚 1. Compreensão e Interpretação de Textos de Gêneros Variados",
+  "ramos": [
+    {
+      "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1",
+      "cor": 1,
+      "t": "Interpretação de texto: processo e tipos de questão",
+      "n": "NIVEL 1.18",
+      "x": {
+        "e": "Processo de leitura e tipos de questão do Nivelamento: recorrência (resposta em paráfrase, “mera compreensão”) e inferência (pressuposto, apoiado em pista do texto).",
+        "src": "NIVEL, l. 9356–9426."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.1",
+          "t": "Conceito de interpretação",
+          "x": {
+            "e": "“processo de extrair corretamente do texto os seus sentidos”; “envolve normalmente identificar” a mensagem essencial, objetivo, ideias, opiniões, argumentos, raciocínios e conclusões do autor.",
+            "src": "NIVEL, l. 9356–9358"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.1.1",
+              "t": "Conteúdos de outras aulas",
+              "x": {
+                "e": "Uso de verbos, conectivos, funções sintáticas, regência e pontuação na interpretação; Por isso o tema é “mais bem absorvido no final do curso”.",
+                "src": "NIVEL, l. 9370–9376"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.1.2",
+              "t": "Método: literalidade + reescritura",
+              "x": {
+                "e": "A interpretação é “uma mistura de consulta à literalidade do texto e comparação com a reescritura que aparece nas alternativas”.",
+                "src": "NIVEL, l. 9380–9382"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.2",
+          "t": "Recorrência",
+          "n": "tipo de questão",
+          "x": {
+            "e": "A resposta está no texto, com outras palavras (paráfrase); São questões de “mera compreensão”.",
+            "src": "NIVEL, l. 9390–9394"
+          }
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.3",
+          "t": "Inferência",
+          "n": "tipo de questão",
+          "x": {
+            "e": "A resposta é um “pressuposto”, informação implícita em alguma expressão do texto; O enunciado típico é “depreende-se das ideias do texto”; São questões de “interpretação” propriamente dita.",
+            "src": "NIVEL, l. 9412–9426"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.3.1",
+              "t": "Pista textual",
+              "x": {
+                "e": "O fundamento da dedução é a expressão que marca o pressuposto (a “pista”); “deduzir além das pistas do texto é extrapolar”.",
+                "src": "NIVEL, l. 9420–9422. [análise] Ver D9 (tensão com o conhecimento prévio, NIVEL, l. 9597–9601).",
+                "trap": "Divergência da fonte: D9 · Inferência e conhecimento prévio. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.3.2",
+              "t": "Exemplo: “parou de”",
+              "x": {
+                "e": "“Douglas parou de fumar” permite inferir que Douglas fumava antes.",
+                "src": "NIVEL, l. 9439–9441"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.3.3",
+              "t": "Exemplo: “ainda não”",
+              "x": {
+                "e": "“Ainda não lançaram o novo filme” indica expectativa de que ele já deveria ter saído.",
+                "src": "NIVEL, l. 9445–9447"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.3.4",
+              "t": "Exemplo: “finalmente”",
+              "x": {
+                "e": "“Finalmente ela concluiu aquele curso” indica curso em andamento que demorou a terminar.",
+                "src": "NIVEL, l. 9457–9459"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.3.5",
+              "t": "Exemplo: generalização",
+              "x": {
+                "e": "“Alunos que revisam têm notas mais altas” indica que há alunos que não revisam e cujas notas são inferiores.",
+                "src": "NIVEL, l. 9463–9465"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4",
+          "t": "Roteiro de leitura",
+          "x": {
+            "e": "“Um bom roteiro de interpretação de texto seria:” (NIVEL, l. 9476). O roteiro tem 9 passos: 1 Leitura Atenta do Texto; 2 Destacar Palavras-Chave e Conectivos; 3 Identificação da Ideia Principal e Secundária; 4 Contextualização e Inferências; 5 Análise de Intenção e Ponto de Vista do Autor; 6 Leitura das Perguntas Antes de Retornar ao Texto; 7 Localização e Compreensão de Trechos Específicos; 8 Eliminação de Alternativas e Análise Cuidadosa; 9 Prática Contínua.",
+            "src": "NIVEL, l. 9476–9715",
+            "nota": "[análise: divisão Roteiro = passos 1 a 5 do roteiro único]"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.1",
+              "t": "Leitura global",
+              "n": "passo 1",
+              "x": {
+                "e": "Ler o texto inteiro para entender a temática principal (assunto) e o propósito do autor, “sem se preocupar com detalhes específicos”.",
+                "src": "NIVEL, l. 9484–9488"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.2",
+              "t": "Identificação do Gênero e Estrutura",
+              "n": "passo 1; ver D7",
+              "x": {
+                "e": "O nó reproduz o corpo do trecho: reconhecer o “tipo de texto” (narrativo, descritivo, dissertativo) e a estrutura (introdução, desenvolvimento, conclusão) para prever a intenção do autor e a organização das informações.",
+                "src": "NIVEL, l. 9492–9496. O título usa o rótulo da fonte; ver D7.",
+                "trap": "Divergência da fonte: D7 · Rótulo “gênero” para o passo de estrutura. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.3",
+              "t": "Conectivos",
+              "n": "passo 2",
+              "x": {
+                "e": "“portanto”, “mas”, “embora”, “já que” indicam conclusão, oposição, concessão e causa.",
+                "src": "NIVEL, l. 9558–9562"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.4",
+              "t": "Ideia central",
+              "n": "passo 3",
+              "x": {
+                "e": "“normalmente, a ideia central está no início ou no final dos parágrafos”; Ideia central é a mensagem principal ou o objetivo do autor.",
+                "src": "NIVEL, l. 9570–9572 (ver D1)",
+                "trap": "Divergência da fonte: D1 · Ideia central. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.5",
+              "t": "Ideias secundárias",
+              "n": "passo 3",
+              "x": {
+                "e": "Servem para exemplificar, argumentar ou explicar o ponto principal.",
+                "src": "NIVEL, l. 9576–9580"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.6",
+              "t": "Vocabulário desconhecido",
+              "n": "passo 4",
+              "x": {
+                "e": "Deduzir o significado pelo contexto; “não perder muito tempo com palavras isoladas”.",
+                "src": "NIVEL, l. 9589–9593"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.7",
+              "t": "Intenção do autor",
+              "n": "passo 5",
+              "x": {
+                "e": "Identificar se o autor pretende informar, convencer, criticar ou narrar uma história.",
+                "src": "NIVEL, l. 9610–9614"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.8",
+              "t": "Tom e perspectiva",
+              "n": "passo 5",
+              "x": {
+                "e": "Avaliar o tom (irônico, crítico, imparcial) e como o autor trata personagens ou ideias.",
+                "src": "NIVEL, l. 9624–9628"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.5",
+          "t": "Conduta diante da questão",
+          "x": {
+            "e": "Sequência de conduta na prova: ler as perguntas antes do texto, sublinhar palavras-chave, confirmar no texto, eliminar alternativas e checar contradição.",
+            "src": "NIVEL, l. 9632–9693",
+            "nota": "[análise: divisão Conduta = passos 6 a 8 do roteiro único]"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.5.1",
+              "t": "Ler as perguntas antes do texto",
+              "n": "passo 6",
+              "x": {
+                "e": "Ler todas as perguntas antes de voltar ao texto, para saber o que buscar.",
+                "src": "NIVEL, l. 9636–9640"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.5.2",
+              "t": "Palavras-chave da pergunta",
+              "n": "passo 6",
+              "x": {
+                "e": "Sublinhar “sempre”, “nunca”, “não” e outros termos absolutos.",
+                "src": "NIVEL, l. 9644–9648"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.5.3",
+              "t": "Confirmar no texto",
+              "n": "passo 7",
+              "x": {
+                "e": "Passo 7 começa em “Voltar ao Texto de Forma Direcionada” (NIVEL, l. 9656–9658); A regra é “não responda apenas pela lembrança”, isto é, localizar e verificar a informação no texto (NIVEL, l. 9662–9664).",
+                "src": "NIVEL, l. 9656–9658; NIVEL, l. 9662–9664"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.5.4",
+              "t": "Eliminar alternativas",
+              "n": "passo 8",
+              "x": {
+                "e": "Eliminar primeiro as alternativas que “claramente não condizem com o texto”.",
+                "src": "NIVEL, l. 9673–9677"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.5.5",
+              "t": "Termos categóricos nas alternativas",
+              "n": "passo 8",
+              "x": {
+                "e": "“nunca”, “sempre”, “apenas”, “exclusivamente”, “todos” costumam estar em alternativas erradas.",
+                "src": "NIVEL, l. 9681–9685"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.5.6",
+              "t": "Contradição com o texto",
+              "n": "passo 8",
+              "x": {
+                "e": "Verificar se a interpretação não contradiz informações explícitas.",
+                "src": "NIVEL, l. 9689–9693"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.6",
+          "t": "Prática",
+          "x": {
+            "e": "“Prática Contínua”: resolver simulados e provas anteriores e analisar os erros para identificar a causa.",
+            "src": "NIVEL, l. 9697–9715",
+            "nota": "[análise: divisão Prática = passo 9 do roteiro único]"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.6.1",
+              "t": "Simulados e provas anteriores",
+              "x": {
+                "e": "Realizar simulados e provas anteriores “ajuda a identificar padrões de cobrança”.",
+                "src": "NIVEL, l. 9701–9705"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.6.2",
+              "t": "Análise dos erros",
+              "x": {
+                "e": "Identificar se o erro foi falta de atenção, leitura superficial ou não identificar a intenção do autor.",
+                "src": "NIVEL, l. 9711–9715"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.7",
+          "t": "Tipos textuais no Nivelamento",
+          "n": "para cruzar com R2 a R6",
+          "x": {
+            "e": "Os cinco tipos que a fonte manda “apresentar”: narrativo, descritivo, dissertativo expositivo, dissertativo argumentativo e injuntivo.",
+            "src": "NIVEL, l. 9501–9544"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.7.1",
+              "t": "Narrativo",
+              "x": {
+                "e": "Conta uma história, uma sequência de ações no tempo, com personagens, em determinado tempo/espaço; Há narrador e “marcadores de passagem do tempo”.",
+                "src": "NIVEL, l. 9504–9508"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.7.2",
+              "t": "Descritivo",
+              "x": {
+                "e": "“imagem mental estática” de cenas, pessoas e objetos.",
+                "src": "NIVEL, l. 9518"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.7.3",
+              "t": "Dissertativo expositivo",
+              "x": {
+                "e": "Informa de modo neutro; “não defende um ponto de vista”.",
+                "src": "NIVEL, l. 9522–9526"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.7.4",
+              "t": "Dissertativo argumentativo",
+              "x": {
+                "e": "“visa a convencer o leitor”; Tem tese e estratégias como argumento de autoridade, exemplos, dados estatísticos e relações de causa-efeito.",
+                "src": "NIVEL, l. 9530–9536"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.7.5",
+              "t": "Injuntivo",
+              "x": {
+                "e": "Visa a ensinar o leitor, com regras genéricas e “passo a passo”; Típicos: tutoriais, manuais, receitas e textos normativos.",
+                "src": "NIVEL, l. 9540–9544. Ver D10.",
+                "trap": "Divergência da fonte: D10 · Manual e tutorial: descritivos ou injuntivos. (ver divergencias no fim do mapa)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2",
+      "cor": 2,
+      "t": "Tipologia: tipo, gênero e finalidade",
+      "n": "AULA 11, pp. 3–6, 53, 70 e 73",
+      "x": {
+        "e": "A aula formula o tipo textual em três passagens, uma formulação em cada uma: “traços linguísticos predominantes” (AULA 11, p. 3, l. 110–111); “fundamentalmente pela finalidade” (AULA 11, p. 3, l. 157); “como o texto é organizado (MODO)” (AULA 11, p. 6, l. 412, comentário de questão). Ver D6. Gênero textual é o conjunto de características de um texto (“O QUE”).",
+        "src": "AULA 11, p. 3 (l. 108–136, 155–157); p. 6 (l. 412–417, comentário de questão).",
+        "trap": "Divergência da fonte: D6 · Tipo textual: três formulações em passagens diferentes. (ver divergencias no fim do mapa)."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.1",
+          "t": "Tipo textual",
+          "x": {
+            "e": "“fundamentalmente pela finalidade”, conforme AULA 11, p. 3, l. 157. Ver D6. “fundamentalmente ao tipo de texto e a sua estrutura e apresentação”; Diferencia-se “pela presença de traços linguísticos predominantes”; Exemplo da aula: “Narrar é contar uma história, Descrever é caracterizar estaticamente, Dissertar é expor ideias”.",
+            "src": "AULA 11, p. 3 (l. 108–116). Ver D6.",
+            "nota": "[análise] Ver D6, que traz as três formulações do tipo textual lado a lado.",
+            "trap": "Divergência da fonte: D6 · Tipo textual: três formulações em passagens diferentes. (ver divergencias no fim do mapa)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.1.1",
+              "t": "Tipo como modo",
+              "x": {
+                "e": "“Tipo textual: como o texto é organizado (MODO)”.",
+                "src": "AULA 11, p. 6 (l. 412, comentário de questão). Ver D6.",
+                "trap": "Divergência da fonte: D6 · Tipo textual: três formulações em passagens diferentes. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.1.2",
+              "t": "Injunção é tipo",
+              "x": {
+                "e": "“injunção é um tipo textual (modo de organização do texto)”.",
+                "src": "AULA 11, p. 6 (l. 422, comentário de questão)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2",
+          "t": "Gênero textual",
+          "x": {
+            "e": "“conjunto de características comuns de um texto”; “conceito mais específico” que o de tipo.",
+            "src": "AULA 11, p. 3 (l. 155–157)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.1",
+              "t": "Gênero como “o que”",
+              "x": {
+                "e": "“Gênero textual: características dos textos (O QUE)”.",
+                "src": "AULA 11, p. 6 (l. 417, comentário de questão)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.2",
+              "t": "Gêneros do tipo narração",
+              "x": {
+                "e": "Romance, fábula, boletim de ocorrência, diário, piada, ata, notícia de jornal, conto, crônica.",
+                "src": "AULA 11, p. 3 (l. 161–163). Ver D2 e D12.",
+                "trap": "Divergência da fonte: D2 · Gêneros narrativos.; D12 · Notícia de jornal: narrativa ou não. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.3",
+              "t": "Gêneros do tipo injuntivo/instrucional",
+              "x": {
+                "e": "Receita culinária, manual de instruções, tutorial.",
+                "src": "AULA 11, p. 3 (l. 163–165). Ver D10.",
+                "trap": "Divergência da fonte: D10 · Manual e tutorial: descritivos ou injuntivos. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.4",
+              "t": "Fábula",
+              "x": {
+                "e": "“texto narrativo alegórico, de texto curto e linguagem simples”; Personagens são “animais personificados”; “transmite uma lição de moral ou uma crítica a comportamentos humanos”.",
+                "src": "AULA 11, p. 4 (l. 180–189)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.5",
+              "t": "Crônica",
+              "x": {
+                "e": "Reflexões sobre fatos cotidianos, geralmente narrada em primeira pessoa, com a visão particular do autor.",
+                "src": "AULA 11, p. 4"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.6",
+              "t": "Site, blog, chat, e-mail",
+              "x": {
+                "e": "São “exemplos de gêneros textuais”, não de tipos.",
+                "src": "AULA 11, p. 6 (comentário de questão)",
+                "nota": "[análise] É a distinção que a alternativa D da questão FEPESE usa como armadilha (tipo × gênero)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.7",
+              "t": "Primárias e secundárias",
+              "x": {
+                "e": "“Não há essa classificação para tipologia textual.”",
+                "src": "AULA 11, p. 6 (comentário de questão)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.3",
+          "t": "Predominância",
+          "x": {
+            "e": "Poucos textos são puros; A classificação segue a predominância “em coerência com a finalidade principal do texto”.",
+            "src": "AULA 11, p. 3 (l. 120–126)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.3.1",
+              "t": "Critério do “predomina”",
+              "x": {
+                "e": "Diante de “predomina”, analisa-se o que é “mais marcante quanto à finalidade do texto”.",
+                "src": "AULA 11, p. 70 (comentário de questão)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.3.2",
+              "t": "Textos puros: critério do professor",
+              "x": {
+                "e": "“são raros os textos puramente descritivos” é um critério do professor para o Cebraspe, dito em comentário de questão (“Um critério que funciona bem para o CEBRASPE é pensar que são raros os textos puramente descritivos”). Não é afirmação geral da teoria.",
+                "src": "AULA 11, comentário de questão CESPE 2018, EMAP (cabeçalho p. 72, l. 5992–5995; comentário p. 73, l. 6056–6059)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.3.3",
+              "t": "Cobrança",
+              "x": {
+                "e": "Bancas têm cobrado com mais profundidade a dissertação e suas subvariantes argumentativa e expositiva.",
+                "src": "AULA 11, p. 3 (l. 134–136)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.4",
+          "t": "Finalidade predominante (quadro-resumo)",
+          "x": {
+            "e": "Quadro que associa a cada tipo de texto um verbo de finalidade (expor, convencer, contrabalançar, normatizar).",
+            "src": "AULA 11, p. 53 (l. 4569–4587)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.4.1",
+              "t": "Expositivo / explicativo / informativo",
+              "x": {
+                "e": "Expor informações e conhecimentos.",
+                "src": "AULA 11, p. 53 (l. 4573)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.4.2",
+              "t": "Opinativo / argumentativo",
+              "x": {
+                "e": "Convencer, defender uma opinião.",
+                "src": "AULA 11, p. 53 (l. 4578)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.4.3",
+              "t": "Polêmico",
+              "x": {
+                "e": "Contrabalancear opiniões.",
+                "src": "AULA 11, p. 53 (l. 4582). Ver D8.",
+                "trap": "Divergência da fonte: D8 · Polêmico: subtipo argumentativo × finalidade separada. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.4.4",
+              "t": "Instrucional",
+              "x": {
+                "e": "Normatizar, prescrever, ensinar.",
+                "src": "AULA 11, p. 53 (l. 4587)",
+                "nota": "[análise] Ver D3: o mesmo tipo aparece como “injuntivo” (p. 32) e como “instrucional” (p. 34 e p. 53).",
+                "trap": "Divergência da fonte: D3 · Termo do tipo injuntivo. (ver divergencias no fim do mapa)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3",
+      "cor": 3,
+      "t": "Narração: elementos, tempo e narrador",
+      "n": "AULA 11, pp. 6–9, 18 e 24",
+      "x": {
+        "e": "Narração é contar acontecimentos sucessivos no tempo, com narrador, enredo, personagens e sequência temporal; O narrador pode ser personagem, observador ou onisciente.",
+        "src": "AULA 11, pp. 7–9 (l. 441–488; 603–652)."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1",
+          "t": "Narração (conceito)",
+          "x": {
+            "e": "“contar uma história”; Retrata acontecimentos, reais ou imaginários, “sucessivos num lapso temporal, de forma linear ou não linear”; É dinâmica, pois traz mudança de estado.",
+            "src": "AULA 11, p. 7 (l. 442–446)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.E",
+              "t": "Elementos",
+              "x": {
+                "e": "O grupo agrupa os nós sobre o que compõe a narrativa. [análise] Classificação minha.",
+                "nota": "[análise: grupo 1 de 3.1, reúne 3.1.1 e 3.1.2]"
+              },
+              "f": [
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.1",
+                  "t": "Elementos",
+                  "x": {
+                    "e": "Narrador, enredo, tempo (quando), lugar/espaço (onde), personagens (quem) e encadeamento de eventos (o quê).",
+                    "src": "AULA 11, p. 7 (l. 450–454)"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.2",
+                  "t": "Enredo",
+                  "x": {
+                    "e": "“normalmente” parte de um “fato narrativo inicial” (l. 466–468); Deve haver causalidade entre os eventos (l. 470); “geralmente vai partir de um estado inicial de harmonia”, interrompido por um fato gerador de desarmonia e conflito, com busca de solução, clímax e desfecho (l. 478–482). Nota da aula: “A banca não costuma cobrar isso de forma teórica, mas pode perguntar sobre a motivação dos personagens.”",
+                    "src": "AULA 11, p. 7; AULA 11, p. 7 (l. 486–488)"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.T",
+              "t": "Tempo",
+              "x": {
+                "e": "O grupo agrupa os nós sobre o tempo na narrativa. [análise] Classificação minha.",
+                "nota": "[análise: grupo 2 de 3.1, reúne 3.1.3, 3.1.4 e 3.1.5]"
+              },
+              "f": [
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.3",
+                  "t": "Tempo verbal",
+                  "x": {
+                    "e": "Pretérito perfeito predominante; Podem ocorrer pretérito imperfeito ou presente.",
+                    "src": "AULA 11, p. 7 (l. 458–462)"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.4",
+                  "t": "Característica mais marcante: sequência temporal",
+                  "x": {
+                    "e": "A passagem do tempo se explicita por advérbios de tempo, orações temporais e tempos verbais; Pode vir implícita, como no “E” aditivo.",
+                    "src": "AULA 11, pp. 7–8"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.5",
+                  "t": "Cronologia irregular",
+                  "x": {
+                    "e": "Tempo psicológico (eventos dentro da consciência do narrador) e flashback (contada de trás para frente).",
+                    "src": "AULA 11, p. 8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.R",
+              "t": "Ritmo",
+              "x": {
+                "e": "O grupo agrupa os nós sobre a velocidade do desenvolvimento da narrativa. [análise] Classificação minha.",
+                "nota": "[análise: grupo 3 de 3.1, reúne 3.1.6 e 3.1.7]"
+              },
+              "f": [
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.6",
+                  "t": "Narrativa direta",
+                  "x": {
+                    "e": "Desenvolve-se rapidamente, levando ao desfecho; Exemplos da aula: piadas, anedotas, tirinhas.",
+                    "src": "AULA 11, p. 8"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.7",
+                  "t": "Narrativa indireta",
+                  "x": {
+                    "e": "Desenvolve-se devagar, com “muitas interrupções e digressões do narrador, com rodeios, devaneios, pausas para descrições e intercalação de subnarrativas de eventos secundários”; Exemplos da aula: “Memórias Póstumas de Brás Cubas” e “Dom Quixote”. Decodificação pela própria aula: digressão é a interrupção do narrador; Subnarrativa é a narrativa de evento secundário intercalada.",
+                    "src": "AULA 11, p. 8 (l. 556–558)"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.P",
+              "t": "Personagens",
+              "x": {
+                "e": "O grupo agrupa os nós sobre os personagens centrais do conflito. [análise] Classificação minha.",
+                "nota": "[análise: grupo 4 de 3.1, reúne 3.1.8 e 3.1.9]"
+              },
+              "f": [
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.8",
+                  "t": "Protagonista",
+                  "x": {
+                    "e": "Conduz a ação; Sua experiência é o foco da narrativa.",
+                    "src": "AULA 11, p. 8"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.9",
+                  "t": "Antagonista",
+                  "x": {
+                    "e": "Opõe-se ao objetivo do protagonista; Suas ações geram obstáculos.",
+                    "src": "AULA 11, p. 8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.10",
+              "t": "Gêneros narrativos “principais”",
+              "n": "fora dos três grupos acima",
+              "x": {
+                "e": "Charges, piadas, contos, novelas, crônicas e romances.",
+                "src": "AULA 11, p. 8. Ver D2 (lista de gêneros narrativos na p. 3).",
+                "trap": "Divergência da fonte: D2 · Gêneros narrativos. (ver divergencias no fim do mapa)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.2",
+          "t": "Narrador",
+          "n": "três tipos, irmãos",
+          "x": {
+            "e": "A pessoa e a posição de quem narra: personagem (participa, em 1ª pessoa), observador (de fora, em 3ª pessoa) e onisciente (sabe o que os personagens pensam e sentem). A pessoa gramatical do onisciente vem do comentário de questão, não da teoria da p. 9, que não informa a pessoa desse tipo: “Se é narradora personagem e narra em primeira pessoa, não pode ser onisciente, que é um narrador em terceira pessoa, que acompanha a história de uma perspectiva distanciada.”",
+            "src": "AULA 11, p. 9 (l. 608–652); AULA 11, p. 24 (l. 1784–1786, comentário de questão)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.2.1",
+              "t": "Narrador personagem",
+              "x": {
+                "e": "Conta a história em primeira pessoa e faz parte dela; A narrativa “é impregnada pela opinião e pelas impressões do narrador”.",
+                "src": "AULA 11, p. 9 (l. 608–614)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.2.2",
+              "t": "Narrador observador",
+              "x": {
+                "e": "Narra em terceira pessoa, “como se a assistisse de fora”; Traz o relato de uma testemunha. (comentário de questão) “o narrador nesse texto é observador, por isso a narração é em 3ª pessoa”.",
+                "src": "AULA 11, p. 9 (l. 630–632); AULA 11, p. 18 (comentário de questão)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.2.3",
+              "t": "Narrador onisciente",
+              "x": {
+                "e": "“tem pleno conhecimento do pensamento e das emoções dos personagens, bem como do passado e do futuro” (AULA 11, p. 9, l. 644–646). A pessoa gramatical vem do comentário de questão; Ver 3.2.",
+                "src": "AULA 11, p. 9, l. 644–646"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4",
+      "cor": 4,
+      "t": "Discurso e ponto de vista",
+      "n": "AULA 11, pp. 10–16",
+      "x": {
+        "e": "Discurso direto (fala literal), indireto (paráfrase) e indireto livre (híbrido) são formas de reproduzir falas; Modalizadores são marcas da opinião do locutor.",
+        "src": "AULA 11, pp. 10–16."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.1",
+          "t": "Discurso direto",
+          "n": "irmão de 4.2 e 4.3",
+          "x": {
+            "e": "“narrado em primeira pessoa, retratando as exatas palavras dos personagens”; Caracteriza-se por “verbos dicendi ou declarativos” (verbos que introduzem a fala, como dizer, falar, afirmar, perguntar, responder).",
+            "src": "AULA 11, p. 10 (l. 683–689); decodificação do termo em p. 14 (l. 896–899)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.1.1",
+              "t": "Marcas gráficas",
+              "x": {
+                "e": "Dois pontos, travessões ou aspas isolam as falas; Interjeições, interrogações e exclamações indicam o sentimento.",
+                "src": "AULA 11, p. 10"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.1.2",
+              "t": "Efeito de sentido",
+              "x": {
+                "e": "“o discurso direto é mais objetivo”, ajuda a construir “veracidade” e “credibilidade”.",
+                "src": "AULA 11, p. 15"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.2",
+          "t": "Discurso indireto",
+          "x": {
+            "e": "Narrado em terceira pessoa; O narrador incorpora a fala dos personagens; É “uma paráfrase, uma reescritura das falas”.",
+            "src": "AULA 11, p. 10"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.2.1",
+              "t": "Marca sintática",
+              "x": {
+                "e": "Geralmente traz “oração subordinada substantiva” com a conjunção “que” (AULA 11, pp. 10–11). [análise] Oração subordinada substantiva: oração que funciona como substantivo dentro do período; A aula cita o termo sem defini-lo.",
+                "src": "AULA 11, pp. 10–11"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.2.2",
+              "t": "Efeito de sentido",
+              "x": {
+                "e": "No discurso indireto e no indireto livre, o narrador “divide com o leitor seu próprio ponto de vista”.",
+                "src": "AULA 11, p. 15"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.3",
+          "t": "Discurso indireto livre",
+          "x": {
+            "e": "“discurso híbrido”, mistura reprodução literal e paráfrase; Há “absoluta liberdade formal e sintática” do narrador.",
+            "src": "AULA 11, pp. 11–12"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.3.1",
+              "t": "Características",
+              "x": {
+                "e": "As falas aparecem dentro do discurso do narrador; Não há marcas de separação; Não é introduzido por verbos de elocução, sinais de pontuação ou conjunções; O narrador é onisciente de todas as falas.",
+                "src": "AULA 11, p. 12"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.4",
+          "t": "Passagem do discurso direto para o indireto",
+          "x": {
+            "e": "“Essa conversão é cobrada em prova”; É sinalizada principalmente pelo verbo declarativo seguido de “que” ou “quem”.",
+            "src": "AULA 11, pp. 12–14 (l. 839; 893–899)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.4.1",
+              "t": "Exemplo de conversão",
+              "x": {
+                "e": "“— ‘Pedro não desistirá’ — disse João” aparece com duas versões: “João disse que Pedro não desistiria” e “João disse que Pedro não desistirá”. A aula registra que “muitas vezes somente o verbo declarativo é passado para o discurso indireto” e que “os verbos do restante da fala são mantidos nos tempos originais”. Exemplos de conversão na p. 14 (l. 862–890): “agora” → “imediatamente (naquele momento)”; “amanhã” → “no dia seguinte”; “ontem” → “no dia anterior”; “em mim mesmo” → “em si mesmo”.",
+                "src": "AULA 11, p. 14 (l. 909–917); AULA 11, p. 14 (l. 903–905); AULA 11, p. 14 (l. 862–890)",
+                "nota": "[análise] As regras sistematizadas que a aula anuncia não estão no texto extraído (ver “Fora das fontes primárias”)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.5",
+          "t": "Ponto de vista: modalizadores",
+          "x": {
+            "e": "Modalizadores são “palavras que indicam em algum nível as verdadeiras impressões sobre o que se fala”; Revelam a opinião ou a impressão do locutor.",
+            "src": "AULA 11, p. 15"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.5.1",
+              "t": "Nome: “modalizadores”",
+              "x": {
+                "e": "É o nome dado às palavras descritas em 4.5.",
+                "src": "AULA 11, p. 15"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.5.2",
+              "t": "Advérbio afetivo",
+              "x": {
+                "e": "“infelizmente” e “fatalmente” revelam viés afetivo e subjetivo (o locutor considera negativo o acontecimento).",
+                "src": "AULA 11, p. 16"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.5.3",
+              "t": "Advérbio “ainda”",
+              "x": {
+                "e": "Indica expectativa ou convicção de que o fato já deveria ter ocorrido; “já” revelaria outra visão (chegou mais cedo que o esperado).",
+                "src": "AULA 11, p. 16"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.5.4",
+              "t": "Verbo “devia”",
+              "x": {
+                "e": "Modalizador de possibilidade ou probabilidade; “estava” seria uma forma mais categórica.",
+                "src": "AULA 11, p. 16"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.5.5",
+              "t": "Qualquer classe pode indicar opinião",
+              "x": {
+                "e": "“verbos, adjetivos, advérbios, palavras denotativas, interjeições” podem ser vestígio de opinião; Vale também para dissertações, propagandas, artigos e matérias.",
+                "src": "AULA 11, p. 16"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r4.5.6",
+              "t": "Adjetivo nem sempre indica juízo de valor",
+              "x": {
+                "e": "“é preciso analisar o contexto e as opções da questão”.",
+                "src": "AULA 11, p. 16 (l. 1067, “não é qualquer adjetivo ou advérbio que necessariamente indica um juízo de valor”)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5",
+      "cor": 5,
+      "t": "Descrição e injunção",
+      "n": "AULA 11, pp. 26–34",
+      "x": {
+        "e": "Descrição caracteriza seres e cenas em simultaneidade, sem progressão temporal; Injunção dá instruções ao leitor (imperativo ou infinitivo impessoal).",
+        "src": "AULA 11, pp. 26–34."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1",
+          "t": "Descrição",
+          "n": "irmã de 5.2; ambas com gêneros próprios",
+          "x": {
+            "e": "“caracterizar, relatar em detalhes características de pessoas, objetos, imagens, cenas, situações, emoções, sentimentos”.",
+            "src": "AULA 11, p. 26 (l. 1979–1981)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.T",
+              "t": "Tempo",
+              "x": {
+                "e": "O grupo agrupa os nós sobre a relação da descrição com o tempo. [análise] Classificação minha.",
+                "nota": "[análise: grupo 1 de 5.1, reúne 5.1.1 a 5.1.4]"
+              },
+              "f": [
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.1",
+                  "t": "Pormenorização estática",
+                  "x": {
+                    "e": "“uma pormenorização estática, uma pausa no tempo, geralmente uma interrupção da narração” (decodificação pela própria aula).",
+                    "src": "AULA 11, p. 26 (l. 1982–1984)"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.2",
+                  "t": "Tempo verbal",
+                  "x": {
+                    "e": "Pretérito imperfeito, “por indicar uma ação continuada ou rotineira”.",
+                    "src": "AULA 11, p. 26"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.3",
+                  "t": "Simultaneidade",
+                  "x": {
+                    "e": "Traz “acontecimentos simultâneos”, sem progressão temporal e sem relação de anterioridade ou posterioridade; Difere fundamentalmente da narração.",
+                    "src": "AULA 11, p. 26"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.4",
+                  "t": "Analogia",
+                  "x": {
+                    "e": "“A descrição está para uma foto, assim como a narração está para um filme.”",
+                    "src": "AULA 11, p. 26"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.A",
+              "t": "Adjetivos",
+              "x": {
+                "e": "O grupo agrupa os nós sobre o tipo de adjetivo que a descrição usa. [análise] Classificação minha.",
+                "nota": "[análise: grupo 2 de 5.1, reúne 5.1.5 e 5.1.6]"
+              },
+              "f": [
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.5",
+                  "t": "Adjetivo objetivo ou relacional",
+                  "x": {
+                    "e": "Isento de opinião, expressa fato (carro preto, homem japonês); Geralmente não aceita gradação; Indica descrição objetiva.",
+                    "src": "AULA 11, p. 26"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.6",
+                  "t": "Adjetivo qualificativo ou subjetivo",
+                  "x": {
+                    "e": "Expressa opinião, pode ser graduado (homem bonito, aluno teimoso); Caracteriza descrição subjetiva.",
+                    "src": "AULA 11, p. 26"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.P",
+              "t": "Posição",
+              "x": {
+                "e": "O grupo agrupa os nós sobre onde a descrição aparece. [análise] Classificação minha.",
+                "nota": "[análise: grupo 3 de 5.1, reúne 5.1.7 e 5.1.8]"
+              },
+              "f": [
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.7",
+                  "t": "Posição nas provas",
+                  "x": {
+                    "e": "A descrição quase sempre aparece em outros tipos; “o mais comum é a descrição aparecer dentro de uma narração”.",
+                    "src": "AULA 11, p. 26"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.8",
+                  "t": "Gêneros em que a descrição predomina",
+                  "x": {
+                    "e": "Manuais, propagandas, biografias, relatórios, definições e verbetes, tutoriais.",
+                    "src": "AULA 11, p. 26 (l. 2040–2042). Ver D10.",
+                    "trap": "Divergência da fonte: D10 · Manual e tutorial: descritivos ou injuntivos. (ver divergencias no fim do mapa)."
+                  }
+                }
+              ]
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.9",
+              "t": "Estratégia descritiva",
+              "n": "fora dos grupos",
+              "x": {
+                "e": "Estratégia “dar uma ideia do todo, mostrando a seguir detalhes desse todo”.",
+                "src": "AULA 11, questão FGV 2021, CGU (cabeçalho p. 27, l. 2113–2116; gabarito p. 28, l. 2149; comentário p. 28, l. 2206–2209)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.10",
+              "t": "Descrição pura",
+              "n": "fora dos grupos",
+              "x": {
+                "e": "“É rara a cobrança de uma descrição pura” (teoria, AULA 11, p. 27, l. 2052). Descrição estática da paisagem, com abundância de adjetivos e construção de uma imagem, sem ações em sequência cronológica (comentário de questão, AULA 11, p. 27, l. 2097–2103).",
+                "src": "AULA 11, p. 27"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.2",
+          "t": "Injunção",
+          "n": "irmã de 5.1",
+          "x": {
+            "e": "“traz instruções ao leitor para realizar certa tarefa”; Ensina, orienta, interpela ou obriga o leitor a fazer algo.",
+            "src": "AULA 11, p. 32 (l. 2534)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.2.1",
+              "t": "Imperativo",
+              "x": {
+                "e": "Verbos no imperativo, em comandos neutros, genéricos e impessoais.",
+                "src": "AULA 11, p. 32 (l. 2540)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.2.2",
+              "t": "Infinitivo impessoal",
+              "x": {
+                "e": "Estratégia de neutralidade que omite o agente.",
+                "src": "AULA 11, p. 32 (l. 2542–2544)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.2.3",
+              "t": "Gêneros injuntivos",
+              "x": {
+                "e": "Leis, regulamentos, contratos, manuais de instrução, receitas de bolo, tutoriais.",
+                "src": "AULA 11, p. 32 (l. 2559–2561). Ver D10.",
+                "trap": "Divergência da fonte: D10 · Manual e tutorial: descritivos ou injuntivos. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.2.4",
+              "t": "Termo “instrucional” ao lado de “injuntivo”",
+              "x": {
+                "e": "“O texto claramente é injuntivo / instrucional: é um passo a passo.”",
+                "src": "AULA 11, p. 34 (l. 2711, comentário de questão). Ver D3.",
+                "nota": "[análise] A aula escreve os dois termos separados por barra; este nó registra só essa ocorrência e não afirma que sejam sinônimos.",
+                "trap": "Divergência da fonte: D3 · Termo do tipo injuntivo. (ver divergencias no fim do mapa)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6",
+      "cor": 6,
+      "t": "Dissertação: tipos, estrutura e introdução",
+      "n": "AULA 11, pp. 31 e 34–41",
+      "x": {
+        "e": "Dissertação expõe ideias por relações lógicas; A expositiva não defende tese, a argumentativa defende; A estrutura é introdução, desenvolvimento e conclusão; As fórmulas são modos de abrir o texto.",
+        "src": "AULA 11, pp. 31 e 34–41."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.1",
+          "t": "Dissertação (conceito)",
+          "x": {
+            "e": "“expõe ideias, razões, teorias, raciocínios, abstrações, por meio de relações lógicas sequenciadas”, em introdução, desenvolvimento e conclusão, “sem necessária progressão temporal”.",
+            "src": "AULA 11, p. 34 (l. 2736–2740)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.1.1",
+              "t": "Tempo verbal",
+              "x": {
+                "e": "Presente, “porque indicam verdades universais”.",
+                "src": "AULA 11, p. 34 (l. 2742–2744)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.1.2",
+              "t": "Dissertação objetiva e subjetiva",
+              "x": {
+                "e": "A objetiva é “também chamada de expositiva”; A subjetiva é “também chamada de argumentativa ou opinativa”.",
+                "src": "AULA 11, p. 34 (l. 2748–2750)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.2",
+          "t": "Expositivo puro",
+          "n": "irmão de 6.3 e 6.4",
+          "x": {
+            "e": "Traz conceitos, discute assunto “de maneira impessoal e objetiva”, “sem defesa clara de uma opinião”; “Não há defesa de tese”. Pode ocorrer que a opinião do autor “transpareça pelo sentido dos modalizadores (marcas linguísticas de opinião)”, mas não é seu objetivo primário criar debate e convencer o leitor.",
+            "src": "AULA 11, p. 34 (l. 2767–2781)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.2.1",
+              "t": "Autor impessoal, leitor universal",
+              "x": {
+                "e": "“O autor explana o que sabe de forma neutra e permite que o leitor forme sua própria opinião.”",
+                "src": "AULA 11, p. 34 (l. 2775–2777)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.2.2",
+              "t": "Nome alternativo: explicativo",
+              "x": {
+                "e": "Algumas bancas chamam esse tipo de “explicativo”.",
+                "src": "AULA 11, p. 35 (l. 2791–2795)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.3",
+          "t": "Expositivo-informativo",
+          "n": "irmão de 6.2 e 6.4",
+          "x": {
+            "e": "Subtipo do expositivo que “visa acrescentar informação nova ao leitor”.",
+            "src": "AULA 11, p. 35 (l. 2809–2812)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.3.1",
+              "t": "Critério de identificação",
+              "x": {
+                "e": "“é a finalidade do texto que deve ser o critério de identificação do tipo textual”; Trechos descritivos (dados) ou narrativos (relatos) podem existir; “Não é por trazer relato de um crime [...] deve ser classificado como uma narrativa.”",
+                "src": "AULA 11, p. 35 (l. 2816–2824). Ver D12.",
+                "trap": "Divergência da fonte: D12 · Notícia de jornal: narrativa ou não. (ver divergencias no fim do mapa)."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.4",
+          "t": "Argumentativo",
+          "n": "irmão de 6.2, 6.3 e 6.5",
+          "x": {
+            "e": "“defende uma tese, uma opinião pessoal”; Finalidade principal “o convencimento do leitor”; Usa modalizadores e operadores argumentativos.",
+            "src": "AULA 11, p. 36 (l. 2855–2861). Ver D8.",
+            "trap": "Divergência da fonte: D8 · Polêmico: subtipo argumentativo × finalidade separada. (ver divergencias no fim do mapa)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.4.1",
+              "t": "Linguagem",
+              "x": {
+                "e": "“clara, impessoal (embora parcial), culta”; Primeira pessoa “para realçar a inclusão do autor”; Terceira pessoa com presente do indicativo “para sugerir que as informações são fatos”.",
+                "src": "AULA 11, p. 36 (l. 2869–2877)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.4.2",
+              "t": "Progressão",
+              "x": {
+                "e": "Argumentos apresentados “de forma estruturada, com progressão”.",
+                "src": "AULA 11, p. 36 (l. 2879–2881)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.5",
+          "t": "Polêmico",
+          "n": "irmão de 6.4",
+          "x": {
+            "e": "“trazer pelo menos dois pontos de vista e contrabalançá-los”; “semelhante à modalidade argumentativa”.",
+            "src": "AULA 11, p. 36 (l. 2886–2890). Tensão com o quadro da p. 53: ver D8.",
+            "trap": "Divergência da fonte: D8 · Polêmico: subtipo argumentativo × finalidade separada. (ver divergencias no fim do mapa)."
+          }
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.6",
+          "t": "Critério de distinção: expositivo × argumentativo",
+          "x": {
+            "e": "“O texto que apenas informa de modo neutro e impessoal é expositivo; O texto que expõe argumentos é argumentativo.”",
+            "src": "AULA 11, p. 31 (comentário de questão)"
+          }
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.7",
+          "t": "Estrutura argumentativa",
+          "x": {
+            "e": "“progressão lógica de argumentos”, em forma de introdução, desenvolvimento e conclusão.",
+            "src": "AULA 11, p. 36 (l. 2896–2898)",
+            "nota": "[análise] “Conclusão” aqui é do texto inteiro; a conclusão do parágrafo está em 6.9.3."
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.7.1",
+              "t": "Introdução",
+              "x": {
+                "e": "“Na introdução, o autor apresenta o tema, a ideia principal, sua tese.” “A introdução deve conter a tese, ou seja, uma afirmação que deverá ser sustentada no decorrer dos parágrafos.”",
+                "src": "AULA 11, p. 36 (l. 2902); AULA 11, p. 37 (l. 2942–2943). Ver D11.",
+                "trap": "Divergência da fonte: D11 · Posição da tese. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.7.2",
+              "t": "Desenvolvimento",
+              "x": {
+                "e": "“argumentos de apoio ao convencimento”.",
+                "src": "AULA 11, p. 36 (l. 2906)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.7.3",
+              "t": "Conclusão",
+              "x": {
+                "e": "Retoma a ideia central da introdução; “geralmente” oferece soluções, faz constatações e reitera a opinião “de forma mais incisiva”.",
+                "src": "AULA 11, p. 36 (l. 2910–2914)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.7.4",
+              "t": "Ordem livre",
+              "x": {
+                "e": "“Alguns autores concluem logo no início, depois justificam sua posição, outros trazem sua tese somente no final.”",
+                "src": "AULA 11, p. 36 (l. 2918–2921). Ver D11.",
+                "trap": "Divergência da fonte: D11 · Posição da tese. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.7.5",
+              "t": "Opinião na introdução",
+              "x": {
+                "e": "A opinião “aparece de modo brando e será reiterada de modo forte na conclusão”.",
+                "src": "AULA 11, p. 37 (l. 2948)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8",
+          "t": "Fórmulas de introdução",
+          "n": "oito irmãs",
+          "x": {
+            "e": "Estratégias para abrir o texto dissertativo (divisão, definição, citação, indagação, frase nominal, alusão, narração e declaração).",
+            "src": "AULA 11, pp. 37–39"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.1",
+              "t": "Divisão",
+              "x": {
+                "e": "“enumeração explícita dos aspectos que serão tratados”.",
+                "src": "AULA 11, p. 37 (l. 2972)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.2",
+              "t": "Definição",
+              "x": {
+                "e": "“apresentação de um conceito”.",
+                "src": "AULA 11, p. 38"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.3",
+              "t": "Citação",
+              "x": {
+                "e": "Reprodução literal ou indireta da fala de alguém “cuja opinião seja relevante”; Pode trazer argumento de autoridade.",
+                "src": "AULA 11, p. 38"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.4",
+              "t": "Indagação",
+              "x": {
+                "e": "Uso de pergunta para captar a curiosidade do leitor ou sinalizar o tema.",
+                "src": "AULA 11, p. 38"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.5",
+              "t": "Frase nominal",
+              "x": {
+                "e": "“uma frase seguida de uma explicação”; A frase é o elemento de curiosidade.",
+                "src": "AULA 11, p. 38"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.6",
+              "t": "Alusão histórica ou literária",
+              "x": {
+                "e": "“técnica de intertextualidade”, decodificada pela própria aula como “comunicando a dissertação a outra obra”; Serve para ressaltar semelhanças ou diferenças entre fenômenos atuais e passados.",
+                "src": "AULA 11, p. 39 (l. 3132–3134)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.7",
+              "t": "Narração (como fórmula de introdução)",
+              "x": {
+                "e": "“trazer uma sequência de ações, ou um relato, que vai servir de insinuação do tema”.",
+                "src": "AULA 11, p. 39 (l. 3178–3179). Ver D4.",
+                "nota": "[análise] Não confundir com o tipo narrativo (R3). É uma das fórmulas de introdução.",
+                "trap": "Divergência da fonte: D4 · “Narração” em dois sentidos. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.8",
+              "t": "Declaração",
+              "x": {
+                "e": "“semelhante à frase nominal, com uma oração desenvolvida”; Uma declaração forte surpreende o leitor.",
+                "src": "AULA 11, p. 39 (l. 3220–3222)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.9",
+          "t": "Parágrafo de desenvolvimento",
+          "x": {
+            "e": "Fundamenta a opinião levantada na introdução; Tem estrutura análoga à do texto.",
+            "src": "AULA 11, p. 40 (l. 3291–3292)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.9.1",
+              "t": "Tópico frasal (pequena tese)",
+              "x": {
+                "e": "“a ideia central de um parágrafo”; “geralmente vem no início (não necessariamente)”.",
+                "src": "AULA 11, p. 40 (l. 3296–3300). Ver D1.",
+                "trap": "Divergência da fonte: D1 · Ideia central. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.9.2",
+              "t": "Ampliação do tópico",
+              "x": {
+                "e": "Argumentos e contra-argumentos, raciocínios lógicos, exemplos, comparações, narrativas, citações de autoridades, dados estatísticos.",
+                "src": "AULA 11, p. 41"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.9.3",
+              "t": "Conclusão do parágrafo",
+              "x": {
+                "e": "“retoma a ideia-núcleo ou anuncia o tópico frasal do próximo argumento”.",
+                "src": "AULA 11, p. 41"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.9.4",
+              "t": "Um argumento por parágrafo",
+              "x": {
+                "e": "“cada argumento deve vir separado em um parágrafo”; As bancas “geralmente descontam pontos por parágrafos que trazem mais de uma ideia”.",
+                "src": "AULA 11, p. 41"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7",
+      "cor": 7,
+      "t": "Argumentação: operadores, estratégias e raciocínio",
+      "n": "AULA 11, pp. 42–52",
+      "x": {
+        "e": "Operadores ligam argumentos (aditivos somam, adversativos opõem, alternativos excluem); Estratégias fortalecem a tese; Raciocínios são dedutivo, indutivo e dialético.",
+        "src": "AULA 11, pp. 46–51."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.1",
+          "t": "Operadores argumentativos",
+          "x": {
+            "e": "Conjunções, advérbios e palavras denotativas estabelecem relações de sentido entre argumentos. Os termos são chamados de “operadores argumentativos ou discursivos”.",
+            "src": "AULA 11, p. 46 (l. 3903–3907); AULA 11, p. 46 (l. 3929–3931) e p. 47 (l. 3941)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.1.1",
+              "t": "Conjunções",
+              "x": {
+                "e": "Relações de tempo, concessão, condição, proporcionalidade, comparação, conformidade, causa, consequência, adição, alternância, conclusão, explicação, oposição.",
+                "src": "AULA 11, p. 46 (l. 3915–3917)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.1.2",
+              "t": "Advérbios e palavras denotativas",
+              "x": {
+                "e": "Relações de inclusão, exclusão, retificação, realce, prioridade, predominância, relevância, esclarecimento.",
+                "src": "AULA 11, p. 46 (l. 3923–3925)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.1.3",
+              "t": "Aditivas",
+              "x": {
+                "e": "“somam argumentos”.",
+                "src": "AULA 11, p. 47 (l. 3947–3948)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.1.4",
+              "t": "Adversativas",
+              "x": {
+                "e": "“opõem argumentos”.",
+                "src": "AULA 11, p. 47 (l. 3948–3949)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.1.5",
+              "t": "Alternativas",
+              "x": {
+                "e": "“excluem ou alternam” argumentos.",
+                "src": "AULA 11, p. 47 (l. 3949–3950)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2",
+          "t": "Estratégias de desenvolvimento",
+          "x": {
+            "e": "Técnicas para fortalecer uma tese; “entender o exemplo é mais importante do que o nome da estratégia”.",
+            "src": "AULA 11, p. 47 (l. 3968–3970)",
+            "nota": "Ver D5.",
+            "trap": "Divergência da fonte: D5 · Dados estatísticos. (ver divergencias no fim do mapa)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.1",
+              "t": "Exemplificação",
+              "x": {
+                "e": "“destacar alguns casos dentre um universo de fenômenos, para ratificar uma tese”.",
+                "src": "AULA 11, p. 47 (l. 3978–3980)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.2",
+              "t": "Citação de fato histórico",
+              "x": {
+                "e": "“trazer um evento do passado e relacioná-lo ao presente”, para indicar mudança ou manutenção de tendências.",
+                "src": "AULA 11, p. 47 (l. 4000–4002)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.3",
+              "t": "Enumeração ou detalhamento",
+              "x": {
+                "e": "Listar sistematicamente tópicos ou subdividir um aspecto amplo em aspectos menores.",
+                "src": "AULA 11, p. 48 (l. 4042–4044)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.4",
+              "t": "Contraste e paralelo",
+              "x": {
+                "e": "“ressalta semelhanças ou diferenças entre elementos”.",
+                "src": "AULA 11, p. 48 (l. 4086)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.5",
+              "t": "Dados estatísticos",
+              "x": {
+                "e": "“por serem de natureza objetiva, dão credibilidade ao argumento”.",
+                "src": "AULA 11, p. 48 (l. 4101–4102). Ver D5.",
+                "trap": "Divergência da fonte: D5 · Dados estatísticos. (ver divergencias no fim do mapa)."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.6",
+              "t": "Testemunho de autoridade",
+              "x": {
+                "e": "“opinião respeitada de um especialista que se alinha ou se opõe” à tese; Serve como argumento e contra-argumento.",
+                "src": "AULA 11, p. 49"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.7",
+              "t": "Explicação ou esclarecimento",
+              "x": {
+                "e": "“explicitar o sentido de uma palavra ou afirmação”.",
+                "src": "AULA 11, p. 49"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.8",
+              "t": "Relação causa-efeito",
+              "x": {
+                "e": "“relaciona um fato a sua causa ou explicação”.",
+                "src": "AULA 11, p. 49"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.9",
+              "t": "Papel do exemplo (comentário de questão)",
+              "x": {
+                "e": "“O exemplo é o que faz uma ideia abstrata parecer concreta para o ouvinte.”",
+                "src": "AULA 11, p. 44 (l. 3617–3620, comentário de questão)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3",
+          "t": "Raciocínio",
+          "x": {
+            "e": "Sem fundamentação, o argumento é “mera ‘opinião’”, “mero registro de subjetividade”.",
+            "src": "AULA 11, p. 50",
+            "nota": "[análise] A lógica formal rigorosa está fora do escopo da aula (ver “fora das fontes primárias”)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.1",
+              "t": "Silogismo",
+              "x": {
+                "e": "Raciocínio dedutivo que parte de duas premissas para chegar a uma conclusão: “duas premissas (maior e menor)”. Exemplo da aula: “Todos os cariocas são brasileiros” (premissa maior) e “João é carioca” (premissa menor).",
+                "src": "AULA 11, p. 50 (l. 4282–4284); AULA 11, p. 50 (l. 4288–4292)",
+                "nota": "[análise] Premissa maior é a afirmação geral; premissa menor é a afirmação sobre o caso particular. A aula mostra o exemplo sem definir os termos."
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.2",
+              "t": "Dedutivo",
+              "x": {
+                "e": "“parte de uma verdade geral para um caso particular”.",
+                "src": "AULA 11, p. 50"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.3",
+              "t": "Indutivo",
+              "x": {
+                "e": "“parte de premissas particulares para uma generalização”; A conclusão “não necessariamente é verdadeira”.",
+                "src": "AULA 11, p. 50"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.4",
+              "t": "Dialético",
+              "n": "três premissas",
+              "x": {
+                "e": "Tese, antítese e síntese.",
+                "src": "AULA 11, p. 51"
+              },
+              "f": [
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.4.1",
+                  "t": "Tese",
+                  "x": {
+                    "e": "“o ponto de vista do autor, a opinião que ele pretende defender”.",
+                    "src": "AULA 11, p. 51"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.4.2",
+                  "t": "Antítese",
+                  "x": {
+                    "e": "“o contraposto de sua tese, ou seja, é uma opinião contrária”.",
+                    "src": "AULA 11, p. 51"
+                  }
+                },
+                {
+                  "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.4.3",
+                  "t": "Síntese",
+                  "x": {
+                    "e": "“a retomada da tese, após a desconstrução ou invalidação da antítese”, combinando elementos das duas.",
+                    "src": "AULA 11, p. 51"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.5",
+              "t": "Argumento consistente",
+              "x": {
+                "e": "“tem relação de causalidade com as premissas”; Decorre de premissas verdadeiras e conclui informação verdadeira.",
+                "src": "AULA 11, p. 51"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.3.6",
+              "t": "Causa-efeito: “muito semelhantes a um silogismo ‘simplificado’”",
+              "x": {
+                "e": "As relações de causa e efeito são “muito semelhantes a um silogismo ‘simplificado’”, pois uma informação leva à conclusão de outra.",
+                "src": "AULA 11, p. 51 (l. 4402–4404)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8",
+      "cor": 8,
+      "t": "Funções da linguagem",
+      "n": "AULA 11, pp. 78–89",
+      "x": {
+        "e": "Função da linguagem é o elemento da comunicação em foco (emissor, mensagem, receptor, referente, canal ou código), definido pela finalidade do texto.",
+        "src": "AULA 11, pp. 78–84."
+      },
+      "f": [
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.1",
+          "t": "Elementos da comunicação",
+          "x": {
+            "e": "Emissor, mensagem, receptor, tema/assunto/contexto/referente, canal e código.",
+            "src": "AULA 11, p. 78"
+          }
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.2",
+          "t": "Finalidade define a função",
+          "x": {
+            "e": "“a depender do objetivo, a linguagem vai ‘focar’ em algum dos elementos envolvidos na comunicação”.",
+            "src": "AULA 11, p. 79 (l. 6626)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.2.1",
+              "t": "Função predominante",
+              "x": {
+                "e": "Um texto pode ter indícios de várias funções, mas “uma será considerada predominante”.",
+                "src": "AULA 11, p. 83"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.3",
+          "t": "Função emotiva",
+          "n": "irmã de 8.4 a 8.8",
+          "x": {
+            "e": "Foco no emissor; O “eu” é o centro da mensagem, que “reflete o ânimo e as emoções”.",
+            "src": "AULA 11, p. 79 (l. 6646)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.3.1",
+              "t": "Marcas",
+              "x": {
+                "e": "Interjeições, exclamações, reticências, vocativos, verbos em primeira pessoa, adjetivos valorativos.",
+                "src": "AULA 11, p. 79"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.3.2",
+              "t": "Onde predomina",
+              "x": {
+                "e": "“poemas líricos e prosa intimista”.",
+                "src": "AULA 11, p. 79 (l. 6650)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.4",
+          "t": "Função fática",
+          "x": {
+            "e": "Foco no canal; “visa a testar, estabelecer, manter ou encerrar a comunicação”.",
+            "src": "AULA 11, p. 80 (l. 6766–6768)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.4.1",
+              "t": "Exemplos",
+              "x": {
+                "e": "“alô?”, “Tá ouvindo?”, “Dá licença?”, “Ok?”. A aula atribui o humor da tirinha do Cascão e do Cebolinha ao uso da função fática (a tirinha é imagem, não extraída).",
+                "src": "AULA 11, p. 80 (l. 6772–6776); AULA 11, p. 81 (l. 6791–6794)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.5",
+          "t": "Função apelativa ou conativa",
+          "x": {
+            "e": "Foco no interlocutor; “a finalidade é convencê-lo ou influenciá-lo”; Discurso em segunda pessoa (tu, você) e verbos no imperativo.",
+            "src": "AULA 11, p. 81 (l. 6799–6805)"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.5.1",
+              "t": "Onde predomina",
+              "x": {
+                "e": "“sermões e em propaganda”.",
+                "src": "AULA 11, p. 81 (l. 6809–6811)"
+              }
+            },
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.5.2",
+              "t": "Uso em propaganda e discurso político",
+              "x": {
+                "e": "“uma linguagem persuasiva”, usada em “propagandas, publicidades e discursos políticos”.",
+                "src": "AULA 11, p. 89 (comentário de questão)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.6",
+          "t": "Função referencial ou denotativa",
+          "x": {
+            "e": "Ênfase no referente (assunto, conteúdo, informação); Linguagem objetiva e expositiva; Terceira pessoa, futuro e presente do indicativo.",
+            "src": "AULA 11, p. 82"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.6.1",
+              "t": "Onde predomina",
+              "x": {
+                "e": "Textos jornalísticos, didáticos e científicos.",
+                "src": "AULA 11, p. 82 (l. 6839)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.7",
+          "t": "Função poética ou conotativa",
+          "x": {
+            "e": "Ênfase na mensagem e na forma (criativa, elaborada, com recursos figurativos), diferentemente da referencial.",
+            "src": "AULA 11, p. 82"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.7.1",
+              "t": "Recursos",
+              "x": {
+                "e": "Figuras de estilo ou de linguagem, neologismos, construções criativas, “polissemia e ambiguidade”.",
+                "src": "AULA 11, p. 82 (l. 6863)",
+                "nota": "[análise] Polissemia: palavra ou expressão com mais de um sentido. Ambiguidade: construção que admite mais de uma leitura. A aula cita os dois termos sem defini-los."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.8",
+          "t": "Função metalinguística",
+          "x": {
+            "e": "Foco no código; “a língua explica a língua”.",
+            "src": "AULA 11, p. 84"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r8.8.1",
+              "t": "Exemplos",
+              "x": {
+                "e": "Verbetes de dicionários, resenhas, manuais de redação, gramáticas.",
+                "src": "AULA 11, p. 84 (l. 7010)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ligacoes": [],
+  "raiz": {
+    "e": "A interpretação “é a capacidade de leitura que vai unir e aproveitar todos os conteúdos aprendidos” (NIVEL, l. 9370–9372). A tipologia textual se refere “fundamentalmente ao tipo de texto e a sua estrutura e apresentação” (AULA 11, p. 3, l. 108–109).",
+    "src": "AULA 11, p. 3; NIVEL, l. 9370–9376",
+    "nota": "[análise] Organização em 8 ramos: R1 interpretação; R2 a R5 tipologia e discurso (tipos e gêneros, narração e narrador, discurso e ponto de vista, descrição e injunção); R6 e R7 dissertação e argumentação; R8 funções da linguagem."
+  },
+  "divergencias": [
+    {
+      "id": "D1",
+      "titulo": "Ideia central.",
+      "texto": "NIVEL, l. 9570–9572: “Normalmente, a ideia central está no início ou no final dos parágrafos.” AULA 11, p. 40 (l. 3296–3300): o tópico frasal “geralmente vem no início (não necessariamente)”. Nós 1.4.4 e 6.9.1. Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.4",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.9.1"
+      ]
+    },
+    {
+      "id": "D2",
+      "titulo": "Gêneros narrativos.",
+      "texto": "AULA 11, p. 3 (l. 161–163) lista: romance, fábula, boletim de ocorrência, diário, piada, ata, notícia de jornal, conto e crônica. AULA 11, p. 8 traz lista marcada como “principais”: charges, piadas, contos, novelas, crônicas e romances. Nós 2.2.2 e 3.1.10. Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.2",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r3.1.10"
+      ]
+    },
+    {
+      "id": "D3",
+      "titulo": "Termo do tipo injuntivo.",
+      "texto": "AULA 11, p. 3 (l. 163): “injuntivo/instrucional”; AULA 11, p. 32 (l. 2534): “O texto injuntivo”; AULA 11, p. 34 (l. 2711, comentário de questão): “injuntivo / instrucional”; AULA 11, p. 53 (l. 4587): “Instrucional”. Nós 2.4.4, 5.2.3 e 5.2.4. Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.4.4",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.2.4"
+      ]
+    },
+    {
+      "id": "D4",
+      "titulo": "“Narração” em dois sentidos.",
+      "texto": "AULA 11, p. 7 (l. 441–442): “A narração tem a finalidade de contar uma história” (tipo textual). AULA 11, p. 39 (l. 3178–3179): “Narração: é trazer uma sequência de ações, ou um relato, que vai servir de insinuação do tema” (fórmula de introdução). Mesmo termo, duas passagens. Nós 3.1 e 6.8.7.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.8.7"
+      ]
+    },
+    {
+      "id": "D5",
+      "titulo": "Dados estatísticos.",
+      "texto": "AULA 11, p. 47 (l. 3964–3966): “um dado estatístico pode ser considerado um exemplo ou um esclarecimento”. AULA 11, p. 48 (l. 4101–4102): “Dados estatísticos: por serem de natureza objetiva, dão credibilidade ao argumento”, apresentados como estratégia própria. Nós 7.2 e 7.2.5. Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r7.2.5"
+      ]
+    },
+    {
+      "id": "D6",
+      "titulo": "Tipo textual: três formulações em passagens diferentes.",
+      "texto": "Sem resolução. “traços linguísticos predominantes”: AULA 11, p. 3, l. 110–111 (teoria). Nós 2.1 e 2.1.1. “fundamentalmente pela finalidade”: AULA 11, p. 3, l. 157 (teoria). Nó 2.1. “como o texto é organizado (MODO)”: AULA 11, p. 6, l. 412 (comentário de questão). Nó 2.1.1. O gênero textual aparece em AULA 11, p. 6, l. 417 como “características dos textos (O QUE)” (nó 2.2.1), par das formulações acima.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.1",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.1.1"
+      ]
+    },
+    {
+      "id": "D7",
+      "titulo": "Rótulo “gênero” para o passo de estrutura.",
+      "texto": "NIVEL, l. 9492: o rótulo do passo é “Identificação do Gênero e Estrutura”. O corpo do mesmo trecho (l. 9492–9496) pede para “Reconheça o tipo de texto (narrativo, descritivo, dissertativo)”. O nó 1.4.2 usa o rótulo da fonte no título e reproduz o corpo do trecho. AULA 11 separa tipo (finalidade, p. 3, l. 157) de gênero (conjunto de características, p. 3, l. 155). Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.4.2"
+      ]
+    },
+    {
+      "id": "D8",
+      "titulo": "Polêmico: subtipo argumentativo × finalidade separada.",
+      "texto": "AULA 11, p. 36 (l. 2886–2890), diz que o polêmico “seria semelhante à modalidade argumentativa”, com dois pontos de vista contrabalançados, dentro do texto dissertativo argumentativo. O quadro da p. 53 (l. 4569–4587) lista “Polêmico: Contrabalancear opiniões” como item separado de “Opinativo/Argumentativo: Convencer, defender uma opinião”. Nós 6.4, 6.5 e 2.4.3. Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.4.3",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.4",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.5"
+      ]
+    },
+    {
+      "id": "D9",
+      "titulo": "Inferência e conhecimento prévio.",
+      "texto": "NIVEL, l. 9420–9422, diz que “deduzir além das pistas do texto é extrapolar”. NIVEL, l. 9597–9601, manda “fazer inferências relacionando as informações fornecidas e utilizando seu conhecimento prévio”. Sem resolução. Afeta 1.3.1.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.3.1"
+      ]
+    },
+    {
+      "id": "D10",
+      "titulo": "Manual e tutorial: descritivos ou injuntivos.",
+      "texto": "AULA 11, p. 26 (l. 2040–2042) lista manuais e tutoriais entre os gêneros em que a descrição predomina (nó 5.1.8). AULA 11, p. 3 (l. 163–165) e p. 32 (l. 2559–2561) listam manual (de instruções ou de instrução) e tutorial como gêneros do tipo injuntivo (nós 2.2.3 e 5.2.3). NIVEL, l. 9542 (nó 1.7.5) traz tutoriais e manuais entre os textos injuntivos mais típicos. Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r1.7.5",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.3",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.1.8",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r5.2.3"
+      ]
+    },
+    {
+      "id": "D11",
+      "titulo": "Posição da tese.",
+      "texto": "AULA 11, p. 37 (l. 2942–2943): “A introdução deve conter a tese, ou seja, uma afirmação que deverá ser sustentada no decorrer dos parágrafos.” AULA 11, p. 36 (l. 2918–2921): “Alguns autores concluem logo no início, depois justificam sua posição, outros trazem sua tese somente no final.” Nós 6.7.1 e 6.7.4. Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.7.1",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.7.4"
+      ]
+    },
+    {
+      "id": "D12",
+      "titulo": "Notícia de jornal: narrativa ou não.",
+      "texto": "AULA 11, p. 3 (l. 161–163) inclui “notícia de jornal” entre os gêneros do tipo narração (nó 2.2.2). AULA 11, p. 35 (l. 2816–2824): “Não é por trazer relato de um crime que um texto com clara finalidade de trazer informação nova ao leitor (sobre uma ação da polícia, por exemplo) deve ser classificado como uma narrativa.” Nós 2.2.2 e 6.3.1. Sem resolução.",
+      "nos": [
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r2.2.2",
+        "kit-arr-lp-1-compreensao-e-interpretacao-de-textos-2026-11-20-r6.3.1"
+      ]
+    }
+  ],
+  "foraDasFontes": [
+    "regras sistematizadas de conversão do discurso direto para o indireto. AULA 11, p. 12 (l. 845), anuncia “vamos sistematizar essas regras gerais”; o quadro da p. 13 é imagem sem texto extraível, e as regras não aparecem no texto extraído. Único elemento de imagem desta questão: o quadro da p. 13.",
+    "quadro-resumo das seis funções da linguagem (AULA 11, p. 87, imagem sem texto extraível).",
+    "figuras sobre metalinguagem (AULA 11, p. 86, imagens sem texto).",
+    "características específicas de cada gênero (notícia, carta, e-mail, resenha, ata, verbete), além das menções em listas (AULA 11, pp. 3, 4, 8).",
+    "“exortativo”, citado só como alternativa de questão (AULA 11, p. 57), sem definição na teoria.",
+    "lógica formal rigorosa (AULA 11, p. 51, a aula diz que “foge ao nosso escopo”).",
+    "coesão, coerência, pontuação e concordância, que são outras aulas da pasta (não usadas).",
+    "gabaritos e análises das questões comentadas a partir da p. 90 (banco, não teoria)."
+  ],
+  "fontesCentral": {
+    "AULA 11": {
+      "arquivo": "Língua Portuguesa/11. Compreensão e intelecção de text.txt",
+      "secao": "teoria, pp. 3–89 (página = rodapé N/277)"
+    },
+    "NIVEL": {
+      "arquivo": "Língua Portuguesa/1. Nivelamento.txt",
+      "secao": "1.18 Interpretação de Texto, linhas 9348–9719"
+    }
+  },
+  "origemFormato": "mapa.md convertido para JSON na auditoria 2026-12-09 (o .md fica como fonte)"
+}
