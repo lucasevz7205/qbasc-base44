@@ -1,0 +1,93 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { URL, fileURLToPath } from 'node:url';
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { registerHooks } from 'node:module';
+
+const hooks = registerHooks({
+  resolve(specifier, context, nextResolve) {
+    if (specifier.startsWith('@/lib/')) {
+      return nextResolve(new URL('../src/lib/' + specifier.slice(6) + '.js', import.meta.url).href, context);
+    }
+    return nextResolve(specifier, context);
+  },
+});
+const { adaptStudy } = await import('../src/lib/qb-real-model.js');
+const { mapKeywords, segmentSummary, recalledKeywords, keywordHint } = await import('../src/lib/map-keywords.js');
+hooks.deregister();
+
+function kitModules() {
+  const root = new URL('../src/data/kits/', import.meta.url);
+  const rootPath = fileURLToPath(root);
+  const modules = {};
+  const walk = dir => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (/^(mapa|cartoes|itens)\.json$/i.test(entry.name)) {
+        const rel = path.relative(rootPath, full).replace(/\\/g, '/');
+        modules[`../../data/kits/${rel}`] = { default: JSON.parse(fs.readFileSync(full, 'utf8')) };
+      }
+    }
+  };
+  walk(rootPath);
+  return modules;
+}
+
+const summary = 'A Constituição de 1824 criou o Poder Moderador, exercido pelo Imperador, que controlava na prática os demais poderes.';
+
+test('mapKeywords só devolve trechos presentes na síntese e confere o rótulo', () => {
+  const hit = mapKeywords('cp-10', '0.0.1.0', 'Poder Moderador como quarto poder', 'Era um poder acima do Executivo, exercido pelo Imperador, que controlava na prática o governo.');
+  assert.equal(hit.prime, 'poder acima do Executivo');
+  assert.deepEqual(hit.keywords, ['exercido pelo Imperador', 'controlava na prática']);
+  const partial = mapKeywords('cp-10', '0.0.1.0', 'Poder Moderador como quarto poder', 'Era um poder acima do Executivo.');
+  assert.deepEqual(partial.keywords, []);
+  assert.equal(mapKeywords('cp-10', '0.0.1.0', 'Outro rótulo', 'poder acima do Executivo'), null);
+  assert.equal(mapKeywords('xx-1', '0.0', 'x', 'y'), null);
+});
+
+test('segmentSummary preserva o texto inteiro e marca prime e chaves sem sobreposição', () => {
+  const parts = segmentSummary(summary, 'criou o Poder Moderador', ['Poder Moderador', 'exercido pelo Imperador', 'controlava na prática']);
+  assert.equal(parts.map(p => p.text).join(''), summary);
+  assert.deepEqual(parts.filter(p => p.kind !== 'text').map(p => [p.kind, p.text]), [
+    ['prime', 'criou o Poder Moderador'], ['key', 'exercido pelo Imperador'], ['key', 'controlava na prática'],
+  ]);
+});
+
+test('recalledKeywords aceita flexões e ignora o que não foi dito', () => {
+  const got = recalledKeywords('o imperador exercia esse poder e controlava tudo na prática', ['exercido pelo Imperador', 'controlava na prática', 'dissolução da Assembleia Constituinte']);
+  assert.ok(got.has('controlava na prática'));
+  assert.ok(got.has('exercido pelo Imperador'));
+  assert.ok(!got.has('dissolução da Assembleia Constituinte'));
+});
+
+test('keywordHint dá iniciais e depois a frase com lacuna', () => {
+  assert.equal(keywordHint('Poder Moderador', summary, 1), 'P____ M________');
+  assert.match(keywordHint('exercido pelo Imperador', summary, 2), /_____/);
+});
+
+test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy', () => {
+  const records = {
+    edital: [
+      { id: 'cp-10', sigla: 'CP', materia: 'Conhecimentos sobre a Câmara', num: '10', titulo: 'Império', ordem: 1, materiaOrdem: 1 },
+      { id: 'da-8-3', sigla: 'DA', materia: 'Direito Administrativo', num: '8.3', titulo: 'Contratos', ordem: 2, materiaOrdem: 2 },
+      { id: 'lg-6-2', sigla: 'LG', materia: 'Língua Portuguesa', num: '6.2', titulo: 'Sintaxe', ordem: 3, materiaOrdem: 3 },
+    ],
+    questoes: [], respostas: [], revisao: [],
+  };
+  const { QB_DATA } = adaptStudy(records, { role: 'admin' }, new Date('2026-12-09T15:00:00Z'), { centralKitModules: kitModules() });
+  for (const topicId of ['cp-10', 'da-8-3', 'lg-6-2']) {
+    const map = QB_DATA.mindMaps.find(m => m.topicId === topicId);
+    assert.ok(map, topicId + ' sem mapa');
+    const withKeys = map.nodes.filter(n => QB_DATA.concepts[n.id]?.prime || QB_DATA.concepts[n.id]?.keywords?.length);
+    assert.ok(withKeys.length >= map.nodes.length * 0.8, `${topicId}: ${withKeys.length}/${map.nodes.length} nós com chaves`);
+    for (const n of withKeys) {
+      const c = QB_DATA.concepts[n.id];
+      for (const k of [c.prime, ...c.keywords].filter(Boolean)) assert.ok(c.summary.includes(k), `${n.id}: "${k}" fora da síntese`);
+    }
+    for (const l of map.links) {
+      assert.ok(map.nodes.some(n => n.id === l.from) && map.nodes.some(n => n.id === l.to));
+    }
+  }
+});
