@@ -13,7 +13,7 @@
     "origem": "auditoria 2026-12-09",
     "marcarComoErroLucas": false,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "origemAnterior": "inédito Claude",
     "enunciadoAnterior": "A urgência dispensa todas as formalidades regimentais, inclusive os pareceres.",
     "mecanismo": "F5",
@@ -23,8 +23,15 @@
     "correcaoMinima": "Trocar “inclusive os pareceres das Comissões, que podem ser substituídos pela deliberação direta do Plenário” por “salvo os pareceres das Comissões ou de Relator designado”.",
     "ref": "RICD, art. 152, caput e § 1º, II",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldadeAutor": 1
+    "revisaoCegaPendente": false,
+    "dificuldadeAutor": 1,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F5",
+      "obs": "A urgência não dispensa os pareceres das Comissões ou de Relator designado (art. 152, § 1º, II)."
+    }
   },
   {
     "id": "pl-2-1-r1-q02",
@@ -60,7 +67,7 @@
     "origem": "auditoria 2026-12-09",
     "marcarComoErroLucas": true,
     "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "origemAnterior": "inédito Claude",
     "enunciadoAnterior": "A discussão em Plenário é requisito indispensável que a urgência não dispensa.",
     "gabaritoAnterior": "E",
@@ -71,8 +78,15 @@
     "correcaoMinima": "Para tornar o item errado: trocar “O argumento não procede” por “O argumento procede” e “a urgência não dispensa parecer” por “a urgência dispensa parecer” (F5).",
     "ref": "RICD, art. 152, § 1º, II; art. 157, § 2º",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldadeAutor": 3
+    "revisaoCegaPendente": false,
+    "dificuldadeAutor": 3,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Combina o art. 157, § 2º (Ordem do Dia com parecer ou sem ele; Relator designado dá parecer verbal) com o art. 152, § 1º, II (parecer não se dispensa) para desfazer a aparente contradição."
+    }
   },
   {
     "id": "pl-2-1-r1-q04",
@@ -108,7 +122,7 @@
     "origem": "auditoria 2026-12-09",
     "marcarComoErroLucas": false,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "origemAnterior": "inédito Claude",
     "enunciadoAnterior": "O quorum para deliberação é um dos requisitos que não se dispensam na urgência.",
     "mecanismo": "V1",
@@ -118,8 +132,15 @@
     "correcaoMinima": "Para tornar o item errado: trocar “mas não se dispensa o quorum para deliberação” por “inclusive o quorum para deliberação” (F5).",
     "ref": "RICD, art. 152, caput e § 1º, III",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldadeAutor": 1
+    "revisaoCegaPendente": false,
+    "dificuldadeAutor": 1,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 152, § 1º, III: o quorum para deliberação não se dispensa."
+    }
   },
   {
     "id": "pl-2-1-r2-q01",
@@ -174,8 +195,8 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "marcarComoErroLucas": false,
-    "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "origemAnterior": "inédito Claude",
     "enunciadoAnterior": "A Mesa pode apresentar requerimento de urgência por dois terços de seus membros, em matéria de sua competência.",
     "mecanismo": "V1",
@@ -185,8 +206,15 @@
     "correcaoMinima": "Para tornar o item errado: trocar “dois terços” por “a maioria absoluta” (F4).",
     "ref": "RICD, art. 154, I",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldadeAutor": 2
+    "revisaoCegaPendente": false,
+    "dificuldadeAutor": 2,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 154, I, reproduzido. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "pl-2-1-r2-q04",
@@ -262,7 +290,7 @@
     "origem": "auditoria 2026-12-09",
     "marcarComoErroLucas": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "origemAnterior": "inédito Claude",
     "enunciadoAnterior": "A urgência do art. 155 pode ser requerida por um terço dos membros da Câmara.",
     "mecanismo": "F4",
@@ -272,8 +300,15 @@
     "correcaoMinima": "Trocar “um terço dos membros da Câmara” por “maioria absoluta da composição da Câmara”.",
     "ref": "RICD, art. 155, caput",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldadeAutor": 2
+    "revisaoCegaPendente": false,
+    "dificuldadeAutor": 2,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "Art. 155 exige maioria absoluta da composição (ou Líderes que a representem); um terço é o quorum do art. 154, II. Exige separar as duas urgências."
+    }
   },
   {
     "id": "pl-2-1-r3-q03",
@@ -289,7 +324,7 @@
     "origem": "auditoria 2026-12-09",
     "marcarComoErroLucas": true,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "origemAnterior": "inédito Claude",
     "enunciadoAnterior": "A urgência do art. 155 destina-se a matéria de relevante e inadiável interesse nacional.",
     "mecanismo": "V1",
@@ -299,8 +334,15 @@
     "correcaoMinima": "Para tornar o item errado: trocar “de relevante e inadiável interesse nacional” por “de interesse de qualquer bancada” (F1).",
     "ref": "RICD, art. 155, caput",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldadeAutor": 1
+    "revisaoCegaPendente": false,
+    "dificuldadeAutor": 1,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 155, caput, com remissão aos demais requisitos."
+    }
   },
   {
     "id": "pl-2-1-r3-q04",
@@ -355,8 +397,8 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "marcarComoErroLucas": false,
-    "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "origemAnterior": "inédito Claude",
     "enunciadoAnterior": "Aprovada a urgência, a matéria entra em discussão na sessão imediata, em primeiro lugar na Ordem do Dia.",
     "mecanismo": "V1",
@@ -366,8 +408,15 @@
     "correcaoMinima": "Para tornar o item errado: trocar “na sessão imediata” por “na segunda sessão seguinte” (F4).",
     "ref": "RICD, art. 157, caput",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldadeAutor": 2
+    "revisaoCegaPendente": false,
+    "dificuldadeAutor": 2,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 157, caput: sessão imediata, primeiro lugar na Ordem do Dia. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "pl-2-1-r4-q02",
@@ -403,7 +452,7 @@
     "origem": "auditoria 2026-12-09",
     "marcarComoErroLucas": false,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "origemAnterior": "inédito Claude",
     "enunciadoAnterior": "Findo o prazo concedido às comissões, anunciada a discussão sem parecer de qualquer comissão, o Presidente designa relator, que dá o parecer verbalmente.",
     "mecanismo": "V1",
@@ -413,8 +462,15 @@
     "correcaoMinima": "Para tornar o item errado: trocar “a seu pedido” por “a pedido de qualquer Líder” (F3).",
     "ref": "RICD, art. 157, § 2º",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldadeAutor": 2
+    "revisaoCegaPendente": false,
+    "dificuldadeAutor": 2,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Caso curto de aplicação direta do art. 157, § 2º, segunda parte."
+    }
   },
   {
     "id": "pl-2-1-r4-q04",
@@ -3789,10 +3845,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V2",
+      "obs": "Art. 37, II; omite 'e adotem outras medidas decorrentes de suas funções institucionais' sem tornar o item errado. Mecanismo cego V2 × autor V1 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q38",
@@ -3815,10 +3878,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 37, parágrafo único: nas remessas dos incisos II, III e V, quem remete é o Presidente da Câmara, não o da CPI."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q39",
@@ -3841,10 +3911,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 42: a reunião é presidida pelo Presidente da Câmara, não pelo Presidente de Comissão mais idoso (regra do art. 49 para reunião conjunta)."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q40",
@@ -3867,10 +3944,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 47, parágrafo único, reproduzido."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q41",
@@ -3893,10 +3977,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 49, caput: a reunião conjunta se faz por acordo dos respectivos Presidentes das Comissões, não por determinação do Presidente da Câmara."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q42",
@@ -3919,10 +4010,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 3,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Art. 49, § 2º: metade do prazo do Relator-Geral (10/2 = 5) e emendas aos Relatores-Parciais pela matéria. Cálculo imediato, uma regra só. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q43",
@@ -3945,10 +4043,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V2",
+      "obs": "Art. 51; omite 'observadas as normas fixadas neste Regimento e no Regulamento das Comissões'."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q44",
@@ -3971,10 +4076,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F2",
+      "obs": "Art. 60, II: incluídos os atos da administração indireta."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q45",
@@ -3997,10 +4109,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 1,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V2",
+      "obs": "Art. 60, III; a lista omite o Vice-Presidente da República e o AGU, mas incompleto não é errado. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q46",
@@ -4023,10 +4142,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 62, parágrafo único, IV: informações ao Presidente no último dia de cada mês, não no primeiro dia útil de cada semana (a entrega ao Relator, inc. VI, está certa)."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-q47",
@@ -4049,10 +4175,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 64: o assessoramento cabe ao órgão de assessoramento institucional da Câmara, não a assessoria própria contratada pela Comissão."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q106",
@@ -4075,10 +4208,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 101, caput (Res. 12/2019), reproduzido."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q107",
@@ -4101,10 +4241,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F2",
+      "obs": "Art. 101, § 2º: proposições do Senado, do Executivo, de cidadãos e outras são incluídas no sistema digital."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q108",
@@ -4127,10 +4274,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 107, § 2º; o recurso é o do art. 58, § 2º, I, da CF."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q109",
@@ -4153,10 +4307,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F2",
+      "obs": "Art. 108 inclui os projetos de decreto legislativo e de resolução."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q110",
@@ -4179,10 +4340,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 111, caput e § 3º."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q111",
@@ -4205,10 +4373,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 121, parágrafo único: sempre que possível pelos mesmos Relatores da proposição nas Comissões, não por Relator escolhido entre os Líderes. Mecanismo cego F4 × autor F3 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q112",
@@ -4231,10 +4406,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 1,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "Art. 122 (Res. 21/2021): Líderes que representem a maioria absoluta. 'Um décimo' imita quorum de outros requerimentos; exige saber a redação atual. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q113",
@@ -4257,10 +4439,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 123 reproduzido."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q114",
@@ -4283,10 +4472,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 3,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Art. 124, II; a pertinência temática (art. 125) é distrator. Caso de aplicação direta de uma regra. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q115",
@@ -4309,10 +4505,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 130, parágrafo único: o Presidente devolve o parecer à Comissão para reformulação; não arquiva nem designa Relator de Plenário."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q116",
@@ -4335,10 +4538,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 131. A segunda oração é glosa do 'salvo' (emenda, recurso e parecer não têm curso próprio); leitura aceitável, mas interpretativa."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q117",
@@ -4361,10 +4571,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 134 reproduzido."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q118",
@@ -4387,10 +4604,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "Art. 135 exige que a proposição já tenha recebido pareceres dos órgãos técnicos; 'independentemente' generaliza."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q119",
@@ -4413,10 +4637,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 136, caput, reproduzido."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q120",
@@ -4439,10 +4670,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 144, parágrafo único: a apreciação preliminar é parte integrante do turno em que se acha a matéria."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q121",
@@ -4465,10 +4703,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 3,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F6",
+      "obs": "Art. 147: reconhecidas a constitucionalidade e a juridicidade, essas preliminares não podem ser novamente arguidas. Caso de aplicação direta de uma regra. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q122",
@@ -4491,10 +4736,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 153, III, reproduzido."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q123",
@@ -4517,10 +4769,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 153, IV: apreciação na mesma sessão, não na sessão seguinte; a primeira parte (inc. I) está certa."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q124",
@@ -4543,10 +4802,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Combina o art. 156 (retirada do requerimento de urgência segue o art. 104) com o art. 104, § 2º (iniciativa coletiva: metade mais um dos subscritores)."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q125",
@@ -4569,10 +4835,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 165, § 1º: a discussão é feita sobre o conjunto da proposição e das emendas, não separadamente."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q126",
@@ -4595,10 +4868,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F2",
+      "obs": "Art. 166: a discussão é sempre reaberta; não depende de decisão do Presidente nem de ouvir o Colégio de Líderes."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q127",
@@ -4621,10 +4901,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 167, caput e parágrafo único."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q128",
@@ -4647,10 +4934,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 168: duas sessões em segundo turno, não três."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q129",
@@ -4673,10 +4967,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 170, II, reproduzido."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q130",
@@ -4699,10 +5000,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 171, § 3º: o primeiro subscritor fala antes dos oradores inscritos."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q131",
@@ -4725,10 +5033,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 179, parágrafo único: obedecido o interstício regimental, não dispensado."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q132",
@@ -4751,10 +5066,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F5",
+      "obs": "Art. 181: só por falta de quorum; a exceção por requerimento de Líderes não existe. Mecanismo cego F5 × autor F1 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q133",
@@ -4777,10 +5099,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 182, parágrafo único, reproduzido."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q134",
@@ -4803,10 +5132,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "Art. 183, § 2º: brancos em cédula e abstenções no sistema eletrônico só contam para quorum."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q135",
@@ -4829,10 +5165,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V3",
+      "obs": "Art. 184, parágrafo único; o acréscimo 'ainda que apresentado por Líder' mantém o alcance da regra, que não excepciona ninguém."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q136",
@@ -4855,10 +5198,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 185, § 4º: uma hora, não meia hora."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q137",
@@ -4881,10 +5231,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 187, § 4º, caput e incs. II e III."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q138",
@@ -4907,10 +5264,17 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 189, § 6º; a ressalva da CFT e da Comissão Especial não altera o certo."
+    }
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-q139",
@@ -4933,9 +5297,16 @@
     "fonteVerificada": true,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Combina o art. 190, parágrafo único (mesma regra para substitutivo do Senado a projeto da Câmara), com o inc. I (pareceres em sentidos diversos: votação em grupos). Mecanismo cego V1 × autor V4 (divergência só de mecanismo, anotada)."
+    }
   }
 ]
