@@ -325,7 +325,7 @@
     "pergunta": "Árvores de decisão, k-NN e SVM pertencem a qual paradigma de aprendizado?",
     "resposta": ["Supervisionado"],
     "explicacao": "Todos aprendem com exemplos de treino associados a saídas conhecidas.",
-    "fonte": "scikit-learn, User Guide, \"Supervised learning\"",
+    "fonte": "scikit-learn, User Guide, parte 1 \"Supervised learning\", scikit-learn.org/stable/user_guide.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
     "revisaoCegaPendente": true
