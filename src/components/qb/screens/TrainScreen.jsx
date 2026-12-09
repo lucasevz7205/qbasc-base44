@@ -157,6 +157,8 @@ export default function TrainScreen({ go, openArchitect, dispatch: dispatchProp,
             value={sel}
             onChange={setSel}
             allowRandomTraining
+            maxSize={680}
+            shortMaxSize={600}
             pending={pendingByTopic}
             linkInfo={linkInfo}
             onAction={i => {
