@@ -60,7 +60,7 @@ export function segmentSummary(summary, prime, keywords = []) {
 const STOP = new Set('a o as os e de da do das dos em no na nos nas um uma uns umas para por pelo pela pelos pelas com sem que se ao aos à às ou é ser são foi como mais mas não sua seu suas seus este esta isso essa esse the'.split(' '));
 const tokens = s => fold(s).split(/[^a-z0-9/]+/).filter(t => t && !STOP.has(t) && (t.length > 2 || /\d/.test(t)));
 // Radical simples: aproxima flexões (dispensável/dispensa, outorgou/outorga).
-const stem = t => /\d/.test(t) ? t : t.slice(0, Math.max(4, Math.ceil(t.length * 0.7)));
+const stem = t => /\d/.test(t) ? t : t.slice(0, 5);
 
 /**
  * Conferência local e imediata: a chave conta como evocada quando a maior parte
