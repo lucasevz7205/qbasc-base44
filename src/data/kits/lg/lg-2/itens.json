@@ -6,7 +6,7 @@
     "bloco": "Gênero",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Segundo a descrição de Mattoso Câmara Jr., o feminino é a forma marcada e o masculino, a não marcada, o que ajuda a explicar por que a expressão \"os deputados\" pode abranger deputados e deputadas.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nSegundo a descrição de Mattoso Câmara Jr., o feminino é a forma marcada e o masculino, a não marcada, o que ajuda a explicar por que a expressão \"os deputados\" pode abranger deputados e deputadas.",
     "assertiva": "Segundo a descrição de Mattoso Câmara Jr., o feminino é a forma marcada e o masculino, a não marcada, o que ajuda a explicar por que a expressão \"os deputados\" pode abranger deputados e deputadas.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
@@ -21,31 +21,37 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "o feminino é a forma marcada e o masculino, a não marcada"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q02",
     "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1",
     "tema": "Sobrecomum × comum de dois gêneros",
     "bloco": "Gênero",
-    "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
-    "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"Ele foi a principal testemunha\", o substantivo \"testemunha\" é classificado como comum de dois gêneros, porque o artigo varia conforme o sexo da pessoa referida.",
-    "assertiva": "Em \"Ele foi a principal testemunha\", o substantivo \"testemunha\" é classificado como comum de dois gêneros, porque o artigo varia conforme o sexo da pessoa referida.",
+    "contexto": "Em nota da assessoria de um gabinete, lê-se: \"O senador foi a principal vítima do golpe aplicado por telefone na semana passada.\"",
+    "comando": "Julgue o item a seguir, a respeito da categoria de gênero.",
+    "enunciado": "Em nota da assessoria de um gabinete, lê-se: \"O senador foi a principal vítima do golpe aplicado por telefone na semana passada.\"\nJulgue o item a seguir, a respeito da categoria de gênero.\nNo trecho, o substantivo \"vítima\" classifica-se como comum de dois gêneros, já que o artigo que o acompanha varia conforme o sexo da pessoa a que o nome se refere.",
+    "assertiva": "No trecho, o substantivo \"vítima\" classifica-se como comum de dois gêneros, já que o artigo que o acompanha varia conforme o sexo da pessoa a que o nome se refere.",
     "gabarito": "E",
-    "gabaritoDiscriminador": null,
     "mecanismo": "F3",
-    "evidencia": "F3 (falsificação): Troca sobrecomum por comum de dois gêneros.",
+    "evidencia": "F3 (troca de conceito): troca sobrecomum por comum de dois gêneros.",
     "vacina": "Artigo muda = comum de dois gêneros. Nada muda = sobrecomum.",
-    "comentario": "A assertiva está errada. Testemunha é sobrecomum: “No sobrecomum, nada varia: Ele foi a principal testemunha.” No comum de dois gêneros é que muda o artigo (o colega / a colega).",
+    "comentario": "A assertiva está errada. \"Vítima\" é sobrecomum: o senador é \"a vítima\", e a senadora também seria; o artigo não varia. A aula registra: “No sobrecomum, nada varia.” No comum de dois gêneros é que só o artigo muda.",
     "fonte": "Etapa 05 (Cap. 2-A), 2.2.3",
     "ref": "Etapa 05 (Cap. 2-A), 2.2.3",
-    "origem": "inédito Claude",
+    "origem": "auditoria 2026-12-09",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
     "trecho_decisivo_item": [
-      "o substantivo \"testemunha\" é classificado como comum de dois gêneros"
-    ]
+      "o substantivo \"vítima\" classifica-se como comum de dois gêneros"
+    ],
+    "origemAnterior": "inédito Claude",
+    "correcaoMinima": "Trocar \"comum de dois gêneros, já que o artigo que o acompanha varia\" por \"sobrecomum, já que o artigo que o acompanha não varia\".",
+    "dificuldadeAutor": 2,
+    "revisaoCegaPendente": true,
+    "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q03",
@@ -54,7 +60,7 @@
     "bloco": "Gênero",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. O adjetivo ligado a pronome de tratamento concorda com o gênero gramatical do pronome; por isso, para qualquer autoridade, escreve-se \"Vossa Excelência está atarefada\", já que \"Excelência\" é substantivo feminino.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nO adjetivo ligado a pronome de tratamento concorda com o gênero gramatical do pronome; por isso, para qualquer autoridade, escreve-se \"Vossa Excelência está atarefada\", já que \"Excelência\" é substantivo feminino.",
     "assertiva": "O adjetivo ligado a pronome de tratamento concorda com o gênero gramatical do pronome; por isso, para qualquer autoridade, escreve-se \"Vossa Excelência está atarefada\", já que \"Excelência\" é substantivo feminino.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -69,7 +75,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "escreve-se \"Vossa Excelência está atarefada\", já que \"Excelência\" é substantivo feminino"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q04",
@@ -78,7 +85,7 @@
     "bloco": "Número",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"O Deputado só poderá falar nos termos do Regimento\", o singular com artigo definido designa a classe inteira dos deputados, e não um deputado em particular.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nEm \"O Deputado só poderá falar nos termos do Regimento\", o singular com artigo definido designa a classe inteira dos deputados, e não um deputado em particular.",
     "assertiva": "Em \"O Deputado só poderá falar nos termos do Regimento\", o singular com artigo definido designa a classe inteira dos deputados, e não um deputado em particular.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
@@ -93,7 +100,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "o singular com artigo definido designa a classe inteira dos deputados"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q05",
@@ -102,7 +110,7 @@
     "bloco": "Número",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em reescritura de texto oficial, passar \"os vencimentos do servidor\" para \"o vencimento do servidor\" é mero ajuste de concordância, que não altera o sentido original.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nEm reescritura de texto oficial, passar \"os vencimentos do servidor\" para \"o vencimento do servidor\" é mero ajuste de concordância, que não altera o sentido original.",
     "assertiva": "Em reescritura de texto oficial, passar \"os vencimentos do servidor\" para \"o vencimento do servidor\" é mero ajuste de concordância, que não altera o sentido original.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -117,7 +125,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "é mero ajuste de concordância, que não altera o sentido original"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q06",
@@ -126,7 +135,7 @@
     "bloco": "Número",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Nas frases \"Deputados apresentaram emendas\" e \"Os deputados apresentaram emendas\", a forma do nome é a mesma e, por isso, a referência também é a mesma.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nNas frases \"Deputados apresentaram emendas\" e \"Os deputados apresentaram emendas\", a forma do nome é a mesma e, por isso, a referência também é a mesma.",
     "assertiva": "Nas frases \"Deputados apresentaram emendas\" e \"Os deputados apresentaram emendas\", a forma do nome é a mesma e, por isso, a referência também é a mesma.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -141,31 +150,36 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "a forma do nome é a mesma e, por isso, a referência também é a mesma"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q07",
     "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3",
-    "tema": "Concordância × sentido",
+    "tema": "Concordância × sentido no pronome de tratamento",
     "bloco": "Pessoa",
-    "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
-    "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"Vossa Excelência tem a palavra\", o verbo está na terceira pessoa, mas a forma designa o ouvinte, isto é, a segunda pessoa no sentido.",
-    "assertiva": "Em \"Vossa Excelência tem a palavra\", o verbo está na terceira pessoa, mas a forma designa o ouvinte, isto é, a segunda pessoa no sentido.",
+    "contexto": "Ao final de um ofício enviado a um cidadão que apresentou sugestão legislativa, lê-se: \"Vossa Senhoria receberá a resposta da Comissão por escrito, no endereço informado.\"",
+    "comando": "Julgue o item a seguir, a respeito da categoria de pessoa.",
+    "enunciado": "Ao final de um ofício enviado a um cidadão que apresentou sugestão legislativa, lê-se: \"Vossa Senhoria receberá a resposta da Comissão por escrito, no endereço informado.\"\nJulgue o item a seguir, a respeito da categoria de pessoa.\nNo trecho, o verbo \"receberá\" concorda na terceira pessoa, mas o pronome de tratamento designa o próprio destinatário do ofício, que é a segunda pessoa no sentido.",
+    "assertiva": "No trecho, o verbo \"receberá\" concorda na terceira pessoa, mas o pronome de tratamento designa o próprio destinatário do ofício, que é a segunda pessoa no sentido.",
     "gabarito": "C",
-    "gabaritoDiscriminador": null,
     "mecanismo": "V1",
-    "evidencia": "V1 (paráfrase fiel): Paráfrase do quadro concordância × sentido.",
-    "vacina": "Tratamento: concordância na terceira, sentido na segunda.",
-    "comentario": "A assertiva está correta. O quadro da aula registra: “Vossa Excelência tem a palavra: verbo na terceira, ouvinte designado.”",
+    "evidencia": "V1 (paráfrase fiel): aplica a um novo pronome de tratamento o quadro concordância × sentido.",
+    "vacina": "Pronome de tratamento: concordância na terceira, sentido na segunda.",
+    "comentario": "A assertiva está correta. O mapa registra que pronomes como Vossa Excelência e você “são segunda pessoa no sentido e terceira na concordância”. Vossa Senhoria segue a mesma regra: o verbo vai à terceira pessoa, e o pronome designa o ouvinte (o destinatário).",
     "fonte": "Etapa 05 (Cap. 2-A), 2.4.4",
     "ref": "Etapa 05 (Cap. 2-A), 2.4.4",
-    "origem": "inédito Claude",
+    "origem": "auditoria 2026-12-09",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
     "trecho_decisivo_item": [
-      "o verbo está na terceira pessoa, mas a forma designa o ouvinte"
-    ]
+      "o verbo \"receberá\" concorda na terceira pessoa, mas o pronome de tratamento designa o próprio destinatário"
+    ],
+    "origemAnterior": "inédito Claude",
+    "dificuldadeAutor": 1,
+    "revisaoCegaPendente": true,
+    "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q08",
@@ -174,7 +188,7 @@
     "bloco": "Pessoa",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Para Benveniste, eu, tu e ele são três pessoas equivalentes do discurso, todas com o mesmo estatuto.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nPara Benveniste, eu, tu e ele são três pessoas equivalentes do discurso, todas com o mesmo estatuto.",
     "assertiva": "Para Benveniste, eu, tu e ele são três pessoas equivalentes do discurso, todas com o mesmo estatuto.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -189,7 +203,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "eu, tu e ele são três pessoas equivalentes do discurso"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q09",
@@ -198,7 +213,7 @@
     "bloco": "Pessoa",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Quando um líder diz à Mesa \"Nós, da bancada, não fomos consultados\", o \"nós\" é inclusivo, pois abrange o ouvinte.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nQuando um líder diz à Mesa \"Nós, da bancada, não fomos consultados\", o \"nós\" é inclusivo, pois abrange o ouvinte.",
     "assertiva": "Quando um líder diz à Mesa \"Nós, da bancada, não fomos consultados\", o \"nós\" é inclusivo, pois abrange o ouvinte.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -213,31 +228,36 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "o \"nós\" é inclusivo, pois abrange o ouvinte"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q10",
     "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4",
     "tema": "Presente com valor de futuro",
     "bloco": "Tempo",
-    "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
-    "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"A sessão começa amanhã às 9 horas\", a forma verbal está no presente, mas o fato é futuro.",
-    "assertiva": "Em \"A sessão começa amanhã às 9 horas\", a forma verbal está no presente, mas o fato é futuro.",
+    "contexto": "No aviso afixado na entrada de uma comissão, lê-se: \"O prazo para apresentação de emendas termina na próxima sexta-feira, às 18 horas.\"",
+    "comando": "Julgue o item a seguir, a respeito da categoria de tempo.",
+    "enunciado": "No aviso afixado na entrada de uma comissão, lê-se: \"O prazo para apresentação de emendas termina na próxima sexta-feira, às 18 horas.\"\nJulgue o item a seguir, a respeito da categoria de tempo.\nNo aviso, a forma verbal \"termina\" está no presente do indicativo, mas o fato a que se refere é futuro, o que mostra que a forma verbal e a época do fato podem divergir.",
+    "assertiva": "No aviso, a forma verbal \"termina\" está no presente do indicativo, mas o fato a que se refere é futuro, o que mostra que a forma verbal e a época do fato podem divergir.",
     "gabarito": "C",
-    "gabaritoDiscriminador": null,
     "mecanismo": "V1",
-    "evidencia": "V1 (paráfrase fiel): Paráfrase do exemplo da aula.",
+    "evidencia": "V1 (paráfrase fiel): aplica a um novo exemplo a distinção entre tempo verbal e tempo cronológico.",
     "vacina": "Forma de presente pode ter sentido de futuro.",
-    "comentario": "A assertiva está correta. A aula analisa: “Na primeira, a forma é de presente, e o fato é futuro.”",
+    "comentario": "A assertiva está correta. A forma \"termina\" é de presente, e o fato (o fim do prazo) ainda vai ocorrer. O mapa registra: “A forma do verbo não coincide, necessariamente, com a época do fato.”",
     "fonte": "Etapa 06 (Cap. 2-B), 2.5.1",
     "ref": "Etapa 06 (Cap. 2-B), 2.5.1",
-    "origem": "inédito Claude",
+    "origem": "auditoria 2026-12-09",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
     "trecho_decisivo_item": [
-      "a forma verbal está no presente, mas o fato é futuro"
-    ]
+      "a forma verbal \"termina\" está no presente do indicativo, mas o fato a que se refere é futuro"
+    ],
+    "origemAnterior": "inédito Claude",
+    "dificuldadeAutor": 1,
+    "revisaoCegaPendente": true,
+    "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q11",
@@ -246,7 +266,7 @@
     "bloco": "Tempo",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. No pretérito mais-que-perfeito, segundo a análise de Reichenbach, o evento é posterior ao momento de referência, que por sua vez é anterior ao momento da fala.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nNo pretérito mais-que-perfeito, segundo a análise de Reichenbach, o evento é posterior ao momento de referência, que por sua vez é anterior ao momento da fala.",
     "assertiva": "No pretérito mais-que-perfeito, segundo a análise de Reichenbach, o evento é posterior ao momento de referência, que por sua vez é anterior ao momento da fala.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -258,7 +278,8 @@
     "ref": "Etapa 06 (Cap. 2-B), 2.5.2",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q12",
@@ -267,7 +288,7 @@
     "bloco": "Tempo",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"O relator teria aceitado a emenda\", o futuro do pretérito indica que o autor do texto garante que o relator aceitou a emenda.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nEm \"O relator teria aceitado a emenda\", o futuro do pretérito indica que o autor do texto garante que o relator aceitou a emenda.",
     "assertiva": "Em \"O relator teria aceitado a emenda\", o futuro do pretérito indica que o autor do texto garante que o relator aceitou a emenda.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -282,7 +303,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "o futuro do pretérito indica que o autor do texto garante que o relator aceitou a emenda"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q13",
@@ -291,7 +313,7 @@
     "bloco": "Modo e modalidade",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. A modalidade é a expressão da atitude do falante em relação ao que diz e pode ser expressa por advérbios, verbos auxiliares modais e predicados cristalizados, além do modo verbal.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nA modalidade é a expressão da atitude do falante em relação ao que diz e pode ser expressa por advérbios, verbos auxiliares modais e predicados cristalizados, além do modo verbal.",
     "assertiva": "A modalidade é a expressão da atitude do falante em relação ao que diz e pode ser expressa por advérbios, verbos auxiliares modais e predicados cristalizados, além do modo verbal.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
@@ -306,7 +328,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "A modalidade é a expressão da atitude do falante em relação ao que diz"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q14",
@@ -315,7 +338,7 @@
     "bloco": "Modo e modalidade",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. O modo verbal é o único meio de que a língua dispõe para exprimir a modalidade.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nO modo verbal é o único meio de que a língua dispõe para exprimir a modalidade.",
     "assertiva": "O modo verbal é o único meio de que a língua dispõe para exprimir a modalidade.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -330,7 +353,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "O modo verbal é o único meio de que a língua dispõe para exprimir a modalidade."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q15",
@@ -339,7 +363,7 @@
     "bloco": "Modo e modalidade",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em texto normativo, o verbo \"poderá\" impõe obrigação, enquanto \"deverá\" concede faculdade.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nEm texto normativo, o verbo \"poderá\" impõe obrigação, enquanto \"deverá\" concede faculdade.",
     "assertiva": "Em texto normativo, o verbo \"poderá\" impõe obrigação, enquanto \"deverá\" concede faculdade.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -354,7 +378,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "verbo \"poderá\" impõe obrigação, enquanto \"deverá\" concede faculdade."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q16",
@@ -363,7 +388,7 @@
     "bloco": "Aspecto",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Falou e falava situam o fato no passado, e a diferença entre as duas formas é de aspecto, e não de tempo.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nFalou e falava situam o fato no passado, e a diferença entre as duas formas é de aspecto, e não de tempo.",
     "assertiva": "Falou e falava situam o fato no passado, e a diferença entre as duas formas é de aspecto, e não de tempo.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
@@ -379,7 +404,8 @@
     "trecho_decisivo_item": [
       "Falou e falava situam o fato no passado",
       "diferença entre as duas formas é de aspecto, e não de tempo."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q17",
@@ -388,7 +414,7 @@
     "bloco": "Aspecto",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. O aspecto perfectivo indica que a situação foi breve, ao passo que o imperfectivo indica que ela foi longa.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nO aspecto perfectivo indica que a situação foi breve, ao passo que o imperfectivo indica que ela foi longa.",
     "assertiva": "O aspecto perfectivo indica que a situação foi breve, ao passo que o imperfectivo indica que ela foi longa.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -404,7 +430,8 @@
     "trecho_decisivo_item": [
       "aspecto perfectivo indica que a situação foi breve",
       "imperfectivo indica que ela foi longa."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q18",
@@ -413,7 +440,7 @@
     "bloco": "Aspecto",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em reescritura, substituir \"tem realizado\" por \"realizou\" preserva o sentido original do trecho.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nEm reescritura, substituir \"tem realizado\" por \"realizou\" preserva o sentido original do trecho.",
     "assertiva": "Em reescritura, substituir \"tem realizado\" por \"realizou\" preserva o sentido original do trecho.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -428,31 +455,36 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "substituir \"tem realizado\" por \"realizou\" preserva o sentido original do trecho."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q19",
     "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7",
     "tema": "Sujeito com papel de instrumento",
     "bloco": "Papéis semânticos",
-    "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
-    "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"A chave abriu o arquivo\", \"A chave\" é o sujeito da oração e desempenha o papel semântico de instrumento.",
-    "assertiva": "Em \"A chave abriu o arquivo\", \"A chave\" é o sujeito da oração e desempenha o papel semântico de instrumento.",
+    "contexto": "Na reportagem sobre a inauguração de um novo anexo, lê-se: \"A tesoura cortou a fita às 10 horas, sob aplausos dos servidores.\"",
+    "comando": "Julgue o item a seguir, a respeito de função sintática e papel semântico.",
+    "enunciado": "Na reportagem sobre a inauguração de um novo anexo, lê-se: \"A tesoura cortou a fita às 10 horas, sob aplausos dos servidores.\"\nJulgue o item a seguir, a respeito de função sintática e papel semântico.\nNo trecho, \"A tesoura\" exerce a função sintática de sujeito, mas desempenha o papel semântico de instrumento, pois é o meio pelo qual alguém, não mencionado, realiza a ação.",
+    "assertiva": "No trecho, \"A tesoura\" exerce a função sintática de sujeito, mas desempenha o papel semântico de instrumento, pois é o meio pelo qual alguém, não mencionado, realiza a ação.",
     "gabarito": "C",
-    "gabaritoDiscriminador": null,
     "mecanismo": "V1",
-    "evidencia": "V1 (paráfrase fiel): Aplicação do quadro da aula.",
+    "evidencia": "V1 (paráfrase fiel): aplica a um novo exemplo a distinção entre função e papel.",
     "vacina": "Sujeito é função; instrumento é papel.",
-    "comentario": "A assertiva está correta. A aula registra “Sujeito é função; agente é papel.” e analisa essa mesma frase: o sujeito “A chave” é instrumento.",
+    "comentario": "A assertiva está correta. A aula registra: “Sujeito é função; agente é papel.” O sujeito pode ser agente, paciente, experienciador, causa ou instrumento. A tesoura não age com controle e intenção: é o meio usado por quem cortou a fita.",
     "fonte": "Etapa 07 (Cap. 2-C), 2.8.2",
     "ref": "Etapa 07 (Cap. 2-C), 2.8.2",
-    "origem": "inédito Claude",
+    "origem": "auditoria 2026-12-09",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
     "trecho_decisivo_item": [
-      "\"A chave\" é o sujeito da oração e desempenha o papel semântico de instrumento."
-    ]
+      "\"A tesoura\" exerce a função sintática de sujeito, mas desempenha o papel semântico de instrumento"
+    ],
+    "origemAnterior": "inédito Claude",
+    "dificuldadeAutor": 2,
+    "revisaoCegaPendente": true,
+    "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q20",
@@ -461,7 +493,7 @@
     "bloco": "Papéis semânticos",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"A chuva atrasou a sessão\", \"a chuva\" é o sujeito da oração e, por isso, desempenha o papel semântico de agente.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nEm \"A chuva atrasou a sessão\", \"a chuva\" é o sujeito da oração e, por isso, desempenha o papel semântico de agente.",
     "assertiva": "Em \"A chuva atrasou a sessão\", \"a chuva\" é o sujeito da oração e, por isso, desempenha o papel semântico de agente.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -476,7 +508,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "\"a chuva\" é o sujeito da oração e, por isso, desempenha o papel semântico de agente."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q21",
@@ -485,7 +518,7 @@
     "bloco": "Papéis semânticos",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"A Mesa enviou o projeto ao Senado ontem, por ofício\", os termos \"ontem\" e \"por ofício\" são adjuntos, e não argumentos exigidos pelo verbo \"enviar\".",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nEm \"A Mesa enviou o projeto ao Senado ontem, por ofício\", os termos \"ontem\" e \"por ofício\" são adjuntos, e não argumentos exigidos pelo verbo \"enviar\".",
     "assertiva": "Em \"A Mesa enviou o projeto ao Senado ontem, por ofício\", os termos \"ontem\" e \"por ofício\" são adjuntos, e não argumentos exigidos pelo verbo \"enviar\".",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
@@ -500,7 +533,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "\"ontem\" e \"por ofício\" são adjuntos, e não argumentos exigidos pelo verbo \"enviar\"."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q22",
@@ -509,7 +543,7 @@
     "bloco": "Voz e nominalização",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Na passagem da voz ativa para a passiva, as funções sintáticas mudam, mas os papéis semânticos permanecem: em \"O projeto foi aprovado pelo Plenário\", o Plenário continua agente e o projeto, paciente.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nNa passagem da voz ativa para a passiva, as funções sintáticas mudam, mas os papéis semânticos permanecem: em \"O projeto foi aprovado pelo Plenário\", o Plenário continua agente e o projeto, paciente.",
     "assertiva": "Na passagem da voz ativa para a passiva, as funções sintáticas mudam, mas os papéis semânticos permanecem: em \"O projeto foi aprovado pelo Plenário\", o Plenário continua agente e o projeto, paciente.",
     "gabarito": "C",
     "gabaritoDiscriminador": null,
@@ -524,7 +558,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "as funções sintáticas mudam, mas os papéis semânticos permanecem"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q23",
@@ -533,7 +568,7 @@
     "bloco": "Voz e nominalização",
     "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
     "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. Em \"a leitura da ata\", o termo \"da ata\" representa o agente e, por isso, é classificado como adjunto adnominal.",
+    "enunciado": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.\nJulgue o item a seguir, a respeito de categorias semânticas.\nEm \"a leitura da ata\", o termo \"da ata\" representa o agente e, por isso, é classificado como adjunto adnominal.",
     "assertiva": "Em \"a leitura da ata\", o termo \"da ata\" representa o agente e, por isso, é classificado como adjunto adnominal.",
     "gabarito": "E",
     "gabaritoDiscriminador": null,
@@ -548,30 +583,514 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "\"da ata\" representa o agente e, por isso, é classificado como adjunto adnominal."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-q24",
     "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8",
-    "tema": "Ambiguidade de \"de\"",
+    "tema": "Ambiguidade de \"de\" após nominalização",
     "bloco": "Voz e nominalização",
-    "contexto": "Na revisão de textos e pareceres da Câmara dos Deputados, o analista legislativo precisa distinguir categorias semânticas.",
-    "comando": "Julgue o item a seguir, a respeito de categorias semânticas.",
-    "enunciado": "Julgue o item a seguir, a respeito de categorias semânticas. A expressão \"a crítica do relator\", fora de contexto, é ambígua, porque o relator pode ser tanto quem criticou (agente) quanto quem foi criticado (paciente).",
-    "assertiva": "A expressão \"a crítica do relator\", fora de contexto, é ambígua, porque o relator pode ser tanto quem criticou (agente) quanto quem foi criticado (paciente).",
+    "contexto": "Um memorando interno traz, sem outra informação, a frase: \"A avaliação do coordenador será encaminhada à Diretoria na próxima semana.\"",
+    "comando": "Julgue o item a seguir, a respeito de nominalização e papéis semânticos.",
+    "enunciado": "Um memorando interno traz, sem outra informação, a frase: \"A avaliação do coordenador será encaminhada à Diretoria na próxima semana.\"\nJulgue o item a seguir, a respeito de nominalização e papéis semânticos.\nFora de contexto, a expressão \"a avaliação do coordenador\" é ambígua, pois o coordenador pode ser quem avaliou, com papel de agente, ou quem foi avaliado, com papel de paciente.",
+    "assertiva": "Fora de contexto, a expressão \"a avaliação do coordenador\" é ambígua, pois o coordenador pode ser quem avaliou, com papel de agente, ou quem foi avaliado, com papel de paciente.",
     "gabarito": "C",
-    "gabaritoDiscriminador": null,
     "mecanismo": "V1",
-    "evidencia": "V1 (paráfrase fiel): Paráfrase da tabela de ambiguidade.",
+    "evidencia": "V1 (paráfrase fiel): aplica a um novo exemplo a ambiguidade de \"de + nome\" após nominalização.",
     "vacina": "De + nome após nominalização: agente ou paciente.",
-    "comentario": "A assertiva está correta. A aula registra: “De + nome, depois de nominalização, pode ser agente ou paciente: a crítica do relator é ambígua.”",
+    "comentario": "A assertiva está correta. A aula registra que “De + nome, depois de nominalização, pode ser agente ou paciente”. Em \"a avaliação do coordenador\", só o contexto diz se o coordenador avaliou ou foi avaliado.",
     "fonte": "Etapa 07 (Cap. 2-C), 2.8.6",
     "ref": "Etapa 07 (Cap. 2-C), 2.8.6",
-    "origem": "inédito Claude",
+    "origem": "auditoria 2026-12-09",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
     "trecho_decisivo_item": [
-      "expressão \"a crítica do relator\", fora de contexto, é ambígua"
+      "a expressão \"a avaliação do coordenador\" é ambígua"
+    ],
+    "origemAnterior": "inédito Claude",
+    "dificuldadeAutor": 1,
+    "revisaoCegaPendente": true,
+    "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "lg-2-q25",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1.1",
+    "tema": "Todo substantivo tem gênero",
+    "bloco": "Gênero",
+    "contexto": "Ao revisar o parecer de uma comissão, o analista observa que \"a mesa\", \"o projeto\" e \"a emenda\" pedem artigos e adjetivos no masculino ou no feminino, embora nenhum desses nomes designe ser com sexo.",
+    "comando": "Julgue o item a seguir, relativo à categoria de gênero.",
+    "enunciado": "Ao revisar o parecer de uma comissão, o analista observa que \"a mesa\", \"o projeto\" e \"a emenda\" pedem artigos e adjetivos no masculino ou no feminino, embora nenhum desses nomes designe ser com sexo.\nJulgue o item a seguir, relativo à categoria de gênero.\nO caso ilustra que todo substantivo da língua pertence a um gênero gramatical, ao passo que a correspondência entre gênero e sexo só se verifica em parte dos nomes que designam seres animados.",
+    "assertiva": "O caso ilustra que todo substantivo da língua pertence a um gênero gramatical, ao passo que a correspondência entre gênero e sexo só se verifica em parte dos nomes que designam seres animados.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “Todo substantivo pertence a um gênero; o sexo só aparece em parte dos seres animados.” (mapa, r1.1)",
+    "vacina": "Gênero é classe de todo substantivo; sexo só em parte dos animados.",
+    "comentario": "A assertiva está correta. O mapa registra: “Todo substantivo pertence a um gênero; o sexo só aparece em parte dos seres animados.” Mesa, projeto e emenda têm gênero sem ter sexo.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.2.1",
+    "ref": "Etapa 05 (Cap. 2-A), 2.2.1",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "todo substantivo da língua pertence a um gênero gramatical"
+    ]
+  },
+  {
+    "id": "lg-2-q26",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1.2",
+    "tema": "Cargo no feminino, adjetivo e pessoa no ofício",
+    "bloco": "Gênero",
+    "contexto": "Em minuta de ofício dirigido a uma mulher que chefia um ministério, lê-se: \"Senhora Ministra, Vossa Excelência ficou convicta de que o prazo é suficiente? Aguardamos sua manifestação.\"",
+    "comando": "Julgue o item a seguir, a respeito das categorias de gênero e pessoa na minuta.",
+    "enunciado": "Em minuta de ofício dirigido a uma mulher que chefia um ministério, lê-se: \"Senhora Ministra, Vossa Excelência ficou convicta de que o prazo é suficiente? Aguardamos sua manifestação.\"\nJulgue o item a seguir, a respeito das categorias de gênero e pessoa na minuta.\nNa minuta, o cargo vai ao feminino por ser ocupado por mulher, o adjetivo \"convicta\" concorda com o sexo da destinatária, e o verbo \"ficou\" permanece na terceira pessoa.",
+    "assertiva": "Na minuta, o cargo vai ao feminino por ser ocupado por mulher, o adjetivo \"convicta\" concorda com o sexo da destinatária, e o verbo \"ficou\" permanece na terceira pessoa.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “O cargo ocupado por mulher vai ao feminino, e o adjetivo ligado ao pronome de tratamento concorda com o sexo da pessoa.” (mapa, r1.2); pronomes de tratamento são “terceira na concordância” (mapa, r3).",
+    "vacina": "Cargo e adjetivo seguem a pessoa (feminino); o verbo segue o pronome (terceira pessoa).",
+    "comentario": "A assertiva está correta e combina três regras. O mapa registra que “O cargo ocupado por mulher vai ao feminino, e o adjetivo ligado ao pronome de tratamento concorda com o sexo da pessoa”; e que Vossa Excelência é segunda pessoa no sentido e “terceira na concordância”. Por isso: Senhora Ministra, convicta, ficou.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.2.5 e 2.4.4",
+    "ref": "Etapa 05 (Cap. 2-A), 2.2.5 e 2.4.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "o adjetivo \"convicta\" concorda com o sexo da destinatária, e o verbo \"ficou\" permanece na terceira pessoa"
+    ]
+  },
+  {
+    "id": "lg-2-q27",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2.1",
+    "tema": "Coletivo e concordância",
+    "bloco": "Número",
+    "contexto": "Em ata de reunião, lê-se: \"A bancada decidiu apoiar a proposta do relator por unanimidade.\" Um revisor sugere alterar a concordância do verbo.",
+    "comando": "Julgue o item a seguir, a respeito da categoria de número.",
+    "enunciado": "Em ata de reunião, lê-se: \"A bancada decidiu apoiar a proposta do relator por unanimidade.\" Um revisor sugere alterar a concordância do verbo.\nJulgue o item a seguir, a respeito da categoria de número.\nComo o substantivo \"bancada\" designa vários parlamentares, a concordância adequada exige o verbo no plural, de modo que a redação correta seria \"A bancada decidiram apoiar a proposta\".",
+    "assertiva": "Como o substantivo \"bancada\" designa vários parlamentares, a concordância adequada exige o verbo no plural, de modo que a redação correta seria \"A bancada decidiram apoiar a proposta\".",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "evidencia": "F3 (troca de conceito): troca a forma singular do coletivo, que pede verbo no singular, pela ideia de pluralidade. Mapa, r2.1: “Coletivo tem forma singular e pede verbo no singular”.",
+    "vacina": "Coletivo: sentido de muitos, forma e verbo no singular.",
+    "comentario": "A assertiva está errada. O mapa registra: “Coletivo tem forma singular e pede verbo no singular”. \"A bancada decidiu\" está correto; o revisor não deve alterar a concordância.",
+    "correcaoMinima": "Trocar “exige o verbo no plural, de modo que a redação correta seria \"A bancada decidiram apoiar a proposta\"” por “mantém o verbo no singular, como em \"A bancada decidiu apoiar a proposta\"”.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.3",
+    "ref": "Etapa 05 (Cap. 2-A), 2.3.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "a concordância adequada exige o verbo no plural"
+    ]
+  },
+  {
+    "id": "lg-2-q28",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2.2",
+    "tema": "Plural sem quantidade",
+    "bloco": "Número",
+    "contexto": "Uma nota da Secretaria-Geral informa: \"Os anais da sessão solene já estão disponíveis para consulta na biblioteca.\"",
+    "comando": "Julgue o item a seguir, a respeito da categoria de número.",
+    "enunciado": "Uma nota da Secretaria-Geral informa: \"Os anais da sessão solene já estão disponíveis para consulta na biblioteca.\"\nJulgue o item a seguir, a respeito da categoria de número.\nNo trecho, o nome \"anais\" tem forma e concordância de plural, mas designa uma única publicação, o que mostra que o plural nem sempre indica quantidade de seres.",
+    "assertiva": "No trecho, o nome \"anais\" tem forma e concordância de plural, mas designa uma única publicação, o que mostra que o plural nem sempre indica quantidade de seres.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “o plural pode não indicar quantidade (os anais, vencimentos)” (mapa, r2).",
+    "vacina": "Os anais: plural na forma, uma publicação no sentido.",
+    "comentario": "A assertiva está correta. O mapa registra que “o plural pode não indicar quantidade (os anais, vencimentos)” e que há “nomes só plurais”. Os anais da sessão são uma publicação, com verbo no plural (\"estão\").",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.4",
+    "ref": "Etapa 05 (Cap. 2-A), 2.3.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "designa uma única publicação"
+    ]
+  },
+  {
+    "id": "lg-2-q29",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3.1",
+    "tema": "Pessoa e não pessoa em Benveniste",
+    "bloco": "Pessoa",
+    "contexto": "Em entrevista, um deputado diz ao repórter: \"Eu já expliquei a você o meu voto; ele, o líder, ainda não decidiu o dele.\"",
+    "comando": "Julgue o item a seguir, com base na teoria de Benveniste sobre a categoria de pessoa.",
+    "enunciado": "Em entrevista, um deputado diz ao repórter: \"Eu já expliquei a você o meu voto; ele, o líder, ainda não decidiu o dele.\"\nJulgue o item a seguir, com base na teoria de Benveniste sobre a categoria de pessoa.\nPara Benveniste, só o falante e o interlocutor participam do ato de fala como pessoas, e \"ele\", referido ao líder, é a não pessoa, forma de quem está fora dessa relação.",
+    "assertiva": "Para Benveniste, só o falante e o interlocutor participam do ato de fala como pessoas, e \"ele\", referido ao líder, é a não pessoa, forma de quem está fora dessa relação.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “Só eu e tu participam do ato de fala; ele pode ser ausente, coisa ou ninguém.” (mapa, r3.1)",
+    "vacina": "Benveniste: eu e tu são pessoas; ele é a não pessoa.",
+    "comentario": "A assertiva está correta. O mapa registra: “Só eu e tu participam do ato de fala; ele pode ser ausente, coisa ou ninguém.” A aula: para Benveniste, “só eu e tu são pessoas”. O líder, de quem se fala, é a não pessoa.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.1 e 2.4.2",
+    "ref": "Etapa 05 (Cap. 2-A), 2.4.1 e 2.4.2",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "\"ele\", referido ao líder, é a não pessoa"
+    ]
+  },
+  {
+    "id": "lg-2-q30",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3.2",
+    "tema": "\"A gente\": concordância × sentido",
+    "bloco": "Pessoa",
+    "contexto": "Em reunião de bancada, uma deputada diz aos colegas: \"A gente vai votar contra o requerimento de urgência.\"",
+    "comando": "Julgue o item a seguir, a respeito da categoria de pessoa.",
+    "enunciado": "Em reunião de bancada, uma deputada diz aos colegas: \"A gente vai votar contra o requerimento de urgência.\"\nJulgue o item a seguir, a respeito da categoria de pessoa.\nNa fala, \"a gente\" leva o verbo à terceira pessoa do singular e, por isso, também no sentido designa a terceira pessoa, isto é, alguém de quem se fala.",
+    "assertiva": "Na fala, \"a gente\" leva o verbo à terceira pessoa do singular e, por isso, também no sentido designa a terceira pessoa, isto é, alguém de quem se fala.",
+    "gabarito": "E",
+    "mecanismo": "F6",
+    "evidencia": "F6 (relação indevida): deduz o sentido da concordância. Mapa, r3: “a gente é primeira do plural no sentido e terceira do singular na concordância”.",
+    "vacina": "A gente: concordância na terceira do singular, sentido de nós.",
+    "comentario": "A assertiva está errada. O mapa registra que “a gente é primeira do plural no sentido e terceira do singular na concordância”. A deputada fala de si e dos colegas (nós), embora o verbo vá à terceira do singular.",
+    "correcaoMinima": "Trocar \"também no sentido designa a terceira pessoa, isto é, alguém de quem se fala\" por \"no sentido designa a primeira pessoa do plural\".",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.4",
+    "ref": "Etapa 05 (Cap. 2-A), 2.4.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "também no sentido designa a terceira pessoa"
+    ]
+  },
+  {
+    "id": "lg-2-q31",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3.2",
+    "tema": "Nós inclusivo e exclusivo no mesmo discurso",
+    "bloco": "Pessoa",
+    "contexto": "Em pronunciamento no Plenário, o líder do governo diz: \"Senhoras e Senhores Deputados, nós vamos aprovar juntos esta reforma. Nós, do governo, já fizemos a nossa parte.\"",
+    "comando": "Julgue o item a seguir, a respeito do pronome \"nós\" no trecho.",
+    "enunciado": "Em pronunciamento no Plenário, o líder do governo diz: \"Senhoras e Senhores Deputados, nós vamos aprovar juntos esta reforma. Nós, do governo, já fizemos a nossa parte.\"\nJulgue o item a seguir, a respeito do pronome \"nós\" no trecho.\nNo primeiro período, \"nós\" é inclusivo, porque abrange os deputados a quem o líder se dirige; no segundo, é exclusivo, porque junta o falante ao governo e deixa os ouvintes de fora.",
+    "assertiva": "No primeiro período, \"nós\" é inclusivo, porque abrange os deputados a quem o líder se dirige; no segundo, é exclusivo, porque junta o falante ao governo e deixa os ouvintes de fora.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “Nós inclui ou exclui o ouvinte” (mapa, r3.2); teste: o ouvinte está dentro do grupo? (cartão c08).",
+    "vacina": "Ouvinte dentro do grupo = inclusivo; fora = exclusivo. O mesmo falante pode usar os dois.",
+    "comentario": "A assertiva está correta. O mapa registra que “Nós inclui ou exclui o ouvinte”, e a aula dá o teste: “o ouvinte está dentro do grupo?” Em \"nós vamos aprovar juntos\", os deputados ouvintes estão no grupo (inclusivo); em \"nós, do governo\", o grupo é o falante e o governo (exclusivo).",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.3",
+    "ref": "Etapa 05 (Cap. 2-A), 2.4.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "no primeiro período, \"nós\" é inclusivo",
+      "no segundo, é exclusivo"
+    ]
+  },
+  {
+    "id": "lg-2-q32",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4.1",
+    "tema": "Tempo verbal × tempo cronológico",
+    "bloco": "Tempo",
+    "contexto": "Um manual de revisão de textos legislativos alerta o analista para a diferença entre o tempo do verbo e o tempo do relógio e do calendário.",
+    "comando": "Julgue o item a seguir, a respeito da categoria de tempo.",
+    "enunciado": "Um manual de revisão de textos legislativos alerta o analista para a diferença entre o tempo do verbo e o tempo do relógio e do calendário.\nJulgue o item a seguir, a respeito da categoria de tempo.\nTempo verbal e tempo cronológico coincidem sempre, pois a forma do verbo indica com exatidão a época do calendário em que ocorre o fato a que a oração se refere.",
+    "assertiva": "Tempo verbal e tempo cronológico coincidem sempre, pois a forma do verbo indica com exatidão a época do calendário em que ocorre o fato a que a oração se refere.",
+    "gabarito": "E",
+    "mecanismo": "F1",
+    "evidencia": "F1 (generalização indevida): \"coincidem sempre\". Mapa, r4.1: “A forma do verbo não coincide, necessariamente, com a época do fato.”",
+    "vacina": "Tempo verbal é forma; tempo cronológico é calendário. Podem divergir.",
+    "comentario": "A assertiva está errada. O mapa registra: “A forma do verbo não coincide, necessariamente, com a época do fato.” Exemplo: forma de presente com fato futuro.",
+    "correcaoMinima": "Trocar \"coincidem sempre, pois a forma do verbo indica com exatidão\" por \"nem sempre coincidem, pois a forma do verbo nem sempre indica\".",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.5.1",
+    "ref": "Etapa 06 (Cap. 2-B), 2.5.1",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "Tempo verbal e tempo cronológico coincidem sempre"
+    ]
+  },
+  {
+    "id": "lg-2-q33",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4.2",
+    "tema": "Futuro de norma e futuro do pretérito de não comprometimento",
+    "bloco": "Tempo",
+    "contexto": "Dois trechos chegam à revisão. Do regulamento de uma comissão: \"O relator apresentará o parecer no prazo de cinco sessões.\" De uma nota à imprensa: \"Segundo assessores, o relator teria pedido mais prazo.\"",
+    "comando": "Julgue o item a seguir, a respeito dos valores dos tempos verbais nos dois trechos.",
+    "enunciado": "Dois trechos chegam à revisão. Do regulamento de uma comissão: \"O relator apresentará o parecer no prazo de cinco sessões.\" De uma nota à imprensa: \"Segundo assessores, o relator teria pedido mais prazo.\"\nJulgue o item a seguir, a respeito dos valores dos tempos verbais nos dois trechos.\nNo regulamento, o futuro do presente tem valor de norma, e não de previsão; na nota, o futuro do pretérito indica que quem escreve não se compromete com o fato relatado.",
+    "assertiva": "No regulamento, o futuro do presente tem valor de norma, e não de previsão; na nota, o futuro do pretérito indica que quem escreve não se compromete com o fato relatado.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “Os tempos têm usos derivados, como o futuro com valor de norma e o futuro do pretérito de não comprometimento.” (mapa, r4)",
+    "vacina": "Futuro em norma = prescreve. Teria + particípio = não comprometimento.",
+    "comentario": "A assertiva está correta e combina dois usos derivados. O mapa registra: “Os tempos têm usos derivados, como o futuro com valor de norma e o futuro do pretérito de não comprometimento.” No regulamento, \"apresentará\" fixa um dever; na nota, quem escreve “Repassa informação de outra fonte e se afasta dela”.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.5.3",
+    "ref": "Etapa 06 (Cap. 2-B), 2.5.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "o futuro do presente tem valor de norma",
+      "o futuro do pretérito indica que quem escreve não se compromete"
+    ]
+  },
+  {
+    "id": "lg-2-q34",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5.1",
+    "tema": "Modo como um dos meios da modalidade",
+    "bloco": "Modo e modalidade",
+    "contexto": "Em resposta a jornalistas, um assessor declara: \"Talvez o relator apresente o parecer ainda hoje.\"",
+    "comando": "Julgue o item a seguir, a respeito de modo e modalidade.",
+    "enunciado": "Em resposta a jornalistas, um assessor declara: \"Talvez o relator apresente o parecer ainda hoje.\"\nJulgue o item a seguir, a respeito de modo e modalidade.\nNa declaração, a incerteza do falante é marcada pelo advérbio \"talvez\" e pelo subjuntivo, o que confirma que o modo verbal é apenas um dos meios de exprimir a modalidade.",
+    "assertiva": "Na declaração, a incerteza do falante é marcada pelo advérbio \"talvez\" e pelo subjuntivo, o que confirma que o modo verbal é apenas um dos meios de exprimir a modalidade.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “Modo é um dos meios de exprimir modalidade, não o único.” (mapa, r5.1); advérbios entre os meios (mapa, r5).",
+    "vacina": "Modalidade: modo, tempo, verbos modais, advérbios, predicados cristalizados.",
+    "comentario": "A assertiva está correta. O mapa registra que a modalidade “tem vários meios de expressão: modos e tempos, verbos modais, advérbios e predicados cristalizados” e que o modo “é um dos meios de exprimir modalidade, não o único”. Aqui, advérbio e subjuntivo marcam juntos a dúvida.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.6.1 e 2.6.2",
+    "ref": "Etapa 06 (Cap. 2-B), 2.6.1 e 2.6.2",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "o modo verbal é apenas um dos meios de exprimir a modalidade"
+    ]
+  },
+  {
+    "id": "lg-2-q35",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5.2",
+    "tema": "\"Poder\" deôntico × epistêmico",
+    "bloco": "Modo e modalidade",
+    "contexto": "Dois trechos aparecem na mesma reportagem. De uma norma interna: \"O Presidente poderá convocar sessão extraordinária.\" Do comentário do repórter: \"Pelo ritmo das negociações, a votação pode ficar para a próxima semana.\"",
+    "comando": "Julgue o item a seguir, a respeito da modalidade nos dois trechos.",
+    "enunciado": "Dois trechos aparecem na mesma reportagem. De uma norma interna: \"O Presidente poderá convocar sessão extraordinária.\" Do comentário do repórter: \"Pelo ritmo das negociações, a votação pode ficar para a próxima semana.\"\nJulgue o item a seguir, a respeito da modalidade nos dois trechos.\nNos dois trechos, o verbo \"poder\" exprime modalidade deôntica, pois, tanto na norma quanto no comentário do repórter, indica que algo está autorizado ou permitido a alguém.",
+    "assertiva": "Nos dois trechos, o verbo \"poder\" exprime modalidade deôntica, pois, tanto na norma quanto no comentário do repórter, indica que algo está autorizado ou permitido a alguém.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "evidencia": "F3 (troca de conceito): lê como deôntico o \"pode\" epistêmico do comentário. Mapa, r5.2: “Poder e dever são ambíguos; em texto normativo, a leitura é, em regra, deôntica.”",
+    "vacina": "Poder em norma: permissão (deôntica). Poder em previsão: possibilidade (epistêmica).",
+    "comentario": "A assertiva está errada. O mapa registra: “Poder e dever são ambíguos; em texto normativo, a leitura é, em regra, deôntica.” Na norma, \"poderá\" concede faculdade ao Presidente. No comentário, \"pode ficar\" avalia a probabilidade de um fato: é modalidade epistêmica (“saber e crer”), não permissão.",
+    "correcaoMinima": "Trocar “Nos dois trechos, o verbo \"poder\" exprime modalidade deôntica” por “Só na norma o verbo \"poder\" exprime modalidade deôntica”.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.6.2 e 2.6.3",
+    "ref": "Etapa 06 (Cap. 2-B), 2.6.2 e 2.6.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "Nos dois trechos, o verbo \"poder\" exprime modalidade deôntica"
+    ]
+  },
+  {
+    "id": "lg-2-q36",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.1",
+    "tema": "Perfectivo × imperfectivo",
+    "bloco": "Aspecto",
+    "contexto": "Em ata, lê-se: \"O relator leu o voto durante duas horas. Enquanto ele lia, os deputados consultavam o avulso.\"",
+    "comando": "Julgue o item a seguir, a respeito da categoria de aspecto.",
+    "enunciado": "Em ata, lê-se: \"O relator leu o voto durante duas horas. Enquanto ele lia, os deputados consultavam o avulso.\"\nJulgue o item a seguir, a respeito da categoria de aspecto.\nNo aspecto imperfectivo, como em \"leu\", a situação é vista como um todo acabado, ao passo que, no perfectivo, como em \"lia\", ela é vista por dentro, em seu desenrolar.",
+    "assertiva": "No aspecto imperfectivo, como em \"leu\", a situação é vista como um todo acabado, ao passo que, no perfectivo, como em \"lia\", ela é vista por dentro, em seu desenrolar.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "evidencia": "F3 (troca de conceito): inverte perfectivo e imperfectivo. Mapa, r6: “como um todo (perfectivo) ou em seu desenrolar (imperfectivo)”.",
+    "vacina": "Leu = perfectivo (todo). Lia = imperfectivo (por dentro).",
+    "comentario": "A assertiva está errada: inverte os termos. O mapa registra que o aspecto mostra a situação “como um todo (perfectivo) ou em seu desenrolar (imperfectivo)”. \"Leu\" é perfectivo, mesmo com duas horas de leitura; \"lia\" é imperfectivo.",
+    "correcaoMinima": "Trocar \"imperfectivo\" por \"perfectivo\" e \"perfectivo\" por \"imperfectivo\".",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.1 e 2.7.2",
+    "ref": "Etapa 06 (Cap. 2-B), 2.7.1 e 2.7.2",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "No aspecto imperfectivo, como em \"leu\", a situação é vista como um todo acabado"
+    ]
+  },
+  {
+    "id": "lg-2-q37",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.2",
+    "tema": "Vendler: processo culminado × culminação",
+    "bloco": "Aspecto",
+    "contexto": "Numa crônica do dia legislativo, lê-se: \"Pela manhã, o relator redigiu o parecer. À tarde, o projeto chegou ao Senado.\"",
+    "comando": "Julgue o item a seguir, com base na classificação aspectual de Vendler.",
+    "enunciado": "Numa crônica do dia legislativo, lê-se: \"Pela manhã, o relator redigiu o parecer. À tarde, o projeto chegou ao Senado.\"\nJulgue o item a seguir, com base na classificação aspectual de Vendler.\n\"Redigir o parecer\" é processo culminado, pois dura e progride até um ponto final, ao passo que \"chegar ao Senado\" é culminação, pois ocorre num instante, sem duração interna.",
+    "assertiva": "\"Redigir o parecer\" é processo culminado, pois dura e progride até um ponto final, ao passo que \"chegar ao Senado\" é culminação, pois ocorre num instante, sem duração interna.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): processos culminados são durativos e “progridem em direção a um ponto final”; culminações ocorrem “instantaneamente”, “sem duração interna” (Prestes-Rodrigues, sobre Vendler 1967).",
+    "vacina": "Processo culminado: dura e tem fim. Culminação: instante, sem duração.",
+    "comentario": "A assertiva está correta. O mapa lista as classes de Vendler (estado, atividade, processo, culminação) e diz que “o aspecto lexical vem do predicado”. Segundo a fonte, os processos culminados “progridem em direção a um ponto final” e as culminações ocorrem “instantaneamente”, “sem duração interna”. Redigir um parecer dura e termina; chegar ocorre num ponto.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.4; Prestes-Rodrigues, L. \"Do léxico à sintaxe: tópicos sobre a evolução da noção de aspecto\", Linguagem & Ensino (UFPel), seção sobre Vendler (1967): https://periodicos.ufpel.edu.br/index.php/rle/article/download/15446/9632/",
+    "ref": "Etapa 06 (Cap. 2-B), 2.7.4; Prestes-Rodrigues, L. \"Do léxico à sintaxe: tópicos sobre a evolução da noção de aspecto\", Linguagem & Ensino (UFPel), seção sobre Vendler (1967): https://periodicos.ufpel.edu.br/index.php/rle/article/download/15446/9632/",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "\"Redigir o parecer\" é processo culminado",
+      "\"chegar ao Senado\" é culminação"
+    ]
+  },
+  {
+    "id": "lg-2-q38",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.2",
+    "tema": "Vendler: estado",
+    "bloco": "Aspecto",
+    "contexto": "Na véspera de uma votação, um jornalista escreve: \"O líder sabe que o placar será apertado.\"",
+    "comando": "Julgue o item a seguir, com base na classificação aspectual de Vendler.",
+    "enunciado": "Na véspera de uma votação, um jornalista escreve: \"O líder sabe que o placar será apertado.\"\nJulgue o item a seguir, com base na classificação aspectual de Vendler.\nO predicado \"saber que o placar será apertado\" é um estado, pois a situação se mantém inalterada ao longo do intervalo, sem fases internas e sem ponto final a atingir.",
+    "assertiva": "O predicado \"saber que o placar será apertado\" é um estado, pois a situação se mantém inalterada ao longo do intervalo, sem fases internas e sem ponto final a atingir.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): estados são situações “que se mantêm inalteradas, homogêneas por determinado intervalo de tempo”; saber é exemplo de estado (Prestes-Rodrigues, sobre Vendler 1967).",
+    "vacina": "Saber, amar, ser casado: estados (homogêneos, sem fim a atingir).",
+    "comentario": "A assertiva está correta. O mapa lista estado entre as classes de Vendler. A fonte registra que Vendler apresenta os estados como situações “que se mantêm inalteradas, homogêneas por determinado intervalo de tempo” e dá saber como exemplo.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.4; Prestes-Rodrigues, L. \"Do léxico à sintaxe: tópicos sobre a evolução da noção de aspecto\", Linguagem & Ensino (UFPel), seção sobre Vendler (1967): https://periodicos.ufpel.edu.br/index.php/rle/article/download/15446/9632/",
+    "ref": "Etapa 06 (Cap. 2-B), 2.7.4; Prestes-Rodrigues, L. \"Do léxico à sintaxe: tópicos sobre a evolução da noção de aspecto\", Linguagem & Ensino (UFPel), seção sobre Vendler (1967): https://periodicos.ufpel.edu.br/index.php/rle/article/download/15446/9632/",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "é um estado"
+    ]
+  },
+  {
+    "id": "lg-2-q39",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7.1",
+    "tema": "Sujeito agente × experienciador",
+    "bloco": "Papéis semânticos",
+    "contexto": "Uma reportagem traz: \"O deputado temeu a reação das bases. No dia seguinte, o deputado retirou a emenda.\"",
+    "comando": "Julgue o item a seguir, a respeito de função sintática e papel semântico.",
+    "enunciado": "Uma reportagem traz: \"O deputado temeu a reação das bases. No dia seguinte, o deputado retirou a emenda.\"\nJulgue o item a seguir, a respeito de função sintática e papel semântico.\nNas duas orações, \"o deputado\" é sujeito e desempenha o papel de agente, pois tanto temer a reação das bases quanto retirar a emenda são ações praticadas com controle e intenção.",
+    "assertiva": "Nas duas orações, \"o deputado\" é sujeito e desempenha o papel de agente, pois tanto temer a reação das bases quanto retirar a emenda são ações praticadas com controle e intenção.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "evidencia": "F3 (troca de conceito): toma o experienciador de \"temeu\" por agente. Mapa, r7.1: “O sujeito pode ter vários papéis; agente pede controle e intenção.”",
+    "vacina": "Temer, sentir, ver: sujeito experienciador. Retirar de propósito: agente.",
+    "comentario": "A assertiva está errada. O mapa registra: “O sujeito pode ter vários papéis; agente pede controle e intenção.” Em \"retirou a emenda\", o deputado é agente. Em \"temeu a reação\", ele não age: vive um estado psicológico, papel de experienciador, um dos papéis que o sujeito pode ter (mapa, r7).",
+    "correcaoMinima": "Trocar \"Nas duas orações\" por \"Só na segunda oração\" e ajustar a justificativa.",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.2 e 2.8.3",
+    "ref": "Etapa 07 (Cap. 2-C), 2.8.2 e 2.8.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "Nas duas orações, \"o deputado\" é sujeito e desempenha o papel de agente"
+    ]
+  },
+  {
+    "id": "lg-2-q40",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7.2",
+    "tema": "Grade temática: argumentos × adjuntos",
+    "bloco": "Papéis semânticos",
+    "contexto": "Em notícia institucional, lê-se: \"Na cerimônia de ontem, o Presidente entregou a medalha ao servidor.\"",
+    "comando": "Julgue o item a seguir, a respeito da grade temática do verbo.",
+    "enunciado": "Em notícia institucional, lê-se: \"Na cerimônia de ontem, o Presidente entregou a medalha ao servidor.\"\nJulgue o item a seguir, a respeito da grade temática do verbo.\nO verbo \"entregar\" exige três participantes, quem entrega, o que é entregue e quem recebe; já \"na cerimônia de ontem\" é adjunto, pois não pertence à grade temática do verbo.",
+    "assertiva": "O verbo \"entregar\" exige três participantes, quem entrega, o que é entregue e quem recebe; já \"na cerimônia de ontem\" é adjunto, pois não pertence à grade temática do verbo.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “O verbo determina quantos participantes há e que papel cada um tem.” (mapa, r7.2); “adjuntos não são argumentos” (mapa, r7).",
+    "vacina": "Argumento é exigido pelo verbo; adjunto acrescenta circunstância.",
+    "comentario": "A assertiva está correta. O mapa registra: “O verbo determina quantos participantes há e que papel cada um tem.” e “adjuntos não são argumentos”. Entregar pede agente, tema e alvo; tempo e lugar da cerimônia são circunstâncias.",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.4",
+    "ref": "Etapa 07 (Cap. 2-C), 2.8.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "\"na cerimônia de ontem\" é adjunto"
+    ]
+  },
+  {
+    "id": "lg-2-q41",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8.1",
+    "tema": "Passiva sintética e papéis",
+    "bloco": "Voz e nominalização",
+    "contexto": "Na súmula de uma reunião, o secretário registra: \"Aprovou-se a emenda do relator por maioria.\"",
+    "comando": "Julgue o item a seguir, a respeito de voz e papéis semânticos.",
+    "enunciado": "Na súmula de uma reunião, o secretário registra: \"Aprovou-se a emenda do relator por maioria.\"\nJulgue o item a seguir, a respeito de voz e papéis semânticos.\nEm \"Aprovou-se a emenda\", como não há agente expresso, o termo \"a emenda\" passa a desempenhar o papel de agente da aprovação, já que ocupa a posição de sujeito da oração.",
+    "assertiva": "Em \"Aprovou-se a emenda\", como não há agente expresso, o termo \"a emenda\" passa a desempenhar o papel de agente da aprovação, já que ocupa a posição de sujeito da oração.",
+    "gabarito": "E",
+    "mecanismo": "F6",
+    "evidencia": "F6 (relação indevida): deduz o papel da função. Mapa, r8.1: “Aprovou-se o projeto: o Plenário (quando aparece) é agente e o projeto, paciente.”",
+    "vacina": "Mudou a voz, mudou a função; o papel fica. A emenda é sempre paciente.",
+    "comentario": "A assertiva está errada. O mapa registra: “Aprovou-se o projeto: o Plenário (quando aparece) é agente e o projeto, paciente.” A emenda é aprovada (paciente), seja sujeito ou objeto; o agente apenas não está expresso.",
+    "correcaoMinima": "Trocar \"passa a desempenhar o papel de agente da aprovação\" por \"mantém o papel de paciente\".",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.5",
+    "ref": "Etapa 07 (Cap. 2-C), 2.8.5",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "\"a emenda\" passa a desempenhar o papel de agente da aprovação"
+    ]
+  },
+  {
+    "id": "lg-2-q42",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8.2",
+    "tema": "Nominalização, complemento nominal e agente apagado",
+    "bloco": "Voz e nominalização",
+    "contexto": "Uma nota à imprensa diz: \"A rejeição do relatório pelo colegiado surpreendeu o governo.\" Na versão resumida, publicada nas redes, lê-se apenas: \"A rejeição do relatório surpreendeu o governo.\"",
+    "comando": "Julgue o item a seguir, a respeito de nominalização e papéis semânticos.",
+    "enunciado": "Uma nota à imprensa diz: \"A rejeição do relatório pelo colegiado surpreendeu o governo.\" Na versão resumida, publicada nas redes, lê-se apenas: \"A rejeição do relatório surpreendeu o governo.\"\nJulgue o item a seguir, a respeito de nominalização e papéis semânticos.\nNas duas versões, \"do relatório\" representa o paciente e é complemento nominal; na versão resumida, a nominalização deixa apagado o agente, sem dizer quem rejeitou o relatório.",
+    "assertiva": "Nas duas versões, \"do relatório\" representa o paciente e é complemento nominal; na versão resumida, a nominalização deixa apagado o agente, sem dizer quem rejeitou o relatório.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "evidencia": "V1 (paráfrase fiel): “O termo com de que representa o paciente é complemento nominal” (mapa, r8); “A nominalização herda os participantes do verbo e pode calar o agente.” (mapa, r8.2)",
+    "vacina": "De + paciente = complemento nominal. Nominalização pode calar o agente.",
+    "comentario": "A assertiva está correta e combina duas regras. O mapa registra: “O termo com de que representa o paciente é complemento nominal” e “A nominalização herda os participantes do verbo e pode calar o agente.” O relatório é o que foi rejeitado; na versão resumida, o colegiado (agente) some.",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.6",
+    "ref": "Etapa 07 (Cap. 2-C), 2.8.6",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "revisaoCegaPendente": true,
+    "trecho_decisivo_item": [
+      "\"do relatório\" representa o paciente e é complemento nominal",
+      "a nominalização deixa apagado o agente"
     ]
   }
 ]

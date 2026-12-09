@@ -6,10 +6,15 @@
     "tipo": "factual",
     "pergunta": "Para Mattoso Câmara Jr., qual é a relação entre gênero gramatical e sexo?",
     "resposta": [
+      "Só existe em parte dos nomes de seres animados."
+    ],
+    "fonte": "Etapa 05 (Cap. 2-A), 2.2.1",
+    "respostaAnterior": [
       "Todo substantivo pertence a um gênero.",
       "A relação com o sexo só existe em parte dos nomes de seres animados."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.2.1"
+    "explicacao": "Todo substantivo pertence a um gênero; o sexo só aparece em parte dos seres animados.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c02",
@@ -18,10 +23,15 @@
     "tipo": "contraste",
     "pergunta": "Como separar comum de dois gêneros de sobrecomum?",
     "resposta": [
+      "Comum de dois gêneros muda o artigo; sobrecomum não muda nada."
+    ],
+    "fonte": "Etapa 05 (Cap. 2-A), 2.2.3",
+    "respostaAnterior": [
       "Comum de dois gêneros: muda só o artigo (o colega / a colega).",
       "Sobrecomum: o artigo não muda e o nome vale para qualquer sexo (a testemunha)."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.2.3"
+    "explicacao": "O colega / a colega (comum de dois gêneros) × a testemunha (sobrecomum, vale para qualquer sexo).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c03",
@@ -30,10 +40,15 @@
     "tipo": "aplicacao",
     "pergunta": "Dirigindo-se a uma Deputada, como se completa: \"Vossa Excelência está ___\" (atarefado ou atarefada)? Por quê?",
     "resposta": [
+      "Atarefada: concorda com o sexo da pessoa."
+    ],
+    "fonte": "Etapa 05 (Cap. 2-A), 2.2.5",
+    "respostaAnterior": [
       "Atarefada.",
       "O adjetivo concorda com o sexo da pessoa, não com o gênero gramatical de \"Excelência\"."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.2.5"
+    "explicacao": "O adjetivo ligado ao pronome de tratamento concorda com o sexo da pessoa, não com o gênero gramatical de \"Excelência\".",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c04",
@@ -42,10 +57,15 @@
     "tipo": "factual",
     "pergunta": "O que designa \"os anais\", apesar da forma plural?",
     "resposta": [
+      "Uma única publicação."
+    ],
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.4",
+    "respostaAnterior": [
       "Uma publicação só.",
       "A forma e a concordância são plurais, mas o sentido é de coisa única."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.3.4"
+    "explicacao": "A forma e a concordância são plurais, mas o sentido é de coisa única.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c05",
@@ -57,7 +77,10 @@
       "Coletivo tem forma singular e pede verbo no singular (A comissão decidiu).",
       "\"Os anais\" é plural na forma e na concordância, mas designa uma publicação."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.3.3 e Não confunda"
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.3 e Não confunda",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "lg-2-c04",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c06",
@@ -66,10 +89,15 @@
     "tipo": "aplicacao",
     "pergunta": "Em \"O Deputado só poderá falar nos termos do Regimento\", de quantos deputados se fala?",
     "resposta": [
+      "De qualquer deputado (singular genérico)."
+    ],
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.3",
+    "respostaAnterior": [
       "De qualquer deputado.",
       "É o singular genérico com artigo definido, padrão do texto normativo."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.3.3"
+    "explicacao": "O singular com artigo definido designa a classe inteira; é o padrão do texto normativo.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c07",
@@ -78,10 +106,15 @@
     "tipo": "factual",
     "pergunta": "Segundo Benveniste, quais são as pessoas e o que é a \"terceira pessoa\"?",
     "resposta": [
+      "Só eu e tu; ele é a não pessoa."
+    ],
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.2",
+    "respostaAnterior": [
       "Só eu e tu são pessoas.",
       "A terceira pessoa é a não pessoa, a forma de quem está fora da relação entre quem fala e quem ouve."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.4.2"
+    "explicacao": "A terceira pessoa é a forma de quem está fora da relação entre quem fala e quem ouve.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c08",
@@ -90,10 +123,15 @@
     "tipo": "contraste",
     "pergunta": "Nós inclusivo × nós exclusivo: qual é o teste?",
     "resposta": [
+      "O ouvinte está dentro do grupo?"
+    ],
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.3",
+    "respostaAnterior": [
       "Pergunte se o ouvinte está dentro do grupo.",
       "Inclusivo: eu + você(s). Exclusivo: eu + ele(s), sem o ouvinte."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.4.3"
+    "explicacao": "Inclusivo: eu + você(s). Exclusivo: eu + ele(s), sem o ouvinte.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c09",
@@ -102,10 +140,15 @@
     "tipo": "aplicacao",
     "pergunta": "\"Vossa Excelência tem a palavra\": qual a pessoa na concordância e qual no sentido?",
     "resposta": [
+      "Terceira na concordância; segunda no sentido."
+    ],
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.4",
+    "respostaAnterior": [
       "Concordância: terceira pessoa.",
       "Sentido: segunda pessoa, o ouvinte designado."
     ],
-    "fonte": "Etapa 05 (Cap. 2-A), 2.4.4"
+    "explicacao": "O verbo vai à terceira pessoa, mas o pronome designa o ouvinte.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c10",
@@ -114,9 +157,14 @@
     "tipo": "factual",
     "pergunta": "Quais são os três momentos de Reichenbach?",
     "resposta": [
+      "Momento da fala, do evento e de referência."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.5.2",
+    "respostaAnterior": [
       "Momento da fala (MF), momento do evento (ME) e momento de referência (MR)."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.5.2"
+    "explicacao": "Siglas: MF (fala), ME (evento) e MR (referência).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c11",
@@ -125,10 +173,15 @@
     "tipo": "contraste",
     "pergunta": "Tempo verbal × tempo cronológico: qual é a diferença?",
     "resposta": [
+      "Cronológico é o do calendário; verbal é a forma do verbo."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.5.1",
+    "respostaAnterior": [
       "Tempo cronológico é o do calendário e do relógio.",
       "Tempo verbal é a forma do verbo (começa, começou, começará); \"A sessão começa amanhã\" tem forma de presente e fato futuro."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.5.1"
+    "explicacao": "\"A sessão começa amanhã\" tem forma de presente e fato futuro.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c12",
@@ -137,10 +190,15 @@
     "tipo": "aplicacao",
     "pergunta": "\"O relator teria aceitado a emenda\": o que o futuro do pretérito indica aqui?",
     "resposta": [
+      "Não comprometimento: quem escreve não garante o fato."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.5.3",
+    "respostaAnterior": [
       "Não comprometimento: quem escreve não garante o fato.",
       "Repassa informação de outra fonte e se afasta dela."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.5.3"
+    "explicacao": "Repassa informação de outra fonte e se afasta dela.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c13",
@@ -149,10 +207,15 @@
     "tipo": "factual",
     "pergunta": "O que é modalidade, na formulação de Palmer?",
     "resposta": [
+      "Atitude do falante em relação ao que diz."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.6.2",
+    "respostaAnterior": [
       "A expressão da atitude do falante em relação ao que diz.",
       "É a gramaticalização das atitudes e opiniões dos falantes."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.6.2"
+    "explicacao": "Palmer também a descreve como a gramaticalização das atitudes e opiniões dos falantes.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c14",
@@ -161,10 +224,15 @@
     "tipo": "contraste",
     "pergunta": "Modalidade epistêmica × deôntica: o que cada uma exprime?",
     "resposta": [
+      "Epistêmica: conhecimento e crença; deôntica: conduta e norma."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.6.2",
+    "respostaAnterior": [
       "Epistêmica: conhecimento e crença (certeza, probabilidade, dúvida).",
       "Deôntica: conduta e normas (obrigação, permissão, proibição)."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.6.2"
+    "explicacao": "Epistêmica: certeza, probabilidade, dúvida. Deôntica: obrigação, permissão, proibição.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c15",
@@ -173,11 +241,16 @@
     "tipo": "aplicacao",
     "pergunta": "\"O relator deve chegar às 15 horas\": quais leituras são possíveis?",
     "resposta": [
+      "Epistêmica (é provável) ou deôntica (é obrigado); o contexto decide."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.6.3",
+    "respostaAnterior": [
       "Epistêmica: é provável que chegue.",
       "Deôntica: está obrigado a chegar.",
       "O contexto resolve."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.6.3"
+    "explicacao": "Dever e poder são ambíguos; em texto normativo, a leitura é, em regra, deôntica.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c16",
@@ -186,10 +259,15 @@
     "tipo": "factual",
     "pergunta": "Como se define aspecto (Comrie)?",
     "resposta": [
+      "Modo de ver a constituição temporal interna da situação."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.1",
+    "respostaAnterior": [
       "Categoria que exprime o modo de ver a constituição temporal interna de uma situação.",
       "Não é dêitico: olha para dentro da situação."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.7.1"
+    "explicacao": "Não é dêitico: olha para dentro da situação, não a localiza no tempo.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c17",
@@ -198,10 +276,15 @@
     "tipo": "contraste",
     "pergunta": "Perfectivo × imperfectivo: como a situação é vista em cada um?",
     "resposta": [
+      "Perfectivo: como um todo; imperfectivo: por dentro, em desenrolar."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.2",
+    "respostaAnterior": [
       "Perfectivo: como um todo, sem distinguir fases (pretérito perfeito).",
       "Imperfectivo: por dentro, em seu desenrolar ou repetição (pretérito imperfeito; estar + gerúndio)."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.7.2"
+    "explicacao": "Perfectivo: pretérito perfeito. Imperfectivo: pretérito imperfeito; estar + gerúndio; também a repetição.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c18",
@@ -210,10 +293,15 @@
     "tipo": "aplicacao",
     "pergunta": "\"Tenho apresentado emendas\" equivale a \"apresentei emendas\"?",
     "resposta": [
+      "Não: indica repetição ou continuidade até o presente."
+    ],
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.3",
+    "respostaAnterior": [
       "Não.",
       "Indica repetição ou continuidade que vem do passado até o presente."
     ],
-    "fonte": "Etapa 06 (Cap. 2-B), 2.7.3"
+    "explicacao": "Tem + particípio liga o passado ao presente; reescritura que troque tem realizado por realizou altera o sentido.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c19",
@@ -222,10 +310,15 @@
     "tipo": "factual",
     "pergunta": "Papel semântico × função sintática: qual é a diferença?",
     "resposta": [
+      "Sujeito é função sintática; agente é papel semântico."
+    ],
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.2",
+    "respostaAnterior": [
       "Sujeito é função (posição na frase); agente é papel (na cena).",
       "O sujeito pode ser agente, paciente, experienciador, causa ou instrumento."
     ],
-    "fonte": "Etapa 07 (Cap. 2-C), 2.8.2"
+    "explicacao": "O sujeito pode ser agente, paciente, experienciador, causa ou instrumento.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c20",
@@ -234,10 +327,15 @@
     "tipo": "contraste",
     "pergunta": "Agente × causa: qual é o teste?",
     "resposta": [
+      "Agente tem controle e intenção; causa, não."
+    ],
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.3",
+    "respostaAnterior": [
       "Agente age com controle e intenção.",
       "Causa desencadeia sem intenção; não aceita \"de propósito\" (O apagão interrompeu a reunião)."
     ],
-    "fonte": "Etapa 07 (Cap. 2-C), 2.8.3"
+    "explicacao": "A causa desencadeia sem intenção e não aceita \"de propósito\" (O apagão interrompeu a reunião).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c21",
@@ -257,10 +355,15 @@
     "tipo": "factual",
     "pergunta": "O que muda e o que fica na passagem da voz ativa para a passiva?",
     "resposta": [
+      "Mudam as funções; os papéis ficam."
+    ],
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.5",
+    "respostaAnterior": [
       "As funções mudam.",
       "Os papéis ficam: a cena é a mesma."
     ],
-    "fonte": "Etapa 07 (Cap. 2-C), 2.8.5"
+    "explicacao": "A cena é a mesma na ativa e na passiva.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c23",
@@ -269,10 +372,14 @@
     "tipo": "contraste",
     "pergunta": "\"a leitura da ata\" × \"a leitura do secretário\": qual é o papel e a função de cada termo?",
     "resposta": [
+      "\"da ata\": paciente (complemento nominal); \"do secretário\": agente (adjunto adnominal)."
+    ],
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.6",
+    "respostaAnterior": [
       "\"da ata\": paciente, complemento nominal.",
       "\"do secretário\": agente, adjunto adnominal."
     ],
-    "fonte": "Etapa 07 (Cap. 2-C), 2.8.6"
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "lg-2-c24",
@@ -281,9 +388,364 @@
     "tipo": "aplicacao",
     "pergunta": "Em \"Foi determinada a devolução do parecer à Comissão\", quem determina e que papel tem \"o parecer\"?",
     "resposta": [
+      "Agente não expresso; o parecer é tema."
+    ],
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.7",
+    "respostaAnterior": [
       "Quem determina não está expresso (agente apagado).",
       "O parecer é tema (o que é devolvido) e a Comissão, alvo."
     ],
-    "fonte": "Etapa 07 (Cap. 2-C), 2.8.7"
+    "explicacao": "Quem determina está apagado; a Comissão é o alvo da devolução.",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "lg-2-c25",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1",
+    "tema": "Gênero",
+    "pergunta": "Na descrição de Mattoso Câmara Jr., qual gênero é a forma marcada?",
+    "resposta": [
+      "O feminino (marca -a)."
+    ],
+    "explicacao": "O masculino é a forma não marcada e serve de forma geral: \"os deputados\" pode abranger deputados e deputadas.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.2.2",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c26",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1.1",
+    "tema": "Gênero",
+    "pergunta": "Que substantivos têm gênero gramatical?",
+    "resposta": [
+      "Todos."
+    ],
+    "explicacao": "Gênero é classe gramatical; o sexo só aparece em parte dos seres animados (a mesa, o projeto têm gênero).",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.2.1",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c27",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1.2",
+    "tema": "Gênero",
+    "pergunta": "Mulher ocupa o cargo de ministro: como o ofício designa o cargo?",
+    "resposta": [
+      "No feminino: Senhora Ministra."
+    ],
+    "explicacao": "O cargo ocupado por mulher vai ao feminino.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.2.5",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c28",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2.1",
+    "tema": "Número",
+    "pergunta": "Coletivo, como \"a bancada\", leva o verbo a que número?",
+    "resposta": [
+      "Ao singular."
+    ],
+    "explicacao": "Coletivo tem forma singular e pede verbo no singular, embora designe muitos.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c29",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2.1",
+    "tema": "Número",
+    "pergunta": "Como se chama o singular que designa a classe inteira?",
+    "resposta": [
+      "Singular genérico."
+    ],
+    "explicacao": "Ex.: em norma, \"o servidor\" = qualquer servidor.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c30",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2.2",
+    "tema": "Número",
+    "pergunta": "\"Deputados votaram\" × \"Os deputados votaram\": o que muda a referência?",
+    "resposta": [
+      "O determinante (o artigo)."
+    ],
+    "explicacao": "Sem artigo: alguns deputados. Com artigo: grupo identificado ou a totalidade.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.5",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c31",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2.2",
+    "tema": "Número",
+    "pergunta": "No singular, o que designa \"vencimento\"?",
+    "resposta": [
+      "A parcela básica da remuneração."
+    ],
+    "explicacao": "\"Vencimentos\" designa o conjunto; trocar um pelo outro muda o sentido.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.3.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c32",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3.1",
+    "tema": "Pessoa",
+    "pergunta": "Para Benveniste, além de alguém ausente, o que \"ele\" pode designar?",
+    "resposta": [
+      "Uma coisa ou ninguém."
+    ],
+    "explicacao": "Por isso \"ele\" é a não pessoa: está fora da relação eu-tu.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.1 e 2.4.2",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c33",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3.2",
+    "tema": "Pessoa",
+    "pergunta": "Em que pessoa \"a gente\" leva o verbo?",
+    "resposta": [
+      "Terceira do singular."
+    ],
+    "explicacao": "No sentido, \"a gente\" é primeira do plural (nós).",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c34",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3.2",
+    "tema": "Pessoa",
+    "pergunta": "No sentido, \"a gente\" equivale a que pessoa?",
+    "resposta": [
+      "Primeira do plural (nós)."
+    ],
+    "explicacao": "Na concordância, terceira do singular.",
+    "fonte": "Etapa 05 (Cap. 2-A), 2.4.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c35",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4.1",
+    "tema": "Tempo",
+    "pergunta": "Em \"A comissão vota o relatório amanhã\", qual é a época do fato?",
+    "resposta": [
+      "Futuro."
+    ],
+    "explicacao": "A forma é de presente; tempo verbal não é tempo do relógio.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.5.1",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c36",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4.2",
+    "tema": "Tempo",
+    "pergunta": "No mais-que-perfeito (Reichenbach), onde fica o evento em relação à referência?",
+    "resposta": [
+      "Antes da referência."
+    ],
+    "explicacao": "E a referência fica antes da fala: ME → MR → MF.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.5.2",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c37",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4.2",
+    "tema": "Tempo",
+    "pergunta": "Em artigo de norma, que valor tem \"O relator apresentará parecer\"?",
+    "resposta": [
+      "Valor de norma (prescreve), não de previsão."
+    ],
+    "explicacao": "É um dos usos derivados do futuro.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.5.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c38",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5.1",
+    "tema": "Modo e modalidade",
+    "pergunta": "Além do modo verbal, por que meios se exprime a modalidade?",
+    "resposta": [
+      "Tempos, verbos modais, advérbios e predicados cristalizados."
+    ],
+    "explicacao": "O modo é um dos meios, não o único.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.6.1 e 2.6.2",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c39",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5.2",
+    "tema": "Modo e modalidade",
+    "pergunta": "Em texto normativo, que leitura de \"poder\" e \"dever\" prevalece?",
+    "resposta": [
+      "A deôntica, em regra."
+    ],
+    "explicacao": "Fora da norma, podem ter leitura epistêmica (probabilidade).",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.6.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c40",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5.2",
+    "tema": "Modo e modalidade",
+    "pergunta": "Em norma, o que \"poderá\" concede?",
+    "resposta": [
+      "Faculdade."
+    ],
+    "explicacao": "\"Deverá\" impõe obrigação.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.6.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c41",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.1",
+    "tema": "Aspecto",
+    "pergunta": "\"Falou por três horas\": qual o aspecto?",
+    "resposta": [
+      "Perfectivo."
+    ],
+    "explicacao": "A duração não decide: perfectivo é ver a situação como um todo, não ser curta.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.2",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c42",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.2",
+    "tema": "Aspecto",
+    "pergunta": "De onde vem o aspecto lexical?",
+    "resposta": [
+      "Do predicado."
+    ],
+    "explicacao": "Classes de Vendler: estado, atividade, processo culminado e culminação.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c43",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.2",
+    "tema": "Aspecto",
+    "pergunta": "Na classificação de Vendler, que classe dura e progride até um ponto final?",
+    "resposta": [
+      "Processo culminado (accomplishment)."
+    ],
+    "explicacao": "Ex.: redigir um parecer, desenhar um círculo.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.4; Prestes-Rodrigues, L. \"Do léxico à sintaxe: tópicos sobre a evolução da noção de aspecto\", Linguagem & Ensino (UFPel), seção sobre Vendler (1967): https://periodicos.ufpel.edu.br/index.php/rle/article/download/15446/9632/",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c44",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.2",
+    "tema": "Aspecto",
+    "pergunta": "Na classificação de Vendler, que classe ocorre num instante, sem duração interna?",
+    "resposta": [
+      "Culminação (achievement)."
+    ],
+    "explicacao": "Ex.: chegar ao Senado, atingir o topo de uma colina.",
+    "fonte": "Etapa 06 (Cap. 2-B), 2.7.4; Prestes-Rodrigues, L. \"Do léxico à sintaxe: tópicos sobre a evolução da noção de aspecto\", Linguagem & Ensino (UFPel), seção sobre Vendler (1967): https://periodicos.ufpel.edu.br/index.php/rle/article/download/15446/9632/",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c45",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7.1",
+    "tema": "Papéis semânticos",
+    "pergunta": "Em \"O deputado temeu a reação\", que papel tem o sujeito?",
+    "resposta": [
+      "Experienciador."
+    ],
+    "explicacao": "Não age com controle e intenção; vive um estado psicológico.",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.2 e 2.8.3",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c46",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7.2",
+    "tema": "Papéis semânticos",
+    "pergunta": "O que é a grade temática de um verbo?",
+    "resposta": [
+      "Os participantes que o verbo exige e o papel de cada um."
+    ],
+    "explicacao": "O verbo determina quantos participantes há.",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c47",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7.2",
+    "tema": "Papéis semânticos",
+    "pergunta": "Que termos ficam fora da grade temática do verbo?",
+    "resposta": [
+      "Os adjuntos."
+    ],
+    "explicacao": "Só os argumentos integram a grade; adjuntos acrescentam circunstâncias.",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.4",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c48",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8.1",
+    "tema": "Voz e nominalização",
+    "pergunta": "Em \"Aprovou-se o projeto\", que papel tem \"o projeto\"?",
+    "resposta": [
+      "Paciente."
+    ],
+    "explicacao": "O agente (o Plenário, quando aparece) não está expresso.",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.5",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "lg-2-c49",
+    "no": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8.2",
+    "tema": "Voz e nominalização",
+    "pergunta": "Que efeito a nominalização pode ter sobre quem praticou a ação?",
+    "resposta": [
+      "Pode apagar o agente."
+    ],
+    "explicacao": "A nominalização herda os participantes do verbo e pode calar o agente.",
+    "fonte": "Etapa 07 (Cap. 2-C), 2.8.6",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
   }
 ]
