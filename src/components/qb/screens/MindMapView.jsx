@@ -349,7 +349,7 @@ export default function MindMapView({
   const prime = c.prime || null;
   // A marcação da IA fica intacta; a lista final soma as escolhas do estudante.
   const aiKeywords = c.keywords || [];
-  const keyChoice = keywordChoices.choiceFor(node.id);
+  const keyChoice = keywordChoices.choiceFor(node.id, node.label);
   const keywords = effectiveKeywords(aiKeywords, keyChoice, c.summary, prime || '');
   const pinKey = text => keywordChoices.save(node.id, node.label, pinKeyword(keyChoice, text, aiKeywords));
   const unpinKey = text => keywordChoices.save(node.id, node.label, unpinKeyword(keyChoice, text, aiKeywords));

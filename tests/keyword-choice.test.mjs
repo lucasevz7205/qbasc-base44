@@ -6,9 +6,10 @@ const summary = 'O mandado de segurança protege direito líquido e certo contra
 const ai = ['direito líquido e certo', 'ato de autoridade'];
 
 test('nodeKey usa o caminho estável do nó', () => {
-  assert.equal(nodeKey('lg-4::rev123::0.2.1'), '0.2.1');
+  assert.equal(nodeKey('lg-4::rev123::0.2.1', 'Tabela-verdade'), '0.2.1:tabela-verdade');
+  assert.equal(nodeKey('lg-4::rev999::0.2.1', 'Tabela-verdade'), '0.2.1:tabela-verdade');
   assert.equal(nodeKey('lg-4::rev123'), '0');
-  assert.equal(nodeKey('mapa-x'), '0');
+  assert.equal(nodeKey('mapa-x', 'Lógica'), '0:logica');
 });
 
 test('sem escolha, vale a sugestão da IA', () => {

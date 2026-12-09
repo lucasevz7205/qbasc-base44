@@ -24,11 +24,11 @@ export function useKeywordChoices(topicId) {
     return () => { alive = false; };
   }, [ownerId, topicId]);
 
-  const choiceFor = React.useCallback(nodeId => normalizeChoice(rows[nodeKey(nodeId)]), [rows]);
+  const choiceFor = React.useCallback((nodeId, label) => normalizeChoice(rows[nodeKey(nodeId, label)]), [rows]);
 
   const save = React.useCallback(async (nodeId, nodeLabel, next) => {
     if (!ownerId || !topicId) { setError('Entre na sua conta para guardar seus rótulos.'); return; }
-    const key = nodeKey(nodeId);
+    const key = nodeKey(nodeId, nodeLabel);
     const before = rowsRef.current[key];
     const choice = normalizeChoice(next);
     setRows(all => ({ ...all, [key]: { ...(before || {}), ...choice } }));

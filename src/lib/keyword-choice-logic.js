@@ -6,10 +6,14 @@ export const MAX_KEYWORDS = 8;
 
 const clean = s => String(s ?? '').replace(/\s+/g, ' ').trim();
 
-/** Caminho estável do nó dentro do mapa ("0", "0.2.1"), independente da revisão. */
-export function nodeKey(nodeId) {
+const slug = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+
+/** Chave estável do nó: caminho no mapa ("0", "0.2.1") + título, independente da revisão. */
+export function nodeKey(nodeId, label = '') {
   const seg = String(nodeId || '').split('::').pop();
-  return /^0(\.\d+)*$/.test(seg) ? seg : '0';
+  const path = /^0(\.\d+)*$/.test(seg) ? seg : '0';
+  const name = slug(label);
+  return name ? path + ':' + name : path;
 }
 
 export const emptyChoice = () => ({ added: [], removed: [] });
