@@ -694,12 +694,14 @@ export default function MindMapCanvas({
         })}
         {focus && pos[focus.nodeId] && isVisible(focus.nodeId) && (
           <KeywordOrbit
+            key={focus.nodeId}
             focus={focus}
             center={pos[focus.nodeId]}
             parentId={tree.byId[focus.nodeId]?.parent || null}
             kidIds={tree.kids[focus.nodeId] || []}
             pos={pos}
             isVisible={isVisible}
+            zoom={zoom}
           />
         )}
       </div>

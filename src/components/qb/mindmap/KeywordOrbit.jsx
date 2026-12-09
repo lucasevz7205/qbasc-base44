@@ -156,7 +156,7 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
     });
     const next = placeKeys(list, obstacles);
     setPlaced((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
-  }, [keySig, primeLayout, offsets, box?.w, box?.h, focus.nodeId]);
+  }, [keySig, primeLayout, offsets, box?.w, box?.h, focus.nodeId, pos]);
 
   const startDrag = (e, text, at) => {
     if (e.button > 0) return;
