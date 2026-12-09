@@ -9,6 +9,7 @@ import { getArchitectProviderStatusImpl, getArchitectModelTelemetryImpl, askArch
 import { askNavegadorPlannerImpl } from "./server/navegador.server.js";
 import { proposeEditorialRevisionImpl } from "./server/editorial.server.js";
 import { evaluateFeynmanExplanationImpl, listFeynmanDueImpl } from "./server/feynman.server.js";
+import { evaluateMapEvocationImpl } from "./server/evocation.server.js";
 import { generateCornellCuesImpl, assessCornellNotebookImpl } from "./server/cornell.server.js";
 import { extractMaterialTextImpl, generateFlashcardsFromMaterialImpl, generateMindMapFlashcardsImpl } from "./server/materiais.server.js";
 import { generateMindMapGanQuestionsImpl } from "./server/gan.server.js";
@@ -121,6 +122,28 @@ export const evaluateFeynmanExplanation = createServerFn({ method: "POST" })
   .middleware([requireUser])
   .validator(FeynmanInputSchema)
   .handler(async args => evaluateFeynmanExplanationImpl(args));
+
+const MapEvocationInputSchema = z.object({
+  subjectLabel: z.string().max(200).optional(),
+  topicId: z.string().min(1).max(120),
+  topicLabel: z.string().max(300).optional(),
+  node: z.object({
+    id: z.string().min(1).max(250),
+    label: z.string().min(1).max(300),
+    path: z.array(z.string().min(1).max(300)).min(1).max(12),
+    summary: z.string().max(8000).optional(),
+  }),
+  prime: z.string().max(300).optional(),
+  keywords: z.array(z.string().min(1).max(200)).min(1).max(8),
+  answer: z.string().trim().min(3).max(3000),
+  attemptNo: z.number().int().min(1).max(50),
+});
+
+/** Evocação no mapa mental: O Arquiteto corrige pelo sentido e dá pistas sem entregar o termo. */
+export const evaluateMapEvocation = createServerFn({ method: "POST" })
+  .middleware([requireUser])
+  .validator(MapEvocationInputSchema)
+  .handler(async args => evaluateMapEvocationImpl(args));
 
 /** Recortes que o estudante já explicou e deve reexplicar de memória hoje (1, 3 e 7 dias). */
 export const listFeynmanDue = createServerFn({ method: "GET" })
