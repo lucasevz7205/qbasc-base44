@@ -4,6 +4,7 @@ import { IconButton } from '@/components/qb/core/IconButton';
 import { startDrag, moveDrag } from './pan-drag.js';
 import { clampMapZoom, getMapCamera, getTouchPair, projectPinch, readTouch } from './pinch-zoom.js';
 import { describePending } from '@/lib/mind-map-pending';
+import { KeywordOrbit } from './KeywordOrbit.jsx';
 
 const MASTERY = {
   correct: ['circle-check', 'var(--state-correct)', 'Domínio demonstrado'],
@@ -657,6 +658,7 @@ export default function MindMapCanvas({
               key={n.id}
               className={cls}
               title={n.label}
+              data-node={n.id}
               aria-selected={n.id === selectedId}
               aria-expanded={tree.kids[n.id].length ? expanded.has(n.id) : undefined}
               style={{
@@ -690,20 +692,17 @@ export default function MindMapCanvas({
             </button>
           );
         })}
+        {focus && pos[focus.nodeId] && isVisible(focus.nodeId) && (
+          <KeywordOrbit
+            focus={focus}
+            center={pos[focus.nodeId]}
+            parentId={tree.byId[focus.nodeId]?.parent || null}
+            kidIds={tree.kids[focus.nodeId] || []}
+            pos={pos}
+            isVisible={isVisible}
+          />
+        )}
       </div>
-      {focus && pos[focus.nodeId] && isVisible(focus.nodeId) && (
-        <KeywordOrbit
-          focus={focus}
-          center={pos[focus.nodeId]}
-          parentId={tree.byId[focus.nodeId]?.parent || null}
-          kidIds={tree.kids[focus.nodeId] || []}
-          pos={pos}
-          zoom={zoom}
-          isVisible={isVisible}
-          transform={`translate(${pan.x + off.x}px,${pan.y + off.y}px)`}
-          animate={!(drag.current || touching)}
-        />
-      )}
     </div>
   );
 }
