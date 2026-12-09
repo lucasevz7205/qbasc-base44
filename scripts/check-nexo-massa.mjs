@@ -1,6 +1,8 @@
 // Conferência de um kit da produção em massa do NEXO antes de ligá-lo ao app.
 //   node scripts/check-nexo-massa.mjs <topicId> --ramos   → lista os Tópicos diretos do Núcleo e os cartões de cada um
 //   node scripts/check-nexo-massa.mjs <topicId>           → confere src/data/nexo-massa/<topicId>.json
+//   node scripts/check-nexo-massa.mjs <topicId> --sem-pratica=r9,r10
+//        → (auditoria 09/12) aceita esses Tópicos do mapa ainda sem prática; acusa se não existirem ou já tiverem prática
 // Sai com código 1 se houver problema. Mesmas regras de tests/nexo-lg62-practices.test.mjs.
 import { readFileSync, existsSync } from 'node:fs';
 import { montarKitMassa, normalizarFonte, ramosDoKit } from '../src/lib/nexo/massa/kit-massa.js';
@@ -10,7 +12,10 @@ import { lg38Bench, quebrarLinhas, LG38_CENA } from '../src/lib/nexo/anatomy/lg3
 import process from 'node:process';
 import console from 'node:console';
 
-const [topicId, modo] = process.argv.slice(2);
+const args = process.argv.slice(2);
+const semPraticaArg = args.find(arg => arg.startsWith('--sem-pratica='));
+const semPratica = semPraticaArg ? semPraticaArg.slice('--sem-pratica='.length).split(',').filter(Boolean) : [];
+const [topicId, modo] = args.filter(arg => arg !== semPraticaArg);
 if (!topicId) { console.error('uso: node scripts/check-nexo-massa.mjs <topicId> [--ramos]'); process.exit(2); }
 const subjectId = topicId.split('-')[0];
 const pasta = `src/data/kits/${subjectId}/${topicId}`;
@@ -51,8 +56,13 @@ if (!Array.isArray(def.objetosReais) || def.objetosReais.length < 1) falha('obje
 let kit;
 try { kit = montarKitMassa(def, ler(pasta + '/mapa.json'), ler(pasta + '/cartoes.json')); } catch (e) { console.error('Não montou o kit: ' + e.stack); process.exit(1); }
 
-const esperados = ramosDoKit(kit.mapa).map(r => r.id);
+const todosOsRamos = ramosDoKit(kit.mapa).map(r => r.id);
 const obtidos = kit.practices.map(p => p.nodeId);
+for (const id of semPratica) {
+  if (!todosOsRamos.includes(id)) falha(`--sem-pratica: ${id} não é Tópico direto do mapa`);
+  if (obtidos.includes(id)) falha(`--sem-pratica: ${id} já tem prática; tire-o da lista`);
+}
+const esperados = todosOsRamos.filter(id => !semPratica.includes(id));
 if (esperados.join('|') !== obtidos.join('|')) falha(`nodeIds devem ser, nesta ordem: ${esperados.join(', ')} (veio: ${obtidos.join(', ')})`);
 
 const pecas = modelo => modelo.itens ?? modelo.etapas ?? [];
