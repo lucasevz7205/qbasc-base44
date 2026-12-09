@@ -46,7 +46,7 @@ test('central-kits carrega da-10-1 completo no adaptStudy preservando respostas 
 
   assert.ok(daRev, 'revisao da-10-1 deve existir');
   assert.equal(daRev.cartoes.filter(c => !c.arquivadoPorDivisao && !c.arquivadoPorDuplicacao).length, 93); // (auditoria 09/12) era 83
-  assert.equal(daQuestions.length, 100);
+  assert.equal(daQuestions.length, 112); // (auditoria 09/12) era 100; inclui os 5 arquivadoPorAuditoria, que o adaptStudy tira do banco
 
   const records = {
     edital: [
