@@ -10,7 +10,8 @@ Todas as assertivas ficaram entre 25 e 35 palavras (25 a 34).
 
 - Divergências de gabarito: nenhuma (36/36 concordam). Nenhum item recebeu `statusConfronto`.
 - Divergências só de mecanismo (anotadas): rf-1-3-q41 (cego V1 × autor V4), rf-1-3-q59 (cego F9 × autor F6).
-- Divergências de dificuldade: 16 itens, 15 deles com o nível cego abaixo do autor.
+- Divergências de dificuldade: 15 itens; em 14 o nível cego ficou abaixo do autor (sobretudo 3→2 em itens com caso simples de aplicação direta) e em 1 acima (rf-1-3-q59, 1→2).
+- Critério: li o nível 3 da SKILL ("caso concreto") como caso que exige aplicação não trivial ou combinação de regras. Nos 12 rebaixamentos de 3 para 2, o caso é curto e se resolve com uma distinção só. Se a leitura do Lucas for "qualquer caso concreto = 3", esses itens voltam a 3.
 - Regra 3-2-1 depois da revisão: cp-1 48/58/8 (meta 57/38/19), rf-1 3/16/1 (meta 10/7/3), rf-1-3 24/33/0 (meta 28/19/10) — os três FORA (já estavam FORA antes). Pela SKILL, o reequilíbrio exige itens novos do autor no nível que falta, não reclassificação.
 
 ## cp-1
