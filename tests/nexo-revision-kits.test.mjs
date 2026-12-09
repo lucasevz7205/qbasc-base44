@@ -14,7 +14,10 @@ import { evaluatePuzzle, placePiece, shufflePuzzlePieces } from '../src/lib/nexo
 import { KIT_PUZZLES, getKitPuzzleSource } from '../src/lib/nexo/kit-visuals.js';
 import { generationSources } from '../src/lib/nexo/generation.js';
 
-const kits = [[rccn, 19, 10], [fala, 19, 10], [ti, 8, 8]];
+// (auditoria 09/12) o mapa do ti-5-2 passou de 8 para 19 nós de 2º nível; a curadoria NEXO segue com os 8 antigos.
+const kits = [[rccn, 19, 10], [fala, 19, 10], [ti, 19, 8]];
+// (auditoria 09/12) Tópicos novos do ti-5-2 ainda sem prática NEXO (pendência).
+const TI52_SEM_PRATICA = ['r6', 'r7'];
 const enunciados = new Set();
 
 for (const [kit, total, selecionados] of kits) {
@@ -157,10 +160,14 @@ test('TI usa os onze Tópicos como origem das peças e corrige o tabuleiro compl
     const flashcards = new Map(read('cartoes').map(card => [card.id, card]));
     const items = read('itens');
     const descendants = nodes => nodes.flatMap(node => [node.id, ...descendants(node.f ?? [])]);
-    assert.equal(map.ramos.length, kit === ti ? 5 : 6);
+    assert.equal(map.ramos.length, kit === ti ? 7 : 6); // (auditoria 09/12) ti-5-2 era 5
     for (const root of map.ramos) {
       const allowedNodes = new Set(descendants(root.f));
       const lessons = kit.nos.filter(lesson => allowedNodes.has(lesson.id));
+      if (kit === ti && TI52_SEM_PRATICA.includes(root.id)) {
+        assert.equal(lessons.length, 0, root.t + ' ganhou prática: tire-o de TI52_SEM_PRATICA');
+        continue;
+      }
       const legacy = kit === ti53 && root.id.endsWith('-r2')
         ? getKitPuzzleSource(map, KIT_PUZZLES.find(model => model.id === 'ti53-gendisc')) : null;
       assert.ok(lessons.length || legacy, root.t);
