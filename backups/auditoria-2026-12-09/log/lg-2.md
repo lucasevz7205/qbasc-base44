@@ -52,7 +52,7 @@ Todos com texto-base próprio no `enunciado` (contexto / comando / assertiva), a
 ## 4. Cartões
 - **Duplicado:** `lg-2-c05` arquivado (`"arquivadoPorDuplicacao": true`, `"duplicadoDe": "lg-2-c04"`): a segunda linha da resposta repetia o ponto de c04 ("os anais"). O ponto que só c05 tinha (coletivo pede verbo no singular) ganhou cartão próprio (c28).
 - **Encurtados (22):** c01–c04, c06–c20, c22–c24. Resposta antiga guardada em `respostaAnterior`; nova resposta com uma linha de até 12 palavras; o resto foi para `explicacao` (c23 não precisou). c21 já era curto e não foi mexido.
-- **Novos (25): lg-2-c25 a lg-2-c49**, um fato cada, resposta de 1 a 9 palavras, com `explicacao`, `fonte`, `origem`, `revisaoCegaPendente: true`:
+- **Novos (25): lg-2-c25 a lg-2-c49**, um fato cada, resposta de 1 a 12 palavras, com `explicacao`, `fonte`, `origem`, `revisaoCegaPendente: true`:
   c25 (r1, feminino marcado), c26 (r1.1), c27 (r1.2), c28 e c29 (r2.1), c30 e c31 (r2.2), c32 (r3.1), c33 e c34 (r3.2), c35 (r4.1), c36 e c37 (r4.2), c38 (r5.1), c39 e c40 (r5.2), c41 (r6.1), c42, c43 e c44 (r6.2), c45 (r7.1), c46 e c47 (r7.2), c48 (r8.1), c49 (r8.2).
 - Cartões não têm campo de dificuldade no kit; por isso não receberam `dificuldadeAutor`.
 
