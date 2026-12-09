@@ -6,6 +6,7 @@ import { Button } from '@/components/qb/core/Button';
 import { describePending } from '@/lib/mind-map-pending';
 import { QuestionFilters } from '@/components/qb/questions/QuestionFilters';
 import { segmentSummary } from '@/lib/map-keywords';
+import { SummaryPinBar, KeywordEditorPanel } from '@/components/qb/mindmap/KeywordEditor';
 
 const H = ({ children }) => (
   <h3 className="qb-overline" style={{ color: 'var(--qb-gold)' }}>
@@ -14,12 +15,14 @@ const H = ({ children }) => (
 );
 
 // Síntese inteira, sem cortes: a palavra prime e as chaves só ganham destaque.
-function HighlightedSummary({ summary, prime, keywords, keyStates, activeKey, onKeyHover }) {
+function HighlightedSummary({ summary, prime, keywords, keyStates, activeKey, onKeyHover, onKeyPick }) {
   const parts = React.useMemo(() => segmentSummary(summary, prime, keywords), [summary, prime, keywords]);
   return parts.map((p, i) => {
     if (p.kind === 'prime') return <strong key={i} className="qb-prime-mark" title="Ideia-chave">{p.text}</strong>;
     if (p.kind === 'key') return (
       <mark key={i} className="qb-key-mark" data-state={keyStates?.[p.term]} data-active={activeKey === p.term || undefined}
+        data-pickable={onKeyPick ? true : undefined} title={onKeyPick ? 'Tocar para tirar do mapa' : undefined}
+        onClick={onKeyPick ? () => onKeyPick(p.term) : undefined}
         onPointerEnter={() => onKeyHover?.(p.term)} onPointerLeave={() => onKeyHover?.(null)}>{p.text}</mark>
     );
     return <React.Fragment key={i}>{p.text}</React.Fragment>;
@@ -30,6 +33,7 @@ export default function ConceptPanel({
   nodeId,
   prime,
   keywords,
+  keywordEditor = null,
   keyStates,
   activeKey,
   onKeyHover,
@@ -76,6 +80,35 @@ export default function ConceptPanel({
   const [reviewNode, setReviewNode] = React.useState(null);
   const reviewOpen = reviewNode === nodeId;
   const generating = ganLoading || flashcardsLoading;
+  // Escolha de rótulos: trecho selecionado no resumo, palavra destacada tocada e painel de edição.
+  const summaryRef = React.useRef(null);
+  const [pinSelection, setPinSelection] = React.useState('');
+  const [pickedKey, setPickedKey] = React.useState(null);
+  const [editorOpen, setEditorOpen] = React.useState(false);
+  React.useEffect(() => { setPinSelection(''); setPickedKey(null); }, [nodeId, summary]);
+  React.useEffect(() => {
+    if (!keywordEditor || typeof document === 'undefined') return undefined;
+    const onSel = () => {
+      const sel = document.getSelection?.();
+      const box = summaryRef.current;
+      if (!sel || !box || !sel.anchorNode || !box.contains(sel.anchorNode)) return;
+      const text = sel.toString();
+      if (sel.isCollapsed || !text.trim()) { setPinSelection(''); return; }
+      if (!box.contains(sel.focusNode)) return;
+      setPickedKey(null);
+      setPinSelection(text);
+    };
+    document.addEventListener('selectionchange', onSel);
+    return () => document.removeEventListener('selectionchange', onSel);
+  }, [Boolean(keywordEditor)]);
+  const clearPin = () => {
+    setPinSelection('');
+    setPickedKey(null);
+    try { document.getSelection?.()?.removeAllRanges(); } catch { /* ignore */ }
+  };
+  const pickKey = keywordEditor && !keywordEditor.locked
+    ? term => { setPinSelection(''); setPickedKey(k => (k === term ? null : term)); }
+    : undefined;
   return (
     <aside className="qb-panel" aria-label={`Conceito: ${title}`} style={{ display: 'flex', flexDirection: 'column', padding: 0, overflow: 'hidden', ...style }}>
       {returnTo && (
@@ -127,7 +160,16 @@ export default function ConceptPanel({
         {evocation}
         {summary && (
           <section style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-            <H>Resumo</H>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+              <H>Resumo</H>
+              {keywordEditor && !summaryLocked && (
+                <Button size="sm" variant="secondary" icon="pencil" aria-expanded={editorOpen}
+                  onClick={() => setEditorOpen(v => !v)}>
+                  {editorOpen ? 'Fechar rótulos' : 'Editar rótulos'}
+                </Button>
+              )}
+            </div>
+            {keywordEditor && !summaryLocked && editorOpen && <KeywordEditorPanel key={nodeId} editor={keywordEditor} />}
             {summaryLocked ? (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10, alignItems: 'flex-start' }}>
                 <p style={{ font: '400 14px/1.55 var(--font-body)', color: 'var(--text-muted)' }}>
@@ -142,11 +184,14 @@ export default function ConceptPanel({
                 )}
               </div>
             ) : (
-              <p style={{ font: '400 16px/1.65 var(--font-body)', color: 'var(--text-secondary)', maxWidth: 'var(--measure)', whiteSpace: 'pre-wrap' }}>
-                {prime || keywords?.length
-                  ? <HighlightedSummary summary={summary} prime={prime} keywords={keywords} keyStates={keyStates} activeKey={activeKey} onKeyHover={onKeyHover} />
-                  : summary}
-              </p>
+              <>
+                <p ref={summaryRef} style={{ font: '400 16px/1.65 var(--font-body)', color: 'var(--text-secondary)', maxWidth: 'var(--measure)', whiteSpace: 'pre-wrap' }}>
+                  {prime || keywords?.length
+                    ? <HighlightedSummary summary={summary} prime={prime} keywords={keywords} keyStates={keyStates} activeKey={activeKey} onKeyHover={onKeyHover} onKeyPick={pickKey} />
+                    : summary}
+                </p>
+                <SummaryPinBar editor={keywordEditor} selection={pinSelection} picked={pickedKey} onDone={clearPin} />
+              </>
             )}
           </section>
         )}
