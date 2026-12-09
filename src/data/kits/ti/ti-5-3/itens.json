@@ -968,9 +968,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Inverte o traço distintivo: a IA generativa se distingue por produzir conteúdo novo, não por classificar e analisar."
+    }
   },
   {
     "id": "ti-5-3-q34",
@@ -996,9 +1003,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Definição de modelos de base reproduzida."
+    }
   },
   {
     "id": "ti-5-3-q35",
@@ -1022,11 +1036,18 @@
     "ref": "Aula 15, p. 52; Mapa IA, p. 6",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "Ordem alterada: o treinamento (e o alinhamento) antecede a implantação; a justificativa também é falsa. Mecanismo cego F4 × autor F6 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-3-q36",
@@ -1052,9 +1073,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "P(Y|X) e fronteiras a partir de exemplos rotulados."
+    }
   },
   {
     "id": "ti-5-3-q37",
@@ -1078,11 +1106,18 @@
     "ref": "Aula 15, p. 62-63",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Gerar exemplos sem entrada pressupõe distribuição conjunta P(X,Y); discriminativo só P(Y|X). Caso curto com uma distinção. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-3-q38",
@@ -1108,9 +1143,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "LLMs trabalham com tokens convertidos em vetores numéricos (embeddings), não com palavras armazenadas como texto."
+    }
   },
   {
     "id": "ti-5-3-q39",
@@ -1136,9 +1178,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F3",
+      "obs": "O redator só lê texto: é unimodal; a cadeia de sistemas independentes não é integração no mesmo modelo. Exige aplicar a definição a um arranjo em cascata."
+    }
   },
   {
     "id": "ti-5-3-q40",
@@ -1164,9 +1213,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "GAN competição, VAE codificação probabilística, difusão refinamento a partir de ruído."
+    }
   },
   {
     "id": "ti-5-3-q41",
@@ -1192,9 +1248,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "O nó diz que a diferença entre os assistentes está no foco e no ecossistema; o item iguala os três. Depende de produtos de fornecedor (datável)."
+    }
   },
   {
     "id": "ti-5-3-q42",
@@ -1220,9 +1283,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Texto → imagem sem conhecimento de desenho; DALL·E é exemplo de produto (fornecedor)."
+    }
   },
   {
     "id": "ti-5-3-q43",
@@ -1246,11 +1316,18 @@
     "ref": "Aula 15, p. 126-127",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Indeferimento automático sem exame de servidor viola a supervisão humana; caso direto. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-3-q44",
@@ -1274,11 +1351,18 @@
     "ref": "Aula 15, p. 110-111",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F2",
+      "obs": "Revisão humana é condição, mas não basta: confidencialidade e LGPD também condicionam o uso (dados pessoais nas planilhas). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-3-q45",
@@ -1304,9 +1388,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "O profissional mantém a interpretação; a IA acelera a etapa inicial. Mecanismo cego F3 × autor F7 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "ti-5-3-q46",
@@ -1332,9 +1423,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Lista de riscos da fonte reproduzida."
+    }
   },
   {
     "id": "ti-5-3-q47",
@@ -1358,11 +1456,18 @@
     "ref": "Aula 15, p. 26-27 e 37; Mapa IA, p. 3-4",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Verificação humana não é transparência; não divulgar uso, critérios, dados e limitações fere a transparência da FAT. O texto do nó não detalha os componentes da FAT. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-3-q48",
@@ -1388,9 +1493,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Tokenizador divide o texto em tokens (palavras, conjuntos de caracteres, combinações com pontuação)."
+    }
   },
   {
     "id": "ti-5-3-q49",
@@ -1416,9 +1528,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F6",
+      "obs": "Relação invertida: subpalavras/caracteres geram MAIS tokens, e cabe menos texto sob limite fixo. Mecanismo cego F6 × autor F4 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "ti-5-3-q50",
@@ -1442,11 +1561,18 @@
     "ref": "Microsoft Learn, consulta em 09/12/2026, “Understand tokens”, seção Token limits",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "8.000 − 7.500 = 500 tokens para a saída, porque a janela abrange entrada e saída. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-3-q51",
@@ -1472,9 +1598,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Temperatura controla a aleatoriedade."
+    }
   },
   {
     "id": "ti-5-3-q52",
@@ -1500,9 +1633,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Consistência pede temperatura baixa; temperatura alta torna a saída mais variada, não mais determinística."
+    }
   },
   {
     "id": "ti-5-3-q53",
@@ -1526,11 +1666,18 @@
     "ref": "Microsoft Learn, consulta em 09/12/2026, referência do atributo top_p (Azure AI Agents, classe Agent)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Definição de top-p com o exemplo 0,1 da documentação. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "ti-5-3-q54",
@@ -1556,9 +1703,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Engenharia de prompt atua só na entrada; não altera parâmetros, ao contrário do fine-tuning."
+    }
   },
   {
     "id": "ti-5-3-q55",
@@ -1582,11 +1736,18 @@
     "ref": "Microsoft Learn, consulta em 09/12/2026, “Prompt engineering techniques”, seção Basics; .NET AI, “Zero-shot and few-shot learning”",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "Few-shot está certo; os exemplos só condicionam a inferência atual, não mudam o modelo de forma permanente. Mecanismo cego F4 × autor F7 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-3-q56",
@@ -1612,9 +1773,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Cadeia de raciocínio: passo a passo, reduz erro e facilita avaliar."
+    }
   },
   {
     "id": "ti-5-3-q57",
@@ -1640,9 +1808,16 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "RAG = busca + geração com base no conteúdo recuperado."
+    }
   },
   {
     "id": "ti-5-3-q58",
@@ -1666,11 +1841,18 @@
     "ref": "Microsoft Learn, consulta em 09/12/2026, “Retrieval augmented generation (RAG) and indexes”, seção What is RAG?",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Na RAG o conteúdo recuperado entra no prompt como dado de fundamentação; o modelo não é retreinado. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "ti-5-3-q59",
@@ -1694,10 +1876,17 @@
     "ref": "Microsoft Learn, consulta em 09/12/2026, “Retrieval augmented generation (RAG) and indexes”, seção Limitations and troubleshooting",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "RAG reduz, não elimina, respostas inexatas; depende da relevância da recuperação. Dificuldade cega 2 × autor 3."
+    }
   }
 ]

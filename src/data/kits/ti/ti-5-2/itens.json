@@ -43,13 +43,20 @@
     "dificuldadeAnterior": 1,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "O quadro indica sobreajuste, e não subajuste"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Caso numérico (99% treino × 71% validação, perdas divergentes) = sobreajuste; causas (complexidade, dados pouco representativos) estão no nó. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-2-q03",
@@ -72,13 +79,20 @@
     "dificuldadeAnterior": 1,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "previsões com probabilidade abaixo do limiar"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "No autotreinamento entram as previsões com probabilidade ACIMA do limiar, não abaixo."
+    }
   },
   {
     "id": "ti-5-2-q04",
@@ -213,13 +227,20 @@
     "dificuldadeAnterior": 2,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "executa tarefa de regressão"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Classificar mensagens como pertinentes ou não é tarefa de classificação, não de regressão; o resto (supervisionado, rótulos) está certo."
+    }
   },
   {
     "id": "ti-5-2-q10",
@@ -354,13 +375,20 @@
     "dificuldadeAnterior": 2,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "recebe dos servidores a lista dos temas que deve encontrar"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "No não supervisionado o modelo não recebe a lista de temas (saídas); descreve supervisão. Sem palavra absoluta."
+    }
   },
   {
     "id": "ti-5-2-q16",
@@ -561,13 +589,20 @@
     "dificuldadeAnterior": 2,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "comparar cada decisão com a decisão correta indicada previamente por especialistas"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Comparar com a decisão correta indicada por especialistas é supervisionado; no reforço o sinal é recompensa/penalidade."
+    }
   },
   {
     "id": "ti-5-2-q25",
@@ -745,13 +780,20 @@
     "dificuldadeAnterior": 2,
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
     "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "passa a estimar o valor das ações sob essa política exploratória"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F3",
+      "obs": "Q-learning é off-policy: estima a função de valor de ação ótima independentemente da política ε-gulosa seguida."
+    }
   },
   {
     "id": "ti-5-2-q33",
@@ -934,13 +976,20 @@
     "ref": "scikit-learn, User Guide, \"Decision Trees\", scikit-learn.org/stable/modules/tree.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "são métodos de aprendizado supervisionado"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Árvores, k-NN e SVM são supervisionados; o caso é só moldura."
+    }
   },
   {
     "id": "ti-5-2-q41",
@@ -959,13 +1008,20 @@
     "ref": "scikit-learn, User Guide, \"Linear Models\" (Ordinary Least Squares",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "configurariam aprendizado não supervisionado"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Regressão logística e árvore de decisão são supervisionadas; usam mensagens rotuladas."
+    }
   },
   {
     "id": "ti-5-2-q42",
@@ -984,13 +1040,20 @@
     "ref": "scikit-learn, User Guide, \"Linear Models\" (Ordinary Least Squares",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "apesar do nome, é modelo linear de classificação"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Valor em reais → regressão linear (mínimos quadrados); probabilidade e classe → logística, modelo linear de classificação."
+    }
   },
   {
     "id": "ti-5-2-q43",
@@ -1009,13 +1072,20 @@
     "ref": "scikit-learn, User Guide, \"Linear Models\" (Ordinary Least Squares",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "será classificada como aprovada"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "0,62 > limiar padrão 0,5 → aprovada; sigmoide sobre combinação linear. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-2-q44",
@@ -1034,13 +1104,20 @@
     "ref": "scikit-learn, User Guide, \"Decision Trees\", scikit-learn.org/stable/modules/tree.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "aumentar a profundidade máxima permitida e dispensar a poda"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F6",
+      "obs": "Inverte o remédio: sobreajuste de árvore se combate reduzindo profundidade ou podando. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-2-q45",
@@ -1059,13 +1136,20 @@
     "ref": "scikit-learn, User Guide, \"Decision Trees\", scikit-learn.org/stable/modules/tree.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "é modelo de caixa-preta"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Árvore de decisão é caixa branca, traduzível em regras se-então."
+    }
   },
   {
     "id": "ti-5-2-q46",
@@ -1084,13 +1168,20 @@
     "ref": "scikit-learn, User Guide, \"Nearest Neighbors\", scikit-learn.org/stable/modules/neighbors.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "tornar mais nítidas as fronteiras"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "k maior suprime ruído, mas torna as fronteiras MENOS nítidas; primeira parte certa. Mecanismo cego F4 × autor F6 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "ti-5-2-q47",
@@ -1109,13 +1200,20 @@
     "ref": "scikit-learn, User Guide, \"Nearest Neighbors\", scikit-learn.org/stable/modules/neighbors.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "sem ter construído, no treinamento, um modelo interno geral"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "3 de 5 vizinhos → pertinente; k-NN é baseado em instâncias (não generalizante). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-2-q48",
@@ -1134,13 +1232,20 @@
     "ref": "scikit-learn, User Guide, 1.4 \"Support Vector Machines\", scikit-learn.org/stable/modules/svm.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
     "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a padronização prévia da escala dos atributos é dispensável"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F4",
+      "obs": "Primeira parte certa (eficaz com mais atributos que amostras); erro: SVM não é invariante à escala, padronização é necessária. Combina duas regras no caso."
+    }
   },
   {
     "id": "ti-5-2-q49",
@@ -1159,13 +1264,20 @@
     "ref": "scikit-learn, User Guide, 2.3.2 \"K-means\", scikit-learn.org/stable/modules/clustering.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "o primeiro forma grupos de itens semelhantes, e a segunda reduz a dimensionalidade"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "k-means agrupa, PCA reduz dimensionalidade; ambos sem rótulos."
+    }
   },
   {
     "id": "ti-5-2-q50",
@@ -1184,13 +1296,20 @@
     "ref": "scikit-learn, User Guide, 2.3.2 \"K-means\", scikit-learn.org/stable/modules/clustering.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "estima, durante o treinamento, o número de grupos"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "O k-means exige k informado antes; não estima o número de grupos. Segunda parte (recálculo do centróide) certa."
+    }
   },
   {
     "id": "ti-5-2-q51",
@@ -1209,13 +1328,20 @@
     "ref": "scikit-learn, User Guide, 2.3.2 \"K-means\", scikit-learn.org/stable/modules/clustering.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
     "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "pode parar em um mínimo local conforme a inicialização"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Interpretar resultados diferentes como mínimos locais conforme a inicialização; remédios (várias inicializações, k-means++)."
+    }
   },
   {
     "id": "ti-5-2-q52",
@@ -1234,13 +1360,20 @@
     "ref": "scikit-learn, User Guide, 2.5.1 \"Principal component analysis (PCA)\", scikit-learn.org/stable/modules/decomposition.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
-    "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "é técnica supervisionada de redução de dimensionalidade, que usa os rótulos das amostras"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "PCA é não supervisionada; não usa rótulos. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "ti-5-2-q53",
@@ -1259,13 +1392,20 @@
     "ref": "scikit-learn, User Guide, 2.5.1 \"Principal component analysis (PCA)\", scikit-learn.org/stable/modules/decomposition.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "centraliza e padroniza cada variável"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "A PCA do scikit-learn centraliza mas não padroniza; escalas diferentes devem ser tratadas antes. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-2-q54",
@@ -1284,13 +1424,20 @@
     "ref": "Sutton e Barto, Reinforcement Learning: An Introduction, 2. ed., seção 6.5 \"Q-learning: Off-policy TD Control\", conferida nos slides do curso COMP 579 da Universidade McGill (2026), cs.mcgill.ca",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "somada ao maior valor estimado, descontado, entre as ações do estado seguinte"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Alvo do Q-learning = recompensa + maior Q descontado do estado seguinte."
+    }
   },
   {
     "id": "ti-5-2-q55",
@@ -1309,13 +1456,20 @@
     "ref": "scikit-learn, User Guide, \"Semi-supervised learning\", scikit-learn.org/stable/modules/semi_supervised.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "só parte dos dados de treino tem rótulo"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Definições de semissupervisionado e autossupervisionado."
+    }
   },
   {
     "id": "ti-5-2-q56",
@@ -1334,13 +1488,20 @@
     "ref": "questão 14 Cebraspe/TRF6 2025 (Aula 02, A2), já registrada no ramo r5 do mapa",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "de forma prioritariamente supervisionada"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "IA generativa aprende, em geral, de forma auto/semissupervisionada (questão Cebraspe/TRF6 2025 citada no nó)."
+    }
   },
   {
     "id": "ti-5-2-q57",
@@ -1359,13 +1520,20 @@
     "ref": "scikit-learn, User Guide, \"Semi-supervised learning\", scikit-learn.org/stable/modules/semi_supervised.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "esse ganho depende de suposições adequadas sobre essa distribuição"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Usa não rotulados para captar a distribuição; ganho depende de suposições sobre ela. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "ti-5-2-q58",
@@ -1384,13 +1552,20 @@
     "ref": "IBM Think, \"What is self-supervised learning?\", ibm.com/think/topics/self-supervised-learning",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a palavra que de fato vem a seguir no texto serve como verdade de referência"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Prever a próxima palavra: a palavra real é a verdade de referência tirada dos próprios dados."
+    }
   },
   {
     "id": "ti-5-2-q59",
@@ -1409,13 +1584,20 @@
     "ref": "IBM Think, \"What is self-supervised learning?\", ibm.com/think/topics/self-supervised-learning",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
     "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "não há verdade de referência contra a qual comparar as previsões"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F3",
+      "obs": "Diferentemente do k-means, o autossupervisionado compara a previsão com verdade de referência tirada dos próprios dados e otimiza perda. Mecanismo cego F3 × autor F6 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "ti-5-2-q60",
@@ -1434,13 +1616,20 @@
     "ref": "scikit-learn, User Guide, \"Cross-validation: evaluating estimator performance\", scikit-learn.org/stable/modules/cross_validation.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
-    "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "teria acerto perfeito nessa medição e, ainda assim, falharia ao prever dados novos"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Medir no próprio treino é erro de método; modelo que só repete rótulos teria nota perfeita. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "ti-5-2-q61",
@@ -1459,13 +1648,20 @@
     "ref": "Google, Machine Learning Crash Course, \"Overfitting\", developers.google.com/machine-learning/crash-course/overfitting/overfitting",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "quando reproduz com exatidão os exemplos do conjunto de treino"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Generalizar = prever bem dados novos, não reproduzir o treino."
+    }
   },
   {
     "id": "ti-5-2-q62",
@@ -1484,13 +1680,20 @@
     "ref": "Google, Machine Learning Crash Course, \"Overfitting\", developers.google.com/machine-learning/crash-course/overfitting/overfitting",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 2,
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "O quadro caracteriza sobreajuste"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Erro alto e parecido em treino e validação = subajuste; o item inverte as definições."
+    }
   },
   {
     "id": "ti-5-2-q63",
@@ -1509,13 +1712,20 @@
     "ref": "scikit-learn, User Guide, \"Cross-validation: evaluating estimator performance\", scikit-learn.org/stable/modules/cross_validation.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 3,
     "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "O procedimento é adequado"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F6",
+      "obs": "Escolher hiperparâmetro pelo teste é vazamento; a justificativa (não ajustou parâmetros internos) não salva a métrica. Exige distinguir parâmetro × hiperparâmetro."
+    }
   },
   {
     "id": "ti-5-2-q64",
@@ -1534,12 +1744,19 @@
     "ref": "scikit-learn, User Guide, \"Cross-validation: evaluating estimator performance\", scikit-learn.org/stable/modules/cross_validation.html",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldadeAutor": 1,
-    "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "o procedimento dispensa conjunto de validação separado, mas o conjunto de teste continua reservado"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "k-fold com k=5: treina em 4, avalia na restante; dispensa validação separada; teste reservado. Dificuldade cega 2 × autor 1."
+    }
   }
 ]
