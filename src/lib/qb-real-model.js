@@ -231,7 +231,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     const topic=topics[q.topico??q.topicId] || capTopic[chapterKey(q.cap)];
     const r=answers[q.id];
 
-    if(!['C','E'].includes(keyOf(q.gabarito))||!q.enunciado||q.statusConfronto==='divergencia_bloqueada')continue;
+    if(!['C','E'].includes(keyOf(q.gabarito))||!q.enunciado||q.statusConfronto==='divergencia_bloqueada'||q.arquivadoPorAuditoria)continue; // arquivado na auditoria: some do banco, o histórico de respostas fica
     if(topic){
       if(!excludedQuestionIds.has(q.id)) {
         topic.resources.questions++;
