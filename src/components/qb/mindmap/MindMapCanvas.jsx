@@ -153,6 +153,9 @@ export default function MindMapCanvas({
   const [expanded, setExpanded] = React.useState(() =>
     computeInitialExpanded(nodes, tree, defaultExpanded, selectedId),
   );
+  const [hiddenBranches, setHiddenBranches] = React.useState(() => new Set());
+  const rootNodeRef = React.useRef(null);
+  const [rootSize, setRootSize] = React.useState({ w: 280, h: 96 });
   const [viewState, setViewState] = React.useState('map');
   const view = viewProp || viewState;
   const setView = (v) => {
@@ -189,6 +192,7 @@ export default function MindMapCanvas({
     if (prevRootRef.current !== tree.root) {
       prevRootRef.current = tree.root;
       setExpanded(computeInitialExpanded(nodes, tree, defaultExpanded, selectedId));
+      setHiddenBranches(new Set());
       setUserZoom(1);
       setPan({ x: 0, y: 0 });
     }
@@ -214,7 +218,31 @@ export default function MindMapCanvas({
       }
       return changed ? next : prev;
     });
+    setHiddenBranches((prev) => {
+      if (!prev.size) return prev;
+      let changed = false;
+      const next = new Set(prev);
+      let c = selectedId;
+      while (c && tree.byId[c]) {
+        if (next.has(c)) {
+          next.delete(c);
+          changed = true;
+        }
+        c = tree.byId[c].parent;
+      }
+      return changed ? next : prev;
+    });
   }, [selectedId, tree]);
+
+  React.useEffect(() => {
+    const el = rootNodeRef.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const measure = () => setRootSize({ w: el.offsetWidth || 280, h: el.offsetHeight || 96 });
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [tree.root, view, isMaximized]);
 
   // Calculate the unscaled layout once; zoom spreads the same positions radially.
   const basePos = React.useMemo(() => layout(tree, expanded), [tree, expanded]);
@@ -238,9 +266,10 @@ export default function MindMapCanvas({
   }, [selectedId, tree]);
 
   const isVisible = (id) => {
+    if (hiddenBranches.has(id)) return false;
     let p = tree.byId[id] && tree.byId[id].parent;
     while (p) {
-      if (!expanded.has(p)) return false;
+      if (hiddenBranches.has(p) || !expanded.has(p)) return false;
       p = tree.byId[p].parent;
     }
     return true;
@@ -298,6 +327,19 @@ export default function MindMapCanvas({
     }
   };
 
+  const toggleL1Branch = (id) => {
+    const willHide = !hiddenBranches.has(id);
+    setHiddenBranches((prev) => {
+      const s = new Set(prev);
+      if (s.has(id)) s.delete(id);
+      else s.add(id);
+      return s;
+    });
+    if (willHide && selectedId && pathSet.has(id) && tree.root) {
+      onSelect && onSelect(tree.root);
+    }
+  };
+
   const doubleClick = (n) => {
     if (!tree.kids[n.id]?.length || n.id === tree.root) return;
     if (justExpanded.current.id === n.id && Date.now() - justExpanded.current.at < 450) {
@@ -314,10 +356,11 @@ export default function MindMapCanvas({
   const isAllExpanded = allExpandableIds.length > 1 && allExpandableIds.every((id) => expanded.has(id));
 
   const toggleExpandAll = () => {
-    if (isAllExpanded) {
+    if (isAllExpanded && hiddenBranches.size === 0) {
       setExpanded(new Set(tree.root ? [tree.root] : []));
     } else {
       setExpanded(new Set(allExpandableIds));
+      setHiddenBranches(new Set());
     }
     setPan({ x: 0, y: 0 });
   };
@@ -557,6 +600,36 @@ export default function MindMapCanvas({
   }
 
   const gridStep = Math.max(18, Math.min(56, Math.round(32 * zoom)));
+  const l1Spokes = !tree.root || !expanded.has(tree.root) || !pos[tree.root]
+    ? []
+    : (tree.kids[tree.root] || [])
+        .map((id) => {
+          const rootPos = pos[tree.root];
+          const target = pos[id];
+          const node = tree.byId[id];
+          if (!target || !node) return null;
+          const dx = target.x - rootPos.x;
+          const dy = target.y - rootPos.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 1) return null;
+          const ux = dx / dist;
+          const uy = dy / dist;
+          const rx = rootSize.w / 2 + 22;
+          const ry = rootSize.h / 2 + 22;
+          const tBox = Math.min(
+            Math.abs(ux) > 1e-4 ? rx / Math.abs(ux) : Infinity,
+            Math.abs(uy) > 1e-4 ? ry / Math.abs(uy) : Infinity,
+          );
+          const t = Math.min(tBox, dist * 0.5);
+          return {
+            id,
+            label: node.label,
+            x: rootPos.x + ux * t,
+            y: rootPos.y + uy * t,
+            hidden: hiddenBranches.has(id),
+          };
+        })
+        .filter(Boolean);
 
   return (
     <div
@@ -655,7 +728,39 @@ export default function MindMapCanvas({
                 />
               );
             })}
+          {l1Spokes
+            .filter((sp) => sp.hidden && pos[tree.root])
+            .map((sp) => (
+              <line
+                key={`stub-${sp.id}`}
+                x1={pos[tree.root].x}
+                y1={pos[tree.root].y}
+                x2={sp.x}
+                y2={sp.y}
+                stroke="rgba(165,138,103,.55)"
+                strokeWidth={1.35 / Math.max(0.65, Math.min(1.35, zoom))}
+                strokeDasharray="4 3"
+              />
+            ))}
         </svg>
+        {l1Spokes.map((sp) => (
+          <button
+            key={`spoke-${sp.id}`}
+            type="button"
+            className="qb-mm__spoke-toggle"
+            data-collapsed={sp.hidden ? 'true' : undefined}
+            style={{ left: sp.x, top: sp.y }}
+            aria-expanded={!sp.hidden}
+            aria-label={sp.hidden ? `Abrir ramo ${sp.label}` : `Recolher ramo ${sp.label}`}
+            title={sp.hidden ? `Abrir ramo: ${sp.label}` : `Recolher ramo: ${sp.label}`}
+            onClick={(e) => {
+              e.stopPropagation();
+              toggleL1Branch(sp.id);
+            }}
+          >
+            {sp.hidden ? '+' : '−'}
+          </button>
+        ))}
         {visible.map((n) => {
           const p = pos[n.id];
           const m = n.mastery && MASTERY[n.mastery];
@@ -672,6 +777,7 @@ export default function MindMapCanvas({
           return (
             <div
               key={n.id}
+              ref={p.depth === 0 ? rootNodeRef : undefined}
               className={cls}
               data-node={n.id}
               aria-selected={n.id === selectedId}
