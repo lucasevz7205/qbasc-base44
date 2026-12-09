@@ -23,6 +23,7 @@ import { mapNodePerformance } from '@/lib/mind-map-performance';
 import { buildNodeAssessment } from '@/lib/mind-map-quota';
 import { generateMindMapFlashcards, generateMindMapGanQuestions, evaluateMapEvocation } from '@/lib/server-fns';
 import { EvocationCard, EMPTY_EVOCATION, evocationUnlocked } from '@/components/qb/mindmap/EvocationCard';
+import { EvocationMenu, EVOCATION_OFF, readEvocationConfig, saveEvocationConfig } from '@/components/qb/mindmap/EvocationMenu';
 import { keywordHint } from '@/lib/map-keywords';
 import { approvePersonalMapGan } from '@/lib/study-accounts';
 import { buildNodeFlashcardRecord, canPersistFlashcardCandidate } from '@/lib/node-flashcards';
@@ -49,20 +50,22 @@ export default function MindMapView({
 }) {
   const { QB_DATA: D, QB_EDITAL: E, save, importMap, isAdmin, cacheGanQuestions, saveNodeFlashcard, architectAccess } = useRealStudy();
   const evaluateEvocationFn = useServerFn(evaluateMapEvocation);
-  const [evocar, setEvocar] = React.useState(false);
+  const [evoConfig, setEvoConfig] = React.useState(EVOCATION_OFF);
+  const [revealedSummaries, setRevealedSummaries] = React.useState({});
   const [showOrbit, setShowOrbit] = React.useState(true);
   const [evo, setEvo] = React.useState({});
   const [activeKey, setActiveKey] = React.useState(null);
   React.useEffect(() => {
+    setEvoConfig(readEvocationConfig());
     try {
-      setEvocar(localStorage.getItem('qb-evocacao') === '1');
       setShowOrbit(localStorage.getItem('qb-rotulos') !== '0');
     } catch { /* sem armazenamento local */ }
   }, []);
-  const toggleEvocar = () => setEvocar(v => {
-    try { localStorage.setItem('qb-evocacao', v ? '0' : '1'); } catch { /* ignore */ }
-    return !v;
-  });
+  const updateEvoConfig = (next) => {
+    saveEvocationConfig(next);
+    setEvoConfig(next);
+    if (next.enabled && next.hideSummary) setRevealedSummaries({});
+  };
   const toggleOrbit = () => setShowOrbit(v => {
     try { localStorage.setItem('qb-rotulos', v ? '0' : '1'); } catch { /* ignore */ }
     return !v;
@@ -343,13 +346,16 @@ export default function MindMapView({
   const prime = c.prime || null;
   const keywords = c.keywords || [];
   const evoState = evo[node.id] || EMPTY_EVOCATION;
-  const evocating = evocar && keywords.length > 0;
-  const evoOpen = evocating && evocationUnlocked(evoState, keywords);
-  const summaryLocked = evocating && !evoOpen;
+  const hideOrbitLabels = evoConfig.enabled && evoConfig.hideLabels && keywords.length > 0;
+  const showEvoWriter = evoConfig.enabled && evoConfig.showWriter && keywords.length > 0;
+  const evoOpen = showEvoWriter && evocationUnlocked(evoState, keywords);
+  const summaryLocked = evoConfig.enabled && evoConfig.hideSummary && !evoOpen && !revealedSummaries[node.id];
   const recalledSet = new Set(evoState.recalled);
-  const faded = !evocating && node.mastery === 'correct';
+  const faded = !hideOrbitLabels && node.mastery === 'correct';
   const keyStates = Object.fromEntries(keywords.map(k => [k,
-    evocating ? (recalledSet.has(k) ? 'recalled' : evoOpen ? 'missed' : 'hidden') : undefined]));
+    hideOrbitLabels
+      ? (recalledSet.has(k) ? 'recalled' : evoOpen ? 'missed' : 'hidden')
+      : (showEvoWriter && recalledSet.has(k) ? 'recalled' : undefined)]));
   const orbitKeys = keywords.map(k => {
     const state = keyStates[k] || (faded ? 'faded' : 'idle');
     const display = state === 'hidden' ? (evoState.hints[k] ? keywordHint(k, c.summary, 1) : '· · ·')
@@ -370,11 +376,7 @@ export default function MindMapView({
     : undefined;
   const mapToggles = (prime || keywords.length > 0) && <>
     {keywords.length > 0 && (
-      <Button size="sm" variant={evocar ? undefined : 'secondary'} icon="lightbulb" aria-pressed={evocar}
-        aria-label={evocar ? 'Desligar modo evocação' : 'Ligar modo evocação'} title={evocar ? 'Desligar modo evocação' : 'Ligar modo evocação'}
-        onClick={toggleEvocar}>
-        {mapMaximized ? <span className="qb-map-full-header__action-text">{evocar ? 'Evocação ligada' : 'Evocar'}</span> : (evocar ? 'Evocação ligada' : 'Evocar')}
-      </Button>
+      <EvocationMenu config={evoConfig} onChange={updateEvoConfig} compact={mapMaximized} />
     )}
     <Button size="sm" variant="secondary" icon="sparkles" aria-pressed={showOrbit}
       aria-label={showOrbit ? 'Ocultar rótulos no mapa' : 'Mostrar rótulos no mapa'} title={showOrbit ? 'Ocultar rótulos no mapa' : 'Mostrar rótulos no mapa'}
@@ -758,7 +760,8 @@ export default function MindMapView({
               activeKey={activeKey}
               onKeyHover={setActiveKey}
               summaryLocked={summaryLocked}
-              evocation={evocating ? (
+              onRevealSummary={() => setRevealedSummaries(all => ({ ...all, [node.id]: true }))}
+              evocation={showEvoWriter ? (
                 <EvocationCard key={node.id} keywords={keywords} summary={c.summary} state={evoState}
                   onChange={setEvoState} onEvaluate={evaluateEvocation} />
               ) : null}

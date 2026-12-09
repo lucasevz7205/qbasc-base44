@@ -34,6 +34,7 @@ export default function ConceptPanel({
   activeKey,
   onKeyHover,
   summaryLocked = false,
+  onRevealSummary,
   evocation,
   title,
   path = [],
@@ -128,9 +129,18 @@ export default function ConceptPanel({
           <section style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <H>Resumo</H>
             {summaryLocked ? (
-              <p style={{ font: '400 14px/1.55 var(--font-body)', color: 'var(--text-muted)' }}>
-                A síntese fica guardada enquanto você evoca. Ela abre a partir da 2ª tentativa, com as chaves que você lembrou em verde.
-              </p>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10, alignItems: 'flex-start' }}>
+                <p style={{ font: '400 14px/1.55 var(--font-body)', color: 'var(--text-muted)' }}>
+                  {evocation
+                    ? 'A síntese fica guardada enquanto você evoca. Ela abre a partir da 2ª tentativa, com as chaves que você lembrou em verde.'
+                    : 'A síntese está oculta pelo menu de evocação.'}
+                </p>
+                {!evocation && onRevealSummary && (
+                  <Button size="sm" variant="secondary" icon="eye" onClick={onRevealSummary}>
+                    Mostrar resumo
+                  </Button>
+                )}
+              </div>
             ) : (
               <p style={{ font: '400 16px/1.65 var(--font-body)', color: 'var(--text-secondary)', maxWidth: 'var(--measure)', whiteSpace: 'pre-wrap' }}>
                 {prime || keywords?.length
