@@ -6,11 +6,13 @@
     "tipo": "conceitual",
     "pergunta": "Segundo o art. 152 do RICD, o que é urgência?",
     "resposta": [
-      "Dispensa de exigências, interstícios ou formalidades regimentais, salvo as do § 1º (publicação e distribuição, pareceres, quorum), para que a proposição urgente (art. 151, I) seja de logo considerada, até sua decisão final."
+      "Dispensa de exigências, interstícios ou formalidades regimentais"
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD) | Corrigido em 04/12/2026 pela conferência com o RICD atualizado até RCD 34-2026 (art. 152, caput e art. 157, § 2º).",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Para que a proposição seja de logo considerada, até sua decisão final. Não se dispensam publicação e distribuição, pareceres e quorum (art. 152, § 1º).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r1-c02",
@@ -25,7 +27,10 @@
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "ricd-pl-2-1-arts-95-200-c208",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r1-c03",
@@ -34,11 +39,13 @@
     "tipo": "pegadinha",
     "pergunta": "'Discussão do Plenário' é um dos requisitos indispensáveis da urgência?",
     "resposta": [
-      "Não. Os três requisitos são publicação e distribuição, pareceres e quorum. O requerimento de urgência não tem discussão, mas a matéria urgente é discutida em Plenário (art. 157)."
+      "Não: são publicação e distribuição, pareceres e quorum"
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "O requerimento de urgência não tem discussão (art. 154, § 1º), mas a matéria urgente é discutida em Plenário (art. 157).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r2-c01",
@@ -66,7 +73,10 @@
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "ricd-pl-2-1-arts-95-200-c219",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r2-c03",
@@ -79,7 +89,10 @@
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "ricd-pl-2-1-arts-95-200-c213",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r3-c01",
@@ -92,7 +105,10 @@
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "ricd-pl-2-1-arts-95-200-c221",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r3-c02",
@@ -118,7 +134,10 @@
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "ricd-pl-2-1-arts-95-200-c223",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r4-c01",
@@ -131,7 +150,10 @@
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "ricd-pl-2-1-arts-95-200-c226",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r4-c02",
@@ -144,20 +166,25 @@
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD)",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "ricd-pl-2-1-arts-95-200-c227",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "pl-2-1-r4-c03",
     "no": "kit-arr-pl-2-1-r4",
     "tema": "Apreciação da matéria urgente (art. 157)",
     "tipo": "factual",
-    "pergunta": "Esgotado o prazo, quem dá o parecer e de que forma?",
+    "pergunta": "Findo o prazo das Comissões sem parecer de nenhuma, quem dá o parecer sobre a matéria urgente?",
     "resposta": [
-      "Se nenhuma comissão deu parecer, o Presidente designa relator, que o dá verbalmente na sessão ou na seguinte, a seu pedido; a matéria vai à Ordem do Dia com parecer ou sem ele (art. 157, § 2º)."
+      "Relator designado pelo Presidente, verbalmente"
     ],
     "fonte": "Caderno de correção LF, Simulado ARR (29/11/2026), P3 espelho e discursiva modelo (espelho Q2, arts. 152, 154, 155, 157 do RICD) | Corrigido em 04/12/2026 pela conferência com o RICD atualizado até RCD 34-2026 (art. 152, caput e art. 157, § 2º).",
     "fonteVerificada": true,
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Dá o parecer no decorrer da sessão ou, a seu pedido, na seguinte; a matéria vai à Ordem do Dia com parecer ou sem ele (art. 157, § 2º).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-c001",
@@ -2243,13 +2270,15 @@
     "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r5.3.1",
     "pergunta": "Em quais duas hipóteses o procedimento de reunião conjunta é adotado?",
     "resposta": [
-      "Proposição distribuída à Comissão Especial do art. 34, II (matéria de mais de quatro Comissões de mérito)",
-      "Proposição aprovada com emendas por mais de uma Comissão, para harmonizar a redação final"
+      "Proposição da Comissão Especial do art. 34, II",
+      "Proposição aprovada com emendas por mais de uma Comissão"
     ],
     "fonte": "RICD, art. 49, § 1º, I e II",
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
-    "tema": "Reuniões, trabalhos e prazos"
+    "tema": "Reuniões, trabalhos e prazos",
+    "explicacao": "A Comissão Especial do art. 34, II, examina matéria de mais de quatro Comissões de mérito; no segundo caso, a reunião conjunta harmoniza o texto na redação final.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-c164",
@@ -3077,12 +3106,14 @@
     "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-03-r6.3.1",
     "pergunta": "O que o recurso contra a apreciação conclusiva deve indicar expressamente?",
     "resposta": [
-      "O que, da matéria apreciada pelas Comissões, será objeto de deliberação do Plenário"
+      "A parte da matéria que o Plenário deliberará"
     ],
     "fonte": "RICD, art. 58, § 3º",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
-    "tema": "Apreciação, parecer, fiscalização e apoio"
+    "tema": "Apreciação, parecer, fiscalização e apoio",
+    "explicacao": "O recurso indica expressamente o que, da matéria apreciada pelas Comissões, será objeto de deliberação do Plenário (art. 58, § 3º).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "ricd-pl-2-1-arts-25-64-c229",
@@ -5189,13 +5220,14 @@
     "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r7.4",
     "pergunta": "De que ato se conta o prazo do recurso contra a apreciação conclusiva?",
     "resposta": [
-      "Publicação do anúncio no Diário da Câmara e no avulso da Ordem do Dia"
+      "Publicação do anúncio no Diário e no avulso da Ordem do Dia"
     ],
-    "explicacao": "Não se conta da aprovação na Comissão.",
+    "explicacao": "Diário da Câmara dos Deputados. Não se conta da aprovação na Comissão.",
     "fonte": "RICD, art. 132, § 2º",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1",
-    "tema": "Pareceres e decisão sobre a proposição"
+    "tema": "Pareceres e decisão sobre a proposição",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-c143",
@@ -6595,15 +6627,16 @@
     "pergunta": "Quais finalidades de destaque dependem de aprovação do Plenário?",
     "resposta": [
       "Tornar emenda ou parte de proposição projeto autônomo",
-      "Votar projeto ou substitutivo quando a preferência recair sobre outro ou sobre apensada"
+      "Votar projeto ou substitutivo quando a preferência recair sobre outro"
     ],
-    "explicacao": "O destaque para votação em separado (inc. I) e o de emenda ou subemenda (inc. II) não dependem dessa aprovação.",
+    "explicacao": "No inciso IV, a preferência pode recair também sobre proposição apensada. O destaque para votação em separado (inc. I) e o de emenda ou subemenda (inc. II) não dependem dessa aprovação.",
     "fonte": "RICD, art. 161, III, IV e § 3º",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=1;E3=3",
     "dificuldadeAutor": 3,
     "dificuldadeCriteriosAutor": "E1=3;E2=2;E3=2",
-    "tema": "Destaque e prejudicialidade"
+    "tema": "Destaque e prejudicialidade",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-c254",
@@ -8470,13 +8503,14 @@
     "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r13.1.2",
     "pergunta": "Em que deliberação é vedado acolher o voto do Deputado representado?",
     "resposta": [
-      "Aplicação de sanção disciplinar por conduta atentatória ou incompatível com o decoro parlamentar"
+      "Aplicação de sanção disciplinar por quebra de decoro"
     ],
-    "explicacao": "Exceção à regra de que o voto do Deputado é acolhido para todos os efeitos (art. 180, § 7º).",
+    "explicacao": "Texto do § 8º: sanção disciplinar por conduta atentatória ou incompatível com o decoro parlamentar. É exceção à regra de que o voto do Deputado é acolhido para todos os efeitos (art. 180, § 7º).",
     "fonte": "RICD, art. 180, § 8º",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
-    "tema": "Votação em Plenário"
+    "tema": "Votação em Plenário",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "ricd-pl-2-1-arts-95-200-c399",
@@ -8520,5 +8554,105 @@
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=2;E2=3;E3=3",
     "tema": "Redação do vencido, redação final e autógrafos"
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c402",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r6.4",
+    "pergunta": "Com o que se distribuem às Comissões as emendas do Senado a projeto originário da Câmara?",
+    "resposta": [
+      "Com o próprio projeto"
+    ],
+    "explicacao": "Vão às Comissões competentes para opinar sobre as matérias de que tratam.",
+    "fonte": "RICD, art. 123",
+    "tema": "Emendas às proposições",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c403",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r7.3",
+    "pergunta": "Que três espécies de proposição não têm curso próprio?",
+    "resposta": [
+      "Emenda",
+      "Recurso",
+      "Parecer"
+    ],
+    "explicacao": "As demais proposições têm curso próprio.",
+    "fonte": "RICD, art. 131",
+    "tema": "Pareceres e decisão sobre a proposição",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c404",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r7.5",
+    "pergunta": "Em que parte da sessão é anunciado o projeto que volta das Comissões?",
+    "resposta": [
+      "No expediente"
+    ],
+    "explicacao": "Depois é publicado com os pareceres no Diário da Câmara e distribuído em avulsos.",
+    "fonte": "RICD, art. 134",
+    "tema": "Pareceres e decisão sobre a proposição",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c405",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r7.5",
+    "pergunta": "Quando o Plenário delibera sobre requerimento que deva ser imediatamente apreciado?",
+    "resposta": [
+      "Na mesma sessão"
+    ],
+    "explicacao": "Nos demais casos, a deliberação ocorre mediante inclusão na Ordem do Dia.",
+    "fonte": "RICD, art. 136",
+    "tema": "Pareceres e decisão sobre a proposição",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c406",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r10.3",
+    "pergunta": "Que artigo rege a retirada do requerimento de urgência e a extinção do regime de urgência?",
+    "resposta": [
+      "O art. 104 (retirada de proposição)"
+    ],
+    "explicacao": "Por exemplo: em iniciativa coletiva, a retirada exige metade mais um dos subscritores (art. 104, § 2º).",
+    "fonte": "RICD, art. 156",
+    "tema": "Regimes de tramitação: urgência, prioridade, preferência",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c407",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r12.2",
+    "pergunta": "A leitura de que requerimento autoriza o Presidente a interromper o orador na discussão?",
+    "resposta": [
+      "Requerimento de urgência"
+    ],
+    "explicacao": "Desde que feito com observância das exigências regimentais.",
+    "fonte": "RICD, art. 170, II",
+    "tema": "Discussão em Plenário",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ricd-pl-2-1-arts-95-200-c408",
+    "no": "kit-arr-pl-2.1-resolucao-n-17-1989-da-camara-dos-deputa-2026-12-04-r13.4",
+    "pergunta": "Como se vota, em regra, o substitutivo da Câmara a projeto do Senado?",
+    "resposta": [
+      "Em globo, como série de emendas"
+    ],
+    "explicacao": "Exceções: pareceres divergentes (votação em grupos) ou destaque aprovado. Vale também para substitutivo do Senado a projeto da Câmara.",
+    "fonte": "RICD, art. 190",
+    "tema": "Votação em Plenário",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
   }
 ]
