@@ -27,7 +27,9 @@ export const VISUAL_FIDELITY = Object.freeze({
     objetosReais: ['espectrograma log-Mel, uma coluna por quadro', 'quadros ligados a símbolos (alinhamento)', 'módulos com perda separada ou conjunta',
       'fita CTC com colchetes de grupo, branco riscado e texto montado', 'régua de quadros do codificador com ponteiro', 'fichas do histórico de símbolos',
       'tela de legenda parcial ou retida', 'acervo de som com ou sem legendas e o destino do treino', 'codificador com convolução e autoatenção',
-      'portão de detecção de voz', 'fones de cotejo com o áudio'],
+      'portão de detecção de voz', 'fones de cotejo com o áudio',
+      // Práticas «Modelos de ASR pelo nome» (anatomy/rf-nomes-galeria.mjs, cena galeria-modelos).
+      'placa com o nome de cada modelo de ASR e o esquema dele (estados do HMM, gaussianas, rede neural, três peças do transdutor, ouvinte e soletrador, janela de 30 s, onda mascarada)'],
   }),
   'rf-1-3': kit(FIDELITY.TEMATICA, {
     cena: 'modelos',

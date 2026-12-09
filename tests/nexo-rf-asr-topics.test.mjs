@@ -27,7 +27,7 @@ test('RF 1.2 vincula cada um dos seis Tópicos aos Ramos e aos respectivos mater
       assert.deepEqual(new Set(board.puzzle.pieces.filter(piece => piece.nodeId).map(piece => piece.nodeId)), new Set(board.sources.map(source => source.id)));
     }
   }
-  const support = REVISION_ACTIVITIES.filter(entry => entry.topicId === 'rf-1-2' && !entry.revision.board);
+  const support = REVISION_ACTIVITIES.filter(entry => entry.topicId === 'rf-1-2' && !entry.revision.board && !entry.revision.kitPractice);
   assert.equal(support.length, 10);
   assert.ok(support.every(entry => !Object.hasOwn(entry.revision.lesson, "praticas") && entry.revision.practiceNodeId === entry.nodeId.split('.')[0]));
 });
