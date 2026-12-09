@@ -207,8 +207,11 @@ test('kits dc-6 e jur-2 importados pela Central atendem ao contrato de qualidade
     const itens = JSON.parse(fs.readFileSync(itensPath, 'utf8'));
     assert.ok(itens.length >= 20, `${rel} deve ter ao menos 20 itens`);
     for (const q of itens) {
-      assert.equal(q.origem, 'inédito Claude', `${q.id} deve indicar origem inédito Claude`);
-      assert.equal(q.gabaritoDiscriminador, q.gabarito, `${q.id} deve ter gabaritoDiscriminador igual ao gabarito`);
+      // (auditoria 09/12) itens novos da auditoria trazem origem própria e o gabarito cego em revisaoCega.gabarito.
+      assert.ok(['inédito Claude', 'auditoria 2026-12-09'].includes(q.origem), `${q.id} deve indicar origem inédito Claude ou auditoria 2026-12-09`);
+      const gabaritoCego = q.origem === 'auditoria 2026-12-09'
+        ? (q.gabaritoDiscriminador ?? q.revisaoCega?.gabarito) : q.gabaritoDiscriminador;
+      assert.equal(gabaritoCego, q.gabarito, `${q.id} deve ter gabarito da revisão cega igual ao gabarito`);
       const key = String(q.gabarito).toUpperCase();
       const displayed = {
         id: q.id,
