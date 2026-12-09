@@ -12,6 +12,7 @@ import { applyDayOrders } from '@/lib/plan-day-order';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
 import { DC_8_2_REVISAO } from '@/lib/kits/dc-8-2';
 import { loadCentralKits } from '@/lib/kits/central-kits';
+import { mapKeywords } from '@/lib/map-keywords';
 
 const arr = x => Array.isArray(x) ? x : [];
 const str = x => Array.isArray(x) ? x.map(str).filter(Boolean).join('\n') : typeof x === 'string' ? x : '';
@@ -143,6 +144,8 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
         nodes.push({id,parent,label});
         concepts[id] = nodeConcept(v, d.fontes);
         concepts[id].nexo.central=localRevisions.includes(d);
+        const keys = mapKeywords(topicId, path, label, concepts[id].summary);
+        if (keys) { concepts[id].prime = keys.prime; concepts[id].keywords = keys.keywords; }
         for (const qid of new Set([...arr(v.questaoIds), ...arr(v.x?.questaoIds)])) {
           if (typeof qid !== 'string') continue;
           if (!questionNodeLinks.has(qid)) questionNodeLinks.set(qid, []);
@@ -157,12 +160,13 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
         branch.forEach((n, i) => add(n, root, `0.${startIdx + i}`));
         (aliases[topicId] ??= {})[d.id] = root;
         mapNodes.push(...nodes.slice(beforeLen));
+        existingMap.rawLinks.push(...arr(map.ligacoes));
       } else {
         add({...map,t:title,ramos:branch},null,'0');
         roots[topicId] ??= root;
         const subjectId = topic?.subjectId || String(topicId).split('-')[0].toLowerCase();
         const subjectName = subjects[subjectId]?.name || str(d.materia) || 'Matéria';
-        const mapEntry = {id:root,topicId,subjectId,subjectName,subjectIcon:subjectIconName(subjectId),topicNum:topic?.num||'',topicTitle:topic?.title||title,title,nodes};
+        const mapEntry = {id:root,topicId,subjectId,subjectName,subjectIcon:subjectIconName(subjectId),topicNum:topic?.num||'',topicTitle:topic?.title||title,title,nodes,rawLinks:arr(map.ligacoes)};
         mapByTopic[topicId] = mapEntry;
         mindMaps.push(mapEntry);
         if(topic) topic.resources.maps.push({id:root,title});
