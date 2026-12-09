@@ -167,6 +167,7 @@ export default function MindMapCanvas({
   const touchPan = React.useRef(null);
   const pinch = React.useRef(null);
   const suppressTap = React.useRef(false);
+  const justExpanded = React.useRef({ id: null, at: 0 });
   const [touching, setTouching] = React.useState(false);
   const endDrag = () => {
     drag.current = null;
@@ -272,18 +273,29 @@ export default function MindMapCanvas({
     (tree.byId[selectedId] && tree.byId[id]?.parent === tree.byId[selectedId].parent);
 
   const click = (n) => {
-    if (tree.kids[n.id]?.length && (n.id === selectedId || !expanded.has(n.id))) {
+    if (tree.kids[n.id]?.length && !expanded.has(n.id)) {
+      justExpanded.current = { id: n.id, at: Date.now() };
       setExpanded((prev) => {
         const s = new Set(prev);
-        if (s.has(n.id) && n.id === selectedId) {
-          s.delete(n.id);
-        } else {
-          s.add(n.id);
-        }
+        s.add(n.id);
         return s;
       });
     }
     onSelect && onSelect(n.id);
+  };
+
+  const doubleClick = (n) => {
+    if (!tree.kids[n.id]?.length || n.id === tree.root) return;
+    if (justExpanded.current.id === n.id && Date.now() - justExpanded.current.at < 450) {
+      justExpanded.current = { id: null, at: 0 };
+      return;
+    }
+    setExpanded((prev) => {
+      const s = new Set(prev);
+      if (s.has(n.id)) s.delete(n.id);
+      else s.add(n.id);
+      return s;
+    });
   };
 
   const allExpandableIds = React.useMemo(
@@ -663,6 +675,7 @@ export default function MindMapCanvas({
                 padding: p.depth === 0 ? '12px 18px' : '8px 12px',
               }}
               onClick={() => click(n)}
+              onDoubleClick={() => doubleClick(n)}
             >
               {m && <Icon name={m[0]} size={15} color={m[1]} label={m[2]} />}
               <span className="qb-mm__node-content">
