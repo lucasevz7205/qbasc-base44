@@ -42,16 +42,23 @@
     "ref": "Etapa 05 (Cap. 2-A), 2.2.3",
     "origem": "auditoria 2026-12-09",
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "o substantivo \"vítima\" classifica-se como comum de dois gêneros"
     ],
     "origemAnterior": "inédito Claude",
     "correcaoMinima": "Trocar \"comum de dois gêneros, já que o artigo que o acompanha varia\" por \"sobrecomum, já que o artigo que o acompanha não varia\".",
     "dificuldadeAutor": 2,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Vítima é sobrecomum: um só gênero e um só artigo para os dois sexos; comum de dois gêneros muda o artigo."
+    }
   },
   {
     "id": "lg-2-q03",
@@ -170,16 +177,23 @@
     "fonte": "Etapa 05 (Cap. 2-A), 2.4.4",
     "ref": "Etapa 05 (Cap. 2-A), 2.4.4",
     "origem": "auditoria 2026-12-09",
-    "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "o verbo \"receberá\" concorda na terceira pessoa, mas o pronome de tratamento designa o próprio destinatário"
     ],
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 1,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Pronome de tratamento: 2ª pessoa no sentido, 3ª na concordância. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lg-2-q08",
@@ -249,15 +263,22 @@
     "ref": "Etapa 06 (Cap. 2-B), 2.5.1",
     "origem": "auditoria 2026-12-09",
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a forma verbal \"termina\" está no presente do indicativo, mas o fato a que se refere é futuro"
     ],
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 1,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Presente com valor de futuro: forma verbal × época do fato."
+    }
   },
   {
     "id": "lg-2-q11",
@@ -476,15 +497,22 @@
     "ref": "Etapa 07 (Cap. 2-C), 2.8.2",
     "origem": "auditoria 2026-12-09",
     "dificuldade": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "\"A tesoura\" exerce a função sintática de sujeito, mas desempenha o papel semântico de instrumento"
     ],
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Sujeito com papel de instrumento; o agente fica implícito."
+    }
   },
   {
     "id": "lg-2-q20",
@@ -603,16 +631,23 @@
     "fonte": "Etapa 07 (Cap. 2-C), 2.8.6",
     "ref": "Etapa 07 (Cap. 2-C), 2.8.6",
     "origem": "auditoria 2026-12-09",
-    "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a expressão \"a avaliação do coordenador\" é ambígua"
     ],
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 1,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "motivoReescrita": "Exemplo copiado da aula trocado por exemplo novo; ponto testado e gabarito mantidos.",
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "De + nome após nominalização: agente ou paciente. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lg-2-q25",
@@ -634,11 +669,18 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "todo substantivo da língua pertence a um gênero gramatical"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Todo substantivo tem gênero; o sexo só em parte dos animados."
+    }
   },
   {
     "id": "lg-2-q26",
@@ -660,11 +702,18 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "o adjetivo \"convicta\" concorda com o sexo da destinatária, e o verbo \"ficou\" permanece na terceira pessoa"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Combina três regras: cargo no feminino, adjetivo concorda com o sexo, verbo na 3ª pessoa com pronome de tratamento."
+    }
   },
   {
     "id": "lg-2-q27",
@@ -687,11 +736,18 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "a concordância adequada exige o verbo no plural"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Coletivo tem forma singular e pede verbo no singular; 'A bancada decidiram' é erro de concordância."
+    }
   },
   {
     "id": "lg-2-q28",
@@ -713,11 +769,18 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "designa uma única publicação"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Nome só plural (anais) sem valor de quantidade."
+    }
   },
   {
     "id": "lg-2-q29",
@@ -739,11 +802,18 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "\"ele\", referido ao líder, é a não pessoa"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Benveniste: eu e tu são pessoas; ele é a não pessoa."
+    }
   },
   {
     "id": "lg-2-q30",
@@ -764,13 +834,20 @@
     "ref": "Etapa 05 (Cap. 2-A), 2.4.4",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "também no sentido designa a terceira pessoa"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F6",
+      "obs": "'A gente' leva o verbo à 3ª do singular, mas no sentido é 1ª do plural; o item tira o sentido da concordância. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lg-2-q31",
@@ -790,14 +867,21 @@
     "ref": "Etapa 05 (Cap. 2-A), 2.4.3",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "no primeiro período, \"nós\" é inclusivo",
       "no segundo, é exclusivo"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Primeiro nós inclui os ouvintes; segundo ('nós, do governo') os exclui. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "lg-2-q32",
@@ -820,11 +904,18 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "Tempo verbal e tempo cronológico coincidem sempre"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "Generalização ('coincidem sempre')."
+    }
   },
   {
     "id": "lg-2-q33",
@@ -844,14 +935,21 @@
     "ref": "Etapa 06 (Cap. 2-B), 2.5.3",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "o futuro do presente tem valor de norma",
       "o futuro do pretérito indica que quem escreve não se compromete"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Futuro do presente de norma e futuro do pretérito de não comprometimento. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "lg-2-q34",
@@ -871,13 +969,20 @@
     "ref": "Etapa 06 (Cap. 2-B), 2.6.1 e 2.6.2",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "o modo verbal é apenas um dos meios de exprimir a modalidade"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Modalidade expressa por advérbio e por modo; modo é um dos meios. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lg-2-q35",
@@ -898,13 +1003,20 @@
     "ref": "Etapa 06 (Cap. 2-B), 2.6.2 e 2.6.3",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "Nos dois trechos, o verbo \"poder\" exprime modalidade deôntica"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F1",
+      "obs": "Na norma, 'poderá' é deôntico; no comentário, 'pode ficar' é epistêmico (possibilidade). Mecanismo cego F1 × autor F3 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "lg-2-q36",
@@ -925,13 +1037,20 @@
     "ref": "Etapa 06 (Cap. 2-B), 2.7.1 e 2.7.2",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "No aspecto imperfectivo, como em \"leu\", a situação é vista como um todo acabado"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Inverte: 'leu' é perfectivo (todo) e 'lia' imperfectivo (por dentro); 'durante duas horas' não torna 'leu' imperfectivo. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lg-2-q37",
@@ -951,14 +1070,21 @@
     "ref": "Etapa 06 (Cap. 2-B), 2.7.4; Prestes-Rodrigues, L. \"Do léxico à sintaxe: tópicos sobre a evolução da noção de aspecto\", Linguagem & Ensino (UFPel), seção sobre Vendler (1967): https://periodicos.ufpel.edu.br/index.php/rle/article/download/15446/9632/",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "\"Redigir o parecer\" é processo culminado",
       "\"chegar ao Senado\" é culminação"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Redigir o parecer = processo culminado; chegar = culminação. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "lg-2-q38",
@@ -980,11 +1106,18 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "é um estado"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Saber é estado (exemplo canônico)."
+    }
   },
   {
     "id": "lg-2-q39",
@@ -1005,13 +1138,20 @@
     "ref": "Etapa 07 (Cap. 2-C), 2.8.2 e 2.8.3",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "Nas duas orações, \"o deputado\" é sujeito e desempenha o papel de agente"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F1",
+      "obs": "'Temeu': sujeito experienciador, não agente; só 'retirou' tem agente. Mecanismo cego F1 × autor F3 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "lg-2-q40",
@@ -1031,13 +1171,20 @@
     "ref": "Etapa 07 (Cap. 2-C), 2.8.4",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "\"na cerimônia de ontem\" é adjunto"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Entregar: três argumentos; circunstância de tempo/lugar é adjunto. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lg-2-q41",
@@ -1058,13 +1205,20 @@
     "ref": "Etapa 07 (Cap. 2-C), 2.8.5",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "\"a emenda\" passa a desempenhar o papel de agente da aprovação"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Voz passiva sintética: 'a emenda' é sujeito, mas o papel continua de paciente; a voz muda a função, não o papel. Mecanismo cego F3 × autor F6 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lg-2-q42",
@@ -1086,11 +1240,18 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "trecho_decisivo_item": [
       "\"do relatório\" representa o paciente e é complemento nominal",
       "a nominalização deixa apagado o agente"
-    ]
+    ],
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Combina nominalização (paciente = complemento nominal) e apagamento do agente na versão resumida."
+    }
   }
 ]

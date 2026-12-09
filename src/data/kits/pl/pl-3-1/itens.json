@@ -542,10 +542,17 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "origemAnterior": "inédito Claude",
-    "reescritoDe": "r2, gabarito E (ponto repetido; ver log pl-3-1.md)"
+    "reescritoDe": "r2, gabarito E (ponto repetido; ver log pl-3-1.md)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Combina o art. 55, parágrafo único (na posse não há oradores), com o art. 66 (palavra ao Presidente empossado); o nó r2.3 só traz o art. 66. Mecanismo cego V1 × autor V4 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q25",
@@ -611,12 +618,19 @@
     "ref": "RCCN, art. 1º, VI e § 2º; arts. 28, 53, parágrafo único, e 56",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "origemAnterior": "inédito Claude",
-    "reescritoDe": "r2.1, gabarito E (ponto repetido; ver log pl-3-1.md)"
+    "reescritoDe": "r2.1, gabarito E (ponto repetido; ver log pl-3-1.md)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Sessão de vetos não é solene (art. 1º, § 2º, só incisos I, II, III e § 1º); exige 1/6 de cada Casa (art. 28) e admite questão de ordem (art. 56 vale só para as solenes). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q28",
@@ -797,10 +811,17 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "origemAnterior": "inédito Claude",
-    "reescritoDe": "r2.4, gabarito E (ponto repetido; ver log pl-3-1.md)"
+    "reescritoDe": "r2.4, gabarito E (ponto repetido; ver log pl-3-1.md)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 71: a Comissão de Recepção conduz o visitante a lugar previamente designado e a sessão se encerra; não é o Presidente nem simples suspensão. Mecanismo cego F4 × autor F3 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q36",
@@ -843,10 +864,17 @@
     "ref": "RCCN, art. 1º, III e § 2º; arts. 28, 53, parágrafo único, e 85",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Promulgação de EC é sessão solene (art. 1º, III e § 2º) e se realiza com qualquer número (art. 53, parágrafo único); a presença abaixo de 1/6 é distrator. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q38",
@@ -868,8 +896,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 1º, caput: sob a direção da Mesa do Senado; o local (art. 3º) não muda a direção."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q39",
@@ -891,8 +926,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 1º, I, VI, IX e XI; o inciso IX (delegação legislativa) está vigente."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q40",
@@ -914,8 +956,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Arts. 2º e 3º quase literais."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q41",
@@ -935,10 +984,17 @@
     "ref": "RCCN, art. 4º, §§ 3º e 4º (redação da Res. 1/2024-CN)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 4º, § 4º, na redação da Res. 1/2024-CN: de 2 em 2 anos, não anual. Datado: muda com nova resolução. Mecanismo cego F4 × autor F8 (divergência só de mecanismo, anotada). Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q42",
@@ -960,8 +1016,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 4º, § 7º, incluído pela Res. 3/2025-CN. Datado (alteração de 2025)."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q43",
@@ -983,8 +1046,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 4º, § 1º: o Presidente da República indica o Líder do Governo; não há eleição pela base."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q44",
@@ -1004,10 +1074,17 @@
     "ref": "RCCN, arts. 6º e 8º",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "Art. 6º (uma única vez na sessão, até 5 min) com art. 8º: o Vice-Líder exerce as mesmas atribuições, com os mesmos limites. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q45",
@@ -1029,8 +1106,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 7º."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q46",
@@ -1052,8 +1136,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 9º, caput e § 1º."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q47",
@@ -1073,10 +1164,17 @@
     "ref": "RCCN, arts. 10 e 10-A",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Art. 10-A: vaga acrescida a cada Casa, em rodízio, exclusiva das bancadas minoritárias sem número pela proporcionalidade. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q48",
@@ -1098,8 +1196,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 10, § 3º: o Presidente da Comissão Mista designa o Relator."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q49",
@@ -1121,8 +1226,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Art. 10, § 2º: preside a instalação o mais idoso dos componentes."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q50",
@@ -1144,8 +1256,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 11, caput e § 1º; omite o prazo de 8 dias sem erro."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q51",
@@ -1165,10 +1284,17 @@
     "ref": "RCCN, art. 11, §§ 2º e 3º",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "Art. 11, § 2º: apoiamento mínimo de 6 membros; com 5, o recurso não preenche o requisito (prazo de 24 h cumprido). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q52",
@@ -1190,8 +1316,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Combina art. 12 (1/3 de 24 = 8 para iniciar) e art. 14 (maioria, 13, para deliberar), com cálculo."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q53",
@@ -1213,8 +1346,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 15 e parágrafo único."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q54",
@@ -1234,10 +1374,17 @@
     "ref": "RCCN, arts. 16, parágrafo único, 17 e 37, parágrafo único",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F5",
+      "obs": "Art. 17: a Comissão sempre se pronuncia sobre o mérito, ainda quando decide pela inconstitucionalidade; o item cria exceção inexistente. Mecanismo cego F5 × autor F6 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q55",
@@ -1259,8 +1406,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 13: o Relator fala em último lugar, não em primeiro."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q56",
@@ -1282,8 +1436,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Art. 20: sem parecer no prazo, ele é proferido oralmente em plenário; não há arquivamento. Mecanismo cego F4 × autor F3 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q57",
@@ -1305,8 +1466,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 14, caput."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q58",
@@ -1328,8 +1496,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F4",
+      "obs": "Art. 21: 1/3 de cada Casa (171 Deputados e 27 Senadores); 24 Senadores não bastam, e a soma não substitui o terço de cada Casa. Exige cálculo nas duas Casas."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q59",
@@ -1351,8 +1526,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 21, parágrafo único."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q60",
@@ -1374,8 +1556,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Arts. 28 e 29, § 1º: 1/6 de 513 = 85,5 (86) e de 81 = 13,5 (14); 90 Deputados bastam, 12 Senadores não; 14 dentro de 30 min abrem a sessão."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q61",
@@ -1395,10 +1584,17 @@
     "ref": "RCCN, arts. 23 a 25",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F2",
+      "obs": "Art. 25: a sessão pode ser levantada a qualquer momento por falecimento de Congressista; não depende de aprovação do Plenário. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q62",
@@ -1418,10 +1614,17 @@
     "ref": "RCCN, art. 37",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F6",
+      "obs": "Art. 37, parágrafo único: a discussão e a votação da preliminar antecedem a apreciação da matéria; o item inverte a ordem. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q63",
@@ -1443,8 +1646,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Art. 41: requerimento não admite discussão; os 2 membros de cada Casa encaminham a votação."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q64",
@@ -1464,10 +1674,17 @@
     "ref": "RCCN, art. 42",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F7",
+      "obs": "Art. 42: só o autor pode requerer a retirada; o item estende a Líder. Mecanismo cego F7 × autor F1 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q65",
@@ -1489,8 +1706,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 38 literal."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q66",
@@ -1510,10 +1734,17 @@
     "ref": "RCCN, art. 46",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Art. 46: o nominal se faz pelo painel; cédula com apuração eletrônica é a dos vetos; o item inverte. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q67",
@@ -1533,10 +1764,17 @@
     "ref": "RCCN, arts. 44, parágrafo único, e 45, § 1º",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F7",
+      "obs": "Art. 44, parágrafo único: o requerimento de 1/6 (15 > 13,5) leva o pedido à deliberação do Plenário; não impõe o nominal por si. Mecanismo cego F7 × autor F6 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rccn-pl-3-1-arts-22-71-q68",
@@ -1558,7 +1796,14 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor, auditoria 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Art. 62 quase literal."
+    }
   }
 ]
