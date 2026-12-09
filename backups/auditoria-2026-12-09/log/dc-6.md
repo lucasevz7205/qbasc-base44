@@ -60,3 +60,4 @@ Escritos só com texto da CF conferido em planalto.gov.br (e, no i42, com a tese
 - Dificuldade: ainda faltam 12 fáceis e sobram 6 médios e 6 difíceis. Só fecha com mais itens fáceis novos ou com a revisão cega dos itens antigos.
 - Mapa r3.2: `jurisprudencia` lista "ADI 5.526" ao lado do Inq 4.781 Ref; não foi alterado (o brief não pediu). Se for mexer, vale acrescentar a supressão do "voto secreto" pela EC 35/2001 no `x.e`.
 - Não conferidos nesta rodada contra o texto oficial do RICD: os dispositivos citados nos itens i31 a i41 (fora o art. 251, I, b). O conteúdo deles não foi alterado.
+- 09/12: i46 e i48 mecanismo V0 → V1 (o app só aceita V1–V4 em item Certo; anterior em mecanismoAnterior)
