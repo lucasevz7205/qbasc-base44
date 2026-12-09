@@ -160,7 +160,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
         branch.forEach((n, i) => add(n, root, `0.${startIdx + i}`));
         (aliases[topicId] ??= {})[d.id] = root;
         mapNodes.push(...nodes.slice(beforeLen));
-        existingMap.rawLinks.push(...arr(map.ligacoes));
+        (existingMap.rawLinks ??= []).push(...arr(map.ligacoes));
       } else {
         add({...map,t:title,ramos:branch},null,'0');
         roots[topicId] ??= root;
@@ -203,6 +203,16 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     }
     mapNodes.push(...next.nodes);
     for(const n of next.nodes)(aliases[entry.topico]??={})[n.id]=n.id;
+  }
+  // Ligações entre ramos: aceitam {de, para, rotulo} ou [de, para, rotulo], com ids do mapa de origem.
+  for (const m of mindMaps) {
+    const ids = new Set(m.nodes.map(n => n.id));
+    const resolve = ref => ids.has(ref) ? ref : aliases[m.topicId]?.[ref];
+    const seen = new Set();
+    m.links = arr(m.rawLinks).map(l => Array.isArray(l) ? { de: l[0], para: l[1], rotulo: l[2] } : l)
+      .map(l => ({ from: resolve(l?.de ?? l?.from), to: resolve(l?.para ?? l?.to), label: str(l?.rotulo ?? l?.label ?? l?.r) }))
+      .filter(l => ids.has(l.from) && ids.has(l.to) && l.from !== l.to && !seen.has(l.from + '>' + l.to) && seen.add(l.from + '>' + l.to));
+    delete m.rawLinks;
   }
   const remissions = indexConceptRemissions(mindMaps, source('revisao'));
   const resolveNode = (topicId, kind, id, reference, theme, reverse, prompt) => {
