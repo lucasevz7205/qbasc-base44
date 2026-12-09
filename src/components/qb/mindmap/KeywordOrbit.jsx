@@ -1,4 +1,5 @@
 import React from 'react';
+import { isVerticalBranch, placeKeys, readOffsets, writeOffsets } from './orbit-placement.js';
 
 // Curva de ligação hierárquica (a mesma desenhada no mapa), sempre escrita da
 // esquerda para a direita para que o texto sobre ela nunca fique de ponta-cabeça.
@@ -32,24 +33,35 @@ function splitInTwo(text) {
 const KEY_W = 180; // largura máxima de um rótulo, em unidades do mapa
 const KEY_H = 28;
 const PRIME_FS = 12.5;
+const DRAG_START = 4; // px de tela antes de o toque virar arraste
 
 // Órbita do nó selecionado, dentro da camada com escala: rótulos, ideia-chave e
 // nós crescem e diminuem juntos com o zoom. As palavras-chave ficam numa faixa
-// acima e outra abaixo do nó, sem cobrir o título e sem linhas. A ideia-chave
-// (prime) é o título da própria linha de ligação hierárquica: o texto corre
-// sobre a curva que liga o nó ao ascendente (na raiz, ao primeiro descendente).
-export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible }) {
+// acima e outra abaixo do nó e se afastam sozinhas do texto da ideia-chave e dos
+// outros nós; o usuário pode arrastá-las (mouse ou toque) e o lugar fica guardado
+// neste aparelho. Duplo clique devolve o rótulo ao lugar automático.
+// A ideia-chave (prime) é o título da própria linha de ligação hierárquica: o
+// texto corre sobre a curva que liga o nó ao ascendente (na raiz, ao primeiro
+// descendente). Exceção: quando o ramo desce na vertical, ela fica na horizontal.
+export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, zoom = 1 }) {
   const ref = React.useRef(null);
   const pathRef = React.useRef(null);
   const textRef = React.useRef(null);
+  const flatRef = React.useRef(null);
+  const keyEls = React.useRef({});
+  const drag = React.useRef(null);
   const pathId = 'qb-prime-' + React.useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const root = center.depth === 0;
   const [box, setBox] = React.useState(null);
   const [primeLayout, setPrimeLayout] = React.useState(null);
+  const [placed, setPlaced] = React.useState({});
+  const [offsets, setOffsets] = React.useState(() => readOffsets(focus.nodeId));
+  const [dragPos, setDragPos] = React.useState(null);
 
   const kid = (kidIds || []).find((k) => pos[k] && isVisible(k));
   const otherId = parentId && pos[parentId] && isVisible(parentId) ? parentId : kid || null;
   const curve = focus.prime && otherId ? edgeCurve(pos[otherId], center) : null;
+  const flat = !!curve && isVerticalBranch(curve.start, curve.end);
 
   React.useLayoutEffect(() => {
     const layer = ref.current?.parentElement;
@@ -70,16 +82,23 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible }
     const s0 = exitDistance(sizeOf(startId), ux, uy) + 10;
     const s1 = exitDistance(sizeOf(endId), ux, uy) + 10;
     const avail = Math.max(60, L - s0 - s1);
+    const offset = s0 + avail / 2;
+    if (flat) {
+      const p = pathRef.current.getPointAtLength(offset);
+      setPrimeLayout({ flat: true, x: p.x, y: p.y, offset });
+      return;
+    }
     const natural = textRef.current.getComputedTextLength() || 1;
     let lines = [focus.prime];
     let fs = PRIME_FS;
+    let widest = natural;
     if (natural > avail) {
       lines = splitInTwo(focus.prime);
-      const widest = Math.max(...lines.map((l) => l.length)) / focus.prime.length * natural;
+      widest = Math.max(...lines.map((l) => l.length)) / focus.prime.length * natural;
       if (widest > avail) fs = Math.max(9, PRIME_FS * (avail / widest));
     }
-    setPrimeLayout({ lines, fs, offset: s0 + avail / 2 });
-  }, [focus.nodeId, focus.prime, curve?.d, otherId]);
+    setPrimeLayout({ lines, fs, offset, textLen: Math.min(avail, widest * (fs / PRIME_FS)) });
+  }, [focus.nodeId, focus.prime, curve?.d, otherId, flat]);
 
   const keys = focus.keys || [];
   const cx = center.x;
@@ -97,9 +116,93 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible }
   rows.forEach((row, r) => {
     row.forEach((k, j) => {
       const off = (j - (row.length - 1) / 2) * step;
-      points.push({ ...k, x: cx + off, y: r === 0 ? topY : botY, i: points.length });
+      points.push({ ...k, x: cx + off, y: r === 0 ? topY : botY, away: r === 0 ? -1 : 1, i: points.length });
     });
   });
+  const baseOf = Object.fromEntries(points.map((p) => [p.text, p]));
+  const keySig = points.map((p) => p.text + '@' + Math.round(p.x) + ',' + Math.round(p.y)).join('|');
+
+  // Afasta cada rótulo do texto da ideia-chave e das caixas dos nós.
+  React.useLayoutEffect(() => {
+    const layer = ref.current?.parentElement;
+    const obstacles = [];
+    if (layer) {
+      layer.querySelectorAll('.qb-mm__node[data-node]').forEach((n) => {
+        const id = n.getAttribute('data-node');
+        const p = pos[id];
+        if (p && isVisible(id)) obstacles.push({ x: p.x, y: p.y, w: n.offsetWidth, h: n.offsetHeight });
+      });
+    }
+    if (primeLayout?.flat && flatRef.current) {
+      obstacles.push({ x: primeLayout.x, y: primeLayout.y, w: flatRef.current.offsetWidth, h: flatRef.current.offsetHeight });
+    } else if (primeLayout && pathRef.current) {
+      const n = primeLayout.lines.length;
+      const r = 6 + n * primeLayout.fs * 1.25;
+      const half = primeLayout.textLen / 2 + 4;
+      const L = pathRef.current.getTotalLength();
+      for (let t = primeLayout.offset - half; t <= primeLayout.offset + half + 0.1; t += 9) {
+        const p = pathRef.current.getPointAtLength(Math.max(0, Math.min(L, t)));
+        obstacles.push({ x: p.x, y: p.y, r });
+      }
+    }
+    const list = points.map((p) => {
+      const el = keyEls.current[p.text];
+      const w = el?.offsetWidth || Math.min(KEY_W, p.text.length * 7 + 24);
+      const h = el?.offsetHeight || KEY_H;
+      const o = offsets[p.text];
+      return o
+        ? { id: p.text, x: p.x + o.dx, y: p.y + o.dy, w, h, manual: true }
+        : { id: p.text, x: p.x, y: p.y, w, h, away: p.away };
+    });
+    const next = placeKeys(list, obstacles);
+    setPlaced((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
+  }, [keySig, primeLayout, offsets, box?.w, box?.h, focus.nodeId]);
+
+  const startDrag = (e, text, at) => {
+    if (e.button > 0) return;
+    e.stopPropagation();
+    e.currentTarget.setPointerCapture?.(e.pointerId);
+    drag.current = { text, id: e.pointerId, sx: e.clientX, sy: e.clientY, x0: at.x, y0: at.y, moved: false };
+  };
+  const moveDrag = (e) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    e.stopPropagation();
+    const dx = e.clientX - d.sx;
+    const dy = e.clientY - d.sy;
+    if (!d.moved && Math.hypot(dx, dy) < DRAG_START) return;
+    d.moved = true;
+    const s = zoom || 1;
+    setDragPos({ text: d.text, x: d.x0 + dx / s, y: d.y0 + dy / s });
+  };
+  const endDrag = (e) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    e.stopPropagation();
+    drag.current = null;
+    if (!d.moved) { setDragPos(null); return; }
+    const base = baseOf[d.text];
+    const s = zoom || 1;
+    const x = d.x0 + (e.clientX - d.sx) / s;
+    const y = d.y0 + (e.clientY - d.sy) / s;
+    setDragPos(null);
+    if (!base) return;
+    setOffsets((prev) => {
+      const next = { ...prev, [d.text]: { dx: x - base.x, dy: y - base.y } };
+      writeOffsets(focus.nodeId, next);
+      return next;
+    });
+  };
+  const resetKey = (e, text) => {
+    e.stopPropagation();
+    if (!offsets[text]) return;
+    setOffsets((prev) => {
+      const next = { ...prev };
+      delete next[text];
+      writeOffsets(focus.nodeId, next);
+      return next;
+    });
+  };
 
   const bridges = (focus.links || [])
     .filter((l) => pos[l.from] && pos[l.to] && isVisible(l.from) && isVisible(l.to))
@@ -119,14 +222,14 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible }
   const lineGap = fs * 1.25;
   return (
     <div ref={ref} className="qb-orbit">
-      <svg width="1" height="1" style={{ position: 'absolute', overflow: 'visible' }} aria-hidden={curve ? undefined : 'true'}>
+      <svg width="1" height="1" style={{ position: 'absolute', overflow: 'visible' }} aria-hidden={curve && !flat ? undefined : 'true'}>
         {bridges.map((b) => <path key={b.from + '>' + b.to} className="qb-orbit__bridge" d={b.d} />)}
         {curve && (
           <>
             <path id={pathId} ref={pathRef} d={curve.d} fill="none" stroke="none" />
             {/* medida do texto em uma linha, invisível */}
             <text ref={textRef} className="qb-orbit__prime-text" style={{ fontSize: PRIME_FS, visibility: 'hidden' }}>{focus.prime}</text>
-            {lines.map((line, i) => (
+            {!flat && lines.map((line, i) => (
               <text
                 key={i}
                 className="qb-orbit__prime-text"
@@ -142,22 +245,44 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible }
           </>
         )}
       </svg>
+      {flat && (
+        <span
+          ref={flatRef}
+          className="qb-orbit__prime-flat"
+          style={{ left: primeLayout?.x ?? cx, top: primeLayout?.y ?? cy, opacity: primeLayout ? 1 : 0 }}
+          title="Ideia-chave"
+        >
+          {focus.prime}
+        </span>
+      )}
       {bridges.filter((b) => b.label).map((b) => (
         <span key={'l' + b.from + '>' + b.to} className="qb-orbit__link" style={{ left: b.lx, top: b.ly }} title={b.label}>{b.label}</span>
       ))}
-      {points.map((p) => (
-        <span
-          key={p.text}
-          className="qb-orbit__key"
-          data-state={p.state}
-          data-active={focus.activeKey === p.text || undefined}
-          style={{ left: p.x, top: p.y, '--float-delay': `${-p.i * 1.7}s` }}
-          onPointerEnter={() => focus.onKeyHover?.(p.text)}
-          onPointerLeave={() => focus.onKeyHover?.(null)}
-        >
-          {p.display}
-        </span>
-      ))}
+      {points.map((p) => {
+        const at = dragPos?.text === p.text ? dragPos : placed[p.text] || p;
+        return (
+          <span
+            key={p.text}
+            ref={(el) => { if (el) keyEls.current[p.text] = el; else delete keyEls.current[p.text]; }}
+            className="qb-orbit__key"
+            data-state={p.state}
+            data-active={focus.activeKey === p.text || undefined}
+            data-dragging={dragPos?.text === p.text || undefined}
+            data-moved={offsets[p.text] ? true : undefined}
+            title={offsets[p.text] ? 'Arraste para mover. Duplo clique devolve ao lugar.' : 'Arraste para mover'}
+            style={{ left: at.x, top: at.y, '--float-delay': `${-p.i * 1.7}s` }}
+            onPointerEnter={() => focus.onKeyHover?.(p.text)}
+            onPointerLeave={() => focus.onKeyHover?.(null)}
+            onPointerDown={(e) => startDrag(e, p.text, at)}
+            onPointerMove={moveDrag}
+            onPointerUp={endDrag}
+            onPointerCancel={endDrag}
+            onDoubleClick={(e) => resetKey(e, p.text)}
+          >
+            {p.display}
+          </span>
+        );
+      })}
       {focus.prime && !curve && (
         <span className="qb-orbit__prime" style={{ left: cx, top: botY + (keys.length > 1 ? KEY_H + 8 : 0) }} title="Ideia-chave">
           {focus.prime}
