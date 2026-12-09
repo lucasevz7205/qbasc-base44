@@ -195,7 +195,8 @@
        "x": {
         "e": "O quociente eleitoral é o número mínimo de votos que um partido precisa atingir para eleger um candidato.",
         "src": "Aula 04, p. 51",
-        "cit": "Cada partido precisa atingir um número mínimo de votos, chamado de quociente eleitoral (QE), para que um de seus candidatos seja eleito"
+        "cit": "Cada partido precisa atingir um número mínimo de votos, chamado de quociente eleitoral (QE), para que um de seus candidatos seja eleito",
+        "nota": "Regra vigente (auditoria 2026-12-09): atingir o quociente eleitoral deixou de ser condição absoluta para eleger. Partidos com 80% do QE disputam as sobras (CE, art. 109, § 2º, Lei 14.211/2021) e, na última fase, todos os partidos (STF, ADIs 7.228, 7.263 e 7.325). Ver nó est-a04-r6.3.5."
        },
        "f": [
         {
@@ -229,7 +230,8 @@
           "cit": "os votos do partido incluem os votos dados aos candidatos desse partido e os votos de legenda"
          }
         }
-       ]
+       ],
+       "revisadoAuditoria": "2026-12-09"
       },
       {
        "id": "est-a04-r6.3.4",
@@ -249,8 +251,10 @@
           "e": "Na lista do partido, o candidato C1, com alta votação, ocupa o primeiro lugar e o segundo é eleito com 20 mil votos.",
           "src": "Aula 04, p. 55",
           "cit": "Na lista de candidatos do partido, C1 figura em primeiro lugar em razão de sua alta votação",
-          "nota": "Novo requisito individual (Lei 13.165/2015 e Lei 14.211/2021): o texto-fonte está embaralhado e não permite confirmar o percentual exato; a regra não foi detalhada além da citação literal (p. 54)."
-         }
+          "nota": "Requisito individual confirmado em fonte oficial (auditoria 2026-12-09): votação nominal mínima de 10% do quociente eleitoral para ser eleito pelo quociente partidário (CE, art. 108, Lei 13.165/2015). Ver nó est-a04-r6.3.5.1.",
+          "notaAnterior": "Novo requisito individual (Lei 13.165/2015 e Lei 14.211/2021): o texto-fonte está embaralhado e não permite confirmar o percentual exato; a regra não foi detalhada além da citação literal (p. 54)."
+         },
+         "revisadoAuditoria": "2026-12-09"
         },
         {
          "id": "est-a04-r6.3.4.2",
@@ -272,6 +276,119 @@
           "src": "Aula 04, p. 56",
           "cit": "um dos efeitos frequentemente associados aos sistemas proporcionais é o aumento da fragmentação partidária"
          }
+        }
+       ]
+      },
+      {
+       "id": "est-a04-r6.3.5",
+       "t": "Regras vigentes de distribuição das cadeiras no Brasil",
+       "n": "Quociente partidário com votação nominal mínima de 10%; sobras pelas maiores médias, com 80/20; última fase aberta a todos (STF).",
+       "x": {
+        "e": "Pelo Código Eleitoral, as cadeiras vão primeiro pelo quociente partidário, a candidatos com ao menos 10% do quociente eleitoral; as sobras vão pelas maiores médias, primeiro a partidos com 80% do QE e candidatos com 20%, e, na última fase, a todos os partidos (STF).",
+        "src": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, arts. 106 a 109; STF, ADIs 7.228, 7.263 e 7.325, j. 28/2/2024 (notícia oficial, noticias.stf.jus.br)",
+        "cit": "Os lugares não preenchidos com a aplicação dos quocientes partidários e em razão da exigência de votação nominal mínima a que se refere o art. 108 serão distribuídos de acordo com as seguintes regras",
+        "trap": "Não confundir os 10% (candidato eleito pelo quociente partidário) com os 20% (candidato que ocupa vaga nas sobras)."
+       },
+       "origem": "auditoria 2026-12-09",
+       "f": [
+        {
+         "id": "est-a04-r6.3.5.1",
+         "t": "Votação nominal mínima de 10% (Lei 13.165/2015)",
+         "n": "Só é eleito pelo quociente partidário quem tem votos ≥ 10% do QE; a vaga não ocupada vai para as sobras.",
+         "x": {
+          "e": "A Lei 13.165/2015 passou a exigir que o candidato tenha votos em número igual ou superior a 10% do quociente eleitoral para ser eleito pelo quociente partidário. As vagas não preenchidas por isso são distribuídas pelas regras do art. 109. Os suplentes não precisam dessa votação (art. 112, parágrafo único).",
+          "src": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, arts. 108 e 112, parágrafo único (Lei 13.165/2015; caput do art. 108 com redação da Lei 14.211/2021)",
+          "cit": "Estarão eleitos, entre os candidatos registrados por um partido que tenham obtido votos em número igual ou superior a 10% (dez por cento) do quociente eleitoral, tantos quantos o respectivo quociente partidário indicar, na ordem da votação nominal que cada um tenha recebido.",
+          "trap": "A regra limita o efeito dos puxadores de votos: o partido ganha a vaga, mas o candidato abaixo de 10% não a ocupa."
+         },
+         "origem": "auditoria 2026-12-09"
+        },
+        {
+         "id": "est-a04-r6.3.5.2",
+         "t": "Sobras pelas maiores médias",
+         "n": "Votos do partido ÷ (lugares já obtidos + 1); a maior média leva a vaga; repete-se a operação.",
+         "x": {
+          "e": "Os lugares não preenchidos são distribuídos dividindo-se os votos válidos de cada partido pelo número de lugares por ele obtido mais 1; o partido de maior média leva um lugar, desde que tenha candidato com a votação nominal mínima, e a operação se repete. Sem mais partidos nessas condições, as cadeiras vão aos partidos de maiores médias.",
+          "src": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, art. 109, I a III (redação da Lei 14.211/2021)",
+          "cit": "dividir-se-á o número de votos válidos atribuídos a cada partido pelo número de lugares por ele obtido mais 1 (um), cabendo ao partido que apresentar a maior média um dos lugares a preencher, desde que tenha candidato que atenda à exigência de votação nominal mínima",
+          "trap": "Maior média não é maior resto: a sobra de votos após o quociente partidário não decide a vaga."
+         },
+         "origem": "auditoria 2026-12-09"
+        },
+        {
+         "id": "est-a04-r6.3.5.3",
+         "t": "Regra 80/20 nas sobras (Lei 14.211/2021)",
+         "n": "Disputam as sobras partidos com ≥ 80% do QE e candidatos com ≥ 20% do QE.",
+         "x": {
+          "e": "Desde a Lei 14.211/2021, podem concorrer à distribuição das sobras os partidos que obtiveram pelo menos 80% do quociente eleitoral e os candidatos com votos iguais ou superiores a 20% desse quociente. Antes (Lei 13.165/2015), só disputavam as sobras os partidos que tivessem obtido o quociente eleitoral.",
+          "src": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, art. 109, § 2º (redação da Lei 14.211/2021); Lei 13.165/2015, art. 4º (redação anterior do § 2º), planalto.gov.br",
+          "cit": "Poderão concorrer à distribuição dos lugares todos os partidos que participaram do pleito, desde que tenham obtido pelo menos 80% (oitenta por cento) do quociente eleitoral, e os candidatos que tenham obtido votos em número igual ou superior a 20% (vinte por cento) desse quociente.",
+          "trap": "80% é do partido; 20% é do candidato. Os 10% do art. 108 são outra regra."
+         },
+         "origem": "auditoria 2026-12-09"
+        },
+        {
+         "id": "est-a04-r6.3.5.4",
+         "t": "Decisão do STF sobre as sobras (ADIs 7.228, 7.263 e 7.325)",
+         "n": "Última fase das sobras aberta a todos os partidos; art. 111 invalidado; efeitos desde as eleições de 2022.",
+         "x": {
+          "e": "Em 28/2/2024, o STF, por maioria, invalidou a aplicação da exigência 80/20 na última fase da distribuição das sobras (maiores médias): todos os partidos participam. Também invalidou a regra de que, se nenhum partido alcançar o quociente eleitoral, elegem-se os mais votados (CE, art. 111). O Plenário fixara efeitos a partir de 2024 (6 a 5), mas, em 13/3/2025, nos embargos das ADIs 7.228 e 7.263, decidiu que o entendimento vale desde as eleições de 2022, porque a modulação exigia oito votos.",
+          "src": "STF, ADIs 7.228, 7.263 e 7.325, j. 28/2/2024 (notícia oficial, noticias.stf.jus.br); STF, EDs nas ADIs 7.228 e 7.263, j. 13/3/2025 (notícia oficial, noticias.stf.jus.br)",
+          "cit": "Com a decisão, todos os partidos poderão participar da última fase de distribuição dessas vagas, antes reservada aos que atingissem cláusula de desempenho.",
+          "trap": "A exigência 80/20 continua na fase anterior das sobras; o STF a afastou só na última fase (maiores médias).",
+          "nota": "Ações propostas pela Rede Sustentabilidade (ADI 7.228), pelo PSB (ADI 7.263) e pelo Partido Progressista (ADI 7.325), segundo o STF."
+         },
+         "origem": "auditoria 2026-12-09"
+        },
+        {
+         "id": "est-a04-r6.3.5.5",
+         "t": "Fim das coligações nas eleições proporcionais (EC 97/2017)",
+         "n": "Coligação só nas majoritárias; vedação nas proporcionais a partir das eleições de 2020.",
+         "x": {
+          "e": "A EC 97/2017 deu nova redação ao art. 17, § 1º, da Constituição: os partidos podem adotar coligações nas eleições majoritárias, vedada a sua celebração nas eleições proporcionais. A vedação aplica-se a partir das eleições de 2020 (art. 2º da EC).",
+          "src": "EC nº 97/2017, arts. 1º e 2º; CF, art. 17, § 1º (planalto.gov.br)",
+          "cit": "adotar os critérios de escolha e o regime de suas coligações nas eleições majoritárias, vedada a sua celebração nas eleições proporcionais",
+          "trap": "A vedação vale só para as eleições proporcionais; nas majoritárias as coligações continuam permitidas."
+         },
+         "origem": "auditoria 2026-12-09"
+        }
+       ]
+      },
+      {
+       "id": "est-a04-r6.3.6",
+       "t": "Fórmula eleitoral e magnitude do distrito",
+       "n": "Fórmula (D’Hondt de maiores médias) e magnitude (cadeiras por distrito) afetam a proporcionalidade.",
+       "x": {
+        "e": "Fórmula eleitoral e magnitude do distrito são componentes do sistema eleitoral que afetam a proporcionalidade e a fragmentação; para a literatura recente, a magnitude é o aspecto mais importante.",
+        "src": "Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008)",
+        "cit": "Há um consenso na literatura recente sobre sistemas eleitorais de que a magnitude do distrito eleitoral (M) - número de cadeiras de um distrito eleitoral - é o aspecto mais importante de um sistema eleitoral.",
+        "trap": "Segundo Nicolau e Schmitt, nem a fórmula nem a magnitude explicam, sozinhas, a alta fragmentação partidária brasileira."
+       },
+       "origem": "auditoria 2026-12-09",
+       "f": [
+        {
+         "id": "est-a04-r6.3.6.1",
+         "t": "Método D’Hondt",
+         "n": "Votos de cada partido ÷ 1, 2, 3...; cadeiras aos maiores quocientes; favorece os maiores partidos.",
+         "x": {
+          "e": "O método D’Hondt é um método de divisores: os votos de cada partido são divididos sucessivamente por 1, 2, 3, 4..., e as cadeiras vão aos quocientes mais altos. O Brasil usa a fórmula D’Hondt de maiores médias, que favorece os partidos mais votados.",
+          "src": "Comissão Nacional de Eleições (Portugal), “Método de Hondt”, cne.pt; Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008)",
+          "cit": "O Brasil, a exemplo da maioria das democracias proporcionais, utiliza a fórmula D'Hondt de maiores médias.",
+          "trap": "Sainte-Laguë usa divisores ímpares (1, 3, 5...) e favorece menos os grandes partidos; D’Hondt usa 1, 2, 3..."
+         },
+         "origem": "auditoria 2026-12-09"
+        },
+        {
+         "id": "est-a04-r6.3.6.2",
+         "t": "Magnitude do distrito",
+         "n": "Número de cadeiras do distrito; quanto maior, mais proporcional. Na Câmara, de 8 a 70 por estado e DF.",
+         "x": {
+          "e": "Magnitude (M) é o número de representantes de um distrito eleitoral. Quanto maior M, menor o efeito mecânico de Duverger e mais fácil a representação de partidos pequenos. No distrito uninominal, M = 1. Para a Câmara, cada estado e o DF formam um distrito, com no mínimo 8 e no máximo 70 deputados (CF, art. 45, § 1º).",
+          "src": "Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008); CF, art. 45, § 1º (planalto.gov.br)",
+          "cit": "quanto maior M, menor o efeito mecânico de Duverger, e, portanto, mais fácil para um pequeno partido obter representação",
+          "trap": "Magnitude é o número de cadeiras em disputa, não o número de eleitores do distrito."
+         },
+         "origem": "auditoria 2026-12-09"
         }
        ]
       }

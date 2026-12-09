@@ -533,5 +533,230 @@
   "fonte": "Aula 04, p. 56",
   "citacao": "os votos proporcionais são usados para compensar qualquer distorção que possa ocorrer nos distritos majoritários",
   "aulaOrigem": "04"
+ },
+ {
+  "id": "cp-e04-c130",
+  "no": "est-a04-r6.3.5",
+  "topico": "cp-5",
+  "tema": "Regras vigentes de distribuição das cadeiras no Brasil",
+  "pergunta": "Pelo Código Eleitoral vigente, em quantas fases se distribuem as cadeiras nas eleições proporcionais?",
+  "resposta": [
+   "Três"
+  ],
+  "explicacao": "Quociente partidário (com 10% nominal); sobras com 80/20; maiores médias para todos (STF).",
+  "fonte": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, arts. 108 e 109; STF, ADIs 7.228, 7.263 e 7.325, j. 28/2/2024 (notícia oficial, noticias.stf.jus.br)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c131",
+  "no": "est-a04-r6.3.5.1",
+  "topico": "cp-5",
+  "tema": "Votação nominal mínima de 10% (Lei 13.165/2015)",
+  "pergunta": "Que votação nominal mínima o candidato precisa para ser eleito pelo quociente partidário?",
+  "resposta": [
+   "10% do quociente eleitoral"
+  ],
+  "explicacao": "Vaga não ocupada por falta dessa votação vai para as sobras (CE, art. 108).",
+  "fonte": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, art. 108",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c132",
+  "no": "est-a04-r6.3.5.1",
+  "topico": "cp-5",
+  "tema": "Votação nominal mínima de 10% (Lei 13.165/2015)",
+  "pergunta": "Que lei criou a exigência de votação nominal mínima para a eleição pelo quociente partidário?",
+  "resposta": [
+   "Lei 13.165/2015"
+  ],
+  "explicacao": "Incluiu o parágrafo único do art. 108 e deu nova redação ao caput do Código Eleitoral.",
+  "fonte": "Lei nº 13.165/2015, art. 4º; Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, art. 108",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c133",
+  "no": "est-a04-r6.3.5.1",
+  "topico": "cp-5",
+  "tema": "Votação nominal mínima de 10% (Lei 13.165/2015)",
+  "pergunta": "Os suplentes precisam da votação nominal mínima exigida dos eleitos?",
+  "resposta": [
+   "Não"
+  ],
+  "explicacao": "CE, art. 112, parágrafo único, incluído pela Lei 13.165/2015.",
+  "fonte": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, art. 112, parágrafo único",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c134",
+  "no": "est-a04-r6.3.5.2",
+  "topico": "cp-5",
+  "tema": "Sobras pelas maiores médias",
+  "pergunta": "Nas sobras, por quanto se dividem os votos válidos de cada partido?",
+  "resposta": [
+   "Lugares já obtidos mais um"
+  ],
+  "explicacao": "A maior média leva a vaga, e a operação se repete (CE, art. 109, I e II).",
+  "fonte": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, art. 109, I e II",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c135",
+  "no": "est-a04-r6.3.5.3",
+  "topico": "cp-5",
+  "tema": "Regra 80/20 nas sobras (Lei 14.211/2021)",
+  "pergunta": "Que percentual do quociente eleitoral o partido precisa para disputar as sobras?",
+  "resposta": [
+   "80%"
+  ],
+  "explicacao": "Regra da Lei 14.211/2021 (CE, art. 109, § 2º); antes, exigia-se o quociente inteiro.",
+  "fonte": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, art. 109, § 2º",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c136",
+  "no": "est-a04-r6.3.5.3",
+  "topico": "cp-5",
+  "tema": "Regra 80/20 nas sobras (Lei 14.211/2021)",
+  "pergunta": "Que votação nominal o candidato precisa para ocupar vaga nas sobras?",
+  "resposta": [
+   "20% do quociente eleitoral"
+  ],
+  "explicacao": "Para ser eleito pelo quociente partidário, bastam 10%.",
+  "fonte": "Código Eleitoral (Lei nº 4.737/1965), texto compilado em planalto.gov.br, art. 109, § 2º",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c137",
+  "no": "est-a04-r6.3.5.4",
+  "topico": "cp-5",
+  "tema": "Decisão do STF sobre as sobras (ADIs 7.228, 7.263 e 7.325)",
+  "pergunta": "Em que fase das sobras o STF afastou a exigência 80/20?",
+  "resposta": [
+   "Na última fase (maiores médias)"
+  ],
+  "explicacao": "Julgamento de 28/2/2024: nessa fase participam todos os partidos.",
+  "fonte": "STF, ADIs 7.228, 7.263 e 7.325, j. 28/2/2024 (notícia oficial, noticias.stf.jus.br)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c138",
+  "no": "est-a04-r6.3.5.4",
+  "topico": "cp-5",
+  "tema": "Decisão do STF sobre as sobras (ADIs 7.228, 7.263 e 7.325)",
+  "pergunta": "Desde quais eleições vale o entendimento do STF que abriu as sobras a todos os partidos?",
+  "resposta": [
+   "2022"
+  ],
+  "explicacao": "Embargos de 13/3/2025: sem oito votos, não houve modulação para 2024.",
+  "fonte": "STF, EDs nas ADIs 7.228 e 7.263, j. 13/3/2025 (notícia oficial, noticias.stf.jus.br)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c139",
+  "no": "est-a04-r6.3.5.5",
+  "topico": "cp-5",
+  "tema": "Fim das coligações nas eleições proporcionais (EC 97/2017)",
+  "pergunta": "Que emenda constitucional vedou as coligações nas eleições proporcionais?",
+  "resposta": [
+   "EC 97/2017"
+  ],
+  "explicacao": "Vedação aplicada a partir das eleições de 2020; nas majoritárias seguem permitidas.",
+  "fonte": "EC nº 97/2017, arts. 1º e 2º; CF, art. 17, § 1º (planalto.gov.br)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c140",
+  "no": "est-a04-r6.3.6.1",
+  "topico": "cp-5",
+  "tema": "Método D’Hondt",
+  "pergunta": "Por quais divisores o método D’Hondt divide os votos de cada partido?",
+  "resposta": [
+   "1, 2, 3, 4..."
+  ],
+  "explicacao": "As cadeiras vão aos maiores quocientes; a Sainte-Laguë usa 1, 3, 5...",
+  "fonte": "Comissão Nacional de Eleições (Portugal), “Método de Hondt”, cne.pt; Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c141",
+  "no": "est-a04-r6.3.6.1",
+  "topico": "cp-5",
+  "tema": "Método D’Hondt",
+  "pergunta": "Segundo Nicolau e Schmitt, a fórmula D’Hondt favorece quais partidos?",
+  "resposta": [
+   "Os mais votados"
+  ],
+  "explicacao": "Por isso, sozinha, não explica a fragmentação brasileira.",
+  "fonte": "Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c142",
+  "no": "est-a04-r6.3.6.2",
+  "topico": "cp-5",
+  "tema": "Magnitude do distrito",
+  "pergunta": "O que mede a magnitude do distrito eleitoral?",
+  "resposta": [
+   "Número de cadeiras do distrito"
+  ],
+  "explicacao": "Quanto maior, mais proporcional; o distrito uninominal tem M = 1.",
+  "fonte": "Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c143",
+  "no": "est-a04-r6.3.6.2",
+  "topico": "cp-5",
+  "tema": "Magnitude do distrito",
+  "pergunta": "Pela Constituição, quais são o mínimo e o máximo de deputados federais por estado?",
+  "resposta": [
+   "8 e 70"
+  ],
+  "explicacao": "Vale também para o Distrito Federal (CF, art. 45, § 1º).",
+  "fonte": "CF, art. 45, § 1º (planalto.gov.br)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-e04-c144",
+  "no": "est-a04-r6.3.6",
+  "topico": "cp-5",
+  "tema": "Fórmula eleitoral e magnitude do distrito",
+  "pergunta": "Para a literatura recente citada por Nicolau e Schmitt, qual é o aspecto mais importante de um sistema eleitoral?",
+  "resposta": [
+   "A magnitude do distrito"
+  ],
+  "explicacao": "Os outros componentes analisados: fórmula eleitoral e voto preferencial.",
+  "fonte": "Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008)",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
  }
 ]
