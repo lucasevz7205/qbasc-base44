@@ -1,4 +1,5 @@
 import React from 'react';
+import { useShortDesktop } from '@/hooks/useShortDesktop';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { AstrolabeFace, RadialPointer, useRadialPointer } from '@/components/qb/navigation/RadialPointer';
@@ -20,9 +21,13 @@ function Meter({ label, value, detail, color }) {
   );
 }
 
-export default function SubjectRadial({ subjects = [], summary, size = 520, pageSize = 6, onSelectTopic, onOpenList, layout = 'auto', style }) {
+export default function SubjectRadial({ subjects = [], summary, size: requestedSize = 540, maxSize = 680, shortMaxSize = 600, pageSize = 8, onSelectTopic, onOpenList, layout = 'auto', style }) {
   const ref = React.useRef(null);
-  const [avail, setAvail] = React.useState(size);
+  const shortDesktop = useShortDesktop();
+  const baseSize = shortDesktop ? Math.min(requestedSize, 440) : requestedSize;
+  const capSize = Math.max(baseSize, (shortDesktop ? shortMaxSize ?? maxSize : maxSize) ?? baseSize);
+  const [avail, setAvail] = React.useState(baseSize);
+  const size = Math.max(baseSize, Math.min(capSize, Math.floor(avail)));
   const [subjectId, setSubjectId] = React.useState(null);
   const [page, setPage] = React.useState(0);
   const pointer = useRadialPointer((subjectId || '') + ':' + page);
@@ -43,7 +48,7 @@ export default function SubjectRadial({ subjects = [], summary, size = 520, page
   const shown = nodes.slice(p * pageSize, p * pageSize + pageSize);
   const pick = n => { if (subj) onSelectTopic && onSelectTopic(subj.id, n.topic.id); else { setSubjectId(n.id); setPage(0); } };
   const st = subj ? subjectStats(subj) : summary;
-  const mode = layout === 'auto' ? (avail < size ? 'list' : 'radial') : layout;
+  const mode = layout === 'auto' ? (avail < baseSize ? 'list' : 'radial') : layout;
 
   const center = (
     <div style={{ width: size * 0.36, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, textAlign: 'center' }}>
@@ -78,23 +83,24 @@ export default function SubjectRadial({ subjects = [], summary, size = 520, page
       </div>
     );
   }
-  const R = size / 2 - 70;
+  const R = size / 2 - 58;
+  const nodeW = size >= 620 ? 140 : 126;
   return (
-    <div ref={ref} style={{ display: 'flex', flexDirection: 'column', gap: 16, alignItems: 'center', ...style }}>
-      <nav aria-label={subj ? 'Assuntos de ' + subj.name : 'Matérias do edital'} style={{ position: 'relative', width: size, height: size, flexShrink: 0 }}>
+    <div ref={ref} style={{ display: 'flex', flexDirection: 'column', gap: 14, alignItems: 'center', width: '100%', ...style }}>
+      <nav aria-label={subj ? 'Assuntos de ' + subj.name : 'Matérias do edital'} style={{ position: 'relative', width: size, height: size, marginBottom: 56, flexShrink: 0 }}>
         <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 8, background: 'var(--disc-bg)' }} />
-        <AstrolabeFace size={size} hub={size * 0.23} band={size / 2 - 26} outer={size / 2 - 8} />
-        <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.27, background: 'var(--surface-sunken)' }} />
-        <RadialPointer deg={pointer.deg} on={pointer.on} hub={size * 0.23} to={R - 36 - 6} veil={0.24} />
+        <AstrolabeFace size={size} hub={size * 0.24} band={size / 2 - 26} outer={size / 2 - 8} />
+        <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.26, background: 'var(--surface-sunken)' }} />
+        <RadialPointer deg={pointer.deg} on={pointer.on} hub={size * 0.24} to={R - 42 - 6} veil={0.24} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{center}</div>
         {shown.map((n, i) => {
           const deg = -90 + (360 / shown.length) * i;
           const a = deg * Math.PI / 180;
           return (
-            <button key={n.id} className="qb-radial__node" onClick={() => pick(n)} {...pointer.bind(deg)} style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: 132, marginLeft: -66 }}>
+            <button key={n.id} className="qb-radial__node" onClick={() => pick(n)} {...pointer.bind(deg)} style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: nodeW, marginLeft: -nodeW / 2, gap: 8 }}>
               <span className="qb-radial__orb"><Icon name={n.icon} size={24} strokeWidth={1.5} /></span>
               <span className="qb-radial__caption">
-                <span className="qb-radial__label" style={{ fontSize: 13, maxWidth: 132, overflow: 'hidden', textOverflow: 'ellipsis', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>{n.label}</span>
+                <span className="qb-radial__label" style={{ fontSize: 13, maxWidth: nodeW, overflow: 'hidden', textOverflow: 'ellipsis', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>{n.label}</span>
                 <span className="qb-radial__meta">{n.meta}</span>
               </span>
             </button>

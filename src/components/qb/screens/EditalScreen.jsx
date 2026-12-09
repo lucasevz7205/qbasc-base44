@@ -113,7 +113,7 @@ export function EditalContent({ edital: E, preview = false, tab = 'lista', setTa
         onSelectTopic={({ subjectId, topicId }) => reveal(subjectId, topicId)} />}
       {!preview && tab === 'radial' && (
         <Panel style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10 }} padding="20px 16px">
-          <SubjectRadial subjects={E.subjects} summary={tot} size={560} onSelectTopic={reveal} onOpenList={sid => { if (sid) setOpen(o => [...new Set([...o, sid])]); setTab && setTab('lista'); }} />
+          <SubjectRadial subjects={E.subjects} summary={tot} onSelectTopic={reveal} onOpenList={sid => { if (sid) setOpen(o => [...new Set([...o, sid])]); setTab && setTab('lista'); }} />
         </Panel>
       )}
     </div>

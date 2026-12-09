@@ -83,12 +83,11 @@ export default function TrainingRadial({
   pending = {},
   linkInfo,
   size: requestedSize = 540,
-  // Teto para crescer com o espaço do painel (aba Treinar). Sem ele, o tamanho fica fixo como antes.
-  // A partir do tamanho de antes, o astrolábio ocupa a largura disponível até este teto, e as
-  // legendas se afastam do centro para não cobrir o título e o placar.
-  maxSize,
-  shortMaxSize,
-  pageSize = 9,
+  // Padrão único de tamanho entre todos os menus radiais: cresce até 680px (600px em telas baixas)
+  // acompanhando o espaço disponível, sem sobrepor botões nem a paginação abaixo.
+  maxSize = 680,
+  shortMaxSize = 600,
+  pageSize = 8,
   layout = 'auto',
   emptyTitle = 'Título não disponível nos arquivos',
   style,
@@ -297,10 +296,10 @@ export default function TrainingRadial({
     </div>
   );
 
-  const R = size / 2 - 64;
-  // Legendas: um pouco mais largas no astrolábio grande; o centro com largura limitada.
-  const nodeW = roomy && size >= 600 ? 144 : 128;
-  const centerW = roomy ? Math.min(size * 0.4, 240) : size * 0.4;
+  const R = size / 2 - 58;
+  // Legendas: largura controlada para manter folga entre vizinhos e o centro em qualquer página.
+  const nodeW = size >= 620 ? 140 : 126;
+  const centerW = Math.min(size * 0.39, 236);
   const pointer = useRadialPointer(level + ':' + (subj ? subj.id : '') + ':' + p);
   return (
     <div
@@ -339,7 +338,7 @@ export default function TrainingRadial({
       </span>
       {radial ? (
         <>
-          <div style={{ position: 'relative', width: size, height: size, flexShrink: 0, alignSelf: 'center' }}>
+          <div style={{ position: 'relative', width: size, height: size, marginBottom: 56, flexShrink: 0, alignSelf: 'center' }}>
             <div aria-hidden="true" className="qb-radial__ring" style={{ inset: 8, background: 'var(--disc-bg)' }} />
             <AstrolabeFace size={size} hub={size * 0.24} band={size / 2 - 26} outer={size / 2 - 8} />
             <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.26, background: 'var(--surface-sunken)' }} />
@@ -350,10 +349,8 @@ export default function TrainingRadial({
               const a = (deg * Math.PI) / 180;
               const aim = pointer.bind(deg);
               const cx = R * Math.cos(a);
-              // Nos nós laterais, a plaqueta da legenda desliza para fora (sem sair do disco),
-              // abrindo espaço entre ela e o texto do centro.
               const room = Math.max(0, size / 2 - 6 - (Math.abs(cx) + nodeW / 2));
-              const shift = roomy ? Math.sign(cx) * Math.min(26 * Math.abs(Math.cos(a)), room) : 0;
+              const shift = roomy ? Math.sign(cx) * Math.min(16 * Math.abs(Math.cos(a)), room) : 0;
               return (
                 <button
                   key={n.key}

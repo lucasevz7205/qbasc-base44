@@ -25,9 +25,9 @@ function Ring({ value = 0, size, stroke = 6 }) {
   );
 }
 
-export default function RadialNavigation({ items = [], activeId, onSelect, center = {}, size = 520, layout = 'auto', artifact = true, style }) {
+export default function RadialNavigation({ items = [], activeId, onSelect, center = {}, size: requestedSize = 540, maxSize = 680, layout = 'auto', artifact = true, style }) {
   const ref = React.useRef(null);
-  const [avail, setAvail] = React.useState(size);
+  const [avail, setAvail] = React.useState(requestedSize);
   const pointer = useRadialPointer(items.length);
 
   React.useEffect(() => {
@@ -39,7 +39,8 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
     return () => ro.disconnect();
   }, []);
 
-  const mode = layout === 'auto' ? (avail < size ? 'list' : 'radial') : layout;
+  const mode = layout === 'auto' ? (avail < requestedSize ? 'list' : 'radial') : layout;
+  const size = Math.max(requestedSize, Math.min(Math.max(requestedSize, maxSize), Math.floor(avail)));
   const cs = size * 0.34;
   const pct = center.value != null ? Math.round(center.value * 100) : null;
 
@@ -61,7 +62,7 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
     >
       {artifact && <div className="qb-img qb-artifact-disc" aria-hidden="true" style={{ position: 'absolute', inset: 10, borderRadius: '50%', opacity: 0.16, mixBlendMode: 'luminosity' }} />}
       {center.value != null && <Ring value={center.value} size={cs} />}
-      {mode === 'radial' && <RadialPointer deg={pointer.deg} on={pointer.on} hub={cs / 2} to={size / 2 - (size < 420 ? 51 : 64) - 36} />}
+      {mode === 'radial' && <RadialPointer deg={pointer.deg} on={pointer.on} hub={cs / 2} to={size / 2 - (size < 420 ? 51 : 58) - 36} />}
       <span style={{ position: 'relative', font: '600 12px/1.2 var(--font-body)', letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--text-muted)' }}>
         {center.overline || 'Edital'}
       </span>
@@ -103,10 +104,11 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
     );
   }
 
-  const R = size / 2 - (size < 420 ? 51 : 64);
+  const R = size / 2 - (size < 420 ? 51 : 58);
+  const nodeW = size >= 620 ? 140 : 126;
   return (
     <nav ref={ref} aria-label="Atalhos de estudo" style={{ width: '100%', display: 'flex', justifyContent: 'center', ...style }}>
-      <div style={{ position: 'relative', width: size, height: size, flexShrink: 0 }}>
+      <div style={{ position: 'relative', width: size, height: size, marginBottom: 48, flexShrink: 0 }}>
         <AstrolabeFace size={size} hub={cs / 2} band={size / 2 - 36} outer={size / 2 - 18} />
         <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}>{Center}</div>
         {items.map((it, i) => {
@@ -119,7 +121,7 @@ export default function RadialNavigation({ items = [], activeId, onSelect, cente
               aria-current={it.id === activeId ? 'true' : undefined}
               onClick={() => onSelect && onSelect(it.id)}
               {...pointer.bind(deg)}
-              style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a) }}
+              style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: nodeW, marginLeft: -nodeW / 2, gap: 8 }}
             >
               <span className="qb-radial__orb">
                 <Icon name={it.icon} size={28} strokeWidth={1.5} />
