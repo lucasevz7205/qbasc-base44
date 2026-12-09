@@ -70,7 +70,7 @@ const solemn = {
 
 const practices = { r1: general, r2: solemn };
 
-export const PL31_TOPICS = mapa.ramos.map(branch => ({
+export const PL31_TOPICS = mapa.ramos.filter(branch => practices[branch.id]).map(branch => ({
   nodeId: branch.id,
   title: branch.t,
   reference: branch.x.src,
