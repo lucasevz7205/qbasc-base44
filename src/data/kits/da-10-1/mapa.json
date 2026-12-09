@@ -346,16 +346,18 @@
           "n": "100 mil / 50 mil (valores da lei)",
           "t": "Em razão do valor",
           "x": {
-            "e": "Inciso I: obras e serviços de engenharia ou serviços de manutenção de veículos automotores, abaixo de R$ 100 mil na Lei. Inciso II: outros serviços e compras, abaixo de R$ 50 mil na Lei. Valores atualizados pelo Decreto 12.807/2025, conforme a aula: R$ 130.984,20 e R$ 65.492,11.",
-            "ex": "Valores atualizados pelo Decreto 12.807/2025, conforme a Aula 8 do Estratégia.",
-            "trap": "A banca costuma cobrar o valor da lei; leia se o item fala em valor atualizado."
+            "e": "Inciso I: obras e serviços de engenharia ou serviços de manutenção de veículos automotores, abaixo de R$ 100 mil na Lei. Inciso II: outros serviços e compras, abaixo de R$ 50 mil na Lei. Valores atualizados para 2026 pelo Decreto 12.807/2025 (em vigor desde 1º/1/2026): R$ 130.984,20 e R$ 65.492,11.",
+            "ex": "Decreto 12.807/2025, Anexo, conferido em planalto.gov.br em 2026-12-09. A atualização é anual, todo 1º de janeiro (art. 182).",
+            "trap": "A banca costuma cobrar o valor da lei; leia se o item fala em valor atualizado.",
+            "src": "Lei 14.133/2021, arts. 75, I e II, e 182; Decreto 12.807/2025"
           },
           "originalAnterior": {
             "e": "Inciso I: obras, serviços de engenharia e manutenção de veículos, abaixo de R$ 100 mil na lei (R$ 130.984,20 em 2026). Inciso II: compras e outros serviços, abaixo de R$ 50 mil na lei (R$ 65.492,11 em 2026).",
             "t": "Em razão do valor",
             "ex": "Valores atualizados pelo Decreto 12.807/2025 para 2026."
           },
-          "reformuladoLote": "conferencia-lei-2026-11-28"
+          "reformuladoLote": "conferencia-lei-2026-11-28",
+          "revisadoAuditoria": "2026-12-09"
         },
         {
           "id": "r7.2",
@@ -1199,7 +1201,7 @@
       "origem": "inédito Claude",
       "refs": [],
       "x": {
-        "e": "Dispensa de licitação em razão do valor, nas hipóteses do art. 75, I (obras e serviços de engenharia ou serviços de manutenção de veículos automotores) e II (outros serviços e compras). Valores da Lei: R$ 100 mil e R$ 50 mil; atualizados pelo Decreto 12.807/2025, conforme a aula. Detalhes nos filhos r5.2.4.1 a r5.2.4.3."
+        "e": "Dispensa de licitação em razão do valor, nas hipóteses do art. 75, I (obras e serviços de engenharia ou serviços de manutenção de veículos automotores) e II (outros serviços e compras). Valores da Lei: R$ 100 mil e R$ 50 mil; atualizados para 2026 pelo Decreto 12.807/2025 (R$ 130.984,20 e R$ 65.492,11; conferido em planalto.gov.br). Detalhes nos filhos r5.2.4.1 a r5.2.4.3."
       },
       "f": [
         {
@@ -1253,7 +1255,8 @@
         "e": "Dispensa de licitação em razão do valor, nas hipóteses do art. 75, I (obras e serviços de engenharia) e II (outros serviços e compras). Valor vigente: verificar em decreto atualizado. Detalhes nos filhos r5.2.4.1 a r5.2.4.3.",
         "t": "Dispensa por valor (art. 75, I e II)"
       },
-      "reformuladoLote": "conferencia-lei-2026-11-28"
+      "reformuladoLote": "conferencia-lei-2026-11-28",
+      "revisadoAuditoria": "2026-12-09"
     },
     {
       "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3",

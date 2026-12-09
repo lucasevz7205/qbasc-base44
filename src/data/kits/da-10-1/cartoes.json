@@ -1117,5 +1117,143 @@
     ],
     "fonte": "Lei 14.133/2021, art. 78, III",
     "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da101-c17",
+    "no": "r1.2",
+    "tema": "Quem se submete",
+    "tipo": "factual",
+    "pergunta": "Além da administração direta, autárquica e fundacional, o que mais o art. 1º, II, da Lei 14.133/2021 abrange?",
+    "resposta": [
+      "Fundos especiais e demais entidades controladas pela Administração."
+    ],
+    "explicacao": "Entidades controladas direta ou indiretamente pela Administração Pública.",
+    "fonte": "Lei 14.133/2021, art. 1º, II",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c18",
+    "no": "r1.4",
+    "tema": "Exclusões expressas",
+    "tipo": "factual",
+    "pergunta": "Como a Lei 14.133/2021 se aplica às concessões (Lei 8.987/1995) e às PPPs (Lei 11.079/2004)?",
+    "resposta": [
+      "Subsidiariamente."
+    ],
+    "explicacao": "O art. 186 manda aplicar a Lei 14.133/2021 subsidiariamente às Leis 8.987/1995, 11.079/2004 e 12.232/2010.",
+    "fonte": "Lei 14.133/2021, art. 186",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c19",
+    "no": "r1.6",
+    "tema": "Competência para legislar",
+    "tipo": "factual",
+    "pergunta": "Que tipo de competência a Constituição dá à União sobre normas gerais de licitação e contratação?",
+    "resposta": [
+      "Privativa (CF, art. 22, XXVII)."
+    ],
+    "explicacao": "Estados, DF e municípios podem editar normas específicas que não contrariem as gerais.",
+    "fonte": "CF, art. 22, XXVII",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c20",
+    "no": "r2.2",
+    "tema": "Isonomia e justa competição",
+    "tipo": "factual",
+    "pergunta": "Além do tratamento isonômico entre os licitantes, o que o art. 11, II, manda assegurar?",
+    "resposta": [
+      "A justa competição."
+    ],
+    "fonte": "Lei 14.133/2021, art. 11, II",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c21",
+    "no": "r2.4",
+    "tema": "Superfaturamento",
+    "tipo": "factual",
+    "pergunta": "Que situação de execução o art. 6º, LVII, a, cita como exemplo de superfaturamento?",
+    "resposta": [
+      "Medição de quantidades superiores às efetivamente executadas."
+    ],
+    "explicacao": "Superfaturamento é dano ao patrimônio da Administração; o art. 6º, LVII, também cita deficiência na execução, alterações no orçamento que desequilibrem o contrato e outras alterações de cláusulas financeiras.",
+    "fonte": "Lei 14.133/2021, art. 6º, LVII",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c22",
+    "no": "r3.4",
+    "tema": "Vinculação ao edital",
+    "tipo": "factual",
+    "pergunta": "Pelo princípio da vinculação ao edital, quem fica obrigado pelas regras do certame?",
+    "resposta": [
+      "A Administração e os licitantes."
+    ],
+    "explicacao": "O edital funciona como lei interna da licitação.",
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c23",
+    "no": "r3.5",
+    "tema": "Julgamento objetivo",
+    "tipo": "factual",
+    "pergunta": "Que princípio do art. 5º impede julgar propostas por critério não previsto no edital?",
+    "resposta": [
+      "Julgamento objetivo."
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c24",
+    "no": "r6.2",
+    "tema": "Artista consagrado",
+    "tipo": "factual",
+    "pergunta": "Na inexigibilidade para contratar artista, que reconhecimento a lei exige do profissional?",
+    "resposta": [
+      "Consagração pela crítica especializada ou pela opinião pública."
+    ],
+    "explicacao": "Se houver intermediário, ele deve ser empresário exclusivo, com representação permanente e contínua (art. 74, § 2º).",
+    "fonte": "Lei 14.133/2021, art. 74, II",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c25",
+    "no": "r7.6",
+    "tema": "Licitação dispensada (art. 76)",
+    "tipo": "factual",
+    "pergunta": "Na alienação de imóvel com licitação dispensada por doação, a quem a Administração pode doar, em regra?",
+    "resposta": [
+      "Somente a outro órgão ou entidade da Administração Pública."
+    ],
+    "explicacao": "De qualquer esfera de governo, ressalvadas as alíneas f, g e h (programas habitacionais e regularização fundiária de interesse social).",
+    "fonte": "Lei 14.133/2021, art. 76, I, b",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da101-c26",
+    "no": "kit-20261121t103807-2845-r1.1.2",
+    "tema": "Governança das contratações",
+    "tipo": "factual",
+    "pergunta": "Quem responde pela governança das contratações no órgão ou entidade?",
+    "resposta": [
+      "A alta administração."
+    ],
+    "explicacao": "Deve implementar processos e estruturas, inclusive de gestão de riscos e controles internos.",
+    "fonte": "Lei 14.133/2021, art. 11, parágrafo único",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09"
   }
 ]
