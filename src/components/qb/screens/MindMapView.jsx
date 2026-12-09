@@ -21,7 +21,9 @@ import { useStudyActivity } from '@/lib/StudyClockContext';
 import { conceptReviewItems } from '@/lib/concept-review';
 import { mapNodePerformance } from '@/lib/mind-map-performance';
 import { buildNodeAssessment } from '@/lib/mind-map-quota';
-import { generateMindMapFlashcards, generateMindMapGanQuestions } from '@/lib/server-fns';
+import { generateMindMapFlashcards, generateMindMapGanQuestions, evaluateMapEvocation } from '@/lib/server-fns';
+import { EvocationCard, EMPTY_EVOCATION, evocationUnlocked } from '@/components/qb/mindmap/EvocationCard';
+import { keywordHint } from '@/lib/map-keywords';
 import { approvePersonalMapGan } from '@/lib/study-accounts';
 import { buildNodeFlashcardRecord, canPersistFlashcardCandidate } from '@/lib/node-flashcards';
 import { approveGanReview, runGanRound } from '@/lib/gan-review';
@@ -45,7 +47,26 @@ export default function MindMapView({
   radialOpen: radialOpenProp,
   setRadialOpen: setRadialOpenProp,
 }) {
-  const { QB_DATA: D, QB_EDITAL: E, save, importMap, isAdmin, cacheGanQuestions, saveNodeFlashcard } = useRealStudy();
+  const { QB_DATA: D, QB_EDITAL: E, save, importMap, isAdmin, cacheGanQuestions, saveNodeFlashcard, architectAccess } = useRealStudy();
+  const evaluateEvocationFn = useServerFn(evaluateMapEvocation);
+  const [evocar, setEvocar] = React.useState(false);
+  const [showOrbit, setShowOrbit] = React.useState(true);
+  const [evo, setEvo] = React.useState({});
+  const [activeKey, setActiveKey] = React.useState(null);
+  React.useEffect(() => {
+    try {
+      setEvocar(localStorage.getItem('qb-evocacao') === '1');
+      setShowOrbit(localStorage.getItem('qb-rotulos') !== '0');
+    } catch { /* sem armazenamento local */ }
+  }, []);
+  const toggleEvocar = () => setEvocar(v => {
+    try { localStorage.setItem('qb-evocacao', v ? '0' : '1'); } catch { /* ignore */ }
+    return !v;
+  });
+  const toggleOrbit = () => setShowOrbit(v => {
+    try { localStorage.setItem('qb-rotulos', v ? '0' : '1'); } catch { /* ignore */ }
+    return !v;
+  });
   const generateGanFn = useServerFn(generateMindMapGanQuestions);
   const approvePersonalGanFn = useServerFn(approvePersonalMapGan);
   const generateFlashcardsFn = useServerFn(generateMindMapFlashcards);
@@ -312,6 +333,49 @@ export default function MindMapView({
     [id, pickQuestionRound(D.questionBank, { questionIds: review.questionIds, filter: id }, { unique: true }).length]));
   const reviewQuestions = () => go('questions', { topicId: chosen.topicId, questionIds: review.questionIds, filter: questionFilter, concept });
   const reviewCards = () => go('flashcards', { topicId: chosen.topicId, cardIds: review.cardIds, concept });
+
+  const prime = c.prime || null;
+  const keywords = c.keywords || [];
+  const evoState = evo[node.id] || EMPTY_EVOCATION;
+  const evocating = evocar && keywords.length > 0;
+  const evoOpen = evocating && evocationUnlocked(evoState, keywords);
+  const summaryLocked = evocating && !evoOpen;
+  const recalledSet = new Set(evoState.recalled);
+  const faded = !evocating && node.mastery === 'correct';
+  const keyStates = Object.fromEntries(keywords.map(k => [k,
+    evocating ? (recalledSet.has(k) ? 'recalled' : evoOpen ? 'missed' : 'hidden') : undefined]));
+  const orbitKeys = keywords.map(k => {
+    const state = keyStates[k] || (faded ? 'faded' : 'idle');
+    const display = state === 'hidden' ? (evoState.hints[k] ? keywordHint(k, c.summary, 1) : '· · ·')
+      : state === 'faded' && activeKey !== k ? keywordHint(k, c.summary, 1) : k;
+    return { text: k, display, state };
+  });
+  const nodeLinks = (chosen.links || []).filter(l => l.from === node.id || l.to === node.id);
+  const orbitFocus = showOrbit && (prime || keywords.length)
+    ? { nodeId: node.id, prime, keys: orbitKeys, activeKey, onKeyHover: setActiveKey, links: nodeLinks }
+    : undefined;
+  const setEvoState = next => setEvo(all => ({ ...all, [node.id]: next }));
+  const evaluateEvocation = architectAccess
+    ? (answer, attemptNo) => evaluateEvocationFn({ data: {
+        subjectLabel: subj?.name, topicId: chosen.topicId, topicLabel: chosen.title,
+        node: { id: node.id, label: node.label, path: [...path, node.label], summary: c.summary },
+        prime: prime || undefined, keywords, answer, attemptNo,
+      } })
+    : undefined;
+  const mapToggles = (prime || keywords.length > 0) && <>
+    {keywords.length > 0 && (
+      <Button size="sm" variant={evocar ? undefined : 'secondary'} icon="lightbulb" aria-pressed={evocar}
+        aria-label={evocar ? 'Desligar modo evocação' : 'Ligar modo evocação'} title={evocar ? 'Desligar modo evocação' : 'Ligar modo evocação'}
+        onClick={toggleEvocar}>
+        {mapMaximized ? <span className="qb-map-full-header__action-text">{evocar ? 'Evocação ligada' : 'Evocar'}</span> : (evocar ? 'Evocação ligada' : 'Evocar')}
+      </Button>
+    )}
+    <Button size="sm" variant="secondary" icon="sparkles" aria-pressed={showOrbit}
+      aria-label={showOrbit ? 'Ocultar rótulos no mapa' : 'Mostrar rótulos no mapa'} title={showOrbit ? 'Ocultar rótulos no mapa' : 'Mostrar rótulos no mapa'}
+      onClick={toggleOrbit}>
+      {mapMaximized ? <span className="qb-map-full-header__action-text">{showOrbit ? 'Ocultar rótulos' : 'Rótulos'}</span> : (showOrbit ? 'Ocultar rótulos' : 'Rótulos')}
+    </Button>
+  </>;
   const qn = review.questionIds.length;
   const assessmentSample = () => {
     const byId = (list, ids) => list.filter(item => ids.has(item.id));
@@ -572,6 +636,7 @@ export default function MindMapView({
         </span>
         <span style={{ flex: 1 }} />
         {!mapMaximized && <>
+          {mapToggles}
           <StudyClockControls />
           {ganActions}
         </>}
@@ -623,6 +688,7 @@ export default function MindMapView({
               />
             </div>
             <div className="qb-map-full-header__actions">
+              {mapToggles}
               <StudyClockControls />
               {ganActions}
               {sessionReturn && (
@@ -669,6 +735,7 @@ export default function MindMapView({
             height={mapMaximized ? '100%' : 'var(--qb-map-height, 620px)'}
             maximized={mapMaximized}
             onToggleMaximize={setMapMaximized}
+            focus={orbitFocus}
             style={{ flex: '1 1 520px', minWidth: 0, height: mapMaximized ? '100%' : 'var(--qb-map-height, 620px)' }}
           />
           {(!mapMaximized || showPanelInMax) && (
@@ -679,6 +746,16 @@ export default function MindMapView({
               path={path}
               performance={node.performance}
               summary={c.summary}
+              prime={prime}
+              keywords={keywords}
+              keyStates={keyStates}
+              activeKey={activeKey}
+              onKeyHover={setActiveKey}
+              summaryLocked={summaryLocked}
+              evocation={evocating ? (
+                <EvocationCard key={node.id} keywords={keywords} summary={c.summary} state={evoState}
+                  onChange={setEvoState} onEvaluate={evaluateEvocation} />
+              ) : null}
               example={c.example}
               trap={c.trap}
               connections={c.connections || []}
