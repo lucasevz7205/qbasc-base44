@@ -1520,3 +1520,26 @@ body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 .qb-evoke__hint { padding: 8px 10px; border-radius: 8px; background: var(--state-attention-bg); font: 400 14px/1.45 var(--font-body); color: var(--text-secondary); }
 .qb-evoke__note { font: 400 14px/1.5 var(--font-body); color: var(--text-secondary); }
 @media (prefers-reduced-motion: reduce) { .qb-orbit__key { animation: none; } }
+/* Rótulos escolhidos pelo estudante */
+.qb-orbit__key-remove { position: absolute; top: -8px; right: -8px; width: 18px; height: 18px; border-radius: 999px; border: 1px solid var(--border-strong, var(--divider)); background: var(--surface); color: var(--text-secondary); font: 600 12px/1 var(--font-body); display: none; align-items: center; justify-content: center; padding: 0; cursor: pointer; }
+.qb-orbit__key[data-removable="true"]:hover .qb-orbit__key-remove,
+.qb-orbit__key[data-armed="true"] .qb-orbit__key-remove,
+.qb-orbit__key-remove:focus-visible { display: inline-flex; }
+.qb-orbit__key-remove:hover { color: var(--state-wrong, var(--text-primary)); border-color: currentColor; }
+.qb-key-mark[data-pickable="true"] { cursor: pointer; }
+.qb-keyedit { display: flex; flex-direction: column; gap: 12px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--divider); background: var(--surface-sunken); }
+.qb-keyedit__group { display: flex; flex-direction: column; gap: 6px; }
+.qb-keyedit__label { font: 600 11px/1.2 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--qb-gold); }
+.qb-keyedit__chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.qb-keyedit__chip { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 4px 10px; border-radius: 999px; border: 1px dashed var(--divider); background: transparent; color: var(--text-muted); font: 500 13px/1.3 var(--font-body); text-decoration: line-through; cursor: pointer; }
+.qb-keyedit__chip[data-on="true"] { border-style: solid; border-color: var(--accent-line-soft); color: var(--text-primary); text-decoration: none; background: var(--surface); }
+.qb-keyedit__chip[data-own="true"] { cursor: default; padding-right: 4px; }
+.qb-keyedit__chip:disabled { opacity: .55; cursor: not-allowed; }
+.qb-keyedit__remove { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 999px; border: 0; background: transparent; color: var(--text-muted); cursor: pointer; }
+.qb-keyedit__remove:hover { color: var(--text-primary); background: var(--surface-sunken); }
+.qb-keyedit__add { display: flex; gap: 8px; }
+.qb-keyedit__add input { flex: 1; min-width: 0; height: 32px; padding: 0 10px; border-radius: 8px; border: 1px solid var(--divider); background: var(--surface); color: var(--text-primary); font: 400 14px/1.3 var(--font-body); }
+.qb-keyedit__note { font: 400 13px/1.5 var(--font-body); color: var(--text-muted); }
+.qb-keyedit__why { font: 400 13px/1.45 var(--font-body); color: var(--state-progress, var(--text-muted)); }
+.qb-keyedit__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--accent-line-soft); background: var(--state-attention-bg); }
+.qb-keyedit__quote { font: 600 14px/1.4 var(--font-body); color: var(--text-primary); max-width: 100%; overflow-wrap: anywhere; }

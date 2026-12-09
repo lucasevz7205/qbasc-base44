@@ -170,6 +170,7 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
     e.currentTarget.setPointerCapture?.(e.pointerId);
     drag.current = { text, id: e.pointerId, sx: e.clientX, sy: e.clientY, x0: at.x, y0: at.y, moved: false };
     clearPress();
+    setArmed((a) => (a === text ? a : null));
     if (focus.onRemoveKey && e.pointerType !== 'mouse') pressTimer.current = setTimeout(() => setArmed(text), 550);
   };
   const moveDrag = (e) => {
