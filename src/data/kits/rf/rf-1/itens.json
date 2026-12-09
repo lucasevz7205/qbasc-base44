@@ -346,12 +346,21 @@
     "ref": "Etapa 01 · Cap. 0, seção Na prática da Câmara, p. 16; Etapa 02 · Cap. 1.1, p. 32; Aula Bloco 1, seção Transcrição em Tempo Real, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "resultados parciais mudam conforme chega novo áudio",
       "segundo o material de 2026, a Câmara exige revisão humana"
     ],
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldadeAutor": 2,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Duas partes verdadeiras (streaming/endpointing + revisão humana obrigatória). Datado: prática da Câmara segundo o material de 2026."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-q18",

@@ -622,13 +622,21 @@
     "fonteVerificada": false,
     "ressalva": "Reescrito na auditoria de 09/12/2026 para não depender da divergência interna da fonte (1.3.3 generaliza a aceitação de texto de contexto; o quadro 1.3.5 diz que o gpt-4o-transcribe-diarize não aceita prompt). O condicional torna o item correto nas duas leituras.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "Se o modelo de transcrição baseado em LLM aceitar texto de contexto",
       "a pauta da reunião e os nomes dos presentes"
     ],
     "dificuldadeAutor": 1,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Condicional ('se aceitar texto de contexto') neutraliza a variação entre modelos; depende de fornecedor."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q26",
@@ -855,12 +863,20 @@
     "fonteVerificada": true,
     "ressalva": "Reescrito na auditoria de 09/12/2026; a versão anterior dependia da oferta de recursos na API da OpenAI (↻ 5/10/2026), dado de fornecedor que muda.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "necessária para sincronizar texto e áudio, localizar trechos da gravação e produzir legendas"
     ],
     "dificuldadeAutor": 1,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Finalidades da marcação de tempo listadas na fonte."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q36",
@@ -883,11 +899,20 @@
     "fonteVerificada": true,
     "ressalva": "Fato atribuído à documentação da OpenAI e do Google (↻ 5/10/2026 e 10/10/2026), volátil e não verificado nesta etapa. A hipótese de que a falta de marcas de tempo \"pode justificar a manutenção de um sistema especializado\" vem só do item inédito 13 da apostila (p. 59), não do texto teórico, e não foi usada como gabarito.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "Todo modelo de transcrição baseado em LLM fornece marcas de tempo por palavra"
     ],
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldadeAutor": 1,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "Generalização ('todo modelo'); depende de fornecedor e da data da documentação (out/2026)."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q37",
@@ -986,14 +1011,22 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": false,
     "ressalva": "A Portaria DG nº 227/2025 é citada pela apostila (↻ 10/10/2026); o texto da norma não foi lido nesta etapa. O item aplica a descrição que a apostila faz da norma.",
-    "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "enquadra-se como nuvem pública",
       "ainda que o servidor esteja dentro do país"
     ],
     "dificuldadeAutor": 3,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Nuvem pública 'dentro ou fora do país'. Norma interna da Câmara descrita pelo material (2026). Mecanismo cego V1 × autor V4 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q42",
@@ -1015,14 +1048,22 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": false,
     "ressalva": "A Portaria DG nº 227/2025 é citada pela apostila (↻ 10/10/2026); o texto da norma não foi lido nesta etapa. O item aplica a descrição que a apostila faz da norma.",
-    "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "podem ser tratadas por LLM de áudio em nuvem pública",
       "o art. 19 só alcança dados pessoais"
     ],
     "dificuldadeAutor": 3,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F2",
+      "obs": "O art. 19 trata de dados com restrição de acesso, não só de dados pessoais. Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q43",
@@ -1094,13 +1135,21 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "ressalva": "Reescrito na auditoria de 09/12/2026; a versão anterior dependia da licença e da composição de um produto específico (Voxtral, Mistral), dados de fornecedor que mudam.",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "tem os pesos publicados e pode ser executado em máquina própria"
     ],
     "dificuldadeAutor": 2,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Distinção proprietário × pesos abertos. Dificuldade cega 1 × autor 2."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q46",
@@ -1170,13 +1219,21 @@
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "corresponde a um modelo proprietário baseado em GPT-4o"
     ],
     "ressalva": "Dado de fornecedor, registrado no material de 2026 e não verificado nesta etapa; o item foi qualificado com fonte e data na auditoria de 09/12/2026.",
     "dificuldadeAutor": 2,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "whisper-1 = Whisper V2 aberto, não modelo proprietário baseado em GPT-4o. Dado de fornecedor, datado."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q49",
@@ -1199,12 +1256,20 @@
     "fonteVerificada": true,
     "ressalva": "Reescrito na auditoria de 09/12/2026; a versão anterior julgava a estimativa de incidência da apostila, e não o conteúdo.",
     "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "compreender consiste em responder sobre o que foi dito, resumir ou classificar"
     ],
     "dificuldadeAutor": 1,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "O x do nó r6 é genérico e não traz a distinção transcrever × compreender; julgado pelo conteúdo do kit."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q50",
@@ -1226,13 +1291,21 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "ressalva": "Reescrito na auditoria de 09/12/2026; a versão anterior julgava a hipótese de cobrança da apostila, e não o conteúdo.",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "o token de áudio corresponde a um pedaço de palavra extraído de transcrição prévia"
     ],
     "dificuldadeAutor": 2,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Token de áudio é fatia do áudio, não pedaço de palavra. O x do nó r6 é genérico. Dificuldade cega 1 × autor 2."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q51",
@@ -1330,12 +1403,20 @@
     "fonteVerificada": true,
     "ressalva": "Reescrito na auditoria de 09/12/2026; a versão anterior julgava a hipótese de cobrança da apostila, e não o conteúdo.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a própria voz enviada ao fornecedor é dado pessoal"
     ],
     "dificuldadeAutor": 2,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "A voz identificável é dado pessoal; situação hipotética."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q55",
@@ -1358,12 +1439,20 @@
     "fonteVerificada": false,
     "ressalva": "Nó tratado como estimativa pelo mapa: as definições vêm de levantamento e de estudo citados pela apostila, não verificados nesta etapa. Reescrito na auditoria de 09/12/2026 para não repetir o ponto do q02 e do q57.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "é um reconhecedor de fala seguido de um LLM que corrige a transcrição"
     ],
     "dificuldadeAutor": 2,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Descreve a cascata (ASR + LLM corretor), não um LALM."
+    },
+    "revisaoCegaPendente": false
   },
   {
     "id": "rf-1-3-q56",
@@ -1465,12 +1554,20 @@
     "natureza": "fato da fonte",
     "fonteVerificada": true,
     "ressalva": "Reescrito na auditoria de 09/12/2026 para não repetir a conta de tokens já cobrada no q37.",
-    "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; falta revisão cega)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "essa divisão preserva integralmente o contexto"
     ],
     "dificuldadeAutor": 1,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F9",
+      "obs": "Primeira parte certa (dividir), segunda errada (a divisão perde contexto nas fronteiras). Mecanismo cego F9 × autor F6 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 1."
+    },
+    "revisaoCegaPendente": false
   }
 ]

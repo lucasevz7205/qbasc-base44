@@ -691,13 +691,26 @@
     "correcaoMinima": "Para tornar o item errado: trocar “mas não há igual acesso ao poder” por “o que assegura igual acesso ao poder” (F6).",
     "trechoDecisivo": "possibilidade de grupos e indivíduos influenciarem as decisões políticas",
     "tema": "Liberdade e igualdade efetivas",
-    "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "mas não há igual acesso ao poder"
     ],
-    "revisaoCegaPendente": true,
-    "revisadoAuditoria": "2026-12-09"
+    "revisaoCegaPendente": false,
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldadeAutor": 3,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Aplicação direta da distinção recursos × acesso ao poder a um caso simples. Dificuldade cega 2 × autor 3."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q33",
@@ -806,13 +819,26 @@
     "correcaoMinima": "Trocar “apenas depois que o colegiado tiver votado o mérito de cada proposta” por “por impedir que o colegiado chegue a votar o mérito de cada proposta”.",
     "trechoDecisivo": "O bloqueio produz efeito antes de qualquer votação sobre o mérito",
     "tema": "Preferências, opinião e agenda",
-    "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "apenas depois que o colegiado tiver votado o mérito"
     ],
-    "revisaoCegaPendente": true,
-    "revisadoAuditoria": "2026-12-09"
+    "revisaoCegaPendente": false,
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldadeAutor": 3,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F6",
+      "obs": "Inverte a ordem: na segunda face o bloqueio da agenda opera antes de qualquer votação de mérito. Dificuldade cega 2 × autor 3."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F6",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-e02-q50",
@@ -2197,12 +2223,24 @@
     "ref": "Estratégia, Aula 02, p. 36",
     "vacina": "Regime ≠ sistema de governo no quadro da aula, mas a própria aula registra autores que incluem o regime no sistema: desconfie de \"todos\" e \"sem divergência\".",
     "origem": "inédito Claude",
-    "status_revisao": "reescrito na auditoria 2026-12-09; revisão cega pendente",
+    "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "dificuldadeAutor": 2,
-    "revisadoAuditoria": "2026-12-09"
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F1",
+      "obs": "Generalização ('todos os autores', 'sem divergência'); a fonte registra que alguns autores incluem o regime no sistema de governo."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e02-q107",
@@ -2333,7 +2371,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Troca instituições (regras do jogo) por equipes (organizações)."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q40",
@@ -2353,9 +2404,22 @@
     "ref": "Aula 02 (3.5-3.6, p. 20-23, 67-68)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Distinção forma × sistema × regime no caso britânico; o texto-base do nó traz o exemplo. Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q41",
@@ -2375,9 +2439,22 @@
     "ref": "Etapa 04 · Cap. 3 (3.1.2, p. 3-4; Questão 1 e 10, p. 13-14, 16-17)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Inverte politeia (pura) e democracia (corrompida). Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q42",
@@ -2399,7 +2476,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Reproduz a fonte. Obs. de conteúdo: parte da doutrina diz que o governo misto retardava, não detinha, o ciclo; o item segue a redação da fonte."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q43",
@@ -2419,9 +2509,22 @@
     "ref": "Etapa 04 · Cap. 3 (3.1.2, p. 4; Mnemônicos, p. 10; Questão 2, p. 13, 16)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Princípio da monarquia é a honra; virtude é da república democrática. Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q44",
@@ -2441,9 +2544,22 @@
     "ref": "Aula 02 (3.8, p. 45; 3.9, p. 57)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Caso concreto de leitura imediata: proteção da minoria e direito de tornar-se maioria. Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q45",
@@ -2465,7 +2581,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F3",
+      "obs": "Separação/controle mútuo dos poderes e temporalidade dos mandatos são elementos de Bonavides; exige distinguir duas listas longas."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q46",
@@ -2487,7 +2616,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Números (40 mil / 320 mil) são estimativas da fonte; outras obras trazem cifras diferentes."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q47",
@@ -2507,9 +2649,22 @@
     "ref": "Aula 02 (3.8, p. 43-45; Questões 23 e 24, p. 99-103)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "A situação é a liberdade dos antigos, não a dos modernos. Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q48",
@@ -2531,7 +2686,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Art. 49, XV, e art. 61, § 2º, da CF/88."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q49",
@@ -2553,7 +2721,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Atribui a Pateman a tese minimalista que ela combate."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q50",
@@ -2573,9 +2754,22 @@
     "ref": "Etapa 04 · Cap. 3 (3.2.6, p. 6; Questão 18, p. 15, 18); Aula 02 (3.9, p. 54-56)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Plebiscito e referendo são da semidireta; Habermas qualifica a decisão pelo debate. Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q51",
@@ -2597,7 +2791,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Definição de Schumpeter reproduzida."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q52",
@@ -2619,7 +2826,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Para Sartori o componente ideal é constitutivo, não acessório."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q53",
@@ -2639,9 +2859,22 @@
     "ref": "Etapa 04 · Cap. 3 (3.2.4, p. 5; Questões 12 e 13, p. 15, 17)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Caso compatível com Who governs? (pluralismo). Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q54",
@@ -2663,7 +2896,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F3",
+      "obs": "Da oligarquia competitiva à poliarquia amplia-se a inclusividade, não a contestação; caso concreto com troca de eixo."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q55",
@@ -2685,7 +2931,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Exige raciocinar no diagrama: hegemonia inclusiva → poliarquia = liberalização."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q56",
@@ -2705,9 +2964,22 @@
     "ref": "Etapa 04 · Cap. 3 (3.3.2, p. 7; Quem disse o quê, p. 8)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "O conceito é autoritarismo competitivo (Levitsky e Way), não democracia delegativa. Dificuldade cega 2 × autor 3."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q57",
@@ -2729,7 +3001,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Combina accountability horizontal × vertical em caso concreto."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-1-q58",
@@ -2751,6 +3036,19 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Escala do V-Dem (projeto externo; categorias estáveis, sem número anual)."
+    },
+    "revisaoCegaPendente": false,
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   }
 ]
