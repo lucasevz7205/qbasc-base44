@@ -335,22 +335,23 @@
     "bloco": "Arquitetura Geral do Pipeline de Transcrição Parlamentar (Bloco 1)",
     "contexto": "O Departamento de Registro Oficial e Redação Parlamentar (Derep) da Câmara dos Deputados integrou modelos modernos de reconhecimento de fala ao sistema interno Escriba, mantendo diretrizes rigorosas para a elaboração do registro oficial.",
     "comando": "Julgue o item a seguir, referente à transcrição em tempo real e ao fluxo prático de transcrição na Câmara dos Deputados.",
-    "enunciado": "Na transcrição em streaming, resultados parciais mudam conforme chega novo contexto acústico até que o sistema, após o endpointing, emita o resultado final, sendo obrigatória, na Câmara dos Deputados, a revisão humana de todo texto transcrito.",
+    "enunciado": "Na transcrição em streaming, resultados parciais mudam conforme chega novo áudio até o endpointing, quando se emite o resultado final; segundo o material de 2026, a Câmara exige revisão humana de todo texto transcrito.",
     "gabarito": "C",
     "gabaritoDiscriminador": "C",
     "mecanismo": "V1",
-    "evidencia": "V1 (paráfrase fiel): uniu o funcionamento exato dos resultados parciais vs. finais emitidos após o endpointing no streaming com a regra institucional de revisão humana obrigatória divulgada pelo Derep.",
-    "vacina": "No streaming: resultados parciais (interim) mudam na tela; resultados finais (após endpointing/VAD) são definitivos. Na Câmara (Derep): Whisper large-v3 no Escriba + revisão humana obrigatória de todo o texto.",
-    "comentario": "O item está correto. Quanto ao streaming, explica a Aula do Bloco 1 (p. 40-41): \"Enquanto a pessoa ainda fala, o sistema envia sua melhor hipótese até aquele momento, ciente de que ela pode mudar. Quando o sistema conclui que um trecho terminou, envia o resultado final daquele trecho, que não muda mais. (...) Quem decide que um trecho terminou? Essa tarefa se chama endpointing\". Quanto à prática institucional, registra a Etapa 01 (Cap. 0, Na prática da Câmara, p. 16): \"Modelo: Whisper large-v3 desde 2026, acessado por API em nuvem integrada ao sistema interno Escriba (...). Resposta institucional: Revisão humana obrigatória de todo texto transcrito\".",
+    "evidencia": "V1 (paráfrase fiel): une o funcionamento dos resultados parciais e finais no streaming à prática institucional da Câmara, atribuída ao material de 2026 (Etapa 01).",
+    "vacina": "No streaming, parciais (interim) mudam e finais (após endpointing/VAD) são definitivos. A prática da Câmara (Whisper large-v3 no Escriba, revisão humana obrigatória) é retrato do material de 2026 e pode mudar.",
+    "comentario": "O item está correto. Quanto ao streaming, explica a Aula do Bloco 1 (p. 40-41): \"Enquanto a pessoa ainda fala, o sistema envia sua melhor hipótese até aquele momento, ciente de que ela pode mudar. Quando o sistema conclui que um trecho terminou, envia o resultado final daquele trecho, que não muda mais. (...) Quem decide que um trecho terminou? Essa tarefa se chama endpointing\". Quanto à prática institucional, o item a atribui ao material de 2026: a Etapa 01 (Cap. 0, Na prática da Câmara, p. 16) registra o uso do Whisper large-v3, via API integrada ao sistema Escriba, e a \"revisão humana obrigatória de todo texto transcrito\". Por ser prática institucional datada, confira a versão vigente do material.",
     "fonte": "Etapa 01 — Cap. 0, Na prática da Câmara, p. 16; Aula Bloco 1, p. 40-41",
     "ref": "Etapa 01 · Cap. 0, seção Na prática da Câmara, p. 16; Etapa 02 · Cap. 1.1, p. 32; Aula Bloco 1, seção Transcrição em Tempo Real, p. 40-41",
     "origem": "inédito Claude",
     "dificuldade": 2,
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
-      "resultados parciais mudam conforme chega novo contexto acústico",
-      "obrigatória, na Câmara dos Deputados, a revisão humana"
-    ]
+      "resultados parciais mudam conforme chega novo áudio",
+      "segundo o material de 2026, a Câmara exige revisão humana"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-q18",

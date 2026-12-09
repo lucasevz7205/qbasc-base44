@@ -48,10 +48,12 @@
     "tema": "Quantização, Formato e Compressão",
     "pergunta": "Qual é a diferença entre amostragem e quantização na conversão analógico-digital do áudio?",
     "resposta": [
-      "Amostragem: número de medições por segundo (eixo do tempo, em Hz)",
-      "Quantização: número de valores inteiros possíveis por medida (eixo da amplitude, 2^N níveis em N bits)"
+      "Amostragem: medições por segundo (tempo).",
+      "Quantização: valores possíveis por medida (amplitude)."
     ],
-    "fonte": "Etapa 01 — Cap. 0, seções 0.1.2, 0.1.3 e 0.7.2 (p. 8-9, 15)"
+    "fonte": "Etapa 01 — Cap. 0, seções 0.1.2, 0.1.3 e 0.7.2 (p. 8-9, 15)",
+    "explicacao": "A amostragem é medida em Hz, no eixo do tempo; a quantização define os níveis de amplitude: N bits dão 2^N níveis.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c03",
@@ -79,11 +81,13 @@
     "tipo": "contraste",
     "pergunta": "Na digitalização de áudio, qual é a diferença entre WAV e PCM linear?",
     "resposta": [
-      "WAV é um formato de arquivo (container) com cabeçalho; PCM linear é a codificação sem compressão e sem perda."
+      "WAV é container com cabeçalho; PCM linear é a codificação sem compressão."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.1.5 (p. 9-10)",
     "derivedFrom": "rf-1-c03",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "PCM linear é codificação sem compressão e sem perda; WAV é o formato de arquivo (container), com cabeçalho.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c03-b",
@@ -92,11 +96,13 @@
     "tipo": "contraste",
     "pergunta": "Qual é a diferença entre FLAC e MP3 quanto à perda de dados e ao efeito no ASR?",
     "resposta": [
-      "FLAC usa compressão sem perda (áudio volta idêntico); MP3 usa compressão com perda irreversível, podendo piorar a transcrição."
+      "FLAC: compressão sem perda; MP3: com perda, pode piorar o ASR."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.1.5 (p. 9-10)",
     "derivedFrom": "rf-1-c03",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "No FLAC o áudio volta idêntico ao original; no MP3 a perda é irreversível e pode piorar a transcrição.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c04",
@@ -136,11 +142,13 @@
     "tipo": "contraste",
     "pergunta": "Como vogais e consoantes fricativas (“s”, “x”) aparecem visualmente em um espectrograma?",
     "resposta": [
-      "Vogais: faixas horizontais de energia (formantes). Fricativas “s” e “x”: manchas espalhadas nas frequências agudas."
+      "Vogais: faixas horizontais (formantes); fricativas: manchas nas frequências agudas."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.2.2 (p. 10); Aula Bloco 1 (p. 5-6)",
     "derivedFrom": "rf-1-c04",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "As vogais aparecem como faixas horizontais de energia (formantes); fricativas como “s” e “x”, como manchas espalhadas nas frequências agudas.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c05",
@@ -148,10 +156,11 @@
     "tema": "Escala Mel, log-Mel e MFCC",
     "pergunta": "O que diferencia o espectrograma log-Mel dos coeficientes MFCC na preparação do áudio para reconhecimento de fala?",
     "resposta": [
-      "log-Mel: aplica banco de filtros perceptuais Mel e logaritmo; é a entrada de modelos neurais (Whisper: 80 ou 128 canais)",
-      "MFCC: aplica transformada discreta do cosseno (DCT) sobre o log-Mel; representação compacta de sistemas clássicos (HMM-GMM)"
+      "log-Mel: filtros Mel + logaritmo; MFCC: aplica DCT sobre o log-Mel."
     ],
-    "fonte": "Etapa 01 — Cap. 0, seções 0.2.3 e 0.2.4 (p. 10-11)"
+    "fonte": "Etapa 01 — Cap. 0, seções 0.2.3 e 0.2.4 (p. 10-11)",
+    "explicacao": "O log-Mel aplica banco de filtros perceptuais Mel e logaritmo e é a entrada de modelos neurais (Whisper: 80 ou 128 canais). O MFCC aplica a transformada discreta do cosseno (DCT) sobre o log-Mel: representação compacta dos sistemas clássicos (HMM-GMM).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c06",
@@ -178,11 +187,13 @@
     "tipo": "contraste",
     "pergunta": "Em redes neurais para ASR, qual é a diferença entre treino e inferência?",
     "resposta": [
-      "Treino: ajusta os pesos do modelo a partir de exemplos. Inferência: aplica o modelo pronto a áudios inéditos."
+      "Treino ajusta os pesos; inferência aplica o modelo pronto a áudios novos."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.3.1 (p. 11); Etapa 02 — seção 1.1.8 (p. 30)",
     "derivedFrom": "rf-1-c06",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "No treino, os pesos são ajustados a partir de exemplos; na inferência, o modelo já pronto é aplicado a áudios inéditos.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c06-b",
@@ -191,11 +202,13 @@
     "tipo": "factual",
     "pergunta": "O que acontece com a WER de um modelo de ASR quando há descompasso de domínio entre os dados de treino e o uso real?",
     "resposta": [
-      "A WER se eleva (ex.: diante de ruído, sotaque raro ou fala espontânea não vistos no treino)."
+      "A WER se eleva."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.3.1 (p. 11); Etapa 02 — seção 1.1.8 (p. 30)",
     "derivedFrom": "rf-1-c06",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Exemplos de descompasso: ruído, sotaque raro ou fala espontânea não vistos no treino.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c07",
@@ -203,10 +216,11 @@
     "tema": "Paradigmas de Supervisão",
     "pergunta": "Qual é a diferença entre o paradigma de treinamento do wav2vec 2.0 e o do Whisper?",
     "resposta": [
-      "wav2vec 2.0: aprendizado autossupervisionado (pré-treino sem rótulos + ajuste fino com pouco áudio transcrito)",
-      "Whisper: aprendizado fracamente supervisionado (grande volume de áudio pareado com rótulos imperfeitos da internet)"
+      "wav2vec 2.0: autossupervisionado; Whisper: fracamente supervisionado."
     ],
-    "fonte": "Etapa 01 — Cap. 0, seção 0.3.2 (p. 11); Aula Bloco 1 (p. 15-16)"
+    "fonte": "Etapa 01 — Cap. 0, seção 0.3.2 (p. 11); Aula Bloco 1 (p. 15-16)",
+    "explicacao": "O wav2vec 2.0 faz pré-treino sem rótulos e ajuste fino com pouco áudio transcrito; o Whisper treina com grande volume de áudio pareado a rótulos imperfeitos da internet.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c08",
@@ -214,11 +228,11 @@
     "tema": "Transformer e Autoatenção",
     "pergunta": "Por que a arquitetura Transformer superou as redes recorrentes no processamento de áudio e texto?",
     "resposta": [
-      "Dispensa recorrência e convoluções, baseando-se apenas em atenção",
-      "Permite processamento paralelo e treino mais rápido",
-      "A autoatenção relaciona todas as posições da sequência para resolver o contexto"
+      "Usa só atenção, permitindo processamento paralelo e treino mais rápido."
     ],
-    "fonte": "Etapa 01 — Cap. 0, seção 0.4.2 (p. 11-12)"
+    "fonte": "Etapa 01 — Cap. 0, seção 0.4.2 (p. 11-12)",
+    "explicacao": "Dispensa recorrência e convoluções; a autoatenção relaciona todas as posições da sequência para resolver o contexto.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c09",
@@ -257,11 +271,13 @@
     "tipo": "factual",
     "pergunta": "Por que o decodificador (decoder) do Transformer é chamado de autorregressivo?",
     "resposta": [
-      "Porque gera um token por vez, consultando o codificador e os tokens que ele próprio já gerou."
+      "Gera um token por vez, a partir dos tokens já gerados."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.4.3 (p. 12)",
     "derivedFrom": "rf-1-c09",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "A cada passo, consulta o codificador e os tokens que ele próprio já gerou.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c10",
@@ -287,11 +303,13 @@
     "tipo": "factual",
     "pergunta": "O que acontece no ASR clássico quando o falante pronuncia uma palavra fora do vocabulário (OOV)?",
     "resposta": [
-      "Como a palavra não consta do léxico fechado, ela é trocada por outra de som parecido e contamina palavras vizinhas."
+      "É trocada por palavra de som parecido do léxico fechado."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.5.1 (p. 12); Etapa 02 — seção 1.1.7 (p. 29)",
     "derivedFrom": "rf-1-c10",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Como a palavra não consta do léxico fechado, o sistema a troca por outra de som parecido, e o erro contamina palavras vizinhas.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c10-b",
@@ -300,11 +318,13 @@
     "tipo": "factual",
     "pergunta": "Como a tokenização por subpalavras (como BPE) mitiga o problema de OOV nos modelos End-to-End?",
     "resposta": [
-      "Compõe palavras inéditas a partir de pedaços conhecidos (vocabulário aberto), reduzindo — mas não eliminando — erros em nomes raros."
+      "Compõe palavras inéditas a partir de pedaços conhecidos (vocabulário aberto)."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.5.1 (p. 12); Etapa 02 — seção 1.1.7 (p. 29)",
     "derivedFrom": "rf-1-c10",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Reduz, mas não elimina, erros em nomes raros.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c11",
@@ -312,10 +332,11 @@
     "tema": "LLM vs. ML Clássico",
     "pergunta": "Em que difere o modelo de linguagem (ML) do pipeline clássico de ASR de um LLM de uso geral?",
     "resposta": [
-      "ML clássico (ex.: N-gramas): estima a probabilidade a priori P(W) de uma sequência de palavras para desambiguar homófonos",
-      "LLM: rede profunda geradora de texto de uso geral orientada por prompt dentro de uma janela de contexto"
+      "ML clássico estima P(W); LLM é gerador de texto de uso geral."
     ],
-    "fonte": "Etapa 01 — Cap. 0, seção 0.5.2 (p. 12); Etapa 02 — seções 1.1.3 e 1.1.4 (p. 26-27)"
+    "fonte": "Etapa 01 — Cap. 0, seção 0.5.2 (p. 12); Etapa 02 — seções 1.1.3 e 1.1.4 (p. 26-27)",
+    "explicacao": "O ML clássico (ex.: N-gramas) estima a probabilidade a priori P(W) de uma sequência de palavras para desambiguar homófonos; o LLM é rede profunda geradora de texto, orientada por prompt dentro de uma janela de contexto.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c12",
@@ -323,11 +344,11 @@
     "tema": "Embeddings",
     "pergunta": "O que são embeddings e em quais duas aplicações do Bloco 1 e Bloco 3 dessa disciplina eles são usados?",
     "resposta": [
-      "Vetores numéricos densos em que semelhança de sentido ou de voz vira proximidade geométrica",
-      "Aplicação em texto: busca semântica em acervos parlamentares",
-      "Aplicação em áudio: vetores de voz de locutores na diarização (i-vector, x-vector, ECAPA-TDNN)"
+      "Vetores densos; usados na busca semântica e na diarização."
     ],
-    "fonte": "Etapa 01 — Cap. 0, seção 0.5.3 (p. 13); Aula Bloco 1 (p. 25)"
+    "fonte": "Etapa 01 — Cap. 0, seção 0.5.3 (p. 13); Aula Bloco 1 (p. 25)",
+    "explicacao": "Nos embeddings, semelhança de sentido ou de voz vira proximidade geométrica. Em texto, servem à busca semântica em acervos parlamentares; em áudio, aos vetores de voz de locutores na diarização (i-vector, x-vector, ECAPA-TDNN).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c13",
@@ -354,11 +375,13 @@
     "tipo": "contraste",
     "pergunta": "Qual é a diferença entre erro comum de reconhecimento e alucinação em ASR?",
     "resposta": [
-      "Erro comum distorce uma palavra dita por outra de som parecido; alucinação inventa palavras ou frases inteiras sem apoio no áudio."
+      "Erro comum troca palavra dita; alucinação inventa texto sem apoio no áudio."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.5.4 (p. 13); Aula Bloco 1 (p. 16)",
     "derivedFrom": "rf-1-c13",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "No erro comum, a palavra dita é distorcida em outra de som parecido; na alucinação, surgem palavras ou frases inteiras sem apoio no áudio.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c13-b",
@@ -397,11 +420,13 @@
     "tipo": "contraste",
     "pergunta": "Na arquitetura híbrida DNN-HMM, qual bloco é substituído pela rede neural em relação ao HMM-GMM clássico?",
     "resposta": [
-      "Apenas a GMM; permanecem separados o HMM, o léxico, o modelo de linguagem e o decodificador."
+      "Apenas a GMM."
     ],
     "fonte": "Etapa 02 — seção 1.1.6 (p. 29); Aula Bloco 1 (p. 18-22)",
     "derivedFrom": "rf-1-c14",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Permanecem separados o HMM, o léxico, o modelo de linguagem e o decodificador.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c14-b",
@@ -410,11 +435,13 @@
     "tipo": "contraste",
     "pergunta": "Quais são as três vantagens dos LLMs de áudio nativo sobre a cascata ASR → LLM → TTS?",
     "resposta": [
-      "Evitam soma de latências, evitam propagação de erros de transcrição e preservam tom/prosódia."
+      "Menos latência, sem propagação de erros e preservação de tom/prosódia."
     ],
     "fonte": "Etapa 02 — seção 1.1.6 (p. 29); Aula Bloco 1 (p. 18-22)",
     "derivedFrom": "rf-1-c14",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Evitam a soma das latências da cascata, a propagação de erros de transcrição e a perda de tom e prosódia.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c15",
@@ -440,11 +467,13 @@
     "tipo": "factual",
     "pergunta": "Qual pergunta a diarização de falantes responde e ela exige cadastro prévio de vozes?",
     "resposta": [
-      "Responde “quem falou quando?” com rótulos anônimos (Falante 1, 2...), sem exigir cadastro prévio."
+      "“Quem falou quando?”; não exige cadastro prévio."
     ],
     "fonte": "Aula Bloco 1 (p. 23-28)",
     "derivedFrom": "rf-1-c15",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Usa rótulos anônimos (Falante 1, Falante 2...).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c15-b",
@@ -453,11 +482,13 @@
     "tipo": "contraste",
     "pergunta": "Como identificação (1:N) e verificação (1:1) de locutor se distinguem da diarização quanto ao cadastro prévio?",
     "resposta": [
-      "Ambas exigem cadastro prévio de vozes (identificação escolhe entre cadastrados; verificação valida a identidade alegada)."
+      "Ambas exigem cadastro prévio de vozes; a diarização, não."
     ],
     "fonte": "Aula Bloco 1 (p. 23-28)",
     "derivedFrom": "rf-1-c15",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Identificação (1:N) escolhe entre os cadastrados; verificação (1:1) valida a identidade alegada.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c18",
@@ -484,24 +515,28 @@
     "tipo": "contraste",
     "pergunta": "Em transcrição em tempo real (streaming), qual é a diferença entre resultados parciais (interim) e finais?",
     "resposta": [
-      "Parciais são hipóteses provisórias que mudam com novos pacotes de áudio; finais tornam-se definitivos após o endpointing (via VAD)."
+      "Parciais são provisórios; finais são definitivos após o endpointing."
     ],
     "fonte": "Etapa 01 — Na prática da Câmara (p. 16); Aula Bloco 1 (p. 40-41)",
     "derivedFrom": "rf-1-c18",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Os parciais (interim) mudam conforme chegam novos pacotes de áudio; o endpointing detecta o fim da fala via VAD.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c18-b",
     "no": "kit-arr-rf-1-reconhecimento-de-fala-e-transcricao-de-2026-11-22-r4.5",
     "tema": "Streaming, Lote e Prática da Câmara",
     "tipo": "factual",
-    "pergunta": "Qual solução de ASR a Câmara dos Deputados (Derep) utiliza desde 2026?",
+    "pergunta": "Segundo o material de 2026, que modelo de ASR o Derep usa no sistema Escriba?",
     "resposta": [
-      "Whisper large-v3 via API integrado ao sistema Escriba, com revisão humana obrigatória."
+      "Whisper large-v3 via API, com revisão humana obrigatória."
     ],
     "fonte": "Etapa 01 — Na prática da Câmara (p. 16); Aula Bloco 1 (p. 40-41)",
     "derivedFrom": "rf-1-c18",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Dado datado: retrato da prática da Câmara descrito na Etapa 01 (2026), que registra início com Azure em 2023. A ferramenta pode mudar; confira a versão vigente do material.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c19",
@@ -527,11 +562,13 @@
     "tipo": "factual",
     "pergunta": "Na fórmula WER = (S + D + I) / N, por que o valor pode ultrapassar 100%?",
     "resposta": [
-      "Porque inserções (I) aumentam o numerador sem aumentar o denominador N (palavras da referência)."
+      "Inserções aumentam o numerador sem aumentar N."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.6.1 (p. 13-14); Etapa 02 — seção 1.1.9 (p. 30-31)",
     "derivedFrom": "rf-1-c19",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "N é o número de palavras da referência; muitas inserções (I) levam a WER acima de 100%.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c19-b",
@@ -540,11 +577,13 @@
     "tipo": "contraste",
     "pergunta": "Qual é a diferença entre WER e escore de confiança quanto à necessidade de transcrição de referência?",
     "resposta": [
-      "A WER exige transcrição de referência humana; o escore de confiança é estimado pelo próprio sistema sem referência."
+      "WER exige referência humana; escore de confiança, não."
     ],
     "fonte": "Etapa 01 — Cap. 0, seção 0.6.1 (p. 13-14); Etapa 02 — seção 1.1.9 (p. 30-31)",
     "derivedFrom": "rf-1-c19",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "O escore de confiança é estimado pelo próprio sistema, sem transcrição de referência.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c20",
@@ -570,11 +609,13 @@
     "tipo": "factual",
     "pergunta": "Quais são os três componentes somados no numerador da métrica DER (Diarization Error Rate)?",
     "resposta": [
-      "Falso alarme, fala perdida e confusão de falante (divididos pelo tempo total de fala da referência)."
+      "Falso alarme, fala perdida e confusão de falante."
     ],
     "fonte": "Etapa 01 — Cap. 0, seções 0.6.3 a 0.6.5 (p. 14-15)",
     "derivedFrom": "rf-1-c20",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "A soma é dividida pelo tempo total de fala da referência.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-c20-b",
@@ -583,10 +624,12 @@
     "tipo": "factual",
     "pergunta": "Por que um fator de tempo real (RTF) menor que 1 não garante sozinho baixa latência em transcrição ao vivo?",
     "resposta": [
-      "Porque RTF < 1 é condição necessária, mas a latência depende também do tamanho dos pacotes de áudio e do lookahead."
+      "Latência depende também do tamanho dos pacotes e do lookahead."
     ],
     "fonte": "Etapa 01 — Cap. 0, seções 0.6.3 a 0.6.5 (p. 14-15)",
     "derivedFrom": "rf-1-c20",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "RTF < 1 é condição necessária, mas não suficiente, para baixa latência ao vivo.",
+    "revisadoAuditoria": "2026-12-09"
   }
 ]
