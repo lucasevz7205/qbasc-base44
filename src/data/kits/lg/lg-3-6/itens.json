@@ -202,7 +202,7 @@
     "mecanismo": "V1",
     "evidencia": "“Em (b), é pressuposta: quem responde na próxima semana já a aceitou. Para recusar, é preciso sair da pergunta” (Etapa 13 · Cap. 3.6, seção 3.6.2, p. 7); “Expressão definida Os erros do relatório serão corrigidos. O relatório tem erros.” (p. 6)",
     "vacina": "Pergunta com expressão definida embute um pressuposto. Quem só responde ao “quando” aceitou o resto; recusar exige negar o pressuposto.",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeCriterios": "E1=3;E2=1;E3=1",
     "tema": "Posto e pressuposto (Ducrot)",
     "trecho_decisivo_item": [
@@ -211,7 +211,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Pressuposto da pergunta ('o atraso') aplicado ao trecho; o nó r3.4 traz exemplo quase idêntico. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "lg-3-6-q11",

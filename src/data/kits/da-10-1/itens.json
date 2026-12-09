@@ -516,8 +516,8 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
     "origemAnterior": "Cebraspe · Procurador Municipal (Pref Campo Grande/MS) Após processo licitatório na modalidade de con",
     "refAnterior": "Aula de Herbert Almeida (Câmara), questão 618201767",
     "noAnterior": "r3",
@@ -529,6 +529,13 @@
       "mecanismoBlind": "V1",
       "dificuldade": 1,
       "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    },
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Julgamento objetivo (art. 5º): ater-se aos critérios do edital; afasta preferência por marca."
     }
   },
   {
@@ -2240,10 +2247,17 @@
     "ref": "Lei 14.133/2021, art. 1º, I",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V3",
+      "obs": "Art. 1º, I: abrange órgãos do Legislativo municipal quando no desempenho de função administrativa. Mecanismo cego V3 × autor V1 (só mecanismo). Dificuldade cega 2 × autor 1 (condição 'função administrativa')."
+    }
   },
   {
     "id": "da101-58",
@@ -2265,10 +2279,17 @@
     "ref": "Lei 14.133/2021, art. 3º, I",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F5",
+      "obs": "Art. 3º, I: operação de crédito, incluídas contratação de agente financeiro e concessão de garantia, não se subordina à lei. Dificuldade cega 2 × autor 3: o caso reproduz os termos do inciso; uma exceção só."
+    }
   },
   {
     "id": "da101-59",
@@ -2290,10 +2311,17 @@
     "ref": "CF, art. 22, XXVII (planalto.gov.br); Lei 14.133/2021, art. 28, § 2º",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F7",
+      "obs": "Art. 28, § 2º veda criar modalidades; CF, art. 22, XXVII. Dificuldade cega 2 × autor 3: resolve-se com uma vedação expressa."
+    }
   },
   {
     "id": "da101-60",
@@ -2317,8 +2345,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V0",
+      "obs": "Art. 11, I e II, quase literal."
+    }
   },
   {
     "id": "da101-61",
@@ -2342,8 +2377,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F3",
+      "obs": "Medição a maior = superfaturamento (art. 6º, LVII, a); a justificativa dá a superfaturamento a definição de sobrepreço (LVI). Caso + troca entre conceitos próximos."
+    }
   },
   {
     "id": "da101-62",
@@ -2367,8 +2409,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F2",
+      "obs": "Vinculação ao edital obriga também a Administração ('apenas os licitantes')."
+    }
   },
   {
     "id": "da101-63",
@@ -2392,8 +2441,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V0",
+      "obs": "Art. 74, II, literal."
+    }
   },
   {
     "id": "da101-64",
@@ -2415,10 +2471,17 @@
     "ref": "Lei 14.133/2021, art. 74, II e § 2º",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F9",
+      "obs": "Exclusividade permanente e contínua (art. 74, § 2º) é verdadeira, mas a consagração (art. 74, II) é requisito cumulativo. Mecanismo cego F9 × autor F6 (só mecanismo). Dificuldade cega 2 × autor 3: o caso declara a falta de reconhecimento; uma distinção só."
+    }
   },
   {
     "id": "da101-65",
@@ -2440,10 +2503,17 @@
     "ref": "Lei 14.133/2021, art. 74, III, e, e § 4º",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V0",
+      "obs": "Art. 74, III, e, e § 4º. Mecanismo cego V0 × autor V1 (só mecanismo). Dificuldade cega 2 × autor 3: mapeamento direto do caso para o § 4º."
+    }
   },
   {
     "id": "da101-66",
@@ -2465,10 +2535,17 @@
     "ref": "Lei 14.133/2021, art. 76, I, a e d",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V2",
+      "obs": "Art. 76, I, a e d. Omite avaliação prévia e interesse público justificado, sem torná-lo errado. Mecanismo cego V2 × autor V1 (só mecanismo). Dificuldade cega 2 × autor 1 (regra com exceções)."
+    }
   },
   {
     "id": "da101-67",
@@ -2490,10 +2567,17 @@
     "ref": "Lei 14.133/2021, art. 76, I, b, e II, a",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F1",
+      "obs": "Art. 76, I, b: doação só a órgão ou entidade da Administração; o contexto afasta as ressalvas das alíneas f, g e h. Dificuldade cega 2 × autor 3: uma restrição expressa resolve."
+    }
   },
   {
     "id": "da101-68",
@@ -2517,7 +2601,14 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V0",
+      "obs": "Art. 11, parágrafo único, literal."
+    }
   }
 ]
