@@ -527,15 +527,26 @@
     "origem": "auditoria 2026-12-09",
     "correcaoMinima": "Trocar “eleitores aptos a votar” por “lugares a preencher”.",
     "mecanismoNome": "F3 · Troca de conceito",
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)",
+    "status_revisao": "ok",
     "aulaOrigem": "04",
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
     "origemAnterior": "inédito Claude",
     "fonte": "Código Eleitoral, art. 106 (planalto.gov.br); Estratégia, Aula 04, p. 51",
     "dificuldadeAutor": 1,
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "CE, art. 106: divide-se pelo número de lugares a preencher, não pelo de eleitores aptos; a regra da fração está correta."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q89",
@@ -663,15 +674,26 @@
     "origem": "auditoria 2026-12-09",
     "correcaoMinima": "Trocar “não ocupa” por “ocupa” e “20% do quociente eleitoral” por “10% do quociente eleitoral”.",
     "mecanismoNome": "F4 · Detalhe alterado",
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)",
+    "status_revisao": "ok",
     "aulaOrigem": "04",
     "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
     "origemAnterior": "inédito Claude",
     "fonte": "Código Eleitoral, arts. 107, 108 e 109, § 2º (planalto.gov.br); Estratégia, Aula 04, p. 54-55",
     "dificuldadeAutor": 3,
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F4",
+      "obs": "QP de P = 290.000/100.000 = 2 (fração desprezada); C2 tem 15.000 votos, acima dos 10% do QE (10.000) exigidos pelo art. 108, logo ocupa a segunda vaga. Os 20% são do art. 109, § 2º (sobras)."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F4",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q94",
@@ -881,11 +903,22 @@
     "ref": "Código Eleitoral, art. 108, caput e parágrafo único (Leis nº 13.165/2015 e 14.211/2021), planalto.gov.br",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "CE, art. 108, parágrafo único, remete ao art. 109 (maiores médias). Dificuldade cega 1 × autor 2."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q117",
@@ -907,9 +940,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F5",
+      "obs": "CE, art. 112, parágrafo único: não há exigência de votação nominal mínima para suplentes."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F5",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q118",
@@ -931,9 +975,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok com ressalva (premissa numérica do contexto)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F3",
+      "obs": "Maior média, não maior sobra. Pela regra, A leva a primeira sobra (69.000/7 = 9.857 contra 19.500/2 = 9.750). RESSALVA no enunciado: com 9 vagas e QE 10.000, A faz 6 e B 1 pelos quocientes, logo restam DUAS vagas, não uma; na segunda sobra B leva (69.000/8 = 8.625 < 9.750). O gabarito E se sustenta pela justificativa errada (maior sobra), mas a premissa 'resta uma vaga' é inconsistente com os números. Sugestão ao autor: 8 vagas (QE 11.250; A 6, B 1; resta 1; A 9.857 × B 9.750, e B tem a maior sobra, 8.250 × 1.500)."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q119",
@@ -953,11 +1008,22 @@
     "ref": "Código Eleitoral, art. 109, III (Lei nº 14.211/2021), planalto.gov.br; STF, ADIs 7.228, 7.263 e 7.325, j. 28/2/2024 (notícia oficial, noticias.stf.jus.br)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "CE, art. 109, III. Dificuldade cega 1 × autor 2."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q120",
@@ -979,9 +1045,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "CE, art. 109, § 2º: candidato precisa de 20% do QE nas sobras; os 10% são do art. 108."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F4",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q121",
@@ -1003,9 +1080,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "42.000 = 84% do QE (≥ 80%) e 11.000 = 22% do QE (≥ 20%): atende às duas exigências do art. 109, § 2º. Combina duas regras com cálculo."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q122",
@@ -1025,11 +1113,22 @@
     "ref": "STF, ADIs 7.228, 7.263 e 7.325, j. 28/2/2024 (notícia oficial, noticias.stf.jus.br)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Paráfrase da decisão de 28/2/2024 (última fase aberta a todos os partidos). Dificuldade cega 1 × autor 2."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q123",
@@ -1049,11 +1148,22 @@
     "ref": "STF, ADIs 7.228, 7.263 e 7.325, j. 28/2/2024 (notícia oficial, noticias.stf.jus.br); STF, EDs nas ADIs 7.228 e 7.263, j. 13/3/2025 (notícia oficial, noticias.stf.jus.br)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F8",
+      "obs": "Nos embargos de 13/3/2025, o STF decidiu que o entendimento vale desde as eleições de 2022; a modulação para 2024 não prevaleceu. Datado (jurisprudência de 2024-2025). Dificuldade cega 2 × autor 3."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F8",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q124",
@@ -1073,11 +1183,22 @@
     "ref": "EC nº 97/2017, arts. 1º e 2º; CF, art. 17, § 1º (planalto.gov.br)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "EC 97/2017 vedou coligações só nas proporcionais; nas majoritárias continuam permitidas. Dificuldade cega 1 × autor 2."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q125",
@@ -1099,9 +1220,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Quocientes: A 12.000/6.000/4.000/3.000; B 7.500/3.750; C 4.500; D 3.200. As 7 maiores: A 3, B 2, C 1, D 1. Exige aplicar o método."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q126",
@@ -1123,9 +1255,20 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Divisores ímpares são de Sainte-Laguë; D'Hondt usa 1, 2, 3..."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q127",
@@ -1145,11 +1288,22 @@
     "ref": "Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 2,
+    "dificuldade": 1,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Definição de magnitude e efeito sobre partidos pequenos (Nicolau e Schmitt). Dificuldade cega 1 × autor 2."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q128",
@@ -1169,11 +1323,22 @@
     "ref": "Nicolau, J. M.; Schmitt, R. A. Sistema eleitoral e sistema partidário. Lua Nova, n. 36, p. 129-147, 1995 (SciELO, doi 10.1590/S0102-64451995000200008); CF, art. 45, § 1º; Código Eleitoral, arts. 106 e 109, § 2º (planalto.gov.br)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Aplicação direta: M = 70 exige fração muito menor que M = 8. Dificuldade cega 2 × autor 3."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   },
   {
     "id": "cp-e04-q129",
@@ -1195,8 +1360,19 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true,
-    "status_revisao": "revisão cega pendente (auditoria 2026-12-09)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "status_revisao": "ok",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "D'Hondt favorece os maiores partidos; e, para os autores, nem fórmula nem magnitude explicam sozinhas a fragmentação (erro secundário de relação causal, F6)."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true
   }
 ]

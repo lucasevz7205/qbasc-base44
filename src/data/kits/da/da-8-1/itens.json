@@ -186,7 +186,7 @@
     "ref": "Redes de cooperação (tópico 8.2), Parte A (p. 2-3); da-8.json, R4 e DA-8-1-Q01",
     "origem": "auditoria 2026-12-09",
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "um terceiro tipo de estrutura social, distinto tanto do mercado quanto da hierarquia"
     ],
@@ -195,9 +195,16 @@
     "correcaoMinima": "Para tornar o item errado: trocar “um terceiro tipo de estrutura social, distinto tanto do mercado quanto da hierarquia” por “uma forma híbrida que combina mercado e hierarquia” (F3).",
     "revisadoAuditoria": "2026-12-09",
     "dificuldadeAutor": 1,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "origemAnterior": "inédito Claude",
-    "motivoReescrita": "sobreposição com da-8-2-q02 (sequência hierarquia → mercado → redes); passa a testar a concepção de Miller/Fleury"
+    "motivoReescrita": "sobreposição com da-8-2-q02 (sequência hierarquia → mercado → redes); passa a testar a concepção de Miller/Fleury",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Reproduz Miller citado por Fleury."
+    }
   },
   {
     "id": "da-8-1-q09",
@@ -338,7 +345,7 @@
     "ref": "Redes de cooperação (tópico 8.2), Parte A (p. 3-4, Fleury e Börzel); da-8.json, R5",
     "origem": "auditoria 2026-12-09",
     "dificuldade": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a democratização, a globalização e o crescimento do terceiro setor"
     ],
@@ -347,9 +354,16 @@
     "correcaoMinima": "Para tornar o item errado: trocar “a democratização, a globalização” por “a centralização decisória, a globalização” (F3).",
     "revisadoAuditoria": "2026-12-09",
     "dificuldadeAutor": 1,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "origemAnterior": "inédito Claude",
-    "motivoReescrita": "sobreposição com da-8-2-q12 e q01 (policentrismo e poder desigual); passa a testar os fatores de surgimento das redes"
+    "motivoReescrita": "sobreposição com da-8-2-q12 e q01 (policentrismo e poder desigual); passa a testar os fatores de surgimento das redes",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Fatores listados no nó r3.4."
+    }
   },
   {
     "id": "da-8-1-q15",
@@ -565,10 +579,17 @@
     "ref": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 37-38)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Custo menor = eficiência; meta cumprida = eficácia; incidência inalterada = sem efetividade. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "da-8-1-q24",
@@ -593,10 +614,17 @@
     "ref": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 37-38)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "'Fazer a coisa certa' e atingir metas com foco nos fins é eficácia, não eficiência. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "da-8-1-q25",
@@ -623,8 +651,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Reproduz o nó r2.1a."
+    }
   },
   {
     "id": "da-8-1-q26",
@@ -649,10 +684,17 @@
     "ref": "da-8.json, R2 e Q05–Q06; Redes de cooperação (tópico 8.2), Parte A (p. 2)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Metas, autonomia nos meios e controle a posteriori por resultados são marcas do modelo gerencial, não do burocrático. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "da-8-1-q27",
@@ -677,10 +719,17 @@
     "ref": "da-8.json, R2 e Q07; 2.1 Modelos de Administração Pública, seção 2.5",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Padronização, previsibilidade e divisão do trabalho são características do tipo ideal, não disfunções. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "da-8-1-q28",
@@ -705,10 +754,17 @@
     "ref": "da-8.json, R2 e Q07; 2.1 Modelos de Administração Pública, seção 2.5",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Excesso de papel e apego extremo às normas são disfunções. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "da-8-1-q29",
@@ -735,8 +791,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Reproduz os princípios da NAP no nó r2.2a."
+    }
   },
   {
     "id": "da-8-1-q30",
@@ -761,10 +824,17 @@
     "ref": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 32-36); 3.2 Reformas Administrativas (q. 4000040198 e q. 4002272360)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F1",
+      "obs": "A NAP inspira-se na empresa privada, mas não se identifica integralmente com ela. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "da-8-1-q31",
@@ -789,10 +859,17 @@
     "ref": "da-8.json, R3 e Q10–Q11; 2.1 Modelos de Administração Pública, seção 2.6 (p. 36, 39-42)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Usuário-cliente, satisfação e concorrência, sem participação: Consumerism. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "da-8-1-q32",
@@ -817,9 +894,16 @@
     "ref": "da-8.json, R3 e Q10–Q11; 2.1 Modelos de Administração Pública, seção 2.6 (p. 36, 39-42)",
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor 2026-12-09 (revisão cega pendente)",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "No Gerencialismo Puro o usuário é contribuinte (taxpayer); cidadão é visão da PSO. Dificuldade cega 2 × autor 1."
+    }
   }
 ]

@@ -1304,8 +1304,8 @@
     "vacina": "Nos anos 1930, a indústria produz o que já não se podia importar por falta de divisas; a defesa do café sustenta a demanda.",
     "trechoDecisivo": "A política anticíclica aplicada na economia cafeeira gerou o efeito renda que permitiu a manutenção da demanda interna em elevado nível, estimulando a indústria a produzir, substituindo as importações para as quais não contávamos com divisas.",
     "tema": "Era Vargas e modelos de administração pública",
-    "dificuldade": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "mecanismoNome": "V1 · Paráfrase fiel",
     "trecho_decisivo_item": [
       "estimulou a indústria a produzir bens que substituíam importações para as quais faltavam divisas"
@@ -1313,8 +1313,20 @@
     "correcaoMinima": "Para tornar o item errado: trocar \"para as quais faltavam divisas\" por \"que a abundância de divisas permitia ampliar\" (F6).",
     "dificuldadeAutor": 1,
     "origemAnterior": "inédito GPT",
-    "revisaoCegaPendente": true,
-    "revisadoAuditoria": "2026-12-09"
+    "revisaoCegaPendente": false,
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Tese de Furtado: a defesa do café manteve a renda e a demanda; com divisas escassas, a demanda se voltou à produção interna. O nó r8.2 não traz essa relação (só a definição de ISI); julgado pelo conteúdo do tema. Dificuldade cega 2 × autor 1."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-10-q74",
@@ -1329,8 +1341,8 @@
     "vacina": "Confira a ordem causa → efeito: a defesa do café gera a renda que puxa a indústria, não o contrário.",
     "trechoDecisivo": "A política anticíclica aplicada na economia cafeeira gerou o efeito renda que permitiu a manutenção da demanda interna em elevado nível, estimulando a indústria a produzir",
     "tema": "Era Vargas e modelos de administração pública",
-    "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "mecanismoNome": "F6 · Relação lógica",
     "trecho_decisivo_item": [
       "a expansão industrial gerou o efeito renda que sustentou o financiamento e a destruição dos estoques de café"
@@ -1338,8 +1350,20 @@
     "correcaoMinima": "Inverter a relação: \"o financiamento e a destruição dos estoques de café pelo governo geraram o efeito renda que sustentou a expansão industrial\".",
     "dificuldadeAutor": 3,
     "origemAnterior": "inédito GPT",
-    "revisaoCegaPendente": true,
-    "revisadoAuditoria": "2026-12-09"
+    "revisaoCegaPendente": false,
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F6",
+      "obs": "Inverte a causalidade: foi a defesa do café (compra e destruição de estoques) que gerou o efeito renda que sustentou a indústria, não o contrário. Dificuldade cega 2 × autor 3."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F6",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-10-q75",
@@ -1394,7 +1418,7 @@
     "trechoDecisivo": "produção interna de bens que antes eram comprados no exterior",
     "tema": "Era Vargas e modelos de administração pública",
     "dificuldade": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "mecanismoNome": "V1 · Paráfrase fiel",
     "trecho_decisivo_item": [
       "configura substituição de importações nesse segmento, mesmo que o valor total importado pelo país tenha crescido"
@@ -1402,8 +1426,20 @@
     "correcaoMinima": "Para tornar o item errado: trocar \"por ferramentas fabricadas no país\" por \"por ferramentas compradas de outro fornecedor estrangeiro\" (F3).",
     "dificuldadeAutor": 3,
     "origemAnterior": "inédito GPT",
-    "revisaoCegaPendente": true,
-    "revisadoAuditoria": "2026-12-09"
+    "revisaoCegaPendente": false,
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V3",
+      "obs": "ISI se mede no segmento: a troca de ferramentas importadas por nacionais é substituição mesmo com alta do total importado (mudança de composição). Exige não confundir ISI com queda do total importado. Mecanismo cego V3 × autor V1 (divergência só de mecanismo, anotada)."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": false,
+    "status_revisao": "ok"
   },
   {
     "id": "cp-10-q78",

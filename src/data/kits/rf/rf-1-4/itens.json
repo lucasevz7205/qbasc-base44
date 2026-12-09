@@ -208,8 +208,8 @@
     "ref": "Etapa 05 · 1.4 Diarização de falantes, seção 1.4.1, p. 63",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "resolve o problema sem cadastro prévio"
     ],
@@ -220,8 +220,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 3,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Par espelho com q008 (um para um × um para muitos); passa a testar outro ponto do nó: a verificação exige cadastro."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Par espelho com q008 (um para um × um para muitos); passa a testar outro ponto do nó: a verificação exige cadastro.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "A verificação de locutor exige cadastro prévio de voz; sem amostras gravadas não há com que comparar. Mecanismo cego F4 × autor F3 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rf-1-4-q011",
@@ -312,8 +319,8 @@
     "ref": "Etapa 05 · 1.4 Diarização de falantes, seção 1.4.1, p. 63",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
-    "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "identificar o orador é isolar os sinais de fala que estão sobrepostos"
     ],
@@ -324,8 +331,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 1,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Equilíbrio C/E: item certo reescrito como errado, no mesmo ponto, com correção mínima."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Equilíbrio C/E: item certo reescrito como errado, no mesmo ponto, com correção mínima.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Troca os sentidos estritos: identificar é dar nome; separar é isolar sinais sobrepostos. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "rf-1-4-q015",
@@ -540,8 +554,8 @@
     "ref": "Etapa 05 · 1.4 Diarização de falantes, seção 1.4.2, p. 63",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "integra a detecção de atividade de voz, primeira etapa do pipeline"
     ],
@@ -552,8 +566,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Equilíbrio C/E: item certo reescrito como errado, no mesmo ponto, com correção mínima."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Equilíbrio C/E: item certo reescrito como errado, no mesmo ponto, com correção mínima.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "A ressegmentação integra o pós-processamento (5ª etapa), não a detecção de atividade de voz. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q024",
@@ -790,8 +811,8 @@
     "ref": "Etapa 05 · 1.4 Diarização de falantes, seção 1.4.3, p. 64",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "vetores próximos indicam falantes diferentes"
     ],
@@ -802,8 +823,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 3,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Par espelho com q029 (tamanho fixo do vetor); passa a testar outro ponto do nó: a régua de proximidade usada pelo agrupamento."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Par espelho com q029 (tamanho fixo do vetor); passa a testar outro ponto do nó: a régua de proximidade usada pelo agrupamento.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F6",
+      "obs": "Vetores próximos indicam o mesmo falante; a tendência é fundir os dois deputados em um rótulo. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rf-1-4-q034",
@@ -947,8 +975,8 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
     "ressalva": "Ressalva: afirmação da apostila atribuída a fonte externa citada e não conferida (auditoria.json, faltas).",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "é aplicado ao áudio da sessão no momento do uso"
     ],
@@ -959,8 +987,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Par espelho com q038 (finalidade do aumento de dados); passa a testar outro ponto do nó: o aumento de dados é aplicado no treino."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Par espelho com q038 (finalidade do aumento de dados); passa a testar outro ponto do nó: o aumento de dados é aplicado no treino.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "O aumento de dados com ruído e reverberação ocorre no treino. Mecanismo cego F4 × autor F3 (divergência só de mecanismo, anotada). Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q040",
@@ -1150,7 +1185,7 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
     "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "dois deputados de voz parecida acabem fundidos em um só rótulo"
     ],
@@ -1161,8 +1196,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 3,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Reescrita pedida no brief: assertiva curta (menos de 25 palavras) e sem a ressalva \"em regra\"; passa a caso concreto que combina estimativa do número de falantes e defeitos do agrupamento."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Reescrita pedida no brief: assertiva curta (menos de 25 palavras) e sem a ressalva \"em regra\"; passa a caso concreto que combina estimativa do número de falantes e defeitos do agrupamento.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F6",
+      "obs": "Parar cedo deixa grupos de mais, cujo defeito é dividir uma pessoa em dois rótulos; fundir dois deputados é o defeito de grupos de menos."
+    }
   },
   {
     "id": "rf-1-4-q048",
@@ -1229,8 +1271,8 @@
     "ref": "Etapa 05 · 1.4 Diarização de falantes, seção 1.4.4, p. 65",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
-    "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "só termina quando todos os trechos formam um único grupo"
     ],
@@ -1241,8 +1283,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 3,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Par com q049 (hierárquico aglomerativo); passa a caso concreto sobre o critério de parada, com gabarito E."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Par com q049 (hierárquico aglomerativo); passa a caso concreto sobre o critério de parada, com gabarito E.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "No material, o aglomerativo para quando os grupos restantes são diferentes demais. Nota: na formulação geral do algoritmo, o dendrograma completo vai até um grupo e o corte é feito depois; o item se sustenta pelo material, mas um candidato com essa leitura pode hesitar. Mecanismo cego F3 × autor F6 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rf-1-4-q051",
@@ -1315,8 +1364,8 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
     "ressalva": "Dado de fornecedor, registrado no material de 2026 (documentação consultada em 5/10/2026) e não conferido nesta auditoria; o item foi qualificado com fonte e data em 09/12/2026.",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "é regra geral da diarização"
     ],
@@ -1327,8 +1376,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Fato de fornecedor: contexto passa a atribuir o limite ao material de 2026, com a data da consulta; o ponto testado (limite de um serviço não é regra geral) é estável."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Fato de fornecedor: contexto passa a atribuir o limite ao material de 2026, com a data da consulta; o ponto testado (limite de um serviço não é regra geral) é estável.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "Limite de um serviço específico não é regra geral. Datado (documentação AWS de 5/10/2026). Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q054",
@@ -1396,7 +1452,7 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "os grupos de menos entram como fala perdida"
     ],
@@ -1407,8 +1463,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Equilíbrio C/E: item certo reescrito como errado, no mesmo ponto, com correção mínima."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Equilíbrio C/E: item certo reescrito como errado, no mesmo ponto, com correção mínima.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Os dois defeitos entram como confusão de falante."
+    }
   },
   {
     "id": "rf-1-4-q057",
@@ -1547,8 +1610,8 @@
     "ref": "Etapa 05 · 1.4 Diarização de falantes, seção 1.4.5, p. 65",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "decorre da qualidade dos microfones de plenário"
     ],
@@ -1559,8 +1622,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Equilíbrio C/E e quase repetição de q060: item certo reescrito como errado, sobre a causa da falha."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Equilíbrio C/E e quase repetição de q060: item certo reescrito como errado, sobre a causa da falha.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F6",
+      "obs": "A falha decorre do desenho do pipeline (um trecho, um grupo), não dos microfones. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q063",
@@ -1697,8 +1767,8 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
     "ressalva": "Dado de fornecedor, registrado no material de 2026 (documentação consultada em 5/10/2026) e não conferido nesta auditoria; o item foi qualificado com fonte e data em 09/12/2026.",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "ordenadas pelo horário de término"
     ],
@@ -1709,8 +1779,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Fato de fornecedor: atribuído ao material de 2026, com data da consulta; reescrito como E (critério de ordenação) para não repetir q066 e q067."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Fato de fornecedor: atribuído ao material de 2026, com data da consulta; reescrito como E (critério de ordenação) para não repetir q066 e q067.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F4",
+      "obs": "Ordenadas pelo horário de início, não de término. Datado (Amazon Transcribe Medical, doc. de 5/10/2026). Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q069",
@@ -1778,7 +1855,7 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
     "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "enunciadoAnterior": "Na apostila, o estudo da DER interessa pela origem de cada erro e pelas regras que mudam o número.",
     "gabaritoAnterior": "C",
     "mecanismoNome": "F7 · Extrapolação",
@@ -1789,8 +1866,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 3,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Item meta (o que interessa à apostila no estudo da DER) reescrito como caso concreto de conteúdo no mesmo nó."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Item meta (o que interessa à apostila no estudo da DER) reescrito como caso concreto de conteúdo no mesmo nó.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F7",
+      "obs": "Com regras de medição diferentes (margem de tolerância, exclusão da sobreposição), as DER não são comparáveis."
+    }
   },
   {
     "id": "rf-1-4-q072",
@@ -2121,8 +2205,8 @@
     "ref": "Etapa 05 · 1.4 Diarização de falantes, seção 1.4.7, p. 67",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "enunciadoAnterior": "A apostila afirma que boa parte da dificuldade da diarização nasce na captação.",
     "gabaritoAnterior": "C",
     "mecanismoNome": "F2 · Restrição indevida",
@@ -2133,8 +2217,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Item meta (o que a apostila afirma) reescrito como conteúdo no mesmo nó, com gabarito E."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Item meta (o que a apostila afirma) reescrito como conteúdo no mesmo nó, com gabarito E.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F2",
+      "obs": "Boa parte da dificuldade nasce na captação; multicanal acrescenta a pista do canal de origem. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q086",
@@ -2154,8 +2245,8 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
     "ressalva": "Dado de fornecedor, registrado no material de 2026 (documentação consultada em 5/10/2026) e não conferido nesta auditoria; o item foi qualificado com fonte e data em 09/12/2026.",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a identificação de canal transcreve cada canal de forma independente"
     ],
@@ -2166,8 +2257,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Fato de fornecedor: atribuído ao material de 2026, com a data da consulta à referência da API."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Fato de fornecedor: atribuído ao material de 2026, com a data da consulta à referência da API.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Reproduz o nó r7.1. Datado (referência da API AWS de 5/10/2026). Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q087",
@@ -2238,7 +2336,7 @@
     "fonteVerificada": false,
     "ressalva": "Dado de fornecedor, registrado no material de 2026 (documentação consultada em 5/10/2026) e não conferido nesta auditoria; o item foi qualificado com fonte e data em 09/12/2026.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "enunciadoAnterior": "Segundo a apostila, um áudio multicanal enviado à AWS sem identificação de canal é transcrito de forma contínua, sem separar a fala por canal.",
     "gabaritoAnterior": "C",
     "mecanismoNome": "F6 · Relação lógica alterada",
@@ -2249,8 +2347,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Fato de fornecedor: atribuído ao material de 2026, com data; reescrito como E (o recurso precisa ser acionado) para equilibrar C/E."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Fato de fornecedor: atribuído ao material de 2026, com data; reescrito como E (o recurso precisa ser acionado) para equilibrar C/E.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "O recurso precisa ser acionado; sem ele, o multicanal é transcrito de forma contínua. Datado (AWS). Mecanismo cego F4 × autor F6 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "rf-1-4-q090",
@@ -2534,8 +2639,8 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
     "ressalva": "Dado de fornecedor, registrado no material de 2026 (documentação consultada em 5/10/2026) e não conferido nesta auditoria; o item foi qualificado com fonte e data em 09/12/2026.",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a fornecedora retirou esse serviço em 30 de setembro de 2025"
     ],
@@ -2546,8 +2651,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Fato de fornecedor: atribuído ao material de 2026, com a data da consulta à documentação."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Fato de fornecedor: atribuído ao material de 2026, com a data da consulta à documentação.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Reproduz o nó r8.2. Datado (Microsoft, serviço retirado em 30/9/2025). Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q102",
@@ -2746,7 +2858,7 @@
     "fonteVerificada": false,
     "ressalva": "Dado de fornecedor e de apresentação institucional, registrado no material de 2026 (consulta em 5/10/2026) e não conferido nesta auditoria; o item foi qualificado com fonte e data em 09/12/2026.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "sozinho, já marca quem falou cada trecho"
     ],
@@ -2757,8 +2869,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Fato de fornecedor (q109 consta do brief nas duas listas, arquivar q105–q113 e revisar fornecedor): mantido em uso e reescrito com atribuição datada, para que o nó r9.1 não fique sem item."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Fato de fornecedor (q109 consta do brief nas duas listas, arquivar q105–q113 e revisar fornecedor): mantido em uso e reescrito com atribuição datada, para que o nó r9.1 não fique sem item.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F7",
+      "obs": "O Whisper large-v3 é modelo de reconhecimento de fala; na API da OpenAI a marcação de falantes cabe a outro modelo. Datado (material de 2026). Mecanismo cego F7 × autor F3 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "rf-1-4-q110",
@@ -2887,7 +3006,7 @@
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
     "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "a diarização depende de vozes previamente cadastradas"
     ],
@@ -2898,8 +3017,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Item meta (o que a seção \"Não confunda\" reúne) reescrito como conteúdo do nó, com gabarito E."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Item meta (o que a seção \"Não confunda\" reúne) reescrito como conteúdo do nó, com gabarito E.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Inverte: a identificação exige vozes cadastradas; a diarização usa rótulos anônimos."
+    }
   },
   {
     "id": "rf-1-4-q115",
@@ -3158,8 +3284,8 @@
     "ref": "Etapa 05 · 1.4 Diarização de falantes, Mnemônicos, p. 70–71",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": true,
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "todas as cinco etapas do pipeline por agrupamento, inclusive o pós-processamento"
     ],
@@ -3170,8 +3296,15 @@
     "origemAnterior": "inédito Claude",
     "dificuldadeAutor": 2,
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoReescrita": "Equilíbrio C/E: item certo reescrito como errado, sobre o alcance da sigla (quatro etapas, não cinco)."
+    "revisaoCegaPendente": false,
+    "motivoReescrita": "Equilíbrio C/E: item certo reescrito como errado, sobre o alcance da sigla (quatro etapas, não cinco).",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "VSEA cobre as quatro etapas principais; o pós-processamento fica fora da sigla. Dificuldade cega 1 × autor 2."
+    }
   },
   {
     "id": "rf-1-4-q126",
@@ -3476,13 +3609,20 @@
     "fonteVerificada": false,
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "contam como fala perdida"
     ],
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa."
+    "revisaoCegaPendente": false,
+    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Palmas = falso alarme (30 s); segundo falante sobreposto não marcado = fala perdida (18 s); 12 s de confusão. DER = 60/600 = 10%."
+    }
   },
   {
     "id": "rf-1-4-q139",
@@ -3503,15 +3643,22 @@
     "ref": "Etapa 05 — Cap. 1.4, seção 1.4.7, p. 67–68 (mapa r7.2)",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "cada microfone corresponde, por definição, a uma única pessoa"
     ],
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa."
+    "revisaoCegaPendente": false,
+    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Canal identifica o microfone, não a pessoa; o da tribuna serve a dezenas de oradores (o próprio contexto o diz). Mecanismo cego F3 × autor F7 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rf-1-4-q140",
@@ -3532,15 +3679,22 @@
     "ref": "Etapa 05 — Cap. 1.4, seção 1.4.8, p. 67 (mapa r8.1)",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "pode vir dos metadados da sessão, como o próprio texto"
     ],
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa."
+    "revisaoCegaPendente": false,
+    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "O próprio texto da sessão é metadado; a pessoa é a garantia final. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rf-1-4-q141",
@@ -3561,15 +3715,22 @@
     "ref": "Etapa 05 — Cap. 1.4, seção 1.4.3, p. 64–65 (mapa r3.4; estudo sobre o conteúdo dos x-vectors citado pela apostila, não conferido)",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "representa exclusivamente as características da voz"
     ],
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa."
+    "revisaoCegaPendente": false,
+    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F2",
+      "obs": "O x-vector guarda também informação de canal; a troca de microfone ajuda a explicar a divisão. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rf-1-4-q142",
@@ -3592,13 +3753,20 @@
     "fonteVerificada": false,
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "só no terceiro a separação de fala, tarefa distinta, é posta a serviço da diarização"
     ],
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa."
+    "revisaoCegaPendente": false,
+    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 3,
+      "mecanismo": "V1",
+      "obs": "Os três arranjos permitem mais de um falante no trecho sobreposto; só no terceiro a separação de fala serve à diarização. Combina as três linhas. Mecanismo cego V1 × autor V3 (divergência só de mecanismo, anotada)."
+    }
   },
   {
     "id": "rf-1-4-q143",
@@ -3619,15 +3787,22 @@
     "ref": "Etapa 05 — Cap. 1.4, seção 1.4.1, p. 63 (mapa r1.2, r1.6)",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "Essa tarefa corresponde à verificação de locutor"
     ],
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa."
+    "revisaoCegaPendente": false,
+    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Um para muitos, sem identidade alegada: identificação, não verificação. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rf-1-4-q144",
@@ -3648,15 +3823,22 @@
     "ref": "Etapa 05 — Cap. 1.4, seção 1.4.1, p. 63 (mapa r1.4, r10.1)",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "corresponde à separação de fala, cuja saída são sinais de áudio, um por voz"
     ],
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa."
+    "revisaoCegaPendente": false,
+    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Separação de fala devolve sinais de áudio; diarização devolve intervalos com rótulos. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "rf-1-4-q145",
@@ -3677,14 +3859,21 @@
     "ref": "Etapa 05 — Cap. 1.4, seção 1.4.4, p. 64–65 (mapa r4.2, r2.3)",
     "origem": "auditoria 2026-12-09",
     "fonteVerificada": false,
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "trecho_decisivo_item": [
       "passa também a devolver o nome de cada participante"
     ],
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa."
+    "revisaoCegaPendente": false,
+    "motivoCriacao": "Regra 3-2-1: item difícil (caso concreto) escrito só com o texto do nó do mapa.",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F7",
+      "obs": "A dica dispensa estimar o número, mas não faz o serviço devolver nomes; os rótulos seguem anônimos. Mecanismo cego F7 × autor F9 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 3."
+    }
   }
 ]
