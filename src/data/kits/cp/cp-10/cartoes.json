@@ -405,13 +405,18 @@
     "tema": "Reforma eleitoral de Jango",
     "pergunta": "Que parcela da população adulta seria incorporada ao eleitorado pelo voto dos analfabetos na reforma de Jango?",
     "resposta": [
+      "Cerca de 40% (Censo de 1960: 39,7%)"
+    ],
+    "explicacao": "A Aula 05 (p. 66) traz 60%, dado incorreto; o Censo de 1960 do IBGE registra 39,7% de analfabetos entre as pessoas de 15 anos ou mais (INEP, Mapa do Analfabetismo no Brasil, Tabela 2). A reforma eleitoral também previa voto aos soldados e legalização do Partido Comunista.",
+    "fonte": "Aula 05, p. 66; IBGE, Censo Demográfico de 1960, em INEP, Mapa do Analfabetismo no Brasil, Tabela 2",
+    "citacao": "Taxa de analfabetismo da população de 15 anos ou mais em 1960: 39,7% (IBGE, Censo Demográfico).",
+    "topicoOriginal": "cp-11",
+    "aulaOrigem": "05",
+    "respostaAnterior": [
       "Cerca de 60%"
     ],
-    "explicacao": "A reforma eleitoral também previa voto aos soldados e legalização do Partido Comunista.",
-    "fonte": "Aula 05, p. 66",
-    "citacao": "Concessão do direito de voto aos analfabetos, representando aproximadamente 60% da população adulta.",
-    "topicoOriginal": "cp-11",
-    "aulaOrigem": "05"
+    "citacaoAnterior": "Concessão do direito de voto aos analfabetos, representando aproximadamente 60% da população adulta.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-c46",

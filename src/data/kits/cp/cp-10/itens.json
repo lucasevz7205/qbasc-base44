@@ -4,7 +4,7 @@
     "no": "est-a05-r1",
     "topico": "cp-10",
     "tema": "Independência do Brasil",
-    "enunciado": "A respeito de independência do brasil e da história política brasileira, julgue o item a seguir. A Independência do Brasil foi um processo elitista, conduzido de cima para baixo pela elite econômica em aliança com o príncipe regente, que não alterou as estruturas desiguais herdadas da colônia.",
+    "enunciado": "Ao revisar a passagem da colônia ao Império, um estudante compara interpretações sobre quem conduziu a Independência e sobre o que ela mudou.\nJulgue o item a seguir, relativo ao caráter da Independência do Brasil.\nA Independência do Brasil foi um processo elitista, conduzido de cima para baixo pela elite econômica em aliança com o príncipe regente, que não alterou as estruturas desiguais herdadas da colônia.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "foi um processo elitista, feito de cima para baixo sem que, por isso, as estruturas desiguais da colônia fossem alteradas",
@@ -24,7 +24,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "A Independência do Brasil foi um processo elitista, conduzido de cima para baixo"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q02",
@@ -60,7 +61,7 @@
     "no": "est-a05-r1",
     "topico": "cp-10",
     "tema": "Período Regencial e Poder Moderador",
-    "enunciado": "A respeito de período regencial e poder moderador e da história política brasileira, julgue o item a seguir. Durante o Período Regencial, iniciado em 1831 com a abdicação de D. Pedro I, o Poder Moderador permaneceu em pleno exercício, pois os regentes assumiram as prerrogativas do monarca.",
+    "enunciado": "Em uma linha do tempo do Império, a abdicação de D. Pedro I abre o período em que o país passa a ser governado por regentes.\nJulgue o item a seguir, relativo ao Período Regencial e ao Poder Moderador.\nDurante o Período Regencial, iniciado em 1831 com a abdicação de D. Pedro I, o Poder Moderador permaneceu em pleno exercício, pois os regentes assumiram as prerrogativas do monarca.",
     "gabarito": "E",
     "mecanismo": "F6",
     "evidencia": "O poder moderador, que era uma prerrogativa do monarca para equilibrar os poderes, cou suspenso devido à ausência de um monarca adulto capaz de exercer esse poder.",
@@ -78,7 +79,8 @@
     "status_revisao": "ok",
     "aulaOrigem": "05",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q04",
@@ -110,7 +112,7 @@
     "no": "est-a05-r1.2",
     "topico": "cp-10",
     "tema": "Constituição de 1824",
-    "enunciado": "A respeito de constituição de 1824 e da história política brasileira, julgue o item a seguir. A Constituição de 1824 foi outorgada, isto é, imposta pelo Imperador, sem eleições para a escolha de constituintes, e estabeleceu um governo monárquico com Poder Moderador nas mãos do Imperador.",
+    "enunciado": "Um quadro comparativo das constituições brasileiras começa pela primeira Carta do Império.\nJulgue o item a seguir, relativo à Constituição de 1824.\nA Constituição de 1824 foi outorgada, isto é, imposta pelo Imperador, sem eleições para a escolha de constituintes, e estabeleceu um governo monárquico com Poder Moderador nas mãos do Imperador.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Esta Constituição foi outorgada, ou seja, imposta pelo Imperador, e não houve eleições para escolha dos representantes constituintes.",
@@ -130,14 +132,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "A Constituição de 1824 foi outorgada, isto é, imposta pelo Imperador"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q06",
     "no": "est-a05-r1.2.1",
     "topico": "cp-10",
     "tema": "Poder Moderador como quarto poder",
-    "enunciado": "A respeito de poder moderador como quarto poder e da história política brasileira, julgue o item a seguir. A criação do Poder Moderador, quarto poder situado acima dos outros três, concentrou poder nas mãos do Imperador, que passou a se colocar, na prática, acima da nação.",
+    "enunciado": "Ao estudar a organização dos poderes no Império, uma turma analisa o papel atribuído ao Imperador pela Carta de 1824.\nJulgue o item a seguir, relativo ao Poder Moderador.\nA criação do Poder Moderador, quarto poder situado acima dos outros três, concentrou poder nas mãos do Imperador, que passou a se colocar, na prática, acima da nação.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "ocorreu uma concentração de poder nas mãos do Rei a partir da criação de um quarto poder, o chamado Poder Moderador.",
@@ -157,7 +160,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "criação do Poder Moderador, quarto poder situado acima dos outros três, concentrou poder nas mãos do Imperador"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q07",
@@ -189,7 +193,7 @@
     "no": "est-a05-r1.3",
     "topico": "cp-10",
     "tema": "Regência e Ato Adicional",
-    "enunciado": "A respeito de regência e ato adicional e da história política brasileira, julgue o item a seguir. O Ato Adicional de 1834 concedeu maior autonomia às províncias do Império, ao transformar os Conselhos Provinciais em Assembleias Legislativas Provinciais, o que representou uma emenda constitucional de cunho liberal.",
+    "enunciado": "Durante as Regências, uma medida de 1834 alterou a organização política das províncias do Império.\nJulgue o item a seguir, relativo ao Ato Adicional de 1834.\nO Ato Adicional de 1834 concedeu maior autonomia às províncias do Império, ao transformar os Conselhos Provinciais em Assembleias Legislativas Provinciais, o que representou uma emenda constitucional de cunho liberal.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Este ato concedeu maior autonomia às províncias do Império, transformando os Conselhos Provinciais em Assembleias Legislativas Provinciais.",
@@ -209,7 +213,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "O Ato Adicional de 1834 concedeu maior autonomia às províncias do Império"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q09",
@@ -241,7 +246,7 @@
     "no": "est-a05-r1.3.2",
     "topico": "cp-10",
     "tema": "Parlamentarismo de 1847",
-    "enunciado": "A respeito de parlamentarismo de 1847 e da história política brasileira, julgue o item a seguir. Embora o parlamentarismo de 1847 tenha criado o cargo de Presidente do Conselho de Ministros, o próprio Imperador o escolhia, em razão do Poder Moderador, o que levou à expressão parlamentarismo às avessas.",
+    "enunciado": "No Segundo Reinado, o Império adotou um arranjo de governo inspirado no modelo parlamentar, mas com características próprias.\nJulgue o item a seguir, relativo ao parlamentarismo do Segundo Reinado.\nEmbora o parlamentarismo de 1847 tenha criado o cargo de Presidente do Conselho de Ministros, o próprio Imperador o escolhia, em razão do Poder Moderador, o que levou à expressão parlamentarismo às avessas.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Mas, como existia o Poder Moderador do Imperador, acabou sendo ele, o próprio Imperador, quem escolhia o Presidente do Conselho.",
@@ -261,14 +266,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "o próprio Imperador o escolhia, em razão do Poder Moderador"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q20",
     "no": "est-a05-r3",
     "topico": "cp-10",
     "tema": "Proclamação da República",
-    "enunciado": "A respeito de proclamação da república e da história política brasileira, julgue o item a seguir. Com a Proclamação da República, em 1889, o Brasil abandonou o status de Império e passou a ter como forma e sistema de governo a República Presidencialista e como forma de Estado a Federação.",
+    "enunciado": "Uma síntese sobre a transição do Império para a República enumera as mudanças na forma de governo, no sistema de governo e na forma de Estado.\nJulgue o item a seguir, relativo à Proclamação da República.\nCom a Proclamação da República, em 1889, o Brasil abandonou o status de Império e passou a ter como forma e sistema de governo a República Presidencialista e como forma de Estado a Federação.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Desde este momento, manteve como forma e sistema de Governo a República Presidencialista e a forma de Estado Federado.",
@@ -288,14 +294,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "forma e sistema de governo a República Presidencialista e como forma de Estado a Federação."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q21",
     "no": "est-a05-r3",
     "topico": "cp-10",
     "tema": "Voto na Constituição de 1891",
-    "enunciado": "A respeito de voto na constituição de 1891 e da história política brasileira, julgue o item a seguir. A Constituição de 1891 determinou voto universal masculino, para maiores de 21 anos, excetuando mendigos, praças e clérigos submetidos ao voto de obediência, sendo os analfabetos admitidos ao voto.",
+    "enunciado": "Ao comparar as regras eleitorais do Império e da República, um estudante examina quem podia votar segundo a primeira Constituição republicana.\nJulgue o item a seguir, relativo ao direito de voto na Constituição de 1891.\nA Constituição de 1891 determinou voto universal masculino, para maiores de 21 anos, excetuando mendigos, praças e clérigos submetidos ao voto de obediência, sendo os analfabetos admitidos ao voto.",
     "gabarito": "E",
     "mecanismo": "F2",
     "evidencia": "excetuando analfabetos, mendigos, os praças (recrutas, soldados, cabos e sargentos) e clérigos submetidos ao voto de obediência",
@@ -314,7 +321,8 @@
     "topicoOriginal": "cp-11",
     "aulaOrigem": "05",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q22",
@@ -374,7 +382,7 @@
     "no": "est-a05-r3.1",
     "topico": "cp-10",
     "tema": "Constituição de 1891: presidencialismo",
-    "enunciado": "A respeito de constituição de 1891: presidencialismo e da história política brasileira, julgue o item a seguir. Pela Constituição de 1891, o presidente da República, eleito por sufrágio direto, tinha mandato de cinco anos, o que marcou uma ruptura com o Poder Moderador da Constituição monárquica.",
+    "enunciado": "A primeira Constituição republicana reorganizou o Poder Executivo e afastou instituições da Carta imperial.\nJulgue o item a seguir, relativo ao presidencialismo na Constituição de 1891.\nPela Constituição de 1891, o presidente da República, eleito por sufrágio direto, tinha mandato de cinco anos, o que marcou uma ruptura com o Poder Moderador da Constituição monárquica.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "O presidente, eleito por sufrágio direto, tinha um mandato de quatro anos, marcando uma ruptura com o Poder Moderador da Constituição monárquica.",
@@ -392,7 +400,8 @@
     "status_revisao": "ok",
     "aulaOrigem": "05",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q25",
@@ -453,7 +462,7 @@
     "no": "est-a05-r3.3",
     "topico": "cp-10",
     "tema": "Política dos Governadores",
-    "enunciado": "A respeito de política dos governadores e da história política brasileira, julgue o item a seguir. A política dos governadores foi o arranjo político promovido pelo presidente Rodrigues Alves e pelos governadores e presidentes estaduais, com o objetivo de superar as incertezas políticas dos primeiros governos da República.",
+    "enunciado": "Nos primeiros governos republicanos, a instabilidade política levou a um acordo entre o governo federal e as oligarquias estaduais.\nJulgue o item a seguir, relativo à política dos governadores.\nA política dos governadores foi o arranjo político promovido pelo presidente Rodrigues Alves e pelos governadores e presidentes estaduais, com o objetivo de superar as incertezas políticas dos primeiros governos da República.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "Nome com que cou conhecido o arranjo político promovido pelo presidente Campos Sales (1898-1902) e os governadores e presidentes estaduais",
@@ -471,14 +480,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "05",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q28",
     "no": "est-a05-r3.3.1",
     "topico": "cp-10",
     "tema": "Coronelismo (Vítor Nunes Leal)",
-    "enunciado": "A respeito de coronelismo (vítor nunes leal) e da história política brasileira, julgue o item a seguir. Para Vítor Nunes Leal, o coronelismo era um sistema político mais amplo e complexo do que o simples poder dos coronéis, e se desenvolveu com a decadência desse poder.",
+    "enunciado": "Em um seminário sobre a Primeira República, a turma discute como Vítor Nunes Leal define o fenômeno do coronelismo.\nJulgue o item a seguir, relativo ao conceito de coronelismo.\nPara Vítor Nunes Leal, o coronelismo era um sistema político mais amplo e complexo do que o simples poder dos coronéis, e se desenvolveu com a decadência desse poder.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Vítor Nunes Leal argumentou que o coronelismo era, na verdade, um sistema político mais amplo e complexo",
@@ -498,7 +508,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "Para Vítor Nunes Leal, o coronelismo era um sistema político mais amplo e complexo"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q29",
@@ -558,7 +569,7 @@
     "no": "est-a05-r3.4.1",
     "topico": "cp-10",
     "tema": "Revolução de 1930",
-    "enunciado": "A respeito de revolução de 1930 e da história política brasileira, julgue o item a seguir. Em 3 de novembro de 1930, Getúlio Vargas assumiu o cargo de presidente provisório, encerrando um período de domínio das oligarquias e marcando o início de uma nova era política no Brasil.",
+    "enunciado": "Uma linha do tempo da Primeira República termina com o movimento armado de outubro de 1930.\nJulgue o item a seguir, relativo à Revolução de 1930.\nEm 3 de novembro de 1930, Getúlio Vargas assumiu o cargo de presidente provisório, encerrando um período de domínio das oligarquias e marcando o início de uma nova era política no Brasil.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Em 3 de novembro de 1930, Getúlio Vargas assumiu o cargo de presidente provisório, encerrando um período de domínio das oligarquias",
@@ -575,14 +586,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "05",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q39",
     "no": "est-a05-r5",
     "topico": "cp-10",
     "tema": "Renúncia de Jânio Quadros",
-    "enunciado": "A respeito de renúncia de jânio quadros e da história política brasileira, julgue o item a seguir. O presidente Jânio Quadros renunciou em 25 de agosto de 1961, sete meses após o início do mandato, e a renúncia elevou o conflito político em torno da posse do vice João Goulart.",
+    "enunciado": "Ao estudar a crise política que antecedeu o golpe de 1964, um estudante reconstitui os acontecimentos de 1961.\nJulgue o item a seguir, relativo à renúncia de Jânio Quadros.\nO presidente Jânio Quadros renunciou em 25 de agosto de 1961, sete meses após o início do mandato, e a renúncia elevou o conflito político em torno da posse do vice João Goulart.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Em 25 de agosto de 1961, 7 meses após o início do mandato, o Presidente Jânio Quadros renunciou.",
@@ -602,7 +614,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "O presidente Jânio Quadros renunciou em 25 de agosto de 1961"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q40",
@@ -662,7 +675,7 @@
     "no": "est-a05-r5.1",
     "topico": "cp-10",
     "tema": "Posse de Jango e parlamentarismo",
-    "enunciado": "A respeito de posse de jango e parlamentarismo e da história política brasileira, julgue o item a seguir. Com João Goulart empossado na Presidência sob o parlamentarismo, o papel de Primeiro Ministro coube a Leonel Brizola, governador do Rio Grande do Sul, que defendera a posse do vice.",
+    "enunciado": "A solução encontrada para a crise de 1961 permitiu a posse do vice-presidente sob um novo sistema de governo.\nJulgue o item a seguir, relativo à posse de João Goulart e ao parlamentarismo.\nCom João Goulart empossado na Presidência sob o parlamentarismo, o papel de Primeiro Ministro coube a Leonel Brizola, governador do Rio Grande do Sul, que defendera a posse do vice.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "Tancredo Neves, do PSD mineiro, assumiu o papel de Primeiro Ministro no então sistema parlamentarista brasileiro.",
@@ -680,14 +693,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "05",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q43",
     "no": "est-a05-r5.1.1",
     "topico": "cp-10",
     "tema": "Plebiscito de 1963",
-    "enunciado": "A respeito de plebiscito de 1963 e da história política brasileira, julgue o item a seguir. Na consulta popular realizada em 1965 sobre o sistema de governo, mais de 11,5 milhões de pessoas votaram, e quase 10 milhões se manifestaram contra o parlamentarismo e pela volta do presidencialismo.",
+    "enunciado": "Durante o governo João Goulart, o eleitorado foi chamado a decidir sobre a manutenção do parlamentarismo.\nJulgue o item a seguir, relativo à consulta popular sobre o sistema de governo.\nNa consulta popular realizada em 1965 sobre o sistema de governo, mais de 11,5 milhões de pessoas votaram, e quase 10 milhões se manifestaram contra o parlamentarismo e pela volta do presidencialismo.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "mais de 11,5 milhões de pessoas votaram, sendo que quase 10 milhões se manifestaram contra o parlamentarismo e pela volta do presidencialismo.",
@@ -706,7 +720,8 @@
     "nota_revisao": "Toca a divergência interna referendo x plebiscito de 1963 (p. 65). O gabarito não muda, mas o termo foi neutralizado para que o único ponto avaliado seja o ano.",
     "aulaOrigem": "05",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q44",
@@ -743,12 +758,12 @@
     "enunciado": "A respeito de reforma eleitoral de jango e da história política brasileira, julgue o item a seguir. A reforma eleitoral das Reformas de Base previa conceder o direito de voto aos analfabetos, que representavam aproximadamente 30% da população adulta, e também aos soldados.",
     "gabarito": "E",
     "mecanismo": "F4",
-    "evidencia": "Concessão do direito de voto aos analfabetos, representando aproximadamente 60% da população adulta.",
-    "trechoDecisivo": "Concessão do direito de voto aos analfabetos, representando aproximadamente 60% da população adulta.",
-    "comentario": "O texto da Aula 05 (p. 66) diz: \"Concessão do direito de voto aos analfabetos, representando aproximadamente 60% da população adulta.\" O item altera um único ponto (Detalhe alterado): trouxe \"30%\" no lugar de \"60%\". Versão correta: A reforma eleitoral das Reformas de Base previa conceder o direito de voto aos analfabetos, que representavam aproximadamente 60% da população adulta, e também aos soldados.",
-    "correcaoMinima": "Trocar \"30%\" por \"60%\".",
-    "ref": "Estratégia, Aula 05, p. 66",
-    "vacina": "Ao ver \"30%\", confira se a aula traz \"60%\".",
+    "evidencia": "Censo Demográfico de 1960 (IBGE): 15.964 mil analfabetos em 40.233 mil pessoas de 15 anos ou mais, taxa de analfabetismo de 39,7% (INEP, Mapa do Analfabetismo no Brasil, Tabela 2).",
+    "trechoDecisivo": "taxa de analfabetismo de 39,7% na população de 15 anos ou mais em 1960",
+    "comentario": "Errado. A reforma eleitoral das Reformas de Base previa o voto dos analfabetos e dos soldados (Aula 05, p. 66). A aula, porém, diz que os analfabetos eram \"aproximadamente 60% da população adulta\", dado incorreto: segundo o Censo Demográfico de 1960 do IBGE, reproduzido pelo INEP no Mapa do Analfabetismo no Brasil (Tabela 2), a taxa de analfabetismo das pessoas de 15 anos ou mais era de 39,7%, cerca de 40%. O item altera esse dado para 30%. Versão correta: A reforma eleitoral das Reformas de Base previa conceder o direito de voto aos analfabetos, que representavam aproximadamente 40% da população adulta, e também aos soldados.",
+    "correcaoMinima": "Trocar \"30%\" por \"40%\".",
+    "ref": "Estratégia, Aula 05, p. 66 (conteúdo da reforma); dado numérico: IBGE, Censo Demográfico de 1960, em INEP, Mapa do Analfabetismo no Brasil, Tabela 2 (download.inep.gov.br)",
+    "vacina": "Analfabetos no início dos anos 1960: cerca de 40% dos adultos (Censo de 1960: 39,7%), nem 30% nem 60%.",
     "origem": "inédito Claude",
     "mecanismoNome": "F4 · Detalhe alterado",
     "gabarito_cego": "E",
@@ -759,14 +774,17 @@
     "topicoOriginal": "cp-11",
     "aulaOrigem": "05",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "evidenciaAnterior": "Concessão do direito de voto aos analfabetos, representando aproximadamente 60% da população adulta.",
+    "nota": "Auditoria 2026-12-09: comentário corrigido; o material de origem traz 60%, dado incorreto. Assertiva e gabarito mantidos.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q46",
     "no": "est-a05-r5.3",
     "topico": "cp-10",
     "tema": "Golpe de 31 de março de 1964",
-    "enunciado": "A respeito de golpe de 31 de março de 1964 e da história política brasileira, julgue o item a seguir. O episódio de 31 de março de 1964 é chamado de golpe porque foi uma ruptura institucional que depôs um Presidente eleito democraticamente, independentemente dos motivos que levaram à ruptura.",
+    "enunciado": "Em um debate sobre como nomear os acontecimentos de 1964, a turma discute por que o episódio de 31 de março é chamado de golpe.\nJulgue o item a seguir, relativo ao golpe de 1964.\nO episódio de 31 de março de 1964 é chamado de golpe porque foi uma ruptura institucional que depôs um Presidente eleito democraticamente, independentemente dos motivos que levaram à ruptura.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Diz-se Golpe porque tratou-se de uma ruptura institucional que depôs um Presidente eleito democraticamente.",
@@ -786,7 +804,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "depôs um Presidente eleito democraticamente"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e05-q47",
@@ -1275,41 +1294,52 @@
   {
     "id": "cp-10-q73",
     "no": "kit-arr-cp-10-formacao-do-estado-brasileiro-2026-12-01-r8.2",
-    "enunciado": "Uma equipe prepara uma síntese das interpretações sobre a política econômica brasileira a partir de 1930.\nEntre os documentos consultados está um enunciado de prova do IPEA que relaciona a industrialização à localização das instâncias de decisão econômica.\nConsiderando a formulação apresentada no enunciado da prova do IPEA acerca da Era Vargas, julgue o item subsequente.\nA internalização dos centros de decisão econômica, na caracterização da Era Vargas submetida a julgamento na prova do IPEA, figura como traço central da política econômica do período.",
+    "enunciado": "Uma equipe prepara uma síntese sobre a política econômica do primeiro governo Vargas e os efeitos da crise de 1929 sobre a indústria brasileira.\nJulgue o item a seguir, relativo à industrialização por substituição de importações entre 1930 e 1945.\nEntre 1930 e 1945, a política de defesa do café sustentou a demanda interna e estimulou a indústria a produzir bens que substituíam importações para as quais faltavam divisas.",
     "gabarito": "C",
-    "gabaritoDiscriminador": "C",
-    "comentario": "Na p. 6 da Etapa 14, a expressão «A característica essencial da política econômica da chamada Era Vargas» introduz a tese sobre o deslocamento das instâncias decisórias. A expressão «traço central» preserva a importância que o enunciado atribui à transferência dessas instâncias para o país.",
-    "ref": "Etapa 14, cap. 12, p. 6, seção «Na prova», questão 11, IPEA 2008, item 51. O fonte_id 11 foi inferido da sequência dos excertos numerados.",
-    "origem": "inédito GPT",
+    "comentario": "Certo. Wilson Cano situa no primeiro governo Vargas (1930-1945) o avanço da industrialização e explica o mecanismo: \"A política anticíclica aplicada na economia cafeeira gerou o efeito renda que permitiu a manutenção da demanda interna em elevado nível, estimulando a indústria a produzir, substituindo as importações para as quais não contávamos com divisas.\" A assertiva reproduz essa relação sem alterar nenhum ponto.",
+    "ref": "Wilson Cano, \"Crise e industrialização no Brasil entre 1929 e 1954: a reconstrução do Estado Nacional e a política nacional de desenvolvimento\", Revista de Economia Política (FGV), periodicos.fgv.br/bjpe. Reescrito sem depender do enunciado da prova IPEA 2008 citado no material.",
+    "origem": "auditoria 2026-12-09",
     "mecanismo": "V1",
-    "evidencia": "A característica essencial da política econômica da chamada Era Vargas consiste na internalização dos centros de decisão econômica",
-    "vacina": "Ao ver «traço central», confira se a fonte atribui ao fenômeno importância equivalente.",
-    "correcaoMinima": "Trocar «traço central» por «elemento secundário» tornaria o item errado (F3)",
-    "trechoDecisivo": "A característica essencial da política econômica da chamada Era Vargas",
+    "evidencia": "A política anticíclica aplicada na economia cafeeira gerou o efeito renda que permitiu a manutenção da demanda interna em elevado nível, estimulando a indústria a produzir, substituindo as importações para as quais não contávamos com divisas.",
+    "vacina": "Nos anos 1930, a indústria produz o que já não se podia importar por falta de divisas; a defesa do café sustenta a demanda.",
+    "trechoDecisivo": "A política anticíclica aplicada na economia cafeeira gerou o efeito renda que permitiu a manutenção da demanda interna em elevado nível, estimulando a indústria a produzir, substituindo as importações para as quais não contávamos com divisas.",
     "tema": "Era Vargas e modelos de administração pública",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldade": 1,
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "trecho_decisivo_item": [
+      "estimulou a indústria a produzir bens que substituíam importações para as quais faltavam divisas"
+    ],
+    "correcaoMinima": "Para tornar o item errado: trocar \"para as quais faltavam divisas\" por \"que a abundância de divisas permitia ampliar\" (F6).",
+    "dificuldadeAutor": 1,
+    "origemAnterior": "inédito GPT",
+    "revisaoCegaPendente": true,
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-10-q74",
     "no": "kit-arr-cp-10-formacao-do-estado-brasileiro-2026-12-01-r8.2",
-    "enunciado": "Uma equipe prepara uma síntese das interpretações sobre a política econômica brasileira a partir de 1930.\nEntre os documentos consultados está um enunciado de prova do IPEA que relaciona a industrialização à localização das instâncias de decisão econômica.\nConsiderando a formulação apresentada no enunciado da prova do IPEA acerca da Era Vargas, julgue o item subsequente.\nA formulação submetida a julgamento na prova do IPEA associa a internalização dos centros de decisão econômica ao processo de industrialização por substituição de importações, situando a internalização como meio dessa industrialização.",
+    "enunciado": "Um pesquisador observa que, depois de 1930, fábricas nacionais de tecidos e de utensílios passaram a abastecer compradores que antes adquiriam esses bens no exterior.\nCom base na situação hipotética e na política econômica do primeiro governo Vargas, julgue o item a seguir.\nA situação ilustra a substituição de importações do período, em que a expansão industrial gerou o efeito renda que sustentou o financiamento e a destruição dos estoques de café pelo governo.",
     "gabarito": "E",
-    "gabaritoDiscriminador": "E",
-    "comentario": "A questão 11 da p. 6 descreve a transferência dos centros decisórios «por meio do processo de industrialização por substituição de importações». Na formulação citada, a expansão da produção nacional em lugar da importada é o meio pelo qual essas instâncias passam a situar-se no país.",
-    "ref": "Etapa 14, cap. 12, p. 6, seção «Na prova», questão 11, IPEA 2008, item 51.",
-    "origem": "inédito GPT",
+    "comentario": "Errado. A primeira parte é verdadeira: a troca de bens importados por produção nacional ilustra a substituição de importações. O erro está na relação causal, que o item inverte. Segundo Wilson Cano, foi a política de defesa do café, feita com gasto público no \"financiamento e destruição de estoques invendáveis de café\", que \"gerou o efeito renda que permitiu a manutenção da demanda interna em elevado nível, estimulando a indústria a produzir\". Versão correta: a situação ilustra a substituição de importações do período, em que o financiamento e a destruição dos estoques de café pelo governo geraram o efeito renda que sustentou a expansão industrial.",
+    "ref": "Wilson Cano, \"Crise e industrialização no Brasil entre 1929 e 1954: a reconstrução do Estado Nacional e a política nacional de desenvolvimento\", Revista de Economia Política (FGV), periodicos.fgv.br/bjpe. Reescrito sem depender do enunciado da prova IPEA 2008 citado no material.",
+    "origem": "auditoria 2026-12-09",
     "mecanismo": "F6",
-    "evidencia": "internalização dos centros de decisão econômica por meio do processo de industrialização por substituição de importações",
-    "vacina": "Ao ver «por meio de», confira qual processo funciona como meio e qual resulta dele.",
-    "correcaoMinima": "Na formulação da prova do IPEA, a industrialização por substituição de importações é o meio pelo qual ocorre a internalização dos centros de decisão econômica.",
-    "trechoDecisivo": "por meio do processo de industrialização por substituição de importações",
+    "evidencia": "A política anticíclica aplicada na economia cafeeira gerou o efeito renda que permitiu a manutenção da demanda interna em elevado nível, estimulando a indústria a produzir, substituindo as importações para as quais não contávamos com divisas. Foi a compensação que se fez à custa, fundamentalmente, do aumento do gasto público, com o financiamento e destruição de estoques invendáveis de café.",
+    "vacina": "Confira a ordem causa → efeito: a defesa do café gera a renda que puxa a indústria, não o contrário.",
+    "trechoDecisivo": "A política anticíclica aplicada na economia cafeeira gerou o efeito renda que permitiu a manutenção da demanda interna em elevado nível, estimulando a indústria a produzir",
     "tema": "Era Vargas e modelos de administração pública",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "mecanismoNome": "F6 · Relação lógica",
     "trecho_decisivo_item": [
-      "situando a internalização como meio dessa industrialização."
-    ]
+      "a expansão industrial gerou o efeito renda que sustentou o financiamento e a destruição dos estoques de café"
+    ],
+    "correcaoMinima": "Inverter a relação: \"o financiamento e a destruição dos estoques de café pelo governo geraram o efeito renda que sustentou a expansão industrial\".",
+    "dificuldadeAutor": 3,
+    "origemAnterior": "inédito GPT",
+    "revisaoCegaPendente": true,
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-10-q75",
@@ -1353,20 +1383,27 @@
   {
     "id": "cp-10-q77",
     "no": "kit-arr-cp-10-formacao-do-estado-brasileiro-2026-12-01-r8.2",
-    "enunciado": "Registros de compras mostram que ferramentas de fabricação nacional tomaram o lugar das importadas, enquanto a alta das compras externas de medicamentos elevou o valor total importado.\nEm outro setor, compradores que suspenderam projetos cancelaram encomendas de chapas importadas.\nEm um terceiro setor, fábricas nacionais passaram a abastecer um mercado recém-criado de bens até então ausentes dos registros de compra.\nConsiderando a situação hipotética e o conceito de industrialização por substituição de importações, julgue o item subsequente.\nA troca de ferramentas estrangeiras por equivalentes fabricados no país constitui um caso de substituição de importações, ainda que o valor agregado das aquisições externas tenha aumentado.",
+    "enunciado": "Em uma cidade, oficinas que compravam ferramentas importadas passaram a adquirir ferramentas equivalentes produzidas por fábricas nacionais. No mesmo período, o valor total das importações do país subiu, puxado pela compra de medicamentos estrangeiros.\nCom base na situação hipotética e no conceito de industrialização por substituição de importações, julgue o item a seguir.\nA troca das ferramentas importadas por ferramentas fabricadas no país configura substituição de importações nesse segmento, mesmo que o valor total importado pelo país tenha crescido no período.",
     "gabarito": "C",
-    "gabaritoDiscriminador": "C",
-    "comentario": "A questão 11 da p. 6 menciona o «processo de industrialização por substituição de importações». A nota conceitual do nó o caracteriza pela produção local de bens antes comprados no exterior. Esse critério é atendido no segmento de ferramentas, enquanto a alta das compras de medicamentos explica o movimento do total.",
-    "ref": "Etapa 14, cap. 12, p. 6, seção «Na prova», questão 11, e nota conceitual do nó r8.2.",
-    "origem": "inédito GPT",
-    "mecanismo": "V2",
-    "evidencia": "processo de industrialização por substituição de importações",
-    "vacina": "Ao ver alta no total importado, confira se houve substituição no segmento avaliado.",
-    "correcaoMinima": "Trocar «fabricados no país» por «importados de outro fornecedor» tornaria o item errado (F3)",
-    "trechoDecisivo": "industrialização por substituição de importações",
+    "comentario": "Certo. O mapa do kit (nó r8.2) define substituição de importações como \"a produção interna de bens que antes eram comprados no exterior\" e aponta como armadilha confundi-la com o aumento da compra de bens estrangeiros. No segmento de ferramentas, bens antes importados passaram a ser produzidos no país, o que basta para caracterizar a substituição nesse segmento; a alta do total importado, puxada pelos medicamentos, não a desfaz. Wilson Cano descreve o mesmo processo nos anos 1930: a indústria passou a produzir, \"substituindo as importações para as quais não contávamos com divisas\".",
+    "ref": "Mapa do kit cp-10, nó r8.2 (x.e e x.trap); Wilson Cano, \"Crise e industrialização no Brasil entre 1929 e 1954: a reconstrução do Estado Nacional e a política nacional de desenvolvimento\", Revista de Economia Política (FGV), periodicos.fgv.br/bjpe. Reescrito para tirar a ambiguidade de \"valor agregado\" e o contexto de três setores.",
+    "origem": "auditoria 2026-12-09",
+    "mecanismo": "V1",
+    "evidencia": "Substituição de importações é a produção interna de bens que antes eram comprados no exterior.",
+    "vacina": "Substituição se verifica bem a bem: o total importado pode subir por outros produtos.",
+    "trechoDecisivo": "produção interna de bens que antes eram comprados no exterior",
     "tema": "Era Vargas e modelos de administração pública",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "trecho_decisivo_item": [
+      "configura substituição de importações nesse segmento, mesmo que o valor total importado pelo país tenha crescido"
+    ],
+    "correcaoMinima": "Para tornar o item errado: trocar \"por ferramentas fabricadas no país\" por \"por ferramentas compradas de outro fornecedor estrangeiro\" (F3).",
+    "dificuldadeAutor": 3,
+    "origemAnterior": "inédito GPT",
+    "revisaoCegaPendente": true,
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-10-q78",
