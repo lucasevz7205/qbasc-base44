@@ -40,7 +40,7 @@ test('registro de questões reage a erro, chute, dúvida e acerto com certeza', 
   const date = new Date('2026-11-16T02:50:00Z');
   const record = (marked, confidence, prev) => buildAnswerRecord({ question, marked, confidence, prev, now: date }).record;
   assert.equal(record('E', 3).proxRevisao, '2026-11-16');
-  assert.equal(record('C', 1).proxRevisao, '2026-11-16');
+  assert.equal(record('C', 1).proxRevisao, '2026-11-17');
   assert.equal(record('C', 2).proxRevisao, '2026-11-18');
   assert.equal(record('C', 3).proxRevisao, '2026-11-22');
   const first = record('C', 3, record('E', 3));

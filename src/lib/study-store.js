@@ -174,7 +174,8 @@ export function buildAnswerRecord({
     r.nivel = 0;
   }
 
-  r.proxRevisao = scheduleReview(d, SRS_INTERVALS[r.nivel]).date;
+  const nextInterval = acertou && conf === 1 ? 2 : SRS_INTERVALS[r.nivel];
+  r.proxRevisao = scheduleReview(d, nextInterval).date;
   r.calib =
     isBlank || !conf
       ? null

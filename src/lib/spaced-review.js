@@ -33,7 +33,7 @@ export function questionReviewDate(response, examDate = LEGACY_EXAM_DATE) {
   const base = reviewDay(response.atualizadoEm) || reviewDay(history(response).at(-1)?.em);
   const saved = reviewDay(response.proxRevisao);
   if (!base) return saved;
-  if (response.noCaderno) return saved || scheduleReview(base, 1, examDate).date;
+  if (response.noCaderno) return saved || scheduleReview(base, response.motivo === 'chute' ? 2 : 1, examDate).date;
   // Legacy records outside the error notebook use at least one 3/7-day step.
   const floor = scheduleReview(base, Number(response.conf) === 3 ? 7 : 3, examDate).date;
   return saved && saved > floor ? saved : floor;
