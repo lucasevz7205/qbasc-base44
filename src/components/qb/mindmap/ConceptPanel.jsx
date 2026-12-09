@@ -5,6 +5,7 @@ import { Badge } from '@/components/qb/core/Badge';
 import { Button } from '@/components/qb/core/Button';
 import { describePending } from '@/lib/mind-map-pending';
 import { QuestionFilters } from '@/components/qb/questions/QuestionFilters';
+import { segmentSummary } from '@/lib/map-keywords';
 
 const H = ({ children }) => (
   <h3 className="qb-overline" style={{ color: 'var(--qb-gold)' }}>
@@ -12,8 +13,28 @@ const H = ({ children }) => (
   </h3>
 );
 
+// Síntese inteira, sem cortes: a palavra prime e as chaves só ganham destaque.
+function HighlightedSummary({ summary, prime, keywords, keyStates, activeKey, onKeyHover }) {
+  const parts = React.useMemo(() => segmentSummary(summary, prime, keywords), [summary, prime, keywords]);
+  return parts.map((p, i) => {
+    if (p.kind === 'prime') return <strong key={i} className="qb-prime-mark" title="Ideia-chave">{p.text}</strong>;
+    if (p.kind === 'key') return (
+      <mark key={i} className="qb-key-mark" data-state={keyStates?.[p.term]} data-active={activeKey === p.term || undefined}
+        onPointerEnter={() => onKeyHover?.(p.term)} onPointerLeave={() => onKeyHover?.(null)}>{p.text}</mark>
+    );
+    return <React.Fragment key={i}>{p.text}</React.Fragment>;
+  });
+}
+
 export default function ConceptPanel({
   nodeId,
+  prime,
+  keywords,
+  keyStates,
+  activeKey,
+  onKeyHover,
+  summaryLocked = false,
+  evocation,
   title,
   path = [],
   mastery,
@@ -95,10 +116,28 @@ export default function ConceptPanel({
             </div>
           )}
         </header>
+        {prime && (
+          <div className="qb-prime-card" role="note" aria-label={`Ideia-chave: ${prime}`}>
+            <Icon name="sparkles" size={15} color="var(--qb-gold-bright)" />
+            <span className="qb-prime-card__label">Ideia-chave</span>
+            <span className="qb-prime-card__text">{prime}</span>
+          </div>
+        )}
+        {evocation}
         {summary && (
           <section style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <H>Resumo</H>
-            <p style={{ font: '400 16px/1.65 var(--font-body)', color: 'var(--text-secondary)', maxWidth: 'var(--measure)', whiteSpace: 'pre-wrap' }}>{summary}</p>
+            {summaryLocked ? (
+              <p style={{ font: '400 14px/1.55 var(--font-body)', color: 'var(--text-muted)' }}>
+                A síntese fica guardada enquanto você evoca. Ela abre a partir da 2ª tentativa, com as chaves que você lembrou em verde.
+              </p>
+            ) : (
+              <p style={{ font: '400 16px/1.65 var(--font-body)', color: 'var(--text-secondary)', maxWidth: 'var(--measure)', whiteSpace: 'pre-wrap' }}>
+                {prime || keywords?.length
+                  ? <HighlightedSummary summary={summary} prime={prime} keywords={keywords} keyStates={keyStates} activeKey={activeKey} onKeyHover={onKeyHover} />
+                  : summary}
+              </p>
+            )}
           </section>
         )}
         {example && (
