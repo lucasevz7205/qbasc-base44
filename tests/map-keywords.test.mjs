@@ -73,11 +73,12 @@ test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy'
       { id: 'cp-10', sigla: 'CP', materia: 'Conhecimentos sobre a Câmara', num: '10', titulo: 'Império', ordem: 1, materiaOrdem: 1 },
       { id: 'da-8-3', sigla: 'DA', materia: 'Direito Administrativo', num: '8.3', titulo: 'Contratos', ordem: 2, materiaOrdem: 2 },
       { id: 'lg-6-2', sigla: 'LG', materia: 'Língua Portuguesa', num: '6.2', titulo: 'Sintaxe', ordem: 3, materiaOrdem: 3 },
+      { id: 'lg-12', sigla: 'LG', materia: 'Raciocínio Lógico', num: '12', titulo: 'Proposições', ordem: 4, materiaOrdem: 3 },
     ],
     questoes: [], respostas: [], revisao: [],
   };
   const { QB_DATA } = adaptStudy(records, { role: 'admin' }, new Date('2026-12-09T15:00:00Z'), { centralKitModules: kitModules() });
-  for (const topicId of ['cp-10', 'da-8-3', 'lg-6-2']) {
+  for (const topicId of ['cp-10', 'da-8-3', 'lg-6-2', 'lg-12']) {
     const map = QB_DATA.mindMaps.find(m => m.topicId === topicId);
     assert.ok(map, topicId + ' sem mapa');
     const withKeys = map.nodes.filter(n => QB_DATA.concepts[n.id]?.prime || QB_DATA.concepts[n.id]?.keywords?.length);
