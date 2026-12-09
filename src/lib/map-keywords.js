@@ -28,8 +28,15 @@ import CP_6 from '../data/mapa-chaves/cp-6.json' with { type: 'json' };
 import CP_5 from '../data/mapa-chaves/cp-5.json' with { type: 'json' };
 import LG_3_3 from '../data/mapa-chaves/lg-3-3.json' with { type: 'json' };
 import LG_3_8 from '../data/mapa-chaves/lg-3-8.json' with { type: 'json' };
+import CP_1 from '../data/mapa-chaves/cp-1.json' with { type: 'json' };
+import LG_3_4 from '../data/mapa-chaves/lg-3-4.json' with { type: 'json' };
+import RF_1_3 from '../data/mapa-chaves/rf-1-3.json' with { type: 'json' };
+import DA_8_1 from '../data/mapa-chaves/da-8-1.json' with { type: 'json' };
+import RF_1_4 from '../data/mapa-chaves/rf-1-4.json' with { type: 'json' };
+import CP_3 from '../data/mapa-chaves/cp-3.json' with { type: 'json' };
+import PL_2_1 from '../data/mapa-chaves/pl-2-1.json' with { type: 'json' };
 
-const OVERLAYS = Object.fromEntries([CP_10, DA_10_1, DA_8_3, LG_4, LG_4_1, LG_4_2, LG_5, LG_5_1, LG_5_2, LG_5_3, LG_6_1, LG_7_1, LG_7_2, LG_7_3, LG_8, LG_6_2, LG_9, LG_10, LG_11, LG_12, LG_13, CP_6, CP_5, LG_3_3, LG_3_8].map(o => [o.topico, o]));
+const OVERLAYS = Object.fromEntries([CP_10, DA_10_1, DA_8_3, LG_4, LG_4_1, LG_4_2, LG_5, LG_5_1, LG_5_2, LG_5_3, LG_6_1, LG_7_1, LG_7_2, LG_7_3, LG_8, LG_6_2, LG_9, LG_10, LG_11, LG_12, LG_13, CP_6, CP_5, LG_3_3, LG_3_8, CP_1, LG_3_4, RF_1_3, DA_8_1, RF_1_4, CP_3, PL_2_1].map(o => [o.topico, o]));
 
 const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const labelKey = s => fold(s).replace(/[^a-z0-9]+/g, ' ').trim();
