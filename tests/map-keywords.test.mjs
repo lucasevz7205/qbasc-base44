@@ -101,12 +101,20 @@ test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy'
       { id: 'rf-1-4', sigla: 'RF', materia: 'Regimento', num: '1.4', titulo: 'RF-1-4', ordem: 48, materiaOrdem: 4 },
       { id: 'cp-3', sigla: 'CP', materia: 'Conhecimentos sobre a Câmara', num: '3', titulo: 'CP-3', ordem: 49, materiaOrdem: 1 },
       { id: 'pl-2-1', sigla: 'PL', materia: 'Processo Legislativo', num: '2.1', titulo: 'PL-2-1', ordem: 50, materiaOrdem: 5 },
+      { id: 'cp-4', sigla: 'CP', materia: 'Conhecimentos sobre a Câmara', num: '4', titulo: 'CP-4', ordem: 51, materiaOrdem: 1 },
+      { id: 'cp-9', sigla: 'CP', materia: 'Conhecimentos sobre a Câmara', num: '9', titulo: 'CP-9', ordem: 52, materiaOrdem: 1 },
+      { id: 'da-8-2', sigla: 'DA', materia: 'Direito Administrativo', num: '8.2', titulo: 'DA-8-2', ordem: 53, materiaOrdem: 2 },
+      { id: 'lg-3-6', sigla: 'LG', materia: 'Língua Portuguesa', num: '3.6', titulo: 'LG-3-6', ordem: 54, materiaOrdem: 3 },
+      { id: 'rf-1-5', sigla: 'RF', materia: 'Regimento', num: '1.5', titulo: 'RF-1-5', ordem: 55, materiaOrdem: 4 },
+      { id: 'rf-1-6', sigla: 'RF', materia: 'Regimento', num: '1.6', titulo: 'RF-1-6', ordem: 56, materiaOrdem: 4 },
+      { id: 'ti-5-2', sigla: 'TI', materia: 'Tecnologia da Informação', num: '5.2', titulo: 'TI-5-2', ordem: 57, materiaOrdem: 6 },
+      { id: 'ti-5-3', sigla: 'TI', materia: 'Tecnologia da Informação', num: '5.3', titulo: 'TI-5-3', ordem: 58, materiaOrdem: 6 },
     ],
     questoes: [], respostas: [], revisao: [],
   };
   const { QB_DATA } = adaptStudy(records, { role: 'admin' }, new Date('2026-12-09T15:00:00Z'), { centralKitModules: kitModules() });
   // (09/12) lg-4 e lg-5 saíram da central a pedido do Lucas (já estudados).
-  for (const topicId of ['cp-10', 'da-8-3', 'lg-4-1', 'lg-4-2', 'lg-5-1', 'lg-5-2', 'lg-5-3', 'lg-6-1', 'lg-7-1', 'lg-7-2', 'lg-7-3', 'lg-8', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12', 'lg-13', 'cp-6', 'cp-5', 'lg-3-3', 'lg-3-8', 'cp-1', 'lg-3-4', 'rf-1-3', 'da-8-1', 'rf-1-4', 'cp-3', 'pl-2-1']) {
+  for (const topicId of ['cp-10', 'da-8-3', 'lg-4-1', 'lg-4-2', 'lg-5-1', 'lg-5-2', 'lg-5-3', 'lg-6-1', 'lg-7-1', 'lg-7-2', 'lg-7-3', 'lg-8', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12', 'lg-13', 'cp-6', 'cp-5', 'lg-3-3', 'lg-3-8', 'cp-1', 'lg-3-4', 'rf-1-3', 'da-8-1', 'rf-1-4', 'cp-3', 'pl-2-1', 'cp-4', 'cp-9', 'da-8-2', 'lg-3-6', 'rf-1-5', 'rf-1-6', 'ti-5-2', 'ti-5-3']) {
     const map = QB_DATA.mindMaps.find(m => m.topicId === topicId);
     assert.ok(map, topicId + ' sem mapa');
     const withKeys = map.nodes.filter(n => QB_DATA.concepts[n.id]?.prime || QB_DATA.concepts[n.id]?.keywords?.length);
