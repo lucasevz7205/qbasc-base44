@@ -28,13 +28,14 @@
     "id": "rf-1-3-c003",
     "no": "r1",
     "tema": "Definição e Anatomia do LLM de Áudio Nativo",
-    "pergunta": "O que ilustra um pedido como \"quem pediu a palavra pela ordem?\" feito sobre o próprio arquivo de áudio?",
+    "pergunta": "Que tipo de pedido o LLM de áudio nativo aceita sobre o próprio arquivo de áudio?",
     "resposta": [
-      "Que o LLM de áudio nativo aceita pedidos em linguagem natural sobre o áudio"
+      "Pedidos em linguagem natural, como \"quem pediu a palavra pela ordem?\""
     ],
     "fonte": "Etapa 04 — 1.3.1, p. 52",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c004",
@@ -94,11 +95,13 @@
     "tema": "Codificador, Adaptador e Decodificador",
     "pergunta": "Qual é a função do adaptador?",
     "resposta": [
-      "Reduzir e ajustar os vetores do codificador ao espaço de entrada do LLM"
+      "Reduzir e ajustar os vetores ao espaço de entrada do LLM"
     ],
     "fonte": "Etapa 04 — 1.3.1, p. 52",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Os vetores vêm do codificador de áudio.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c009",
@@ -106,11 +109,13 @@
     "tema": "Codificador, Adaptador e Decodificador",
     "pergunta": "Como o LLM decodificador gera a resposta?",
     "resposta": [
-      "Token a token, de forma autorregressiva, a partir dos vetores de áudio e da instrução em texto"
+      "Token a token, de forma autorregressiva"
     ],
     "fonte": "Etapa 04 — 1.3.1, p. 52",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Recebe os vetores de áudio junto com a instrução em texto.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c010",
@@ -142,13 +147,15 @@
     "id": "rf-1-3-c012",
     "no": "r1.3",
     "tema": "Saída em Texto ou Fala",
-    "pergunta": "Qual tipo de saída interessa ao registro e à redação?",
+    "pergunta": "Um assistente que responde em voz, sem texto intermediário obrigatório, usa que tipo de saída?",
     "resposta": [
-      "A saída em texto"
+      "Fala (speech-to-speech)"
     ],
     "fonte": "Etapa 04 — 1.3.1, p. 52",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "A saída em texto (speech-to-text) é a que interessa ao registro e à redação.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c013",
@@ -281,13 +288,15 @@
     "id": "rf-1-3-c026",
     "no": "r2.2",
     "tema": "Lado a Lado: Cascata × Áudio Nativo",
-    "pergunta": "Quantos aspectos a tabela \"Lado a lado\" compara?",
+    "pergunta": "Na linha \"Latência\" da comparação, o que vale para a cascata e para o áudio nativo?",
     "resposta": [
-      "Sete"
+      "Cascata: soma das etapas",
+      "Áudio nativo: menos etapas"
     ],
     "fonte": "Etapa 04 — 1.3.2, p. 52–53",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c027",
@@ -319,14 +328,15 @@
     "id": "rf-1-3-c029",
     "no": "r2.2",
     "tema": "Lado a Lado: Cascata × Áudio Nativo",
-    "pergunta": "Por que a fonte diz que a quinta linha da tabela pesa em um parlamento?",
+    "pergunta": "Por que a transcrição para conferir pesa em um parlamento?",
     "resposta": [
-      "O registro oficial é texto; se a transcrição revisada precisa existir, usá-la como entrada do LLM é o caminho natural"
+      "O registro oficial é texto"
     ],
     "fonte": "Etapa 04 — 1.3.2, p. 53",
     "natureza": "classificação analítica da fonte",
     "origem": "inédito Claude",
-    "explicacao": "Juízo da fonte. Que a Câmara anuncia esse uso para busca e atas é fato atribuído, não verificado."
+    "explicacao": "Quando a transcrição revisada precisa existir, usá-la como entrada de um LLM é o caminho natural (juízo da fonte). Que a Câmara anuncia esse uso para busca e atas é fato atribuído, não verificado.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c030",
@@ -420,29 +430,32 @@
     "id": "rf-1-3-c037",
     "no": "r3",
     "tema": "Ganhos do Áudio Nativo",
-    "pergunta": "Que ganhos do áudio nativo o resumo da fonte lista?",
+    "pergunta": "Quais são os ganhos do áudio nativo sobre a cascata?",
     "resposta": [
-      "Prosódia e informação paralinguística",
+      "Prosódia preservada",
       "Latência menor",
-      "Instruções e contexto em linguagem natural",
-      "Várias tarefas no mesmo modelo e sons que não são fala"
+      "Instruções naturais",
+      "Várias tarefas; sons não verbais"
     ],
     "fonte": "Etapa 04 — resumo, p. 58",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Preserva prosódia e informação paralinguística; corta etapas e pode reduzir o atraso; aceita instruções e contexto em linguagem natural; atende várias tarefas no mesmo modelo, inclusive sons que não são fala.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c038",
     "no": "r3",
     "tema": "Ganhos do Áudio Nativo",
-    "pergunta": "Em \"Em um minuto\", a fonte afirma que o áudio nativo reduz o atraso em qualquer caso?",
+    "pergunta": "O áudio nativo reduz o atraso em qualquer caso?",
     "resposta": [
       "Não: corta etapas e pode reduzir o atraso"
     ],
     "fonte": "Etapa 04 — Em um minuto, p. 51",
     "natureza": "fato da fonte",
     "origem": "inédito Claude",
-    "explicacao": "A fonte usa o condicional."
+    "explicacao": "A fonte usa o condicional.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c039",
@@ -635,11 +648,13 @@
     "tema": "Riscos e Limites",
     "pergunta": "Por que o texto inventado por um LLM de áudio tende a ser mais convincente?",
     "resposta": [
-      "O decodificador é um modelo de linguagem potente e autorregressivo: quanto melhor escreve, mais convincente o que inventa"
+      "O decodificador é potente: quanto melhor escreve, mais convincente inventa"
     ],
     "fonte": "Etapa 04 — 1.3.4, p. 54",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "O decodificador é um modelo de linguagem potente e autorregressivo; o ganho e o risco têm a mesma origem.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c055",
@@ -849,12 +864,13 @@
     "tema": "Privacidade e Regra da Câmara",
     "pergunta": "Segundo a fonte, o que veda o art. 8º da Portaria DG nº 227/2025?",
     "resposta": [
-      "Submeter dados pessoais a IA em nuvem pública, mesmo anonimizados, sem autorização prévia do Gestor de Dados e do Encarregado"
+      "Dados pessoais a IA em nuvem pública, sem autorização prévia"
     ],
     "fonte": "Etapa 04 — 1.3.4, p. 54 (↻ 10/10/2026)",
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "origem": "inédito Claude",
-    "explicacao": "Texto da norma não lido nesta etapa."
+    "explicacao": "Mesmo anonimizados; a autorização é do Gestor de Dados e do Encarregado. Texto da norma não lido nesta etapa.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c072",
@@ -910,12 +926,14 @@
     "tema": "Canais e Tabela de Riscos",
     "pergunta": "Na tabela de riscos, qual é a causa e o efeito da privacidade?",
     "resposta": [
-      "Causa: a voz segue para terceiros",
-      "Efeito: tratamento de dado pessoal fora da Casa"
+      "Causa: a voz segue a terceiros",
+      "Efeito: dado pessoal tratado fora"
     ],
     "fonte": "Etapa 04 — 1.3.4, p. 55",
     "natureza": "classificação analítica da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Na tabela, o efeito é o tratamento de dado pessoal fora da Casa.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c077",
@@ -936,11 +954,13 @@
     "tema": "Portaria DG nº 227/2025: Tipos de Nuvem e Art. 19",
     "pergunta": "Segundo a fonte, como a mesma norma descreve a nuvem privada?",
     "resposta": [
-      "Ambiente dedicado e isolado, no território nacional ou sob soberania controlada pela Câmara"
+      "Ambiente dedicado e isolado, no país ou sob soberania da Câmara"
     ],
     "fonte": "Etapa 04 — 1.3.4, p. 55 (art. 2º, XII e XIII, ↻ 10/10/2026)",
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Redação da fonte: no território nacional ou sob soberania controlada pela Câmara. Texto da norma não lido nesta etapa.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c079",
@@ -958,13 +978,15 @@
     "id": "rf-1-3-c080",
     "no": "r5",
     "tema": "Exemplos Vigentes e Prática da Câmara",
-    "pergunta": "Para a prova, o que a fonte manda guardar de cada exemplo vigente?",
+    "pergunta": "Por que os exemplos vigentes de LLMs de áudio são voláteis?",
     "resposta": [
-      "A natureza (proprietário em nuvem ou pesos abertos), não o número de versão"
+      "Os nomes de produtos mudam a cada trimestre"
     ],
     "fonte": "Etapa 04 — 1.3.5, p. 55; resumo, p. 58",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Por isso vale guardar a natureza de cada exemplo (proprietário em nuvem ou pesos abertos), não o número de versão, e reconferir na fonte.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c081",
@@ -976,7 +998,10 @@
     ],
     "fonte": "Etapa 04 — 1.3.5, p. 55",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "rf-1-3-c080",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c082",
@@ -1011,26 +1036,28 @@
     "tema": "Quadro de Exemplos",
     "pergunta": "O que a presença de modelos da OpenAI no catálogo da Microsoft ilustra?",
     "resposta": [
-      "A distinção modelo × serviço: o mesmo modelo oferecido por mais de um provedor de nuvem"
+      "Modelo × serviço: um modelo, mais de um provedor"
     ],
     "fonte": "Etapa 04 — 1.3.5, p. 56",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "O mesmo modelo pode ser oferecido por mais de um provedor de nuvem.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c085",
     "no": "r5.1",
     "tema": "Quadro de Exemplos",
-    "pergunta": "Segundo o quadro, o que caracteriza o gpt-4o-transcribe-diarize?",
+    "pergunta": "Segundo o quadro do material (outubro de 2026), o que caracteriza o gpt-4o-transcribe-diarize?",
     "resposta": [
-      "Acrescenta segmentos por falante",
-      "Não aceita prompt",
-      "Também oferecido em tempo real (↻ 10/10/2026)"
+      "Segmentos por falante; não aceita prompt; também em tempo real"
     ],
     "fonte": "Etapa 04 — 1.3.5, p. 55",
     "natureza": "fato atribuído pela fonte (citado, não verificado)",
     "origem": "inédito Claude",
-    "divergencia": "Ver também r3.2: o \"não aceita prompt\" diverge da frase geral de 1.3.3 sobre texto de contexto; divergência registrada, não resolvida."
+    "divergencia": "Ver também r3.2: o \"não aceita prompt\" diverge da frase geral de 1.3.3 sobre texto de contexto; divergência registrada, não resolvida.",
+    "explicacao": "Acrescenta segmentos por falante à resposta; a oferta em tempo real tem marca ↻ 10/10/2026. Dado de fornecedor, volátil.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c086",
@@ -1150,38 +1177,42 @@
     "id": "rf-1-3-c095",
     "no": "r6",
     "tema": "Não Confunda e Cobrança Provável",
-    "pergunta": "Qual incidência a ficha do capítulo estima para o tema 1.3?",
+    "pergunta": "A cascata preserva a prosódia, já que a transcrição é fiel às palavras?",
     "resposta": [
-      "Média"
+      "Não: a transcrição guarda as palavras, não a voz"
     ],
     "fonte": "Etapa 04 — ficha do capítulo, p. 51",
-    "natureza": "hipótese da fonte",
+    "natureza": "fato da fonte",
     "origem": "inédito Claude",
-    "explicacao": "Estimativa da fonte, não fato."
+    "explicacao": "Fidelidade às palavras não é preservação da prosódia.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c096",
     "no": "r6",
     "tema": "Não Confunda e Cobrança Provável",
-    "pergunta": "Segundo a fonte, por que tipo de contraste a cobrança é provável?",
+    "pergunta": "Na cascata, o LLM pode consultar o áudio para conferir a transcrição?",
     "resposta": [
-      "Entre as duas arquiteturas: cascata e áudio nativo"
+      "Não: recebe só o texto transcrito"
     ],
     "fonte": "Etapa 04 — ficha do capítulo, p. 51; Como a Cebraspe pode cobrar, p. 57",
-    "natureza": "hipótese da fonte",
-    "origem": "inédito Claude"
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c097",
     "no": "r6",
     "tema": "Não Confunda e Cobrança Provável",
-    "pergunta": "Segundo a fonte, a banca tende a cobrar nome e versão de produto?",
+    "pergunta": "Multimodal é o mesmo que multilíngue?",
     "resposta": [
-      "Dificilmente"
+      "Não: multimodal são tipos de dado; multilíngue, idiomas"
     ],
     "fonte": "Etapa 04 — Como a Cebraspe pode cobrar, p. 57",
-    "natureza": "hipótese da fonte",
-    "origem": "inédito Claude"
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "Modal é o meio; língua é o idioma.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c098",
@@ -1189,12 +1220,14 @@
     "tema": "Pares que se Confundem",
     "pergunta": "No par token de texto × token de áudio, o que é cada um?",
     "resposta": [
-      "Token de texto: pedaço de palavra",
-      "Token de áudio: fatia de áudio representada para o modelo"
+      "Texto: pedaço de palavra",
+      "Áudio: fatia de áudio representada"
     ],
     "fonte": "Etapa 04 — 1.3.6, p. 56",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "O token de áudio é uma fatia de áudio representada para o modelo.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c099",
@@ -1202,12 +1235,14 @@
     "tema": "Pares que se Confundem",
     "pergunta": "No par transcrever × compreender, o que é cada um?",
     "resposta": [
-      "Transcrever: registrar o que foi dito",
-      "Compreender: responder sobre o que foi dito, resumir, classificar"
+      "Transcrever: registrar o dito",
+      "Compreender: responder, resumir, classificar"
     ],
     "fonte": "Etapa 04 — 1.3.6, p. 56",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Transcrever é registrar o que foi dito; compreender é responder sobre o que foi dito, resumir ou classificar.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c100",
@@ -1215,12 +1250,14 @@
     "tema": "Pares que se Confundem",
     "pergunta": "No par proprietário × pesos abertos, o que é cada um?",
     "resposta": [
-      "Proprietário: acesso só pelo serviço do fornecedor",
-      "Pesos abertos: pesos publicados, executáveis em máquina própria"
+      "Proprietário: só pelo fornecedor",
+      "Abertos: executáveis em máquina própria"
     ],
     "fonte": "Etapa 04 — 1.3.6, p. 56",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "No proprietário, o acesso é só pelo serviço do fornecedor; nos pesos abertos, os pesos são publicados e executáveis em máquina própria.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c101",
@@ -1228,12 +1265,14 @@
     "tema": "Pares que se Confundem",
     "pergunta": "No par modelo de ASR end-to-end × LLM de áudio nativo, o que é cada um?",
     "resposta": [
-      "ASR end-to-end: rede especializada em transcrever, como o Whisper",
-      "LLM de áudio nativo: LLM de uso geral que também ouve e segue instruções"
+      "ASR end-to-end: especializado (Whisper)",
+      "Nativo: LLM geral que ouve"
     ],
     "fonte": "Etapa 04 — 1.3.6, p. 56",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "O ASR end-to-end é rede especializada em transcrever, como o Whisper; o LLM de áudio nativo é LLM de uso geral que também ouve e segue instruções.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c102",
@@ -1241,11 +1280,12 @@
     "tema": "Pegadinhas da Fonte",
     "pergunta": "Por que é falso dizer que modelo de pesos abertos só funciona pela nuvem do fornecedor?",
     "resposta": [
-      "É o contrário: os pesos publicados podem ser executados por quem os baixar"
+      "Os pesos publicados podem ser executados por quem os baixar"
     ],
     "fonte": "Etapa 04 — pegadinha 11, p. 57; 1.3.5, p. 55",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c103",
@@ -1275,29 +1315,30 @@
     "id": "rf-1-3-c105",
     "no": "r6.3",
     "tema": "Hipótese de Cobrança e Mnemônicos",
-    "pergunta": "Em que quatro ângulos a fonte prevê a cobrança do contraste entre arquiteturas?",
+    "pergunta": "Um LLM de áudio nativo em nuvem dispensa cuidados com dados pessoais?",
     "resposta": [
-      "Definição",
-      "Ganho atribuído ao lado errado",
-      "Risco negado",
-      "Vocabulário"
+      "Não: a voz, dado pessoal, segue para o fornecedor"
     ],
     "fonte": "Etapa 04 — Como a Cebraspe pode cobrar, p. 57",
-    "natureza": "hipótese da fonte",
-    "origem": "inédito Claude"
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "Sem transcrição intermediária ainda há tratamento de dado pessoal: a voz é o dado.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c106",
     "no": "r6.3",
     "tema": "Hipótese de Cobrança e Mnemônicos",
-    "pergunta": "Que exemplos de \"ganho atribuído ao lado errado\" a fonte dá?",
+    "pergunta": "A qual arquitetura pertencem a preservação da prosódia e a modularidade?",
     "resposta": [
-      "Preservação da prosódia dada à cascata",
-      "Modularidade dada ao áudio nativo"
+      "Prosódia: áudio nativo",
+      "Modularidade: cascata"
     ],
     "fonte": "Etapa 04 — Como a Cebraspe pode cobrar, p. 57",
-    "natureza": "hipótese da fonte",
-    "origem": "inédito Claude"
+    "natureza": "fato da fonte",
+    "origem": "inédito Claude",
+    "explicacao": "Atribuir a prosódia à cascata ou a modularidade ao áudio nativo é ganho dado ao lado errado.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c107",
@@ -1309,7 +1350,10 @@
     ],
     "fonte": "Etapa 04 — Mnemônicos, p. 57",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "rf-1-3-c096",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-3-c108",
@@ -1321,6 +1365,9 @@
     ],
     "fonte": "Etapa 04 — Mnemônicos, p. 57",
     "natureza": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "rf-1-3-c097",
+    "revisadoAuditoria": "2026-12-09"
   }
 ]
