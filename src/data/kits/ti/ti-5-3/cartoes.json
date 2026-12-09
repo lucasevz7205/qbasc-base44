@@ -592,5 +592,226 @@
       "IA autônoma sob vigilância humana constante"
     ],
     "fonte": "Aula 15, p. 37; Mapa IA, p. 4"
+  },
+  {
+    "id": "ti-5-3-c58",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.1",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Antes do processamento, em que unidades o tokenizador divide o texto?",
+    "resposta": [
+      "Tokens"
+    ],
+    "explicacao": "Palavras, conjuntos de caracteres ou combinações de palavras e pontuação; cada um recebe um identificador e um embedding.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Understand tokens”",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c59",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.1.1",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Que tipo de tokenização divide o texto em partes de palavras?",
+    "resposta": [
+      "Por subpalavras"
+    ],
+    "explicacao": "Os modelos GPT usam a variante BPE (Byte-Pair Encoding). Outros métodos: por palavra e por caractere.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Understand tokens”, Common tokenization methods",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c60",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.1.1",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Sob limite fixo de tokens, tokens menores aumentam ou reduzem o texto que cabe na entrada e na saída?",
+    "resposta": [
+      "Reduzem"
+    ],
+    "explicacao": "O mesmo texto vira mais tokens. Em troca, tokens menores lidam melhor com palavras desconhecidas e erros de digitação.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Understand tokens”",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c61",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.1.2",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Que nome tem o limite máximo de tokens que o modelo considera de uma vez?",
+    "resposta": [
+      "Janela de contexto"
+    ],
+    "explicacao": "Muitas vezes abrange, em conjunto, os tokens de entrada e os de saída.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Understand tokens”, Token limits",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c62",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.2",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Que parâmetro de geração controla a aleatoriedade da saída do LLM?",
+    "resposta": [
+      "Temperatura"
+    ],
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “LLM Fundamentals”",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c63",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.2.1",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Tarefa que exige respostas consistentes pede temperatura baixa ou alta?",
+    "resposta": [
+      "Baixa"
+    ],
+    "explicacao": "Temperatura alta amplia a amostragem e serve a tarefas criativas. Mesmo em 0, a saída não é totalmente determinística.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “LLM Fundamentals”",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c64",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.2.2",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Como se chama a amostragem que limita os candidatos a uma fatia da massa de probabilidade?",
+    "resposta": [
+      "Amostragem de núcleo (top-p)"
+    ],
+    "explicacao": "Com top-p 0,1, só entram os tokens que formam os 10% de maior probabilidade. Recomenda-se ajustar top-p ou temperatura, não os dois.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, referência do atributo top_p (Azure AI Agents)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c65",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.3",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Que prática orienta a saída do modelo com instruções e exemplos, sem retreiná-lo?",
+    "resposta": [
+      "Engenharia de prompt"
+    ],
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Prompt engineering techniques”",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c66",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.3.1",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Como se chama o prompt que não traz nenhum exemplo da tarefa?",
+    "resposta": [
+      "Zero-shot"
+    ],
+    "explicacao": "Com um exemplo: one-shot; com alguns pares de entrada e saída: few-shot.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Prompt engineering techniques”, Basics",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c67",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.3.1",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Por quanto tempo valem os exemplos de um prompt few-shot?",
+    "resposta": [
+      "Só na inferência atual"
+    ],
+    "explicacao": "Não alteram o modelo de forma permanente.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Prompt engineering techniques”, Basics",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c68",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.3.2",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Que técnica de prompt pede ao modelo que exponha cada etapa até a resposta?",
+    "resposta": [
+      "Cadeia de raciocínio (chain of thought)"
+    ],
+    "explicacao": "Reduz a possibilidade de erro e facilita avaliar a resposta.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Prompt engineering techniques”, Chain of thought prompting",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c69",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.4",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "O que significa RAG?",
+    "resposta": [
+      "Geração aumentada por recuperação"
+    ],
+    "explicacao": "Retrieval-augmented generation: combina busca com um LLM para fundamentar a resposta nos dados recuperados.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Retrieval augmented generation (RAG) and indexes”",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c70",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.4.1",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Na RAG, onde entra o conteúdo recuperado da base?",
+    "resposta": [
+      "No prompt, como dado de fundamentação"
+    ],
+    "explicacao": "Grounding data. O modelo não é retreinado.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Retrieval augmented generation (RAG) and indexes”",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c71",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.4.1",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Que representação numérica do conteúdo permite a busca vetorial na RAG?",
+    "resposta": [
+      "Embeddings"
+    ],
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Retrieval augmented generation (RAG) and indexes”",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c72",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.4.2",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Que dois tipos de dado a RAG permite usar além do que o modelo aprendeu no treino?",
+    "resposta": [
+      "Dados privados da organização",
+      "Dados posteriores ao corte de treinamento"
+    ],
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Getting started with customizing a large language model”, seção RAG",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "ti-5-3-c73",
+    "no": "kit-arr-ti-5.3-ia-generativa-conceitos-exemplos-e-casos-2026-11-25-r7.4.2",
+    "tema": "Uso de LLMs: tokens, amostragem, prompt e RAG",
+    "pergunta": "Se a recuperação trouxer trechos irrelevantes, a RAG garante resposta correta?",
+    "resposta": [
+      "Não"
+    ],
+    "explicacao": "A RAG reduz a chance de invenção, mas a qualidade depende da recuperação e da preparação dos dados.",
+    "fonte": "Microsoft Learn, consulta em 09/12/2026, “Retrieval augmented generation (RAG) and indexes”, Limitations",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
   }
 ]
