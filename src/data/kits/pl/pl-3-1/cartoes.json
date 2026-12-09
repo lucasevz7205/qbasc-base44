@@ -4,7 +4,9 @@
     "no": "r1",
     "tema": "Sessões em Geral (arts. 22 a 52)",
     "pergunta": "Em quantos turnos de discussão e votação as matérias são apreciadas em sessão conjunta?",
-    "resposta": ["Um só turno"],
+    "resposta": [
+      "Um só turno"
+    ],
     "fonte": "RCCN, art. 36"
   },
   {
@@ -12,7 +14,9 @@
     "no": "r1",
     "tema": "Sessões em Geral (arts. 22 a 52)",
     "pergunta": "Nas deliberações da sessão conjunta, como são computados os votos da Câmara dos Deputados e do Senado Federal?",
-    "resposta": ["Sempre separadamente, por Casa"],
+    "resposta": [
+      "Sempre separadamente, por Casa"
+    ],
     "fonte": "RCCN, art. 43, caput"
   },
   {
@@ -20,7 +24,9 @@
     "no": "r1",
     "tema": "Sessões em Geral (arts. 22 a 52)",
     "pergunta": "Qual é o efeito, na sessão conjunta, do voto contrário de uma das Casas?",
-    "resposta": ["Rejeição da matéria"],
+    "resposta": [
+      "Rejeição da matéria"
+    ],
     "fonte": "RCCN, art. 43, § 1º"
   },
   {
@@ -28,7 +34,9 @@
     "no": "r1",
     "tema": "Sessões em Geral (arts. 22 a 52)",
     "pergunta": "Quem decide as questões de ordem e os pedidos de retificação sobre a ata da sessão conjunta?",
-    "resposta": ["O Presidente"],
+    "resposta": [
+      "O Presidente"
+    ],
     "fonte": "RCCN, art. 30, § 2º"
   },
   {
@@ -36,7 +44,9 @@
     "no": "r1.1",
     "tema": "Disposições Preliminares (arts. 22 a 31)",
     "pergunta": "Qual é a duração da sessão conjunta?",
-    "resposta": ["4 horas"],
+    "resposta": [
+      "4 horas"
+    ],
     "fonte": "RCCN, art. 22, caput",
     "explicacao": "Se o tempo terminar com uma votação já iniciada, ela é concluída sem pedido de prorrogação (art. 22, parágrafo único)."
   },
@@ -45,7 +55,9 @@
     "no": "r1.1",
     "tema": "Disposições Preliminares (arts. 22 a 31)",
     "pergunta": "Qual é a presença mínima exigida para a abertura da sessão conjunta?",
-    "resposta": ["1/6 da composição de cada Casa"],
+    "resposta": [
+      "1/6 da composição de cada Casa"
+    ],
     "fonte": "RCCN, art. 28"
   },
   {
@@ -53,7 +65,9 @@
     "no": "r1.1",
     "tema": "Disposições Preliminares (arts. 22 a 31)",
     "pergunta": "Não havendo número à hora do início da sessão conjunta, por quanto tempo, no máximo, o Presidente aguarda a complementação do quórum?",
-    "resposta": ["30 minutos"],
+    "resposta": [
+      "30 minutos"
+    ],
     "fonte": "RCCN, art. 29, § 1º",
     "explicacao": "Decorrido o prazo e persistindo a falta de número, a sessão não se realiza."
   },
@@ -62,7 +76,9 @@
     "no": "r1.1",
     "tema": "Disposições Preliminares (arts. 22 a 31)",
     "pergunta": "Quem redige a ata da sessão secreta?",
-    "resposta": ["O 2º Secretário"],
+    "resposta": [
+      "O 2º Secretário"
+    ],
     "fonte": "RCCN, art. 27, § 5º",
     "explicacao": "A ata é submetida ao Plenário, com qualquer número, antes de levantada a sessão, e recolhida ao arquivo em invólucro lacrado."
   },
@@ -71,7 +87,9 @@
     "no": "r1.2",
     "tema": "Da Ordem do Dia (arts. 32 a 35)",
     "pergunta": "Com que antecedência mínima os avulsos das matérias da Ordem do Dia são distribuídos aos Congressistas?",
-    "resposta": ["24 horas"],
+    "resposta": [
+      "24 horas"
+    ],
     "fonte": "RCCN, art. 33"
   },
   {
@@ -79,7 +97,9 @@
     "no": "r1.2",
     "tema": "Da Ordem do Dia (arts. 32 a 35)",
     "pergunta": "Na organização da Ordem do Dia da sessão conjunta, quais proposições vêm primeiro?",
-    "resposta": ["As que estão em fase de votação"],
+    "resposta": [
+      "As que estão em fase de votação"
+    ],
     "fonte": "RCCN, art. 34, caput",
     "explicacao": "As proposições em votação precedem as que estão em discussão."
   },
@@ -88,7 +108,9 @@
     "no": "r1.2",
     "tema": "Da Ordem do Dia (arts. 32 a 35)",
     "pergunta": "Quem pode requerer a inversão da Ordem do Dia da sessão conjunta?",
-    "resposta": ["Líder"],
+    "resposta": [
+      "Líder"
+    ],
     "fonte": "RCCN, art. 34, parágrafo único",
     "explicacao": "A inversão também pode ser proposta pela Presidência; em ambos os casos, depende de autorização do Plenário."
   },
@@ -97,7 +119,9 @@
     "no": "r1.2",
     "tema": "Da Ordem do Dia (arts. 32 a 35)",
     "pergunta": "Na Ordem do Dia, o que ocorre quando o projeto está em fase de votação e não há número para deliberar?",
-    "resposta": ["Passa-se à matéria seguinte em discussão"],
+    "resposta": [
+      "Passa-se à matéria seguinte em discussão"
+    ],
     "fonte": "RCCN, art. 35, caput"
   },
   {
@@ -105,7 +129,9 @@
     "no": "r1.3",
     "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
     "pergunta": "Por quanto tempo, no máximo, cada orador inscrito fala na discussão de matéria em sessão conjunta?",
-    "resposta": ["20 minutos"],
+    "resposta": [
+      "20 minutos"
+    ],
     "fonte": "RCCN, art. 38"
   },
   {
@@ -113,7 +139,9 @@
     "no": "r1.3",
     "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
     "pergunta": "Quantos parlamentares de cada Casa precisam ter falado, no mínimo, para que a discussão possa ser encerrada por requerimento?",
-    "resposta": ["4 Senadores e 6 Deputados"],
+    "resposta": [
+      "4 Senadores e 6 Deputados"
+    ],
     "fonte": "RCCN, art. 39, § 1º",
     "explicacao": "O requerimento de encerramento é escrito e pode ser de Líder ou de 10 membros de cada Casa."
   },
@@ -122,7 +150,9 @@
     "no": "r1.3",
     "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
     "pergunta": "Por quanto tempo, no máximo, a votação pode ser adiada em sessão conjunta?",
-    "resposta": ["48 horas"],
+    "resposta": [
+      "48 horas"
+    ],
     "fonte": "RCCN, art. 40",
     "explicacao": "O adiamento é a requerimento de Líder e não pode prejudicar a apreciação no prazo constitucional; o adiamento da discussão não é admitido."
   },
@@ -131,7 +161,9 @@
     "no": "r1.3",
     "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
     "pergunta": "Por qual Casa começa a votação de projeto de lei vetado de iniciativa de Senadores?",
-    "resposta": ["Senado Federal"],
+    "resposta": [
+      "Senado Federal"
+    ],
     "fonte": "RCCN, art. 43, § 2º",
     "explicacao": "Nos demais casos, a votação começa pela Câmara dos Deputados."
   },
@@ -140,7 +172,9 @@
     "no": "r1.4",
     "tema": "Das Modalidades de Votação (arts. 44 a 48)",
     "pergunta": "Qual processo de votação é a regra nas sessões conjuntas?",
-    "resposta": ["Simbólico"],
+    "resposta": [
+      "Simbólico"
+    ],
     "fonte": "RCCN, art. 44, parágrafo único",
     "explicacao": "Exceções: quórum especial ou deliberação do Plenário, a requerimento de Líder ou de 1/6 de Senadores ou de Deputados."
   },
@@ -149,7 +183,11 @@
     "no": "r1.4",
     "tema": "Das Modalidades de Votação (arts. 44 a 48)",
     "pergunta": "Quem pode requerer a verificação da votação simbólica, proclamado o resultado de cada Casa?",
-    "resposta": ["Líder", "5 Senadores", "20 Deputados"],
+    "resposta": [
+      "Líder",
+      "5 Senadores",
+      "20 Deputados"
+    ],
     "fonte": "RCCN, art. 45, § 1º"
   },
   {
@@ -157,7 +195,9 @@
     "no": "r1.4",
     "tema": "Das Modalidades de Votação (arts. 44 a 48)",
     "pergunta": "Feita a verificação e havendo número legal, quanto tempo deve passar antes de nova verificação?",
-    "resposta": ["1 hora"],
+    "resposta": [
+      "1 hora"
+    ],
     "fonte": "RCCN, art. 45, § 3º"
   },
   {
@@ -165,7 +205,9 @@
     "no": "r1.4",
     "tema": "Das Modalidades de Votação (arts. 44 a 48)",
     "pergunta": "Em que hipótese o Congressista presente à sessão pode deixar de votar?",
-    "resposta": ["Assunto de interesse pessoal"],
+    "resposta": [
+      "Assunto de interesse pessoal"
+    ],
     "fonte": "RCCN, art. 48",
     "explicacao": "Ele comunica o impedimento à Mesa, e seu comparecimento conta para efeito de quórum."
   },
@@ -174,7 +216,9 @@
     "no": "r1.5",
     "tema": "Do Processamento da Votação (arts. 49 a 50)",
     "pergunta": "Encerrada a discussão, quantos parlamentares de cada Casa podem encaminhar a votação da matéria?",
-    "resposta": ["4 Senadores e 4 Deputados"],
+    "resposta": [
+      "4 Senadores e 4 Deputados"
+    ],
     "fonte": "RCCN, art. 49, caput",
     "explicacao": "De preferência de partidos diferentes, por 5 minutos cada um."
   },
@@ -183,7 +227,9 @@
     "no": "r1.5",
     "tema": "Do Processamento da Votação (arts. 49 a 50)",
     "pergunta": "Entre as emendas destacadas, qual espécie é votada primeiro?",
-    "resposta": ["As supressivas"],
+    "resposta": [
+      "As supressivas"
+    ],
     "fonte": "RCCN, art. 49, § 2º",
     "explicacao": "Seguem-se as substitutivas, as modificativas e as aditivas."
   },
@@ -192,7 +238,9 @@
     "no": "r1.5",
     "tema": "Do Processamento da Votação (arts. 49 a 50)",
     "pergunta": "Qual é o efeito da aprovação do substitutivo sobre o projeto e as emendas?",
-    "resposta": ["Ficam prejudicados (salvo as partes destacadas)"],
+    "resposta": [
+      "Ficam prejudicados (salvo as partes destacadas)"
+    ],
     "fonte": "RCCN, art. 49, §§ 5º e 6º"
   },
   {
@@ -200,7 +248,9 @@
     "no": "r1.5",
     "tema": "Do Processamento da Votação (arts. 49 a 50)",
     "pergunta": "Quem pode formular requerimentos de preferência e de destaque na sessão conjunta?",
-    "resposta": ["Somente Líder"],
+    "resposta": [
+      "Somente Líder"
+    ],
     "fonte": "RCCN, art. 50",
     "explicacao": "Devem ser apresentados até ser anunciada a votação; não são discutidos nem têm votação encaminhada."
   },
@@ -209,7 +259,9 @@
     "no": "r1.6",
     "tema": "Da Redação Final e dos Autógrafos (arts. 51 a 52)",
     "pergunta": "Concluída a votação, para qual órgão a matéria volta, para a redação final?",
-    "resposta": ["Comissão Mista"],
+    "resposta": [
+      "Comissão Mista"
+    ],
     "fonte": "RCCN, art. 51, caput"
   },
   {
@@ -217,7 +269,9 @@
     "no": "r1.6",
     "tema": "Da Redação Final e dos Autógrafos (arts. 51 a 52)",
     "pergunta": "Qual é o prazo máximo que pode ser concedido à Comissão para elaborar a redação final?",
-    "resposta": ["24 horas"],
+    "resposta": [
+      "24 horas"
+    ],
     "fonte": "RCCN, art. 51, caput",
     "explicacao": "Enquanto isso, a sessão fica interrompida pelo tempo necessário à lavratura."
   },
@@ -226,7 +280,10 @@
     "no": "r1.6",
     "tema": "Da Redação Final e dos Autógrafos (arts. 51 a 52)",
     "pergunta": "Em que hipóteses a redação final é dispensada?",
-    "resposta": ["Projeto aprovado sem emendas", "Projeto aprovado em substitutivo integral"],
+    "resposta": [
+      "Projeto aprovado sem emendas",
+      "Projeto aprovado em substitutivo integral"
+    ],
     "fonte": "RCCN, art. 51, § 2º",
     "explicacao": "Em ambos os casos, o texto deve ser considerado em condições de ser definitivamente aceito."
   },
@@ -235,7 +292,9 @@
     "no": "r1.6",
     "tema": "Da Redação Final e dos Autógrafos (arts. 51 a 52)",
     "pergunta": "Quem promulga a matéria da competência exclusiva do Congresso Nacional aprovada em definitivo?",
-    "resposta": ["Presidente do Senado"],
+    "resposta": [
+      "Presidente do Senado"
+    ],
     "fonte": "RCCN, art. 52, parágrafo único",
     "explicacao": "Nos demais casos, o texto vai em autógrafos ao Presidente da República para sanção (art. 52, caput)."
   },
@@ -244,7 +303,10 @@
     "no": "r2",
     "tema": "Sessões Solenes (arts. 53 a 71)",
     "pergunta": "Em quais sessões solenes não há oradores?",
-    "resposta": ["Inauguração de sessão legislativa", "Posse do Presidente e do Vice-Presidente da República"],
+    "resposta": [
+      "Inauguração de sessão legislativa",
+      "Posse do Presidente e do Vice-Presidente da República"
+    ],
     "fonte": "RCCN, art. 55, parágrafo único"
   },
   {
@@ -252,7 +314,9 @@
     "no": "r2",
     "tema": "Sessões Solenes (arts. 53 a 71)",
     "pergunta": "Qual membro da Mesa lê a Mensagem presidencial na inauguração da sessão legislativa e o termo de posse na posse presidencial?",
-    "resposta": ["O 1º Secretário"],
+    "resposta": [
+      "O 1º Secretário"
+    ],
     "fonte": "RCCN, arts. 58 e 65"
   },
   {
@@ -260,7 +324,9 @@
     "no": "r2",
     "tema": "Sessões Solenes (arts. 53 a 71)",
     "pergunta": "Para onde a comissão de recepção conduz os empossandos e o Chefe de Estado estrangeiro depois de recebê-los à entrada principal?",
-    "resposta": ["Salão de Honra"],
+    "resposta": [
+      "Salão de Honra"
+    ],
     "fonte": "RCCN, arts. 60 e 68"
   },
   {
@@ -268,7 +334,9 @@
     "no": "r2",
     "tema": "Sessões Solenes (arts. 53 a 71)",
     "pergunta": "Na posse presidencial e na recepção de Chefe de Estado, o que acontece com a sessão logo depois de designada a comissão de recepção?",
-    "resposta": ["É suspensa"],
+    "resposta": [
+      "É suspensa"
+    ],
     "fonte": "RCCN, arts. 60 e 68",
     "explicacao": "É reaberta quando os homenageados são introduzidos no plenário (arts. 61 e 69)."
   },
@@ -277,7 +345,9 @@
     "no": "r2.1",
     "tema": "Normas Gerais (arts. 53 a 56)",
     "pergunta": "Qual é o quórum para a realização de sessão solene?",
-    "resposta": ["Qualquer número"],
+    "resposta": [
+      "Qualquer número"
+    ],
     "fonte": "RCCN, art. 53, parágrafo único"
   },
   {
@@ -285,7 +355,9 @@
     "no": "r2.1",
     "tema": "Normas Gerais (arts. 53 a 56)",
     "pergunta": "Que autoridade externa ao Congresso integra a Mesa da sessão solene, mediante convite?",
-    "resposta": ["Presidente do Supremo Tribunal Federal"],
+    "resposta": [
+      "Presidente do Supremo Tribunal Federal"
+    ],
     "fonte": "RCCN, art. 53, caput",
     "explicacao": "Também integra a Mesa o Presidente da Câmara."
   },
@@ -294,7 +366,9 @@
     "no": "r2.1",
     "tema": "Normas Gerais (arts. 53 a 56)",
     "pergunta": "Quantos parlamentares, e de quais Casas, podem usar da palavra em sessão solene?",
-    "resposta": ["Um Senador e um Deputado"],
+    "resposta": [
+      "Um Senador e um Deputado"
+    ],
     "fonte": "RCCN, art. 55, caput",
     "explicacao": "De preferência de partidos diferentes e previamente designados pelas respectivas Casas."
   },
@@ -303,7 +377,9 @@
     "no": "r2.1",
     "tema": "Normas Gerais (arts. 53 a 56)",
     "pergunta": "Qual é o tratamento das questões de ordem nas sessões solenes?",
-    "resposta": ["Não são admitidas"],
+    "resposta": [
+      "Não são admitidas"
+    ],
     "fonte": "RCCN, art. 56",
     "explicacao": "Nas sessões solenes também não há expediente (art. 54, parágrafo único)."
   },
@@ -312,7 +388,9 @@
     "no": "r2.2",
     "tema": "Inauguração de Sessão Legislativa (arts. 57 a 59)",
     "pergunta": "Quem conduz o enviado do Presidente da República, portador da Mensagem, até a Mesa?",
-    "resposta": ["Os Diretores das Secretarias do Senado e da Câmara"],
+    "resposta": [
+      "Os Diretores das Secretarias do Senado e da Câmara"
+    ],
     "fonte": "RCCN, art. 57, caput"
   },
   {
@@ -320,7 +398,9 @@
     "no": "r2.2",
     "tema": "Inauguração de Sessão Legislativa (arts. 57 a 59)",
     "pergunta": "Que restrição de trajeto vale para o enviado do Presidente da República a caminho da Mesa?",
-    "resposta": ["Não atravessar o plenário"],
+    "resposta": [
+      "Não atravessar o plenário"
+    ],
     "fonte": "RCCN, art. 57, caput"
   },
   {
@@ -328,7 +408,9 @@
     "no": "r2.2",
     "tema": "Inauguração de Sessão Legislativa (arts. 57 a 59)",
     "pergunta": "Entregue a Mensagem, para onde é conduzido o enviado que pretende assistir à sessão?",
-    "resposta": ["Lugar previamente reservado"],
+    "resposta": [
+      "Lugar previamente reservado"
+    ],
     "fonte": "RCCN, art. 57, parágrafo único",
     "explicacao": "Entregue a Mensagem, o enviado se retira, acompanhado até a porta pelos Diretores das Secretarias; se pretender assistir à sessão, é conduzido a lugar previamente reservado."
   },
@@ -337,7 +419,9 @@
     "no": "r2.2",
     "tema": "Inauguração de Sessão Legislativa (arts. 57 a 59)",
     "pergunta": "Em que momento é encerrada a sessão de inauguração da sessão legislativa?",
-    "resposta": ["Finda a leitura da Mensagem"],
+    "resposta": [
+      "Finda a leitura da Mensagem"
+    ],
     "fonte": "RCCN, art. 59"
   },
   {
@@ -345,7 +429,9 @@
     "no": "r2.3",
     "tema": "Posse do Presidente e do Vice-Presidente da República (arts. 60 a 67)",
     "pergunta": "Qual é a composição da comissão que recebe os empossandos à entrada principal?",
-    "resposta": ["5 Senadores e 5 Deputados"],
+    "resposta": [
+      "5 Senadores e 5 Deputados"
+    ],
     "fonte": "RCCN, art. 60"
   },
   {
@@ -353,7 +439,10 @@
     "no": "r2.3",
     "tema": "Posse do Presidente e do Vice-Presidente da República (arts. 60 a 67)",
     "pergunta": "Reaberta a sessão de posse, onde se sentam o Presidente e o Vice-Presidente eleitos em relação ao Presidente da Mesa?",
-    "resposta": ["Presidente eleito: à direita", "Vice-Presidente eleito: à esquerda"],
+    "resposta": [
+      "Presidente eleito: à direita",
+      "Vice-Presidente eleito: à esquerda"
+    ],
     "fonte": "RCCN, art. 61, caput"
   },
   {
@@ -361,7 +450,9 @@
     "no": "r2.3",
     "tema": "Posse do Presidente e do Vice-Presidente da República (arts. 60 a 67)",
     "pergunta": "Na sessão de posse, quem é empossado primeiro?",
-    "resposta": ["O Presidente da República"],
+    "resposta": [
+      "O Presidente da República"
+    ],
     "fonte": "RCCN, arts. 63 e 64",
     "explicacao": "Em seguida, com as mesmas formalidades, é empossado o Vice-Presidente."
   },
@@ -370,7 +461,10 @@
     "no": "r2.3",
     "tema": "Posse do Presidente e do Vice-Presidente da República (arts. 60 a 67)",
     "pergunta": "Quem assina o termo de posse?",
-    "resposta": ["Os empossados", "Os membros da Mesa"],
+    "resposta": [
+      "Os empossados",
+      "Os membros da Mesa"
+    ],
     "fonte": "RCCN, art. 65"
   },
   {
@@ -378,7 +472,9 @@
     "no": "r2.4",
     "tema": "Recepção a Chefe de Estado Estrangeiro (arts. 68 a 71)",
     "pergunta": "Qual é a composição da comissão que recebe o Chefe de Estado estrangeiro à entrada principal?",
-    "resposta": ["3 Senadores e 3 Deputados"],
+    "resposta": [
+      "3 Senadores e 3 Deputados"
+    ],
     "fonte": "RCCN, art. 68"
   },
   {
@@ -386,7 +482,9 @@
     "no": "r2.4",
     "tema": "Recepção a Chefe de Estado Estrangeiro (arts. 68 a 71)",
     "pergunta": "Que lugar o Chefe de Estado estrangeiro ocupa na Mesa?",
-    "resposta": ["À direita do Presidente"],
+    "resposta": [
+      "À direita do Presidente"
+    ],
     "fonte": "RCCN, art. 69, caput"
   },
   {
@@ -394,7 +492,9 @@
     "no": "r2.4",
     "tema": "Recepção a Chefe de Estado Estrangeiro (arts. 68 a 71)",
     "pergunta": "Reaberta a sessão de recepção a Chefe de Estado estrangeiro, quem, entre os espectadores e os membros da Mesa, não precisa conservar-se de pé?",
-    "resposta": ["O Presidente"],
+    "resposta": [
+      "O Presidente"
+    ],
     "fonte": "RCCN, art. 69, § 1º",
     "explicacao": "\"Os espectadores, inclusive os membros da Mesa, com exceção do Presidente, conservar-se-ão de pé.\""
   },
@@ -403,7 +503,714 @@
     "no": "r2.4",
     "tema": "Recepção a Chefe de Estado Estrangeiro (arts. 68 a 71)",
     "pergunta": "Em que momento o Chefe de Estado visitante pode usar da palavra?",
-    "resposta": ["Depois dos oradores da sessão"],
+    "resposta": [
+      "Depois dos oradores da sessão"
+    ],
     "fonte": "RCCN, art. 70"
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c49",
+    "no": "r3",
+    "tema": "Direção, objeto e convocação das sessões conjuntas (arts. 1º a 3º)",
+    "pergunta": "Sob a direção de qual Mesa a Câmara e o Senado se reúnem em sessão conjunta?",
+    "resposta": [
+      "Mesa do Senado, no texto; hoje, Mesa do Congresso Nacional"
+    ],
+    "explicacao": "A nota da republicação oficial registra que a direção compete à Mesa do Congresso Nacional (CF, art. 57, § 5º), presidida pelo Presidente do Senado.",
+    "fonte": "RCCN, art. 1º, caput",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c50",
+    "no": "r3.1",
+    "tema": "Finalidades das sessões conjuntas (art. 1º, I a XII)",
+    "pergunta": "Que finalidade ligada ao próprio Regimento Comum se cumpre em sessão conjunta?",
+    "resposta": [
+      "Elaborar ou reformar o Regimento Comum"
+    ],
+    "fonte": "RCCN, art. 1º, XI",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c51",
+    "no": "r3.1",
+    "tema": "Finalidades das sessões conjuntas (art. 1º, I a XII)",
+    "pergunta": "O que o Congresso faz em sessão conjunta diante de matéria vetada?",
+    "resposta": [
+      "Conhece da matéria e delibera sobre ela"
+    ],
+    "fonte": "RCCN, art. 1º, VI",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c52",
+    "no": "r3.2",
+    "tema": "Sessões solenes previstas no art. 1º (§§ 1º e 2º)",
+    "pergunta": "Que sessões o art. 1º, § 1º, permite realizar por proposta das Mesas das duas Casas?",
+    "resposta": [
+      "Homenagem a Chefe de Estado estrangeiro",
+      "Comemoração de data nacional"
+    ],
+    "fonte": "RCCN, art. 1º, § 1º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c53",
+    "no": "r3.2",
+    "tema": "Sessões solenes previstas no art. 1º (§§ 1º e 2º)",
+    "pergunta": "Qual é o caráter da sessão conjunta de promulgação de emenda constitucional?",
+    "resposta": [
+      "Solene"
+    ],
+    "explicacao": "São solenes as sessões dos incisos I, II e III e do § 1º do art. 1º; a de vetos e a de Orçamento não são.",
+    "fonte": "RCCN, art. 1º, § 2º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c54",
+    "no": "r3.3",
+    "tema": "Convocação e local (arts. 2º e 3º)",
+    "pergunta": "Quem convoca a sessão conjunta sem data legalmente fixada?",
+    "resposta": [
+      "Presidente do Senado (ou seu substituto)"
+    ],
+    "explicacao": "Com prévia audiência da Mesa da Câmara dos Deputados.",
+    "fonte": "RCCN, art. 2º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c55",
+    "no": "r3.3",
+    "tema": "Convocação e local (arts. 2º e 3º)",
+    "pergunta": "Onde se realizam as sessões conjuntas, salvo outro local anunciado previamente?",
+    "resposta": [
+      "Plenário da Câmara dos Deputados"
+    ],
+    "fonte": "RCCN, art. 3º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c56",
+    "no": "r4",
+    "tema": "Dos Líderes (arts. 4º a 8º)",
+    "pergunta": "Que resolução instituiu a Liderança da Oposição no Congresso Nacional?",
+    "resposta": [
+      "Resolução nº 3/2025-CN"
+    ],
+    "explicacao": "Ela incluiu os §§ 7º e 8º no art. 4º e renumerou o antigo § 7º para § 9º.",
+    "fonte": "RCCN, art. 4º, §§ 7º a 9º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c57",
+    "no": "r4.1",
+    "tema": "Lideranças no Congresso: Governo, Minoria e Oposição (art. 4º)",
+    "pergunta": "Quem pode indicar Congressista para a função de Líder do Governo?",
+    "resposta": [
+      "Presidente da República"
+    ],
+    "fonte": "RCCN, art. 4º, § 1º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c58",
+    "no": "r4.1",
+    "tema": "Lideranças no Congresso: Governo, Minoria e Oposição (art. 4º)",
+    "pergunta": "Com que periodicidade é escolhido o Líder da Minoria no Congresso Nacional?",
+    "resposta": [
+      "De 2 em 2 anos"
+    ],
+    "explicacao": "Alternadamente entre Senadores e Deputados (redação da Res. 1/2024-CN); antes, a escolha era anual.",
+    "fonte": "RCCN, art. 4º, § 4º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c59",
+    "no": "r4.1",
+    "tema": "Lideranças no Congresso: Governo, Minoria e Oposição (art. 4º)",
+    "pergunta": "Quem indica o Líder da Oposição no Congresso Nacional?",
+    "resposta": [
+      "Bloco ou partido de oposição com mais representantes"
+    ],
+    "explicacao": "Alternadamente, de 2 em 2 anos, entre Senadores e Deputados (incluído pela Res. 3/2025-CN).",
+    "fonte": "RCCN, art. 4º, § 8º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c60",
+    "no": "r4.1",
+    "tema": "Lideranças no Congresso: Governo, Minoria e Oposição (art. 4º)",
+    "pergunta": "Que prerrogativas tem a Liderança da Oposição no Congresso Nacional?",
+    "resposta": [
+      "As mesmas da Liderança do Governo"
+    ],
+    "fonte": "RCCN, art. 4º, § 7º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c61",
+    "no": "r4.1",
+    "tema": "Lideranças no Congresso: Governo, Minoria e Oposição (art. 4º)",
+    "pergunta": "Quantos Vice-Líderes o Líder do Governo pode indicar?",
+    "resposta": [
+      "Até 18"
+    ],
+    "explicacao": "Dentre os integrantes das representações partidárias que apoiem o governo.",
+    "fonte": "RCCN, art. 4º, § 2º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c62",
+    "no": "r4.2",
+    "tema": "Prerrogativas do Líder (arts. 5º a 8º)",
+    "pergunta": "Quantas vezes por sessão o Líder pode usar da palavra para comunicação urgente?",
+    "resposta": [
+      "Uma única vez"
+    ],
+    "explicacao": "Em qualquer fase da sessão, por até 5 minutos.",
+    "fonte": "RCCN, art. 6º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c63",
+    "no": "r4.2",
+    "tema": "Prerrogativas do Líder (arts. 5º a 8º)",
+    "pergunta": "Em que condições o Líder pode discutir matéria e encaminhar votação?",
+    "resposta": [
+      "Com preferência e sem depender de inscrição"
+    ],
+    "fonte": "RCCN, art. 7º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c64",
+    "no": "r4.2",
+    "tema": "Prerrogativas do Líder (arts. 5º a 8º)",
+    "pergunta": "Quem exerce as atribuições do Líder ausente ou impedido?",
+    "resposta": [
+      "O Vice-Líder"
+    ],
+    "fonte": "RCCN, art. 8º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c65",
+    "no": "r4.2",
+    "tema": "Prerrogativas do Líder (arts. 5º a 8º)",
+    "pergunta": "A quem compete indicar os representantes do partido nas Comissões?",
+    "resposta": [
+      "Aos Líderes"
+    ],
+    "fonte": "RCCN, art. 5º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c66",
+    "no": "r5",
+    "tema": "Das Comissões Mistas (arts. 9º a 21)",
+    "pergunta": "Qual é a composição padrão de uma Comissão Mista?",
+    "resposta": [
+      "11 Senadores e 11 Deputados"
+    ],
+    "explicacao": "Com mais uma vaga por Casa para as bancadas minoritárias (art. 10-A); CPMI e comissão do Orçamento têm regra própria.",
+    "fonte": "RCCN, art. 10",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c67",
+    "no": "r5.1",
+    "tema": "Designação, composição e instalação (arts. 9º a 10-B)",
+    "pergunta": "Quem designa os membros das Comissões Mistas?",
+    "resposta": [
+      "Presidente do Senado"
+    ],
+    "explicacao": "Mediante indicação das lideranças; sem indicação, a escolha cabe a ele (art. 9º, § 1º).",
+    "fonte": "RCCN, art. 9º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c68",
+    "no": "r5.1",
+    "tema": "Designação, composição e instalação (arts. 9º a 10-B)",
+    "pergunta": "Quem ocupa a vaga que o art. 10-A acrescenta a cada Casa nas comissões mistas?",
+    "resposta": [
+      "Bancadas minoritárias sem número pela proporcionalidade, em rodízio"
+    ],
+    "fonte": "RCCN, art. 10-A",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c69",
+    "no": "r5.1",
+    "tema": "Designação, composição e instalação (arts. 9º a 10-B)",
+    "pergunta": "Quem preside a reunião de instalação da Comissão Mista?",
+    "resposta": [
+      "O membro mais idoso"
+    ],
+    "explicacao": "A reunião ocorre em até 48 horas da constituição, para eleger o Presidente e o Vice-Presidente.",
+    "fonte": "RCCN, art. 10, § 2º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c70",
+    "no": "r5.1",
+    "tema": "Designação, composição e instalação (arts. 9º a 10-B)",
+    "pergunta": "Quem designa o Relator da matéria na Comissão Mista?",
+    "resposta": [
+      "O Presidente da Comissão"
+    ],
+    "fonte": "RCCN, art. 10, § 3º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c71",
+    "no": "r5.1",
+    "tema": "Designação, composição e instalação (arts. 9º a 10-B)",
+    "pergunta": "Até quantos suplentes podem ter as Comissões Mistas Especiais criadas por determinação constitucional?",
+    "resposta": [
+      "Até a metade da composição"
+    ],
+    "explicacao": "Deputados e Senadores designados pelo Presidente do Senado.",
+    "fonte": "RCCN, art. 10-B",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c72",
+    "no": "r5.2",
+    "tema": "Emendas perante a Comissão (art. 11)",
+    "pergunta": "Qual é o prazo para apresentar emendas perante a Comissão Mista?",
+    "resposta": [
+      "8 dias a partir da instalação"
+    ],
+    "fonte": "RCCN, art. 11, caput",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c73",
+    "no": "r5.2",
+    "tema": "Emendas perante a Comissão (art. 11)",
+    "pergunta": "Que apoiamento exige o recurso contra emenda não aceita pelo Presidente da Comissão?",
+    "resposta": [
+      "6 membros da Comissão, no mínimo"
+    ],
+    "explicacao": "O recurso cabe nas 24 horas seguintes ao despacho, e a Comissão decide por maioria simples (§ 3º).",
+    "fonte": "RCCN, art. 11, § 2º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c74",
+    "no": "r5.2",
+    "tema": "Emendas perante a Comissão (art. 11)",
+    "pergunta": "Que emendas não são aceitas perante a Comissão Mista?",
+    "resposta": [
+      "As que contrariem o art. 63 da Constituição"
+    ],
+    "fonte": "RCCN, art. 11, § 1º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c75",
+    "no": "r5.3",
+    "tema": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+    "pergunta": "Qual presença mínima é exigida para iniciar os trabalhos da Comissão Mista?",
+    "resposta": [
+      "Um terço da composição"
+    ],
+    "fonte": "RCCN, art. 12",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c76",
+    "no": "r5.3",
+    "tema": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+    "pergunta": "Qual presença a Comissão Mista exige para deliberar?",
+    "resposta": [
+      "Maioria de seus membros"
+    ],
+    "explicacao": "Decide por maioria de votos; o Presidente só tem voto de desempate.",
+    "fonte": "RCCN, art. 14, caput",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c77",
+    "no": "r5.3",
+    "tema": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+    "pergunta": "Em que momento o Relator fala na discussão do parecer na Comissão Mista?",
+    "resposta": [
+      "Em último lugar"
+    ],
+    "explicacao": "Por até 30 minutos; os demais membros falam uma única vez, por até 15 minutos.",
+    "fonte": "RCCN, art. 13",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c78",
+    "no": "r5.3",
+    "tema": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+    "pergunta": "Como contam os votos com restrições e pelas conclusões?",
+    "resposta": [
+      "Como favoráveis"
+    ],
+    "fonte": "RCCN, art. 15, parágrafo único",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c79",
+    "no": "r5.3",
+    "tema": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+    "pergunta": "Como se considera o parecer que conclui pelo arquivamento da proposição?",
+    "resposta": [
+      "Pela rejeição"
+    ],
+    "fonte": "RCCN, art. 16, parágrafo único",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c80",
+    "no": "r5.3",
+    "tema": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+    "pergunta": "Sobre o que a Comissão deve se pronunciar mesmo quando conclui pela inconstitucionalidade?",
+    "resposta": [
+      "Mérito da proposição e das emendas"
+    ],
+    "fonte": "RCCN, art. 17",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c81",
+    "no": "r5.3",
+    "tema": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+    "pergunta": "Como é dado o parecer se o prazo da Comissão se esgota sem ele?",
+    "resposta": [
+      "Oralmente, em plenário"
+    ],
+    "explicacao": "Por ocasião da discussão da matéria.",
+    "fonte": "RCCN, art. 20",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c82",
+    "no": "r5.3",
+    "tema": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+    "pergunta": "Quando os votos de Senadores e de Deputados são tomados em separado na Comissão Mista?",
+    "resposta": [
+      "Quando não há paridade numérica"
+    ],
+    "fonte": "RCCN, art. 14, parágrafo único",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c83",
+    "no": "r5.4",
+    "tema": "Comissão Parlamentar Mista de Inquérito (art. 21)",
+    "pergunta": "Onde são criadas as Comissões Parlamentares Mistas de Inquérito?",
+    "resposta": [
+      "Em sessão conjunta"
+    ],
+    "fonte": "RCCN, art. 21, caput",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c84",
+    "no": "r5.4",
+    "tema": "Comissão Parlamentar Mista de Inquérito (art. 21)",
+    "pergunta": "Que requerimento torna automática a instituição de CPMI?",
+    "resposta": [
+      "1/3 da Câmara mais 1/3 do Senado"
+    ],
+    "explicacao": "O terço é contado em cada Casa, e não sobre o total de Congressistas.",
+    "fonte": "RCCN, art. 21, caput",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c85",
+    "no": "r5.4",
+    "tema": "Comissão Parlamentar Mista de Inquérito (art. 21)",
+    "pergunta": "Como se dividem as vagas da CPMI entre as Casas?",
+    "resposta": [
+      "Em número igual de Deputados e Senadores"
+    ],
+    "explicacao": "O número total é fixado no ato de criação, com proporcionalidade partidária.",
+    "fonte": "RCCN, art. 21, parágrafo único",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c86",
+    "no": "r1.1",
+    "tema": "Disposições Preliminares (arts. 22 a 31)",
+    "pergunta": "Por qual motivo a sessão conjunta pode ser suspensa?",
+    "resposta": [
+      "Conveniência da ordem"
+    ],
+    "fonte": "RCCN, art. 24",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c87",
+    "no": "r1.1",
+    "tema": "Disposições Preliminares (arts. 22 a 31)",
+    "pergunta": "Por quais falecimentos a sessão conjunta pode ser levantada a qualquer momento?",
+    "resposta": [
+      "De Congressista",
+      "De Chefe de um dos Poderes da República"
+    ],
+    "fonte": "RCCN, art. 25",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c88",
+    "no": "r1.1",
+    "tema": "Disposições Preliminares (arts. 22 a 31)",
+    "pergunta": "O que faz o Presidente se, no curso da sessão, a presença cai abaixo do mínimo do art. 28?",
+    "resposta": [
+      "Encerra os trabalhos"
+    ],
+    "explicacao": "De ofício ou por provocação de qualquer Congressista.",
+    "fonte": "RCCN, art. 29, § 2º",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c89",
+    "no": "r1.3",
+    "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
+    "pergunta": "Como são discutidos a proposição principal, as emendas e as subemendas?",
+    "resposta": [
+      "Em conjunto"
+    ],
+    "fonte": "RCCN, art. 37, caput",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c90",
+    "no": "r1.3",
+    "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
+    "pergunta": "Quando é apreciada a inconstitucionalidade arguida pela Comissão Mista?",
+    "resposta": [
+      "Antes da matéria, como preliminar"
+    ],
+    "explicacao": "A discussão e a votação da preliminar antecedem a apreciação da matéria.",
+    "fonte": "RCCN, art. 37, parágrafo único",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c91",
+    "no": "r1.3",
+    "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
+    "pergunta": "Em que ordem falam os oradores na discussão em sessão conjunta?",
+    "resposta": [
+      "Na ordem de inscrição"
+    ],
+    "explicacao": "De preferência alternando favoráveis e contrários, por até 20 minutos cada.",
+    "fonte": "RCCN, art. 38",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c92",
+    "no": "r1.3",
+    "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
+    "pergunta": "Quem pode encaminhar a votação de requerimento apresentado em sessão conjunta?",
+    "resposta": [
+      "2 membros de cada Casa"
+    ],
+    "explicacao": "De preferência um favorável e um contrário, por até 5 minutos; o requerimento não admite discussão.",
+    "fonte": "RCCN, art. 41",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c93",
+    "no": "r1.3",
+    "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
+    "pergunta": "Quem pode requerer a retirada de proposição?",
+    "resposta": [
+      "Somente o autor"
+    ],
+    "explicacao": "A retirada depende de despacho da Presidência.",
+    "fonte": "RCCN, art. 42, caput",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c94",
+    "no": "r1.3",
+    "tema": "Da Apreciação das Matérias (arts. 36 a 43)",
+    "pergunta": "Quem decide sobre a retirada de proposição com a votação já iniciada?",
+    "resposta": [
+      "O Plenário"
+    ],
+    "fonte": "RCCN, art. 42, parágrafo único",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c95",
+    "no": "r1.4",
+    "tema": "Das Modalidades de Votação (arts. 44 a 48)",
+    "pergunta": "Quais processos de votação o Regimento Comum prevê?",
+    "resposta": [
+      "Simbólico, nominal e secreto"
+    ],
+    "fonte": "RCCN, art. 44, caput",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c96",
+    "no": "r1.4",
+    "tema": "Das Modalidades de Votação (arts. 44 a 48)",
+    "pergunta": "Como se faz a votação nominal no caso de vetos?",
+    "resposta": [
+      "Por cédula com apuração eletrônica"
+    ],
+    "explicacao": "Nos demais casos, pelo painel eletrônico.",
+    "fonte": "RCCN, art. 46",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c97",
+    "no": "r2.3",
+    "tema": "Posse do Presidente e do Vice-Presidente da República (arts. 60 a 67)",
+    "pergunta": "Que compromisso o Presidente da República eleito presta na sessão de posse?",
+    "resposta": [
+      "O do art. 78 da Constituição"
+    ],
+    "explicacao": "Os presentes permanecem de pé durante o ato.",
+    "fonte": "RCCN, art. 62",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c98",
+    "no": "r2.3",
+    "tema": "Posse do Presidente e do Vice-Presidente da República (arts. 60 a 67)",
+    "pergunta": "A quem pode ser concedida a palavra na sessão de posse?",
+    "resposta": [
+      "Ao Presidente da República"
+    ],
+    "explicacao": "Para se dirigir ao Congresso Nacional e à Nação (art. 66); na posse não há oradores (art. 55, parágrafo único).",
+    "fonte": "RCCN, art. 66",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c99",
+    "no": "r2.3",
+    "tema": "Posse do Presidente e do Vice-Presidente da República (arts. 60 a 67)",
+    "pergunta": "Para onde a comissão conduz o Presidente e o Vice empossados ao fim da solenidade?",
+    "resposta": [
+      "Local previamente designado"
+    ],
+    "explicacao": "Em seguida, encerra-se a sessão.",
+    "fonte": "RCCN, art. 67",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "rccn-pl-3-1-arts-22-71-c100",
+    "no": "r2.4",
+    "tema": "Recepção a Chefe de Estado Estrangeiro (arts. 68 a 71)",
+    "pergunta": "O que acontece com a sessão depois que a Comissão de Recepção conduz o visitante ao local designado?",
+    "resposta": [
+      "É encerrada"
+    ],
+    "fonte": "RCCN, art. 71",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
   }
 ]

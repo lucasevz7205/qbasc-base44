@@ -1,7 +1,7 @@
 {
  "topico": "pl-3-1",
  "materia": "pl",
- "centro": "📜 RCCN: Arts. 22º ao 71º (Sessões conjuntas)",
+ "centro": "📜 RCCN: Arts. 1º ao 71º (Sessões conjuntas, Líderes e Comissões Mistas)",
  "ramos": [
   {
    "id": "r1",
@@ -140,6 +140,147 @@
      }
     }
    ]
+  },
+  {
+   "id": "r3",
+   "cor": "laranja",
+   "t": "Direção, objeto e convocação das sessões conjuntas (arts. 1º a 3º)",
+   "n": "Mesa do Senado (hoje, Mesa do CN) dirige · finalidades da sessão conjunta · quais são solenes · convocação pelo Presidente do Senado · Plenário da Câmara",
+   "x": {
+    "e": "O Título I do Regimento Comum define quem dirige as sessões conjuntas, para que elas servem, quais delas são solenes, quem as convoca e onde se realizam. Pelo texto do art. 1º, a Câmara e o Senado reúnem-se sob a direção da Mesa do Senado; a nota da republicação oficial registra que a direção dos trabalhos compete hoje à Mesa do Congresso Nacional (CF, art. 57, § 5º), presidida pelo Presidente do Senado.",
+    "ex": "Uma sessão conjunta para conhecer de vetos, sem data fixada em lei, é convocada pelo Presidente do Senado, ouvida antes a Mesa da Câmara, e realiza-se no Plenário da Câmara, salvo outro local anunciado previamente.",
+    "trap": "Dizer que a sessão conjunta é dirigida pela Mesa da Câmara porque ocorre no Plenário da Câmara, ou tratar toda sessão conjunta como solene.",
+    "src": "RCCN, arts. 1º a 3º"
+   },
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Finalidades das sessões conjuntas (art. 1º, I a XII)",
+     "n": "Inaugurar a sessão legislativa · dar posse · promulgar EC · Orçamento · vetos · delegação legislativa · Regimento Comum",
+     "x": {
+      "e": "A Câmara e o Senado, sob a direção da Mesa do Senado, reúnem-se em sessão conjunta para inaugurar a sessão legislativa, dar posse ao Presidente e ao Vice-Presidente da República eleitos, promulgar emendas à Constituição, discutir e votar o Orçamento, conhecer de matéria vetada e sobre ela deliberar, delegar ao Presidente da República poderes para legislar, elaborar ou reformar o Regimento Comum e atender aos demais casos previstos na Constituição e no Regimento (art. 1º, I a XII). Os incisos IV, VII, VIII e X foram revogados pela Constituição de 1988.",
+      "ex": "Vetos e projeto de lei orçamentária são apreciados em sessão conjunta (art. 1º, V e VI), e a reforma do próprio Regimento Comum também (art. 1º, XI).",
+      "trap": "Atribuir a direção da sessão conjunta à Mesa da Câmara, ou incluir na lista hipóteses revogadas pela Constituição de 1988.",
+      "src": "RCCN, art. 1º, caput e incisos"
+     }
+    },
+    {
+     "id": "r3.2",
+     "t": "Sessões solenes previstas no art. 1º (§§ 1º e 2º)",
+     "n": "Homenagem a Chefe de Estado e datas nacionais por proposta das duas Mesas · solenes: incisos I, II, III e § 1º",
+     "x": {
+      "e": "Por proposta das Mesas da Câmara e do Senado, podem ser realizadas sessões para homenagear Chefes de Estado estrangeiros e sessões comemorativas de datas nacionais (art. 1º, § 1º). Têm caráter solene as sessões de inauguração da sessão legislativa, de posse do Presidente e do Vice-Presidente da República, de promulgação de emendas à Constituição e as do § 1º (art. 1º, § 2º). As demais sessões conjuntas, como as de vetos e de Orçamento, não são solenes e seguem as regras das sessões em geral (arts. 22 a 52).",
+      "ex": "A sessão de promulgação de emenda constitucional é solene e, por isso, realiza-se com qualquer número (art. 53, parágrafo único); a sessão de vetos não é solene e exige 1/6 de cada Casa para ser aberta (art. 28).",
+      "trap": "Incluir a sessão de vetos ou do Orçamento entre as solenes, ou dizer que a homenagem a Chefe de Estado depende de proposta só da Mesa do Senado.",
+      "src": "RCCN, art. 1º, §§ 1º e 2º; art. 53, parágrafo único"
+     }
+    },
+    {
+     "id": "r3.3",
+     "t": "Convocação e local (arts. 2º e 3º)",
+     "n": "Sem data legal: convoca o Presidente do Senado, ouvida a Mesa da Câmara · local: Plenário da Câmara, salvo outro anunciado",
+     "x": {
+      "e": "As sessões sem data legalmente fixada são convocadas pelo Presidente do Senado ou por seu substituto, com prévia audiência da Mesa da Câmara dos Deputados (art. 2º). Elas se realizam no Plenário da Câmara dos Deputados, salvo escolha prévia de outro local devidamente anunciado (art. 3º).",
+      "ex": "Para votar vetos sem data fixada em lei, o Presidente do Senado ouve antes a Mesa da Câmara e convoca a sessão para o Plenário da Câmara.",
+      "trap": "Dizer que a convocação cabe ao Presidente da Câmara, por ser o Plenário da Câmara o local da sessão, ou que outro local dispensa anúncio prévio.",
+      "src": "RCCN, arts. 2º e 3º"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "cor": "roxo",
+   "t": "Dos Líderes (arts. 4º a 8º)",
+   "n": "Lideranças das Casas · Líder do Governo · Líder da Minoria · Líder da Oposição (2025) · comunicação urgente · Vice-Líder",
+   "x": {
+    "e": "O Título II reconhece as lideranças partidárias de cada Casa e cria funções próprias do Congresso Nacional: Líder do Governo, Líder da Minoria e, desde a Resolução nº 3/2025-CN, Líder da Oposição (art. 4º). Os arts. 5º a 8º dão aos Líderes a indicação dos membros das Comissões, a palavra para comunicação urgente, a preferência para discutir e encaminhar votação e a substituição pelo Vice-Líder.",
+    "ex": "O Líder pode discutir a matéria e encaminhar a votação sem se inscrever (art. 7º) e, ausente, é substituído pelo Vice-Líder (art. 8º).",
+    "trap": "Confundir a escolha do Líder da Minoria (indicado pelos Líderes dos partidos das duas maiores bancadas que divergem da maioria) com a do Líder da Oposição (indicado pelo bloco ou partido de oposição com mais representantes).",
+    "src": "RCCN, arts. 4º a 8º (redação das Res. 1/2024-CN e 3/2025-CN)"
+   },
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Lideranças no Congresso: Governo, Minoria e Oposição (art. 4º)",
+     "n": "Líder do Governo indicado pelo Presidente da República · Minoria de 2 em 2 anos, alternada · Oposição com prerrogativas do Governo",
+     "x": {
+      "e": "São reconhecidas as lideranças partidárias de cada Casa, constituídas na forma dos respectivos regimentos (art. 4º). O Presidente da República pode indicar Congressista para Líder do Governo, que pode indicar até 18 Vice-Líderes (§§ 1º e 2º). Os Líderes dos partidos que elegerem as duas maiores bancadas no Senado e na Câmara e que expressarem posição diversa da maioria indicam o Líder da Minoria, escolhido de 2 em 2 anos, alternadamente entre Senadores e Deputados (§§ 3º e 4º; § 4º na redação da Res. 1/2024-CN), que pode indicar 18 Vice-Líderes (§ 5º). Partidos ou blocos de oposição podem constituir a Liderança da Oposição no Congresso Nacional, com as mesmas prerrogativas da Liderança do Governo; o Líder é indicado pelo bloco ou partido de oposição com maior número de representantes, alternadamente, de 2 em 2 anos, entre Senadores e Deputados (§§ 7º e 8º, incluídos pela Res. 3/2025-CN). A estrutura de apoio fica a cargo da Casa do parlamentar (§ 9º).",
+      "ex": "Se o Líder da Minoria escolhido for Senador, o seguinte, dois anos depois, será Deputado.",
+      "trap": "Manter a escolha anual do Líder da Minoria (redação anterior à Res. 1/2024-CN) ou dizer que o Líder do Governo é escolhido pelos partidos da base.",
+      "src": "RCCN, art. 4º (Res. 1/2024-CN e Res. 3/2025-CN)"
+     }
+    },
+    {
+     "id": "r4.2",
+     "t": "Prerrogativas do Líder (arts. 5º a 8º)",
+     "n": "Indica membros das Comissões · comunicação urgente: 1 vez, até 5 min · discute e encaminha sem inscrição · Vice-Líder substitui",
+     "x": {
+      "e": "Além de outras atribuições regimentais, compete aos Líderes indicar os representantes de seu partido nas Comissões (art. 5º). O Líder pode usar da palavra uma única vez, em qualquer fase da sessão, por até 5 minutos, para comunicação urgente (art. 6º), e pode, em caráter preferencial e independentemente de inscrição, discutir matéria e encaminhar votação (art. 7º). Ausente ou impedido o Líder, suas atribuições são exercidas pelo Vice-Líder (art. 8º).",
+      "ex": "O Vice-Líder que substitui o Líder ausente exerce as mesmas atribuições, com os mesmos limites: a comunicação urgente continua sendo uma só na sessão.",
+      "trap": "Dizer que a comunicação urgente pode ser repetida ou dura 10 minutos, ou que o Líder precisa se inscrever para discutir a matéria.",
+      "src": "RCCN, arts. 5º a 8º"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "cor": "vermelho",
+   "t": "Das Comissões Mistas (arts. 9º a 21)",
+   "n": "Designação pelo Presidente do Senado · 11 + 11 e vaga das minorias · emendas em 8 dias · terço para iniciar · maioria para deliberar · CPMI",
+   "x": {
+    "e": "O Título III regula as Comissões Mistas do Congresso Nacional: designação dos membros, composição e instalação (arts. 9º a 10-B), prazo e recurso das emendas (art. 11), quórum, discussão, deliberação, forma e conteúdo do parecer (arts. 12 a 20) e criação das Comissões Parlamentares Mistas de Inquérito (art. 21). A Comissão Mista é também o órgão que elabora a redação final depois da votação em sessão conjunta (art. 51).",
+    "ex": "Numa comissão de 24 membros, 8 presentes bastam para iniciar os trabalhos, mas a deliberação exige a presença de 13.",
+    "trap": "Trocar o terço exigido para iniciar os trabalhos (art. 12) pela maioria exigida para deliberar (art. 14), ou atribuir ao Presidente da Câmara a designação dos membros.",
+    "src": "RCCN, arts. 9º a 21"
+   },
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Designação, composição e instalação (arts. 9º a 10-B)",
+     "n": "Presidente do Senado designa · 11 Senadores e 11 Deputados · vaga extra das bancadas minoritárias · mais idoso instala · Presidente da Comissão designa o Relator",
+     "x": {
+      "e": "Os membros das Comissões Mistas são designados pelo Presidente do Senado mediante indicação das lideranças; se os Líderes não indicarem, a escolha cabe ao Presidente (art. 9º, caput e § 1º). Ressalvadas a CPMI (art. 21) e a comissão do Orçamento (art. 90), a Comissão Mista tem 11 Senadores e 11 Deputados, pela proporcionalidade partidária, incluindo-se sempre um representante da Minoria se a proporcionalidade não lhe der representação (art. 10). A composição de cada Casa ganha mais uma vaga, preenchida em rodízio, exclusivamente, pelas bancadas minoritárias que não alcançam número pela proporcionalidade (art. 10-A). Os Líderes podem indicar substitutos por ofício ao Presidente do Senado (art. 10, § 1º). A comissão reúne-se em até 48 horas da constituição, sob a presidência do mais idoso, para eleger Presidente e Vice-Presidente; o Presidente eleito designa um funcionário para secretariá-la e designa o Relator (art. 10, §§ 2º e 3º). As Comissões Mistas Especiais criadas por determinação constitucional podem ter suplentes, até a metade da composição (art. 10-B).",
+      "ex": "Partido com quatro Deputados, sem número pela proporcionalidade, pode ocupar em rodízio a vaga que o art. 10-A acrescenta à parte da Câmara, que passa de 11 para 12 Deputados.",
+      "trap": "Dizer que o Relator é designado pelo Presidente do Senado, ou que a reunião de instalação é presidida pelo Presidente do Senado ou pelo membro mais jovem.",
+      "src": "RCCN, arts. 9º a 10-B"
+     }
+    },
+    {
+     "id": "r5.2",
+     "t": "Emendas perante a Comissão (art. 11)",
+     "n": "Prazo de 8 dias da instalação · vedadas as que contrariem o art. 63 da CF · recurso em 24 h com 6 membros · decisão por maioria simples",
+     "x": {
+      "e": "Perante a Comissão, o Congressista pode apresentar emendas no prazo de 8 dias a partir da instalação, e o Presidente as despacha (art. 11). Não são aceitas emendas que contrariem o art. 63 da Constituição (§ 1º). Nas 24 horas seguintes ao despacho, o autor de emenda não aceita pode recorrer para a Comissão, com apoiamento de, no mínimo, 6 membros (§ 2º), e a Comissão decide por maioria simples, em reunião convocada pelo Presidente logo após o fim do prazo do recurso (§ 3º).",
+      "ex": "Emenda que aumenta a despesa prevista em projeto de iniciativa exclusiva do Presidente da República contraria o art. 63, I, da Constituição e não é aceita.",
+      "trap": "Trocar o apoiamento de 6 membros por outro número, ou dizer que o recurso vai ao Plenário da sessão conjunta.",
+      "src": "RCCN, art. 11"
+     }
+    },
+    {
+     "id": "r5.3",
+     "t": "Funcionamento, parecer e deliberação (arts. 12 a 20)",
+     "n": "Terço para iniciar · maioria para deliberar · Presidente só desempata · com restrições e pelas conclusões = favoráveis · arquivamento = rejeição · mérito sempre · parecer oral",
+     "x": {
+      "e": "Os trabalhos começam com a presença mínima de um terço da composição (art. 12). Apresentado o parecer, cada membro pode discuti-lo uma única vez, por até 15 minutos, e o Relator fala em último lugar, por até 30 minutos; o parecer do Relator é conclusivo e fundamentado (art. 13). A Comissão delibera por maioria de votos, presente a maioria dos membros, e o Presidente só tem voto de desempate; sem paridade numérica, os votos de Senadores e de Deputados são tomados em separado (art. 14). O parecer registra os votos em separado, vencidos, com restrições ou pelas conclusões, e os dois últimos contam como favoráveis (art. 15). Ele pode concluir pela aprovação total ou parcial, pela rejeição ou por substitutivo, emendas e subemendas, e o parecer pelo arquivamento vale como rejeição (art. 16). A Comissão sempre se pronuncia sobre o mérito da proposição e das emendas, mesmo quando conclui pela inconstitucionalidade (art. 17). O parecer é publicado no Diário do Congresso Nacional e em avulsos eletrônicos (art. 18), as reuniões têm atas submetidas à própria Comissão (art. 19), e, esgotado o prazo sem parecer, ele é proferido oralmente em plenário, na discussão da matéria (art. 20).",
+      "ex": "Na votação de um parecer com 6 votos favoráveis, 3 com restrições, 2 pelas conclusões e 7 contrários, prevalecem os favoráveis por 11 a 7.",
+      "trap": "Dizer que a inconstitucionalidade dispensa o exame do mérito, que voto com restrições conta como contrário ou que, sem parecer no prazo, a matéria é arquivada.",
+      "src": "RCCN, arts. 12 a 20"
+     }
+    },
+    {
+     "id": "r5.4",
+     "t": "Comissão Parlamentar Mista de Inquérito (art. 21)",
+     "n": "Criada em sessão conjunta · automática com 1/3 da Câmara mais 1/3 do Senado · número fixado no ato · Deputados e Senadores em igual número",
+     "x": {
+      "e": "As Comissões Parlamentares Mistas de Inquérito são criadas em sessão conjunta, e a instituição é automática se requerida por 1/3 dos membros da Câmara mais 1/3 dos membros do Senado (art. 21). O número de membros é fixado no ato de criação, com participação igual de Deputados e Senadores e respeito à proporcionalidade partidária (art. 21, parágrafo único). Por isso a CPMI é ressalvada da composição padrão de 11 + 11 do art. 10.",
+      "ex": "Com 513 Deputados e 81 Senadores, o requerimento precisa de ao menos 171 Deputados e 27 Senadores; a soma das assinaturas não substitui o terço de cada Casa.",
+      "trap": "Exigir 1/3 do total de Congressistas somados, ou dizer que a CPMI segue sempre a composição de 11 Senadores e 11 Deputados.",
+      "src": "RCCN, arts. 10 e 21"
+     }
+    }
+   ]
   }
  ],
  "ligacoes": [
@@ -177,6 +318,26 @@
    "de": "r2.1",
    "para": "r2.3",
    "rotulo": "Só um Senador e um Deputado discursam em solenidades (art. 55), e na posse não há oradores (art. 55 parágrafo único)."
+  },
+  {
+   "de": "r3.2",
+   "para": "r2.1",
+   "rotulo": "As sessões que o art. 1º, § 2º, declara solenes seguem as normas gerais dos arts. 53 a 56: qualquer número, sem expediente e sem questões de ordem."
+  },
+  {
+   "de": "r4.2",
+   "para": "r1.5",
+   "rotulo": "Às prerrogativas dos arts. 6º e 7º soma-se a exclusividade do Líder para requerer preferência e destaque (art. 50)."
+  },
+  {
+   "de": "r5.3",
+   "para": "r1.6",
+   "rotulo": "A Comissão Mista que dá o parecer volta a atuar depois da votação, na redação final (art. 51)."
+  },
+  {
+   "de": "r5.4",
+   "para": "r5.1",
+   "rotulo": "A CPMI é ressalvada da composição padrão de 11 Senadores e 11 Deputados (arts. 10 e 21, parágrafo único)."
   }
  ]
 }
