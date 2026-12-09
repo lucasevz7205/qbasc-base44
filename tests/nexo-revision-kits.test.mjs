@@ -14,7 +14,7 @@ import { evaluatePuzzle, placePiece, shufflePuzzlePieces } from '../src/lib/nexo
 import { KIT_PUZZLES, getKitPuzzleSource } from '../src/lib/nexo/kit-visuals.js';
 import { generationSources } from '../src/lib/nexo/generation.js';
 
-const kits = [[rccn, 10, 10], [fala, 19, 10], [ti, 8, 8]];
+const kits = [[rccn, 19, 10], [fala, 19, 10], [ti, 8, 8]];
 const enunciados = new Set();
 
 for (const [kit, total, selecionados] of kits) {
