@@ -3,8 +3,8 @@ import { requireArchitectAccess } from "@/lib/study-accounts";
 
 // Correção da evocação no mapa mental pelo Arquiteto.
 // Corrige pelo sentido: sinônimo e paráfrase contam como lembrados. Para o que
-// faltou, devolve uma pergunta que direciona sem entregar o termo. O texto da
-// síntese só volta como referência a partir da 2ª tentativa do mesmo nó.
+// faltou, devolve uma pergunta que direciona sem entregar o termo. A síntese vai
+// ao modelo só como gabarito; ao estudante ela abre a partir da 2ª tentativa.
 
 const EvocationFeedbackSchema = z.object({
   items: z.array(z.object({
@@ -21,6 +21,7 @@ const EvocationFeedbackSchema = z.object({
 export const evaluateMapEvocationImpl = async ({ data, context }) => {
   await requireArchitectAccess(context);
   const reveal = data.attemptNo >= 2;
+  const summary = String(data.node.summary || "").slice(0, 6000);
   const prompt = [
     "Você é O Arquiteto, tutor do Quebrando a Banca (Câmara dos Deputados · CEBRASPE). Corrija uma evocação livre feita no mapa mental.",
     "O estudante viu só o nó e a ideia-chave (palavra prime) e escreveu, de memória, o que lembra do conteúdo. Compare com as palavras-chave do nó.",
@@ -32,7 +33,7 @@ export const evaluateMapEvocationImpl = async ({ data, context }) => {
     `Nó: ${JSON.stringify({ materia: data.subjectLabel, assunto: data.topicLabel, caminho: data.node.path, no: data.node.label })}`,
     `Ideia-chave (visível ao estudante): ${JSON.stringify(data.prime || "")}`,
     `Palavras-chave esperadas: ${JSON.stringify(data.keywords)}`,
-    reveal ? `Síntese do nó, só como referência para corrigir: ${JSON.stringify(data.node.summary || "")}` : "",
+    summary ? `Síntese do nó, só como gabarito para corrigir (não copie trechos dela nas pistas): ${JSON.stringify(summary)}` : "",
     `Evocação do estudante (tentativa ${data.attemptNo}): ${JSON.stringify(data.answer)}`,
     "Retorne JSON com: items (uma entrada por palavra-chave, na mesma ordem, com chave exatamente como recebida, lembrado, trecho = parte da evocação que corresponde, pista), acertos, direcao, imprecisao.",
   ].filter(Boolean).join("\n\n");
