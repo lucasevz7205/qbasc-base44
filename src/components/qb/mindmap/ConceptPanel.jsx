@@ -118,7 +118,7 @@ export default function ConceptPanel({
         </header>
         {prime && (
           <div className="qb-prime-card" role="note" aria-label={`Ideia-chave: ${prime}`}>
-            <Icon name="sparkles" size={15} color="var(--qb-gold-bright)" />
+            <Icon name="astrolabe" size={18} color="var(--qb-gold-bright)" />
             <span className="qb-prime-card__label">Ideia-chave</span>
             <span className="qb-prime-card__text">{prime}</span>
           </div>
