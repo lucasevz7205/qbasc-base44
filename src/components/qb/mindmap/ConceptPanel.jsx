@@ -140,7 +140,7 @@ export default function ConceptPanel({
             )}
           </section>
         )}
-        {example && (
+        {example && !summaryLocked && (
           <section style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <H>Exemplo</H>
             <div style={{ padding: '14px 16px', borderRadius: 12, background: 'var(--surface-sunken)', font: '400 15px/1.6 var(--font-body)', color: 'var(--text-secondary)', whiteSpace: 'pre-wrap' }}>
@@ -148,7 +148,7 @@ export default function ConceptPanel({
             </div>
           </section>
         )}
-        {trap && (
+        {trap && !summaryLocked && (
           <section style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <H>Pegadinha</H>
             <p style={{ font: '400 15px/1.6 var(--font-body)', color: 'var(--text-secondary)', whiteSpace: 'pre-wrap' }}>{trap}</p>
