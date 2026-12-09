@@ -88,12 +88,13 @@ test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy'
       { id: 'lg-9', sigla: 'LG', materia: 'Raciocínio Lógico', num: '9', titulo: 'LG 9', ordem: 5, materiaOrdem: 3 },
       { id: 'lg-10', sigla: 'LG', materia: 'Raciocínio Lógico', num: '10', titulo: 'LG 10', ordem: 6, materiaOrdem: 3 },
       { id: 'lg-11', sigla: 'LG', materia: 'Raciocínio Lógico', num: '11', titulo: 'LG 11', ordem: 7, materiaOrdem: 3 },
+      { id: 'lg-13', sigla: 'LG', materia: 'Raciocínio Lógico', num: '13', titulo: 'LG-13', ordem: 30, materiaOrdem: 3 },
       { id: 'lg-12', sigla: 'LG', materia: 'Raciocínio Lógico', num: '12', titulo: 'Proposições', ordem: 4, materiaOrdem: 3 },
     ],
     questoes: [], respostas: [], revisao: [],
   };
   const { QB_DATA } = adaptStudy(records, { role: 'admin' }, new Date('2026-12-09T15:00:00Z'), { centralKitModules: kitModules() });
-  for (const topicId of ['cp-10', 'da-8-3', 'lg-4', 'lg-4-1', 'lg-4-2', 'lg-5', 'lg-5-1', 'lg-5-2', 'lg-5-3', 'lg-6-1', 'lg-7-1', 'lg-7-2', 'lg-7-3', 'lg-8', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12']) {
+  for (const topicId of ['cp-10', 'da-8-3', 'lg-4', 'lg-4-1', 'lg-4-2', 'lg-5', 'lg-5-1', 'lg-5-2', 'lg-5-3', 'lg-6-1', 'lg-7-1', 'lg-7-2', 'lg-7-3', 'lg-8', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12', 'lg-13']) {
     const map = QB_DATA.mindMaps.find(m => m.topicId === topicId);
     assert.ok(map, topicId + ' sem mapa');
     const withKeys = map.nodes.filter(n => QB_DATA.concepts[n.id]?.prime || QB_DATA.concepts[n.id]?.keywords?.length);
