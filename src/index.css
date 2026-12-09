@@ -1475,3 +1475,34 @@ body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 .qb-edital-filtros>.qb-check{white-space:normal}
 @media (min-width:640px){.qb-edital-filtros{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1100px){.qb-edital-filtros{grid-template-columns:minmax(220px,2fr) minmax(180px,1.4fr) minmax(160px,1fr) auto}}
+
+/* ── Rótulos orbitantes, palavra prime e evocação (DS 09/12) ───────────────── */
+.qb-prime-mark { color: var(--qb-gold-bright); font-weight: 650; background: var(--state-attention-bg); border-radius: 4px; padding: 0 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.qb-key-mark { color: var(--text-primary); font-weight: 600; background: none; border-bottom: 1.5px dashed var(--accent-line-soft); padding: 0 1px; cursor: default; transition: background-color var(--dur-base), border-color var(--dur-base); }
+.qb-key-mark[data-active="true"] { background: var(--state-progress-track); border-bottom-style: solid; border-bottom-color: var(--qb-gold-bright); }
+.qb-key-mark[data-state="recalled"] { border-bottom: 1.5px solid var(--state-correct); background: var(--state-correct-bg); }
+.qb-key-mark[data-state="missed"] { border-bottom: 1.5px solid var(--state-incorrect); background: var(--state-incorrect-bg); }
+.qb-prime-card { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--qb-gold-bright); background: var(--state-attention-bg); }
+.qb-prime-card__label { font: 600 11px/1.2 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--qb-gold); }
+.qb-prime-card__text { grid-column: 1 / -1; font: 600 17px/1.35 var(--font-heading); color: var(--qb-gold-bright); }
+.qb-orbit { position: absolute; left: 50%; top: 50%; width: 0; height: 0; z-index: 1; pointer-events: none; }
+.qb-orbit__key, .qb-orbit__prime, .qb-orbit__link { position: absolute; transform: translate(-50%, -50%); width: max-content; max-width: 210px; white-space: normal; text-align: center; border-radius: 999px; box-shadow: var(--shadow-float); }
+.qb-orbit__key { pointer-events: auto; padding: 5px 11px; font: 500 12.5px/1.25 var(--font-body); color: var(--text-primary); background: var(--surface-veil); border: 1px dashed var(--accent-line-soft); animation: qb-orbit-in var(--dur-slow, .32s) var(--ease-standard, ease) both; transition: border-color var(--dur-base), background-color var(--dur-base), color var(--dur-base); }
+.qb-orbit__key[data-active="true"] { border-style: solid; border-color: var(--qb-gold-bright); }
+.qb-orbit__key[data-state="hidden"] { color: var(--text-muted); font-family: var(--font-mono); letter-spacing: .04em; }
+.qb-orbit__key[data-state="recalled"] { border: 1px solid var(--state-correct); color: var(--state-correct); background: var(--surface-veil); }
+.qb-orbit__key[data-state="missed"] { border: 1px solid var(--state-incorrect); color: var(--state-incorrect); }
+.qb-orbit__prime { padding: 5px 12px; font: 650 13px/1.25 var(--font-body); color: var(--qb-gold-bright); background: var(--surface-veil); border: 1.5px solid var(--qb-gold-bright); }
+.qb-orbit__prime::before { content: "✦ "; }
+.qb-orbit__link { padding: 3px 9px; max-width: 220px; font: 500 11px/1.3 var(--font-body); color: var(--text-secondary); background: var(--surface-veil); border: 1px solid var(--divider); }
+.qb-orbit__ray { stroke: var(--accent-line-soft); stroke-width: 1; stroke-dasharray: 3 4; fill: none; }
+.qb-orbit__ray[data-state="recalled"] { stroke: var(--state-correct); stroke-dasharray: none; }
+.qb-orbit__bridge { stroke: var(--text-muted); stroke-width: 1.4; stroke-dasharray: 6 5; fill: none; opacity: .8; }
+@keyframes qb-orbit-in { from { opacity: 0; transform: translate(-50%, -50%) scale(.85); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+.qb-evoke { display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 12px; border: 1px solid var(--divider); background: var(--surface-sunken); }
+.qb-evoke textarea { width: 100%; min-height: 96px; resize: vertical; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--divider); background: var(--surface); color: var(--text-primary); font: 400 15px/1.5 var(--font-body); }
+.qb-evoke textarea:focus-visible { outline: none; box-shadow: var(--ring-focus); }
+.qb-evoke__progress { font: 500 12px/1.3 var(--font-mono); color: var(--text-muted); }
+.qb-evoke__hint { padding: 8px 10px; border-radius: 8px; background: var(--state-attention-bg); font: 400 14px/1.45 var(--font-body); color: var(--text-secondary); }
+.qb-evoke__note { font: 400 14px/1.5 var(--font-body); color: var(--text-secondary); }
+@media (prefers-reduced-motion: reduce) { .qb-orbit__key { animation: none; } }
