@@ -123,6 +123,7 @@ export default function MindMapCanvas({
   height = 560,
   maximized: maximizedProp,
   onToggleMaximize,
+  focus,
   style,
 }) {
   const [localMaximized, setLocalMaximized] = React.useState(false);
@@ -690,6 +691,75 @@ export default function MindMapCanvas({
           );
         })}
       </div>
+      {focus && pos[focus.nodeId] && isVisible(focus.nodeId) && (
+        <KeywordOrbit
+          focus={focus}
+          center={pos[focus.nodeId]}
+          pos={pos}
+          zoom={zoom}
+          isVisible={isVisible}
+          transform={`translate(${pan.x + off.x}px,${pan.y + off.y}px)`}
+          animate={!(drag.current || touching)}
+        />
+      )}
+    </div>
+  );
+}
+
+// Órbita do nó selecionado: a palavra prime fica logo abaixo do nó e as
+// palavras-chave da síntese giram em arco acima dele. Fica fora da camada com
+// escala para que os rótulos tenham tamanho de leitura em qualquer zoom.
+function KeywordOrbit({ focus, center, pos, zoom, isVisible, transform, animate }) {
+  const keys = focus.keys || [];
+  const cx = center.x * zoom;
+  const cy = center.y * zoom;
+  const root = center.depth === 0;
+  const rx = root ? 230 : 205;
+  const ry = root ? 128 : 112;
+  const spread = keys.length <= 2 ? 120 : keys.length === 3 ? 170 : 220;
+  const start = -90 - spread / 2;
+  const points = keys.map((k, i) => {
+    const a = ((start + (spread * (i + 0.5)) / keys.length) * Math.PI) / 180;
+    return { ...k, x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) };
+  });
+  const bridges = (focus.links || [])
+    .filter((l) => pos[l.from] && pos[l.to] && isVisible(l.from) && isVisible(l.to))
+    .map((l) => {
+      const a = pos[l.from];
+      const b = pos[l.to];
+      const ax = a.x * zoom, ay = a.y * zoom, bx = b.x * zoom, by = b.y * zoom;
+      const mx = (ax + bx) / 2, my = (ay + by) / 2;
+      const dx = bx - ax, dy = by - ay;
+      const len = Math.hypot(dx, dy) || 1;
+      const bend = Math.min(90, len * 0.18);
+      const qx = mx - (dy / len) * bend, qy = my + (dx / len) * bend;
+      return { ...l, d: `M${ax},${ay} Q${qx},${qy} ${bx},${by}`, lx: (ax + 2 * qx + bx) / 4, ly: (ay + 2 * qy + by) / 4 };
+    });
+  return (
+    <div className="qb-orbit" style={{ transform, transition: animate ? 'transform var(--dur-slow) var(--ease-standard)' : 'none' }}>
+      <svg width="1" height="1" style={{ position: 'absolute', overflow: 'visible' }} aria-hidden="true">
+        {bridges.map((b) => <path key={b.from + '>' + b.to} className="qb-orbit__bridge" d={b.d} />)}
+        {points.map((p) => <line key={p.text} className="qb-orbit__ray" data-state={p.state} x1={cx} y1={cy} x2={p.x} y2={p.y} />)}
+      </svg>
+      {bridges.filter((b) => b.label).map((b) => (
+        <span key={'l' + b.from + '>' + b.to} className="qb-orbit__link" style={{ left: b.lx, top: b.ly }} title={b.label}>{b.label}</span>
+      ))}
+      {points.map((p) => (
+        <span
+          key={p.text}
+          className="qb-orbit__key"
+          data-state={p.state}
+          data-active={focus.activeKey === p.text || undefined}
+          style={{ left: p.x, top: p.y }}
+          onPointerEnter={() => focus.onKeyHover?.(p.text)}
+          onPointerLeave={() => focus.onKeyHover?.(null)}
+        >
+          {p.display}
+        </span>
+      ))}
+      {focus.prime && (
+        <span className="qb-orbit__prime" style={{ left: cx, top: cy + (root ? 62 : 44) }} title="Ideia-chave">{focus.prime}</span>
+      )}
     </div>
   );
 }
