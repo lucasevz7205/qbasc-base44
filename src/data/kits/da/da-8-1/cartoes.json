@@ -24,11 +24,13 @@
     "tipo": "factual",
     "pergunta": "Em que consiste o paradigma pós-burocrático da Nova Governança Pública (NPG)?",
     "resposta": [
-      "Paradigma participativo focado em valor público, coordenação, colaboração, redes e arranjos colaborativos com participação dos beneficiários."
+      "Redes e arranjos colaborativos, com participação dos beneficiários nas políticas."
     ],
     "fonte": "3.2 Reformas Administrativas, cap. 3.11 (q. 4001945083, p. 59-60)",
     "derivedFrom": "da-8-1-c01",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Foca em valor público, coordenação e colaboração.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c01-b",
@@ -37,56 +39,61 @@
     "tipo": "contraste",
     "pergunta": "Qual é a relação histórica entre a Nova Governança Pública (NPG) e a Nova Gestão Pública (NPM)?",
     "resposta": [
-      "A NPG surgiu após a NPM, mantendo a lógica gerencial e incorporando suas lições aprendidas."
+      "A NPG sucede a NPM e mantém sua lógica gerencial."
     ],
     "fonte": "3.2 Reformas Administrativas, cap. 3.11 (q. 4001945083, p. 59-60)",
     "derivedFrom": "da-8-1-c01",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Incorpora as lições aprendidas com a NPM.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c02",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r1.2",
     "tema": "Conceito e Paradigma da NPG",
-    "pergunta": "O que significa afirmar que na Nova Governança Pública o Estado passa a ser plural e amplia sua inserção na sociedade?",
+    "pergunta": "Na Nova Governança Pública, o que significa dizer que o Estado é plural?",
     "resposta": [
-      "O Estado coordena múltiplos atores públicos e privados interdependentes na formulação e implementação das políticas públicas",
-      "Expande os meios de interlocução e de administração de conflitos de interesses, rompendo com a tradição de governo fechado e enclausurado na alta burocracia governamental"
+      "Coordena múltiplos atores públicos e privados interdependentes."
     ],
-    "fonte": "da-8.json, R4; Redes de cooperação (tópico 8.2), Parte A e Parte B; 8.3 Governabilidade, Governança e Accountability, seção 8.2 (p. 8)"
+    "fonte": "da-8.json, R4; Redes de cooperação (tópico 8.2), Parte A e Parte B; 8.3 Governabilidade, Governança e Accountability, seção 8.2 (p. 8)",
+    "explicacao": "Na formulação e implementação das políticas. Também expande a interlocução e a administração de conflitos de interesses, rompendo com o governo fechado e enclausurado na alta burocracia.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c03",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r1.3",
     "tema": "Conceito e Paradigma da NPG",
-    "pergunta": "Como muda o papel do gestor público e o foco da coordenação de processos na gestão de redes em comparação com estruturas hierárquicas tradicionais?",
+    "pergunta": "Na gestão de redes, que papel o gestor público passa a exercer?",
     "resposta": [
-      "Decisão, planejamento e avaliação exigem negociar e gerar consensos, definir regras de atuação, distribuir recursos e administrar a interação entre organizações",
-      "O gestor deixa de ser mero executor de planos internos e passa a ser negociador e articulador de processos interinstitucionais"
+      "Negociador e articulador de consensos."
     ],
-    "fonte": "Redes de cooperação (tópico 8.2), Parte A (Desafios da gestão de redes, p. 4); Decreto nº 9.203/2017, art. 4º, IV"
+    "fonte": "Redes de cooperação (tópico 8.2), Parte A (Desafios da gestão de redes, p. 4); Decreto nº 9.203/2017, art. 4º, IV",
+    "explicacao": "Deixa de ser mero executor de planos internos: decisão, planejamento e avaliação exigem negociar consensos, definir regras de atuação, distribuir recursos e administrar a interação entre organizações.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c04",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r1.4",
     "tema": "Conceito e Paradigma da NPG",
-    "pergunta": "Diferencie eficiência, eficácia e efetividade quanto ao foco (interno ou externo) e ao objeto avaliado.",
+    "pergunta": "Qual critério de desempenho mede o impacto que transforma a realidade social?",
     "resposta": [
-      "Eficiência: foco interno nos meios e custos (fazer bem, otimizando a utilização dos recursos disponíveis)",
-      "Eficácia: foco externo nos fins (fazer a coisa certa, atingindo os objetivos e metas traçados)",
-      "Efetividade: foco externo nos impactos e benefícios gerados (alcançar resultados que transformem a realidade social)"
+      "Efetividade."
     ],
-    "fonte": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 37)"
+    "fonte": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 37)",
+    "explicacao": "Foco externo nos impactos e benefícios gerados. Eficiência olha os meios e custos (foco interno); eficácia, o alcance de objetivos e metas (foco externo nos fins).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c05",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.1",
     "tema": "Evolução Histórica e Coordenação",
-    "pergunta": "Qual tipo de dominação fundamenta a burocracia weberiana e em que momento ocorre o controle administrativo nesse modelo?",
+    "pergunta": "Qual tipo de dominação fundamenta a burocracia weberiana?",
     "resposta": [
-      "Dominação racional-legal (baseada na crença na legalidade das normas e regulamentos)",
-      "Controle realizado sempre a priori (antes do acontecimento do ato), partindo de desconfiança prévia nos administradores e cidadãos"
+      "Dominação racional-legal."
     ],
-    "fonte": "da-8.json, R2; 2.1 Modelos de Administração Pública, seções 2.3 e 2.5"
+    "fonte": "da-8.json, R2; 2.1 Modelos de Administração Pública, seções 2.3 e 2.5",
+    "explicacao": "Baseada na crença na legalidade das normas e regulamentos. O momento do controle (a priori) está no cartão da-8-1-c23.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c06",
@@ -114,11 +121,13 @@
     "tipo": "factual",
     "pergunta": "No Gerencialismo Puro (1º estágio da Nova Administração Pública), como o usuário do serviço público é concebido?",
     "resposta": [
-      "Como contribuinte/financiador do sistema (taxpayer), com foco em eficiência e redução de custos."
+      "Como contribuinte que financia o sistema (taxpayer)."
     ],
     "fonte": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 36, 39-42)",
     "derivedFrom": "da-8-1-c06",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Foco em eficiência e redução de custos.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c06-b",
@@ -140,11 +149,13 @@
     "tipo": "factual",
     "pergunta": "Na Public Service Orientation — PSO (3º estágio da Nova Administração Pública), como o usuário do serviço público é concebido?",
     "resposta": [
-      "Como cidadão (titular de direitos e deveres), com foco em equidade, accountability e participação popular."
+      "Como cidadão, titular de direitos e deveres."
     ],
     "fonte": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 36, 39-42)",
     "derivedFrom": "da-8-1-c06",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Foco em equidade, accountability e participação popular.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c07",
@@ -152,11 +163,11 @@
     "tema": "Evolução Histórica e Coordenação",
     "pergunta": "Qual é a sequência histórica dos mecanismos centrais de coordenação da administração tradicional, da Nova Gestão Pública e da Nova Governança Pública?",
     "resposta": [
-      "Hierarquia (administração tradicional / burocracia)",
-      "Mercado (Nova Gestão Pública / NPM)",
-      "Redes (Nova Governança Pública / NPG — terceiro tipo de estrutura social segundo Miller, citado por Fleury)"
+      "Hierarquia, mercado e redes."
     ],
-    "fonte": "Redes de cooperação (tópico 8.2), Parte A (p. 2-3); da-8.json, R4"
+    "fonte": "Redes de cooperação (tópico 8.2), Parte A (p. 2-3); da-8.json, R4",
+    "explicacao": "Hierarquia na administração tradicional; mercado na Nova Gestão Pública; redes na Nova Governança Pública, terceiro tipo de estrutura social (Miller, citado por Fleury).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c08",
@@ -164,10 +175,11 @@
     "tema": "Evolução Histórica e Coordenação",
     "pergunta": "O surgimento de um novo modelo de gestão pública (como o gerencialismo ou a NPG) extingue os modelos anteriores na prática administrativa?",
     "resposta": [
-      "Não: os modelos teóricos de administração coexistiram e ainda coexistem até hoje, com predominância de algum deles",
-      "Os modelos se sucedem no tempo sem que qualquer um deles seja inteiramente abandonado ou substituído por completo"
+      "Não: coexistem até hoje, com predominância de algum deles."
     ],
-    "fonte": "da-8.json, Q12 (Stefan Fantini, n12 §2.3)"
+    "fonte": "da-8.json, Q12 (Stefan Fantini, n12 §2.3)",
+    "explicacao": "Os modelos se sucedem no tempo sem que nenhum seja inteiramente abandonado ou substituído.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c09",
@@ -207,23 +219,25 @@
     "tipo": "factual",
     "pergunta": "Na Teoria da Agência aplicada ao setor público, qual é a causa do conflito entre principal e agente?",
     "resposta": [
-      "Divergência de interesses somada à assimetria de informação (o agente detém mais informações que o principal)."
+      "Divergência de interesses somada à assimetria de informação."
     ],
     "fonte": "8.3 Governabilidade, Governança e Accountability, seção 8.2 (p. 10-12)",
     "derivedFrom": "da-8-1-c09",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "O agente detém mais informações que o principal.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c10",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r3.2",
     "tema": "Fundamentos Teóricos e Estruturais",
-    "pergunta": "Cite três características que definem os wicked problems na formulação de políticas públicas contemporâneas, segundo Capella.",
+    "pergunta": "Segundo Capella, os wicked problems admitem solução correta ou definitiva?",
     "resposta": [
-      "Ausência de formulação definitiva e instabilidade (sujeitos a múltiplas interpretações e contestação)",
-      "Impossibilidade de solução definitiva e inexistência de solução correta (apenas soluções melhores ou piores)",
-      "Interligação a diversos outros problemas e impossibilidade de testar soluções previamente (cada caso é único)"
+      "Não: só há soluções melhores ou piores."
     ],
-    "fonte": "12. 12. Políticas Públicas, seção Wicked Problems (Capella / Head, p. 9-10)"
+    "fonte": "12. 12. Políticas Públicas, seção Wicked Problems (Capella / Head, p. 9-10)",
+    "explicacao": "Também não têm formulação definitiva, são instáveis, interligados a outros problemas e não permitem testar soluções previamente (cada caso é único).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c11",
@@ -247,26 +261,30 @@
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r3.3",
     "tema": "Fundamentos Teóricos e Estruturais",
     "tipo": "contraste",
-    "pergunta": "Para Pires e Gomide, qual é a diferença entre ambiente institucional e arranjo institucional?",
+    "pergunta": "Para Pires e Gomide, que regras definem como os atores se coordenam numa política específica?",
     "resposta": [
-      "Ambiente institucional: regras gerais do sistema político, econômico e social. Arranjo institucional: regras específicas de coordenação entre atores numa política pública."
+      "O arranjo institucional."
     ],
     "fonte": "Redes de cooperação (tópico 8.2), Parte B (Arranjos institucionais, p. 5-6)",
     "derivedFrom": "da-8-1-c11",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "O ambiente institucional traz as regras gerais do sistema político, econômico e social.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c11-b",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r3.3",
     "tema": "Fundamentos Teóricos e Estruturais",
     "tipo": "contraste",
-    "pergunta": "Em políticas públicas, qual é a diferença entre coordenação horizontal e coordenação vertical?",
+    "pergunta": "Em políticas públicas, como se chama a coordenação entre União, estados e municípios?",
     "resposta": [
-      "Horizontal: entre setores do mesmo nível de governo. Vertical: entre União, estados e municípios."
+      "Coordenação vertical."
     ],
     "fonte": "Redes de cooperação (tópico 8.2), Parte B (Arranjos institucionais, p. 5-6)",
     "derivedFrom": "da-8-1-c11",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "A coordenação horizontal ocorre entre setores do mesmo nível de governo.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c12",
@@ -305,11 +323,13 @@
     "tipo": "factual",
     "pergunta": "Cite até três limites operacionais das redes de políticas públicas segundo Fleury e Börzel.",
     "resposta": [
-      "Accountability difícil, lentidão para construir consenso e responsabilidade diluída (além de instabilidade, exclusão e poder desigual)."
+      "Accountability difícil, lentidão no consenso e responsabilidade diluída."
     ],
     "fonte": "Redes de cooperação (tópico 8.2), Parte A (p. 3-4)",
     "derivedFrom": "da-8-1-c12",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Os outros limites são instabilidade, exclusão e poder desigual entre os membros.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c13",
@@ -335,11 +355,13 @@
     "tipo": "factual",
     "pergunta": "No Estado-rede proposto por Castells e analisado por Fleury, o Estado se enfraquece ou se transforma?",
     "resposta": [
-      "Se transforma — e não se enfraquece — ao liderar e articular atores públicos e privados com coordenação, flexibilidade e transparência."
+      "Se transforma, sem se enfraquecer, ao liderar e articular atores."
     ],
     "fonte": "Redes de cooperação (tópico 8.2), Parte A (p. 4, Castells e Fleury); da-8.json, R4 e DA-8-1-Q02",
     "derivedFrom": "da-8-1-c13",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Articula atores públicos e privados com coordenação, flexibilidade e transparência.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c13-b",
@@ -358,13 +380,13 @@
     "id": "da-8-1-c14",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r4.2",
     "tema": "Estado, Cidadão e Valor Público",
-    "pergunta": "Como a visão do indivíduo no PSO e na Nova Governança Pública (NPG) se distingue daquela adotada no Gerencialismo Puro e no Consumerism?",
+    "pergunta": "Na Nova Governança Pública, como é visto o destinatário das políticas públicas?",
     "resposta": [
-      "Gerencialismo Puro: indivíduo visto apenas como contribuinte/financiador do sistema (taxpayer)",
-      "Consumerism: indivíduo visto como cliente-usuário (relação de consumo sem garantia plena de isonomia)",
-      "PSO e NPG: indivíduo visto como cidadão ativo (titular de direitos e deveres) e beneficiário que participa da formulação das políticas públicas a ele direcionadas"
+      "Como cidadão ativo que participa da formulação das políticas."
     ],
-    "fonte": "3.2 Reformas Administrativas, cap. 3.11 (p. 59-60); 2.1 Modelos de Administração Pública, seção 2.6 (p. 39-42)"
+    "fonte": "3.2 Reformas Administrativas, cap. 3.11 (p. 59-60); 2.1 Modelos de Administração Pública, seção 2.6 (p. 39-42)",
+    "explicacao": "No PSO, cidadão titular de direitos e deveres; no Gerencialismo Puro, contribuinte (taxpayer); no Consumerism, cliente-usuário (relação de consumo sem garantia plena de isonomia).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c15",
@@ -372,11 +394,11 @@
     "tema": "Estado, Cidadão e Valor Público",
     "pergunta": "O que é valor público segundo a definição legal da política de governança da administração pública federal (Decreto nº 9.203/2017)?",
     "resposta": [
-      "Produtos e resultados gerados, preservados ou entregues pelas atividades de uma organização",
-      "Que representem respostas efetivas e úteis às necessidades ou às demandas de interesse público",
-      "E modifiquem aspectos do conjunto da sociedade ou de grupos específicos reconhecidos como destinatários legítimos de bens e serviços públicos"
+      "Produtos e resultados que respondem efetivamente às demandas de interesse público."
     ],
-    "fonte": "Decreto nº 9.203/2017, art. 2º, II (9. Decreto 9.203, p. 4)"
+    "fonte": "Decreto nº 9.203/2017, art. 2º, II (9. Decreto 9.203, p. 4)",
+    "explicacao": "Gerados, preservados ou entregues pelas atividades da organização, com respostas efetivas e úteis, que modifiquem aspectos da sociedade ou de grupos reconhecidos como destinatários legítimos de bens e serviços públicos (Decreto nº 9.203/2017, art. 2º, II).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c16",
@@ -402,11 +424,13 @@
     "tipo": "contraste",
     "pergunta": "Um governo pode possuir governabilidade sem possuir governança pública?",
     "resposta": [
-      "Sim: pode ter apoio político (governabilidade) e governar mal por falta de capacidade técnica, financeira e gerencial (governança)."
+      "Sim: pode ter apoio político e governar mal sem governança."
     ],
     "fonte": "8.3 Governabilidade, Governança e Accountability, seções 8.3 (p. 32-33) e 8.8 (q. 4001991600, p. 68)",
     "derivedFrom": "da-8-1-c16",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Governança, aqui, é a capacidade técnica, financeira e gerencial de governar.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c16-b",
@@ -415,31 +439,33 @@
     "tipo": "factual",
     "pergunta": "Por que uma governança pública fraca pode comprometer a governabilidade?",
     "resposta": [
-      "Porque gera insatisfação e desconfiança nos processos institucionais, aumentando a resistência da população e do Poder Legislativo."
+      "Gera insatisfação e desconfiança nos processos institucionais."
     ],
     "fonte": "8.3 Governabilidade, Governança e Accountability, seções 8.3 (p. 32-33) e 8.8 (q. 4001991600, p. 68)",
     "derivedFrom": "da-8-1-c16",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Isso aumenta a resistência da população e do Poder Legislativo.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c17",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r5.1",
     "tema": "Matrizes Comparativas e Armadilhas",
-    "pergunta": "Compare o tipo de controle e o critério de sucesso predominantes na Burocracia tradicional, na Nova Gestão Pública (NPM) e na Nova Governança Pública (NPG).",
+    "pergunta": "Na comparação Burocracia × NPM × NPG, que forma de controle predomina em cada modelo?",
     "resposta": [
-      "Burocracia: controle a priori dos meios e processos internos, com foco na conformidade formal e legal",
-      "NPM: controle a posteriori de metas e resultados, com foco na eficiência, qualidade e competição administrada",
-      "NPG: gestão adaptativa em redes colaborativas, com foco na efetividade, coordenação e entrega de valor público"
+      "Burocracia, a priori; NPM, a posteriori; NPG, gestão adaptativa em rede."
     ],
-    "fonte": "da-8.json, R2–R4; Redes de cooperação (tópico 8.2), Parte A (p. 2-4); Decreto nº 9.203/2017"
+    "fonte": "da-8.json, R2–R4; Redes de cooperação (tópico 8.2), Parte A (p. 2-4); Decreto nº 9.203/2017",
+    "explicacao": "Critério de sucesso: conformidade formal dos meios (burocracia); eficiência, qualidade e competição administrada (NPM); efetividade, coordenação e valor público (NPG).",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c18",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r5.2",
     "tema": "Matrizes Comparativas e Armadilhas",
-    "pergunta": "Qual é a diferença central de função entre governabilidade, governança pública e gestão pública?",
+    "pergunta": "Qual função distingue a governança pública da gestão e da governabilidade?",
     "resposta": [
-      "Governabilidade: sustentação política e legitimidade. Governança: direcionar, avaliar e monitorar (liderança, estratégia, controle). Gestão: planejar operações e executar planos."
+      "Avaliar, direcionar e monitorar."
     ],
     "fonte": "8.3 Governabilidade, Governança e Accountability, seções 8.1, 8.2, 8.3 e 8.7 (p. 4-8, 30-33, 59-63)",
     "originalAnterior": {
@@ -452,7 +478,9 @@
     },
     "tipo": "contraste",
     "reformuladoEm": "2026-11-23",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "Governabilidade: sustentação política e legitimidade. Gestão: planejar operações e executar planos.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c19",
@@ -460,7 +488,7 @@
     "tema": "Matrizes Comparativas e Armadilhas",
     "pergunta": "Entre os paradigmas pós-burocráticos, em que o Estado Neoweberiano (NWS) se distingue da Nova Governança Pública (NPG)?",
     "resposta": [
-      "O NWS (Pollitt e Bouckaert) reafirma a autoridade do Estado e princípios burocráticos com ferramentas seletivas da NPM; a NPG foca em redes, arranjos colaborativos e participação dos beneficiários."
+      "Reafirma a autoridade do Estado e os princípios burocráticos."
     ],
     "fonte": "3.2 Reformas Administrativas, cap. 3.11 (FGV 2025, q. 4001945083 e q. 4001987407, p. 59-60)",
     "originalAnterior": {
@@ -473,17 +501,159 @@
     },
     "tipo": "contraste",
     "reformuladoEm": "2026-11-23",
-    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    "reformuladoLote": "flashcards-metodologia-2026-11-23",
+    "explicacao": "O NWS (Pollitt e Bouckaert) adota ferramentas da NPM de modo seletivo; a NPG foca em redes, arranjos colaborativos e participação dos beneficiários.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "da-8-1-c20",
     "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r5.4",
     "tema": "Matrizes Comparativas e Armadilhas",
-    "pergunta": "Por que são falsas as afirmações de que as redes de políticas públicas possuem centro hierárquico único, eliminam o poder desigual e tornam a accountability mais clara?",
+    "pergunta": "A multiplicidade de atores nas redes torna a accountability mais clara?",
     "resposta": [
-      "Redes são estruturas policêntricas e horizontais (sem chefe único), mas a estrutura policêntrica não elimina a desigualdade de poder entre os membros",
-      "A presença de múltiplos participantes públicos e privados dilui a responsabilidade e torna a accountability mais difícil, e não mais clara"
+      "Não: dilui a responsabilidade e dificulta a accountability."
     ],
-    "fonte": "Redes de cooperação (tópico 8.2), Parte A (p. 2-4 e p. 13-14); da-8.json, R5 e DA-8-2-Q02"
+    "fonte": "Redes de cooperação (tópico 8.2), Parte A (p. 2-4 e p. 13-14); da-8.json, R5 e DA-8-2-Q02",
+    "explicacao": "Redes são policêntricas e horizontais, sem chefe único, mas isso não elimina a desigualdade de poder entre os membros.",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "da-8-1-c21",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r1.4a",
+    "tema": "Conceito e Paradigma da NPG",
+    "pergunta": "Qual critério de desempenho tem foco interno nos meios e custos?",
+    "resposta": [
+      "Eficiência."
+    ],
+    "explicacao": "Fazer bem: usar os recursos disponíveis da melhor maneira possível.",
+    "fonte": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 37-38)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c22",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r1.4a",
+    "tema": "Conceito e Paradigma da NPG",
+    "pergunta": "Fazer a coisa certa, atingindo os objetivos e metas traçados, define qual critério?",
+    "resposta": [
+      "Eficácia."
+    ],
+    "explicacao": "Foco externo nos fins.",
+    "fonte": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 37-38)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c23",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.1a",
+    "tema": "Evolução Histórica e Coordenação",
+    "pergunta": "Na burocracia weberiana, em que momento ocorre o controle administrativo?",
+    "resposta": [
+      "A priori, antes do acontecimento do ato."
+    ],
+    "explicacao": "Parte da desconfiança prévia nos administradores públicos e nos cidadãos.",
+    "fonte": "da-8.json, R2 e Q05–Q06; Redes de cooperação (tópico 8.2), Parte A (p. 2)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c24",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.1a",
+    "tema": "Evolução Histórica e Coordenação",
+    "pergunta": "Por que o modelo burocrático se tornou autorreferido?",
+    "resposta": [
+      "Voltou-se ao controle dos próprios processos (meios)."
+    ],
+    "explicacao": "Consequência do controle a priori e da desconfiança prévia; o mecanismo de coordenação é a hierarquia.",
+    "fonte": "da-8.json, R2 e Q05–Q06; Redes de cooperação (tópico 8.2), Parte A (p. 2)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c25",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.1b",
+    "tema": "Evolução Histórica e Coordenação",
+    "pergunta": "Na burocracia weberiana, como se classificam o excesso de formalismo e a resistência a mudanças?",
+    "resposta": [
+      "Como disfunções, não características do modelo ideal."
+    ],
+    "explicacao": "Outras disfunções: excesso de papel, apego extremo às normas, excesso de rigidez e despersonalização dos relacionamentos.",
+    "fonte": "da-8.json, R2 e Q07; 2.1 Modelos de Administração Pública, seção 2.5",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c26",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.1b",
+    "tema": "Evolução Histórica e Coordenação",
+    "pergunta": "Cite três características do tipo ideal da burocracia weberiana.",
+    "resposta": [
+      "Impessoalidade, meritocracia e hierarquia funcional."
+    ],
+    "explicacao": "Também profissionalização, especialização, padronização, previsibilidade, legalidade, formalidade nas comunicações e divisão do trabalho.",
+    "fonte": "da-8.json, R2 e Q07; 2.1 Modelos de Administração Pública, seção 2.5",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c27",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.2a",
+    "tema": "Evolução Histórica e Coordenação",
+    "pergunta": "Em que a Nova Administração Pública se inspirou para reformar o setor público?",
+    "resposta": [
+      "Nos princípios gerenciais das empresas privadas."
+    ],
+    "explicacao": "Sem se confundir integralmente com elas, dadas as peculiaridades do setor público.",
+    "fonte": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 32-36); 3.2 Reformas Administrativas (q. 4000040198 e q. 4002272360)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c28",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.2a",
+    "tema": "Evolução Histórica e Coordenação",
+    "pergunta": "Que mecanismo a NPM cria entre unidades e prestadores para aumentar a eficiência?",
+    "resposta": [
+      "Competição entre eles."
+    ],
+    "explicacao": "Ao lado de descentralização, horizontalização e flexibilização com controle de resultados a posteriori.",
+    "fonte": "da-8.json, R3; 2.1 Modelos de Administração Pública, seção 2.6 (p. 32-36); 3.2 Reformas Administrativas (q. 4000040198 e q. 4002272360)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c29",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.2b",
+    "tema": "Evolução Histórica e Coordenação",
+    "pergunta": "No Gerencialismo Puro, qual é o objetivo da descentralização?",
+    "resposta": [
+      "Reduzir gastos e o tamanho do aparato estatal."
+    ],
+    "fonte": "da-8.json, R3 e Q10–Q11; 2.1 Modelos de Administração Pública, seção 2.6 (p. 36, 39-42)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "da-8-1-c30",
+    "no": "kit-arr-da-8.1-nova-governanca-publica-2026-11-22-r2.2b",
+    "tema": "Evolução Histórica e Coordenação",
+    "pergunta": "No Consumerism, qual é o foco principal da gestão?",
+    "resposta": [
+      "Qualidade e efetividade dos serviços."
+    ],
+    "explicacao": "O objetivo da descentralização é aumentar a satisfação do cliente-usuário.",
+    "fonte": "da-8.json, R3 e Q10–Q11; 2.1 Modelos de Administração Pública, seção 2.6 (p. 36, 39-42)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
   }
 ]
