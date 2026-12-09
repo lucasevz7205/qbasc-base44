@@ -1,0 +1,1121 @@
+[
+  {
+    "id": "da101-c01",
+    "no": "r1.3",
+    "tema": "Abrangência",
+    "pergunta": "A Lei 14.133/2021 se aplica às empresas públicas e sociedades de economia mista? Que lei rege as licitações delas?",
+    "resposta": [
+      "Não (só a parte penal, art. 178).",
+      "Lei 13.303/2016."
+    ],
+    "fonte": "Art. 1º, § 1º",
+    "arquivadoPorDivisao": true,
+    "substituidoPor": [
+      "da101-c01-a",
+      "da101-c01-b"
+    ],
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c01-a",
+    "no": "r1.3",
+    "tema": "Abrangência",
+    "tipo": "factual",
+    "pergunta": "A Lei 14.133/2021 se aplica integralmente às empresas públicas e sociedades de economia mista?",
+    "resposta": [
+      "Não; aplica-se apenas a parte penal (art. 178), conforme art. 1º, § 1º."
+    ],
+    "fonte": "Art. 1º, § 1º",
+    "derivedFrom": "da101-c01",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c01-b",
+    "no": "r1.3",
+    "tema": "Abrangência",
+    "tipo": "factual",
+    "pergunta": "Qual lei rege as licitações e contratos das empresas públicas e sociedades de economia mista?",
+    "resposta": [
+      "Lei 13.303/2016 (ressalvada a parte penal da Lei 14.133/2021, art. 178)."
+    ],
+    "fonte": "Art. 1º, § 1º",
+    "derivedFrom": "da101-c01",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c02",
+    "no": "r1.5",
+    "tema": "Abrangência",
+    "pergunta": "Em que data a Lei 8.666/1993 foi revogada?",
+    "resposta": [
+      "30/12/2023."
+    ],
+    "fonte": "Art. 193"
+  },
+  {
+    "id": "da101-c03",
+    "no": "r2",
+    "tema": "Objetivos",
+    "pergunta": "Na Lei 14.133/2021 (art. 6º, LVI e LVII), qual é a diferença essencial entre sobrepreço e superfaturamento?",
+    "resposta": [
+      "Sobrepreço é vício de preço orçado ou contratado acima do mercado (mesmo antes do pagamento); superfaturamento exige dano efetivo ao patrimônio público (pagamento indevido)."
+    ],
+    "fonte": "Lei 14.133/2021, art. 6º, LVI e LVII",
+    "originalAnterior": {
+      "pergunta": "A Lei 14.133/2021 distingue sobrepreço (art. 6º, LVI) de superfaturamento (art. 6º, LVII). Classifique cada situação: (a) o orçamento da licitação fixa o preço de um serviço muito acima dos preços de referência do mercado; (b) a Administração paga por uma etapa da obra que não foi executada.",
+      "resposta": [
+        "(a) Sobrepreço: \"preço orçado para licitação ou contratado em valor expressivamente superior aos preços referenciais de mercado\" (inciso LVI). É um vício de preço, que pode existir antes de qualquer pagamento.",
+        "(b) Superfaturamento: \"dano provocado ao patrimônio da Administração\" (inciso LVII), por exemplo pela medição de quantidades maiores que as executadas. Exige prejuízo efetivo, isto é, pagamento indevido."
+      ]
+    },
+    "tipo": "contraste",
+    "reformuladoEm": "2026-11-23",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c04",
+    "no": "r2.1",
+    "tema": "Objetivos",
+    "pergunta": "Proposta mais vantajosa considera só o preço nominal ou também o ___ do objeto?",
+    "resposta": [
+      "Ciclo de vida."
+    ],
+    "fonte": "Art. 11, I"
+  },
+  {
+    "id": "da101-c05",
+    "no": "r4.1",
+    "tema": "Fases",
+    "pergunta": "Pela regra da Lei 14.133, a habilitação vem antes ou depois do julgamento das propostas?",
+    "resposta": [
+      "Depois (inversão só por ato motivado)."
+    ],
+    "fonte": "Art. 17"
+  },
+  {
+    "id": "da101-c06",
+    "no": "r5",
+    "tema": "Modalidades",
+    "pergunta": "Quais são as CINCO modalidades de licitação da Lei 14.133?",
+    "resposta": [
+      "Pregão.",
+      "Concorrência.",
+      "Concurso.",
+      "Leilão.",
+      "Diálogo competitivo."
+    ],
+    "fonte": "Art. 28",
+    "arquivadoPorDivisao": true,
+    "substituidoPor": [
+      "da101-c06-a",
+      "da101-c06-b"
+    ],
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c06-a",
+    "no": "r5",
+    "tema": "Modalidades",
+    "tipo": "lacuna",
+    "pergunta": "Na Lei 14.133/2021 (art. 28), além de pregão, concorrência, concurso e leilão, a quinta modalidade de licitação é o ___.",
+    "resposta": [
+      "Diálogo competitivo."
+    ],
+    "fonte": "Art. 28",
+    "derivedFrom": "da101-c06",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c06-b",
+    "no": "r5",
+    "tema": "Modalidades",
+    "tipo": "factual",
+    "pergunta": "Quais são as três modalidades clássicas da Lei 14.133/2021 voltadas a bens/serviços comuns, obras/serviços especiais e trabalho técnico/artístico com prêmio?",
+    "resposta": [
+      "Pregão, concorrência e concurso (art. 28)."
+    ],
+    "fonte": "Art. 28",
+    "derivedFrom": "da101-c06",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c07",
+    "no": "r5",
+    "tema": "Modalidades",
+    "pergunta": "Qual modalidade? (a) bens comuns; (b) obra de engenharia; (c) trabalho artístico com prêmio; (d) venda de imóvel; (e) solução inovadora complexa.",
+    "resposta": [
+      "(a) Pregão.",
+      "(b) Concorrência.",
+      "(c) Concurso.",
+      "(d) Leilão.",
+      "(e) Diálogo competitivo."
+    ],
+    "fonte": "Arts. 29 a 32",
+    "arquivadoPorDivisao": true,
+    "substituidoPor": [
+      "da101-c07-a",
+      "da101-c07-b",
+      "da101-c07-c"
+    ],
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c07-a",
+    "no": "r5",
+    "tema": "Modalidades",
+    "tipo": "aplicacao",
+    "pergunta": "Na Lei 14.133/2021 (art. 29), qual modalidade de licitação é obrigatória para aquisição de bens e serviços comuns?",
+    "resposta": [
+      "Pregão."
+    ],
+    "fonte": "Arts. 29 a 32",
+    "derivedFrom": "da101-c07",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c07-b",
+    "no": "r5",
+    "tema": "Modalidades",
+    "tipo": "aplicacao",
+    "pergunta": "Na Lei 14.133/2021 (art. 29), qual modalidade de licitação se aplica à contratação de obras de engenharia?",
+    "resposta": [
+      "Concorrência."
+    ],
+    "fonte": "Arts. 29 a 32",
+    "derivedFrom": "da101-c07",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c07-c",
+    "no": "r5",
+    "tema": "Modalidades",
+    "tipo": "aplicacao",
+    "pergunta": "Na Lei 14.133/2021 (arts. 30 a 32), quais modalidades correspondem respectivamente a trabalho artístico com prêmio, venda de imóvel e solução inovadora complexa?",
+    "resposta": [
+      "Trabalho artístico com prêmio: concurso.",
+      "Venda de imóvel: leilão.",
+      "Solução inovadora complexa: diálogo competitivo."
+    ],
+    "fonte": "Arts. 29 a 32",
+    "derivedFrom": "da101-c07",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c08",
+    "no": "r5.5",
+    "tema": "Modalidades",
+    "pergunta": "Diálogo competitivo: a comissão tem no mínimo quantos membros? Eles precisam ser de que tipo?",
+    "resposta": [
+      "3.",
+      "Servidores efetivos ou empregados públicos."
+    ],
+    "fonte": "Art. 32, § 1º, XI",
+    "arquivadoPorDivisao": true,
+    "substituidoPor": [
+      "da101-c08-a",
+      "da101-c08-b"
+    ],
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c08-a",
+    "no": "r5.5",
+    "tema": "Modalidades",
+    "tipo": "factual",
+    "pergunta": "No diálogo competitivo (Lei 14.133/2021, art. 32, § 1º, XI), qual é o número mínimo de membros da comissão de contratação?",
+    "resposta": [
+      "No mínimo 3 membros."
+    ],
+    "fonte": "Art. 32, § 1º, XI",
+    "derivedFrom": "da101-c08",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c08-b",
+    "no": "r5.5",
+    "tema": "Modalidades",
+    "tipo": "factual",
+    "pergunta": "No diálogo competitivo (Lei 14.133/2021, art. 32, § 1º, XI), qual vínculo funcional devem possuir os membros da comissão de contratação?",
+    "resposta": [
+      "Servidores efetivos ou empregados públicos."
+    ],
+    "fonte": "Art. 32, § 1º, XI",
+    "derivedFrom": "da101-c08",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c09",
+    "no": "r5.4",
+    "tema": "Modalidades",
+    "pergunta": "Qual o critério de julgamento do leilão? Ele tem fase de habilitação?",
+    "resposta": [
+      "Maior lance.",
+      "Não."
+    ],
+    "fonte": "Art. 31",
+    "arquivadoPorDivisao": true,
+    "substituidoPor": [
+      "da101-c09-a",
+      "da101-c09-b"
+    ],
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c09-a",
+    "no": "r5.4",
+    "tema": "Modalidades",
+    "tipo": "factual",
+    "pergunta": "Qual é o critério de julgamento obrigatório da modalidade leilão na Lei 14.133/2021 (art. 31)?",
+    "resposta": [
+      "Maior lance."
+    ],
+    "fonte": "Art. 31",
+    "derivedFrom": "da101-c09",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c09-b",
+    "no": "r5.4",
+    "tema": "Modalidades",
+    "tipo": "factual",
+    "pergunta": "A modalidade leilão na Lei 14.133/2021 (art. 31) possui fase de habilitação?",
+    "resposta": [
+      "Não."
+    ],
+    "fonte": "Art. 31",
+    "derivedFrom": "da101-c09",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c10",
+    "no": "r6",
+    "tema": "Contratação direta",
+    "pergunta": "Inexigibilidade ou dispensa? (a) competição inviável; (b) competição possível, mas a lei autoriza não licitar.",
+    "resposta": [
+      "(a) Inexigibilidade.",
+      "(b) Dispensa."
+    ],
+    "fonte": "Arts. 74 e 75"
+  },
+  {
+    "id": "da101-c11",
+    "no": "r6",
+    "tema": "Contratação direta",
+    "pergunta": "O rol de inexigibilidade (art. 74) é taxativo ou exemplificativo? E o de dispensa (art. 75)?",
+    "resposta": [
+      "Art. 74: exemplificativo.",
+      "Art. 75: taxativo."
+    ],
+    "fonte": "Arts. 74 e 75",
+    "arquivadoPorDivisao": true,
+    "substituidoPor": [
+      "da101-c11-a",
+      "da101-c11-b"
+    ],
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c11-a",
+    "no": "r6",
+    "tema": "Contratação direta",
+    "tipo": "factual",
+    "pergunta": "Na Lei 14.133/2021, o rol de inexigibilidade previsto no art. 74 é taxativo ou exemplificativo?",
+    "resposta": [
+      "Exemplificativo (admite outras situações de inviabilidade de competição)."
+    ],
+    "fonte": "Arts. 74 e 75",
+    "derivedFrom": "da101-c11",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c11-b",
+    "no": "r6",
+    "tema": "Contratação direta",
+    "tipo": "contraste",
+    "pergunta": "Em contraste com a inexigibilidade, como se classifica o rol de dispensa de licitação do art. 75 da Lei 14.133/2021?",
+    "resposta": [
+      "Taxativo (exaustivo), restringindo-se às hipóteses expressamente previstas em lei."
+    ],
+    "fonte": "Arts. 74 e 75",
+    "derivedFrom": "da101-c11",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da101-c12",
+    "no": "r6.3",
+    "tema": "Contratação direta",
+    "pergunta": "Serviços de publicidade e divulgação podem ser contratados por inexigibilidade (notória especialização)?",
+    "resposta": [
+      "Não: é vedado."
+    ],
+    "fonte": "Art. 74, III"
+  },
+  {
+    "id": "da101-c13",
+    "no": "r7.1",
+    "tema": "Contratação direta",
+    "pergunta": "Dispensa por valor (valores da lei): obras e serviços de engenharia abaixo de R$ ___; compras e outros serviços abaixo de R$ ___.",
+    "resposta": [
+      "100 mil.",
+      "50 mil."
+    ],
+    "fonte": "Art. 75, I e II"
+  },
+  {
+    "id": "da101-c14",
+    "no": "r7.4",
+    "tema": "Contratação direta",
+    "pergunta": "Na dispensa por emergência (art. 75, VIII), o prazo máximo é de 1 ano para concluir as parcelas de obras e serviços. O que o inciso veda quanto aos respectivos contratos?",
+    "resposta": [
+      "A prorrogação dos contratos.",
+      "A recontratação de empresa já contratada com base no inciso."
+    ],
+    "fonte": "Lei 14.133/2021, art. 75, VIII (literalidade)",
+    "originalAnterior": {
+      "pergunta": "Dispensa por emergência: as parcelas devem ser concluídas em no máximo ___; a prorrogação é permitida?",
+      "resposta": [
+        "1 ano.",
+        "Não."
+      ],
+      "fonte": "Art. 75, VIII"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
+  },
+  {
+    "id": "da101-c15",
+    "no": "r7.3",
+    "tema": "Contratação direta",
+    "pergunta": "Licitação deserta ou fracassada permite dispensa se realizada há menos de ___ e mantidas as ___ do edital.",
+    "resposta": [
+      "1 ano.",
+      "Condições."
+    ],
+    "fonte": "Art. 75, III"
+  },
+  {
+    "id": "da101-c16",
+    "no": "r8.1",
+    "tema": "Procedimentos",
+    "pergunta": "O sistema de registro de preços (SRP) é modalidade de licitação ou procedimento auxiliar?",
+    "resposta": [
+      "Procedimento auxiliar."
+    ],
+    "fonte": "Art. 78"
+  },
+  {
+    "id": "da101-comp-c01",
+    "no": "kit-20261121t103807-2845-r1.1.1",
+    "pergunta": "Responda de memória: além do preço de aquisição, o que a licitação considera ao buscar o resultado mais vantajoso?",
+    "resposta": [
+      "Ciclo de vida do objeto"
+    ],
+    "fonte": "Lei 14.133/2021, art. 11, I; PDF etapa 15, p. 3",
+    "refs": [
+      5
+    ],
+    "tema": "Objetivos e abrangência da Lei 14.133/2021"
+  },
+  {
+    "id": "da101-comp-c02",
+    "no": "kit-20261121t103807-2845-r1.2.2",
+    "pergunta": "Responda de memória: qual lei rege as licitações de empresas públicas e sociedades de economia mista?",
+    "resposta": [
+      "Lei 13.303/2016"
+    ],
+    "fonte": "Lei 14.133/2021, art. 1º, § 1º; PDF etapa 15, p. 4",
+    "refs": [
+      7
+    ],
+    "tema": "Objetivos e abrangência da Lei 14.133/2021"
+  },
+  {
+    "id": "da101-comp-c03",
+    "no": "kit-20261121t103807-2845-r1.2.2",
+    "pergunta": "Responda de memória: que matéria da Lei 14.133/2021 alcança também as estatais?",
+    "resposta": [
+      "Crimes em licitações e contratos"
+    ],
+    "fonte": "Lei 14.133/2021, art. 1º, § 1º, e art. 178; PDF etapa 15, p. 4",
+    "refs": [
+      7
+    ],
+    "tema": "Objetivos e abrangência da Lei 14.133/2021"
+  },
+  {
+    "id": "da101-comp-c04",
+    "no": "kit-20261121t103807-2845-r2.1.1",
+    "pergunta": "Responda de memória: que princípio é ferido quando o mesmo servidor elabora o termo de referência e fiscaliza o contrato?",
+    "resposta": [
+      "Segregação de funções"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º; PDF etapa 15, pp. 5 e 7",
+    "refs": [
+      9,
+      14
+    ],
+    "tema": "Princípios e agentes da contratação"
+  },
+  {
+    "id": "da101-comp-c05",
+    "no": "kit-20261121t103807-2845-r2.2.1",
+    "pergunta": "Responda de memória: quantos membros, no mínimo, compõem a comissão de contratação?",
+    "resposta": [
+      "Três"
+    ],
+    "fonte": "Lei 14.133/2021, art. 8º, § 2º; PDF etapa 15, p. 7",
+    "refs": [
+      13
+    ],
+    "tema": "Princípios e agentes da contratação"
+  },
+  {
+    "id": "da101-comp-c06",
+    "no": "kit-20261121t103807-2845-r3.1.1",
+    "pergunta": "Na ordem normal da Lei 14.133/2021, o que vem primeiro: julgamento ou habilitação?",
+    "resposta": [
+      "Julgamento"
+    ],
+    "fonte": "Lei 14.133/2021, art. 17; PDF etapa 15, p. 8",
+    "refs": [
+      15
+    ],
+    "tema": "Fases, prazos e impugnações"
+  },
+  {
+    "id": "da101-comp-c07",
+    "no": "kit-20261121t103807-2845-r3.1.2",
+    "pergunta": "Responda de memória: até quando qualquer pessoa pode impugnar o edital?",
+    "resposta": [
+      "Até 3 dias úteis antes da abertura do certame"
+    ],
+    "fonte": "Lei 14.133/2021, art. 164; PDF etapa 15, p. 12",
+    "refs": [
+      23
+    ],
+    "tema": "Fases, prazos e impugnações"
+  },
+  {
+    "id": "da101-comp-c08",
+    "no": "kit-20261121t103807-2845-r4.1.1",
+    "pergunta": "Responda de memória: para que objeto o pregão é obrigatório?",
+    "resposta": [
+      "Bens e serviços comuns",
+      "Inclusive serviços comuns de engenharia"
+    ],
+    "fonte": "Lei 14.133/2021, art. 6º, XLI, e art. 29; PDF etapa 15, p. 9",
+    "refs": [
+      17,
+      18
+    ],
+    "tema": "Modalidades e critérios de julgamento"
+  },
+  {
+    "id": "da101-comp-c09",
+    "no": "kit-20261121t103807-2845-r5.1.1",
+    "pergunta": "Responda de memória: onde o plano de contratações anual elaborado deve ser divulgado?",
+    "resposta": [
+      "Sítio eletrônico oficial"
+    ],
+    "fonte": "Lei 14.133/2021, art. 12, § 1º; PDF etapa 16, p. 3",
+    "refs": [
+      48
+    ],
+    "tema": "Fase preparatória e contratação direta"
+  },
+  {
+    "id": "da101-comp-c10",
+    "no": "kit-20261121t103807-2845-r5.1.2",
+    "pergunta": "Responda de memória: quantos elementos do estudo técnico preliminar são de inclusão obrigatória?",
+    "resposta": [
+      "Cinco"
+    ],
+    "fonte": "Lei 14.133/2021, art. 18, §§ 1º e 2º; PDF etapa 16, pp. 4-5",
+    "refs": [
+      50,
+      51
+    ],
+    "tema": "Fase preparatória e contratação direta"
+  },
+  {
+    "id": "da101-comp-c11",
+    "no": "kit-20261121t103807-2845-r5.1.3",
+    "pergunta": "Responda de memória: em que documento se apoia a fundamentação da contratação no termo de referência?",
+    "resposta": [
+      "Estudo técnico preliminar"
+    ],
+    "fonte": "Lei 14.133/2021, art. 6º, XXIII, b; PDF etapa 16, p. 5",
+    "refs": [
+      52
+    ],
+    "tema": "Fase preparatória e contratação direta"
+  },
+  {
+    "id": "da101-comp-c12",
+    "no": "kit-20261121t103807-2845-r5.2.3",
+    "pergunta": "Na dispensa por emergência ou calamidade (art. 75, VIII), em quanto tempo devem poder ser concluídas as parcelas de obras e serviços, e a partir de quando esse prazo é contado?",
+    "resposta": [
+      "Em até 1 ano.",
+      "Contado da data de ocorrência da emergência ou da calamidade."
+    ],
+    "fonte": "Lei 14.133/2021, art. 75, VIII",
+    "refs": [
+      60,
+      65
+    ],
+    "tema": "Fase preparatória e contratação direta",
+    "originalAnterior": {
+      "pergunta": "Responda de memória: qual é o prazo máximo do contrato firmado por dispensa emergencial?",
+      "resposta": [
+        "Um ano"
+      ],
+      "fonte": "Lei 14.133/2021, art. 75, VIII; PDF etapa 16, pp. 9 e 12"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
+  },
+  {
+    "id": "da-10-1-c01",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3",
+    "pergunta": "Além das normas da LINDB, o que a Lei 14.133 manda observar na aplicação?",
+    "resposta": [
+      "Os princípios expressos do art. 5º"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º (texto a conferir; ver pendências do mapa)",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c02",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1",
+    "pergunta": "Qual é o tema comum dos princípios que orientam a conduta de quem conduz a contratação?",
+    "resposta": [
+      "Conduta do agente público e o interesse que a contratação serve"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c03",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.1",
+    "pergunta": "Qual princípio limita a Administração a agir somente nos limites da lei?",
+    "resposta": [
+      "Legalidade"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c04",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.2",
+    "pergunta": "Qual princípio afasta favorecimento pessoal de quem decide?",
+    "resposta": [
+      "Impessoalidade"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c05",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.3",
+    "pergunta": "Qual princípio é o padrão ético amplo da conduta do agente e da Administração no procedimento?",
+    "resposta": [
+      "Moralidade"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c06",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.4",
+    "pergunta": "Qual princípio exige honestidade no exercício da função e no uso dos recursos públicos?",
+    "resposta": [
+      "Probidade administrativa"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c07",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.5",
+    "pergunta": "A quem a licitação serve, segundo o princípio do interesse público?",
+    "resposta": [
+      "À coletividade, e não ao interesse particular do agente ou de um licitante"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c08",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.2",
+    "pergunta": "Como se chama o princípio que manda tratar todos os licitantes do mesmo modo?",
+    "resposta": [
+      "Igualdade na disputa (isonomia)"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c09",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.2.1",
+    "pergunta": "Em quais fases do procedimento vale o tratamento isonômico aos licitantes?",
+    "resposta": [
+      "Todas as fases"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º; ligação com art. 11, II",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c10",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.3",
+    "pergunta": "Quais dois princípios tratam da abertura das informações e da fundamentação das decisões?",
+    "resposta": [
+      "Transparência",
+      "Motivação"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c11",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.3.1",
+    "pergunta": "Qual princípio trata do acesso amplo às informações do procedimento?",
+    "resposta": [
+      "Transparência"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c12",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.3.2",
+    "pergunta": "Quais razões uma decisão administrativa precisa explicitar para ser motivada?",
+    "resposta": [
+      "Razões de fato e de direito"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º (dispositivo específico a conferir)",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c13",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4",
+    "pergunta": "Quais dois princípios tornam as regras do certame estáveis e obrigatórias?",
+    "resposta": [
+      "Vinculação ao edital",
+      "Segurança jurídica"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c14",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4.1",
+    "pergunta": "A que ficam presos a Administração e os licitantes, quanto às regras do certame?",
+    "resposta": [
+      "Às regras do edital"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c15",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4.2",
+    "pergunta": "Qual princípio garante regras estáveis e previsíveis que o interessado pode conhecer antes de participar?",
+    "resposta": [
+      "Segurança jurídica"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c16",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4.3",
+    "pergunta": "Qual princípio exige exigências e decisões adequadas ao fim buscado, sem excesso?",
+    "resposta": [
+      "Razoabilidade"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c17",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4.4",
+    "pergunta": "Qual princípio compara o meio exigido com o objetivo, para que nenhuma exigência seja maior que a necessária?",
+    "resposta": [
+      "Proporcionalidade"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c18",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5",
+    "pergunta": "Como se chama o grupo de princípios voltados ao resultado da contratação e ao uso dos recursos?",
+    "resposta": [
+      "Resultado, eficiência e custo"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c19",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.1",
+    "pergunta": "Qual princípio trata do melhor uso dos meios e dos recursos no procedimento, isto é, do modo de agir?",
+    "resposta": [
+      "Eficiência"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c20",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.2",
+    "pergunta": "Qual princípio trata do resultado efetivamente alcançado pela contratação?",
+    "resposta": [
+      "Eficácia"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c21",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.3",
+    "pergunta": "Qual princípio trata da melhor relação entre custo e benefício?",
+    "resposta": [
+      "Economicidade"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c22",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.4",
+    "pergunta": "Qual princípio exige procedimento sem atrasos desnecessários e dentro dos prazos legais?",
+    "resposta": [
+      "Celeridade"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c23",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.5",
+    "pergunta": "Qual princípio do art. 5º liga a contratação a critérios econômicos, sociais e ambientais?",
+    "resposta": [
+      "Desenvolvimento nacional sustentável"
+    ],
+    "fonte": "Lei 14.133/2021, art. 5º; art. 11, IV (alcance a conferir)",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c24",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.6",
+    "pergunta": "Onde estão, no mapa principal, os princípios de planejamento, publicidade e competitividade?",
+    "resposta": [
+      "Em r2.1.1 e r2.1.2 do mapa principal"
+    ],
+    "fonte": "Mapa principal (r2.1), referência cruzada",
+    "tema": "Princípios expressos do art. 5º (lista completa)"
+  },
+  {
+    "id": "da-10-1-c25",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r4.1.4",
+    "pergunta": "Qual modalidade escolhe trabalho técnico, científico ou artístico, com cessão dos direitos patrimoniais ao vencedor?",
+    "resposta": [
+      "Concurso"
+    ],
+    "fonte": "Lei 14.133/2021, art. 6º, XXXIX; art. 28, III; art. 30",
+    "tema": "Concurso"
+  },
+  {
+    "id": "da-10-1-c26",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4",
+    "pergunta": "Qual critério define a dispensa de licitação do art. 75, I e II?",
+    "resposta": [
+      "Valor da contratação"
+    ],
+    "fonte": "Lei 14.133/2021, art. 75, I e II",
+    "tema": "Dispensa por valor (art. 75, I e II)"
+  },
+  {
+    "id": "da-10-1-c27",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.1",
+    "pergunta": "Qual inciso do art. 75 trata de obras e serviços de engenharia e também de serviços de manutenção de veículos automotores?",
+    "resposta": [
+      "Inciso I."
+    ],
+    "fonte": "Lei 14.133/2021, art. 75, I",
+    "tema": "Dispensa por valor (art. 75, I e II)",
+    "originalAnterior": {
+      "pergunta": "Qual inciso do art. 75 trata de obras e serviços de engenharia?",
+      "resposta": [
+        "Inciso I"
+      ],
+      "fonte": "Lei 14.133/2021, art. 75, I"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
+  },
+  {
+    "id": "da-10-1-c28",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.2",
+    "pergunta": "Nas dispensas por valor dos incisos I e II do art. 75, o aviso para obter propostas adicionais deve ser divulgado, preferencialmente, em que meio e por qual prazo mínimo?",
+    "resposta": [
+      "Em sítio eletrônico oficial.",
+      "Por no mínimo 3 dias úteis."
+    ],
+    "fonte": "Lei 14.133/2021, art. 75, § 3º",
+    "tema": "Dispensa por valor (art. 75, I e II)",
+    "originalAnterior": {
+      "pergunta": "Em qual portal eletrônico nacional a contratação por valor deve ser divulgada previamente?",
+      "resposta": [
+        "PNCP (Portal Nacional de Contratações Públicas)"
+      ],
+      "fonte": "Lei 14.133/2021, art. 75, § 3º (prazo a conferir)"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
+  },
+  {
+    "id": "da-10-1-c29",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.3",
+    "pergunta": "Para aferir os limites de dispensa por valor dos incisos I e II do art. 75, quais dois somatórios devem ser observados?",
+    "resposta": [
+      "O que a unidade gestora despendeu no exercício financeiro.",
+      "A despesa com objetos de mesma natureza (mesmo ramo de atividade)."
+    ],
+    "fonte": "Lei 14.133/2021, art. 75, § 1º, I e II",
+    "tema": "Dispensa por valor (art. 75, I e II)",
+    "originalAnterior": {
+      "pergunta": "O que a lei proíbe quando a Administração divide a despesa para caber no limite de valor?",
+      "resposta": [
+        "Fracionamento da despesa"
+      ],
+      "fonte": "Lei 14.133/2021, art. 75, § 1º (texto a conferir)"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
+  },
+  {
+    "id": "da-10-1-c30",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3",
+    "pergunta": "Na classificação usada para a contratação direta, quais são as três categorias e em quais artigos da Lei 14.133/2021 estão previstas?",
+    "resposta": [
+      "Inexigibilidade (art. 74).",
+      "Dispensa de licitação, ou licitação dispensável (art. 75).",
+      "Licitação dispensada (art. 76)."
+    ],
+    "fonte": "Lei 14.133/2021, arts. 74, 75 e 76; Estratégia, Aula 08",
+    "tema": "Classificação: inexigível, dispensável e dispensada",
+    "originalAnterior": {
+      "pergunta": "Quais são as três categorias de contratação sem disputa estudadas neste bloco?",
+      "resposta": [
+        "Inexigível",
+        "Dispensável",
+        "Dispensada (termo a verificar)"
+      ],
+      "fonte": "Lei 14.133/2021, arts. 74 e 75; termo 'dispensada' a verificar",
+      "reformuladoLote": "flashcards-metodologia-2026-11-23"
+    },
+    "tipo": "factual",
+    "reformuladoEm": "2026-11-23",
+    "reformuladoLote": "conferencia-lei-2026-11-28"
+  },
+  {
+    "id": "da-10-1-c31",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3.1",
+    "pergunta": "Em qual categoria a competição é inviável?",
+    "resposta": [
+      "Inexigível"
+    ],
+    "fonte": "Lei 14.133/2021, art. 74, caput",
+    "tema": "Classificação: inexigível, dispensável e dispensada"
+  },
+  {
+    "id": "da-10-1-c32",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3.2",
+    "pergunta": "Em qual categoria a competição é possível, mas a lei autoriza não licitar?",
+    "resposta": [
+      "Dispensável"
+    ],
+    "fonte": "Lei 14.133/2021, art. 75, caput",
+    "tema": "Classificação: inexigível, dispensável e dispensada"
+  },
+  {
+    "id": "da-10-1-c33",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3.3",
+    "pergunta": "Como se chama, na classificação da contratação direta, a hipótese em que a própria Lei determina que a alienação de bens ocorra sem licitação (art. 76)?",
+    "resposta": [
+      "Licitação dispensada (art. 76, I e II)."
+    ],
+    "fonte": "Lei 14.133/2021, art. 76; Estratégia, Aula 08",
+    "tema": "Classificação: inexigível, dispensável e dispensada",
+    "originalAnterior": {
+      "pergunta": "Qual termo a apostila do projeto usa para casos previstos em lei sem exigência de licitação?",
+      "resposta": [
+        "Licitação dispensada (termo da apostila; dispositivo a verificar)"
+      ],
+      "fonte": "Pesquisa pré-kit, trecho 69 (D Adm, Licitações parte 2, p. 68)"
+    },
+    "reformuladoLote": "conferencia-lei-2026-11-28"
+  },
+  {
+    "id": "da-10-1-c34",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6",
+    "pergunta": "Qual é o objetivo central da licitação?",
+    "resposta": [
+      "Selecionar a proposta mais vantajosa para a contratação"
+    ],
+    "fonte": "Lei 14.133/2021, art. 11, I (reconstrução do conceito; ver pendências)",
+    "tema": "Conceito e finalidade da licitação pública"
+  },
+  {
+    "id": "da-10-1-c35",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6",
+    "pergunta": "Quais administrações estão sujeitas às normas gerais de licitação?",
+    "resposta": [
+      "Administrações diretas, autárquicas e fundacionais",
+      "Da União, dos Estados, do DF e dos Municípios"
+    ],
+    "fonte": "Lei 14.133/2021, art. 1º",
+    "tema": "Conceito e finalidade da licitação pública"
+  },
+  {
+    "id": "da-10-1-c36",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6",
+    "pergunta": "Nas contratações diretas, que tipo de processo é exigido, mesmo sem competição?",
+    "resposta": [
+      "Processo de contratação direta, formal"
+    ],
+    "fonte": "Lei 14.133/2021, arts. 72, 74 e 75",
+    "tema": "Conceito e finalidade da licitação pública"
+  },
+  {
+    "id": "da-10-1-c37",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6.1",
+    "pergunta": "Qual é a natureza formal do procedimento licitatório?",
+    "resposta": [
+      "Administrativo, formal e seriado"
+    ],
+    "fonte": "Mapa principal (r6.1); Lei 14.133/2021, art. 1º (conferir a definição)",
+    "tema": "Conceito e finalidade da licitação pública"
+  },
+  {
+    "id": "da-10-1-c38",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6.2",
+    "pergunta": "Qual objetivo do art. 11 evita sobrepreço e superfaturamento?",
+    "resposta": [
+      "Evitar sobrepreço e superfaturamento"
+    ],
+    "fonte": "Lei 14.133/2021, art. 11, III",
+    "tema": "Conceito e finalidade da licitação pública"
+  },
+  {
+    "id": "da-10-1-c39",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6.3",
+    "pergunta": "Qual etapa antecede a licitação e é o planejamento da contratação?",
+    "resposta": [
+      "Fase preparatória (planejamento)"
+    ],
+    "fonte": "Lei 14.133/2021, art. 18",
+    "tema": "Conceito e finalidade da licitação pública"
+  },
+  {
+    "id": "da-10-1-c40",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7",
+    "pergunta": "Quantos procedimentos auxiliares o art. 78 da Lei 14.133 lista?",
+    "resposta": [
+      "Cinco"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, I a V",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da-10-1-c41",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7",
+    "pergunta": "Qual procedimento auxiliar admite todos os interessados que atendam aos requisitos?",
+    "resposta": [
+      "Credenciamento"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, I",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da-10-1-c42",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7",
+    "pergunta": "Qual procedimento auxiliar faz a avaliação de requisitos antes da licitação?",
+    "resposta": [
+      "Pré-qualificação"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, II",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da-10-1-c43",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7",
+    "pergunta": "Qual procedimento auxiliar serve para o cadastro de fornecedores em procedimentos futuros?",
+    "resposta": [
+      "Registro cadastral"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, V",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da-10-1-c44",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.1",
+    "pergunta": "Quem é admitido no credenciamento, e com qual condição?",
+    "resposta": [
+      "Todos os interessados que atendem aos requisitos, sem disputa entre eles"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, I",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da-10-1-c45",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.2",
+    "pergunta": "Quando ocorre a avaliação dos requisitos na pré-qualificação?",
+    "resposta": [
+      "Antes da licitação"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, II",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da-10-1-c46",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.3",
+    "pergunta": "O que os particulares apresentam no procedimento de manifestação de interesse?",
+    "resposta": [
+      "Estudos, soluções e projetos"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, III",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da-10-1-c47",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.4",
+    "pergunta": "Qual procedimento auxiliar registra preços para contratações futuras e frequentes?",
+    "resposta": [
+      "Sistema de registro de preços"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, IV",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  },
+  {
+    "id": "da-10-1-c48",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.5",
+    "pergunta": "Qual procedimento auxiliar mantém cadastro de fornecedores para uso futuro?",
+    "resposta": [
+      "Registro cadastral"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, V",
+    "tema": "Procedimentos auxiliares (art. 78)",
+    "arquivadoPorDuplicacao": true,
+    "duplicadoDe": "da-10-1-c43",
+    "motivoArquivamento": "Duplicação semântica exata de da-10-1-c43 (Registro cadastral, art. 78, V).",
+    "reformuladoLote": "flashcards-metodologia-2026-11-23"
+  },
+  {
+    "id": "da-10-1-c49",
+    "no": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7",
+    "pergunta": "Qual procedimento auxiliar ouve particulares para subsidiar a preparação de uma contratação?",
+    "resposta": [
+      "Procedimento de manifestação de interesse"
+    ],
+    "fonte": "Lei 14.133/2021, art. 78, III",
+    "tema": "Procedimentos auxiliares (art. 78)"
+  }
+]

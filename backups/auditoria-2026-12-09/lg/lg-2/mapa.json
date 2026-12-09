@@ -1,0 +1,319 @@
+{
+  "topico": "lg-2",
+  "materia": "lg",
+  "centro": "🧭 2 Categorias semânticas: gênero, número, pessoa, tempo, modo, aspecto e papéis semânticos",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1",
+      "cor": 1,
+      "t": "Gênero",
+      "n": "gênero gramatical × sexo · biforme, comum de dois gêneros, sobrecomum",
+      "x": {
+        "e": "Gênero é a distribuição de todos os substantivos em duas classes, masculino e feminino, e comanda a concordância. A relação com o sexo só existe em parte dos nomes de seres animados. Para Mattoso Câmara Jr., o feminino é a forma marcada (-a) e o masculino, a não marcada.",
+        "ex": "o colega / a colega (comum de dois gêneros) × a testemunha (sobrecomum).",
+        "trap": "Tomar gênero gramatical por sexo, ou confundir comum de dois gêneros (o artigo muda) com sobrecomum (nada muda).",
+        "src": "Etapa 05 (Cap. 2-A), 2.2"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1.1",
+          "t": "Gênero não é sexo",
+          "n": "todo substantivo tem gênero",
+          "x": {
+            "e": "Todo substantivo pertence a um gênero; o sexo só aparece em parte dos seres animados.",
+            "src": "Etapa 05 (Cap. 2-A), 2.2.1",
+            "trap": "Tomar gênero gramatical por sexo, ou confundir comum de dois gêneros (o artigo muda) com sobrecomum (nada muda)."
+          }
+        },
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1.2",
+          "t": "Cargo e pronome de tratamento",
+          "n": "cargo no feminino · adjetivo concorda com a pessoa",
+          "x": {
+            "e": "O cargo ocupado por mulher vai ao feminino, e o adjetivo ligado ao pronome de tratamento concorda com o sexo da pessoa.",
+            "src": "Etapa 05 (Cap. 2-A), 2.2.5",
+            "trap": "Tomar gênero gramatical por sexo, ou confundir comum de dois gêneros (o artigo muda) com sobrecomum (nada muda)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2",
+      "cor": 2,
+      "t": "Número",
+      "n": "singular genérico · coletivo · plural sem quantidade · referência",
+      "x": {
+        "e": "Número opõe singular e plural, mas o singular pode valer por muitos (coletivo, singular genérico) e o plural pode não indicar quantidade (os anais, vencimentos). O determinante pesa tanto quanto o número na referência.",
+        "ex": "O Deputado só poderá falar nos termos do Regimento (qualquer deputado).",
+        "trap": "Tratar a troca singular/plural como mero ajuste de concordância e esquecer que muda a referência.",
+        "src": "Etapa 05 (Cap. 2-A), 2.3"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2.1",
+          "t": "Singular que vale por muitos",
+          "n": "coletivo · singular genérico",
+          "x": {
+            "e": "Coletivo tem forma singular e pede verbo no singular; o singular genérico designa a classe inteira.",
+            "src": "Etapa 05 (Cap. 2-A), 2.3.3",
+            "trap": "Tratar a troca singular/plural como mero ajuste de concordância e esquecer que muda a referência."
+          }
+        },
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2.2",
+          "t": "Plural sem quantidade e referência",
+          "n": "anais · vencimentos · referência",
+          "x": {
+            "e": "Há nomes só plurais e plurais com outro sentido; a referência depende do determinante.",
+            "src": "Etapa 05 (Cap. 2-A), 2.3.4 e 2.3.5",
+            "trap": "Tratar a troca singular/plural como mero ajuste de concordância e esquecer que muda a referência."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3",
+      "cor": 3,
+      "t": "Pessoa",
+      "n": "eu · tu · não pessoa · nós inclusivo e exclusivo · concordância × sentido",
+      "x": {
+        "e": "Pessoa indica o papel na fala. Para Benveniste, só eu e tu são pessoas; ele é a não pessoa. Nós é eu + não eu, inclusivo ou exclusivo. Vossa Excelência e você são segunda pessoa no sentido e terceira na concordância; a gente é primeira do plural no sentido e terceira do singular na concordância.",
+        "ex": "Vossa Excelência tem a palavra: verbo na terceira, ouvinte designado.",
+        "trap": "Atribuir a Benveniste três pessoas equivalentes, ou ler a pessoa pela concordância e não pelo sentido.",
+        "src": "Etapa 05 (Cap. 2-A), 2.4"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3.1",
+          "t": "Pessoa e não pessoa",
+          "n": "Benveniste: eu, tu, não pessoa",
+          "x": {
+            "e": "Só eu e tu participam do ato de fala; ele pode ser ausente, coisa ou ninguém.",
+            "src": "Etapa 05 (Cap. 2-A), 2.4.1 e 2.4.2",
+            "trap": "Atribuir a Benveniste três pessoas equivalentes, ou ler a pessoa pela concordância e não pelo sentido."
+          }
+        },
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3.2",
+          "t": "Nós e concordância",
+          "n": "inclusivo × exclusivo · forma × sentido",
+          "x": {
+            "e": "Nós inclui ou exclui o ouvinte; pronomes de tratamento levam a concordância para a terceira pessoa.",
+            "src": "Etapa 05 (Cap. 2-A), 2.4.3 e 2.4.4",
+            "trap": "Atribuir a Benveniste três pessoas equivalentes, ou ler a pessoa pela concordância e não pelo sentido."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4",
+      "cor": 4,
+      "t": "Tempo",
+      "n": "tempo verbal × cronológico · Reichenbach · valores dos tempos",
+      "x": {
+        "e": "Tempo localiza a situação em relação ao momento da fala e é categoria dêitica. Tempo verbal não é tempo do relógio. Reichenbach usa três pontos: momento da fala, do evento e de referência. Os tempos têm usos derivados, como o futuro com valor de norma e o futuro do pretérito de não comprometimento.",
+        "ex": "Quando o Presidente abriu a sessão, o relator já tinha chegado (ME → MR → MF).",
+        "trap": "Ler o tempo pela época do fato e não pela forma, ou ignorar o uso derivado do tempo.",
+        "src": "Etapa 06 (Cap. 2-B), 2.5"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4.1",
+          "t": "Tempo verbal × cronológico",
+          "n": "presente com sentido de futuro",
+          "x": {
+            "e": "A forma do verbo não coincide, necessariamente, com a época do fato.",
+            "src": "Etapa 06 (Cap. 2-B), 2.5.1",
+            "trap": "Ler o tempo pela época do fato e não pela forma, ou ignorar o uso derivado do tempo."
+          }
+        },
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4.2",
+          "t": "Reichenbach e usos derivados",
+          "n": "ME, MR, MF · futuro de norma",
+          "x": {
+            "e": "Mais-que-perfeito = evento antes da referência, referência antes da fala.",
+            "src": "Etapa 06 (Cap. 2-B), 2.5.2 e 2.5.3",
+            "trap": "Ler o tempo pela época do fato e não pela forma, ou ignorar o uso derivado do tempo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5",
+      "cor": 5,
+      "t": "Modo e modalidade",
+      "n": "indicativo, subjuntivo, imperativo · epistêmica × deôntica",
+      "x": {
+        "e": "Modo é categoria do verbo (indicativo, subjuntivo, imperativo). Modalidade é a atitude do falante e tem vários meios de expressão: modos e tempos, verbos modais, advérbios e predicados cristalizados. Epistêmica: saber e crer. Deôntica: conduta e norma.",
+        "ex": "O deputado pode falar agora (deôntica: está autorizado).",
+        "trap": "Tomar modo por modalidade, ou ler poder e dever sempre como obrigação.",
+        "src": "Etapa 06 (Cap. 2-B), 2.6"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5.1",
+          "t": "Modo × modalidade",
+          "n": "verbo × atitude do falante",
+          "x": {
+            "e": "Modo é um dos meios de exprimir modalidade, não o único.",
+            "src": "Etapa 06 (Cap. 2-B), 2.6.1 e 2.6.2",
+            "trap": "Tomar modo por modalidade, ou ler poder e dever sempre como obrigação."
+          }
+        },
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5.2",
+          "t": "Epistêmica × deôntica",
+          "n": "certeza × obrigação",
+          "x": {
+            "e": "Poder e dever são ambíguos; em texto normativo, a leitura é, em regra, deôntica.",
+            "src": "Etapa 06 (Cap. 2-B), 2.6.3",
+            "trap": "Tomar modo por modalidade, ou ler poder e dever sempre como obrigação."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6",
+      "cor": 6,
+      "t": "Aspecto",
+      "n": "perfectivo × imperfectivo · perífrases · aspecto lexical",
+      "x": {
+        "e": "Aspecto não localiza a situação no tempo: mostra como ela é vista por dentro, como um todo (perfectivo) ou em seu desenrolar (imperfectivo). A definição de referência é de Comrie. Falou e falava são ambos passado; a diferença é de aspecto.",
+        "ex": "O orador falou por dez minutos (perfectivo) × O orador falava quando a luz caiu (imperfectivo).",
+        "trap": "Tomar perfectivo por \"curto\" e imperfectivo por \"longo\", ou tratar tem realizado como se fosse realizou.",
+        "src": "Etapa 06 (Cap. 2-B), 2.7"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.1",
+          "t": "Perfectivo e imperfectivo",
+          "n": "como um todo × por dentro",
+          "x": {
+            "e": "Perfectivo não quer dizer curto; imperfectivo não quer dizer longo.",
+            "src": "Etapa 06 (Cap. 2-B), 2.7.1 e 2.7.2",
+            "trap": "Tomar perfectivo por \"curto\" e imperfectivo por \"longo\", ou tratar tem realizado como se fosse realizou."
+          }
+        },
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6.2",
+          "t": "Perífrases e classes de Vendler",
+          "n": "tem + particípio · estado, atividade, processo, culminação",
+          "x": {
+            "e": "Boa parte do aspecto vem em perífrases; o aspecto lexical vem do predicado.",
+            "src": "Etapa 06 (Cap. 2-B), 2.7.3 e 2.7.4",
+            "trap": "Tomar perfectivo por \"curto\" e imperfectivo por \"longo\", ou tratar tem realizado como se fosse realizou."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7",
+      "cor": 1,
+      "t": "Papéis semânticos",
+      "n": "função sintática × papel · agente, causa, paciente, instrumento · grade temática",
+      "x": {
+        "e": "Papel semântico é o papel que um participante desempenha na situação descrita pelo verbo. Sujeito é função; agente é papel. O sujeito pode ser agente, paciente, experienciador, causa ou instrumento. Cada verbo traz uma grade de papéis, e adjuntos não são argumentos.",
+        "ex": "A chuva atrasou a sessão: sujeito com papel de causa.",
+        "trap": "Definir sujeito como \"quem pratica a ação\" e tratar todo sujeito como agente.",
+        "src": "Etapa 07 (Cap. 2-C), 2.8.1 a 2.8.4"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7.1",
+          "t": "Função × papel",
+          "n": "sujeito não é agente",
+          "x": {
+            "e": "O sujeito pode ter vários papéis; agente pede controle e intenção.",
+            "src": "Etapa 07 (Cap. 2-C), 2.8.2 e 2.8.3",
+            "trap": "Definir sujeito como \"quem pratica a ação\" e tratar todo sujeito como agente."
+          }
+        },
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7.2",
+          "t": "Grade temática",
+          "n": "argumentos × adjuntos",
+          "x": {
+            "e": "O verbo determina quantos participantes há e que papel cada um tem.",
+            "src": "Etapa 07 (Cap. 2-C), 2.8.4",
+            "trap": "Definir sujeito como \"quem pratica a ação\" e tratar todo sujeito como agente."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8",
+      "cor": 2,
+      "t": "Voz e nominalização",
+      "n": "ativa × passiva · agente apagado · a crítica do relator",
+      "x": {
+        "e": "Na passagem da voz ativa para a passiva, as funções mudam e os papéis ficam. A passiva sem agente e a nominalização escondem quem fez. De + nome, depois de nominalização, pode ser agente ou paciente. O termo com de que representa o paciente é complemento nominal; o que representa o agente é adjunto adnominal.",
+        "ex": "a leitura da ata (paciente) × a leitura do secretário (agente).",
+        "trap": "Achar que a troca de voz muda a cena, ou ler \"de + nome\" sempre como paciente.",
+        "src": "Etapa 07 (Cap. 2-C), 2.8.5 a 2.8.7"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8.1",
+          "t": "Voz e alternâncias",
+          "n": "mudam as funções, ficam os papéis",
+          "x": {
+            "e": "Aprovou-se o projeto: o Plenário (quando aparece) é agente e o projeto, paciente.",
+            "src": "Etapa 07 (Cap. 2-C), 2.8.5",
+            "trap": "Achar que a troca de voz muda a cena, ou ler \"de + nome\" sempre como paciente."
+          }
+        },
+        {
+          "id": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8.2",
+          "t": "Nominalização",
+          "n": "agente apagado · ambiguidade de \"de\"",
+          "x": {
+            "e": "A nominalização herda os participantes do verbo e pode calar o agente.",
+            "src": "Etapa 07 (Cap. 2-C), 2.8.6",
+            "trap": "Achar que a troca de voz muda a cena, ou ler \"de + nome\" sempre como paciente."
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "Gênero e número são as duas categorias do nome; ambas comandam a concordância.",
+      "de": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r1",
+      "para": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2"
+    },
+    {
+      "rotulo": "Número e referência levam à pessoa: quem a forma designa.",
+      "de": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r2",
+      "para": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3"
+    },
+    {
+      "rotulo": "Pessoa e tempo são categorias dêiticas: dependem de quem fala e de quando fala.",
+      "de": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r3",
+      "para": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4"
+    },
+    {
+      "rotulo": "Tempo e modo se combinam na mesma forma verbal.",
+      "de": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r4",
+      "para": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5"
+    },
+    {
+      "rotulo": "Tempo, modo e aspecto aparecem juntos na forma verbal.",
+      "de": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r5",
+      "para": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6"
+    },
+    {
+      "rotulo": "Aspecto e papéis dependem do predicado e de seus participantes.",
+      "de": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r6",
+      "para": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7"
+    },
+    {
+      "rotulo": "Os papéis ficam quando a voz muda e quando o verbo vira nome.",
+      "de": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r7",
+      "para": "kit-arr-lg-2-categorias-semanticas-2026-11-29-r8"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-2-CATEGORIAS-SEMANTICAS-2026-11-29": {}
+  }
+}

@@ -1,0 +1,818 @@
+{
+  "topico": "lg-3-6",
+  "materia": "lg",
+  "centro": "Compreensão interpretativa: propósito do autor, implícitos, fato × opinião",
+  "ramos": [
+    {
+      "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1",
+      "cor": 1,
+      "t": "Do literal ao interpretativo: propósito do autor",
+      "n": "Para que o texto existe: finalidade enunciada com verbo no infinitivo",
+      "conceito": "A compreensão interpretativa lê o que o texto dá a entender e para que foi escrito, e o propósito é a finalidade que o texto pretende realizar junto ao leitor.",
+      "refs": [
+        "E13 p.2",
+        "E13 p.3",
+        "E13 p.4",
+        "E13 p.11"
+      ],
+      "x": {
+        "e": "Bloco que parte da diferença entre ler o que o texto diz (nível literal) e ler o que ele dá a entender e para que foi escrito (nível interpretativo), e trata do propósito: a finalidade comunicativa do texto ou do trecho, isto é, aquilo que o texto pretende realizar junto ao leitor. O propósito se enuncia com verbo no infinitivo (informar, convencer, orientar) e se reconhece por pistas linguísticas, sendo o gênero a mais forte. A banca pergunta tanto pela finalidade do texto inteiro quanto pela função de um trecho.",
+        "ex": "Mesmo acontecimento, três textos: (a) “A comissão aprovou ontem o relatório por doze votos a três” (informar); (b) “A aprovação do relatório é um passo importante, e o Plenário não deveria adiá-lo” (convencer); (c) “Os membros que desejarem apresentar destaques devem fazê-lo até as dezoito horas” (orientar). O tema é o mesmo; muda o que cada texto quer fazer (E13 p.3).",
+        "trap": "Acertar o assunto e errar o verbo (propósito pelo tema), ou confundir o propósito com o efeito sobre o leitor (E13 p.14).",
+        "src": "Etapa 13 · Cap. 3.6, p. 2–4, 11, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.1",
+          "t": "Literal × interpretativo × crítico",
+          "n": "O que diz × o que dá a entender e para quê × o que autoriza concluir",
+          "conceito": "Os três níveis de leitura do edital separam a informação de superfície (3.1), o implícito e o propósito (3.6) e a validação de conclusões (3.7).",
+          "refs": [
+            "E13 p.2",
+            "E13 p.3",
+            "A3 p.62"
+          ],
+          "trap": "A origem teórica da tripartição não foi localizada pela própria apostila (“verificar”); a A3 usa outra terminologia (compreender = localizar o explícito; interpretar = deduzir por pistas).",
+          "sobreposicao": "Os níveis já aparecem em lg-3-1 r2.1; aqui só como porta de entrada, com foco no nível interpretativo.",
+          "x": {
+            "e": "O capítulo situa três níveis de leitura, que diz serem os do edital: literal (“o que o texto diz?”, resposta nas palavras do texto, Cap. 3.1), interpretativo (“o que dá a entender? para que foi escrito? o que nele é fato e o que é juízo?”, resposta no texto, mas não na superfície) e crítico (“que conclusões o texto autoriza e quais não autoriza?”, Cap. 3.7). Este tópico 3.6 trata do nível interpretativo. Exemplo da fonte: “A reunião de hoje começou às dez horas, como sempre” diz literalmente o horário; interpretativamente, destaca a pontualidade rotineira e, dita a quem chegou às onze, serve de censura. Incerteza da fonte: a E13 (p.3) afirma que a origem teórica dessa tripartição “não foi localizada em fonte aberta” e marca “verificar”. Divergência d2 (não resolvida): a A3 (p.62) usa outra terminologia, em que compreender é localizar informação explícita, sem inferência, e interpretar é depreender, deduzir por pistas e inferir um subtexto que não está explícito, mas “está pressuposto” (sentido amplo, não o técnico de Ducrot). Este mapa segue a terminologia do edital e da E13.",
+            "trap": "Atribuir a tripartição literal × interpretativo × crítico a um autor ou teoria: a própria apostila avisa que não localizou a origem (“verificar”). Misturar as duas terminologias (a “interpretar” da A3 não é o “pressuposto” de Ducrot).",
+            "src": "Etapa 13 · Cap. 3.6, p. 2–3; 3. Leitura. Compreensão literal, Ide.txt, p. 62"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.2",
+          "t": "Propósito ≠ tema ≠ ideia principal",
+          "n": "Para quê (infinitivo) × de que se fala × afirmação (tese)",
+          "conceito": "O propósito se enuncia com verbo no infinitivo (informar, convencer, orientar), o tema diz de que se fala e a ideia principal é uma afirmação.",
+          "refs": [
+            "E13 p.3",
+            "E13 p.11",
+            "E13 p.14"
+          ],
+          "trap": "Pegadinha 4 (propósito pelo tema): o item acerta o assunto e erra o verbo, dizendo informar onde o texto critica.",
+          "x": {
+            "e": "Propósito é a finalidade comunicativa do texto, o “para quê” (informar, convencer, orientar). Não se confunde com o tema, que diz de que se fala, nem com a ideia principal, que é uma afirmação (a tese, Cap. 3.2). O teste de forma: o propósito se enuncia com verbo no infinitivo; a ideia principal é uma frase afirmativa. Exemplo da fonte: “convencer de que…” (propósito) × “o prazo deve ser ampliado” (ideia principal). Mnemônico da fonte: propósito é verbo; ideia é frase.",
+            "trap": "Pegadinha 4 (propósito pelo tema): o item acerta o assunto e erra o verbo, dizendo que o texto “informa” quando ele critica (E13 p.14).",
+            "src": "Etapa 13 · Cap. 3.6, p. 3, 11, 14"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.3",
+          "t": "Pistas do propósito e gêneros típicos",
+          "n": "Gênero, modo verbal, pessoa, léxico avaliativo e o que o texto pede ao leitor",
+          "conceito": "O propósito se reconhece por pistas linguísticas e pelo gênero, que é a pista mais forte.",
+          "refs": [
+            "E13 p.2",
+            "E13 p.3",
+            "E13 p.4"
+          ],
+          "provas": [
+            "E13 Questão 1 (Cebraspe 2014, Câmara dos Deputados; gabarito E): primeira pessoa, tom coloquial e ironia indicam crônica opinativa, não ensaio acadêmico (E13 p.19, p.22)"
+          ],
+          "x": {
+            "e": "Reconhece-se o propósito por pistas, e o gênero é a pista mais forte: quem reconhece um requerimento já sabe que o texto pede algo. As demais pistas são o modo verbal (indicativo, imperativo, infinitivo, futuro do presente), a pessoa (3ª pessoa de relato × 1ª pessoa de opinião; a tabela de propósitos da E13, p.3, só dá 3ª pessoa para informar/relatar, e a 1ª pessoa como pista de opinião vem do gabarito da Questão 1, E13 p.22, e é inferência do mapa), o léxico avaliativo e o que o texto pede ao leitor. A tabela do capítulo lista oito propósitos (informar/relatar, explicar, persuadir/convencer, instruir/orientar, prescrever/normatizar, solicitar, registrar/documentar, criticar/avaliar), cada um com pistas e gêneros típicos; o agrupamento em três blocos abaixo é classificação do mapa, não da fonte.",
+            "ex": "Questão 1 (Cebraspe 2014, Câmara dos Deputados; gabarito E): primeira pessoa (“não sei mais”, “vejo aí”, “na minha lúgubre opinião”), tom coloquial, ironia e juízo pessoal sobre o Brasil indicam crônica opinativa, e não ensaio acadêmico (E13 p.19, 22).",
+            "trap": "Deduzir o gênero ou o propósito pelo assunto: tratar de tema histórico não define o gênero nem o propósito (Questão 1, E13 p.22).",
+            "src": "Etapa 13 · Cap. 3.6, p. 2–4, 19, 22"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.3.1",
+              "t": "Informar, explicar e registrar",
+              "n": "3ª pessoa, indicativo, dados e fontes; definições e isto é; sequência e quem fala",
+              "conceito": "Textos que informam, explicam ou registram trazem dados, definições ou a sequência dos acontecimentos, como notícia, ata, verbete e registro de debates.",
+              "refs": [
+                "E13 p.3"
+              ],
+              "x": {
+                "e": "Textos que informam, explicam ou registram trazem dados, definições ou a sequência dos fatos. Informar/relatar: 3ª pessoa, verbos no indicativo e dados, datas e fontes (notícia, ata, relatório). Explicar: definições, exemplos e expressões como “isto é” e “porque” (verbete, texto didático, nota técnica). Registrar/documentar: sequência dos acontecimentos e identificação de quem fala (ata, registro de debates). Incremento (glosa do mapa): indicativo é o modo verbal em que o fato é apresentado como real.",
+                "src": "Etapa 13 · Cap. 3.6, p. 3"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.3.2",
+              "t": "Persuadir e criticar",
+              "n": "Tese, argumentos, léxico avaliativo, deve/é preciso; juízos, comparações, ironia",
+              "conceito": "Textos que persuadem ou criticam trazem tese, juízos de valor e modalizadores de dever, como artigo de opinião, discurso, voto, editorial e resenha.",
+              "refs": [
+                "E13 p.3"
+              ],
+              "x": {
+                "e": "Textos que persuadem ou criticam tomam posição, e a posição aparece em marcas. Persuadir/convencer: tese, argumentos, léxico avaliativo (palavras que carregam juízo) e formas de dever como “deve” e “é preciso” (artigo de opinião, discurso, voto). Criticar/avaliar: juízos de valor, comparações e ironia (resenha, editorial, comentário). A fonte classifica como convencer o exemplo “A aprovação do relatório é um passo importante, e o Plenário não deveria adiá-lo”. As marcas de opinião são detalhadas no ramo 5.",
+                "src": "Etapa 13 · Cap. 3.6, p. 3"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.3.3",
+              "t": "Instruir, prescrever e solicitar",
+              "n": "Imperativo ou infinitivo, evite/prefira; é vedado/compete; solicito/requeiro",
+              "conceito": "Textos que orientam, normatizam ou pedem usam formas injuntivas, futuro do presente ou presente normativo e verbos de pedido, como manual, lei, regimento, ofício e requerimento.",
+              "refs": [
+                "E13 p.3",
+                "E13 p.17",
+                "E13 p.19"
+              ],
+              "x": {
+                "e": "Textos que orientam, normatizam ou pedem usam formas que mandam ou pedem algo. Instruir/orientar: imperativo ou infinitivo, passos, “evite”, “prefira” (manual, tutorial, aviso). Prescrever/normatizar: futuro do presente ou presente, “é vedado”, “compete” (lei, regimento, ato). Solicitar: “solicito”, “requeiro” e justificativa do pedido (ofício, requerimento). Infinitivo com valor injuntivo é o que dá ordem ou recomendação: no Texto 3.6-C (Manual de redação da Câmara), “Jamais usar” e “Evitar” funcionam como ordem e recomendação, e o texto tem propósito instrucional (Item 12, gabarito C). No Texto 3.6-B (MRPR 3.5), “Não há lugar” e “deve ser isenta” revelam caráter normativo (Item 7, gabarito C).",
+                "trap": "Tratar “Jamais usar” e “Evitar” como o mesmo grau de imposição: jamais veda sem exceção; evitar recomenda e admite exceção, registrada entre parênteses no próprio texto (Item 15, gabarito E; E13 p.17, 19).",
+                "src": "Etapa 13 · Cap. 3.6, p. 3, 16–17, 18–19"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.4",
+          "t": "Propósito do texto, do trecho, declarado e aparente",
+          "n": "Trecho serve para exemplificar, provar, conceder, ironizar ou antecipar objeção; notícia pode persuadir",
+          "conceito": "A banca pergunta tanto pela finalidade do texto inteiro quanto pela função de um trecho, e o propósito pode vir declarado (MRPR 5.1.6, I, a) ou ter de ser inferido, às vezes contra a aparência.",
+          "refs": [
+            "E13 p.4",
+            "E13 p.14"
+          ],
+          "provas": [
+            "E13 Questão 6 (Cebraspe 2019, SLU/DF; gabarito E): o item inverte o alvo da crítica do trecho (E13 p.21, p.23)",
+            "E13 Questão 7 (Cebraspe 2026, CM Boa Vista, adaptada; gabarito C): repetição de “O que faz do Brasil o Brasil” como recurso que conduz à tese (E13 p.21, p.23)",
+            "E13 Questão 11 (Cebraspe 2025, Fundação Inoversasul; gabarito C segundo a apostila): o propósito de afirmar uma identidade linguística brasileira não está numa frase pronta, decorre do conjunto de argumentos (E13 p.22, p.23)"
+          ],
+          "x": {
+            "e": "A banca pergunta pelo propósito do texto (“O texto tem por objetivo…”, “O autor pretende…”; responder com a tese e o gênero em mente) e pelo do trecho (“O autor menciona os dados do segundo parágrafo para…”, “As aspas em X indicam…”, “A pergunta que inicia o texto serve para…”; responder com a função do trecho na hierarquia de ideias: exemplificar, provar, conceder, ironizar, antecipar objeção, Cap. 3.2). O propósito pode vir declarado (“Este relatório apresenta…”, “Solicito…”; o MRPR, item 5.1.6, I, a, exige da introdução do expediente que apresente “o objetivo da comunicação”) ou ter de ser inferido, e pode haver distância entre o aparente e o real: texto com forma de notícia, mas com seleção de fatos e adjetivos que conduzem a uma conclusão, informa na aparência e persuade de fato.",
+            "ex": "Questão 7 (Cebraspe 2026, CM Boa Vista, adaptada; gabarito C): a repetição de “O que faz do Brasil o Brasil” conduz o leitor à resposta, que é a tese do autor. Questão 8 (mesmo texto; gabarito C): a mudança de foco do famoso para o anônimo sugere que o país se reconhece mais no povo comum do que nos ícones (E13 p.21, 23). Questão 11 (Cebraspe 2025, Fundação Inoversasul; gabarito C segundo a apostila): na carta de Mário de Andrade, o propósito de afirmar um modo brasileiro de dizer, a partir da colocação pronominal, não aparece em uma frase pronta, mas decorre do conjunto de argumentos (E13 p.22, 23).",
+            "trap": "Inverter o alvo da crítica do trecho: na Questão 6 (Cebraspe 2019, SLU/DF; gabarito E), o autor reconhece que a desigualdade de gênero explica a reação da senhora (“é compreensível”) e critica o momento da indignação (“cedo demais”); o item dizia que ele questionava a desigualdade (E13 p.21, 23).",
+            "src": "Etapa 13 · Cap. 3.6, p. 4, 14, 21–23"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r2",
+      "cor": 2,
+      "t": "Atos de fala: forma × função",
+      "n": "Propósito = ato ilocucionário; efeito não depende só do autor; declaração pode ser pedido",
+      "conceito": "A teoria dos atos de fala explica o propósito como aquilo que se faz ao dizer e mostra que a forma da frase pode não coincidir com o ato realizado.",
+      "refs": [
+        "E13 p.4",
+        "E13 p.10",
+        "E13 p.11"
+      ],
+      "x": {
+        "e": "Bloco sobre a teoria dos atos de fala (Austin e Searle), que explica o propósito como aquilo que se faz ao dizer. O propósito do autor corresponde ao ato ilocucionário; o efeito alcançado (perlocucionário) não depende só do autor; e a forma da frase (declaração, pergunta, elogio) pode não coincidir com o ato realizado (pedido, afirmação, crítica). O bloco termina nos três nomes teóricos que o capítulo dá ao propósito.",
+        "ex": "“O tempo de Vossa Excelência está esgotado” é declarativa, mas é um pedido para que o orador conclua (E13 p.4).",
+        "trap": "Dar como propósito o efeito (“o texto convence o leitor”) ou ler a forma da frase como se fosse o ato realizado (E13 p.14).",
+        "src": "Etapa 13 · Cap. 3.6, p. 4, 10–11, 14–15"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r2.1",
+          "t": "Três atos de Austin",
+          "n": "Locucionário (dizer) · ilocucionário (fazer ao dizer) · perlocucionário (efeito)",
+          "conceito": "O propósito do autor corresponde ao ato ilocucionário; o perlocucionário é o efeito alcançado, que não depende só do autor.",
+          "refs": [
+            "E13 p.4",
+            "E13 p.10",
+            "E13 p.15"
+          ],
+          "trap": "Pegadinha 5 (propósito pelo efeito): “O texto convence o leitor de que...”; convencer é efeito, o propósito é tentar convencer.",
+          "x": {
+            "e": "Austin distingue três atos em todo enunciado: o locucionário (dizer algo), o ilocucionário (o que se faz ao dizer: afirmar, pedir, prometer, advertir) e o perlocucionário (o efeito alcançado pelo dizer). O propósito do autor corresponde ao segundo. O terceiro não depende só do autor: um texto feito para convencer pode não convencer, e por isso item que confunde propósito com efeito está errado. Mnemônico da fonte: dizer, fazer ao dizer, causar por dizer. Situação na fonte: conferido em Fontana (2004) (✓); o título da obra de Austin (How to Do Things with Words, 1962; trad. bras. Quando dizer é fazer, 1990) está marcado “verificar”.",
+            "trap": "Pegadinha 5 (propósito pelo efeito): “O texto convence o leitor de que…”. Convencer é efeito; o propósito é tentar convencer (E13 p.14). Não confunda: ilocucionário (o que o autor pretende) × perlocucionário (o que de fato acontece com o leitor) (E13 p.11).",
+            "src": "Etapa 13 · Cap. 3.6, p. 4, 10–11, 14–15"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r2.2",
+          "t": "Atos de fala indiretos (Searle)",
+          "n": "“O tempo de Vossa Excelência está esgotado” declara, mas pede que o orador conclua",
+          "conceito": "No ato de fala indireto um ato é realizado por meio de outro, de modo que declaração, pergunta ou elogio podem funcionar como pedido, afirmação ou crítica.",
+          "refs": [
+            "E13 p.2",
+            "E13 p.4",
+            "E13 p.11",
+            "E13 p.16"
+          ],
+          "tabela": [
+            [
+              "Declaração → pedido",
+              [
+                "A sala está muito barulhenta. (= façam silêncio)"
+              ]
+            ],
+            [
+              "Pergunta → pedido",
+              [
+                "O senhor poderia concluir?"
+              ]
+            ],
+            [
+              "Pergunta → afirmação (pergunta retórica)",
+              [
+                "Quem ganha com o adiamento? (= ninguém ganha)"
+              ]
+            ],
+            [
+              "Elogio → crítica (ironia)",
+              [
+                "Brilhante ideia, marcar a votação para a véspera do feriado."
+              ]
+            ]
+          ],
+          "trap": "Pegadinha 6 (forma tomada por função): pergunta retórica lida como dúvida real; ironia lida como elogio. Pegadinha 11: atos indiretos atribuídos a Austin.",
+          "provas": [
+            "E13 Questão 4 (Cebraspe 2019, SLU/DF; gabarito E): ironia sobre os “dias inúteis”; o propósito é criticar a régua da produtividade (E13 p.20, p.23)"
+          ],
+          "x": {
+            "e": "No ato de fala indireto, noção de Searle, um ato é realizado por meio de outro: a frase tem a forma de uma coisa e a função de outra. A tabela do capítulo mostra quatro casos: declaração que vale por pedido (“A sala está muito barulhenta” = façam silêncio); pergunta que vale por pedido (“O senhor poderia concluir?”); pergunta que vale por afirmação, a pergunta retórica, cuja resposta já está dada (“Quem ganha com o adiamento?” = ninguém ganha); e elogio que vale por crítica, a ironia (“Brilhante ideia, marcar a votação para a véspera do feriado”). Por isso a forma da frase não basta para dizer o propósito. Situação na fonte: conferido em Fontana (2004) (✓); o título da obra de Searle (Indirect Speech Acts, 1975) está marcado “verificar”.",
+            "ex": "Questão 4 (Cebraspe 2019, SLU/DF; gabarito E): o autor reproduz ironicamente a lógica de quem chama os dias de trabalho de “úteis” e o lazer de “inútil”; o propósito é criticar a régua da produtividade, e não proibir as atividades de segunda a sexta (E13 p.20, 23). Item 4 (gabarito C): o pedido para o orador concluir exemplifica o ato indireto (E13 p.16, 18).",
+            "trap": "Pegadinha 6 (forma tomada por função): pergunta retórica lida como dúvida real; ironia lida como elogio. Pegadinha 11: atribuir os atos indiretos a Austin, quando são de Searle (E13 p.14).",
+            "src": "Etapa 13 · Cap. 3.6, p. 2, 4, 11, 14, 16, 20, 23"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r2.3",
+          "t": "Três nomes teóricos para o propósito",
+          "n": "Intencionalidade (Beaugrande e Dressler) · finalidade (Charaudeau) · ato ilocucionário (Austin)",
+          "conceito": "Três teorias tratam do propósito com nomes próprios: critério de textualidade centrado no produtor, componente do contrato de comunicação e ato realizado ao dizer.",
+          "refs": [
+            "E13 p.4",
+            "E13 p.11",
+            "E13 p.15"
+          ],
+          "trap": "Teoria nomeada: o item troca o nome do conceito e o autor (ex.: finalidade atribuída a Beaugrande e Dressler).",
+          "sobreposicao": "Intencionalidade como fator de textualidade está em lg-3-1 r1.3a; aqui só a correspondência com o propósito.",
+          "x": {
+            "e": "O capítulo mostra que três teorias tratam do propósito, cada uma com o seu nome: a linguística textual (Beaugrande e Dressler) o chama de intencionalidade, um dos critérios de textualidade centrado no produtor do texto (Cap. 5.2); a semiolinguística (Charaudeau) o chama de finalidade, um dos componentes do contrato de comunicação (Cap. 5.1); a teoria dos atos de fala (Austin) o chama de ato ilocucionário, o que se faz ao dizer. Obras de referência indicadas: Introduction to Text Linguistics (1981), para Beaugrande e Dressler; estudos de semiolinguística, para Charaudeau. Aqui interessa só a correspondência com o propósito; os conceitos completos estão em outros capítulos.",
+            "trap": "Trocar o nome do conceito e o autor (por exemplo, atribuir “finalidade” a Beaugrande e Dressler): exemplo do mapa (classificação analítica); a E13 formaliza a pegadinha de autores trocados (nº 11) para Ducrot, Grice e Austin/Searle (E13 p.14).",
+            "src": "Etapa 13 · Cap. 3.6, p. 4, 10–11, 15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3",
+      "cor": 3,
+      "t": "Posto e pressuposto (Ducrot)",
+      "n": "Pressuposto: dado como sabido, inscrito na língua, acionado por uma palavra",
+      "conceito": "Ducrot separa o que a frase afirma (posto), o que ela dá como já sabido por causa de uma marca linguística (pressuposto) e o que o ouvinte conclui (subentendido).",
+      "refs": [
+        "E13 p.2",
+        "E13 p.5",
+        "E13 p.6",
+        "E13 p.7",
+        "E13 p.11"
+      ],
+      "x": {
+        "e": "Ducrot separa o que um enunciado comunica em três camadas: o posto (o que se afirma), o pressuposto (o que a frase apresenta como já sabido e fora de discussão, por causa de uma palavra ou construção) e o subentendido (o que o ouvinte conclui a partir da situação). O pressuposto está inscrito na língua e, por isso, tem endereço: achar a palavra que o aciona confirma que ele existe. Mnemônico da fonte (P-P-S): posto é o que digo; pressuposto, o que dou como sabido; subentendido, o que deixo você concluir.",
+        "ex": "“O relator deixou de comparecer às reuniões”: posto, não comparece agora; pressuposto, comparecia antes; subentendido possível, perdeu o interesse (E13 p.2, 5).",
+        "trap": "Chamar de subentendido o que é acionado por uma palavra, como “deixou de” (Item 2, gabarito E; E13 p.15, 18).",
+        "src": "Etapa 13 · Cap. 3.6, p. 2, 5–7, 11, 14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3.1",
+          "t": "Três camadas: posto, pressuposto, subentendido",
+          "n": "“O relator deixou de comparecer”: não comparece · comparecia · perdeu o interesse",
+          "conceito": "As três camadas diferem em onde estão (palavras, marca na língua, situação), de quem é a responsabilidade e se o locutor pode negar que as disse.",
+          "refs": [
+            "E13 p.2",
+            "E13 p.5",
+            "E13 p.6",
+            "E13 p.14"
+          ],
+          "trap": "Item que chama de subentendido o que é acionado por “deixou de” (E13 Item 2, gabarito E).",
+          "x": {
+            "e": "Em “O relator deixou de comparecer às reuniões”, o posto é que ele não comparece agora; o pressuposto é que ele comparecia antes (ninguém deixa de fazer o que nunca fez); o subentendido possível é que perdeu o interesse ou deveria ser substituído, conclusão que depende da situação. As camadas diferem em quatro pontos. O que são: o que se afirma; o que se apresenta como já sabido e fora de discussão; o que o ouvinte conclui. Onde estão: nas palavras; inscrito na língua, com palavra ou construção que o aciona; fora da frase, no contexto, “da ordem do retórico”. De quem é a responsabilidade: do locutor (quem fala); compartilhada entre locutor e ouvinte; do ouvinte. Se o locutor pode negar que disse: o posto, não; o pressuposto, não, sem se contradizer (◐); o subentendido, sim, “eu não disse isso” (◐). Na fonte, ✓ marca o conferido (França, 2012, que remete a O dizer e o dito) e ◐ o parcialmente conferido. Incremento (glosa do mapa): “da ordem do retórico” indica que o subentendido depende da situação de fala, e não da gramática da frase. Divergência teórica 1 (da própria E13, p.11): a pressuposição é da língua (Ducrot a trata como parte do sentido do enunciado) ou do uso (outras abordagens a tratam como fenômeno pragmático, ◐)? Para a prova, pressuposto é o implícito que tem marca no texto: diante de “pressupõe-se”, procure a palavra que o aciona.",
+            "trap": "Item 2 (gabarito E): dizer que a informação de que o relator antes comparecia é subentendido, “pois só pode ser recuperada com base na situação”. A informação é acionada pela locução “deixou de” e vale em qualquer situação; subentendido seria a conclusão de que ele perdeu o interesse (E13 p.15, 18).",
+            "src": "Etapa 13 · Cap. 3.6, p. 2, 5–6, 11, 14"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3.2",
+          "t": "Pressuposto resiste à negação e à pergunta",
+          "n": "“Não deixou de comparecer?” — comparecia continua de pé",
+          "conceito": "O pressuposto é a informação não afirmada que precisa ser verdadeira para a frase fazer sentido, e permanece quando a frase é negada ou perguntada, ao contrário do posto.",
+          "refs": [
+            "E13 p.6",
+            "E13 p.14",
+            "E13 p.15"
+          ],
+          "trap": "Pegadinha 1 (pressuposto invertido): “continua sem avaliação” pressupõe que já estava sem; o item diz que antes havia.",
+          "x": {
+            "e": "Pressuposto é a informação que não é afirmada, mas tem de ser verdadeira para a frase fazer sentido, e que uma marca linguística permite recuperar; para Ducrot, a pressuposição é parte integrante do sentido dos enunciados (✓ França, 2012). Dois testes correntes, ambos ◐ (parcialmente conferidos na fonte): negação e pergunta. “O relator não deixou de comparecer” e “O relator deixou de comparecer?” mantêm o pressuposto de pé (ele comparecia), enquanto o posto muda. Mnemônico da fonte: negue a frase; o que sobrar é pressuposto.",
+            "trap": "Pegadinha 1 (pressuposto invertido): “continua sem avaliação” pressupõe que já estava sem avaliação, e o item diz que antes havia. Item 17 (gabarito E): “continua sem avaliação externa” não permite inferir que o programa já foi avaliado antes (E13 p.14, 18–19).",
+            "src": "Etapa 13 · Cap. 3.6, p. 6, 14–15, 18–19"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3.3",
+          "t": "Marcadores de pressuposição",
+          "n": "Verbos de mudança e factivos, advérbios, afixos, adjetivos e estruturas",
+          "conceito": "O pressuposto é acionado por itens da língua, e achar a palavra que o aciona é o modo de confirmar que ele existe.",
+          "refs": [
+            "E13 p.2",
+            "E13 p.6",
+            "A3 p.37"
+          ],
+          "x": {
+            "e": "O pressuposto é acionado por itens da língua, como verbos, adjetivos e advérbios, e achar a palavra que o aciona é o modo de confirmar que ele existe. A tabela do capítulo traz nove famílias de marcadores, cada uma com exemplo e pressuposto: verbos de mudança ou permanência, verbos factivos, advérbios, prefixos e formas, adjetivos e numerais, expressão definida, oração adjetiva, oração temporal e comparação. Incerteza da fonte (◐): a lista reúne os casos que os manuais costumam apresentar, e a fonte aberta consultada confirma o princípio com outros exemplos; os dois testes (negação e pergunta) também são ◐. No “Em um minuto” (p.2) a fonte resume: deixar de, continuar, voltar a, ainda, já, também, até, de novo, lamentar, re-, ex-.",
+            "trap": "Afirmar um pressuposto sem apontar a palavra que o aciona: sem a palavra, o implícito é subentendido ou extrapolação (E13 p.7–8).",
+            "src": "Etapa 13 · Cap. 3.6, p. 2, 6–8; 3. Leitura. Compreensão literal, Ide.txt, p. 37"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3.3.1",
+              "t": "Verbos de mudança, permanência e factivos",
+              "n": "deixar de, voltar a, continuar, tornar-se; lamentar, saber, reconhecer, descobrir",
+              "conceito": "Verbos de mudança ou permanência pressupõem o estado anterior, e verbos factivos pressupõem que o conteúdo da oração que os completa é verdadeiro.",
+              "refs": [
+                "E13 p.6",
+                "E13 p.9",
+                "E13 p.12",
+                "E13 p.13"
+              ],
+              "x": {
+                "e": "Verbos de mudança ou permanência (deixar de, parar de, começar a, passar a, continuar, permanecer, tornar-se, voltar a) dão como existente o estado anterior: “A comissão voltou a reunir-se” pressupõe que já se reunia antes e havia parado. Verbos factivos (lamentar, saber, perceber, descobrir, esquecer, reconhecer; lista da E13, p.6) são os que dão como verdadeiro o conteúdo da oração que os completa. Incremento (glosa do mapa): essa explicação não está na E13, que só traz o rótulo “verbos factivos” e o exemplo. Exemplo da fonte: “O autor lamenta que o prazo tenha sido reduzido” pressupõe que o prazo foi reduzido. No Texto 3.6-A, “reconhecem que o prazo ficou curto” (E13 p.12) pressupõe que o prazo ficou curto, e o autor não precisou afirmá-lo (comentário “O verbo reconhecem trabalha pelo autor”, E13 p.13).",
+                "trap": "Inverter o estado anterior: “continua sem avaliação” não admite que antes houvesse avaliação (Pegadinha 1, E13 p.14). O verbo reconhecer é factivo (E13 p.6) e também figura entre os verbos de dizer avaliativos (E13 p.9); admitir só consta desta segunda lista, e não entre os factivos. A ligação com r5.4.3 é classificação analítica do mapa.",
+                "src": "Etapa 13 · Cap. 3.6, p. 6, 9, 12–14"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3.3.2",
+              "t": "Advérbios, afixos, adjetivos e estruturas",
+              "n": "ainda, já, também, até, só; re-, ex-; novo, segundo; expressão definida, oração adjetiva, temporal, comparação",
+              "conceito": "Advérbios, prefixos, adjetivos e numerais ordinais e certas construções (expressão definida, oração adjetiva, oração temporal, comparação) dão algo como já existente.",
+              "refs": [
+                "E13 p.6",
+                "A3 p.37"
+              ],
+              "divergencia": "A A3 (p.37) inclui “agora” entre os operadores de introdução de pressupostos; a E13 não o lista. Não resolvido.",
+              "x": {
+                "e": "Advérbios (ainda, já, também, até, só, de novo, novamente, não… mais), prefixos e formas (re-, ex-), adjetivos e numerais (novo, outro, primeiro, último, segundo) e certas construções (expressão definida, oração adjetiva, oração temporal, comparação) dão como já existente algo que a frase não afirma. Exemplos do capítulo: “O parecer ainda não foi lido” (espera-se que seja lido); “Até a oposição votou a favor” (outros votaram a favor; a oposição era a menos esperada); “A proposta foi reapresentada” (já tinha sido apresentada); “A segunda emenda foi rejeitada” (houve uma primeira); “Os erros do relatório serão corrigidos” (o relatório tem erros); “Os deputados, que já conheciam o texto, votaram rápido” (conheciam o texto); “Depois que o relator renunciou, o debate parou” (o relator renunciou); “Este parecer é mais claro que o anterior” (houve um parecer anterior). Divergência d3 (não resolvida): a A3 (p.37) lista “já”, “ainda” e “agora” como operadores que introduzem pressupostos; a E13 (p.6) lista ainda e já, mas não inclui “agora”.",
+                "trap": "Tratar “agora” como marcador de pressuposição sem saber de qual fonte o item parte: só a A3 o lista, e a E13 não (classificação analítica; não resolvida). Trocar o pressuposto de “ainda”: “O parecer ainda não foi lido” não diz que já foi lido, mas que se espera que seja lido.",
+                "src": "Etapa 13 · Cap. 3.6, p. 6; 3. Leitura. Compreensão literal, Ide.txt, p. 37"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3.4",
+          "t": "Pressuposto como estratégia argumentativa",
+          "n": "“Quando a comissão vai corrigir as falhas?” — quem responde já aceitou as falhas",
+          "conceito": "Como o pressuposto é apresentado como indiscutível, ele passa sem exame, e para recusá-lo é preciso sair da pergunta e negar o que ela dá por assentado.",
+          "refs": [
+            "E13 p.6",
+            "E13 p.7",
+            "E13 p.16"
+          ],
+          "x": {
+            "e": "Por ser apresentado como indiscutível, o pressuposto passa sem exame, e por isso serve de estratégia argumentativa. Em (a) “O relatório tem falhas, e a comissão precisa corrigi-las”, a existência das falhas é posta e pode ser contestada. Em (b) “Quando a comissão vai corrigir as falhas do relatório?”, ela é pressuposta pela expressão definida “as falhas do relatório”, e quem responde “na próxima semana” já a aceitou. Para recusar, é preciso sair da pergunta e negar o que ela dá por assentado: “O relatório não tem falhas”. Na leitura, o cuidado é: ao identificar a tese, examinar também o que o texto dá por assentado sem defender.",
+            "ex": "Item 6 (gabarito C): a pergunta pressupõe que o relatório tem falhas, e a resposta “Na próxima semana” não contesta esse pressuposto (E13 p.16, 18).",
+            "trap": "Achar que se contestou o pressuposto só porque se respondeu à pergunta: quem responde apenas ao “quando” aceita o que a pergunta pressupõe (Item 6, E13 p.18).",
+            "src": "Etapa 13 · Cap. 3.6, p. 6–7, 16, 18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r4",
+      "cor": 4,
+      "t": "Subentendido, implicatura e limite do implícito",
+      "n": "Conclusão do ouvinte pelo contexto; Grice calcula; implícito não é invenção",
+      "conceito": "O subentendido depende da situação e é responsabilidade do ouvinte, Grice o explica pela cooperação e pelas máximas, e todo implícito precisa ter endereço no texto.",
+      "refs": [
+        "E13 p.2",
+        "E13 p.7",
+        "E13 p.8",
+        "E13 p.11",
+        "E13 p.12"
+      ],
+      "x": {
+        "e": "Bloco sobre o implícito que não está preso a uma palavra e sobre o limite do que se pode ler nas entrelinhas. O subentendido é a conclusão que o ouvinte tira da situação, é responsabilidade dele e o locutor pode negá-lo. Grice explica como o ouvinte chega a essas conclusões (Princípio da Cooperação, máximas, implicatura). O limite: implícito é o que o texto autoriza, e todo implícito tem endereço, uma palavra (pressuposto) ou um contexto (subentendido). Se não for possível apontar o endereço, é extrapolação.",
+        "trap": "Pegadinha 2 (subentendido tratado como afirmação), pegadinha 3 (extrapolação) e pegadinha 11 (autores trocados) (E13 p.14).",
+        "src": "Etapa 13 · Cap. 3.6, p. 2, 7–8, 11–12, 14–15"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r4.1",
+          "t": "Subentendido: pode ser desfeito e recusado",
+          "n": "“O parecer fica pronto hoje?” — “O relator viajou ontem.” (= não)",
+          "conceito": "O subentendido é a conclusão que o ouvinte tira apoiado na situação, que nenhuma palavra obriga, que pode ser desfeita e que o locutor pode negar ter dito, o que serve à insinuação e à ironia.",
+          "refs": [
+            "E13 p.7",
+            "E13 p.13",
+            "E13 p.14"
+          ],
+          "trap": "Pegadinha 2 (subentendido tratado como afirmação): “O texto afirma que...” para algo que ele apenas sugere.",
+          "provas": [
+            "E13 Questão 3 (Cebraspe 2019, SLU/DF; gabarito C): “Como em todas as tardes” autoriza depreender rotina (E13 p.20, p.23)",
+            "E13 Questão 2 (Cebraspe 2014, Câmara dos Deputados; gabarito C): “brincadeira” com valor jocoso como informação implícita (E13 p.20, p.23)"
+          ],
+          "x": {
+            "e": "Subentendido é uma conclusão que o ouvinte tira, apoiado na situação e no que sabe do mundo, e que nenhuma palavra da frase obriga. No diálogo “O parecer fica pronto hoje?” / “O relator viajou ontem.”, a resposta não diz não; o ouvinte conclui que não, porque supõe que a resposta tem relação com a pergunta. Duas consequências: o subentendido pode ser desfeito (“Viajou, mas deixou o texto assinado”) e o locutor pode recusá-lo (“Eu só disse que ele viajou”), o que torna a insinuação e a ironia tão úteis no debate. Divergência d4 (não resolvida): o gabarito comentado da Questão 3 (E13 p.23) chama de “subentendida” a rotina depreendida de “como em todas as tardes”, embora a própria E13 (p.5 e 7) defina subentendido como conclusão que nenhuma palavra da frase obriga e a expressão funcione como marca linguística. Hipótese de estudo: o item da Questão 3 pede só se a informação é autorizada (divergência teórica 4); por isso não usar a Questão 3 para ensinar a etiqueta subentendido × pressuposto.",
+            "ex": "Questão 3 (Cebraspe 2019, SLU/DF; gabarito C): “Como em todas as tardes” e o presente do indicativo autorizam depreender que Adílson frequenta habitualmente o local. Questão 2 (Cebraspe 2014, Câmara dos Deputados; gabarito C): “brincadeira” usada de forma jocosa é informação implícita autorizada pela escolha lexical (E13 p.20, 23).",
+            "trap": "Pegadinha 2 (subentendido tratado como afirmação): “O texto afirma que…” para algo que ele apenas sugere (E13 p.14).",
+            "src": "Etapa 13 · Cap. 3.6, p. 5, 7, 13–14, 20, 23"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r4.2",
+          "t": "Grice: cooperação, máximas e implicatura",
+          "n": "Quantidade, qualidade, relação, modo; implicatura conversacional × convencional",
+          "conceito": "Grice explica o implícito pelo Princípio da Cooperação e por quatro máximas, chamando de implicatura o que o falante comunica além do que diz, conversacional (calculável pelo contexto) ou convencional (presa ao sentido de palavras).",
+          "refs": [
+            "E13 p.2",
+            "E13 p.7",
+            "E13 p.10",
+            "E13 p.11",
+            "E13 p.15"
+          ],
+          "trap": "Pegadinha 11 (autores trocados): subentendido atribuído a Grice; máximas, a Ducrot. Correspondência pressuposto ≈ convencional e subentendido ≈ conversacional é só aproximação didática (◐).",
+          "x": {
+            "e": "Paul Grice explicou como o ouvinte chega às conclusões implícitas. O Princípio da Cooperação diz que os interlocutores esperam que cada contribuição seja adequada à conversa, e se desdobra em quatro máximas, cujo conteúdo “em termos simples” é ◐ na fonte: quantidade (diga o necessário, nem mais nem menos; “Alguns membros votaram” = nem todos), qualidade (diga o que acredita ser verdadeiro; a fonte exemplifica com a ironia “Que pontualidade!” dita a quem se atrasou), relação (seja pertinente; “O relator viajou ontem” = o parecer não sai) e modo (seja claro e ordenado; rodeio que evita resposta direta). Implicatura é o que o falante comunica além do que diz: a conversacional é calculável, recupera-se a partir do sentido literal e dos princípios da conversa; a convencional deriva do sentido de certas palavras. Correspondência com Ducrot (◐, aproximação didática, as teorias não se recobrem ponto a ponto): implícito preso a uma palavra ≈ pressuposto ≈ implicatura convencional; implícito que depende do contexto ≈ subentendido ≈ implicatura conversacional. Divergência teórica 2 (da própria E13, p.11): subentendido e implicatura vêm de quadros diferentes, a semântica linguística de Ducrot e a pragmática de Grice, e descrevem fenômenos próximos com instrumentos distintos. Mnemônico da fonte: quanto, verdade, a ver, claro. Obra de referência: Logic and Conversation (1975); ✓ via Fontana (2004).",
+            "trap": "Pegadinha 11 (autores trocados): subentendido atribuído a Grice; máximas, a Ducrot. Se o item nomear Ducrot, responda com posto, pressuposto e subentendido; se nomear Grice, com máximas e implicatura (E13 p.7, 11, 14).",
+            "src": "Etapa 13 · Cap. 3.6, p. 2, 7, 10–11, 14–15"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r4.3",
+          "t": "Implícito autorizado × extrapolação",
+          "n": "Pressuposto: aponte a palavra; subentendido: aponte trecho e dado de contexto",
+          "conceito": "Informação implícita é a que o texto autoriza, e se não for possível apontar a palavra ou o trecho que a sustenta é extrapolação; nos comandos “infere-se” e “depreende-se” cobrem qualquer implícito autorizado.",
+          "refs": [
+            "E13 p.7",
+            "E13 p.8",
+            "E13 p.11",
+            "E13 p.12",
+            "E13 p.14"
+          ],
+          "trap": "Pegadinha 3 (extrapolação): conclusão plausível no mundo que o texto não autoriza (ex.: “o presidente agiu de má-fé”, E13 p.13).",
+          "sobreposicao": "Extrapolação como erro de paráfrase está em lg-3-1 r2.3a; a seleção de inferências é do Cap. 3.7. Aqui só o teste do endereço do implícito.",
+          "x": {
+            "e": "Informação implícita é a que o texto autoriza. Dois testes: para o pressuposto, apontar a palavra que o aciona; para o subentendido, apontar o trecho e o dado de contexto que levam à conclusão e verificar se o texto não a desfaz adiante. Se não for possível apontar, é extrapolação, isto é, conclusão que o leitor acrescenta por conta própria, ainda que plausível no mundo. Nos comandos de prova, “infere-se”, “depreende-se” e “conclui-se” costumam cobrir qualquer informação não literal que o texto autorize (divergência teórica 4, da própria E13, p.11): diante deles, não discutir a etiqueta, mas verificar se o texto sustenta a informação. A fronteira entre inferência autorizada e extrapolação é assunto do Cap. 3.7. Mnemônico da fonte: interpretar é ler o que o texto autoriza, não o que o leitor imagina.",
+            "ex": "Texto 3.6-A: “Infere-se do texto que a falta de quórum não foi o motivo dos dois adiamentos anteriores” é certo (o texto informa que havia número suficiente de membros); “O texto afirma que o presidente da comissão agiu de má-fé” é errado, pois isso não é dito nem é a única leitura autorizada (E13 p.13).",
+            "trap": "Pegadinha 3 (extrapolação): conclusão plausível no mundo que o texto não autoriza. Item 11 (gabarito E): o texto cita sem censura o expediente assinado por chefe de seção, e o que a impessoalidade exclui são as impressões individuais, não a assinatura (E13 p.17, 19). Item 18 (gabarito E): o autor critica a falta de avaliação, não o programa (E13 p.18–19).",
+            "src": "Etapa 13 · Cap. 3.6, p. 7–8, 11–15, 17–19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5",
+      "cor": 5,
+      "t": "Distinção entre fato e opinião",
+      "n": "Fato se confere; opinião se defende — e antes pergunte de quem é o juízo",
+      "conceito": "A afirmação factual pode ser verificada e a opinião é juízo que se justifica, e a prova cobra as marcas de opinião e as zonas em que a distinção engana.",
+      "refs": [
+        "E13 p.2",
+        "E13 p.3",
+        "E13 p.8",
+        "E13 p.9",
+        "E13 p.10",
+        "E13 p.11",
+        "A3 p.65",
+        "A3 p.66"
+      ],
+      "x": {
+        "e": "Bloco sobre separar o que se confere do que se defende. Fato (afirmação factual) é afirmação sobre o que ocorreu, ocorre ou existe e se verifica; opinião é juízo, avaliação, preferência, recomendação ou previsão e se justifica. A prova cobra a pergunta-teste, as marcas linguísticas de opinião, a diferença entre fato e verdade e quatro zonas em que a distinção engana. Antes de classificar um juízo, pergunta-se de quem ele é. A própria fonte avisa que a distinção é operacional, de uso corrente no ensino de leitura (◐).",
+        "trap": "Classificar pela aparência: sem “acho” não é necessariamente fato, e frase com dado não é necessariamente neutra (zonas de confusão, E13 p.9).",
+        "src": "Etapa 13 · Cap. 3.6, p. 2–3, 8–13; 3. Leitura. Compreensão literal, Ide.txt, p. 65–66"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.1",
+          "t": "Verificável × justificável",
+          "n": "“A sessão durou seis horas” (ata) × “A sessão foi longa demais” (juízo)",
+          "conceito": "Fato é afirmação sobre o que ocorreu, ocorre ou existe e se verifica; opinião é juízo, avaliação, preferência, recomendação ou previsão e se justifica; a pergunta-teste é “como eu poderia conferir isso?”.",
+          "refs": [
+            "E13 p.8",
+            "E13 p.9",
+            "E13 p.15"
+          ],
+          "trap": "Divergência teórica 3 (Análise do Discurso): neutralidade completa é tese contestada; para a prova, aplicar o critério operacional.",
+          "x": {
+            "e": "Duas frases sobre a mesma sessão: (a) “A sessão durou seis horas” (para saber se é verdadeira, consulta-se a ata: afirmação factual) e (b) “A sessão foi longa demais” (não há o que consultar, depende do que cada um considera longo: opinião). O fato verifica-se (é verdadeiro ou falso; se há discordância, um dos dois está errado); a opinião justifica-se (é mais ou menos fundamentada; os dois podem ter razões). Pergunta-teste do fato: “Como eu poderia conferir isso?”. Pergunta-teste da opinião: “Alguém informado poderia pensar diferente?”. Mnemônico da fonte: fato se confere; opinião se defende. Incerteza da fonte (◐): a distinção é operacional, de uso corrente no ensino de leitura. Divergência teórica 3 (da própria E13, p.11): a Análise do Discurso sustenta que a linguagem não é transparente e que todo dizer se faz de alguma posição, de modo que a própria seleção do que contar já é tomada de posição e a fronteira entre fato e opinião deixa de ser nítida; para a prova, aplicar o critério operacional (verificável × avaliativo) e as marcas linguísticas.",
+            "trap": "Levar a discussão teórica longe demais: se o item trouxer a ideia de fato sem ponto de vista, lembrar que neutralidade completa é tese contestada; o edital pede a distinção, e o critério de prova é operacional (E13 p.9, 11).",
+            "src": "Etapa 13 · Cap. 3.6, p. 8–9, 11, 15"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.2",
+          "t": "Fato não é sinônimo de verdade",
+          "n": "“A sessão durou dez horas” continua factual mesmo se durou seis",
+          "conceito": "Na prova, “fato” designa o tipo de afirmação (verificável), não o resultado da verificação, de modo que uma afirmação factual pode ser falsa.",
+          "refs": [
+            "E13 p.9",
+            "E13 p.12",
+            "E13 p.14",
+            "A3 p.65"
+          ],
+          "trap": "Pegadinha 10 (fato igualado a verdade): o item chama de opinião uma afirmação verificável só porque é discutível ou falsa.",
+          "divergencia": "A A3 (p.65) define fato como “verdadeiro, objetivo e comprovável” e opinião como “pessoal, tendenciosa e mutável”; a E13 (p.9) afirma que fato não é sinônimo de verdade. O kit lg-3-2 (r6.2) segue a formulação da A3. Não resolvido: registrar para o revisor e para o Lucas.",
+          "x": {
+            "e": "Na prova, “fato” designa o tipo de afirmação (a que se pode verificar), e não o resultado da verificação. “A sessão durou dez horas” continua sendo afirmação factual mesmo que a sessão tenha durado seis horas: é do tipo que se verifica e, verificada, revela-se falsa. O item não pede que se confira o mundo, mas que se reconheça como o texto apresenta a informação. Divergência d1 (não resolvida; a mais importante do kit): a E13 (p.9) afirma que fato não é sinônimo de verdade, enquanto a A3 (p.65) manda identificar “o que é um fato (verdadeiro, objetivo e comprovável)” e “o que é uma opinião (pessoal, tendenciosa e mutável)”. O kit lg-3-2 (r6.2) segue a formulação da A3. Classificação analítica, não da fonte: a formulação da E13 é a que os itens da própria apostila aplicam (pegadinha 10); a decisão cabe ao revisor e ao Lucas, e este mapa não a resolve.",
+            "ex": "“A sessão durou dez horas”, dita de uma sessão de seis: é afirmação factual falsa (E13 p.9).",
+            "trap": "Pegadinha 10 (fato igualado a verdade): o item chama de “opinião” uma afirmação verificável só porque ela é discutível ou falsa (E13 p.14). Hipótese de estudo: se um item vier com a definição “fato = verdadeiro”, ele segue a A3, e não a E13; conferir de onde vem o item antes de decidir.",
+            "src": "Etapa 13 · Cap. 3.6, p. 9, 11–12, 14, 25; 3. Leitura. Compreensão literal, Ide.txt, p. 65"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.3",
+          "t": "Marcas linguísticas de opinião",
+          "n": "Avaliativos, modalizadores, verbos de opinião, grau, previsão, generalização",
+          "conceito": "A opinião se denuncia por palavras que avaliam, modalizam, prevêem ou generalizam, mesmo sem primeira pessoa.",
+          "refs": [
+            "E13 p.3",
+            "E13 p.9",
+            "A3 p.66"
+          ],
+          "tabela": [
+            [
+              "Adjetivos, advérbios e substantivos avaliativos",
+              [
+                "importante, lamentável",
+                "infelizmente, demais",
+                "avanço, retrocesso, manobra"
+              ]
+            ],
+            [
+              "Modalizadores de dever (deôntica)",
+              [
+                "deve, precisa, é necessário, convém, cabe"
+              ]
+            ],
+            [
+              "Modalizadores de certeza e dúvida (epistêmica)",
+              [
+                "certamente, talvez, provavelmente, parece"
+              ]
+            ],
+            [
+              "Verbos de opinião",
+              [
+                "acho, considero, entendo, acredito, parece-me"
+              ]
+            ],
+            [
+              "Grau valorativo, previsão, generalização",
+              [
+                "o melhor, insuficiente",
+                "o projeto será rejeitado",
+                "todo mundo sabe"
+              ]
+            ]
+          ],
+          "provas": [
+            "E13 Questão 5 (Cebraspe 2019, SLU/DF; gabarito C): “Prefiro” marca opinião explícita (E13 p.20, p.23)",
+            "E13 Questão 10 (Cebraspe 2025, Fundação Inoversasul; gabarito C): superlativo “a característica mais importante” marca opinião (E13 p.22, p.23)"
+          ],
+          "sobreposicao": "Modalizadores epistêmicos e deônticos aparecem em lg-3-1 r1.3a como manifestação da intencionalidade; aqui como marca de opinião.",
+          "x": {
+            "e": "A opinião se denuncia por palavras que avaliam, modalizam, preveem ou generalizam, mesmo sem primeira pessoa. A tabela do capítulo lista nove marcas: adjetivos avaliativos (importante, absurdo, tímido, excelente, lamentável); advérbios avaliativos (infelizmente, felizmente, demais, mal, corretamente); substantivos avaliativos (avanço, retrocesso, equívoco, conquista, manobra); modalizadores de dever (deve, precisa, é necessário, convém, cabe; modalidade deôntica, Cap. 2-B); modalizadores de certeza e dúvida (certamente, sem dúvida, talvez, provavelmente, parece; modalidade epistêmica); verbos de opinião (acho, considero, entendo, acredito, parece-me); grau valorativo (o melhor, o pior, bom demais, insuficiente); previsão (“o projeto será rejeitado”) e generalização (“todo mundo sabe”). A A3 (p.66) exemplifica opinião com “Será que adianta?” e “Achávamos graça nessa habilidade com as palavras”. Incremento (glosa do mapa): modalizador é a palavra que indica com que obrigatoriedade (dever) ou com que grau de certeza o falante apresenta o que diz.",
+            "ex": "Questão 5 (Cebraspe 2019, SLU/DF; gabarito C): “Prefiro tentar encontrar o que há de útil no supostamente inútil” traz verbo de preferência em 1ª pessoa e juízo negativo sobre “a lógica dos que batizaram os dias úteis”: opinião expressa, e não só insinuada. Questão 10 (Cebraspe 2025, Fundação Inoversasul; gabarito C): o superlativo “a característica mais importante que um leitor pode ter” marca a opinião da autora (E13 p.20, 22, 23). Item 16 (gabarito C): “expressivos” é adjetivo avaliativo, ao passo que o número de estudantes atendidos é conferível e vem atribuído ao relatório da coordenação (E13 p.17, 19).",
+            "trap": "Procurar só “acho” ou “eu” e deixar passar adjetivo, advérbio, superlativo, previsão ou generalização, que também marcam opinião.",
+            "src": "Etapa 13 · Cap. 3.6, p. 3, 9, 17, 19–20, 22–23; 3. Leitura. Compreensão literal, Ide.txt, p. 66"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.4",
+          "t": "Quatro zonas de confusão",
+          "n": "Opinião sem marcas · opinião relatada · fato enquadrado · opinião fundamentada",
+          "conceito": "Quatro situações fazem a distinção falhar e concentram os itens: juízo com cara de constatação, juízo de terceiro relatado, dado acompanhado de avaliação e juízo bem fundamentado.",
+          "refs": [
+            "E13 p.3",
+            "E13 p.9",
+            "E13 p.10",
+            "E13 p.12",
+            "E13 p.15"
+          ],
+          "x": {
+            "e": "Quatro situações fazem a distinção falhar e concentram os itens: (1) opinião sem marcas, juízo com cara de constatação; (2) opinião relatada, juízo de terceiro que o texto apenas registra; (3) fato enquadrado, dado verificável acompanhado de palavra avaliativa; (4) opinião fundamentada, juízo apoiado em dados e normas. Em todas, vale o roteiro de análise (E13 p.10; repetido em “Três frases para levar”, p.15): a frase se confere? há palavra avaliativa? de quem é o juízo?",
+            "trap": "Dar uma regra única (“sem acho é fato”, “com dado é fato”, “bem fundamentado é fato”) e esquecer que cada zona tem a sua exceção (E13 p.9).",
+            "src": "Etapa 13 · Cap. 3.6, p. 3, 9, 10, 12, 15"
+          },
+          "f": [
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.4.1",
+              "t": "Opinião sem marcas",
+              "n": "“A medida é ineficaz” — sem acho nem talvez, ainda é juízo",
+              "conceito": "A ausência de primeira pessoa ou de modalizador não transforma opinião em fato, porque o adjetivo avaliativo continua emitindo juízo.",
+              "refs": [
+                "E13 p.9",
+                "E13 p.14"
+              ],
+              "trap": "Pegadinha 7 (opinião sem acho): frase com cara de constatação que traz adjetivo avaliativo (ex.: “desejável padronização”, E13 Item 10).",
+              "x": {
+                "e": "Opinião sem marcas é o juízo com forma de constatação. “A medida é ineficaz” não traz “acho” nem “talvez”, mas “ineficaz” avalia, e por isso a frase continua sendo juízo. A ausência de marca de primeira pessoa não transforma opinião em fato: a marca está no adjetivo avaliativo.",
+                "ex": "Item 10 (gabarito E): em “uma desejável padronização” (MRPR, item 3.5), “desejável” apresenta a padronização como algo bom, o que é marca de opinião, ainda que institucional; o item errava ao dizer que o adjetivo confirma que o trecho só relata fatos (E13 p.16, 18).",
+                "trap": "Pegadinha 7 (opinião sem acho): a frase tem cara de constatação e traz adjetivo avaliativo (E13 p.14).",
+                "src": "Etapa 13 · Cap. 3.6, p. 9, 14, 16, 18"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.4.2",
+              "t": "Opinião relatada: dois níveis",
+              "n": "“O relator considerou a proposta inconstitucional” — juízo do relator, fato para quem redige a ata",
+              "conceito": "Quando o texto relata o juízo de alguém, o conteúdo é opinião de quem foi citado, mas o relato de que ele opinou é afirmação factual.",
+              "refs": [
+                "E13 p.9",
+                "E13 p.12",
+                "E13 p.15"
+              ],
+              "trap": "Pegadinha 8 (opinião de terceiro atribuída ao autor): o juízo vem depois de segundo, para, considera que, afirma que.",
+              "provas": [
+                "E13 Questão 9 (Cebraspe 2026, CM Boa Vista, adaptada; gabarito E): “o Brasil é uma esculhambação” é opinião relatada, não do autor (E13 p.10, p.22, p.23)"
+              ],
+              "x": {
+                "e": "Quando o texto relata o juízo de alguém, há dois níveis. O conteúdo (“a proposta é inconstitucional”) é opinião de quem foi citado; o relato (“o relator considerou a proposta inconstitucional”) é afirmação factual, porque se verifica se o relator disse isso. O item pode perguntar por qualquer um dos níveis (Cap. 5.2, vozes). Sinais de que o juízo é de terceiro: depois de “segundo”, “para”, “considera que”, “afirma que”. Mnemônico da fonte: quem disse que alguém achou relatou um fato.",
+                "ex": "Questão 9 (Cebraspe 2026, CM Boa Vista, adaptada; gabarito E): “o Brasil é uma esculhambação” é introduzido por “Cada vez que alguém [...] me diz que…” e o autor se distancia (“eu penso naquela mulher”): é opinião relatada, e não do autor (E13 p.22, 23). Item 3 (gabarito E): a frase registrada em ata expressa o que o relator considerou, e não a opinião de quem redigiu a ata (E13 p.15, 18).",
+                "trap": "Pegadinha 8 (opinião de terceiro atribuída ao autor): o juízo vem depois de segundo, para, considera que, afirma que (E13 p.14).",
+                "src": "Etapa 13 · Cap. 3.6, p. 9, 12, 14–15, 18, 22–23"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.4.3",
+              "t": "Fato enquadrado e verbo de dizer",
+              "n": "“apenas dois projetos”; admitiu, alegou, garantiu, insistiu ≠ disse",
+              "conceito": "Palavras como apenas, só, até, nem sequer e já, e verbos de dizer avaliativos acrescentam avaliação a um dado verificável.",
+              "refs": [
+                "E13 p.3",
+                "E13 p.9",
+                "E13 p.12",
+                "E13 p.14"
+              ],
+              "trap": "Pegadinhas 9 e 12: o item trata a frase enquadrada como dado puro (E13 Item 5) ou toma admitiu/alegou como sinônimos neutros de disse.",
+              "x": {
+                "e": "Fato enquadrado é um dado verificável acompanhado de palavra que acrescenta avaliação. Em “A comissão aprovou apenas dois projetos”, “dois projetos” se verifica, e “apenas” acrescenta a avaliação de que é pouco. O mesmo ocorre com só, até, nem sequer e já. O verbo que introduz a fala alheia também enquadra: os neutros são disse, afirmou, declarou; os avaliativos acrescentam algo, como admitiu e reconheceu (o conteúdo era desfavorável a quem falou), alegou (há dúvida sobre o que foi dito), garantiu e prometeu (compromisso a ser cobrado), insistiu e disparou (atitude de quem falou).",
+                "ex": "Item 5 (gabarito E): concluir que “A comissão realizou apenas quatro audiências no semestre” só apresenta dado, sem avaliação, é erro, pois o número é verificável, mas “apenas” acrescenta que quatro é pouco (E13 p.16, 18).",
+                "trap": "Pegadinhas 9 e 12: tratar a frase enquadrada como dado puro, ou tomar admitiu e alegou como sinônimos neutros de disse (E13 p.14).",
+                "src": "Etapa 13 · Cap. 3.6, p. 3, 9, 12, 14, 16, 18"
+              }
+            },
+            {
+              "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.4.4",
+              "t": "Opinião fundamentada continua opinião",
+              "n": "Voto do Relator: “a sua opinião sobre a conveniência” (RICD, art. 129, II)",
+              "conceito": "Fundamentar em dados e normas dá força ao juízo, mas não muda a sua natureza de opinião.",
+              "refs": [
+                "E13 p.9",
+                "E13 p.12"
+              ],
+              "x": {
+                "e": "Fundamentar o juízo em dados e normas dá força a ele, mas não muda a sua natureza: a conclusão de um parecer técnico, por mais bem fundamentada, continua sendo opinião. O próprio Regimento Interno usa a palavra: o voto do Relator traz “a sua opinião sobre a conveniência da aprovação ou rejeição” (RICD, art. 129, II; ✓ na fonte). Fundamentar não muda a natureza do juízo; muda a sua força.",
+                "trap": "Opinião × opinião fundamentada (Não confunda): a fundamentação dá força ao juízo; não o converte em fato (E13 p.12).",
+                "src": "Etapa 13 · Cap. 3.6, p. 9, 12–13"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.5",
+          "t": "Fatos a serviço da opinião",
+          "n": "Texto quase todo factual pode ser opinativo pela seleção e ordem; roteiro em 4 perguntas",
+          "conceito": "Em texto argumentativo os fatos apoiam a tese, e a análise pergunta se a frase se confere, se há marca avaliativa, de quem é o juízo e o que é dado e o que é avaliação.",
+          "refs": [
+            "E13 p.9",
+            "E13 p.10",
+            "E13 p.12",
+            "E13 p.13"
+          ],
+          "provas": [
+            "E13 Texto 3.6-A (fictício, elaborado pela apostila): maioria das frases factual, propósito crítico; acusação mais forte fica subentendida (E13 p.12-13)"
+          ],
+          "x": {
+            "e": "Em texto argumentativo, os fatos são detalhes de apoio da tese (Cap. 3.2): um texto pode ser feito só de afirmações factuais e, ainda assim, defender uma posição, pela seleção e pela ordem do que conta. Por isso as perguntas sobre fato e opinião e as sobre propósito andam juntas. Roteiro de análise em quatro perguntas: (1) a frase pode ser conferida? como? (2) há palavra avaliativa, modalizador, previsão? (3) de quem é o juízo, do autor ou de alguém citado? (4) se mistura dado e avaliação, o que é dado e o que é avaliação? No Texto 3.6-A (fictício, elaborado pela apostila), a maioria das frases é factual, só dois períodos trazem juízo explícito (“É uma explicação que já não convence”; “O mínimo que se espera é que a quarta tentativa seja a última”) e o propósito é criticar a demora da comissão e cobrar a votação; a acusação mais forte, de que a falta de quórum não é o motivo real, fica subentendida, e o autor pode dizer que apenas relatou. O verbo “reconhecem” trabalha pelo autor: o factivo pressupõe que o prazo ficou curto.",
+            "trap": "Concluir, por haver quase só fatos, que o texto é apenas informativo, ou que o autor “afirma” a acusação. Erros que derrubam nota na questão discursiva: dar como propósito “informar sobre o adiamento”; classificar como opinião do autor o que ele atribui a terceiros (a justificativa do presidente); chamar de pressuposto a conclusão de que a justificativa é falsa, pois nenhuma palavra a aciona, e ela é subentendido (E13 p.24).",
+            "src": "Etapa 13 · Cap. 3.6, p. 9–10, 12–13, 24"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r6",
+      "cor": 6,
+      "t": "Câmara, redação oficial e cobrança Cebraspe",
+      "n": "Registro documenta sem opinar; redação oficial dispensa impressão pessoal e ironia",
+      "conceito": "Na prática da Câmara a separação entre fato e opinião e a explicitação do propósito são regras escritas, e o Cebraspe cobra o tópico com comandos e pegadinhas recorrentes.",
+      "refs": [
+        "E13 p.2",
+        "E13 p.13",
+        "E13 p.14"
+      ],
+      "x": {
+        "e": "Bloco que liga o tópico à rotina da Câmara e à prova. Na prática, a separação entre fato e opinião e a explicitação do propósito são regras escritas (parecer, registro, redação oficial, lei), e o Cebraspe cobra o tópico em formatos de comando reconhecíveis e com pegadinhas recorrentes, catalogadas pela apostila. A fonte estima incidência alta (comandos como “infere-se”, “depreende-se” e “o autor pretende” são rotina), mas avisa que a estimativa é da apostila e que o edital não fixa número de itens por tópico (hipótese de estudo, não dado do edital). Quem registra debates precisa separar o que foi dito do que foi insinuado.",
+        "src": "Etapa 13 · Cap. 3.6, p. 2, 13–14"
+      },
+      "f": [
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r6.1",
+          "t": "Regras oficiais: parecer, registro e impessoalidade",
+          "n": "RICD art. 129 I/II; edital 2.7; MRPR 3.5 e 5.1.6, I, a; Manual Câmara 1.1; LC 95/1998, art. 11, II, a",
+          "conceito": "O parecer separa relatório (exposição) e voto (opinião), o registro documenta sem acrescentar juízo, a redação oficial exclui impressões pessoais e ironia e a lei deve evidenciar o objetivo sem depender de subentendidos.",
+          "refs": [
+            "E13 p.13",
+            "E13 p.16",
+            "E13 p.17"
+          ],
+          "lacuna": "Regras internas sobre o registro de ironias, insinuações ou manifestações não verbais nos debates não foram localizadas pela apostila (E13 p.13).",
+          "x": {
+            "e": "Sete pontos do capítulo “Na prática da Câmara”, todos apresentados como fatos conferidos em texto oficial. (1) RICD, art. 129: o parecer escrito tem relatório (“exposição circunstanciada da matéria em exame”, inciso I) e voto do Relator (“em termos objetivos, com a sua opinião sobre a conveniência da aprovação ou rejeição”, inciso II); quem lê um parecer sabe onde procurar fato e opinião. (2) Edital, subitem 2.7: o registro dos discursos e debates tem o objetivo de documentar, de forma oficial, e publicizar a atuação do Legislativo; quem registra relata opiniões alheias e não acrescenta a sua (é a zona 2: o que o orador disse é opinião dele; que ele o disse é fato). (3) MRPR, item 3.5: a impessoalidade decorre “da ausência de impressões individuais de quem comunica”, e “não há lugar na redação oficial para impressões pessoais”. (4) Manual de redação da Câmara (documentos administrativos), seção 1.1: “jamais usar linguagem irônica, pomposa ou rebuscada”; a ironia vive de subentendido, e o documento oficial deve dizer o que quer dizer. (5) LC 95/1998, art. 11, II, a: a linguagem deve permitir que o texto da lei evidencie com clareza o conteúdo e o alcance que o legislador pretende dar à norma; o texto normativo não pode depender de subentendidos. (6) MRPR, item 5.1.6, I, a: a introdução do expediente apresenta o objetivo da comunicação, de preferência na forma direta (Informo, Solicito, Comunico). (7) Na discursiva: evitar “eu acho”, sustentar cada afirmação com o texto ou o conceito e não deixar o essencial subentendido, pois o examinador avalia o que está escrito. Lacuna da fonte: regras internas sobre o registro de ironias, insinuações ou manifestações não verbais nos debates não foram localizadas pela apostila em fonte confiável.",
+            "trap": "Confundir a regra de impessoalidade com a proibição de assinar: o MRPR 3.5 exclui impressões individuais, não a assinatura do expediente (Item 11, gabarito E; E13 p.17, 19).",
+            "src": "Etapa 13 · Cap. 3.6, p. 13, 16–17, 19"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r6.2",
+          "t": "Comandos típicos do Cebraspe",
+          "n": "“O texto tem por objetivo”; “o emprego de ainda permite inferir”; “depreende-se”; “expressa juízo de valor”",
+          "conceito": "Cada formato de comando aponta a ferramenta: pistas para propósito, marcador para pressuposto, limite para subentendido, marcas e zonas para fato × opinião e “Quem disse o quê” para teoria nomeada.",
+          "refs": [
+            "E13 p.2",
+            "E13 p.14"
+          ],
+          "trap": "Divergência teórica 4: diante de “infere-se”, não discutir a etiqueta (pressuposto ou subentendido); verificar se o texto sustenta a informação.",
+          "x": {
+            "e": "Cada formato de comando aponta a ferramenta. “O texto tem por objetivo…” e “O autor pretende…”: propósito do texto, com as pistas de 3.6.1. “As aspas / a pergunta / o dado foram empregados para…”: propósito de um recurso, com a função do trecho. “O emprego de ainda / deixou de / também permite inferir que…”: pressuposto, com os marcadores de 3.6.2. “Depreende-se do texto que…” e “O texto sugere que…”: subentendido, com o limite de 3.6.2. “No trecho X, o autor expressa juízo de valor” e “O período Y apresenta dado objetivo”: fato × opinião, com as marcas e as zonas de 3.6.3. “A opinião expressa em X é do autor”, quando é de terceiro: voz, com a opinião relatada. “Segundo Ducrot, o subentendido…” e “Para Grice, as máximas…”: teoria nomeada, com a tabela Quem disse o quê.",
+            "trap": "Divergência teórica 4 (da própria E13, p.11): em teoria, pressuposto, subentendido e inferência são noções distintas, mas nos comandos de prova “infere-se”, “depreende-se” e “conclui-se” costumam cobrir qualquer informação não literal que o texto autorize; diante deles, não discutir a etiqueta (pressuposto ou subentendido), e verificar se o texto sustenta a informação (Cap. 3.7).",
+            "src": "Etapa 13 · Cap. 3.6, p. 2, 11, 14"
+          }
+        },
+        {
+          "id": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r6.3",
+          "t": "Doze pegadinhas do tópico",
+          "n": "Propósito (tema, efeito, forma) · implícito (invertido, afirmado, extrapolado, autores) · fato × opinião (5)",
+          "conceito": "As pegadinhas do capítulo se agrupam em erros de propósito, de implícito e de fato × opinião, cada uma com uma vacina de leitura.",
+          "refs": [
+            "E13 p.14"
+          ],
+          "tabela": [
+            [
+              "Propósito",
+              [
+                "4 pelo tema",
+                "5 pelo efeito",
+                "6 forma tomada por função"
+              ]
+            ],
+            [
+              "Implícitos",
+              [
+                "1 pressuposto invertido",
+                "2 subentendido tratado como afirmação",
+                "3 extrapolação",
+                "11 autores trocados"
+              ]
+            ],
+            [
+              "Fato × opinião",
+              [
+                "7 opinião sem acho",
+                "8 opinião de terceiro atribuída ao autor",
+                "9 fato enquadrado",
+                "10 fato igualado a verdade",
+                "12 verbo de dizer"
+              ]
+            ]
+          ],
+          "x": {
+            "e": "As doze pegadinhas do capítulo (E13 p.14), que o mapa agrupa em três blocos (agrupamento do mapa, classificação analítica). Propósito: 4, pelo tema (acerta o assunto e erra o verbo); 5, pelo efeito (“convence” em vez de tentar convencer); 6, forma tomada por função (pergunta retórica lida como dúvida real, ironia lida como elogio). Implícitos: 1, pressuposto invertido; 2, subentendido tratado como afirmação; 3, extrapolação; 11, autores trocados (subentendido atribuído a Grice, máximas a Ducrot, atos indiretos a Austin). Fato × opinião: 7, opinião sem “acho”; 8, opinião de terceiro atribuída ao autor; 9, fato enquadrado (apenas, só, até, nem); 10, fato igualado a verdade; 12, verbo de dizer (admitiu e alegou não são sinônimos neutros de disse). Vacinas da própria fonte: propósito é verbo, ideia é frase; ache a palavra que aciona o pressuposto; negue a frase; antes de classificar um juízo, pergunte de quem ele é.",
+            "src": "Etapa 13 · Cap. 3.6, p. 14–15"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "rotulo": "a ironia e a insinuação vivem de subentendido",
+      "de": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r2.2",
+      "para": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r4.1"
+    },
+    {
+      "rotulo": "reconhecer: verbo factivo (E13 p.6) que também aparece entre os verbos de dizer avaliativos (E13 p.9, ao lado de admitir, que só consta desta segunda lista); ligação analítica do mapa",
+      "de": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3.3.1",
+      "para": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.4.3"
+    },
+    {
+      "rotulo": "quem registra relata opiniões alheias sem acrescentar a sua",
+      "de": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.4.2",
+      "para": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r6.1"
+    },
+    {
+      "rotulo": "parecer: relatório (exposição) × voto do Relator (opinião)",
+      "de": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.4.4",
+      "para": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r6.1"
+    },
+    {
+      "rotulo": "notícia com seleção de fatos informa na aparência e persuade de fato",
+      "de": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.4",
+      "para": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r5.5"
+    },
+    {
+      "rotulo": "o limite entre implícito e extrapolação abre o nível crítico (Cap. 3.7)",
+      "de": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r1.1",
+      "para": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r4.3"
+    }
+  ],
+  "fontesCentral": {
+    "KIT-ARR-LG-3.6-compreensao-interpretativa-proposito-do-2026-12-03": {}
+  }
+}

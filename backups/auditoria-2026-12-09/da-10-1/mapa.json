@@ -1,0 +1,1810 @@
+{
+  "topico": "da-10-1",
+  "materia": "Direito Administrativo e Administração Pública",
+  "centro": "Licitação pública (Lei 14.133/2021)",
+  "ramos": [
+    {
+      "cor": 1,
+      "f": [
+        {
+          "id": "r1.1",
+          "n": "ponte necessidade ↔ fornecedor",
+          "t": "Procedimento administrativo",
+          "x": {
+            "e": "Sequência de atos formais e encadeados que termina na escolha do contratado."
+          }
+        },
+        {
+          "id": "r1.2",
+          "n": "direta, autárquica, fundacional",
+          "t": "Quem se submete",
+          "x": {
+            "e": "Administração direta, autárquica e fundacional de União, estados, DF e municípios, além dos fundos especiais e demais entidades controladas por eles.",
+            "trap": "Dizer que empresas públicas e sociedades de economia mista seguem a 14.133."
+          }
+        },
+        {
+          "id": "r1.3",
+          "n": "EP e SEM → Lei 13.303",
+          "t": "Estatais ficam fora",
+          "x": {
+            "e": "Empresas públicas (EP) e sociedades de economia mista (SEM) seguem a Lei 13.303/2016 (Lei das Estatais); da 14.133 só lhes aplica a parte penal (art. 178).",
+            "src": "Lei 14.133/2021, art. 1º, § 1º"
+          }
+        },
+        {
+          "id": "r1.4",
+          "n": "crédito, dívida pública; concessão e PPP = lei específica",
+          "t": "Exclusões expressas",
+          "x": {
+            "e": "Não se aplica a operações de crédito e à gestão da dívida pública, nem a contratações com normas próprias. Concessões, permissões e PPP seguem leis específicas, com a 14.133 aplicada subsidiariamente.",
+            "src": "Lei 14.133/2021, arts. 3º e 186"
+          }
+        },
+        {
+          "id": "r1.5",
+          "n": "revogada 30/12/2023 · vedada combinação",
+          "t": "Transição da Lei 8.666",
+          "x": {
+            "e": "A Lei 8.666/1993 foi revogada em 30/12/2023. Durante a transição era vedado combinar os dois regimes, e contratos firmados pela lei antiga continuam regidos por ela até o fim (ultratividade).",
+            "src": "Lei 14.133/2021, arts. 191 e 193"
+          }
+        },
+        {
+          "id": "r1.6",
+          "n": "normas gerais = privativa da União",
+          "t": "Competência para legislar",
+          "x": {
+            "e": "A União edita normas GERAIS de licitação (competência privativa, CF, art. 22, XXVII); estados, DF e municípios podem editar normas específicas que não contrariem as gerais."
+          }
+        }
+      ],
+      "id": "r1",
+      "t": "Conceito e abrangência",
+      "x": {
+        "e": "Licitação é o procedimento administrativo que faz a ponte entre uma necessidade da Administração e o terceiro que pode supri-la, escolhendo a proposta mais vantajosa com isonomia. A Lei 14.133/2021 (Nova Lei de Licitações, NLLC) define quem se submete a ela e o que fica de fora.",
+        "src": "Lei 14.133/2021, arts. 1º a 3º"
+      }
+    },
+    {
+      "cor": 2,
+      "f": [
+        {
+          "id": "r2.1",
+          "n": "ciclo de vida > preço nominal",
+          "t": "Proposta mais vantajosa",
+          "x": {
+            "e": "Não é o menor preço bruto: considera o ciclo de vida do objeto (manutenção, energia, durabilidade, descarte).",
+            "trap": "Igualar “mais vantajosa” a “mais barata”."
+          }
+        },
+        {
+          "id": "r2.2",
+          "n": "vedado favoritismo",
+          "t": "Isonomia e justa competição",
+          "x": {
+            "e": "Tratar igualmente os licitantes e proibir cláusulas que restrinjam a competição sem justificativa."
+          }
+        },
+        {
+          "id": "r2.3",
+          "n": "orçamento acima do mercado",
+          "t": "Sobrepreço",
+          "x": {
+            "e": "Preço ORÇADO ou contratado expressivamente superior aos praticados no mercado. É risco, ainda não é dano."
+          }
+        },
+        {
+          "id": "r2.4",
+          "n": "dano efetivo",
+          "t": "Superfaturamento",
+          "x": {
+            "e": "DANO EFETIVO ao patrimônio público, por exemplo pagamento por serviço não executado ou medição a maior.",
+            "trap": "Trocar sobrepreço (preço) por superfaturamento (dano)."
+          }
+        },
+        {
+          "id": "r2.5",
+          "n": "abaixo do custo real",
+          "t": "Inexequível",
+          "x": {
+            "e": "Preço tão baixo que não cobre os custos reais dos insumos; a proposta não se sustenta."
+          }
+        },
+        {
+          "id": "r2.6",
+          "n": "poder de compra indutor",
+          "t": "Inovação e desenvolvimento sustentável",
+          "x": {
+            "e": "A licitação usa o poder de compra do Estado para induzir inovação e desenvolvimento nacional sustentável, com critérios ambientais (licitações verdes) e margem de preferência para produtos nacionais."
+          }
+        }
+      ],
+      "id": "r2",
+      "t": "Objetivos e conceitos",
+      "x": {
+        "e": "O art. 11 lista quatro objetivos do processo licitatório. Eles explicam por que a lei olha o ciclo de vida, protege a competição e combate preço irreal.",
+        "src": "Lei 14.133/2021, arts. 6º e 11"
+      }
+    },
+    {
+      "cor": 3,
+      "f": [
+        {
+          "id": "r3.1",
+          "n": "LIMPE",
+          "t": "Os 5 da CF, art. 37",
+          "x": {
+            "e": "Legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE)."
+          }
+        },
+        {
+          "id": "r3.2",
+          "n": "ETP, plano anual",
+          "t": "Planejamento",
+          "x": {
+            "e": "Contratar com base em estudo prévio, evitando improviso, desperdício e urgência fabricada."
+          }
+        },
+        {
+          "id": "r3.3",
+          "n": "mesmo agente ≠ funções simultâneas",
+          "t": "Segregação de funções",
+          "x": {
+            "e": "É vedado designar o mesmo agente para atuar ao mesmo tempo em funções sujeitas a riscos, como elaborar o edital e fiscalizar o contrato."
+          }
+        },
+        {
+          "id": "r3.4",
+          "n": "lei interna",
+          "t": "Vinculação ao edital",
+          "x": {
+            "e": "O edital é a lei interna da licitação: obriga a Administração e os licitantes."
+          }
+        },
+        {
+          "id": "r3.5",
+          "n": "sem critério fora do edital",
+          "t": "Julgamento objetivo",
+          "x": {
+            "e": "Julgar só pelos critérios previstos no edital, sem preferência pessoal."
+          }
+        },
+        {
+          "id": "r3.6",
+          "n": "PNCP",
+          "t": "Transparência e motivação",
+          "x": {
+            "e": "Atos divulgados de forma clara, e decisões sempre fundamentadas (motivação obrigatória)."
+          }
+        },
+        {
+          "id": "r3.7",
+          "n": "rol amplo",
+          "t": "Outros do rol",
+          "x": {
+            "e": "Interesse público, probidade, igualdade, eficácia, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável."
+          }
+        }
+      ],
+      "id": "r3",
+      "t": "Princípios (art. 5º)",
+      "x": {
+        "e": "O art. 5º repete os cinco da CF, art. 37 (legalidade, impessoalidade, moralidade, publicidade, eficiência) e acrescenta princípios próprios das licitações, além das disposições da LINDB.",
+        "src": "Lei 14.133/2021, art. 5º"
+      }
+    },
+    {
+      "cor": 4,
+      "f": [
+        {
+          "id": "r4.1",
+          "n": "7 fases",
+          "t": "Ordem das fases",
+          "x": {
+            "e": "Preparatória → divulgação do edital → propostas e lances → julgamento → habilitação → recursal → homologação."
+          }
+        },
+        {
+          "id": "r4.2",
+          "n": "habilitação antes = exceção motivada",
+          "t": "Inversão de fases",
+          "x": {
+            "e": "A habilitação pode vir ANTES das propostas, mediante ato motivado e previsão no edital.",
+            "src": "Lei 14.133/2021, art. 17, § 1º"
+          }
+        },
+        {
+          "id": "r4.3",
+          "n": "presencial só motivada",
+          "t": "Forma eletrônica",
+          "x": {
+            "e": "Preferencial. A presencial é admitida se motivada, com sessão registrada em ata e gravada em áudio e vídeo.",
+            "src": "Lei 14.133/2021, art. 17, § 2º"
+          }
+        }
+      ],
+      "id": "r4",
+      "t": "Fases e forma",
+      "x": {
+        "e": "O processo segue fases em ordem legal. A habilitação vem DEPOIS do julgamento, ao contrário da lei antiga, mas a ordem pode ser invertida por ato motivado.",
+        "src": "Lei 14.133/2021, art. 17"
+      }
+    },
+    {
+      "cor": 5,
+      "f": [
+        {
+          "id": "r5.1",
+          "n": "comuns · menor preço / maior desconto",
+          "t": "Pregão",
+          "x": {
+            "e": "Para bens e serviços COMUNS (padrões de desempenho definidos objetivamente no edital), incluindo serviços comuns de engenharia. Critério: menor preço ou maior desconto. Não serve para serviços técnicos especializados intelectuais nem obras."
+          }
+        },
+        {
+          "id": "r5.2",
+          "n": "especiais e obras · 5 critérios",
+          "t": "Concorrência",
+          "x": {
+            "e": "Para bens e serviços especiais, obras e serviços de engenharia. Critérios: menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico."
+          }
+        },
+        {
+          "id": "r5.3",
+          "n": "trabalho técnico/científico/artístico",
+          "t": "Concurso",
+          "x": {
+            "e": "Escolha de trabalho técnico, científico ou artístico. Critério: melhor técnica ou conteúdo artístico; o vencedor recebe prêmio ou remuneração."
+          }
+        },
+        {
+          "id": "r5.4",
+          "n": "maior lance · sem habilitação",
+          "t": "Leilão",
+          "x": {
+            "e": "Alienação de imóveis ou de móveis inservíveis ou legalmente apreendidos. Critério: maior lance. Não tem fase de habilitação formal.",
+            "src": "Lei 14.133/2021, art. 31"
+          }
+        },
+        {
+          "id": "r5.5",
+          "n": "inovação · comissão de 3 · sigilo",
+          "t": "Diálogo competitivo",
+          "x": {
+            "e": "Para obras, serviços e compras que envolvam inovação tecnológica ou soluções complexas que a Administração não consegue definir sozinha. Ela dialoga com licitantes pré-selecionados e depois pede propostas finais. Conduzido por comissão de no mínimo 3 servidores efetivos ou empregados públicos; as soluções de cada licitante ficam em sigilo.",
+            "src": "Lei 14.133/2021, art. 32"
+          }
+        }
+      ],
+      "id": "r5",
+      "t": "Modalidades (art. 28)",
+      "x": {
+        "e": "São CINCO: pregão, concorrência, concurso, leilão e diálogo competitivo. É vedado criar outras ou combiná-las. Tomada de preços e convite deixaram de existir.",
+        "src": "Lei 14.133/2021, arts. 28 a 32",
+        "trap": "Citar tomada de preços ou convite como modalidades vigentes."
+      }
+    },
+    {
+      "cor": 6,
+      "f": [
+        {
+          "id": "r6.1",
+          "n": "vedada preferência de marca",
+          "t": "Fornecedor exclusivo",
+          "x": {
+            "e": "Só um fornecedor pode entregar o bem ou serviço. É vedada a preferência por marca."
+          }
+        },
+        {
+          "id": "r6.2",
+          "n": "empresário exclusivo permanente",
+          "t": "Artista consagrado",
+          "x": {
+            "e": "Profissional do setor artístico, contratado direto ou por empresário EXCLUSIVO; a exclusividade deve ser permanente e contínua, não restrita a um evento ou local.",
+            "src": "Lei 14.133/2021, art. 74, II e § 2º"
+          }
+        },
+        {
+          "id": "r6.3",
+          "n": "vedado para publicidade",
+          "t": "Serviço técnico com notória especialização",
+          "x": {
+            "e": "Serviços técnicos especializados de natureza predominantemente intelectual, prestados por profissional ou empresa de notória especialização. É VEDADA para serviços de publicidade e divulgação, e vedada a subcontratação.",
+            "trap": "Dizer que publicidade pode ser contratada por inexigibilidade."
+          }
+        },
+        {
+          "id": "r6.4",
+          "n": "todos os aptos",
+          "t": "Credenciamento",
+          "x": {
+            "e": "A Administração convoca todos os interessados que cumprirem requisitos padronizados; como todos podem ser contratados, não há competição."
+          }
+        },
+        {
+          "id": "r6.5",
+          "n": "localização torna necessária",
+          "t": "Imóvel singular",
+          "x": {
+            "e": "Compra ou locação de imóvel cujas características de instalação e localização tornem necessária sua escolha."
+          }
+        }
+      ],
+      "id": "r6",
+      "t": "Contratação direta: inexigibilidade",
+      "x": {
+        "e": "Inexigível = a competição é INVIÁVEL, por fato ou por direito. O rol do art. 74 é EXEMPLIFICATIVO: outras situações de inviabilidade também cabem.",
+        "src": "Lei 14.133/2021, art. 74"
+      }
+    },
+    {
+      "cor": 7,
+      "f": [
+        {
+          "id": "r7.1",
+          "n": "100 mil / 50 mil (valores da lei)",
+          "t": "Em razão do valor",
+          "x": {
+            "e": "Inciso I: obras e serviços de engenharia ou serviços de manutenção de veículos automotores, abaixo de R$ 100 mil na Lei. Inciso II: outros serviços e compras, abaixo de R$ 50 mil na Lei. Valores atualizados pelo Decreto 12.807/2025, conforme a aula: R$ 130.984,20 e R$ 65.492,11.",
+            "ex": "Valores atualizados pelo Decreto 12.807/2025, conforme a Aula 8 do Estratégia.",
+            "trap": "A banca costuma cobrar o valor da lei; leia se o item fala em valor atualizado."
+          },
+          "originalAnterior": {
+            "e": "Inciso I: obras, serviços de engenharia e manutenção de veículos, abaixo de R$ 100 mil na lei (R$ 130.984,20 em 2026). Inciso II: compras e outros serviços, abaixo de R$ 50 mil na lei (R$ 65.492,11 em 2026).",
+            "t": "Em razão do valor",
+            "ex": "Valores atualizados pelo Decreto 12.807/2025 para 2026."
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        },
+        {
+          "id": "r7.2",
+          "n": "preferencialmente · 3 dias úteis",
+          "t": "Aviso prévio de 3 dias úteis",
+          "x": {
+            "e": "Nas dispensas por valor, a contratação será PREFERENCIALMENTE precedida de aviso em sítio oficial por no mínimo 3 dias úteis, para receber propostas adicionais.",
+            "src": "Lei 14.133/2021, art. 75, § 3º",
+            "trap": "Seu mapa diz “obrigatório”; a lei diz “preferencialmente”."
+          }
+        },
+        {
+          "id": "r7.3",
+          "n": "< 1 ano · mesmas condições",
+          "t": "Licitação deserta ou fracassada",
+          "x": {
+            "e": "Art. 75, III: cabe dispensa para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 ano, quando nela (a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas, ou (b) as propostas consignaram preços manifestamente superiores aos de mercado ou incompatíveis com os fixados por órgãos oficiais. A aula registra que a inabilitação de todos os licitantes não consta expressamente do inciso."
+          },
+          "originalAnterior": {
+            "e": "Deserta: ninguém apareceu. Fracassada: não houve proposta válida. Cabe dispensa se a licitação foi feita há menos de 1 ano e mantidas as condições do edital.",
+            "t": "Licitação deserta ou fracassada"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        },
+        {
+          "id": "r7.4",
+          "n": "1 ano · sem prorrogação",
+          "t": "Emergência ou calamidade",
+          "x": {
+            "e": "Art. 75, VIII: emergência ou calamidade pública, com urgência que possa causar prejuízo ou comprometer a continuidade de serviços ou a segurança, só para os bens necessários e para as parcelas de obras e serviços que possam ser concluídas em até 1 ano, contado da ocorrência da emergência ou da calamidade. Vedadas a prorrogação dos contratos e a recontratação de empresa já contratada com base no inciso. Tese do STF na ADI 6890 (aula): a vedação incide na recontratação pela mesma situação emergencial que extrapole 1 ano; a aula diverge sobre a prorrogação (p. 42 x p. 44), e prevalece a letra da Lei.",
+            "src": "Lei 14.133/2021, art. 75, VIII"
+          },
+          "originalAnterior": {
+            "e": "Para evitar prejuízo ou descontinuidade de serviço público. Só as parcelas concluíveis em até 1 ano; vedada prorrogação e vedada recontratação da mesma empresa para a mesma emergência.",
+            "t": "Emergência ou calamidade"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        },
+        {
+          "id": "r7.5",
+          "n": "defesa, sítio, intervenção",
+          "t": "Guerra e crises institucionais",
+          "x": {
+            "e": "Guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem."
+          }
+        },
+        {
+          "id": "r7.6",
+          "n": "a lei manda não licitar",
+          "t": "Licitação dispensada (art. 76)",
+          "x": {
+            "e": "Art. 76, I e II: alienação de bens, subordinada a interesse público justificado e a avaliação prévia. Imóveis: em regra autorização legislativa e leilão, dispensada a licitação em casos como dação em pagamento, doação a outro órgão ou entidade, permuta, investidura, venda a outro órgão e regularização fundiária de interesse social. Móveis: doação para fins de interesse social, permuta entre órgãos, venda de ações em bolsa, entre outros."
+          },
+          "originalAnterior": {
+            "e": "Alienação de bens. Imóveis: dação em pagamento, doação ou venda a órgão público, permuta, regularização fundiária. Móveis: doação para interesse social, permuta entre órgãos, venda de ações em bolsa. Exige justificativa e avaliação prévia.",
+            "t": "Licitação dispensada (art. 76)"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        },
+        {
+          "id": "r7.7",
+          "n": "processo instruído, não informal",
+          "t": "Formalidades (art. 72)",
+          "x": {
+            "e": "O processo de contratação direta é instruído com (art. 72): documento de formalização de demanda e, se for o caso, ETP, análise de riscos, TR ou projeto; estimativa de despesa; parecer jurídico e pareceres técnicos, se for o caso; demonstração de compatibilidade orçamentária; comprovação da habilitação; razão da escolha do contratado; justificativa de preço; autorização da autoridade. O ato que autoriza a contratação direta ou o extrato do contrato é divulgado e mantido à disposição do público em sítio eletrônico oficial."
+          },
+          "originalAnterior": {
+            "e": "Toda contratação direta é instruída com: DFD e, se for o caso, ETP, análise de riscos, TR ou projeto; estimativa de despesa; parecer jurídico e técnico; prova de recursos orçamentários; comprovação da habilitação; razão da escolha do contratado; justificativa de preço; autorização da autoridade; divulgação em sítio oficial (PNCP).",
+            "t": "Formalidades (art. 72)"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        }
+      ],
+      "id": "r7",
+      "t": "Contratação direta: dispensa",
+      "x": {
+        "e": "Dispensável = a competição é POSSÍVEL, mas a lei autoriza não licitar; a Administração pode licitar se quiser (discricionário). Rol TAXATIVO (art. 75). Licitação DISPENSADA (art. 76) é diferente: a própria lei manda não licitar.",
+        "src": "Lei 14.133/2021, arts. 75 e 76"
+      }
+    },
+    {
+      "cor": 8,
+      "f": [
+        {
+          "id": "r8.1",
+          "n": "não são modalidades",
+          "t": "São 5",
+          "x": {
+            "e": "Credenciamento, pré-qualificação, PMI, SRP e registro cadastral.",
+            "trap": "Chamar SRP de modalidade."
+          }
+        }
+      ],
+      "id": "r8",
+      "t": "Procedimentos auxiliares",
+      "x": {
+        "e": "Ferramentas que apoiam licitações e contratações, sem serem modalidades: credenciamento, pré-qualificação, procedimento de manifestação de interesse (PMI), sistema de registro de preços (SRP) e registro cadastral.",
+        "src": "Lei 14.133/2021, art. 78"
+      }
+    },
+    {
+      "id": "kit-20261121t103807-2845-r1",
+      "t": "Objetivos e abrangência da Lei 14.133/2021",
+      "refs": [
+        5,
+        6,
+        7,
+        26,
+        27
+      ],
+      "x": {
+        "e": "Fundamentos da lei geral: o que a licitação busca e a quem a lei se aplica. O art. 11 fixa quatro objetivos do processo licitatório e liga a licitação à governança das contratações. O art. 1º estende a lei às administrações diretas, autárquicas e fundacionais de todos os entes, inclusive ao Legislativo e ao Judiciário quando exercem função administrativa. As estatais seguem a Lei 13.303/2016, salvo quanto aos crimes (art. 178)."
+      },
+      "f": [
+        {
+          "id": "kit-20261121t103807-2845-r1.1",
+          "t": "Objetivos do processo licitatório",
+          "refs": [
+            5,
+            6
+          ],
+          "x": {
+            "e": "Os quatro objetivos do art. 11 e a regra de governança do parágrafo único. Objetivos do art. 11: (1) selecionar a proposta que gere o resultado mais vantajoso, inclusive quanto ao ciclo de vida do objeto; (2) assegurar tratamento isonômico e justa competição; (3) evitar sobrepreço, preços manifestamente inexequíveis e superfaturamento; (4) incentivar a inovação e o desenvolvimento nacional sustentável. O parágrafo único atribui à alta administração a governança das contratações."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r1.1.1",
+              "t": "Resultado mais vantajoso e ciclo de vida do objeto",
+              "refs": [
+                5,
+                6
+              ],
+              "x": {
+                "e": "Mais vantajoso não é sinônimo de mais barato: a lei exige olhar o ciclo de vida do objeto. O ciclo de vida abrange manutenção, consumo e descarte. A lei admite critérios como melhor técnica e técnica e preço, então o item que diga que a licitação busca só o menor preço está errado. O art. 11 também manda evitar o sobrepreço; superfaturamento é dano ao patrimônio na execução; o preço inexequível leva à desclassificação da proposta (art. 59, III)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-20261121t103807-2845-r1.1.2",
+              "t": "Governança das contratações pela alta administração",
+              "refs": [
+                6
+              ],
+              "x": {
+                "e": "A alta administração responde pela governança das contratações (art. 11, parágrafo único). Ela deve implementar processos e estruturas, inclusive de gestão de riscos e controles internos. Com isso busca alcançar os objetivos da licitação, promover um ambiente íntegro e confiável, alinhar as contratações ao planejamento estratégico e às leis orçamentárias e promover eficiência, efetividade e eficácia."
+              },
+              "f": []
+            }
+          ]
+        },
+        {
+          "id": "kit-20261121t103807-2845-r1.2",
+          "t": "Âmbito de aplicação",
+          "refs": [
+            6,
+            7,
+            26,
+            27
+          ],
+          "x": {
+            "e": "Quem se submete à lei, o que ela abrange e o que fica fora. A lei vale para as administrações diretas, autárquicas e fundacionais da União, dos Estados, do DF e dos Municípios (art. 1º). O art. 2º lista o que ela abrange e o art. 3º o que ela não abrange."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r1.2.1",
+              "t": "Entes e Poderes abrangidos",
+              "refs": [
+                6,
+                26,
+                27,
+                7
+              ],
+              "x": {
+                "e": "A lei alcança todos os entes e também Legislativo e Judiciário quando em função administrativa. Isso inclui a Câmara quando compra e contrata, e abrange também fundos especiais. A lei se aplica, entre outros, a alienação e concessão de direito real de uso de bens, compra (inclusive por encomenda), locação, concessão e permissão de uso de bens públicos e prestação de serviços (art. 2º)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-20261121t103807-2845-r1.2.2",
+              "t": "Estatais e contratos excluídos",
+              "refs": [
+                7,
+                26
+              ],
+              "x": {
+                "e": "Estatais têm regime próprio; certos contratos ficam fora da lei geral. Empresas públicas, sociedades de economia mista e suas subsidiárias seguem a Lei 13.303/2016. A única ressalva é o art. 178 (crimes em licitações e contratos), que as alcança (art. 1º, § 1º). O art. 3º exclui contratos de operação de crédito e de gestão de dívida pública e contratações sujeitas a legislação própria."
+              },
+              "f": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-20261121t103807-2845-r2",
+      "t": "Princípios e agentes da contratação",
+      "refs": [
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "x": {
+        "e": "Princípios do art. 5º e agentes que conduzem o processo (arts. 7º e 8º). O art. 5º traz 22 princípios expressos. Os agentes são designados pela autoridade máxima, e a segregação de funções protege a integridade do processo."
+      },
+      "f": [
+        {
+          "id": "kit-20261121t103807-2845-r2.1",
+          "t": "Princípios expressos",
+          "refs": [
+            9,
+            10,
+            14
+          ],
+          "x": {
+            "e": "A banca cobra a literalidade do art. 5º, trocando um princípio pelo conceito de outro. O art. 5º lista 22 princípios expressos, entre eles planejamento, transparência, segregação de funções, competitividade e celeridade. Adjudicação compulsória, formalismo moderado e sigilo das propostas são tratados como implícitos pela doutrina. Antes de aceitar 'previsto expressamente no art. 5º', confira contra a lista."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r2.1.1",
+              "t": "Segregação de funções e planejamento",
+              "refs": [
+                9,
+                14
+              ],
+              "x": {
+                "e": "Planejamento é método prévio; segregação de funções impede acúmulo de funções de risco. Planejamento: contratar com estudo prévio, substituindo o improviso por método e alinhando a contratação ao plano anual e ao orçamento. Não se confunde com motivação. Segregação de funções: o mesmo agente não deve acumular funções sujeitas a risco, como elaborar o edital e fiscalizar o contrato. Exemplo: quem elaborou o termo de referência não deve julgar as propostas nem fiscalizar o contrato. A lei consagra a segregação, nunca a 'unificação' ou 'concentração' de funções."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-20261121t103807-2845-r2.1.2",
+              "t": "Publicidade e sigilo temporário das propostas",
+              "refs": [
+                9,
+                10
+              ],
+              "x": {
+                "e": "A publicidade tem exceção temporária: o conteúdo das propostas é sigiloso até a abertura. O sigilo vale até a respectiva abertura (art. 13, parágrafo único, I). O orçamento estimado pode ser sigiloso, de forma justificada (art. 24). Fora disso os atos são públicos, ressalvada a informação cujo sigilo seja imprescindível à segurança da sociedade e do Estado (art. 13). Outros princípios cobrados: julgamento objetivo (critérios previstos no edital, sem gosto pessoal) e competitividade (ampliar a disputa), que a banca confunde entre si, e vinculação ao edital."
+              },
+              "f": []
+            }
+          ]
+        },
+        {
+          "id": "kit-20261121t103807-2845-r2.2",
+          "t": "Agentes da contratação",
+          "refs": [
+            12,
+            13,
+            26
+          ],
+          "x": {
+            "e": "Quem pode ser designado e quais as figuras de condução do certame. A autoridade máxima promove a gestão por competências e designa agentes que sejam, preferencialmente, servidores efetivos ou empregados públicos dos quadros permanentes (art. 7º, I). O agente de contratação responde individualmente por seus atos, salvo se induzido a erro pela equipe de apoio. O art. 8º exige que o agente de contratação seja escolhido entre servidores efetivos ou empregados públicos dos quadros permanentes."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r2.2.1",
+              "t": "Agente de contratação, pregoeiro e comissão",
+              "refs": [
+                12,
+                13
+              ],
+              "x": {
+                "e": "Agente, pregoeiro, comissão e equipe de apoio têm papéis e responsabilidades distintos. Equipe de apoio (art. 8º, § 1º): auxilia o agente. Comissão de contratação (art. 8º, § 2º): no mínimo 3 membros; pode substituir o agente em licitações de bens ou serviços especiais, e os membros respondem solidariamente, salvo quem registrar posição divergente em ata. Pregoeiro (art. 8º, § 5º): nome do agente no pregão. Comissão do diálogo competitivo (art. 32, § 1º, XI): pelo menos 3 servidores efetivos ou empregados permanentes. Em licitações de bens ou serviços especiais é possível contratar assessoria especializada por prazo determinado, mas quem decide é o agente público (art. 8º, § 4º)."
+              },
+              "f": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-20261121t103807-2845-r3",
+      "t": "Fases, prazos e impugnações",
+      "refs": [
+        15,
+        16,
+        23,
+        24
+      ],
+      "x": {
+        "e": "Sequência das fases do art. 17, prazos mínimos e instrumentos de questionamento. O processo licitatório segue sete fases em sequência. Os prazos de divulgação variam com o objeto e o critério. Impugnação, recurso e pedido de reconsideração têm prazos próprios."
+      },
+      "f": [
+        {
+          "id": "kit-20261121t103807-2845-r3.1",
+          "t": "Fases do processo licitatório",
+          "refs": [
+            15,
+            16,
+            23,
+            24
+          ],
+          "x": {
+            "e": "Art. 17 da Lei 14.133/2021 e os mecanismos de defesa dos interessados. As fases são: preparatória, divulgação do edital, propostas e lances, julgamento, habilitação, recursal e homologação."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r3.1.1",
+              "t": "Sequência das fases e inversão julgamento-habilitação",
+              "refs": [
+                15,
+                16
+              ],
+              "x": {
+                "e": "A regra da lei nova é julgar primeiro e habilitar depois. Só se examinam os documentos de habilitação do licitante mais bem classificado. A inversão só ocorre com ato motivado e previsão no edital, de modo que a habilitação não pode anteceder o julgamento por simples decisão discricionária do agente. A forma eletrônica é preferencial; a presencial exige motivação, ata e gravação em áudio e vídeo (art. 17, § 2º). Prazos mínimos entre edital e propostas (art. 55): bens por menor preço ou maior desconto, 8 dias úteis; bens nos demais critérios, 15; serviços comuns e obras e serviços comuns de engenharia, por menor preço ou maior desconto, 10; serviços especiais e obras e serviços especiais de engenharia, pelos mesmos critérios, 25; contratação integrada, 60; semi-integrada e demais casos de serviços e obras, 35; leilão, 15; técnica e preço, melhor técnica ou conteúdo artístico, 35. Todos esses prazos são em dias úteis. Modo de disputa (art. 56): aberto, fechado ou combinado. Encerradas as fases e os recursos, a autoridade superior decide (art. 71)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-20261121t103807-2845-r3.1.2",
+              "t": "Impugnação, recurso e efeito suspensivo",
+              "refs": [
+                23,
+                24
+              ],
+              "x": {
+                "e": "Prazos de impugnação e recurso e o efeito suspensivo por força de lei. Impugnação ou pedido de esclarecimento (art. 164): qualquer pessoa, até 3 dias úteis antes da abertura; resposta em até 3 dias úteis, limitada ao último dia útil anterior à abertura. Recurso (art. 165, I): 3 dias úteis; a autoridade pode reconsiderar em 3 dias úteis ou encaminhar à superior, que decide em até 10 dias úteis. Pedido de reconsideração (art. 165, II): 3 dias úteis. Recurso e pedido de reconsideração têm efeito suspensivo por lei (art. 168). Contra sanções: recurso em 15 dias úteis para advertência, multa e impedimento (art. 166); apenas reconsideração, em 15 dias úteis, para declaração de inidoneidade (art. 167)."
+              },
+              "f": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-20261121t103807-2845-r4",
+      "t": "Modalidades e critérios de julgamento",
+      "refs": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "x": {
+        "e": "Cinco modalidades (formato da disputa) e seis critérios de julgamento (régua da escolha). Modalidade é o formato; critério é a régua. Tomada de preços e convite deixaram de existir: a modalidade depende da natureza do objeto, não do valor. Registro de preços, credenciamento, pré-qualificação, PMI e registro cadastral são procedimentos auxiliares, não modalidades."
+      },
+      "f": [
+        {
+          "id": "kit-20261121t103807-2845-r4.1",
+          "t": "Modalidades",
+          "refs": [
+            17,
+            18,
+            19,
+            20,
+            26
+          ],
+          "x": {
+            "e": "Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28). São vedadas a criação de outras modalidades e a combinação das existentes."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r4.1.1",
+              "t": "Pregão e concorrência",
+              "refs": [
+                17,
+                18
+              ],
+              "x": {
+                "e": "Pregão para o comum; concorrência para o especial e para obras e serviços de engenharia. Pregão: obrigatório para bens e serviços comuns, inclusive serviços comuns de engenharia, com especificações usuais de mercado e critério de menor preço ou maior desconto (arts. 6º, XLI, e 29). Não serve para serviços técnicos especializados de natureza predominantemente intelectual nem para obras e serviços de engenharia, exceto os comuns (art. 29, parágrafo único). Concorrência (art. 6º, XXXVIII): bens e serviços especiais e obras e serviços comuns e especiais de engenharia."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-20261121t103807-2845-r4.1.2",
+              "t": "Diálogo competitivo",
+              "refs": [
+                19,
+                20
+              ],
+              "x": {
+                "e": "Modalidade para quando a administração conhece o problema, mas não a melhor solução. Cabe para objeto que envolva inovação tecnológica ou técnica, impossibilidade de satisfazer a necessidade sem adaptar soluções de mercado e impossibilidade de definir com precisão as especificações técnicas (art. 32, I), ou quando for necessário definir os meios e alternativas para satisfazer a necessidade (art. 32, II). Os diálogos ocorrem com licitantes pré-selecionados por critérios objetivos; a administração não revela as soluções de um licitante aos demais sem o consentimento dele. Encerrados os diálogos, abre-se prazo não inferior a 60 dias úteis para a proposta final. A comissão tem ao menos 3 servidores efetivos ou empregados públicos permanentes."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-20261121t103807-2845-r4.1.3",
+              "t": "Leilão",
+              "refs": [
+                26
+              ],
+              "x": {
+                "e": "O leilão usa o maior lance. Pode ser conduzido por leiloeiro ou servidor designado."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-20261121t103807-2845-r4.2",
+          "t": "Critérios de julgamento",
+          "refs": [
+            20,
+            21,
+            28
+          ],
+          "x": {
+            "e": "A régua do art. 33 para escolher a proposta vencedora. Critério de julgamento não se confunde com modalidade: o primeiro é a régua, a segunda é o formato. Há 6 critérios (art. 33), contra 5 modalidades (art. 28) e 5 procedimentos auxiliares (art. 78)."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r4.2.1",
+              "t": "Os seis critérios e o cabimento de técnica e preço",
+              "refs": [
+                20,
+                21,
+                28
+              ],
+              "x": {
+                "e": "Os seis critérios do art. 33 e as hipóteses em que técnica e preço pode ser escolhido. Critérios: menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance (leilão) e maior retorno econômico (contrato de eficiência). Técnica e preço (art. 36, § 1º) é escolhido quando o ETP demonstrar que a qualidade técnica acima dos requisitos mínimos é relevante, nas licitações para: serviços técnicos especializados predominantemente intelectuais (preferencialmente); serviços dependentes de tecnologia sofisticada e de domínio restrito; bens e serviços especiais de TIC; obras e serviços especiais de engenharia; objetos que admitam soluções alternativas e variações de execução. Não é obrigatório em TIC: depende de o ETP demonstrar essa relevância."
+              },
+              "f": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-20261121t103807-2845-r5",
+      "t": "Fase preparatória e contratação direta",
+      "refs": [
+        45,
+        48,
+        49,
+        50,
+        51,
+        52,
+        55,
+        56,
+        58,
+        60,
+        61,
+        65
+      ],
+      "x": {
+        "e": "Planejamento da contratação (art. 18) e as duas portas de contratação sem licitação (arts. 72 a 75). Antes de licitar, o órgão planeja: PCA, ETP e termo de referência (ou projetos, nas obras). Quando contrata sem licitação, o processo continua formal (art. 72)."
+      },
+      "f": [
+        {
+          "id": "kit-20261121t103807-2845-r5.1",
+          "t": "Planejamento: PCA, ETP e termo de referência (tópico associado ao item 10.7)",
+          "assoc_item": "10.7",
+          "refs": [
+            45,
+            48,
+            49,
+            50,
+            51,
+            52,
+            65
+          ],
+          "x": {
+            "e": "A fase preparatória alinha a contratação ao plano anual e ao orçamento. ETP e TR correspondem ao item 10.7 do edital, conforme a ficha do capítulo. A ficha da etapa 16 cita o item 10.7 como 'Estudo Técnico Preliminar e Termo de Referência'. O ETP é a primeira etapa do planejamento e diz se vale contratar e qual a melhor solução. O termo de referência vem depois e se apoia nele. O processo segue ao órgão de assessoramento jurídico, que faz o controle prévio de legalidade por parecer (art. 53)."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r5.1.1",
+              "t": "Plano de contratações anual",
+              "refs": [
+                48,
+                65
+              ],
+              "x": {
+                "e": "Elaborar o PCA é faculdade; divulgar e observar o que foi elaborado é dever. Os órgãos responsáveis pelo planejamento do ente poderão, na forma de regulamento, elaborar o PCA, para racionalizar as contratações, alinhar ao planejamento estratégico e subsidiar as leis orçamentárias (art. 12, VII). O plano elaborado deve ser divulgado e mantido à disposição do público em sítio eletrônico oficial e será observado na realização de licitações e na execução dos contratos (art. 12, § 1º)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-20261121t103807-2845-r5.1.2",
+              "t": "Estudo técnico preliminar (associado ao item 10.7)",
+              "assoc_item": "10.7",
+              "refs": [
+                45,
+                49,
+                50,
+                51
+              ],
+              "x": {
+                "e": "O ETP caracteriza o interesse público e a melhor solução; tem 13 elementos, 5 obrigatórios. Definição: art. 6º, XX; elementos: art. 18, § 1º. São obrigatórios (§ 2º) necessidade (I), quantidades com memórias de cálculo (IV), estimativa de valor (VI), justificativas para o parcelamento ou não (VIII) e posicionamento conclusivo sobre a adequação (XIII), mnemônico NQVPC. Os outros podem faltar, desde que justificadamente. Levantamento de mercado (V) e previsão no PCA (II) não são obrigatórios. Condições de solidez, segurança e durabilidade e prazo de entrega pertencem ao anteprojeto (art. 6º, XXIV), não ao ETP. Em obras e serviços comuns de engenharia, demonstrada a inexistência de prejuízo, basta o TR ou o projeto básico (art. 18, § 3º)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-20261121t103807-2845-r5.1.3",
+              "t": "Termo de referência (associado ao item 10.7)",
+              "assoc_item": "10.7",
+              "refs": [
+                45,
+                51,
+                52
+              ],
+              "x": {
+                "e": "O TR define o objeto de bens e serviços e se fundamenta no ETP. Art. 6º, XXIII: inclui definição do objeto (natureza, quantitativos, prazo e prorrogação), fundamentação com referência ao ETP, descrição da solução considerado o ciclo de vida, requisitos, modelo de execução, modelo de gestão, critérios de medição e pagamento, forma e critérios de seleção do fornecedor e estimativa do valor."
+              },
+              "f": []
+            }
+          ]
+        },
+        {
+          "id": "kit-20261121t103807-2845-r5.2",
+          "t": "Contratação direta",
+          "refs": [
+            55,
+            56,
+            58,
+            60,
+            61,
+            65
+          ],
+          "x": {
+            "e": "Inexigibilidade (competição inviável) e dispensa (competição possível, mas a lei autoriza não licitar). A instrução do processo vale para ambas (art. 72). O rol de inexigibilidade é exemplificativo ('em especial')."
+          },
+          "f": [
+            {
+              "id": "kit-20261121t103807-2845-r5.2.1",
+              "t": "Instrução do processo e responsabilidade solidária",
+              "refs": [
+                55,
+                56
+              ],
+              "x": {
+                "e": "Art. 72 exige um conjunto de documentos; art. 73 prevê a responsabilidade solidária. O processo é instruído com documento de formalização de demanda (sempre) e, se for o caso, ETP, análise de riscos, TR e projetos; estimativa de despesa; parecer jurídico e pareceres técnicos; compatibilidade orçamentária; comprovação de habilitação; razão da escolha do contratado; justificativa de preço; e autorização da autoridade. Todos os incisos do art. 72 compõem o processo; só ETP, análise de riscos, TR ou projeto e pareceres técnicos dependem do caso. Na contratação direta indevida com dolo, fraude ou erro grosseiro, o contratado e o agente público respondem solidariamente pelo dano ao erário (art. 73)."
+              },
+              "f": [],
+              "originalAnterior": {
+                "e": "Art. 72 exige um conjunto de documentos; art. 73 prevê a responsabilidade solidária. O processo é instruído com documento de formalização de demanda (sempre) e, se for o caso, ETP, análise de riscos, TR e projetos; estimativa de despesa; parecer jurídico e pareceres técnicos; compatibilidade orçamentária; comprovação de habilitação; razão da escolha do contratado; justificativa de preço; e autorização da autoridade. Razão da escolha e justificativa de preço são obrigatórias, e três documentos isolados não bastam. Na contratação direta indevida com dolo, fraude ou erro grosseiro, o contratado e o agente público respondem solidariamente pelo dano ao erário (art. 73).",
+                "t": "Instrução do processo e responsabilidade solidária"
+              },
+              "reformuladoLote": "conferencia-lei-2026-11-28"
+            },
+            {
+              "id": "kit-20261121t103807-2845-r5.2.2",
+              "t": "Inexigibilidade e notória especialização",
+              "refs": [
+                56,
+                58,
+                61
+              ],
+              "x": {
+                "e": "Art. 74: a competição é impossível; mnemônico EANCI. As hipóteses são: fornecedor exclusivo, artista consagrado, serviços técnicos especializados com notória especialização, credenciamento e imóvel singular (art. 74, I a V). A Lei veda a inexigibilidade para serviços de publicidade e divulgação (art. 74, III), mesmo com notória especialização; a contratação de agências de propaganda é regida pela Lei 12.232/2010 (Aula 7). Notória especialização (art. 74, § 3º) é o conceito no campo da especialidade, decorrente de desempenho anterior, estudos, experiência, equipe técnica e outros requisitos, que permite inferir que o trabalho é essencial e reconhecidamente adequado ao objeto. Notória especialização aparece também no art. 75, XIII, como dispensa, quando o profissional compõe a comissão que avalia propostas técnicas."
+              },
+              "f": [],
+              "originalAnterior": {
+                "e": "Art. 74: a competição é impossível; mnemônico EANCI. As hipóteses são: fornecedor exclusivo, artista consagrado, serviços técnicos especializados com notória especialização, credenciamento e imóvel singular (art. 74, I a V). Publicidade e divulgação nunca são contratadas por inexigibilidade, nem com notória especialização, e seguem a Lei 12.232/2010, com licitação. Notória especialização (art. 74, § 3º) é o conceito no campo da especialidade, decorrente de desempenho anterior, estudos, experiência, equipe técnica e outros requisitos, que permite inferir que o trabalho é essencial e reconhecidamente adequado ao objeto. Notória especialização aparece também no art. 75, XIII, como dispensa, quando o profissional compõe a comissão que avalia propostas técnicas.",
+                "t": "Inexigibilidade e notória especialização"
+              },
+              "reformuladoLote": "conferencia-lei-2026-11-28"
+            },
+            {
+              "id": "kit-20261121t103807-2845-r5.2.3",
+              "t": "Dispensa por emergência",
+              "refs": [
+                60,
+                61,
+                65
+              ],
+              "x": {
+                "e": "Art. 75, VIII: emergência ou calamidade pública, só para os bens necessários e para as parcelas de obras e serviços concluíveis em até 1 ano, contado da ocorrência da emergência ou da calamidade, vedadas a prorrogação dos contratos e a recontratação de empresa já contratada com base no inciso. O processo continua formal: a lei manda observar os valores de mercado, adotar as providências para concluir o processo licitatório e apurar a responsabilidade de quem deu causa à situação emergencial (art. 75, § 6º). Outras hipóteses de dispensa: guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem (VII); medicamentos para doenças raras definidas pelo Ministério da Saúde (IV, m)."
+              },
+              "f": [],
+              "originalAnterior": {
+                "e": "Art. 75, VIII: por até 1 ano, sem prorrogação nem recontratação da mesma empresa. A emergência ou calamidade pública autoriza a dispensa, mas o processo continua formal: a lei manda observar os valores de mercado, adotar as providências para concluir o processo licitatório e apurar a responsabilidade de quem deu causa à emergência, se ela for fabricada por falta de planejamento (art. 75, § 6º). O contrato dura no máximo 1 ano, vedadas a prorrogação e a recontratação da mesma empresa. Outras hipóteses de dispensa: guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem (VII); medicamentos para doenças raras definidas pelo Ministério da Saúde (IV, m).",
+                "t": "Dispensa por emergência"
+              },
+              "reformuladoLote": "conferencia-lei-2026-11-28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3",
+      "t": "Princípios expressos do art. 5º (lista completa)",
+      "origem": "inédito Claude",
+      "refs": [],
+      "x": {
+        "e": "Art. 5º enumera 22 princípios expressos, que devem ser observados na aplicação da lei, além das normas da LINDB (Decreto-Lei nº 4.657/1942). Os nós r2.3.1 a r2.3.5 cobrem 17 princípios; os outros cinco já estão em r2.1.1 e r2.1.2 e são listados em r2.3.6 como referência cruzada."
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1",
+          "t": "Conduta do agente público",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Princípios que orientam a conduta de quem conduz a contratação e o interesse que ela serve (art. 5º)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.1",
+              "t": "Legalidade",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "A Administração só age nos limites da lei (art. 5º). No certame, a lei e o edital definem o que pode ser feito."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.2",
+              "t": "Impessoalidade",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Tratamento sem favorecimento pessoal: o ato é da Administração, não do agente que o pratica (art. 5º). Afasta escolhas motivadas por simpatia ou interesse próprio.",
+                "d": "Impessoalidade trata de quem decide e de quem é favorecido; legalidade trata do limite da competência."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.3",
+              "t": "Moralidade",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Conduta ética do agente e da Administração ao longo do procedimento (art. 5º).",
+                "d": "Moralidade é o padrão ético amplo; probidade (r2.3.1.4) é a honestidade específica no trato da função e do dinheiro público."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.4",
+              "t": "Probidade administrativa",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Honestidade no exercício da função e no uso dos recursos públicos (art. 5º)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.1.5",
+              "t": "Interesse público",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "A licitação serve à coletividade, e não ao interesse particular do agente ou de um licitante (art. 5º)."
+              },
+              "f": []
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.2",
+          "t": "Igualdade na disputa",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Princípio que garante que todos os licitantes sejam tratados do mesmo modo (art. 5º)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.2.1",
+              "t": "Igualdade (isonomia)",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Tratamento isonômico a todos os licitantes em todas as fases do procedimento (art. 5º). Liga-se ao objetivo do art. 11, II, já detalhado em r1.1."
+              },
+              "f": []
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.3",
+          "t": "Transparência e motivação",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Princípios de abertura e de fundamentação das decisões (art. 5º)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.3.1",
+              "t": "Transparência",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Abertura das informações do procedimento para acesso e controle (art. 5º).",
+                "d": "Transparência é o princípio amplo de acesso à informação; publicidade (r2.1.2) é a divulgação formal dos atos. Ambos aparecem no art. 5º."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.3.2",
+              "t": "Motivação",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "As decisões da Administração devem ter fundamento explícito, com as razões de fato e de direito (art. 5º). O dispositivo específico de cada decisão deve ser conferido no texto (ver pendências)."
+              },
+              "f": []
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4",
+          "t": "Vinculação e previsibilidade",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Princípios que tornam as regras do certame estáveis e obrigatórias para todos (art. 5º)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4.1",
+              "t": "Vinculação ao edital",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "A Administração e os licitantes ficam presos às regras do edital; o que não está nele não serve para julgar (art. 5º).",
+                "d": "Vinculação ao edital trata das regras do certame; julgamento objetivo (r2.1.2) trata de como o critério é aplicado, sem subjetividade."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4.2",
+              "t": "Segurança jurídica",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Regras estáveis e previsíveis, que o interessado pode conhecer antes de participar (art. 5º)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4.3",
+              "t": "Razoabilidade",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Exigências e decisões adequadas ao fim buscado, sem excesso (art. 5º).",
+                "d": "Razoabilidade é adequação ao fim e bom senso; proporcionalidade (r2.3.4.4) compara o meio exigido com o resultado pretendido."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.4.4",
+              "t": "Proporcionalidade",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Equilíbrio entre a exigência e o objetivo: nenhuma exigência deve ser maior do que a necessária (art. 5º)."
+              },
+              "f": []
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5",
+          "t": "Resultado, eficiência e custo",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Princípios voltados ao resultado da contratação e ao uso dos recursos (art. 5º)."
+          },
+          "f": [
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.1",
+              "t": "Eficiência",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Melhor uso dos meios e dos recursos no procedimento (art. 5º).",
+                "d": "Eficiência é o modo de agir (como); eficácia (r2.3.5.2) é o resultado alcançado; economicidade (r2.3.5.3) é o custo."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.2",
+              "t": "Eficácia",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "A contratação deve atingir o resultado pretendido (art. 5º). Eficácia não garante economia: uma contratação pode ser eficaz e custar caro."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.3",
+              "t": "Economicidade",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Melhor relação entre custo e benefício (art. 5º). Não é o mesmo que menor preço: a lei manda olhar o ciclo de vida do objeto (art. 11, I, detalhado em r1.1.1).",
+                "d": "Economicidade não se confunde com menor preço; o critério de julgamento é outro nó do mapa (r4.2)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.4",
+              "t": "Celeridade",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "Procedimento sem atrasos desnecessários e dentro dos prazos legais (art. 5º)."
+              },
+              "f": []
+            },
+            {
+              "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.5.5",
+              "t": "Desenvolvimento nacional sustentável",
+              "origem": "inédito Claude",
+              "refs": [],
+              "x": {
+                "e": "A contratação deve promover o desenvolvimento nacional sustentável (art. 5º), objetivo também listado no art. 11, IV (ver r1.1). O alcance dos critérios econômicos, sociais e ambientais deve ser conferido no texto (ver pendências)."
+              },
+              "f": []
+            }
+          ]
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r2.3.6",
+          "t": "Referências cruzadas: princípios já em r2.1",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Planejamento e segregação de funções estão em r2.1.1; publicidade, julgamento objetivo e competitividade estão em r2.1.2. Os cinco fazem parte dos 22 princípios do art. 5º e não são repetidos aqui."
+          },
+          "f": []
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r4.1.4",
+      "t": "Concurso",
+      "origem": "inédito Claude",
+      "refs": [],
+      "x": {
+        "e": "Modalidade para escolha de trabalho técnico, científico ou artístico, entre quaisquer interessados, com critério de melhor técnica ou conteúdo artístico e cessão dos direitos patrimoniais ao vencedor (art. 6º, XXXIX). Está no rol do art. 28, III. As regras estão no art. 30, que exige regulamento próprio com a qualificação exigida, as diretrizes de apresentação do trabalho, as formas de avaliação e o prêmio ou remuneração (a lista exata de incisos do art. 30 deve ser verificada). Serve para escolher um trabalho intelectual ou artístico, e não para contratar execução de obra ou fornecimento de bens.",
+        "d": "Concurso x concorrência: a concorrência (art. 28, II) contrata bens, serviços ou obras pelo critério de preço ou técnica, com habilitação; o concurso escolhe um trabalho intelectual, com regulamento próprio e cessão de direitos. Concurso x pregão: o pregão é para bens e serviços comuns (r4.1.1)."
+      },
+      "f": []
+    },
+    {
+      "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4",
+      "t": "Dispensa por valor (art. 75, I e II)",
+      "origem": "inédito Claude",
+      "refs": [],
+      "x": {
+        "e": "Dispensa de licitação em razão do valor, nas hipóteses do art. 75, I (obras e serviços de engenharia ou serviços de manutenção de veículos automotores) e II (outros serviços e compras). Valores da Lei: R$ 100 mil e R$ 50 mil; atualizados pelo Decreto 12.807/2025, conforme a aula. Detalhes nos filhos r5.2.4.1 a r5.2.4.3."
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.1",
+          "t": "Hipóteses por valor",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Inciso I: obras e serviços de engenharia ou serviços de manutenção de veículos automotores (R$ 100 mil na Lei). Inciso II: outros serviços e compras (R$ 50 mil na Lei). Os valores são duplicados para consórcio público e agências executivas (§ 2º).",
+            "d": "Inciso I (engenharia) x inciso II (demais serviços e compras): limites distintos, sempre conforme o decreto vigente. Trocar um pelo outro é pegadinha provável."
+          },
+          "f": [],
+          "originalAnterior": {
+            "e": "Inciso I: obras e serviços de engenharia. Inciso II: outros serviços e compras (art. 75). Valor vigente: verificar em decreto atualizado.",
+            "t": "Hipóteses por valor"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.2",
+          "t": "Aviso mínimo de divulgação",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Art. 75, § 3º: as contratações dos incisos I e II serão preferencialmente precedidas de divulgação de aviso em sítio eletrônico oficial, pelo prazo mínimo de 3 dias úteis, com a especificação do objeto e a manifestação de interesse em obter propostas adicionais, devendo ser selecionada a proposta mais vantajosa. O PNCP aparece no § 4º, para o extrato do cartão de pagamento."
+          },
+          "f": [],
+          "originalAnterior": {
+            "e": "A contratação por valor deve ser divulgada previamente em meio eletrônico, no Portal Nacional de Contratações Públicas (PNCP), pelo prazo mínimo previsto no art. 75, § 3º. Número de dias: verificar no texto da lei.",
+            "t": "Aviso mínimo de divulgação"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.2.4.3",
+          "t": "Fracionamento da despesa",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Art. 75, § 1º: para aferir os limites dos incisos I e II, observam-se o somatório despendido no exercício financeiro pela respectiva unidade gestora e o somatório da despesa com objetos de mesma natureza (mesmo ramo de atividade). Dividir a contratação em partes não afasta o limite. O § 7º afasta o § 1º nas contratações de até R$ 8 mil de manutenção de veículos de propriedade do órgão, incluído o fornecimento de peças."
+          },
+          "f": [],
+          "originalAnterior": {
+            "e": "O art. 75, § 1º trata da soma das despesas para verificar o limite de valor (verificar o texto). A regra impede dividir a contratação em partes para caber na faixa de dispensa por valor.",
+            "t": "Fracionamento da despesa"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        }
+      ],
+      "originalAnterior": {
+        "e": "Dispensa de licitação em razão do valor, nas hipóteses do art. 75, I (obras e serviços de engenharia) e II (outros serviços e compras). Valor vigente: verificar em decreto atualizado. Detalhes nos filhos r5.2.4.1 a r5.2.4.3.",
+        "t": "Dispensa por valor (art. 75, I e II)"
+      },
+      "reformuladoLote": "conferencia-lei-2026-11-28"
+    },
+    {
+      "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3",
+      "t": "Classificação: inexigível, dispensável e dispensada",
+      "origem": "inédito Claude",
+      "refs": [],
+      "x": {
+        "e": "Três categorias de contratação sem disputa, com fundamentos diferentes. Art. 72 (processo de contratação direta, comum às hipóteses de inexigibilidade e dispensa; ver r5.2.1). Art. 73 (responsabilidade solidária). Art. 74 (inexigibilidade). Art. 75 (dispensa ou licitação dispensável). Art. 76 (licitação dispensada, nas alienações de bens)."
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3.1",
+          "t": "Inexigível",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Hipótese em que a competição é inviável (art. 74, caput). As hipóteses estão no art. 74, I a V (ver r5.2.2)."
+          },
+          "f": []
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3.2",
+          "t": "Dispensável",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Hipótese em que a competição é possível, mas a lei autoriza não licitar (art. 75, caput). Exemplos: dispensa por valor (r5.2.4) e por emergência (r5.2.3).",
+            "d": "Inexigível: não há como competir. Dispensável: há como competir, mas a lei autoriza não licitar. É a diferença central para o item que troca as duas."
+          },
+          "f": []
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r5.3.3",
+          "t": "Dispensada (art. 76)",
+          "origem": "inédito Claude",
+          "refs": [],
+          "x": {
+            "e": "Casos em que a própria Lei dispensa a licitação: o art. 76 trata da alienação de bens da Administração (imóveis, inciso I; móveis, inciso II) e diz \"dispensada a realização de licitação nos casos de\". Na classificação da aula, é a licitação dispensada, em que a Lei determina que não se realize o certame."
+          },
+          "f": [],
+          "originalAnterior": {
+            "e": "Termo que aparece no material do projeto (pesquisa pré-kit, trecho 69, apostila de licitações parte 2, p. 68) para casos previstos em lei sem exigência de licitação. Não há cópia da Lei 14.133 nesta revisão para confirmar o dispositivo. Pela minha leitura, o art. 76 trata de alienação de bens, e não de classificação de contratação direta. Verificar antes de atribuir o termo a esse artigo.",
+            "t": "Dispensada (dispositivo a verificar)"
+          },
+          "reformuladoLote": "conferencia-lei-2026-11-28"
+        }
+      ],
+      "originalAnterior": {
+        "e": "Três categorias de contratação sem disputa, com fundamentos diferentes. Art. 72 (processo de contratação direta, comum às hipóteses de inexigibilidade e dispensa; ver r5.2.1). Art. 73 (responsabilidade solidária). Art. 74 (inexigível). Art. 75 (dispensável). Art. 76: verificar (ver pendências).",
+        "t": "Classificação: inexigível, dispensável e dispensada"
+      },
+      "reformuladoLote": "conferencia-lei-2026-11-28"
+    },
+    {
+      "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6",
+      "t": "Conceito e finalidade da licitação pública",
+      "x": {
+        "e": "Licitação é o procedimento administrativo prévio pelo qual a Administração seleciona a proposta mais vantajosa para contratar, com competição e igualdade entre os interessados. O conceito é reconstruído a partir do art. 1º (normas gerais de licitação e contratação), do art. 2º (objetos abrangidos) e do art. 11 (objetivos). Não há definição expressa nos dispositivos consultados (ver pendências)."
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6.1",
+          "t": "Conceito de licitação",
+          "x": {
+            "e": "Procedimento administrativo, formal e seriado, que antecede a contratação e tem por fim escolher a melhor proposta. O art. 1º aplica as normas gerais às administrações diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios.",
+            "d": "Licitação (procedimento que escolhe o contratado) não se confunde com contratação direta: nas hipóteses de inexigibilidade e dispensa a lei afasta a competição (arts. 74 e 75), mas o processo continua formal (art. 72)."
+          },
+          "f": []
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6.2",
+          "t": "Finalidade do procedimento",
+          "x": {
+            "e": "A finalidade está no art. 11: selecionar a proposta mais vantajosa, assegurar tratamento isonômico e justa competição, evitar sobrepreço e superfaturamento e incentivar a inovação e o desenvolvimento nacional sustentável. Os quatro objetivos são detalhados em r1.1 do mapa principal e não se repetem aqui."
+          },
+          "f": []
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r6.3",
+          "t": "Relação entre licitação e contratação",
+          "x": {
+            "e": "A licitação é o meio regular de a Administração contratar o objeto que a lei abrange (art. 2º). O planejamento (art. 18) antecede a licitação; depois da fase de julgamento e habilitação segue a homologação (art. 17) e, em seguida, a contratação. A contratação direta é exceção, nas hipóteses dos arts. 74 e 75 (ver r5.3)."
+          },
+          "f": []
+        }
+      ]
+    },
+    {
+      "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7",
+      "t": "Procedimentos auxiliares (art. 78)",
+      "x": {
+        "e": "Art. 78 lista cinco procedimentos auxiliares das licitações e das contratações: credenciamento, pré-qualificação, procedimento de manifestação de interesse, sistema de registro de preços e registro cadastral. Não são modalidades: as modalidades são as do art. 28 (pregão, concorrência, concurso, leilão e diálogo competitivo; ver r4.1).",
+        "d": "Modalidade (art. 28) é o formato da disputa que leva à escolha do contratado. Procedimento auxiliar (art. 78) é instrumento de apoio: qualifica, cadastra, registra preços ou ouve o mercado, e pode ou não preceder uma licitação."
+      },
+      "f": [
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.1",
+          "t": "Credenciamento",
+          "x": {
+            "e": "Chamamento em que todos os interessados que atendem aos requisitos são admitidos, sem disputa entre eles (art. 78, I). Também aparece como hipótese de inexigibilidade (art. 74, IV; ver r5.3.1)."
+          },
+          "f": []
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.2",
+          "t": "Pré-qualificação",
+          "x": {
+            "e": "Avaliação prévia dos requisitos dos interessados, feita antes da licitação, para que só os qualificados disputem depois (art. 78, II)."
+          },
+          "f": []
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.3",
+          "t": "Procedimento de manifestação de interesse",
+          "x": {
+            "e": "Chamamento público de particulares para apresentar estudos, soluções e projetos que subsidiem a Administração na preparação de uma contratação (art. 78, III)."
+          },
+          "f": []
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.4",
+          "t": "Sistema de registro de preços",
+          "x": {
+            "e": "Conjunto de procedimentos para registrar preços de forma formal, para contratações futuras e frequentes. O registro não obriga a Administração a contratar (art. 78, IV). O regime detalhado está em artigos posteriores (verificar no texto)."
+          },
+          "f": []
+        },
+        {
+          "id": "kit-arr-da-10.1-licitacao-publica-2026-11-21-r7.5",
+          "t": "Registro cadastral",
+          "x": {
+            "e": "Cadastro de fornecedores mantido pela Administração para uso em procedimentos futuros (art. 78, V). O regime detalhado está em artigos posteriores (verificar no texto)."
+          },
+          "f": []
+        }
+      ]
+    }
+  ],
+  "fontesCentral": {
+    "KIT-20261121T103807-2845": {
+      "1": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.1",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "2": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.1",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "3": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.2",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "4": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.2",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "5": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.3",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "6": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.3",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "7": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.4",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "8": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.4",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "9": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.5",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "10": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.5",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "11": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.6",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "12": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.6",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "13": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.7",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "14": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.7",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "15": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.8",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "16": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.8",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "17": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.9",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "18": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.9",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "19": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.10",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "20": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.10",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "21": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.11",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "22": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.11",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "23": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.12",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "24": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.12",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "25": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.13",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "26": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.13",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "27": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.14",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "28": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.14",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "29": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.15",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "30": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.15",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "31": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.16",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "32": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.16",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "33": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.17",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "34": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.17",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "35": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.18",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "36": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.18",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "37": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.19",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "38": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.19",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "39": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.20",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "40": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.20",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "41": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.21",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "42": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 15 · Licitação I_ conceito, princípios, agentes, fases e modalidades.pdf",
+        "secao": "p.21",
+        "sha256": "0b1e79e72bc8c8583121f5146eb10256292534bf002e201f77ef190da0d4c354"
+      },
+      "43": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.1",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "44": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.1",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "45": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.2",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "46": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.2",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "47": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.3",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "48": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.3",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "49": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.4",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "50": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.4",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "51": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.5",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "52": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.5",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "53": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.6",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "54": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.6",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "55": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.7",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "56": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.7",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "57": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.8",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "58": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.8",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "59": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.9",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "60": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.9",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "61": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.10",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "62": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.10",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "63": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.11",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "64": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.11",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "65": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.12",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "66": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.12",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "67": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.13",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "68": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.13",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "69": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.14",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "70": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.14",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "71": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.15",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "72": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.15",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "73": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.16",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "74": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.16",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "75": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.17",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "76": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.17",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "77": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.18",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "78": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.18",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "79": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.19",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "80": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.19",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "81": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.20",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      },
+      "82": {
+        "arquivo": "D Adm/Legislativo Facilitado/Direito Administrativo · Etapa 16 · Licitação II_ dispensa, inexigibilidade, ETP e termo de referência.pdf",
+        "secao": "p.20",
+        "sha256": "7376882f23ec6071583539192125ba5183c507d062c6e6f7eaff53658c05d286"
+      }
+    },
+    "KIT-ARR-DA-10.1-licitacao-publica-2026-11-21": {}
+  }
+}

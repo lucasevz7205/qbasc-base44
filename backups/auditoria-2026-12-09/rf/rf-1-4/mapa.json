@@ -1,0 +1,950 @@
+{
+ "topico": "rf-1-4",
+ "materia": "rf",
+ "centro": "👥 1.4 Diarização de Falantes: identificação e separação de múltiplos oradores",
+ "ramos": [
+  {
+   "id": "r1",
+   "cor": "azul",
+   "t": "Definição e as Quatro Tarefas que o Edital Junta",
+   "n": "Quem falou quando × quem é × de quem é a voz × separar sinais",
+   "x": {
+    "e": "A diarização de falantes (speaker diarization) responde a 'quem falou quando' e devolve segmentos de tempo com rótulos anônimos. O subitem do edital, 'identificação e separação de múltiplos oradores', junta quatro tarefas tecnicamente distintas: diarização, identificação de locutor, verificação de locutor e separação de fala. Distinguir essas tarefas é o núcleo do capítulo.",
+    "ex": "A saída 'Falante 2 falou de 10h02 a 10h05' é diarização; a afirmação 'esta voz é do Deputado Fulano' é identificação de locutor.",
+    "trap": "Tomar o subitem como uma única tarefa de dar nome ao orador, ou chamar de diarização qualquer atribuição de falas a pessoas já nomeadas.",
+    "src": "Etapa 05 — 1.4.1, p. 62–63; Ficha do capítulo, p. 62"
+   },
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "Diarização: Quem Falou Quando",
+     "n": "Segmentos de tempo com rótulos anônimos; sem cadastro de vozes",
+     "x": {
+      "e": "Diarização divide a gravação em segmentos e indica quais pertencem ao mesmo falante. O resultado traz rótulos anônimos (a apostila cita os rótulos spk_0 e spk_1 de um serviço comercial) e não sabe o nome de ninguém: sabe apenas que a voz das 10h02 é a mesma das 10h15. Não exige cadastro prévio de vozes.",
+      "ex": "Um serviço devolve 'spk_0' e 'spk_1' para uma gravação sem informar quem são os oradores.",
+      "trap": "Afirmar que a diarização identifica nominalmente cada orador.",
+      "src": "Etapa 05 — 1.4.1, p. 62; quadro central, p. 63"
+     }
+    },
+    {
+     "id": "r1.2",
+     "t": "Identificação de Locutor",
+     "n": "De quem é esta voz, entre cadastrados? Comparação de um para muitos",
+     "x": {
+      "e": "Identificação de locutor (speaker identification) determina a identidade de uma voz desconhecida dentro de um conjunto de falantes previamente cadastrados. É uma comparação de um para muitos e exige cadastro prévio de amostras de voz. Em sentido estrito, identificar é dar nome.",
+      "ex": "A conclusão 'esta voz é do Deputado Fulano' só é possível se a voz dele estiver cadastrada.",
+      "trap": "Dizer que a identificação de locutor não exige cadastro prévio de vozes.",
+      "src": "Etapa 05 — 1.4.1, p. 63 (definição atribuída a documentação da Microsoft, citada)"
+     }
+    },
+    {
+     "id": "r1.3",
+     "t": "Verificação de Locutor",
+     "n": "Esta voz é de quem diz ser? Comparação de um para um; uso biométrico",
+     "x": {
+      "e": "Verificação de locutor (speaker verification) confirma que um falante corresponde a uma voz conhecida e cadastrada. A pessoa alega ser alguém e o sistema aceita ou rejeita. É uso típico de biometria, como a conferência de identidade em centrais de atendimento, e também exige cadastro.",
+      "ex": "Conferir, pela voz, se quem vota é o titular do cadastro.",
+      "trap": "Afirmar que a verificação de locutor não exige cadastro prévio.",
+      "src": "Etapa 05 — 1.4.1, p. 63"
+     }
+    },
+    {
+     "id": "r1.4",
+     "t": "Separação de Fala",
+     "n": "Isolar sinais sobrepostos: saída em áudio, um sinal por voz",
+     "x": {
+      "e": "Separação de fala (speech separation) estima os sinais de fala individuais que estão misturados e sobrepostos em uma gravação, o chamado 'problema do coquetel'. A saída é áudio, um sinal para cada voz, e não intervalos de tempo com rótulo.",
+      "ex": "Isolar o aparte dito por cima do orador, de modo a ter um sinal de áudio só para ele.",
+      "trap": "Dizer que a separação de fala indica quem falou quando.",
+      "src": "Etapa 05 — 1.4.1, p. 63 (citações ao MERL e a Wang e Chen)"
+     }
+    },
+    {
+     "id": "r1.5",
+     "t": "Sentido Amplo × Sentido Estrito no Edital",
+     "n": "Em sentido amplo, o subitem descreve a diarização; em sentido estrito, não",
+     "x": {
+      "e": "Leitura analítica da apostila sobre a redação do edital: no subitem, identificação e separação aparecem em sentido amplo, ou seja, distinguir os oradores e repartir o áudio entre eles, o que a diarização faz. Em sentido estrito, identificar é dar nome e separar é isolar sinais sobrepostos. Um item que apenas repete a ideia geral tende a estar certo; um item que contrapõe os termos exige o sentido estrito.",
+      "ex": "'A diarização permite distinguir e separar os oradores de uma gravação' é formulação ampla; 'a diarização informa o nome do orador' é formulação estrita e errada.",
+      "trap": "Tratar a formulação ampla do subitem como definição técnica estrita.",
+      "src": "Etapa 05 — 1.4.1, p. 63; Como a Cebraspe pode cobrar, p. 69 (classificação analítica da apostila)"
+     }
+    },
+    {
+     "id": "r1.6",
+     "t": "Reconhecimento de Locutor: o Termo Guarda-Chuva",
+     "n": "Identificação + verificação · responde a 'quem está falando?'",
+     "x": {
+      "e": "Identificação e verificação de locutor formam, juntas, o reconhecimento de locutor (speaker recognition), que responde a 'quem está falando?'. As duas partem de vozes cadastradas, ao contrário da diarização, que trabalha com rótulos anônimos e sem cadastro. Dentro do guarda-chuva, a identificação é de um para muitos e a verificação é de um para um.",
+      "ex": "Dizer 'esta voz é do Deputado Fulano' (identificação) e conferir se quem vota por voz é o titular (verificação) são ambos reconhecimento de locutor.",
+      "trap": "Tomar identificação e verificação de locutor como sinônimos, quando uma é de um para muitos e a outra, de um para um.",
+      "src": "Etapa 05 — 1.4.1, p. 63; Pegadinhas, p. 70 (item 2); Resumo para revisão, p. 71"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "cor": "verde",
+   "t": "Pipeline de Diarização",
+   "n": "Cinco etapas em sequência; a saída é uma lista de intervalos com rótulo",
+   "x": {
+    "e": "O caminho clássico da diarização tem cinco passos: detecção de atividade de voz, segmentação, extração de embeddings de locutor, agrupamento e pós-processamento. A apostila afirma que as abordagens mais confiáveis encadeiam detecção de atividade de voz, embeddings e agrupamento, e que descrições mais completas incluem segmentação e pós-processamento.",
+    "ex": "Uma gravação de sessão percorre as cinco etapas, e o resultado final é uma tabela de intervalos com rótulos anônimos.",
+    "trap": "Tratar o pipeline por agrupamento como a única forma de diarizar, quando a apostila apresenta também a diarização neural de ponta a ponta (EEND), com rede única.",
+    "src": "Etapa 05 — 1.4.2, p. 63–64"
+   },
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "As Cinco Etapas do Pipeline por Agrupamento",
+     "n": "VAD → segmentação → embeddings → agrupamento → pós-processamento",
+     "x": {
+      "e": "(1) Detecção de atividade de voz (VAD) separa trechos com fala dos trechos sem fala: silêncio, ruído e música. (2) Segmentação corta a fala em trechos curtos, buscando os pontos de troca de falante (speaker change detection). (3) Extração de embeddings de locutor transforma cada trecho em um vetor. (4) Agrupamento (clustering) reúne vetores parecidos, e cada grupo corresponde a um falante e recebe um rótulo. (5) Pós-processamento refina as fronteiras, por meio da ressegmentação, e trata a fala sobreposta.",
+      "ex": "Se um trecho de ruído passar pela detecção de atividade de voz e for marcado como fala, o erro conta como falso alarme na DER.",
+      "trap": "Tomar a detecção de atividade de voz como a etapa que distingue um falante do outro; ela só separa fala de não fala.",
+      "src": "Etapa 05 — 1.4.2, p. 63; Só a fala segue adiante (VAD), p. 63"
+     }
+    },
+    {
+     "id": "r2.2",
+     "t": "Saída: Intervalos com Rótulo",
+     "n": "Início · fim · rótulo; o rótulo não é o nome do orador",
+     "x": {
+      "e": "O resultado da diarização é uma lista de intervalos com rótulo. A apostila dá o exemplo 00:00–00:42 Falante 1; 00:42–01:10 Falante 2; 01:10–01:15 Falante 1; 01:15–03:30 Falante 3. Para chegar ao texto com falas atribuídas, cruza-se a saída do reconhecedor, que traz palavras e seus tempos, com a saída da diarização, que traz os turnos. A literatura chama esse conjunto de reconhecimento de fala com atribuição de falante. O cruzamento depende de marcas de tempo confiáveis.",
+      "ex": "Os intervalos 00:42–01:10 e 01:15–03:30 do exemplo trazem rótulos diferentes para falantes diferentes; ainda assim, nenhum deles tem nome.",
+      "trap": "Afirmar que a diarização transcreve palavras ou que, sozinha, produz o texto com falas atribuídas.",
+      "src": "Etapa 05 — 1.4.2, p. 64; referência ao Cap. 1.3, seção 1.3.4 (ver D1 e D6 em auditoria.json)"
+     }
+    },
+    {
+     "id": "r2.3",
+     "t": "Três Propriedades: Não Supervisionado, Rótulos Arbitrários, Não Transcreve",
+     "n": "Agrupamento sem nomes; rótulo vale só dentro da gravação; diarizar não é transcrever",
+     "x": {
+      "e": "O agrupamento é não supervisionado: o algoritmo não recebe os nomes nem, em regra, o número de falantes, e descobre os grupos pela semelhança entre os vetores. Os rótulos são arbitrários: 'Falante 1' significa apenas 'o primeiro grupo encontrado nesta gravação'. E diarizar não é transcrever, pois a diarização trabalha com tempo e voz e não produz palavras. A separação das três propriedades como 'o que cai em prova' é classificação analítica da apostila.",
+      "ex": "O 'falante 1' da sessão de hoje não tem relação com o 'falante 1' de ontem.",
+      "trap": "Afirmar que o agrupamento é supervisionado e parte de uma lista de oradores, ou que o 'falante 1' é a mesma pessoa em gravações diferentes.",
+      "src": "Etapa 05 — 1.4.2, p. 64; Resumo para revisão, p. 71"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "cor": "laranja",
+   "t": "Embeddings de Locutor: i-vector e x-vector",
+   "n": "Vetor de tamanho fixo que representa a voz; estatístico (i-vector) × neural (x-vector)",
+   "x": {
+    "e": "O embedding de locutor (speaker embedding) condensa um trecho de fala, de qualquer duração, em um vetor de tamanho fixo que representa as características de quem fala. Houve duas gerações: primeiro a estatística (i-vector), depois a rede neural (x-vector), e o paralelo com a evolução do reconhecimento de fala é direto.",
+    "ex": "Dois trechos do mesmo falante geram vetores próximos; de falantes diferentes, vetores distantes.",
+    "trap": "Dizer que o embedding de locutor tem tamanho variável conforme a duração do trecho de fala.",
+    "src": "Etapa 05 — 1.4.3, p. 64"
+   },
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Embedding de Locutor: Conceito e Régua",
+     "n": "Mesmo falante → vetores próximos; falantes diferentes → vetores distantes",
+     "x": {
+      "e": "Um trecho de fala, de qualquer duração, é condensado em um vetor de tamanho fixo que representa as características de quem fala (Snyder et al., artigo dos x-vectors). Dois trechos do mesmo falante devem gerar vetores próximos; trechos de falantes diferentes, vetores distantes. É com essa régua que o agrupamento trabalha. O conceito de embedding é retomado do Capítulo 0, seção 0.5.3, que não foi consultado nesta etapa.",
+      "ex": "Um aparte de dois segundos é condensado em um vetor de tamanho fixo, como qualquer outro trecho.",
+      "trap": "Supor que o vetor de um trecho muito longo e o de um trecho muito curto têm a mesma precisão.",
+      "src": "Etapa 05 — 1.4.3, p. 64 (Snyder et al., citado); 0.5.3 citado como pré-requisito"
+     }
+    },
+    {
+     "id": "r3.2",
+     "t": "Duas Gerações: i-vector × x-vector",
+     "n": "i-vector: estatístico, base até cerca de 2018 · x-vector: neural, sucessor",
+     "tabela": {
+      "cab": [
+       "Aspecto",
+       "i-vector",
+       "x-vector"
+      ],
+      "linhas": [
+       [
+        "Geração",
+        "Estatística",
+        "Neural"
+       ],
+       [
+        "Como é obtido",
+        "Projeção de estatísticas de alta dimensão, extraídas de um modelo de misturas de gaussianas, em uma representação de baixa dimensão",
+        "Rede neural profunda treinada para discriminar falantes, que mapeia enunciados de duração variável em vetores de dimensão fixa"
+       ],
+       [
+        "Papel histórico",
+        "Base da maioria dos sistemas de reconhecimento de locutor até cerca de 2018",
+        "Sucessor, com desempenho superior em enunciados curtos e longos"
+       ],
+       [
+        "Parente no ASR",
+        "HMM-GMM",
+        "Híbrido DNN-HMM e modelos neurais"
+       ]
+      ]
+     },
+     "x": {
+      "e": "O i-vector é estatístico e foi a base da maioria dos sistemas de reconhecimento de locutor até cerca de 2018. O x-vector é neural e é o sucessor, com desempenho superior em enunciados curtos e longos. O paralelo com o Capítulo 1.1 é direto: primeiro a estatística, depois a rede neural. A tabela é a síntese da apostila.",
+      "ex": "Mnemônico da apostila: 'I de início, X de sucessor'. O i-vector veio antes e é estatístico; o x-vector veio depois e é neural.",
+      "trap": "Inverter as gerações, dizendo que o i-vector é neural e o x-vector é estatístico.",
+      "src": "Etapa 05 — 1.4.3, p. 64; Mnemônicos, p. 71"
+     }
+    },
+    {
+     "id": "r3.3",
+     "t": "d-vector e Aumento de Dados no Treino",
+     "n": "d-vector: outro embedding neural citado · x-vector treinado com ruído e reverberação",
+     "x": {
+      "e": "A apostila cita o d-vector como outro embedding neural da literatura, sem detalhar suas características. Atribui ao artigo dos x-vectors o uso de aumento de dados no treino, com ruído e reverberação adicionados ao áudio, para dar robustez ao modelo.",
+      "ex": "No treino do x-vector, o áudio limpo recebe ruído e reverberação artificiais para o modelo aprender a lidar com eles.",
+      "trap": "Atribuir ao d-vector características detalhadas que a apostila não traz.",
+      "src": "Etapa 05 — 1.4.3, p. 64 (artigo dos x-vectors, citado; não conferido)"
+     }
+    },
+    {
+     "id": "r3.4",
+     "t": "Limites: Canal, Conteúdo e Trechos Curtos",
+     "n": "Vetor capta também canal e conteúdo dito · trecho curto dá vetor instável",
+     "x": {
+      "e": "O vetor não capta só a voz. Estudo que examinou o conteúdo dos x-vectors mostrou que eles guardam também informação do canal e do que foi dito. Na prática, a mesma pessoa em outro microfone pode parecer outra voz. Além disso, trechos curtos dão vetores instáveis, porque um trecho de poucos segundos traz pouca voz para caracterizar o falante.",
+      "ex": "A mesma pessoa gravada em outro microfone pode gerar um vetor que parece o de outro falante.",
+      "trap": "Afirmar que o embedding de locutor representa exclusivamente a voz e é imune a microfone e canal.",
+      "src": "Etapa 05 — 1.4.3, p. 64–65 (estudo sobre o conteúdo dos x-vectors, citado; não conferido)"
+     }
+    },
+    {
+     "id": "r3.5",
+     "t": "Embedding × Impressão Vocal",
+     "n": "Na diarização o vetor é só comparativo; guardado e ligado a uma pessoa, vira voiceprint",
+     "x": {
+      "e": "Na diarização, os vetores servem para comparar trechos de uma mesma gravação e não precisam ser guardados. Na identificação e na verificação, o vetor de uma pessoa é guardado e associado ao seu nome, passando a funcionar como impressão vocal (voiceprint). Nesse uso, a voz é tratada como característica biométrica, com as consequências de proteção de dados discutidas no Capítulo 4.1, que não está no material consultado.",
+      "ex": "O mesmo tipo de vetor vira impressão vocal quando é guardado e associado ao nome de um deputado.",
+      "trap": "Tratar todo embedding de locutor como dado biométrico, mesmo quando usado apenas para comparar trechos de uma gravação.",
+      "src": "Etapa 05 — 1.4.3, p. 65; Cap. 4.1 citado (não localizado no material)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "cor": "roxo",
+   "t": "Agrupamento e Número de Falantes",
+   "n": "Algoritmos de agrupamento · estimativa do número de falantes · dois defeitos opostos",
+   "x": {
+    "e": "O agrupamento reúne os embeddings por semelhança. Em regra, o sistema não sabe quantas pessoas falaram e estima o número pelo ponto em que para de fundir grupos. Errar esse ponto produz dois defeitos opostos, que entram na métrica como confusão de falante.",
+    "ex": "Uma sessão com muitos oradores, alguns falando uma única vez, é cenário em que o número de grupos é difícil de estimar.",
+    "trap": "Dizer que o agrupamento conhece, de antemão, o número de falantes e suas identidades.",
+    "src": "Etapa 05 — 1.4.4, p. 65"
+   },
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Algoritmos de Agrupamento",
+     "n": "k-means · agrupamento espectral · hierárquico aglomerativo",
+     "x": {
+      "e": "Os algoritmos mais citados são o k-means, o agrupamento espectral e o agrupamento hierárquico aglomerativo. O hierárquico aglomerativo é o mais fácil de visualizar: cada trecho começa como grupo isolado; a cada passo, os dois grupos mais parecidos se fundem; o processo para quando os grupos restantes são diferentes demais para se juntar.",
+      "ex": "No hierárquico aglomerativo, a fusão para no ponto em que os grupos restantes já são diferentes demais para se juntar.",
+      "trap": "Dizer que o hierárquico aglomerativo começa com um único grupo que depois se divide.",
+      "src": "Etapa 05 — 1.4.4, p. 65"
+     }
+    },
+    {
+     "id": "r4.2",
+     "t": "Número de Falantes e Dica de Serviços",
+     "n": "Sistema estima pelo ponto de parada · AWS aceita dica e diferencia até 30 vozes (10 no médico)",
+     "x": {
+      "e": "Alguns serviços aceitam uma dica sobre o número de falantes. A apostila cita a AWS, que permite informar esse número e diferencia até 30 vozes por transcrição (no serviço médico, até 10), segundo documentação consultada em 5/10/2026. A apostila também observa que uma sessão parlamentar tem dezenas de oradores, o que aproxima o cenário desses limites; essa relação é classificação analítica, não fato verificado.",
+      "ex": "A dica de número de falantes é uma informação fornecida ao serviço, que não precisa ser estimada pelo sistema.",
+      "trap": "Tomar o limite de vozes de um serviço específico como regra geral da diarização.",
+      "src": "Etapa 05 — 1.4.4, p. 65 (documentação da AWS, consultada em 5/10/2026, citada)"
+     }
+    },
+    {
+     "id": "r4.3",
+     "t": "Dois Defeitos Opostos: Grupos de Mais × Grupos de Menos",
+     "n": "Dividir uma pessoa × fundir duas; ambos entram como confusão de falante",
+     "tabela": {
+      "cab": [
+       "Defeito",
+       "O que acontece",
+       "Como aparece no texto"
+      ],
+      "linhas": [
+       [
+        "Grupos de mais",
+        "Uma pessoa é dividida em dois rótulos",
+        "O mesmo deputado vira 'falante 2' e 'falante 5'"
+       ],
+       [
+        "Grupos de menos",
+        "Duas pessoas são fundidas em um rótulo",
+        "Dois deputados de voz parecida viram um só"
+       ]
+      ]
+     },
+     "x": {
+      "e": "Os dois defeitos são opostos e ambos entram na métrica como confusão de falante (pyannote). A apostila aponta que uma sessão parlamentar é cenário exigente: há dezenas de oradores, alguns falam uma única vez, por segundos, e o presidente intervém muitas vezes em turnos curtos.",
+      "ex": "O presidente, com intervenções curtas e frequentes, aparece no material como o caso de turnos curtos.",
+      "trap": "Dizer que o erro de número de falantes produz um único tipo de defeito.",
+      "src": "Etapa 05 — 1.4.4, p. 65; confusão de falante, 1.4.6, p. 66"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "cor": "vermelho",
+   "t": "Fala Sobreposta",
+   "n": "Principal fonte de erro · três linhas de solução · transcrição final linear",
+   "x": {
+    "e": "Fala sobreposta (overlapped speech) é o trecho em que pelo menos duas pessoas falam ao mesmo tempo, e é uma das principais fontes de erro da diarização. No parlamento, a sobreposição tem nome: aparte, contradita fora do microfone, tumulto. É onde a máquina mais erra e onde a atribuição mais importa.",
+    "ex": "Um aparte dito por cima do orador pode sumir da atribuição se o sistema der o trecho a um só falante.",
+    "trap": "Afirmar que a fala sobreposta é um problema resolvido pelo pipeline por agrupamento.",
+    "src": "Etapa 05 — 1.4.5, p. 65–66"
+   },
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Por que o Agrupamento Simples Falha",
+     "n": "Cada trecho vai a um só grupo; se dois falam juntos, um some",
+     "x": {
+      "e": "O motivo está no desenho do pipeline. O agrupamento simples de x-vectors atribui cada trecho a um único grupo e não produz resultado com sobreposição. Se dois falam juntos, um deles some.",
+      "ex": "Dois deputados falando ao mesmo tempo em um trecho: o agrupamento simples atribui o trecho a um só deles.",
+      "trap": "Afirmar que o pipeline por agrupamento atribui o trecho sobreposto a todos os que falaram.",
+      "src": "Etapa 05 — 1.4.5, p. 65; Pegadinhas, p. 70 (item 11)"
+     }
+    },
+    {
+     "id": "r5.2",
+     "t": "Três Linhas de Solução",
+     "n": "Detectar e ressegmentar · diarização neural de ponta a ponta (EEND) · separar antes",
+     "x": {
+      "e": "(1) Detectar e corrigir depois: um detector de sobreposição marca os trechos e a ressegmentação atribui um segundo falante a eles. (2) Diarização neural de ponta a ponta (end-to-end neural diarization, EEND): uma única rede recebe a gravação e devolve, quadro a quadro, a atividade de cada falante, podendo haver vários ativos ao mesmo tempo; modelos híbridos combinam essa rede com agrupamento para lidar com sobreposição e número arbitrário de falantes. (3) Separar antes de diarizar: a separação de fala isola as vozes, e o pipeline comum trabalha sobre os sinais separados. Na terceira linha, a separação, tarefa distinta, entra a serviço da diarização.",
+      "ex": "Na EEND, a atividade de dois oradores pode aparecer ativa no mesmo quadro de tempo.",
+      "trap": "Tratar a EEND como agrupamento simples com um rótulo a mais por trecho.",
+      "src": "Etapa 05 — 1.4.5, p. 65; revisão citada em 1.4.2, p. 63"
+     }
+    },
+    {
+     "id": "r5.3",
+     "t": "A Transcrição Final Continua Linear",
+     "n": "Sobreposição detectada, mas a saída é sequencial; serviço da Amazon ordena por início",
+     "x": {
+      "e": "O texto final é sempre linear, ainda que a sobreposição seja detectada. No serviço médico de transcrição da Amazon, falas simultâneas são ordenadas pelo horário de início e deixam de se sobrepor na saída (Amazon Transcribe Medical, consultado em 5/10/2026). O aparte dito por cima do orador aparece antes ou depois da frase que ele interrompeu.",
+      "ex": "No texto final, o aparte aparece antes ou depois da frase interrompida, não ao lado dela.",
+      "trap": "Afirmar que a transcrição final preserva a simultaneidade das falas.",
+      "src": "Etapa 05 — 1.4.5, p. 66"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "cor": "teal",
+   "t": "DER em Profundidade",
+   "n": "Fórmula e três erros · regras de medição · limites da métrica",
+   "x": {
+    "e": "A DER (diarization error rate) mede o erro de atribuição em tempo, não em palavras. O Capítulo 0, seção 0.6.3, apresenta a fórmula; a etapa 1.4 se concentra na origem de cada erro e nas regras que mudam o número.",
+    "ex": "Duas avaliações do mesmo sistema podem dar DER diferentes se usarem regras de medição diferentes.",
+    "trap": "Comparar DER de sistemas avaliados com regras diferentes sem registrar a diferença.",
+    "src": "Etapa 05 — 1.4.6, p. 66–67; 0.6.3 citado como pré-requisito"
+   },
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Fórmula e os Três Erros",
+     "n": "(falso alarme + fala perdida + confusão) ÷ tempo de fala da referência",
+     "tabela": {
+      "cab": [
+       "Erro",
+       "Definição",
+       "Etapa que costuma causá-lo",
+       "Exemplo em sessão"
+      ],
+      "linhas": [
+       [
+        "Falso alarme",
+        "O sistema marca fala onde não há",
+        "Detecção de atividade de voz",
+        "Palmas ou campainha tratadas como fala"
+       ],
+       [
+        "Fala perdida",
+        "Há fala e o sistema não marca",
+        "Detecção de atividade de voz; sobreposição",
+        "Aparte fora do microfone ignorado; segundo falante de um trecho sobreposto"
+       ],
+       [
+        "Confusão de falante",
+        "Há fala, atribuída ao falante errado",
+        "Embeddings e agrupamento",
+        "Dois deputados fundidos em um rótulo, ou um dividido em dois"
+       ]
+      ]
+     },
+     "x": {
+      "e": "A DER soma falso alarme, fala perdida e confusão de falante, e divide o total pelo tempo de fala da referência. Cada erro tem uma etapa típica de origem. A fala perdida também ocorre quando duas pessoas falam ao mesmo tempo e só uma é detectada, segundo a página de referência do pyannote.",
+      "ex": "Com 1.000 s de fala na referência, 20 s de falso alarme, 50 s de fala perdida e 80 s de confusão dão DER = (20 + 50 + 80) ÷ 1.000 = 15%.",
+      "trap": "Somar os três erros e dividir pelo número de palavras da transcrição de referência, como se fosse WER.",
+      "src": "Etapa 05 — 1.4.6, p. 66 (definições seguindo pyannote, citado)"
+     }
+    },
+    {
+     "id": "r6.2",
+     "t": "Casamento de Rótulos, Margem e Sobreposição",
+     "n": "Rótulos casados com a referência antes da conta; margem e sobreposição mudam o número",
+     "x": {
+      "e": "Os rótulos do sistema são arbitrários: antes de medir a confusão, a avaliação procura a melhor correspondência entre os rótulos do sistema e os falantes da referência. Chamar 'falante 1' o que a referência chama 'Deputado A' não é erro; erro é misturar trechos de A com os de B. Duas regras mudam o resultado: a margem de tolerância (collar), que não pontua um pequeno intervalo em torno de cada fronteira de turno, e a contagem da sobreposição, que o avaliador pode incluir ou excluir. A apostila diz que o collar de 0,25 s foi usado na avaliação de referência de 2006.",
+      "ex": "Um mesmo sistema tem DER bem menor com margem e sem sobreposição, por isso números só são comparáveis sob as mesmas regras.",
+      "trap": "Comparar DER de sistemas avaliados com margens ou regras de sobreposição diferentes.",
+      "src": "Etapa 05 — 1.4.6, p. 66–67; valor de 0,25 s citado de revisão sobre diarização (não conferido)"
+     }
+    },
+    {
+     "id": "r6.3",
+     "t": "Limites da DER",
+     "n": "Mede tempo, não palavras nem nomes · pode passar de 100% · JER nunca passa",
+     "x": {
+      "e": "A DER mede tempo, não palavras: um sistema pode ter DER baixa e WER alta, ou o inverso. Também não diz se o nome atribuído está certo, o que é assunto da identificação. A DER pode passar de 100%. Existe a métrica alternativa JER (Jaccard error rate), que calcula o erro por falante e nunca passa de 100%. A organização desses limites é classificação analítica da apostila; a JER vem de revisão citada.",
+      "ex": "Uma DER baixa não garante que os nomes atribuídos aos turnos estejam certos.",
+      "trap": "Afirmar que a DER avalia a exatidão das palavras ou dos nomes atribuídos.",
+      "src": "Etapa 05 — 1.4.6, p. 66–67; JER de revisão citada (não conferida)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "cor": "azul",
+   "t": "Captação: Áudio Mixado × Áudio Multicanal",
+   "n": "Mesmo canal → pista é a voz · um canal por orador → pista é a origem do som",
+   "x": {
+    "e": "Boa parte da dificuldade da diarização nasce na captação. No áudio mixado, todas as vozes estão no mesmo canal e só as características da voz servem de pista. No áudio multicanal, com um microfone por orador, cada microfone grava em canal próprio e a pergunta 'quem falou' passa a ter uma pista física: de que canal veio o som.",
+    "ex": "Em um áudio multicanal, o canal de origem já aponta um microfone; em um áudio mixado, o sistema precisa ouvir a voz.",
+    "trap": "Tratar a identificação de canal como sinônimo de diarização.",
+    "src": "Etapa 05 — 1.4.7, p. 67"
+   },
+   "f": [
+    {
+     "id": "r7.1",
+     "t": "Mixado × Multicanal e os Recursos de Nuvem",
+     "n": "Diarização para mixado · identificação de canal para multicanal",
+     "tabela": {
+      "cab": [
+       "Aspecto",
+       "Áudio mixado",
+       "Áudio multicanal"
+      ],
+      "linhas": [
+       [
+        "Pista para atribuir a fala",
+        "Características da voz",
+        "Canal de origem"
+       ],
+       [
+        "Recurso típico",
+        "Diarização",
+        "Identificação de canal"
+       ],
+       [
+        "Fala sobreposta",
+        "Problema central",
+        "Cada voz tende a ficar em seu canal"
+       ],
+       [
+        "Custo",
+        "Menor na captação; maior no processamento",
+        "Exige infraestrutura de captação e gravação"
+       ]
+      ]
+     },
+     "x": {
+      "e": "Os serviços de nuvem tratam os dois casos com recursos distintos. Na AWS, a identificação de canal transcreve cada canal de forma independente e depois junta as saídas em uma transcrição. A partição de falantes, nome que a AWS dá à diarização, rotula as falas de pessoas diferentes dentro do áudio.",
+      "ex": "Em um serviço de nuvem, a opção de identificação de canal é uma configuração que precisa ser acionada para o multicanal.",
+      "trap": "Supor que a identificação de canal e a partição de falantes da AWS são o mesmo recurso.",
+      "src": "Etapa 05 — 1.4.7, p. 67 (referência da API da AWS, consultada em 5/10/2026)"
+     }
+    },
+    {
+     "id": "r7.2",
+     "t": "Três Ressalvas: Canal Não É Pessoa",
+     "n": "Recurso precisa ser acionado · canal não é pessoa · canais vazam",
+     "x": {
+      "e": "(1) O recurso precisa ser acionado: sem identificação de canal, um áudio multicanal é transcrito de forma contínua, e outros serviços, como a API do Gemini citada, fundem os canais em um só, perdendo a vantagem da captação. (2) Canal não é pessoa: o canal identifica o microfone; um microfone de tribuna serve a dezenas de oradores e um de bancada pode ser compartilhado. (3) Os canais vazam: a voz de quem fala alto chega ao microfone do vizinho, em nível mais fraco. A conclusão da apostila é que um microfone por orador facilita muito a atribuição das falas, mas não a torna infalível nem dispensa conferência.",
+      "ex": "Um microfone de tribuna que serve a dezenas de oradores não identifica, sozinho, quem estava falando.",
+      "trap": "Afirmar que, com um microfone por orador, a atribuição é infalível ou dispensa conferência, ou que o canal identifica a pessoa.",
+      "src": "Etapa 05 — 1.4.7, p. 67–68; API do Gemini e seção 1.3.4 citadas (não conferidas)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "cor": "verde",
+   "t": "Do Rótulo Anônimo ao Nome do Orador",
+   "n": "Três fontes do nome · limites da identificação automática · conferência humana",
+   "x": {
+    "e": "O registro parlamentar não pode dizer 'falante 3'; precisa dizer quem falou, com nome parlamentar, partido e estado. A diarização entrega a primeira metade do caminho, que são os turnos. A segunda metade, o nome, vem de outra fonte, e a apostila lista três possíveis.",
+    "ex": "Um turno rotulado 'falante 3' só se torna registro oficial depois que alguém ou um metadado associa o nome ao rótulo.",
+    "trap": "Supor que a diarização, por si, entrega o nome parlamentar do orador.",
+    "src": "Etapa 05 — 1.4.8, p. 67"
+   },
+   "f": [
+    {
+     "id": "r8.1",
+     "t": "Três Fontes do Nome",
+     "n": "Identificação automática · metadados da sessão · pessoa",
+     "tabela": {
+      "cab": [
+       "Fonte do nome",
+       "Como funciona",
+       "Ponto de atenção"
+      ],
+      "linhas": [
+       [
+        "Identificação automática de locutor",
+        "Compara cada grupo de voz com impressões vocais cadastradas",
+        "Exige cadastro de vozes; trata característica biométrica; pode errar entre vozes parecidas"
+       ],
+       [
+        "Metadados da sessão",
+        "Canal do microfone, lista de inscritos, roteiro, o próprio texto ('com a palavra o Deputado…')",
+        "Depende de registros confiáveis e de microfone individual"
+       ],
+       [
+        "Pessoa",
+        "O profissional ouve, reconhece e atribui",
+        "Custa tempo; é a garantia final"
+       ]
+      ]
+     },
+     "x": {
+      "e": "A identificação automática compara cada grupo de voz com impressões vocais cadastradas. Os metadados da sessão incluem o canal do microfone, a lista de inscritos, o roteiro e o próprio texto. A pessoa, que ouve e atribui, é a garantia final.",
+      "ex": "A frase 'com a palavra o Deputado…' no texto da sessão é um metadado que indica quem fala no turno seguinte.",
+      "trap": "Tratar a identificação automática como a única fonte possível do nome do orador.",
+      "src": "Etapa 05 — 1.4.8, p. 67"
+     }
+    },
+    {
+     "id": "r8.2",
+     "t": "Identificação Automática: Limites",
+     "n": "Resultado probabilístico · uso biométrico com cautela · serviço retirado em 30/9/2025",
+     "x": {
+      "e": "Três fatos da documentação da Microsoft, citada e consultada em 5/10/2026: (a) a identificação compara a amostra com uma lista limitada de vozes cadastradas e devolve candidatos com nota de semelhança, um resultado probabilístico; (b) as interfaces não se destinam a determinar se o áudio vem de pessoa ao vivo, de imitação ou de gravação, tema que a apostila remete ao Capítulo 4.3, com deepfakes de voz, não localizado no material; (c) o acesso ao serviço era restrito e a fornecedora o retirou em 30 de setembro de 2025. Sobre a classificação do dado de voz, a apostila afirma, segundo a leitura corrente, que a voz tratada para identificar ou autenticar alguém é dado biométrico, classificação que não foi verificada na lei.",
+      "ex": "O resultado de uma identificação automática é uma nota de semelhança, não uma certeza de igualdade.",
+      "trap": "Tratar a identificação automática como comparação de igualdade exata ou como prova de que a pessoa é quem diz ser.",
+      "src": "Etapa 05 — 1.4.8, p. 68 (Microsoft, citada); gabarito das questões de concurso, p. 70 (ver D5 em auditoria.json)"
+     }
+    },
+    {
+     "id": "r8.3",
+     "t": "Arranjo para Parlamentos: a Máquina Propõe, a Pessoa Confirma",
+     "n": "Caso de uso UIP 022: diarização integrada · revisão humana do registro oficial",
+     "x": {
+      "e": "Um caso de uso catalogado pela União Interparlamentar descreve um modelo de transcrição que pode ser integrado a serviços de diarização e de reconhecimento de locutor. Os profissionais revisam e corrigem a transcrição preliminar já diarizada para produzir o registro oficial (caso de uso 022). A ordem sugerida pelo capítulo é que a máquina proponha os turnos e, quando possível, os nomes, e a pessoa confirme. No registro oficial, atribuir a um deputado o que outro disse é erro grave, ainda que todas as palavras estejam certas; a referência é ao Capítulo 2.3, não localizado no material. A ordem sugerida é classificação analítica da apostila.",
+      "ex": "Atribuir a um deputado uma fala de outro é erro grave no registro oficial, mesmo com as palavras corretas.",
+      "trap": "Tratar a diarização automática como etapa que dispensa conferência no registro oficial.",
+      "src": "Etapa 05 — 1.4.8, p. 68 (caso de uso UIP 022, citado; Cap. 2.3 remetido)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "cor": "laranja",
+   "t": "Na Prática da Câmara",
+   "n": "Material público escasso · atribuição apoiada em pessoas e roteiros · três pontos não localizados",
+   "x": {
+    "e": "Há pouco material público sobre diarização na Câmara. O que existe indica que a atribuição das falas continua apoiada em pessoas e em roteiros. A apostila registra que três pontos não foram localizados em fonte confiável, e não os preenche.",
+    "ex": "Roteiros e retrancas são usados para reduzir erros sistemáticos em nomes próprios.",
+    "trap": "Descrever a prática da Câmara com base em suposição, sem a fonte indicada.",
+    "src": "Etapa 05 — Na prática da Câmara, p. 69"
+   },
+   "f": [
+    {
+     "id": "r9.1",
+     "t": "O Que Há de Público",
+     "n": "Apresentação do Derep (ParlAmericas) · Whisper large-v3 · roteiros · revisão humana",
+     "tabela": {
+      "cab": [
+       "Tema",
+       "O que há de público",
+       "Fonte"
+      ],
+      "linhas": [
+       [
+        "Diarização como dificuldade",
+        "A apresentação lista, entre os pontos de teste, o 'problema' ligado aos discursos que a versão em inglês grafa como 'diarification', ao que tudo indica a diarização",
+        "Apresentação do Derep na ParlAmericas, 17/4/2026 (consultada em 5/10/2026)"
+       ],
+       [
+        "Modelo de transcrição",
+        "Whisper large-v3, modelo de reconhecimento de fala; na API da OpenAI, a marcação de falantes cabe a um modelo distinto (gpt-4o-transcribe-diarize)",
+        "Mesma apresentação; guia de speech to text"
+       ],
+       [
+        "Apoio à atribuição",
+        "Roteiros e retrancas para reduzir erros sistemáticos em nomes próprios",
+        "Mesma apresentação"
+       ],
+       [
+        "Tradição do roteiro",
+        "A estrutura anterior do departamento incluía uma Seção de Roteiros Taquigráficos",
+        "Ato da Mesa nº 138/2014"
+       ],
+       [
+        "Papel humano",
+        "Redação final e revisão obrigatória pelos analistas",
+        "Mesma apresentação"
+       ]
+      ]
+     },
+     "x": {
+      "e": "Estes são os únicos pontos públicos reunidos pela apostila. A indicação de que o problema descrito é a diarização vem com a expressão 'ao que tudo indica', o que a torna uma leitura da apostila e não um fato confirmado.",
+      "ex": "Redação final e revisão obrigatória pelos analistas aparecem como etapa humana depois da transcrição automática.",
+      "trap": "Afirmar que a Câmara usa diarização automática em produção, a partir do fato de que há uma apresentação sobre o tema.",
+      "src": "Etapa 05 — Na prática da Câmara, p. 69 (fontes listadas no quadro)"
+     }
+    },
+    {
+     "id": "r9.2",
+     "t": "Não Localizado em Fonte Confiável",
+     "n": "Canal por microfone · diarização automática em produção · identificação por impressão vocal",
+     "x": {
+      "e": "Não localizado em fonte confiável: se as sessões são gravadas com um canal por microfone; se a Câmara usa diarização automática em produção; e qualquer uso de identificação de locutor por impressão vocal. Essas lacunas ficam registradas como falta e não são preenchidas por suposição.",
+      "ex": "Sem a confirmação de microfone por orador, a vantagem do áudio multicanal descrita em r7 não pode ser atribuída à Câmara.",
+      "trap": "Supor que a Câmara grava em áudio multicanal ou que usa identificação de locutor por voz.",
+      "src": "Etapa 05 — Na prática da Câmara, p. 69"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "cor": "roxo",
+   "t": "Não Confunda",
+   "n": "Pares de tarefas · pares técnicos e de métricas que a apostila contrapõe",
+   "x": {
+    "e": "O capítulo reúne pares de termos que a apostila contrapõe para evitar trocas de conceito. A contraposição é classificação analítica da apostila, derivada das definições das seções anteriores.",
+    "ex": "Diarizar é separar turnos; identificar é dar nomes; verificar é conferir um nome; separar é desembaraçar vozes (mnemônico da apostila).",
+    "trap": "Usar um termo de um par no lugar do outro quando a questão contrapõe ambos.",
+    "src": "Etapa 05 — 1.4.9, p. 68; Mnemônicos, p. 70"
+   },
+   "f": [
+    {
+     "id": "r10.1",
+     "t": "Pares de Tarefas",
+     "n": "Diarização × identificação · identificação × verificação · diarização × separação",
+     "tabela": {
+      "cab": [
+       "Par",
+       "Primeiro termo",
+       "Segundo termo"
+      ],
+      "linhas": [
+       [
+        "Diarização × identificação de locutor",
+        "Quem falou quando, com rótulos anônimos; sem cadastro",
+        "A quem pertence a voz, entre cadastrados; devolve identidade"
+       ],
+       [
+        "Identificação × verificação",
+        "Um para muitos: de quem é a voz?",
+        "Um para um: a voz é de quem diz ser?"
+       ],
+       [
+        "Diarização × separação de fala",
+        "Saída em intervalos de tempo com rótulo",
+        "Saída em sinais de áudio, um por voz"
+       ],
+       [
+        "Diarização × reconhecimento de fala",
+        "Trata de quem fala; não produz palavras",
+        "Trata do que é dito; não atribui falas"
+       ],
+       [
+        "Detecção de atividade de voz × diarização",
+        "Só distingue fala de não fala",
+        "Distingue os falantes entre si"
+       ],
+       [
+        "Segmentação × agrupamento",
+        "Corta o áudio em trechos",
+        "Reúne os trechos do mesmo falante"
+       ],
+       [
+        "Identificação de canal × diarização",
+        "Atribui pela origem física do som",
+        "Atribui pelas características da voz"
+       ],
+       [
+        "Troca de turno × fala sobreposta",
+        "Um para de falar e outro começa",
+        "Dois falam ao mesmo tempo"
+       ]
+      ]
+     },
+     "x": {
+      "e": "Quadro de pares de tarefas e etapas que a apostila apresenta para separar termos próximos. A separação dos pares é classificação analítica da apostila, e cada linha remete às seções 1.4.1 a 1.4.7.",
+      "ex": "Em 'diarização × identificação', a diferença decisiva é a presença ou não de cadastro de vozes.",
+      "trap": "Confundir a troca de turno, em que um fala depois do outro, com a fala sobreposta, em que dois falam ao mesmo tempo.",
+      "src": "Etapa 05 — 1.4.9, p. 68 (classificação analítica da apostila)"
+     }
+    },
+    {
+     "id": "r10.2",
+     "t": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
+     "n": "i-vector × x-vector · embedding × impressão vocal · pipeline × EEND · DER × WER · falso alarme × fala perdida",
+     "tabela": {
+      "cab": [
+       "Par",
+       "Primeiro termo",
+       "Segundo termo"
+      ],
+      "linhas": [
+       [
+        "i-vector × x-vector",
+        "Embedding estatístico, derivado de misturas de gaussianas",
+        "Embedding neural, de rede treinada para discriminar falantes"
+       ],
+       [
+        "Embedding de locutor × impressão vocal",
+        "Vetor usado para comparar trechos",
+        "Vetor guardado e associado a uma pessoa"
+       ],
+       [
+        "Pipeline por agrupamento × EEND",
+        "Etapas em sequência; um falante por trecho",
+        "Rede única; vários falantes ativos ao mesmo tempo"
+       ],
+       [
+        "DER × WER",
+        "Erro de atribuição, medido em tempo",
+        "Erro de palavras"
+       ],
+       [
+        "Falso alarme × fala perdida",
+        "Fala marcada onde não havia",
+        "Fala existente que não foi marcada"
+       ]
+      ]
+     },
+     "x": {
+      "e": "Pares técnicos que a apostila contrapõe nos embeddings, nas arquiteturas e nas métricas. Como nos pares de tarefas, a contraposição é classificação analítica da apostila, e cada linha se apoia nas seções 1.4.3, 1.4.5 e 1.4.6.",
+      "ex": "Se uma afirmação atribui o adjetivo 'estatístico' ao x-vector, o par está invertido.",
+      "trap": "Tratar a DER como medida de erro de palavras, por ter a mesma forma de razão da WER.",
+      "src": "Etapa 05 — 1.4.9, p. 68; 1.4.3, p. 64; 1.4.5 e 1.4.6, p. 65–66"
+     }
+    },
+    {
+     "id": "r10.3",
+     "t": "Mnemônicos da Apostila",
+     "n": "Quatro tarefas · VSEA · I de início, X de sucessor · DER conta relógio · canal não é pessoa",
+     "tabela": {
+      "cab": [
+       "Mnemônico",
+       "O que fixa"
+      ],
+      "linhas": [
+       [
+        "Diarizar é separar turnos; identificar é dar nomes; verificar é conferir um nome; separar é desembaraçar vozes.",
+        "As quatro tarefas do subitem"
+       ],
+       [
+        "VSEA: Voz detectada, Segmentos, Embeddings, Agrupamento.",
+        "A ordem das quatro etapas principais do pipeline"
+       ],
+       [
+        "I de início, X de sucessor.",
+        "O i-vector veio antes e é estatístico; o x-vector veio depois e é neural"
+       ],
+       [
+        "A DER conta relógio, não palavras.",
+        "A DER mede tempo, não palavras"
+       ],
+       [
+        "Canal não é pessoa.",
+        "O canal identifica o microfone, não o orador"
+       ]
+      ]
+     },
+     "x": {
+      "e": "A apostila fecha o capítulo com cinco mnemônicos. A sigla VSEA cobre as quatro etapas principais do pipeline; o pós-processamento, que a apostila trata como quinta etapa, não entra na sigla.",
+      "ex": "Se a questão pergunta a ordem das etapas, VSEA dá detecção de atividade de voz, segmentação, embeddings e agrupamento, nessa ordem.",
+      "trap": "Entender o VSEA como as cinco etapas do pipeline, ou trocar a ordem das letras.",
+      "src": "Etapa 05 — Mnemônicos, p. 70–71; Em um minuto, p. 62"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "cor": "vermelho",
+   "t": "Como a Cebraspe Pode Cobrar",
+   "n": "Cinco ângulos · conclusões exageradas · biometria em provas anteriores",
+   "x": {
+    "e": "A apostila descreve este capítulo como o do bloco 1 com maior potencial de troca de conceitos e lista cinco ângulos de cobrança. Esta leitura é do autor da apostila, sem dados verificáveis no material (ver H1 e H2 em auditoria.json).",
+    "ex": "Um item que diga que a diarização informa o nome do orador troca diarização por identificação.",
+    "trap": "Tratar os ângulos como previsão confirmada de prova, quando são leitura do autor da apostila.",
+    "src": "Etapa 05 — Como a Cebraspe pode cobrar, p. 69; Ficha do capítulo, p. 62"
+   },
+   "f": [
+    {
+     "id": "r11.1",
+     "t": "Cinco Ângulos de Cobrança",
+     "n": "Tarefas · pipeline · agrupamento · DER · captação",
+     "tabela": {
+      "cab": [
+       "Ângulo",
+       "O que a apostila indica"
+      ],
+      "linhas": [
+       [
+        "As quatro tarefas",
+        "A definição de uma com o nome de outra; o par mais provável é diarização e identificação"
+       ],
+       [
+        "Etapas do pipeline",
+        "Ordem e função: detecção de atividade de voz, segmentação, embeddings, agrupamento"
+       ],
+       [
+        "Natureza do agrupamento",
+        "Não supervisionado, sem nomes, com rótulos arbitrários"
+       ],
+       [
+        "DER",
+        "Os três erros, a unidade (tempo) e a diferença em relação à WER; contas simples em situação hipotética"
+       ],
+       [
+        "Captação",
+        "Áudio mixado contra multicanal, com conclusão exagerada ('dispensa', 'garante')"
+       ]
+      ]
+     },
+     "x": {
+      "e": "Os cinco ângulos são: as quatro tarefas, as etapas do pipeline, a natureza do agrupamento, a DER e a captação. Quanto à redação do edital, a apostila diz que um item que repita a fórmula ampla tende a estar certo, e que um item que diga que a diarização informa o nome do orador ou gera um áudio por voz entra no sentido estrito e está errado. A lista e a tendência são leitura do autor da apostila (H2).",
+      "ex": "Um item que afirme que um microfone por orador 'garante' a atribuição correta usa a conclusão exagerada do ângulo da captação.",
+      "trap": "Tomar a lista de ângulos como regra da banca, e não como estimativa do autor da apostila.",
+      "src": "Etapa 05 — Como a Cebraspe pode cobrar, p. 69 (leitura da apostila)"
+     }
+    },
+    {
+     "id": "r11.2",
+     "t": "Biometria e Autenticação nas Provas Anteriores",
+     "n": "Voz como dado biométrico · algo que se sabe, possui ou é · limiar, não igualdade exata",
+     "x": {
+      "e": "As questões anteriores citadas pela apostila tratam de biometria, tema que toca a identificação de locutor. O gabarito afirma que a voz gravada é dado pessoal e que, segundo a leitura corrente, quando é tratada para identificar ou autenticar alguém (impressão vocal), passa a ser dado biométrico e, portanto, sensível (art. 5º, II, da LGPD; ver D5). Autenticar é confirmar a identidade por algo que se sabe (senha), possui (cartão, aparelho) ou é (biometria, como impressão digital, face ou voz). Duas amostras biométricas nunca são idênticas: o sistema compara a amostra com o modelo armazenado e decide por um limiar de similaridade, não por igualdade exata, e o mesmo vale para a identificação de locutor, que devolve candidatos com nota de semelhança.",
+      "ex": "A impressão vocal usada para reconhecer o orador pertence à categoria 'algo que se é'.",
+      "trap": "Afirmar que a autenticação biométrica exige correspondência exata entre o sinal recebido e o armazenado.",
+      "src": "Etapa 05 — Como já caiu em prova, p. 69–70; gabarito, p. 70 (D5: art. 5º, II, da LGPD não verificado; Caps. 4.1.3 e 4.3.3 citados e ausentes)"
+     }
+    }
+   ]
+  }
+ ],
+ "ligacoes": [
+  {
+   "de": "r1.1",
+   "para": "r2.1",
+   "rotulo": "A diarização é o resultado do pipeline de cinco etapas."
+  },
+  {
+   "de": "r2.1",
+   "para": "r3.1",
+   "rotulo": "A extração de embeddings é a terceira etapa do pipeline."
+  },
+  {
+   "de": "r2.1",
+   "para": "r4.1",
+   "rotulo": "O agrupamento é a quarta etapa do pipeline."
+  },
+  {
+   "de": "r2.2",
+   "para": "r2.3",
+   "rotulo": "Os rótulos da saída são arbitrários e valem só dentro da gravação."
+  },
+  {
+   "de": "r3.4",
+   "para": "r4.1",
+   "rotulo": "Vetores que carregam canal ou são instáveis em trechos curtos prejudicam a comparação que o agrupamento faz (classificação analítica)."
+  },
+  {
+   "de": "r4.3",
+   "para": "r6.1",
+   "rotulo": "Grupos de mais ou de menos viram confusão de falante na DER."
+  },
+  {
+   "de": "r5.1",
+   "para": "r5.2",
+   "rotulo": "A falha do agrupamento simples é o que motiva as três linhas de solução."
+  },
+  {
+   "de": "r5.1",
+   "para": "r6.1",
+   "rotulo": "A fala sobreposta não detectada entra na DER como fala perdida."
+  },
+  {
+   "de": "r7.2",
+   "para": "r3.4",
+   "rotulo": "Canal não é pessoa, e o embedding também capta o canal."
+  },
+  {
+   "de": "r7.1",
+   "para": "r5.1",
+   "rotulo": "No áudio multicanal, cada voz tende a ficar em seu canal, o que reduz o problema da sobreposição."
+  },
+  {
+   "de": "r8.1",
+   "para": "r3.5",
+   "rotulo": "A identificação automática depende de impressões vocais cadastradas, que são embeddings guardados."
+  },
+  {
+   "de": "r9.2",
+   "para": "r7.2",
+   "rotulo": "Sem confirmação de microfone por orador na Câmara, as ressalvas de captação não podem ser aplicadas ao caso. (inferência analítica do mapa, não afirmada pela apostila)"
+  },
+  {
+   "de": "r10.2",
+   "para": "r6.1",
+   "rotulo": "O par DER × WER resume o que a seção de DER mede."
+  },
+  {
+   "de": "r1.6",
+   "para": "r1.2",
+   "rotulo": "A identificação é uma das duas tarefas que compõem o reconhecimento de locutor."
+  },
+  {
+   "de": "r1.6",
+   "para": "r1.3",
+   "rotulo": "A verificação é a outra tarefa que compõe o reconhecimento de locutor."
+  },
+  {
+   "de": "r10.3",
+   "para": "r2.1",
+   "rotulo": "O mnemônico VSEA fixa a ordem das quatro etapas principais do pipeline."
+  },
+  {
+   "de": "r10.3",
+   "para": "r3.2",
+   "rotulo": "'I de início, X de sucessor' fixa a ordem e a natureza das duas gerações de embeddings."
+  },
+  {
+   "de": "r11.1",
+   "para": "r1.5",
+   "rotulo": "A formulação ampla × estrita do edital é a base do ângulo das quatro tarefas."
+  },
+  {
+   "de": "r11.2",
+   "para": "r8.2",
+   "rotulo": "A identificação automática devolve nota de semelhança, resultado probabilístico, como o limiar das questões anteriores."
+  },
+  {
+   "de": "r11.2",
+   "para": "r3.5",
+   "rotulo": "A impressão vocal, vetor guardado e ligado a uma pessoa, é o dado biométrico tratado nas questões anteriores."
+  }
+ ]
+}
