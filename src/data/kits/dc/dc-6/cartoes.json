@@ -93,11 +93,17 @@
     "no": "kit-arr-dc-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-r2.4",
     "pergunta": "Sobre o que o parlamentar não é obrigado a testemunhar?",
     "resposta": [
+      "Informações do mandato",
+      "Quem lhe confiou ou dele recebeu informações"
+    ],
+    "fonte": "CF, art. 53, § 6º",
+    "tema": "Imunidade material e outras imunidades",
+    "respostaAnterior": [
       "Informações recebidas ou prestadas em razão do mandato",
       "Pessoas que lhe confiaram ou dele receberam informações"
     ],
-    "fonte": "CF, art. 53, § 6º",
-    "tema": "Imunidade material e outras imunidades"
+    "explicacao": "CF, art. 53, § 6º: não são obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c10",
@@ -273,12 +279,19 @@
     "no": "kit-arr-dc-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-r5.7",
     "pergunta": "Em quais causas de perda a Mesa apenas declara?",
     "resposta": [
+      "Faltas",
+      "Direitos políticos perdidos ou suspensos",
+      "Decisão da Justiça Eleitoral"
+    ],
+    "fonte": "CF, art. 55, III a V e § 3º",
+    "tema": "Vedações e perda do mandato",
+    "respostaAnterior": [
       "Faltas à terça parte das sessões",
       "Perda ou suspensão de direitos políticos",
       "Decreto da Justiça Eleitoral"
     ],
-    "fonte": "CF, art. 55, III a V e § 3º",
-    "tema": "Vedações e perda do mandato"
+    "explicacao": "CF, art. 55, III a V e § 3º: faltas à terça parte das sessões ordinárias da sessão legislativa; perda ou suspensão dos direitos políticos; decretação pela Justiça Eleitoral. Nesses casos a Mesa declara a perda, de ofício ou por provocação.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c27",
@@ -402,10 +415,15 @@
     "no": "kit-arr-dc-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-r7.5",
     "pergunta": "Quando a renúncia expressa do deputado se torna efetiva e irretratável?",
     "resposta": [
-      "Depois de lida no expediente ou disponibilizada no Diário da Câmara, o que ocorrer primeiro"
+      "Lida no expediente ou disponibilizada no Diário, o que vier primeiro"
     ],
     "fonte": "RICD, art. 239",
-    "tema": "RICD arts. 226 a 251 e comparação"
+    "tema": "RICD arts. 226 a 251 e comparação",
+    "respostaAnterior": [
+      "Depois de lida no expediente ou disponibilizada no Diário da Câmara, o que ocorrer primeiro"
+    ],
+    "explicacao": "RICD, art. 239: a renúncia expressa só se torna efetiva e irretratável depois de lida no expediente ou disponibilizada no Diário da Câmara, o que ocorrer primeiro.",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c39",
@@ -436,5 +454,19 @@
     ],
     "fonte": "CF, art. 55, § 2º (EC 76/2013)",
     "tema": "RICD arts. 226 a 251 e comparação"
+  },
+  {
+    "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-c42",
+    "no": "kit-arr-dc-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-r4.2",
+    "pergunta": "Desde 2025, o que ocorre com o foro do crime funcional quando a autoridade deixa o cargo?",
+    "resposta": [
+      "Subsiste, mesmo com inquérito iniciado depois"
+    ],
+    "explicacao": "Tese do STF (HC 232.627 e Inq 4.787 AgR-QO, 2025): a prerrogativa de foro para julgamento de crimes praticados no cargo e em razão das funções subsiste mesmo após o afastamento do cargo, ainda que o inquérito ou a ação penal sejam iniciados depois de cessado seu exercício.",
+    "fonte": "Inq 4.787 AgR-QO e HC 232.627 (STF, Plenário, 2025)",
+    "tema": "Foro por prerrogativa de função",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
   }
 ]
