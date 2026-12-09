@@ -25,6 +25,8 @@ import { generateMindMapFlashcards, generateMindMapGanQuestions, evaluateMapEvoc
 import { EvocationCard, EMPTY_EVOCATION, evocationUnlocked } from '@/components/qb/mindmap/EvocationCard';
 import { EvocationMenu, EVOCATION_OFF, readEvocationConfig, saveEvocationConfig } from '@/components/qb/mindmap/EvocationMenu';
 import { keywordHint } from '@/lib/map-keywords';
+import { effectiveKeywords, pinKeyword, unpinKeyword, checkPin, isDefaultChoice } from '@/lib/keyword-choice-logic';
+import { useKeywordChoices } from '@/lib/use-keyword-choices';
 import { approvePersonalMapGan } from '@/lib/study-accounts';
 import { buildNodeFlashcardRecord, canPersistFlashcardCandidate } from '@/lib/node-flashcards';
 import { approveGanReview, runGanRound } from '@/lib/gan-review';
@@ -131,6 +133,7 @@ export default function MindMapView({
           : selected;
 
   const node = chosen ? nodes.find(n => n.id === targetNodeId) || null : null;
+  const keywordChoices = useKeywordChoices(chosen?.topicId);
   const review = React.useMemo(
     () => (chosen && node ? conceptReviewItems(chosen, node.id, D.questionBank, D.flashcards) : { questionIds: [], cardIds: [], includesChildren: false }),
     [chosen, node, D.questionBank, D.flashcards],
@@ -344,7 +347,13 @@ export default function MindMapView({
   const reviewCards = () => go('flashcards', { topicId: chosen.topicId, cardIds: review.cardIds, concept });
 
   const prime = c.prime || null;
-  const keywords = c.keywords || [];
+  // A marcação da IA fica intacta; a lista final soma as escolhas do estudante.
+  const aiKeywords = c.keywords || [];
+  const keyChoice = keywordChoices.choiceFor(node.id);
+  const keywords = effectiveKeywords(aiKeywords, keyChoice, c.summary, prime || '');
+  const pinKey = text => keywordChoices.save(node.id, node.label, pinKeyword(keyChoice, text, aiKeywords));
+  const unpinKey = text => keywordChoices.save(node.id, node.label, unpinKeyword(keyChoice, text, aiKeywords));
+  const resetKeys = () => keywordChoices.save(node.id, node.label, { added: [], removed: [] });
   const evoState = evo[node.id] || EMPTY_EVOCATION;
   const hideOrbitLabels = evoConfig.enabled && evoConfig.hideLabels && keywords.length > 0;
   const showEvoWriter = evoConfig.enabled && evoConfig.showWriter && keywords.length > 0;
@@ -364,7 +373,8 @@ export default function MindMapView({
   });
   const nodeLinks = (chosen.links || []).filter(l => l.from === node.id || l.to === node.id);
   const orbitFocus = showOrbit && (prime || keywords.length)
-    ? { nodeId: node.id, prime, keys: orbitKeys, activeKey, onKeyHover: setActiveKey, links: nodeLinks }
+    ? { nodeId: node.id, prime, keys: orbitKeys, activeKey, onKeyHover: setActiveKey, links: nodeLinks,
+        onRemoveKey: hideOrbitLabels || !keywordChoices.signedIn ? undefined : unpinKey }
     : undefined;
   const setEvoState = next => setEvo(all => ({ ...all, [node.id]: next }));
   const evaluateEvocation = architectAccess
@@ -756,6 +766,19 @@ export default function MindMapView({
               summary={c.summary}
               prime={prime}
               keywords={keywords}
+              keywordEditor={c.summary && keywordChoices.signedIn ? {
+                ai: aiKeywords,
+                current: keywords,
+                removed: keyChoice.removed,
+                locked: hideOrbitLabels,
+                canReset: !isDefaultChoice(keyChoice),
+                saving: keywordChoices.saving,
+                error: keywordChoices.error,
+                check: raw => checkPin(raw, { summary: c.summary, prime: prime || '', current: keywords }),
+                onPin: pinKey,
+                onUnpin: unpinKey,
+                onReset: resetKeys,
+              } : null}
               keyStates={keyStates}
               activeKey={activeKey}
               onKeyHover={setActiveKey}
