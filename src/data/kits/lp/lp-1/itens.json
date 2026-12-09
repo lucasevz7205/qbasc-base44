@@ -99,16 +99,23 @@
     "origem": "auditoria 2026-12-09",
     "origemAnterior": "inédito Claude",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "dificuldadeAnterior": 1,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "versaoAnterior": {
       "enunciado": "A aula afirma que “o ‘tipo’ narração tem vários ‘gêneros’, como romance, fábula, boletim de ocorrência, diário, piada, ata, notícia de jornal, conto, crônica” (p. 3, l. 161–163). Assertiva: romance, fábula, conto e crônica são tipos textuais, e a narração é o gênero que os reúne.",
       "gabarito": "E",
       "mecanismo": "F3",
       "ref": "AULA 11, p. 3, l. 155–163"
+    },
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Inverte tipo e gênero: narração é o tipo; romance, fábula, conto e crônica são gêneros. Dificuldade cega 2 × autor 1."
     }
   },
   {
@@ -304,14 +311,21 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "dificuldadeAnterior": 2,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "versaoAnterior": {
       "enunciado": "A aula afirma que a descrição é “uma pormenorização estática, uma pausa no tempo” (p. 26, l. 1982–1984). Assertiva: o tempo verbal mais usual na descrição é o pretérito perfeito, por indicar ação concluída.",
       "gabarito": "E",
       "mecanismo": "F3",
       "ref": "AULA 11, p. 26, l. 1992–1994; p. 7, l. 458–460"
+    },
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "As formas estão no pretérito imperfeito, não no perfeito; o imperfeito é o tempo típico da descrição (ação continuada). Mecanismo cego F4 × autor F3 (divergência só de mecanismo, anotada)."
     }
   },
   {
@@ -337,14 +351,21 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "dificuldadeAnterior": 1,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "versaoAnterior": {
       "enunciado": "Texto de apoio: “A água ferve a 100 graus”; “a terra gira em torno do sol” (AULA 11, p. 34, l. 2744). Assertiva: o texto dissertativo marca-se pelo uso de verbos no presente, porque o presente indica verdades universais.",
       "gabarito": "C",
       "mecanismo": "V1",
       "ref": "AULA 11, p. 34, l. 2740–2744"
+    },
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Presente do indicativo como verdade universal na dissertação."
     }
   },
   {
@@ -392,14 +413,21 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "dificuldadeAnterior": 2,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "versaoAnterior": {
       "enunciado": "A aula exemplifica: o leão, o lobo e o tigre são mamíferos e ferozes; o golfinho é mamífero; “portanto, o golfinho é feroz” (p. 50–51, l. 4326–4348). Assertiva: trata-se de raciocínio indutivo, em que se parte de casos particulares para uma generalização cuja conclusão não é necessariamente verdadeira.",
       "gabarito": "C",
       "mecanismo": "V1",
       "ref": "AULA 11, p. 50, l. 4308–4322"
+    },
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Casos particulares → generalização ('sempre'); conclusão provável, não necessária. Sem a ambiguidade da versão antiga."
     }
   },
   {
@@ -425,14 +453,21 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 2,
     "dificuldadeAutor": 2,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "dificuldadeAnterior": 2,
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "versaoAnterior": {
       "enunciado": "“Alô? Tá ouvindo? Dá licença? Ok?” são expressões da função fática (AULA 11, p. 80, l. 6772–6776). Assertiva: a função fática visa apenas a estabelecer a comunicação entre os interlocutores.",
       "gabarito": "E",
       "mecanismo": "F2",
       "ref": "AULA 11, p. 80, l. 6766–6768"
+    },
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F2",
+      "obs": "A função fática visa a testar, estabelecer, manter ou encerrar a comunicação; o item a restringe a estabelecer o contato."
     }
   },
   {
@@ -505,10 +540,17 @@
     },
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Primeira vez abaixo de 5% em 2025, meta até 2024 e 'Apesar do avanço' sustentam a inferência. Dados conferidos na Agência de Notícias do IBGE (4,9% em 2025). Texto jornalístico datado (2026). Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "lp1-22",
@@ -539,8 +581,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F3",
+      "obs": "Notícia objetiva em 3ª pessoa: função referencial, não emotiva. Texto jornalístico datado (2026)."
+    }
   },
   {
     "id": "lp1-23",
@@ -571,10 +620,17 @@
     },
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "'Não posso dizer positivamente' e 'há toda a probabilidade de crer' modalizam a afirmação como hipótese. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "lp1-24",
@@ -603,10 +659,17 @@
     },
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "Definição de crônica correta, mas o trecho usa a primeira pessoa ('Não posso dizer'). Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lp1-25",
@@ -638,10 +701,17 @@
     },
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 3,
+    "dificuldade": 2,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F1",
+      "obs": "O autor afirma que o aniquilamento 'não pode ser total'; o item diz 'completamente'. Dificuldade cega 2 × autor 3."
+    }
   },
   {
     "id": "lp1-26",
@@ -673,10 +743,17 @@
     },
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "dificuldade": 1,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Tese (superioridade do jornal) sustentada por justificativas com 'porque' e 'Ora'. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "lp1-27",
@@ -707,8 +784,15 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 3,
     "dificuldadeAutor": 3,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 3,
+      "mecanismo": "F2",
+      "obs": "O texto normativo é injuntivo mesmo com infinitivo impessoal (estratégia de neutralidade); o item exige imperativo e 2ª pessoa."
+    }
   },
   {
     "id": "lp1-28",
@@ -739,7 +823,14 @@
     "revisadoAuditoria": "2026-12-09",
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09); revisão cega pendente",
-    "revisaoCegaPendente": true
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "'salvo quando' introduz exceção à regra do sentido comum."
+    }
   }
 ]

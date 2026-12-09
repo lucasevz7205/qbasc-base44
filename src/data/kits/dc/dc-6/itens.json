@@ -873,10 +873,17 @@
     ],
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Reproduz a tese do STF de 2025 (HC 232.627 / Inq 4.787 AgR-QO): foro do crime funcional subsiste após a saída, ainda que a investigação comece depois. Tese conferida em acórdãos publicados no DJe do STF. Datado: jurisprudência de 2025."
+    }
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-i43",
@@ -896,10 +903,17 @@
     ],
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 1,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F4",
+      "obs": "Foro no STF desde a expedição do diploma, não desde a posse (art. 53, § 1º). Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-i44",
@@ -919,10 +933,17 @@
     ],
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 1,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V1",
+      "obs": "Licença de saúde de 150 dias supera 120 dias: convoca-se o suplente (art. 56, § 1º). Caso de aplicação direta. Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-i45",
@@ -942,10 +963,17 @@
     ],
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 1,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F5",
+      "obs": "As imunidades subsistem no estado de sítio; só podem ser suspensas por voto de dois terços da Casa, para atos fora do recinto e incompatíveis com a medida (art. 53, § 8º). Mecanismo cego F5 × autor F3 (divergência só de mecanismo, anotada). Dificuldade cega 2 × autor 1."
+    }
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-i46",
@@ -965,10 +993,17 @@
     ],
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V0",
+      "obs": "Art. 55, II e IV, quase literal."
+    }
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-i47",
@@ -988,10 +1023,17 @@
     ],
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
+    "revisaoCegaPendente": false,
     "dificuldade": 1,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 1,
+      "mecanismo": "F1",
+      "obs": "Só flagrante de crime inafiançável (art. 53, § 2º); o item estende ao afiançável."
+    }
   },
   {
     "id": "KIT-ARR-DC-6-estatuto-dos-congressistas-regime-juridi-2026-11-22-i48",
@@ -1011,9 +1053,16 @@
     ],
     "origem": "auditoria 2026-12-09",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true,
-    "dificuldade": 1,
+    "revisaoCegaPendente": false,
+    "dificuldade": 2,
     "dificuldadeAutor": 1,
-    "dificuldadeOrigem": "autor (auditoria 2026-12-09; revisão cega pendente)"
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V0",
+      "obs": "Art. 54, II, a, literal; exige distinguir o marco da posse (II) do diploma (I). Dificuldade cega 2 × autor 1."
+    }
   }
 ]
