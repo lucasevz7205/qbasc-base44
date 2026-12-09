@@ -295,5 +295,104 @@
     ],
     "fonte": "STF, ADIs 6.329 e 6.364, Informativo 1.238, recorte DC 4, trecho 3, com vínculo a DA 3.1.",
     "tema": "Autonomia do Tribunal de Contas"
+  },
+  {
+    "id": "pl-1-c56",
+    "no": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.1.2",
+    "pergunta": "Quem tem legitimidade para impetrar mandado de segurança contra a tramitação de projeto ou PEC com vício no processo legislativo?",
+    "resposta": [
+      "Somente o parlamentar"
+    ],
+    "explicacao": "O controle preventivo é exceção; partido e cidadão não impetram.",
+    "fonte": "STF, MS 32.033/DF, ementa (DJe 18/2/2014).",
+    "tema": "Autogoverno judicial e reforma constitucional",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "pl-1-c57",
+    "no": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r8.2",
+    "pergunta": "Em quais projetos o art. 63 da Constituição veda o aumento da despesa prevista?",
+    "resposta": [
+      "Iniciativa exclusiva do Presidente da República (ressalvado o art. 166, §§ 3º e 4º)",
+      "Organização dos serviços administrativos da Câmara, do Senado, dos Tribunais Federais e do Ministério Público"
+    ],
+    "fonte": "CF, art. 63, I e II.",
+    "tema": "Pertinência temática e despesa",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "pl-1-c58",
+    "no": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r8.1",
+    "pergunta": "Segundo a ADI 5.127, o que viola o devido processo legislativo na conversão de medida provisória em lei?",
+    "resposta": [
+      "Emenda parlamentar com matéria estranha ao objeto originário da MP"
+    ],
+    "explicacao": "É o “contrabando legislativo”.",
+    "fonte": "STF, ADI 5.127, ementa.",
+    "tema": "Pertinência temática e despesa",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "pl-1-c59",
+    "no": "kit-arr-jur-2-jurisprudencia-facilitada-informativos-s-2026-11-22-r5.3",
+    "pergunta": "A sanção do chefe do Executivo convalida o vício de iniciativa?",
+    "resposta": [
+      "Não"
+    ],
+    "explicacao": "A Súmula 5/STF está superada.",
+    "fonte": "STF, Informativo 566 (AI 348.800/SP); publicação temática “Controle de Constitucionalidade”.",
+    "tema": "Processo legislativo e competência",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "pl-1-c60",
+    "no": "kit-arr-jur-2-jurisprudencia-facilitada-informativos-s-2026-11-22-r5.3",
+    "pergunta": "Segundo o Tema 917, que conteúdos tornam privativa do chefe do Executivo a iniciativa de lei que cria despesa?",
+    "resposta": [
+      "Estrutura da Administração ou atribuição de seus órgãos",
+      "Regime jurídico de servidores públicos"
+    ],
+    "explicacao": "Criar despesa, sozinho, não basta.",
+    "fonte": "STF, ARE 878.911 (Tema 917). CF, art. 61, § 1º, II, a, c e e.",
+    "tema": "Processo legislativo e competência",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "pl-1-c61",
+    "no": "kit-arr-jur-2-jurisprudencia-facilitada-informativos-s-2026-11-22-r5.1",
+    "pergunta": "Segundo o Tema 1.120, quando o Judiciário pode controlar a interpretação de normas regimentais das Casas Legislativas?",
+    "resposta": [
+      "Quando houver desrespeito às normas constitucionais do processo legislativo"
+    ],
+    "explicacao": "Fora disso, é matéria interna corporis.",
+    "fonte": "STF, RE 1.297.884 (Tema 1.120).",
+    "tema": "Processo legislativo e competência",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
+  },
+  {
+    "id": "pl-1-c62",
+    "no": "kit-arr-jur-2-jurisprudencia-facilitada-informativos-s-2026-11-22-r5",
+    "pergunta": "Segundo o MS 27.931, que proposições ficam sobrestadas pela medida provisória em regime de urgência?",
+    "resposta": [
+      "Projetos de lei ordinária sobre matérias passíveis de medida provisória"
+    ],
+    "explicacao": "PEC, projeto de lei complementar, de resolução e de decreto legislativo podem ser votados.",
+    "fonte": "STF, MS 27.931. CF, art. 62, § 6º.",
+    "tema": "Processo legislativo e competência",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
   }
 ]
