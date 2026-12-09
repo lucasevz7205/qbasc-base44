@@ -130,8 +130,8 @@ const R3_CASO = [
   et('leu', 'O orador leu apenas o primeiro parágrafo do relatório do Ministério.', c(19), 'Tudo começa aqui: o documento de outro Poder não foi integralmente lido pelo Deputado.'),
   et('pediu', 'Em seguida, requereu à Mesa a publicação integral do relatório.', c(19), 'Como não leu tudo, a publicação integral depende de requerimento do orador à Mesa.'),
   et('negou', 'A Mesa indeferiu o requerimento.', c(19), 'A autorização é da Mesa; só depois de sua decisão se pode falar em recurso.'),
-  et('recorreu', 'O orador recorreu ao Plenário.', c(19), 'Do indeferimento da Mesa cabe recurso ao Plenário.'),
-  et('indicou', 'Negado o recurso, a ata só indicou o relatório e declarou o seu objeto.', c(19), 'Sem autorização, vale a regra: o documento é somente indicado na ata, com a declaração do objeto.'),
+  et('recorreu', 'O orador recorreu ao Plenário.', c(19), 'Do indeferimento da Mesa cabe recurso ao Plenário; o § 3º remete ao parágrafo único do art. 115.'),
+  et('indicou', 'Negado o recurso, a ata só indicou o relatório e declarou o seu objeto.', c(19), 'O § 3º não diz o que acontece depois do recurso; negado o recurso, a exceção não se aplica e vale a regra: o documento é só indicado na ata, com a declaração do objeto.'),
 ];
 const r3 = pratica({
   nodeId: 'r3',
