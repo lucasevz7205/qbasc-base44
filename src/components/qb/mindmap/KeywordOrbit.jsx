@@ -159,11 +159,18 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
     setPlaced((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
   }, [keySig, primeLayout, offsets, box?.w, box?.h, focus.nodeId, posSig]);
 
+  // Toque longo mostra o × para tirar o rótulo do mapa (no mouse ele aparece ao passar por cima).
+  const [armed, setArmed] = React.useState(null);
+  const pressTimer = React.useRef(null);
+  const clearPress = () => { if (pressTimer.current) { clearTimeout(pressTimer.current); pressTimer.current = null; } };
+  React.useEffect(() => clearPress, []);
   const startDrag = (e, text, at) => {
     if (e.button > 0) return;
     e.stopPropagation();
     e.currentTarget.setPointerCapture?.(e.pointerId);
     drag.current = { text, id: e.pointerId, sx: e.clientX, sy: e.clientY, x0: at.x, y0: at.y, moved: false };
+    clearPress();
+    if (focus.onRemoveKey && e.pointerType !== 'mouse') pressTimer.current = setTimeout(() => setArmed(text), 550);
   };
   const moveDrag = (e) => {
     const d = drag.current;
@@ -173,6 +180,7 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
     const dy = e.clientY - d.sy;
     if (!d.moved && Math.hypot(dx, dy) < DRAG_START) return;
     d.moved = true;
+    clearPress();
     const s = zoom || 1;
     setDragPos({ text: d.text, x: d.x0 + dx / s, y: d.y0 + dy / s });
   };
@@ -181,6 +189,7 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
     if (!d || d.id !== e.pointerId) return;
     e.stopPropagation();
     drag.current = null;
+    clearPress();
     if (!d.moved) { setDragPos(null); return; }
     const base = baseOf[d.text];
     const s = zoom || 1;
@@ -270,6 +279,8 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
             data-active={focus.activeKey === p.text || undefined}
             data-dragging={dragPos?.text === p.text || undefined}
             data-moved={offsets[p.text] ? true : undefined}
+            data-armed={armed === p.text || undefined}
+            data-removable={focus.onRemoveKey ? true : undefined}
             title={offsets[p.text] ? 'Arraste para mover. Duplo clique devolve ao lugar.' : 'Arraste para mover'}
             style={{ left: at.x, top: at.y, '--float-delay': `${-p.i * 1.7}s` }}
             onPointerEnter={() => focus.onKeyHover?.(p.text)}
@@ -281,6 +292,16 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
             onDoubleClick={(e) => resetKey(e, p.text)}
           >
             {p.display}
+            {focus.onRemoveKey && (
+              <button
+                type="button"
+                className="qb-orbit__key-remove"
+                aria-label={`Tirar “${p.text}” do mapa`}
+                title="Tirar do mapa"
+                onPointerDown={(e) => e.stopPropagation()}
+                onClick={(e) => { e.stopPropagation(); setArmed(null); focus.onRemoveKey(p.text); }}
+              >×</button>
+            )}
           </span>
         );
       })}
