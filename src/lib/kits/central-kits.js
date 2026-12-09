@@ -8,6 +8,11 @@ const globKitModules = import.meta.env
   ? import.meta.glob('../../data/kits/**/{mapa,cartoes,itens}.json', { eager: true })
   : {};
 
+// Kits retirados da central a pedido do Lucas em 09/12/2026 ("LG 4 e 5 foram feitos já. DA 10-1 também.").
+// Os arquivos continuam em src/data/kits; para trazer um kit de volta, tire o id desta lista.
+// O que já está gravado no banco (questões, mapa e respostas do da-10-1) não é afetado.
+export const KITS_RETIRADOS_DA_CENTRAL = new Set(['lg-4', 'lg-5', 'da-10-1']);
+
 function unwrapModule(mod) {
   return mod && typeof mod === 'object' && 'default' in mod ? mod.default : mod;
 }
@@ -37,6 +42,7 @@ export function loadCentralKits(modules = globKitModules) {
 
     const [, materiaDir, capRaw, kind] = match;
     const cap = capRaw.toLowerCase();
+    if (KITS_RETIRADOS_DA_CENTRAL.has(cap)) continue;
     const data = unwrapModule(mod);
     if (!data || typeof data !== 'object') continue;
 
