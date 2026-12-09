@@ -1,0 +1,21 @@
+{
+  "name": "MapKeywordChoiceVersion",
+  "type": "object",
+  "properties": {
+    "owner_id": { "type": "string" },
+    "topic_id": { "type": "string" },
+    "node_key": { "type": "string" },
+    "node_label": { "type": "string" },
+    "added": { "type": "array", "items": { "type": "string" } },
+    "removed": { "type": "array", "items": { "type": "string" } },
+    "revision": { "type": "number" },
+    "saved_at": { "type": "string" }
+  },
+  "required": ["owner_id", "topic_id", "node_key", "added", "removed", "revision", "saved_at"],
+  "rls": {
+    "read": { "$or": [{ "data.owner_id": "{{user.id}}" }, { "user_condition": { "role": "admin" } }] },
+    "create": { "data.owner_id": "{{user.id}}" },
+    "update": false,
+    "delete": false
+  }
+}
