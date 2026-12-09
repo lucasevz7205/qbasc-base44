@@ -695,6 +695,8 @@ export default function MindMapCanvas({
         <KeywordOrbit
           focus={focus}
           center={pos[focus.nodeId]}
+          parentId={tree.byId[focus.nodeId]?.parent || null}
+          kidIds={tree.kids[focus.nodeId] || []}
           pos={pos}
           zoom={zoom}
           isVisible={isVisible}
@@ -706,22 +708,76 @@ export default function MindMapCanvas({
   );
 }
 
-// Órbita do nó selecionado: a palavra prime fica logo abaixo do nó e as
-// palavras-chave da síntese giram em arco acima dele. Fica fora da camada com
-// escala para que os rótulos tenham tamanho de leitura em qualquer zoom.
-function KeywordOrbit({ focus, center, pos, zoom, isVisible, transform, animate }) {
+// Ponto da curva de ligação hierárquica (mesma curva desenhada no mapa) em t.
+function edgePoint(a, b, t, zoom) {
+  const qx = ((a.x + b.x) / 2) * 1.06;
+  const qy = ((a.y + b.y) / 2) * 0.94;
+  const u = 1 - t;
+  return {
+    x: (u * u * a.x + 2 * u * t * qx + t * t * b.x) * zoom,
+    y: (u * u * a.y + 2 * u * t * qy + t * t * b.y) * zoom,
+  };
+}
+
+const KEY_W = 210; // largura máxima de um rótulo
+const KEY_H = 30;
+
+// Órbita do nó selecionado: as palavras-chave da síntese ficam em volta do nó,
+// numa faixa acima e outra abaixo, sem cobrir o título e sem linhas. A palavra
+// prime vira rótulo da ligação hierárquica (nó ↔ ascendente; na raiz, ↔ primeiro
+// descendente). Fica fora da camada com escala para que os rótulos tenham
+// tamanho de leitura em qualquer zoom.
+function KeywordOrbit({ focus, center, parentId, kidIds, pos, zoom, isVisible, transform, animate }) {
+  const ref = React.useRef(null);
+  const root = center.depth === 0;
+  const [box, setBox] = React.useState(null);
+  React.useLayoutEffect(() => {
+    const el = ref.current?.parentElement?.querySelector('.qb-mm__node[aria-selected="true"]');
+    if (el) setBox({ w: el.offsetWidth, h: el.offsetHeight });
+  }, [focus.nodeId, zoom]);
   const keys = focus.keys || [];
   const cx = center.x * zoom;
   const cy = center.y * zoom;
-  const root = center.depth === 0;
-  const rx = root ? 230 : 205;
-  const ry = root ? 128 : 112;
-  const spread = keys.length <= 2 ? 120 : keys.length === 3 ? 170 : 220;
-  const start = -90 - spread / 2;
-  const points = keys.map((k, i) => {
-    const a = ((start + (spread * (i + 0.5)) / keys.length) * Math.PI) / 180;
-    return { ...k, x: cx + rx * Math.cos(a), y: cy + ry * Math.sin(a) };
+  const halfW = ((box?.w || (root ? 220 : 176)) / 2) * zoom;
+  const halfH = ((box?.h || (root ? 84 : 58)) / 2) * zoom;
+  // Duas faixas, acima e abaixo do nó, com folga para o rótulo não encostar.
+  const gap = 14;
+  const topY = cy - halfH - gap - KEY_H / 2;
+  const botY = cy + halfH + gap + KEY_H / 2;
+  const rows = [[], []];
+  keys.forEach((k, i) => rows[i % 2].push(k));
+  const step = Math.max(KEY_W + 12, halfW * 1.2);
+  const points = [];
+  rows.forEach((row, r) => {
+    row.forEach((k, j) => {
+      const off = (j - (row.length - 1) / 2) * step;
+      points.push({ ...k, x: cx + off, y: r === 0 ? topY : botY, i: points.length });
+    });
   });
+  // Prime na ligação hierárquica, longe do nó e dos rótulos.
+  let primeAt = null;
+  if (focus.prime) {
+    const kid = (kidIds || []).find((k) => pos[k] && isVisible(k));
+    const edge = parentId && pos[parentId] && isVisible(parentId)
+      ? { a: pos[parentId], b: center, toward: 'a' }
+      : kid ? { a: center, b: pos[kid], toward: 'b' } : null;
+    const clear = (p) => {
+      const pad = 8;
+      const inNode = Math.abs(p.x - cx) < halfW + 90 && Math.abs(p.y - cy) < halfH + 18;
+      const inKey = points.some((k) => Math.abs(p.x - k.x) < KEY_W / 2 + 90 + pad && Math.abs(p.y - k.y) < KEY_H + pad);
+      return !inNode && !inKey;
+    };
+    if (edge) {
+      const ts = edge.toward === 'a' ? [0.5, 0.42, 0.34, 0.26, 0.18] : [0.5, 0.58, 0.66, 0.74, 0.82];
+      for (const t of ts) {
+        const p = edgePoint(edge.a, edge.b, t, zoom);
+        if (clear(p)) { primeAt = p; break; }
+      }
+      if (!primeAt) primeAt = edgePoint(edge.a, edge.b, ts[ts.length - 1], zoom);
+    } else {
+      primeAt = { x: cx, y: botY + (keys.length > 1 ? KEY_H + 10 : 0) };
+    }
+  }
   const bridges = (focus.links || [])
     .filter((l) => pos[l.from] && pos[l.to] && isVisible(l.from) && isVisible(l.to))
     .map((l) => {
@@ -736,10 +792,9 @@ function KeywordOrbit({ focus, center, pos, zoom, isVisible, transform, animate 
       return { ...l, d: `M${ax},${ay} Q${qx},${qy} ${bx},${by}`, lx: (ax + 2 * qx + bx) / 4, ly: (ay + 2 * qy + by) / 4 };
     });
   return (
-    <div className="qb-orbit" style={{ transform, transition: animate ? 'transform var(--dur-slow) var(--ease-standard)' : 'none' }}>
+    <div ref={ref} className="qb-orbit" style={{ transform, transition: animate ? 'transform var(--dur-slow) var(--ease-standard)' : 'none' }}>
       <svg width="1" height="1" style={{ position: 'absolute', overflow: 'visible' }} aria-hidden="true">
         {bridges.map((b) => <path key={b.from + '>' + b.to} className="qb-orbit__bridge" d={b.d} />)}
-        {points.map((p) => <line key={p.text} className="qb-orbit__ray" data-state={p.state} x1={cx} y1={cy} x2={p.x} y2={p.y} />)}
       </svg>
       {bridges.filter((b) => b.label).map((b) => (
         <span key={'l' + b.from + '>' + b.to} className="qb-orbit__link" style={{ left: b.lx, top: b.ly }} title={b.label}>{b.label}</span>
@@ -750,7 +805,7 @@ function KeywordOrbit({ focus, center, pos, zoom, isVisible, transform, animate 
           className="qb-orbit__key"
           data-state={p.state}
           data-active={focus.activeKey === p.text || undefined}
-          style={{ left: p.x, top: p.y }}
+          style={{ left: p.x, top: p.y, '--float-delay': `${-p.i * 1.7}s` }}
           onPointerEnter={() => focus.onKeyHover?.(p.text)}
           onPointerLeave={() => focus.onKeyHover?.(null)}
         >
@@ -758,7 +813,10 @@ function KeywordOrbit({ focus, center, pos, zoom, isVisible, transform, animate 
         </span>
       ))}
       {focus.prime && (
-        <span className="qb-orbit__prime" style={{ left: cx, top: cy + (root ? 62 : 44) }} title="Ideia-chave">{focus.prime}</span>
+        <span className="qb-orbit__prime" style={{ left: primeAt.x, top: primeAt.y }} title="Ideia-chave">
+          <Icon name="astrolabe" size={14} strokeWidth={2.6} color="var(--qb-gold-bright)" />
+          <span>{focus.prime}</span>
+        </span>
       )}
     </div>
   );
