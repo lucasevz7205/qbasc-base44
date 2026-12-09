@@ -146,12 +146,17 @@
   "tema": "Monopólio da representação",
   "pergunta": "Que norma de 1945 tornou obrigatória a candidatura partidária?",
   "resposta": [
+   "Lei Agamenon (Decreto-Lei 7.586/1945)"
+  ],
+  "explicacao": "Com ela os partidos ganharam o monopólio da representação. É decreto-lei, não lei ordinária.",
+  "fonte": "Aula 05, p. 54; Decreto-Lei 7.586/1945 (planalto.gov.br)",
+  "citacao": "A Lei n. 7.586 de 1945, conhecida como Lei Agamenon, introduziu um novo Código Eleitoral",
+  "aulaOrigem": "05",
+  "respostaAnterior": [
    "Lei Agamenon (Lei 7.586/1945)"
   ],
-  "explicacao": "Com ela os partidos ganharam o monopólio da representação.",
-  "fonte": "Aula 05, p. 54",
-  "citacao": "A Lei n. 7.586 de 1945, conhecida como Lei Agamenon, introduziu um novo Código Eleitoral",
-  "aulaOrigem": "05"
+  "fonteAnterior": "Aula 05, p. 54",
+  "revisadoAuditoria": "2026-12-09"
  },
  {
   "id": "cp-e05-c34",
@@ -172,14 +177,21 @@
   "no": "est-a05-r4.1",
   "topico": "cp-11",
   "tema": "Representação classista",
-  "pergunta": "Quantas vagas no Parlamento o Código de 1932 destinou aos representantes classistas?",
+  "pergunta": "Quantos deputados classistas o Decreto 22.621/1933 previu para a Constituinte?",
   "resposta": [
-   "40 vagas"
+   "40"
   ],
-  "explicacao": "18 sindicatos, 17 associações patronais, 3 profissionais liberais, 2 funcionários públicos.",
-  "fonte": "Aula 05, p. 52",
-  "citacao": "A esses representantes - com direito a voz e voto - seriam destinadas 40 vagas no Parlamento",
-  "aulaOrigem": "05"
+  "explicacao": "Dos 254 constituintes, 214 seriam eleitos pelo Código Eleitoral de 1932 e 40 por sindicatos e associações de profissões liberais e de funcionários públicos. O Código só aludia à representação profissional (art. 142). Divisão 18/17/3/2 segundo o material (Aula 05, p. 52), não conferida.",
+  "fonte": "Decreto 22.621/1933, art. 3º (camara.leg.br); Aula 05, p. 52",
+  "citacao": "e quarenta eleitos - na fórma e em datas que serão reguladas em decreto posterior - pelos sindicatos legalmente reconhecidos e pêlas associações de profissões liberais e as de funcionarios publicos",
+  "aulaOrigem": "05",
+  "perguntaAnterior": "Quantas vagas no Parlamento o Código de 1932 destinou aos representantes classistas?",
+  "explicacaoAnterior": "18 sindicatos, 17 associações patronais, 3 profissionais liberais, 2 funcionários públicos.",
+  "fonteAnterior": "Aula 05, p. 52",
+  "citacaoAnterior": "A esses representantes - com direito a voz e voto - seriam destinadas 40 vagas no Parlamento",
+  "revisadoAuditoria": "2026-12-09",
+  "origem": "auditoria 2026-12-09",
+  "revisaoCegaPendente": true
  },
  {
   "id": "cp-e05-c36",
@@ -259,15 +271,25 @@
   "no": "est-a05-r6",
   "topico": "cp-11",
   "tema": "Fidelidade partidária",
-  "pergunta": "Qual Ato Institucional criou a fidelidade partidária no regime militar?",
+  "pergunta": "Que norma de 1969 previu a perda do mandato por infidelidade partidária?",
   "resposta": [
+   "EC nº 1/1969 (art. 152, parágrafo único)"
+  ],
+  "explicacao": "A Lei 5.682/1971, Lei Orgânica dos Partidos Políticos, regulou a perda do mandato (art. 72). O AI-5 não trata de fidelidade partidária. A EC 25/1985 revogou essa perda de mandato (art. 35, V).",
+  "fonte": "EC 1/1969, arts. 152, parágrafo único, e 35, V; Lei 5.682/1971, art. 72; AI-5; EC 25/1985, art. 8º (planalto.gov.br)",
+  "citacao": "Perderá o mandato no Senado Federal, na Câmara dos Deputados, nas Assembléias Legislativas e nas Câmara Municipais quem, por atitudes ou pelo voto, se opuser às diretrizes legitimamente estabelecidas pelos órgãos de direção partidária ou deixar o partido sob cuja legenda foi eleito.",
+  "topicoOriginal": "cp-7",
+  "aulaOrigem": "05",
+  "perguntaAnterior": "Qual Ato Institucional criou a fidelidade partidária no regime militar?",
+  "respostaAnterior": [
    "AI-5"
   ],
-  "explicacao": "Permitia aos partidos retirar mandatos e impedir votos contra a orientação da liderança.",
-  "fonte": "Aula 05, p. 79",
-  "citacao": "O AI-5 criou a delidade partidária",
-  "topicoOriginal": "cp-7",
-  "aulaOrigem": "05"
+  "explicacaoAnterior": "Permitia aos partidos retirar mandatos e impedir votos contra a orientação da liderança.",
+  "fonteAnterior": "Aula 05, p. 79",
+  "citacaoAnterior": "O AI-5 criou a delidade partidária",
+  "revisadoAuditoria": "2026-12-09",
+  "origem": "auditoria 2026-12-09",
+  "revisaoCegaPendente": true
  },
  {
   "id": "cp-e05-c51",
@@ -412,5 +434,229 @@
   "citacao": "Após o Presidente General Ernesto Geisel, o Colégio Eleitoral elegeu o General Figueiredo para ocupar o cargo de Presidente.",
   "topicoOriginal": "cp-7",
   "aulaOrigem": "05"
+ },
+ {
+  "id": "cp-11-c01",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9",
+  "topico": "cp-11",
+  "tema": "Idade do eleitor em 1891",
+  "pergunta": "Que idade a Constituição de 1891 exigia do cidadão para ser eleitor?",
+  "resposta": [
+   "Maiores de 21 anos"
+  ],
+  "explicacao": "Art. 70: eleitores eram os cidadãos maiores de 21 anos que se alistassem na forma da lei.",
+  "fonte": "Constituição de 1891, art. 70 (planalto.gov.br)",
+  "citacao": "São eleitores os cidadãos maiores de 21 anos que se alistarem na forma da lei.",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c02",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9",
+  "topico": "cp-11",
+  "tema": "Excluídos do alistamento em 1891",
+  "pergunta": "Que grupos a Constituição de 1891 impediu de se alistar como eleitores?",
+  "resposta": [
+   "Mendigos, analfabetos, praças de pré e religiosos de ordens monásticas"
+  ],
+  "explicacao": "Art. 70, § 1º. Os religiosos excluídos eram os sujeitos a voto de obediência. Os não alistáveis eram inelegíveis (§ 2º).",
+  "fonte": "Constituição de 1891, art. 70 (planalto.gov.br)",
+  "citacao": "Não podem alistar-se eleitores para as eleições federais ou para as dos Estados: 1º) os mendigos; 2º) os analfabetos",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c03",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9",
+  "topico": "cp-11",
+  "tema": "Fim do voto censitário",
+  "pergunta": "Que critério de exclusão do eleitorado imperial a República aboliu?",
+  "resposta": [
+   "A renda mínima (voto censitário)"
+  ],
+  "explicacao": "A eleição continuou direta; analfabetos e mulheres seguiram sem votar.",
+  "fonte": "TSE, Eleições no Brasil: uma história de 500 anos (2014), cap. Primeira República",
+  "citacao": "As principais alterações promovidas foram o fim do voto censitário e a continuidade do voto direto.",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c04",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9.1",
+  "topico": "cp-11",
+  "tema": "Herança da Lei Saraiva",
+  "pergunta": "Que vedação da Lei Saraiva (1881) a República conservou no alistamento?",
+  "resposta": [
+   "O voto do analfabeto"
+  ],
+  "explicacao": "Censo literário, extinto só em 1985. O Decreto 200-A/1890 incluiu os eleitores já qualificados pela Lei Saraiva.",
+  "fonte": "TSE, Eleições no Brasil: uma história de 500 anos (2014), cap. Primeira República",
+  "citacao": "a vedação imposta em 1881, que só foi extinta em 1985",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c05",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9.2",
+  "topico": "cp-11",
+  "tema": "Voto a descoberto",
+  "pergunta": "Que lei de 1896 permitiu ao eleitor votar a descoberto?",
+  "resposta": [
+   "Lei nº 426/1896 (art. 8º)"
+  ],
+  "explicacao": "O eleitor assinava duas cédulas: uma ia para a urna e a outra voltava rubricada. A mesa não podia recusar; a Lei Rosa e Silva (1904) manteve a opção.",
+  "fonte": "TSE, Eleições no Brasil: uma história de 500 anos (2014), cap. Primeira República",
+  "citacao": "Será licito a qualquer eleitor votar por voto descoberto, não podendo a Mesa recusar-se a acceital-o.",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c06",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9.3",
+  "topico": "cp-11",
+  "tema": "Degola",
+  "pergunta": "Como se chamava a invalidação, na verificação de poderes, do mandato de eleitos indesejáveis?",
+  "resposta": [
+   "Degola"
+  ],
+  "explicacao": "Feita pela Câmara e pelo Senado depois da eleição, em geral contra a oposição. Fraude nas atas era a eleição a bico de pena.",
+  "fonte": "TSE, Glossário Eleitoral (notícia TRE-SC, nov. 2021)",
+  "citacao": "Nessa fase, muitos dos \"indesejáveis\" sofriam a \"degola\". Ou seja, seus mandatos eram invalidados pela Casa.",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c07",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10",
+  "topico": "cp-11",
+  "tema": "Eleição direta restabelecida",
+  "pergunta": "Que emenda de 1985 restabeleceu a eleição direta para presidente?",
+  "resposta": [
+   "EC nº 25/1985"
+  ],
+  "explicacao": "Sufrágio universal e voto direto e secreto, com maioria absoluta e segunda votação entre os dois mais votados (arts. 74 e 75).",
+  "fonte": "EC nº 25, de 15/5/1985 (planalto.gov.br)",
+  "citacao": "por sufrágio universal e voto direto e secreto, em todo o País",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c08",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10",
+  "topico": "cp-11",
+  "tema": "Voto obrigatório na CF/88",
+  "pergunta": "Para quem a CF/88 torna obrigatórios o alistamento e o voto?",
+  "resposta": [
+   "Maiores de 18 anos"
+  ],
+  "explicacao": "Na prática, dos 18 aos 70 anos: acima de 70, o voto é facultativo (art. 14, § 1º).",
+  "fonte": "CF/1988, art. 14 (planalto.gov.br)",
+  "citacao": "I - obrigatórios para os maiores de dezoito anos",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c09",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10",
+  "topico": "cp-11",
+  "tema": "Lei dos Partidos Políticos",
+  "pergunta": "Que lei de 1995 revogou a Lei Orgânica dos Partidos Políticos de 1971?",
+  "resposta": [
+   "Lei nº 9.096/1995"
+  ],
+  "explicacao": "Art. 63 revogou a Lei 5.682/1971 e suas alterações.",
+  "fonte": "Lei nº 9.096/1995, art. 63 (planalto.gov.br)",
+  "citacao": "Ficam revogadas a Lei nº 5.682, de 21 de julho de 1971, e respectivas alterações",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c10",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10",
+  "topico": "cp-11",
+  "tema": "Voto 100% eletrônico",
+  "pergunta": "Em que ano todo o eleitorado votou pela primeira vez em urna eletrônica?",
+  "resposta": [
+   "2000"
+  ],
+  "explicacao": "Em 1996 votou eletronicamente um terço do eleitorado; em 1998, dois terços.",
+  "fonte": "TSE, Informatização do voto (tse.jus.br/eleicoes/urna-eletronica)",
+  "citacao": "no ano 2000, o projeto foi implementado em sua totalidade, ocasião em que todo o eleitorado votou por meio eletrônico",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c11",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.1",
+  "topico": "cp-11",
+  "tema": "Analfabeto na EC 25/1985",
+  "pergunta": "Que direito a EC 25/1985 abriu aos analfabetos?",
+  "resposta": [
+   "Alistar-se como eleitores e votar"
+  ],
+  "explicacao": "Art. 147, § 4º. Continuaram inelegíveis (art. 150).",
+  "fonte": "EC nº 25, de 15/5/1985 (planalto.gov.br)",
+  "citacao": "A Lei disporá sobre a forma pela qual possam os analfabetos alistar-se eleitores e exercer o direito de voto.",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c12",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.2",
+  "topico": "cp-11",
+  "tema": "Voto facultativo na CF/88",
+  "pergunta": "Para quem o art. 14, § 1º, II, da CF/88 torna o voto facultativo?",
+  "resposta": [
+   "Analfabetos, maiores de 70 e maiores de 16 e menores de 18"
+  ],
+  "explicacao": "O alistamento também é facultativo para eles. Analfabetos seguem inelegíveis (§ 4º).",
+  "fonte": "CF/1988, art. 14 (planalto.gov.br)",
+  "citacao": "II - facultativos para: a) os analfabetos; b) os maiores de setenta anos; c) os maiores de dezesseis e menores de dezoito anos.",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c13",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.3",
+  "topico": "cp-11",
+  "tema": "Natureza jurídica do partido",
+  "pergunta": "Que natureza jurídica a Lei 9.096/1995 atribui ao partido político?",
+  "resposta": [
+   "Pessoa jurídica de direito privado"
+  ],
+  "explicacao": "Na Lei 5.682/1971 era pessoa jurídica de direito público interno (art. 2º).",
+  "fonte": "Lei nº 9.096/1995, art. 1º; Lei nº 5.682/1971, art. 2º (planalto.gov.br)",
+  "citacao": "O partido político, pessoa jurídica de direito privado, destina-se a assegurar, no interesse do regime democrático, a autenticidade do sistema representativo",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
+ },
+ {
+  "id": "cp-11-c14",
+  "no": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.4",
+  "topico": "cp-11",
+  "tema": "Estreia da urna eletrônica",
+  "pergunta": "Em quantas cidades a urna eletrônica foi usada na estreia, em 1996?",
+  "resposta": [
+   "57 cidades"
+  ],
+  "explicacao": "Todo o estado do Rio de Janeiro, as demais capitais e os municípios com mais de 200 mil eleitores; cerca de um terço do eleitorado.",
+  "fonte": "TSE, Informatização do voto (tse.jus.br/eleicoes/urna-eletronica)",
+  "citacao": "totalizando 57 cidades no país",
+  "origem": "auditoria 2026-12-09",
+  "revisadoAuditoria": "2026-12-09",
+  "revisaoCegaPendente": true
  }
 ]

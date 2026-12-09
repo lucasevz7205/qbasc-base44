@@ -100,6 +100,60 @@
    "aulaOrigem": "05"
   },
   {
+   "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9",
+   "t": "Voto na Primeira República (1889-1930)",
+   "topico": "cp-11",
+   "n": "Sem renda mínima, mas sem analfabetos; voto a descoberto e fraude",
+   "x": {
+    "e": "A Constituição de 1891 (art. 70) fez eleitores os cidadãos maiores de 21 anos alistados na forma da lei e impediu o alistamento de mendigos, analfabetos, praças de pré e religiosos sujeitos a voto de obediência. O voto deixou de ser censitário e seguiu direto; mulheres não votavam. O processo eleitoral foi marcado por voto a descoberto, coronelismo e fraudes.",
+    "src": "Constituição de 1891, art. 70 (planalto.gov.br); TSE, Eleições no Brasil: uma história de 500 anos (2014), cap. Primeira República",
+    "cit": "Não podem alistar-se eleitores para as eleições federais ou para as dos Estados: 1º) os mendigos; 2º) os analfabetos",
+    "trap": "O fim do voto censitário não universalizou o voto: analfabetos e mulheres continuaram fora do eleitorado."
+   },
+   "origem": "auditoria 2026-12-09",
+   "f": [
+    {
+     "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9.1",
+     "t": "Lei Saraiva como antecedente",
+     "topico": "cp-11",
+     "n": "A exclusão do analfabeto de 1881 passa à República",
+     "x": {
+      "e": "A Lei Saraiva (Decreto 3.029/1881) instituiu a eleição direta e o título de eleitor e vedou o voto do analfabeto (censo literário). O Decreto 200-A/1890 incluiu no alistamento republicano os eleitores já qualificados pela Lei Saraiva. A República aboliu a renda mínima, mas manteve a vedação ao analfabeto, que só caiu em 1985.",
+      "src": "TSE, Eleições no Brasil: uma história de 500 anos (2014), cap. Primeira República",
+      "cit": "a vedação imposta em 1881, que só foi extinta em 1985, teve grande impacto no exercício da cidadania política no Brasil",
+      "trap": "A República acabou com a renda mínima, não com a exclusão do analfabeto, herdada da Lei Saraiva."
+     },
+     "origem": "auditoria 2026-12-09"
+    },
+    {
+     "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9.2",
+     "t": "Voto a descoberto (Lei 426/1896)",
+     "topico": "cp-11",
+     "n": "O eleitor podia votar a descoberto e levar a segunda via",
+     "x": {
+      "e": "A Lei 426, de 7/12/1896, art. 8º, tornou lícito a qualquer eleitor votar a descoberto, sem que a mesa pudesse recusar: o eleitor assinava duas cédulas, uma ia para a urna e a outra lhe era devolvida datada e rubricada. A lei não aboliu formalmente o voto secreto, mas a segunda via comprovava o voto e facilitou o voto de cabresto. A Lei Rosa e Silva (Lei 1.269/1904) manteve a possibilidade.",
+      "src": "TSE, Eleições no Brasil: uma história de 500 anos (2014), cap. Primeira República",
+      "cit": "Será licito a qualquer eleitor votar por voto descoberto, não podendo a Mesa recusar-se a acceital-o.",
+      "trap": "O voto a descoberto era opção do eleitor, que a mesa não podia recusar; o voto secreto não foi abolido formalmente."
+     },
+     "origem": "auditoria 2026-12-09"
+    },
+    {
+     "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9.3",
+     "t": "Coronelismo e fraude",
+     "topico": "cp-11",
+     "n": "Voto de cabresto, bico de pena e degola",
+     "x": {
+      "e": "Voto de cabresto: o eleitor votava por determinação de um chefe político ou cabo eleitoral, muitas vezes levado a currais eleitorais. Eleição a bico de pena: atas das mesas e juntas feitas para mostrar resultados que nem sempre correspondiam aos votos. Degola: na verificação de poderes, a Câmara e o Senado invalidavam o mandato de eleitos indesejáveis, em geral da oposição. O coronelismo (Vítor Nunes Leal) sustentava esse controle no interior.",
+      "src": "TSE, Glossário Eleitoral: voto de cabresto (notícia TSE, ago. 2025) e eleição a bico de pena (notícia TRE-SC, nov. 2021); Aula 05, p. 43-46 (nós est-a05-r3.2 e r3.3.1 do kit cp-10)",
+      "cit": "O voto de cabresto era aquele em que o eleitor escolhia um candidato por determinação de um chefe político ou cabo eleitoral.",
+      "trap": "Degola ocorria depois da eleição, na verificação de poderes; bico de pena era a fraude nas atas."
+     },
+     "origem": "auditoria 2026-12-09"
+    }
+   ]
+  },
+  {
    "id": "est-a05-r4",
    "t": "Partidos e voto de 1930 a 1964",
    "topico": "cp-11",
@@ -110,7 +164,7 @@
     "cit": "O marco inicial desse movimento foi a promulgação do Código Eleitoral de 1932 pelo Governo Provisório",
     "trap": "O Código de 1932 não criou partido nacional: o texto diz que o Brasil não deu esse passo naquela época."
    },
-   "nota": "Texto escreve \"Lei Agamenon\" (p. 54); a grafia do nome da lei não foi conferida com fonte externa.",
+   "nota": "Lei Agamenon conferida em 09/12/2026: Decreto-Lei nº 7.586, de 28/5/1945 (planalto.gov.br); é decreto-lei, não lei ordinária.",
    "f": [
     {
      "id": "est-a05-r4.1",
@@ -118,11 +172,16 @@
      "topico": "cp-11",
      "n": "Representação classista e partidos ainda estaduais",
      "x": {
-      "e": "O Código de 1932 criou a representação classista (40 vagas: 18 sindicatos, 17 patronais, 3 profissionais liberais, 2 funcionários públicos). A Constituição de 1934 manteve eleições disputadas por partidos estaduais.",
-      "src": "Aula 05, p. 52",
+      "e": "O Código de 1932 aludiu à representação profissional (art. 142); o Decreto 22.621/1933 reservou 40 das 254 vagas da Constituinte de 1933-1934 a deputados eleitos por sindicatos e associações de profissões liberais e de funcionários públicos (divisão 18/17/3/2 segundo o material). A Constituição de 1934 manteve eleições disputadas por partidos estaduais.",
+      "src": "Aula 05, p. 52; Decreto 22.621/1933, art. 3º (camara.leg.br)",
       "cit": "resultando em eleições ainda disputadas por partidos estaduais em vez de agremiações nacionais.",
       "trap": "Representação classista é de associações profissionais, não de partidos."
-     }
+     },
+     "xAnterior": {
+      "e": "O Código de 1932 criou a representação classista (40 vagas: 18 sindicatos, 17 patronais, 3 profissionais liberais, 2 funcionários públicos). A Constituição de 1934 manteve eleições disputadas por partidos estaduais.",
+      "src": "Aula 05, p. 52"
+     },
+     "revisadoAuditoria": "2026-12-09"
     },
     {
      "id": "est-a05-r4.2",
@@ -163,7 +222,9 @@
      ]
     }
    ],
-   "aulaOrigem": "05"
+   "aulaOrigem": "05",
+   "notaAnterior": "Texto escreve \"Lei Agamenon\" (p. 54); a grafia do nome da lei não foi conferida com fonte externa.",
+   "revisadoAuditoria": "2026-12-09"
   },
   {
    "id": "est-a05-r6",
@@ -290,10 +351,79 @@
        },
        "nota": "Os números de votação (335 x 266, p. 80) não foram conferidos com fonte externa."
       }
-     ]
+     ],
+     "nota": "A reforma partidária de 1979 é a Lei nº 6.767, de 20/12/1979, que modificou a Lei nº 5.682/1971 (Lei Orgânica dos Partidos Políticos) (planalto.gov.br). A data \"novembro de 1979\" do material não confere com a da lei.",
+     "revisadoAuditoria": "2026-12-09"
     }
    ],
    "aulaOrigem": "05"
+  },
+  {
+   "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10",
+   "t": "Voto e partidos após 1985",
+   "topico": "cp-11",
+   "n": "EC 25/1985, CF/88, Lei dos Partidos e urna eletrônica",
+   "x": {
+    "e": "A EC 25/1985 restabeleceu a eleição direta para presidente e abriu o alistamento e o voto ao analfabeto. A CF/88 (art. 14) fixou o voto obrigatório para maiores de 18 anos e facultativo para analfabetos, maiores de 70 e jovens de 16 e 17 anos. A Lei 9.096/1995 regulou os partidos e revogou a Lei Orgânica de 1971. A urna eletrônica estreou em 1996.",
+    "src": "EC nº 25, de 15/5/1985 (planalto.gov.br); CF/1988, art. 14 (planalto.gov.br); Lei nº 9.096/1995, arts. 1º, 7º e 63 (planalto.gov.br); Lei nº 5.682/1971, art. 2º (planalto.gov.br); TSE, Informatização do voto (tse.jus.br/eleicoes/urna-eletronica)",
+    "cit": "Art. 14, § 1º O alistamento eleitoral e o voto são: I - obrigatórios para os maiores de dezoito anos",
+    "trap": "O analfabeto vota desde 1985, mas continua inelegível (EC 25, art. 150; CF/88, art. 14, § 4º)."
+   },
+   "origem": "auditoria 2026-12-09",
+   "f": [
+    {
+     "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.1",
+     "t": "EC 25/1985",
+     "topico": "cp-11",
+     "n": "Eleição direta para presidente e voto do analfabeto",
+     "x": {
+      "e": "EC 25, de 15/5/1985: presidente e vice eleitos por sufrágio universal e voto direto e secreto (art. 74), com maioria absoluta e segunda votação entre os dois mais votados (art. 75); eleitores = brasileiros de 18 anos ou mais alistados, cabendo à lei dispor sobre o alistamento e o voto dos analfabetos (art. 147, § 4º), que seguiram inelegíveis (art. 150); livre criação de partidos (art. 152); revogou o item V do art. 35 (perda de mandato por infidelidade partidária); eleições para prefeito nas capitais em 15/11/1985 (art. 2º).",
+      "src": "EC nº 25, de 15/5/1985 (planalto.gov.br)",
+      "cit": "A Lei disporá sobre a forma pela qual possam os analfabetos alistar-se eleitores e exercer o direito de voto.",
+      "trap": "A EC 25 deu ao analfabeto o voto, não a elegibilidade: art. 150, \"São inelegíveis os inalistáveis e os analfabetos\"."
+     },
+     "origem": "auditoria 2026-12-09"
+    },
+    {
+     "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.2",
+     "t": "CF/88: voto obrigatório e facultativo (art. 14)",
+     "topico": "cp-11",
+     "n": "Obrigatório dos 18 aos 70; facultativo aos 16 e 17, aos analfabetos e aos maiores de 70",
+     "x": {
+      "e": "Art. 14: soberania popular pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos. § 1º: alistamento e voto obrigatórios para maiores de 18 anos; facultativos para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18. § 2º: estrangeiros e, no serviço militar obrigatório, conscritos não se alistam. § 4º: inalistáveis e analfabetos são inelegíveis.",
+      "src": "CF/1988, art. 14 (planalto.gov.br)",
+      "cit": "II - facultativos para: a) os analfabetos; b) os maiores de setenta anos; c) os maiores de dezesseis e menores de dezoito anos.",
+      "trap": "Facultativo não é proibido: o jovem de 16 anos pode votar, e o analfabeto vota, mas não pode ser votado."
+     },
+     "origem": "auditoria 2026-12-09"
+    },
+    {
+     "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.3",
+     "t": "Lei 9.096/1995 (Lei dos Partidos Políticos)",
+     "topico": "cp-11",
+     "n": "Partido como pessoa jurídica de direito privado, com registro no TSE",
+     "x": {
+      "e": "Regulamenta os arts. 17 e 14, § 3º, V, da CF. O partido é pessoa jurídica de direito privado (art. 1º); adquire personalidade jurídica na forma da lei civil e registra o estatuto no TSE (art. 7º). O registro exige caráter nacional: apoiamento de eleitores não filiados de ao menos 0,5% dos votos dados na última eleição para a Câmara, sem brancos e nulos, em um terço ou mais dos Estados, com mínimo de 0,1% em cada, no período de dois anos (art. 7º, § 1º, redação da Lei 13.165/2015). Revogou a Lei 5.682/1971 (art. 63), que tratava os partidos como pessoas jurídicas de direito público interno.",
+      "src": "Lei nº 9.096/1995, arts. 1º, 7º e 63 (planalto.gov.br); Lei nº 5.682/1971, art. 2º (planalto.gov.br)",
+      "cit": "Art. 1º O partido político, pessoa jurídica de direito privado, destina-se a assegurar, no interesse do regime democrático, a autenticidade do sistema representativo",
+      "trap": "Na Lei Orgânica de 1971 o partido era pessoa jurídica de direito público interno; na Lei 9.096/1995, de direito privado."
+     },
+     "origem": "auditoria 2026-12-09"
+    },
+    {
+     "id": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.4",
+     "t": "Urna eletrônica (1996)",
+     "topico": "cp-11",
+     "n": "Um terço do eleitorado em 1996; todo o eleitorado em 2000",
+     "x": {
+      "e": "Primeira votação eletrônica nas eleições municipais de 1996: todo o estado do Rio de Janeiro, as demais capitais dos estados e os municípios com mais de 200 mil eleitores, 57 cidades e cerca de um terço do eleitorado. Em 1998 votaram eletronicamente dois terços; em 2000, todo o eleitorado.",
+      "src": "TSE, Informatização do voto (tse.jus.br/eleicoes/urna-eletronica)",
+      "cit": "As urnas adquiridas foram utilizadas em todo o estado do Rio de Janeiro, nas demais capitais dos estados e nos municípios com mais de 200 mil eleitores, totalizando 57 cidades no país.",
+      "trap": "Em 1996 a urna não foi nacional: o voto 100% eletrônico veio em 2000."
+     },
+     "origem": "auditoria 2026-12-09"
+    }
+   ]
   }
  ],
  "ligacoes": [
@@ -306,6 +436,21 @@
    "rotulo": "Lei Orgânica de 1979 -> PT, partido de massas",
    "de": "est-a05-r6.4",
    "para": "est-a05-r6.4.1"
+  },
+  {
+   "rotulo": "Lei Saraiva -> exclusão do analfabeto mantida na República",
+   "de": "est-a05-r2.3.2",
+   "para": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9.1"
+  },
+  {
+   "rotulo": "Vedação de 1881 -> voto do analfabeto com a EC 25/1985",
+   "de": "kit-arr-cp-11-historia-do-voto-2026-12-09-r9.1",
+   "para": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.1"
+  },
+  {
+   "rotulo": "EC 25/1985 -> voto facultativo do analfabeto na CF/88",
+   "de": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.1",
+   "para": "kit-arr-cp-11-historia-do-voto-2026-12-09-r10.2"
   }
  ],
  "fontesCentral": {}
