@@ -44,7 +44,7 @@ if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1])))
   let failed = 0;
   for (const file of files.sort()) {
     const kit = path.basename(path.dirname(file));
-    const result = checkKit(JSON.parse(fs.readFileSync(file, 'utf8')));
+    const result = checkKit(JSON.parse(fs.readFileSync(file, 'utf8')).filter(item => !item?.arquivadoPorAuditoria)); // itens arquivados na auditoria de 09/12 não contam
     const { counts, targets } = result;
     if (!result.ok) failed++;
     console.log(`${result.ok ? 'OK  ' : 'FORA'} ${kit.padEnd(10)} ${String(result.total).padStart(3)} itens · ${counts[1]}/${counts[2]}/${counts[3]} (meta ${targets[1]}/${targets[2]}/${targets[3]})${result.problems.length ? ' · ' + result.problems.join('; ') : ''}`);
