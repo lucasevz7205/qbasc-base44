@@ -145,11 +145,16 @@
     "tema": "Verificação de Locutor",
     "pergunta": "Que tipo de comparação é a verificação de locutor?",
     "resposta": [
-      "Um para um: a pessoa alega ser alguém e o sistema aceita ou rejeita"
+      "Um para um: aceita ou rejeita a identidade alegada"
     ],
     "fonte": "Etapa 05 — 1.4.1, p. 63",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Um para um: a pessoa alega ser alguém e o sistema aceita ou rejeita",
+    "respostaAnterior": [
+      "Um para um: a pessoa alega ser alguém e o sistema aceita ou rejeita"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c013",
@@ -427,11 +432,16 @@
     "tema": "Saída: Intervalos com Rótulo",
     "pergunta": "Como se chega ao texto com falas atribuídas?",
     "resposta": [
-      "Cruzando a saída do reconhecedor (palavras e tempos) com a da diarização (turnos)"
+      "Cruzando reconhecedor (palavras e tempos) com diarização (turnos)"
     ],
     "fonte": "Etapa 05 — 1.4.2, p. 64",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Cruzando a saída do reconhecedor (palavras e tempos) com a da diarização (turnos)",
+    "respostaAnterior": [
+      "Cruzando a saída do reconhecedor (palavras e tempos) com a da diarização (turnos)"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c036",
@@ -516,11 +526,16 @@
     "tema": "Embeddings de Locutor: i-vector e x-vector",
     "pergunta": "O que é embedding de locutor?",
     "resposta": [
-      "Vetor de tamanho fixo que condensa um trecho de fala e representa quem fala"
+      "Vetor de tamanho fixo que representa quem fala"
     ],
     "fonte": "Etapa 05 — 1.4.3, p. 64",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Vetor de tamanho fixo que condensa um trecho de fala e representa quem fala",
+    "respostaAnterior": [
+      "Vetor de tamanho fixo que condensa um trecho de fala e representa quem fala"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c043",
@@ -616,11 +631,16 @@
     "tema": "Duas Gerações: i-vector × x-vector",
     "pergunta": "Como o i-vector é obtido?",
     "resposta": [
-      "Projeção de estatísticas de alta dimensão, de um modelo de misturas de gaussianas, em representação de baixa dimensão"
+      "Projeção de estatísticas de misturas de gaussianas em baixa dimensão"
     ],
     "fonte": "Etapa 05 — 1.4.3, p. 64",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Projeção de estatísticas de alta dimensão, de um modelo de misturas de gaussianas, em representação de baixa dimensão",
+    "respostaAnterior": [
+      "Projeção de estatísticas de alta dimensão, de um modelo de misturas de gaussianas, em representação de baixa dimensão"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c051",
@@ -628,11 +648,16 @@
     "tema": "Duas Gerações: i-vector × x-vector",
     "pergunta": "Como o x-vector é obtido?",
     "resposta": [
-      "Rede neural profunda treinada para discriminar falantes, que mapeia enunciados de duração variável em vetores de dimensão fixa"
+      "Rede neural profunda treinada para discriminar falantes"
     ],
     "fonte": "Etapa 05 — 1.4.3, p. 64",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Rede neural profunda treinada para discriminar falantes, que mapeia enunciados de duração variável em vetores de dimensão fixa",
+    "respostaAnterior": [
+      "Rede neural profunda treinada para discriminar falantes, que mapeia enunciados de duração variável em vetores de dimensão fixa"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c052",
@@ -780,11 +805,16 @@
     "tema": "Embedding × Impressão Vocal",
     "pergunta": "Quando o vetor passa a funcionar como impressão vocal (voiceprint)?",
     "resposta": [
-      "Quando é guardado e associado ao nome de uma pessoa (identificação e verificação)"
+      "Quando é guardado e associado ao nome de uma pessoa"
     ],
     "fonte": "Etapa 05 — 1.4.3, p. 65",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Quando é guardado e associado ao nome de uma pessoa (identificação e verificação)",
+    "respostaAnterior": [
+      "Quando é guardado e associado ao nome de uma pessoa (identificação e verificação)"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c064",
@@ -932,15 +962,19 @@
     "tema": "Número de Falantes e Dica de Serviços",
     "pergunta": "A apostila afirma que uma sessão real ultrapassa o limite de vozes da AWS?",
     "resposta": [
-      "Não; cita o limite e as dezenas de oradores sem relacioná-los como fato"
+      "Não; cita limite e oradores sem relacioná-los como fato"
     ],
     "fonte": "Etapa 05 — 1.4.4, p. 65",
-    "explicacao": "A aproximação entre os dois dados é classificação analítica, não fato verificado (D7).",
+    "explicacao": "Não; cita o limite e as dezenas de oradores sem relacioná-los como fato",
     "classificacao": "classificação analítica da apostila",
     "auditoria": [
       "D7"
     ],
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "respostaAnterior": [
+      "Não; cita o limite e as dezenas de oradores sem relacioná-los como fato"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c076",
@@ -985,12 +1019,19 @@
     "pergunta": "Que três traços tornam a sessão parlamentar cenário exigente?",
     "resposta": [
       "Dezenas de oradores",
-      "Alguns falam uma única vez, por segundos",
-      "O presidente intervém muitas vezes, em turnos curtos"
+      "Falas únicas, de segundos",
+      "Presidente em turnos curtos"
     ],
     "fonte": "Etapa 05 — 1.4.4, p. 65",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Dezenas de oradores; Alguns falam uma única vez, por segundos; O presidente intervém muitas vezes, em turnos curtos",
+    "respostaAnterior": [
+      "Dezenas de oradores",
+      "Alguns falam uma única vez, por segundos",
+      "O presidente intervém muitas vezes, em turnos curtos"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c080",
@@ -1070,13 +1111,20 @@
     "tema": "Três Linhas de Solução",
     "pergunta": "Quais são as três linhas de solução para a fala sobreposta?",
     "resposta": [
-      "Detectar e corrigir depois (detector + ressegmentação)",
-      "Diarização neural de ponta a ponta (EEND)",
+      "Detectar e corrigir depois",
+      "EEND",
       "Separar antes de diarizar"
     ],
     "fonte": "Etapa 05 — 1.4.5, p. 65",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Detectar e corrigir depois (detector + ressegmentação); Diarização neural de ponta a ponta (EEND); Separar antes de diarizar",
+    "respostaAnterior": [
+      "Detectar e corrigir depois (detector + ressegmentação)",
+      "Diarização neural de ponta a ponta (EEND)",
+      "Separar antes de diarizar"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c087",
@@ -1096,11 +1144,16 @@
     "tema": "Três Linhas de Solução",
     "pergunta": "O que a EEND devolve?",
     "resposta": [
-      "Quadro a quadro, a atividade de cada falante; vários podem estar ativos ao mesmo tempo"
+      "A atividade de cada falante, quadro a quadro, com sobreposição"
     ],
     "fonte": "Etapa 05 — 1.4.5, p. 65",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Quadro a quadro, a atividade de cada falante; vários podem estar ativos ao mesmo tempo",
+    "respostaAnterior": [
+      "Quadro a quadro, a atividade de cada falante; vários podem estar ativos ao mesmo tempo"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c089",
@@ -1211,11 +1264,16 @@
     "tema": "Fórmula e os Três Erros",
     "pergunta": "Qual é a fórmula da DER?",
     "resposta": [
-      "(falso alarme + fala perdida + confusão de falante) ÷ tempo total de fala na referência"
+      "(alarme + perdida + confusão) ÷ tempo de fala na referência"
     ],
     "fonte": "Etapa 05 — 1.4.6, p. 66",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "(falso alarme + fala perdida + confusão de falante) ÷ tempo total de fala na referência",
+    "respostaAnterior": [
+      "(falso alarme + fala perdida + confusão de falante) ÷ tempo total de fala na referência"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c098",
@@ -1236,11 +1294,16 @@
     "tema": "Fórmula e os Três Erros",
     "pergunta": "O que é fala perdida e que etapas costumam causá-la?",
     "resposta": [
-      "Há fala e o sistema não marca; detecção de atividade de voz e sobreposição"
+      "Fala existente não marcada; VAD e sobreposição"
     ],
     "fonte": "Etapa 05 — 1.4.6, p. 66",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Há fala e o sistema não marca; detecção de atividade de voz e sobreposição",
+    "respostaAnterior": [
+      "Há fala e o sistema não marca; detecção de atividade de voz e sobreposição"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c100",
@@ -1285,11 +1348,16 @@
     "tema": "Casamento de Rótulos, Margem e Sobreposição",
     "pergunta": "O que a avaliação faz antes de medir a confusão de falante?",
     "resposta": [
-      "Busca a melhor correspondência entre os rótulos do sistema e os falantes da referência"
+      "Casa os rótulos do sistema com os falantes da referência"
     ],
     "fonte": "Etapa 05 — 1.4.6, p. 66 (medkit, citado)",
     "classificacao": "fato com fonte citada, não conferida",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Busca a melhor correspondência entre os rótulos do sistema e os falantes da referência",
+    "respostaAnterior": [
+      "Busca a melhor correspondência entre os rótulos do sistema e os falantes da referência"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c104",
@@ -1309,11 +1377,16 @@
     "tema": "Casamento de Rótulos, Margem e Sobreposição",
     "pergunta": "O que é a margem de tolerância (collar)?",
     "resposta": [
-      "Um pequeno intervalo em torno de cada fronteira de turno que não é pontuado"
+      "Intervalo não pontuado em torno de cada fronteira de turno"
     ],
     "fonte": "Etapa 05 — 1.4.6, p. 66",
     "classificacao": "fato com fonte citada, não conferida",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Um pequeno intervalo em torno de cada fronteira de turno que não é pontuado",
+    "respostaAnterior": [
+      "Um pequeno intervalo em torno de cada fronteira de turno que não é pontuado"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c106",
@@ -1349,11 +1422,16 @@
     "tema": "Limites da DER",
     "pergunta": "DER baixa garante WER baixa?",
     "resposta": [
-      "Não; a DER mede tempo, não palavras (pode haver DER baixa e WER alta, ou o inverso)"
+      "Não; a DER mede tempo, não palavras"
     ],
     "fonte": "Etapa 05 — 1.4.6, p. 66",
     "classificacao": "classificação analítica da apostila",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Não; a DER mede tempo, não palavras (pode haver DER baixa e WER alta, ou o inverso)",
+    "respostaAnterior": [
+      "Não; a DER mede tempo, não palavras (pode haver DER baixa e WER alta, ou o inverso)"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c109",
@@ -1446,14 +1524,19 @@
     "tema": "Mixado × Multicanal e os Recursos de Nuvem",
     "pergunta": "Na AWS, o que faz a identificação de canal?",
     "resposta": [
-      "Transcreve cada canal de forma independente e junta as saídas em uma transcrição"
+      "Transcreve cada canal separadamente e junta as saídas"
     ],
     "fonte": "Etapa 05 — 1.4.7, p. 67 (API da AWS, consultada em 5/10/2026)",
     "classificacao": "fato com fonte citada, não conferida",
     "auditoria": [
       "D2"
     ],
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Transcreve cada canal de forma independente e junta as saídas em uma transcrição",
+    "respostaAnterior": [
+      "Transcreve cada canal de forma independente e junta as saídas em uma transcrição"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c117",
@@ -1485,11 +1568,16 @@
     "tema": "Mixado × Multicanal e os Recursos de Nuvem",
     "pergunta": "Como se distribui o custo no áudio mixado e no multicanal?",
     "resposta": [
-      "Mixado: menor na captação, maior no processamento; multicanal: exige infraestrutura de captação e gravação"
+      "Mixado: barato captar, caro processar; multicanal: exige infraestrutura de captação"
     ],
     "fonte": "Etapa 05 — 1.4.7, p. 67",
     "classificacao": "fato com fonte citada, não conferida",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Mixado: menor na captação, maior no processamento; multicanal: exige infraestrutura de captação e gravação",
+    "respostaAnterior": [
+      "Mixado: menor na captação, maior no processamento; multicanal: exige infraestrutura de captação e gravação"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c120",
@@ -1526,11 +1614,16 @@
     "tema": "Três Ressalvas: Canal Não É Pessoa",
     "pergunta": "Por que \"canal não é pessoa\"?",
     "resposta": [
-      "O canal identifica o microfone; microfone de tribuna serve a dezenas de oradores e o de bancada pode ser compartilhado"
+      "O canal identifica o microfone, que pode servir a vários oradores"
     ],
     "fonte": "Etapa 05 — 1.4.7, p. 67",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "O canal identifica o microfone; microfone de tribuna serve a dezenas de oradores e o de bancada pode ser compartilhado",
+    "respostaAnterior": [
+      "O canal identifica o microfone; microfone de tribuna serve a dezenas de oradores e o de bancada pode ser compartilhado"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c123",
@@ -1538,11 +1631,16 @@
     "tema": "Três Ressalvas: Canal Não É Pessoa",
     "pergunta": "O que significa dizer que os canais vazam?",
     "resposta": [
-      "A voz de quem fala alto chega, mais fraca, ao microfone do vizinho"
+      "A voz forte chega, mais fraca, ao microfone vizinho"
     ],
     "fonte": "Etapa 05 — 1.4.7, p. 67",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "A voz de quem fala alto chega, mais fraca, ao microfone do vizinho",
+    "respostaAnterior": [
+      "A voz de quem fala alto chega, mais fraca, ao microfone do vizinho"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c124",
@@ -1624,11 +1722,16 @@
     "tema": "Três Fontes do Nome",
     "pergunta": "Que metadados da sessão podem indicar o nome do orador?",
     "resposta": [
-      "Canal do microfone, lista de inscritos, roteiro e o próprio texto (\"com a palavra o Deputado…\")"
+      "Canal do microfone, lista de inscritos, roteiro e o próprio texto"
     ],
     "fonte": "Etapa 05 — 1.4.8, p. 67",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Canal do microfone, lista de inscritos, roteiro e o próprio texto (\"com a palavra o Deputado…\")",
+    "respostaAnterior": [
+      "Canal do microfone, lista de inscritos, roteiro e o próprio texto (\"com a palavra o Deputado…\")"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c131",
@@ -1713,11 +1816,16 @@
     "tema": "Arranjo para Parlamentos: a Máquina Propõe, a Pessoa Confirma",
     "pergunta": "O que descreve o caso de uso 022 da União Interparlamentar?",
     "resposta": [
-      "Transcrição integrável a diarização e reconhecimento de locutor; profissionais revisam a transcrição preliminar diarizada para o registro oficial"
+      "Profissionais revisam a transcrição preliminar diarizada para o registro oficial"
     ],
     "fonte": "Etapa 05 — 1.4.8, p. 68 (caso de uso UIP 022, citado)",
     "classificacao": "fato com fonte citada, não conferida",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Transcrição integrável a diarização e reconhecimento de locutor; profissionais revisam a transcrição preliminar diarizada para o registro oficial",
+    "respostaAnterior": [
+      "Transcrição integrável a diarização e reconhecimento de locutor; profissionais revisam a transcrição preliminar diarizada para o registro oficial"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c138",
@@ -1725,11 +1833,16 @@
     "tema": "Arranjo para Parlamentos: a Máquina Propõe, a Pessoa Confirma",
     "pergunta": "Que ordem de trabalho o capítulo sugere entre máquina e pessoa?",
     "resposta": [
-      "A máquina propõe os turnos e, quando possível, os nomes; a pessoa confirma"
+      "A máquina propõe turnos e nomes; a pessoa confirma"
     ],
     "fonte": "Etapa 05 — 1.4.8, p. 68",
     "classificacao": "classificação analítica da apostila",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "A máquina propõe os turnos e, quando possível, os nomes; a pessoa confirma",
+    "respostaAnterior": [
+      "A máquina propõe os turnos e, quando possível, os nomes; a pessoa confirma"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c139",
@@ -1958,11 +2071,16 @@
     "tema": "Pares de Tarefas",
     "pergunta": "Diarização × separação de fala: qual é a saída de cada uma?",
     "resposta": [
-      "Diarização: intervalos de tempo com rótulo; separação: sinais de áudio, um por voz"
+      "Diarização: intervalos com rótulo; separação: um sinal de áudio por voz"
     ],
     "fonte": "Etapa 05 — 1.4.9, p. 68",
     "classificacao": "classificação analítica da apostila",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Diarização: intervalos de tempo com rótulo; separação: sinais de áudio, um por voz",
+    "respostaAnterior": [
+      "Diarização: intervalos de tempo com rótulo; separação: sinais de áudio, um por voz"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c158",
@@ -1982,11 +2100,16 @@
     "tema": "Pares de Tarefas",
     "pergunta": "Segmentação × agrupamento: o que faz cada etapa?",
     "resposta": [
-      "Segmentação corta o áudio em trechos; agrupamento reúne os trechos do mesmo falante"
+      "Segmentação corta em trechos; agrupamento reúne trechos do mesmo falante"
     ],
     "fonte": "Etapa 05 — 1.4.9, p. 68",
     "classificacao": "classificação analítica da apostila",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Segmentação corta o áudio em trechos; agrupamento reúne os trechos do mesmo falante",
+    "respostaAnterior": [
+      "Segmentação corta o áudio em trechos; agrupamento reúne os trechos do mesmo falante"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c160",
@@ -2030,11 +2153,16 @@
     "tema": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
     "pergunta": "Embedding de locutor × impressão vocal: em que diferem?",
     "resposta": [
-      "Embedding: vetor para comparar trechos; impressão vocal: vetor guardado e associado a uma pessoa"
+      "Embedding compara trechos; impressão vocal é vetor guardado com nome"
     ],
     "fonte": "Etapa 05 — 1.4.9, p. 68",
     "classificacao": "classificação analítica da apostila",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Embedding: vetor para comparar trechos; impressão vocal: vetor guardado e associado a uma pessoa",
+    "respostaAnterior": [
+      "Embedding: vetor para comparar trechos; impressão vocal: vetor guardado e associado a uma pessoa"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c164",
@@ -2042,11 +2170,16 @@
     "tema": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
     "pergunta": "Pipeline por agrupamento × EEND: quantos falantes por trecho?",
     "resposta": [
-      "Pipeline: um falante por trecho, em etapas; EEND: rede única, vários falantes ativos ao mesmo tempo"
+      "Pipeline: um falante por trecho; EEND: vários ativos ao mesmo tempo"
     ],
     "fonte": "Etapa 05 — 1.4.9, p. 68",
     "classificacao": "classificação analítica da apostila",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Pipeline: um falante por trecho, em etapas; EEND: rede única, vários falantes ativos ao mesmo tempo",
+    "respostaAnterior": [
+      "Pipeline: um falante por trecho, em etapas; EEND: rede única, vários falantes ativos ao mesmo tempo"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c165",
@@ -2066,11 +2199,16 @@
     "tema": "Pares Técnicos: Embeddings, Arquiteturas e Métricas",
     "pergunta": "Falso alarme × fala perdida: qual a diferença?",
     "resposta": [
-      "Falso alarme: fala marcada onde não havia; fala perdida: fala existente não marcada"
+      "Falso alarme: marca fala inexistente; fala perdida: não marca fala existente"
     ],
     "fonte": "Etapa 05 — 1.4.9, p. 68",
     "classificacao": "classificação analítica da apostila",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Falso alarme: fala marcada onde não havia; fala perdida: fala existente não marcada",
+    "respostaAnterior": [
+      "Falso alarme: fala marcada onde não havia; fala perdida: fala existente não marcada"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c167",
@@ -2078,11 +2216,16 @@
     "tema": "Mnemônicos da Apostila",
     "pergunta": "Qual é o mnemônico das quatro tarefas?",
     "resposta": [
-      "Diarizar é separar turnos; identificar é dar nomes; verificar é conferir um nome; separar é desembaraçar vozes"
+      "Diarizar: turnos; identificar: nomes; verificar: um nome; separar: vozes"
     ],
     "fonte": "Etapa 05 — Mnemônicos, p. 70",
     "classificacao": "fato da fonte",
-    "origem": "inédito Claude"
+    "origem": "inédito Claude",
+    "explicacao": "Diarizar é separar turnos; identificar é dar nomes; verificar é conferir um nome; separar é desembaraçar vozes",
+    "respostaAnterior": [
+      "Diarizar é separar turnos; identificar é dar nomes; verificar é conferir um nome; separar é desembaraçar vozes"
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "rf-1-4-c168",
