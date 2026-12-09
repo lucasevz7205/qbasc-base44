@@ -680,20 +680,24 @@
   {
     "id": "cp-1-q32",
     "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-2-r7.2.2",
-    "enunciado": "Um conselho oferece às associações o mesmo orçamento para preparar propostas. Apenas uma delas tem representantes com direito a voto nas deliberações do colegiado.\nJulgue o item subsequente, relativo aos recursos e ao acesso ao poder.\nA equiparação das verbas destinadas à elaboração de propostas é compatível com desigualdade no acesso ao poder, considerada a diferença entre as prerrogativas deliberativas das associações representadas no conselho.",
+    "enunciado": "Um conselho municipal destina a todas as associações de bairro o mesmo valor para elaborarem propostas. Apenas uma delas, porém, tem assento com direito a voto nas deliberações do conselho.\nJulgue o item a seguir, relativo à distinção entre distribuição de recursos e acesso ao poder.\nNo caso descrito, há igualdade na distribuição de recursos entre as associações, mas não há igual acesso ao poder, que diz respeito à possibilidade de influenciar as decisões políticas.",
     "gabarito": "C",
-    "gabaritoDiscriminador": "C",
-    "comentario": "O pré-kit associa o acesso ao poder à “possibilidade de grupos e indivíduos influenciarem as decisões políticas”. A dotação orçamentária equilibra um meio de atuação, enquanto a prerrogativa de votar continua a conferir a uma associação uma via adicional de influência.",
+    "comentario": "Certo. O pré-kit distingue as duas dimensões: a distribuição igual de recursos diz respeito aos meios de exercer direitos e participar; o acesso igual ao poder, à “possibilidade de grupos e indivíduos influenciarem as decisões políticas”. No caso, o valor igual para elaborar propostas iguala os recursos, mas só uma associação vota nas deliberações, o que mantém desigual a possibilidade de influenciar a decisão.",
     "ref": "Pré-kit, fonte 42, resumo da Aula 02 de Ciência Política, p. 59.",
     "origem": "inédito GPT",
     "mecanismo": "V1",
     "evidencia": "possibilidade de grupos e indivíduos influenciarem as decisões políticas",
-    "vacina": "Ao ver recursos equiparados, confira se os grupos também dispõem de prerrogativas equivalentes na decisão.",
-    "correcaoMinima": "Troque “é compatível com desigualdade no acesso ao poder” por “é suficiente para assegurar acesso igual ao poder” (F7)",
+    "vacina": "Recursos iguais não garantem acesso igual ao poder: confira quem pode influenciar a decisão.",
+    "correcaoMinima": "Para tornar o item errado: trocar “mas não há igual acesso ao poder” por “o que assegura igual acesso ao poder” (F6).",
     "trechoDecisivo": "possibilidade de grupos e indivíduos influenciarem as decisões políticas",
     "tema": "Liberdade e igualdade efetivas",
     "dificuldade": 3,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "trecho_decisivo_item": [
+      "mas não há igual acesso ao poder"
+    ],
+    "revisaoCegaPendente": true,
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-1-q33",
@@ -791,30 +795,31 @@
   {
     "id": "cp-1-q38",
     "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-2-r9.2.2",
-    "enunciado": "Uma comissão aprova regra de admissibilidade que impede certas propostas de seguirem para exame de mérito. A regra será aplicada antes de qualquer deliberação sobre o conteúdo dessas propostas.\nJulgue o item subsequente, relativo ao controle institucional da agenda em Bachrach e Baratz.\nA adoção de barreira de admissibilidade pode integrar o controle da agenda institucional, desde que a proposição tenha sido objeto de deliberação de mérito pelo colegiado que aplica a regra.",
+    "enunciado": "Uma comissão adota regra de admissibilidade: propostas que não cumprem certo requisito formal são arquivadas antes de qualquer discussão sobre seu conteúdo. Desde então, várias propostas foram arquivadas sem votação de mérito.\nJulgue o item a seguir, relativo ao controle da agenda na segunda face do poder de Bachrach e Baratz.\nO arquivamento das propostas pela regra da comissão pode configurar controle da agenda, segundo Bachrach e Baratz, apenas depois que o colegiado tiver votado o mérito de cada proposta.",
     "gabarito": "E",
-    "gabaritoDiscriminador": "E",
-    "comentario": "O pré-kit registra que “o bloqueio produz efeito antes de qualquer votação sobre o mérito”. A formulação correta é que uma barreira de admissibilidade pode integrar o controle da agenda quando impede que a proposição chegue ao exame de mérito pelo colegiado.",
+    "comentario": "Errado. O pré-kit registra que controlar a agenda permite “impedir que um assunto seja submetido à decisão” e que “o bloqueio produz efeito antes de qualquer votação sobre o mérito”. A regra da comissão barra as propostas justamente antes do mérito; exigir votação de mérito prévia inverte a lógica do controle da agenda. Versão correta: O arquivamento das propostas pela regra da comissão pode configurar controle da agenda, segundo Bachrach e Baratz, por impedir que o colegiado chegue a votar o mérito de cada proposta.",
     "ref": "Pré-kit, fonte 72, resumo da Etapa 16, Treino e revisão, pp. 4 e 22.",
     "origem": "inédito GPT",
     "mecanismo": "F6",
     "evidencia": "O bloqueio produz efeito antes de qualquer votação sobre o mérito",
-    "vacina": "Ao ver uma barreira de admissibilidade, confira se ela opera antes que o mérito chegue ao colegiado.",
-    "correcaoMinima": "A adoção de barreira de admissibilidade pode integrar o controle da agenda institucional quando impede que a proposição chegue à deliberação de mérito pelo colegiado.",
+    "vacina": "Controle da agenda atua antes do mérito: se a proposta nem chega à votação, o bloqueio já ocorreu.",
+    "correcaoMinima": "Trocar “apenas depois que o colegiado tiver votado o mérito de cada proposta” por “por impedir que o colegiado chegue a votar o mérito de cada proposta”.",
     "trechoDecisivo": "O bloqueio produz efeito antes de qualquer votação sobre o mérito",
     "tema": "Preferências, opinião e agenda",
     "dificuldade": 3,
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
-      "desde que a proposição tenha sido objeto de deliberação de mérito"
-    ]
+      "apenas depois que o colegiado tiver votado o mérito"
+    ],
+    "revisaoCegaPendente": true,
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q50",
     "no": "est-a02-r6",
     "topico": "cp-1",
     "tema": "Regime político",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Regime político\", conforme o material da Aula 02. Segundo Maurice Duverger, o regime político diz respeito à estrutura global da realidade política, com todo o seu complexo institucional e ideológico, e não apenas a aspectos isolados do Estado ou do governo.",
+    "enunciado": "Ao comparar definições de regime político, um estudante reúne as formulações de diferentes autores apresentadas na Aula 02.\nJulgue o item a seguir, relativo ao conceito de regime político.\nSegundo Maurice Duverger, o regime político diz respeito à estrutura global da realidade política, com todo o seu complexo institucional e ideológico, e não apenas a aspectos isolados do Estado ou do governo.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Regime político diz respeito à estrutura global da realidade política, com todo o seu complexo institucional e ideológico, segundo Maurice Duverger.",
@@ -834,14 +839,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "Segundo Maurice Duverger, o regime político diz respeito à estrutura global da realidade política"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q51",
     "no": "est-a02-r6",
     "topico": "cp-1",
     "tema": "Regime político",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Regime político\", conforme o material da Aula 02. O regime político trata da forma como o poder é exercido, ou seja, dos partidos que disputam o poder político do Estado e das instituições usadas para exercer esse poder.",
+    "enunciado": "Em uma revisão sobre os aspectos que caracterizam o Estado, a aula separa o regime político das demais camadas de organização do poder.\nJulgue o item a seguir, relativo ao objeto do regime político.\nO regime político trata da forma como o poder é exercido, ou seja, dos partidos que disputam o poder político do Estado e das instituições usadas para exercer esse poder.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "Assim, aqui estamos falando da forma como o poder é exercido, quais as regras e as instituições usadas para estabelecer o exercício do poder político do Estado.",
@@ -860,14 +866,15 @@
     "aulaOrigem": "02",
     "nota": "Reformulado: a versão anterior colocava o erro em \"como se chegou a essa autoridade\", ponto em que a doutrina (e o kit cp-1) inclui o acesso ao poder no regime.",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q52",
     "no": "est-a02-r6",
     "topico": "cp-1",
     "tema": "Regime político",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Regime político\", conforme o material da Aula 02. No esquema apresentado na aula, o Brasil é um Estado federado cuja forma de governo é a república, o sistema de governo é o presidencialista e o regime político é democrático.",
+    "enunciado": "Para fixar as categorias de organização política, a aula aplica ao Brasil a distinção entre forma de Estado, forma de governo, sistema de governo e regime político.\nJulgue o item a seguir, relativo à classificação do Estado brasileiro.\nNo esquema apresentado na aula, o Brasil é um Estado federado cuja forma de governo é a república, o sistema de governo é o presidencialista e o regime político é democrático.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Forma de Governo: República Sistema de Governo: Presidencialista Regime Político: Democrático",
@@ -887,7 +894,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "o Brasil é um Estado federado cuja forma de governo é a república, o sistema de governo é o presidencialista"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q53",
@@ -920,7 +928,7 @@
     "no": "est-a02-r6.2",
     "topico": "cp-1",
     "tema": "Regime democrático e autocrático",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Regime democrático e autocrático\", conforme o material da Aula 02. Entre os aspectos institucionais da democracia, em seu conceito ideal, estão as eleições com competição de partidos apenas para o Legislativo, o direito de voto à maioria da população e o direito à contestação.",
+    "enunciado": "Ao descrever o regime democrático em seu conceito ideal, a aula enumera aspectos institucionais que o caracterizam.\nJulgue o item a seguir, relativo aos aspectos institucionais da democracia.\nEntre os aspectos institucionais da democracia, em seu conceito ideal, estão as eleições com competição de partidos apenas para o Legislativo, o direito de voto à maioria da população e o direito à contestação.",
     "gabarito": "E",
     "mecanismo": "F2",
     "evidencia": "Eleições com competições de partidos para o Legislativo e para o Executivo",
@@ -938,14 +946,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q57",
     "no": "est-a02-r6.2.2",
     "topico": "cp-1",
     "tema": "Mecanismos de participação semidireta",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Mecanismos de participação semidireta\", conforme o material da Aula 02. Nos regimes democráticos, os mecanismos de participação popular para além das eleições são apenas o plebiscito e o referendo, sem a possibilidade de o povo apresentar projetos de lei, conforme a aula.",
+    "enunciado": "Além das eleições, os regimes democráticos podem prever outras formas de manifestação da vontade popular.\nJulgue o item a seguir, relativo aos mecanismos de participação semidireta.\nNos regimes democráticos, os mecanismos de participação popular para além das eleições são apenas o plebiscito e o referendo, sem a possibilidade de o povo apresentar projetos de lei, conforme a aula.",
     "gabarito": "E",
     "mecanismo": "F2",
     "evidencia": "Esses mecanismos são o plebiscito, o referendo e a possibilidade de o povo apresentar projetos de lei.",
@@ -963,14 +972,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q58",
     "no": "est-a02-r6.2.3",
     "topico": "cp-1",
     "tema": "Autocracia (regime autocrático)",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Autocracia (regime autocrático)\", conforme o material da Aula 02. O regime autocrático, ou ditatorial, caracteriza-se, pelo menos do ponto de vista político, por negar os elementos existentes no regime democrático e por impor restrições às liberdades individuais e políticas.",
+    "enunciado": "Ao contrapor os regimes políticos, a aula apresenta o regime autocrático em relação aos elementos do regime democrático.\nJulgue o item a seguir, relativo ao regime autocrático.\nO regime autocrático, ou ditatorial, caracteriza-se, pelo menos do ponto de vista político, por negar os elementos existentes no regime democrático e por impor restrições às liberdades individuais e políticas.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "O Regime Autocrático (ou ditatorial) se caracteriza, pelo menos do ponto de vista político, por negar",
@@ -990,20 +1000,21 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "caracteriza-se, pelo menos do ponto de vista político, por negar os elementos existentes no regime democrático"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q59",
     "no": "est-a02-r6.3",
     "topico": "cp-1",
     "tema": "Autocracia e transição de regime",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Autocracia e transição de regime\", conforme o material da Aula 02. A partir das experiências de mudança de regime político acontecidas desde 1989, no sul da Europa e na América Latina, surgiram teóricos da transição, conhecida como transitologia, que analisam a passagem dos regimes autoritários para os democráticos.",
+    "enunciado": "Os estudos sobre mudança de regime ganharam corpo a partir de experiências concretas de saída de governos autoritários.\nJulgue o item a seguir, relativo às teorias da transição de regime.\nA partir das experiências de mudança de regime político ocorridas desde 1989, no sul da Europa e na América Latina, surgiram os teóricos da transição, ou transitologia, voltados à passagem do autoritarismo à democracia.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "desde 1974, no sul da Europa e na América Latina",
     "trechoDecisivo": "desde 1974, no sul da Europa e na América Latina",
     "comentario": "Errado. A fonte diz: \"A partir das experiências de mudança de regime político acontecidas, desde 1974, no sul da Europa e na América Latina, surgiram vários teóricos [...] teorias da transição - ou, transitologia\" (Estratégia, Aula 02, p. 38). O item altera um único ponto: traz \"desde 1989\", mas o texto traz \"desde 1974\".",
-    "correcaoMinima": "Trocar \"desde 1989, no leste europeu e na Ásia\" por \"desde 1974, no sul da Europa e na América Latina\".",
+    "correcaoMinima": "Trocar \"desde 1989\" por \"desde 1974\".",
     "vacina": "Ao ver \"desde 1989, no leste europeu e na Ásia\", confira se a fonte diz \"desde 1974, no sul da Europa e na América Latina\".",
     "ref": "Estratégia, Aula 02, p. 38",
     "origem": "inédito Claude",
@@ -1019,14 +1030,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "desde 1989"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q60",
     "no": "est-a02-r6.3.1",
     "topico": "cp-1",
     "tema": "Democracia com defeitos de nascença",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia com defeitos de nascença\", conforme o material da Aula 02. Entre os elementos da transição de regime, é crucial avaliar se ela ocorre de forma a evitar que a nova democracia tenha defeitos de nascença, como falta de institucionalização ou características personalistas.",
+    "enunciado": "Na análise de um país que acaba de deixar um regime autoritário, um pesquisador examina como a transição está sendo conduzida.\nJulgue o item a seguir, relativo aos elementos da transição de regime.\nEntre os elementos da transição de regime, é crucial avaliar se ela ocorre de forma a evitar que a nova democracia tenha defeitos de nascença, como falta de institucionalização ou características personalistas.",
     "gabarito": "C",
     "mecanismo": "V2",
     "evidencia": "É crucial avaliar se a transição está ocorrendo de forma a evitar que a nova democracia tenha [...] como falta de institucionalização ou características personalistas.",
@@ -1046,14 +1058,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "evitar que a nova democracia tenha defeitos de nascença"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q62",
     "no": "est-a02-r6.4.1",
     "topico": "cp-1",
     "tema": "Democracia deliberativa",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia deliberativa\", conforme o material da Aula 02. A democracia deliberativa concentra-se no processo pelo qual as decisões são tomadas em um corpo político, exigindo mais do que uma simples agregação de preferências existentes, com diálogo respeitoso em todos os níveis.",
+    "enunciado": "Entre os tipos de democracia sistematizados na aula, alguns se distinguem pelo modo como as decisões coletivas são formadas.\nJulgue o item a seguir, relativo à democracia deliberativa.\nA democracia deliberativa concentra-se no processo pelo qual as decisões são tomadas em um corpo político, exigindo mais do que uma simples agregação de preferências existentes, com diálogo respeitoso em todos os níveis.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "A democracia deliberativa concentra-se no processo pelo qual as decisões são tomadas em um corpo político.",
@@ -1070,14 +1083,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q63",
     "no": "est-a02-r6.4.2",
     "topico": "cp-1",
     "tema": "Democracia igualitária",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia igualitária\", conforme o material da Aula 02. A democracia igualitária é alcançada quando os direitos e liberdades individuais são protegidos igualmente, os recursos são distribuídos proporcionalmente ao mérito de cada grupo social e grupos e indivíduos têm igual acesso ao poder.",
+    "enunciado": "A aula sistematiza os tipos de democracia segundo o valor central que cada um procura realizar.\nJulgue o item a seguir, relativo à democracia igualitária.\nA democracia igualitária é alcançada quando os direitos e liberdades individuais são protegidos igualmente, os recursos são distribuídos proporcionalmente ao mérito de cada grupo social e grupos e indivíduos têm igual acesso ao poder.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "2) os recursos são distribuídos igualmente em todos os grupos sociais;",
@@ -1095,14 +1109,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q64",
     "no": "est-a02-r6.4.3",
     "topico": "cp-1",
     "tema": "Democracia eleitoral",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia eleitoral\", conforme o material da Aula 02. A democracia eleitoral busca incorporar o valor central de proteger os direitos das minorias contra a tirania da maioria, alcançado por meio da competição eleitoral pela aprovação do eleitorado em eleições limpas.",
+    "enunciado": "Cada tipo de democracia sistematizado na aula associa-se a um valor central e a um meio para alcançá-lo.\nJulgue o item a seguir, relativo à democracia eleitoral.\nA democracia eleitoral busca incorporar o valor central de proteger os direitos das minorias contra a tirania da maioria, alcançado por meio da competição eleitoral pela aprovação do eleitorado em eleições limpas.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "A democracia eleitoral busca incorporar o valor central de tornar os governantes responsivos aos cidadãos, alcançado por meio da competição eleitoral pela aprovação do eleitorado",
@@ -1120,14 +1135,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q65",
     "no": "est-a02-r6.4.4",
     "topico": "cp-1",
     "tema": "Democracia liberal",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia liberal\", conforme o material da Aula 02. A democracia liberal enfatiza a proteção dos direitos individuais e dos grupos minoritários contra a tirania do estado e da maioria, adotando visão negativa do poder político ao julgar a qualidade da democracia pelos limites impostos ao governo.",
+    "enunciado": "Na sistematização dos tipos de democracia, a aula distingue modelos que avaliam a qualidade democrática por critérios diferentes.\nJulgue o item a seguir, relativo à democracia liberal.\nA democracia liberal enfatiza a proteção dos direitos individuais e dos grupos minoritários contra a tirania do Estado e da maioria, julgando a qualidade da democracia pelos limites impostos ao governo.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "A democracia liberal enfatiza a importância de proteger os direitos individuais e dos grupos minoritários contra a tirania do estado e a tirania da maioria [...] julga a qualidade da democracia pelos limites impostos ao governo",
@@ -1147,14 +1163,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "A democracia liberal enfatiza a proteção dos direitos individuais e dos grupos minoritários"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q66",
     "no": "est-a02-r6.4.5",
     "topico": "cp-1",
     "tema": "Democracia participativa",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia participativa\", conforme o material da Aula 02. A democracia participativa enfatiza a participação ativa dos cidadãos em todos os processos políticos, eleitorais e não eleitorais, e por isso o governo representativo exercido pelos parlamentares é preferido sempre que possível.",
+    "enunciado": "Alguns tipos de democracia sistematizados na aula dão peso maior ao envolvimento dos cidadãos nas decisões.\nJulgue o item a seguir, relativo à democracia participativa.\nA democracia participativa enfatiza a participação ativa dos cidadãos em todos os processos políticos, eleitorais e não eleitorais, e por isso o governo representativo exercido pelos parlamentares é preferido sempre que possível.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "Portanto, o governo direto pelos cidadãos é preferido sempre que possível.",
@@ -1172,14 +1189,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q67",
     "no": "est-a02-r7",
     "topico": "cp-1",
     "tema": "Democracia na história",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia na história\", conforme o material da Aula 02. Em perspectiva histórica, a democracia está intrinsecamente relacionada ao reconhecimento e à salvaguarda dos direitos fundamentais do ser humano, isto é, dos direitos de liberdade, igualdade e participação política.",
+    "enunciado": "Ao percorrer a evolução histórica da democracia, a aula identifica o núcleo de direitos a que ela se vincula.\nJulgue o item a seguir, relativo à democracia em perspectiva histórica.\nEm perspectiva histórica, a democracia está intrinsecamente relacionada ao reconhecimento e à salvaguarda dos direitos fundamentais do ser humano, isto é, dos direitos de liberdade, igualdade e participação política.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "a democracia está intrinsecamente relacionada ao reconhecimento e à salvaguarda dos direitos fundamentais do ser humano, ou seja, dos direitos de liberdade, igualdade e participação política",
@@ -1199,14 +1217,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "democracia está intrinsecamente relacionada ao reconhecimento e à salvaguarda dos direitos fundamentais"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q68",
     "no": "est-a02-r7",
     "topico": "cp-1",
     "tema": "Democracia na história",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia na história\", conforme o material da Aula 02. Em termos gerais, a democracia está intrinsecamente relacionada ao reconhecimento e à salvaguarda dos direitos fundamentais do ser humano, ou seja, dos direitos de liberdade, igualdade e propriedade privada.",
+    "enunciado": "Antes de tratar das experiências da Antiguidade, a aula relaciona a democracia a um conjunto de direitos fundamentais.\nJulgue o item a seguir, relativo à democracia em perspectiva histórica.\nEm termos gerais, a democracia está intrinsecamente relacionada ao reconhecimento e à salvaguarda dos direitos fundamentais do ser humano, ou seja, dos direitos de liberdade, igualdade e propriedade privada.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "a democracia está intrinsecamente relacionada ao reconhecimento e à salvaguarda dos direitos fundamentais do ser humano, ou seja, dos direitos de liberdade, igualdade e participação política",
@@ -1224,14 +1243,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q71",
     "no": "est-a02-r7.1",
     "topico": "cp-1",
     "tema": "Democracia na Grécia Antiga",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia na Grécia Antiga\", conforme o material da Aula 02. A Grécia, especificamente Atenas, é considerada o berço da democracia, onde o povo, reunido na Ágora, praticava o exercício direto e imediato do poder político, transformando a praça pública em recinto da nação.",
+    "enunciado": "A aula inicia o percurso histórico da democracia pelas experiências políticas da Antiguidade clássica.\nJulgue o item a seguir, relativo à democracia na Grécia Antiga.\nA Grécia, especificamente Atenas, é considerada o berço da democracia, onde o povo, reunido na Ágora, praticava o exercício direto e imediato do poder político, transformando a praça pública em recinto da nação.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "a Grécia, especificamente Atenas, é considerada o berço da democracia, onde o povo, reunido na Ágora, praticava o exercício direto e imediato do poder político",
@@ -1248,14 +1268,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q72",
     "no": "est-a02-r7.1.1",
     "topico": "cp-1",
     "tema": "Críticas à democracia grega",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Críticas à democracia grega\", conforme o material da Aula 02. Alguns críticos rigorosos consideram a democracia grega elitista e restrita, pois da democracia ateniense estavam excluídos as mulheres, os escravos e os artesãos, que não eram considerados cidadãos.",
+    "enunciado": "Apesar do prestígio da experiência ateniense, a aula registra críticas ao alcance real da cidadania na Grécia Antiga.\nJulgue o item a seguir, relativo às críticas à democracia grega.\nAlguns críticos rigorosos consideram a democracia grega elitista e restrita, pois da democracia ateniense estavam excluídos as mulheres, os escravos e os artesãos, que não eram considerados cidadãos.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "da democracia ateniense estavam excluídos: Mulheres Escravos Estrangeiros",
@@ -1273,14 +1294,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q73",
     "no": "est-a02-r7.2",
     "topico": "cp-1",
     "tema": "Democracia na Roma Antiga",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia na Roma Antiga\", conforme o material da Aula 02. Enquanto na Grécia Antiga prevaleceu a democracia representativa, em Roma predominou a forma direta de exercício político, favorecida pela extensão territorial e pela inserção da plebe na política.",
+    "enunciado": "Ao comparar as experiências políticas da Antiguidade, a aula contrasta Grécia e Roma quanto ao modo de exercício do poder.\nJulgue o item a seguir, relativo à democracia na Roma Antiga.\nEnquanto na Grécia Antiga prevaleceu a democracia representativa, em Roma predominou a forma direta de exercício político, favorecida pela extensão territorial e pela inserção da plebe na política.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "enquanto na Grécia Antiga prevaleceu a democracia direta, em Roma predominou a forma representativa de exercício político",
@@ -1298,14 +1320,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q74",
     "no": "est-a02-r7.3",
     "topico": "cp-1",
     "tema": "Era moderna e revoluções liberais",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Era moderna e revoluções liberais\", conforme o material da Aula 02. As revoluções liberais burguesas, como a Independência dos Estados Unidos em 1776 e a Revolução Francesa em 1789, compartilhavam o objetivo de ampliar a cidadania, limitar o poder e estabelecer sistemas formais de justiça por meio de Constituições.",
+    "enunciado": "No fim do século XVIII, movimentos revolucionários dos dois lados do Atlântico reconfiguraram a relação entre governantes e governados.\nJulgue o item a seguir, relativo às revoluções liberais da era moderna.\nAs revoluções liberais burguesas, como a Independência dos Estados Unidos (1776) e a Revolução Francesa (1789), buscavam ampliar a cidadania, limitar o poder e estabelecer sistemas formais de justiça por meio de Constituições.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "As revoluções liberais burguesas, como a Independência dos Estados Unidos em 1776 e a Revolução Francesa em 1789, compartilhavam o objetivo de ampliar a cidadania",
@@ -1322,14 +1345,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q75",
     "no": "est-a02-r7.3.1",
     "topico": "cp-1",
     "tema": "Sufrágio universal como luta social (Lefort)",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Sufrágio universal como luta social (Lefort)\", conforme o material da Aula 02. Segundo Claude Lefort, em A invenção democrática, seria uma aberração considerar a democracia como algo exclusivamente aristocrático, pois houve muita luta para que os oprimidos pudessem participar do jogo político.",
+    "enunciado": "Ao discutir a ampliação do sufrágio, a aula recorre a Claude Lefort para tratar do caráter da democracia moderna.\nJulgue o item a seguir, relativo ao sufrágio universal como conquista social.\nSegundo Claude Lefort, em A invenção democrática, seria uma aberração considerar a democracia como algo exclusivamente aristocrático, pois houve muita luta para que os oprimidos pudessem participar do jogo político.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "seria uma aberração considerar a democracia como algo exclusivamente burguês",
@@ -1347,14 +1371,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q76",
     "no": "est-a02-r7.3.2",
     "topico": "cp-1",
     "tema": "Tocqueville e Mill: igualdade x liberdade",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Tocqueville e Mill: igualdade x liberdade\", conforme o material da Aula 02. O medo da tirania tem como base o debate sobre igualdade e liberdade, seja entre indivíduos, seja entre unidades políticas, os estados, seja na relação entre governantes e governados.",
+    "enunciado": "Pensadores liberais do século XIX discutiram os riscos que a democracia poderia trazer à liberdade.\nJulgue o item a seguir, relativo ao medo da tirania no pensamento liberal.\nO medo da tirania tem como base o debate sobre igualdade e liberdade, seja entre indivíduos, seja entre unidades políticas, os estados, seja na relação entre governantes e governados.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Percebam que o \"medo da tirania\" tem como base o debate sobre igualdade e liberdade quer seja entre indivíduos, quer seja entre unidades políticas (os estados), quer seja na relação entre governantes e governados.",
@@ -1374,14 +1399,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "O medo da tirania tem como base o debate sobre igualdade e liberdade"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q77",
     "no": "est-a02-r7.3.2.1",
     "topico": "cp-1",
     "tema": "Tocqueville: igualdade e despotismo majoritário",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Tocqueville: igualdade e despotismo majoritário\", conforme o material da Aula 02. Stuart Mill, apesar de seu entusiasmo com a democracia americana, previu que o crescente igualitarismo poderia limitar a liberdade e levar a uma forma de despotismo majoritário, no dilema entre igualdade e liberdade.",
+    "enunciado": "O pensamento liberal do século XIX examinou a tensão entre o avanço da igualdade e a preservação da liberdade.\nJulgue o item a seguir, relativo ao dilema entre igualdade e liberdade.\nStuart Mill, apesar de seu entusiasmo com a democracia americana, previu que o crescente igualitarismo poderia limitar a liberdade e levar a uma forma de despotismo majoritário, no dilema entre igualdade e liberdade.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "Tocqueville, apesar de seu entusiasmo com a democracia americana, previu que o crescente igualitarismo poderia limitar a liberdade e levar a uma forma de despotismo majoritário.",
@@ -1399,14 +1425,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q78",
     "no": "est-a02-r7.3.2.2",
     "topico": "cp-1",
     "tema": "Mill: tirania da maioria e três liberdades",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Mill: tirania da maioria e três liberdades\", conforme o material da Aula 02. Em Sobre a Liberdade, Stuart Mill permite sistematizar três tipos de liberdade: a de consciência, a de ser diferente dos demais e a de associação, além de defender a emancipação das mulheres.",
+    "enunciado": "Em sua defesa da liberdade individual, um clássico do liberalismo sistematiza esferas de liberdade que devem ser protegidas.\nJulgue o item a seguir, relativo ao pensamento de John Stuart Mill.\nEm Sobre a Liberdade, Stuart Mill permite sistematizar três tipos de liberdade: a de consciência, a de ser diferente dos demais e a de associação, além de defender a emancipação das mulheres.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Liberdade de consciência: O indivíduo deve ser totalmente livre em sua consciência [...] Liberdade de ser diferente: Cada cidadão tem o direito de ser diferente dos demais [...] Liberdade de associação: As pessoas devem ser livres para formar posições comuns em conjunto",
@@ -1426,14 +1453,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "sistematizar três tipos de liberdade: a de consciência, a de ser diferente dos demais e a de associação"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q79",
     "no": "est-a02-r7.4",
     "topico": "cp-1",
     "tema": "Democracia contemporânea: soberania popular, representação e voto",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia contemporânea: soberania popular, representação e voto\", conforme o material da Aula 02. A democracia atual pode ser definida como um sistema governamental formado pela livre escolha de governantes, os representantes, pela maioria da população, por meio de aclamação, estando fundada na soberania popular.",
+    "enunciado": "Ao tratar da democracia contemporânea, a aula relaciona soberania popular, representação e escolha dos governantes.\nJulgue o item a seguir, relativo à definição da democracia atual.\nA democracia atual pode ser definida como um sistema governamental formado pela livre escolha de governantes, os representantes, pela maioria da população, por meio de aclamação, estando fundada na soberania popular.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "podemos pensar a definição da democracia atual como um sistema governamental formado pela livre escolha de governantes (os representantes) pela maioria da população, por meio de votações",
@@ -1451,14 +1479,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q80",
     "no": "est-a02-r7.4.1",
     "topico": "cp-1",
     "tema": "Três tradições do pensamento político (Bobbio)",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Três tradições do pensamento político (Bobbio)\", conforme o material da Aula 02. Na teoria clássica, divulgada como aristotélica, a Democracia, como Governo do povo, de todos os cidadãos, distingue-se da monarquia, como Governo de poucos, e da aristocracia, como Governo de um só.",
+    "enunciado": "Norberto Bobbio identifica três tradições do pensamento político que contribuíram para a teoria da democracia.\nJulgue o item a seguir, relativo à teoria clássica das formas de governo.\nNa teoria clássica, divulgada como aristotélica, a Democracia, como Governo do povo, de todos os cidadãos, distingue-se da monarquia, como Governo de poucos, e da aristocracia, como Governo de um só.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "se distingue da monarquia, como Governo de um só, e da aristocracia, como Governo de poucos",
@@ -1476,14 +1505,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q81",
     "no": "est-a02-r7.4.2",
     "topico": "cp-1",
     "tema": "Partidos políticos nas democracias atuais",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Partidos políticos nas democracias atuais\", conforme o material da Aula 02. Além do voto e da representação, outra característica das democracias atuais é a existência de partidos políticos, que atuam no sistema de governos e no sistema de competição pelos votos, sendo o pluripartidarismo parte delas.",
+    "enunciado": "Ao descrever as democracias atuais, a aula examina os atores que organizam a competição política.\nJulgue o item a seguir, relativo aos partidos políticos nas democracias contemporâneas.\nAlém do voto e da representação, outra característica das democracias atuais é a existência de partidos políticos, que atuam no sistema de governos e no sistema de competição pelos votos, sendo o pluripartidarismo parte delas.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Além do voto e da representação, outra característica das democracias atuais é a existência de Partidos Políticos que atuam no sistema de governos e no sistema de competição pelos votos.",
@@ -1500,14 +1530,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q82",
     "no": "est-a02-r7.4.3",
     "topico": "cp-1",
     "tema": "Schumpeter: abordagem elitista",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Schumpeter: abordagem elitista\", conforme o material da Aula 02. Na abordagem elitista de Schumpeter, a democracia é um sistema de disputa entre elites políticas pela conquista dos votos do eleitorado a fim de controlarem o Estado, sendo as decisões geralmente tomadas por uma elite.",
+    "enunciado": "No século XX, Joseph Schumpeter propôs uma releitura da democracia em contraste com a doutrina clássica.\nJulgue o item a seguir, relativo à abordagem de Schumpeter.\nNa abordagem elitista de Schumpeter, a democracia é um sistema de disputa entre elites políticas pela conquista dos votos do eleitorado a fim de controlarem o Estado, sendo as decisões geralmente tomadas por uma elite.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "a democracia é um sistema de disputa entre elites políticas pela conquista dos votos do eleitorado a fim de controlarem o Estado",
@@ -1524,19 +1555,20 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q83",
     "no": "est-a02-r7.4.3.1",
     "topico": "cp-1",
     "tema": "Democracia como método",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia como método\", conforme o material da Aula 02. Schumpeter vê a democracia como um método ou procedimento de escolha de líderes políticos por meio de eleições e argumenta que os eleitores sempre tomam decisões com base em impulsos obscuros, influências da mídia e promessas de curto prazo.",
+    "enunciado": "Ao criticar a doutrina clássica da democracia, Schumpeter formula juízos sobre o comportamento do eleitor comum.\nJulgue o item a seguir, relativo à democracia como método.\nSchumpeter vê a democracia como método de escolha de líderes por meio de eleições e argumenta que os eleitores sempre tomam decisões com base em impulsos obscuros, influências da mídia e promessas de curto prazo.",
     "gabarito": "E",
     "mecanismo": "F1",
     "evidencia": "Ele argumenta que os eleitores muitas vezes tomam decisões com base em impulsos obscuros, influências da mídia e promessas de curto prazo.",
     "trechoDecisivo": "Ele argumenta que os eleitores muitas vezes tomam decisões com base em impulsos obscuros, influências da mídia e promessas de curto prazo.",
-    "comentario": "Errado. A fonte diz: \"Ele argumenta que os eleitores muitas vezes tomam decisões com base em impulsos obscuros, influências da mídia e promessas de curto prazo.\" (Estratégia, Aula 02, p. 47). O item altera um único ponto: traz \"sempre tomam\", mas o texto traz \"muitas vezes tomam\". Versão correta: Schumpeter vê a democracia como um método ou procedimento de escolha de líderes políticos por meio de eleições e argumenta que os eleitores muitas vezes tomam decisões com base em impulsos obscuros, influências da mídia e promessas de curto prazo.",
+    "comentario": "Errado. A fonte diz: \"Ele argumenta que os eleitores muitas vezes tomam decisões com base em impulsos obscuros, influências da mídia e promessas de curto prazo.\" (Estratégia, Aula 02, p. 47). O item altera um único ponto: traz \"sempre tomam\", mas o texto traz \"muitas vezes tomam\". Versão correta: Schumpeter vê a democracia como método de escolha de líderes por meio de eleições e argumenta que os eleitores muitas vezes tomam decisões com base em impulsos obscuros, influências da mídia e promessas de curto prazo.",
     "correcaoMinima": "Trocar \"sempre tomam\" por \"muitas vezes tomam\".",
     "vacina": "Ao ver \"sempre tomam\", confira se a fonte diz \"muitas vezes tomam\".",
     "ref": "Estratégia, Aula 02, p. 47",
@@ -1549,14 +1581,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q84",
     "no": "est-a02-r8",
     "topico": "cp-1",
     "tema": "Teorias e crise da democracia",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Teorias e crise da democracia\", conforme o material da Aula 02. Com Norberto Bobbio, é possível fixar um conjunto de características que ajudam a definir o regime democrático contemporâneo, conjunto sem o qual não seria possível falar em legitimidade democrática.",
+    "enunciado": "Ao estudar as teorias contemporâneas da democracia, a aula recorre a Norberto Bobbio para delimitar o regime democrático.\nJulgue o item a seguir, relativo às características do regime democrático contemporâneo.\nCom Norberto Bobbio, é possível fixar um conjunto de características que ajudam a definir o regime democrático contemporâneo, conjunto sem o qual não seria possível falar em legitimidade democrática.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Com o italiano Bobbio, podemos fixar um conjunto de características que ajudam a definir o Regime Democrático Contemporâneo [...] sem esse conjunto não seria possível falar em legitimidade democrática",
@@ -1576,20 +1609,21 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "fixar um conjunto de características que ajudam a definir o regime democrático contemporâneo"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q85",
     "no": "est-a02-r8",
     "topico": "cp-1",
     "tema": "Teorias e crise da democracia",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Teorias e crise da democracia\", conforme o material da Aula 02. Nos dizeres de Norberto Bobbio, a democracia atual se diferencia dos sistemas históricos anteriores porque reúne de forma conjunta a soberania popular como fonte de legitimação do poder, o sufrágio universal e a separação de poderes.",
+    "enunciado": "Autores contemporâneos apontam o que distingue a democracia atual das experiências democráticas de outras épocas.\nJulgue o item a seguir, relativo aos traços da democracia contemporânea.\nSegundo Norberto Bobbio, a democracia atual se diferencia dos sistemas históricos anteriores por reunir, de forma conjunta, a soberania popular como fonte de legitimação do poder, o sufrágio universal e a separação de poderes.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "Nos dizeres de Paulo Bonavides, por sua vez, a democracia atual (contemporânea) se diferencia dos sistemas históricos anteriores porque ela reúne de forma conjunta",
     "trechoDecisivo": "Nos dizeres de Paulo Bonavides, por sua vez, a democracia atual (contemporânea) se diferencia dos sistemas históricos anteriores porque ela reúne de forma conjunta",
-    "comentario": "Errado. A fonte diz: \"Nos dizeres de Paulo Bonavides, por sua vez, a democracia atual (contemporânea) se diferencia dos sistemas históricos anteriores porque ela reúne de forma conjunta\" (Estratégia, Aula 02, p. 57). O item altera um único ponto: traz \"Nos dizeres de Norberto Bobbio\", mas o texto traz \"Nos dizeres de Paulo Bonavides\". Versão correta: Nos dizeres de Paulo Bonavides, a democracia atual se diferencia dos sistemas históricos anteriores porque reúne de forma conjunta a soberania popular como fonte de legitimação do poder, o sufrágio universal e a separação de poderes.",
-    "correcaoMinima": "Trocar \"Nos dizeres de Norberto Bobbio\" por \"Nos dizeres de Paulo Bonavides\".",
+    "comentario": "Errado. A fonte diz: \"Nos dizeres de Paulo Bonavides, por sua vez, a democracia atual (contemporânea) se diferencia dos sistemas históricos anteriores porque ela reúne de forma conjunta\" (Estratégia, Aula 02, p. 57). O item altera um único ponto: atribui a Norberto Bobbio a formulação que o texto atribui a Paulo Bonavides. Versão correta: Segundo Paulo Bonavides, a democracia atual se diferencia dos sistemas históricos anteriores por reunir, de forma conjunta, a soberania popular como fonte de legitimação do poder, o sufrágio universal e a separação de poderes.",
+    "correcaoMinima": "Trocar \"Segundo Norberto Bobbio\" por \"Segundo Paulo Bonavides\".",
     "vacina": "Ao ver \"Nos dizeres de Norberto Bobbio\", confira se a fonte diz \"Nos dizeres de Paulo Bonavides\".",
     "ref": "Estratégia, Aula 02, p. 57",
     "origem": "inédito Claude",
@@ -1601,14 +1635,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q86",
     "no": "est-a02-r8",
     "topico": "cp-1",
     "tema": "Teorias e crise da democracia",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Teorias e crise da democracia\", conforme o material da Aula 02. Na abordagem de Robert Dahl, a contestação pública refere-se à capacidade de grupos políticos ou opositores ao governo se organizarem de maneira aberta e legal, especialmente por partidos políticos, para fazer oposição em eleições livres e justas.",
+    "enunciado": "Robert Dahl decompõe a democratização em duas dimensões que permitem comparar regimes políticos.\nJulgue o item a seguir, relativo à contestação pública em Dahl.\nPara Robert Dahl, a contestação pública refere-se à capacidade de grupos políticos ou opositores ao governo se organizarem de maneira aberta e legal, especialmente por partidos políticos, para fazer oposição em eleições livres e justas.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "refere-se à capacidade de grupos políticos ou opositores ao governo se organizarem de maneira aberta e legal, especialmente por meio de partidos políticos, para fazer oposição em eleições livres e justas",
@@ -1628,14 +1663,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "a contestação pública refere-se à capacidade de grupos políticos ou opositores ao governo se organizarem"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q87",
     "no": "est-a02-r8",
     "topico": "cp-1",
     "tema": "Teorias e crise da democracia",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Teorias e crise da democracia\", conforme o material da Aula 02. Para Robert Dahl, a contestação pública diz respeito à inclusão igualitária dos cidadãos no processo político, permitindo que todos tenham oportunidades iguais de formular e expressar suas preferências políticas.",
+    "enunciado": "Robert Dahl decompõe a democratização em duas dimensões que permitem comparar regimes políticos.\nJulgue o item a seguir, relativo às dimensões da democratização em Dahl.\nPara Robert Dahl, a contestação pública diz respeito à inclusão igualitária dos cidadãos no processo político, permitindo que todos tenham oportunidades iguais de formular e expressar suas preferências políticas.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "O direito de participação diz respeito à inclusão igualitária dos cidadãos no processo político, permitindo que todos tenham oportunidades iguais de formular e expressar suas preferências políticas.",
@@ -1653,14 +1689,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q88",
     "no": "est-a02-r8.1",
     "topico": "cp-1",
     "tema": "Características da democracia contemporânea (Bobbio e Bonavides)",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Características da democracia contemporânea (Bobbio e Bonavides)\", conforme o material da Aula 02. Entre as características de Bobbio para o regime democrático contemporâneo, o órgão político máximo, responsável pela função legislativa, deve ser composto de membros direta ou indiretamente eleitos pelo povo.",
+    "enunciado": "Norberto Bobbio enumera características que definem o regime democrático contemporâneo.\nJulgue o item a seguir, relativo às características apontadas por Bobbio.\nEntre as características de Bobbio para o regime democrático contemporâneo, o órgão político máximo, responsável pela função legislativa, deve ser composto de membros direta ou indiretamente eleitos pelo povo.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "1) o órgão político máximo, responsável pela função legislativa, deve ser composto de membros direta ou indiretamente eleitos pelo povo",
@@ -1680,14 +1717,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "o órgão político máximo, responsável pela função legislativa, deve ser composto de membros direta ou indiretamente eleitos"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q89",
     "no": "est-a02-r8.1.1",
     "topico": "cp-1",
     "tema": "Bobbio: nove características",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Bobbio: nove características\", conforme o material da Aula 02. Entre as nove características do regime democrático contemporâneo apontadas por Bobbio, todos os eleitores devem ter voto ponderado pelo grau de instrução, e todos os cidadãos que atingiram a maioridade devem ser eleitores.",
+    "enunciado": "Entre as características do regime democrático contemporâneo enumeradas por Bobbio, algumas dizem respeito ao voto e ao eleitorado.\nJulgue o item a seguir, relativo às características apontadas por Bobbio.\nEntre as nove características do regime democrático contemporâneo apontadas por Bobbio, todos os eleitores devem ter voto ponderado pelo grau de instrução, e todos os cidadãos que atingiram a maioridade devem ser eleitores.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "4) todos os eleitores devem ter voto igual",
@@ -1705,14 +1743,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q90",
     "no": "est-a02-r8.1.2",
     "topico": "cp-1",
     "tema": "Bonavides: oito traços da democracia atual",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Bonavides: oito traços da democracia atual\", conforme o material da Aula 02. Para Paulo Bonavides, na democracia atual o poder dos governantes é limitado, como mostra o mecanismo do impeachment, e existe a temporalidade dos mandatos eletivos, que é um princípio republicano.",
+    "enunciado": "Paulo Bonavides aponta elementos que, reunidos, distinguem a democracia atual das formas históricas anteriores.\nJulgue o item a seguir, relativo aos traços da democracia atual em Bonavides.\nPara Paulo Bonavides, na democracia atual o poder dos governantes é limitado, como mostra o mecanismo do impeachment, e existe a temporalidade dos mandatos eletivos, que é um princípio republicano.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "o poder dos governantes é limitado (basta pensar na possibilidade do mecanismo do impeachment) e existe a temporalidade dos mandatos eletivos (um princípio republicano)",
@@ -1733,14 +1772,15 @@
     "trecho_decisivo_item": [
       "o poder dos governantes é limitado, como mostra o mecanismo do impeachment",
       "existe a temporalidade dos mandatos eletivos"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q91",
     "no": "est-a02-r8.2",
     "topico": "cp-1",
     "tema": "Dahl: contestação pública e participação",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Dahl: contestação pública e participação\", conforme o material da Aula 02. Para Dahl, uma característica-chave da democracia é a capacidade contínua do governo de responder às preferências de todos os cidadãos, considerados politicamente desiguais, o que exige condições para formular e expressar preferências.",
+    "enunciado": "A teoria da poliarquia de Robert Dahl parte de um pressuposto sobre a relação entre governo e cidadãos.\nJulgue o item a seguir, relativo ao pressuposto da teoria de Dahl.\nPara Dahl, uma característica-chave da democracia é a capacidade contínua do governo de responder às preferências de todos os cidadãos, considerados politicamente desiguais, o que exige condições para formular e expressar preferências.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "O autor parte do pressuposto de que uma característica-chave da democracia é a capacidade contínua do governo de responder às preferências de todos os cidadãos, considerados politicamente iguais.",
@@ -1758,14 +1798,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q92",
     "no": "est-a02-r8.2.1",
     "topico": "cp-1",
     "tema": "Poliarquia e graus de regime",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Poliarquia e graus de regime\", conforme o material da Aula 02. Dahl introduz o conceito de poliarquia para descrever regimes relativamente democráticos, mas não plenamente, com altos níveis de contestação pública e direito de participação, embora não atinjam o ideal democrático.",
+    "enunciado": "Robert Dahl propõe conceitos próprios para classificar regimes reais segundo graus de democratização.\nJulgue o item a seguir, relativo ao conceito de poliarquia.\nDahl introduz o conceito de poliarquia para descrever regimes relativamente democráticos, mas não plenamente, com altos níveis de contestação pública e direito de participação, embora não atinjam o ideal democrático.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "para descrever regimes que são relativamente democráticos, mas não plenamente [...] com altos níveis de contestação pública e direito de participação, embora não atinjam o ideal democrático",
@@ -1785,7 +1826,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "Dahl introduz o conceito de poliarquia para descrever regimes relativamente democráticos, mas não plenamente"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q93",
@@ -1819,7 +1861,7 @@
     "no": "est-a02-r8.2.1.2",
     "topico": "cp-1",
     "tema": "Oligarquia competitiva",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Oligarquia competitiva\", conforme o material da Aula 02. No esquema de Dahl, a oligarquia competitiva corresponde a um regime com baixa contestação pública e alta inclusividade, como a Inglaterra do século XIX até a ampliação do sufrágio, em 1867 e 1884.",
+    "enunciado": "O diagrama de Dahl combina contestação pública e inclusividade para situar historicamente os regimes políticos.\nJulgue o item a seguir, relativo à oligarquia competitiva.\nNo esquema de Dahl, a oligarquia competitiva corresponde a um regime com baixa contestação pública e alta inclusividade, como a Inglaterra do século XIX até a ampliação do sufrágio, em 1867 e 1884.",
     "gabarito": "E",
     "mecanismo": "F4",
     "evidencia": "A) Correto. A Inglaterra tinha alta contestação e baixa inclusividade.",
@@ -1838,19 +1880,20 @@
     "nota_revisao": "O conector \"apesar da ampliação do sufrágio\" não está na fonte (que diz \"até a ampliação\") e criava segundo ponto de falsidade.",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q95",
     "no": "est-a02-r8.2.1.3",
     "topico": "cp-1",
     "tema": "Hegemonia fechada",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Hegemonia fechada\", conforme o material da Aula 02. Quando um regime passa de hegemonia fechada, em que a contestação pública é limitada, para oligarquia competitiva, em que ela é mais ampla, isso representa um movimento em direção a uma maior ampliação do direito de participação.",
+    "enunciado": "No diagrama de Dahl, os regimes podem deslocar-se em diferentes direções ao longo do tempo.\nJulgue o item a seguir, relativo aos movimentos entre os graus de regime.\nA passagem de um regime da hegemonia fechada, com contestação pública limitada, para a oligarquia competitiva, com contestação mais ampla, representa movimento em direção a uma maior ampliação do direito de participação.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "onde a contestação pública é mais ampla, isso representa um movimento em direção a uma maior contestação pública, ou seja, uma maior liberalização do regime",
     "trechoDecisivo": "onde a contestação pública é mais ampla, isso representa um movimento em direção a uma maior contestação pública, ou seja, uma maior liberalização do regime",
-    "comentario": "Errado. A fonte diz: \"onde a contestação pública é mais ampla, isso representa um movimento em direção a uma maior contestação pública, ou seja, uma maior liberalização do regime\" (Estratégia, Aula 02, p. 50). O item altera um único ponto: traz \"uma maior ampliação do direito de participação\", mas o texto traz \"uma maior contestação pública, ou seja, uma maior liberalização do regime\". Versão correta: Quando um regime passa de hegemonia fechada, em que a contestação pública é limitada, para oligarquia competitiva, em que ela é mais ampla, isso representa um movimento em direção a uma maior contestação pública, ou seja, uma maior liberalização do regime.",
+    "comentario": "Errado. A fonte diz: \"onde a contestação pública é mais ampla, isso representa um movimento em direção a uma maior contestação pública, ou seja, uma maior liberalização do regime\" (Estratégia, Aula 02, p. 50). O item altera um único ponto: traz \"uma maior ampliação do direito de participação\", mas o texto traz \"uma maior contestação pública, ou seja, uma maior liberalização do regime\". Versão correta: A passagem de um regime da hegemonia fechada, com contestação pública limitada, para a oligarquia competitiva, com contestação mais ampla, representa movimento em direção a uma maior contestação pública, ou seja, uma maior liberalização do regime.",
     "correcaoMinima": "Trocar \"uma maior ampliação do direito de participação\" por \"uma maior contestação pública, ou seja, uma maior liberalização do regime\".",
     "vacina": "Ao ver \"uma maior ampliação do direito de participação\", confira se a fonte diz \"uma maior contestação pública, ou seja, uma maior liberaliza\".",
     "ref": "Estratégia, Aula 02, p. 50",
@@ -1863,14 +1906,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q96",
     "no": "est-a02-r8.2.1.4",
     "topico": "cp-1",
     "tema": "Hegemonia inclusiva",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Hegemonia inclusiva\", conforme o material da Aula 02. No exemplo apresentado pela aula, a União Soviética tinha alta inclusividade e baixa contestação, e por isso era classificada como hegemonia inclusiva no esquema dos graus de regime político de Dahl.",
+    "enunciado": "A aula ilustra o diagrama de Dahl com exemplos históricos de regimes de diferentes países.\nJulgue o item a seguir, relativo à hegemonia inclusiva.\nNo exemplo apresentado pela aula, a União Soviética tinha alta inclusividade e baixa contestação, e por isso era classificada como hegemonia inclusiva no esquema dos graus de regime político de Dahl.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "A URSS tinha alta inclusividade e baixa contestação, por isso é hegemonia inclusiva.",
@@ -1890,14 +1934,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "a União Soviética tinha alta inclusividade e baixa contestação, e por isso era classificada como hegemonia inclusiva"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q97",
     "no": "est-a02-r8.2.2",
     "topico": "cp-1",
     "tema": "Garantias institucionais de Dahl",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Garantias institucionais de Dahl\", conforme o material da Aula 02. Entre as garantias institucionais apontadas por Dahl para ampliar as oportunidades de participação estão a liberdade de formar e aderir a organizações, a liberdade de expressão e o direito de voto.",
+    "enunciado": "Robert Dahl associa a democratização a um conjunto de garantias institucionais.\nJulgue o item a seguir, relativo às garantias institucionais de Dahl.\nEntre as garantias institucionais apontadas por Dahl para ampliar as oportunidades de participação estão a liberdade de formar e aderir a organizações, a liberdade de expressão e o direito de voto.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Liberdade de formar e aderir a organizações. Liberdade de expressão. Direito de voto.",
@@ -1917,14 +1962,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "liberdade de formar e aderir a organizações, a liberdade de expressão e o direito de voto."
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q98",
     "no": "est-a02-r8.3",
     "topico": "cp-1",
     "tema": "Pateman e Habermas: participação e deliberação",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Pateman e Habermas: participação e deliberação\", conforme o material da Aula 02. Segundo Pateman, a Teoria Clássica da Democracia, ou Teoria da Democracia Participativa, é fundamentada em pensadores como Schumpeter, Dahl e Sartori, e enfatiza a participação ilimitada, em que todos devem e podem participar.",
+    "enunciado": "Carole Pateman contrapõe duas linhagens da teoria democrática quanto ao papel da participação.\nJulgue o item a seguir, relativo à teoria da democracia participativa.\nSegundo Pateman, a Teoria Clássica da Democracia, ou Teoria da Democracia Participativa, é fundamentada em pensadores como Schumpeter, Dahl e Sartori, e enfatiza a participação ilimitada, em que todos devem e podem participar.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "fundamentada em pensadores como J. J. Rousseau, John Stuart Mill e G. D. H. Cole",
@@ -1942,14 +1988,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q99",
     "no": "est-a02-r8.3.1",
     "topico": "cp-1",
     "tema": "Pateman: função educativa da participação",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Pateman: função educativa da participação\", conforme o material da Aula 02. Para Pateman, na teoria da democracia participativa, a principal função da participação é a proteção do indivíduo contra decisões arbitrárias dos líderes eleitos e de seus interesses privados, e não a educação dos cidadãos.",
+    "enunciado": "Em sua crítica às teorias democráticas que restringem a participação, Carole Pateman atribui à participação uma função específica.\nJulgue o item a seguir, relativo à função da participação em Pateman.\nPara Pateman, na teoria da democracia participativa, a principal função da participação é a proteção do indivíduo contra decisões arbitrárias dos líderes eleitos e de seus interesses privados, e não a educação dos cidadãos.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "A principal função dessa participação, então, segundo a autora, [...] é educativa; educativa no mais amplo sentido da palavra",
@@ -1967,14 +2014,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q100",
     "no": "est-a02-r8.3.2",
     "topico": "cp-1",
     "tema": "Habermas: ética do agir comunicativo",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Habermas: ética do agir comunicativo\", conforme o material da Aula 02. Na ética do agir comunicativo de Habermas, a regra da comunicação livre de violência e coação enfatiza garantir que nenhum interlocutor seja impedido, por forças internas ou externas ao discurso, de exercer plenamente seus direitos.",
+    "enunciado": "Jürgen Habermas fundamenta a deliberação democrática em regras que orientam o discurso entre os interlocutores.\nJulgue o item a seguir, relativo à ética do agir comunicativo.\nNa ética do agir comunicativo de Habermas, a regra da comunicação livre de violência e coação enfatiza garantir que nenhum interlocutor seja impedido, por forças internas ou externas ao discurso, de exercer plenamente seus direitos.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "enfatiza a importância de garantir que nenhum interlocutor seja impedido, seja por forças internas ou externas ao discurso, de exercer plenamente seus direitos",
@@ -1994,14 +2042,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "regra da comunicação livre de violência e coação enfatiza garantir que nenhum interlocutor seja impedido"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q101",
     "no": "est-a02-r8.4",
     "topico": "cp-1",
     "tema": "Crise da democracia e autocratização",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Crise da democracia e autocratização\", conforme o material da Aula 02. Um exemplo notável de regressão da qualidade da democracia é o Brasil, que, com sua vasta população, deixou de ser considerado uma democracia em alguns índices internacionais, segundo o relatório do V-Dem.",
+    "enunciado": "Relatórios internacionais recentes registram casos de regressão da qualidade democrática em diferentes países.\nJulgue o item a seguir, relativo à autocratização segundo o V-Dem.\nUm exemplo notável de regressão da qualidade da democracia é o Brasil, que, com sua vasta população, deixou de ser considerado uma democracia em alguns índices internacionais, segundo o relatório do V-Dem.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "Um exemplo notável é a Índia, que, com sua vasta população, deixou de ser considerada uma democracia",
@@ -2019,14 +2068,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q102",
     "no": "est-a02-r8.4.1",
     "topico": "cp-1",
     "tema": "Classificação de regimes pelo V-Dem",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Classificação de regimes pelo V-Dem\", conforme o material da Aula 02. Segundo a classificação do V-Dem, nas autocracias eleitorais não há sequer eleições livres e multipartidárias, ao passo que nas democracias liberais os cidadãos têm direitos individuais assegurados.",
+    "enunciado": "O Projeto V-Dem classifica os regimes políticos em categorias ordenadas segundo critérios eleitorais e de direitos.\nJulgue o item a seguir, relativo à classificação de regimes do V-Dem.\nSegundo a classificação do V-Dem, nas autocracias eleitorais não há sequer eleições livres e multipartidárias, ao passo que nas democracias liberais os cidadãos têm direitos individuais assegurados.",
     "gabarito": "E",
     "mecanismo": "F3",
     "evidencia": "Autocracias fechadas: não há sequer eleições livres e multipartidárias",
@@ -2044,14 +2094,15 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 2,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q103",
     "no": "est-a02-r8.4.2",
     "topico": "cp-1",
     "tema": "Causas da autocratização",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Causas da autocratização\", conforme o material da Aula 02. Entre as causas da autocratização está uma histórica crise de representação em vários países, com os eleitores questionando a eficácia e a identificação com os partidos políticos existentes, o que gera descontentamento com a política.",
+    "enunciado": "A aula examina fatores que ajudam a explicar o processo recente de autocratização em vários países.\nJulgue o item a seguir, relativo às causas da autocratização.\nEntre as causas da autocratização está uma histórica crise de representação em vários países, com os eleitores questionando a eficácia e a identificação com os partidos políticos existentes, o que gera descontentamento com a política.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Crise de Representação: há uma histórica crise de representação em vários países, com os eleitores questionando a eficácia e a identificação com os partidos políticos existentes.",
@@ -2071,14 +2122,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "uma histórica crise de representação em vários países, com os eleitores questionando a eficácia"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q104",
     "no": "est-a02-r8.4.3",
     "topico": "cp-1",
     "tema": "Democracia digital",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia digital\", conforme o material da Aula 02. A democracia digital é um modelo que não substitui as formas tradicionais de representação, mas as complementa, fortalecendo os princípios de transparência, deliberação e participação, graças às tecnologias de informação e comunicação.",
+    "enunciado": "O uso de tecnologias de informação e comunicação abriu novas possibilidades de relação entre cidadãos e instituições.\nJulgue o item a seguir, relativo à democracia digital.\nA democracia digital é um modelo que não substitui as formas tradicionais de representação, mas as complementa, fortalecendo os princípios de transparência, deliberação e participação, graças às tecnologias de informação e comunicação.",
     "gabarito": "C",
     "mecanismo": "V1",
     "evidencia": "Trata-se de um modelo que não substitui as formas tradicionais de representação, mas que as complementa, fortalecendo os princípios de transparência, deliberação e participação.",
@@ -2098,14 +2150,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "não substitui as formas tradicionais de representação, mas as complementa"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q105",
     "no": "est-a02-r6.1",
     "topico": "cp-1",
     "tema": "Regime político e os demais aspectos do Estado",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Regime político e os demais aspectos do Estado\", conforme o material da Aula 02. No quadro apresentado para o Brasil, a aula distingue o regime político, classificado como democrático, da forma de governo, que é a república, e do sistema de governo, que é o presidencialista.",
+    "enunciado": "Ao apresentar o regime político, a aula o compara com outras categorias usadas para descrever a organização do Estado brasileiro.\nJulgue o item a seguir, relativo ao regime político e aos demais aspectos do Estado.\nNo quadro apresentado para o Brasil, a aula distingue o regime político, classificado como democrático, da forma de governo, que é a república, e do sistema de governo, que é o presidencialista.",
     "gabarito": "C",
     "mecanismo": "V1",
     "mecanismoNome": "V1 · Paráfrase fiel",
@@ -2125,39 +2178,38 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "regime político, classificado como democrático, da forma de governo, que é a república, e do sistema de governo"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q106",
     "no": "est-a02-r6.1",
     "topico": "cp-1",
     "tema": "Regime político e os demais aspectos do Estado",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Regime político e os demais aspectos do Estado\", conforme o material da Aula 02. No quadro apresentado para o Brasil, a aula classifica o regime político como democrático, a forma de governo como presidencialista e o sistema de governo como a república, mantendo o Estado federado.",
+    "enunciado": "Ao apresentar o regime político, a aula o compara com outras categorias usadas para descrever a organização do Estado.\nJulgue o item a seguir, relativo à relação entre regime político e sistema de governo.\nA aula registra que todos os autores tratam o regime político como categoria inteiramente separada do sistema de governo, sem divergência doutrinária quanto ao enquadramento dessas duas noções.",
     "gabarito": "E",
-    "mecanismo": "F3",
-    "mecanismoNome": "F3 · Troca de conceito",
-    "evidencia": "Forma de Governo: República Sistema de Governo: Presidencialista Regime Político: Democrático",
-    "trechoDecisivo": "Forma de Governo: República Sistema de Governo: Presidencialista Regime Político: Democrático",
-    "comentario": "Errado. A fonte diz: \"Forma de Governo: República Sistema de Governo: Presidencialista Regime Político: Democrático\" (Estratégia, Aula 02, p. 37). A assertiva traz \"a forma de governo como presidencialista e o sistema de governo como a república\" no lugar de \"a forma de governo como a república e o sistema de governo como presidencialista\". Versão correta: No quadro apresentado para o Brasil, a aula classifica o regime político como democrático, a forma de governo como a república e o sistema de governo como presidencialista, mantendo o Estado federado. (F3 · Troca de conceito)",
-    "correcaoMinima": "Trocar \"a forma de governo como presidencialista e o sistema de governo como a república\" por \"a forma de governo como a república e o sistema de governo como presidencialista\".",
-    "ref": "Estratégia, Aula 02, p. 37",
-    "vacina": "Forma de governo é república; sistema de governo é presidencialista. Não inverta os rótulos.",
+    "mecanismo": "F1",
+    "mecanismoNome": "F1 · Generalização",
+    "evidencia": "Alguns autores afirmam que o regime político está dentro do sistema e governo.",
+    "trechoDecisivo": "Alguns autores afirmam que o regime político está dentro do sistema e governo.",
+    "comentario": "Errado. A fonte diz: \"Alguns autores afirmam que o regime político está dentro do sistema e governo.\" (Estratégia, Aula 02, p. 36; o texto-fonte traz \"sistema e governo\", provavelmente \"sistema de governo\"). Há, portanto, autores que situam o regime dentro do sistema de governo; o quadro aplicado ao Brasil é que separa as duas camadas. Versão correta: A aula registra que alguns autores situam o regime político dentro do sistema de governo, embora o quadro aplicado ao Brasil trate as duas noções como camadas distintas. (F1 · Generalização)",
+    "correcaoMinima": "Trocar \"todos os autores tratam o regime político como categoria inteiramente separada do sistema de governo, sem divergência doutrinária\" por \"alguns autores situam o regime político dentro do sistema de governo\".",
+    "ref": "Estratégia, Aula 02, p. 36",
+    "vacina": "Regime ≠ sistema de governo no quadro da aula, mas a própria aula registra autores que incluem o regime no sistema: desconfie de \"todos\" e \"sem divergência\".",
     "origem": "inédito Claude",
-    "gabarito_cego": "E",
-    "mecanismo_cego": "F3",
-    "concorda_gabarito": true,
-    "concorda_mecanismo": true,
-    "status_revisao": "ok",
+    "status_revisao": "reescrito na auditoria 2026-12-09; revisão cega pendente",
     "aulaOrigem": "02",
-    "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldade": 2,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeAutor": 2,
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q107",
     "no": "est-a02-r6.2.1",
     "topico": "cp-1",
     "tema": "Democracia direta e indireta",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Democracia direta e indireta\", conforme o material da Aula 02. Na democracia indireta há o uso exclusivo de representantes no exercício do poder, ao passo que, na semidireta, há uma mistura entre elementos da democracia direta e da representativa.",
+    "enunciado": "Quanto à forma de exercício do poder, a aula distingue modalidades de democracia.\nJulgue o item a seguir, relativo à democracia direta, indireta e semidireta.\nNa democracia indireta há o uso exclusivo de representantes no exercício do poder, ao passo que, na semidireta, há uma mistura entre elementos da democracia direta e da representativa.",
     "gabarito": "C",
     "mecanismo": "V1",
     "mecanismoNome": "V1 · Paráfrase fiel",
@@ -2178,7 +2230,8 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "Na democracia indireta há o uso exclusivo de representantes no exercício do poder"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q108",
@@ -2211,7 +2264,7 @@
     "no": "est-a02-r6.4",
     "topico": "cp-1",
     "tema": "Tipos de democracia (sistematização)",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Tipos de democracia (sistematização)\", conforme o material da Aula 02. De acordo com a sistematização da aula, a democracia deliberativa exige mais do que a agregação de preferências existentes, devendo haver diálogo respeitoso entre participantes informados e competentes, abertos à persuasão.",
+    "enunciado": "Ao sistematizar os tipos de democracia, a aula associa a cada um seu foco principal.\nJulgue o item a seguir, relativo à democracia deliberativa.\nDe acordo com a sistematização da aula, a democracia deliberativa exige mais do que a agregação de preferências existentes, devendo haver diálogo respeitoso entre participantes informados e competentes, abertos à persuasão.",
     "gabarito": "C",
     "mecanismo": "V1",
     "mecanismoNome": "V1 · Paráfrase fiel",
@@ -2231,14 +2284,15 @@
     "dificuldadeOrigem": "classificacao-lote-2026-12-08",
     "trecho_decisivo_item": [
       "a democracia deliberativa exige mais do que a agregação de preferências existentes"
-    ]
+    ],
+    "revisadoAuditoria": "2026-12-09"
   },
   {
     "id": "cp-e02-q110",
     "no": "est-a02-r6.4",
     "topico": "cp-1",
     "tema": "Tipos de democracia (sistematização)",
-    "enunciado": "Julgue o item a seguir, a respeito de \"Tipos de democracia (sistematização)\", conforme o material da Aula 02. De acordo com a sistematização da aula, a democracia igualitária é alcançada quando os direitos são protegidos igualmente, os recursos são distribuídos conforme o mérito de cada grupo e há igual acesso ao poder.",
+    "enunciado": "Ao sistematizar os tipos de democracia, a aula associa a cada um as condições para sua realização.\nJulgue o item a seguir, relativo à democracia igualitária.\nDe acordo com a sistematização da aula, a democracia igualitária é alcançada quando os direitos são protegidos igualmente, os recursos são distribuídos conforme o mérito de cada grupo e há igual acesso ao poder.",
     "gabarito": "E",
     "mecanismo": "F4",
     "mecanismoNome": "F4 · Detalhe alterado",
@@ -2256,6 +2310,447 @@
     "status_revisao": "ok",
     "aulaOrigem": "02",
     "dificuldade": 1,
-    "dificuldadeOrigem": "classificacao-lote-2026-12-08"
+    "dificuldadeOrigem": "classificacao-lote-2026-12-08",
+    "revisadoAuditoria": "2026-12-09"
+  },
+  {
+    "id": "cp-1-q39",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r1.1a",
+    "tema": "Instituições materiais vs. normativas (Douglass North)",
+    "bloco": "Conceito de Regime Político e Tipologias Clássicas",
+    "enunciado": "Um professor recorre a uma analogia esportiva para explicar como regras, organizações e atores se relacionam no sistema político.\nJulgue o item a seguir, relativo ao conceito de instituição em Douglass North.\nNa analogia esportiva de Douglass North, as instituições correspondem às equipes que disputam o jogo, ao passo que os atores políticos individuais correspondem aos jogadores.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "as instituições são as regras do jogo, as organizações são as equipes e os atores são os jogadores",
+    "trechoDecisivo": "as instituições são as regras do jogo, as organizações são as equipes e os atores são os jogadores",
+    "vacina": "Instituição, em North, é regra do jogo; equipe é organização.",
+    "comentario": "Errado. O mapa registra que, “na analogia esportiva de Douglass North, as instituições são as regras do jogo, as organizações são as equipes e os atores são os jogadores”. O item atribui às instituições o papel das organizações (equipes). Versão correta: Na analogia esportiva de Douglass North, as instituições correspondem às regras do jogo, ao passo que os atores políticos individuais correspondem aos jogadores.",
+    "correcaoMinima": "Trocar “às equipes que disputam o jogo” por “às regras do jogo”.",
+    "fonte": "Aula 02 (3.3, p. 5-6)",
+    "ref": "Aula 02 (3.3, p. 5-6)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 2,
+    "dificuldadeAutor": 2,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q40",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r1.1b",
+    "tema": "Forma e sistema de governo em comparação direta",
+    "bloco": "Conceito de Regime Político e Tipologias Clássicas",
+    "enunciado": "O Reino Unido é uma monarquia constitucional parlamentarista, em que, segundo a fórmula clássica, o rei reina, mas não governa.\nJulgue o item a seguir, relativo à distinção entre forma de governo, sistema de governo e regime político.\nNo caso britânico, a forma de governo é monárquica e o sistema de governo é parlamentarista, o que não impede que o regime político seja democrático.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "Monarquia constitucional parlamentarista (como o Reino Unido) tem forma de governo monárquica, mas regime político democrático.",
+    "trechoDecisivo": "Monarquia constitucional parlamentarista (como o Reino Unido) tem forma de governo monárquica, mas regime político democrático.",
+    "vacina": "Monarquia é forma de governo, não regime: pode conviver com democracia.",
+    "comentario": "Certo. O mapa registra que a “monarquia constitucional parlamentarista (como o Reino Unido) tem forma de governo monárquica, mas regime político democrático”. Forma de governo trata da autoridade e da sucessão; sistema de governo, da relação entre os Poderes; regime, do modo de exercício do poder. As três camadas são independentes.",
+    "correcaoMinima": "Para tornar o item errado: trocar “não impede que o regime político seja democrático” por “impede que o regime político seja democrático” (F6).",
+    "fonte": "Aula 02 (3.5-3.6, p. 20-23, 67-68)",
+    "ref": "Aula 02 (3.5-3.6, p. 20-23, 67-68)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q41",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r1.2a",
+    "tema": "Aristóteles: critério ético e politeia vs. democracia",
+    "bloco": "Conceito de Regime Político e Tipologias Clássicas",
+    "enunciado": "Um estudante monta um quadro com as seis formas de governo de Aristóteles, separando as formas puras das corrompidas pelo critério ético.\nJulgue o item a seguir, relativo à classificação aristotélica das formas de governo.\nNo quadro aristotélico, a democracia ocupa a posição de forma pura do governo de muitos, voltada ao bem comum, cabendo à politeia a posição de forma corrompida correspondente.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "Para Aristóteles, a forma pura do governo de muitos é a politeia; a democracia é a forma corrompida.",
+    "trechoDecisivo": "Para Aristóteles, a forma pura do governo de muitos é a politeia; a democracia é a forma corrompida.",
+    "vacina": "Governo de muitos em Aristóteles: politeia (pura) × democracia (corrompida).",
+    "comentario": "Errado. O mapa registra: “Para Aristóteles, a forma pura do governo de muitos é a politeia; a democracia é a forma corrompida”, entendida como governo dos muitos voltado ao interesse dos pobres. O item inverte as posições. Versão correta: No quadro aristotélico, a politeia ocupa a posição de forma pura do governo de muitos, voltada ao bem comum, cabendo à democracia a posição de forma corrompida correspondente.",
+    "correcaoMinima": "Inverter “a democracia” e “a politeia”.",
+    "fonte": "Etapa 04 · Cap. 3 (3.1.2, p. 3-4; Questão 1 e 10, p. 13-14, 16-17)",
+    "ref": "Etapa 04 · Cap. 3 (3.1.2, p. 3-4; Questão 1 e 10, p. 13-14, 16-17)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q42",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r1.2b",
+    "tema": "Políbio (anaciclose) e Maquiavel (principados e repúblicas)",
+    "bloco": "Conceito de Regime Político e Tipologias Clássicas",
+    "enunciado": "Um estudo compara as classificações das formas de governo elaboradas por autores antigos e modernos.\nJulgue o item a seguir, relativo às ideias de Políbio sobre as formas de governo.\nPara Políbio, o governo misto de Roma, ao combinar cônsules, Senado e assembleias populares, conseguia deter a anaciclose, isto é, a sucessão cíclica e degenerativa das formas de governo.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "o governo misto de Roma (combinando cônsules, Senado e assembleias populares) conseguia deter esse ciclo",
+    "trechoDecisivo": "o governo misto de Roma (combinando cônsules, Senado e assembleias populares) conseguia deter esse ciclo",
+    "vacina": "Anaciclose é de Políbio, e o governo misto romano é o que detém o ciclo.",
+    "comentario": "Certo. O mapa registra que Políbio descreveu a anaciclose, “sucessão cíclica e degenerativa das seis formas de governo, apontando que o governo misto de Roma (combinando cônsules, Senado e assembleias populares) conseguia deter esse ciclo”.",
+    "correcaoMinima": "Para tornar o item errado: trocar “Políbio” por “Montesquieu” (F3).",
+    "fonte": "Etapa 04 · Cap. 3 (3.1.2, p. 3; Quem disse o quê, p. 8; Item 3, p. 10); Aula 02 (3.8, p. 45)",
+    "ref": "Etapa 04 · Cap. 3 (3.1.2, p. 3; Quem disse o quê, p. 8; Item 3, p. 10); Aula 02 (3.8, p. 45)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q43",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r1.2c",
+    "tema": "Montesquieu: natureza vs. princípio (VHM)",
+    "bloco": "Conceito de Regime Político e Tipologias Clássicas",
+    "enunciado": "Um analista descreve um governo que atua por leis fixas e procura identificar, segundo Montesquieu, a paixão humana que o faz agir.\nJulgue o item a seguir, relativo à tipologia de Montesquieu em O espírito das leis.\nO governo descrito corresponde, em Montesquieu, à monarquia, cuja natureza envolve o governo por leis fixas e cujo princípio, isto é, a paixão que a faz agir, é a virtude.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "na monarquia, que governa por leis fixas, o princípio é a honra",
+    "trechoDecisivo": "na monarquia, que governa por leis fixas, o princípio é a honra",
+    "vacina": "VHM: república = virtude; monarquia = honra; despotismo = medo.",
+    "comentario": "Errado. O mapa registra que, em Montesquieu, “na monarquia, que governa por leis fixas, o princípio é a honra”; a virtude é o princípio da república democrática, e o medo, o do despotismo. Versão correta: O governo descrito corresponde, em Montesquieu, à monarquia, cuja natureza envolve o governo por leis fixas e cujo princípio, isto é, a paixão que a faz agir, é a honra.",
+    "correcaoMinima": "Trocar “a virtude” por “a honra”.",
+    "fonte": "Etapa 04 · Cap. 3 (3.1.2, p. 4; Mnemônicos, p. 10; Questão 2, p. 13, 16)",
+    "ref": "Etapa 04 · Cap. 3 (3.1.2, p. 4; Mnemônicos, p. 10; Questão 2, p. 13, 16)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q44",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r1.3a",
+    "tema": "Norberto Bobbio: três tradições e nove regras de legitimidade",
+    "bloco": "Conceito de Regime Político e Tipologias Clássicas",
+    "enunciado": "Em um país, o partido vencedor aprova regra que impede a oposição de disputar as eleições seguintes em igualdade de condições, invocando a vontade da maioria numérica.\nJulgue o item a seguir, relativo às regras de legitimidade democrática em Norberto Bobbio.\nSegundo Bobbio, a medida descrita viola requisito da democracia em sentido procedimental, pois o princípio da maioria numérica não dispensa a proteção da minoria e seu direito de tornar-se maioria.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "Bobbio inclui expressamente a preservação dos direitos das minorias e sua possibilidade de se tornarem maioria; maioria numérica isolada é insuficiente.",
+    "trechoDecisivo": "Bobbio inclui expressamente a preservação dos direitos das minorias e sua possibilidade de se tornarem maioria; maioria numérica isolada é insuficiente.",
+    "vacina": "Em Bobbio, maioria numérica sem proteção da minoria não basta.",
+    "comentario": "Certo. Entre os nove requisitos de Bobbio estão o princípio da maioria numérica e a “proteção à minoria (incluindo o direito de tornar-se maioria em paridade de condições)”. O mapa adverte que a “maioria numérica isolada é insuficiente”. Impedir a oposição de disputar em igualdade fere esse requisito.",
+    "correcaoMinima": "Para tornar o item errado: trocar “não dispensa” por “dispensa” (F6).",
+    "fonte": "Aula 02 (3.8, p. 45; 3.9, p. 57)",
+    "ref": "Aula 02 (3.8, p. 45; 3.9, p. 57)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q45",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r1.3b",
+    "tema": "Paulo Bonavides: oito traços conjuntos da democracia atual",
+    "bloco": "Conceito de Regime Político e Tipologias Clássicas",
+    "enunciado": "Um quadro comparativo reúne, de um lado, os requisitos procedimentais de Norberto Bobbio e, de outro, os elementos estruturais da democracia atual apontados por Paulo Bonavides.\nJulgue o item a seguir, relativo à caracterização da democracia contemporânea.\nNo quadro, a separação e o controle mútuo dos poderes e a temporalidade dos mandatos devem figurar entre os nove requisitos de Bobbio, e não entre os oito elementos de Bonavides.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "Não confundir a lista de nove critérios procedimentais de Bobbio com os oito elementos estruturais de Bonavides (que incluem separação de poderes e temporalidade dos mandatos).",
+    "trechoDecisivo": "Não confundir a lista de nove critérios procedimentais de Bobbio com os oito elementos estruturais de Bonavides (que incluem separação de poderes e temporalidade dos mandatos).",
+    "vacina": "Separação de poderes e temporalidade dos mandatos: lista de Bonavides (8).",
+    "comentario": "Errado. O mapa adverte: não confundir “os nove critérios procedimentais de Bobbio com os oito elementos estruturais de Bonavides (que incluem separação de poderes e temporalidade dos mandatos)”. Versão correta: No quadro, a separação e o controle mútuo dos poderes e a temporalidade dos mandatos devem figurar entre os oito elementos de Bonavides, e não entre os nove requisitos de Bobbio.",
+    "correcaoMinima": "Inverter “os nove requisitos de Bobbio” e “os oito elementos de Bonavides”.",
+    "fonte": "Aula 02 (3.9, p. 57-58)",
+    "ref": "Aula 02 (3.9, p. 57-58)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q46",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2.1a",
+    "tema": "Atenas (direta e isonomia) e Roma (República e representação)",
+    "bloco": "Democracia: Evolução Histórica e Modelos Teóricos",
+    "enunciado": "Ao comparar as experiências políticas da Antiguidade, um estudo examina o tamanho do corpo de cidadãos em Atenas.\nJulgue o item a seguir, relativo à democracia ateniense.\nA democracia ateniense, direta e fundada na isonomia e no sorteio de magistrados, era restrita a cerca de 40 mil cidadãos, em uma população de aproximadamente 320 mil habitantes.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "restrita a ~40 mil cidadãos entre 320 mil habitantes (excluindo mulheres, escravos e estrangeiros)",
+    "trechoDecisivo": "restrita a ~40 mil cidadãos entre 320 mil habitantes (excluindo mulheres, escravos e estrangeiros)",
+    "vacina": "Atenas: democracia direta, mas com cidadania restrita.",
+    "comentario": "Certo. O mapa registra que, em Atenas, a democracia “era direta e participativa na Ágora, fundada na isonomia e no sorteio de magistrados, mas restrita a ~40 mil cidadãos entre 320 mil habitantes”.",
+    "correcaoMinima": "Para tornar o item errado: trocar “era restrita a cerca de 40 mil cidadãos” por “abrangia todos os habitantes” (F1).",
+    "fonte": "Aula 02 (3.8, p. 41-43)",
+    "ref": "Aula 02 (3.8, p. 41-43)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q47",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2.1b",
+    "tema": "Modernidade, Constant (antigos × modernos), Lefort e Zíppelius",
+    "bloco": "Democracia: Evolução Histórica e Modelos Teóricos",
+    "enunciado": "Um cidadão participa diretamente das assembleias que decidem os assuntos públicos, mas sua vida privada fica inteiramente sujeita às decisões coletivas.\nJulgue o item a seguir, relativo à distinção de Benjamin Constant entre a liberdade dos antigos e a dos modernos.\nA situação descrita corresponde à liberdade dos modernos, em Benjamin Constant, porque combina o exercício direto e coletivo da soberania com a sujeição do indivíduo ao grupo.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "liberdade dos antigos (exercício direto e coletivo da soberania, compatível com sujeição individual)",
+    "trechoDecisivo": "liberdade dos antigos (exercício direto e coletivo da soberania, compatível com sujeição individual)",
+    "vacina": "Antigos: soberania coletiva e sujeição individual. Modernos: garantias civis e representação.",
+    "comentario": "Errado. O mapa registra que Constant contrapôs a “liberdade dos antigos (exercício direto e coletivo da soberania, compatível com sujeição individual)” à liberdade dos modernos, centrada na proteção das liberdades civis e no exercício representativo. Versão correta: A situação descrita corresponde à liberdade dos antigos, em Benjamin Constant, porque combina o exercício direto e coletivo da soberania com a sujeição do indivíduo ao grupo.",
+    "correcaoMinima": "Trocar “liberdade dos modernos” por “liberdade dos antigos”.",
+    "fonte": "Aula 02 (3.8, p. 43-45; Questões 23 e 24, p. 99-103)",
+    "ref": "Aula 02 (3.8, p. 43-45; Questões 23 e 24, p. 99-103)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q48",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2.2a",
+    "tema": "Direta, representativa e semidireta (CF/88, arts. 1º e 14)",
+    "bloco": "Democracia: Evolução Histórica e Modelos Teóricos",
+    "enunciado": "Uma comissão da Câmara dos Deputados discute como encaminhar uma consulta popular sobre tema de grande repercussão.\nJulgue o item a seguir, relativo aos instrumentos da democracia semidireta na CF/88.\nNa CF/88, cabe ao Congresso Nacional autorizar referendo e convocar plebiscito, ao passo que o projeto de lei de iniciativa popular é apresentado à Câmara dos Deputados.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "a iniciativa popular é apresentada à Casa (art. 61, § 2º), e cabe ao Congresso autorizar referendo e convocar plebiscito (art. 49, XV)",
+    "trechoDecisivo": "a iniciativa popular é apresentada à Casa (art. 61, § 2º), e cabe ao Congresso autorizar referendo e convocar plebiscito (art. 49, XV)",
+    "vacina": "Plebiscito e referendo: Congresso (art. 49, XV). Iniciativa popular: protocolo na Câmara (art. 61, § 2º).",
+    "comentario": "Certo. O mapa registra que “na Câmara dos Deputados, a iniciativa popular é apresentada à Casa (art. 61, § 2º), e cabe ao Congresso autorizar referendo e convocar plebiscito (art. 49, XV)”.",
+    "correcaoMinima": "Para tornar o item errado: trocar “ao Congresso Nacional” por “à Câmara dos Deputados” (F3).",
+    "fonte": "Etapa 04 · Cap. 3 (3.2.2, p. 4-5; Na prática da Câmara, p. 9; Questões 7-8, p. 14, 17); Aula 02 (3.7-3.8, p. 37, 44)",
+    "ref": "Etapa 04 · Cap. 3 (3.2.2, p. 4-5; Na prática da Câmara, p. 9; Questões 7-8, p. 14, 17); Aula 02 (3.7-3.8, p. 37, 44)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 2,
+    "dificuldadeAutor": 2,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q49",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2.2b",
+    "tema": "Democracia participativa (Carole Pateman)",
+    "bloco": "Democracia: Evolução Histórica e Modelos Teóricos",
+    "enunciado": "A obra Participação e teoria democrática, de 1970, tornou-se referência no debate sobre o papel do cidadão para além das eleições.\nJulgue o item a seguir, relativo à democracia participativa de Carole Pateman.\nEm Participação e teoria democrática, Carole Pateman defende que a participação se restrinja à escolha periódica de governantes, com função meramente protetora de interesses privados dos cidadãos.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "Nunca atribuir a Pateman a visão minimalista de que a participação deve restringir-se à escolha periódica de governantes — essa é a tese que ela combate.",
+    "trechoDecisivo": "Nunca atribuir a Pateman a visão minimalista de que a participação deve restringir-se à escolha periódica de governantes — essa é a tese que ela combate.",
+    "vacina": "Pateman combate o minimalismo: participação além do voto, com função educativa.",
+    "comentario": "Errado. Pateman critica a “Teoria Contemporânea da Democracia”, na qual a participação tem “função meramente protetora de interesses privados”, e defende a ampliação da participação para além do voto, com função principal educativa. O mapa adverte: a visão minimalista “é a tese que ela combate”. Versão correta: Em Participação e teoria democrática, Carole Pateman critica a restrição da participação à escolha periódica de governantes, com função meramente protetora de interesses privados dos cidadãos.",
+    "correcaoMinima": "Trocar “defende que a participação se restrinja” por “critica a restrição da participação”.",
+    "fonte": "Etapa 04 · Cap. 3 (3.2.2, p. 4; Item 18, p. 11-12); Aula 02 (3.9, p. 53-54)",
+    "ref": "Etapa 04 · Cap. 3 (3.2.2, p. 4; Item 18, p. 11-12); Aula 02 (3.9, p. 53-54)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q50",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2.2c",
+    "tema": "Democracia deliberativa (Jürgen Habermas)",
+    "bloco": "Democracia: Evolução Histórica e Modelos Teóricos",
+    "enunciado": "Um grupo propõe que as principais decisões do Parlamento passem a ser tomadas por plebiscitos e referendos frequentes, sem debate público prévio.\nJulgue o item a seguir, relativo à democracia deliberativa de Jürgen Habermas.\nA proposta descrita concretiza a democracia deliberativa de Habermas, que desloca a legitimidade para a substituição da representação por instrumentos de consulta direta, como o plebiscito e o referendo.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "democracia deliberativa não propõe substituir a representação por plebiscito e referendo (instrumentos da semidireta), mas qualificar a decisão pelo debate público racional",
+    "trechoDecisivo": "democracia deliberativa não propõe substituir a representação por plebiscito e referendo (instrumentos da semidireta), mas qualificar a decisão pelo debate público racional",
+    "vacina": "Deliberativa = debate público racional; plebiscito e referendo são da semidireta.",
+    "comentario": "Errado. Habermas desloca o centro da legitimidade do voto “para procedimentos de deliberação pública livre e inclusiva na esfera pública, em que prevalece a força do melhor argumento”. O mapa registra que a democracia deliberativa “não propõe substituir a representação por plebiscito e referendo (instrumentos da semidireta)”. Versão correta: A proposta descrita não concretiza a democracia deliberativa de Habermas, que desloca a legitimidade para procedimentos de deliberação pública livre e inclusiva.",
+    "correcaoMinima": "Trocar “para a substituição da representação por instrumentos de consulta direta, como o plebiscito e o referendo” por “para procedimentos de deliberação pública livre e inclusiva”.",
+    "fonte": "Etapa 04 · Cap. 3 (3.2.6, p. 6; Questão 18, p. 15, 18); Aula 02 (3.9, p. 54-56)",
+    "ref": "Etapa 04 · Cap. 3 (3.2.6, p. 6; Questão 18, p. 15, 18); Aula 02 (3.9, p. 54-56)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q51",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2.3a",
+    "tema": "Schumpeter: elitismo competitivo e crítica à doutrina clássica",
+    "bloco": "Democracia: Evolução Histórica e Modelos Teóricos",
+    "enunciado": "Em Capitalismo, socialismo e democracia, de 1942, Joseph Schumpeter rejeita a concepção clássica de bem comum unívoco e de vontade geral racional.\nJulgue o item a seguir, relativo à concepção procedimental de democracia de Schumpeter.\nPara Schumpeter, a democracia é o arranjo institucional em que indivíduos adquirem o poder de decidir por meio de luta competitiva pelos votos do povo, cabendo ao eleitor escolher e substituir governos.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "democracia é o arranjo institucional em que indivíduos (elites) adquirem o poder de decidir por meio de uma luta competitiva pelos votos do povo; ao eleitor cabe escolher e substituir governos, não governar",
+    "trechoDecisivo": "democracia é o arranjo institucional em que indivíduos (elites) adquirem o poder de decidir por meio de uma luta competitiva pelos votos do povo; ao eleitor cabe escolher e substituir governos, não governar",
+    "vacina": "Schumpeter: competição de elites pelo voto; o eleitor escolhe, não governa.",
+    "comentario": "Certo. O mapa registra a definição de Schumpeter: “democracia é o arranjo institucional em que indivíduos (elites) adquirem o poder de decidir por meio de uma luta competitiva pelos votos do povo; ao eleitor cabe escolher e substituir governos, não governar”.",
+    "correcaoMinima": "Para tornar o item errado: trocar “escolher e substituir governos” por “governar diretamente” (F3).",
+    "fonte": "Etapa 04 · Cap. 3 (3.2.1, p. 4; Questão 5, p. 14, 17); Aula 02 (3.9, p. 46-48; Questão 19, p. 90-91)",
+    "ref": "Etapa 04 · Cap. 3 (3.2.1, p. 4; Questão 5, p. 14, 17); Aula 02 (3.9, p. 46-48; Questão 19, p. 90-91)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q52",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2.3b",
+    "tema": "Giovanni Sartori: conceito descritivo e prescritivo",
+    "bloco": "Democracia: Evolução Histórica e Modelos Teóricos",
+    "enunciado": "Um analista pretende estudar as democracias reais apenas como elas são, deixando de lado o ideal democrático que as orienta.\nJulgue o item a seguir, relativo à teoria da democracia de Giovanni Sartori.\nPara Sartori, o componente ideal da democracia é acessório, e não constitutivo, podendo ser afastado da análise das democracias reais sem prejuízo do conceito descritivo.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "O componente ideal é constitutivo, não acessório: a democracia real nasce da tensão permanente entre fato e valor.",
+    "trechoDecisivo": "O componente ideal é constitutivo, não acessório: a democracia real nasce da tensão permanente entre fato e valor.",
+    "vacina": "Sartori: o ideal é constitutivo; dizer que é mero aditivo torna o item errado.",
+    "comentario": "Errado. Para Sartori, a democracia é ao mesmo tempo conceito descritivo e prescritivo, e “o componente ideal é constitutivo, não acessório: a democracia real nasce da tensão permanente entre fato e valor”. Versão correta: Para Sartori, o componente ideal da democracia é constitutivo, e não acessório, não podendo ser afastado da análise das democracias reais.",
+    "correcaoMinima": "Trocar “é acessório, e não constitutivo, podendo ser afastado” por “é constitutivo, e não acessório, não podendo ser afastado”.",
+    "fonte": "Etapa 04 · Cap. 3 (3.2.1, p. 4; Questões 3 e 4, p. 6, 13-14, 17)",
+    "ref": "Etapa 04 · Cap. 3 (3.2.1, p. 4; Questões 3 e 4, p. 6, 13-14, 17)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 2,
+    "dificuldadeAutor": 2,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q53",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r2.3c",
+    "tema": "Teoria das Elites vs. Pluralismo e corpos intermediários",
+    "bloco": "Democracia: Evolução Histórica e Modelos Teóricos",
+    "enunciado": "Um estudo sobre uma cidade constata que grupos diferentes predominam em áreas distintas de decisão, sem que um único grupo controle todas elas.\nJulgue o item a seguir, relativo às teorias das elites e ao pluralismo.\nO resultado descrito aproxima-se da conclusão de Robert Dahl em Who governs?, segundo a qual o poder se dispersa entre grupos que competem e se equilibram, sem domínio de uma minoria organizada única.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "Robert Dahl (Who governs?, 1961), em New Haven, mostrou elites distintas em diferentes áreas de decisão, sem um grupo dominante único",
+    "trechoDecisivo": "Robert Dahl (Who governs?, 1961), em New Haven, mostrou elites distintas em diferentes áreas de decisão, sem um grupo dominante único",
+    "vacina": "Várias elites em áreas distintas = pluralismo (Dahl); minoria organizada única = elitismo.",
+    "comentario": "Certo. O mapa registra que o pluralismo afirma que “o poder se dispersa entre múltiplos grupos que competem e se equilibram” e que “Robert Dahl (Who governs?, 1961), em New Haven, mostrou elites distintas em diferentes áreas de decisão, sem um grupo dominante único”. A tese oposta, elitista, sustenta o governo de uma minoria organizada.",
+    "correcaoMinima": "Para tornar o item errado: trocar “Robert Dahl em Who governs?” por “C. Wright Mills em A elite do poder” (F3).",
+    "fonte": "Etapa 04 · Cap. 3 (3.2.4, p. 5; Questões 12 e 13, p. 15, 17)",
+    "ref": "Etapa 04 · Cap. 3 (3.2.4, p. 5; Questões 12 e 13, p. 15, 17)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q54",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r3.3a",
+    "tema": "Hegemonias (fechada e inclusiva) vs. Oligarquia competitiva",
+    "bloco": "Poliarquia de Robert Dahl",
+    "enunciado": "Até 1971, a Suíça tinha disputa aberta entre elites políticas, mas as mulheres não votavam.\nJulgue o item a seguir, relativo aos graus de regime político no esquema de Robert Dahl.\nNo esquema de Dahl, a Suíça anterior a 1971 configurava oligarquia competitiva, e sua passagem à poliarquia dependia sobretudo da ampliação da contestação pública, e não da inclusividade.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "Para passar de oligarquia competitiva à poliarquia, o regime precisa ampliar a inclusividade (participação), não apenas a contestação.",
+    "trechoDecisivo": "Para passar de oligarquia competitiva à poliarquia, o regime precisa ampliar a inclusividade (participação), não apenas a contestação.",
+    "vacina": "Oligarquia competitiva já tem contestação; para virar poliarquia falta inclusão.",
+    "comentario": "Errado. O mapa classifica a Suíça antes do voto feminino em 1971 como oligarquia competitiva e adverte: “Para passar de oligarquia competitiva à poliarquia, o regime precisa ampliar a inclusividade (participação), não apenas a contestação.” Versão correta: No esquema de Dahl, a Suíça anterior a 1971 configurava oligarquia competitiva, e sua passagem à poliarquia dependia sobretudo da ampliação da inclusividade.",
+    "correcaoMinima": "Trocar “da contestação pública, e não da inclusividade” por “da inclusividade, e não apenas da contestação pública”.",
+    "fonte": "Etapa 04 · Cap. 3 (3.2.3, p. 5; Item 6, p. 11-12); Aula 02 (3.9, p. 52)",
+    "ref": "Etapa 04 · Cap. 3 (3.2.3, p. 5; Item 6, p. 11-12); Aula 02 (3.9, p. 52)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q55",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r3.3b",
+    "tema": "Movimentos no diagrama: liberalização e inclusão",
+    "bloco": "Poliarquia de Robert Dahl",
+    "enunciado": "A União Soviética já tinha sufrágio universal, mas não admitia competição livre nem oposição efetiva.\nJulgue o item a seguir, relativo aos movimentos possíveis no diagrama de Robert Dahl.\nPara alcançar a poliarquia no diagrama de Dahl, a União Soviética precisaria ampliar a contestação pública, movimento que corresponde à liberalização do regime, e não à ampliação da inclusividade.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "A União Soviética, já tendo sufrágio universal, precisaria ampliar a contestação pública para alcançar a poliarquia",
+    "trechoDecisivo": "A União Soviética, já tendo sufrágio universal, precisaria ampliar a contestação pública para alcançar a poliarquia",
+    "vacina": "Subir no diagrama = liberalizar (contestação); ir à direita = incluir (participação).",
+    "comentario": "Certo. O mapa registra que passar de hegemonia inclusiva para poliarquia “representa aumento da contestação pública, isto é, liberalização do regime” e que “a União Soviética, já tendo sufrágio universal, precisaria ampliar a contestação pública para alcançar a poliarquia”.",
+    "correcaoMinima": "Para tornar o item errado: trocar “à liberalização do regime, e não à ampliação da inclusividade” por “à ampliação da inclusividade, e não à liberalização do regime” (F3).",
+    "fonte": "Aula 02 (3.9, p. 50-52)",
+    "ref": "Aula 02 (3.9, p. 50-52)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q56",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r5.3a",
+    "tema": "Autoritarismo competitivo (Levitsky & Way, 2010)",
+    "bloco": "Regimes Não Democráticos e Regimes Híbridos",
+    "enunciado": "Em certo país, eleições reais são o caminho principal para chegar ao poder, mas o governante usa sistematicamente recursos do Estado para desequilibrar a disputa contra a oposição.\nJulgue o item a seguir, relativo aos regimes híbridos.\nO regime descrito corresponde ao conceito de democracia delegativa formulado por Guillermo O'Donnell, marcado pelo abuso sistemático dos recursos estatais em eleições profundamente desiguais para a oposição.",
+    "gabarito": "E",
+    "mecanismo": "F3",
+    "mecanismoNome": "F3 · Troca de conceito",
+    "evidencia": "Não confundir com autocracia fechada (onde não há eleições competitivas) nem atribuir o conceito a O'Donnell.",
+    "trechoDecisivo": "Não confundir com autocracia fechada (onde não há eleições competitivas) nem atribuir o conceito a O'Donnell.",
+    "vacina": "Eleições reais com abuso do Estado = autoritarismo competitivo (Levitsky e Way).",
+    "comentario": "Errado. O cenário corresponde ao autoritarismo competitivo de Steven Levitsky e Lucan Way (2010): regime híbrido em que “as eleições são reais e constituem o meio principal de chegar ao poder, mas o abuso sistemático dos recursos do Estado pelo governante torna a competição profundamente desigual para a oposição”. O mapa adverte para não atribuir o conceito a O'Donnell. Versão correta: O regime descrito corresponde ao conceito de autoritarismo competitivo formulado por Levitsky e Way, marcado pelo abuso sistemático dos recursos estatais em eleições profundamente desiguais para a oposição.",
+    "correcaoMinima": "Trocar “democracia delegativa formulado por Guillermo O'Donnell” por “autoritarismo competitivo formulado por Levitsky e Way”.",
+    "fonte": "Etapa 04 · Cap. 3 (3.3.2, p. 7; Quem disse o quê, p. 8)",
+    "ref": "Etapa 04 · Cap. 3 (3.3.2, p. 7; Quem disse o quê, p. 8)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q57",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r5.3b",
+    "tema": "Democracia delegativa (O'Donnell) e iliberal (Zakaria)",
+    "bloco": "Regimes Não Democráticos e Regimes Híbridos",
+    "enunciado": "Um presidente eleito passa a governar como entende, ignorando os controles do Legislativo, do Judiciário e dos órgãos de controle, embora continuem a ocorrer eleições regulares.\nJulgue o item a seguir, relativo à democracia delegativa de Guillermo O'Donnell.\nO caso descrito caracteriza deficiência de accountability horizontal, típica da democracia delegativa de O'Donnell, e a realização de eleições regulares, que expressam accountability vertical, não afasta esse enquadramento.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "Democracia delegativa marca deficiência de accountability horizontal (entre instituições), mesmo havendo eleições (accountability vertical).",
+    "trechoDecisivo": "Democracia delegativa marca deficiência de accountability horizontal (entre instituições), mesmo havendo eleições (accountability vertical).",
+    "vacina": "Delegativa: falha o controle entre instituições (horizontal), não o eleitoral (vertical).",
+    "comentario": "Certo. Na democracia delegativa, o presidente eleito “considera-se autorizado a governar como entender, com fraca accountability horizontal”. O mapa registra que ela “marca deficiência de accountability horizontal (entre instituições), mesmo havendo eleições (accountability vertical)”.",
+    "correcaoMinima": "Para tornar o item errado: trocar “accountability horizontal” por “accountability vertical” e vice-versa (F3).",
+    "fonte": "Etapa 04 · Cap. 3 (3.3.2, p. 7; Quem disse o quê, p. 8; Item 17, p. 11-12)",
+    "ref": "Etapa 04 · Cap. 3 (3.3.2, p. 7; Quem disse o quê, p. 8; Item 17, p. 11-12)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 3,
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
+  },
+  {
+    "id": "cp-1-q58",
+    "no": "kit-arr-cp-1-regimes-politicos-2026-11-22-r5.3c",
+    "tema": "Escala de quatro regimes do Projeto V-Dem",
+    "bloco": "Regimes Não Democráticos e Regimes Híbridos",
+    "enunciado": "O Projeto V-Dem (Variedades da Democracia) classifica os regimes políticos em quatro categorias crescentes.\nJulgue o item a seguir, relativo à classificação de regimes do Projeto V-Dem.\nNa escala do V-Dem, as autocracias fechadas ocupam a categoria inferior, por não realizarem sequer eleições livres e multipartidárias, enquanto as democracias liberais ocupam a categoria mais elevada.",
+    "gabarito": "C",
+    "mecanismo": "V1",
+    "mecanismoNome": "V1 · Paráfrase fiel",
+    "evidencia": "(1) autocracias fechadas (sem eleições livres e multipartidárias)",
+    "trechoDecisivo": "(1) autocracias fechadas (sem eleições livres e multipartidárias)",
+    "vacina": "V-Dem, de baixo para cima: autocracia fechada, autocracia eleitoral, democracia eleitoral, democracia liberal.",
+    "comentario": "Certo. O mapa registra que o V-Dem classifica os regimes em quatro categorias crescentes: “(1) autocracias fechadas (sem eleições livres e multipartidárias); (2) autocracias eleitorais […]; (3) democracias eleitorais […]; (4) democracias liberais”.",
+    "correcaoMinima": "Para tornar o item errado: trocar “as autocracias fechadas” por “as autocracias eleitorais” (F3).",
+    "fonte": "Etapa 04 · Cap. 3 (3.4, p. 7); Aula 02 (3.9, p. 64)",
+    "ref": "Etapa 04 · Cap. 3 (3.4, p. 7); Aula 02 (3.9, p. 64)",
+    "origem": "auditoria 2026-12-09",
+    "revisadoAuditoria": "2026-12-09",
+    "dificuldade": 1,
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)"
   }
 ]
