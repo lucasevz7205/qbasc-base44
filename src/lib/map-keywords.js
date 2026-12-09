@@ -6,13 +6,25 @@
 import CP_10 from '../data/mapa-chaves/cp-10.json' with { type: 'json' };
 import DA_10_1 from '../data/mapa-chaves/da-10-1.json' with { type: 'json' };
 import DA_8_3 from '../data/mapa-chaves/da-8-3.json' with { type: 'json' };
+import LG_4 from '../data/mapa-chaves/lg-4.json' with { type: 'json' };
+import LG_4_1 from '../data/mapa-chaves/lg-4-1.json' with { type: 'json' };
+import LG_4_2 from '../data/mapa-chaves/lg-4-2.json' with { type: 'json' };
+import LG_5 from '../data/mapa-chaves/lg-5.json' with { type: 'json' };
+import LG_5_1 from '../data/mapa-chaves/lg-5-1.json' with { type: 'json' };
+import LG_5_2 from '../data/mapa-chaves/lg-5-2.json' with { type: 'json' };
+import LG_5_3 from '../data/mapa-chaves/lg-5-3.json' with { type: 'json' };
+import LG_6_1 from '../data/mapa-chaves/lg-6-1.json' with { type: 'json' };
+import LG_7_1 from '../data/mapa-chaves/lg-7-1.json' with { type: 'json' };
+import LG_7_2 from '../data/mapa-chaves/lg-7-2.json' with { type: 'json' };
+import LG_7_3 from '../data/mapa-chaves/lg-7-3.json' with { type: 'json' };
+import LG_8 from '../data/mapa-chaves/lg-8.json' with { type: 'json' };
 import LG_6_2 from '../data/mapa-chaves/lg-6-2.json' with { type: 'json' };
 import LG_9 from '../data/mapa-chaves/lg-9.json' with { type: 'json' };
 import LG_10 from '../data/mapa-chaves/lg-10.json' with { type: 'json' };
 import LG_11 from '../data/mapa-chaves/lg-11.json' with { type: 'json' };
 import LG_12 from '../data/mapa-chaves/lg-12.json' with { type: 'json' };
 
-const OVERLAYS = Object.fromEntries([CP_10, DA_10_1, DA_8_3, LG_6_2, LG_9, LG_10, LG_11, LG_12].map(o => [o.topico, o]));
+const OVERLAYS = Object.fromEntries([CP_10, DA_10_1, DA_8_3, LG_4, LG_4_1, LG_4_2, LG_5, LG_5_1, LG_5_2, LG_5_3, LG_6_1, LG_7_1, LG_7_2, LG_7_3, LG_8, LG_6_2, LG_9, LG_10, LG_11, LG_12].map(o => [o.topico, o]));
 
 const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const labelKey = s => fold(s).replace(/[^a-z0-9]+/g, ' ').trim();

@@ -73,6 +73,18 @@ test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy'
       { id: 'cp-10', sigla: 'CP', materia: 'Conhecimentos sobre a Câmara', num: '10', titulo: 'Império', ordem: 1, materiaOrdem: 1 },
       { id: 'da-8-3', sigla: 'DA', materia: 'Direito Administrativo', num: '8.3', titulo: 'Contratos', ordem: 2, materiaOrdem: 2 },
       { id: 'lg-6-2', sigla: 'LG', materia: 'Língua Portuguesa', num: '6.2', titulo: 'Sintaxe', ordem: 3, materiaOrdem: 3 },
+      { id: 'lg-4', sigla: 'LG', materia: 'Raciocínio Lógico', num: '4', titulo: 'LG-4', ordem: 10, materiaOrdem: 3 },
+      { id: 'lg-4-1', sigla: 'LG', materia: 'Raciocínio Lógico', num: '4.1', titulo: 'LG-4-1', ordem: 11, materiaOrdem: 3 },
+      { id: 'lg-4-2', sigla: 'LG', materia: 'Raciocínio Lógico', num: '4.2', titulo: 'LG-4-2', ordem: 12, materiaOrdem: 3 },
+      { id: 'lg-5', sigla: 'LG', materia: 'Raciocínio Lógico', num: '5', titulo: 'LG-5', ordem: 13, materiaOrdem: 3 },
+      { id: 'lg-5-1', sigla: 'LG', materia: 'Raciocínio Lógico', num: '5.1', titulo: 'LG-5-1', ordem: 14, materiaOrdem: 3 },
+      { id: 'lg-5-2', sigla: 'LG', materia: 'Raciocínio Lógico', num: '5.2', titulo: 'LG-5-2', ordem: 15, materiaOrdem: 3 },
+      { id: 'lg-5-3', sigla: 'LG', materia: 'Raciocínio Lógico', num: '5.3', titulo: 'LG-5-3', ordem: 16, materiaOrdem: 3 },
+      { id: 'lg-6-1', sigla: 'LG', materia: 'Raciocínio Lógico', num: '6.1', titulo: 'LG-6-1', ordem: 17, materiaOrdem: 3 },
+      { id: 'lg-7-1', sigla: 'LG', materia: 'Raciocínio Lógico', num: '7.1', titulo: 'LG-7-1', ordem: 18, materiaOrdem: 3 },
+      { id: 'lg-7-2', sigla: 'LG', materia: 'Raciocínio Lógico', num: '7.2', titulo: 'LG-7-2', ordem: 19, materiaOrdem: 3 },
+      { id: 'lg-7-3', sigla: 'LG', materia: 'Raciocínio Lógico', num: '7.3', titulo: 'LG-7-3', ordem: 20, materiaOrdem: 3 },
+      { id: 'lg-8', sigla: 'LG', materia: 'Raciocínio Lógico', num: '8', titulo: 'LG-8', ordem: 21, materiaOrdem: 3 },
       { id: 'lg-9', sigla: 'LG', materia: 'Raciocínio Lógico', num: '9', titulo: 'LG 9', ordem: 5, materiaOrdem: 3 },
       { id: 'lg-10', sigla: 'LG', materia: 'Raciocínio Lógico', num: '10', titulo: 'LG 10', ordem: 6, materiaOrdem: 3 },
       { id: 'lg-11', sigla: 'LG', materia: 'Raciocínio Lógico', num: '11', titulo: 'LG 11', ordem: 7, materiaOrdem: 3 },
@@ -81,7 +93,7 @@ test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy'
     questoes: [], respostas: [], revisao: [],
   };
   const { QB_DATA } = adaptStudy(records, { role: 'admin' }, new Date('2026-12-09T15:00:00Z'), { centralKitModules: kitModules() });
-  for (const topicId of ['cp-10', 'da-8-3', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12']) {
+  for (const topicId of ['cp-10', 'da-8-3', 'lg-4', 'lg-4-1', 'lg-4-2', 'lg-5', 'lg-5-1', 'lg-5-2', 'lg-5-3', 'lg-6-1', 'lg-7-1', 'lg-7-2', 'lg-7-3', 'lg-8', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12']) {
     const map = QB_DATA.mindMaps.find(m => m.topicId === topicId);
     assert.ok(map, topicId + ' sem mapa');
     const withKeys = map.nodes.filter(n => QB_DATA.concepts[n.id]?.prime || QB_DATA.concepts[n.id]?.keywords?.length);
