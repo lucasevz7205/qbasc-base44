@@ -50,6 +50,50 @@
             "trap": "Trocar as tarefas (chamar de regressão a identificação de spam, que resulta em categoria) ou dizer que o supervisionado aprende sem comparar a previsão com o valor real.",
             "src": "Aula 02, p. 40; Caderno 15, seção 5.2"
           }
+        },
+        {
+          "id": "r2.2",
+          "t": "Regressão linear e regressão logística",
+          "n": "Linear: valor numérico por mínimos quadrados · Logística: probabilidade de classe, apesar do nome",
+          "x": {
+            "e": "A regressão linear ajusta um modelo linear cujos coeficientes minimizam a soma dos quadrados dos resíduos entre os valores observados e os previstos (mínimos quadrados ordinários); serve para prever valores numéricos. A regressão logística, apesar do nome, é um modelo linear de classificação: aplica a função logística (sigmoide) a uma combinação linear das variáveis, estima a probabilidade da classe positiva e decide aplicando um limiar, que no scikit-learn é 0,5 por padrão.",
+            "ex": "Exemplo ilustrativo: estimar o valor de um imóvel em reais é regressão linear; estimar a probabilidade de uma mensagem ser spam e classificá-la como spam quando passar de 0,5 é regressão logística.",
+            "trap": "Dizer que a regressão logística prevê valores contínuos por causa do nome; ela é um classificador que estima probabilidades de classe.",
+            "src": "scikit-learn, User Guide, \"Linear Models\" (Ordinary Least Squares; Logistic regression), scikit-learn.org/stable/modules/linear_model.html"
+          }
+        },
+        {
+          "id": "r2.3",
+          "t": "Árvores de decisão",
+          "n": "Regras se-então · Gini ou entropia · caixa branca · risco de sobreajuste",
+          "x": {
+            "e": "Árvore de decisão é método supervisionado não paramétrico, usado em classificação e em regressão, que aprende regras simples do tipo se-então a partir dos atributos dos dados. Na classificação, cada divisão é escolhida para reduzir a impureza dos nós filhos, medida pelo índice de Gini (padrão no scikit-learn) ou pela entropia. É modelo de caixa branca, fácil de interpretar e que exige pouca preparação dos dados. O risco é crescer demais e sobreajustar, o que se controla com poda, profundidade máxima ou número mínimo de amostras por folha. Pequenas variações nos dados podem gerar uma árvore bem diferente (instabilidade), problema atenuado por conjuntos como as florestas aleatórias.",
+            "ex": "Exemplo ilustrativo: \"se o assunto é orçamento e o autor é comissão, encaminhar à unidade X\" é o tipo de regra que uma árvore aprende e que pode ser mostrada ao gestor.",
+            "trap": "Chamar a árvore de caixa-preta ou dizer que aprofundá-la melhora o desempenho em dados novos; quanto mais profunda, maior o risco de sobreajuste.",
+            "src": "scikit-learn, User Guide, \"Decision Trees\", scikit-learn.org/stable/modules/tree.html"
+          }
+        },
+        {
+          "id": "r2.4",
+          "t": "k vizinhos mais próximos (k-NN)",
+          "n": "Guarda os exemplos · voto da maioria dos k vizinhos · k maior suprime ruído",
+          "x": {
+            "e": "O k-NN é aprendizado baseado em instâncias, ou não generalizante: não constrói um modelo interno geral, apenas guarda os exemplos de treino. Na classificação, o ponto novo recebe a classe da maioria dos seus k vizinhos mais próximos; na regressão, a média dos rótulos desses vizinhos. A escolha de k depende dos dados: k maior suprime o efeito do ruído, mas torna as fronteiras de classificação menos nítidas. Os vizinhos podem ter pesos iguais ou pesos que diminuem com a distância.",
+            "ex": "Exemplo ilustrativo: com k = 5 e pesos iguais, se três dos cinco vizinhos mais próximos são \"pertinente\", a mensagem nova é classificada como pertinente.",
+            "trap": "Confundir k-NN (supervisionado; k é o número de vizinhos) com k-means (não supervisionado; k é o número de grupos), ou dizer que k maior deixa as fronteiras mais nítidas.",
+            "src": "scikit-learn, User Guide, \"Nearest Neighbors\", scikit-learn.org/stable/modules/neighbors.html"
+          }
+        },
+        {
+          "id": "r2.5",
+          "t": "Máquinas de vetores de suporte (SVM)",
+          "n": "Hiperplano de margem máxima · vetores de suporte · kernels",
+          "x": {
+            "e": "As máquinas de vetores de suporte (SVM) são métodos supervisionados de classificação, regressão e detecção de valores atípicos. Na classificação, buscam o hiperplano de margem máxima, isto é, o de maior distância aos pontos de treino mais próximos; a função de decisão usa só um subconjunto dos pontos de treino, os vetores de suporte. Funções de kernel (linear, polinomial, RBF, sigmoide) permitem fronteiras não lineares. São eficazes em espaços de muitas dimensões, mesmo quando há mais atributos que amostras, mas não fornecem probabilidades diretamente e não são invariantes à escala, por isso os dados devem ser padronizados antes.",
+            "ex": "Exemplo ilustrativo: documentos descritos por milhares de atributos (palavras) e poucas centenas de exemplos rotulados são um cenário em que a SVM costuma funcionar, desde que os atributos sejam padronizados.",
+            "trap": "Dizer que todos os pontos de treino entram na função de decisão, que a SVM busca a menor margem ou que a escala dos atributos não importa.",
+            "src": "scikit-learn, User Guide, 1.4 \"Support Vector Machines\", scikit-learn.org/stable/modules/svm.html"
+          }
         }
       ]
     },
@@ -86,6 +130,28 @@
             "trap": "Enquadrar o pré-treinamento de modelos de linguagem como supervisionado; a aula o classifica como não supervisionado, e a vantagem citada é dispensar a rotulagem manual.",
             "src": "Aula 02, p. 40"
           }
+        },
+        {
+          "id": "r3.3",
+          "t": "k-means",
+          "n": "k definido antes · minimiza a inércia · centróide = média · mínimo local",
+          "x": {
+            "e": "O k-means é algoritmo de agrupamento (clustering) que exige informar antes o número k de grupos. Ele escolhe centróides que minimizam a inércia, a soma dos quadrados das distâncias de cada amostra ao centróide mais próximo. Alterna dois passos: atribui cada amostra ao centróide mais próximo e recalcula cada centróide como a média das amostras do grupo, até os centróides quase não se moverem. Converge, mas pode parar em um mínimo local, conforme a inicialização; por isso se roda várias vezes ou se usa a inicialização k-means++. Responde mal a grupos alongados ou de forma irregular, porque a inércia supõe grupos convexos e isotrópicos.",
+            "ex": "Exemplo ilustrativo: agrupar proposições em k = 8 temas; duas rodadas com centróides iniciais diferentes podem dar agrupamentos diferentes.",
+            "trap": "Dizer que o k-means descobre sozinho o número de grupos ou que sempre chega ao melhor agrupamento possível.",
+            "src": "scikit-learn, User Guide, 2.3.2 \"K-means\", scikit-learn.org/stable/modules/clustering.html"
+          }
+        },
+        {
+          "id": "r3.4",
+          "t": "Análise de componentes principais (PCA)",
+          "n": "Componentes ortogonais de máxima variância · redução de dimensionalidade · sem rótulos",
+          "x": {
+            "e": "A análise de componentes principais (PCA) decompõe um conjunto de dados multivariado em componentes ortogonais sucessivos que explicam a máxima variância possível. É técnica não supervisionada de redução de dimensionalidade: transforma linearmente os dados, reduz o número de variáveis e preserva a maior parte da variância. No scikit-learn, a PCA centraliza os dados, mas não os padroniza; variáveis em escalas muito diferentes devem ser tratadas antes.",
+            "ex": "Exemplo ilustrativo: resumir 300 variáveis numéricas de cada proposição em 20 componentes antes de agrupá-las.",
+            "trap": "Dizer que a PCA usa rótulos (é não supervisionada) ou que os componentes são escolhidos ao acaso (são os de máxima variância, ortogonais entre si).",
+            "src": "scikit-learn, User Guide, 2.5.1 \"Principal component analysis (PCA)\", scikit-learn.org/stable/modules/decomposition.html"
+          }
         }
       ]
     },
@@ -121,6 +187,17 @@
             "ex": "Da aula: ajuste fino de modelos generativos em etapas de alinhamento ao comportamento humano.",
             "trap": "Questão 27 (TJ-PA 2025): dizer que o reforço é usado principalmente em classificação supervisionada com rótulos prévios; o gabarito é Errado.",
             "src": "Aula 02, p. 40; questão 27 Cebraspe/TJ-PA 2025 (A2); modelos de base, p. 42"
+          }
+        },
+        {
+          "id": "r4.3",
+          "t": "Q-learning",
+          "n": "Estima Q(s, a) · alvo com o maior Q do estado seguinte · off-policy",
+          "x": {
+            "e": "Q-learning é método de aprendizado por reforço por diferença temporal que estima a função de valor de ação Q(s, a), o retorno esperado ao tomar a ação a no estado s. A cada passo, aproxima a estimativa de um alvo formado pela recompensa recebida somada ao maior valor Q estimado (descontado) entre as ações do estado seguinte. É off-policy: aproxima diretamente a função de valor de ação ótima, independentemente da política seguida para explorar (por exemplo, ε-gulosa), desde que os pares estado-ação continuem sendo visitados; a política seguida só define quais pares são visitados e atualizados.",
+            "ex": "Exemplo ilustrativo: um agente que escolhe ao acaso em 10% das decisões e, nas demais, a ação de maior Q segue política ε-gulosa, mas o Q-learning continua estimando os valores da política ótima.",
+            "trap": "Dizer que o Q-learning estima os valores da política exploratória que está seguindo (isso é o on-policy, como o Sarsa) ou que precisa de pares entrada-saída rotulados.",
+            "src": "Sutton e Barto, Reinforcement Learning: An Introduction, 2. ed., seção 6.5 \"Q-learning: Off-policy TD Control\", conferida nos slides do curso COMP 579 da Universidade McGill (2026), cs.mcgill.ca"
           }
         }
       ]
@@ -188,6 +265,78 @@
           }
         }
       ]
+    },
+    {
+      "id": "r6",
+      "cor": "teal",
+      "t": "Aprendizado Semissupervisionado e Autossupervisionado",
+      "n": "Poucos rótulos e muitos dados sem rótulo · rótulos tirados dos próprios dados",
+      "x": {
+        "e": "Além dos três paradigmas da aula, há formas intermediárias. No semissupervisionado, parte dos dados de treino tem rótulo e parte não. No autossupervisionado, o sinal de supervisão é tirado dos próprios dados, sem rótulo anotado por pessoas. A IA generativa aprende, em geral, de forma autossupervisionada ou semissupervisionada (questão 14, Cebraspe/TRF6 2025, gabarito Errado para quem disse \"prioritariamente supervisionado\").",
+        "ex": "Exemplo ilustrativo: 300 manifestações rotuladas e 40 mil sem rótulo pedem semissupervisionado; prever a próxima palavra de textos brutos é autossupervisionado.",
+        "trap": "Dizer que a IA generativa aprende prioritariamente de forma supervisionada, com textos rotulados à mão.",
+        "src": "scikit-learn, User Guide, \"Semi-supervised learning\", scikit-learn.org/stable/modules/semi_supervised.html; IBM Think, \"What is self-supervised learning?\", ibm.com/think/topics/self-supervised-learning; Meta AI, \"Self-supervised learning: the dark matter of intelligence\" (2021), ai.meta.com; questão 14 Cebraspe/TRF6 2025 (Aula 02, A2), já registrada no ramo r5 do mapa"
+      },
+      "f": [
+        {
+          "id": "r6.1",
+          "t": "Semissupervisionado e autotreinamento",
+          "n": "Parte rotulada, parte não · pseudorrótulos acima de um limiar",
+          "x": {
+            "e": "No semissupervisionado, parte das amostras de treino não tem rótulo (no scikit-learn, marcadas com -1). Os algoritmos usam esses dados extras para captar melhor a forma da distribuição dos dados e generalizar melhor, e funcionam bem com poucos pontos rotulados e muitos não rotulados; para ganhar desempenho, precisam fazer suposições sobre a distribuição dos dados. No autotreinamento (self-training), um classificador supervisionado prevê rótulos para as amostras sem rótulo e acrescenta ao conjunto rotulado as previsões mais confiáveis (pseudorrótulos, com probabilidade acima de um limiar), repetindo o ciclo.",
+            "ex": "Exemplo ilustrativo: o classificador treinado com 300 manifestações rotuladas rotula as demais e incorpora ao treino só as previsões com probabilidade acima de 0,75.",
+            "trap": "Dizer que o autotreinamento incorpora as previsões menos confiáveis ou que o semissupervisionado dispensa qualquer suposição sobre os dados.",
+            "src": "scikit-learn, User Guide, \"Semi-supervised learning\", scikit-learn.org/stable/modules/semi_supervised.html"
+          }
+        },
+        {
+          "id": "r6.2",
+          "t": "Autossupervisionado",
+          "n": "Prever parte oculta da entrada · próxima palavra · palavras mascaradas",
+          "x": {
+            "e": "No autossupervisionado, o sinal de supervisão vem dos próprios dados: o modelo prevê uma parte oculta da entrada a partir da parte visível, sem rótulos anotados por pessoas. Exemplos: prever a próxima palavra de um texto (modelos autorregressivos, como os da família GPT) e preencher palavras mascaradas (modelagem de linguagem mascarada, como o BERT). Costuma ser tratado como subconjunto do não supervisionado, porque dispensa rótulos, e por isso a aula classifica o pré-treinamento de modelos de linguagem como não supervisionado; mas, diferentemente do agrupamento, compara a previsão com uma verdade de referência tirada dos próprios dados e otimiza uma função de perda, como o supervisionado. O que se aprende nessa tarefa de pretexto é reaproveitado em tarefas posteriores, com ajuste fino.",
+            "ex": "Exemplo ilustrativo: no trecho \"o projeto foi aprovado em ___ turno\", a palavra real que ocupa a lacuna é a verdade de referência.",
+            "trap": "Dizer que o autossupervisionado, por não ter rótulo humano, não tem verdade de referência, como o agrupamento.",
+            "src": "IBM Think, \"What is self-supervised learning?\", ibm.com/think/topics/self-supervised-learning; Meta AI, \"Self-supervised learning: the dark matter of intelligence\" (2021), ai.meta.com"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "cor": "ciano",
+      "t": "Generalização e Avaliação de Modelos",
+      "n": "Prever bem dados novos · treino, validação e teste separados",
+      "x": {
+        "e": "O objetivo do treino é generalizar, isto é, prever bem dados novos. Testar o modelo nos mesmos dados em que ele aprendeu é erro de método: um modelo que só repetisse os rótulos vistos teria nota perfeita e não serviria para dados novos. Por isso os dados são separados em treino, validação e teste, e os erros em cada parte são comparados.",
+        "ex": "Exemplo ilustrativo: acertar 100% dos exemplos de treino não diz nada sobre o desempenho em mensagens que chegarão amanhã.",
+        "trap": "Dizer que o modelo generaliza bem porque reproduz com exatidão os exemplos de treino.",
+        "src": "scikit-learn, User Guide, \"Cross-validation: evaluating estimator performance\", scikit-learn.org/stable/modules/cross_validation.html; Google, Machine Learning Crash Course, \"Overfitting\", developers.google.com/machine-learning/crash-course/overfitting/overfitting"
+      },
+      "f": [
+        {
+          "id": "r7.1",
+          "t": "Sobreajuste e subajuste",
+          "n": "Overfitting: bom no treino, ruim em dados novos · Underfitting: ruim até no treino",
+          "x": {
+            "e": "Sobreajuste (overfitting) ocorre quando o modelo se ajusta (memoriza) tão de perto o conjunto de treino que não prevê bem dados novos: as curvas de perda de treino e de validação começam parecidas e depois divergem, com a de treino caindo ou estabilizando e a de validação subindo. Causas citadas: dados de treino que não representam o mundo real e modelo complexo demais. Subajuste (underfitting) é o modelo que não prevê bem nem os próprios dados de treino.",
+            "ex": "Exemplo ilustrativo: 99% de acerto no treino e 71% na validação indicam sobreajuste; erros altos e parecidos nos dois conjuntos indicam subajuste.",
+            "trap": "Trocar os conceitos: chamar de subajuste o modelo que vai bem no treino e mal na validação.",
+            "src": "Google, Machine Learning Crash Course, \"Overfitting\", developers.google.com/machine-learning/crash-course/overfitting/overfitting"
+          }
+        },
+        {
+          "id": "r7.2",
+          "t": "Treino, validação e teste",
+          "n": "Treino aprende · validação escolhe hiperparâmetros · teste só no fim · k-fold",
+          "x": {
+            "e": "O conjunto de treino serve para o modelo aprender; o de validação, para avaliar o modelo durante o desenvolvimento e escolher hiperparâmetros; o de teste, para a avaliação final. Ajustar hiperparâmetros olhando o teste faz o conhecimento sobre ele \"vazar\" para o modelo, e a métrica deixa de medir a generalização; quanto mais se reusa o mesmo teste, mais o modelo se ajusta às peculiaridades dele. Na validação cruzada k-fold, o conjunto de treino é dividido em k partes: treina-se em k − 1 e avalia-se na restante, k vezes; dispensa conjunto de validação separado, mas o teste continua reservado para o fim.",
+            "ex": "Exemplo ilustrativo: escolher o parâmetro C de uma SVM pelo desempenho no teste e informar esse mesmo desempenho como estimativa de generalização é vazamento.",
+            "trap": "Dizer que, como o teste não ajustou os parâmetros internos do modelo, ele pode ser usado para escolher hiperparâmetros sem prejuízo da avaliação.",
+            "src": "scikit-learn, User Guide, \"Cross-validation: evaluating estimator performance\", scikit-learn.org/stable/modules/cross_validation.html; Google, Machine Learning Crash Course, \"Dividing the original dataset\", developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets"
+          }
+        }
+      ]
     }
   ],
   "ligacoes": [
@@ -205,6 +354,26 @@
       "de": "r3.2",
       "para": "r4.2",
       "rotulo": "Pré-treino não supervisionado e alinhamento por reforço são etapas centrais da IA generativa, conforme a aula."
+    },
+    {
+      "de": "r2.4",
+      "para": "r3.3",
+      "rotulo": "k-NN é supervisionado e k é o número de vizinhos; k-means é não supervisionado e k é o número de grupos."
+    },
+    {
+      "de": "r2.3",
+      "para": "r7.1",
+      "rotulo": "Árvore sem limite de profundidade tende a sobreajustar; poda e profundidade máxima controlam o problema."
+    },
+    {
+      "de": "r6.2",
+      "para": "r3.2",
+      "rotulo": "O pré-treino de modelos de linguagem, que a aula chama de não supervisionado, é feito de forma autossupervisionada (próxima palavra)."
+    },
+    {
+      "de": "r3.4",
+      "para": "r3.3",
+      "rotulo": "Em muitas dimensões, aplicar PCA antes do k-means atenua a inflação das distâncias e acelera o cálculo."
     }
   ]
 }
