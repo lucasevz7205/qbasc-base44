@@ -45,7 +45,7 @@ test('central-kits carrega da-10-1 completo no adaptStudy preservando respostas 
   const daQuestions = loaded.questions.filter(q => q.topico === 'da-10-1');
 
   assert.ok(daRev, 'revisao da-10-1 deve existir');
-  assert.equal(daRev.cartoes.filter(c => !c.arquivadoPorDivisao && !c.arquivadoPorDuplicacao).length, 83);
+  assert.equal(daRev.cartoes.filter(c => !c.arquivadoPorDivisao && !c.arquivadoPorDuplicacao).length, 93); // (auditoria 09/12) era 83
   assert.equal(daQuestions.length, 100);
 
   const records = {
@@ -120,7 +120,7 @@ test('DA 8.1 mantém o mapa e os cartões do kit depois de gravar um flashcard d
   const after = load();
   assert.deepEqual(after.mindMaps.find(entry => entry.topicId === topicId), map);
   const cards = after.flashcards.filter(card => card.topicId === topicId);
-  assert.equal(cards.length, 29);
+  assert.equal(cards.length, 40); // (auditoria 09/12) era 29
   assert.equal(cards.find(card => card.id === cardId)?.node, target.id);
 });
 
