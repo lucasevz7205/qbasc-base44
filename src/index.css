@@ -899,7 +899,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
 }
 .qb-mm__node--l1 .qb-mm__node-label { font-size: 14px; }
-.qb-mm__node--root .qb-mm__node-label { font-size: 17px; -webkit-line-clamp: 4; }
+.qb-mm__node--root .qb-mm__node-label { font-size: 17px; display: block; -webkit-line-clamp: unset; overflow: visible; }
 .qb-mm__rates { display: flex; flex-wrap: wrap; gap: 4px; }
 .qb-mm__badge {
   justify-self: start; font: 500 11px/1 var(--font-mono); letter-spacing: .02em; white-space: nowrap;

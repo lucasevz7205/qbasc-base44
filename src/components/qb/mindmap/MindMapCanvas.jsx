@@ -29,7 +29,7 @@ function NodeRates({ performance }) {
   return null;
 }
 
-const BASE_RADII = [0, 300, 600, 900, 1200];
+const BASE_RADII = [0, 360, 680, 1000, 1320];
 
 function buildTree(nodes) {
   const byId = {};
@@ -80,7 +80,7 @@ function layout(tree, expanded, zoomSpread = 1) {
 
   const ringRadius = (depth) => {
     if (depth === 0) return 0;
-    const base = BASE_RADII[Math.min(depth, 4)] + Math.max(0, depth - 4) * 300;
+    const base = BASE_RADII[Math.min(depth, 4)] + Math.max(0, depth - 4) * 320;
     const count = depthCounts[depth] || 1;
     const minByCircumference = (count * 190) / (2 * Math.PI);
     return Math.max(base, minByCircumference) * zoomSpread;
@@ -671,8 +671,8 @@ export default function MindMapCanvas({
                 left: p.x,
                 top: p.y,
                 width: 'max-content',
-                maxWidth: p.depth === 0 ? 220 : 176,
-                padding: p.depth === 0 ? '12px 18px' : '8px 12px',
+                maxWidth: p.depth === 0 ? 340 : 176,
+                padding: p.depth === 0 ? '14px 20px' : '8px 12px',
               }}
               onClick={() => click(n)}
               onDoubleClick={() => doubleClick(n)}
