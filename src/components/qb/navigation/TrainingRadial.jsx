@@ -83,6 +83,11 @@ export default function TrainingRadial({
   pending = {},
   linkInfo,
   size: requestedSize = 540,
+  // Teto para crescer com o espaço do painel (aba Treinar). Sem ele, o tamanho fica fixo como antes.
+  // A partir do tamanho de antes, o astrolábio ocupa a largura disponível até este teto, e as
+  // legendas se afastam do centro para não cobrir o título e o placar.
+  maxSize,
+  shortMaxSize,
   pageSize = 9,
   layout = 'auto',
   emptyTitle = 'Título não disponível nos arquivos',
@@ -97,8 +102,12 @@ export default function TrainingRadial({
   const [mode, setMode] = React.useState(layout === 'list' ? 'list' : 'radial');
   const [page, setPage] = React.useState(0);
   const shortDesktop = useShortDesktop();
-  const size = shortDesktop ? Math.min(requestedSize, 440) : requestedSize;
-  const [avail, setAvail] = React.useState(size);
+  const baseSize = shortDesktop ? Math.min(requestedSize, 440) : requestedSize;
+  const capSize = Math.max(baseSize, (shortDesktop ? shortMaxSize ?? maxSize : maxSize) ?? baseSize);
+  const roomy = capSize > baseSize;
+  const [avail, setAvail] = React.useState(baseSize);
+  // Cresce só quando há espaço; abaixo do tamanho de antes, segue para a lista como antes.
+  const size = roomy ? Math.max(baseSize, Math.min(capSize, Math.floor(avail))) : baseSize;
   const ref = React.useRef(null);
   const first = React.useRef(true);
 
@@ -124,7 +133,7 @@ export default function TrainingRadial({
     ref.current && ref.current.focus({ preventScroll: shortDesktop });
   }, [level, subj && subj.id, shortDesktop]);
 
-  const narrow = avail < size;
+  const narrow = avail < baseSize;
   const radial = mode === 'radial' && !narrow && layout !== 'list';
   const toSubjects = () => {
     setPage(0);
@@ -289,6 +298,9 @@ export default function TrainingRadial({
   );
 
   const R = size / 2 - 64;
+  // Legendas: um pouco mais largas no astrolábio grande; o centro com largura limitada.
+  const nodeW = roomy && size >= 600 ? 144 : 128;
+  const centerW = roomy ? Math.min(size * 0.4, 240) : size * 0.4;
   const pointer = useRadialPointer(level + ':' + (subj ? subj.id : '') + ':' + p);
   return (
     <div
@@ -332,11 +344,16 @@ export default function TrainingRadial({
             <AstrolabeFace size={size} hub={size * 0.24} band={size / 2 - 26} outer={size / 2 - 8} />
             <div aria-hidden="true" className="qb-radial__ring qb-radial__ring--hub" style={{ inset: size * 0.26, background: 'var(--surface-sunken)' }} />
             <RadialPointer deg={pointer.deg} on={pointer.on} hub={size * 0.24} to={R - 42 - 6} veil={0.24} />
-            <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)', width: size * 0.4 }}>{center}</div>
+            <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)', width: centerW }}>{center}</div>
             {shown.map((n, i) => {
               const deg = -90 + (360 / shown.length) * i;
               const a = (deg * Math.PI) / 180;
               const aim = pointer.bind(deg);
+              const cx = R * Math.cos(a);
+              // Nos nós laterais, a plaqueta da legenda desliza para fora (sem sair do disco),
+              // abrindo espaço entre ela e o texto do centro.
+              const room = Math.max(0, size / 2 - 6 - (Math.abs(cx) + nodeW / 2));
+              const shift = roomy ? Math.sign(cx) * Math.min(26 * Math.abs(Math.cos(a)), room) : 0;
               return (
                 <button
                   key={n.key}
@@ -348,7 +365,7 @@ export default function TrainingRadial({
                   onFocus={() => { aim.onFocus(); aimAt(n.key); }}
                   onMouseLeave={() => { aim.onMouseLeave(); aimOff(); }}
                   onBlur={() => { aim.onBlur(); aimOff(); }}
-                  style={{ left: size / 2 + R * Math.cos(a), top: size / 2 + R * Math.sin(a), width: 128, marginLeft: -64, gap: 8 }}
+                  style={{ left: size / 2 + cx, top: size / 2 + R * Math.sin(a), width: nodeW, marginLeft: -nodeW / 2, gap: 8 }}
                 >
                   <span style={{ position: 'relative', display: 'flex' }}>
                     <span className="qb-radial__orb" style={n.off ? { opacity: 0.55 } : undefined}>
@@ -357,7 +374,7 @@ export default function TrainingRadial({
                     {level < 3 && <Ring value={n.ring} />}
                     {n.pend ? <span aria-hidden="true" className="qb-iconbtn__count" style={{ top: -2, right: -6 }}>{n.pend}</span> : null}
                   </span>
-                  <span className="qb-radial__caption">
+                  <span className="qb-radial__caption" style={shift ? { transform: `translateX(${Math.round(shift)}px)` } : undefined}>
                     {n.label && (
                       <span className="qb-radial__label" style={{ fontSize: 13, overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>
                         {n.label}
