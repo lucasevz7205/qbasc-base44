@@ -194,21 +194,24 @@
     "capNome": "Compreensão interpretativa: propósito do autor, informações implícitas, distinção entre fato e opinião",
     "ordem": 10,
     "no": "kit-arr-lg-3.6-compreensao-interpretativa-proposito-do-2026-12-03-r3.4",
-    "enunciado": "O SR. PRESIDENTE – Concedo a palavra ao Relator.\n\nO SR. RELATOR – Sr. Presidente, quando a Mesa vai explicar o atraso do parecer da Comissão de Finanças?\n\nO SR. PRESIDENTE – A Comissão de Finanças recebeu o projeto na semana passada.\n\nO SR. RELATOR – Belo exemplo de planejamento, Sr. Presidente: incluir na pauta uma matéria sem parecer. Alguns membros daquela Comissão já se manifestaram favoravelmente ao texto, mas isso não basta.\n\nO SR. PRESIDENTE – Há outros seis oradores inscritos, nobre Deputado.\n\nO SR. RELATOR – Concluo, Sr. Presidente, pedindo que conste dos anais o meu voto contrário à inclusão da matéria na pauta.\n\nTrecho de notas taquigráficas elaborado para este kit; sessão e falas fictícias.\n\nJulgue o item subsequente, relativo ao trecho de notas taquigráficas precedente.\n\nAo responder que a Comissão de Finanças recebeu o projeto na semana passada, o presidente aceita, sem contestá-la, a existência de atraso no parecer, dada como assentada na pergunta do relator.",
+    "enunciado": "O SR. PRESIDENTE – Concedo a palavra ao Relator.\n\nO SR. RELATOR – Sr. Presidente, quando a Mesa vai explicar o atraso do parecer da Comissão de Finanças?\n\nO SR. PRESIDENTE – A Comissão de Finanças recebeu o projeto na semana passada.\n\nO SR. RELATOR – Belo exemplo de planejamento, Sr. Presidente: incluir na pauta uma matéria sem parecer. Alguns membros daquela Comissão já se manifestaram favoravelmente ao texto, mas isso não basta.\n\nO SR. PRESIDENTE – Há outros seis oradores inscritos, nobre Deputado.\n\nO SR. RELATOR – Concluo, Sr. Presidente, pedindo que conste dos anais o meu voto contrário à inclusão da matéria na pauta.\n\nTrecho de notas taquigráficas elaborado para este kit; sessão e falas fictícias.\n\nJulgue o item subsequente, relativo ao trecho de notas taquigráficas precedente.\n\nNa pergunta do relator, a expressão “o atraso do parecer” dá como assentada a existência do atraso; uma resposta que indicasse apenas quando a Mesa daria a explicação aceitaria esse pressuposto.",
     "gabarito": "C",
-    "comentario": "Certo. Na pergunta “quando a Mesa vai explicar o atraso do parecer”, a expressão definida “o atraso do parecer” dá o atraso como existente. Quem responde à pergunta, em vez de sair dela, aceita o que ela pressupõe; para recusar, o presidente teria de negar o atraso. Item inspirado no Item 6 da apostila (gabarito C), com outra situação.",
+    "comentario": "Certo. Na pergunta “quando a Mesa vai explicar o atraso do parecer?”, a expressão definida “o atraso do parecer” dá o atraso como existente, sem defendê-lo. Quem responde apenas ao “quando” (por exemplo, “na próxima sessão”) aceita esse pressuposto; para recusá-lo, é preciso sair da pergunta e negar o atraso. O item trata de uma resposta hipotética, e não da réplica efetiva do presidente. Item inspirado no Item 6 da apostila (gabarito C), com outra situação.",
     "ref": "Etapa 13 · Cap. 3.6, p. 6–7",
-    "origem": "inédito Claude",
+    "origem": "auditoria 2026-12-09",
     "mecanismo": "V1",
     "evidencia": "“Em (b), é pressuposta: quem responde na próxima semana já a aceitou. Para recusar, é preciso sair da pergunta” (Etapa 13 · Cap. 3.6, seção 3.6.2, p. 7); “Expressão definida Os erros do relatório serão corrigidos. O relatório tem erros.” (p. 6)",
-    "vacina": "Pergunta com expressão definida embute um pressuposto. Quem só responde ao “quando” aceitou o resto.",
+    "vacina": "Pergunta com expressão definida embute um pressuposto. Quem só responde ao “quando” aceitou o resto; recusar exige negar o pressuposto.",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=3;E2=1;E3=1",
-    "gabaritoDiscriminador": "C",
     "tema": "Posto e pressuposto (Ducrot)",
     "trecho_decisivo_item": [
       "o atraso do parecer"
-    ]
+    ],
+    "origemAnterior": "inédito Claude",
+    "dificuldadeAutor": 2,
+    "revisadoAuditoria": "2026-12-09",
+    "revisaoCegaPendente": true
   },
   {
     "id": "lg-3-6-q11",
