@@ -1,0 +1,318 @@
+{
+ "topico": "lg-12",
+ "versao": "2026-12-09",
+ "nos": {
+  "0.0": {
+   "t": "Proposições",
+   "prime": "frase declarativa",
+   "chaves": [
+    "verdadeira ou falsa",
+    "identidade",
+    "não contradição",
+    "terceiro excluído"
+   ]
+  },
+  "0.0.0": {
+   "t": "Conceito de proposição",
+   "prime": "não são proposições",
+   "chaves": [
+    "Perguntas, ordens, exclamações",
+    "optativas",
+    "frases sem verbo",
+    "não têm valor lógico"
+   ]
+  },
+  "0.0.1": {
+   "t": "Sentença aberta",
+   "prime": "depende de variável",
+   "chaves": [
+    "x > 2",
+    "sem referência",
+    "não tem valor lógico definido"
+   ]
+  },
+  "0.0.2": {
+   "t": "Princípios lógicos",
+   "prime": "nada é V e F ao mesmo tempo",
+   "chaves": [
+    "Não contradição",
+    "Terceiro excluído",
+    "sem terceira opção"
+   ]
+  },
+  "0.0.3": {
+   "t": "Simples × composta",
+   "prime": "composta liga afirmações por conectivo",
+   "chaves": [
+    "Proposição simples",
+    "sem conectivo",
+    "nega uma afirmação"
+   ]
+  },
+  "0.1": {
+   "t": "Conectivos e tabelas-verdade",
+   "prime": "apenas pelos valores das partes",
+   "chaves": [
+    "conectivos lógicos",
+    "valor da composta"
+   ]
+  },
+  "0.1.0": {
+   "t": "Negação",
+   "prime": "inverte o valor lógico",
+   "chaves": [
+    "negação (¬)"
+   ]
+  },
+  "0.1.1": {
+   "t": "Conjunção",
+   "prime": "duas partes verdadeiras",
+   "chaves": [
+    "conjunção (∧)",
+    "só é verdadeira",
+    "\"mas\" vale como \"e\""
+   ]
+  },
+  "0.1.2": {
+   "t": "Disjunção inclusiva",
+   "prime": "duas partes falsas",
+   "chaves": [
+    "disjunção inclusiva (∨)",
+    "só é falsa"
+   ]
+  },
+  "0.1.3": {
+   "t": "Disjunção exclusiva",
+   "prime": "exatamente uma parte é verdadeira",
+   "chaves": [
+    "disjunção exclusiva",
+    "\"ou... ou\"",
+    "com as duas V, é falsa"
+   ]
+  },
+  "0.1.4": {
+   "t": "Condicional",
+   "prime": "antecedente é V",
+   "chaves": [
+    "(se... então)",
+    "só é falsa",
+    "consequente é F",
+    "Antecedente F"
+   ]
+  },
+  "0.1.5": {
+   "t": "Bicondicional",
+   "prime": "as partes têm o mesmo valor",
+   "chaves": [
+    "bicondicional",
+    "(se, e somente se)",
+    "inclusive F ↔ F"
+   ]
+  },
+  "0.1.6": {
+   "t": "Número de linhas",
+   "prime": "2 elevado ao número de proposições",
+   "chaves": [
+    "simples distintas",
+    "2 proposições, 4 linhas",
+    "3, 8",
+    "Não se contam repetições"
+   ]
+  },
+  "0.2": {
+   "t": "Condicional em português",
+   "prime": "P é condição suficiente para Q",
+   "chaves": [
+    "se P, então Q",
+    "Q é condição necessária",
+    "várias formas em português"
+   ]
+  },
+  "0.2.0": {
+   "t": "Suficiente × necessária",
+   "prime": "Q é condição necessária para P",
+   "chaves": [
+    "se P, então Q",
+    "condição suficiente"
+   ]
+  },
+  "0.2.1": {
+   "t": "\"Somente se\" e \"Q, se P\"",
+   "prime": "o se marca o antecedente",
+   "chaves": [
+    "P somente se Q",
+    "Q, se P",
+    "onde quer que esteja",
+    "\"Somente se\" não é"
+   ]
+  },
+  "0.2.2": {
+   "t": "Conector causal × conectivo lógico",
+   "prime": "não é conectivo da tabela-verdade",
+   "chaves": [
+    "\"Porque\"",
+    "relação de causa",
+    "não depende só dos valores"
+   ]
+  },
+  "0.3": {
+   "t": "Equivalências e negações",
+   "prime": "mesmo valor em todas as linhas",
+   "chaves": [
+    "Equivalentes",
+    "negações têm valor oposto"
+   ]
+  },
+  "0.3.0": {
+   "t": "Tautologia, contradição, contingência",
+   "prime": "Tautologia é sempre V",
+   "chaves": [
+    "P ou não P",
+    "contradição, sempre F",
+    "P e não P",
+    "contingência"
+   ]
+  },
+  "0.3.1": {
+   "t": "Equivalentes da condicional",
+   "prime": "equivale à contrapositiva",
+   "chaves": [
+    "Se P, então Q",
+    "se não Q",
+    "não P ou Q"
+   ]
+  },
+  "0.3.2": {
+   "t": "Recíproca e contrária",
+   "prime": "não equivalem a se P, então Q",
+   "chaves": [
+    "recíproca",
+    "se Q, então P",
+    "contrária"
+   ]
+  },
+  "0.3.3": {
+   "t": "Leis de De Morgan",
+   "prime": "dá não P ou não Q",
+   "chaves": [
+    "Negar P e Q",
+    "negar P ou Q",
+    "não P e não Q"
+   ]
+  },
+  "0.3.4": {
+   "t": "Negação da condicional",
+   "prime": "é P e não Q",
+   "chaves": [
+    "mantém-se o antecedente",
+    "nega-se o consequente",
+    "conjunção, não outra condicional"
+   ]
+  },
+  "0.3.5": {
+   "t": "Negação de quantificadores",
+   "prime": "algum A não é B",
+   "chaves": [
+    "Não (todo A é B)",
+    "nenhum A é B",
+    "é a contrária",
+    "não a negação"
+   ]
+  },
+  "0.3.6": {
+   "t": "Negação × antônimo",
+   "prime": "Rejeitado não nega aprovado",
+   "chaves": [
+    "salvo estipulação expressa",
+    "Concordância negativa",
+    "nega uma vez só"
+   ]
+  },
+  "0.4": {
+   "t": "Argumentos",
+   "prime": "Validade é questão de forma",
+   "chaves": [
+    "conjunto de premissas",
+    "em apoio a uma conclusão",
+    "verdade, de conteúdo"
+   ]
+  },
+  "0.4.0": {
+   "t": "Premissas, conclusão e indicadores",
+   "prime": "anunciam a conclusão",
+   "chaves": [
+    "\"Portanto\" e \"logo\"",
+    "\"porque\" e \"já que\"",
+    "premissa implícita"
+   ]
+  },
+  "0.4.1": {
+   "t": "Validade × verdade",
+   "prime": "impossível ter premissas verdadeiras e conclusão falsa",
+   "chaves": [
+    "Sólido (correto)",
+    "válido com premissas verdadeiras",
+    "pode ter conclusão falsa",
+    "alguma premissa for falsa"
+   ]
+  },
+  "0.4.2": {
+   "t": "Dedução, indução, abdução",
+   "prime": "Dedução garante a conclusão",
+   "chaves": [
+    "indução a torna provável",
+    "abdução",
+    "melhor explicação",
+    "é hipótese"
+   ]
+  },
+  "0.4.3": {
+   "t": "Modus ponens e modus tollens",
+   "prime": "não Q; logo não P",
+   "chaves": [
+    "Modus ponens",
+    "P; logo Q",
+    "Modus tollens"
+   ]
+  },
+  "0.4.4": {
+   "t": "Silogismos hipotético e disjuntivo",
+   "prime": "só vale com o exclusivo",
+   "chaves": [
+    "logo, se P, R",
+    "não P; logo Q",
+    "com ou inclusivo",
+    "Afirmar uma alternativa"
+   ]
+  },
+  "0.4.5": {
+   "t": "Falácias formais",
+   "prime": "são falácias formais",
+   "chaves": [
+    "Afirmação do consequente",
+    "Q; logo P",
+    "negação do antecedente",
+    "não P; logo não Q"
+   ]
+  },
+  "0.4.6": {
+   "t": "Silogismo categórico",
+   "prime": "o termo médio liga os outros dois",
+   "chaves": [
+    "Três termos",
+    "não aparece na conclusão",
+    "toda a sua extensão",
+    "ao menos uma vez"
+   ]
+  },
+  "0.4.7": {
+   "t": "Falácias informais",
+   "prime": "falham no conteúdo, não na forma",
+   "chaves": [
+    "ad hominem",
+    "forma válida",
+    "razões inadequadas"
+   ]
+  }
+ }
+}
