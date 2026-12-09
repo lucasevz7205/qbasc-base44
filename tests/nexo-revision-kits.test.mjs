@@ -166,7 +166,7 @@ test('TI usa os onze Tópicos como origem das peças e corrige o tabuleiro compl
       const allowedNodes = new Set(descendants(root.f));
       const lessons = kit.nos.filter(lesson => allowedNodes.has(lesson.id));
       if (kit === ti ? TI52_SEM_PRATICA.includes(root.id) : TI53_SEM_PRATICA.some(fim => root.id.endsWith(fim))) {
-        assert.equal(lessons.length, 0, root.t + ' ganhou prática: tire-o de TI52_SEM_PRATICA');
+        assert.equal(lessons.length, 0, root.t + ' ganhou prática: tire-o da lista TI52_SEM_PRATICA ou TI53_SEM_PRATICA');
         continue;
       }
       const legacy = kit === ti53 && root.id.endsWith('-r2')
