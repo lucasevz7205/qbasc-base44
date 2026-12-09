@@ -278,12 +278,6 @@ export default function MindMapCanvas({
         if (s.has(n.id) && n.id === selectedId) {
           s.delete(n.id);
         } else {
-          // If opening a top-level branch, collapse other top-level branches to prevent visual clutter
-          if (n.parent === tree.root) {
-            (tree.kids[tree.root] || []).forEach((sibId) => {
-              if (sibId !== n.id) s.delete(sibId);
-            });
-          }
           s.add(n.id);
         }
         return s;
