@@ -121,10 +121,22 @@
     "origemAnterior": "inédito GPT",
     "reescritoDe": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.1.1 (ponto repetido; ver log pl-1.md)",
     "mecanismoNome": "F3 · Troca de conceito",
-    "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F3",
+      "obs": "Legitimidade para o MS preventivo é exclusiva do parlamentar (MS 24.667, MS 32.033); partido político não a tem, embora a tem para ADI. Segunda parte (controle preventivo excepcional) é verdadeira. O nó r7.1.2 trata só do limite material (art. 60, § 4º, III); a legitimidade não está no nó. Dificuldade cega 2 × autor 1."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "pl-1-q05",
@@ -184,10 +196,22 @@
     "origemAnterior": "inédito GPT",
     "reescritoDe": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r6.2 (ponto repetido; ver log pl-1.md)",
     "mecanismoNome": "F8 · Fonte superada",
-    "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F8",
+      "obs": "Sanção não convalida vício de iniciativa (Súmula 5 do STF superada; ADI 2.867, ADI 1.381). O item cobra a posição superada. O nó r5.3 trata de iniciativa reservada em emenda estadual, não de sanção. Dificuldade cega 2 × autor 1."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F8",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "pl-1-q08",
@@ -211,10 +235,22 @@
     "origemAnterior": "inédito GPT",
     "reescritoDe": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.2.1 (ponto repetido; ver log pl-1.md)",
     "mecanismoNome": "V1 · Paráfrase fiel",
-    "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Reproduz a tese do Tema 917 (ARE 878.911, câmeras em escolas). O nó r5.3 não traz o Tema 917; julgado pela tese citada no comando. Dificuldade cega 1 × autor 3."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "pl-1-q09",
@@ -239,10 +275,22 @@
     "origemAnterior": "inédito GPT",
     "reescritoDe": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.1 (ponto repetido; ver log pl-1.md)",
     "mecanismoNome": "F2 · Restrição indevida",
-    "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "E",
+      "dificuldade": 2,
+      "mecanismo": "F2",
+      "obs": "Art. 63, I, CF: veda aumento de despesa em projeto de iniciativa exclusiva do PR, com ressalva só do art. 166, §§ 3º e 4º; a pertinência temática é requisito à parte, não condição da vedação. Coerente com o trap do nó r8.2. Dificuldade cega 2 × autor 1."
+    },
+    "gabarito_cego": "E",
+    "mecanismo_cego": "F2",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "pl-1-q10",
@@ -266,10 +314,22 @@
     "origemAnterior": "inédito GPT",
     "reescritoDe": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r6.2 (ponto repetido; ver log pl-1.md)",
     "mecanismoNome": "V1 · Paráfrase fiel",
-    "dificuldade": 2,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 1,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Paráfrase fiel da tese do Tema 1.120 ('vedado' por 'defeso'). Coerente com o nó r5.1. Dificuldade cega 1 × autor 2."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "pl-1-q11",
@@ -336,9 +396,21 @@
     "reescritoDe": "kit-arr-pl-1-procedimento-legislativo-2026-12-01-r7.2 (ponto repetido; ver log pl-1.md)",
     "mecanismoNome": "V1 · Paráfrase fiel",
     "dificuldade": 1,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 1,
+      "mecanismo": "V1",
+      "obs": "Tese da ADI 5.127 (contrabando legislativo em PLV). A decisão teve efeitos prospectivos, mas o item não afirma a invalidade de lei anterior. O nó r8.1 trata de pertinência em emendas a projeto (ADIs 6.329/6.364), não de MP."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V1",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   },
   {
     "id": "pl-1-q14",
@@ -552,9 +624,21 @@
     "ref": "STF, MS 27.931 (trancamento de pauta). CF, art. 62, § 6º.",
     "origem": "auditoria 2026-12-09",
     "mecanismoNome": "V3 · Alcance verdadeiro",
-    "dificuldade": 3,
-    "dificuldadeOrigem": "auditoria 2026-12-09 (nível do autor; revisão cega pendente)",
+    "dificuldade": 2,
+    "dificuldadeOrigem": "revisão cega 2026-12-09 (nível do revisor; autor em dificuldadeAutor)",
     "revisadoAuditoria": "2026-12-09",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": {
+      "data": "2026-12-09",
+      "gabarito": "C",
+      "dificuldade": 2,
+      "mecanismo": "V3",
+      "obs": "MS 27.931: o trancamento do art. 62, § 6º, só alcança projetos de lei ordinária sobre matéria passível de MP; PLP e PEC podem ser votados. 'Apenas' em regra realmente restrita. O nó r5 é genérico. Dificuldade cega 2 × autor 3."
+    },
+    "gabarito_cego": "C",
+    "mecanismo_cego": "V3",
+    "concorda_gabarito": true,
+    "concorda_mecanismo": true,
+    "status_revisao": "ok"
   }
 ]
