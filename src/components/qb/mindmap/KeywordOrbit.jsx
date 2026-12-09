@@ -120,6 +120,7 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
     });
   });
   const baseOf = Object.fromEntries(points.map((p) => [p.text, p]));
+  const posSig = Object.keys(pos).filter((id) => isVisible(id)).map((id) => id + ':' + Math.round(pos[id].x) + ',' + Math.round(pos[id].y)).join(';');
   const keySig = points.map((p) => p.text + '@' + Math.round(p.x) + ',' + Math.round(p.y)).join('|');
 
   // Afasta cada rótulo do texto da ideia-chave e das caixas dos nós.
@@ -156,7 +157,7 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
     });
     const next = placeKeys(list, obstacles);
     setPlaced((prev) => (JSON.stringify(prev) === JSON.stringify(next) ? prev : next));
-  }, [keySig, primeLayout, offsets, box?.w, box?.h, focus.nodeId, pos]);
+  }, [keySig, primeLayout, offsets, box?.w, box?.h, focus.nodeId, posSig]);
 
   const startDrag = (e, text, at) => {
     if (e.button > 0) return;
