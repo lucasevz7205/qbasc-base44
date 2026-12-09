@@ -52,7 +52,7 @@ Todos em três parágrafos (contexto / comando / assertiva), assertivas de 27 a 
 - **cp-e04-q114** (C, nó r6.1.1) arquivado com `"arquivadoPorAuditoria": "2026-12-09"` e `motivoArquivamento`: era o espelho C de q115 (mesmo ponto, mesmo texto, só a troca “combinação” × “substitui”). Mantido **q115** (E, F3).
 
 ## 5. Reestruturação dos enunciados antigos
-- Os 30 itens antigos ativos (q68 a q98 e q115) passaram de um parágrafo para dois (comando / assertiva), separados por quebra de linha. Texto das assertivas, gabarito, mecanismo e dificuldade mantidos. No q115, o comando “a respeito de "Três tipos de sistema", conforme o material da Aula 04” virou o comando padrão do kit.
+- Dos 31 itens antigos ativos (q68 a q72, q74 a q98 e q115), 29 passaram de um parágrafo para dois (comando / assertiva), separados por quebra de linha; q88 e q93 ficaram com três (seção 3). Texto das assertivas, gabarito, mecanismo e dificuldade mantidos. No q115, o comando “a respeito de "Três tipos de sistema", conforme o material da Aula 04” virou o comando padrão do kit.
 
 ## 6. Cartões novos (15): `cp-e04-c130` a `cp-e04-c144`
 - c130 (r6.3.5, três fases); c131, c132, c133 (r6.3.5.1: 10%, Lei 13.165/2015, suplentes); c134 (r6.3.5.2: votos ÷ lugares + 1); c135, c136 (r6.3.5.3: 80% partido, 20% candidato); c137, c138 (r6.3.5.4: última fase; efeitos desde 2022); c139 (r6.3.5.5: EC 97/2017); c140, c141 (r6.3.6.1: divisores 1, 2, 3...; favorece os mais votados); c142, c143 (r6.3.6.2: cadeiras do distrito; 8 e 70); c144 (r6.3.6: magnitude como aspecto mais importante).
