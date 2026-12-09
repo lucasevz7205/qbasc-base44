@@ -13,6 +13,7 @@ export const evocationUnlocked = (state, keywords) =>
 const hintSteps = (keyword, summary, pista) => [pista, keywordHint(keyword, summary, 1), keywordHint(keyword, summary, 2)].filter(Boolean);
 
 export function EvocationCard({ keywords, summary, state, onChange, onEvaluate }) {
+  const [answer, setAnswer] = React.useState(() => state.answer || '');
   const [loading, setLoading] = React.useState(false);
   const [error, setError] = React.useState('');
   const missing = keywords.filter(k => !state.recalled.includes(k));
@@ -20,23 +21,23 @@ export function EvocationCard({ keywords, summary, state, onChange, onEvaluate }
   const current = missing[0];
   const steps = current ? hintSteps(current, summary, state.pistas[current]) : [];
   const shown = current ? Math.min(state.hints[current] || 0, steps.length) : 0;
-  const canCheck = state.answer.trim().length >= 3 && !loading;
+  const canCheck = answer.trim().length >= 3 && !loading;
 
   const merge = (found, extra = {}) => onChange({
-    ...state, ...extra, attempts: state.attempts + 1,
+    ...state, answer, ...extra, attempts: state.attempts + 1,
     recalled: [...new Set([...state.recalled, ...found])],
   });
 
-  const checkLocal = () => merge([...recalledKeywords(state.answer, keywords)]);
+  const checkLocal = () => merge([...recalledKeywords(answer, keywords)]);
 
   const checkArchitect = async () => {
     setLoading(true); setError('');
     try {
-      const fb = await onEvaluate(state.answer, state.attempts + 1);
+      const fb = await onEvaluate(answer, state.attempts + 1);
       const found = fb.items.filter(i => i.lembrado).map(i => i.chave);
       const pistas = { ...state.pistas };
       for (const i of fb.items) if (!i.lembrado && i.pista) pistas[i.chave] = i.pista;
-      merge([...recalledKeywords(state.answer, keywords), ...found], { feedback: fb, pistas });
+      merge([...recalledKeywords(answer, keywords), ...found], { feedback: fb, pistas });
     } catch (e) {
       setError(e?.message || 'O Arquiteto não respondeu agora. Use a conferência rápida ou tente de novo.');
     } finally { setLoading(false); }
@@ -51,9 +52,15 @@ export function EvocationCard({ keywords, summary, state, onChange, onEvaluate }
       <label className="qb-evoke__note" htmlFor="qb-evoke-answer">
         Partindo da ideia-chave, escreva com suas palavras o que este nó diz. Sinônimos contam.
       </label>
-      <textarea id="qb-evoke-answer" value={state.answer} maxLength={3000}
-        onChange={e => onChange({ ...state, answer: e.target.value })}
-        placeholder="O que você lembra?" />
+      <textarea
+        id="qb-evoke-answer"
+        value={answer}
+        maxLength={3000}
+        onChange={e => setAnswer(e.currentTarget.value)}
+        onBlur={() => { if (answer !== state.answer) onChange({ ...state, answer }); }}
+        onKeyDown={e => { if (e.key !== 'Escape') e.stopPropagation(); }}
+        placeholder="O que você lembra?"
+      />
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
         {onEvaluate && (
           <Button size="sm" icon="astrolabe" loading={loading} disabled={!canCheck} onClick={checkArchitect}>
@@ -65,7 +72,7 @@ export function EvocationCard({ keywords, summary, state, onChange, onEvaluate }
         </Button>
         {state.attempts > 0 && current && shown < steps.length && (
           <Button size="sm" variant="ghost" icon="lightbulb"
-            onClick={() => onChange({ ...state, hints: { ...state.hints, [current]: shown + 1 } })}>
+            onClick={() => onChange({ ...state, answer, hints: { ...state.hints, [current]: shown + 1 } })}>
             {shown ? 'Outra pista' : 'Pedir pista'}
           </Button>
         )}

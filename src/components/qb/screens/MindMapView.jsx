@@ -128,6 +128,15 @@ export default function MindMapView({
           : selected;
 
   const node = chosen ? nodes.find(n => n.id === targetNodeId) || null : null;
+  const review = React.useMemo(
+    () => (chosen && node ? conceptReviewItems(chosen, node.id, D.questionBank, D.flashcards) : { questionIds: [], cardIds: [], includesChildren: false }),
+    [chosen, node, D.questionBank, D.flashcards],
+  );
+  const filterCounts = React.useMemo(
+    () => Object.fromEntries(QUESTION_FILTERS.map(({ id }) =>
+      [id, pickQuestionRound(D.questionBank, { questionIds: review.questionIds, filter: id }, { unique: true }).length])),
+    [D.questionBank, review.questionIds],
+  );
   useStudyActivity('maps', !isRadialOpen && node ? chosen.id : null);
 
   React.useEffect(() => {
@@ -327,10 +336,7 @@ export default function MindMapView({
     path.unshift(p.label);
     p = nodes.find(n => n.id === p.parent);
   }
-  const review = conceptReviewItems(chosen, node.id, D.questionBank, D.flashcards);
   const concept = { nodeId: node.id, label: node.label, topicId: chosen.topicId, cardIds: review.cardIds };
-  const filterCounts = Object.fromEntries(QUESTION_FILTERS.map(({ id }) =>
-    [id, pickQuestionRound(D.questionBank, { questionIds: review.questionIds, filter: id }, { unique: true }).length]));
   const reviewQuestions = () => go('questions', { topicId: chosen.topicId, questionIds: review.questionIds, filter: questionFilter, concept });
   const reviewCards = () => go('flashcards', { topicId: chosen.topicId, cardIds: review.cardIds, concept });
 
