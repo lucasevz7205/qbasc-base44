@@ -57,7 +57,7 @@
 .qb-lvl-table tbody th{text-transform:none;letter-spacing:0;font:var(--fw-semibold) var(--fs-caption)/var(--lh-ui) var(--font-body);color:var(--text-primary)}
 .qb-lvl-table td.qb-num{color:var(--text-primary)}
 .qb-lvl-table__rest :is(th,td),.qb-lvl-table tr.is-amostra :is(th,td){color:var(--text-muted)}
-.qb-lvl-state{font:var(--type-caption);color:var(--text-muted)}
+.qb-lvl-state{display:inline-flex;align-items:center;gap:var(--space-1);font:var(--type-caption);color:var(--text-muted)}
 .qb-lvl-card .qb-lvl-state{margin-top:var(--space-1)}
 /* Resumo do topo: mesmo cartão para os quatro números (rótulo, número, legenda, selo). */
 .qb-lvl-summary{display:flex;flex-direction:column;gap:var(--space-2)}
@@ -81,7 +81,13 @@
   .qb-perf-children{margin-left:var(--space-2);padding-left:var(--space-1)}
   .qb-perf-detail{margin-left:var(--space-2);padding:var(--space-3)}
 }
-@container (max-width:560px){.qb-lvl-opt{display:none}.qb-lvl-table :is(th,td){padding:var(--space-2)}}
+/* Celular: o % de cada nível já está nos indicadores da linha; a tabela fica com contagens e o ícone de situação (rótulo para leitor de tela). */
+@container (max-width:560px){
+  .qb-lvl-opt{display:none}
+  .qb-lvl-table :is(th,td){padding:var(--space-2) var(--space-1)}
+  .qb-lvl-table thead th{letter-spacing:0}
+  .qb-lvl-table .qb-lvl-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+}
 .qb-performance-v4-hero{position:relative;isolation:isolate;overflow:hidden;border:var(--border-hairline);border-radius:18px;background:var(--surface-sunken);padding:clamp(14px,3vw,24px)}
 .qb-performance-v4-hero::before{content:"";position:absolute;inset:0 0 0 38%;z-index:-1;background:url('/assets/scenes/ascension-night.jpg') 70% 30%/cover;opacity:.31;mask-image:linear-gradient(90deg,transparent,#000 80%)}
 .qb-performance-v4-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,188px),1fr));gap:12px}
