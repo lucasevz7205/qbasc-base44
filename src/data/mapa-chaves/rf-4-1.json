@@ -6,66 +6,138 @@
       "t": "Conceitos e alcance da lei",
       "prime": "vale para o poder público",
       "chaves": [
-        "dado anonimizado",
-        "dado pseudonimizado",
-        "salvo reversão"
+        {
+          "texto": "dado anonimizado",
+          "aprofundamento": "É o resultado da anonimização: o dado que, pelo uso de meios técnicos razoáveis, perdeu a possibilidade de associação, direta ou indireta, a um indivíduo. Por isso a lei deixa de tratá-lo como dado pessoal, conforme o art. 12. É o único dos dois casos que sai da lei, e o erro típico é estender esse efeito ao dado pseudonimizado."
+        },
+        {
+          "texto": "dado pseudonimizado",
+          "aprofundamento": "É o dado que perdeu a associação direta com o titular, mas que ainda pode ser religado a ele por uma informação adicional que o controlador guarda em separado. O exemplo típico em transcrição é trocar o nome do depoente por um código e manter a tabela de correspondência. A pegadinha registrada no material é afirmar que o dado pseudonimizado deixa de ser dado pessoal."
+        },
+        {
+          "texto": "salvo reversão",
+          "aprofundamento": "A ressalva significa que a anonimização não tira o dado da lei de forma definitiva: se o processo puder ser revertido com esforços razoáveis, o dado volta a ser pessoal. Ela está no art. 12, como complemento da regra de que o anonimizado não é dado pessoal. A apostila resume o contraste assim: o anonimizado deixa de ser dado pessoal, salvo reversão, enquanto o pseudonimizado continua dado pessoal."
+        }
       ]
     },
     "0.0.0": {
       "t": "Definições do art. 5º aplicadas",
       "prime": "pessoa natural identificada ou identificável",
       "chaves": [
-        "Tratamento (art. 5º, X)",
-        "a voz gravada",
-        "não são só os deputados",
-        "toda operação feita com dados pessoais"
+        {
+          "texto": "Tratamento (art. 5º, X)",
+          "aprofundamento": "O inciso X do art. 5º define tratamento por uma lista longa de operações, introduzida pela palavra como, que vai da coleta e da produção até a transferência, a difusão e a extração. Por ser tão amplo, o conceito põe sob a lei todas as etapas do registro de debates: gravar, transcrever, revisar, indexar, armazenar, publicar e pesquisar. É ele que dispara a aplicação dos princípios, das bases legais e dos deveres de segurança a cada uma dessas etapas."
+        },
+        {
+          "texto": "a voz gravada",
+          "aprofundamento": "A voz gravada é dado pessoal porque se relaciona a uma pessoa natural identificada ou identificável, assim como o nome do orador, o texto da fala e as menções a terceiros. Gravar e transcrever a fala é, portanto, tratar dado pessoal. A voz só passa a ser dado biométrico, e sensível, quando é tratada para identificar ou autenticar a pessoa, como na impressão vocal. Um item que restrinja o dado pessoal ao nome do orador erra, porque a voz e o texto da fala também são dados pessoais."
+        },
+        {
+          "texto": "não são só os deputados",
+          "aprofundamento": "Titular é a pessoa a quem os dados se referem, e numa sessão isso inclui servidores, convidados, depoentes e até quem é apenas citado no discurso de outro orador. A distinção importa porque o cuidado maior com dados sensíveis recai sobre quem não é parlamentar, já que a fala do deputado se apoia no dever regimental de publicação. Assim, o relato de um depoente ou a menção a um terceiro também envolvem titulares a proteger."
+        },
+        {
+          "texto": "toda operação feita com dados pessoais",
+          "aprofundamento": "A definição não exige que o dado seja alterado ou divulgado: utilização, acesso, reprodução, arquivamento, armazenamento e até a eliminação já contam como tratamento. Por isso, deixar o áudio guardado num servidor ou apagá-lo depois também é tratar dado pessoal e precisa seguir a lei. O mesmo vale para o processamento feito pelo fornecedor de transcrição, que realiza o tratamento em nome do órgão."
+        }
       ]
     },
     "0.0.1": {
       "t": "Alcance sobre o poder público",
       "prime": "afasta a lei em poucas hipóteses",
       "chaves": [
-        "Capítulo IV cuida do poder público",
-        "fins exclusivamente jornalísticos, artísticos ou acadêmicos",
-        "fins exclusivos de segurança pública"
+        {
+          "texto": "Capítulo IV cuida do poder público",
+          "aprofundamento": "Além de o art. 1º incluir a pessoa jurídica de direito público entre os que tratam dados, a lei reserva um capítulo inteiro, o IV, ao tratamento pelo poder público. A base legal das políticas públicas executadas pela administração também manda observar as disposições desse capítulo. O item que afirme que a lei não se aplica ao poder público está errado: aplica-se, e há capítulo próprio."
+        },
+        {
+          "texto": "fins exclusivamente jornalísticos, artísticos ou acadêmicos",
+          "aprofundamento": "É uma das hipóteses do art. 4º em que a lei deixa de incidir, mas com ressalva: para esses fins continuam aplicáveis os arts. 7º e 11. O advérbio exclusivamente é decisivo, porque o afastamento só vale quando o tratamento serve apenas a esse propósito. O registro oficial dos debates não se encaixa nessa exceção nem em nenhuma outra do art. 4º."
+        },
+        {
+          "texto": "fins exclusivos de segurança pública",
+          "aprofundamento": "Também ficam fora da lei os tratamentos feitos para fins exclusivos de segurança pública, defesa nacional, segurança do Estado ou investigação e repressão de infrações penais. Um item da Cebraspe afirmou exatamente que a lei não se aplica ao tratamento para fins exclusivos de segurança pública. Não confunda essa exclusão com o registro parlamentar, que fica dentro da lei."
+        }
       ]
     },
     "0.0.2": {
       "t": "Anonimização × pseudonimização",
       "prime": "dado anonimizado não é dado pessoal",
       "chaves": [
-        "O dado pseudonimizado continua pessoal",
-        "informação adicional mantida separadamente",
-        "esforços razoáveis",
-        "a própria fala pode reidentificar"
+        {
+          "texto": "O dado pseudonimizado continua pessoal",
+          "aprofundamento": "A razão é que a associação com o titular ainda pode ser refeita com a informação adicional guardada, de modo que o dado segue sujeito à lei. Por isso pseudonimizar não tira do alcance da lei as transcrições que a Casa queira usar para treinar ou avaliar modelos. Item que atribua à anonimização e à pseudonimização o mesmo efeito jurídico está errado: só o anonimizado deixa de ser pessoal, salvo reversão."
+        },
+        {
+          "texto": "informação adicional mantida separadamente",
+          "aprofundamento": "É a chave que permite religar o dado ao titular, como a tabela de correspondência entre códigos e nomes, e quem a mantém em separado é o controlador, isto é, quem decide sobre o tratamento. Essa informação é o que distingue a pseudonimização da anonimização, na qual não há como reidentificar."
+        },
+        {
+          "texto": "esforços razoáveis",
+          "aprofundamento": "A lei não mede a anonimização por uma impossibilidade absoluta de reidentificar: usa os meios técnicos razoáveis e disponíveis no momento do tratamento e os esforços razoáveis para reverter o processo. Se esforços razoáveis bastam para religar o dado à pessoa, ele continua pessoal. Um item da Cebraspe descrevia o dado anonimizado como aquele que, com o uso de meios técnicos, perdeu a possibilidade de associação a um indivíduo, e a apostila o comenta como descrição da anonimização."
+        },
+        {
+          "texto": "a própria fala pode reidentificar",
+          "aprofundamento": "Mesmo depois de retirado o nome, o conteúdo do que foi dito pode apontar quem falou, como na frase sou a diretora da escola do bairro tal. Isso torna a anonimização de transcrições mais difícil do que a simples troca de nomes por códigos. Anonimizar, no registro de debates, é retirar do texto ou do áudio tudo o que permite ligar o dado a uma pessoa, e não só o nome."
+        }
       ]
     },
     "0.1": {
       "t": "Princípios do art. 6º",
       "prime": "boa-fé e dez princípios",
       "chaves": [
-        "Mesmo sem consentimento",
-        "os princípios continuam valendo"
+        {
+          "texto": "Mesmo sem consentimento",
+          "aprofundamento": "O registro parlamentar não depende do consentimento dos oradores, porque se apoia em obrigação legal. A expressão lembra que essa dispensa atinge só a base legal, e não o restante da lei. O art. 7º, § 6º, diz isso expressamente, e a apostila o resume no mnemônico sem consentimento, mas com princípio."
+        },
+        {
+          "texto": "os princípios continuam valendo",
+          "aprofundamento": "Finalidade, necessidade, segurança e os demais princípios do art. 6º se aplicam ao registro mesmo quando a base legal é a obrigação legal. Na prática, isso leva a perguntas como a de saber se o áudio colhido para o registro pode treinar um modelo de terceiro. A pegadinha provável é afirmar que, dispensado o consentimento, dispensam-se os princípios, o que contraria o art. 7º, § 6º."
+        }
       ]
     },
     "0.1.0": {
       "t": "Limites do uso dos dados",
       "prime": "propósitos legítimos, específicos, explícitos",
       "chaves": [
-        "Necessidade: limitação ao mínimo necessário",
-        "tratamento posterior incompatível",
-        "compatível com as finalidades informadas",
-        "definir prazos de retenção"
+        {
+          "texto": "Necessidade: limitação ao mínimo necessário",
+          "aprofundamento": "O princípio da necessidade, no art. 6º, III, exige limitar o tratamento ao mínimo necessário para a finalidade. No pipeline de transcrição, ele se traduz em minimização: mascarar automaticamente CPF, telefone e endereço ditos em voz alta e não mandar ao LLM mais dados do que a tarefa exige. Completa essa minimização a definição de prazos de retenção para os arquivos brutos."
+        },
+        {
+          "texto": "tratamento posterior incompatível",
+          "aprofundamento": "Faz parte do princípio da finalidade: os dados são colhidos para propósitos legítimos, específicos, explícitos e informados, e não podem depois ser usados de forma incompatível com eles. É o ponto que alcança o fornecedor que queira usar o áudio do registro para aperfeiçoar produto próprio, finalidade diferente da que justificou a coleta. A fonte não diz que a lei proíbe expressamente treinar modelos com esses áudios: trata a questão como pergunta da finalidade e como decisão que deve constar do contrato."
+        },
+        {
+          "texto": "compatível com as finalidades informadas",
+          "aprofundamento": "É o conteúdo do princípio da adequação: o tratamento precisa combinar com as finalidades que foram informadas. Enquanto a finalidade fixa o propósito no momento da coleta, a adequação testa cada uso concreto contra esse propósito. A pergunta prática da apostila é se o uso novo combina com o motivo da coleta."
+        },
+        {
+          "texto": "definir prazos de retenção",
+          "aprofundamento": "Fixar por quanto tempo os arquivos brutos de áudio ficam guardados é uma das medidas de minimização que decorrem do princípio da necessidade. Ela se liga à regra de guarda: o texto publicado é registro permanente, mas rascunhos, cópias em servidores de terceiros e representações de voz não têm a mesma justificativa. Por isso o tempo de guarda pelo fornecedor também é decisão sobre o tratamento e deve constar do contrato."
+        }
       ]
     },
     "0.1.1": {
       "t": "Proteção e prestação de contas",
       "prime": "Responsabilização e prestação de contas",
       "chaves": [
-        "Não discriminação",
-        "informações claras, precisas e facilmente acessíveis",
-        "medidas para prevenir danos",
-        "acessos não autorizados"
+        {
+          "texto": "Não discriminação",
+          "aprofundamento": "O princípio proíbe o tratamento para fins discriminatórios ilícitos ou abusivos. Em transcrição e IA, a pergunta prática é se o sistema erra mais com certos grupos, tema que a apostila liga ao Capítulo 1.6. Note que o texto fala em fins discriminatórios ilícitos ou abusivos, e não em qualquer diferença de tratamento."
+        },
+        {
+          "texto": "informações claras, precisas e facilmente acessíveis",
+          "aprofundamento": "É o conteúdo do princípio da transparência, que garante informação sobre o tratamento e sobre os agentes que o realizam. No caso da transcrição, a pergunta é se o órgão informa que usa transcrição automática e com que fornecedor. O dever se reforça no art. 23, que exige do poder público publicidade das hipóteses de tratamento."
+        },
+        {
+          "texto": "medidas para prevenir danos",
+          "aprofundamento": "É o princípio da prevenção, que pede medidas adotadas antes que o dano aconteça. A pergunta prática do capítulo é se os riscos foram avaliados antes de contratar o serviço. Ele conversa com o relatório de impacto à proteção de dados, recomendável em tratamento de alto risco."
+        },
+        {
+          "texto": "acessos não autorizados",
+          "aprofundamento": "Proteger os dados de acessos não autorizados é o núcleo do princípio da segurança, que também cobre destruição, perda, alteração, comunicação ou difusão. As medidas exigidas são técnicas e administrativas, e não apenas tecnológicas. No registro, a pergunta prática é se o áudio de reunião reservada está protegido."
+        }
       ]
     },
     "0.1.2": {
@@ -73,160 +145,352 @@
       "prime": "boa-fé, além dos dez princípios",
       "chaves": [
         "o livre acesso",
-        "a qualidade dos dados",
-        "exatidão e atualização"
+        {
+          "texto": "a qualidade dos dados",
+          "aprofundamento": "É um dos dez princípios do art. 6º que o quadro do capítulo não destaca, ao lado do livre acesso. No resumo de revisão da apostila, ele aparece na lista completa entre o livre acesso e a transparência. Como garante exatidão e atualização, é o princípio mais próximo do trabalho de revisão do texto transcrito."
+        },
+        {
+          "texto": "exatidão e atualização",
+          "aprofundamento": "É o que o princípio da qualidade dos dados garante ao titular. A apostila o liga à fidelidade do registro, tratada no Capítulo 2.3: uma transcrição que troca palavras ou o nome do orador produz dado inexato sobre ele. Do lado dos direitos, o art. 18 permite corrigir dados incompletos, inexatos ou desatualizados."
+        }
       ]
     },
     "0.2": {
       "t": "Bases legais e regra pública",
       "prime": "obrigação legal e na finalidade pública",
       "chaves": [
-        "não em consentimento",
-        "regra própria do poder público",
-        "não é de uso livre"
+        {
+          "texto": "não em consentimento",
+          "aprofundamento": "O consentimento é só uma das dez bases legais do art. 7º e não é a regra para o poder público. No registro, a base é o cumprimento de obrigação legal ou regulatória, que dispensa a autorização de cada orador. Um item da Cebraspe dizia que, mesmo para cumprir obrigação regulatória do controlador, o titular deveria consentir previamente, e o comentário da apostila explica que essa base dispensa o consentimento."
+        },
+        {
+          "texto": "regra própria do poder público",
+          "aprofundamento": "O art. 23 é a regra específica para o tratamento de dados pelas pessoas jurídicas de direito público. Ele exige que o tratamento atenda à finalidade pública, na persecução do interesse público, para executar competências legais ou cumprir atribuições legais do serviço público. É esse enquadramento que explica por que o consentimento raramente é a base adequada no registro dos debates."
+        },
+        {
+          "texto": "não é de uso livre",
+          "aprofundamento": "A ideia é que publicar um dado não o libera para qualquer reaproveitamento: o discurso está publicado, e isso não autoriza qualquer uso dele. O exemplo do material é a voz do parlamentar, pois publicar a íntegra do discurso é uma coisa e usá-la para treinar um clone de voz é outra. A pegadinha provável é o item que afirma que dado publicado pode ser usado para qualquer fim."
+        }
       ]
     },
     "0.2.0": {
       "t": "Bases do art. 7º no registro",
       "prime": "obrigação legal ou regulatória",
       "chaves": [
-        "princípio da publicidade",
-        "sessões secretas têm ata lacrada",
-        "execução de políticas públicas",
-        "dez hipóteses"
+        {
+          "texto": "princípio da publicidade",
+          "aprofundamento": "O dever de registrar e publicar os debates, fixado no Regimento Interno, decorre do princípio da publicidade do art. 37, caput, da Constituição. É essa ligação que faz da obrigação legal, a base do inciso II, o fundamento natural do registro, sem necessidade de consentimento. Na prática, a publicidade se materializa na ata, na publicação dos discursos por extenso e nos Anais, com base nos arts. 97 e 98 do Regimento Interno."
+        },
+        {
+          "texto": "sessões secretas têm ata lacrada",
+          "aprofundamento": "A publicidade do registro tem exceções de sigilo no próprio Regimento Interno: sessões secretas têm ata lacrada, e documentos reservados não têm publicidade (arts. 93 e 98, § 5º). Por isso o dever de publicar os debates não vale para tudo o que é gravado. É nesses casos que mais pesa a pergunta do princípio da segurança: o áudio de reunião reservada está protegido?"
+        },
+        {
+          "texto": "execução de políticas públicas",
+          "aprofundamento": "É a segunda base do art. 7º relevante para o registro, no inciso III: tratamento e uso compartilhado, pela administração pública, de dados necessários à execução de políticas públicas previstas em leis e regulamentos ou respaldadas em contratos e convênios. Essa base manda observar as disposições do Capítulo IV, próprio do poder público. Para dados sensíveis, a base equivalente está no art. 11, II, b, que exige ainda que o tratamento seja indispensável."
+        },
+        {
+          "texto": "dez hipóteses",
+          "aprofundamento": "O art. 7º traz dez bases legais, e o consentimento é apenas a primeira delas, não uma condição geral para tratar dados. A obrigação legal ou regulatória, por exemplo, é base autônoma, e a lei ainda dispensa o consentimento para dados tornados manifestamente públicos pelo titular. Um item da Cebraspe afirmava que o tratamento só poderia ocorrer com consentimento, mesmo nesse caso, e o comentário da apostila lembra que o consentimento é só uma das dez bases."
+        }
       ]
     },
     "0.2.1": {
       "t": "Art. 23: tratamento pelo poder público",
       "prime": "tratamento atenda à finalidade pública",
       "chaves": [
-        "Lei de Acesso à Informação",
-        "indicação de um encarregado",
-        "hipóteses em que trata dados pessoais",
-        "veículos de fácil acesso"
+        {
+          "texto": "Lei de Acesso à Informação",
+          "aprofundamento": "O art. 23 não define por conta própria quem é poder público: remete às pessoas jurídicas de direito público referidas no parágrafo único do art. 1º da Lei nº 12.527, de 18 de novembro de 2011, a Lei de Acesso à Informação. A mesma lei aparece entre as ressalvadas na aplicação das sanções da lei a órgãos públicos, ao lado das Leis nº 8.112/1990 e 8.429/1992."
+        },
+        {
+          "texto": "indicação de um encarregado",
+          "aprofundamento": "O inciso III do art. 23 obriga o órgão público a indicar um encarregado. Ele é a pessoa indicada para ser o canal com os titulares e com a ANPD. A apostila resume as exigências do art. 23 em quatro pontos: finalidade pública, interesse público, publicidade das hipóteses de tratamento e encarregado."
+        },
+        {
+          "texto": "hipóteses em que trata dados pessoais",
+          "aprofundamento": "O inciso I do art. 23 obriga o órgão a informar as hipóteses em que trata dados pessoais. Essa informação deve ser clara e atualizada e cobrir a previsão legal, a finalidade, os procedimentos e as práticas. No caso da transcrição, isso inclui dizer se o órgão usa transcrição automática e com que fornecedor."
+        },
+        {
+          "texto": "veículos de fácil acesso",
+          "aprofundamento": "A lei diz onde a informação exigida pelo art. 23 deve estar: em veículos de fácil acesso, preferencialmente nos sítios eletrônicos do órgão. O termo preferencialmente indica prioridade, e não exclusividade, do meio eletrônico. A exigência repete, para o poder público, a ideia do princípio da transparência, que pede informações facilmente acessíveis."
+        }
       ]
     },
     "0.2.2": {
       "t": "Dispensa não é dispensa da lei",
       "prime": "dispensa do consentimento não desobriga",
       "chaves": [
-        "garantia dos direitos do titular",
-        "observância dos princípios gerais",
-        "interesse público que justificaram a disponibilização",
-        "tratamento posterior para novas finalidades"
+        {
+          "texto": "garantia dos direitos do titular",
+          "aprofundamento": "O art. 7º, § 6º, preserva expressamente os direitos do titular quando o consentimento é dispensado. No registro, isso significa que o orador ou o depoente continua podendo, por exemplo, confirmar o tratamento, acessar os dados e pedir correção. O que a obrigação legal afasta é um direito geral de apagar o registro oficial, e não os demais direitos."
+        },
+        {
+          "texto": "observância dos princípios gerais",
+          "aprofundamento": "É a outra metade do § 6º do art. 7º: mesmo sem consentimento, os agentes de tratamento continuam obrigados aos princípios do art. 6º. A apostila diz que o dispositivo fecha a porta para a leitura apressada de que a dispensa do consentimento liberaria o tratamento. Um item inédito do material reproduz o texto do § 6º e tem gabarito certo."
+        },
+        {
+          "texto": "interesse público que justificaram a disponibilização",
+          "aprofundamento": "É o critério do art. 7º, § 3º, para dados cujo acesso é público: o tratamento deve considerar a finalidade, a boa-fé e o interesse público que justificaram sua disponibilização. Para o discurso parlamentar, isso significa que a publicação não autoriza usos sem relação com o motivo que levou a publicá-lo. Um item inédito do material afirma que dados de acesso público podem ser tratados para qualquer finalidade, independentemente dos princípios, e o gabarito é errado."
+        },
+        {
+          "texto": "tratamento posterior para novas finalidades",
+          "aprofundamento": "O § 7º do art. 7º admite que dados já tratados ganhem novas finalidades, mas só com propósitos legítimos e específicos e com os direitos do titular preservados. É por essa regra que se avalia, por exemplo, usar transcrições de audiências para treinar ou avaliar modelos. A pergunta é a mesma do princípio da finalidade: o novo uso não pode ser incompatível com o propósito da coleta."
+        }
       ]
     },
     "0.3": {
       "t": "Dados sensíveis e voz",
       "prime": "voz usada como biometria",
       "chaves": [
-        "conteúdo da fala",
-        "mais exigente que o art. 7º",
-        "opinião política do parlamentar"
+        {
+          "texto": "conteúdo da fala",
+          "aprofundamento": "É a segunda porta pela qual o dado sensível entra na transcrição: não a voz em si, mas o que a pessoa diz, quando revela saúde, religião, opinião política ou filiação de alguém. Essa porta não depende de tecnologia de identificação, porque basta transcrever a fala. Ela atinge também terceiros, como quando um orador menciona a filiação sindical de outra pessoa."
+        },
+        {
+          "texto": "mais exigente que o art. 7º",
+          "aprofundamento": "O art. 11 é a regra própria dos dados sensíveis e é mais exigente que o art. 7º, que vale para os dados pessoais em geral. A diferença está na palavra indispensável: sem consentimento, o dado sensível só pode ser tratado quando isso for indispensável para as finalidades listadas. Por isso um item inédito do material, segundo o qual o tratamento de dados sensíveis pelo poder público segue exatamente os mesmos requisitos dos demais dados, tem gabarito errado."
+        },
+        {
+          "texto": "opinião política do parlamentar",
+          "aprofundamento": "A opinião política está no rol dos dados sensíveis do art. 5º, II, e o discurso do parlamentar a expressa por natureza. O tratamento desse dado no registro se apoia na alínea a do art. 11, II, que repete, para os sensíveis, a base da obrigação legal usada no registro público. Para a prova, guarde que a opinião política do parlamentar é dado sensível tratado com base legal, e não dado fora da proteção da lei."
+        }
       ]
     },
     "0.3.0": {
       "t": "Rol e duas portas",
       "prime": "Dado pessoal sensível",
       "chaves": [
-        "Porta 1, a voz como biometria",
-        "o conteúdo da fala",
-        "origem racial ou étnica",
-        "dado genético ou biométrico"
+        {
+          "texto": "Porta 1, a voz como biometria",
+          "aprofundamento": "Pela primeira porta, o dado sensível nasce da técnica: o sistema extrai da voz uma representação capaz de identificar a pessoa. O exemplo é a impressão vocal usada para reconhecer o orador, assunto do Capítulo 1.4. Sem essa extração para identificar alguém, a voz gravada é dado pessoal comum, e não biométrico."
+        },
+        {
+          "texto": "o conteúdo da fala",
+          "aprofundamento": "Pela segunda porta, o dado sensível vem do que é dito, e por isso pode surgir em qualquer sessão, sem que o órgão tenha escolhido coletá-lo. O exemplo da apostila é o depoente que relata a própria doença, e o material do curso cita o depoente de CPI que menciona sua religião. A consequência é que mesmo um sistema de transcrição sem biometria pode tratar dados sensíveis."
+        },
+        {
+          "texto": "origem racial ou étnica",
+          "aprofundamento": "Abre o rol do art. 5º, II, que lista as categorias de dado pessoal sensível: origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, saúde, vida sexual e dado genético ou biométrico. Esses dados só são sensíveis quando vinculados a uma pessoa natural. A pegadinha registrada no material é negar a natureza sensível de um item do rol, como a opinião política."
+        },
+        {
+          "texto": "dado genético ou biométrico",
+          "aprofundamento": "São as últimas categorias do rol do art. 5º, II, e é na de dado biométrico que a voz pode entrar, quando tratada para identificar ou autenticar a pessoa. Como todo o rol, só valem como sensíveis quando vinculadas a uma pessoa natural. Um item inédito do material afirma que a opinião política e o dado biométrico, vinculados a pessoa natural, são dados sensíveis, e o gabarito é certo porque ambos constam do rol."
+        }
       ]
     },
     "0.3.1": {
       "t": "Voz gravada × impressão vocal",
       "prime": "impressão vocal de cada orador",
       "chaves": [
-        "Gravar e transcrever uma fala",
-        "inclui o dado biométrico",
-        "Não é texto da lei brasileira",
-        "Regulamento Geral de Proteção de Dados"
+        {
+          "texto": "Gravar e transcrever uma fala",
+          "aprofundamento": "Do ponto de vista da voz, gravar e transcrever é tratar dado pessoal; a voz só se torna dado sensível quando o sistema guarda a impressão vocal de cada orador para reconhecê-lo depois. Por isso erra o item que diga que toda gravação de voz é dado biométrico. Isso não impede que o conteúdo da fala revele dado sensível, que é outra porta."
+        },
+        {
+          "texto": "inclui o dado biométrico",
+          "aprofundamento": "A lei põe o dado biométrico no rol dos sensíveis do art. 5º, II, mas não diz o que ele é. Essa lacuna obriga a recorrer a uma leitura externa para decidir quando a voz passa a ser biométrica. Um item que afirme que a lei define a impressão vocal como dado biométrico estaria, portanto, errado."
+        },
+        {
+          "texto": "Não é texto da lei brasileira",
+          "aprofundamento": "A regra de que a voz vira dado biométrico quando tratada para identificar ou autenticar alguém é leitura corrente, apoiada em normas estrangeiras, e não texto da lei. A ANPD não publicou, até 10/10/2026, guia específico sobre a voz; o que há é a Tomada de Subsídios sobre dados biométricos, que antecede regulamento previsto para 2026. Até sair esse regulamento, a leitura corrente é a referência para decidir quando a voz é dado biométrico."
+        },
+        {
+          "texto": "Regulamento Geral de Proteção de Dados",
+          "aprofundamento": "É o regulamento da União Europeia cuja definição de dado biométrico, no art. 4º, 14, serve de base à leitura corrente sobre a voz. Como a lei brasileira não define dado biométrico, é essa definição estrangeira que orienta a ideia de que a voz é biométrica quando tratada tecnicamente para identificar alguém. A Tomada de Subsídios sobre dados biométricos, aberta de 2/6 a 1/8/2025, recebeu 1.594 contribuições de 88 participantes."
+        }
       ]
     },
     "0.3.2": {
       "t": "Art. 11: padrão mais exigente",
       "prime": "consentimento específico e destacado",
       "chaves": [
-        "indispensável para as finalidades",
-        "cumprimento de obrigação legal ou regulatória",
-        "padrão é mais exigente",
-        "dar publicidade à dispensa de consentimento"
+        {
+          "texto": "indispensável para as finalidades",
+          "aprofundamento": "Sem consentimento específico e destacado, o dado sensível só pode ser tratado quando isso for indispensável para uma das finalidades das alíneas do inciso II do art. 11. A mesma exigência aparece nos estudos por órgão de pesquisa, em que a lei admite tratar sensíveis sem consentimento, garantida a anonimização sempre que possível. Numa questão da FGV sobre um instituto público de pesquisa que tratava sensíveis sem consentimento, o comentário explica que a anonimização é recomendada, e não obrigatória."
+        },
+        {
+          "texto": "cumprimento de obrigação legal ou regulatória",
+          "aprofundamento": "É a alínea a do art. 11, II, que repete, para dados sensíveis, a base do art. 7º, II, usada no registro público. A diferença é que, aqui, o tratamento sem consentimento ainda precisa ser indispensável. É a base que sustenta a publicação da opinião política dos parlamentares nos discursos."
+        },
+        {
+          "texto": "padrão é mais exigente",
+          "aprofundamento": "A expressão resume a comparação entre as bases do art. 7º, para dados em geral, e as do art. 11, para sensíveis: a palavra indispensável só aparece no segundo. A apostila transforma isso num flashcard que pergunta qual palavra distingue os dois artigos. O erro previsto no material é confundir as duas listas, como se as bases do art. 7º bastassem para o dado sensível."
+        },
+        {
+          "texto": "dar publicidade à dispensa de consentimento",
+          "aprofundamento": "O § 2º do art. 11 cria um dever adicional para órgãos públicos: quando tratam dados sensíveis sem consentimento com base nas alíneas a e b, devem dar publicidade a essa dispensa. É um reforço da transparência, que no poder público já exige informar as hipóteses de tratamento. O gabarito de item inédito do material cita esse dever de publicidade como um dos motivos de o art. 11 ser mais exigente."
+        }
       ]
     },
     "0.3.3": {
       "t": "Opinião política no plenário",
       "prime": "opinião política é dado sensível",
       "chaves": [
-        "se apoia em obrigação legal",
-        "pessoas que não são parlamentares",
-        "convidados, depoentes, servidores e terceiros citados",
-        "tornados encontráveis pela busca"
+        {
+          "texto": "se apoia em obrigação legal",
+          "aprofundamento": "O discurso é feito no exercício do mandato e está sujeito a publicação por dever regimental, e é esse dever que dá base legal ao tratamento da opinião política do parlamentar. Por isso a apostila afirma que não há conflito entre o caráter sensível da opinião política e a publicação do discurso. Um item inédito do material que condiciona o registro ao consentimento de cada orador tem gabarito errado."
+        },
+        {
+          "texto": "pessoas que não são parlamentares",
+          "aprofundamento": "A apostila desloca para esse grupo o cuidado com dados sensíveis, porque a fala do parlamentar tem apoio no dever regimental ligado ao mandato. O relato de quem não exerce mandato, como o cidadão que conta a doença do filho numa audiência, também é capturado pela transcrição e pode expor dado sensível dele ou de outra pessoa."
+        },
+        {
+          "texto": "convidados, depoentes, servidores e terceiros citados",
+          "aprofundamento": "A lista mostra que o grupo inclui quem nem falou na sessão: o terceiro citado no discurso de outro orador também é titular. Por isso a menção à filiação sindical de alguém, feita por um orador, já pode ser dado sensível desse terceiro. A lista coincide com a dos titulares do registro na tabela da apostila, que inclui também os deputados."
+        },
+        {
+          "texto": "tornados encontráveis pela busca",
+          "aprofundamento": "O risco não está só em transcrever, mas em indexar: a transcrição automática captura tudo, e o sistema de busca torna tudo encontrável. Assim, relatos de audiência, como a doença de um filho ou a religião de um depoente, passam a ser achados por qualquer pesquisa. Um sistema que indexa discursos e associa a cada parlamentar suas posições políticas também está tratando dados sensíveis."
+        }
       ]
     },
     "0.4": {
       "t": "Agentes, nuvem e transferência",
       "prime": "o órgão continua controlador",
       "chaves": [
-        "fornecedor é operador",
-        "Portaria DG nº 227/2025",
-        "transferência internacional",
-        "IA em nuvem pública"
+        {
+          "texto": "fornecedor é operador",
+          "aprofundamento": "Quando a transcrição é feita por serviço de terceiro, o fornecedor que processa o áudio é operador: trata os dados em nome do controlador e segue as instruções dele. O órgão que decide gravar e registrar continua sendo o controlador. Um item inédito do material afirma que, ao contratar transcrição em nuvem, o órgão transfere ao fornecedor a condição de controlador, e o gabarito é errado."
+        },
+        {
+          "texto": "Portaria DG nº 227/2025",
+          "aprofundamento": "É a norma interna que leva as regras de proteção de dados ao uso de IA na Câmara, e a apostila registra que seu texto foi lido em 10/10/2026. Ela traz a privacidade como princípio, a orientação de evitar dados pessoais em IA e a exigência de autorização prévia para usar nuvem pública. Foi publicada junto com a Portaria DG nº 226, que institui a Política de Governança de Dados, cujo conteúdo a apostila não leu."
+        },
+        {
+          "texto": "transferência internacional",
+          "aprofundamento": "Há transferência internacional quando os dados pessoais são enviados a país estrangeiro ou a organismo internacional de que o país seja membro, conforme o art. 5º, XV. Processar em servidores no exterior os áudios com dados pessoais já configura essa transferência, que só é permitida nas hipóteses previstas em lei. O mnemônico da apostila é saiu do país, art. 33."
+        },
+        {
+          "texto": "IA em nuvem pública",
+          "aprofundamento": "A expressão vem do art. 8º da norma interna, que veda submeter dados pessoais, mesmo anonimizados, a IA em nuvem pública sem autorização prévia. A apostila registra, como serviço de transcrição em uso, um modelo Whisper por API, integrado ao sistema interno. A fonte, porém, não localizou o provedor da API nem o local de processamento dos dados, o que impede saber como essas regras se aplicam ao caso."
+        }
       ]
     },
     "0.4.0": {
       "t": "Controlador, operador, encarregado, ANPD",
       "prime": "quem decide sobre o tratamento",
       "chaves": [
-        "em nome do controlador",
-        "canal de comunicação com os titulares",
-        "Resolução CD/ANPD nº 18/2024",
-        "autarquia de natureza especial",
-        "art. 55-A da LGPD"
+        {
+          "texto": "em nome do controlador",
+          "aprofundamento": "É o traço que define o operador: ele realiza o tratamento por conta de outro, e não por decisão própria. O art. 39 completa a ideia ao mandar o operador seguir as instruções do controlador. Um item inédito do material afirma que o operador pode definir livremente novas finalidades para os dados recebidos, e está errado, porque as decisões sobre o tratamento cabem ao controlador."
+        },
+        {
+          "texto": "canal de comunicação com os titulares",
+          "aprofundamento": "Essa é a função do encarregado, prevista no art. 5º, VIII, e no art. 41: servir de ponte entre o controlador, os titulares e a ANPD. Ele não decide sobre o tratamento, e um item da Cebraspe que atribuía as decisões ao controlador, e não ao encarregado, é explicado pela apostila exatamente assim. O mnemônico do material fecha os três papéis: controlador decide; operador executa; encarregado conversa."
+        },
+        {
+          "texto": "Resolução CD/ANPD nº 18/2024",
+          "aprofundamento": "É o regulamento da ANPD sobre a atuação do encarregado. Por ela, o encarregado pode ser pessoa natural ou jurídica e pode ser alguém de dentro ou de fora da organização. A identidade e os contatos do encarregado devem ser divulgados publicamente, exigência ligada ao art. 41, § 1º."
+        },
+        {
+          "texto": "autarquia de natureza especial",
+          "aprofundamento": "Desde a Lei nº 14.460/2022, a ANPD era autarquia de natureza especial. A Lei nº 15.352, de 25 de fevereiro de 2026, passou a denominá-la Agência Nacional de Proteção de Dados, submetida ao regime das agências reguladoras e vinculada ao Ministério da Justiça e Segurança Pública. Pela fonte, com data de 10/10/2026, item que apresente a ANPD como órgão da Presidência da República está desatualizado."
+        },
+        {
+          "texto": "art. 55-A da LGPD",
+          "aprofundamento": "É o dispositivo que trata da ANPD, na redação dada pela Lei nº 15.352/2026, resultado da conversão da Medida Provisória nº 1.317/2025. A estrutura regimental da agência foi aprovada pelo Decreto nº 12.881, de 18 de março de 2026. A sigla ANPD continua a mesma, embora o nome por extenso tenha mudado."
+        }
       ]
     },
     "0.4.1": {
       "t": "Contratar não transfere responsabilidade",
       "prime": "o órgão continua controlador",
       "chaves": [
-        "responde solidariamente",
-        "não de forma subsidiária",
-        "seguir as instruções do controlador",
-        "passa a responder como controlador",
-        "estar no contrato"
+        {
+          "texto": "responde solidariamente",
+          "aprofundamento": "Pelo art. 42, § 1º, I, o operador responde solidariamente quando descumpre a legislação de proteção de dados ou deixa de seguir as instruções lícitas do controlador. Responder solidariamente significa responder junto com o controlador. Na transcrição em nuvem, o fornecedor que descumpre as instruções do órgão responde ao lado dele."
+        },
+        {
+          "texto": "não de forma subsidiária",
+          "aprofundamento": "A distinção já apareceu em item da Cebraspe que atribuía ao operador responsabilidade subsidiária ao controlador pelo dano causado ao descumprir a legislação de proteção de dados. O comentário corrige: nesse caso, o operador responde solidariamente, pelo art. 42, § 1º, I. Por isso, ao ler sobre a responsabilidade do operador, confira se o item fala em solidária ou em subsidiária."
+        },
+        {
+          "texto": "seguir as instruções do controlador",
+          "aprofundamento": "O art. 39 manda o operador tratar os dados segundo as instruções do controlador, e o controlador tem o dever de verificar se elas são cumpridas. Por isso contratar o serviço não transfere a responsabilidade: o órgão continua controlador e precisa acompanhar o que o fornecedor faz. Num item inédito do material, o fornecedor que usou os áudios para treinar modelos comerciais sem previsão contratual descumpriu esse dever e o princípio da finalidade."
+        },
+        {
+          "texto": "passa a responder como controlador",
+          "aprofundamento": "Se o fornecedor decide, por conta própria, usar o áudio para outro fim, deixa de agir como operador naquele tratamento e passa a responder como controlador dele. A regra vem do Guia Orientativo da ANPD sobre agentes de tratamento, citado pela apostila. Isso confirma que controlador é quem toma as decisões referentes ao tratamento."
+        },
+        {
+          "texto": "estar no contrato",
+          "aprofundamento": "Guardar o áudio, por quanto tempo e usá-lo ou não para treinar os modelos do fornecedor são decisões sobre o tratamento, e por isso precisam constar do contrato. Como as políticas dos fornecedores variam, é o contrato que fixa as instruções do controlador ao operador. A fonte não localizou o provedor da API de transcrição nem os termos contratuais sobre guarda e uso do áudio."
+        }
       ]
     },
     "0.4.2": {
       "t": "Portaria DG nº 227/2025",
       "prime": "veda submeter dados pessoais",
       "chaves": [
-        "IA em nuvem pública",
-        "Gestor de Dados e do Encarregado",
-        "Nuvem pública (art. 2º, XII)",
-        "Nuvem privada (art. 2º, XIII)",
-        "evitar o uso de dados pessoais"
+        {
+          "texto": "IA em nuvem pública",
+          "aprofundamento": "O art. 8º da Portaria DG nº 227/2025 veda submeter dados pessoais a IA em nuvem pública sem autorização prévia, e a vedação alcança até os dados anonimizados. Isso vai além da lei geral, para a qual o dado anonimizado não é dado pessoal, salvo reversão. Uma confusão provável é trocar o objeto das regras: o art. 8º trata de IA em nuvem pública, e o art. 19 é que veda tratar dados com restrição de acesso em nuvem pública."
+        },
+        {
+          "texto": "Gestor de Dados e do Encarregado",
+          "aprofundamento": "São as duas figuras cuja autorização prévia a Portaria DG nº 227/2025 exige para que dados pessoais, mesmo anonimizados, sejam submetidos a IA em nuvem pública. Como a autorização é prévia, não basta comunicar depois do uso. Na lei geral, o encarregado é a pessoa indicada como canal de comunicação com os titulares e com a ANPD."
+        },
+        {
+          "texto": "Nuvem pública (art. 2º, XII)",
+          "aprofundamento": "A norma interna define nuvem pública como a de provedor externo, com infraestrutura compartilhada, esteja ela dentro ou fora do país. O critério, portanto, não é a localização, e sim o provedor externo e o compartilhamento da infraestrutura. Por isso um serviço em servidor no país pode ser nuvem pública para essa norma, ainda que não haja transferência internacional."
+        },
+        {
+          "texto": "Nuvem privada (art. 2º, XIII)",
+          "aprofundamento": "É o ambiente dedicado e isolado, em território nacional ou sob soberania controlada pela Câmara. Ao contrário da nuvem pública, o critério combina isolamento do ambiente e controle sobre o território ou a soberania. A distinção importa porque as vedações dos arts. 8º e 19 da norma interna se dirigem à nuvem pública."
+        },
+        {
+          "texto": "evitar o uso de dados pessoais",
+          "aprofundamento": "O art. 6º da Portaria DG nº 227/2025 manda evitar o uso de dados pessoais por sistemas de IA, em linha com o princípio da necessidade. A mesma norma põe a privacidade entre seus princípios, no art. 4º, II. É uma diretriz geral, distinta das vedações específicas dos arts. 8º e 19 sobre nuvem pública."
+        }
       ]
     },
     "0.4.3": {
       "t": "Compartilhamento e transferência internacional",
       "prime": "transferência internacional (art. 5º, XV)",
       "chaves": [
-        "grau de proteção adequado",
-        "cláusulas contratuais específicas",
-        "autorização da autoridade nacional",
-        "Resolução CD/ANPD nº 19/2024",
-        "modelo de pesos abertos"
+        {
+          "texto": "grau de proteção adequado",
+          "aprofundamento": "É a primeira hipótese do art. 33 para a transferência internacional: o país ou organismo de destino oferece grau de proteção adequado ao da lei brasileira. Nesse caso, a garantia vem do próprio destino, e não de cláusulas ou autorizações caso a caso. Sem esse grau de proteção no destino, o controlador precisa recorrer a outra hipótese, como garantias contratuais ou autorização da autoridade nacional."
+        },
+        {
+          "texto": "cláusulas contratuais específicas",
+          "aprofundamento": "Fazem parte da hipótese do art. 33, II, em que o próprio controlador oferece e comprova garantias de cumprimento da lei. Ao lado delas, a lei menciona as cláusulas-padrão contratuais e as normas corporativas globais. É o caminho que depende do contrato com quem processa o áudio fora do país."
+        },
+        {
+          "texto": "autorização da autoridade nacional",
+          "aprofundamento": "É a hipótese do art. 33, V: a transferência internacional ocorre porque a autoridade nacional a autorizou. Diferentemente das hipóteses de proteção adequada e de garantias do controlador, aqui a base é um ato da autoridade. Para órgão público, o inciso VII ainda admite a transferência por necessidade para política pública ou atribuição legal, com a publicidade do art. 23, I."
+        },
+        {
+          "texto": "Resolução CD/ANPD nº 19/2024",
+          "aprofundamento": "É o regulamento da ANPD sobre transferência internacional de dados, que também aprovou as cláusulas-padrão contratuais. Essas cláusulas são uma das garantias que o controlador pode oferecer e comprovar para enviar dados ao exterior. Não a confunda com as outras resoluções do capítulo: a nº 15/2024 trata da comunicação de incidentes, e a nº 18/2024, do encarregado."
+        },
+        {
+          "texto": "modelo de pesos abertos",
+          "aprofundamento": "É a alternativa técnica à nuvem que a apostila aponta: executar o modelo em máquina do próprio órgão, de modo que o áudio não sai. Sem processamento em servidor estrangeiro, deixa de haver transferência internacional para esse tratamento. Por isso a apostila diz que escolher entre nuvem e execução local é também uma decisão de proteção de dados."
+        }
       ]
     },
     "0.5": {
       "t": "Direitos do titular e guarda",
       "prime": "direito geral de apagar",
       "chaves": [
-        "caminho regimental",
-        "guarda mínima",
-        "pedir revisão",
-        "Decisões tomadas só por máquina"
+        {
+          "texto": "caminho regimental",
+          "aprofundamento": "É a via própria do registro de debates para atender o pedido de correção do titular: retificação da ata e errata, tema do Capítulo 2.2. O direito de corrigir dados, previsto no art. 18, existe, mas no registro ele se exerce por esse procedimento. O caminho regimental resolve a correção, e não a eliminação da fala publicada."
+        },
+        {
+          "texto": "guarda mínima",
+          "aprofundamento": "A expressão resume o tratamento dado a tudo o que o processo de registro produz além do texto oficial, como a cópia do áudio que fica no servidor do fornecedor. Essas cópias não têm a justificativa do registro e devem ser mantidas só pelo tempo necessário. Na prática, isso se traduz em prazos de retenção definidos para os arquivos brutos."
+        },
+        {
+          "texto": "pedir revisão",
+          "aprofundamento": "O art. 20 dá ao titular o direito de pedir revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses. Na redação atual, dada pela Lei nº 13.853/2019, a lei não exige que essa revisão seja feita por pessoa natural."
+        },
+        {
+          "texto": "Decisões tomadas só por máquina",
+          "aprofundamento": "São as decisões em que nenhum humano interfere, como um filtro de IA que descarta manifestações de cidadãos no portal de participação sem ninguém conferir. A LGPD não proíbe esse tipo de decisão pelo poder público: apenas a submete às suas regras, entre elas o direito de revisão."
+        }
       ]
     },
     "0.5.0": {
@@ -234,81 +498,180 @@
       "prime": "retificação da ata e errata",
       "chaves": [
         "confirmar a existência de tratamento",
-        "corrigir dados incompletos, inexatos ou desatualizados",
-        "Lei de Acesso à Informação",
-        "o registro é público"
+        {
+          "texto": "corrigir dados incompletos, inexatos ou desatualizados",
+          "aprofundamento": "É o direito do art. 18 mais ligado ao trabalho de revisão, porque um erro de transcrição produz justamente um dado inexato sobre quem falou. No registro de debates, esse pedido não segue um rito próprio da lei: resolve-se pela retificação da ata e pela errata. O direito conversa com o princípio da qualidade dos dados, que garante exatidão e atualização."
+        },
+        {
+          "texto": "Lei de Acesso à Informação",
+          "aprofundamento": "No poder público, os prazos e procedimentos para o exercício dos direitos do titular seguem legislação específica, como a Lei de Acesso à Informação, por força do art. 23, § 3º. Ou seja, a lei de proteção de dados garante os direitos, mas o rito do pedido feito a um órgão público pode vir de outra lei. É mais um ponto de contato entre as duas leis, já que o próprio art. 23 se refere aos entes públicos indicados na Lei de Acesso à Informação."
+        },
+        {
+          "texto": "o registro é público",
+          "aprofundamento": "Para o pedido de acesso ao que foi registrado, a solução é simples: o registro dos debates é público, e o titular já tem acesso ao texto. Essa publicidade, porém, não alcança sessões secretas, cuja ata é lacrada, nem documentos reservados. E ser público não libera o uso, porque o tratamento de dado de acesso público continua preso à finalidade, à boa-fé e ao interesse público que justificaram a divulgação."
+        }
       ]
     },
     "0.5.1": {
       "t": "Eliminação × conservação",
       "prime": "direito geral de apagar",
       "chaves": [
-        "art. 16 manda eliminar os dados",
-        "conservação para cumprir obrigação legal",
-        "desnecessários, excessivos",
-        "Esta é a linha mais cobrável",
-        "guarda-se o mínimo"
+        {
+          "texto": "art. 16 manda eliminar os dados",
+          "aprofundamento": "A regra geral do art. 16 é eliminar os dados pessoais depois que o tratamento termina. Ela tem exceções: a conservação é autorizada, entre outros casos, para cumprir obrigação legal ou regulatória e para estudo por órgão de pesquisa. Um item da Cebraspe reproduziu essa regra com a exceção do estudo por órgão de pesquisa, e a apostila o comenta como reprodução do art. 16."
+        },
+        {
+          "texto": "conservação para cumprir obrigação legal",
+          "aprofundamento": "É a exceção do art. 16, I, que sustenta a guarda do texto publicado dos debates como registro permanente. Como o registro existe por dever legal, a mesma obrigação que autoriza tratá-lo também autoriza conservá-lo. Por isso o titular não pode exigir a eliminação de fala registrada em sessão pública, e erra o item que trate o direito de eliminação como oponível a qualquer tratamento."
+        },
+        {
+          "texto": "desnecessários, excessivos",
+          "aprofundamento": "O art. 18, IV, dá ao titular o direito de pedir anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei. É uma eliminação limitada a esses casos, que não alcança o registro oficial mantido por obrigação legal. Já o direito de eliminação do art. 18, VI, se refere a dados tratados com consentimento e ressalva o art. 16."
+        },
+        {
+          "texto": "Esta é a linha mais cobrável",
+          "aprofundamento": "É a avaliação da própria apostila sobre o quadro de pedidos do titular: entre correção, eliminação e acesso, a linha da eliminação de fala publicada é a mais cobrável. O ponto é que não existe, na lei, direito geral de apagar o registro oficial do que se disse em sessão pública. Um item inédito do material testa isso com um depoente que pede a eliminação de sua fala em audiência pública, e o gabarito é errado."
+        },
+        {
+          "texto": "guarda-se o mínimo",
+          "aprofundamento": "É a regra para os subprodutos, que não herdam a justificativa de conservação do texto oficial. Um item inédito do material descreve um órgão que mantém por tempo indeterminado, no servidor do fornecedor, cópias de áudios e rascunhos sem finalidade definida, e o gabarito é errado. O comentário explica que a publicidade do texto final não justifica a guarda ilimitada de subprodutos."
+        }
       ]
     },
     "0.5.2": {
       "t": "Decisões automatizadas: art. 20",
       "prime": "revisão de decisões tomadas unicamente",
       "chaves": [
-        "tratamento automatizado",
-        "a decisão final é humana",
-        "segredos comercial e industrial",
-        "informações claras e adequadas"
+        {
+          "texto": "tratamento automatizado",
+          "aprofundamento": "O art. 20 só alcança decisões tomadas unicamente com base em tratamento automatizado que afetem os interesses do titular. A palavra unicamente funciona como filtro: se há decisão humana no fim, a hipótese se afasta. Não confunda esse direito com a portabilidade do art. 18, V, que tem outra finalidade."
+        },
+        {
+          "texto": "a decisão final é humana",
+          "aprofundamento": "No fluxo de registro, a decisão final é humana, como mostra o Capítulo 2.2, e isso afasta a hipótese do art. 20. O artigo passa a importar se algum sistema decidir sozinho algo que atinja pessoas."
+        },
+        {
+          "texto": "segredos comercial e industrial",
+          "aprofundamento": "São o limite do dever de informação do art. 20, § 1º: o controlador explica critérios e procedimentos da decisão automatizada, mas sem expor segredo comercial ou industrial. Por isso a lei não garante abertura irrestrita do código-fonte do sistema."
+        },
+        {
+          "texto": "informações claras e adequadas",
+          "aprofundamento": "O art. 20, § 1º, obriga o controlador a fornecer, sempre que solicitado, informações claras e adequadas sobre os critérios e procedimentos da decisão automatizada. É o complemento do direito de revisão, pois sem saber como a decisão foi tomada o titular dificilmente consegue contestá-la."
+        }
       ]
     },
     "0.6": {
       "t": "Segurança, incidentes, sanções, governança",
       "prime": "dever de segurança",
       "chaves": [
-        "desde a concepção do sistema",
-        "risco ou dano relevante",
-        "sanções aplicáveis a órgãos públicos",
-        "instrumentos de governança"
+        {
+          "texto": "desde a concepção do sistema",
+          "aprofundamento": "O dever de segurança não começa depois que o sistema de transcrição está funcionando: as medidas devem ser observadas desde a fase de concepção do produto ou do serviço até a sua execução. Para um órgão que contrata IA, isso significa avaliar os riscos já antes de contratar e no desenho do sistema. Erra o item que trate a segurança como preocupação posterior à implantação."
+        },
+        {
+          "texto": "risco ou dano relevante",
+          "aprofundamento": "É o limiar que torna obrigatória a comunicação de um incidente de segurança: o dever recai sobre o incidente que possa acarretar risco ou dano relevante. Nesse caso, o controlador deve avisar a autoridade nacional e o titular, conforme o art. 48."
+        },
+        {
+          "texto": "sanções aplicáveis a órgãos públicos",
+          "aprofundamento": "O art. 52, § 3º, separa, dentro da lista geral de sanções da lei, as que podem atingir entidades e órgãos públicos. Ficam de fora as multas, dos incisos II e III. Numa questão da FCC, a alternativa correta era justamente a que aplicava aos órgãos públicos as sanções listadas, exceto as multas."
+        },
+        {
+          "texto": "instrumentos de governança",
+          "aprofundamento": "A apostila aponta três instrumentos de governança: o registro das operações de tratamento (art. 37), o relatório de impacto à proteção de dados (art. 38) e o programa de governança e boas práticas (art. 50). Eles ajudam o controlador a demonstrar medidas eficazes de cumprimento, como pede o princípio da responsabilização e prestação de contas."
+        }
       ]
     },
     "0.6.0": {
       "t": "Segurança desde a concepção",
       "prime": "desde a fase de concepção",
       "chaves": [
-        "medidas de segurança, técnicas e administrativas",
-        "proteção de dados desde a concepção",
-        "acessos não autorizados"
+        {
+          "texto": "medidas de segurança, técnicas e administrativas",
+          "aprofundamento": "O art. 46 dirige o dever a todos os agentes de tratamento, e não só ao controlador, de modo que o operador que processa o áudio também está obrigado. A lei combina medidas técnicas e administrativas, de modo que não basta a tecnologia sem regras e procedimentos internos. Os tipos de medida para pipelines de áudio e transcrição ficam para o Capítulo 4.3."
+        },
+        {
+          "texto": "proteção de dados desde a concepção",
+          "aprofundamento": "É o nome que a apostila dá ao § 2º do art. 46: a segurança é pensada ao desenhar o sistema, e não depois de pronto. A obrigação vai da concepção do produto ou serviço até a sua execução, ou seja, acompanha todo o ciclo. Um item inédito do material reproduz esse parágrafo e tem gabarito certo."
+        },
+        {
+          "texto": "acessos não autorizados",
+          "aprofundamento": "O art. 46 protege os dados de acessos não autorizados e também de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou qualquer forma de tratamento inadequado ou ilícito. Ou seja, o dever cobre tanto o ato deliberado quanto o acidente. Se o incidente ocorrer e puder causar risco ou dano relevante, entra o dever de comunicação do art. 48."
+        }
       ]
     },
     "0.6.1": {
       "t": "Comunicação de incidentes",
       "prime": "comunicar à autoridade nacional",
       "chaves": [
-        "risco ou dano relevante",
-        "três dias úteis",
-        "Resolução CD/ANPD nº 15/2024",
-        "no mínimo, cinco anos",
-        "sem demora injustificada"
+        {
+          "texto": "risco ou dano relevante",
+          "aprofundamento": "Quando o incidente atinge esse patamar, o § 1º do art. 48 define o conteúdo da comunicação: natureza dos dados afetados, titulares envolvidos, medidas técnicas e de segurança utilizadas, riscos, motivos de eventual demora e medidas adotadas. A comunicação deve ser feita em prazo razoável, definido pela autoridade nacional."
+        },
+        {
+          "texto": "três dias úteis",
+          "aprofundamento": "É o prazo que a Resolução CD/ANPD nº 15/2024 fixou para a comunicação do incidente, contado do conhecimento do incidente pelo controlador. A lei fala apenas em prazo razoável definido pela autoridade nacional, e a resolução fixou esse número. A fonte liga o prazo à comunicação pelo controlador e não diz que ele vale também para o aviso aos titulares, por isso não estenda a regra."
+        },
+        {
+          "texto": "Resolução CD/ANPD nº 15/2024",
+          "aprofundamento": "É o Regulamento de Comunicação de Incidentes da ANPD. Além do prazo de três dias úteis para o controlador comunicar o incidente, ela exige que o operador informe o controlador sem demora injustificada. Também manda registrar os incidentes por, no mínimo, cinco anos."
+        },
+        {
+          "texto": "no mínimo, cinco anos",
+          "aprofundamento": "É o prazo mínimo que a Resolução CD/ANPD nº 15/2024 fixa para o registro dos incidentes de segurança. Não se confunde com o prazo de três dias úteis, que é para comunicar o incidente. Esse registro responde à pergunta prática da responsabilização: há registro do que foi feito com os dados?"
+        },
+        {
+          "texto": "sem demora injustificada",
+          "aprofundamento": "É o padrão de tempo que a Resolução CD/ANPD nº 15/2024 impõe ao operador para informar o controlador sobre um incidente. O prazo de três dias úteis é do controlador e conta do conhecimento do incidente por ele. Na transcrição em nuvem, isso significa que o fornecedor precisa avisar o órgão sem demora, para que ele cumpra o próprio prazo."
+        }
       ]
     },
     "0.6.2": {
       "t": "Sanções ao poder público",
       "prime": "aplicam a entidades e órgãos públicos",
       "chaves": [
-        "advertência, publicização da infração",
-        "As multas, dos incisos II e",
-        "não estão nessa lista",
-        "Resolução CD/ANPD nº 4/2023",
-        "suspensão do banco de dados"
+        {
+          "texto": "advertência, publicização da infração",
+          "aprofundamento": "São as primeiras sanções da lista do art. 52 aplicável a órgãos públicos, nos incisos I e IV. A publicização ocorre depois de devidamente apurada e confirmada a ocorrência da infração."
+        },
+        {
+          "texto": "As multas, dos incisos II e",
+          "aprofundamento": "As multas dos incisos II e III do art. 52 são as sanções que não se aplicam a órgãos públicos. A razão aparece no próprio inciso II, que fala em faturamento da pessoa jurídica de direito privado. A pegadinha provável é o item que diga que órgãos públicos estão sujeitos à multa de até 2% do faturamento."
+        },
+        {
+          "texto": "não estão nessa lista",
+          "aprofundamento": "A expressão marca a exclusão das multas do rol do § 3º do art. 52, que lista as sanções cabíveis contra entidades e órgãos públicos. Isso não deixa o órgão sem consequência: ele continua sujeito a advertência, publicização, bloqueio e eliminação dos dados, suspensão e proibição de tratamento. O § 3º ainda ressalva que as sanções se aplicam sem prejuízo das Leis nº 8.112/1990, 8.429/1992 e 12.527/2011."
+        },
+        {
+          "texto": "Resolução CD/ANPD nº 4/2023",
+          "aprofundamento": "É o regulamento da ANPD que trata da dosimetria, isto é, dos critérios para graduar as sanções. Uma questão de concurso reproduzida na apostila lembra que a condição econômica do infrator é parâmetro de dosimetria. O comentário da mesma questão acrescenta que o teto de R$ 50 milhões vale por infração."
+        },
+        {
+          "texto": "suspensão do banco de dados",
+          "aprofundamento": "Está entre as sanções aplicáveis a órgãos públicos, ao lado da suspensão do tratamento e da proibição de atividades de tratamento. Pelo comentário de uma questão reproduzida na apostila, a suspensão do banco de dados e do tratamento é prorrogável por igual período. O mesmo comentário diz que as suspensões e a proibição só vêm depois de outras sanções."
+        }
       ]
     },
     "0.6.3": {
       "t": "Governança e lacunas da Câmara",
       "prime": "instrumentos de governança",
       "chaves": [
-        "Registro das operações de tratamento",
-        "Relatório de impacto à proteção de",
-        "Programa de governança e boas práticas",
-        "tratamento de alto risco"
+        {
+          "texto": "Registro das operações de tratamento",
+          "aprofundamento": "Previsto no art. 37, é o instrumento que documenta as operações de tratamento feitas com os dados pessoais. Ele responde à pergunta prática do princípio da responsabilização: há registro do que foi feito com os dados?"
+        },
+        {
+          "texto": "Relatório de impacto à proteção de",
+          "aprofundamento": "O RIPD, definido no art. 5º, XVII, descreve os processos de tratamento, os riscos às liberdades civis e as medidas de mitigação. Pelo art. 38, a ANPD pode determinar sua elaboração. A fonte não localizou eventual relatório de impacto sobre a transcrição automática."
+        },
+        {
+          "texto": "Programa de governança e boas práticas",
+          "aprofundamento": "É o terceiro instrumento de governança que a apostila aponta, previsto no art. 50. Junto com o registro das operações e o relatório de impacto, ajuda o controlador a demonstrar medidas eficazes de cumprimento. A Portaria DG nº 226, de 23/12/2025, instituiu a Política de Governança de Dados, mas a apostila não leu seu conteúdo."
+        },
+        {
+          "texto": "tratamento de alto risco",
+          "aprofundamento": "É o caso em que o relatório de impacto à proteção de dados é recomendável. O exemplo do material é a análise em larga escala de discursos com dados sensíveis, como a de um sistema que associa a cada parlamentar suas posições políticas. Nesse cenário, o relatório deve descrever os riscos às liberdades civis e as medidas de mitigação."
+        }
       ]
     }
   }

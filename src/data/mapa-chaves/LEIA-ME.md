@@ -31,9 +31,7 @@ Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`
 - RF 4.2: 137 chaves com aprofundamento; 8 pendentes.
 - DA 2.2: 97 chaves com aprofundamento; 6 pendentes.
 - DA 2.1: 208 chaves com aprofundamento; 3 pendentes.
-
-### Em andamento (redação interrompida pelo limite de uso; retomar)
-RF 4.1.
+- RF 4.1: 121 chaves com aprofundamento; 2 pendentes.
 
 ### Pendentes (fonte insuficiente ou divergente)
 - CP 11 · 0.4.2 "período de dois anos": a fonte não diz nada além da síntese.
@@ -53,3 +51,6 @@ RF 4.1.
 - DA 2.1 · 0.2.3 "zona de certeza positiva": a fonte só diz que as zonas de certeza existem, o que a síntese já traz.
 - DA 2.1 · 0.3.0 "único atributo universal": o Legislativo Facilitado diz que só a presunção de legitimidade está em todos os atos; a Estratégia inclui a tipicidade. Divergência a resolver.
 - DA 2.1 · 0.6.1 "ato posterior, de competência diferente": a exigência de competência diferente aparece numa aula só.
+- RF 4.1 · 0.1.2 "o livre acesso": a fonte só diz que é um dos princípios fora do quadro do capítulo.
+- RF 4.1 · 0.5.0 "confirmar a existência de tratamento": a fonte só lista o direito no art. 18.
+- Observação: em RF 4.1 · 0.6.1 "três dias úteis", a fonte do tópico atribui o número à Resolução CD/ANPD nº 15/2024 (a lei fala em prazo razoável definido pela autoridade). Isso ajuda a resolver a pendência de RF 4.3 · 0.5.3.
