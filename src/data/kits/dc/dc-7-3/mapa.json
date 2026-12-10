@@ -1,0 +1,683 @@
+{
+  "topico": "dc-7-3",
+  "materia": "dc",
+  "centro": "RICD: Deputados (arts. 226 a 251)",
+  "ramos": [
+    {
+      "id": "kit-dc-7-3-2026-12-08-r1",
+      "t": "Exercício do mandato (Capítulo I)",
+      "x": {
+        "e": "Capítulo I do Título VII: reúne o que o Deputado deve fazer e pode fazer no mandato (comparecer, registrar presença, comunicar afastamentos e declarar bens), as imunidades e proibições, a perda de cargos de bancada e os serviços aos ex-Deputados.",
+        "src": "RICD arts. 226 a 234"
+      },
+      "f": [
+        {
+          "id": "kit-dc-7-3-2026-12-08-r1.1",
+          "t": "Comparecimento, direitos e registro de presença",
+          "x": {
+            "e": "Trata do dever de se apresentar à Câmara, do rol de direitos de atuação, de como se registra o comparecimento e da participação remota da Deputada gestante.",
+            "src": "RICD arts. 226, 227 e 227-A"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.1.1",
+              "t": "Dever de apresentar-se à Câmara",
+              "x": {
+                "e": "O Deputado deve se apresentar durante a sessão legislativa ordinária ou extraordinária: às sessões do Plenário, às reuniões das Comissões de que seja membro e às sessões conjuntas do Congresso Nacional.",
+                "src": "RICD art. 226, caput"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.1.2",
+              "t": "Direitos de atuação interna (incisos I, III e IV)",
+              "x": {
+                "e": "Direitos de dentro da Casa: oferecer proposições, discutir e deliberar, integrar o Plenário e os demais colegiados (votando e sendo votado), falar, integrar Comissões e representações externas e cumprir missão autorizada.",
+                "src": "RICD art. 226, I, III e IV"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.1.3",
+              "t": "Direitos de atuação externa (incisos II, V e VI)",
+              "x": {
+                "e": "Direitos que projetam o mandato para fora: encaminhar, através da Mesa, pedidos escritos de informação a Ministro de Estado (II); promover, perante \"quaisquer autoridades, entidades ou órgãos da administração federal, estadual ou municipal, direta ou indireta e fundacional\", os interesses públicos ou reivindicações coletivas \"de âmbito nacional ou das comunidades representadas\" (V); e realizar outros cometimentos inerentes ao exercício do mandato ou atender a obrigações político-partidárias decorrentes da representação (VI).",
+                "src": "RICD art. 226, II, V e VI"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.1.4",
+              "t": "Registro diário do comparecimento",
+              "x": {
+                "e": "O comparecimento efetivo é registrado diariamente, sob responsabilidade da Mesa e da presidência das Comissões. O meio muda conforme o ambiente: sessão de debates (lista ou registro eletrônico), sessão de deliberação (registro eletrônico até o encerramento da Ordem do Dia, a pauta de votação da sessão; glossário, ou lista se o sistema falhar) e Comissões (controle de presença).",
+                "src": "RICD art. 227, I a III"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.1.5",
+              "t": "Participação remota da Deputada gestante",
+              "x": {
+                "e": "Regra especial para a Deputada gestante: a partir da 30ª semana ou com atestado médico, participa por áudio e vídeo, registra presença e vota de forma remota, nos termos de Ato da Mesa. O direito também alcança quem volta da licença-gestante, por até 180 dias consecutivos contados do início da licença.",
+                "src": "RICD art. 227-A, caput e parágrafo único (Resolução nº 2/2023)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r1.2",
+          "t": "Comunicações, declaração de bens e afastamento para cargo",
+          "x": {
+            "e": "Três deveres de comunicação ou declaração: afastar-se do país, declarar bens e fontes de renda, e comunicar o afastamento para os cargos do art. 56, I, da CF e o retorno.",
+            "src": "RICD arts. 228 a 230"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.2.1",
+              "t": "Afastamento do território nacional",
+              "x": {
+                "e": "Para sair do território nacional basta dar prévia ciência à Câmara, pela Presidência, informando a natureza e a duração estimada. É comunicação prévia, e o texto não fala em autorização.",
+                "src": "RICD art. 228"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.2.2",
+              "t": "Declaração de bens e fontes de renda",
+              "x": {
+                "e": "A declaração de bens e de fontes de renda é entregue à Mesa para efeito de posse e antes do fim do mandato. Descumprir o preceito é infração ao Código de Ética e Decoro Parlamentar.",
+                "src": "RICD art. 229"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.2.3",
+              "t": "Comunicação do afastamento para cargo do art. 56, I, da CF",
+              "x": {
+                "e": "Quem deixa o mandato para assumir cargo referido no art. 56, I, da CF comunica por escrito à Casa, tanto ao sair (apresentando o ato de nomeação e o termo de posse) quanto ao reassumir (apresentando o ato de exoneração).",
+                "src": "RICD art. 230, caput, §§ 1º e 2º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.2.4",
+              "t": "Prazo para reassumir e situação do suplente",
+              "x": {
+                "e": "Exonerado do cargo, o Deputado tem quinze dias para reassumir o mandato; a omissão tipifica falta de decoro parlamentar. Enquanto não houver a comunicação do retorno, o suplente em exercício participa normalmente de debates e votações.",
+                "src": "RICD art. 230, §§ 3º e 4º"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r1.3",
+          "t": "Imunidades e prerrogativas no RICD",
+          "x": {
+            "e": "Imunidades e prerrogativas do art. 231: dever de observar as normas, inviolabilidade, prisão, foro, testemunho, Forças Armadas, o § 7º controverso e as proibições (§ 8º). Várias regras têm redação diferente da CF atual; a versão do RICD é o texto de referência e as divergências estão registradas nos nós.",
+            "src": "RICD art. 231; CF art. 53 (contraste, via obs da estrutura)"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.1",
+              "t": "Sujeição às normas e medidas disciplinares",
+              "x": {
+                "e": "O caput do art. 231 impõe ao Deputado respeitar as normas constitucionais, regimentais e do Código de Ética, sujeitando-se às medidas disciplinares nelas previstas. É o ponto de partida do artigo, antes das imunidades.",
+                "src": "RICD art. 231, caput"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.2",
+              "t": "Inviolabilidade por opiniões, palavras e votos",
+              "x": {
+                "e": "Imunidade material: o RICD (art. 231, § 1º) traz \"invioláveis por suas opiniões, palavras e votos\". A CF atual (art. 53, caput, redação da EC 35/2001) diz \"invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos\". A divergência de redação entre os dois é classificação analítica (não está no texto do RICD). O texto de referência aqui é o do RICD.",
+                "src": "RICD art. 231, § 1º; CF art. 53, caput (conferido no texto da CF, só como contraste)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.3",
+              "t": "Imunidade prisional desde a expedição do diploma",
+              "x": {
+                "e": "Desde a expedição do diploma (e não da posse), o Deputado só pode ser preso em flagrante de crime inafiançável. O § 3º está revogado tacitamente pela EC 35/2001 (texto do RICD).",
+                "src": "RICD art. 231, § 2º e § 3º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.4",
+              "t": "Foro perante o STF",
+              "x": {
+                "e": "Foro por prerrogativa: o Deputado é julgado pelo Supremo Tribunal Federal (§ 4º). Remissão: a restrição desse foro vem da jurisprudência, não do texto do RICD. Na AP 937 (questão de ordem, 2018, transcrita na aula), o STF restringiu o foro privilegiado aos crimes praticados no cargo e em razão do cargo.",
+                "src": "RICD art. 231, § 4º; aula (ementa da questão de ordem na AP 937, conferida no texto da aula)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.5",
+              "t": "Dispensa de testemunhar",
+              "x": {
+                "e": "Os Deputados não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.",
+                "src": "RICD art. 231, § 5º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.6",
+              "t": "Incorporação às Forças Armadas",
+              "x": {
+                "e": "Para um Deputado ser incorporado às Forças Armadas, mesmo militar e mesmo em tempo de guerra, é preciso licença da Câmara. Divergência: a CF (art. 53, § 7º) exige \"prévia licença da Casa respectiva\"; o RICD diz só \"licença da Câmara\".",
+                "src": "RICD art. 231, § 6º; CF art. 53, § 7º (conferido, só como contraste)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.7",
+              "t": "Imunidades do Deputado investido em cargo do art. 56, I, da CF",
+              "x": {
+                "e": "Pelo texto do § 7º, as imunidades continuam valendo quando o Deputado é investido em cargo do art. 56, I, da CF. Divergência: a aula entende que o dispositivo não deve mais ser aplicado. Pelo Inq 1070 (STF), segundo a aula, as imunidades não subsistem se o parlamentar se afasta espontaneamente para exercer outro cargo dos previstos no art. 56, I, da CF e no art. 230 do RICD. A aula também cita o cancelamento da Súmula 4, mas o conteúdo dessa súmula não está no texto da aula: não verificado na fonte. A divergência fica registrada e não é resolvida aqui: em item de letra da lei vale o texto do RICD.",
+                "src": "RICD art. 231, § 7º; aula (Inq 1070 e cancelamento da Súmula 4, conferidos no texto da aula; conteúdo da Súmula 4 não verificado na fonte)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.8",
+              "t": "Proibições desde a expedição do diploma",
+              "x": {
+                "e": "Proibições que começam com a expedição do diploma: contratar com o poder público e suas entidades (salvo quando o contrato obedecer a cláusulas uniformes, isto é, iguais para todos os contratantes; glossário) e aceitar ou exercer cargo, função ou emprego remunerado nessas entidades, inclusive os demissíveis ad nutum (livremente, a critério da autoridade; glossário).",
+                "src": "RICD art. 231, § 8º, I, a e b"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.3.9",
+              "t": "Proibições desde a posse",
+              "x": {
+                "e": "Proibições que começam com a posse: ser dono, controlador ou diretor de empresa favorecida por contrato com o poder público, ou nela ter função remunerada; ocupar cargo ou função demissível ad nutum (livremente; glossário) nessas entidades; patrocinar causa de interesse delas; acumular mais de um cargo ou mandato público eletivo.",
+                "src": "RICD art. 231, § 8º, II, a a d"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r1.4",
+          "t": "Imunidades durante o estado de sítio",
+          "x": {
+            "e": "Mostra o que acontece com as imunidades quando há estado de sítio: continuam, mas podem ser suspensas em condições estritas, por um rito de urgência na CCJC (Comissão de Constituição e Justiça e de Cidadania).",
+            "src": "RICD art. 233"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.4.1",
+              "t": "Regra e quórum da suspensão",
+              "x": {
+                "e": "As imunidades subsistem durante o estado de sítio. Só podem ser suspensas com voto de dois terços dos membros da Casa, em escrutínio secreto (votação sem identificar quem votou; glossário), e apenas quanto a atos praticados fora do recinto do Congresso que sejam incompatíveis com a execução da medida. Divergência: a CF (art. 53, § 8º) exige dois terços, mas não menciona escrutínio secreto; o RICD mantém o escrutínio secreto.",
+                "src": "RICD art. 233, caput; CF art. 53, § 8º (conferido, só como contraste)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.4.2",
+              "t": "Tramitação do pedido de suspensão",
+              "x": {
+                "e": "Rito: a Mesa recebe a solicitação e aguarda o Congresso autorizar o estado de sítio ou a prorrogação; aprovada a decretação, a mensagem do Presidente da República vai à CCJC (Comissão de Constituição e Justiça e de Cidadania), que dá parecer e elabora projeto de resolução; vale a tramitação em regime de urgência.",
+                "src": "RICD art. 233, §§ 1º a 3º"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r1.5",
+          "t": "Desvinculação da bancada e ex-Deputados",
+          "x": {
+            "e": "Reúne duas regras do Capítulo I que não são imunidade: o efeito de deixar a bancada (art. 232) e os serviços da Casa aos ex-Deputados (art. 234). Há remissão ao art. 21-E, § 2º (remissão, item 7.1).",
+            "src": "RICD arts. 232, 234 e 21-E, § 2º (remissão, item 7.1)"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.5.1",
+              "t": "Deputado que se desvincula da bancada",
+              "x": {
+                "e": "O Deputado que se desvincula da bancada perde, para efeitos regimentais, o direito a cargos ou funções que ocupava por causa dela. Remissão (remissão, item 7.1): o art. 21-E, § 2º, diz que o art. 232 (entre outros dispositivos) não se aplica aos membros do Conselho de Ética e Decoro Parlamentar; o art. 21-E está fora do recorte 226-251.",
+                "src": "RICD art. 232; art. 21-E, § 2º (conferido no texto do RICD; remissão, item 7.1)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r1.5.2",
+              "t": "Serviços aos ex-Deputados",
+              "x": {
+                "e": "Ex-Deputados têm livre acesso ao Plenário e podem usar reprografia, biblioteca, arquivo, processamento de dados e assistência médica e farmacêutica. Só reprografia (I) e processamento de dados (IV) dependem de prévia autorização do Presidente da Câmara.",
+                "src": "RICD art. 234, caput e incisos I a VI"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-7-3-2026-12-08-r2",
+      "t": "Licença (Capítulo II)",
+      "x": {
+        "e": "Capítulo II: quais licenças o Deputado pode obter (art. 235), como se concede e conta o prazo, e as regras de saúde (art. 236) e de incapacidade civil absoluta (art. 237).",
+        "src": "RICD arts. 235 a 237"
+      },
+      "f": [
+        {
+          "id": "kit-dc-7-3-2026-12-08-r2.1",
+          "t": "Hipóteses de licença",
+          "x": {
+            "e": "O art. 235 traz quatro incisos (missão diplomática ou cultural, saúde, interesse particular, investidura em cargo do art. 56, I, da CF) mais o § 1º, que acrescenta a licença-gestante e a licença-paternidade.",
+            "src": "RICD art. 235, I a IV e § 1º"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.1.1",
+              "t": "Missão temporária diplomática ou cultural",
+              "x": {
+                "e": "Licença para missão temporária de caráter diplomático ou cultural. É a única hipótese em que a decisão cabe à Mesa, e não ao Presidente (§ 4º).",
+                "src": "RICD art. 235, I e § 4º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.1.2",
+              "t": "Tratamento de saúde",
+              "x": {
+                "e": "Licença para tratamento de saúde. Os requisitos (doença comprovada, laudo) estão no art. 236.",
+                "src": "RICD art. 235, II; art. 236"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.1.3",
+              "t": "Interesse particular",
+              "x": {
+                "e": "Licença para tratar de interesse particular: é sem remuneração e só vale se o afastamento não passar de cento e vinte dias por sessão legislativa.",
+                "src": "RICD art. 235, III"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.1.4",
+              "t": "Investidura em cargo do art. 56, I, da CF",
+              "x": {
+                "e": "Licença para o Deputado ser investido em qualquer dos cargos referidos no art. 56, I, da CF.",
+                "src": "RICD art. 235, IV"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.1.5",
+              "t": "Licença-gestante e licença-paternidade",
+              "x": {
+                "e": "Fora dos quatro incisos, o § 1º acrescenta a licença-gestante para Deputadas e a licença-paternidade para Deputados, nos termos do art. 7º, XVIII e XIX, da CF.",
+                "src": "RICD art. 235, § 1º"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r2.2",
+          "t": "Regras de concessão e contagem",
+          "x": {
+            "e": "Regras do art. 235 sobre quando a licença não se concede, quando o prazo para de correr, quem decide, como se pede e quando o titular pode voltar.",
+            "src": "RICD art. 235, §§ 2º a 6º"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.2.1",
+              "t": "Licenças vedadas no recesso",
+              "x": {
+                "e": "Durante o recesso constitucional não se concedem as licenças de saúde (II) e de interesse particular (III), salvo prorrogação da sessão legislativa ordinária ou convocação extraordinária do Congresso.",
+                "src": "RICD art. 235, § 2º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.2.2",
+              "t": "Suspensão da contagem no fim do semiperíodo",
+              "x": {
+                "e": "A contagem do prazo da licença iniciada antes do fim de cada semiperíodo da respectiva sessão legislativa fica suspensa. A exceção é a licença de saúde (II) em que já tenha havido assunção de Suplente. As datas da sessão legislativa ordinária (de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro) estão no art. 2º, I; a definição do termo \"semiperíodo\" não está no RICD (glossário, não verificado na fonte).",
+                "src": "RICD art. 235, § 3º; art. 2º, I (datas das sessões ordinárias)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.2.3",
+              "t": "Quem concede e como se pede",
+              "x": {
+                "e": "Quem concede a licença é o Presidente, salvo no inciso I, em que decide a Mesa. O pedido exige requerimento fundamentado dirigido ao Presidente e lido na primeira sessão após o recebimento.",
+                "src": "RICD art. 235, §§ 4º e 5º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.2.4",
+              "t": "Vedação de reassumir antes do fim da licença longa",
+              "x": {
+                "e": "O Deputado licenciado com assunção de Suplente não pode reassumir antes de acabar o prazo da licença ou de suas prorrogações, quando esse prazo for superior a cento e vinte dias.",
+                "src": "RICD art. 235, § 6º"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r2.3",
+          "t": "Saúde e incapacidade civil absoluta",
+          "x": {
+            "e": "Duas situações de saúde com exigências médicas diferentes: a licença para tratamento (art. 236, laudo de três integrantes do corpo médico da Câmara) e a suspensão por incapacidade civil absoluta (art. 237, junta nomeada pela Mesa).",
+            "src": "RICD arts. 236 e 237"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.3.1",
+              "t": "Requisitos da licença para tratamento de saúde",
+              "x": {
+                "e": "A licença de saúde exige doença comprovada que impossibilite os deveres do mandato. Para obter ou prorrogar, é necessário laudo de inspeção assinado por três integrantes do corpo médico da Câmara, dizendo expressamente que o paciente não pode continuar no exercício ativo do mandato.",
+                "src": "RICD art. 236, caput e parágrafo único"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.3.2",
+              "t": "Suspensão do mandato por incapacidade civil absoluta",
+              "x": {
+                "e": "Incapacidade civil absoluta, comprovada por sentença de interdição ou por laudo de junta nomeada pela Mesa, suspende o Deputado do exercício do mandato sem perda da remuneração, enquanto durarem os efeitos.",
+                "src": "RICD art. 237, caput"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.3.3",
+              "t": "Recusa ao exame de saúde",
+              "x": {
+                "e": "Se o Deputado recusar o exame de saúde, o Plenário pode aplicar a suspensão em sessão secreta, por deliberação da maioria absoluta dos seus membros.",
+                "src": "RICD art. 237, § 1º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r2.3.4",
+              "t": "Composição da junta médica",
+              "x": {
+                "e": "A junta médica tem no mínimo três médicos de reputada idoneidade, que não pertençam aos serviços da Câmara nem do Senado. Contraste com o art. 236, em que os três médicos são do corpo médico da Câmara.",
+                "src": "RICD art. 237, § 2º; art. 236, parágrafo único"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-7-3-2026-12-08-r3",
+      "t": "Vacância (Capítulo III)",
+      "x": {
+        "e": "Capítulo III: como a vaga surge (falecimento, renúncia, perda do mandato), como a renúncia se aperfeiçoa e quem decide a perda em cada hipótese.",
+        "src": "RICD arts. 238 a 240"
+      },
+      "f": [
+        {
+          "id": "kit-dc-7-3-2026-12-08-r3.1",
+          "t": "Causas de vaga e renúncia",
+          "x": {
+            "e": "Rol das causas de vaga e regras da renúncia: forma, eficácia, renúncia presumida e declaração da vacância.",
+            "src": "RICD arts. 238 e 239"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.1.1",
+              "t": "Três causas de vaga",
+              "x": {
+                "e": "As vagas na Câmara decorrem de três causas: falecimento, renúncia ou perda de mandato.",
+                "src": "RICD art. 238, I a III"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.1.2",
+              "t": "Forma e eficácia da renúncia",
+              "x": {
+                "e": "A renúncia é declaração escrita dirigida à Mesa e não depende de aprovação da Câmara. Só se torna efetiva e irretratável depois de lida no expediente ou disponibilizada no Diário da Câmara, o que ocorrer primeiro (redação da Resolução nº 12/2019).",
+                "src": "RICD art. 239, caput"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.1.3",
+              "t": "Renúncia presumida",
+              "x": {
+                "e": "Também se considera renunciante o Deputado que não prestar compromisso no prazo regimental e o Suplente que, convocado, não se apresentar para entrar em exercício no prazo regimental.",
+                "src": "RICD art. 239, § 1º, I e II"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.1.4",
+              "t": "Declaração da vacância por renúncia",
+              "x": {
+                "e": "A vacância por renúncia é declarada em sessão pelo Presidente. Remissão: a suspensão dos efeitos da renúncia de parlamentar submetido a processo que vise ou possa levar à perda do mandato está na CF (art. 55, § 4º, conferido no texto da CF), não no RICD; a aula a trata na seção 3.6.",
+                "src": "RICD art. 239, § 2º; CF art. 55, § 4º (conferido no texto da CF, remissão)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r3.2",
+          "t": "Perda do mandato: hipóteses e quem decide",
+          "x": {
+            "e": "Art. 240, caput e §§ 1º e 2º: seis hipóteses de perda do mandato e a divisão de quem decide, a Câmara (incisos I, II e VI) ou a Mesa (incisos III a V).",
+            "src": "RICD art. 240, caput, §§ 1º e 2º"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.2.1",
+              "t": "Seis hipóteses de perda",
+              "x": {
+                "e": "As seis hipóteses: infringir proibição do art. 54 da CF; procedimento incompatível com o decoro; faltar a um terço das sessões ordinárias em cada sessão legislativa ordinária (salvo licença ou missão autorizada); perder ou ter suspensos os direitos políticos; decretação pela Justiça Eleitoral; condenação criminal transitada em julgado.",
+                "src": "RICD art. 240, I a VI"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.2.2",
+              "t": "Perda decidida pela Câmara (incisos I, II e VI)",
+              "x": {
+                "e": "Nos casos dos incisos I, II e VI (art. 54 da CF, decoro, condenação criminal), a Câmara decide em votação ostensiva, por maioria absoluta, mediante provocação da Mesa ou de partido com representação no Congresso, com ampla defesa (redação da Resolução nº 47/2013).",
+                "src": "RICD art. 240, § 1º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.2.3",
+              "t": "Perda declarada pela Mesa (incisos III a V)",
+              "x": {
+                "e": "Nos casos dos incisos III a V (faltas, direitos políticos, decretação pela Justiça Eleitoral), a perda é apenas declarada pela Mesa, de ofício ou por provocação de qualquer Deputado ou de partido com representação, com ampla defesa perante a Mesa conforme Ato.",
+                "src": "RICD art. 240, § 2º"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r3.3",
+          "t": "Rito da representação na CCJC (incisos I e VI)",
+          "x": {
+            "e": "Rito da representação quando a perda é por infração do art. 54 da CF (I) ou condenação criminal (VI): vai à CCJC (Comissão de Constituição e Justiça e de Cidadania), com defesa escrita, instrução, parecer e inclusão em Ordem do Dia (pauta de votação do Plenário; glossário).",
+            "src": "RICD art. 240, § 3º, I a IV"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.3.1",
+              "t": "Defesa escrita e defensor dativo",
+              "x": {
+                "e": "Recebida e processada a representação na CCJC (Comissão de Constituição e Justiça e de Cidadania), o Deputado recebe cópia e tem cinco sessões para defesa escrita e indicação de provas; se não defender, o Presidente da Comissão nomeia defensor dativo (defensor designado para quem não apresentou defesa; glossário) para oferecê-la no mesmo prazo. O § 3º manda à CCJC os casos dos incisos I e VI do caput.",
+                "src": "RICD art. 240, § 3º, I e II"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r3.3.2",
+              "t": "Instrução, parecer e Ordem do Dia",
+              "x": {
+                "e": "Apresentada a defesa, a CCJC faz diligências e instrução, e em cinco sessões dá parecer pela procedência (com projeto de resolução de perda do mandato) ou pelo arquivamento. Lido no expediente, publicado no Diário e distribuído em avulsos (cópias impressas entregues aos Deputados; glossário), o parecer entra em Ordem do Dia (pauta de votação do Plenário; glossário).",
+                "src": "RICD art. 240, § 3º, III e IV"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-7-3-2026-12-08-r4",
+      "t": "Convocação de Suplente (Capítulo IV)",
+      "x": {
+        "e": "Capítulo IV: quando e em que prazo o Suplente é convocado, quando se perde a suplência, o que fazer se não há Suplente e quais cargos o Suplente em substituição não pode ocupar. Há remissão ao art. 4º, § 6º (remissão, item 7.1).",
+        "src": "RICD arts. 241 a 243; art. 4º, § 6º, III (remissão, item 7.1)"
+      },
+      "f": [
+        {
+          "id": "kit-dc-7-3-2026-12-08-r4.1",
+          "t": "Hipóteses e prazo de convocação",
+          "x": {
+            "e": "Define os três casos de convocação do Suplente (vaga, investidura em cargo do art. 56, I, da CF e licença de saúde superior a cento e vinte dias) e o prazo de quarenta e oito horas, do caput, em que a Mesa convoca em todos eles.",
+            "src": "RICD art. 241, caput e incisos I a III"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r4.1.1",
+              "t": "Prazo de 48 horas para convocar (caput)",
+              "x": {
+                "e": "O caput do art. 241 fixa o prazo de quarenta e oito horas para a Mesa convocar o Suplente, e esse prazo vale para os incisos I, II e III. Neste nó: vaga (I) e investidura do titular nas funções do art. 56, I, da CF (II).",
+                "src": "RICD art. 241, caput, I e II"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r4.1.2",
+              "t": "Licença para saúde superior a 120 dias",
+              "x": {
+                "e": "Inciso III: o prazo de quarenta e oito horas do caput também vale aqui. Na licença de saúde, só se convoca o Suplente se o prazo original da licença for superior a cento e vinte dias. É vedada a soma de períodos; atendido o requisito, a convocação vale por toda a licença e suas prorrogações.",
+                "src": "RICD art. 241, caput e III"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r4.2",
+          "t": "Recusa e perda da suplência",
+          "x": {
+            "e": "Trata de dois caminhos em que o Suplente convocado não assume: a recusa declarada, sem perder o direito, e a perda do direito à suplência por não assumir no prazo (remissão, item 7.1, ao art. 4º, § 6º, III).",
+            "src": "RICD art. 241, §§ 1º e 2º; art. 4º, § 6º, III (remissão, item 7.1)"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r4.2.1",
+              "t": "Suplente que se declara impossibilitado",
+              "x": {
+                "e": "O Suplente convocado pode se declarar impossibilitado de assumir, dando ciência por escrito à Mesa, que então convoca o Suplente imediato (o próximo da ordem de suplência; glossário).",
+                "src": "RICD art. 241, § 1º"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r4.2.2",
+              "t": "Perda do direito à suplência",
+              "x": {
+                "e": "Fora as ressalvas (impossibilidade declarada, doença comprovada na forma do art. 236 ou investidura em cargo do art. 56, I, da CF), o Suplente que não assumir no prazo do art. 4º, § 6º, III, perde o direito à suplência e se convoca o Suplente imediato (o próximo da ordem de suplência; glossário). Remissão (remissão, item 7.1): o art. 4º, § 6º, fixa a posse em trinta dias, prorrogável por igual período, contados, no inciso III, da ocorrência do fato, por convocação do Presidente, salvo força maior ou enfermidade comprovadas.",
+                "src": "RICD art. 241, § 2º; art. 4º, § 6º, III (conferido no texto do RICD; remissão, item 7.1)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r4.3",
+          "t": "Vaga sem Suplente e vedações ao Suplente substituto",
+          "x": {
+            "e": "Duas regras de contorno: o que fazer quando há vaga e não existe Suplente, e quais cargos o Suplente que substitui não pode ocupar.",
+            "src": "RICD arts. 242 e 243"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r4.3.1",
+              "t": "Vaga sem Suplente a mais de quinze meses do fim do mandato",
+              "x": {
+                "e": "Se a vaga ocorre mais de quinze meses antes do fim do mandato e não há Suplente, o Presidente comunica o fato à Justiça Eleitoral para o efeito do art. 56, § 2º, da CF (eleição para preencher a vaga).",
+                "src": "RICD art. 242"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r4.3.2",
+              "t": "Cargos vedados ao Suplente em caráter de substituição",
+              "x": {
+                "e": "O Suplente convocado em caráter de substituição não pode ser escolhido para a Mesa (ou Suplente de Secretário), Presidente ou Vice-Presidente de Comissão, Procuradoria Parlamentar, Ouvidor-Geral ou Substituto, Corregedor ou Substituto, Procuradora da Mulher ou Adjunta, nem Coordenadora-Geral dos Direitos da Mulher ou Adjuntas (redação da Resolução nº 31/2013).",
+                "src": "RICD art. 243"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-7-3-2026-12-08-r5",
+      "t": "Decoro parlamentar (Capítulo V)",
+      "x": {
+        "e": "Capítulo V, com um único artigo vigente: o decoro parlamentar é tratado por remissão ao Código de Ética e Decoro Parlamentar. Os arts. 245 a 248 estão revogados.",
+        "src": "RICD art. 244; arts. 245 a 248 (revogados)"
+      },
+      "f": [
+        {
+          "id": "kit-dc-7-3-2026-12-08-r5.1",
+          "t": "Remissão ao Código de Ética e Decoro Parlamentar",
+          "x": {
+            "e": "Remissão: quem pratica ato contrário ao decoro ou que afete a dignidade do mandato sujeita-se às penalidades e ao processo disciplinar do Código de Ética e Decoro Parlamentar, que também define as condutas puníveis. Os arts. 245 a 248 foram revogados pela Resolução nº 25/2001. O Código de Ética não faz parte do item 7.3 e não é detalhado aqui.",
+            "src": "RICD art. 244; arts. 245 a 248 (revogados pela Resolução nº 25/2001)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-7-3-2026-12-08-r6",
+      "t": "Da licença para instauração de processo criminal contra Deputado (Capítulo VI)",
+      "x": {
+        "e": "Capítulo VI. Título oficial: \"Da licença para instauração de processo criminal contra Deputado\"; título analítico do mapa (não é o oficial): Prisão em flagrante e processo criminal contra Deputado. O que o RICD prevê para o flagrante e para o pedido de licença: o rito do art. 251 mantém a figura da licença prévia e o voto secreto, o que diverge da CF atual (EC 35/2001); divergências nos nós.",
+        "src": "RICD arts. 249 a 251; título do Capítulo VI conferido no texto do RICD"
+      },
+      "f": [
+        {
+          "id": "kit-dc-7-3-2026-12-08-r6.1",
+          "t": "Remessa dos autos de flagrante",
+          "x": {
+            "e": "Primeira parte do capítulo: o art. 249 está revogado e o art. 250 manda remeter à Casa os autos do flagrante em vinte e quatro horas.",
+            "src": "RICD arts. 249 e 250"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r6.1.1",
+              "t": "Art. 249 revogado",
+              "x": {
+                "e": "O art. 249 está revogado tacitamente pela EC 35/2001, conforme o Ato da Mesa nº 80/2006. O texto vigente não o contém como norma aplicável.",
+                "src": "RICD art. 249 (nota de revogação tácita)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r6.1.2",
+              "t": "Autos remetidos em vinte e quatro horas",
+              "x": {
+                "e": "Na prisão em flagrante de crime inafiançável, os autos são remetidos à Casa dentro de vinte e quatro horas, sob pena de responsabilidade da autoridade que a presidir; a apuração dessa responsabilidade é promovida de ofício pela Mesa.",
+                "src": "RICD art. 250"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-7-3-2026-12-08-r6.2",
+          "t": "Tramitação na CCJC e no Plenário",
+          "x": {
+            "e": "Rito do art. 251: despacho à CCJC (Comissão de Constituição e Justiça e de Cidadania), fases do flagrante e da licença ou formação de culpa (fase do processo penal em que se apura a culpa; glossário), deliberação em Plenário, comunicação ao STF e regra para o recesso.",
+            "src": "RICD art. 251, caput, I a V e parágrafo único"
+          },
+          "f": [
+            {
+              "id": "kit-dc-7-3-2026-12-08-r6.2.1",
+              "t": "Fase preliminar do flagrante",
+              "x": {
+                "e": "Fase preliminar do flagrante: o Presidente despacha à CCJC (Comissão de Constituição e Justiça e de Cidadania), que ordena a apresentação do réu preso (sob sua custódia até o pronunciamento da Casa) e, em setenta e duas horas, com palavra facultada ao Deputado, oferece parecer prévio e projeto de resolução sobre manter a prisão. O Plenário vota até a sessão seguinte, por voto secreto da maioria dos membros. Divergência: a CF (art. 53, § 2º, EC 35/2001) diz \"pelo voto da maioria de seus membros\", sem \"secreto\"; o RICD mantém \"voto secreto\".",
+                "src": "RICD art. 251, caput e I, a e b; CF art. 53, § 2º (conferido, só como contraste)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r6.2.2",
+              "t": "Parecer sobre licença ou formação de culpa",
+              "x": {
+                "e": "Vencida ou inocorrente a fase do flagrante (inciso I), a CCJC (Comissão de Constituição e Justiça e de Cidadania) profere parecer, facultada a palavra ao Deputado ou ao seu representante, no prazo de dez sessões, \"concluindo pelo deferimento ou indeferimento do pedido de licença ou pela autorização, ou não, da formação de culpa, no caso de flagrante\" (formação de culpa: fase do processo penal em que se apura a culpa; glossário), propondo o competente projeto de resolução. Divergência: o texto atual da CF (art. 53, §§ 3º a 5º, conferido) trata da sustação do andamento da ação pela Casa, e não de licença prévia; a leitura da aula de que o rito vale hoje para a sustação não está no texto do RICD.",
+                "src": "RICD art. 251, II; aula (via obs da estrutura); CF art. 53, §§ 3º a 5º (conferido no texto da CF, só como contraste)"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r6.2.3",
+              "t": "Deliberação em Plenário e comunicação ao STF",
+              "x": {
+                "e": "O parecer da CCJC, lido no expediente, publicado no Diário e em avulsos (cópias impressas entregues aos Deputados; glossário), entra em Ordem do Dia (pauta de votação do Plenário; glossário). Se for aprovado pelo voto secreto da maioria dos membros e a acusação for admitida, considera-se dada a licença para instauração do processo ou autorizada a formação de culpa (fase do processo penal em que se apura a culpa; glossário). O Presidente comunica a decisão ao STF em até duas sessões.",
+                "src": "RICD art. 251, III a V"
+              }
+            },
+            {
+              "id": "kit-dc-7-3-2026-12-08-r6.2.4",
+              "t": "Atribuições durante o recesso",
+              "x": {
+                "e": "Se a Casa estiver em recesso, as atribuições da CCJC e do Plenário são exercidas cumulativamente pela Comissão Representativa do Congresso Nacional (CF, art. 58, § 4º, conferido: comissão eleita pelas duas Casas na última sessão ordinária, que atua durante o recesso), se o Regimento Comum assim dispuser; caso contrário, pela Mesa, ad referendum do Plenário (isto é, sujeita à confirmação posterior do Plenário; glossário).",
+                "src": "RICD art. 251, parágrafo único; CF art. 58, § 4º (conferido no texto da CF, remissão)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

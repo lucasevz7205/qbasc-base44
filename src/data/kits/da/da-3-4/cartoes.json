@@ -1,0 +1,404 @@
+[
+  {
+    "id": "da-3-4-c01",
+    "no": "kit-da-3-4-2026-12-08-r1.1",
+    "tema": "Âmbito",
+    "pergunta": "As empresas públicas e as sociedades de economia mista da União seguem a Lei 8.112/1990?",
+    "resposta": [
+      "Não; a lei alcança só a administração direta, autárquica e fundacional da União"
+    ],
+    "fonte": "Aula 14, Disposições Preliminares",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c02",
+    "no": "kit-da-3-4-2026-12-08-r1.2",
+    "tema": "Conceitos",
+    "pergunta": "Como a Lei 8.112/1990 define servidor?",
+    "resposta": [
+      "Pessoa legalmente investida em cargo público"
+    ],
+    "fonte": "Lei 8.112/1990, art. 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c03",
+    "no": "kit-da-3-4-2026-12-08-r2.1",
+    "tema": "Requisitos",
+    "pergunta": "Até que percentual das vagas do concurso a lei reserva às pessoas com deficiência?",
+    "resposta": [
+      "Até 20%"
+    ],
+    "explicacao": "O edital de 2026 da Câmara aplica 5% a 20% das vagas por cargo com base nesse parágrafo.",
+    "fonte": "Lei 8.112/1990, art. 5º, § 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "da-3-4-c04",
+    "no": "kit-da-3-4-2026-12-08-r2.2",
+    "tema": "Concurso",
+    "pergunta": "Qual é a validade máxima do concurso, somada a prorrogação?",
+    "resposta": [
+      "Até 2 anos, prorrogável uma única vez por igual período (máximo de 4 anos)"
+    ],
+    "fonte": "Lei 8.112/1990, art. 12",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c05",
+    "no": "kit-da-3-4-2026-12-08-r2.3",
+    "tema": "Posse",
+    "pergunta": "Nomeado que já é servidor e está de férias: de quando conta o prazo de 30 dias para a posse?",
+    "resposta": [
+      "Do término do impedimento (fim das férias)"
+    ],
+    "explicacao": "Licença por afastamento do cônjuge não suspende o prazo; férias suspendem.",
+    "fonte": "Lei 8.112/1990, art. 13, § 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "da-3-4-c06",
+    "no": "kit-da-3-4-2026-12-08-r2.4",
+    "tema": "Exercício",
+    "pergunta": "Quem toma posse e não entra em exercício em 15 dias sofre qual consequência?",
+    "resposta": [
+      "Exoneração"
+    ],
+    "explicacao": "Contraste: sem posse no prazo, o ato de provimento fica sem efeito (art. 13, § 6º).",
+    "fonte": "Lei 8.112/1990, art. 15 (aula 14)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c07",
+    "no": "kit-da-3-4-2026-12-08-r3.1",
+    "tema": "Estágio probatório",
+    "pergunta": "Qual é a duração do estágio probatório segundo STF e STJ, apesar do texto do art. 20?",
+    "resposta": [
+      "36 meses"
+    ],
+    "fonte": "STF e STJ (aula 14); Lei 8.112/1990, art. 20 diz 24 meses",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2"
+  },
+  {
+    "id": "da-3-4-c08",
+    "no": "kit-da-3-4-2026-12-08-r3.2",
+    "tema": "Estabilidade",
+    "pergunta": "O servidor estável que assume outro cargo efetivo da União perde a estabilidade?",
+    "resposta": [
+      "Não; cumpre novo estágio, mas continua estável"
+    ],
+    "fonte": "Aula 14, Estágio probatório; CF, art. 41",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "da-3-4-c09",
+    "no": "kit-da-3-4-2026-12-08-r4.1",
+    "tema": "Readaptação",
+    "pergunta": "Se não houver cargo vago, o servidor pode ser readaptado?",
+    "resposta": [
+      "Sim, como excedente, até haver vaga"
+    ],
+    "fonte": "Lei 8.112/1990, art. 24, § 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c10",
+    "no": "kit-da-3-4-2026-12-08-r4.2",
+    "tema": "Reversão",
+    "pergunta": "Quais requisitos temporais e de vaga a reversão no interesse da administração exige?",
+    "resposta": [
+      "Aposentadoria nos 5 anos anteriores ao pedido",
+      "Cargo vago",
+      "Menos de 70 anos"
+    ],
+    "explicacao": "Também exige pedido, aposentadoria voluntária e estabilidade na atividade.",
+    "fonte": "Lei 8.112/1990, arts. 25 e 27",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=3"
+  },
+  {
+    "id": "da-3-4-c11",
+    "no": "kit-da-3-4-2026-12-08-r4.3",
+    "tema": "Aproveitamento",
+    "pergunta": "O que ocorre se o servidor aproveitado não entra em exercício no prazo, sem doença comprovada?",
+    "resposta": [
+      "O aproveitamento fica sem efeito e a disponibilidade é cassada"
+    ],
+    "fonte": "Lei 8.112/1990, art. 32",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c12",
+    "no": "kit-da-3-4-2026-12-08-r4.4",
+    "tema": "Reintegração",
+    "pergunta": "Reintegrado o servidor demitido, o que acontece com quem ocupava o cargo?",
+    "resposta": [
+      "É reconduzido ao cargo de origem, sem indenização (ou aproveitado, ou posto em disponibilidade)"
+    ],
+    "fonte": "Lei 8.112/1990, art. 28, § 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c13",
+    "no": "kit-da-3-4-2026-12-08-r4.5",
+    "tema": "Recondução",
+    "pergunta": "Quais as duas hipóteses de recondução?",
+    "resposta": [
+      "Inabilitação em estágio probatório de outro cargo",
+      "Reintegração do anterior ocupante"
+    ],
+    "fonte": "Lei 8.112/1990, art. 29",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c14",
+    "no": "kit-da-3-4-2026-12-08-r5.1",
+    "tema": "Vacância",
+    "pergunta": "Quais formas são ao mesmo tempo provimento e vacância?",
+    "resposta": [
+      "Promoção",
+      "Readaptação"
+    ],
+    "fonte": "Lei 8.112/1990, art. 33 (aula 14)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "da-3-4-c15",
+    "no": "kit-da-3-4-2026-12-08-r5.2",
+    "tema": "Remoção",
+    "pergunta": "A remoção desloca o servidor ou o cargo, e dentro de qual quadro?",
+    "resposta": [
+      "O servidor, no mesmo quadro de pessoal"
+    ],
+    "fonte": "Lei 8.112/1990, art. 36",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c16",
+    "no": "kit-da-3-4-2026-12-08-r5.3",
+    "tema": "Redistribuição",
+    "pergunta": "Para onde pode ser redistribuído o cargo efetivo?",
+    "resposta": [
+      "Para outro órgão ou entidade do mesmo Poder"
+    ],
+    "fonte": "Lei 8.112/1990, art. 37",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c17",
+    "no": "kit-da-3-4-2026-12-08-r6.1",
+    "tema": "Vantagens",
+    "pergunta": "Qual vantagem nunca se incorpora ao vencimento ou provento?",
+    "resposta": [
+      "As indenizações"
+    ],
+    "fonte": "Lei 8.112/1990, art. 49, § 1º",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c18",
+    "no": "kit-da-3-4-2026-12-08-r6.2",
+    "tema": "Férias",
+    "pergunta": "Em até quantas etapas as férias podem ser parceladas?",
+    "resposta": [
+      "Três"
+    ],
+    "fonte": "Lei 8.112/1990, art. 78 (aula 15)",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c19",
+    "no": "kit-da-3-4-2026-12-08-r6.3",
+    "tema": "Licenças",
+    "pergunta": "Quem não pode receber licença para tratar de interesses particulares?",
+    "resposta": [
+      "Servidor em estágio probatório (e quem não ocupa cargo efetivo)"
+    ],
+    "fonte": "Lei 8.112/1990, art. 91",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "da-3-4-c20",
+    "no": "kit-da-3-4-2026-12-08-r6.4",
+    "tema": "Concessões",
+    "pergunta": "Por quantos dias o servidor pode ausentar-se por casamento?",
+    "resposta": [
+      "Oito dias consecutivos"
+    ],
+    "fonte": "Lei 8.112/1990, art. 97",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c21",
+    "no": "kit-da-3-4-2026-12-08-r6.5",
+    "tema": "Direito de petição",
+    "pergunta": "Em quanto tempo prescreve o direito de requerer fora dos casos de demissão, cassação e créditos?",
+    "resposta": [
+      "120 dias (salvo outro prazo em lei)"
+    ],
+    "explicacao": "Demissão, cassação e créditos: 5 anos.",
+    "fonte": "Lei 8.112/1990, art. 110",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "da-3-4-c22",
+    "no": "kit-da-3-4-2026-12-08-r7.1",
+    "tema": "Proibições",
+    "pergunta": "Em que qualidade o servidor pode integrar sociedade privada sem violar o art. 117, X?",
+    "resposta": [
+      "Acionista",
+      "Cotista",
+      "Comanditário"
+    ],
+    "fonte": "Lei 8.112/1990, art. 117, X (aula 16)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3"
+  },
+  {
+    "id": "da-3-4-c23",
+    "no": "kit-da-3-4-2026-12-08-r7.2",
+    "tema": "Responsabilidades",
+    "pergunta": "Que absolvição criminal afasta a responsabilidade administrativa?",
+    "resposta": [
+      "A que nega a existência do fato ou a autoria"
+    ],
+    "fonte": "Lei 8.112/1990, art. 126",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c24",
+    "no": "kit-da-3-4-2026-12-08-r7.3",
+    "tema": "Penalidades",
+    "pergunta": "Qual o limite máximo da suspensão?",
+    "resposta": [
+      "90 dias"
+    ],
+    "fonte": "Lei 8.112/1990, art. 130",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c25",
+    "no": "kit-da-3-4-2026-12-08-r7.4",
+    "tema": "Prescrição",
+    "pergunta": "Segundo a Súmula 635 do STJ, quando o prazo prescricional interrompido pelo PAD volta a fluir?",
+    "resposta": [
+      "Por inteiro, após 140 dias da interrupção"
+    ],
+    "explicacao": "140 = 60 + 60 dias de PAD + 20 de julgamento.",
+    "fonte": "Súmula 635 do STJ; Lei 8.112/1990, art. 142, § 3º",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "da-3-4-c26",
+    "no": "kit-da-3-4-2026-12-08-r8.1",
+    "tema": "Sindicância",
+    "pergunta": "Qual a pena máxima que pode resultar diretamente de sindicância?",
+    "resposta": [
+      "Suspensão de até 30 dias"
+    ],
+    "fonte": "Lei 8.112/1990, art. 145",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c27",
+    "no": "kit-da-3-4-2026-12-08-r8.2",
+    "tema": "Afastamento preventivo",
+    "pergunta": "O servidor afastado preventivamente durante o PAD perde a remuneração?",
+    "resposta": [
+      "Não; o afastamento é sem prejuízo da remuneração"
+    ],
+    "fonte": "Lei 8.112/1990, art. 147",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "da-3-4-c28",
+    "no": "kit-da-3-4-2026-12-08-r8.3",
+    "tema": "Defesa técnica",
+    "pergunta": "A falta de advogado no PAD anula o processo?",
+    "resposta": [
+      "Não (Súmula Vinculante 5)"
+    ],
+    "fonte": "SV 5; Lei 8.112/1990, art. 156",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "da-3-4-c29",
+    "no": "kit-da-3-4-2026-12-08-r8.4",
+    "tema": "Rito sumário",
+    "pergunta": "No rito sumário da acumulação ilegal, o que significa optar por um cargo até o último dia do prazo de defesa?",
+    "resposta": [
+      "Boa-fé, com conversão automática em pedido de exoneração do outro cargo"
+    ],
+    "fonte": "Aula 16, Rito sumário",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "da-3-4-c30",
+    "no": "kit-da-3-4-2026-12-08-r8.5",
+    "tema": "Revisão",
+    "pergunta": "Julgada procedente a revisão, que penalidade não restabelece o cargo e vira outro ato?",
+    "resposta": [
+      "Destituição de cargo em comissão, convertida em exoneração"
+    ],
+    "fonte": "Lei 8.112/1990, art. 182",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  }
+]

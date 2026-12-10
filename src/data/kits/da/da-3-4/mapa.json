@@ -1,0 +1,430 @@
+{
+  "topico": "da-3-4",
+  "materia": "da",
+  "centro": "3.4 Regime jurídico dos servidores públicos federais (Lei 8.112/1990)",
+  "x": {
+    "e": "Estatuto dos servidores civis da União, autarquias e fundações públicas federais: ingresso e provimento, vacância e deslocamento, direitos e vantagens, regime disciplinar e processo administrativo disciplinar.",
+    "src": "Aula 14 (Herbert Almeida, Lei 8.112/1990 parte 1); Aula 15 (Herbert Almeida, Lei 8.112/1990 parte 2); Aula 16 (Herbert Almeida, Lei 8.112/1990 parte 3)"
+  },
+  "ramos": [
+    {
+      "id": "kit-da-3-4-2026-12-08-r1",
+      "t": "Âmbito e conceitos",
+      "cor": "azul",
+      "n": "lei federal · União · cargo público",
+      "x": {
+        "e": "Delimita a quem a Lei 8.112/1990 se aplica (servidores civis da União, autarquias e fundações públicas federais) e define servidor e cargo público, conceitos que sustentam todo o resto do estatuto.",
+        "src": "Aula 14 (Herbert Almeida, Lei 8.112/1990 parte 1), Disposições Preliminares; arts. 2º e 3º"
+      },
+      "f": [
+        {
+          "id": "kit-da-3-4-2026-12-08-r1.1",
+          "t": "Quem a lei alcança",
+          "n": "direta, autárquica e fundacional da União",
+          "x": {
+            "e": "Regime Jurídico Único da União: alcança a administração direta, as autarquias e as fundações públicas federais. Não alcança empresas públicas e sociedades de economia mista (regime celetista) nem estados e municípios, que têm leis próprias.",
+            "src": "Aula 14 (Herbert Almeida, Lei 8.112/1990 parte 1), Disposições Preliminares",
+            "trap": "Estender a lei a estatais ou a servidores estaduais e municipais."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r1.2",
+          "t": "Servidor e cargo",
+          "n": "pessoa investida em cargo público",
+          "x": {
+            "e": "Servidor é a pessoa legalmente investida em cargo público (art. 2º). Cargo público é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional cometidas a um servidor, criado por lei, com denominação própria (art. 3º).",
+            "src": "Lei 8.112/1990, arts. 2º e 3º (aula 14)",
+            "trap": "Trocar 'cargo' por 'função' ou 'emprego'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-da-3-4-2026-12-08-r2",
+      "t": "Ingresso: requisitos, concurso, posse e exercício",
+      "cor": "verde",
+      "n": "30 dias posse · 15 dias exercício",
+      "x": {
+        "e": "Sequência do ingresso: requisitos básicos, concurso público, nomeação, posse (forma o vínculo) e exercício (desempenho efetivo). Cada etapa tem prazo próprio e consequência própria se o prazo for perdido.",
+        "src": "Aula 14 (Herbert Almeida, Lei 8.112/1990 parte 1), Concurso público; Provimento; Posse; Exercício"
+      },
+      "f": [
+        {
+          "id": "kit-da-3-4-2026-12-08-r2.1",
+          "t": "Requisitos básicos",
+          "n": "nacionalidade, direitos políticos, quitação, escolaridade, 18 anos, aptidão",
+          "x": {
+            "e": "Requisitos do art. 5º: nacionalidade brasileira; gozo dos direitos políticos; quitação com obrigações militares e eleitorais; nível de escolaridade exigido; idade mínima de 18 anos; aptidão física e mental. Reserva de até 20% das vagas para pessoas com deficiência (art. 5º, § 2º).",
+            "src": "Lei 8.112/1990, art. 5º e § 2º (aula 14)",
+            "trap": "Trocar 18 por 21 anos ou o teto de 20% por outro número."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r2.2",
+          "t": "Concurso público",
+          "n": "validade até 2 anos + 1 prorrogação igual",
+          "x": {
+            "e": "Concurso de provas ou de provas e títulos. Validade de até dois anos, prorrogável uma única vez por igual período (art. 12); edital publicado no DOU e em jornal de grande circulação (§ 1º); não se abre novo concurso enquanto houver aprovado em concurso anterior com validade não expirada (§ 2º).",
+            "src": "Lei 8.112/1990, arts. 11 e 12 (aula 14)"
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r2.3",
+          "t": "Posse",
+          "n": "termo · 30 dias · procuração · só na nomeação",
+          "x": {
+            "e": "Investidura ocorre com a posse, pela assinatura do termo (art. 13). Prazo de 30 dias, improrrogáveis, da publicação do ato de provimento (§ 1º), contado do fim do impedimento se o nomeado já servidor estiver em certas licenças ou afastamentos, como férias (§ 2º). Pode ocorrer por procuração específica (§ 3º); só há posse na nomeação (§ 4º); sem posse no prazo, o ato é tornado sem efeito (§ 6º).",
+            "src": "Lei 8.112/1990, art. 13 (aula 14)",
+            "trap": "Dizer que perder o prazo de posse gera exoneração."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r2.4",
+          "t": "Exercício",
+          "n": "15 dias da posse · senão, exoneração",
+          "x": {
+            "e": "Exercício é o efetivo desempenho das atribuições (art. 15). Prazo de 15 dias, improrrogáveis, contados da posse (§ 1º); se não entrar em exercício, o servidor é exonerado, porque o vínculo já existe. Na função de confiança, o exercício coincide com a publicação da designação.",
+            "src": "Lei 8.112/1990, art. 15 (aula 14)",
+            "trap": "Dizer que perder o prazo de exercício torna o ato sem efeito."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-da-3-4-2026-12-08-r3",
+      "t": "Estágio probatório e estabilidade",
+      "cor": "laranja",
+      "n": "lei: 24 meses · STF/STJ: 36 meses",
+      "x": {
+        "e": "O estágio avalia a aptidão para um cargo; a estabilidade é adquirida no serviço público do ente. Depois da EC 19/1998, STF e STJ entendem que o estágio acompanha os três anos da estabilidade, embora o art. 20 ainda diga 24 meses.",
+        "src": "Aula 14 (Herbert Almeida, Lei 8.112/1990 parte 1), Estágio probatório"
+      },
+      "f": [
+        {
+          "id": "kit-da-3-4-2026-12-08-r3.1",
+          "t": "Estágio probatório",
+          "n": "assiduidade, disciplina, iniciativa, produtividade, responsabilidade",
+          "x": {
+            "e": "Ao entrar em exercício em cargo efetivo, o servidor fica sujeito a estágio probatório, com avaliação de assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade (art. 20). A lei fala em 24 meses; STF e STJ reconhecem duração de 36 meses.",
+            "src": "Lei 8.112/1990, art. 20; STF e STJ conforme a aula 14",
+            "trap": "Afirmar que, para os tribunais, o estágio dura 24 meses."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r3.2",
+          "t": "Estabilidade",
+          "n": "3 anos (CF, art. 41) · uma vez no ente",
+          "x": {
+            "e": "Estabilidade após três anos de efetivo exercício (CF, art. 41, caput, após a EC 19/1998). É obtida uma única vez no mesmo ente federado: o servidor estável que assume outro cargo cumpre novo estágio, mas continua estável e, se inabilitado, é reconduzido.",
+            "src": "CF, art. 41; Aula 14 (Herbert Almeida, Lei 8.112/1990 parte 1), Estágio probatório",
+            "trap": "Dizer que a estabilidade se perde ao trocar de cargo no mesmo ente."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-da-3-4-2026-12-08-r4",
+      "t": "Provimento derivado",
+      "cor": "roxo",
+      "n": "readaptação, reversão, aproveitamento, reintegração, recondução",
+      "x": {
+        "e": "Formas de provimento derivado da lei: promoção, readaptação, reversão, aproveitamento, reintegração e recondução. Ascensão e transferência foram revogadas (SV 43 veda investir-se, sem concurso, em cargo de outra carreira).",
+        "src": "Aula 14 (Herbert Almeida, Lei 8.112/1990 parte 1), Formas de provimento; SV 43"
+      },
+      "f": [
+        {
+          "id": "kit-da-3-4-2026-12-08-r4.1",
+          "t": "Readaptação",
+          "n": "limitação física ou mental · cargo afim · excedente",
+          "x": {
+            "e": "Investidura em cargo de atribuições compatíveis com a limitação física ou mental verificada em inspeção médica, em cargo de atribuições afins, respeitadas habilitação, escolaridade e equivalência de vencimentos. Ocorre mesmo sem cargo vago, como excedente (art. 24, § 2º); se incapaz, o servidor é aposentado (§ 1º).",
+            "src": "Lei 8.112/1990, art. 24 (aula 14)",
+            "trap": "Exigir cargo vago para readaptar."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r4.2",
+          "t": "Reversão",
+          "n": "retorno do aposentado · de ofício ou no interesse da administração",
+          "x": {
+            "e": "Retorno à atividade do aposentado (art. 25). De ofício: junta médica declara insubsistentes os motivos da aposentadoria por invalidez. No interesse da administração: pedido, aposentadoria voluntária, estável na atividade, aposentadoria nos cinco anos anteriores, cargo vago. Vedada a quem tem 70 anos (art. 27).",
+            "src": "Lei 8.112/1990, arts. 25 e 27 (aula 14)",
+            "trap": "Trocar os cinco anos por outro prazo ou exigir estabilidade na reversão de ofício."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r4.3",
+          "t": "Aproveitamento",
+          "n": "retorno do servidor em disponibilidade",
+          "x": {
+            "e": "Retorno à atividade do servidor estável em disponibilidade, em cargo de atribuições e vencimentos compatíveis com o anterior (arts. 30 a 32). É obrigatório: se não entrar em exercício no prazo, o aproveitamento fica sem efeito e a disponibilidade é cassada, salvo doença comprovada por junta médica (art. 32).",
+            "src": "Lei 8.112/1990, arts. 30 a 32; CF, art. 41, § 3º (aula 14)"
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r4.4",
+          "t": "Reintegração",
+          "n": "demissão invalidada · volta ao cargo · ressarcimento",
+          "x": {
+            "e": "Reinvestidura do servidor estável quando invalidada a demissão por decisão administrativa ou judicial, com ressarcimento das vantagens (art. 28). Cargo extinto: disponibilidade (§ 1º). Cargo provido: o ocupante é reconduzido ao cargo de origem, sem indenização, ou aproveitado em outro, ou posto em disponibilidade (§ 2º).",
+            "src": "Lei 8.112/1990, art. 28 (aula 14)",
+            "trap": "Dizer que o ocupante do cargo é exonerado."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r4.5",
+          "t": "Recondução",
+          "n": "estável volta ao cargo anterior",
+          "x": {
+            "e": "Retorno do servidor estável ao cargo anteriormente ocupado, por inabilitação em estágio probatório relativo a outro cargo (art. 29, I, só na lei) ou por reintegração do anterior ocupante (art. 29, II; CF, art. 41, § 2º).",
+            "src": "Lei 8.112/1990, art. 29 (aula 14)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-da-3-4-2026-12-08-r5",
+      "t": "Vacância e deslocamento",
+      "cor": "vermelho",
+      "n": "art. 33 · remoção × redistribuição",
+      "x": {
+        "e": "Vacância é o cargo que fica livre (art. 33). Remoção e redistribuição não são provimento nem vacância: deslocam o servidor ou o cargo.",
+        "src": "Aula 14 (Herbert Almeida, Lei 8.112/1990 parte 1), Vacância; Deslocamento"
+      },
+      "f": [
+        {
+          "id": "kit-da-3-4-2026-12-08-r5.1",
+          "t": "Vacância",
+          "n": "exoneração, demissão, promoção, readaptação, aposentadoria, posse inacumulável, falecimento",
+          "x": {
+            "e": "Hipóteses do art. 33: exoneração, demissão, promoção, readaptação, aposentadoria, posse em outro cargo inacumulável e falecimento. Promoção e readaptação são ao mesmo tempo provimento e vacância.",
+            "src": "Lei 8.112/1990, art. 33 (aula 14)",
+            "trap": "Dizer que só a promoção é provimento e vacância ao mesmo tempo."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r5.2",
+          "t": "Remoção",
+          "n": "desloca o servidor · mesmo quadro",
+          "x": {
+            "e": "Deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede (art. 36). Modalidades: de ofício; a pedido, a critério da administração; a pedido, para outra localidade, independentemente do interesse da administração (vinculada, nas hipóteses legais).",
+            "src": "Lei 8.112/1990, art. 36 (aula 14)"
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r5.3",
+          "t": "Redistribuição",
+          "n": "desloca o cargo · mesmo Poder",
+          "x": {
+            "e": "Deslocamento de cargo de provimento efetivo, ocupado ou vago, no âmbito do quadro geral de pessoal, para outro órgão ou entidade do mesmo Poder (art. 37). Muda o quadro de pessoal.",
+            "src": "Lei 8.112/1990, art. 37 (aula 14)",
+            "trap": "Permitir redistribuição para outro Poder."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-da-3-4-2026-12-08-r6",
+      "t": "Direitos e vantagens",
+      "cor": "azul",
+      "n": "vantagens, férias, licenças, concessões, petição",
+      "x": {
+        "e": "Contraprestação e garantias do servidor: vencimento e vantagens, férias, licenças, afastamentos, concessões, tempo de serviço e direito de petição.",
+        "src": "Aula 15 (Herbert Almeida, Lei 8.112/1990 parte 2), Direitos e vantagens"
+      },
+      "f": [
+        {
+          "id": "kit-da-3-4-2026-12-08-r6.1",
+          "t": "Vantagens",
+          "n": "indenizações não se incorporam",
+          "x": {
+            "e": "Além do vencimento: indenizações, gratificações e adicionais (art. 49). Indenizações não se incorporam ao vencimento ou provento para qualquer efeito (§ 1º); gratificações e adicionais incorporam-se nos casos e condições da lei (§ 2º). Indenizações: ajuda de custo, diárias, transporte e auxílio-moradia.",
+            "src": "Lei 8.112/1990, art. 49; arts. 53 a 60-E (aula 15)",
+            "trap": "Dizer que indenizações se incorporam."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r6.2",
+          "t": "Férias",
+          "n": "30 dias · acumula até 2 · 3 etapas · 12 meses",
+          "x": {
+            "e": "Trinta dias por ano, acumuláveis até dois períodos por necessidade do serviço; primeiro período exige 12 meses de exercício (art. 77); parcelamento em até três etapas, a pedido e no interesse da administração, com adicional pago no primeiro período (art. 78). Interrupção só nas hipóteses do art. 80.",
+            "src": "Lei 8.112/1990, arts. 77 a 80 (aula 15)"
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r6.3",
+          "t": "Licenças",
+          "n": "art. 81 · capacitação · interesses particulares",
+          "x": {
+            "e": "Licenças do art. 81: doença em pessoa da família, afastamento do cônjuge, serviço militar, atividade política, capacitação, interesses particulares e mandato classista. Capacitação: até três meses a cada quinquênio, no interesse da administração, períodos não acumuláveis (art. 87). Interesses particulares: a critério da administração, ao efetivo fora do estágio probatório, até três anos consecutivos, sem remuneração (art. 91).",
+            "src": "Lei 8.112/1990, arts. 81, 87 e 91 (aula 15)",
+            "trap": "Permitir licença para interesses particulares em estágio probatório."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r6.4",
+          "t": "Concessões",
+          "n": "1 dia sangue · até 2 dias eleitoral · 8 dias casamento/luto",
+          "x": {
+            "e": "Ausência sem prejuízo (art. 97): um dia para doação de sangue; período necessário para alistamento ou recadastramento eleitoral, limitado a dois dias; oito dias consecutivos por casamento ou falecimento de cônjuge, companheiro, pais, madrasta ou padrasto, filhos, enteados, menor sob guarda ou tutela e irmãos. Horário especial (art. 98) e matrícula em instituição congênere (art. 99).",
+            "src": "Lei 8.112/1990, arts. 97 a 99 (aula 15)"
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r6.5",
+          "t": "Direito de petição",
+          "n": "requerimento, reconsideração, recurso · 30 dias · 5 anos/120 dias",
+          "x": {
+            "e": "Requerimento à autoridade competente, por intermédio da chefia (arts. 104 e 105); reconsideração à autoridade que decidiu, sem renovação (art. 106); recurso à autoridade superior (art. 107). Prazo de 30 dias para reconsideração ou recurso (art. 108). Prescrição do direito de requerer: 5 anos (demissão, cassação, créditos) e 120 dias nos demais casos (art. 110).",
+            "src": "Lei 8.112/1990, arts. 104 a 115 (aula 15)",
+            "trap": "Trocar 30 dias ou 120 dias por outros números."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-da-3-4-2026-12-08-r7",
+      "t": "Regime disciplinar",
+      "cor": "verde",
+      "n": "deveres, proibições, responsabilidades, penas, prescrição",
+      "x": {
+        "e": "Deveres (art. 116) e proibições (art. 117) definem o ilícito; as responsabilidades civil, penal e administrativa são independentes (art. 125), salvo absolvição penal que negue o fato ou a autoria (art. 126); as penas estão no art. 127 e a prescrição no art. 142.",
+        "src": "Aula 16 (Herbert Almeida, Lei 8.112/1990 parte 3), Regime Disciplinar"
+      },
+      "f": [
+        {
+          "id": "kit-da-3-4-2026-12-08-r7.1",
+          "t": "Proibições",
+          "n": "cada proibição tem sua pena",
+          "x": {
+            "e": "Art. 117: incisos I a VIII e XIX levam a advertência; XVII e XVIII (atribuições estranhas, atividades incompatíveis) a suspensão; IX a XVI a demissão. A proibição de gerir sociedade privada ressalva acionista, cotista ou comanditário, conselhos de empresas com capital da União, cooperativa de servidores e o servidor em licença para interesses particulares.",
+            "src": "Lei 8.112/1990, art. 117 (Aula 16 (Herbert Almeida, Lei 8.112/1990 parte 3), Proibições)"
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r7.2",
+          "t": "Responsabilidades",
+          "n": "civil, penal, administrativa · art. 126",
+          "x": {
+            "e": "O servidor responde civil, penal e administrativamente (art. 121); as sanções podem cumular-se e são independentes (art. 125). A responsabilidade administrativa só é afastada por absolvição criminal que negue a existência do fato ou sua autoria (art. 126); absolvição por falta de provas não afasta (falta residual, Súmula 18 do STF).",
+            "src": "Lei 8.112/1990, arts. 121 a 126 (aula 16)",
+            "trap": "Dizer que qualquer absolvição penal afasta a punição administrativa."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r7.3",
+          "t": "Penalidades",
+          "n": "advertência, suspensão ≤ 90 dias, demissão, cassação, destituições",
+          "x": {
+            "e": "Penas do art. 127: advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e de função comissionada. Suspensão até 90 dias, convertível em multa de 50% por dia (art. 130, § 2º). Registros cancelados após 3 anos (advertência) e 5 anos (suspensão) (art. 131). Abandono: mais de 30 dias consecutivos (art. 138); inassiduidade habitual: 60 dias interpolados em 12 meses (art. 139).",
+            "src": "Lei 8.112/1990, arts. 127 a 139 (aula 16)",
+            "trap": "Trocar 90 por 60 dias na suspensão."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r7.4",
+          "t": "Prescrição",
+          "n": "5 anos · 2 anos · 180 dias · Súmula 635",
+          "x": {
+            "e": "A ação disciplinar prescreve, da data em que o fato se tornou conhecido, em 5 anos (demissão, cassação, destituição), 2 anos (suspensão) e 180 dias (advertência) (art. 142). A abertura de sindicância ou PAD interrompe a prescrição (§ 3º). Súmula 635 do STJ: o prazo conta do conhecimento pela autoridade competente e volta a fluir por inteiro após 140 dias da interrupção.",
+            "src": "Lei 8.112/1990, art. 142; Súmula 635 do STJ (aula 16)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-da-3-4-2026-12-08-r8",
+      "t": "Sindicância e PAD",
+      "cor": "laranja",
+      "n": "apuração obrigatória · comissão · prazos · revisão",
+      "x": {
+        "e": "A autoridade que tem ciência de irregularidade deve apurá-la (art. 143) por sindicância ou PAD. O PAD tem instauração, inquérito (instrução, defesa, relatório) e julgamento (art. 151); há rito sumário e revisão.",
+        "src": "Aula 16 (Herbert Almeida, Lei 8.112/1990 parte 3), Processo Administrativo"
+      },
+      "f": [
+        {
+          "id": "kit-da-3-4-2026-12-08-r8.1",
+          "t": "Sindicância × PAD",
+          "n": "sindicância: até 30 dias de suspensão",
+          "x": {
+            "e": "Da sindicância pode resultar arquivamento, advertência ou suspensão de até 30 dias, ou instauração de PAD (art. 145); prazo de 30 dias, prorrogável por igual período. PAD é obrigatório para suspensão superior a 30 dias, demissão, cassação e destituição de cargo em comissão. A sindicância não é etapa obrigatória do PAD.",
+            "src": "Lei 8.112/1990, arts. 143 e 145 (aula 16)",
+            "trap": "Trocar os 30 dias da sindicância por 60."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r8.2",
+          "t": "Comissão, prazo e afastamento",
+          "n": "3 estáveis · 60 + 60 dias · afastamento com remuneração",
+          "x": {
+            "e": "Comissão de três servidores estáveis; presidente ocupa cargo efetivo superior ou de mesmo nível, ou tem escolaridade igual ou superior à do indiciado (art. 149). Conclusão em 60 dias, prorrogáveis por igual prazo (art. 152), mais 20 dias de julgamento (art. 167). Afastamento preventivo de até 60 dias, prorrogável por igual prazo, sem prejuízo da remuneração (art. 147).",
+            "src": "Lei 8.112/1990, arts. 147, 149, 152 e 167 (aula 16)",
+            "trap": "Dizer que o afastamento preventivo suspende a remuneração."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r8.3",
+          "t": "Inquérito e julgamento",
+          "n": "SV 5 · defesa em 10 dias · julgamento em 20 dias",
+          "x": {
+            "e": "O servidor acompanha o processo pessoalmente ou por procurador (art. 156); a falta de advogado não ofende a Constituição (SV 5). Citado, o indiciado tem 10 dias para defesa escrita, 20 dias se houver dois ou mais indiciados (art. 161). Revelia gera defensor dativo. A autoridade julga em 20 dias (art. 167) e acata o relatório, salvo se contrário às provas (art. 168).",
+            "src": "Lei 8.112/1990, arts. 156 a 172; SV 5 (aula 16)",
+            "trap": "Afirmar que falta de advogado anula o PAD."
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r8.4",
+          "t": "Rito sumário",
+          "n": "acumulação ilegal · abandono · inassiduidade",
+          "x": {
+            "e": "Rito sumário para acumulação ilegal, abandono de cargo e inassiduidade habitual: comissão de dois servidores estáveis, conclusão em 30 dias prorrogáveis por até 15, defesa em 5 dias. Na acumulação, a opção por um dos cargos até o último dia do prazo de defesa configura boa-fé e converte-se em pedido de exoneração do outro cargo.",
+            "src": "Lei 8.112/1990, art. 140 e rito da acumulação (Aula 16 (Herbert Almeida, Lei 8.112/1990 parte 3), Rito sumário)"
+          }
+        },
+        {
+          "id": "kit-da-3-4-2026-12-08-r8.5",
+          "t": "Revisão",
+          "n": "a qualquer tempo · fatos novos · sem reformatio in pejus",
+          "x": {
+            "e": "Revisão a qualquer tempo, a pedido ou de ofício, com fatos novos ou circunstâncias que justifiquem a inocência ou a inadequação da pena (art. 174); ônus da prova do requerente (art. 175). Procedente, a penalidade fica sem efeito, salvo a destituição de cargo em comissão, que se converte em exoneração (art. 182); não pode agravar a pena (art. 182, parágrafo único).",
+            "src": "Lei 8.112/1990, arts. 174 a 182 (aula 16)",
+            "trap": "Dizer que a destituição revista gera reintegração."
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    {
+      "de": "kit-da-3-4-2026-12-08-r3.2",
+      "para": "kit-da-3-4-2026-12-08-r4.5",
+      "rotulo": "A estabilidade obtida uma vez no ente (r3.2) é o que permite a recondução de quem é inabilitado no estágio de outro cargo (r4.5)."
+    },
+    {
+      "de": "kit-da-3-4-2026-12-08-r4.4",
+      "para": "kit-da-3-4-2026-12-08-r4.5",
+      "rotulo": "A reintegração do servidor demitido (r4.4) provoca a recondução de quem ocupava o cargo (r4.5)."
+    },
+    {
+      "de": "kit-da-3-4-2026-12-08-r2.3",
+      "para": "kit-da-3-4-2026-12-08-r2.4",
+      "rotulo": "Sem posse no prazo, o ato fica sem efeito (r2.3); sem exercício no prazo, há exoneração (r2.4)."
+    },
+    {
+      "de": "kit-da-3-4-2026-12-08-r7.3",
+      "para": "kit-da-3-4-2026-12-08-r8.1",
+      "rotulo": "A pena em jogo (r7.3) define o instrumento: até 30 dias de suspensão cabe sindicância; acima disso, PAD (r8.1)."
+    },
+    {
+      "de": "kit-da-3-4-2026-12-08-r7.4",
+      "para": "kit-da-3-4-2026-12-08-r8.2",
+      "rotulo": "A interrupção da prescrição (r7.4) dura os 140 dias do PAD: 60 + 60 de inquérito e 20 de julgamento (r8.2)."
+    },
+    {
+      "de": "kit-da-3-4-2026-12-08-r6.3",
+      "para": "kit-da-3-4-2026-12-08-r7.1",
+      "rotulo": "Quem está em licença para interesses particulares (r6.3) pode gerir sociedade privada sem infringir o art. 117, X (r7.1)."
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+[
+  {
+    "id": "KIT-ARR-DC-2B-c01",
+    "no": "kit-dc-2b-2026-12-08-r1.1",
+    "tema": "Titularidade e princípios-base",
+    "pergunta": "A quem o caput do art. 5º garante expressamente a inviolabilidade dos direitos à vida, à liberdade, à igualdade, à segurança e à propriedade?",
+    "resposta": [
+      "Brasileiros e estrangeiros residentes no País"
+    ],
+    "explicacao": "O STF estende a proteção ao estrangeiro não residente que esteja no território nacional.",
+    "fonte": "CF, art. 5º, caput; Aula 4, l. 8140-8170",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c02",
+    "no": "kit-dc-2b-2026-12-08-r1.2",
+    "tema": "Titularidade e princípios-base",
+    "pergunta": "Em que hipótese o limite de idade em concurso público é legítimo, segundo o STF?",
+    "resposta": [
+      "Quando justificado pela natureza das atribuições do cargo"
+    ],
+    "fonte": "Súmula 683 do STF; Aula 4, l. 5493",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c03",
+    "no": "kit-dc-2b-2026-12-08-r2.1",
+    "tema": "Liberdades de pensamento, expressão e crença",
+    "pergunta": "Qual é a medida do direito de resposta assegurado pela Constituição?",
+    "resposta": [
+      "Proporcional ao agravo"
+    ],
+    "explicacao": "Cumulável com indenização por dano material, moral ou à imagem.",
+    "fonte": "CF, art. 5º, V",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c04",
+    "no": "kit-dc-2b-2026-12-08-r2.2",
+    "tema": "Liberdades de pensamento, expressão e crença",
+    "pergunta": "Em que entidades a Constituição assegura, nos termos da lei, a prestação de assistência religiosa?",
+    "resposta": [
+      "Entidades civis e militares de internação coletiva"
+    ],
+    "fonte": "CF, art. 5º, VII",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c05",
+    "no": "kit-dc-2b-2026-12-08-r2.3",
+    "tema": "Liberdades de pensamento, expressão e crença",
+    "pergunta": "Quem invoca convicção filosófica para não cumprir obrigação legal a todos imposta e também recusa a prestação alternativa fixada em lei sofre qual consequência?",
+    "resposta": [
+      "Privação de direitos"
+    ],
+    "explicacao": "Só a soma das duas recusas autoriza a privação; cumprindo a prestação alternativa, nada perde.",
+    "fonte": "CF, art. 5º, VIII",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c06",
+    "no": "kit-dc-2b-2026-12-08-r3.1",
+    "tema": "Privacidade, domicílio e sigilo",
+    "pergunta": "Além do Poder Judiciário, quem pode determinar a quebra de sigilo bancário, segundo o STF?",
+    "resposta": [
+      "Comissão parlamentar de inquérito (CPI)"
+    ],
+    "fonte": "Aula 4, l. 5612 (entendimento do STF)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c07",
+    "no": "kit-dc-2b-2026-12-08-r3.2",
+    "tema": "Privacidade, domicílio e sigilo",
+    "pergunta": "Em que período a determinação judicial autoriza o ingresso na casa sem consentimento do morador?",
+    "resposta": [
+      "Durante o dia"
+    ],
+    "explicacao": "Flagrante, desastre e socorro autorizam o ingresso a qualquer hora.",
+    "fonte": "CF, art. 5º, XI",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c08",
+    "no": "kit-dc-2b-2026-12-08-r3.3",
+    "tema": "Privacidade, domicílio e sigilo",
+    "pergunta": "Para quais finalidades a ordem judicial pode autorizar a interceptação das comunicações telefônicas?",
+    "resposta": [
+      "Investigação criminal",
+      "Instrução processual penal"
+    ],
+    "fonte": "CF, art. 5º, XII",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c09",
+    "no": "kit-dc-2b-2026-12-08-r4.1",
+    "tema": "Profissão, locomoção, reunião e associação",
+    "pergunta": "Segundo o STF, que exigência para o exercício do jornalismo é inconstitucional?",
+    "resposta": [
+      "Diploma"
+    ],
+    "explicacao": "Já o exame da OAB para a advocacia é constitucional.",
+    "fonte": "Aula 4, l. 5729-5735 (entendimento do STF)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c10",
+    "no": "kit-dc-2b-2026-12-08-r4.2",
+    "tema": "Profissão, locomoção, reunião e associação",
+    "pergunta": "Que providência a Constituição exige antes de uma reunião pacífica em local aberto ao público?",
+    "resposta": [
+      "Prévio aviso à autoridade competente"
+    ],
+    "explicacao": "Não se exige autorização.",
+    "fonte": "CF, art. 5º, XVI",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c11",
+    "no": "kit-dc-2b-2026-12-08-r4.3",
+    "tema": "Profissão, locomoção, reunião e associação",
+    "pergunta": "Qual medida judicial contra associação exige o trânsito em julgado da decisão?",
+    "resposta": [
+      "Dissolução compulsória"
+    ],
+    "explicacao": "A suspensão das atividades basta com decisão judicial.",
+    "fonte": "CF, art. 5º, XIX",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c12",
+    "no": "kit-dc-2b-2026-12-08-r5.1",
+    "tema": "Propriedade",
+    "pergunta": "Com que títulos se indeniza a desapropriação para fins de reforma agrária?",
+    "resposta": [
+      "Títulos da dívida agrária"
+    ],
+    "explicacao": "Benfeitorias úteis e necessárias são pagas em dinheiro; imóvel urbano subutilizado, em títulos da dívida pública.",
+    "fonte": "CF, art. 5º, XXIV, c/c art. 184 (Aula 4, l. 4710-4720)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c13",
+    "no": "kit-dc-2b-2026-12-08-r5.2",
+    "tema": "Propriedade",
+    "pergunta": "Quando o proprietário é indenizado na requisição de seu bem por iminente perigo público?",
+    "resposta": [
+      "Depois do uso (ulterior), se houver dano"
+    ],
+    "fonte": "CF, art. 5º, XXV",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c14",
+    "no": "kit-dc-2b-2026-12-08-r6.1",
+    "tema": "Informação, petição, jurisdição e segurança jurídica",
+    "pergunta": "Quanto custa ao cidadão exercer o direito de petição aos Poderes Públicos?",
+    "resposta": [
+      "Nada: independe do pagamento de taxas"
+    ],
+    "explicacao": "O mesmo vale para a obtenção de certidões.",
+    "fonte": "CF, art. 5º, XXXIV, a",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c15",
+    "no": "kit-dc-2b-2026-12-08-r6.2",
+    "tema": "Informação, petição, jurisdição e segurança jurídica",
+    "pergunta": "Qual remédio constitucional depende de prévia negativa administrativa para ser ajuizado?",
+    "resposta": [
+      "Habeas data"
+    ],
+    "explicacao": "É uma das exceções de jurisdição condicionada ao art. 5º, XXXV.",
+    "fonte": "Aula 5, l. 5112-5118 e 5569-5573",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c16",
+    "no": "kit-dc-2b-2026-12-08-r6.3",
+    "tema": "Informação, petição, jurisdição e segurança jurídica",
+    "pergunta": "Que três situações a lei nova não pode prejudicar?",
+    "resposta": [
+      "Direito adquirido",
+      "Ato jurídico perfeito",
+      "Coisa julgada"
+    ],
+    "fonte": "CF, art. 5º, XXXVI",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c17",
+    "no": "kit-dc-2b-2026-12-08-r7.1",
+    "tema": "Garantias penais",
+    "pergunta": "Qual é a competência constitucional do tribunal do júri?",
+    "resposta": [
+      "Julgar os crimes dolosos contra a vida"
+    ],
+    "fonte": "CF, art. 5º, XXXVIII, d",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c18",
+    "no": "kit-dc-2b-2026-12-08-r7.2",
+    "tema": "Garantias penais",
+    "pergunta": "Que atributos a Constituição dá à prática do racismo?",
+    "resposta": [
+      "Inafiançável",
+      "Imprescritível"
+    ],
+    "explicacao": "Os crimes '3TH' são inafiançáveis e insuscetíveis de graça ou anistia, não imprescritíveis.",
+    "fonte": "CF, art. 5º, XLII",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c19",
+    "no": "kit-dc-2b-2026-12-08-r7.3",
+    "tema": "Garantias penais",
+    "pergunta": "Em que hipóteses o brasileiro naturalizado pode ser extraditado?",
+    "resposta": [
+      "Crime comum praticado antes da naturalização",
+      "Comprovado envolvimento em tráfico ilícito de entorpecentes"
+    ],
+    "explicacao": "O nato nunca é extraditado.",
+    "fonte": "CF, art. 5º, LI",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c20",
+    "no": "kit-dc-2b-2026-12-08-r8.1",
+    "tema": "Garantias processuais e prisão",
+    "pergunta": "Até que momento ninguém será considerado culpado?",
+    "resposta": [
+      "Trânsito em julgado da sentença penal condenatória"
+    ],
+    "fonte": "CF, art. 5º, LVII",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c21",
+    "no": "kit-dc-2b-2026-12-08-r8.2",
+    "tema": "Garantias processuais e prisão",
+    "pergunta": "Qual prisão civil ressalvada no texto constitucional o STF considera ilícita?",
+    "resposta": [
+      "A do depositário infiel"
+    ],
+    "explicacao": "Subsiste só a do devedor voluntário e inescusável de alimentos.",
+    "fonte": "CF, art. 5º, LXVII; SV 25",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c22",
+    "no": "kit-dc-2b-2026-12-08-r9.1",
+    "tema": "Remédios constitucionais",
+    "pergunta": "Em favor de quem a pessoa jurídica pode impetrar habeas corpus?",
+    "resposta": [
+      "Pessoa física"
+    ],
+    "fonte": "Aula 5, l. 5426",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c23",
+    "no": "kit-dc-2b-2026-12-08-r9.2",
+    "tema": "Remédios constitucionais",
+    "pergunta": "Qual é o prazo para impetrar mandado de segurança?",
+    "resposta": [
+      "120 dias (decadencial)"
+    ],
+    "fonte": "Aula 5, l. 5470 e 10940-10944",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-DC-2B-c24",
+    "no": "kit-dc-2b-2026-12-08-r9.3",
+    "tema": "Remédios constitucionais",
+    "pergunta": "Quem é parte legítima para propor ação popular?",
+    "resposta": [
+      "Qualquer cidadão"
+    ],
+    "fonte": "CF, art. 5º, LXXIII",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  }
+]

@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "dc-1-c01",
+    "no": "kit-dc-1-2026-12-08-r1",
+    "tema": "Conceito de Constituição",
+    "pergunta": "Que concepção de Constituição é atribuída a Hans Kelsen?",
+    "resposta": [
+      "Jurídica (norma pura)"
+    ],
+    "explicacao": "Kelsen estuda a Constituição só como Direito, sem fatores sociais ou políticos.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 700-845",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c02",
+    "no": "kit-dc-1-2026-12-08-r1",
+    "tema": "Conceito de Constituição",
+    "pergunta": "Qual obra de Konrad Hesse dá nome à sua teoria da Constituição?",
+    "resposta": [
+      "A força normativa da Constituição"
+    ],
+    "explicacao": "A obra é de 1959 e tenta superar o positivismo de Kelsen.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 846-890",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c93",
+    "no": "kit-dc-1-2026-12-08-r1",
+    "tema": "Conceito de Constituição",
+    "pergunta": "Segundo a apostila, a que estão ligados todos os elementos da constituição ideal, de caráter liberal?",
+    "resposta": [
+      "À limitação do poder coercitivo do Estado"
+    ],
+    "explicacao": "Escrita, direitos individuais, separação de poderes e democracia formal servem todos para limitar o poder estatal.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3869-3894",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-1-c04",
+    "no": "kit-dc-1-2026-12-08-r2",
+    "tema": "Contexto histórico",
+    "pergunta": "Quem impôs a Constituição brasileira de 1824?",
+    "resposta": [
+      "D. Pedro I"
+    ],
+    "explicacao": "Ele dissolveu a constituinte de 1823 e outorgou a Carta.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), tabela l. 1715-1830",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c05",
+    "no": "kit-dc-1-2026-12-08-r2",
+    "tema": "Contexto histórico",
+    "pergunta": "Quem assinou a Emenda Constitucional nº 1/1969?",
+    "resposta": [
+      "A Junta Militar"
+    ],
+    "explicacao": "Com o Congresso fechado pelo AI-5; por isso é classificada como outorgada.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), tabela l. 1715-1830",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c06",
+    "no": "kit-dc-1-2026-12-08-r2",
+    "tema": "Contexto histórico",
+    "pergunta": "Que opções de forma de governo o plebiscito previsto no ADCT ofereceu ao eleitorado?",
+    "resposta": [
+      "República",
+      "Monarquia constitucional"
+    ],
+    "explicacao": "O sistema de governo (parlamentarismo ou presidencialismo) era outra escolha no mesmo plebiscito.",
+    "fonte": "CF, ADCT, art. 2º, caput",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2"
+  },
+  {
+    "id": "dc-1-c07",
+    "no": "kit-dc-1-2026-12-08-r3",
+    "tema": "Características (classificação da CF/88)",
+    "pergunta": "Além de parlamentares e do Presidente da República, quem pode propor emenda à Constituição?",
+    "resposta": [
+      "Mais da metade das Assembleias Legislativas"
+    ],
+    "explicacao": "Cada Assembleia se manifesta pela maioria relativa de seus membros.",
+    "fonte": "CF, art. 60, III",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c08",
+    "no": "kit-dc-1-2026-12-08-r3",
+    "tema": "Características (classificação da CF/88)",
+    "pergunta": "Na vigência de estado de defesa, que efeito tem uma proposta de emenda obter três quintos em ambos os turnos nas duas Casas?",
+    "resposta": [
+      "Nenhum: a Constituição não pode ser emendada durante o estado de defesa"
+    ],
+    "explicacao": "O limite circunstancial prevalece sobre o quórum.",
+    "fonte": "CF, art. 60, §§ 1º e 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-1-c09",
+    "no": "kit-dc-1-2026-12-08-r3",
+    "tema": "Características (classificação da CF/88)",
+    "pergunta": "Como se chama a constituição que apenas limita e legitima o poder, sem fixar metas para o futuro?",
+    "resposta": [
+      "Constituição-garantia"
+    ],
+    "explicacao": "É retrospectiva; o oposto é a dirigente, como a CF/88.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2300-2326",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c10",
+    "no": "kit-dc-1-2026-12-08-r3",
+    "tema": "Características (classificação da CF/88)",
+    "pergunta": "Que grau de efetividade tem a constituição semântica, na classificação de Loewenstein?",
+    "resposta": [
+      "Mínimo"
+    ],
+    "explicacao": "A normativa tem efetividade máxima e a nominalista, média.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2384-2417",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c11",
+    "no": "kit-dc-1-2026-12-08-r3",
+    "tema": "Características (classificação da CF/88)",
+    "pergunta": "Quanto ao papel do Estado na oferta de prestações positivas, como a apostila classifica a CF/88?",
+    "resposta": [
+      "Social"
+    ],
+    "explicacao": "Social busca igualdade material e direitos sociais; liberal só limita o poder.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 6630-6641",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c12",
+    "no": "kit-dc-1-2026-12-08-r4",
+    "tema": "Estrutura do texto",
+    "pergunta": "Além de poder ser emendado, que papel o ADCT pode ter no controle de constitucionalidade, segundo a apostila?",
+    "resposta": [
+      "Servir de paradigma para o controle das leis"
+    ],
+    "explicacao": "O preâmbulo, ao contrário, não serve de paradigma; o ADCT tem a mesma hierarquia da parte permanente.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 4015-4018",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c13",
+    "no": "kit-dc-1-2026-12-08-r4",
+    "tema": "Estrutura do texto",
+    "pergunta": "Por que o preâmbulo não serve de parâmetro de controle de constitucionalidade, segundo o STF?",
+    "resposta": [
+      "Não tem força normativa"
+    ],
+    "explicacao": "Entendimento do STF (ADI 2.076) reproduzido na apostila; acórdão não conferido diretamente.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3941-3948 e 4115-4124 (STF, ADI 2.076, não verificado no acórdão)",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c14",
+    "no": "kit-dc-1-2026-12-08-r4",
+    "tema": "Estrutura do texto",
+    "pergunta": "Que título da CF/88 traz os objetivos fundamentais que sustentam o rótulo de constituição dirigente?",
+    "resposta": [
+      "Título I: Dos Princípios Fundamentais"
+    ],
+    "explicacao": "Os objetivos fundamentais estão no art. 3º, dentro do Título I.",
+    "fonte": "CF, Título I, art. 3º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c15",
+    "no": "kit-dc-1-2026-12-08-r4",
+    "tema": "Estrutura do texto",
+    "pergunta": "Qual é a denominação do Título IV no texto vigente da CF/88?",
+    "resposta": [
+      "Da Organização dos Poderes"
+    ],
+    "explicacao": "O texto traz a nota \"Redação dada pela Emenda Constitucional nº 80, de 2014\"; a apostila usa outro nome.",
+    "fonte": "CF, Título IV (cabeçalho)",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-1-c16",
+    "no": "kit-dc-1-2026-12-08-r1.1",
+    "tema": "Noção geral",
+    "pergunta": "Segundo a apostila, de que vontade nasce a Constituição?",
+    "resposta": [
+      "Da vontade soberana do povo"
+    ],
+    "explicacao": "A Constituição é a lei fundamental e suprema do Estado, criada pela vontade soberana do povo.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3815-3818",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c17",
+    "no": "kit-dc-1-2026-12-08-r1.2",
+    "tema": "Concepções (sentidos) de Constituição",
+    "pergunta": "Em que concepção de Constituição, no conflito entre fatos e norma, os fatos prevalecem?",
+    "resposta": [
+      "Sociológica (Lassalle)"
+    ],
+    "explicacao": "Para Lassalle, a Constituição escrita que não reflete o poder real é folha de papel.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 255-260",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c18",
+    "no": "kit-dc-1-2026-12-08-r1.3",
+    "tema": "Constituição material x formal",
+    "pergunta": "Para Carl Schmitt, como se chamam as normas que estão na Constituição escrita sem serem decisões políticas fundamentais?",
+    "resposta": [
+      "Leis constitucionais"
+    ],
+    "explicacao": "Schmitt separa a Constituição propriamente dita (decisões fundamentais) das meras leis constitucionais; é a mesma ideia da norma só formalmente constitucional.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 573-583",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c19",
+    "no": "kit-dc-1-2026-12-08-r2.1",
+    "tema": "Elaboração e promulgação",
+    "pergunta": "Quem presidiu a Assembleia Nacional Constituinte e assina em primeiro lugar a CF/88?",
+    "resposta": [
+      "Ulysses Guimarães"
+    ],
+    "explicacao": "O nome aparece no fecho, como Presidente.",
+    "fonte": "CF, fecho da parte permanente",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c20",
+    "no": "kit-dc-1-2026-12-08-r2.2",
+    "tema": "Lugar da CF/88 entre as Constituições brasileiras",
+    "pergunta": "Como se classifica, quanto à origem, a constituição imposta sem participação popular?",
+    "resposta": [
+      "Outorgada"
+    ],
+    "explicacao": "O oposto é a promulgada (popular, democrática).",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1715-1830",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c21",
+    "no": "kit-dc-1-2026-12-08-r2.3",
+    "tema": "Transição prevista no ADCT",
+    "pergunta": "Depois do compromisso prestado na promulgação, que três medidas de transição política o ADCT prevê, em ordem?",
+    "resposta": [
+      "Plebiscito sobre forma e sistema de governo",
+      "Revisão constitucional",
+      "Fim do mandato presidencial e eleição de 1989"
+    ],
+    "explicacao": "ADCT, arts. 2º, 3º e 4º, nessa ordem.",
+    "fonte": "CF, ADCT, arts. 1º a 4º",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=3"
+  },
+  {
+    "id": "dc-1-c22",
+    "no": "kit-dc-1-2026-12-08-r3.1",
+    "tema": "Origem, forma e modo de elaboração",
+    "pergunta": "Que tratados internacionais equivalem a emendas constitucionais?",
+    "resposta": [
+      "Os de direitos humanos aprovados em cada Casa, em dois turnos, por três quintos"
+    ],
+    "explicacao": "Não tiram da CF/88 o caráter de escrita; a aula cita o § 2º, mas a regra está no § 3º.",
+    "fonte": "CF, art. 5º, § 3º (incluído pela EC 45/2004)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2"
+  },
+  {
+    "id": "dc-1-c23",
+    "no": "kit-dc-1-2026-12-08-r3.2",
+    "tema": "Estabilidade: rígida",
+    "pergunta": "Como a maioria da doutrina classifica a CF/88 quanto à estabilidade?",
+    "resposta": [
+      "Rígida"
+    ],
+    "explicacao": "Em C/E vale a maioria, salvo menção a Alexandre de Moraes (super-rígida).",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1960-1967",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c24",
+    "no": "kit-dc-1-2026-12-08-r3.3",
+    "tema": "Conteúdo e extensão",
+    "pergunta": "Que traço da CF/88 justifica classificá-la como analítica?",
+    "resposta": [
+      "Trata minuciosamente de muitos assuntos"
+    ],
+    "explicacao": "Analítica é sinônimo de prolixa; o oposto é sintética.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1519-1522",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c25",
+    "no": "kit-dc-1-2026-12-08-r3.4",
+    "tema": "Ideologia, objetivos e efetividade",
+    "pergunta": "Pela posição majoritária para concursos, como se classifica a CF/88 quanto à efetividade?",
+    "resposta": [
+      "Normativa"
+    ],
+    "explicacao": "Classificação de Loewenstein; Bulos diverge.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2423-2426",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c26",
+    "no": "kit-dc-1-2026-12-08-r3.5",
+    "tema": "Síntese da classificação",
+    "pergunta": "Na síntese da maioria da doutrina, como se classifica a CF/88 quanto aos objetivos?",
+    "resposta": [
+      "Dirigente"
+    ],
+    "explicacao": "Fixa metas que vinculam os poderes públicos.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2440-2446",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c27",
+    "no": "kit-dc-1-2026-12-08-r4.1",
+    "tema": "Três partes",
+    "pergunta": "Quais são as três partes da CF/88?",
+    "resposta": [
+      "Preâmbulo",
+      "Parte dogmática (permanente)",
+      "ADCT"
+    ],
+    "explicacao": "A parte transitória integra a ordem antiga à nova.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3995-4017",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3"
+  },
+  {
+    "id": "dc-1-c28",
+    "no": "kit-dc-1-2026-12-08-r4.2",
+    "tema": "Títulos da parte permanente",
+    "pergunta": "Em quantos títulos se divide a parte permanente da CF/88?",
+    "resposta": [
+      "Nove"
+    ],
+    "explicacao": "Do Título I (Princípios Fundamentais) ao Título IX (Disposições Constitucionais Gerais).",
+    "fonte": "CF, Títulos I a IX",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c29",
+    "no": "kit-dc-1-2026-12-08-r4.3",
+    "tema": "Elementos da Constituição (José Afonso da Silva)",
+    "pergunta": "Em quantas categorias José Afonso da Silva agrupa os elementos da Constituição?",
+    "resposta": [
+      "Cinco"
+    ],
+    "explicacao": "Orgânicos, limitativos, socioideológicos, de estabilização e formais de aplicabilidade.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 4225-4228",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c30",
+    "no": "kit-dc-1-2026-12-08-r4.4",
+    "tema": "Detalhes do texto que a banca usa",
+    "pergunta": "Por que o ADCT tem hoje mais artigos do que em 1988?",
+    "resposta": [
+      "Emendas incluíram artigos novos"
+    ],
+    "explicacao": "O texto vigente vai até o art. 138; a aula, desatualizada, fala em 98.",
+    "fonte": "CF, ADCT, art. 138 (nota de inclusão pela EC 135/2024)",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c31",
+    "no": "kit-dc-1-2026-12-08-r1.1.1",
+    "tema": "Lei fundamental e suprema do Estado",
+    "pergunta": "Além de organizar o Estado, que papel a Constituição cumpre em relação ao poder estatal?",
+    "resposta": [
+      "Limitá-lo"
+    ],
+    "explicacao": "Também enumera direitos e garantias fundamentais.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3815-3822",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c32",
+    "no": "kit-dc-1-2026-12-08-r1.1.2",
+    "tema": "Constituição ideal (Canotilho) e art. 16 da DDHC",
+    "pergunta": "Segundo o art. 16 da DDHC de 1789, sem quais dois elementos uma sociedade não tem constituição?",
+    "resposta": [
+      "Garantia dos direitos",
+      "Separação de poderes"
+    ],
+    "explicacao": "Ligado à constituição ideal de Canotilho.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3887-3890",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2"
+  },
+  {
+    "id": "dc-1-c33",
+    "no": "kit-dc-1-2026-12-08-r1.2.1",
+    "tema": "Sociológica (Ferdinand Lassalle)",
+    "pergunta": "Para Lassalle, a que corresponde a Constituição real?",
+    "resposta": [
+      "À soma dos fatores reais de poder"
+    ],
+    "explicacao": "Concepção sociológica.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 255-260",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c34",
+    "no": "kit-dc-1-2026-12-08-r1.2.2",
+    "tema": "Política (Carl Schmitt)",
+    "pergunta": "Para Carl Schmitt, o que é a Constituição?",
+    "resposta": [
+      "A decisão política fundamental"
+    ],
+    "explicacao": "Concepção política; vontade do titular do poder constituinte.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 470-478",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c35",
+    "no": "kit-dc-1-2026-12-08-r1.2.3",
+    "tema": "Jurídica (Hans Kelsen)",
+    "pergunta": "Em Kelsen, como se chama a Constituição entendida como norma fundamental hipotética?",
+    "resposta": [
+      "Sentido lógico-jurídico"
+    ],
+    "explicacao": "O sentido jurídico-positivo é a Constituição em vigor no país.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 836-841",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c36",
+    "no": "kit-dc-1-2026-12-08-r1.2.4",
+    "tema": "Pós-positivista ou força normativa (Konrad Hesse)",
+    "pergunta": "Que concepção de Constituição a aula aponta como a que hoje predomina?",
+    "resposta": [
+      "Pós-positivista (Konrad Hesse)"
+    ],
+    "explicacao": "Afirmação da aula, não da CF.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 934",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c37",
+    "no": "kit-dc-1-2026-12-08-r1.2.5",
+    "tema": "Outros conceitos",
+    "pergunta": "Quem propôs o conceito transconstitucionalista de Constituição?",
+    "resposta": [
+      "Marcelo Neves"
+    ],
+    "explicacao": "Diálogo entre ordem interna e internacional.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1105-1109",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c38",
+    "no": "kit-dc-1-2026-12-08-r1.3.1",
+    "tema": "Sentido material (Bonavides)",
+    "pergunta": "Pelo sentido material, o que torna uma norma constitucional?",
+    "resposta": [
+      "Tratar de matéria tipicamente constitucional"
+    ],
+    "explicacao": "Esteja ou não no texto (Bonavides).",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3823-3830",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c39",
+    "no": "kit-dc-1-2026-12-08-r1.3.2",
+    "tema": "Sentido formal",
+    "pergunta": "Pelo sentido formal, o que basta para que uma norma seja constitucional?",
+    "resposta": [
+      "Constar do texto da Constituição"
+    ],
+    "explicacao": "Ainda que o conteúdo não seja típico.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3855-3858",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c40",
+    "no": "kit-dc-1-2026-12-08-r1.3.3",
+    "tema": "Exemplo: Colégio Pedro II (art. 242, § 2º)",
+    "pergunta": "Que instituição de ensino a CF/88 manda manter na órbita federal?",
+    "resposta": [
+      "O Colégio Pedro II"
+    ],
+    "explicacao": "Exemplo clássico de norma só formalmente constitucional.",
+    "fonte": "CF, art. 242, § 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c41",
+    "no": "kit-dc-1-2026-12-08-r2.1.1",
+    "tema": "Assembleia Nacional Constituinte de 1987/1988",
+    "pergunta": "Segundo o preâmbulo, em que órgão se reuniram os representantes do povo que promulgaram a CF/88?",
+    "resposta": [
+      "Assembleia Nacional Constituinte"
+    ],
+    "explicacao": "Base textual da classificação como promulgada.",
+    "fonte": "CF, preâmbulo",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c42",
+    "no": "kit-dc-1-2026-12-08-r2.1.2",
+    "tema": "Data e assinatura",
+    "pergunta": "Em que data a CF/88 foi promulgada?",
+    "resposta": [
+      "5 de outubro de 1988"
+    ],
+    "explicacao": "Data do fecho \"Brasília, 5 de outubro de 1988\".",
+    "fonte": "CF, fecho da parte permanente",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c43",
+    "no": "kit-dc-1-2026-12-08-r2.1.3",
+    "tema": "Compromisso na promulgação (ADCT art. 1º)",
+    "pergunta": "Que autoridades prestaram, na promulgação, o compromisso de manter, defender e cumprir a Constituição?",
+    "resposta": [
+      "Presidente da República",
+      "Presidente do STF",
+      "Membros do Congresso Nacional"
+    ],
+    "explicacao": "No ato e na data da promulgação.",
+    "fonte": "CF, ADCT, art. 1º",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=3"
+  },
+  {
+    "id": "dc-1-c44",
+    "no": "kit-dc-1-2026-12-08-r2.2.1",
+    "tema": "Promulgadas: 1891, 1934, 1946 e 1988",
+    "pergunta": "Além da de 1988, que Constituições brasileiras foram promulgadas?",
+    "resposta": [
+      "1891",
+      "1934",
+      "1946"
+    ],
+    "explicacao": "Votadas por constituinte com representantes eleitos.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1715-1830 e 1840-1850",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=3"
+  },
+  {
+    "id": "dc-1-c45",
+    "no": "kit-dc-1-2026-12-08-r2.2.2",
+    "tema": "Outorgadas: 1824, 1937, 1967 e EC 1/1969",
+    "pergunta": "Que Constituição brasileira previa submissão a referendo, que a tornaria cesarista, mas é classificada como outorgada porque a consulta nunca ocorreu?",
+    "resposta": [
+      "A de 1937"
+    ],
+    "explicacao": "Imposta por Vargas no Estado Novo; a de 1934, também da Era Vargas, foi promulgada. Outorgadas: 1824, 1937, 1967 e EC 1/1969.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), tabela l. 1715-1830",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c46",
+    "no": "kit-dc-1-2026-12-08-r2.2.3",
+    "tema": "1824: única semirrígida",
+    "pergunta": "Na Carta de 1824, por que via se alterava a norma que não fosse materialmente constitucional?",
+    "resposta": [
+      "Por lei ordinária"
+    ],
+    "explicacao": "Pelo art. 178, o que era tipicamente constitucional exigia emenda; por isso 1824 foi a única semirrígida (afirmação da aula; o texto de 1824 não está no acervo da CF/88).",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2042-2052",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c47",
+    "no": "kit-dc-1-2026-12-08-r2.2.4",
+    "tema": "1967: exemplo de constituição semântica",
+    "pergunta": "Que Carta brasileira a aula usa como exemplo de constituição semântica?",
+    "resposta": [
+      "A de 1967"
+    ],
+    "explicacao": "Semântica: feita para não ser cumprida.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2409-2417",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c48",
+    "no": "kit-dc-1-2026-12-08-r2.3.1",
+    "tema": "Plebiscito de 1993 (ADCT art. 2º)",
+    "pergunta": "Em que data o ADCT marcou o plebiscito sobre forma e sistema de governo?",
+    "resposta": [
+      "7 de setembro de 1993"
+    ],
+    "explicacao": "Há remissão à EC 2/1992 no texto.",
+    "fonte": "CF, ADCT, art. 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c49",
+    "no": "kit-dc-1-2026-12-08-r2.3.2",
+    "tema": "Revisão constitucional (ADCT art. 3º)",
+    "pergunta": "Por qual quórum e em que tipo de sessão se faria a revisão constitucional do ADCT?",
+    "resposta": [
+      "Maioria absoluta do Congresso Nacional",
+      "Sessão unicameral"
+    ],
+    "explicacao": "Após cinco anos da promulgação; não confundir com os três quintos do art. 60.",
+    "fonte": "CF, ADCT, art. 3º",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2"
+  },
+  {
+    "id": "dc-1-c50",
+    "no": "kit-dc-1-2026-12-08-r2.3.3",
+    "tema": "Mandato presidencial e eleição de 1989 (ADCT art. 4º)",
+    "pergunta": "Que regra da CF deixou de se aplicar à eleição presidencial de 15/11/1989?",
+    "resposta": [
+      "A anterioridade da lei eleitoral"
+    ],
+    "explicacao": "A lei que altera o processo eleitoral não se aplica à eleição que ocorra até um ano de sua vigência.",
+    "fonte": "CF, ADCT, art. 4º, § 1º; CF, art. 16",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c51",
+    "no": "kit-dc-1-2026-12-08-r3.1.1",
+    "tema": "Promulgada (popular, democrática)",
+    "pergunta": "Como se classifica a CF/88 quanto à origem?",
+    "resposta": [
+      "Promulgada (popular, democrática)"
+    ],
+    "explicacao": "Elaborada por representantes do povo eleitos.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1586-1590",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c52",
+    "no": "kit-dc-1-2026-12-08-r3.1.2",
+    "tema": "Escrita e codificada",
+    "pergunta": "Como se classifica a CF/88 quanto à forma?",
+    "resposta": [
+      "Escrita"
+    ],
+    "explicacao": "Documento único, formal e solene.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1340-1345",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c53",
+    "no": "kit-dc-1-2026-12-08-r3.1.3",
+    "tema": "Dogmática",
+    "pergunta": "Como se chama a constituição elaborada de uma só vez por órgão constituinte, com base nos dogmas da época?",
+    "resposta": [
+      "Dogmática"
+    ],
+    "explicacao": "O oposto é a histórica, formada aos poucos pelos costumes.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1420-1427",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c54",
+    "no": "kit-dc-1-2026-12-08-r3.2.1",
+    "tema": "Quórum e turnos (art. 60, § 2º)",
+    "pergunta": "Uma proposta de emenda obteve três quintos nos dois turnos da Câmara e, no Senado, três quintos no primeiro turno e maioria absoluta no segundo. Foi aprovada?",
+    "resposta": [
+      "Não: faltaram três quintos no segundo turno do Senado"
+    ],
+    "explicacao": "Exigem-se três quintos dos membros em ambos os turnos, em cada Casa.",
+    "fonte": "CF, art. 60, § 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-1-c55",
+    "no": "kit-dc-1-2026-12-08-r3.2.2",
+    "tema": "Iniciativa restrita (art. 60, I a III)",
+    "pergunta": "Que fração mínima dos membros da Câmara ou do Senado pode propor emenda?",
+    "resposta": [
+      "Um terço"
+    ],
+    "explicacao": "Não confundir com os três quintos da aprovação.",
+    "fonte": "CF, art. 60, I",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c56",
+    "no": "kit-dc-1-2026-12-08-r3.2.3",
+    "tema": "Limites circunstanciais (art. 60, § 1º)",
+    "pergunta": "Na vigência de que situações a Constituição não pode ser emendada?",
+    "resposta": [
+      "Intervenção federal",
+      "Estado de defesa",
+      "Estado de sítio"
+    ],
+    "explicacao": "São os limites circunstanciais.",
+    "fonte": "CF, art. 60, § 1º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3"
+  },
+  {
+    "id": "dc-1-c57",
+    "no": "kit-dc-1-2026-12-08-r3.2.4",
+    "tema": "Promulgação pelas Mesas (art. 60, § 3º)",
+    "pergunta": "Quem promulga a emenda à Constituição?",
+    "resposta": [
+      "As Mesas da Câmara e do Senado"
+    ],
+    "explicacao": "Com o respectivo número de ordem; não há sanção presidencial.",
+    "fonte": "CF, art. 60, § 3º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c58",
+    "no": "kit-dc-1-2026-12-08-r3.2.5",
+    "tema": "Cláusulas pétreas (art. 60, § 4º)",
+    "pergunta": "Que categoria de direitos é protegida como cláusula pétrea expressa?",
+    "resposta": [
+      "Direitos e garantias individuais"
+    ],
+    "explicacao": "Ao lado da forma federativa, do voto direto, secreto, universal e periódico e da separação dos Poderes.",
+    "fonte": "CF, art. 60, § 4º, IV",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c59",
+    "no": "kit-dc-1-2026-12-08-r3.2.6",
+    "tema": "Proposta rejeitada (art. 60, § 5º)",
+    "pergunta": "Além da proposta de emenda rejeitada, que outra proposta tem sua matéria barrada de nova proposta na mesma sessão legislativa?",
+    "resposta": [
+      "A havida por prejudicada"
+    ],
+    "explicacao": "A matéria de proposta rejeitada ou prejudicada só volta em outra sessão legislativa.",
+    "fonte": "CF, art. 60, § 5º",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c60",
+    "no": "kit-dc-1-2026-12-08-r3.2.7",
+    "tema": "Super-rígida (Alexandre de Moraes, minoritário)",
+    "pergunta": "Que rótulo de estabilidade Alexandre de Moraes atribui à CF/88?",
+    "resposta": [
+      "Super-rígida"
+    ],
+    "explicacao": "Parte rígida e núcleo imutável; posição minoritária; não confundir com semirrígida.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 1960-1967",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c61",
+    "no": "kit-dc-1-2026-12-08-r3.2.8",
+    "tema": "Rigidez gera supremacia",
+    "pergunta": "Segundo José Afonso da Silva, de que característica decorre a supremacia da Constituição?",
+    "resposta": [
+      "Da rigidez"
+    ],
+    "explicacao": "A supremacia é a primordial consequência da rigidez.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 4288-4293 (nota [23]); divergência de sentido na Aula 01, l. 9572-9577 (ver NOTAS)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c62",
+    "no": "kit-dc-1-2026-12-08-r3.2.9",
+    "tema": "Juridicamente rígida, politicamente flexível",
+    "pergunta": "Pela distinção de Lord Bryce, como a CF/88 se classifica no plano político?",
+    "resposta": [
+      "Politicamente flexível"
+    ],
+    "explicacao": "Juridicamente rígida, mas recebeu muitas alterações na prática.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2140-2147",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c63",
+    "no": "kit-dc-1-2026-12-08-r3.3.1",
+    "tema": "Formal",
+    "pergunta": "Como se classifica a CF/88 quanto ao conteúdo?",
+    "resposta": [
+      "Formal"
+    ],
+    "explicacao": "Tudo o que está no texto é constitucional.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2440-2446",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c65",
+    "no": "kit-dc-1-2026-12-08-r3.3.3",
+    "tema": "Expansiva",
+    "pergunta": "Como se chama a constituição que traz temas novos e amplia o tratamento de outros em relação à anterior?",
+    "resposta": [
+      "Expansiva"
+    ],
+    "explicacao": "A CF/88 ampliou substancialmente os direitos fundamentais.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 6714-6723",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c66",
+    "no": "kit-dc-1-2026-12-08-r3.4.1",
+    "tema": "Heterodoxa (eclética, compromissória)",
+    "pergunta": "Como se classifica a CF/88 quanto à ideologia?",
+    "resposta": [
+      "Heterodoxa (eclética, compromissória)"
+    ],
+    "explicacao": "Mistura liberalismo, social-democracia e traços socialistas.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2172-2176",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c67",
+    "no": "kit-dc-1-2026-12-08-r3.4.2",
+    "tema": "Dirigente",
+    "pergunta": "Que autor formulou o conceito de constituição dirigente?",
+    "resposta": [
+      "J. J. Canotilho"
+    ],
+    "explicacao": "Obra \"Constituição Dirigente e Vinculação do Legislador\".",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2322-2326",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c68",
+    "no": "kit-dc-1-2026-12-08-r3.4.3",
+    "tema": "Normativa (Loewenstein)",
+    "pergunta": "Para Uadi Lammêgo Bulos, como a CF/88 se classifica quanto à efetividade?",
+    "resposta": [
+      "Nominalista"
+    ],
+    "explicacao": "Posição minoritária; para concursos, prevalece normativa.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2423-2426",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c69",
+    "no": "kit-dc-1-2026-12-08-r3.4.4",
+    "tema": "Social e autoconstituição",
+    "pergunta": "Quanto ao local da decretação, como se classifica a CF/88?",
+    "resposta": [
+      "Autoconstituição"
+    ],
+    "explicacao": "Elaborada dentro do próprio Estado que rege.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 6644-6648",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c70",
+    "no": "kit-dc-1-2026-12-08-r3.5.1",
+    "tema": "Fórmula da maioria da doutrina",
+    "pergunta": "Na síntese da maioria da doutrina, que rótulo econômico se atribui à CF/88?",
+    "resposta": [
+      "Capitalista social-democrata"
+    ],
+    "explicacao": "A síntese completa: formal, escrita, dogmática, promulgada, rígida, heterodoxa, capitalista social-democrata, dirigente e normativa.",
+    "fonte": "Aula 01 - Teoria da Constituição (material/texto/D Const), l. 2440-2446",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c71",
+    "no": "kit-dc-1-2026-12-08-r4.1.1",
+    "tema": "Preâmbulo: conteúdo",
+    "pergunta": "Sob a proteção de quem a CF/88 é promulgada, segundo o preâmbulo?",
+    "resposta": [
+      "De Deus"
+    ],
+    "explicacao": "O STF entende que essa invocação não é de reprodução obrigatória nas Constituições estaduais.",
+    "fonte": "CF, preâmbulo",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c72",
+    "no": "kit-dc-1-2026-12-08-r4.1.2",
+    "tema": "Preâmbulo: natureza jurídica (STF)",
+    "pergunta": "Apesar da falta de força normativa, por que a doutrina não considera o preâmbulo juridicamente irrelevante?",
+    "resposta": [
+      "Por ser uma das linhas mestras interpretativas do texto"
+    ],
+    "explicacao": "Pelo STF o preâmbulo não tem força normativa; para a doutrina, orienta a interpretação.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3953-3957",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c73",
+    "no": "kit-dc-1-2026-12-08-r4.1.3",
+    "tema": "Parte dogmática (arts. 1º a 250)",
+    "pergunta": "Quantos artigos tem a parte permanente da CF/88?",
+    "resposta": [
+      "250"
+    ],
+    "explicacao": "Parte dogmática: arts. 1º a 250.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3995-3999; CF, art. 250",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c74",
+    "no": "kit-dc-1-2026-12-08-r4.1.4",
+    "tema": "ADCT (arts. 1º a 138)",
+    "pergunta": "Até que artigo vai o ADCT no texto vigente?",
+    "resposta": [
+      "138"
+    ],
+    "explicacao": "A aula cita 98, número superado por emendas.",
+    "fonte": "CF, ADCT, art. 138",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c75",
+    "no": "kit-dc-1-2026-12-08-r4.2.1",
+    "tema": "Título I: Dos Princípios Fundamentais (arts. 1º a 4º)",
+    "pergunta": "Que artigos compõem o Título I da CF/88, dos princípios fundamentais?",
+    "resposta": [
+      "Arts. 1º a 4º"
+    ],
+    "explicacao": "O Título II começa no art. 5º.",
+    "fonte": "CF, Título I (art. 1º) e Título II (art. 5º)",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-1-c76",
+    "no": "kit-dc-1-2026-12-08-r4.2.2",
+    "tema": "Título II: Dos Direitos e Garantias Fundamentais (arts. 5º a 17)",
+    "pergunta": "Em que título da CF/88 estão a nacionalidade e os partidos políticos?",
+    "resposta": [
+      "Título II: Dos Direitos e Garantias Fundamentais"
+    ],
+    "explicacao": "Arts. 5º a 17.",
+    "fonte": "CF, Título II",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c77",
+    "no": "kit-dc-1-2026-12-08-r4.2.3",
+    "tema": "Título III: Da Organização do Estado (arts. 18 a 43)",
+    "pergunta": "Que título da CF/88 trata da organização político-administrativa e dos entes federativos?",
+    "resposta": [
+      "Título III: Da Organização do Estado"
+    ],
+    "explicacao": "Começa no art. 18.",
+    "fonte": "CF, Título III, art. 18",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c78",
+    "no": "kit-dc-1-2026-12-08-r4.2.4",
+    "tema": "Título IV: Da Organização dos Poderes (arts. 44 a 135)",
+    "pergunta": "Em que ordem os três Poderes são disciplinados no Título IV da CF/88?",
+    "resposta": [
+      "Legislativo",
+      "Executivo",
+      "Judiciário"
+    ],
+    "explicacao": "Capítulos I, II e III do Título IV; o Capítulo IV trata das funções essenciais à Justiça.",
+    "fonte": "CF, Título IV, Capítulos I a IV",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=3",
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-1-c79",
+    "no": "kit-dc-1-2026-12-08-r4.2.5",
+    "tema": "Título V: Da Defesa do Estado e das Instituições Democráticas (arts. 136 a 144)",
+    "pergunta": "Em que título da CF/88 estão as Forças Armadas e a segurança pública?",
+    "resposta": [
+      "Título V: Da Defesa do Estado e das Instituições Democráticas"
+    ],
+    "explicacao": "Junto com estado de defesa e estado de sítio (arts. 136 a 144).",
+    "fonte": "CF, Título V",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c80",
+    "no": "kit-dc-1-2026-12-08-r4.2.6",
+    "tema": "Título VI: Da Tributação e do Orçamento (arts. 145 a 169)",
+    "pergunta": "Quais são, em ordem, os três títulos que se seguem ao da defesa do Estado e das instituições democráticas?",
+    "resposta": [
+      "Da Tributação e do Orçamento",
+      "Da Ordem Econômica e Financeira",
+      "Da Ordem Social"
+    ],
+    "explicacao": "Títulos VI, VII e VIII; depois vem o IX, das disposições gerais.",
+    "fonte": "CF, Títulos V a IX (cabeçalhos)",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=3"
+  },
+  {
+    "id": "dc-1-c81",
+    "no": "kit-dc-1-2026-12-08-r4.2.7",
+    "tema": "Título VII: Da Ordem Econômica e Financeira (arts. 170 a 192)",
+    "pergunta": "Em que título da CF/88 está o sistema financeiro nacional?",
+    "resposta": [
+      "Título VII: Da Ordem Econômica e Financeira"
+    ],
+    "explicacao": "Não confundir com as finanças públicas, que estão no Título VI.",
+    "fonte": "CF, Título VII",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c82",
+    "no": "kit-dc-1-2026-12-08-r4.2.8",
+    "tema": "Título VIII: Da Ordem Social (arts. 193 a 232)",
+    "pergunta": "Em que título da CF/88 estão seguridade social, educação e cultura?",
+    "resposta": [
+      "Título VIII: Da Ordem Social"
+    ],
+    "explicacao": "Arts. 193 a 232.",
+    "fonte": "CF, Título VIII, art. 193",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c83",
+    "no": "kit-dc-1-2026-12-08-r4.2.9",
+    "tema": "Título IX: Das Disposições Constitucionais Gerais (arts. 233 a 250)",
+    "pergunta": "Qual é o nome do último título da parte permanente da CF/88?",
+    "resposta": [
+      "Das Disposições Constitucionais Gerais"
+    ],
+    "explicacao": "Título IX, arts. 233 a 250.",
+    "fonte": "CF, Título IX",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c84",
+    "no": "kit-dc-1-2026-12-08-r4.3.1",
+    "tema": "Orgânicos",
+    "pergunta": "Que elemento da Constituição reúne as normas sobre a estrutura do Estado e do Poder?",
+    "resposta": [
+      "Orgânico"
+    ],
+    "explicacao": "Exemplos: Títulos III e IV.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 4228-4236",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-1-c85",
+    "no": "kit-dc-1-2026-12-08-r4.3.2",
+    "tema": "Limitativos",
+    "pergunta": "Que capítulo do Título II fica fora dos elementos limitativos?",
+    "resposta": [
+      "O dos direitos sociais"
+    ],
+    "explicacao": "Direitos sociais exigem prestações positivas e são socioideológicos.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 4237-4241",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c86",
+    "no": "kit-dc-1-2026-12-08-r4.3.3",
+    "tema": "Socioideológicos",
+    "pergunta": "A que elemento da Constituição pertencem os títulos da ordem econômica e da ordem social?",
+    "resposta": [
+      "Socioideológico"
+    ],
+    "explicacao": "Revelam o compromisso com o Estado social.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 4242-4247",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c87",
+    "no": "kit-dc-1-2026-12-08-r4.3.4",
+    "tema": "De estabilização constitucional",
+    "pergunta": "A que elemento da Constituição pertencem a ação direta de inconstitucionalidade e a intervenção?",
+    "resposta": [
+      "De estabilização constitucional"
+    ],
+    "explicacao": "Defesa da Constituição, do Estado e das instituições democráticas.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 4248-4253",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "dc-1-c88",
+    "no": "kit-dc-1-2026-12-08-r4.3.5",
+    "tema": "Formais de aplicabilidade",
+    "pergunta": "A que elemento da Constituição pertence a regra de aplicação imediata dos direitos fundamentais?",
+    "resposta": [
+      "Formal de aplicabilidade"
+    ],
+    "explicacao": "Também o preâmbulo e o ADCT.",
+    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 4254-4257; CF, art. 5º, § 1º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c89",
+    "no": "kit-dc-1-2026-12-08-r4.4.1",
+    "tema": "Art. 233 revogado (EC 28/2000)",
+    "pergunta": "O que aconteceu com a regra do primeiro artigo do Título IX, sobre a comprovação de obrigações trabalhistas do empregador rural?",
+    "resposta": [
+      "Foi revogada (EC 28/2000)"
+    ],
+    "explicacao": "O Planalto mantém o texto tachado.",
+    "fonte": "CF, art. 233",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c90",
+    "no": "kit-dc-1-2026-12-08-r4.4.2",
+    "tema": "Art. 250 incluído (EC 20/1998)",
+    "pergunta": "Que emenda incluiu o último artigo da parte permanente da CF/88?",
+    "resposta": [
+      "EC 20/1998"
+    ],
+    "explicacao": "O art. 250 (fundo do regime geral de previdência) não é originário.",
+    "fonte": "CF, art. 250",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c91",
+    "no": "kit-dc-1-2026-12-08-r4.4.3",
+    "tema": "ADCT art. 138 incluído (EC 135/2024)",
+    "pergunta": "Que emenda incluiu o art. 138 do ADCT, hoje o último?",
+    "resposta": [
+      "EC 135/2024"
+    ],
+    "explicacao": "Nota de inclusão no próprio texto do art. 138 (confirmada no arquivo da CF).",
+    "fonte": "CF, ADCT, art. 138",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=3;E3=1"
+  },
+  {
+    "id": "dc-1-c92",
+    "no": "kit-dc-1-2026-12-08-r4.4.4",
+    "tema": "Fecho duplo",
+    "pergunta": "Em que pontos do texto da CF/88 aparece o fecho \"Brasília, 5 de outubro de 1988\", com assinaturas?",
+    "resposta": [
+      "Fim da parte permanente",
+      "Fim do ADCT"
+    ],
+    "explicacao": "O fecho é repetido.",
+    "fonte": "CF, fecho após o art. 250 e após o ADCT, art. 138",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2"
+  }
+]

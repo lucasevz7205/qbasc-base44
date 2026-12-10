@@ -1,0 +1,254 @@
+[
+  {
+    "id": "dc-7-3-c01",
+    "no": "kit-dc-7-3-2026-12-08-r1.1.5",
+    "tema": "Participação remota da Deputada gestante",
+    "pergunta": "A Deputada que regressa da licença à gestante conserva o direito de participar e votar de forma remota por quanto tempo?",
+    "resposta": [
+      "Até 180 dias consecutivos contados do início da licença"
+    ],
+    "explicacao": "A regra geral (caput) vale a partir da trigésima semana de gestação ou com atestado médico, nos termos de Ato da Mesa. O parágrafo único estende o mesmo direito à Deputada que volta da licença à gestante, até 180 dias consecutivos após o início dessa licença. Prazo e termo inicial andam juntos: o marco é o início da licença, e não o retorno.",
+    "fonte": "RICD, art. 227-A, parágrafo único (Resolução nº 2/2023)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-7-3-c02",
+    "no": "kit-dc-7-3-2026-12-08-r1.2.1",
+    "tema": "Afastamento do território nacional",
+    "pergunta": "O que o Deputado precisa fazer antes de se afastar do território nacional?",
+    "resposta": [
+      "Dar prévia ciência à Câmara, por intermédio da Presidência"
+    ],
+    "explicacao": "É comunicação prévia, com a natureza do afastamento e sua duração estimada; o texto não exige autorização. Vizinho confundível: \"licença\" ou \"autorização\" da Casa.",
+    "fonte": "RICD, art. 228",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2",
+    "dificuldadeAutor": 2,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-7-3-c03",
+    "no": "kit-dc-7-3-2026-12-08-r1.3.3",
+    "tema": "Imunidade prisional desde a expedição do diploma",
+    "pergunta": "A partir de que momento o Deputado só pode ser preso em flagrante de crime inafiançável?",
+    "resposta": [
+      "Desde a expedição do diploma"
+    ],
+    "explicacao": "O marco é a expedição do diploma, e não a posse. As proibições do § 8º também se dividem entre \"desde a expedição do diploma\" (inciso I) e \"desde a posse\" (inciso II).",
+    "fonte": "RICD, art. 231, § 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "dc-7-3-c04",
+    "no": "kit-dc-7-3-2026-12-08-r1.4.1",
+    "tema": "Regra e quórum da suspensão",
+    "pergunta": "Durante o estado de sítio, por qual quórum e forma de votação as imunidades do Deputado podem ser suspensas?",
+    "resposta": [
+      "Dois terços dos membros da Casa",
+      "Escrutínio secreto"
+    ],
+    "explicacao": "A suspensão só alcança atos praticados fora do recinto do Congresso que sejam incompatíveis com a execução da medida. Divergência registrada no mapa: a CF (art. 53, § 8º) exige dois terços, mas não menciona escrutínio secreto; o RICD mantém o escrutínio secreto.",
+    "fonte": "RICD, art. 233, caput",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2"
+  },
+  {
+    "id": "dc-7-3-c05",
+    "no": "kit-dc-7-3-2026-12-08-r1.5.2",
+    "tema": "Serviços aos ex-Deputados",
+    "pergunta": "Quais serviços da Casa o ex-Deputado só pode utilizar com prévia autorização do Presidente da Câmara?",
+    "resposta": [
+      "Reprografia",
+      "Processamento de dados"
+    ],
+    "explicacao": "Os demais (biblioteca, arquivo, assistência médica e assistência farmacêutica) e o livre acesso ao Plenário não dependem dessa autorização. A exceção alcança só os incisos I e IV.",
+    "fonte": "RICD, art. 234, caput e incisos I e IV",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2",
+    "dificuldadeAutor": 3,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-7-3-c06",
+    "no": "kit-dc-7-3-2026-12-08-r2.1.3",
+    "tema": "Interesse particular",
+    "pergunta": "Qual é o limite de afastamento na licença para tratar de interesse particular?",
+    "resposta": [
+      "Cento e vinte dias por sessão legislativa"
+    ],
+    "explicacao": "Essa licença é sem remuneração e só se concede se o afastamento não ultrapassar esse limite.",
+    "fonte": "RICD, art. 235, III",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "dc-7-3-c07",
+    "no": "kit-dc-7-3-2026-12-08-r2.2.3",
+    "tema": "Quem concede e como se pede",
+    "pergunta": "Quem concede a licença para missão temporária de caráter diplomático ou cultural?",
+    "resposta": [
+      "A Mesa"
+    ],
+    "explicacao": "É a exceção: nas demais licenças, quem concede é o Presidente. O pedido é sempre feito por requerimento fundamentado dirigido ao Presidente e lido na primeira sessão após o recebimento.",
+    "fonte": "RICD, art. 235, I, §§ 4º e 5º",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1",
+    "dificuldadeAutor": 2,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-7-3-c08",
+    "no": "kit-dc-7-3-2026-12-08-r2.3.4",
+    "tema": "Composição da junta médica",
+    "pergunta": "Na suspensão do mandato por incapacidade civil absoluta, de quais serviços os médicos da junta não podem fazer parte?",
+    "resposta": [
+      "Dos serviços da Câmara e do Senado"
+    ],
+    "explicacao": "A junta tem no mínimo três médicos de reputada idoneidade, nomeada pela Mesa. Contraste: na licença para tratamento de saúde (art. 236), o laudo é firmado por três integrantes do corpo médico da Câmara.",
+    "fonte": "RICD, art. 237, § 2º; art. 236, parágrafo único",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=2"
+  },
+  {
+    "id": "dc-7-3-c09",
+    "no": "kit-dc-7-3-2026-12-08-r3.1.1",
+    "tema": "Três causas de vaga",
+    "pergunta": "De quais causas decorrem as vagas na Câmara?",
+    "resposta": [
+      "Falecimento",
+      "Renúncia",
+      "Perda de mandato"
+    ],
+    "explicacao": "Rol fechado de três causas. Licença e suspensão do mandato não geram vaga.",
+    "fonte": "RICD, art. 238, I a III",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=3"
+  },
+  {
+    "id": "dc-7-3-c10",
+    "no": "kit-dc-7-3-2026-12-08-r3.2.3",
+    "tema": "Perda declarada pela Mesa (incisos III a V)",
+    "pergunta": "Quem declara a perda do mandato do Deputado que falta a um terço das sessões ordinárias da sessão legislativa?",
+    "resposta": [
+      "A Mesa"
+    ],
+    "explicacao": "Nos incisos III a V (faltas, direitos políticos, decretação pela Justiça Eleitoral), a perda é declarada pela Mesa, de ofício ou por provocação de qualquer Deputado ou de partido com representação no Congresso, com ampla defesa. Nos incisos I, II e VI, decide a Câmara, por votação ostensiva e maioria absoluta.",
+    "fonte": "RICD, art. 240, III e § 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1",
+    "dificuldadeAutor": 1,
+    "dificuldadeOrigem": "revisor cego"
+  },
+  {
+    "id": "dc-7-3-c11",
+    "no": "kit-dc-7-3-2026-12-08-r3.3.1",
+    "tema": "Defesa escrita e defensor dativo",
+    "pergunta": "Recebida a representação na CCJC, qual é o prazo do Deputado para apresentar defesa escrita e indicar provas?",
+    "resposta": [
+      "Cinco sessões"
+    ],
+    "explicacao": "Sem defesa, o Presidente da Comissão nomeia defensor dativo para oferecê-la no mesmo prazo. O rito do § 3º vale para os casos dos incisos I e VI do caput.",
+    "fonte": "RICD, art. 240, § 3º, I e II",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "dc-7-3-c12",
+    "no": "kit-dc-7-3-2026-12-08-r4.1.1",
+    "tema": "Prazo de 48 horas para convocar (caput)",
+    "pergunta": "Em que prazo a Mesa convoca o Suplente?",
+    "resposta": [
+      "Quarenta e oito horas"
+    ],
+    "explicacao": "O prazo do caput vale para as três hipóteses: vaga, investidura do titular em cargo do art. 56, I, da CF e licença para tratamento de saúde com prazo original superior a cento e vinte dias.",
+    "fonte": "RICD, art. 241, caput, I a III",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-7-3-c13",
+    "no": "kit-dc-7-3-2026-12-08-r4.2.2",
+    "tema": "Perda do direito à suplência",
+    "pergunta": "Qual é o efeito para o Suplente convocado que não assume no prazo regimental, sem ter se declarado impossibilitado, sem doença comprovada e sem investidura em cargo do art. 56, I, da CF?",
+    "resposta": [
+      "Perde o direito à suplência"
+    ],
+    "explicacao": "Convoca-se então o Suplente imediato. Contraste: o Suplente que se declara impossibilitado, por escrito à Mesa, não perde o direito (§ 1º). Remissão (item 7.1): o prazo de posse é o do art. 4º, § 6º, III.",
+    "fonte": "RICD, art. 241, §§ 1º e 2º",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1"
+  },
+  {
+    "id": "dc-7-3-c14",
+    "no": "kit-dc-7-3-2026-12-08-r4.3.1",
+    "tema": "Vaga sem Suplente a mais de quinze meses do fim do mandato",
+    "pergunta": "Ocorrendo vaga sem Suplente a mais de quinze meses do fim do mandato, a quem o Presidente comunica o fato?",
+    "resposta": [
+      "À Justiça Eleitoral"
+    ],
+    "explicacao": "A comunicação é para o efeito do art. 56, § 2º, da CF (eleição para preencher a vaga).",
+    "fonte": "RICD, art. 242",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-7-3-c15",
+    "no": "kit-dc-7-3-2026-12-08-r5.1",
+    "tema": "Remissão ao Código de Ética e Decoro Parlamentar",
+    "pergunta": "A que penalidades e processo disciplinar se sujeita o Deputado que pratica ato contrário ao decoro ou que afete a dignidade do mandato?",
+    "resposta": [
+      "Às do Código de Ética e Decoro Parlamentar"
+    ],
+    "explicacao": "O RICD trata o decoro por remissão: o próprio Código define as condutas puníveis. Os arts. 245 a 248 foram revogados pela Resolução nº 25/2001. Remissão: o conteúdo do Código de Ética está fora do item 7.3 e não é cobrado neste kit.",
+    "fonte": "RICD, art. 244; arts. 245 a 248 (revogados)",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-7-3-c16",
+    "no": "kit-dc-7-3-2026-12-08-r6.1.2",
+    "tema": "Autos remetidos em vinte e quatro horas",
+    "pergunta": "Na prisão em flagrante de Deputado por crime inafiançável, em que prazo os autos devem ser remetidos à Casa?",
+    "resposta": [
+      "Vinte e quatro horas"
+    ],
+    "explicacao": "O descumprimento gera responsabilidade da autoridade que presidir o flagrante, apurada de ofício pela Mesa. O art. 249 está revogado tacitamente pela EC 35/2001 (Ato da Mesa nº 80/2006).",
+    "fonte": "RICD, art. 250",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "dc-7-3-c17",
+    "no": "kit-dc-7-3-2026-12-08-r6.2.4",
+    "tema": "Atribuições durante o recesso",
+    "pergunta": "Durante o recesso, se o Regimento Comum não atribuir à Comissão Representativa as funções da CCJC e do Plenário no processo contra Deputado, quem as exerce?",
+    "resposta": [
+      "A Mesa, ad referendum do Plenário"
+    ],
+    "explicacao": "Primeiro caminho: a Comissão Representativa do Congresso Nacional (CF, art. 58, § 4º), se o Regimento Comum assim dispuser. Não dispondo, a Mesa exerce as atribuições sujeita à confirmação posterior do Plenário.",
+    "fonte": "RICD, art. 251, parágrafo único",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=3;E3=2"
+  }
+]

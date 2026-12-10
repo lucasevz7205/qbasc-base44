@@ -1,0 +1,693 @@
+{
+  "topico": "dc-1",
+  "materia": "dc",
+  "centro": "Constituição Federal de 1988: conceito, contexto histórico, características e estrutura do texto (DC 1.1 a 1.4)",
+  "ramos": [
+    {
+      "id": "kit-dc-1-2026-12-08-r1",
+      "t": "Conceito de Constituição",
+      "x": {
+        "e": "Constituição é a lei que organiza o Estado e limita o poder; cada autor a define por um critério (social, político, jurídico, normativo), e a banca cobra a troca de autor e conceito.",
+        "src": "AULA01 l.200-1200; APOST 1.5 (l.2327) e 1.8 (l.3811)"
+      },
+      "f": [
+        {
+          "id": "kit-dc-1-2026-12-08-r1.1",
+          "t": "Noção geral",
+          "x": {
+            "e": "'Noção geral' é a definição básica: a Constituição é a lei fundamental e suprema, que vem acima das demais normas e trata do que é essencial ao Estado.",
+            "src": "APOST l.3811-3830"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r1.1.1",
+              "t": "Lei fundamental e suprema do Estado",
+              "x": {
+                "e": "'Fundamental' quer dizer base do ordenamento e 'suprema' quer dizer que nenhuma norma a contraria. Ela fixa a forma do Estado, os órgãos e suas competências, como o poder é adquirido e exercido, os limites ao poder e os direitos e garantias.",
+                "src": "APOST l.3815-3822"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r1.1.2",
+              "t": "Constituição ideal (Canotilho) e art. 16 da DDHC",
+              "x": {
+                "e": "Constituição 'ideal' é o modelo liberal descrito por Canotilho: escrita, com direitos individuais, separação de poderes e democracia formal. O art. 16 da Declaração dos Direitos do Homem e do Cidadão diz que sem garantia de direitos e separação de poderes não há constituição.",
+                "src": "APOST l.3838-3852"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r1.2",
+          "t": "Concepções (sentidos) de Constituição",
+          "x": {
+            "e": "'Concepção' é o ponto de vista com que cada autor define Constituição (sociológico, político, jurídico, normativo). Nas provas a banca atribui a um autor a ideia de outro.",
+            "src": "AULA01 l.230-1100; APOST 1.5"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r1.2.1",
+              "t": "Sociológica (Ferdinand Lassalle)",
+              "x": {
+                "e": "Para Lassalle, a Constituição 'real' é a soma dos fatores reais de poder na sociedade. A Constituição escrita que não os reflete é só uma 'folha de papel'.",
+                "src": "AULA01 l.243-320"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r1.2.2",
+              "t": "Política (Carl Schmitt)",
+              "x": {
+                "e": "Para Schmitt, Constituição é a decisão política fundamental do titular do poder constituinte. Por isso separa 'Constituição' (só a matéria fundamental) de 'leis constitucionais' (normas que apenas estão no texto, sem ser fundamentais).",
+                "src": "AULA01 l.430-620"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r1.2.3",
+              "t": "Jurídica (Hans Kelsen)",
+              "x": {
+                "e": "Para Kelsen, a Constituição é norma pura, estudada só como Direito. No sentido lógico-jurídico é a norma fundamental hipotética (pressuposta); no jurídico-positivo é o texto posto em vigor.",
+                "src": "AULA01 l.700-845"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r1.2.4",
+              "t": "Pós-positivista ou força normativa (Konrad Hesse)",
+              "x": {
+                "e": "Para Hesse, a Constituição tem força normativa própria e é um sistema aberto, não só reflexo do poder (Lassalle). A aula a indica como o conceito hoje predominante.",
+                "src": "AULA01 l.847-1010"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r1.2.5",
+              "t": "Outros conceitos",
+              "x": {
+                "e": "São concepções menos cobradas: procedimentalista, sistêmica (Luhmann), culturalista (José Afonso da Silva) e transconstitucionalista (Marcelo Neves). Basta saber nome e autor.",
+                "src": "AULA01 l.1040-1130"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r1.3",
+          "t": "Constituição material x formal",
+          "x": {
+            "e": "Distingue a Constituição pelo conteúdo (material) e pela forma (formal): o que é tipicamente constitucional versus tudo o que consta do texto.",
+            "src": "APOST l.3823-3836; AULA01 l.1229-1300"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r1.3.1",
+              "t": "Sentido material (Bonavides)",
+              "x": {
+                "e": "Material significa pelo conteúdo: normas sobre organização do poder, competências, forma de governo e direitos da pessoa, estejam ou não no texto da Constituição (visão de Bonavides).",
+                "src": "APOST l.3823-3830"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r1.3.2",
+              "t": "Sentido formal",
+              "x": {
+                "e": "Formal significa pela forma: tudo o que consta do texto é constitucional, mesmo que o assunto não seja tipicamente constitucional.",
+                "src": "APOST l.3831-3836"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r1.3.3",
+              "t": "Exemplo: Colégio Pedro II (art. 242, § 2º)",
+              "x": {
+                "e": "É o exemplo clássico de norma só formalmente constitucional: o art. 242, § 2º, manda manter o Colégio Pedro II, no Rio de Janeiro, na órbita federal, tema sem natureza constitucional típica.",
+                "src": "CF art. 242, § 2º; AULA01 l.406-414"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-1-2026-12-08-r2",
+      "t": "Contexto histórico",
+      "x": {
+        "e": "Trata de como e por quem a CF/88 foi feita (Assembleia Constituinte, promulgação em 5/10/1988), do seu lugar na sequência das Constituições brasileiras e das normas transitórias do ADCT.",
+        "src": "CF preâmbulo, fecho e ADCT arts. 1º a 4º; AULA01 tabela l.1715-1830; APOST l.5130-5150"
+      },
+      "f": [
+        {
+          "id": "kit-dc-1-2026-12-08-r2.1",
+          "t": "Elaboração e promulgação",
+          "x": {
+            "e": "'Elaboração e promulgação' é a origem formal da CF/88: obra de uma Assembleia Nacional Constituinte, promulgada em 5/10/1988.",
+            "src": "CF preâmbulo e fecho; AULA01 l.1828"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r2.1.1",
+              "t": "Assembleia Nacional Constituinte de 1987/1988",
+              "x": {
+                "e": "O preâmbulo diz que os 'representantes do povo brasileiro' estão 'reunidos em Assembléia Nacional Constituinte' e 'promulgamos' a Constituição. É o apoio textual de origem popular.",
+                "src": "CF preâmbulo; AULA01 l.1828-1830"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r2.1.2",
+              "t": "Data e assinatura",
+              "x": {
+                "e": "O fecho da parte permanente traz 'Brasília, 5 de outubro de 1988' e assinaturas, com Ulysses Guimarães como Presidente da Constituinte, o primeiro signatário.",
+                "src": "CF fecho da parte permanente e do ADCT"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r2.1.3",
+              "t": "Compromisso na promulgação (ADCT art. 1º)",
+              "x": {
+                "e": "O art. 1º do ADCT manda o Presidente da República, o Presidente do STF e os membros do Congresso Nacional prestarem o compromisso de manter, defender e cumprir a Constituição, no ato e na data da promulgação.",
+                "src": "CF ADCT art. 1º"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r2.2",
+          "t": "Lugar da CF/88 entre as Constituições brasileiras",
+          "x": {
+            "e": "Situa a CF/88 entre as Constituições do Brasil quanto à origem: promulgadas (votadas por constituinte) ou outorgadas (impostas).",
+            "src": "AULA01 l.1715-1850; APOST l.5130-5150"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r2.2.1",
+              "t": "Promulgadas: 1891, 1934, 1946 e 1988",
+              "x": {
+                "e": "Promulgada (ou popular/democrática) é a Constituição que nasce de assembleia constituinte com participação do povo. No Brasil: 1891, 1934, 1946 e 1988.",
+                "src": "APOST l.5143-5146; AULA01 l.1847"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r2.2.2",
+              "t": "Outorgadas: 1824, 1937, 1967 e EC 1/1969",
+              "x": {
+                "e": "Outorgada é a Constituição imposta, sem participação popular. No Brasil: 1824, 1937, 1967 e a EC 1/1969 (D. Pedro I, Vargas, regime militar).",
+                "src": "APOST l.5130-5135; AULA01 tabela l.1745-1820"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r2.2.3",
+              "t": "1824: única semirrígida",
+              "x": {
+                "e": "Semirrígida é a Constituição em que parte do texto muda como lei ordinária e parte exige processo especial. Segundo a aula, só a de 1824 era assim, pelo art. 178, que deixava à lei ordinária o que não fosse materialmente constitucional; as demais são rígidas.",
+                "src": "AULA01 l.2040-2140"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r2.2.4",
+              "t": "1967: exemplo de constituição semântica",
+              "x": {
+                "e": "Semântica é a Constituição feita para manter o poder de quem governa, não para ser cumprida. A aula usa a Carta de 1967 como exemplo, em contraste com a CF/88 normativa.",
+                "src": "AULA01 l.2405-2412"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r2.3",
+          "t": "Transição prevista no ADCT",
+          "x": {
+            "e": "ADCT é o Ato das Disposições Constitucionais Transitórias. Seus arts. 1º a 4º ligam a CF/88 à ordem anterior e marcam datas históricas.",
+            "src": "CF ADCT arts. 2º a 4º; MAP"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r2.3.1",
+              "t": "Plebiscito de 1993 (ADCT art. 2º)",
+              "x": {
+                "e": "Plebiscito é consulta direta ao eleitorado. O art. 2º do ADCT marcou 7/9/1993 para o povo escolher a forma (república ou monarquia constitucional) e o sistema de governo (parlamentarismo ou presidencialismo); remete à EC 2/1992.",
+                "src": "CF ADCT art. 2º"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r2.3.2",
+              "t": "Revisão constitucional (ADCT art. 3º)",
+              "x": {
+                "e": "A revisão constitucional do art. 3º do ADCT ocorreria após cinco anos da promulgação, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral (as duas Casas juntas).",
+                "src": "CF ADCT art. 3º"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r2.3.3",
+              "t": "Mandato presidencial e eleição de 1989 (ADCT art. 4º)",
+              "x": {
+                "e": "O art. 4º do ADCT fixou que o mandato do então Presidente terminaria em 15/3/1990. A primeira eleição presidencial após a promulgação seria em 15/11/1989, sem aplicar o art. 16 da CF (anterioridade eleitoral).",
+                "src": "CF ADCT art. 4º, caput e § 1º"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-1-2026-12-08-r3",
+      "t": "Características (classificação da CF/88)",
+      "x": {
+        "e": "'Características' é a classificação doutrinária da CF/88 (origem, forma, estabilidade, conteúdo, ideologia). Os rótulos são da doutrina e a CF só fornece os dispositivos que os sustentam.",
+        "src": "AULA01 l.1200-2460 (síntese l.2440-2446); APOST 1.11 (l.5098 em diante); MAP"
+      },
+      "f": [
+        {
+          "id": "kit-dc-1-2026-12-08-r3.1",
+          "t": "Origem, forma e modo de elaboração",
+          "x": {
+            "e": "Agrupa as classificações sobre como a CF/88 nasceu (promulgada), onde está (escrita) e como foi elaborada (dogmática).",
+            "src": "AULA01 l.1342-1500, l.1586-1850; APOST l.5130-5330"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r3.1.1",
+              "t": "Promulgada (popular, democrática)",
+              "x": {
+                "e": "Promulgada significa votada por representantes do povo em constituinte. Apoio textual: o preâmbulo ('promulgamos') e o art. 1º, parágrafo único (todo poder emana do povo).",
+                "src": "AULA01 l.1586-1850; CF preâmbulo e art. 1º, parágrafo único"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.1.2",
+              "t": "Escrita e codificada",
+              "x": {
+                "e": "Escrita é a Constituição em texto formal e solene; codificada é a reunida em um só documento. ADCT, emendas e tratados de direitos humanos aprovados como emenda (art. 5º, § 3º) não tiram esse caráter.",
+                "src": "AULA01 l.1342-1370; APOST l.5320-5322; CF art. 5º, § 3º"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.1.3",
+              "t": "Dogmática",
+              "x": {
+                "e": "Dogmática é a Constituição elaborada de uma vez, por um órgão constituinte, com base em ideias (dogmas) da época; o oposto é a histórica, formada aos poucos pelos costumes.",
+                "src": "AULA01 l.1421-1500, l.4686-4720; APOST l.5468-5470"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r3.2",
+          "t": "Estabilidade: rígida",
+          "x": {
+            "e": "Estabilidade é a facilidade de mudar o texto. Rígida é a Constituição cuja alteração exige processo mais difícil que o da lei ordinária; na CF/88 esse processo está no art. 60.",
+            "src": "CF art. 60; AULA01 l.1886-2160; APOST l.5600-5660"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.1",
+              "t": "Quórum e turnos (art. 60, § 2º)",
+              "x": {
+                "e": "O art. 60, § 2º, exige discussão e votação em cada Casa, em dois turnos, com três quintos dos votos dos respectivos membros em ambos. Esse quórum é o sinal de rigidez.",
+                "src": "CF art. 60, § 2º"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.2",
+              "t": "Iniciativa restrita (art. 60, I a III)",
+              "x": {
+                "e": "Só podem propor emenda: um terço, no mínimo, dos membros da Câmara ou do Senado; o Presidente da República; ou mais da metade das Assembleias Legislativas, cada uma por maioria relativa (art. 60, I a III).",
+                "src": "CF art. 60, caput e I a III"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.3",
+              "t": "Limites circunstanciais (art. 60, § 1º)",
+              "x": {
+                "e": "Limite circunstancial é a proibição ligada à situação do país: não se emenda a Constituição na vigência de intervenção federal, estado de defesa ou estado de sítio (art. 60, § 1º).",
+                "src": "CF art. 60, § 1º"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.4",
+              "t": "Promulgação pelas Mesas (art. 60, § 3º)",
+              "x": {
+                "e": "A emenda é promulgada pelas Mesas da Câmara e do Senado, com número de ordem (art. 60, § 3º). Não passa por sanção ou veto do Presidente.",
+                "src": "CF art. 60, § 3º"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.5",
+              "t": "Cláusulas pétreas (art. 60, § 4º)",
+              "x": {
+                "e": "Cláusulas pétreas são os temas que não podem sofrer proposta tendente a aboli-los: forma federativa de Estado, voto direto, secreto, universal e periódico, separação dos Poderes e direitos e garantias individuais (art. 60, § 4º, I a IV).",
+                "src": "CF art. 60, § 4º, I a IV"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.6",
+              "t": "Proposta rejeitada (art. 60, § 5º)",
+              "x": {
+                "e": "Matéria de emenda rejeitada ou prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa (art. 60, § 5º).",
+                "src": "CF art. 60, § 5º"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.7",
+              "t": "Super-rígida (Alexandre de Moraes, minoritário)",
+              "x": {
+                "e": "Super-rígida é rótulo minoritário de Alexandre de Moraes: parte rígida (processo do art. 60) e núcleo imutável (cláusulas pétreas). Em C/E vale a maioria (rígida), salvo menção ao autor; não confundir com semirrígida.",
+                "src": "AULA01 l.1960-2000, l.2140; APOST l.5610-5615"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.8",
+              "t": "Rigidez gera supremacia",
+              "x": {
+                "e": "Supremacia é a Constituição valer acima das demais normas e lhes dar validade. Segundo José Afonso da Silva, ela decorre da rigidez.",
+                "src": "APOST l.4288-4293 (José Afonso da Silva, nota [23]): \"Da rigidez emana, como primordial consequência, o princípio da supremacia da Constituição\" (l.4293)"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.2.9",
+              "t": "Juridicamente rígida, politicamente flexível",
+              "x": {
+                "e": "Pela distinção de Lord Bryce, a CF/88 é juridicamente rígida (difícil de mudar pelo processo) e politicamente flexível, pois na prática recebeu muitas emendas.",
+                "src": "AULA01 l.2144-2160"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r3.3",
+          "t": "Conteúdo e extensão",
+          "x": {
+            "e": "Conteúdo e extensão respondem a duas perguntas: o que está no texto (formal) e quanto detalhe há (analítica, expansiva).",
+            "src": "AULA01 l.1229-1300, l.1507-1585; APOST l.5990-6160"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r3.3.1",
+              "t": "Formal",
+              "x": {
+                "e": "Formal quanto ao conteúdo: tudo o que está no texto é constitucional, inclusive matérias não típicas (ver Colégio Pedro II).",
+                "src": "AULA01 l.1269; APOST l.6000"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.3.2",
+              "t": "Analítica (prolixa)",
+              "x": {
+                "e": "Analítica (prolixa) é a Constituição extensa, que trata minuciosamente de muitos assuntos. A CF/88 tem os arts. 1º a 250 mais os arts. 1º a 138 do ADCT.",
+                "src": "AULA01 l.1519-1566; APOST l.6083; MAP; CF art. 250 e ADCT art. 138"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.3.3",
+              "t": "Expansiva",
+              "x": {
+                "e": "Expansiva é a Constituição que trouxe temas novos e ampliou o tratamento dos direitos fundamentais em relação à ordem anterior.",
+                "src": "APOST l.6716-6721"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r3.4",
+          "t": "Ideologia, objetivos e efetividade",
+          "x": {
+            "e": "Reúne os rótulos sobre a orientação política da CF/88 (heterodoxa, dirigente, social) e o seu grau de cumprimento (normativa).",
+            "src": "AULA01 l.2165-2446; APOST l.5460-5480, l.6380-6640"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r3.4.1",
+              "t": "Heterodoxa (eclética, compromissória)",
+              "x": {
+                "e": "Heterodoxa (eclética, compromissória) é a que mistura ideologias; a CF/88 combina liberalismo, social-democracia e traços socialistas. Liga-se ao pluralismo político, fundamento do art. 1º, V.",
+                "src": "AULA01 l.2172-2190; APOST l.5468-5475; CF art. 1º, V"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.4.2",
+              "t": "Dirigente",
+              "x": {
+                "e": "Dirigente é a Constituição que fixa objetivos e metas que vinculam o legislador (Canotilho). Apoio textual: os objetivos fundamentais do art. 3º, I a IV (sociedade livre, justa e solidária; desenvolvimento nacional; erradicar a pobreza; promover o bem de todos).",
+                "src": "AULA01 l.2303-2381; CF art. 3º"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.4.3",
+              "t": "Normativa (Loewenstein)",
+              "x": {
+                "e": "Normativa (Loewenstein) é a Constituição efetivamente cumprida, que de fato regula o processo político. É a posição majoritária para concursos; Uadi Lammêgo Bulos a vê como nominalista.",
+                "src": "AULA01 l.2386-2415"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r3.4.4",
+              "t": "Social e autoconstituição",
+              "x": {
+                "e": "Social é a Constituição que busca igualdade material e direitos sociais; autoconstituição significa que foi elaborada dentro do próprio Estado que ela rege.",
+                "src": "APOST l.6640-6657"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r3.5",
+          "t": "Síntese da classificação",
+          "x": {
+            "e": "'Síntese' é a lista completa de rótulos da CF/88 que a banca costuma cobrar inteira, trocando um deles.",
+            "src": "AULA01 l.2440-2446"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r3.5.1",
+              "t": "Fórmula da maioria da doutrina",
+              "x": {
+                "e": "Pela maioria da doutrina, a CF/88 é formal, escrita, dogmática, promulgada, rígida (super-rígida para Moraes), heterodoxa, capitalista social-democrata, dirigente e normativa. Item errado costuma trocar um desses rótulos.",
+                "src": "AULA01 l.2440-2446"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-1-2026-12-08-r4",
+      "t": "Estrutura do texto",
+      "x": {
+        "e": "Mostra como o texto da CF/88 é organizado: três partes (preâmbulo, parte permanente, ADCT), nove títulos com faixas de artigos, elementos por finalidade e detalhes de numeração.",
+        "src": "CF; MAP; APOST 1.8 e 1.9 (l.3870-4400)"
+      },
+      "f": [
+        {
+          "id": "kit-dc-1-2026-12-08-r4.1",
+          "t": "Três partes",
+          "x": {
+            "e": "A CF/88 tem três partes: preâmbulo, parte dogmática (permanente, arts. 1º a 250) e disposições transitórias (ADCT).",
+            "src": "APOST l.3870-4010, l.4336-4350"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r4.1.1",
+              "t": "Preâmbulo: conteúdo",
+              "x": {
+                "e": "Preâmbulo é o texto introdutório. A Assembleia Nacional Constituinte institui um Estado Democrático, lista valores supremos de uma sociedade fraterna, pluralista e sem preconceitos e promulga a Constituição 'sob a proteção de Deus'.",
+                "src": "CF preâmbulo"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.1.2",
+              "t": "Preâmbulo: natureza jurídica (STF)",
+              "x": {
+                "e": "Segundo o STF (ADI 2.076, citada na apostila), o preâmbulo não é norma central, não tem força normativa, não serve de parâmetro de controle nem é de reprodução obrigatória nas Constituições estaduais, mas orienta a interpretação.",
+                "src": "APOST l.3945-3962 e questões l.4010-4060 (STF ADI 2.076)"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.1.3",
+              "t": "Parte dogmática (arts. 1º a 250)",
+              "x": {
+                "e": "Parte dogmática (permanente) é o corpo principal da Constituição, dos arts. 1º a 250, alterável por emenda.",
+                "src": "APOST l.3995-4004; CF arts. 1º a 250"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.1.4",
+              "t": "ADCT (arts. 1º a 138)",
+              "x": {
+                "e": "O ADCT tem numeração própria (arts. 1º a 138), regula a passagem da ordem antiga para a nova e é formalmente constitucional: pode ser alterado por emenda e serve de parâmetro de controle.",
+                "src": "APOST l.4005-4014; CF ADCT; MAP"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r4.2",
+          "t": "Títulos da parte permanente",
+          "x": {
+            "e": "Os nove títulos da parte permanente (I a IX) têm faixas de artigos que a banca costuma trocar entre si.",
+            "src": "CF (cabeçalhos dos títulos); MAP"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.1",
+              "t": "Título I: Dos Princípios Fundamentais (arts. 1º a 4º)",
+              "x": {
+                "e": "Título I, arts. 1º a 4º: fundamentos da República, separação dos Poderes, objetivos fundamentais e princípios das relações internacionais.",
+                "src": "CF Título I; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.2",
+              "t": "Título II: Dos Direitos e Garantias Fundamentais (arts. 5º a 17)",
+              "x": {
+                "e": "Título II, arts. 5º a 17: direitos individuais e coletivos, direitos sociais, nacionalidade, direitos políticos e partidos políticos.",
+                "src": "CF Título II; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.3",
+              "t": "Título III: Da Organização do Estado (arts. 18 a 43)",
+              "x": {
+                "e": "Título III, arts. 18 a 43: organização político-administrativa e entes federativos (abre com o art. 18).",
+                "src": "CF Título III, art. 18; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.4",
+              "t": "Título IV: Da Organização dos Poderes (arts. 44 a 135)",
+              "x": {
+                "e": "Título IV, arts. 44 a 135: Legislativo (começa no art. 44), Executivo, Judiciário e funções essenciais à Justiça. O título aparece com a nota 'Redação dada pela EC 80/2014'.",
+                "src": "CF Título IV, art. 44; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.5",
+              "t": "Título V: Da Defesa do Estado e das Instituições Democráticas (arts. 136 a 144)",
+              "x": {
+                "e": "Título V, arts. 136 a 144: estado de defesa, estado de sítio, Forças Armadas e segurança pública.",
+                "src": "CF Título V, art. 136; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.6",
+              "t": "Título VI: Da Tributação e do Orçamento (arts. 145 a 169)",
+              "x": {
+                "e": "Título VI, arts. 145 a 169: sistema tributário nacional e finanças públicas (orçamento).",
+                "src": "CF Título VI, art. 145; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.7",
+              "t": "Título VII: Da Ordem Econômica e Financeira (arts. 170 a 192)",
+              "x": {
+                "e": "Título VII, arts. 170 a 192: princípios gerais da atividade econômica e sistema financeiro nacional.",
+                "src": "CF Título VII, art. 170; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.8",
+              "t": "Título VIII: Da Ordem Social (arts. 193 a 232)",
+              "x": {
+                "e": "Título VIII, arts. 193 a 232: seguridade social, educação, cultura e demais capítulos da ordem social.",
+                "src": "CF Título VIII, art. 193; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.2.9",
+              "t": "Título IX: Das Disposições Constitucionais Gerais (arts. 233 a 250)",
+              "x": {
+                "e": "Título IX, arts. 233 a 250: disposições gerais; abre com o art. 233 (hoje revogado) e termina no art. 250.",
+                "src": "CF Título IX; MAP"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r4.3",
+          "t": "Elementos da Constituição (José Afonso da Silva)",
+          "x": {
+            "e": "José Afonso da Silva agrupa as normas por finalidade em cinco elementos; a Constituição tem caráter polifacético, isto é, mistura vários tipos de norma.",
+            "src": "APOST l.4240-4300, l.4360-4400"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r4.3.1",
+              "t": "Orgânicos",
+              "x": {
+                "e": "Elementos orgânicos são as normas sobre a estrutura do Estado e do Poder; exemplos: Títulos III e IV.",
+                "src": "APOST l.4255-4258"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.3.2",
+              "t": "Limitativos",
+              "x": {
+                "e": "Elementos limitativos são os direitos e garantias que limitam o poder do Estado; correspondem ao Título II, exceto o capítulo dos direitos sociais.",
+                "src": "APOST l.4259-4265"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.3.3",
+              "t": "Socioideológicos",
+              "x": {
+                "e": "Elementos socioideológicos revelam o compromisso com o Estado social; exemplos: direitos sociais e Títulos VII e VIII.",
+                "src": "APOST l.4266-4271"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.3.4",
+              "t": "De estabilização constitucional",
+              "x": {
+                "e": "Elementos de estabilização constitucional servem à solução de conflitos e à defesa da Constituição e do Estado; exemplos: ADI (art. 102, I, a) e intervenção (arts. 34 a 36).",
+                "src": "APOST l.4272-4277"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.3.5",
+              "t": "Formais de aplicabilidade",
+              "x": {
+                "e": "Elementos formais de aplicabilidade são as regras de aplicação da Constituição; exemplos: preâmbulo, ADCT e o art. 5º, § 1º (aplicação imediata dos direitos fundamentais).",
+                "src": "APOST l.4278-4282; CF art. 5º, § 1º"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-dc-1-2026-12-08-r4.4",
+          "t": "Detalhes do texto que a banca usa",
+          "x": {
+            "e": "Pontos literais de numeração que a banca usa: artigo revogado, artigos incluídos por emenda e o fecho repetido.",
+            "src": "CF; MAP"
+          },
+          "f": [
+            {
+              "id": "kit-dc-1-2026-12-08-r4.4.1",
+              "t": "Art. 233 revogado (EC 28/2000)",
+              "x": {
+                "e": "O art. 233, primeiro do Título IX, foi revogado pela EC 28/2000; o texto do Planalto o mantém tachado.",
+                "src": "CF art. 233"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.4.2",
+              "t": "Art. 250 incluído (EC 20/1998)",
+              "x": {
+                "e": "O art. 250, último da parte permanente, foi incluído pela EC 20/1998; não é artigo originário de 1988.",
+                "src": "CF art. 250"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.4.3",
+              "t": "ADCT art. 138 incluído (EC 135/2024)",
+              "x": {
+                "e": "O ADCT cresce por emendas e seu último artigo é o 138; no texto conferido o art. 138 traz nota de inclusão pela EC 135/2024.",
+                "src": "CF ADCT art. 138; MAP"
+              }
+            },
+            {
+              "id": "kit-dc-1-2026-12-08-r4.4.4",
+              "t": "Fecho duplo",
+              "x": {
+                "e": "O fecho 'Brasília, 5 de outubro de 1988', com assinaturas, aparece no fim da parte permanente e de novo no fim do ADCT.",
+                "src": "CF; MAP"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

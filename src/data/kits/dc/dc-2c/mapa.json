@@ -1,0 +1,263 @@
+{
+  "topico": "dc-2c",
+  "materia": "dc",
+  "centro": "Direitos sociais (CF, arts. 6º a 11)",
+  "x": {
+    "e": "Direitos sociais são direitos fundamentais que exigem do Estado ações concretas (prestações) para reduzir desigualdades, como educação, saúde e trabalho. O mapa segue a ordem da CF: art. 6º (rol e renda básica), art. 7º (direitos individuais do trabalhador), art. 8º (sindicato), art. 9º (greve), art. 10 (participação em colegiados) e art. 11 (representante dos empregados). Atenção ao art. 7º: segundo a aula, a EC nº 141/2026 mexeu em jornada e repouso, e a fonte de referência e a aula divergem sobre a redação dos incisos XIII e XV e do § 2º (e a aula diverge também quanto ao § 3º, que ela diz ser lei ordinária, enquanto a CF diz só 'lei').",
+    "src": "CF, arts. 6º a 11; aula 6 de DC (Direitos Sociais), l. 181-3791 e 2866-2914"
+  },
+  "ramos": [
+    {
+      "id": "kit-dc-2c-2026-12-08-r1",
+      "t": "Art. 6º: rol, natureza e renda básica",
+      "x": {
+        "e": "O art. 6º diz quais são os direitos sociais e o parágrafo único cria a renda básica familiar. Aqui também entram as ideias que a aula usa para explicar como esses direitos valem na prática: eficácia, reserva do possível, mínimo existencial e vedação do retrocesso. A frase 'na forma desta Constituição' avisa que o rol não é taxativo e que a concretização depende do que a própria CF e as leis estabelecem.",
+        "src": "CF, art. 6º, caput e parágrafo único; aula, l. 181-760"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2c-2026-12-08-r1.1",
+          "t": "Rol dos direitos sociais",
+          "x": {
+            "e": "O caput do art. 6º enumera: educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados, 'na forma desta Constituição'. Direitos sociais são os que dependem de ação do Estado (prestação) para reduzir desigualdades. Segundo a aula, o rol é exemplificativo (aberto), pois há outros direitos sociais espalhados pelo texto constitucional, como os do Título VIII (Ordem Social), por exemplo saúde e assistência social.",
+            "src": "CF, art. 6º, caput (redação da EC nº 90/2015); aula, l. 181-187"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r1.2",
+          "t": "Direitos incluídos por emenda",
+          "x": {
+            "e": "O texto de 1988 não trazia moradia, alimentação nem transporte. A EC nº 26/2000 incluiu a moradia; a EC nº 64/2010 incluiu a alimentação; a EC nº 90/2015 incluiu o transporte. Ordem para memorizar: moradia (2000), alimentação (2010), transporte (2015).",
+            "src": "CF, art. 6º, caput, com histórico de redações (EC 26/2000, EC 64/2010, EC 90/2015)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r1.3",
+          "t": "Renda básica familiar",
+          "x": {
+            "e": "Renda básica familiar é uma transferência de renda permanente a quem está em vulnerabilidade social (situação de fragilidade econômica e social). O parágrafo único diz: titular, todo brasileiro em situação de vulnerabilidade social; garantidor, o poder público; instrumento, programa permanente de transferência de renda. As normas e requisitos de acesso serão determinados em lei, observada a legislação fiscal e orçamentária, ou seja, o direito depende de lei e do orçamento. Foi incluída pela EC nº 114/2021; a compilação oficial indica a Lei nº 14.601/2023 (anotação editorial, não texto da CF).",
+            "src": "CF, art. 6º, parágrafo único (incluído pela EC nº 114/2021; 'Vide Lei nº 14.601/2023' no texto de referência)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r1.4",
+          "t": "Natureza e eficácia das normas de direitos sociais",
+          "x": {
+            "e": "Eficácia é a capacidade de a norma produzir efeitos. A aula apresenta duas visões: uma (Pedro Lenza) diz que os direitos sociais são direitos fundamentais de aplicação imediata (art. 5º, § 1º), implementáveis, na omissão legislativa, por mandado de injunção ou ADI por omissão; outra diz que são normas de eficácia limitada (dependem de lei ou de prestação estatal para se concretizar). Uma questão citada na aula admite eficácia imediata e exigibilidade judicial quando o direito se liga ao mínimo existencial (o núcleo indispensável para viver com dignidade). Classificação doutrinária, não está no texto da CF (não verificado na fonte).",
+            "src": "Aula, l. 191-290 (classificação doutrinária; não verificado na fonte)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r1.5",
+          "t": "Reserva do possível, mínimo existencial e vedação do retrocesso",
+          "x": {
+            "e": "Reserva do possível: o Estado efetiva os direitos sociais 'na medida do financeiramente possível'. Mínimo existencial: o conjunto essencial para uma existência digna; segundo a aula, ele limita a reserva do possível, que só pode ser invocada depois de garantido o mínimo. Vedação do retrocesso: impede desconstituir conquistas sociais já alcançadas; o STF, na citação da aula, diz que os níveis de concretização atingidos não podem ser reduzidos ou suprimidos pelo Estado. Posições e acórdãos vêm só da aula (não verificado na fonte).",
+            "src": "Aula, l. 372-760 (reserva do possível l. 388; mínimo existencial l. 522-558; vedação do retrocesso l. 725-758; não verificado na fonte)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2c-2026-12-08-r2",
+      "t": "Art. 7º: direitos dos trabalhadores urbanos e rurais",
+      "x": {
+        "e": "O art. 7º lista direitos dos trabalhadores urbanos e rurais 'além de outros que visem à melhoria de sua condição social', ou seja, o rol é aberto. Os incisos I a XXXIV tratam de emprego, salário, jornada, descanso, maternidade, riscos, negociação coletiva, prescrição e proibições de discriminação; o § 1º trata dos domésticos e os §§ 2º e 3º, incluídos segundo a aula (não verificado na fonte) pela EC 141/2026, anotada no arquivo da CF, texto oficial não conferido, tratam de repouso e regimes diferenciados.",
+        "src": "CF, art. 7º, caput, I a XXXIV e §§ 1º a 3º"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2c-2026-12-08-r2.1",
+          "t": "Caput e proteção da relação de emprego",
+          "x": {
+            "e": "O caput abre o rol ('além de outros'). A relação de emprego é protegida contra despedida arbitrária ou sem justa causa, nos termos de lei complementar que preverá indenização compensatória (I). O seguro-desemprego vale em caso de desemprego involuntário (II); o FGTS (fundo de garantia do tempo de serviço) é direito (III); o aviso prévio é proporcional ao tempo de serviço, no mínimo de trinta dias, nos termos da lei (XXI). Pela aula, enquanto a lei complementar não vem, o art. 10 do ADCT limita a indenização a 40% dos depósitos do FGTS (ADCT não conferido na fonte). A proteção alcança só a dispensa arbitrária ou sem justa causa (não verificado na fonte).",
+            "src": "CF, art. 7º, caput, I, II, III e XXI; aula, l. 913-953 e l. 2114 (ADCT, art. 10; não verificado na fonte)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r2.2",
+          "t": "Salário mínimo e garantias do salário",
+          "x": {
+            "e": "O salário mínimo é fixado em lei, nacionalmente unificado, deve atender às necessidades vitais básicas do trabalhador e da família, tem reajustes periódicos e é vedada a vinculação para qualquer fim (IV). Há ainda piso salarial proporcional à extensão e à complexidade do trabalho (V), irredutibilidade do salário salvo convenção ou acordo coletivo (VI), garantia de salário nunca inferior ao mínimo para quem tem remuneração variável (VII) e proteção do salário, sendo crime a retenção dolosa, isto é, intencional (X). A aula transcreve a SV 4 (mínimo não serve de indexador de vantagem de servidor ou empregado) e a SV 6 (remuneração inferior ao mínimo para praças do serviço militar inicial não viola a CF); súmulas não verificadas na fonte oficial.",
+            "src": "CF, art. 7º, IV, V, VI, VII e X; aula, l. 1065-1144 (SV 4 e SV 6; não verificado na fonte)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r2.3",
+          "t": "Parcelas e adicionais da remuneração",
+          "x": {
+            "e": "Reúne os valores pagos além do salário-base: décimo terceiro com base na remuneração integral ou no valor da aposentadoria (VIII); remuneração do trabalho noturno superior à do diurno (IX); participação nos lucros ou resultados, desvinculada da remuneração (XI); salário-família pago em razão do dependente do trabalhador de baixa renda, nos termos da lei (XII, redação da EC nº 20/1998); hora extra superior, no mínimo, em cinquenta por cento à normal (XVI); férias anuais remuneradas com pelo menos um terço a mais (XVII); e adicional para atividades penosas, insalubres ou perigosas, na forma da lei (XXIII).",
+            "src": "CF, art. 7º, VIII, IX, XI, XII, XVI, XVII e XXIII"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r2.4",
+          "t": "Jornada e repouso (após a EC nº 141/2026)",
+          "x": {
+            "e": "LACUNA DE FONTE: a jornada (inciso XIII) e o repouso (inciso XV e §§ 2º e 3º) dependem da EC nº 141/2026, cujo texto oficial não foi conferido; por isso não geram item. O item deste nó deve tratar de outro ponto do inciso XIV ou da regra de jornada de seis horas em turnos ininterruptos de revezamento (XIV), que não depende da EC 141. Tudo o que se afirma abaixo sobre a EC nº 141/2026 vem da aula e da anotação do arquivo da CF, e não foi conferido no texto oficial da EC (não verificado na fonte). Redação antiga (histórica) da CF de referência: o inciso XIII traz 44 horas semanais (8 diárias), com compensação ou redução por acordo ou convenção coletiva; o XIV, jornada de seis horas em turnos ininterruptos de revezamento, salvo negociação coletiva; e o XV, repouso semanal remunerado preferencialmente aos domingos. Consta da anotação do arquivo da CF que a EC 141/2026 alterou o XV (o arquivo não traz o texto novo; texto novo não conferido no texto oficial da EC). Segundo a aula (não verificado na fonte): a EC 141/2026 alterou o XV, que passa, a partir de 16/12/2026, a prever repouso de 2 dias, um preferencialmente aos domingos; e a jornada do XIII terá transição de 44 para 42 horas semanais a partir de 16/12/2026 e para 40 horas a partir de 16/12/2027 (regra nova: repouso de 2 dias e jornada 44/42/40 com datas, não verificado na fonte). Resumo do XIII: 44 horas na redação antiga; 42 e 40 pela aula. O § 2º, no texto do arquivo de referência, permite, excepcionalmente, que convenção ou acordo coletivo, inclusive para trabalhadores sujeitos a regimes diferenciados, estabeleça regime compensatório que assegure, na média, 2 dias de repouso dentro do mês-calendário, com pelo menos 1 dia dentro de cada semana de trabalho; o § 3º, no mesmo arquivo, diz que lei (a aula diz 'lei ordinária'; a CF diz só 'lei') poderá dispor sobre regimes diferenciados, respeitados os limites dos incisos XIII, XIV e XV. Que esses parágrafos foram incluídos pela EC 141/2026 consta da anotação do arquivo da CF e da aula; não conferido no texto oficial da EC (não verificado na fonte).",
+            "src": "CF, art. 7º, XIII, XIV, XV, §§ 2º e 3º (redação antiga; EC nº 141/2026 segundo a aula e a anotação do arquivo da CF, não conferida no texto oficial da EC; não verificado na fonte); aula, l. 1856-1938, 1985-2007 e 2866-2914; divergência registrada, não resolvida"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r2.5",
+          "t": "Maternidade, paternidade, mulher, filhos e aposentadoria",
+          "x": {
+            "e": "Licença à gestante, sem prejuízo do emprego e do salário, de cento e vinte dias (XVIII); licença-paternidade nos termos fixados em lei (XIX); proteção do mercado de trabalho da mulher mediante incentivos específicos, nos termos da lei (XX); aposentadoria (XXIV); e assistência gratuita aos filhos e dependentes, do nascimento até 5 anos de idade, em creches e pré-escolas (XXV, redação da EC nº 53/2006; antes eram seis anos). Pela aula, a licença-paternidade depende de lei (eficácia limitada); o ADCT, art. 10, § 1º, fixa cinco dias até que a lei venha (não verificado na fonte).",
+            "src": "CF, art. 7º, XVIII, XIX, XX, XXIV e XXV (redação da EC nº 53/2006); aula, l. 2112-2118 (ADCT; não verificado na fonte)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r2.6",
+          "t": "Riscos do trabalho, negociação coletiva e prescrição",
+          "x": {
+            "e": "Redução dos riscos inerentes ao trabalho por normas de saúde, higiene e segurança (XXII); reconhecimento das convenções e acordos coletivos de trabalho (XXVI); proteção em face da automação, na forma da lei (XXVII); seguro contra acidentes de trabalho a cargo do empregador, sem excluir a indenização por dolo ou culpa (XXVIII). Prescrição (perda do prazo para cobrar na Justiça): ação sobre créditos trabalhistas prescreve em cinco anos para trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato (XXIX, redação da EC nº 28/2000).",
+            "src": "CF, art. 7º, XXII, XXVI, XXVII, XXVIII e XXIX (redação da EC nº 28/2000)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r2.7",
+          "t": "Proibições: discriminação, menor e igualdade do avulso",
+          "x": {
+            "e": "Proibição de diferença de salários, de funções e de critério de admissão por sexo, idade, cor ou estado civil (XXX); de qualquer discriminação no tocante a salário e critérios de admissão do trabalhador portador de deficiência (XXXI); e de distinção entre trabalho manual, técnico e intelectual (XXXII). Quanto ao menor (XXXIII, redação da EC nº 20/1998): trabalho noturno, perigoso ou insalubre é vedado a menores de dezoito anos e qualquer trabalho a menores de dezesseis, salvo aprendiz a partir de quatorze. O XXXIV garante igualdade de direitos entre o trabalhador com vínculo empregatício permanente e o trabalhador avulso. Segundo a aula, o avulso é aquele que presta serviços a várias empresas, mas é contratado por um órgão gestor de mão de obra (OGMO), como estivadores e carregadores que trabalham nos portos.",
+            "src": "CF, art. 7º, XXX, XXXI, XXXII, XXXIII (EC nº 20/1998) e XXXIV; aula, l. 2694-2704 (avulso)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r2.8",
+          "t": "Trabalhadores domésticos",
+          "x": {
+            "e": "O § 1º (antes parágrafo único; redação da EC nº 72/2013) divide os direitos dos domésticos em dois blocos. A renumeração para § 1º pela EC nº 141/2026 consta segundo a aula e a anotação do arquivo da CF (renumeração não conferida no texto oficial da EC). Os direitos imediatos são os incisos IV, VI, VII, VIII, X, XIII, XV, XVI, XVII, XVIII, XIX, XXI, XXII, XXIV, XXVI, XXX, XXXI e XXXIII. Os que dependem de condições fixadas em lei e de simplificação do cumprimento das obrigações tributárias são os incisos I, II, III, IX, XII, XXV e XXVIII. Em ambos os casos, assegura-se também a integração à previdência social.",
+            "src": "CF, art. 7º, § 1º (EC nº 72/2013; renumeração pela EC nº 141/2026 segundo a aula e a anotação do arquivo da CF, não conferida no texto oficial da EC)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2c-2026-12-08-r3",
+      "t": "Art. 8º: liberdade sindical",
+      "x": {
+        "e": "O art. 8º garante a livre associação profissional ou sindical (sindicato é a entidade que representa uma categoria de trabalhadores ou de empregadores). O caput abre com a liberdade e os incisos I a VIII trazem as condições: sem autorização do Estado, unicidade (um só sindicato por categoria e base), funções, contribuição, filiação livre, negociação coletiva e proteção a aposentados e dirigentes. O parágrafo único estende as regras a sindicatos rurais e colônias de pescadores.",
+        "src": "CF, art. 8º, caput, I a VIII e parágrafo único"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2c-2026-12-08-r3.1",
+          "t": "Liberdade de associação e autonomia sindical",
+          "x": {
+            "e": "A lei não pode exigir autorização do Estado para fundar sindicato, mas o registro no órgão competente é ressalvado; ao Poder Público ficam vedadas a interferência e a intervenção na organização sindical (I). Ninguém é obrigado a filiar-se ou a manter-se filiado a sindicato (V). Autonomia significa que o sindicato se organiza sem tutela do Estado.",
+            "src": "CF, art. 8º, caput, I e V"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r3.2",
+          "t": "Unicidade sindical",
+          "x": {
+            "e": "Unicidade é a regra de um único sindicato por categoria. O inciso II veda a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica na mesma base territorial. A base territorial é definida pelos trabalhadores ou empregadores interessados e não pode ser inferior à área de um Município.",
+            "src": "CF, art. 8º, II"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r3.3",
+          "t": "Funções do sindicato e contribuição confederativa",
+          "x": {
+            "e": "Ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas (III). A assembleia geral fixa a contribuição que, para a categoria profissional, é descontada em folha para custear o sistema confederativo, independentemente da contribuição prevista em lei (IV). É obrigatória a participação dos sindicatos nas negociações coletivas de trabalho (VI). A aula diferencia a contribuição confederativa (art. 8º, IV, só dos filiados, segundo a SV 40) da contribuição sindical (art. 149, alterada pela Lei nº 13.467/2017) e cita julgado sobre contribuições assistenciais; essas partes vêm só da aula (não verificado na fonte).",
+            "src": "CF, art. 8º, III, IV e VI; aula, l. 3151-3229 (SV 40 e julgados; não verificado na fonte)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r3.4",
+          "t": "Aposentado, estabilidade do dirigente e sindicatos rurais",
+          "x": {
+            "e": "O aposentado filiado tem direito a votar e ser votado nas organizações sindicais (VII). É vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo falta grave nos termos da lei (VIII). O parágrafo único aplica as regras do art. 8º a sindicatos rurais e colônias de pescadores, atendidas as condições da lei.",
+            "src": "CF, art. 8º, VII, VIII e parágrafo único"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2c-2026-12-08-r4",
+      "t": "Art. 9º: direito de greve",
+      "x": {
+        "e": "Greve é a paralisação coletiva do trabalho para defender interesses da categoria. O art. 9º assegura o direito de greve, com um limite (serviços essenciais e necessidades inadiáveis da comunidade, § 1º) e uma consequência (os abusos sujeitam os responsáveis às penas da lei, § 2º).",
+        "src": "CF, art. 9º, caput e §§ 1º e 2º"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2c-2026-12-08-r4.1",
+          "t": "Titularidade e decisão sobre a greve",
+          "x": {
+            "e": "O caput assegura o direito de greve e diz que compete aos trabalhadores decidir sobre a oportunidade de exercê-lo (quando fazer) e sobre os interesses que devam por meio dele defender (por quê). Quem decide é o trabalhador, não o Estado nem o empregador.",
+            "src": "CF, art. 9º, caput"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r4.2",
+          "t": "Serviços essenciais e necessidades inadiáveis",
+          "x": {
+            "e": "O § 1º diz que a lei definirá os serviços ou atividades essenciais e disporá sobre o atendimento das necessidades inadiáveis da comunidade, isto é, aquelas da comunidade que não podem esperar. A aula informa que a lista dos serviços essenciais está no art. 10 da Lei nº 7.783/89 (Lei de Greve); a lei não foi conferida na fonte (não verificado na fonte).",
+            "src": "CF, art. 9º, § 1º; aula, l. 3482 e 3539-3543 (Lei nº 7.783/89; não verificado na fonte)"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r4.3",
+          "t": "Abusos e eficácia da norma de greve",
+          "x": {
+            "e": "O § 2º diz que os abusos cometidos sujeitam os responsáveis às penas da lei; o direito de greve não é absoluto. A aula traz a classificação doutrinária de que o direito de greve do trabalhador celetista (regido pela CLT) é norma de eficácia contida, pois a lei pode restringi-lo, enquanto a do servidor público é de eficácia limitada, dependente de lei. A aula cita ainda posição do STF: entrar em greve não é falta grave se o movimento não for condenado pela Justiça do Trabalho e o comportamento for pacífico. Essas três afirmações vêm só da aula (não verificado na fonte).",
+            "src": "CF, art. 9º, § 2º; aula, l. 3493-3517 (não verificado na fonte)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2c-2026-12-08-r5",
+      "t": "Art. 10: participação em colegiados públicos",
+      "x": {
+        "e": "O art. 10 assegura a participação de trabalhadores e empregadores nos colegiados dos órgãos públicos (colegiado é o órgão decidido em grupo, por reunião de vários membros) quando os interesses profissionais ou previdenciários deles estiverem em discussão e deliberação. A aula diz que o dispositivo costuma ser cobrado em sua literalidade.",
+        "src": "CF, art. 10; aula, l. 3700-3722"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2c-2026-12-08-r5.1",
+          "t": "Quem participa dos colegiados",
+          "x": {
+            "e": "O art. 10 assegura a participação dos trabalhadores e dos empregadores, os dois lados da relação de trabalho, nos colegiados dos órgãos públicos. Não é só dos trabalhadores.",
+            "src": "CF, art. 10"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r5.2",
+          "t": "Objeto: interesses profissionais ou previdenciários",
+          "x": {
+            "e": "A participação só é assegurada nos colegiados em que os interesses profissionais ou previdenciários dos participantes sejam objeto de discussão e deliberação, ou seja, não vale para qualquer órgão público. A aula dá o exemplo do Conselho Nacional de Previdência Social (CNPS), do qual participam representantes do governo, dos trabalhadores em atividade, dos empregadores e dos aposentados (exemplo só da aula, não verificado na fonte).",
+            "src": "CF, art. 10; aula, l. 3709-3719 (exemplo do CNPS; não verificado na fonte)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2c-2026-12-08-r6",
+      "t": "Art. 11: representante dos empregados",
+      "x": {
+        "e": "O art. 11 cria a figura do representante dos empregados na empresa grande: nas empresas de mais de duzentos empregados é assegurada a eleição de um representante destes, com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores. O objetivo, segundo a aula, é melhorar a comunicação entre as duas partes nas empresas com muitos trabalhadores.",
+        "src": "CF, art. 11; aula, l. 3724-3746"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2c-2026-12-08-r6.1",
+          "t": "Requisito: mais de duzentos empregados",
+          "x": {
+            "e": "O direito só existe nas empresas de mais de duzentos empregados; em empresas menores a CF não o assegura. A aula reproduz um item adaptado de prova (Polícia Rodoviária Federal, 2014) que troca o número por 'cem' e é ERRADO (l. 3751-3781). O número é a pegadinha.",
+            "src": "CF, art. 11; aula, l. 3724-3781"
+          }
+        },
+        {
+          "id": "kit-dc-2c-2026-12-08-r6.2",
+          "t": "Finalidade exclusiva do representante",
+          "x": {
+            "e": "O representante eleito tem finalidade exclusiva: promover o entendimento direto dos empregados com os empregadores. Finalidade exclusiva quer dizer que a CF não lhe atribui outra função.",
+            "src": "CF, art. 11; aula, l. 3742-3746"
+          }
+        }
+      ]
+    }
+  ]
+}

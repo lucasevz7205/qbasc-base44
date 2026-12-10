@@ -1,0 +1,293 @@
+{
+  "topico": "dc-2b",
+  "materia": "dc",
+  "centro": "Direitos e deveres individuais e coletivos (CF, art. 5º)",
+  "x": {
+    "e": "O art. 5º lista os direitos individuais (de cada pessoa) e coletivos (exercidos em grupo, como reunião e associação), as garantias que os protegem e os remédios para defendê-los. O mapa segue a ordem dos incisos.",
+    "src": "CF, art. 5º; Aulas 4 e 5 de DC"
+  },
+  "ramos": [
+    {
+      "id": "kit-dc-2b-2026-12-08-r1",
+      "t": "Titularidade e princípios-base",
+      "x": {
+        "e": "Abre o art. 5º: quem é titular dos direitos individuais e coletivos, por que eles não são absolutos e quais princípios orientam todo o rol (igualdade e legalidade). Os §§ 1º a 3º fecham o artigo dizendo como esses direitos valem e se ampliam.",
+        "src": "CF, art. 5º, caput, I, II e §§ 1º a 3º"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r1.1",
+          "t": "Titularidade, relatividade e abertura do rol",
+          "x": {
+            "e": "Titular é quem pode invocar o direito. O caput fala em 'brasileiros e estrangeiros residentes no País', mas o STF estende a proteção ao estrangeiro não residente que esteja no território. Relatividade: nenhum direito é absoluto, nem a vida (pena de morte em guerra declarada). Abertura: as normas têm aplicação imediata (§ 1º) e tratado de direitos humanos aprovado em cada Casa, em dois turnos, por três quintos dos votos dos membros equivale a emenda constitucional (§ 3º); pelo rito comum, tem nível supralegal (acima da lei, abaixo da CF).",
+            "src": "CF, art. 5º, caput e §§ 1º e 3º; Aula 4, l. 8140-8170 e 5459; Aula 5, l. 4589-4596, 7935 e 5638"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r1.2",
+          "t": "Igualdade e legalidade",
+          "x": {
+            "e": "Igualdade: 'homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição' (I). Igualdade NA lei vincula o legislador; igualdade PERANTE a lei vincula quem interpreta e aplica. Ações afirmativas (cotas) buscam a igualdade material. Limite de idade em concurso só vale se justificado pelas atribuições do cargo (Súmula 683). Legalidade: ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei (II); o particular pode tudo o que a lei não proíbe, a Administração só o que a lei prevê. Reserva legal é mais estrita: exige lei em sentido formal.",
+            "src": "CF, art. 5º, I e II; Súmula 683 do STF; SV 37; Aula 4, l. 398, 5476-5500"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2b-2026-12-08-r2",
+      "t": "Liberdades de pensamento, expressão e crença",
+      "x": {
+        "e": "Agrupa as liberdades do espírito: pensar e manifestar (IV e V), crer e praticar culto (VI e VII), recusar obrigação por convicção (VIII) e criar ou comunicar sem censura (IX).",
+        "src": "CF, art. 5º, IV a IX"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r2.1",
+          "t": "Manifestação do pensamento e direito de resposta",
+          "x": {
+            "e": "Manifestação do pensamento é livre, mas o anonimato é vedado (IV): quem fala responde pelo que diz. Discurso de ódio e incitação ao racismo ficam fora da proteção; a defesa pública da legalização das drogas está dentro. Denúncia anônima não pode ser acolhida sozinha, mas pode motivar apuração preliminar. Direito de resposta: 'proporcional ao agravo', cumulável com indenização por dano material, moral ou à imagem (V), e vale também para pessoa jurídica.",
+            "src": "CF, art. 5º, IV e V; Aula 4, l. 1054, 1304, 5523-5541"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r2.2",
+          "t": "Liberdade religiosa",
+          "x": {
+            "e": "Consciência e crença são invioláveis; o livre exercício dos cultos é assegurado e os locais de culto e suas liturgias são protegidos 'na forma da lei' (VI). Assistência religiosa é assegurada, nos termos da lei, nas entidades civis e militares de internação coletiva (VII), isto é, onde a pessoa fica recolhida (hospitais, presídios, quartéis).",
+            "src": "CF, art. 5º, VI e VII; Aula 4, l. 1752, 5547-5556"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r2.3",
+          "t": "Escusa de consciência e liberdade de expressão",
+          "x": {
+            "e": "Escusa de consciência: ninguém é privado de direitos por crença ou convicção filosófica ou política, SALVO se a invocar para fugir de obrigação legal a todos imposta E recusar a prestação alternativa fixada em lei (VIII). As duas condutas são cumulativas. É norma de eficácia contida (a lei pode restringir). A expressão intelectual, artística, científica e de comunicação é livre, 'independentemente de censura ou licença' (IX).",
+            "src": "CF, art. 5º, VIII e IX; Aula 4, l. 1791, 1960, 5571-5582"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2b-2026-12-08-r3",
+      "t": "Privacidade, domicílio e sigilo",
+      "x": {
+        "e": "Protege a esfera reservada da pessoa: a intimidade e a imagem (X), a casa (XI) e as comunicações (XII). Em cada inciso, o ponto cobrado é a exceção: quem pode romper a proteção e em que condição.",
+        "src": "CF, art. 5º, X a XII"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r3.1",
+          "t": "Intimidade, vida privada, honra e imagem",
+          "x": {
+            "e": "São invioláveis, com direito a indenização por dano material ou moral (X); pessoa jurídica também pode sofrer dano moral (honra objetiva e imagem). STF: não se obriga suposto pai a fazer DNA; biografias não autorizadas são admitidas; sigilo bancário pode ser quebrado por ordem judicial ou por CPI; autoridade fiscal pode requisitar dados bancários; TCU pode requisitar dados de operações de crédito com recursos públicos.",
+            "src": "CF, art. 5º, X; Aula 4, l. 2099, 5590-5620"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r3.2",
+          "t": "Inviolabilidade do domicílio",
+          "x": {
+            "e": "'A casa é asilo inviolável' (XI): sem consentimento do morador, só se entra em flagrante delito, desastre ou para prestar socorro (a qualquer hora) ou por determinação judicial (apenas durante o dia). 'Casa' inclui escritório profissional, não bar ou restaurante aberto ao público. Entrada forçada sem mandado, mesmo à noite, só com fundadas razões de flagrante, justificadas depois. Ordem judicial pode autorizar ingresso noturno em escritório para instalar escuta ambiental.",
+            "src": "CF, art. 5º, XI; Aula 4, l. 2649-2654, 2679-2750, 5626-5660"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r3.3",
+          "t": "Sigilo de correspondência e comunicações",
+          "x": {
+            "e": "É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e telefônicas, 'salvo, no último caso' (o telefônico), por ordem judicial, na forma da lei, para investigação criminal ou instrução processual penal (XII). Interceptação (ouvir a conversa) só o juiz determina; quebra de sigilo telefônico (registros de chamadas) pode vir do juiz ou de CPI. Prova fortuita de outro crime em escuta autorizada vale; interceptação baseada só em denúncia anônima é ilícita.",
+            "src": "CF, art. 5º, XII; Aula 4, l. 886, 5678-5705"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2b-2026-12-08-r4",
+      "t": "Profissão, locomoção, reunião e associação",
+      "x": {
+        "e": "Liberdades de agir no espaço público: trabalhar (XIII), ir e vir (XV), reunir-se (XVI) e associar-se (XVII a XXI). Cada uma tem condição própria: qualificação legal, tempo de paz, aviso prévio, fim lícito.",
+        "src": "CF, art. 5º, XIII a XXI"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r4.1",
+          "t": "Liberdade profissional e de locomoção",
+          "x": {
+            "e": "É livre o exercício de qualquer trabalho, ofício ou profissão, 'atendidas as qualificações profissionais que a lei estabelecer' (XIII): norma de eficácia contida. STF: inscrição em conselho só se a atividade tiver potencial lesivo; o exame da OAB é constitucional; exigir diploma de jornalista é inconstitucional. Locomoção: livre no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, entrar, permanecer ou sair com seus bens (XV); protegida por habeas corpus.",
+            "src": "CF, art. 5º, XIII e XV; Aula 4, l. 3481-3486, 3734-3740, 5719-5735"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r4.2",
+          "t": "Direito de reunião",
+          "x": {
+            "e": "Reunião pacífica, sem armas, em local aberto ao público, independe de autorização; exige apenas prévio aviso à autoridade competente e não pode frustrar outra reunião anteriormente convocada para o mesmo local (XVI). Aviso não é pedido de licença: serve para o Poder Público garantir a ordem. Remédio cabível: mandado de segurança (não habeas corpus).",
+            "src": "CF, art. 5º, XVI; Aula 4, l. 3805-3830, 5739-5747"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r4.3",
+          "t": "Liberdade de associação",
+          "x": {
+            "e": "Plena para fins lícitos, vedada a paramilitar (XVII). Criar associação, e cooperativa na forma da lei, independe de autorização, e o Estado não interfere no funcionamento (XVIII). Dissolução compulsória ou suspensão de atividades só por decisão judicial, e só a dissolução exige trânsito em julgado (XIX): a medida mais grave tem o requisito mais rígido. Ninguém é obrigado a associar-se ou permanecer associado (XX). Representação de filiados exige autorização expressa (XXI); a autorização genérica do estatuto não basta (STF).",
+            "src": "CF, art. 5º, XVII a XXI; Aula 4, l. 4142-4160, 4275, 4320-4345, 5765-5792"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2b-2026-12-08-r5",
+      "t": "Propriedade",
+      "x": {
+        "e": "A propriedade é garantida (XXII), mas condicionada à função social (XXIII). O Estado pode retirá-la (desapropriação) ou usá-la temporariamente (requisição); a Constituição protege ainda a pequena propriedade rural e a propriedade intelectual.",
+        "src": "CF, art. 5º, XXII a XXXI"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r5.1",
+          "t": "Função social e desapropriação",
+          "x": {
+            "e": "Desapropriação por necessidade ou utilidade pública ou por interesse social: indenização prévia, justa e em dinheiro, 'ressalvados os casos previstos nesta Constituição' (XXIV). Ressalvas: reforma agrária (títulos da dívida agrária; benfeitorias úteis e necessárias em dinheiro), imóvel urbano não edificado, subutilizado ou não utilizado (títulos da dívida pública) e desapropriação confiscatória (sem indenização: cultura ilegal de psicotrópicos ou trabalho escravo).",
+            "src": "CF, art. 5º, XXIII e XXIV; arts. 182, § 4º, III, 184 e 243 (citados na aula); Aula 4, l. 4650, 4690-4740, 5800-5840"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r5.2",
+          "t": "Requisição, pequena propriedade rural e propriedade intelectual",
+          "x": {
+            "e": "Requisição administrativa: em iminente perigo público, a autoridade usa propriedade particular, com indenização ulterior (depois), se houver dano (XXV). Pequena propriedade rural trabalhada pela família não é penhorada por débitos da atividade produtiva (XXVI). Direito autoral: exclusivo do autor, transmissível aos herdeiros pelo tempo que a lei fixar (XXVII); inventos industriais: privilégio temporário (XXIX). Direito de herança garantido (XXX).",
+            "src": "CF, art. 5º, XXV a XXX; Aula 4, l. 4855-4880, 4989, 5099, 5287, 6849"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2b-2026-12-08-r6",
+      "t": "Informação, petição, jurisdição e segurança jurídica",
+      "x": {
+        "e": "Garantias de relação com o Estado: receber informação, peticionar e obter certidões sem pagar taxa, acessar o Judiciário e não ser surpreendido por lei nova que desfaça situações consolidadas.",
+        "src": "CF, art. 5º, XXXII a XXXVI"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r6.1",
+          "t": "Informação, petição e certidões",
+          "x": {
+            "e": "Defesa do consumidor 'na forma da lei' (XXXII, eficácia limitada). Todos têm direito a receber dos órgãos públicos informações de interesse particular, coletivo ou geral, no prazo da lei, ressalvado o sigilo imprescindível à segurança da sociedade e do Estado (XXXIII); divulgar remuneração de servidor na internet é constitucional. Independem de taxas: o direito de petição aos Poderes Públicos e a obtenção de certidões em repartições públicas (XXXIV); petição dispensa advogado. Remédio para informação e certidão negadas: mandado de segurança.",
+            "src": "CF, art. 5º, XXXII a XXXIV; Aula 5, l. 317-330, 5053-5095, 6964"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r6.2",
+          "t": "Inafastabilidade da jurisdição",
+          "x": {
+            "e": "'A lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito' (XXXV): sistema inglês (jurisdição una), sem exigência geral de esgotar a via administrativa. Exceções de jurisdição condicionada (exigem requerimento administrativo prévio): habeas data, controvérsias desportivas, reclamação por descumprimento de súmula vinculante pela Administração e pedido judicial de benefício previdenciário. Taxa judiciária sem limite sobre o valor da causa viola o acesso (Súmula 667).",
+            "src": "CF, art. 5º, XXXV; Súmula 667 do STF; Aula 5, l. 5100-5130, 7462"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r6.3",
+          "t": "Direito adquirido, ato jurídico perfeito e coisa julgada",
+          "x": {
+            "e": "A lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada (XXXVI). Direito adquirido é o que já se incorporou ao patrimônio porque todos os requisitos da lei então vigente foram cumpridos; não se confunde com expectativa de direito (requisitos em curso). Não há direito adquirido contra nova Constituição.",
+            "src": "CF, art. 5º, XXXVI; Aula 5, l. 5140-5152, 8714"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2b-2026-12-08-r7",
+      "t": "Garantias penais",
+      "x": {
+        "e": "Limites ao poder de punir: quem julga (juiz natural, júri), o que pode ser crime e pena (legalidade penal, mandados de criminalização, penas vedadas) e quem pode ser entregue a outro Estado (extradição).",
+        "src": "CF, art. 5º, XXXVII a LIII"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r7.1",
+          "t": "Juiz natural e tribunal do júri",
+          "x": {
+            "e": "Não haverá juízo ou tribunal de exceção (XXXVII), e ninguém será processado nem sentenciado senão pela autoridade competente (LIII). Júri: plenitude de defesa, sigilo das votações, soberania dos veredictos e competência para crimes dolosos contra a vida (XXXVIII). Competência do júri prevalece sobre foro previsto só em Constituição estadual (SV 45); soberania não impede recurso contra decisão manifestamente contrária à prova.",
+            "src": "CF, art. 5º, XXXVII, XXXVIII e LIII; SV 45; Aula 5, l. 1260-1284, 5160-5181"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r7.2",
+          "t": "Legalidade penal, mandados de criminalização e penas",
+          "x": {
+            "e": "Não há crime sem lei anterior nem pena sem prévia cominação (XXXIX); lei penal só retroage para beneficiar o réu (XL). Racismo: inafiançável e imprescritível, com reclusão (XLII). Tortura, tráfico, terrorismo e hediondos ('3TH'): inafiançáveis e insuscetíveis de graça ou anistia (XLIII). Ação de grupos armados contra a ordem constitucional: inafiançável e imprescritível (XLIV). Pena não passa da pessoa do condenado; reparação do dano e perdimento de bens alcançam sucessores até o valor herdado (XLV). Vedadas: morte (salvo guerra declarada), perpétua, trabalhos forçados, banimento e cruéis (XLVII).",
+            "src": "CF, art. 5º, XXXIX a XLVII; Aula 5, l. 1549, 1614, 1739-1745, 2169-2175, 2305-2324, 5185-5250"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r7.3",
+          "t": "Extradição",
+          "x": {
+            "e": "Extradição é entregar a outro Estado pessoa acusada ou condenada lá. Brasileiro nato: nunca. Naturalizado: só por crime comum praticado antes da naturalização ou por comprovado envolvimento em tráfico ilícito de entorpecentes, na forma da lei (LI). Estrangeiro: não por crime político ou de opinião (LII).",
+            "src": "CF, art. 5º, LI e LII; Aula 5, l. 2542-2575, 5255-5259"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2b-2026-12-08-r8",
+      "t": "Garantias processuais e prisão",
+      "x": {
+        "e": "Regras do processo justo (contraditório, ampla defesa, provas lícitas, presunção de inocência) e limites à prisão, penal e civil.",
+        "src": "CF, art. 5º, LIV a LXVII"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r8.1",
+          "t": "Devido processo, provas ilícitas e presunção de inocência",
+          "x": {
+            "e": "Ninguém é privado da liberdade ou de bens sem devido processo legal (LIV). Contraditório e ampla defesa valem em processo judicial ou administrativo e para acusados em geral (LV), mas não no inquérito policial; falta de advogado no PAD não ofende a CF (SV 5). Provas ilícitas são inadmissíveis (LVI) e devem ser retiradas; sua presença não anula o processo inteiro, mas contamina as provas derivadas (frutos da árvore envenenada). Gravação feita por um dos interlocutores é lícita. Ninguém é culpado antes do trânsito em julgado da sentença penal condenatória (LVII); prisão cautelar não viola a presunção.",
+            "src": "CF, art. 5º, LIV a LVII; SV 5 e SV 14; Aula 5, l. 3349, 5290-5360, 7261, 7704"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r8.2",
+          "t": "Prisão e prisão civil",
+          "x": {
+            "e": "Só se prende em flagrante ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo transgressão militar ou crime propriamente militar (LXI). Prisão e local comunicados imediatamente ao juiz e à família; preso informado do direito ao silêncio; prisão ilegal relaxada pelo juiz (LXII a LXV). Prisão civil por dívida: o texto ressalva o devedor voluntário e inescusável de alimentos e o depositário infiel (LXVII), mas o STF declarou ilícita a do depositário infiel em qualquer modalidade (SV 25): hoje só subsiste a do devedor de alimentos.",
+            "src": "CF, art. 5º, LXI a LXVII; SV 25; Aula 5, l. 3606-3610, 3899-3916, 4007-4015, 5380-5408"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-dc-2b-2026-12-08-r9",
+      "t": "Remédios constitucionais",
+      "x": {
+        "e": "Ações que protegem os direitos do art. 5º (LXVIII a LXXIII). Pergunta-chave de cada um: que direito protege, quem impetra, se é gratuito e se precisa de advogado.",
+        "src": "CF, art. 5º, LXVIII a LXXIII"
+      },
+      "f": [
+        {
+          "id": "kit-dc-2b-2026-12-08-r9.1",
+          "t": "Habeas corpus e habeas data",
+          "x": {
+            "e": "Habeas corpus: contra violência ou coação, atual ou ameaçada, na liberdade de locomoção, por ilegalidade ou abuso de poder (LXVIII); gratuito, sem advogado, legitimidade universal; pessoa jurídica impetra só a favor de pessoa física. Não cabe contra decisão do STF, contra suspensão de direitos políticos nem sobre mérito de punição disciplinar militar. Habeas data: conhecer ou retificar dados da própria pessoa em registro governamental ou de caráter público (LXXII); gratuito, mas exige advogado e prévia negativa administrativa.",
+            "src": "CF, art. 5º, LXVIII e LXXII; Aula 5, l. 4049-4052, 4090-4096, 5410-5450, 5560-5585"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r9.2",
+          "t": "Mandado de segurança individual e coletivo",
+          "x": {
+            "e": "Protege direito líquido e certo (comprovado de plano) não amparado por habeas corpus ou habeas data, contra ilegalidade ou abuso de autoridade pública ou de agente de pessoa jurídica no exercício de atribuições do Poder Público (LXIX). Prazo decadencial de 120 dias; não cabe contra lei em tese nem contra decisão transitada em julgado. Coletivo: partido político com representação no Congresso Nacional, ou organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano (LXX); há substituição processual (dispensa autorização expressa).",
+            "src": "CF, art. 5º, LXIX e LXX; Aula 5, l. 4052-4065, 5455-5501"
+          }
+        },
+        {
+          "id": "kit-dc-2b-2026-12-08-r9.3",
+          "t": "Mandado de injunção e ação popular",
+          "x": {
+            "e": "Mandado de injunção: quando a falta de norma regulamentadora torna inviável direitos e liberdades constitucionais e prerrogativas inerentes à nacionalidade, à soberania e à cidadania (LXXI); ataca omissão total ou parcial de norma de eficácia limitada; exige advogado, não é gratuito; Lei 13.300/2016 adota a corrente concretista individual (efeito entre as partes, com possível ampliação). Ação popular: qualquer cidadão, para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural; autor isento de custas e sucumbência, salvo má-fé comprovada (LXXIII); não exige dano material efetivo nem tem foro por prerrogativa.",
+            "src": "CF, art. 5º, LXXI e LXXIII; Lei 13.300/2016, art. 9º; Aula 5, l. 4082-4120, 5505-5605"
+          }
+        }
+      ]
+    }
+  ]
+}
