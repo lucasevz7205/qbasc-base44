@@ -6,171 +6,378 @@
       "t": "Conceito e figuras afins",
       "prime": "Vale o critério material",
       "chaves": [
-        "vontade unilateral",
-        "regime de direito público",
-        "efeito jurídico imediato",
-        "os atos políticos"
+        {
+          "texto": "vontade unilateral",
+          "aprofundamento": "Unilateral quer dizer que o ato nasce só da vontade da Administração, sem depender de acordo com o destinatário. Esse traço separa o ato de duas vizinhas: do contrato, que exige acordo de vontades, e do fato administrativo, em que nem há manifestação de vontade com efeito jurídico. Uma questão real julgou errado definir ato administrativo como o que decorre de acontecimentos naturais que independam do ser humano."
+        },
+        {
+          "texto": "regime de direito público",
+          "aprofundamento": "Só o ato praticado sob regime de direito público carrega o pacote especial de regras desse regime: requisitos de validade, atributos como presunção de legitimidade, imperatividade e autoexecutoriedade, e formas próprias de extinção, como anulação e revogação. Por isso classificar corretamente importa: o que fica fora do conceito, como os atos de direito privado da Administração, não recebe esse tratamento."
+        },
+        {
+          "texto": "efeito jurídico imediato",
+          "aprofundamento": "O ato altera diretamente direitos e obrigações; a atividade material só altera o mundo físico. Por isso a pavimentação feita por servidores é fato administrativo, enquanto a ordem de serviço que a determinou é o ato. A pegadinha é chamar de ato administrativo um fato da natureza ou uma atividade material."
+        },
+        {
+          "texto": "os atos políticos",
+          "aprofundamento": "Os atos políticos ficam fora do conceito porque estão sujeitos a regime jurídico-constitucional, e não ao regime administrativo; o veto e a sanção de projeto de lei são exemplos. Eles formam, com os fatos, os atos de direito privado da Administração e, em regra, o silêncio, o grupo de figuras que este ramo exclui do ato administrativo."
+        }
       ]
     },
     "0.0.0": {
       "t": "Conceito cobrado pelo Cebraspe",
       "prime": "manifestação unilateral de vontade",
       "chaves": [
-        "regime de direito público",
-        "Efeito jurídico imediato",
-        "controle do Judiciário",
-        "contrato administrativo"
+        {
+          "texto": "regime de direito público",
+          "aprofundamento": "No conceito, regime de direito público é um binômio: prerrogativas, que dão à Administração posição de supremacia, e sujeições, que a prendem à legalidade e à finalidade pública. É esse binômio que distingue o ato administrativo do ato privado. Ele vale também para quem faz as vezes da Administração: o diretor de concessionária que age sob esse regime pratica ato administrativo."
+        },
+        {
+          "texto": "Efeito jurídico imediato",
+          "aprofundamento": "O conceito completo enumera os efeitos possíveis: adquirir, resguardar, transferir, modificar, extinguir e declarar direitos, ou impor obrigações. O ato tem esse resultado jurídico como fim imediato; obra pública e limpeza de rua, que só produzem efeito material, ficam de fora."
+        },
+        {
+          "texto": "controle do Judiciário",
+          "aprofundamento": "Todo ato administrativo pode ser examinado pelo Judiciário quanto à legalidade, com fundamento no art. 5º, XXXV, da CF. Esse controle não é revisão do mérito: o juiz verifica a conformidade com a lei, não a conveniência da escolha. Por isso nem a presunção de legitimidade impede o controle judicial."
+        },
+        {
+          "texto": "contrato administrativo",
+          "aprofundamento": "O contrato administrativo é bilateral: depende do acordo entre a Administração e o particular. Como o ato administrativo é manifestação unilateral, o contrato fica fora do conceito em sentido estrito, embora integre o gênero atos da Administração. A pegadinha é tratá-lo como ato administrativo em sentido estrito."
+        }
       ]
     },
     "0.0.1": {
       "t": "Critério material prevalece",
       "prime": "vale a função exercida",
       "chaves": [
-        "critério subjetivo",
-        "critério objetivo",
-        "leis e sentenças",
-        "gestão interna do Legislativo"
+        {
+          "texto": "critério subjetivo",
+          "aprofundamento": "Também chamado orgânico, esse critério olha para quem pratica o ato: só seria administrativo o ato de órgão do Poder Executivo. Ele não prevalece, porque deixaria de fora a gestão administrativa feita pelo Legislativo e pelo Judiciário. A pegadinha é afirmar que só o Poder Executivo pratica ato administrativo."
+        },
+        {
+          "texto": "critério objetivo",
+          "aprofundamento": "Também chamado material, esse critério olha para a função exercida: é ato administrativo o praticado no exercício da função administrativa, por qualquer Poder. É o que prevalece e explica por que a Mesa da Câmara, ao nomear servidor, pratica ato administrativo sem ser órgão do Executivo. Diante de atos de Poderes diferentes, classifique cada um pela função, não pelo órgão."
+        },
+        {
+          "texto": "leis e sentenças",
+          "aprofundamento": "Leis e decisões judiciais são atos legislativos e jurisdicionais, expressões das funções típicas do Legislativo e do Judiciário, e por isso não são atos administrativos. A aprovação de projeto de lei em Plenário, por exemplo, é ato legislativo. Um item que junte atos de gestão e a aprovação de projeto de lei e chame todos de atos administrativos está errado no apêndice."
+        },
+        {
+          "texto": "gestão interna do Legislativo",
+          "aprofundamento": "Atos de gestão de pessoal, como nomeação e concessão de licença ao servidor, são atos administrativos praticados pelo Legislativo no exercício de função atípica. Na Câmara dos Deputados, costumam sair por Ato da Mesa, Ato do Presidente ou Portaria do Diretor-Geral. Esses atos seguem o mesmo regime dos do Executivo; se a exoneração de comissionado trouxer motivo, aplica-se a teoria dos motivos determinantes."
+        }
       ]
     },
     "0.0.2": {
       "t": "Fato, ato da Administração e ato administrativo",
       "prime": "Atos da Administração é o gênero",
       "chaves": [
-        "atos administrativos, a espécie",
-        "fatos administrativos",
-        "atos de direito privado",
-        "atos políticos ou de governo",
-        "Executar a decisão é fato"
+        {
+          "texto": "atos administrativos, a espécie",
+          "aprofundamento": "Dentro do gênero atos da Administração, a espécie ato administrativo reúne só o que segue o regime de direito público e produz efeitos jurídicos, como a nomeação e a licença para construir. É o círculo menor, contido no maior. A pegadinha é inverter a relação, chamando o ato administrativo de gênero e o ato da Administração de espécie."
+        },
+        {
+          "texto": "fatos administrativos",
+          "aprofundamento": "Fato administrativo é o evento que repercute no Direito Administrativo sem ser manifestação de vontade com efeito jurídico: pode ser da natureza, como a morte de servidor que gera vacância, ou atividade material, como a pavimentação. Fato da natureza nunca é ato administrativo. Uma questão real julgou errado afirmar que ato administrativo é aquele que decorre de acontecimentos naturais que independam do ser humano."
+        },
+        {
+          "texto": "atos de direito privado",
+          "aprofundamento": "São atos em que a Administração atua em igualdade com o particular, sem prerrogativas, como a locação em que ela é locatária ou a compra e venda regida pelo Código Civil. Entram no gênero atos da Administração, mas não são atos administrativos em sentido estrito, porque falta o regime de direito público. Um item de fixação do material dá como certo que, como locatária, a Administração atua sem as prerrogativas do regime jurídico-administrativo."
+        },
+        {
+          "texto": "atos políticos ou de governo",
+          "aprofundamento": "Sancionar lei, declarar guerra e conceder indulto decorrem diretamente da Constituição e têm ampla margem política. Por isso não são atos administrativos típicos, embora entrem no gênero atos da Administração, ao lado de contratos e atos materiais. O que os separa do ato administrativo é a fonte constitucional direta e a margem política, não o órgão que os pratica."
+        },
+        {
+          "texto": "Executar a decisão é fato",
+          "aprofundamento": "A execução física de uma decisão, como a demolição em si ou o recapeamento, é ato material e, portanto, fato administrativo. Já a ordem de demolição, que manifesta vontade e produz efeito jurídico, é o ato administrativo. Ao analisar um caso, separe a decisão, que é o ato, da sua execução, que é fato."
+        }
       ]
     },
     "0.0.3": {
       "t": "Silêncio administrativo",
       "prime": "Em regra não é ato",
       "chaves": [
-        "Efeito positivo é a aprovação tácita",
-        "Efeito negativo",
-        "quem cala não consente",
-        "dever de decidir"
+        {
+          "texto": "Efeito positivo é a aprovação tácita",
+          "aprofundamento": "Aprovação tácita significa que, esgotado o prazo sem resposta, o pedido é considerado aceito. Ela só existe quando a lei a prevê, como faz a Lei 13.874/2019 (Liberdade Econômica), art. 3º, IX, para atos de liberação de atividade econômica. A pegadinha é dizer que, sem previsão legal, o silêncio equivale a deferimento tácito."
+        },
+        {
+          "texto": "Efeito negativo",
+          "aprofundamento": "Quando a lei atribui efeito negativo ao silêncio, o pedido considera-se negado, o que abre caminho para recurso ou ação. A diferença para a regra geral é que passa a existir uma negativa a impugnar, ao passo que, sem lei, não há deferimento nem indeferimento. Como no efeito positivo, só a lei pode dar ao silêncio esse valor de manifestação de vontade."
+        },
+        {
+          "texto": "quem cala não consente",
+          "aprofundamento": "A expressão resume a regra: sem previsão legal, a omissão da Administração não vale como resposta, e o interessado pode recorrer ao Judiciário contra ela. Um item de fixação do material marca como errado dizer que, na ausência de previsão legal, o silêncio diante de requerimento do particular equivale ao deferimento tácito do pedido."
+        },
+        {
+          "texto": "dever de decidir",
+          "aprofundamento": "A Lei 9.784/1999 impõe à Administração o dever de decidir (art. 48) e fixa prazo de até 30 dias após a instrução, prorrogável por igual período mediante motivação expressa (art. 49). Descumprir esse dever é omissão ilegal, que pode configurar abuso de poder na modalidade omissiva. Por isso o silêncio, mesmo sem efeito previsto em lei, não é indiferente ao Direito."
+        }
       ]
     },
     "0.1": {
       "t": "Requisitos de validade (CO-FI-FO-M-OB)",
       "prime": "cinco requisitos",
       "chaves": [
-        "competência, finalidade, forma, motivo e objeto",
-        "mnemônico CO-FI-FO-M-OB",
-        "Lei da Ação Popular",
-        "atributos (PATI)"
+        {
+          "texto": "competência, finalidade, forma, motivo e objeto",
+          "aprofundamento": "São os cinco requisitos, também chamados elementos, de validade do ato; cada um responde a uma pergunta: quem pode, para quê, como se exterioriza, por quê e o que o ato determina. O vício em qualquer deles gera nulidade, ou convalidação, se for sanável. Uma questão real julgou errado chamar essa lista de atributos dos atos administrativos."
+        },
+        {
+          "texto": "mnemônico CO-FI-FO-M-OB",
+          "aprofundamento": "As sílabas seguem a ordem competência, finalidade, forma, motivo e objeto, e a sigla forma par com PATI, a dos atributos. O mnemônico existe para não misturar as duas listas; o material aponta essa troca como a pegadinha mais frequente do capítulo. Há ainda um terceiro mnemônico ligado a ele, MO-OB, que marca motivo e objeto como o lugar da discricionariedade."
+        },
+        {
+          "texto": "Lei da Ação Popular",
+          "aprofundamento": "É a Lei 4.717/1965, cujo art. 2º declara nulos os atos lesivos nos casos de incompetência, vício de forma, ilegalidade do objeto, inexistência dos motivos e desvio de finalidade. O parágrafo único define cada vício, e é dessa lista que vêm os cinco requisitos. Por isso os requisitos têm base legal, ao passo que os atributos são construção doutrinária do regime jurídico-administrativo."
+        },
+        {
+          "texto": "atributos (PATI)",
+          "aprofundamento": "PATI reúne presunção de legitimidade e veracidade, autoexecutoriedade, tipicidade e imperatividade. São características que decorrem do regime jurídico-administrativo e distinguem o ato administrativo dos atos privados, e não condições de validade."
+        }
       ]
     },
     "0.1.0": {
       "t": "Lei 4.717/1965, art. 2º",
       "prime": "são nulos os atos lesivos",
       "chaves": [
-        "incompetência, vício de forma",
-        "ilegalidade do objeto",
-        "inexistência dos motivos",
-        "desvio de finalidade"
+        {
+          "texto": "incompetência, vício de forma",
+          "aprofundamento": "Incompetência é o ato praticado fora das atribuições legais do agente; vício de forma é a omissão, ou a observância incompleta ou irregular, de formalidades indispensáveis à existência ou à seriedade do ato. Esses dois vícios correspondem aos requisitos competência e forma. A definição de vício de forma é cobrada pela letra da lei: um item de fixação que a reproduz é dado como certo, por ser a definição literal do art. 2º, parágrafo único, b, da Lei 4.717/1965."
+        },
+        {
+          "texto": "ilegalidade do objeto",
+          "aprofundamento": "Na lei, a ilegalidade do objeto é o resultado do ato que viola lei, regulamento ou outro ato normativo. O teste é o resultado, isto é, o efeito que o ato produz, e não o procedimento seguido. Um item que chame essa enumeração de vícios de atributos do ato está errado: ela corresponde aos requisitos de validade."
+        },
+        {
+          "texto": "inexistência dos motivos",
+          "aprofundamento": "A lei define a inexistência dos motivos como a matéria de fato ou de direito materialmente inexistente ou juridicamente inadequada ao resultado obtido. O rótulo legal, portanto, vai além da falta do fato: abrange também o fato que existe mas não justifica o ato. Uma questão de prova (PRF / 2019) afirmou que tanto a inexistência da matéria de fato quanto a sua inadequação jurídica podem configurar o vício de motivo, e o comentário a dá como correta."
+        },
+        {
+          "texto": "desvio de finalidade",
+          "aprofundamento": "Pela lei, há desvio de finalidade quando o agente visa a fim diverso daquele previsto, explícita ou implicitamente, na regra de competência. Por regra de competência entende-se a lei que atribuiu a competência ao agente. Por isso o desvio de finalidade se analisa em conjunto com a competência: o fim legítimo é o que essa lei fixou."
+        }
       ]
     },
     "0.1.1": {
       "t": "Competência (sujeito)",
       "prime": "poder que a lei atribui",
       "chaves": [
-        "quem pode praticar",
-        "delegação e avocação",
-        "excesso de poder",
-        "usurpação de função",
-        "função de fato"
+        {
+          "texto": "quem pode praticar",
+          "aprofundamento": "Competência é o conjunto de atribuições que a lei confere ao agente; por vir da lei, não depende da vontade dele. Daí suas características: é irrenunciável, inderrogável, imprescritível e improrrogável, de modo que o agente incompetente não se torna competente porque ninguém reclamou. A pegadinha é dizer que a competência pode ser renunciada ou prorrogada pela inércia dos interessados."
+        },
+        {
+          "texto": "delegação e avocação",
+          "aprofundamento": "Delegar é atribuir competência a terceiro, com ou sem hierarquia; avocar é atrair para si competência do subordinado, o que sempre depende de hierarquia. Não se delegam competência exclusiva, atos normativos e decisão de recursos administrativos, lista resumida na sigla CENORA. O erro comum é supor que a delegação exige subordinação: quem exige órgão inferior é a avocação."
+        },
+        {
+          "texto": "excesso de poder",
+          "aprofundamento": "Excesso de poder é o vício clássico de competência: o agente excede os limites das suas atribuições, como a autoridade que só pode suspender e aplica demissão. Em regra é vício sanável, pois a autoridade competente pode ratificar o ato. A exceção é a competência exclusiva, em que o vício é insanável."
+        },
+        {
+          "texto": "usurpação de função",
+          "aprofundamento": "Há usurpação quando alguém sem qualquer vínculo com a Administração se faz passar por agente público, como quem compra uniforme falso e aplica multa de trânsito. O ato é considerado inexistente, e não apenas nulo, por isso nem se cogita convalidação; a conduta é ainda crime previsto no art. 328 do Código Penal. A diferença para a função de fato está no vínculo: o usurpador não tem nenhum."
+        },
+        {
+          "texto": "função de fato",
+          "aprofundamento": "Na função de fato, o agente tem relação com a Administração, mas sua investidura não ocorreu de forma regular, como quem toma posse com diploma falso. Pela teoria da aparência de legalidade, seus atos costumam valer perante terceiros de boa-fé, que não tinham como perceber a falha. Por isso, embora seja vício de competência, o ato existe e, em regra, é preservado."
+        }
       ]
     },
     "0.1.2": {
       "t": "Finalidade (para quê)",
       "prime": "resultado de interesse público",
       "chaves": [
-        "desvio de finalidade",
-        "sempre vinculada",
-        "não integra o mérito",
-        "dois níveis"
+        {
+          "texto": "desvio de finalidade",
+          "aprofundamento": "No desvio de finalidade a autoridade é competente, mas usa o ato para fim diverso do previsto: remover servidor para puni-lo, quando a remoção serve para ajustar a força de trabalho. É espécie do gênero abuso de poder e gera vício insanável, sem possibilidade de convalidação. Por isso a competência da autoridade não salva o ato."
+        },
+        {
+          "texto": "sempre vinculada",
+          "aprofundamento": "Quem define a finalidade é a lei, nunca o administrador; por isso ela é vinculada até no ato discricionário. A liberdade de escolha, quando existe, recai sobre motivo e objeto. Um item de fixação do material é errado justamente por dizer que a finalidade pode ser escolhida pelo administrador segundo critérios de conveniência e oportunidade."
+        },
+        {
+          "texto": "não integra o mérito",
+          "aprofundamento": "O mérito é a margem de conveniência e oportunidade que fica no motivo e no objeto do ato discricionário; como a finalidade é fixada em lei, ela fica fora dessa margem. Uma questão adaptada julgou errado afirmar que o motivo e a finalidade compõem o mérito do ato discricionário. Na dúvida, lembre que o mérito é MO-OB e que a finalidade nunca entra nele."
+        },
+        {
+          "texto": "dois níveis",
+          "aprofundamento": "Todo ato tem uma finalidade geral, que é atender ao interesse público, e uma específica, que é o fim previsto em lei para aquele tipo de ato. Atos que também atendem a interesses privados, como a permissão e a autorização de serviço público, são válidos desde que cumpram as finalidades geral e específica."
+        }
       ]
     },
     "0.1.3": {
       "t": "Forma (exteriorização)",
       "prime": "revestimento do ato",
       "chaves": [
-        "formalismo moderado",
-        "A motivação integra a forma",
-        "vício de forma",
-        "forma escrita"
+        {
+          "texto": "formalismo moderado",
+          "aprofundamento": "Pela Lei 9.784/1999, os atos do processo não dependem de forma determinada senão quando a lei expressamente a exigir (art. 22). A regra evita o excesso de formalidade, como invalidar um ato por detalhe que não afeta ninguém. Ainda assim, prevalece o entendimento de que a forma é elemento vinculado do ato."
+        },
+        {
+          "texto": "A motivação integra a forma",
+          "aprofundamento": "Entre os requisitos, o lugar da motivação é a forma, não o motivo. Consequência prática: ato que exigia motivação e foi praticado sem ela tem vício de forma. A pegadinha é situar a falta de motivação no requisito motivo, como no item que atribui ao motivo o vício do indeferimento não motivado."
+        },
+        {
+          "texto": "vício de forma",
+          "aprofundamento": "Nem todo vício de forma derruba o ato: quando não atinge a esfera de direito do administrado, é mera irregularidade sanável, corrigível por convalidação, como usar portaria onde a lei pedia ordem de serviço. Já o vício que afeta o ato em seu próprio conteúdo é insanável. Por isso, diante de um defeito de forma, pergunte se ele prejudicou direito de alguém."
+        },
+        {
+          "texto": "forma escrita",
+          "aprofundamento": "A forma escrita é a regra, mas não a única: há atos por sinais, como o semáforo e o apito do guarda de trânsito, e verbais, como as ordens urgentes. Assim, escrever é a regra geral, e não condição de existência de todo ato administrativo."
+        }
       ]
     },
     "0.1.4": {
       "t": "Motivo (por quê)",
       "prime": "pressuposto de fato e de direito",
       "chaves": [
-        "vinculado quando a lei descreve",
-        "discricionário quando a lei deixa",
-        "motivo inexistente, falso",
-        "não se confunde com motivação"
+        {
+          "texto": "vinculado quando a lei descreve",
+          "aprofundamento": "O motivo é vinculado quando a lei descreve a situação exata que autoriza ou exige o ato; ao administrador cabe só verificar se ela ocorreu. É o que acontece no ato vinculado, em que a lei define todos os elementos e, preenchidos os requisitos, a Administração tem de praticar o ato, sem escolha, como na aposentadoria compulsória."
+        },
+        {
+          "texto": "discricionário quando a lei deixa",
+          "aprofundamento": "O motivo é discricionário quando a lei deixa ao administrador a avaliação da situação, com expressões abertas como conveniência do serviço. É nessa margem, junto com o objeto, que mora o mérito do ato discricionário. Por isso está errado restringir o mérito apenas ao objeto: ele se situa no motivo e no objeto."
+        },
+        {
+          "texto": "motivo inexistente, falso",
+          "aprofundamento": "Motivo inexistente é o que não ocorreu, como punir servidor que não cometeu infração alguma. Motivo falso é o que não corresponde ao que de fato aconteceu, como alegar uma infração quando o servidor cometeu outra. Ao lado deles está o motivo juridicamente inadequado, terceira forma típica de vício do requisito."
+        },
+        {
+          "texto": "não se confunde com motivação",
+          "aprofundamento": "Motivo é o fato e o direito que justificam o ato; motivação é a exposição escrita desse motivo e faz parte da forma. Uma questão do Cebraspe de 2026 (TCE-RN) narrou um pedido negado sem nenhuma justificativa e julgou certo que o motivo é requisito indispensável do ato. A falta de justificativa no caso não elimina a exigência de motivo, que é requisito de todo ato."
+        }
       ]
     },
     "0.1.5": {
       "t": "Objeto (conteúdo)",
       "prime": "efeito jurídico imediato do ato",
       "chaves": [
-        "objeto ilícito, impossível ou indeterminado",
-        "possível e determinado",
-        "ilegalidade do objeto"
+        {
+          "texto": "objeto ilícito, impossível ou indeterminado",
+          "aprofundamento": "São os três defeitos típicos do conteúdo do ato, espelhando as qualidades exigidas: licitude, possibilidade e determinação. Nomear sem dizer quem é o nomeado é exemplo de objeto indeterminado. Em linhas gerais, o vício de objeto é tratado como insanável, com ressalvas que aparecem no estudo da convalidação."
+        },
+        {
+          "texto": "possível e determinado",
+          "aprofundamento": "Além de lícito, o objeto deve ser possível e determinado, isto é, certo quanto às pessoas, às coisas, ao tempo e ao lugar. O conteúdo não se limita a criar situações: o ato também pode declarar, modificar, extinguir ou reconhecer direitos. A pegadinha é dizer que o objeto é sempre a criação de situações jurídicas."
+        },
+        {
+          "texto": "ilegalidade do objeto",
+          "aprofundamento": "O vício de objeto está no conteúdo do ato, e não na forma ou na competência: o que se examina é o efeito jurídico que o ato produz. Ele é o reverso da licitude exigida, já que o objeto precisa ser permitido pela lei. Diante de um caso, pergunte primeiro o que o ato determina; se esse efeito contraria a norma, o vício é de objeto."
+        }
       ]
     },
     "0.2": {
       "t": "Motivação, motivos determinantes e mérito",
       "prime": "teoria dos motivos determinantes",
       "chaves": [
-        "conveniência e oportunidade",
-        "não substitui o mérito",
-        "ato vinculado a lei define tudo",
-        "motivação é a exposição escrita"
+        {
+          "texto": "conveniência e oportunidade",
+          "aprofundamento": "É o juízo pelo qual o administrador decide, no ato discricionário, o que é mais conveniente e oportuno; esse juízo constitui o mérito administrativo. Competência, finalidade e forma não compõem o mérito. Por ser controle de mérito, a revogação por conveniência e oportunidade é própria da Administração, não do juiz."
+        },
+        {
+          "texto": "não substitui o mérito",
+          "aprofundamento": "Ao controlar o ato, o juiz verifica se a lei foi respeitada, mas não põe a sua escolha no lugar da do administrador. Assim, mesmo ao anular por ofensa à razoabilidade o indeferimento de uma autorização, ele não pode conceder a autorização em lugar da Administração. A pegadinha é dizer que o juiz pode revogar ato discricionário."
+        },
+        {
+          "texto": "ato vinculado a lei define tudo",
+          "aprofundamento": "No ato vinculado a lei estabelece previamente todos os elementos e condições; preenchidos os requisitos, a Administração deve praticar o ato, sem margem de escolha. Uma questão do Cebraspe de 2025 (TRT-10) julgou certo que o ato vinculado se caracteriza por ter os elementos e as condições para o seu exercício previamente estabelecidos por lei."
+        },
+        {
+          "texto": "motivação é a exposição escrita",
+          "aprofundamento": "Motivação é a justificativa que aparece no próprio ato, a exposição escrita dos motivos. Ao contrário do motivo, não está em todo ato: é obrigatória nas hipóteses da lei e, para a doutrina majoritária, na maior parte dos atos. Quando ela existe, mesmo sem ser obrigatória, prende a validade do ato aos motivos declarados."
+        }
       ]
     },
     "0.2.0": {
       "t": "Motivo × motivação",
       "prime": "Motivo e motivação são coisas diferentes",
       "chaves": [
-        "exposição escrita dos fatos",
-        "hipóteses do art. 50",
-        "o vício não convalida",
-        "integra a forma"
+        {
+          "texto": "exposição escrita dos fatos",
+          "aprofundamento": "A lei exige que a motivação indique os fatos e os fundamentos jurídicos do ato, e a regra é que ela seja prévia ou concomitante à prática do ato. Num auto de multa, por exemplo, a exposição dos fatos apurados e dos dispositivos aplicados é a motivação, não o motivo. Confundir as duas coisas é o erro que a banca explora ao chamar essa exposição de requisito motivo."
+        },
+        {
+          "texto": "hipóteses do art. 50",
+          "aprofundamento": "O art. 50 da Lei 9.784/1999 exige motivação quando o ato nega, limita ou afeta direitos ou interesses, impõe ou agrava deveres, encargos ou sanções, decide recursos, ou importa anulação, revogação, suspensão ou convalidação de ato, entre outras hipóteses. A lista não distingue vinculados de discricionários, por isso ato discricionário que afeta direitos também precisa ser motivado. Questão real julgou certo que a motivação é exigível nos atos que afetem direitos dos administrados, ainda que se trate de ato discricionário."
+        },
+        {
+          "texto": "o vício não convalida",
+          "aprofundamento": "Motivo inexistente não se cria depois: o vício de motivo é considerado insanável. Por isso o ato com esse defeito não comporta convalidação e deve ser anulado. Essa é a diferença de consequência em relação à motivação, cuja falta é tratada como vício de forma."
+        },
+        {
+          "texto": "integra a forma",
+          "aprofundamento": "Como a motivação integra a forma, sua ausência, quando exigida, entra no regime dos vícios de forma, e não no dos vícios de motivo. É por isso que motivo e motivação se separam também na consequência: o motivo é requisito que existe sempre, e a motivação é parte do revestimento do ato. Uma questão de fixação do material dá como certo que a motivação integra o requisito forma, ao passo que o motivo corresponde ao pressuposto de fato e de direito."
+        }
       ]
     },
     "0.2.1": {
       "t": "Modos de motivar",
       "prime": "motivação deve ser explícita",
       "chaves": [
-        "clara e congruente",
-        "também chamada por referência",
-        "per relationem",
-        "ata ou termo escrito"
+        {
+          "texto": "clara e congruente",
+          "aprofundamento": "A motivação deve ser explícita, clara e congruente, segundo o art. 50, §1º, da Lei 9.784/1999. Explícita é a que está dita no texto do ato; congruente é a que guarda coerência com a decisão tomada."
+        },
+        {
+          "texto": "também chamada por referência",
+          "aprofundamento": "A motivação por referência, ou aliunde, se opõe à motivação contextual, em que a autoridade enumera os motivos no próprio ato. Na por referência, a autoridade remete a documento anterior e o adota como razão de decidir. Questão real julgou certo que a lei permite fundamentar a decisão em mera declaração de concordância com parecer técnico e informações juntadas aos autos."
+        },
+        {
+          "texto": "per relationem",
+          "aprofundamento": "Per relationem é outro nome da motivação aliunde: a autoridade faz referência a um parecer ou outro documento anterior e o usa como fonte das suas razões. Na prática, basta decidir de acordo com o parecer, e esse documento passa a integrar o ato. É prática comum e lícita."
+        },
+        {
+          "texto": "ata ou termo escrito",
+          "aprofundamento": "Nas decisões de órgãos colegiados e comissões e nas decisões orais, a motivação consta da respectiva ata ou de termo escrito (§ 3º). Assim, nem a decisão tomada oralmente dispensa motivação documentada. Já nos atos em série, a lei admite meio mecânico que reproduza os fundamentos, desde que não prejudique direito do interessado (§2º)."
+        }
       ]
     },
     "0.2.2": {
       "t": "Teoria dos motivos determinantes",
       "prime": "motivou, vinculou",
       "chaves": [
-        "Motivo falso, inexistente",
-        "ad nutum",
-        "cargo em comissão",
-        "juridicamente inadequado"
+        {
+          "texto": "Motivo falso, inexistente",
+          "aprofundamento": "Se a Administração declara o motivo e ele se revela falso ou inexistente, o ato é nulo, porque sua validade ficou presa ao que foi declarado. A teoria se aplica a atos discricionários ou vinculados, com motivação obrigatória ou não. O raciocínio cobrado é este: motivou, vinculou."
+        },
+        {
+          "texto": "ad nutum",
+          "aprofundamento": "Ad nutum é a exoneração livre, sem necessidade de justificativa, própria do cargo em comissão, ato discricionário e de motivação dispensável. Se a autoridade não declara motivo, o exonerado não tem como pedir a anulação por vício de motivo. A pegadinha é concluir que a teoria dos motivos determinantes tornou obrigatória a motivação dessa exoneração: ela continua dispensada."
+        },
+        {
+          "texto": "cargo em comissão",
+          "aprofundamento": "O cargo em comissão é o exemplo clássico da teoria: a exoneração dispensa motivação, mas, se a autoridade declara falta de verba e na semana seguinte nomeia outra pessoa para o mesmo cargo, o motivo é falso e o ato pode ser anulado. A autoridade podia ficar calada; ao falar, amarrou-se ao que disse. Uma questão do Cebraspe de 2025 (TCE-RS) julgou certo que essa exoneração pode ser anulada se a motivação indicada se revelar inverídica ou juridicamente inadequada."
+        },
+        {
+          "texto": "juridicamente inadequado",
+          "aprofundamento": "Motivo juridicamente inadequado, também chamado ilegítimo, é o que existe de fato mas não justifica o ato praticado, como demitir um servidor por ele ser muito alto. Declarado com esse defeito, o motivo também torna o ato nulo, assim como o falso e o inexistente."
+        }
       ]
     },
     "0.2.3": {
       "t": "Vinculação, discricionariedade e mérito",
       "prime": "essa margem é o mérito",
       "chaves": [
-        "No ato vinculado",
-        "No ato discricionário",
-        "não reavalia o mérito",
-        "Conceitos jurídicos indeterminados",
+        {
+          "texto": "No ato vinculado",
+          "aprofundamento": "No ato vinculado a lei define todos os elementos, inclusive motivo e objeto, de modo que não sobra mérito a controlar. Isso não dispensa motivação quando a lei a exige: é falso dizer que vinculados prescindem de motivação e discricionários a exigem."
+        },
+        {
+          "texto": "No ato discricionário",
+          "aprofundamento": "No ato discricionário a lei deixa margem de escolha, como na autorização de uso de bem público e na nomeação para cargo em comissão. Mesmo nele, competência, finalidade e, em regra, a forma continuam vinculadas; só motivo e objeto podem ser discricionários. Discricionariedade é escolher dentro da lei; agir fora dela é arbítrio."
+        },
+        {
+          "texto": "não reavalia o mérito",
+          "aprofundamento": "O juiz não reavalia o mérito, mas a discricionariedade tem limites jurídicos: razoabilidade, proporcionalidade, motivos determinantes e finalidade. Verificar esses limites é controle de legalidade, ao qual vinculados e discricionários se submetem igualmente. Uma questão do Cebraspe de 2026 para a Câmara dos Deputados julgou certo que ambos são igualmente submetidos ao controle de legalidade pelo Judiciário."
+        },
+        {
+          "texto": "Conceitos jurídicos indeterminados",
+          "aprofundamento": "São termos de sentido impreciso usados pelas normas, como boa-fé, notório saber ou urgência, que o administrador precisa interpretar. Eles não equivalem a discricionariedade ampla, e interpretações exageradas são rechaçadas, como considerar falta grave o simples atraso ao serviço por quinze minutos."
+        },
         "zona de certeza positiva"
       ]
     },
@@ -178,19 +385,40 @@
       "t": "Atributos (PATI)",
       "prime": "Atributos são as características",
       "chaves": [
-        "presunção de legitimidade e veracidade",
-        "autoexecutoriedade, tipicidade e imperatividade",
-        "Atributo responde que força",
-        "não é vício"
+        {
+          "texto": "presunção de legitimidade e veracidade",
+          "aprofundamento": "São duas presunções que andam juntas: a de legitimidade recai sobre a conformidade do ato com a lei, e a de veracidade, sobre os fatos alegados pela Administração. É o atributo sem exceção, presente em todos os atos, mas sempre relativo. Uma questão real julgou errado atribuir à presunção de legitimidade o que se refere aos fatos, que é a veracidade."
+        },
+        {
+          "texto": "autoexecutoriedade, tipicidade e imperatividade",
+          "aprofundamento": "São os outros três atributos da lista, ao lado da presunção. Dois deles, imperatividade e autoexecutoriedade, não estão em todos os atos. Uma questão do Cebraspe de 2026 para a Câmara dos Deputados julgou errado dizer que imperatividade e autoexecutoriedade são atributos dos atos independentemente de sua natureza e de previsão legal."
+        },
+        {
+          "texto": "Atributo responde que força",
+          "aprofundamento": "Requisitos respondem se o ato é válido; atributos respondem que força ele tem. Os requisitos vêm da Lei 4.717/1965, art. 2º, enquanto os atributos são construção doutrinária do regime jurídico-administrativo."
+        },
+        {
+          "texto": "não é vício",
+          "aprofundamento": "A ausência de imperatividade ou de autoexecutoriedade é normal em vários atos e não gera invalidade, porque a validade se mede pelos requisitos. Uma licença, ato negocial, não tem imperatividade e nem por isso é viciada. Um item que afirme exatamente isso sobre a licença está certo."
+        }
       ]
     },
     "0.3.0": {
       "t": "Presunção de legitimidade e veracidade",
       "prime": "A presunção é relativa",
       "chaves": [
-        "juris tantum",
-        "inverte o ônus da prova",
-        "Veracidade é a presunção",
+        {
+          "texto": "juris tantum",
+          "aprofundamento": "Juris tantum quer dizer presunção relativa: vale até prova em contrário. Por isso a presunção nunca é absoluta e cai se o interessado demonstrar vício de competência, de forma, de motivo, de objeto ou de finalidade. A pegadinha é chamar a presunção de absoluta."
+        },
+        {
+          "texto": "inverte o ônus da prova",
+          "aprofundamento": "Como o ato se presume legítimo, quem o impugna é que tem de provar o vício. É isso que permite exigir um auto de infração sem que a Administração precise, antes, provar em juízo a infração. Questão real julgou certo que a presunção de legitimidade é relativa e, em regra, desloca o ônus da prova para o administrado que pretenda afastar a validade do ato."
+        },
+        {
+          "texto": "Veracidade é a presunção",
+          "aprofundamento": "A presunção de veracidade recai sobre os fatos alegados pela Administração: quando o guarda de trânsito autua, presume-se que o fato ocorreu como ele descreve. Uma questão real acertou ao ligar a veracidade aos fatos, mas foi julgada errada porque atribuiu à autoexecutoriedade a imposição a terceiros, que é a imperatividade."
+        },
         "único atributo universal"
       ]
     },
@@ -198,319 +426,715 @@
       "t": "Imperatividade: impõe obrigações",
       "prime": "capacidade de o ato impor obrigação",
       "chaves": [
-        "poder extroverso",
-        "sem a concordância deles",
-        "atos negociais",
-        "certidão, atestado, parecer"
+        {
+          "texto": "poder extroverso",
+          "aprofundamento": "Poder extroverso é o poder do Estado de editar atos que vão além da sua própria esfera e entram na esfera jurídica de terceiros, criando obrigações unilateralmente. Se um particular manda outro parar o carro, não há obrigação; se o guarda de trânsito manda, há, porque ele está investido desse poder. O fundamento é a supremacia do interesse público sobre o privado."
+        },
+        {
+          "texto": "sem a concordância deles",
+          "aprofundamento": "A imperatividade dispensa o consentimento do destinatário: a ordem de demolir obriga o dono do imóvel mesmo que ele discorde. Ela só obriga; executar por conta própria é outro atributo, a autoexecutoriedade. Uma questão real foi julgada errada por ligar a imperatividade ao poder de executar diretamente os próprios atos."
+        },
+        {
+          "texto": "atos negociais",
+          "aprofundamento": "Nos atos negociais, como licença, autorização e permissão, é o particular quem pede, e o ato reconhece um direito ou autoriza uma atividade, sem impor dever. Por isso não têm imperatividade: o ato não se impõe a quem o pediu. Quem obtém licença para construir não pode ser forçado a construir."
+        },
+        {
+          "texto": "certidão, atestado, parecer",
+          "aprofundamento": "Certidão, atestado e parecer são atos enunciativos: só declaram ou opinam, sem impor obrigação a ninguém, e por isso não têm imperatividade. Uma questão adaptada julgou certo que a certidão é exemplo de ato não dotado de imperatividade, por apenas declarar um fato ou situação constante dos registros."
+        }
       ]
     },
     "0.3.2": {
       "t": "Autoexecutoriedade: executa sem juiz",
       "prime": "executar o ato por meios próprios",
       "chaves": [
-        "sem precisar de ordem judicial",
-        "meios indiretos de pressão",
-        "meios diretos",
-        "situação de urgência",
-        "execução fiscal"
+        {
+          "texto": "sem precisar de ordem judicial",
+          "aprofundamento": "A Administração executa o ato sem pedir autorização ao juiz, mas isso não afasta a apreciação judicial, o que seria inadmissível segundo a Constituição Federal (art. 5º, XXXV). O ato autoexecutório pode ser invalidado pelo Judiciário, e o particular pode até buscar controle prévio, como o mandado de segurança preventivo."
+        },
+        {
+          "texto": "meios indiretos de pressão",
+          "aprofundamento": "Pela exigibilidade, a Administração pressiona o administrado a cumprir, sem executar ela mesma. O exemplo clássico é negar o licenciamento do veículo enquanto as multas não forem quitadas: quem paga é o próprio devedor. Uma questão real foi julgada errada por atribuir à exigibilidade o poder de pôr em execução as decisões por meios próprios, que é a executoriedade."
+        },
+        {
+          "texto": "meios diretos",
+          "aprofundamento": "Pela executoriedade, a própria Administração faz cumprir a decisão por conta própria, como na apreensão de mercadoria ou na interdição de restaurante. É o oposto da exigibilidade, que só pressiona o administrado a cumprir. Mesmo a medida direta só existe com previsão legal ou urgência."
+        },
+        {
+          "texto": "situação de urgência",
+          "aprofundamento": "A autoexecutoriedade existe em duas situações: quando está expressamente prevista em lei ou quando se trata de medida urgente. Urgente é a medida que precisa ser adotada de imediato, sob pena de grande prejuízo ao interesse público, como demolir imóvel com risco iminente de desabamento. Fora dessas hipóteses, a autoexecutoriedade não está presente no ato."
+        },
+        {
+          "texto": "execução fiscal",
+          "aprofundamento": "A multa é exigível, mas não executória: se o particular não paga, a cobrança forçada depende de execução fiscal no Judiciário. Não há autoexecutoriedade em atos contra o patrimônio financeiro do interessado, de modo que a Administração não retira dinheiro da conta nem penhora bens por conta própria. A pegadinha é dizer que a Administração cobra a multa à força, com penhora, por ser autoexecutória."
+        }
       ]
     },
     "0.3.3": {
       "t": "Tipicidade: figura legal prévia",
       "prime": "figura definida previamente em lei",
       "chaves": [
-        "atos inominados",
-        "ato típico",
-        "atos unilaterais",
-        "não se aplica aos contratos"
+        {
+          "texto": "atos inominados",
+          "aprofundamento": "Ato inominado é o que não corresponde a figura prevista em lei; por isso se diz que não existem atos unilaterais inominados. A tipicidade impede que a Administração pratique, sem previsão legal, atos dotados de imperatividade e executoriedade que vinculem unilateralmente o particular. Um item que exige figura legal prévia para restringir atividade de particular, afastando ato inominado, está certo."
+        },
+        {
+          "texto": "ato típico",
+          "aprofundamento": "Para cada finalidade, a lei prevê um ato próprio: para punir servidor existem advertência, suspensão e demissão. O atributo se liga ao princípio da legalidade e também afasta o ato totalmente discricionário, pois a lei, ao prever o ato, já fixa os limites da escolha."
+        },
+        {
+          "texto": "atos unilaterais",
+          "aprofundamento": "A tipicidade só existe nos atos unilaterais, aqueles em que há imposição de vontade da Administração. Por isso o quadro de atributos responde que ela está em todo ato apenas com essa ressalva: sim, nos atos unilaterais."
+        },
+        {
+          "texto": "não se aplica aos contratos",
+          "aprofundamento": "Nos contratos há acordo de vontades, e não imposição unilateral; por isso a tipicidade não se aplica a eles. Suas cláusulas podem ser convencionadas pelas partes, o que admite contratos inominados: é o contrato, e não a lei, que define, por exemplo, o prazo para concluir o objeto. A pegadinha é estender a tipicidade aos contratos administrativos."
+        }
       ]
     },
     "0.3.4": {
       "t": "Trocas que a banca arma",
       "prime": "imperatividade obriga, autoexecutoriedade executa",
       "chaves": [
-        "listas falsas",
-        "Revogabilidade, estabilidade e coercibilidade",
-        "sem ir ao juiz",
-        "lista PATI"
+        {
+          "texto": "listas falsas",
+          "aprofundamento": "Lista falsa é a enumeração que mistura requisitos com atributos ou acrescenta características que não estão entre os atributos. O material descreve as duas formas: apresentar os requisitos como atributos, ou o contrário, e incluir revogabilidade, estabilidade e coercibilidade. Ao ver uma lista, confira item por item contra as duas siglas."
+        },
+        {
+          "texto": "Revogabilidade, estabilidade e coercibilidade",
+          "aprofundamento": "Nenhuma das três integra a lista de atributos indicada como cobrada, e incluí-las torna o item errado. Uma questão do Cebraspe de 2025 (FUB) foi julgada errada por afirmar que os atributos se sintetizam na imperatividade, na revogabilidade, na tipicidade e na estabilidade."
+        },
+        {
+          "texto": "sem ir ao juiz",
+          "aprofundamento": "Executar a decisão com os próprios meios, sem ir ao Judiciário, é a marca da autoexecutoriedade: se o dono não demolir, a própria Administração demole. A imperatividade apenas obriga. Uma questão do Cebraspe de 2025 (ANM) foi julgada errada por definir imperatividade como a característica que autoriza a imediata execução do conteúdo do ato sem prévia submissão ao Judiciário."
+        },
+        {
+          "texto": "lista PATI",
+          "aprofundamento": "PATI é o mnemônico dos quatro atributos que, segundo o material, o Cebraspe cobra: presunção de legitimidade e veracidade, autoexecutoriedade, tipicidade e imperatividade. A sigla forma par com a dos requisitos, e a troca entre as duas listas é uma das formas de cobrança descritas no material."
+        }
       ]
     },
     "0.4": {
       "t": "Classificação dos atos",
       "prime": "Classificar é agrupar os atos",
       "chaves": [
-        "formação da vontade",
-        "simples, complexo, composto",
-        "império, gestão, expediente",
-        "perfeito, imperfeito, pendente, consumado"
+        {
+          "texto": "formação da vontade",
+          "aprofundamento": "Formação da vontade é o critério que pergunta quantos órgãos precisam se manifestar para o ato existir e como essas manifestações se combinam. Uma das aulas a chama de a classificação mais traiçoeira, porque as três categorias se distinguem por detalhes: um órgão só, vontades fundidas num único ato ou um ato principal seguido de um acessório. A troca típica em prova é descrever o ato complexo como composto, ou o contrário."
+        },
+        {
+          "texto": "simples, complexo, composto",
+          "aprofundamento": "As três categorias respondem à mesma pergunta de modos diferentes: no simples há uma única vontade, ainda que de um colegiado; no complexo, vontades de órgãos diferentes formam um ato só; no composto, há dois atos, o principal e o acessório. A classificação conversa com o ciclo de formação: enquanto falta a manifestação de outro órgão, o ato complexo ainda é imperfeito. Num item, conte primeiro quantos atos existem e só depois quantas vontades participam."
+        },
+        {
+          "texto": "império, gestão, expediente",
+          "aprofundamento": "O trio classifica o ato pela posição da Administração ao praticá-lo: acima do particular, ao lado dele ou apenas cuidando da tramitação interna. A fonte aponta esse critério, ao lado da formação da vontade, entre os que o Cebraspe cobra sobretudo. Para fixar, associe cada categoria a uma ação: impor (império), contratar em igualdade (gestão) e encaminhar papéis (expediente)."
+        },
+        {
+          "texto": "perfeito, imperfeito, pendente, consumado",
+          "aprofundamento": "São as etapas do ciclo de vida do ato: imperfeito ainda está em formação, perfeito concluiu a formação, pendente está pronto mas aguarda termo ou condição, e consumado já esgotou os efeitos. A sequência ajuda a resolver casos: pergunte se o ato terminou de se formar, se já pode produzir efeitos e se ainda tem efeitos a produzir. Chamar de imperfeito o ato já exaurido, como a licença integralmente usufruída, é erro: ele é consumado."
+        }
       ]
     },
     "0.4.0": {
       "t": "Destinatários, estrutura e alcance",
       "prime": "São três critérios",
       "chaves": [
-        "destinatários indeterminados",
-        "ato abstrato",
-        "ato interno",
-        "ato externo"
+        {
+          "texto": "destinatários indeterminados",
+          "aprofundamento": "Ato geral é o que não aponta destinatários: vale para todos os que se enquadrarem na hipótese, e por isso também é chamado de ato normativo. Segundo Di Pietro, citada em uma das aulas, o ato normativo tem precedência hierárquica sobre o individual, de modo que, havendo conflito entre os dois, prevalece o geral. Uma lista de aprovados nomeados num só ato não vira ato geral: os destinatários são certos, ainda que plúrimos."
+        },
+        {
+          "texto": "ato abstrato",
+          "aprofundamento": "Ato abstrato é o que disciplina situações que se repetem: seus efeitos voltam a incidir toda vez que a hipótese descrita se reproduz, como no regulamento. O oposto é o ato concreto, que se esgota numa única aplicação, como a exoneração de um servidor. Uma das aulas observa que o abstrato corresponde ao ato geral e o concreto ao individual, de modo que os dois critérios costumam andar juntos."
+        },
+        {
+          "texto": "ato interno",
+          "aprofundamento": "Ato interno é o que produz efeitos só no interior da Administração, alcançando seus órgãos e agentes. Por isso, em regra, não gera direito adquirido, pode ser revogado a qualquer tempo e dispensa publicação oficial, bastando dar ciência direta aos destinatários. Se for usado para atingir pessoas de fora, a divulgação externa passa a ser obrigatória."
+        },
+        {
+          "texto": "ato externo",
+          "aprofundamento": "Ato externo alcança os administrados, os contratantes ou, em alguns casos, os próprios servidores, e por isso deve ser publicado oficialmente. Uma das aulas inclui também nessa categoria os atos que oneram o patrimônio público, porque repercutem no interesse da coletividade e não podem ficar restritos à repartição. Cuidado com o item que junta dois exemplos: o edital de concurso atinge os administrados e é externo, ainda que a ordem de serviço citada ao lado seja interna."
+        }
       ]
     },
     "0.4.1": {
       "t": "Prerrogativas: império, gestão, expediente",
       "prime": "posição da Administração ao agir",
       "chaves": [
-        "Atos de império",
-        "Atos de gestão",
-        "Atos de expediente",
-        "sem supremacia"
+        {
+          "texto": "Atos de império",
+          "aprofundamento": "Ato de império é imposto ao particular de forma unilateral e coercitiva, sem precisar de autorização judicial, e pode criar obrigações independentemente da vontade dele. Seu fundamento é a supremacia do interesse público sobre o privado, e os atos do poder de polícia são o exemplo típico. É a única das três categorias em que a Administração age verticalmente sobre o particular."
+        },
+        {
+          "texto": "Atos de gestão",
+          "aprofundamento": "No ato de gestão, a Administração atua em situação de igualdade com o particular, para conservar e desenvolver o patrimônio público e gerir seus serviços, como na compra e venda de bens ou no aluguel de equipamentos. Falta aí o traço de supremacia que marca o ato de império. Item que apresente a definição do ato de expediente, que apenas dá andamento a processos, e a chame de ato de gestão está errado."
+        },
+        {
+          "texto": "Atos de expediente",
+          "aprofundamento": "Atos de expediente são internos e rotineiros: dão andamento aos processos e papéis da repartição, sem conteúdo decisório. Em geral não geram efeitos vinculantes nem têm forma especial, como o encaminhamento de documentos à autoridade que vai decidir o mérito. Classificar o despacho de encaminhamento como ato de império é erro, porque ele só prepara a decisão."
+        },
+        {
+          "texto": "sem supremacia",
+          "aprofundamento": "Sem supremacia quer dizer sem as prerrogativas públicas que permitem impor a vontade estatal: a Administração se coloca em igualdade com o particular, como num contrato de aluguel. Como esse ato se iguala ao direito privado, uma das aulas o enquadra entre os atos da administração, e não propriamente entre os atos administrativos. A expressão é o que separa o ato de gestão do ato de império, praticado com todas as prerrogativas de autoridade."
+        }
       ]
     },
     "0.4.2": {
       "t": "Liberdade: vinculados × discricionários",
       "prime": "margem de decisão",
       "chaves": [
-        "Ato vinculado",
-        "Ato discricionário",
-        "único comportamento possível",
-        "valorar o motivo"
+        {
+          "texto": "Ato vinculado",
+          "aprofundamento": "No ato vinculado, a lei já fez todas as escolhas: preenchidos os requisitos, a Administração é obrigada a praticá-lo, como na licença para construir ou na aposentadoria compulsória. Como não há juízo de conveniência a fazer, a regra é que o ato vinculado não pode ser revogado. Uma questão já cobrou exatamente essa ideia: ato com todas as condições e requisitos fixados em lei, com uma única e obrigatória atuação, é vinculado."
+        },
+        {
+          "texto": "Ato discricionário",
+          "aprofundamento": "Mesmo no ato discricionário, competência, finalidade e, em regra, a forma continuam vinculadas; a margem de escolha só pode recair sobre o motivo e o objeto. Exemplos são a autorização de uso de bem público e a nomeação para cargo em comissão. Agir fora da lei a pretexto dessa liberdade não é discricionariedade, é arbitrariedade, e o ato é ilegal."
+        },
+        {
+          "texto": "único comportamento possível",
+          "aprofundamento": "A expressão descreve o efeito prático da vinculação: configurada a situação objetiva prevista na lei, só existe uma conduta válida para a Administração. Daí decorre que, se o particular preenche os requisitos de uma licença, negá-la por conveniência é ilegal. Na forma como a banca cobra, segundo a fonte, a licença aparece como discricionária num caso hipotético de pedido negado e depois concedido pelo superior; esse item está errado."
+        },
+        {
+          "texto": "valorar o motivo",
+          "aprofundamento": "Valorar o motivo é avaliar se a situação de fato justifica agir, quando a lei deixa essa avaliação ao administrador em vez de descrever a situação exata. O motivo é vinculado quando a lei descreve a situação; é discricionário quando entrega esse juízo à autoridade. Junto com a definição do objeto, essa valoração forma o espaço do mérito, que o controle judicial não pode invadir."
+        }
       ]
     },
     "0.4.3": {
       "t": "Formação da vontade",
       "prime": "quantas vontades formam o ato",
       "chaves": [
-        "Ato simples",
-        "Ato complexo",
-        "Ato composto",
-        "condição de eficácia ou de exequibilidade",
-        "Complexo não é processo"
+        {
+          "texto": "Ato simples",
+          "aprofundamento": "O que define o ato simples é a vontade unitária de um só órgão, e não o número de pessoas que participam: o despacho de um chefe de seção e a decisão de um conselho são ambos simples. A habilitação de um licitante pela comissão de licitação, por exemplo, é ato simples editado por órgão colegiado. Afirmar que a decisão de órgão colegiado é ato complexo está errado, porque ali não há vontades de órgãos diferentes."
+        },
+        {
+          "texto": "Ato complexo",
+          "aprofundamento": "No ato complexo, a manifestação de um único órgão não basta: o ato continua imperfeito até que todos os órgãos competentes se manifestem, e por isso só pode ser questionado judicialmente depois da última manifestação. Dois órgãos atuando em sequência, porém, não bastam para caracterizá-lo. A manifestação prévia de um conselho fiscal que subsidia a aprovação das contas por outro conselho, por exemplo, é ato preparatório, e não complexo."
+        },
+        {
+          "texto": "Ato composto",
+          "aprofundamento": "O ato composto nasce da vontade de um só órgão, mas depende de outro ato, praticado por órgão diverso, que o aprove para produzir efeitos. Há, portanto, dois atos, o principal e o acessório ou instrumental, ao passo que o complexo é um único ato. Descrever como composto o ato em que várias vontades autônomas se fundem num só é erro: essa é a descrição do ato complexo."
+        },
+        {
+          "texto": "condição de eficácia ou de exequibilidade",
+          "aprofundamento": "A expressão define o papel do ato acessório no ato composto: sem ele, o ato principal existe, mas não produz efeitos ou não pode ser executado. Uma das aulas observa que o acessório pode ser prévio, funcionando como uma autorização, ou posterior, dando eficácia ou exequibilidade ao principal. Por isso o ato principal que aguarda a aprovação pode ser perfeito e ainda ineficaz, já que eficaz é o ato que não depende de termo, condição ou ato de controle."
+        },
+        {
+          "texto": "Complexo não é processo",
+          "aprofundamento": "No processo administrativo, cada ato intermediário é um ato completo, praticado em sequência rumo a um resultado final, e por isso pode ser impugnado sozinho. No ato complexo, ao contrário, as manifestações não têm vida própria, e o ataque só cabe contra o ato inteiro, depois de concluído. A lógica da sucessão de atos também explica a preclusão: no procedimento, praticado o ato seguinte, o anterior não pode mais ser revogado."
+        }
       ]
     },
     "0.4.4": {
       "t": "Quanto aos efeitos",
       "prime": "o que o ato faz",
       "chaves": [
-        "extintivo ou desconstitutivo",
-        "reconhece situação preexistente",
-        "atesta ou opina",
-        "cria, modifica ou extingue situação"
+        {
+          "texto": "extintivo ou desconstitutivo",
+          "aprofundamento": "Extintivo, ou desconstitutivo, é o ato que encerra uma situação jurídica individual, como a demissão ou a exoneração, que rompem o vínculo entre o servidor e a Administração. Outros exemplos são a cassação e a encampação ou a caducidade de contrato de concessão de serviços públicos. O contraste útil é com o ato modificativo, que altera situação preexistente sem criar nem extinguir direitos, como mudar o horário de uma audiência pública."
+        },
+        {
+          "texto": "reconhece situação preexistente",
+          "aprofundamento": "O ato declaratório não cria, modifica nem extingue direitos por si só: apenas reconhece uma situação que já existia, para preservá-la ou permitir seu exercício. Um exemplo é o ato que reconhece que uma obra coloca em risco a segurança da população. Item que diga que o ato declaratório implanta nova situação jurídica ou modifica ou extingue a existente está errado."
+        },
+        {
+          "texto": "atesta ou opina",
+          "aprofundamento": "Atestar ou opinar é o que faz o ato enunciativo: ele expressa um juízo ou registra um fato, mas depende de outro ato, decisório, para que haja efeito jurídico. Por isso não produz efeitos jurídicos imediatos sobre a situação do destinatário. O exemplo dado para essa categoria é a certidão."
+        },
+        {
+          "texto": "cria, modifica ou extingue situação",
+          "aprofundamento": "Constitutivo é o ato que altera a situação jurídica do destinatário, seja criando, seja modificando, seja extinguindo direitos. Na nomeação, por exemplo, nasce para o aprovado o direito de tomar posse; na multa, nasce uma obrigação. O traço comum é a mudança na esfera jurídica de quem recebe o ato, que falta no ato que apenas reconhece ou atesta."
+        }
       ]
     },
     "0.4.5": {
       "t": "Exequibilidade e planos do ato",
       "prime": "Exequibilidade mede o ponto do ciclo",
       "chaves": [
-        "Pendente é perfeito",
-        "Consumado, ou exaurido",
-        "Não confunda os três planos",
-        "presunção de legitimidade"
+        {
+          "texto": "Pendente é perfeito",
+          "aprofundamento": "O ato pendente já completou a formação, mas ainda não produz efeitos porque depende de condição suspensiva ou de termo. Condição é evento futuro e incerto; termo é evento futuro e certo, como o decurso de um prazo. Um exemplo é o edital de licitação já assinado que ficou na mesa da autoridade sem ser publicado: é perfeito, mas pendente pela falta de publicação."
+        },
+        {
+          "texto": "Consumado, ou exaurido",
+          "aprofundamento": "Ato consumado, ou exaurido, é o que já produziu todos os efeitos que regularmente deveria produzir. Como a revogação só impede efeitos futuros e não retroage, ato exaurido não pode mais ser revogado: a autorização de uso de uma praça para o fim de semana não se revoga na segunda-feira seguinte. Pela mesma razão, o término dos efeitos é causa de extinção natural do ato, e não de retirada pelo Estado."
+        },
+        {
+          "texto": "Não confunda os três planos",
+          "aprofundamento": "Os três planos respondem a perguntas distintas: o ato terminou de se formar (perfeição), respeita a lei (validade) e já pode produzir efeitos (eficácia). Uma licença concedida por autoridade incompetente, por exemplo, é perfeita, porque está pronta, mas inválida; o oposto de perfeito é imperfeito, e não inválido. Item que defina ato perfeito como o que está em condições de produzir efeitos e é válido mistura os planos e está errado."
+        },
+        {
+          "texto": "presunção de legitimidade",
+          "aprofundamento": "É por causa da presunção de legitimidade que o ato perfeito e inválido pode ser eficaz: até ser anulado, o ato ilegal produz efeitos normalmente. A mesma presunção sustenta a capacidade da Administração de executar as próprias decisões, já que elas se presumem legítimas. Também por ela, uma das aulas vê com cautela a impugnação por resistência, em que o interessado simplesmente deixa de cumprir o ato que considera ilegal."
+        }
       ]
     },
     "0.5": {
       "t": "Espécies (Hely Lopes Meirelles)",
       "prime": "agrupam os atos pelo conteúdo",
       "chaves": [
-        "normativos, ordinatórios, negociais, enunciativos e punitivos",
-        "poder regulamentar",
-        "ordinatórios ao hierárquico"
+        {
+          "texto": "normativos, ordinatórios, negociais, enunciativos e punitivos",
+          "aprofundamento": "As espécies separam os atos pelo que eles fazem: editar regras gerais, organizar o serviço interno, atender a pedido do particular, declarar ou opinar e punir. A classificação tem consequências práticas: negociais e enunciativos não têm imperatividade, porque não impõem dever a ninguém. Em questão de associação, a certidão é enunciativa, o regulamento é normativo, a ordem de serviço é ordinatória, a autorização é negocial e a destruição de coisas é punitiva."
+        },
+        {
+          "texto": "poder regulamentar",
+          "aprofundamento": "Entre os poderes administrativos, o regulamentar é o que gera os atos normativos: é o poder de detalhar a lei para sua fiel execução. Quando um ato normativo do Poder Executivo vai além desse limite, cabe ao Congresso Nacional sustá-lo, isto é, retirar sua eficácia. Ligar a esse poder qualquer outra espécie, em especial os ordinatórios, é erro."
+        },
+        {
+          "texto": "ordinatórios ao hierárquico",
+          "aprofundamento": "Os ordinatórios se ligam ao poder hierárquico porque são editados por um superior e têm como destinatários os seus subordinados. Um item do Cebraspe de 2025 afirmou que os atos ordinatórios são manifestação do poder regulamentar. O gabarito foi errado, porque o poder regulamentar gera os atos normativos, e não os ordinatórios."
+        }
       ]
     },
     "0.5.0": {
       "t": "Atos normativos",
       "prime": "comandos gerais e abstratos",
       "chaves": [
-        "decreto regulamentar",
-        "poder regulamentar",
-        "nem inovar no ordenamento",
-        "decreto autônomo",
-        "só em sentido formal"
+        {
+          "texto": "decreto regulamentar",
+          "aprofundamento": "Decreto é ato privativo dos chefes do Poder Executivo, isto é, do Presidente da República, dos governadores e dos prefeitos. Quando serve para dar fiel execução à lei, com conteúdo geral e abstrato, chama-se decreto executivo ou regulamentar e é a expressão clássica do poder regulamentar. Nem todo decreto, porém, é normativo: o que nomeia um ministro de Estado tem efeitos concretos."
+        },
+        {
+          "texto": "poder regulamentar",
+          "aprofundamento": "Pela Lei de Introdução ao Direito Brasileiro, a edição de atos normativos por autoridade administrativa pode ser precedida de consulta pública. A mesma lei prevê que regulamentos, súmulas administrativas e respostas a consultas servem para aumentar a segurança jurídica na aplicação das normas (art. 30). Esses documentos vinculam o órgão ou entidade a que se destinam até ulterior revisão, e as autoridades submetidas a eles não podem decidir de forma diversa."
+        },
+        {
+          "texto": "nem inovar no ordenamento",
+          "aprofundamento": "Inovar no ordenamento é criar direito ou obrigação que a lei não previu, algo reservado aos atos primários, como as leis. O ato normativo se parece com a lei por ser geral e abstrato, mas tem como limite o próprio conteúdo dela: se a lei proíbe uma conduta, o decreto não pode permiti-la. A exceção, segundo uma das aulas, é o decreto autônomo, que pode inovar na ordem jurídica nas hipóteses da Constituição."
+        },
+        {
+          "texto": "decreto autônomo",
+          "aprofundamento": "O decreto autônomo tem natureza dupla: ao dispor sobre organização e funcionamento da administração federal, tem função normativa; ao extinguir função ou cargo vago, tem efeitos concretos. O decreto não cabe se a reorganização criar órgão público ou aumentar despesa, e a extinção só alcança cargos e funções vagos. Antes de julgar um caso, confira as duas condições no texto narrado."
+        },
+        {
+          "texto": "só em sentido formal",
+          "aprofundamento": "Sentido formal, também chamado subjetivo ou orgânico, olha só para quem editou o ato: a Administração Pública. Em sentido material, objetivo ou funcional, o ato normativo não se encaixa, porque não gera efeitos jurídicos concretos imediatos. Uma consequência prática é que não cabe recurso administrativo contra o próprio ato normativo, mas apenas contra o efeito concreto que ele produzir para alguém."
+        }
       ]
     },
     "0.5.1": {
       "t": "Atos ordinatórios",
       "prime": "funcionamento interno da Administração",
       "chaves": [
-        "poder hierárquico",
-        "alcance interno",
-        "portaria, ordem de serviço, circular",
-        "não criam direitos ou obrigações"
+        {
+          "texto": "poder hierárquico",
+          "aprofundamento": "Poder hierárquico é o que estrutura a relação de comando e subordinação: o superior organiza o serviço, distribui tarefas e orienta quem está abaixo dele. Os ordinatórios também servem para investir subordinados em funções, como a portaria que designa os membros de uma comissão de processo disciplinar ou de licitação. Item que acerte a espécie, mas atribua a portaria de lotação e a ordem de serviço ao poder regulamentar, está errado."
+        },
+        {
+          "texto": "alcance interno",
+          "aprofundamento": "Alcance interno quer dizer que o ato atinge só os servidores que estão na linha hierárquica de quem o editou: nem particulares, nem agentes de outra linha. Ainda assim, o ordinatório pode ter certa natureza normativa, como a circular que padroniza o uniforme de uma repartição. Nessa escala, ele fica abaixo das leis, dos decretos, dos regulamentos e dos regimentos."
+        },
+        {
+          "texto": "portaria, ordem de serviço, circular",
+          "aprofundamento": "Portaria, ordem de serviço e circular são os nomes mais comuns dos ordinatórios, ao lado de instruções, ofícios, avisos e despachos. A portaria, em especial, serve para constituir comissões e grupos de trabalho ou designar servidores para atividades, como a comissão que prepara o edital de um concurso. Usar portaria onde a norma pedia ordem de serviço é vício de forma não essencial, que admite convalidação."
+        },
+        {
+          "texto": "não criam direitos ou obrigações",
+          "aprofundamento": "Em regra, o ordinatório não cria direitos nem obrigações para particulares, porque seus destinatários são os agentes subordinados. Para esses agentes, porém, ele pode instituir deveres e prerrogativas, como a portaria que exige de um grupo de servidores a conclusão de um projeto em prazo definido. A ressalva vale, portanto, só para os particulares: para os agentes, o ordinatório é justamente o instrumento de comando."
+        }
       ]
     },
     "0.5.2": {
       "t": "Atos negociais",
       "prime": "atendem a pedido do particular",
       "chaves": [
-        "atos de consentimento",
-        "Licença: vinculada e definitiva",
-        "Autorização: discricionária e precária",
-        "Homologação: controle de legalidade",
-        "Visto: controle de legitimidade formal"
+        {
+          "texto": "atos de consentimento",
+          "aprofundamento": "São chamados atos de consentimento porque o particular precisa da anuência prévia do Estado para exercer licitamente certa atividade; sem ela, o exercício é ilegal e sujeito a sanção. Por isso não são concedidos de ofício: dependem de solicitação do interessado, como a carteira de habilitação, que exige requerimento, taxas, cursos e testes. Seus efeitos são individuais e concretos, porque atingem só quem pediu."
+        },
+        {
+          "texto": "Licença: vinculada e definitiva",
+          "aprofundamento": "Definitiva não significa eterna: a licença para dirigir, por exemplo, tem prazo de validade fixado em lei e pode ser cassada se o motorista violar as regras para sua manutenção. O que a definitividade impede é a revogação por simples juízo de conveniência e oportunidade; a anulação por ilegalidade continua possível. Item que chame a licença de discricionária está errado, porque, preenchidos os requisitos, a Administração deve concedê-la."
+        },
+        {
+          "texto": "Autorização: discricionária e precária",
+          "aprofundamento": "Na autorização, atender aos requisitos legais não garante o ato: a Administração pode negá-lo se entender que não há conveniência ou oportunidade no pedido. Precária quer dizer revogável a qualquer tempo, e esse desfazimento, a princípio, não gera direito a indenização. Só atos discricionários podem ser precários, porque os vinculados, em tese, nem sequer admitem revogação."
+        },
+        {
+          "texto": "Homologação: controle de legalidade",
+          "aprofundamento": "A homologação difere da aprovação em dois pontos: é sempre vinculada e sempre posterior, enquanto a aprovação é discricionária e pode ser prévia. Por ela a Administração reconhece a legalidade de ato já praticado, como o resultado de um concurso público ou de uma licitação. Trocar os objetos de controle, dizendo que a homologação examina conveniência, é erro: conveniência é campo da aprovação."
+        },
+        {
+          "texto": "Visto: controle de legitimidade formal",
+          "aprofundamento": "Ao apor o visto, a autoridade apenas informa que tomou ciência do ato e confere sua regularidade formal, sem emitir juízo sobre o conteúdo. É o caso da lei que exige o visto do superior no requerimento de um subordinado: o visto não concede nem nega o pedido. Item que descreva o visto como manifestação de concordância com o conteúdo do ato está errado."
+        }
       ]
     },
     "0.5.3": {
       "t": "Atos enunciativos",
       "prime": "atestam, certificam ou opinam",
       "chaves": [
-        "Certidão é a cópia fiel",
-        "Atestado declara uma situação de fato",
-        "Parecer é a opinião",
-        "não se revogam",
-        "sigla CAPA"
+        {
+          "texto": "Certidão é a cópia fiel",
+          "aprofundamento": "A certidão reproduz o que já consta de registro público, como um livro ou banco de dados, e é isso que a separa do atestado. Quando pedida para defesa de direitos, deve ser expedida no prazo improrrogável de quinze dias, contado do registro do pedido no órgão expedidor (Lei 9.051/1995, art. 1º). Item que atribua imperatividade à certidão está errado: ela só reproduz o registro, sem impor obrigação."
+        },
+        {
+          "texto": "Atestado declara uma situação de fato",
+          "aprofundamento": "O atestado comprova algo de que o agente teve conhecimento, como saúde ou comparecimento, sem que o fato esteja registrado em livros ou documentos. Parte da doutrina acrescenta um segundo critério: a certidão trata de situações permanentes, como o nascimento, e o atestado de situações transitórias, sujeitas a mudança frequente, como a saúde. Se a informação já está num registro público, o documento adequado é a certidão."
+        },
+        {
+          "texto": "Parecer é a opinião",
+          "aprofundamento": "O parecer não concede nem nega nada: serve de apoio para que a autoridade competente decida, e é a decisão que produz efeitos. Por isso a doutrina o classifica como enunciativo, e não como ato decisório. O STF afirma que o parecer meramente opinativo não é ato administrativo em sentido estrito (MS 24.073)."
+        },
+        {
+          "texto": "não se revogam",
+          "aprofundamento": "Revogar é desfazer uma escolha da Administração, e o ato enunciativo não contém escolha: limita-se a declarar um fato ou a emitir opinião. Uma das aulas resume que não há como revogar a realidade: a certidão de tempo de serviço apenas espelha o que está no assentamento funcional do servidor. Item que diga que certidões, atestados ou pareceres se revogam por conveniência está errado."
+        },
+        {
+          "texto": "sigla CAPA",
+          "aprofundamento": "A sigla reúne os enunciativos mais conhecidos: certidões, atestados, pareceres e apostila. A letra menos lembrada é a da apostila, a averbação que acrescenta informação a registro ou ato existente sem alterar sua essência. Na Lei 14.133/2021, a variação do valor contratual por reajuste de preços previsto no contrato é registrada por apostila, dispensado o termo aditivo."
+        }
       ]
     },
     "0.5.4": {
       "t": "Atos punitivos",
       "prime": "punir ou reprimir infrações administrativas",
       "chaves": [
-        "sanções internas",
-        "poder disciplinar",
-        "poder de polícia",
-        "contraditório e ampla defesa"
+        {
+          "texto": "sanções internas",
+          "aprofundamento": "Sanções internas decorrem do regime funcional dos servidores, e por isso seu conteúdo varia conforme o estatuto de cada carreira; advertência, suspensão e demissão são exemplos. Já as sanções externas atingem o administrado que infringe norma administrativa, como a apreensão de bens. Nenhuma delas se confunde com o poder punitivo penal, que trata de ilícitos criminais e cabe ao Poder Judiciário."
+        },
+        {
+          "texto": "poder disciplinar",
+          "aprofundamento": "O poder disciplinar não se limita aos servidores: alcança também os particulares sujeitos à disciplina interna da Administração, como a empresa que firmou contrato administrativo com o poder público. O que o define é essa sujeição à disciplina interna, e não a condição de servidor. Diante de um caso, pergunte quem foi punido e por qual vínculo: sanção a servidor liga-se ao poder disciplinar."
+        },
+        {
+          "texto": "poder de polícia",
+          "aprofundamento": "Pelo poder de polícia, a Administração pune quem não tem vínculo específico com ela, como o restaurante multado pela vigilância sanitária. A destruição de alimentos impróprios para consumo, determinada após a fiscalização, também é ato punitivo dessa espécie. Os atos de polícia são ainda exemplo típico de atos de império, praticados com supremacia sobre o particular."
+        },
+        {
+          "texto": "contraditório e ampla defesa",
+          "aprofundamento": "No ato punitivo, contraditório e ampla defesa significam dar ao suposto infrator a oportunidade de se defender e de apresentar provas e argumentos antes da sanção. Eles andam junto com o devido processo legal, que exige seguir o procedimento previsto em lei, como o processo administrativo disciplinar ou a sindicância. A motivação completa essas garantias, assegurando ao punido conhecer as razões que levaram à pena."
+        }
       ]
     },
     "0.6": {
       "t": "Extinção, anulação e revogação",
       "prime": "Extinção é o gênero",
       "chaves": [
-        "cassação é culpa do beneficiário",
-        "caducidade, lei nova",
-        "contraposição, outro ato de efeito oposto",
-        "decadência de cinco anos",
-        "Súmula 473"
+        {
+          "texto": "cassação é culpa do beneficiário",
+          "aprofundamento": "A dica separa a cassação das outras formas de retirada pela causa: o ato nasceu válido, mas o beneficiário deixou de cumprir as condições que deveria continuar atendendo. Por isso ela não se confunde com a anulação, cujo fundamento é um vício de legalidade do próprio ato. A aula traz um mnemônico para fixar: CAssação lembra CAlote do beneficiário, que descumpriu condição."
+        },
+        {
+          "texto": "caducidade, lei nova",
+          "aprofundamento": "Na caducidade, o beneficiário não fez nada de errado: a situação antes permitida tornou-se incompatível com uma norma posterior, contrária à que fundamentou o ato. É como uma ilegalidade posterior, porque o ato era legal quando editado e deixou de ser diante da nova legislação. No exemplo da permissão de uso de bem público extinta por lei que proíbe o uso privativo, não se fala em direito adquirido, porque a permissão é precária."
+        },
+        {
+          "texto": "contraposição, outro ato de efeito oposto",
+          "aprofundamento": "Na contraposição, também chamada de derrubada, um novo ato produz efeitos que se opõem aos do ato anterior, que por isso deixa de existir. O exemplo é a exoneração, que se contrapõe à nomeação; não há aí juízo sobre a validade ou a conveniência do primeiro ato, o que a distingue da anulação e da revogação. O mnemônico da aula ajuda: CONTRAposição lembra ato CONTRÁRIO posterior."
+        },
+        {
+          "texto": "decadência de cinco anos",
+          "aprofundamento": "O prazo decadencial é um limite à anulação, não à revogação: a revogação não tem prazo, mas sofre limites materiais. Ele protege só quem recebeu efeitos favoráveis do ato e estava de boa-fé, dando estabilidade a situações antigas em nome da segurança jurídica. Item que diga que a Administração pode anular a qualquer tempo ato favorável ao destinatário de boa-fé está errado."
+        },
+        {
+          "texto": "Súmula 473",
+          "aprofundamento": "A Súmula 473 é a base jurisprudencial da autotutela: reúne numa só frase a anulação do ato ilegal e a revogação do inconveniente. Uma das aulas cita, no mesmo sentido, a Súmula 346 do STF, segundo a qual a Administração pode declarar a nulidade dos próprios atos. As duas súmulas convivem com o art. 53 da Lei 9.784/1999, que trata do mesmo tema com verbos diferentes."
+        }
       ]
     },
     "0.6.0": {
       "t": "Extinção sem retirada",
       "prime": "extinção sem retirada pelo Estado",
       "chaves": [
-        "Cumprimento dos efeitos",
-        "Desaparecimento do sujeito",
-        "Desaparecimento do objeto",
-        "Renúncia: o beneficiário abre mão"
+        {
+          "texto": "Cumprimento dos efeitos",
+          "aprofundamento": "A extinção natural ocorre de três modos: pelo esgotamento do conteúdo jurídico, pela execução material da ordem ou pelo implemento de condição resolutiva ou termo final. Na condição resolutiva, é a ocorrência do evento previsto que encerra o ato. Como o ato simplesmente cumpriu seu papel, tratar esse caso como anulação ou revogação é erro."
+        },
+        {
+          "texto": "Desaparecimento do sujeito",
+          "aprofundamento": "A extinção subjetiva só ocorre em ato intransferível, chamado personalíssimo: se o ato pudesse passar a terceiros, a morte do beneficiário não o extinguiria. Uma das aulas distingue a autorização para porte de arma, que se extingue com a morte do titular, da propriedade da arma, que se transmite por herança. Na mesma linha, a morte do servidor extingue a nomeação."
+        },
+        {
+          "texto": "Desaparecimento do objeto",
+          "aprofundamento": "Na extinção objetiva, desaparece a coisa sobre a qual o ato recai, e o ato perde o suporte para existir. Além da banca de jornal em praça destruída, servem de exemplo o imóvel tombado destruído por incêndio e a interdição de estabelecimento que se desfaz quando ele é desativado de vez. Não há aí decisão da Administração sobre o ato: a extinção decorre do fato."
+        },
+        {
+          "texto": "Renúncia: o beneficiário abre mão",
+          "aprofundamento": "Na renúncia, a extinção parte do próprio beneficiário, que desiste de uma vantagem de que desfrutava, como o cargo em comissão ou a aposentadoria. Item que chame de cassação a extinção da permissão de uso pedida pelo próprio permissionário está errado: cassação exige descumprimento de condição pelo beneficiário."
+        }
       ]
     },
     "0.6.1": {
       "t": "Retirada: cassação, caducidade, contraposição",
       "prime": "ato válido deixar de existir",
       "chaves": [
-        "Cassação: desfaz ato válido",
-        "norma superveniente (lei nova)",
-        "desfazimento volitivo",
+        {
+          "texto": "Cassação: desfaz ato válido",
+          "aprofundamento": "Por ser vinculada, a cassação só pode ocorrer nas hipóteses definidas em lei; não cabe cassar um ato por mera conveniência. Os exemplos vão da carteira de motorista de quem, depois da suspensão do direito de dirigir, é flagrado conduzindo, à licença para construir cassada por descumprimento de normas de segurança. O ato desfeito era válido, o que separa a cassação da anulação."
+        },
+        {
+          "texto": "norma superveniente (lei nova)",
+          "aprofundamento": "Norma superveniente é a que entra em vigor depois do ato e passa a proibir a situação que ele havia permitido, como a nova lei de zoneamento que veda, numa área, o uso antes autorizado. A extinção não depende de culpa nem de nova avaliação de conveniência: decorre da incompatibilidade com a lei nova. A confusão a evitar é chamar esse caso de cassação, que pressupõe descumprimento de condição pelo beneficiário."
+        },
+        {
+          "texto": "desfazimento volitivo",
+          "aprofundamento": "Desfazimento volitivo é a expressão que Carvalho Filho usa no lugar de retirada, destacando que a extinção nasce da vontade da Administração. Por isso a caducidade fica de fora: ela decorre da vontade do legislador, e não do administrador. Se a questão falar em desfazimento volitivo, pense em cassação, anulação e revogação."
+        },
         "ato posterior, de competência diferente",
-        "é sanção"
+        {
+          "texto": "é sanção",
+          "aprofundamento": "A cassação tem caráter sancionatório porque seu fundamento são as faltas cometidas pelo beneficiário, que descumpriu condição necessária para continuar gozando do ato. É esse traço que a separa da caducidade, na qual o beneficiário não tem culpa e a extinção decorre de lei nova. Se a questão perguntar a natureza da cassação, considere-a sancionatória."
+        }
       ]
     },
     "0.6.2": {
       "t": "Anulação (invalidação)",
       "prime": "desfazimento do ato ilegal",
       "chaves": [
-        "efeito é ex tunc",
-        "É poder-dever",
-        "terceiros de boa-fé",
-        "consequências jurídicas e administrativas",
-        "contraditório e ampla defesa"
+        {
+          "texto": "efeito é ex tunc",
+          "aprofundamento": "Ex tunc quer dizer que a anulação alcança o ato desde a origem, como se ele não tivesse produzido efeitos válidos; a revogação, ao contrário, só vale daqui para frente. A regra vale também quando quem anula é o Judiciário. Item que atribua efeito ex nunc à anulação por ilegalidade está errado, porque esse efeito é característico da revogação."
+        },
+        {
+          "texto": "É poder-dever",
+          "aprofundamento": "Poder-dever significa que, constatada a ilegalidade, a Administração não escolhe se anula: em regra é obrigada, porque se submete ao princípio da legalidade. Há, porém, situações em que o ato é mantido, seja pela segurança jurídica e pela decadência, seja porque o vício é sanável e cabe convalidação. Numa questão que pergunte se anular é poder ou dever, a orientação de uma das aulas é dar prioridade ao dever, sempre de olho no contexto."
+        },
+        {
+          "texto": "terceiros de boa-fé",
+          "aprofundamento": "Preservar os efeitos em relação a terceiros de boa-fé não é reconhecer direito adquirido, porque ninguém adquire direito com base em ato ilegal; é proteger quem confiou no ato sem participar do vício. Um exemplo é o do servidor cuja nomeação é anulada: as certidões que ele expediu enquanto exercia o cargo, e que geraram direitos a administrados, não são invalidadas. Pela mesma razão, a anulação em regra não gera indenização, salvo a terceiros de boa-fé."
+        },
+        {
+          "texto": "consequências jurídicas e administrativas",
+          "aprofundamento": "O dever de indicar as consequências jurídicas e administrativas da invalidação vale para decisões nas esferas administrativa, controladora e judicial, e alcança ato, contrato, ajuste, processo ou norma administrativa (LINDB, art. 21). A ideia é que quem anula diga, de modo expresso, o que acontece depois, em vez de apenas declarar o vício. A fonte resume a mudança: anular, hoje, exige olhar para o dia seguinte."
+        },
+        {
+          "texto": "contraditório e ampla defesa",
+          "aprofundamento": "A exigência de defesa vem do STF: qualquer ato da Administração que repercuta na esfera de interesses do cidadão deve ser precedido de procedimento com contraditório e ampla defesa. Embora se fale nisso sobretudo na anulação, há casos de revogação que também exigem defesa, como a da licitação depois da homologação ou da adjudicação. Item que diga que a anulação, por ser ato da própria Administração, dispensa o direito de defesa está errado."
+        }
       ]
     },
     "0.6.3": {
       "t": "Decadência do dever de anular",
       "prime": "Decadência é a perda do direito",
       "chaves": [
-        "decai em cinco anos",
-        "salvo comprovada má-fé",
-        "primeiro pagamento",
-        "convalidação involuntária ou tácita"
+        {
+          "texto": "decai em cinco anos",
+          "aprofundamento": "O prazo de cinco anos conta, como regra, da data em que o ato foi praticado e alcança só os atos de que decorram efeitos favoráveis aos destinatários. Num item, o número pode vir trocado, por exemplo com dez anos no lugar de cinco, e o resto da frase reproduzir fielmente a lei. Também está errado o item que estenda o prazo a qualquer ato, e não só ao favorável ao destinatário."
+        },
+        {
+          "texto": "salvo comprovada má-fé",
+          "aprofundamento": "A ressalva retira a proteção do prazo de quem agiu de má-fé, desde que ela seja comprovada; o adjetivo indica que a má-fé precisa ser demonstrada no caso. Assim, os cinco anos funcionam como garantia de estabilidade só para o destinatário de boa-fé. A fonte inclui a ressalva da má-fé entre os pontos da Lei 9.784/1999 que a banca cobra, e o item que estende o prazo ao destinatário de má-fé comprovada está errado."
+        },
+        {
+          "texto": "primeiro pagamento",
+          "aprofundamento": "Efeitos patrimoniais contínuos são os que se renovam periodicamente, como uma vantagem paga mês a mês. Nesses casos, o prazo não conta da data do ato, mas da percepção do primeiro pagamento, conforme o §1º do art. 54 da Lei 9.784/1999. Não confunda com a regra geral do caput, que conta da data em que o ato foi praticado."
+        },
+        {
+          "texto": "convalidação involuntária ou tácita",
+          "aprofundamento": "Chama-se involuntária, ou tácita, porque não há decisão da Administração corrigindo o vício: é o decurso do prazo decadencial que estabiliza o ato ilegal. Ela se contrapõe à convalidação voluntária, feita por ato expresso da própria Administração."
+        }
       ]
     },
     "0.6.4": {
       "t": "Revogação por mérito",
       "prime": "desfazimento, por conveniência e oportunidade",
       "chaves": [
-        "O efeito é ex nunc",
-        "Só a Administração que praticou",
-        "Revogar é faculdade",
-        "respeita os direitos adquiridos"
+        {
+          "texto": "O efeito é ex nunc",
+          "aprofundamento": "Ex nunc significa que a revogação preserva tudo o que o ato produziu até ali e só impede que ele continue a produzir efeitos. Faz sentido: o ato revogado era válido, e não há vício a apagar desde a origem. Item que atribua à revogação efeito retroativo, ou que a funde em ilegalidade, troca os traços da revogação pelos da anulação."
+        },
+        {
+          "texto": "Só a Administração que praticou",
+          "aprofundamento": "Revogar exige competência sobre o mérito do ato, e por isso só a Administração que o praticou pode fazê-lo; o Poder Judiciário só revoga os próprios atos, quando exerce a função atípica de administrar. Diante de ato discricionário de outro Poder que viole a razoabilidade, o juiz anula, porque a falta de razoabilidade é ilegalidade. Item que permita ao juiz revogar ato do Executivo por considerá-lo apenas inoportuno está errado."
+        },
+        {
+          "texto": "Revogar é faculdade",
+          "aprofundamento": "Diante de ato válido que deixou de ser conveniente, a Administração pode revogá-lo, mas não é obrigada: a decisão depende de novo juízo de conveniência e oportunidade. É o contraste com a anulação, que em regra é dever diante da ilegalidade. Por ser faculdade, a revogação não tem prazo, mas encontra limites materiais, como os atos vinculados e os que geraram direito adquirido."
+        },
+        {
+          "texto": "respeita os direitos adquiridos",
+          "aprofundamento": "O respeito ao direito adquirido tem base constitucional: protegido pelo art. 5º, XXXVI, da Constituição Federal, ele não pode ser prejudicado nem pela lei, muito menos por um ato administrativo. Por isso o ato que gerou direito adquirido está entre os limites à revogação. Quando a revogação atinge situação legítima, pode haver dever de indenizar."
+        }
       ]
     },
     "0.6.5": {
       "t": "Limites à revogação",
       "prime": "Não se revogam: atos vinculados",
       "chaves": [
-        "atos consumados",
-        "atos que geraram direito adquirido",
-        "atos enunciativos",
-        "licença para construir"
+        {
+          "texto": "atos consumados",
+          "aprofundamento": "Ato consumado já esgotou seus efeitos, e como a revogação só atua para o futuro, não resta nada a revogar. Uma das aulas dá o exemplo da licença para tratar de interesses particulares concedida a um agente público: terminado o prazo, ela não pode mais ser revogada."
+        },
+        {
+          "texto": "atos que geraram direito adquirido",
+          "aprofundamento": "O limite atinge sobretudo atos individuais: segundo a doutrina citada em uma das aulas, o ato normativo é sempre revogável, enquanto o ato individual que gera direito subjetivo a favor do administrado não pode ser revogado. A mesma aula liga essa proteção à Súmula 473 do STF, que manda respeitar os direitos adquiridos na revogação."
+        },
+        {
+          "texto": "atos enunciativos",
+          "aprofundamento": "Para Di Pietro, os chamados meros atos administrativos, como certidões, atestados e votos, não comportam revogação porque seus efeitos decorrem da lei, e não da vontade de quem os emite. No caso dos pareceres, a razão é outra: eles, por si sós, não produzem efeitos jurídicos, e não há o que fazer cessar. Em ambos os casos falta manifestação de vontade do Estado a desfazer."
+        },
+        {
+          "texto": "licença para construir",
+          "aprofundamento": "A licença para construir é a exceção à regra de que ato vinculado não se revoga: segundo uma das aulas, o STJ admite revogá-la quando a obra ainda não foi iniciada. A justificativa doutrinária é que uma decisão de alterar uma via pública, por exemplo, pode fazer o interesse público desaconselhar a obra licenciada. Para a prova, considere em geral que licença não se revoga; se a questão tratar especificamente de licença para construir, ela pode ser revogada."
+        }
       ]
     },
     "0.6.6": {
       "t": "Súmula 473 e art. 53",
       "prime": "expressam a autotutela",
       "chaves": [
-        "'deve' anular e 'pode' revogar",
-        "apreciação judicial",
-        "Súmula 473 do STF",
-        "exige motivação"
+        {
+          "texto": "'deve' anular e 'pode' revogar",
+          "aprofundamento": "A diferença de verbos tem razão de ser: diante da ilegalidade, a lei impõe o dever de anular; diante da inconveniência, apenas faculta a revogação. Na prova, convém saber qual texto usa qual verbo: a Súmula 473 diz que a Administração pode anular, e o art. 53 da Lei 9.784/1999 diz que deve. Item que atribua o mesmo verbo deve aos dois textos está errado."
+        },
+        {
+          "texto": "apreciação judicial",
+          "aprofundamento": "A ressalva aplica o princípio da inafastabilidade da tutela jurisdicional: o ato que anula ou revoga é, ele próprio, um ato administrativo sujeito a controle judicial. Assim, o Judiciário pode invalidar uma anulação feita sem direito de defesa, uma revogação fora das hipóteses legais ou um desfazimento por autoridade incompetente. Ressalvar a apreciação judicial não significa, porém, que a Administração precise de ordem judicial para anular o próprio ato."
+        },
+        {
+          "texto": "Súmula 473 do STF",
+          "aprofundamento": "A súmula explica por que a anulação é possível: dos atos ilegais não se originam direitos. Essa justificativa é a mesma que impede o ato nulo de gerar direito adquirido, embora terceiros de boa-fé possam ser protegidos. O texto ainda traz duas ressalvas de alcances diferentes: o respeito aos direitos adquiridos vale para a revogação, e a apreciação judicial vale para todos os casos."
+        },
+        {
+          "texto": "exige motivação",
+          "aprofundamento": "A motivação do desfazimento é o que permite controlá-lo, inclusive pelo Judiciário. No âmbito federal, a Lei 9.784/1999 manda motivar o ato que importe anulação, revogação, suspensão ou convalidação (art. 50, VIII), regra que, segundo uma das aulas, se aplica só a esse âmbito. Para toda a administração pública valem as regras gerais incluídas na lei de introdução pela Lei 13.655/2018."
+        }
       ]
     },
     "0.7": {
       "t": "Nulidades e convalidação",
       "prime": "teoria dualista",
       "chaves": [
-        "Convalidar é corrigir o vício",
-        "competência não exclusiva",
-        "forma não essencial",
-        "a falta de motivo não convalida"
+        {
+          "texto": "Convalidar é corrigir o vício",
+          "aprofundamento": "A convalidação, que alguns autores chamam de saneamento ou aperfeiçoamento, não é forma de desfazimento: ao contrário da anulação, ela mantém o ato e os efeitos já produzidos. Por isso é a alternativa à anulação quando o vício é sanável. Como os demais atos que mexem em ato anterior, também exige motivação."
+        },
+        {
+          "texto": "competência não exclusiva",
+          "aprofundamento": "Competência exclusiva é a que a lei atribui a uma única autoridade, vedando a delegação; como o ato jamais poderia ser editado por outro agente, o vício é insanável. Fora dessa hipótese, o vício de competência é, em regra, convalidável. Por isso, diante de um caso com vício de competência, a primeira pergunta é se a lei reservava o ato a uma única autoridade."
+        },
+        {
+          "texto": "forma não essencial",
+          "aprofundamento": "Forma não essencial é a que serve só a padrões internos da Administração, para facilitar o andamento do processo, sem interferir nos direitos do administrado. Um exemplo é o requerimento que deveria vir em duas vias e veio em uma só, sem prejuízo da análise do pedido. Não há lista legal do que é essencial: a análise é feita caso a caso, com base na razoabilidade."
+        },
+        {
+          "texto": "a falta de motivo não convalida",
+          "aprofundamento": "Todo ato válido tem motivo, mas nem todo ato precisa de motivação: esta é obrigatória nas hipóteses da lei, como as do art. 50 da Lei 9.784/1999. Por isso a falta de motivo é mais grave que a de motivação: sem o fato que justifica o ato não há o que corrigir, enquanto a motivação ausente, que é vício de forma, admite em casos excepcionais ser suprida depois. Misturar motivo e motivação é exatamente o erro a evitar."
+        }
       ]
     },
     "0.7.0": {
       "t": "Teoria das nulidades",
       "prime": "A dualista, adotada no Brasil",
       "chaves": [
-        "teoria monista",
-        "Ato nulo tem vício insanável",
-        "Ato anulável tem vício sanável",
-        "Ato inexistente",
-        "Ato irregular"
+        {
+          "texto": "teoria monista",
+          "aprofundamento": "Para a teoria monista, toda nulidade tem o mesmo peso: o ato ou é válido ou é nulo, e todo ato praticado em desacordo com o ordenamento deve ser invalidado. A consequência prática é a recusa da convalidação, já que não existiria vício sanável. Como as fontes adotam a teoria dualista, a assertiva de que qualquer desacordo com a lei torna o ato nulo de pleno direito está errada."
+        },
+        {
+          "texto": "Ato nulo tem vício insanável",
+          "aprofundamento": "São insanáveis os vícios de finalidade, motivo e objeto, e também os de competência exclusiva e de forma essencial à validade do ato. Por isso o ato nulo não é passível de convalidação e será anulado pela Administração ou pelo Poder Judiciário. Num item, identifique primeiro o requisito viciado: é ele que diz se o ato é nulo ou apenas anulável."
+        },
+        {
+          "texto": "Ato anulável tem vício sanável",
+          "aprofundamento": "Ato anulável é o que tem vício sanável, também chamado superável, e por isso admite convalidação pela própria Administração. Em linhas gerais, são sanáveis os vícios de forma e de competência, como o do servidor que pratica ato fora de sua competência quando ela não era exclusiva. Admitir correção não obriga a corrigir: o ato anulável também pode ser anulado pela Administração ou pelo Judiciário."
+        },
+        {
+          "texto": "Ato inexistente",
+          "aprofundamento": "Como no ato inexistente falta a própria manifestação de vontade da Administração, não há efeitos a preservar nem responsabilidade civil do Estado por ele. Pela mesma razão, não existe prazo para desfazê-lo: não se aplicam prescrição nem decadência. Em item sobre ato inexistente, o advérbio nunca é verdadeiro: aparência de ato não produz efeitos nem se convalida."
+        },
+        {
+          "texto": "Ato irregular",
+          "aprofundamento": "Na classificação de Bandeira de Mello, o ato irregular tem vício material irrelevante, reconhecido de plano, ou só transgride norma destinada à padronização interna da Administração, como usar aviso quando a norma pede portaria. Fora dessa classificação, a palavra irregular funciona como sinônimo de viciado. Por isso, só trate o ato irregular como categoria própria quando a questão estiver cobrando essa classificação."
+        }
       ]
     },
     "0.7.1": {
       "t": "Convalidação: art. 55",
       "prime": "corrigir o vício e manter",
       "chaves": [
-        "defeito sanável",
-        "sem lesão ao interesse público",
-        "sem prejuízo a terceiros",
-        "efeito é ex tunc"
+        {
+          "texto": "defeito sanável",
+          "aprofundamento": "Defeito sanável, ou superável, é o vício que admite correção, o que em geral ocorre com os de forma e de competência. A falta de anuência formal do superior, por exemplo, é vício de forma sanável e, sem lesão ao interesse público nem prejuízo a terceiros, admite convalidação. Se o vício for insanável, o ato não pode ser convalidado, por mais que a correção pareça conveniente."
+        },
+        {
+          "texto": "sem lesão ao interesse público",
+          "aprofundamento": "Mesmo com vício sanável, não há convalidação se ela causar lesão ao interesse público. Numa das aulas, a mesma condição aparece descrita como não ser o ato lesivo ao patrimônio público. As condições do art. 55 da Lei 9.784/1999 são cumulativas: basta faltar uma para a convalidação ficar vedada."
+        },
+        {
+          "texto": "sem prejuízo a terceiros",
+          "aprofundamento": "A condição protege quem não participou do ato, mas seria atingido pela sua manutenção: havendo prejuízo a terceiros, a Administração não convalida, ainda que o vício seja sanável. A fonte inclui a convalidação sem prejuízo a terceiros entre os pontos de lei que a banca cobra. Item que admita convalidar mesmo com prejuízo a terceiros está errado."
+        },
+        {
+          "texto": "efeito é ex tunc",
+          "aprofundamento": "Na convalidação, o efeito retroativo serve para manter o que o ato já produziu: o vício é corrigido desde a origem, e os efeitos passados passam a valer como se o ato tivesse nascido regular. A anulação também retroage, mas para apagar efeitos; a convalidação retroage para salvá-los. Item que atribua efeito ex nunc à convalidação está errado: ex nunc é o efeito da revogação."
+        }
       ]
     },
     "0.7.2": {
       "t": "O que convalida: FO-CO",
       "prime": "FO-CO convalida, FI-MO-OB não",
       "chaves": [
-        "se não for exclusiva",
-        "a autoridade competente ratifica",
-        "desvio de finalidade é vício insanável",
-        "converter o ato em outro",
-        "forma essencial não se convalida"
+        {
+          "texto": "se não for exclusiva",
+          "aprofundamento": "Um exemplo ajuda a ver a condição: o subordinado que, sem delegação, pratica ato de competência não exclusiva do superior comete vício que esse superior pode convalidar. Se a competência for exclusiva, nem mesmo a autoridade competente consegue sanar o vício, porque o ato jamais poderia ter sido editado por outro agente. Item que diga que a ratificação convalida o vício independentemente de a competência ser exclusiva está errado."
+        },
+        {
+          "texto": "a autoridade competente ratifica",
+          "aprofundamento": "Ratificar é a autoridade competente assumir como válido o ato praticado por quem não tinha competência para ele, suprindo o vício. O caso típico é o do ato praticado por servidor diverso quando a competência não era exclusiva, que a autoridade titular pode ratificar. A correção mantém o ato e os efeitos já produzidos, em vez de desfazê-lo."
+        },
+        {
+          "texto": "desvio de finalidade é vício insanável",
+          "aprofundamento": "A finalidade permanece vinculada mesmo no ato discricionário, ao lado da competência e, em regra, da forma. Como o desvio de finalidade é insanável, não cabe ratificação nem pela autoridade competente nem por superior hierárquico. Item que diga que o desvio de finalidade ou o objeto ilícito se convalidam pela autoridade competente está errado."
+        },
+        {
+          "texto": "converter o ato em outro",
+          "aprofundamento": "Converter é aproveitar o ato inválido, transformando-o em ato de outra espécie, como a concessão de uso feita sem licitação convertida em permissão. As fontes tratam essa saída como hipótese doutrinária, e não como regra, porque o vício de objeto, em regra, não se convalida."
+        },
+        {
+          "texto": "forma essencial não se convalida",
+          "aprofundamento": "A forma é essencial quando a lei a prevê como imprescindível para os fins do ato e, em regra, quando funciona como garantia dos direitos individuais. São exemplos a ampla defesa no processo disciplinar e o decreto como instrumento de desapropriação. Também é essencial a motivação que a lei exige para punir um agente: sua ausência é vício de forma insanável."
+        }
       ]
     },
     "0.7.3": {
       "t": "Motivo × motivação na convalidação",
       "prime": "Motivo e motivação são coisas distintas",
       "chaves": [
-        "vício de motivo",
-        "fato inexistente não se cria depois",
-        "integra a forma",
-        "prévia ou concomitante"
+        {
+          "texto": "vício de motivo",
+          "aprofundamento": "O vício de motivo aparece de três formas típicas: motivo inexistente, motivo falso e motivo juridicamente inadequado. A Lei 4.717/1965 descreve a mesma ideia como matéria de fato ou de direito materialmente inexistente ou juridicamente inadequada ao resultado obtido. Nas três hipóteses a falha está no pressuposto do ato, e não no modo de apresentá-lo, e por isso não há convalidação."
+        },
+        {
+          "texto": "fato inexistente não se cria depois",
+          "aprofundamento": "A frase explica por que o motivo não se convalida: convalidar é corrigir o ato desde a origem, e não há como fazer existir, depois, um fato que não ocorreu. A teoria dos motivos determinantes reforça a regra, porque vincula a validade do ato aos motivos indicados como fundamento, e motivos inexistentes ou falsos tornam o ato nulo. Diferente é a motivação tardia, em que o motivo já existia e apenas não tinha sido exposto."
+        },
+        {
+          "texto": "integra a forma",
+          "aprofundamento": "Como a motivação é a exposição escrita dos fatos e dos fundamentos jurídicos, ela pertence ao modo de exteriorizar o ato, isto é, à forma. Ela pode vir no próprio ato ou ser feita por referência, também chamada aliunde ou per relationem, quando a autoridade remete a um parecer ou documento anterior. Item que chame de motivo a exposição, no próprio ato, dos fatos e dispositivos que fundamentaram uma multa está errado: isso é motivação."
+        },
+        {
+          "texto": "prévia ou concomitante",
+          "aprofundamento": "A regra é que a motivação obrigatória venha antes ou durante a prática do ato, e não depois, sob pena de vício. A exceção da motivação posterior, admitida por uma das aulas com apoio em Bandeira de Mello e no julgado do STJ AgRg no RMS 40.427, não afasta essa regra: vale só em casos excepcionais. Por isso também está errado o item que diga que a motivação nunca pode ser posterior."
+        }
       ]
     },
     "0.7.4": {
       "t": "Espécies e barreiras da convalidação",
       "prime": "três espécies de convalidação",
       "chaves": [
-        "Ratificação: a autoridade sana",
-        "novo ato suprime a parte inválida",
-        "impugnação do interessado impede",
-        "decurso do tempo"
+        {
+          "texto": "Ratificação: a autoridade sana",
+          "aprofundamento": "Na ratificação, a autoridade decide sanar o ato inválido anteriormente praticado, e o ato permanece no mundo jurídico já sem o vício. Ela pode ser feita pela mesma autoridade que editou o ato ou por um superior hierárquico, conforme cada caso. Não se aplica ao motivo, ao objeto e à finalidade, cujos vícios são insanáveis."
+        },
+        {
+          "texto": "novo ato suprime a parte inválida",
+          "aprofundamento": "A reforma pressupõe ato com mais de um conteúdo, o chamado objeto plúrimo, como férias e licença concedidas juntas: retira-se a parte viciada e mantém-se a válida, sem pôr nada no lugar. É por isso que, nesse caso, se aproveita parte de um ato cujo objeto tinha vício: a parte válida fica, a inválida sai."
+        },
+        {
+          "texto": "impugnação do interessado impede",
+          "aprofundamento": "A impugnação expressa ocorre quando o interessado questiona a legalidade do ato por ação judicial ou recurso administrativo; a partir daí, a regra é que o ato não pode mais ser convalidado. A exceção, segundo uma das aulas, é a impugnação que se refere à ausência de motivação, caso em que se admite motivar depois, em situações excepcionais. Item que diga que o vício de competência não exclusiva sempre se convalida, mesmo após impugnação expressa, está errado."
+        },
+        {
+          "texto": "decurso do tempo",
+          "aprofundamento": "Passado o prazo, a Administração já não anula nem convalida o ato: o ato ilegal se estabiliza como está. Essa estabilização é chamada de confirmação, ou convalidação involuntária, e uma das aulas a liga à decadência do art. 54 da Lei 9.784/1999."
+        }
       ]
     }
   }

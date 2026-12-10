@@ -30,9 +30,10 @@ Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`
 - RF 4.3: 94 chaves com aprofundamento; 6 pendentes.
 - RF 4.2: 137 chaves com aprofundamento; 8 pendentes.
 - DA 2.2: 97 chaves com aprofundamento; 6 pendentes.
+- DA 2.1: 208 chaves com aprofundamento; 3 pendentes.
 
 ### Em andamento (redação interrompida pelo limite de uso; retomar)
-RF 4.1, DA 2.1.
+RF 4.1.
 
 ### Pendentes (fonte insuficiente ou divergente)
 - CP 11 · 0.4.2 "período de dois anos": a fonte não diz nada além da síntese.
@@ -49,3 +50,6 @@ RF 4.1, DA 2.1.
 - DA 2.2 · 0.2.1 "publicação em meio oficial", 0.4.0 "responsabilidade pessoal", 0.6.0 "órgão consultivo", 0.6.2 "de quem se omitiu": nada além do que outra chave ou a síntese já dizem.
 - DA 2.2 · 0.4.1 "complexidade da matéria": a fonte não diz em que análise a complexidade entra (Decreto 9.830, § 4º).
 - DA 2.2 · 0.6.1 "não sair no prazo": a fonte só diz que o parecer não saiu no prazo.
+- DA 2.1 · 0.2.3 "zona de certeza positiva": a fonte só diz que as zonas de certeza existem, o que a síntese já traz.
+- DA 2.1 · 0.3.0 "único atributo universal": o Legislativo Facilitado diz que só a presunção de legitimidade está em todos os atos; a Estratégia inclui a tipicidade. Divergência a resolver.
+- DA 2.1 · 0.6.1 "ato posterior, de competência diferente": a exigência de competência diferente aparece numa aula só.
