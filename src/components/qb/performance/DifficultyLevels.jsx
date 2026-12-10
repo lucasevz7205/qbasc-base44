@@ -11,14 +11,19 @@ export const SITUACAO = {
   amostra: { tone: 'no-evidence', icon: 'circle-dashed', label: 'Amostra pequena' },
 };
 
+/** Respostas válidas mínimas na linha (matéria ou assunto) para não marcar amostra pequena (regra das tabelas no Método). */
+export const MIN_AMOSTRA_LINHA = 20;
+
 export const pct = x => x === null || x === undefined ? '' : Math.round(x * 100) + '%';
 const plural = (n, um, varios) => n + ' ' + (n === 1 ? um : varios);
 export const contagem = (c, w, valid) => c + ' C · ' + w + ' E · ' + plural(valid, 'válida', 'válidas');
 
-/** Selo único de situação (variante pelo estado). */
+/** Selo único de situação (variante pelo estado). Amostra pequena não vira selo: é estado em texto claro. */
 export function StatusBadge({ situacao }) {
   const s = SITUACAO[situacao];
-  return s ? <Badge tone={s.tone} icon={s.icon}>{s.label}</Badge> : null;
+  if (!s) return null;
+  if (situacao === 'amostra') return <span className="qb-lvl-state">{s.label}</span>;
+  return <Badge tone={s.tone} icon={s.icon}>{s.label}</Badge>;
 }
 
 const dica = s => {
@@ -59,13 +64,13 @@ export function LevelDetail({ stats, total }) {
     <div className="qb-lvl-detail">
       <table className="qb-table qb-lvl-table">
         <caption className="qb-perf-sr">Acerto por nível de dificuldade</caption>
-        <thead><tr><th scope="col">Nível</th><th scope="col" className="qb-num">Acerto</th><th scope="col" className="qb-num">Acertos</th><th scope="col" className="qb-num">Erros</th><th scope="col" className="qb-num">Em branco</th><th scope="col" className="qb-num">Válidas</th><th scope="col" className="qb-num">Meta</th><th scope="col">Situação</th></tr></thead>
+        <thead><tr><th scope="col">Nível</th><th scope="col" className="qb-num">Acerto</th><th scope="col" className="qb-num">Acertos</th><th scope="col" className="qb-num">Erros</th><th scope="col" className="qb-num qb-lvl-opt">Em branco</th><th scope="col" className="qb-num">Válidas</th><th scope="col" className="qb-num qb-lvl-opt">Meta</th><th scope="col">Situação</th></tr></thead>
         <tbody>
           {rows.map(s => (
-            <tr key={s.level}>
+            <tr key={s.level} className={situacaoNivel(s) === 'amostra' ? 'is-amostra' : undefined}>
               <th scope="row">{NOME_NIVEL[s.level]}</th>
               <td className="qb-num">{pct(s.accuracy)}</td><td className="qb-num">{s.correct}</td><td className="qb-num">{s.wrong}</td>
-              <td className="qb-num">{s.blank || ''}</td><td className="qb-num">{s.valid}</td><td className="qb-num">{pct(s.meta)}</td>
+              <td className="qb-num qb-lvl-opt">{s.blank || ''}</td><td className="qb-num">{s.valid}</td><td className="qb-num qb-lvl-opt">{pct(s.meta)}</td>
               <td><StatusBadge situacao={situacaoNivel(s)} /></td>
             </tr>
           ))}
@@ -73,7 +78,7 @@ export function LevelDetail({ stats, total }) {
             <tr className="qb-lvl-table__rest">
               <th scope="row">Sem nível</th>
               <td className="qb-num">{rest.correct + rest.wrong ? pct(rest.correct / (rest.correct + rest.wrong)) : ''}</td><td className="qb-num">{rest.correct}</td><td className="qb-num">{rest.wrong}</td>
-              <td className="qb-num">{rest.blank || ''}</td><td className="qb-num">{rest.correct + rest.wrong}</td><td></td><td>Fora do índice</td>
+              <td className="qb-num qb-lvl-opt">{rest.blank || ''}</td><td className="qb-num">{rest.correct + rest.wrong}</td><td className="qb-lvl-opt"></td><td>Fora do índice</td>
             </tr>
           )}
         </tbody>
@@ -111,7 +116,7 @@ export function DifficultySummary({ resultado }) {
         ))}
       </div>
       <p className="qb-lvl-note">
-        Verde: na meta. Âmbar: abaixo da meta. Vermelho: fácil abaixo da meta (revisão de base). Cinza: menos de {MIN_AMOSTRA_NIVEL} válidas no nível.
+        Verde: na meta. Âmbar: abaixo da meta. Vermelho: fácil abaixo da meta (revisão de base). Cinza: menos de {MIN_AMOSTRA_NIVEL} válidas no nível. Linha em texto claro: menos de {MIN_AMOSTRA_LINHA} válidas no total (amostra pequena).
         {' '}Todas as tentativas do recorte; as indicações por assunto estão no Navegador.
         {resultado.semNivel.n > 0 && ' ' + plural(resultado.semNivel.n, 'resposta de item sem nível ficou fora.', 'respostas de itens sem nível ficaram fora.')}
       </p>
