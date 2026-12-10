@@ -23,6 +23,7 @@ import { mapNodePerformance } from '@/lib/mind-map-performance';
 import { buildNodeAssessment } from '@/lib/mind-map-quota';
 import { generateMindMapFlashcards, generateMindMapGanQuestions, evaluateMapEvocation } from '@/lib/server-fns';
 import { EvocationCard, EMPTY_EVOCATION, evocationUnlocked } from '@/components/qb/mindmap/EvocationCard';
+import { primeChain } from '@/lib/prime-chain';
 import { EvocationMenu, EVOCATION_OFF, readEvocationConfig, saveEvocationConfig } from '@/components/qb/mindmap/EvocationMenu';
 import { keywordHint } from '@/lib/map-keywords';
 import { effectiveKeywords, pinKeyword, unpinKeyword, checkPin, isDefaultChoice } from '@/lib/keyword-choice-logic';
@@ -376,6 +377,8 @@ export default function MindMapView({
     ? { nodeId: node.id, prime, keys: orbitKeys, activeKey, onKeyHover: setActiveKey, links: nodeLinks,
         onRemoveKey: hideOrbitLabels || !keywordChoices.signedIn ? undefined : unpinKey }
     : undefined;
+  // Primes dos ascendentes em cadeia no caminho destacado, até o núcleo (sem rótulos).
+  const chainPrimes = showOrbit ? primeChain(nodes, node.id, D.concepts) : [];
   const setEvoState = next => setEvo(all => ({ ...all, [node.id]: next }));
   const evaluateEvocation = architectAccess
     ? (answer, attemptNo) => evaluateEvocationFn({ data: {
@@ -754,6 +757,7 @@ export default function MindMapView({
             maximized={mapMaximized}
             onToggleMaximize={setMapMaximized}
             focus={orbitFocus}
+            primeChain={chainPrimes}
             style={{ flex: '1 1 520px', minWidth: 0, height: mapMaximized ? '100%' : 'var(--qb-map-height, 620px)' }}
           />
           {(!mapMaximized || showPanelInMax) && (
