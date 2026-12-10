@@ -1,0 +1,927 @@
+{
+  "id": "KIT-ARR-RF-4.2-direitos-autorais-e-etica-no-uso-de-ia-p-2026-12-10-3",
+  "topico": "rf-4-2",
+  "materia": "rf",
+  "centro": {
+    "t": "Direitos autorais e ética no uso de IA",
+    "x": {
+      "e": "O subitem tem duas metades. A jurídica trata da Lei nº 9.610/1998: protege as criações do espírito, define autor como pessoa física criadora, deixa fora os atos oficiais e permite reproduzir discursos de reuniões públicas, o que dá base tranquila ao registro parlamentar. O ponto em aberto é a IA generativa (de quem é o texto que ela produz e se as obras usadas no treino exigem autorização e pagamento), e o Congresso discute o assunto, sem lei aprovada até a última verificação. A metade ética diz que quem usa IA para gerar conteúdo oficial continua responsável, deve dizer que usou, não pode inventar nem distorcer e precisa cuidar do que entrega à ferramenta.",
+      "src": "Etapa 23 · 4.2, p. 297-311"
+    }
+  },
+  "ramos": [
+    {
+      "id": "r1",
+      "t": "Lei 9.610/1998: o essencial",
+      "cor": 1,
+      "n": "Objeto, autor, exclusões e limites",
+      "x": {
+        "e": "A Lei nº 9.610/1998 (Lei de Direitos Autorais, LDA) é curta e direta. Protege as criações do espírito e define autor como a pessoa física criadora. Deixa fora da proteção os atos oficiais e permite reproduzir discursos de reuniões públicas. Esses pontos sustentam o resto do subitem.",
+        "ex": "O art. 11 diz quem é autor. O art. 8º, IV, tira as leis e os atos oficiais da proteção.",
+        "trap": "Fazer do revisor um coautor, ou tratar leis e decretos como obras protegidas.",
+        "src": "Etapa 23 · 4.2.1, p. 297-298; IA Aplicada, p. 26-27"
+      },
+      "f": [
+        {
+          "id": "r1.1",
+          "t": "O que a lei protege",
+          "n": "Art. 7º e art. 18",
+          "x": {
+            "e": "A lei protege as obras intelectuais: criações do espírito expressas por qualquer meio ou fixadas em qualquer suporte, tangível ou intangível, conhecido ou que se invente no futuro (art. 7º, caput). O rol é exemplificativo (o texto diz \"tais como\" e dá exemplos) e inclui as obras orais: conferências, alocuções, sermões e obras da mesma natureza (art. 7º, II). Programa de computador também é protegido, com regime próprio, isto é, regido pela Lei nº 9.609/1998 (art. 7º, XII, e § 1º). Pela fonte complementar, a proteção independe de registro (art. 18): a obra é protegida desde a criação, e a de terceiros é protegida mesmo sem registro.",
+            "ex": "Um discurso pode ser criação do espírito, ao lado das obras orais do inciso II.",
+            "trap": "Achar que a proteção depende de registro. Pelo art. 18, não depende.",
+            "src": "Etapa 23 · 4.2.1, p. 297-299; IA Aplicada, p. 26-27"
+          },
+          "f": [
+            {
+              "id": "r1.1.1",
+              "t": "Criações do espírito, qualquer meio ou suporte"
+            },
+            {
+              "id": "r1.1.2",
+              "t": "Rol exemplificativo inclui obras orais"
+            },
+            {
+              "id": "r1.1.3",
+              "t": "Programa de computador: regime próprio"
+            },
+            {
+              "id": "r1.1.4",
+              "t": "Proteção independe de registro"
+            }
+          ]
+        },
+        {
+          "id": "r1.2",
+          "t": "Quem é autor",
+          "n": "Art. 11 e art. 15, § 1º",
+          "x": {
+            "e": "Autor é a pessoa física criadora de obra literária, artística ou científica (art. 11). Duas palavras decidem questões: pessoa física, isto é, ser humano, e criadora, isto é, que cria. A proteção ao autor poderá aplicar-se a pessoa jurídica apenas nos casos previstos na lei (parágrafo único). Quem apenas auxiliou o autor, revendo a obra, atualizando-a ou fiscalizando ou dirigindo sua edição ou apresentação, não é coautor (art. 15, § 1º); revisar e atualizar estão nominalmente nesse rol.",
+            "ex": "O servidor que revisa a transcrição de um discurso e lhe dá redação final não se torna coautor do pronunciamento.",
+            "trap": "Itens que fazem da máquina uma autora ou do revisor um coautor.",
+            "src": "Etapa 23 · 4.2.1, p. 297-298, 307, 309"
+          },
+          "f": [
+            {
+              "id": "r1.2.1",
+              "t": "Pessoa física criadora"
+            },
+            {
+              "id": "r1.2.2",
+              "t": "Pessoa jurídica só nos casos legais"
+            },
+            {
+              "id": "r1.2.3",
+              "t": "Quem só auxilia não é coautor"
+            }
+          ]
+        },
+        {
+          "id": "r1.3",
+          "t": "O que não se protege",
+          "n": "Art. 8º, I e IV",
+          "x": {
+            "e": "O art. 8º lista o que não é objeto de proteção como direito autoral; o artigo tem outros incisos. O inciso I afasta as ideias, procedimentos normativos, sistemas, métodos, projetos ou conceitos matemáticos \"como tais\": só a forma de expressão é protegida, e ideias e estilo não. O inciso IV afasta os textos de tratados ou convenções, leis, decretos, regulamentos, decisões judiciais e demais atos oficiais, que circulam livremente, e é o inciso que mais interessa a um órgão legislativo.",
+            "trap": "Dizer que leis e decretos são protegidos por direito autoral.",
+            "src": "Etapa 23 · 4.2.1, p. 298; IA Aplicada, p. 27"
+          },
+          "f": [
+            {
+              "id": "r1.3.1",
+              "t": "Ideias e métodos: só a forma protegida"
+            },
+            {
+              "id": "r1.3.2",
+              "t": "Atos oficiais fora da proteção"
+            }
+          ]
+        },
+        {
+          "id": "r1.4",
+          "t": "Usos que não ofendem o direito",
+          "n": "Art. 46, I, b, e III",
+          "x": {
+            "e": "O art. 46 diz o que não constitui ofensa aos direitos autorais, e dois incisos interessam. O inciso I, b, permite reproduzir, em diários ou periódicos, discursos pronunciados em reuniões públicas de qualquer natureza. O inciso III permite citar passagens de qualquer obra, em livros, jornais, revistas ou outro meio de comunicação, para fins de estudo, crítica ou polêmica, na medida justificada para o fim a atingir, indicando-se o nome do autor e a origem da obra. A fonte complementar lembra que resumos podem citar trechos, com fonte.",
+            "ex": "Reproduzir no Diário o discurso feito em reunião pública não ofende o autor.",
+            "trap": "Achar que reproduzir discurso de reunião pública ofende o direito do autor, ou que citar dispensa nome do autor e origem.",
+            "src": "Etapa 23 · 4.2.1, p. 298; IA Aplicada, p. 27"
+          },
+          "f": [
+            {
+              "id": "r1.4.1",
+              "t": "Discursos em reunião pública reproduzíveis"
+            },
+            {
+              "id": "r1.4.2",
+              "t": "Citação com autor e origem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "t": "Direito autoral no registro parlamentar",
+      "cor": 2,
+      "n": "Registro, discurso e fidelidade",
+      "x": {
+        "e": "Aqui o direito autoral encontra a rotina do registro. O discurso pode ter autor, mas a lei permite reproduzi-lo, e o registro oficial está fora da proteção: não há conflito. Transcrever e revisar não geram autoria, e o resumo é questão em aberto. A lei também protege a integridade da obra, o que reforça a exigência de fidelidade.",
+        "ex": "O Diário da Câmara dos Deputados publica os discursos por dever regimental.",
+        "trap": "Concluir que quem transcreve ou revisa é autor, ou tratar o resumo como caso já resolvido.",
+        "src": "Etapa 23 · 4.2.2, p. 299"
+      },
+      "f": [
+        {
+          "id": "r2.1",
+          "t": "Discurso e Diário da Câmara",
+          "n": "Discurso e Diário",
+          "x": {
+            "e": "Um discurso pode ser criação do espírito, e o autor é o orador. Mesmo assim, a reprodução em diários ou periódicos de discursos pronunciados em reuniões públicas não é ofensa (art. 46, I, b), e o Diário da Câmara dos Deputados publica os discursos por dever regimental. O Diário oficial não é jornal, mas a razão da regra é a mesma. O registro oficial, como ato do órgão, está fora da proteção (art. 8º, IV), então não há conflito entre o registro e o direito autoral.",
+            "ex": "Item de prova: a publicação dos discursos no Diário da Câmara é compatível com a lei autoral.",
+            "src": "Etapa 23 · 4.2.1, p. 298; 4.2.2, p. 299, 307, 309"
+          },
+          "f": [
+            {
+              "id": "r2.1.1",
+              "t": "Discurso pode ser obra do orador"
+            },
+            {
+              "id": "r2.1.2",
+              "t": "Diário publica por dever regimental"
+            },
+            {
+              "id": "r2.1.3",
+              "t": "Registro oficial também é ato do órgão"
+            }
+          ]
+        },
+        {
+          "id": "r2.2",
+          "t": "Documentos oficiais da Casa",
+          "n": "Atos oficiais da Casa",
+          "x": {
+            "e": "Leis, resoluções, atos da Mesa e demais atos oficiais não são objeto de proteção (art. 8º, IV), e podem ser reproduzidos, citados e reutilizados. A fonte complementar acrescenta que texto de lei, decreto ou ato oficial pode ser reproduzido e resumido livremente, inclusive por IA, sem autorização, e inclui pareceres oficiais entre os atos livres. A fonte principal, porém, não resolve o caso de atas e pareceres: estender a expressão \"atos oficiais\" a cada documento produzido por um parlamento é questão de interpretação.",
+            "trap": "Tratar como resolvido que atas e pareceres são \"atos oficiais\". A fonte principal deixa em aberto.",
+            "src": "Etapa 23 · 4.2.2, p. 299; IA Aplicada, p. 27"
+          },
+          "f": [
+            {
+              "id": "r2.2.1",
+              "t": "Leis, resoluções e atos da Mesa livres"
+            },
+            {
+              "id": "r2.2.2",
+              "t": "Atas e pareceres: questão interpretativa"
+            }
+          ]
+        },
+        {
+          "id": "r2.3",
+          "t": "Trabalho de quem registra",
+          "n": "Quadro: transcrever, revisar, resumir",
+          "x": {
+            "e": "Pelo quadro da fonte, transcrever o que foi dito não gera autoria: não há criação, registra-se a fala de outro. Revisar e dar redação final não gera autoria: auxílio e acabamento não fazem coautor (art. 15, § 1º), e o discurso é do orador. Redigir sumário ou resumo é questão em aberto: pode haver elaboração própria, mas em regra é trabalho funcional do órgão. As duas primeiras linhas reforçam, pelo lado do direito autoral, que o revisor não é dono do texto (Capítulo 2.3).",
+            "trap": "Estender ao resumo a ausência de autoria como se fosse certa. A fonte o trata como questão em aberto.",
+            "src": "Etapa 23 · 4.2.2, p. 299"
+          },
+          "f": [
+            {
+              "id": "r2.3.1",
+              "t": "Transcrever não gera autoria"
+            },
+            {
+              "id": "r2.3.2",
+              "t": "Revisar e dar redação final não"
+            },
+            {
+              "id": "r2.3.3",
+              "t": "Sumário ou resumo: questão em aberto"
+            }
+          ]
+        },
+        {
+          "id": "r2.4",
+          "t": "Fidelidade como direito moral",
+          "n": "Arts. 24, IV, e 27",
+          "x": {
+            "e": "A lei reconhece ao autor direitos morais, inalienáveis e irrenunciáveis (art. 27). Um deles é assegurar a integridade da obra, opondo-se a modificações ou atos que possam prejudicá-la ou atingi-lo, como autor, em sua reputação ou honra (art. 24, IV). A exigência de fidelidade, estudada no bloco 2, tem também esse fundamento. Atribuir a alguém palavras que não disse, ou alterar o sentido do que disse, não é só erro de registro.",
+            "src": "Etapa 23 · 4.2.2, p. 299"
+          },
+          "f": [
+            {
+              "id": "r2.4.1",
+              "t": "Direitos morais inalienáveis e irrenunciáveis"
+            },
+            {
+              "id": "r2.4.2",
+              "t": "Integridade da obra"
+            },
+            {
+              "id": "r2.4.3",
+              "t": "Distorcer fala não é só erro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "t": "Autoria do conteúdo gerado por IA",
+      "cor": 3,
+      "n": "Quem é autor do texto da máquina",
+      "x": {
+        "e": "A pergunta é de quem é o texto que a máquina escreve. Pelo art. 11, autor é a pessoa física criadora; o sistema de IA não é pessoa, e a Lei nº 9.610/1998 não tem dispositivo sobre IA. O debate distingue o uso da IA como instrumento, com autor humano, do texto que sai pronto da máquina. No serviço público, a questão da autoria importa menos que a da responsabilidade.",
+        "trap": "Dizer que a lei tem regra sobre IA, ou que atribui a autoria ao sistema, ao fornecedor ou a quem digitou o comando.",
+        "src": "Etapa 23 · 4.2.3, p. 299-300; IA Aplicada, p. 28"
+      },
+      "f": [
+        {
+          "id": "r3.1",
+          "t": "IA não é autora",
+          "n": "Art. 11 e silêncio da lei",
+          "x": {
+            "e": "O sistema de IA não é pessoa, então falta o requisito de pessoa física criadora do art. 11. A Lei nº 9.610/1998 não tem dispositivo sobre IA, nem regra que atribua a autoria ao sistema, ao fornecedor ou a quem digitou o comando. A fonte complementar registra que o entendimento predominante é que a IA não pode ser titular de direitos autorais.",
+            "ex": "Item de prova: dizer que o sistema que gera um texto é seu autor está errado.",
+            "trap": "Dizer que a lei atribui ao desenvolvedor a autoria das obras geradas por IA.",
+            "src": "Etapa 23 · 4.2.3, p. 299, 306, 307, 309; IA Aplicada, p. 28"
+          },
+          "f": [
+            {
+              "id": "r3.1.1",
+              "t": "Sistema de IA não é pessoa"
+            },
+            {
+              "id": "r3.1.2",
+              "t": "LDA não tem dispositivo sobre IA"
+            },
+            {
+              "id": "r3.1.3",
+              "t": "Nenhuma regra atribui autoria a terceiros"
+            }
+          ]
+        },
+        {
+          "id": "r3.2",
+          "t": "Duas situações no debate",
+          "n": "Instrumento × texto pronto",
+          "x": {
+            "e": "O quadro da fonte descreve o estado do debate, não uma regra da lei. Leitura mais aceita: se a pessoa usa a IA como instrumento e faz escolhas criativas próprias (seleciona, reescreve, organiza), há autor humano, e a ferramenta não muda isso. Se o texto sai pronto da máquina, sem contribuição criativa de ninguém, falta o requisito de pessoa física criadora, e a proteção autoral é duvidosa. A fonte complementar fala em contribuição criativa humana significativa (seleção, edição, organização, reescrita).",
+            "trap": "Tratar o quadro como regra legal, ou afirmar com certeza que o texto pronto não tem proteção. A fonte diz \"duvidosa\".",
+            "src": "Etapa 23 · 4.2.3, p. 299; IA Aplicada, p. 28"
+          },
+          "f": [
+            {
+              "id": "r3.2.1",
+              "t": "IA como instrumento: há autor humano"
+            },
+            {
+              "id": "r3.2.2",
+              "t": "Texto pronto da máquina: proteção duvidosa"
+            },
+            {
+              "id": "r3.2.3",
+              "t": "Quadro descreve debate, não lei"
+            }
+          ]
+        },
+        {
+          "id": "r3.3",
+          "t": "Autoria × responsabilidade no serviço público",
+          "n": "Autoria × responsabilidade",
+          "x": {
+            "e": "Para o serviço público, a questão da autoria importa menos que a da responsabilidade. O texto oficial é do órgão e de quem o assina, tenha nascido como nasceu. Pode não haver autor e haver responsável: autoria e responsabilidade não são a mesma coisa. A fonte complementar acrescenta que, para servidores que produzem material no exercício da função, as regras da instituição e do contrato de trabalho ou estatuto completam a análise.",
+            "trap": "Igualar autoria e responsabilidade.",
+            "src": "Etapa 23 · 4.2.3, p. 300, 306; IA Aplicada, p. 28"
+          },
+          "f": [
+            {
+              "id": "r3.3.1",
+              "t": "Texto oficial: do órgão e de quem assina"
+            },
+            {
+              "id": "r3.3.2",
+              "t": "Pode não haver autor e haver responsável"
+            },
+            {
+              "id": "r3.3.3",
+              "t": "Servidor: regras institucionais completam"
+            }
+          ]
+        },
+        {
+          "id": "r3.4",
+          "t": "Panorama comparado",
+          "n": "EUA e União Europeia",
+          "x": {
+            "e": "Panorama comparado: não é direito brasileiro, mas aparece em temas de conhecimentos gerais. Nos Estados Unidos, o Copyright Office exige autoria humana para o registro, e os tribunais têm confirmado esse entendimento. Na União Europeia, o Regulamento (UE) 2024/1689 (Lei de IA, ou AI Act) impõe deveres de transparência a conteúdo gerado por IA; a fonte complementar fala em conteúdo gerado ou manipulado artificialmente. As datas de entrada em vigor e de aplicação devem ser conferidas antes da prova.",
+            "src": "Etapa 23 · 4.2.3, p. 300; IA Aplicada, p. 29"
+          },
+          "f": [
+            {
+              "id": "r3.4.1",
+              "t": "EUA: registro exige autoria humana"
+            },
+            {
+              "id": "r3.4.2",
+              "t": "UE: AI Act impõe transparência"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "t": "Entrada e saída dos modelos",
+      "cor": 4,
+      "n": "Treino, projeto de lei e saída",
+      "x": {
+        "e": "O modelo tem entrada e saída. Na entrada, a pergunta é se treinar um modelo com obras protegidas exige autorização e remuneração. No Brasil, o tema está em discussão no Congresso, no PL nº 2.338/2023, que é projeto e não lei, até a última verificação do material. Na saída, o modelo pode devolver trechos parecidos com obras do treino, e quem publica responde.",
+        "ex": "Item 12 do capítulo: o projeto aprovado pelo Senado prevê que o titular possa vedar o uso de sua obra em sistemas de IA. A própria fonte avisa que é projeto e que a banca não cobra texto sem vigência.",
+        "trap": "Tratar o marco legal da IA como norma em vigor. Projeto não é lei.",
+        "src": "Etapa 23 · 4.2.3, p. 300, 302, 306, 308-309; IA Aplicada, p. 28"
+      },
+      "f": [
+        {
+          "id": "r4.1",
+          "t": "Obras protegidas no treinamento",
+          "n": "Treino com obras protegidas",
+          "x": {
+            "e": "Os modelos de linguagem são treinados com grandes volumes de textos, e parte deles é protegida. A pergunta que divide o debate é se treinar um modelo com obras protegidas exige autorização e remuneração. No Brasil, a resposta está em discussão no Congresso. A fonte complementar acrescenta que a LDA, de 1998, não trata do tema.",
+            "src": "Etapa 23 · 4.2.3, p. 300; IA Aplicada, p. 28"
+          },
+          "f": [
+            {
+              "id": "r4.1.1",
+              "t": "Modelos treinados com obras protegidas"
+            },
+            {
+              "id": "r4.1.2",
+              "t": "Autorização e remuneração em debate"
+            }
+          ]
+        },
+        {
+          "id": "r4.2",
+          "t": "PL nº 2.338/2023 (marco legal da IA)",
+          "n": "PL nº 2.338/2023",
+          "x": {
+            "e": "O PL nº 2.338/2023, o marco legal da IA, foi aprovado pelo Senado em 10/12/2024 e chegou à Câmara no início de 2025; a comissão especial foi instalada em maio de 2025 (relator: deputado Aguinaldo Ribeiro), e a votação foi adiada repetidas vezes ao longo de 2025 e 2026. Na ficha de tramitação dos Dados Abertos da Câmara, consultada em 10/10/2026, a situação é \"Aguardando Parecer\", com última movimentação em 2/9/2026 (apensação do PL nº 1.542/2026). Na parte de direitos autorais, o projeto prevê que o titular possa proibir o uso de sua obra em sistemas de IA e assegura remuneração, o maior ponto de discordância na comissão; o gabarito do item 12 acrescenta o dever de informar os conteúdos protegidos usados no treinamento, e a fonte complementar registra exceções para instituições de pesquisa, jornalismo, museus, arquivos e bibliotecas sem fins comerciais (a modalidade de uso excepcionada consta nas lacunas). Projeto em tramitação não é direito vigente, e o edital exclui a legislação que entre em vigor após a sua publicação, salvo se listada expressamente nos objetos de avaliação.",
+            "trap": "Confundir \"aprovado pelo Senado\" com lei em vigor.",
+            "src": "Etapa 23 · 4.2.3, p. 300, 308-309; IA Aplicada, p. 28"
+          },
+          "f": [
+            {
+              "id": "r4.2.1",
+              "t": "Aprovado pelo Senado em 10/12/2024"
+            },
+            {
+              "id": "r4.2.2",
+              "t": "Comissão especial na Câmara desde maio/2025"
+            },
+            {
+              "id": "r4.2.3",
+              "t": "Situação: Aguardando Parecer"
+            },
+            {
+              "id": "r4.2.4",
+              "t": "Titular pode proibir uso e ser remunerado"
+            },
+            {
+              "id": "r4.2.5",
+              "t": "Exceção: mineração sem fins comerciais"
+            },
+            {
+              "id": "r4.2.6",
+              "t": "Projeto não é direito vigente"
+            }
+          ]
+        },
+        {
+          "id": "r4.3",
+          "t": "O que sai do modelo",
+          "n": "Saída do modelo",
+          "x": {
+            "e": "Um modelo pode devolver trechos muito parecidos com obras que viu no treino, e quem publica responde pelo que publica. Por isso, texto gerado que cite ou reproduza obra alheia deve ser conferido e, se for o caso, atribuído, nos termos do art. 46, III. No registro de debates, o risco autoral é menor, porque a transcrição e a revisão trabalham sobre falas públicas e documentos oficiais. O risco relevante é o da metade ética: fidelidade, transparência e responsabilidade.",
+            "trap": "Achar que entrada e saída do modelo são o mesmo problema. Na entrada, discute-se autorização e pagamento; na saída, quem publica responde.",
+            "src": "Etapa 23 · 4.2.3, p. 300, 302"
+          },
+          "f": [
+            {
+              "id": "r4.3.1",
+              "t": "Saída pode imitar obras do treino"
+            },
+            {
+              "id": "r4.3.2",
+              "t": "Conferir e atribuir (art. 46, III)"
+            },
+            {
+              "id": "r4.3.3",
+              "t": "Registro de debates: risco autoral pequeno"
+            }
+          ]
+        },
+        {
+          "id": "r4.4",
+          "t": "Cláusulas na contratação de IA",
+          "n": "Cláusulas contratuais (fonte complementar)",
+          "x": {
+            "e": "Só a fonte complementar trata disto. Para o gestor público, a lição prática é contratual: ao contratar IA generativa, é prudente prever cláusulas sobre a titularidade do conteúdo gerado, sobre a responsabilidade por eventual violação de direitos de terceiros e sobre a proibição de o fornecedor usar os dados da instituição para treinar seus modelos sem autorização.",
+            "src": "IA Aplicada, p. 28"
+          },
+          "f": [
+            {
+              "id": "r4.4.1",
+              "t": "Titularidade do conteúdo gerado"
+            },
+            {
+              "id": "r4.4.2",
+              "t": "Responsabilidade por violar direitos de terceiros"
+            },
+            {
+              "id": "r4.4.3",
+              "t": "Vedar treino com dados da instituição"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "t": "Normas de IA da Câmara",
+      "cor": 5,
+      "n": "Ato da Mesa e Portaria DG",
+      "x": {
+        "e": "A Câmara tem norma própria: o Ato da Mesa nº 225/2025 fixa as diretrizes, e a Portaria DG nº 227/2025 estabelece a Política de Governança de IA, com princípios éticos para o uso, o desenvolvimento, a contratação e a implementação de sistemas de IA. Pela Portaria, vale o princípio da primazia da decisão humana, o usuário deve ser informado quando interage com agente de IA (art. 12) e quem publica responde (art. 14). O CETIA é criado pelo art. 23 da Portaria; a fonte não atribui essa criação ao Ato da Mesa.",
+        "trap": "Atribuir ao Ato da Mesa a criação do CETIA.",
+        "src": "Etapa 23 · 4.2.4, p. 300-302"
+      },
+      "f": [
+        {
+          "id": "r5.1",
+          "t": "Atos normativos da Casa",
+          "n": "Os dois atos",
+          "x": {
+            "e": "São dois atos. O Ato da Mesa nº 225/2025 (arts. 1º e 3º) estabelece diretrizes para a política de governança de IA. A Portaria DG nº 227/2025 estabelece a Política de Governança de IA, fundamentada em princípios éticos aplicáveis ao uso, ao desenvolvimento, à contratação e à implementação de sistemas de IA. A fonte informa que as duas normas foram lidas na íntegra em 10/10/2026.",
+            "trap": "Misturar as funções: o Ato fixa diretrizes, a Portaria estabelece a política.",
+            "src": "Etapa 23 · 4.2.4, p. 300, 302"
+          },
+          "f": [
+            {
+              "id": "r5.1.1",
+              "t": "Ato da Mesa nº 225/2025: diretrizes"
+            },
+            {
+              "id": "r5.1.2",
+              "t": "Portaria DG nº 227/2025: governança"
+            }
+          ]
+        },
+        {
+          "id": "r5.2",
+          "t": "Oito princípios do art. 4º",
+          "n": "Art. 4º, I a VIII",
+          "x": {
+            "e": "O art. 4º da Portaria traz oito princípios, aqui em síntese: I, boa-fé e finalidade legítima; II, privacidade e proteção de dados pessoais; III, transparência e publicidade responsável; IV, responsabilização e prestação de contas; V, resultados justos, sem vieses, inclusivos e não discriminatórios; VI, operação conforme o propósito, com dados íntegros e resiliência a falhas e incidentes. O princípio VII é a primazia da decisão humana, com garantia de autonomia no uso dos sistemas de IA e supervisão contínua sobre o comportamento deles, e é o princípio central. O VIII é o respeito à propriedade intelectual, ao segredo industrial e aos direitos autorais.",
+            "trap": "Trocar a numeração: primazia da decisão humana é o inciso VII; direitos autorais, o VIII.",
+            "src": "Etapa 23 · 4.2.4, p. 300, 302-303"
+          },
+          "f": [
+            {
+              "id": "r5.2.1",
+              "t": "Boa-fé e privacidade (I, II)"
+            },
+            {
+              "id": "r5.2.2",
+              "t": "Transparência e responsabilização (III, IV)"
+            },
+            {
+              "id": "r5.2.3",
+              "t": "Resultados justos e operação íntegra (V, VI)"
+            },
+            {
+              "id": "r5.2.4",
+              "t": "Primazia da decisão humana (VII)"
+            },
+            {
+              "id": "r5.2.5",
+              "t": "Propriedade intelectual e direitos autorais (VIII)"
+            }
+          ]
+        },
+        {
+          "id": "r5.3",
+          "t": "Regras operacionais da Portaria",
+          "n": "Arts. 6º, 8º, 12, 14, 19 e 23",
+          "x": {
+            "e": "Aviso ao usuário: a Portaria (art. 12) e o Ato da Mesa (art. 3º, VIII) mandam que os usuários sejam informados quando interagirem com agentes de IA. Responsabilidade: pelo art. 14, os usuários de IA generativa são responsáveis pelos documentos que criarem e publicarem e devem revisar os resultados antes de torná-los públicos, e o parágrafo único diz que deve ser evitada a adoção de decisões automatizadas (criadas pelo sistema) sem revisão humana. CETIA: o art. 23 cria o Comitê de Ética no Uso da IA, permanente e técnico. Ferramentas externas com dados da Casa: valem os arts. 6º, 8º e 19 da Portaria, aprofundados no Capítulo 4.1.",
+            "ex": "Item de prova: a política da Câmara prevê que os usuários sejam informados quando interagirem com agente de IA. Está certo.",
+            "trap": "Dizer que a responsabilidade é do fornecedor do modelo. A fonte põe a responsabilidade em quem valida e publica.",
+            "src": "Etapa 23 · 4.2.4, p. 301-303, 306, 308-309"
+          },
+          "f": [
+            {
+              "id": "r5.3.1",
+              "t": "Aviso de interação com agente de IA"
+            },
+            {
+              "id": "r5.3.2",
+              "t": "Usuário responde pelo que publica"
+            },
+            {
+              "id": "r5.3.3",
+              "t": "Evitar decisão automatizada sem revisão"
+            },
+            {
+              "id": "r5.3.4",
+              "t": "CETIA: comitê permanente e técnico"
+            },
+            {
+              "id": "r5.3.5",
+              "t": "Ferramentas externas: arts. 6º, 8º e 19"
+            }
+          ]
+        },
+        {
+          "id": "r5.4",
+          "t": "Manual de Comunicação e Ulysses",
+          "n": "Seis critérios e Ulysses",
+          "x": {
+            "e": "O Manual de Comunicação da Câmara (uso da inteligência artificial, conferido em 10/10/2026) traz seis critérios: o primeiro, que resume a atitude correta, é complementaridade e não substituição, e os outros cinco são precisão e confiabilidade, transparência, segurança e privacidade, atualização contínua e controle de riscos. A nova fase do programa Ulysses (conjunto de soluções de IA da Câmara, lançado em 2018, segundo a fonte complementar) facilita aos servidores o uso de grandes modelos de mercado (Agência Câmara, dezembro de 2025). A fonte avisa que não localizou, em fonte confiável, regra interna sobre a identificação de conteúdo gerado por IA em documentos.",
+            "trap": "Afirmar que a Câmara tem regra interna de rotulagem de conteúdo gerado por IA. A fonte não a localizou.",
+            "src": "Etapa 23 · 4.2.4, p. 301-303; IA Aplicada, p. 4"
+          },
+          "f": [
+            {
+              "id": "r5.4.1",
+              "t": "Complementaridade e não substituição"
+            },
+            {
+              "id": "r5.4.2",
+              "t": "Os outros cinco critérios"
+            },
+            {
+              "id": "r5.4.3",
+              "t": "Ulysses: acesso a grandes modelos"
+            },
+            {
+              "id": "r5.4.4",
+              "t": "Sem regra interna de rotulagem localizada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "t": "Deveres de quem gera conteúdo",
+      "cor": 6,
+      "n": "Sete deveres e casos",
+      "x": {
+        "e": "São sete deveres de quem gera conteúdo com IA: responder pelo conteúdo, conferir antes de usar, não fabricar, ser transparente, ser imparcial, proteger dados e sigilo, e respeitar a obra alheia. A formulação é do material de estudo, não da portaria. O mnemônico RECITAR guarda os sete. O quadro de casos treina o julgamento: o que é adequado e o que é inadequado.",
+        "ex": "Servidor que gera a minuta, confere contra o registro, corrige e assume o texto: adequado.",
+        "trap": "Dizer que quem responde pelo erro do texto gerado é o fornecedor do modelo. Responde quem valida e publica.",
+        "src": "Etapa 23 · 4.2.4, p. 301-302, 306"
+      },
+      "f": [
+        {
+          "id": "r6.1",
+          "t": "Deveres sobre o próprio conteúdo",
+          "n": "Responder, conferir, não fabricar, ser imparcial",
+          "x": {
+            "e": "Responder pelo conteúdo: quem valida e publica assume o texto, e \"foi a IA\" não é defesa (Capítulo 2.2). Conferir antes de usar: texto gerado é minuta e se confere contra a fonte (Capítulos 2.2 e 3.3). Não fabricar: não se publica fato, número, citação ou fala que a fonte não sustenta (Capítulos 2.3 e 3.3). Ser imparcial: mesmo critério e mesma medida para todas as posições e todos os oradores (Capítulos 2.3 e 3.3).",
+            "trap": "Achar que texto fluente dispensa conferência.",
+            "src": "Etapa 23 · 4.2.4, p. 301, 306"
+          },
+          "f": [
+            {
+              "id": "r6.1.1",
+              "t": "Responder pelo conteúdo"
+            },
+            {
+              "id": "r6.1.2",
+              "t": "Conferir antes de usar"
+            },
+            {
+              "id": "r6.1.3",
+              "t": "Não fabricar"
+            },
+            {
+              "id": "r6.1.4",
+              "t": "Ser imparcial"
+            }
+          ]
+        },
+        {
+          "id": "r6.2",
+          "t": "Deveres perante o público e terceiros",
+          "n": "Transparência, sigilo, obra alheia e RECITAR",
+          "x": {
+            "e": "Ser transparente: informar que houve apoio de IA, quando isso importa a quem lê (Capítulo 3.3). Proteger dados e sigilo: não entregar à ferramenta externa o que é pessoal, reservado ou sigiloso (Capítulos 4.1 e 4.3). Respeitar a obra alheia: atribuir o que é citado e não apresentar como próprio o que é de outro (4.2.1). O mnemônico RECITAR junta os sete deveres: Responder, Equilibrar (imparcialidade), Conferir, não Inventar, ser Transparente, Atribuir, Resguardar dados.",
+            "trap": "Tratar o uso de ferramenta externa com áudio reservado como questão só de produtividade. É questão de sigilo e de dados pessoais.",
+            "src": "Etapa 23 · 4.2.4, p. 301, 306"
+          },
+          "f": [
+            {
+              "id": "r6.2.1",
+              "t": "Ser transparente"
+            },
+            {
+              "id": "r6.2.2",
+              "t": "Proteger dados e sigilo"
+            },
+            {
+              "id": "r6.2.3",
+              "t": "Respeitar a obra alheia"
+            },
+            {
+              "id": "r6.2.4",
+              "t": "Mnemônico RECITAR"
+            }
+          ]
+        },
+        {
+          "id": "r6.3",
+          "t": "Casos adequados",
+          "n": "Casos avaliados como adequados",
+          "x": {
+            "e": "Dois casos são adequados. No primeiro, o servidor gera a minuta de um resumo, confere contra o registro, corrige e assume o texto: é o uso da IA como apoio, com decisão humana ao final. No segundo, o órgão informa, em nota, que os resumos são produzidos com apoio de IA e revistos por servidores: é transparência.",
+            "src": "Etapa 23 · 4.2.4, p. 301-302, 309-310"
+          },
+          "f": [
+            {
+              "id": "r6.3.1",
+              "t": "Minuta conferida, corrigida e assumida"
+            },
+            {
+              "id": "r6.3.2",
+              "t": "Nota informando apoio de IA"
+            }
+          ]
+        },
+        {
+          "id": "r6.4",
+          "t": "Casos inadequados",
+          "n": "Casos avaliados como inadequados",
+          "x": {
+            "e": "Cinco casos são inadequados: publicar o resumo gerado sem ler, só por estar bem escrito (falta conferência, e a responsabilidade é do servidor); colar em ferramenta externa o áudio de reunião reservada (expõe informação sigilosa e dados pessoais a terceiro); pedir à IA uma \"frase de efeito\" e atribuí-la a um deputado (fabricação de fala); gerar texto que reproduz trecho de artigo de jornal, sem aspas nem fonte (falta atribuição); e \"melhorar\" o estilo de um discurso e publicar como registro integral (reescrita não é registro, Capítulo 2.3). Na fonte, o caso de publicar sem ler é avaliado como \"inadequado\". A Portaria (art. 14) diz que os usuários devem revisar os resultados antes de torná-los públicos.",
+            "trap": "Achar que a frase de efeito é admissível se for coerente com as posições do parlamentar. A coerência não torna verdadeiro o que ele não disse.",
+            "src": "Etapa 23 · 4.2.4, p. 301-302, 309-310"
+          },
+          "f": [
+            {
+              "id": "r6.4.1",
+              "t": "Publicar sem ler por estar fluente"
+            },
+            {
+              "id": "r6.4.2",
+              "t": "Áudio reservado em ferramenta externa"
+            },
+            {
+              "id": "r6.4.3",
+              "t": "Frase de efeito atribuída a deputado"
+            },
+            {
+              "id": "r6.4.4",
+              "t": "Trecho de jornal sem aspas nem fonte"
+            },
+            {
+              "id": "r6.4.5",
+              "t": "Estilo 'melhorado' como registro integral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "t": "Riscos éticos e referências externas",
+      "cor": 7,
+      "n": "Riscos e pares cobrados",
+      "x": {
+        "e": "Este ramo reúne os quatro riscos éticos próprios da IA generativa, os princípios de fora da Câmara e os pares de conceitos que a banca cobra. Os riscos são: falsa autoridade do texto bem escrito, conteúdo sintético que imita pessoas, viés que parece neutro e dependência.",
+        "trap": "Confundir transparência (dizer que houve uso de IA) com explicabilidade (conseguir explicar como o sistema chegou ao resultado).",
+        "src": "Etapa 23 · 4.2.4, p. 301-306; IA Aplicada, p. 28-29"
+      },
+      "f": [
+        {
+          "id": "r7.1",
+          "t": "Quatro riscos da IA generativa",
+          "n": "Quatro riscos",
+          "x": {
+            "e": "Falsa autoridade: a fluência não prova nada; é a raiz da alucinação aceita (Capítulo 3.3), isto é, conteúdo plausível, porém não respaldado pela fonte (fonte complementar). Conteúdo sintético que imita pessoas (a fonte complementar usa ainda \"gerado ou manipulado artificialmente\" para o AI Act, sem definir um pelo outro): clonar a voz de um parlamentar, ou gerar texto no estilo dele, e apresentar como fala real é fabricar registro; atinge a honra e a imagem da pessoa, e o conteúdo sintético legítimo deve ser identificado como tal. Viés que parece neutro: um resumo pode tomar partido sem inventar nada, pela escolha de palavras e pelo espaço dado a cada lado; o reconhecedor de fala pode errar mais com certos grupos (Capítulo 1.6; a fonte complementar cita sotaques). Dependência: usar a ferramenta sem entender seus limites é abrir mão do julgamento, e o remédio é a complementaridade, não a substituição.",
+            "ex": "Item de prova: gerar áudio ou texto que imite um parlamentar, apresentado como fala real, compromete a integridade do registro.",
+            "trap": "Dizer que o viés de enquadramento em resumos é só questão de estilo, ou que resumo que não inventa é necessariamente ético.",
+            "src": "Etapa 23 · 4.2.4, p. 301, 306, 308, 310; IA Aplicada, p. 15, 28-29"
+          },
+          "f": [
+            {
+              "id": "r7.1.1",
+              "t": "Falsa autoridade do texto fluente"
+            },
+            {
+              "id": "r7.1.2",
+              "t": "Conteúdo sintético que imita pessoas"
+            },
+            {
+              "id": "r7.1.3",
+              "t": "Viés que parece neutro"
+            },
+            {
+              "id": "r7.1.4",
+              "t": "Dependência abre mão do julgamento"
+            }
+          ]
+        },
+        {
+          "id": "r7.2",
+          "t": "Princípios fora da Câmara",
+          "n": "UNESCO, OCDE, EBIA, CNJ e TSE",
+          "x": {
+            "e": "Fora da Câmara, os mesmos princípios (transparência, explicabilidade, responsabilização, supervisão humana, não discriminação) aparecem na Recomendação da UNESCO sobre a Ética da IA (2021) e nos Princípios da OCDE para a IA (2019). No Brasil, aparecem na Estratégia Brasileira de Inteligência Artificial (EBIA, Portaria MCTI nº 4.617/2021) e na Resolução CNJ nº 615/2025, para o Judiciário. A fonte complementar acrescenta a Resolução TSE nº 23.732/2024, que exige identificação explícita de conteúdo sintético na propaganda eleitoral e proíbe deepfakes para prejudicar ou favorecer candidaturas; ela descreve o deepfake de voz como a fabricação de áudios falsos de parlamentares.",
+            "src": "Etapa 23 · 4.2.4, p. 301; IA Aplicada, p. 28-29, 33"
+          },
+          "f": [
+            {
+              "id": "r7.2.1",
+              "t": "UNESCO (2021) e OCDE (2019)"
+            },
+            {
+              "id": "r7.2.2",
+              "t": "EBIA: Portaria MCTI nº 4.617/2021"
+            },
+            {
+              "id": "r7.2.3",
+              "t": "Resolução CNJ nº 615/2025"
+            },
+            {
+              "id": "r7.2.4",
+              "t": "TSE 23.732/2024: rótulo e veto a deepfake"
+            }
+          ]
+        },
+        {
+          "id": "r7.3",
+          "t": "Pares e conceitos cobrados",
+          "n": "FAT, transparência × explicabilidade, projeto × lei, viés",
+          "x": {
+            "e": "Matriz FAT: Fairness (equidade), Accountability (responsabilização) e Transparency (transparência), tríade clássica da ética algorítmica. Transparência é dizer que houve uso de IA; explicabilidade é conseguir explicar como o sistema chegou ao resultado, e a dificuldade está em entender como os modelos de aprendizado de máquina funcionam, o que pode tornar difícil ou impossível explicar uma previsão ou decisão. Projeto de lei em tramitação não é lei: \"projeto não é lei\". Viés racional: um agente racional maximiza a medida de desempenho que recebeu, como a taxa de acerto; o viés nasce da definição dessa medida ou da qualidade dos dados de treino, que carregam desigualdades históricas.",
+            "trap": "Achar que viés indica irracionalidade do sistema, ou confundir as duas colunas do par transparência × explicabilidade.",
+            "src": "Etapa 23 · 4.2.4, p. 302-306"
+          },
+          "f": [
+            {
+              "id": "r7.3.1",
+              "t": "Matriz FAT"
+            },
+            {
+              "id": "r7.3.2",
+              "t": "Transparência × explicabilidade"
+            },
+            {
+              "id": "r7.3.3",
+              "t": "Projeto de lei × lei"
+            },
+            {
+              "id": "r7.3.4",
+              "t": "Viés racional: métrica ou dados"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ligacoes": [
+    [
+      "r1.4.1",
+      "r2.1.2",
+      "base legal da publicação no Diário"
+    ],
+    [
+      "r1.3.2",
+      "r2.1.3",
+      "registro oficial como ato oficial"
+    ],
+    [
+      "r1.2.3",
+      "r2.3.2",
+      "revisor não é coautor"
+    ],
+    [
+      "r1.2.1",
+      "r3.1.1",
+      "pessoa física criadora exclui a IA"
+    ],
+    [
+      "r1.4.2",
+      "r4.3.2",
+      "citação exige autor e origem"
+    ],
+    [
+      "r3.3.1",
+      "r5.3.2",
+      "responsabilidade de quem publica"
+    ],
+    [
+      "r6.1.1",
+      "r5.3.2",
+      "dever espelha o art. 14"
+    ],
+    [
+      "r2.4.3",
+      "r6.4.3",
+      "fabricar fala viola integridade"
+    ],
+    [
+      "r7.1.4",
+      "r5.4.1",
+      "remédio contra a dependência"
+    ],
+    [
+      "r6.2.2",
+      "r6.4.2",
+      "caso de violação do sigilo"
+    ]
+  ],
+  "lacunas": [
+    {
+      "no": "r5, r5.3",
+      "assunto": "CETIA",
+      "tratamento": "Corrigido: o texto atribui a criação do CETIA só ao art. 23 da Portaria DG nº 227/2025; o Ato da Mesa nº 225/2025 aparece só como fixador de diretrizes."
+    },
+    {
+      "no": "r3.2",
+      "assunto": "Texto pronto da máquina",
+      "tratamento": "Corrigido: o texto usa 'proteção autoral é duvidosa' e diz que o quadro é estado do debate. A fonte complementar (p. 28) é mais firme ('não encontra um autor no sentido legal'); prevaleceu a fonte principal e a diferença fica registrada."
+    },
+    {
+      "no": "r2.3",
+      "assunto": "Taquigrafia",
+      "tratamento": "Corrigido: o texto não menciona taquigrafia nem chama transcrição e revisão de 'trabalho funcional'. Só o resumo é 'questão em aberto', em regra trabalho funcional do órgão."
+    },
+    {
+      "no": "r5.3, r6.4",
+      "assunto": "'Vedado' e 'carece'",
+      "tratamento": "Corrigido: o texto usa 'devem revisar' (art. 14) e 'inadequado' (caso de publicar sem ler); não usa 'vedado' nem 'carece'."
+    },
+    {
+      "no": "r7.1",
+      "assunto": "Honra e imagem x impessoalidade",
+      "tratamento": "Corrigido: honra e imagem ligadas ao conteúdo sintético que imita pessoas; 'impessoalidade' saiu do x (a fonte não a decodifica) e não aparece em r7.1."
+    },
+    {
+      "no": "r2.2",
+      "assunto": "Atas e pareceres como atos oficiais",
+      "tratamento": "Divergência mantida: a fonte principal (p. 299) deixa em aberto se atas e pareceres são 'atos oficiais'; a complementar (p. 27) cita 'pareceres oficiais' entre os atos livres. O texto segue a principal e registra a diferença."
+    },
+    {
+      "no": "r4.2",
+      "assunto": "Dever de informar conteúdos usados no treino",
+      "tratamento": "Consta só no gabarito do item 12 (E23 p. 309); o corpo do capítulo cita apenas a proibição de uso e a remuneração. Foi atribuído ao gabarito."
+    },
+    {
+      "no": "r4.2",
+      "assunto": "Datas e numeração a conferir",
+      "tratamento": "Datas de vigência do Regulamento (UE) 2024/1689 (r3.4) e numeração do subitem 13.33 do edital (r4.2) não foram verificadas; a própria fonte manda conferir."
+    },
+    {
+      "no": "(fora do mapa)",
+      "assunto": "Controlador e operador",
+      "tratamento": "Matéria de LGPD (Capítulo 4.1). No 4.2 aparece só no padrão de resposta da discursiva (E23 p. 310-311). Não entrou em nenhum x."
+    },
+    {
+      "no": "r5.4",
+      "assunto": "Regra interna de rotulagem de conteúdo gerado por IA",
+      "tratamento": "Confirmada como não localizada pela própria fonte (E23 p. 303). Registrada no x de r5.4, não é lacuna do mapa."
+    },
+    {
+      "no": "r5",
+      "assunto": "Siglas DG e CETIA",
+      "tratamento": "A fonte não desdobra 'DG'; o texto não a decodifica. 'CETIA' aparece como Comitê de Ética no Uso da IA, como na fonte."
+    },
+    {
+      "no": "r4.2 (rótulo r4.2.5), r3.4, r7.1, r7.2 (rótulo r7.2.4), r7.3",
+      "assunto": "Termos que a fonte não decodifica",
+      "tratamento": "A fonte não decodifica 'viés de automação', 'caixa-preta', 'mineração de textos e dados' (a fonte só a cita como exceção do projeto), 'Copyright Office', as siglas UNESCO, OCDE, MCTI, CNJ e TSE nem 'impessoalidade'. 'Viés de automação', 'caixa-preta' e 'impessoalidade' saíram do x; 'mineração de textos e dados' saiu do x e fica só no rótulo r4.2.5; 'Copyright Office' e as siglas ficam como nomes próprios, sem decodificação. Decodificados com a fonte complementar: alucinação, deepfake de voz, Ulysses e regime próprio (Lei nº 9.609/1998). 'Conteúdo sintético' fica sem definição: a complementar usa também 'gerado ou manipulado artificialmente' (AI Act) e 'conteúdo sintético' (TSE), sem equiparar um ao outro."
+    },
+    {
+      "no": "r1.1, r2.4, r3.1, r4.2, r4.4, r5.2, r6.1",
+      "assunto": "Glosas sem fonte",
+      "tratamento": "Retiradas do x as glosas que nenhuma das duas fontes traz: 'palpável', 'não se transferem/não se abandonam', 'juntada', definições de titular e de titularidade, definição de vieses, de resiliência e 'rascunho'. A fonte usa só os termos (apensação, titular, titularidade, vieses, resiliência, minuta)."
+    },
+    {
+      "no": "r3.3.3",
+      "assunto": "Servidor: regras institucionais",
+      "tratamento": "Folha sem x e sem ref numérico: a afirmação (regras da instituição e do contrato de trabalho ou estatuto completam a análise) consta no x de r3.3 e é sustentada pela IA Aplicada, p. 28, fora dos trechos do pré-kit."
+    },
+    {
+      "no": "r5.2, r5, r2.1, r1.1",
+      "assunto": "Termos 'primazia', 'regimental' e 'exemplificativo'",
+      "tratamento": "Glosas do agente retiradas do x ('a decisão humana prevalece', 'por exigência do Regimento', 'não esgota os casos'). Os termos ficam como na fonte, sem decodificação: 'primazia da decisão humana' (E23 p. 303), 'dever regimental' (E23 p. 299) e 'rol exemplificativo' (com 'tais como' e exemplos)."
+    },
+    {
+      "no": "x.e dos nós longos",
+      "assunto": "Limite de 4 frases",
+      "tratamento": "x.e enxugado para no máximo 4 frases (centro, r1.1 a r1.4, r2.1 a r2.4, r3, r3.1, r4.3, r5, r5.2 a r5.4, r6.3, r6.4) por fusão de frases, sem retirar dado, inciso ou decodificação sustentados pela fonte; saiu só o rótulo redundante 'O quadro da fonte tem três linhas' (r2.3)."
+    }
+  ]
+}
