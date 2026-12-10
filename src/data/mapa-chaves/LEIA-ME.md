@@ -28,9 +28,11 @@ Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`
 ### Feitos
 - CP 11: 98 chaves com aprofundamento; 2 pendentes; 28 chaves em nós do 4º nível ficaram só como rótulo.
 - RF 4.3: 94 chaves com aprofundamento; 6 pendentes.
+- RF 4.2: 137 chaves com aprofundamento; 8 pendentes.
+- DA 2.2: 97 chaves com aprofundamento; 6 pendentes.
 
 ### Em andamento (redação interrompida pelo limite de uso; retomar)
-RF 4.1, RF 4.2, DA 2.1, DA 2.2.
+RF 4.1, DA 2.1.
 
 ### Pendentes (fonte insuficiente ou divergente)
 - CP 11 · 0.4.2 "período de dois anos": a fonte não diz nada além da síntese.
@@ -40,3 +42,10 @@ RF 4.1, RF 4.2, DA 2.1, DA 2.2.
 - RF 4.3 · 0.5.2 "secreta (15)" e "ultrassecreta (25)": a fonte só traz o prazo, que já está na síntese.
 - RF 4.3 · 0.5.3 "três dias úteis": a Etapa 24 atribui o prazo à LGPD, art. 48; a Estratégia, à Resolução CD/ANPD nº 15/2024. Divergência a resolver.
 - RF 4.3 · 0.4.1 "Vazamento por ferramenta externa": a Etapa 24 diz que a Portaria DG nº 227/2025 (art. 19) veda dados com restrição de acesso em nuvem pública; a Estratégia fala de portaria de dez/2025 que proíbe enviar dados pessoais a ferramentas de IA em nuvem pública sem autorização. Texto retirado até conferir a portaria.
+- RF 4.2 · 0.2.3 "Copyright Office": a fonte tem uma frase só, já usada em "autoria humana para o registro".
+- RF 4.2 · 0.4.1 "boa-fé e finalidade legítima": a fonte só nomeia o princípio.
+- RF 4.2 · 0.4.3 "precisão e confiabilidade", "segurança e privacidade" e "atualização contínua": só aparecem na lista dos seis critérios do Manual de Comunicação.
+- RF 4.2 · 0.6.1 "Princípios da OCDE para a IA", "Estratégia Brasileira de Inteligência Artificial" e "Resolução CNJ nº 615/2025": só citados como referência.
+- DA 2.2 · 0.2.1 "publicação em meio oficial", 0.4.0 "responsabilidade pessoal", 0.6.0 "órgão consultivo", 0.6.2 "de quem se omitiu": nada além do que outra chave ou a síntese já dizem.
+- DA 2.2 · 0.4.1 "complexidade da matéria": a fonte não diz em que análise a complexidade entra (Decreto 9.830, § 4º).
+- DA 2.2 · 0.6.1 "não sair no prazo": a fonte só diz que o parecer não saiu no prazo.
