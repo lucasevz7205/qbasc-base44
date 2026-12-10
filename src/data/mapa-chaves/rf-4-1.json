@@ -1,0 +1,315 @@
+{
+  "topico": "rf-4-1",
+  "versao": "2026-12-10",
+  "nos": {
+    "0.0": {
+      "t": "Conceitos e alcance da lei",
+      "prime": "vale para o poder público",
+      "chaves": [
+        "dado anonimizado",
+        "dado pseudonimizado",
+        "salvo reversão"
+      ]
+    },
+    "0.0.0": {
+      "t": "Definições do art. 5º aplicadas",
+      "prime": "pessoa natural identificada ou identificável",
+      "chaves": [
+        "Tratamento (art. 5º, X)",
+        "a voz gravada",
+        "não são só os deputados",
+        "toda operação feita com dados pessoais"
+      ]
+    },
+    "0.0.1": {
+      "t": "Alcance sobre o poder público",
+      "prime": "afasta a lei em poucas hipóteses",
+      "chaves": [
+        "Capítulo IV cuida do poder público",
+        "fins exclusivamente jornalísticos, artísticos ou acadêmicos",
+        "fins exclusivos de segurança pública"
+      ]
+    },
+    "0.0.2": {
+      "t": "Anonimização × pseudonimização",
+      "prime": "dado anonimizado não é dado pessoal",
+      "chaves": [
+        "O dado pseudonimizado continua pessoal",
+        "informação adicional mantida separadamente",
+        "esforços razoáveis",
+        "a própria fala pode reidentificar"
+      ]
+    },
+    "0.1": {
+      "t": "Princípios do art. 6º",
+      "prime": "boa-fé e dez princípios",
+      "chaves": [
+        "Mesmo sem consentimento",
+        "os princípios continuam valendo"
+      ]
+    },
+    "0.1.0": {
+      "t": "Limites do uso dos dados",
+      "prime": "propósitos legítimos, específicos, explícitos",
+      "chaves": [
+        "Necessidade: limitação ao mínimo necessário",
+        "tratamento posterior incompatível",
+        "compatível com as finalidades informadas",
+        "definir prazos de retenção"
+      ]
+    },
+    "0.1.1": {
+      "t": "Proteção e prestação de contas",
+      "prime": "Responsabilização e prestação de contas",
+      "chaves": [
+        "Não discriminação",
+        "informações claras, precisas e facilmente acessíveis",
+        "medidas para prevenir danos",
+        "acessos não autorizados"
+      ]
+    },
+    "0.1.2": {
+      "t": "Boa-fé e demais princípios",
+      "prime": "boa-fé, além dos dez princípios",
+      "chaves": [
+        "o livre acesso",
+        "a qualidade dos dados",
+        "exatidão e atualização"
+      ]
+    },
+    "0.2": {
+      "t": "Bases legais e regra pública",
+      "prime": "obrigação legal e na finalidade pública",
+      "chaves": [
+        "não em consentimento",
+        "regra própria do poder público",
+        "não é de uso livre"
+      ]
+    },
+    "0.2.0": {
+      "t": "Bases do art. 7º no registro",
+      "prime": "obrigação legal ou regulatória",
+      "chaves": [
+        "princípio da publicidade",
+        "sessões secretas têm ata lacrada",
+        "execução de políticas públicas",
+        "dez hipóteses"
+      ]
+    },
+    "0.2.1": {
+      "t": "Art. 23: tratamento pelo poder público",
+      "prime": "tratamento atenda à finalidade pública",
+      "chaves": [
+        "Lei de Acesso à Informação",
+        "indicação de um encarregado",
+        "hipóteses em que trata dados pessoais",
+        "veículos de fácil acesso"
+      ]
+    },
+    "0.2.2": {
+      "t": "Dispensa não é dispensa da lei",
+      "prime": "dispensa do consentimento não desobriga",
+      "chaves": [
+        "garantia dos direitos do titular",
+        "observância dos princípios gerais",
+        "interesse público que justificaram a disponibilização",
+        "tratamento posterior para novas finalidades"
+      ]
+    },
+    "0.3": {
+      "t": "Dados sensíveis e voz",
+      "prime": "voz usada como biometria",
+      "chaves": [
+        "conteúdo da fala",
+        "mais exigente que o art. 7º",
+        "opinião política do parlamentar"
+      ]
+    },
+    "0.3.0": {
+      "t": "Rol e duas portas",
+      "prime": "Dado pessoal sensível",
+      "chaves": [
+        "Porta 1, a voz como biometria",
+        "o conteúdo da fala",
+        "origem racial ou étnica",
+        "dado genético ou biométrico"
+      ]
+    },
+    "0.3.1": {
+      "t": "Voz gravada × impressão vocal",
+      "prime": "impressão vocal de cada orador",
+      "chaves": [
+        "Gravar e transcrever uma fala",
+        "inclui o dado biométrico",
+        "Não é texto da lei brasileira",
+        "Regulamento Geral de Proteção de Dados"
+      ]
+    },
+    "0.3.2": {
+      "t": "Art. 11: padrão mais exigente",
+      "prime": "consentimento específico e destacado",
+      "chaves": [
+        "indispensável para as finalidades",
+        "cumprimento de obrigação legal ou regulatória",
+        "padrão é mais exigente",
+        "dar publicidade à dispensa de consentimento"
+      ]
+    },
+    "0.3.3": {
+      "t": "Opinião política no plenário",
+      "prime": "opinião política é dado sensível",
+      "chaves": [
+        "se apoia em obrigação legal",
+        "pessoas que não são parlamentares",
+        "convidados, depoentes, servidores e terceiros citados",
+        "tornados encontráveis pela busca"
+      ]
+    },
+    "0.4": {
+      "t": "Agentes, nuvem e transferência",
+      "prime": "o órgão continua controlador",
+      "chaves": [
+        "fornecedor é operador",
+        "Portaria DG nº 227/2025",
+        "transferência internacional",
+        "IA em nuvem pública"
+      ]
+    },
+    "0.4.0": {
+      "t": "Controlador, operador, encarregado, ANPD",
+      "prime": "quem decide sobre o tratamento",
+      "chaves": [
+        "em nome do controlador",
+        "canal de comunicação com os titulares",
+        "Resolução CD/ANPD nº 18/2024",
+        "autarquia de natureza especial",
+        "art. 55-A da LGPD"
+      ]
+    },
+    "0.4.1": {
+      "t": "Contratar não transfere responsabilidade",
+      "prime": "o órgão continua controlador",
+      "chaves": [
+        "responde solidariamente",
+        "não de forma subsidiária",
+        "seguir as instruções do controlador",
+        "passa a responder como controlador",
+        "estar no contrato"
+      ]
+    },
+    "0.4.2": {
+      "t": "Portaria DG nº 227/2025",
+      "prime": "veda submeter dados pessoais",
+      "chaves": [
+        "IA em nuvem pública",
+        "Gestor de Dados e do Encarregado",
+        "Nuvem pública (art. 2º, XII)",
+        "Nuvem privada (art. 2º, XIII)",
+        "evitar o uso de dados pessoais"
+      ]
+    },
+    "0.4.3": {
+      "t": "Compartilhamento e transferência internacional",
+      "prime": "transferência internacional (art. 5º, XV)",
+      "chaves": [
+        "grau de proteção adequado",
+        "cláusulas contratuais específicas",
+        "autorização da autoridade nacional",
+        "Resolução CD/ANPD nº 19/2024",
+        "modelo de pesos abertos"
+      ]
+    },
+    "0.5": {
+      "t": "Direitos do titular e guarda",
+      "prime": "direito geral de apagar",
+      "chaves": [
+        "caminho regimental",
+        "guarda mínima",
+        "pedir revisão",
+        "Decisões tomadas só por máquina"
+      ]
+    },
+    "0.5.0": {
+      "t": "Direitos do art. 18",
+      "prime": "retificação da ata e errata",
+      "chaves": [
+        "confirmar a existência de tratamento",
+        "corrigir dados incompletos, inexatos ou desatualizados",
+        "Lei de Acesso à Informação",
+        "o registro é público"
+      ]
+    },
+    "0.5.1": {
+      "t": "Eliminação × conservação",
+      "prime": "direito geral de apagar",
+      "chaves": [
+        "art. 16 manda eliminar os dados",
+        "conservação para cumprir obrigação legal",
+        "desnecessários, excessivos",
+        "Esta é a linha mais cobrável",
+        "guarda-se o mínimo"
+      ]
+    },
+    "0.5.2": {
+      "t": "Decisões automatizadas: art. 20",
+      "prime": "revisão de decisões tomadas unicamente",
+      "chaves": [
+        "tratamento automatizado",
+        "a decisão final é humana",
+        "segredos comercial e industrial",
+        "informações claras e adequadas"
+      ]
+    },
+    "0.6": {
+      "t": "Segurança, incidentes, sanções, governança",
+      "prime": "dever de segurança",
+      "chaves": [
+        "desde a concepção do sistema",
+        "risco ou dano relevante",
+        "sanções aplicáveis a órgãos públicos",
+        "instrumentos de governança"
+      ]
+    },
+    "0.6.0": {
+      "t": "Segurança desde a concepção",
+      "prime": "desde a fase de concepção",
+      "chaves": [
+        "medidas de segurança, técnicas e administrativas",
+        "proteção de dados desde a concepção",
+        "acessos não autorizados"
+      ]
+    },
+    "0.6.1": {
+      "t": "Comunicação de incidentes",
+      "prime": "comunicar à autoridade nacional",
+      "chaves": [
+        "risco ou dano relevante",
+        "três dias úteis",
+        "Resolução CD/ANPD nº 15/2024",
+        "no mínimo, cinco anos",
+        "sem demora injustificada"
+      ]
+    },
+    "0.6.2": {
+      "t": "Sanções ao poder público",
+      "prime": "aplicam a entidades e órgãos públicos",
+      "chaves": [
+        "advertência, publicização da infração",
+        "As multas, dos incisos II e",
+        "não estão nessa lista",
+        "Resolução CD/ANPD nº 4/2023",
+        "suspensão do banco de dados"
+      ]
+    },
+    "0.6.3": {
+      "t": "Governança e lacunas da Câmara",
+      "prime": "instrumentos de governança",
+      "chaves": [
+        "Registro das operações de tratamento",
+        "Relatório de impacto à proteção de",
+        "Programa de governança e boas práticas",
+        "tratamento de alto risco"
+      ]
+    }
+  }
+}
