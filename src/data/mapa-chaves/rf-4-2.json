@@ -1,0 +1,355 @@
+{
+  "topico": "rf-4-2",
+  "versao": "2026-12-10",
+  "nos": {
+    "0.0": {
+      "t": "Lei 9.610/1998: o essencial",
+      "prime": "Protege as criações do espírito",
+      "chaves": [
+        "pessoa física criadora",
+        "atos oficiais",
+        "discursos de reuniões públicas"
+      ]
+    },
+    "0.0.0": {
+      "t": "O que a lei protege",
+      "prime": "obras intelectuais: criações do espírito",
+      "chaves": [
+        "O rol é exemplificativo",
+        "obras orais",
+        "Lei nº 9.609/1998",
+        "independe de registro"
+      ]
+    },
+    "0.0.1": {
+      "t": "Quem é autor",
+      "prime": "pessoa física criadora",
+      "chaves": [
+        "pessoa jurídica",
+        "apenas nos casos previstos na lei",
+        "não é coautor",
+        "fiscalizando ou dirigindo sua edição"
+      ]
+    },
+    "0.0.2": {
+      "t": "O que não se protege",
+      "prime": "não é objeto de proteção",
+      "chaves": [
+        "só a forma de expressão",
+        "ideias e estilo",
+        "textos de tratados ou convenções",
+        "atos oficiais"
+      ]
+    },
+    "0.0.3": {
+      "t": "Usos que não ofendem o direito",
+      "prime": "não constitui ofensa aos direitos autorais",
+      "chaves": [
+        "discursos pronunciados em reuniões públicas",
+        "estudo, crítica ou polêmica",
+        "indicando-se o nome do autor"
+      ]
+    },
+    "0.1": {
+      "t": "Direito autoral no registro parlamentar",
+      "prime": "registro oficial está fora da proteção",
+      "chaves": [
+        "Transcrever e revisar não geram autoria",
+        "o resumo é questão em aberto",
+        "protege a integridade da obra",
+        "exigência de fidelidade"
+      ]
+    },
+    "0.1.0": {
+      "t": "Discurso e Diário da Câmara",
+      "prime": "não há conflito",
+      "chaves": [
+        "pronunciados em reuniões públicas",
+        "não é ofensa",
+        "Diário da Câmara dos Deputados",
+        "fora da proteção"
+      ]
+    },
+    "0.1.1": {
+      "t": "Documentos oficiais da Casa",
+      "prime": "não são objeto de proteção",
+      "chaves": [
+        "atos oficiais",
+        "reproduzidos, citados e reutilizados",
+        "inclusive por IA",
+        "questão de interpretação",
+        "atas e pareceres"
+      ]
+    },
+    "0.1.2": {
+      "t": "Trabalho de quem registra",
+      "prime": "não gera autoria",
+      "chaves": [
+        "auxílio e acabamento",
+        "não fazem coautor",
+        "Redigir sumário ou resumo",
+        "questão em aberto",
+        "revisor não é dono do texto"
+      ]
+    },
+    "0.1.3": {
+      "t": "Fidelidade como direito moral",
+      "prime": "direitos morais, inalienáveis e irrenunciáveis",
+      "chaves": [
+        "integridade da obra",
+        "reputação ou honra",
+        "exigência de fidelidade",
+        "alterar o sentido do que disse"
+      ]
+    },
+    "0.2": {
+      "t": "Autoria do conteúdo gerado por IA",
+      "prime": "autor é a pessoa física criadora",
+      "chaves": [
+        "sistema de IA não é pessoa",
+        "uso da IA como instrumento",
+        "texto que sai pronto da máquina",
+        "não tem dispositivo sobre IA"
+      ]
+    },
+    "0.2.0": {
+      "t": "IA não é autora",
+      "prime": "não pode ser titular",
+      "chaves": [
+        "pessoa física criadora",
+        "não tem dispositivo sobre IA",
+        "entendimento predominante",
+        "quem digitou o comando"
+      ]
+    },
+    "0.2.1": {
+      "t": "Duas situações no debate",
+      "prime": "IA como instrumento",
+      "chaves": [
+        "escolhas criativas próprias",
+        "autor humano",
+        "sem contribuição criativa de ninguém",
+        "proteção autoral é duvidosa",
+        "contribuição criativa humana significativa"
+      ]
+    },
+    "0.2.2": {
+      "t": "Autoria × responsabilidade no serviço público",
+      "prime": "importa menos que a da responsabilidade",
+      "chaves": [
+        "O texto oficial é do órgão",
+        "Pode não haver autor",
+        "haver responsável",
+        "contrato de trabalho ou estatuto"
+      ]
+    },
+    "0.2.3": {
+      "t": "Panorama comparado",
+      "prime": "Panorama comparado",
+      "chaves": [
+        "autoria humana para o registro",
+        "Copyright Office",
+        "Regulamento (UE) 2024/1689",
+        "deveres de transparência",
+        "devem ser conferidas antes da prova"
+      ]
+    },
+    "0.3": {
+      "t": "Entrada e saída dos modelos",
+      "prime": "treinar um modelo com obras protegidas",
+      "chaves": [
+        "autorização e remuneração",
+        "PL nº 2.338/2023",
+        "projeto e não lei",
+        "quem publica responde",
+        "trechos parecidos com obras do treino"
+      ]
+    },
+    "0.3.0": {
+      "t": "Obras protegidas no treinamento",
+      "prime": "treinar um modelo com obras protegidas",
+      "chaves": [
+        "autorização e remuneração",
+        "em discussão no Congresso",
+        "grandes volumes de textos",
+        "não trata do tema"
+      ]
+    },
+    "0.3.1": {
+      "t": "PL nº 2.338/2023 (marco legal da IA)",
+      "prime": "Projeto em tramitação não é direito",
+      "chaves": [
+        "aprovado pelo Senado",
+        "titular possa proibir o uso",
+        "dever de informar os conteúdos protegidos",
+        "Aguardando Parecer",
+        "assegura remuneração"
+      ]
+    },
+    "0.3.2": {
+      "t": "O que sai do modelo",
+      "prime": "quem publica responde pelo que publica",
+      "chaves": [
+        "art. 46, III",
+        "reproduza obra alheia",
+        "risco autoral é menor",
+        "fidelidade, transparência e responsabilidade"
+      ]
+    },
+    "0.3.3": {
+      "t": "Cláusulas na contratação de IA",
+      "prime": "lição prática é contratual",
+      "chaves": [
+        "titularidade do conteúdo gerado",
+        "responsabilidade por eventual violação",
+        "usar os dados da instituição"
+      ]
+    },
+    "0.4": {
+      "t": "Normas de IA da Câmara",
+      "prime": "Política de Governança de IA",
+      "chaves": [
+        "Portaria DG nº 227/2025",
+        "primazia da decisão humana",
+        "quem publica responde",
+        "Ato da Mesa nº 225/2025",
+        "pelo art. 23 da Portaria"
+      ]
+    },
+    "0.4.0": {
+      "t": "Atos normativos da Casa",
+      "prime": "Política de Governança de IA",
+      "chaves": [
+        "Ato da Mesa nº 225/2025",
+        "Portaria DG nº 227/2025",
+        "princípios éticos aplicáveis",
+        "implementação de sistemas de IA"
+      ]
+    },
+    "0.4.1": {
+      "t": "Oito princípios do art. 4º",
+      "prime": "primazia da decisão humana",
+      "chaves": [
+        "boa-fé e finalidade legítima",
+        "privacidade e proteção de dados pessoais",
+        "supervisão contínua",
+        "respeito à propriedade intelectual",
+        "princípio central"
+      ]
+    },
+    "0.4.2": {
+      "t": "Regras operacionais da Portaria",
+      "prime": "usuários de IA generativa são responsáveis",
+      "chaves": [
+        "interagirem com agentes de IA",
+        "revisar os resultados",
+        "decisões automatizadas",
+        "Comitê de Ética no Uso da",
+        "sem revisão humana"
+      ]
+    },
+    "0.4.3": {
+      "t": "Manual de Comunicação e Ulysses",
+      "prime": "complementaridade e não substituição",
+      "chaves": [
+        "seis critérios",
+        "precisão e confiabilidade",
+        "segurança e privacidade",
+        "atualização contínua",
+        "programa Ulysses"
+      ]
+    },
+    "0.5": {
+      "t": "Deveres de quem gera conteúdo",
+      "prime": "sete deveres de quem gera conteúdo",
+      "chaves": [
+        "responder pelo conteúdo",
+        "conferir antes de usar",
+        "não fabricar",
+        "mnemônico RECITAR"
+      ]
+    },
+    "0.5.0": {
+      "t": "Deveres sobre o próprio conteúdo",
+      "prime": "Responder pelo conteúdo",
+      "chaves": [
+        "não é defesa",
+        "texto gerado é minuta",
+        "Não fabricar",
+        "Ser imparcial",
+        "mesmo critério e mesma medida"
+      ]
+    },
+    "0.5.1": {
+      "t": "Deveres perante o público e terceiros",
+      "prime": "Ser transparente",
+      "chaves": [
+        "informar que houve apoio de IA",
+        "Proteger dados e sigilo",
+        "Respeitar a obra alheia",
+        "mnemônico RECITAR"
+      ]
+    },
+    "0.5.2": {
+      "t": "Casos adequados",
+      "prime": "uso da IA como apoio",
+      "chaves": [
+        "confere contra o registro",
+        "assume o texto",
+        "decisão humana ao final",
+        "revistos por servidores"
+      ]
+    },
+    "0.5.3": {
+      "t": "Casos inadequados",
+      "prime": "Cinco casos são inadequados",
+      "chaves": [
+        "publicar o resumo gerado sem ler",
+        "fabricação de fala",
+        "falta atribuição",
+        "reescrita não é registro"
+      ]
+    },
+    "0.6": {
+      "t": "Riscos éticos e referências externas",
+      "prime": "riscos éticos próprios da IA generativa",
+      "chaves": [
+        "falsa autoridade do texto bem escrito",
+        "conteúdo sintético que imita pessoas",
+        "viés que parece neutro",
+        "conceitos que a banca cobra"
+      ]
+    },
+    "0.6.0": {
+      "t": "Quatro riscos da IA generativa",
+      "prime": "Falsa autoridade",
+      "chaves": [
+        "a fluência não prova nada",
+        "raiz da alucinação aceita",
+        "Conteúdo sintético que imita pessoas",
+        "Viés que parece neutro",
+        "complementaridade, não a substituição"
+      ]
+    },
+    "0.6.1": {
+      "t": "Princípios fora da Câmara",
+      "prime": "Recomendação da UNESCO",
+      "chaves": [
+        "Princípios da OCDE para a IA",
+        "Estratégia Brasileira de Inteligência Artificial",
+        "Resolução CNJ nº 615/2025",
+        "Resolução TSE nº 23.732/2024"
+      ]
+    },
+    "0.6.2": {
+      "t": "Pares e conceitos cobrados",
+      "prime": "Matriz FAT",
+      "chaves": [
+        "tríade clássica da ética algorítmica",
+        "explicabilidade é conseguir explicar",
+        "tramitação não é lei",
+        "maximiza a medida de desempenho"
+      ]
+    }
+  }
+}
