@@ -1506,6 +1506,8 @@ body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 .qb-orbit__key[data-state="faded"][data-active="true"] { opacity: 1; font-family: var(--font-body); letter-spacing: 0; }
 .qb-orbit__prime { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px 4px 8px; font: 650 12.5px/1.25 var(--font-body); color: var(--qb-gold-bright); background: var(--surface-veil); border: 1.5px solid var(--qb-gold-bright); }
 .qb-orbit__prime > svg { flex-shrink: 0; }
+.qb-prime-chain__flat { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.qb-prime-chain__flat > span { max-width: 200px; padding: 2px 8px; text-align: center; font: 650 12.5px/1.25 var(--font-body); letter-spacing: .01em; color: var(--qb-gold-bright); background: var(--surface); border-radius: 6px; }
 .qb-orbit__prime-text { fill: var(--qb-gold-bright); font-family: var(--font-body); font-weight: 650; letter-spacing: .01em; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; transition: opacity var(--dur-base); }
 .qb-orbit__key { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
 .qb-orbit__key[data-dragging="true"] { cursor: grabbing; animation: none; z-index: 2; border-color: var(--qb-gold-bright); box-shadow: var(--shadow-float), 0 0 0 3px var(--accent-line-soft); }
