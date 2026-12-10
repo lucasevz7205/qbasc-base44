@@ -6,167 +6,359 @@
       "t": "Quatro propriedades da informação",
       "prime": "quatro propriedades",
       "chaves": [
-        "Resolução CD/ANPD nº 15/2024",
-        "MP (Medida Provisória) nº 2.200-2/2001",
-        "Ato da Mesa nº 251/2026",
-        "autenticidade e integridade"
+        {
+          "texto": "Resolução CD/ANPD nº 15/2024",
+          "aprofundamento": "É a norma da ANPD que, como a PNSI, adota as quatro propriedades, e não só a tríade CID das normas ISO/IEC 27000. É nela que está a definição de incidente de segurança com dados pessoais, construída justamente sobre a violação de confidencialidade, integridade, disponibilidade ou autenticidade."
+        },
+        {
+          "texto": "MP (Medida Provisória) nº 2.200-2/2001",
+          "aprofundamento": "O art. 1º da MP instituiu a ICP-Brasil (Infraestrutura de Chaves Públicas Brasileira) para garantir a autenticidade, a integridade e a validade jurídica de documentos em forma eletrônica. Repare no que o dispositivo não lista: confidencialidade e disponibilidade ficam de fora, porque a infraestrutura serve à autoria e à inalterabilidade do documento. Um item inédito do material que reproduz esse teor do art. 1º tem gabarito certo."
+        },
+        {
+          "texto": "Ato da Mesa nº 251/2026",
+          "aprofundamento": "O art. 2º, VI, do Ato atribui ao Derep garantir a precisão do texto do registro oficial e responder por sua veracidade, integridade e autenticidade. A lista não coincide com a da PNSI: acrescenta precisão e veracidade e não menciona confidencialidade nem disponibilidade. E, diferentemente do decreto federal, que para a Câmara é só referência conceitual, aqui o dever é expresso e interno."
+        },
+        {
+          "texto": "autenticidade e integridade",
+          "aprofundamento": "São o ponto comum entre a norma da ICP-Brasil e a norma interna da Câmara, porque são elas que sustentam o valor do registro como prova. A Estratégia diz o mesmo: no Legislativo, integridade e autenticidade pesam mais, já que o áudio e as notas são registros oficiais, com valor de prova. Não troque uma pela outra: integridade pergunta se o conteúdo mudou; autenticidade, se a origem é a declarada."
+        }
       ]
     },
     "0.0.0": {
       "t": "Propriedades e pergunta-chave",
       "prime": "Quatro propriedades",
       "chaves": [
-        "acessível a quem tem direito",
-        "sem alteração indevida",
-        "só tem acesso quem está autorizado",
-        "vem de quem diz vir"
+        {
+          "texto": "acessível a quem tem direito",
+          "aprofundamento": "É a disponibilidade: não basta a informação existir, ela precisa abrir para quem tem direito no momento em que é necessária. A Estratégia a considera crítica para a transmissão ao vivo e para o cumprimento de prazos de publicação. Pegadinha do material: tratar a disponibilidade como questão de desempenho, e não de segurança; áudio que não abre no dia da revisão é falha de segurança."
+        },
+        {
+          "texto": "sem alteração indevida",
+          "aprofundamento": "É a integridade, e cortar um trecho do áudio já a compromete, ainda que o resto do arquivo continue acessível. O controle que a detecta é a função de resumo, que gera um valor diferente se o arquivo mudar. Pegadinha de item inédito do material: afirmar que a supressão de trecho do áudio original afetou só a disponibilidade; a alteração indevida atinge a integridade e compromete a autenticidade do registro."
+        },
+        {
+          "texto": "só tem acesso quem está autorizado",
+          "aprofundamento": "É a confidencialidade, que uma questão Cebraspe definiu como a capacidade de garantir que o nível necessário de sigilo seja aplicado aos dados, prevenindo a divulgação não autorizada. Ela importa mesmo num parlamento de sessões públicas, porque há reuniões reservadas e sessões secretas previstas nos regimentos. Pegadinha do material: dar à integridade a definição de acesso restrito a pessoas autorizadas; essa definição é da confidencialidade."
+        },
+        {
+          "texto": "vem de quem diz vir",
+          "aprofundamento": "É a autenticidade, a propriedade que pergunta pela origem: a procedência declarada é a verdadeira. Não se confunde com o não repúdio, que impede o autor de negar que foi ele e é associado à assinatura digital. Com a voz sintética, a autenticidade da gravação ganhou importância, e a resposta institucional passou a ser a cadeia de custódia."
+        }
       ]
     },
     "0.0.1": {
       "t": "Formulações normativas e técnicas",
       "prime": "Política Nacional de Segurança da Informação",
       "chaves": [
-        "Decreto nº 12.572, de 4/8/2025",
-        "Revogou expressamente o Decreto nº 9.637/2018",
-        "tríade CID",
-        "não repúdio",
-        "ISO/IEC 27000"
+        {
+          "texto": "Decreto nº 12.572, de 4/8/2025",
+          "aprofundamento": "Pelo art. 1º, a PNSI tem a finalidade de assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade da informação no País, no âmbito da administração pública federal. Por se dirigir à administração federal, o decreto não vincula diretamente a Câmara, para a qual vale como referência conceitual das quatro propriedades."
+        },
+        {
+          "texto": "Revogou expressamente o Decreto nº 9.637/2018",
+          "aprofundamento": "O Decreto nº 9.637/2018 trazia a mesma lista de propriedades e foi revogado pelo art. 12, I, do Decreto nº 12.572/2025. Como a lista não mudou, o ponto sensível não são as propriedades, mas a referência normativa: o material adverte que item que cite o decreto de 2018 como vigente está desatualizado."
+        },
+        {
+          "texto": "tríade CID",
+          "aprofundamento": "É a formulação clássica das normas ISO/IEC 27000: confidencialidade, integridade e disponibilidade. O gabarito do material descreve as quatro propriedades da PNSI exatamente como a tríade CID das normas ISO mais a autenticidade. Pegadinha do material: afirmar que a tríade está errada porque faltou a autenticidade; ela é formulação clássica, e as outras propriedades são adicionais."
+        },
+        {
+          "texto": "não repúdio",
+          "aprofundamento": "Também chamado de irretratabilidade, é a garantia de que quem assinou não pode negar a autoria. Na tabela da Estratégia, a pergunta-chave é se o autor pode negar, e os controles típicos são a assinatura digital e as trilhas de auditoria. Não o confunda com a autenticidade: esta diz que a origem é a declarada; o não repúdio impede o autor de negar que foi ele."
+        },
+        {
+          "texto": "ISO/IEC 27000",
+          "aprofundamento": "Designa as normas técnicas de segurança da informação, que não são lei nem decreto: o material segue o seu vocabulário, mas não transcreve norma técnica. Por isso a mesma matéria aparece com três propriedades nas normas técnicas e com quatro na PNSI e na Resolução CD/ANPD nº 15/2024, formulações diferentes e compatíveis."
+        }
       ]
     },
     "0.0.2": {
       "t": "Documento eletrônico e fé pública",
       "prime": "fé pública",
       "chaves": [
-        "se presumem verdadeiras",
-        "Lei nº 14.063/2020",
-        "Só a qualificada usa certificado ICP-Brasil",
-        "assinatura digital",
-        "Ato da Mesa nº 251/2026"
+        {
+          "texto": "se presumem verdadeiras",
+          "aprofundamento": "O art. 10, § 1º, da MP da ICP-Brasil faz a presunção recair sobre as declarações constantes de documentos eletrônicos produzidos com certificação da ICP-Brasil, e em relação aos signatários. O requisito é a certificação ICP-Brasil, que, na classificação da Lei nº 14.063/2020, é o traço da assinatura qualificada."
+        },
+        {
+          "texto": "Lei nº 14.063/2020",
+          "aprofundamento": "A lei organiza as assinaturas eletrônicas em três níveis: simples, avançada e qualificada. Ela convive com a MP da ICP-Brasil: a MP institui a infraestrutura de chaves públicas, e a lei faz do certificado dessa infraestrutura o traço que distingue a assinatura qualificada."
+        },
+        {
+          "texto": "Só a qualificada usa certificado ICP-Brasil",
+          "aprofundamento": "A palavra decisiva é “só”: dos três níveis, simples e avançada não usam certificado da ICP-Brasil. A qualificada é obrigatória nos atos que a lei indica, e é ela que se liga à presunção de veracidade das declarações em documentos com certificação ICP-Brasil."
+        },
+        {
+          "texto": "assinatura digital",
+          "aprofundamento": "É a técnica, baseada em criptografia de chave pública, que diz quem assinou e acusa qualquer alteração posterior. Em relação à função de resumo, ela acrescenta a identificação de quem assinou: o resumo verifica a integridade; a assinatura verifica integridade e autoria."
+        },
+        {
+          "texto": "Ato da Mesa nº 251/2026",
+          "aprofundamento": "Ao dar ao Derep o dever de garantir integridade e autenticidade do registro oficial, o Ato liga essas propriedades a três efeitos: fé pública, transparência ativa e segurança jurídica. Ainda assim, o material não localizou em fonte confiável o uso de assinatura digital nas notas e no Diário, de modo que não convém presumir que o registro da Câmara é assinado digitalmente."
+        }
       ]
     },
     "0.0.3": {
       "t": "Dever de segurança na LGPD",
       "prime": "dever de segurança",
       "chaves": [
-        "medidas técnicas e administrativas",
-        "mesmo após o término",
-        "segurança desde a concepção",
-        "Segurança não é só tecnologia"
+        {
+          "texto": "medidas técnicas e administrativas",
+          "aprofundamento": "O art. 46 da LGPD exige os dois tipos de medida, e a lista de riscos que elas devem cobrir alcança mais de uma propriedade. Acesso não autorizado e comunicação indevida tocam a confidencialidade; alteração, a integridade; destruição e perda, a disponibilidade."
+        },
+        {
+          "texto": "mesmo após o término",
+          "aprofundamento": "O art. 47 estende o dever de segurança aos agentes de tratamento e a qualquer pessoa que intervenha em uma fase do tratamento, inclusive depois que ele termina. No pipeline, conversa com a etapa de guarda e descarte, em que o risco são cópias esquecidas em servidores. A Cebraspe (SEFAZ-AL, 2021) julgou certo item com esse teor."
+        },
+        {
+          "texto": "segurança desde a concepção",
+          "aprofundamento": "Vem do art. 49 da LGPD, que manda estruturar os sistemas para atender aos requisitos de segurança: a proteção entra no projeto, antes de o sistema operar. No material, é a prevenção que vale antes do incidente; depois dele, o que permite saber o que foi acessado e por quem é a trilha de auditoria."
+        },
+        {
+          "texto": "Segurança não é só tecnologia",
+          "aprofundamento": "No pipeline, o vazamento por ferramenta externa mostra por quê: ele nasce de conduta humana, não de falha técnica, e só regra e treinamento o previnem. Pegadinha de item inédito do material: dizer que a segurança do pipeline depende exclusivamente de recursos tecnológicos, sendo irrelevante o treinamento; o advérbio “exclusivamente” torna o item errado."
+        }
       ]
     },
     "0.1": {
       "t": "Pipeline, etapa por etapa",
       "prime": "caminho do dado",
       "chaves": [
-        "risco típico",
-        "propriedade ameaçada",
-        "organização em etapas"
+        {
+          "texto": "risco típico",
+          "aprofundamento": "No quadro do material, cada etapa (captação, transmissão, processamento, armazenamento, revisão e edição, publicação, guarda e descarte) recebe o seu risco, como a interceptação na transmissão ou a publicação de versão errada. Estudar pelo risco ajuda a escolher o controle, e a Estratégia resume que cada etapa tem ameaça e controle próprios, sendo a segurança do pipeline tão forte quanto o elo mais fraco."
+        },
+        {
+          "texto": "propriedade ameaçada",
+          "aprofundamento": "O armazenamento é a única etapa que põe em jogo as quatro propriedades de uma vez, porque ali somam-se acesso indevido, alteração e perda. Nas demais aparecem pares, como confidencialidade e integridade na transmissão, ou integridade e autenticidade na revisão e na publicação, e a captação ameaça só a confidencialidade."
+        },
+        {
+          "texto": "organização em etapas",
+          "aprofundamento": "Parte da definição de pipeline adotada no material: a sequência encadeada de etapas pelas quais o dado passa. O próprio material avisa que a divisão é dele, e a Estratégia usa um recorte próximo, que começa pelas ameaças na captura."
+        }
       ]
     },
     "0.1.0": {
       "t": "Captação, transmissão e processamento",
       "prime": "áudio retido ou reutilizado",
       "chaves": [
-        "microfone aberto",
-        "interceptação no caminho",
-        "confidencialidade e integridade",
-        "falha do serviço"
+        {
+          "texto": "microfone aberto",
+          "aprofundamento": "O risco da captação é o microfone registrar o que não devia, como conversa reservada, ou haver gravação sem autorização, e a propriedade atingida é a confidencialidade. Na captura, a Estratégia lista ainda a interceptação do sinal, a gravação clandestina e a injeção de áudio no sistema de som."
+        },
+        {
+          "texto": "interceptação no caminho",
+          "aprofundamento": "É o risco da transmissão, quando o áudio segue para servidores internos ou de terceiro, e a Estratégia a mitiga com TLS. Item inédito do material: áudio de reunião reservada que trafegou sem criptografia e foi capturado comprometeu a confidencialidade, que a criptografia em trânsito tenderia a evitar (certo). A cifra não impede a interceptação, mas impede a leitura do conteúdo."
+        },
+        {
+          "texto": "confidencialidade e integridade",
+          "aprofundamento": "É o par que a transmissão põe em jogo: quem intercepta pode ler o áudio ou alterá-lo no caminho. Por isso a criptografia em trânsito (exemplo, TLS 1.3) aparece como controle desse mesmo par, que também é o protegido pelo controle de acesso por papéis, ao definir quem pode ver e quem pode alterar."
+        },
+        {
+          "texto": "falha do serviço",
+          "aprofundamento": "No processamento, o serviço que transcreve pode simplesmente falhar, e isso atinge a disponibilidade, não o sigilo. Na Estratégia, os controles de disponibilidade são redundância, backups e plano de continuidade."
+        }
       ]
     },
     "0.1.1": {
       "t": "Armazenamento, revisão, publicação e guarda",
       "prime": "as quatro propriedades",
       "chaves": [
-        "acesso indevido, alteração ou perda",
-        "alteração sem registro",
-        "texto adulterado ou versão errada",
-        "cópias esquecidas em servidores"
+        {
+          "texto": "acesso indevido, alteração ou perda",
+          "aprofundamento": "Cada parte do risco pede um controle próprio: contra o acesso, criptografia em repouso e controle de acesso; contra a alteração, verificação de integridade; contra a perda, cópia de segurança. A Estratégia detalha o armazenamento com arquivos cifrados em repouso, por exemplo com AES-256, chaves gerenciadas em serviço de gestão de chaves e backups isolados e testados."
+        },
+        {
+          "texto": "alteração sem registro",
+          "aprofundamento": "Na revisão e edição, o risco é o texto mudar sem que fique registrado quem mudou, o que afeta integridade e autenticidade. O controle é a trilha de auditoria, que registra quem acessou, editou ou aprovou cada versão, e a Estratégia acrescenta a segregação de funções entre quem edita e quem aprova."
+        },
+        {
+          "texto": "texto adulterado ou versão errada",
+          "aprofundamento": "É o risco da publicação, quando o texto vai ao portal e ao Diário; na Câmara, o texto integral das sessões vai ao Diário da Câmara dos Deputados. Para essa fase, a Estratégia indica como controles a revisão humana, a assinatura dos documentos oficiais e as trilhas de auditoria."
+        },
+        {
+          "texto": "cópias esquecidas em servidores",
+          "aprofundamento": "É o risco da guarda e descarte: subprodutos que sobram depois do uso, como áudio bruto e versões intermediárias, continuam em servidores e podem vazar. Por isso a Estratégia pede política de retenção e descarte, que defina por quanto tempo o áudio bruto e as versões intermediárias são mantidos e como são eliminados de forma segura."
+        }
       ]
     },
     "0.1.2": {
       "t": "Pontos críticos do fluxo",
       "prime": "O áudio é a prova",
       "chaves": [
-        "áudio alterado contamina tudo",
-        "O rascunho também é informação",
-        "destruir o conteúdo do meio magnético",
-        "não apenas deletar"
+        {
+          "texto": "áudio alterado contamina tudo",
+          "aprofundamento": "Como o texto é conferido contra o áudio, um áudio alterado faz a revisão conferir o texto contra uma referência falsa, e o erro passa adiante sem ser percebido. O mnemônico do material resume a regra: o áudio é a prova e guarda-se sem tocar."
+        },
+        {
+          "texto": "O rascunho também é informação",
+          "aprofundamento": "Por isso a confidencialidade alcança o material ainda não revisado: no quadro das propriedades, o rascunho não circula. No caso de reunião reservada, a Portaria DG nº 227/2025 inclui expressamente as minutas de documentos com restrição de acesso entre os dados que não podem ser tratados em nuvem pública."
+        },
+        {
+          "texto": "destruir o conteúdo do meio magnético",
+          "aprofundamento": "A recomendação vale para meio magnético reutilizável retirado da organização: o conteúdo deve ser destruído, de modo que não possa ser recuperado. No pipeline, aplica-se às mídias com gravações de sessões e rascunhos, na etapa de guarda e descarte, e vem de comentário de questão da ABIN (2018) sobre a ISO 27002."
+        },
+        {
+          "texto": "não apenas deletar",
+          "aprofundamento": "Deletar não basta porque a exclusão simples deixa os dados recuperáveis. É a pegadinha da questão Cebraspe sobre o tema: o item recomendava que o conteúdo magnético da mídia removível retirada da organização fosse deletado, e o verbo é o que o torna errado."
+        }
       ]
     },
     "0.2": {
       "t": "Controles técnicos",
       "prime": "controle protege uma ou mais propriedades",
       "chaves": [
-        "ISO/IEC 27001 e 27002",
+        {
+          "texto": "ISO/IEC 27001 e 27002",
+          "aprofundamento": "São as normas cujo vocabulário o material segue para definir os controles, na edição de 2022, e a 27701 estende o sistema de gestão à privacidade. A Cebraspe (STJ, 2018) julgou errado item segundo o qual os controles da 27002 não lidam com a informação processada em teletrabalho, porque a norma tem controles específicos para o trabalho remoto."
+        },
         "edição de 2022",
-        "conhecimento consolidado de segurança da informação"
+        {
+          "texto": "conhecimento consolidado de segurança da informação",
+          "aprofundamento": "A expressão indica a natureza das definições dos controles: são o entendimento estável da área, e não texto de lei ou transcrição de norma. O material usa a mesma ressalva para as ameaças de IA, enquanto as regras de sigilo do capítulo vêm de dispositivos normativos, como o Regimento Interno e a LAI."
+        }
       ]
     },
     "0.2.0": {
       "t": "Criptografia",
       "prime": "Criptografia em trânsito",
       "chaves": [
-        "Criptografia em repouso",
-        "TLS 1.3",
-        "não autenticação",
-        "assinar com a chave privada",
-        "chave pública"
+        {
+          "texto": "Criptografia em repouso",
+          "aprofundamento": "O mnemônico do material ajuda a separar os momentos: trânsito é estrada, repouso é cofre, e há criptografia para os dois. Pegadinha do material: dizer que a criptografia em trânsito protege o dado armazenado; ela protege o que trafega, e para o guardado existe a criptografia em repouso, com o AES-256 como exemplo."
+        },
+        {
+          "texto": "TLS 1.3",
+          "aprofundamento": "É o exemplo de protocolo de criptografia em trânsito, e a Estratégia lembra que, para áudio em tempo real, entra também o SRTP. Por ser de trânsito, não serve para o que está gravado: em questão comentada da Estratégia, é errada a alternativa que atribui ao TLS 1.3 a integridade dos arquivos gravados em disco."
+        },
+        {
+          "texto": "não autenticação",
+          "aprofundamento": "Ao cifrar com a chave pública do destinatário, só ele, com a chave privada, consegue ler a mensagem: há confidencialidade. Como qualquer pessoa conhece a chave pública, isso não prova quem enviou, e a Cebraspe (CGE-PI, 2015) julgou certo o item que dizia exatamente isso."
+        },
+        {
+          "texto": "assinar com a chave privada",
+          "aprofundamento": "Para provar a origem, o caminho é o inverso do sigilo: a autenticação exige assinatura com a chave privada do emissor, que só ele detém. É o fundamento da certificação digital da ICP-Brasil, que tem como base conceitual a criptografia assimétrica, de par de chaves."
+        },
+        {
+          "texto": "chave pública",
+          "aprofundamento": "A premissa de segurança cobrada pela Cebraspe (ANATEL, 2014) é que conhecer o algoritmo, uma das chaves e amostras de texto cifrado seja, em conjunto, insuficiente para determinar a outra chave. Pegadinha de questão do TCE-ES: trocar as famílias, pois RSA e curvas elípticas são assimétricos, e DES e AES são simétricos."
+        }
       ]
     },
     "0.2.1": {
       "t": "Acesso e identidade",
       "prime": "Mínimo privilégio",
       "chaves": [
-        "Controle de acesso por papéis",
-        "a menos que expressamente permitido",
-        "Autenticação forte (MFA)",
-        "Autenticação confirma quem é"
+        {
+          "texto": "Controle de acesso por papéis",
+          "aprofundamento": "No RBAC, as permissões são atribuídas às funções que o usuário desempenha, e não a pessoas isoladas, como explica comentário de questão Cebraspe (TCE-RO, 2019). É o que permite a um sistema de busca ou de perguntas e respostas recuperar apenas o que cada usuário tem direito de ver. Protege ao mesmo tempo a confidencialidade, ao definir quem vê, e a integridade, ao definir quem altera."
+        },
+        {
+          "texto": "a menos que expressamente permitido",
+          "aprofundamento": "É a premissa de política de acesso pela qual o silêncio equivale a proibição: só vale o que foi expressamente permitido. A Cebraspe (ABIN, 2018) julgou certo item com esse teor, e o material a liga ao mínimo privilégio, que no pipeline impede que o áudio sigiloso chegue a quem não deve."
+        },
+        {
+          "texto": "Autenticação forte (MFA)",
+          "aprofundamento": "Em questão Cebraspe (PG-DF, 2021), CPF e senha somados a código enviado ao celular caracterizam a autenticação de dois fatores (2FA), forma de autenticação forte. A senha é algo que se sabe, e o código no celular, algo que se possui; as alternativas biometria, Kerberos, OAuth2 e OpenID não descreviam o mecanismo."
+        },
+        {
+          "texto": "Autenticação confirma quem é",
+          "aprofundamento": "Autenticação e autorização respondem a perguntas diferentes: a primeira confirma a identidade; a segunda define o que a pessoa pode fazer. Por isso o MFA é controle de autenticação, que protege a autenticidade de quem age. Pegadinha do material: tratar autenticação e autorização como sinônimos."
+        }
       ]
     },
     "0.2.2": {
       "t": "Integridade e rastreabilidade",
       "prime": "Função de resumo",
       "chaves": [
-        "Assinatura digital liga o documento",
-        "Trilha de auditoria registra quem fez",
-        "Senha compartilhada destrói a trilha",
-        "Cifrar não é verificar"
+        {
+          "texto": "Assinatura digital liga o documento",
+          "aprofundamento": "Aplicada ao áudio, a Estratégia combina assinatura e resumo: calcula-se o hash na captura, assina-se esse hash com carimbo do tempo e compara-se o hash recalculado no arquivamento. Assinar o hash e associá-lo ao carimbo do tempo prova quem gerou o registro e quando, formando uma cadeia de custódia verificável."
+        },
+        {
+          "texto": "Trilha de auditoria registra quem fez",
+          "aprofundamento": "É a memória das ações no sistema: sem ela, depois de um incidente, não há como saber o que foi acessado nem por quem. Pegadinha de item inédito do material: definir a trilha de auditoria como a seleção, por amostragem, de textos para aferir a qualidade; isso é a auditoria de amostras, e a trilha registra quem fez o quê, e quando."
+        },
+        {
+          "texto": "Senha compartilhada destrói a trilha",
+          "aprofundamento": "Com conta compartilhada, o sistema continua registrando cada modificação, mas não diz qual das pessoas a fez, porque a identificação individual é condição da trilha. Pegadinha de item inédito do material: dois servidores usam a mesma conta e senha, e o item afirma que a rastreabilidade permanece preservada porque o sistema segue registrando; está errado."
+        },
+        {
+          "texto": "Cifrar não é verificar",
+          "aprofundamento": "O hash recalculado sobre os mesmos dados dá sempre o mesmo resumo; se divergir, o conjunto foi alterado, e é isso que garante a integridade, como cobrou a Cebraspe (TRE-RS, 2015). Pegadinha já cobrada pela Cebraspe: atribuir ao hash bidirecionalidade e tamanho variável, quando ele é unidirecional e produz saída de tamanho fixo. A Estratégia resume os papéis: a cifragem esconde o conteúdo; o hash denuncia qualquer alteração."
+        }
       ]
     },
     "0.3": {
       "t": "Controles organizacionais e nuvem",
       "prime": "O órgão continua responsável pelos dados",
       "chaves": [
-        "escolha do local de processamento",
-        "medidas técnicas"
+        {
+          "texto": "escolha do local de processamento",
+          "aprofundamento": "É decidir onde a IA roda, se em nuvem de terceiro ou no próprio órgão, e a Estratégia a chama de primeira decisão do processamento. Executar modelos de pesos abertos na infraestrutura própria dá mais controle sobre os dados, enquanto a nuvem exige atenção a contratos e à localização dos servidores."
+        },
+        {
+          "texto": "medidas técnicas",
+          "aprofundamento": "São os controles tecnológicos do capítulo, como criptografia, controle de acesso, autenticação, trilha de auditoria, função de resumo e assinatura digital. O bloco de controles organizacionais mostra que elas não bastam, e o exemplo mais claro é o treinamento, que ensina as pessoas a reconhecer riscos e a seguir as regras e protege todas as propriedades."
+        }
       ]
     },
     "0.3.0": {
       "t": "Controles de gestão",
       "prime": "Cópia de segurança",
       "chaves": [
-        "regra 3-2-1",
-        "Segregação de ambientes",
-        "Gestão de fornecedores",
-        "teste de restauração"
+        {
+          "texto": "regra 3-2-1",
+          "aprofundamento": "A regra 3-2-1 pede três cópias, em dois tipos de mídia, com uma fora do local, de modo que a perda de um servidor ou de uma mídia não leve o acervo junto. A Estratégia descreve a mesma preocupação como backups isolados e testados."
+        },
+        {
+          "texto": "Segregação de ambientes",
+          "aprofundamento": "Aplicada ao pipeline sigiloso, significa manter áudio e texto sigilosos em ambiente separado, com acesso restrito e registrado. O controle se apoia em outros: o acesso restrito remete ao controle de acesso, e o registro, à trilha de auditoria."
+        },
+        {
+          "texto": "Gestão de fornecedores",
+          "aprofundamento": "É o controle que transforma as exigências de segurança em obrigação do contratado, cobrindo guarda, uso e eliminação dos dados. Entre as cláusulas, a Estratégia destaca as que proíbam o uso dos dados para treinar modelos do fornecedor."
+        },
+        {
+          "texto": "teste de restauração",
+          "aprofundamento": "Cópia que não se testa pode falhar justamente quando for necessária, e por isso a cópia de segurança inclui o teste de restauração. Item inédito do material: cópias dos áudios em local distinto do servidor principal, com restauração testada periodicamente, contribuem para a disponibilidade (certo)."
+        }
       ]
     },
     "0.3.1": {
       "t": "Nuvem de terceiro × execução local",
       "prime": "não transfere a responsabilidade",
       "chaves": [
-        "transferência internacional",
-        "Execução no próprio órgão",
-        "retenção, reutilização, acesso por terceiros",
-        "controlador dos dados"
+        {
+          "texto": "transferência internacional",
+          "aprofundamento": "Ocorre quando o processamento em nuvem leva os dados a servidores fora do país. A Estratégia lembra que servidores no exterior atraem a transferência internacional, regida pelo art. 33 da LGPD, e pede atenção à localização dos servidores no contrato."
+        },
+        {
+          "texto": "Execução no próprio órgão",
+          "aprofundamento": "É a alternativa que o material reserva ao áudio secreto: serviço externo de transcrição não é lugar para ele, e a execução no próprio órgão existe para isso. A etapa sobre ferramentas acrescenta que sigilo forte e volume alto e constante favorecem a execução local, e que modelo aberto não implica execução local."
+        },
+        {
+          "texto": "retenção, reutilização, acesso por terceiros",
+          "aprofundamento": "São riscos de confidencialidade que nascem de o áudio sair do órgão, e aparecem já no processamento, com o áudio retido ou reutilizado pelo fornecedor. A etapa sobre ferramentas registra, como exemplo, que na API da OpenAI os dados não são usados para treinar ou melhorar os modelos, salvo adesão do cliente."
+        },
+        {
+          "texto": "controlador dos dados",
+          "aprofundamento": "Na Estratégia, a casa legislativa é a controladora, e o fornecedor de ASR, LLM ou nuvem é operador. O contrato define obrigações, mas não transfere a responsabilidade. Pegadinha do material: dizer que, na nuvem, a segurança passa a ser problema do fornecedor; o órgão continua responsável."
+        }
       ]
     },
     "0.4": {
       "t": "Ameaças próprias da IA",
       "prime": "A IA soma as suas",
       "chaves": [
-        "ameaças clássicas",
-        "OWASP Top 10",
+        {
+          "texto": "ameaças clássicas",
+          "aprofundamento": "São as ameaças que existem em qualquer sistema, como interceptação, acesso indevido, alteração e perda, e a IA não as elimina: soma as suas. Por isso a defesa contra ameaças de IA reaproveita controles clássicos, e a Estratégia lista menor privilégio, validação da saída, revisão humana e trilhas de auditoria como defesa em profundidade."
+        },
+        {
+          "texto": "OWASP Top 10",
+          "aprofundamento": "É a lista de riscos para aplicações com modelos de linguagem que o material acompanha nas definições de ameaças, sem transcrevê-la. Segundo a Estratégia, a injeção de prompt é o risco número 1 dessa lista."
+        },
         "NIST AI Risk Management Framework"
       ]
     },
@@ -174,10 +366,22 @@
       "t": "Ataques à entrada e ao treino",
       "prime": "Injeção de prompt",
       "chaves": [
-        "injeção indireta",
-        "Áudio adversarial",
-        "Envenenamento de dados",
-        "ataca o treino"
+        {
+          "texto": "injeção indireta",
+          "aprofundamento": "Na modalidade indireta, a instrução maliciosa não vem do usuário do sistema, mas do conteúdo processado, como a fala transcrita que chega ao modelo misturada ao texto que ele deveria só resumir. No exemplo da Estratégia, alguém dita ao microfone uma ordem para o assistente registrar que o projeto foi aprovado por unanimidade, e o modelo que resume a sessão pode obedecer. Pegadinha do material: dizer que fala transcrita não pode conter comando para um modelo; pode, e é a injeção de prompt por via do áudio."
+        },
+        {
+          "texto": "Áudio adversarial",
+          "aprofundamento": "No pipeline, o efeito é o texto sair diferente do que se ouve, sem que a manipulação seja percebida. Distingue-se da injeção de prompt pelo alvo e pelo meio: a injeção engana o modelo de linguagem com texto em forma de comando; o áudio adversarial engana o reconhecedor com som manipulado."
+        },
+        {
+          "texto": "Envenenamento de dados",
+          "aprofundamento": "Na definição da Estratégia, contaminam-se os dados para induzir comportamentos indesejados no sistema. Pegadinha do material: dizer que áudio adversarial e envenenamento de dados são o mesmo ataque; um atinge a entrada, o outro, o treino."
+        },
+        {
+          "texto": "ataca o treino",
+          "aprofundamento": "É o traço que separa o envenenamento do áudio adversarial: um age antes, nos dados com que o sistema aprende ou se adapta; o outro, na hora do uso, sobre a entrada. Repare no “ou de adaptação”: não é preciso mexer no treino original, pois listas de termos ou corpos de texto adulterados já pioram o sistema."
+        }
       ]
     },
     "0.4.1": {
@@ -185,60 +389,126 @@
       "prime": "Áudio sintético",
       "chaves": [
         "Vazamento por ferramenta externa",
-        "Dependência de fornecedor",
-        "Ameaça a autenticidade da fonte"
+        {
+          "texto": "Dependência de fornecedor",
+          "aprofundamento": "É risco de disponibilidade que não depende de ataque: basta o fornecedor mudar, falhar ou descontinuar o serviço. Na comparação de ferramentas, o material avisa que os detalhes dos serviços mudam, e que estáveis são a natureza da ferramenta e a possibilidade de execução local."
+        },
+        {
+          "texto": "Ameaça a autenticidade da fonte",
+          "aprofundamento": "Com deepfakes de voz é possível fabricar áudios falsos e apresentá-los como registro de fala real: o dano está na origem, não no texto em si. Pegadinha do material: dizer que a voz sintética não ameaça o registro escrito, ou que não representa risco porque a transcrição lida apenas com texto; ela ameaça a autenticidade da fonte."
+        }
       ]
     },
     "0.4.2": {
       "t": "Defesas institucionais",
       "prime": "cadeia de custódia",
       "chaves": [
-        "Dado não é instrução",
-        "A saída é conferida",
-        "validação humana",
-        "origem desconhecida não é registro",
-        "hash assinado"
+        {
+          "texto": "Dado não é instrução",
+          "aprofundamento": "Na prática, a Estratégia descreve o princípio como delimitar, no prompt, a transcrição como conteúdo a ser resumido e instruir o modelo a ignorar ordens presentes nela. Um item inédito do material o cobra como certo: convém que o sistema separe as instruções do operador do conteúdo a ser processado."
+        },
+        {
+          "texto": "A saída é conferida",
+          "aprofundamento": "Conferir a saída inclui validar o resumo contra fontes estruturadas, como o painel de votação, que registra o resultado oficial. A medida se completa com o privilégio mínimo do modelo: ele não deve ter permissão para publicar sozinho."
+        },
+        {
+          "texto": "validação humana",
+          "aprofundamento": "Nenhuma das mitigações contra a injeção de prompt é infalível isoladamente, e por isso a revisão humana antes da publicação é a última camada de uma defesa em profundidade. O princípio de fundo é o humano no circuito: a IA gera a minuta, e servidores conferem antes da aprovação."
+        },
+        {
+          "texto": "origem desconhecida não é registro",
+          "aprofundamento": "A regra transforma a autenticidade em critério de procedência: vale como registro o áudio captado pelo sistema da Casa, não qualquer gravação que circule. Por isso o gabarito de item inédito do material liga a ameaça da gravação falsa apresentada como registro à importância da cadeia de custódia do áudio oficial."
+        },
+        {
+          "texto": "hash assinado",
+          "aprofundamento": "Em questão da Estratégia sobre áudio que uma assembleia alega ser deepfake, a medida técnica correta é comparar o hash do trecho apresentado com o hash assinado digitalmente e com carimbo do tempo, registrado na captura do áudio oficial. São erradas, por exemplo, as alternativas de cifrar de novo o áudio com AES-256 e comparar o tamanho dos arquivos, ou de transcrever os dois áudios e comparar a WER."
+        }
       ]
     },
     "0.5": {
       "t": "Informação sigilosa e incidentes",
       "prime": "Incidente de segurança",
       "chaves": [
-        "reuniões e documentos sigilosos",
-        "Portaria DG nº 227/2025",
-        "LAI (Lei de Acesso à Informação)"
+        {
+          "texto": "reuniões e documentos sigilosos",
+          "aprofundamento": "No registro parlamentar, a publicidade é a regra e o sigilo, a exceção: sessão secreta e documentos reservados no Regimento, e graus de sigilo na LAI. O material, porém, não localizou em fonte confiável como o áudio de reuniões reservadas é tratado no fluxo de transcrição automática da Câmara."
+        },
+        {
+          "texto": "Portaria DG nº 227/2025",
+          "aprofundamento": "No quadro da prática da Câmara, a Portaria aparece com três pontos de segurança: a segurança em si (art. 4º, VI), o sigilo (art. 17) e os dados com restrição de acesso fora da nuvem pública (art. 19). A referência da Estratégia a identifica como a portaria de 23 de dezembro de 2025."
+        },
+        {
+          "texto": "LAI (Lei de Acesso à Informação)",
+          "aprofundamento": "É a Lei nº 12.527/2011, que organiza o sigilo em graus com prazos (reservada, secreta e ultrassecreta) e põe como dever do Estado controlar o acesso e a divulgação de informações sigilosas. Ela complementa o Regimento, que fala em sessão secreta e documentos reservados."
+        }
       ]
     },
     "0.5.0": {
       "t": "Regras do Regimento Interno",
       "prime": "Sessão secreta",
       "chaves": [
-        "a ata é lacrada",
-        "art. 93, §§ 2º e 3º",
-        "documentos reservados",
-        "prévia autorização do presidente",
-        "art. 57, XIX"
+        {
+          "texto": "a ata é lacrada",
+          "aprofundamento": "A regra tem duas partes: a ata da sessão secreta fica lacrada e arquivada, e a própria Câmara decide o que dela pode ir para a ata pública. Mostra que sigilo não significa ausência de registro: a ata existe, mas fica guardada sob lacre."
+        },
+        {
+          "texto": "art. 93, §§ 2º e 3º",
+          "aprofundamento": "É o dispositivo do Regimento Interno sobre a sessão secreta, base da regra da ata lacrada. Não o confunda com o art. 98, § 5º, sobre informações e documentos reservados, nem com o art. 57, XIX, sobre gravação nos trabalhos das comissões."
+        },
+        {
+          "texto": "documentos reservados",
+          "aprofundamento": "Quando entram num sistema de IA, esses documentos se enquadram nos dados com restrição de acesso da Portaria DG nº 227/2025, que abrangem os protegidos por sigilo da sociedade ou do Estado e por sigilo legal. Por isso ficam sujeitos à vedação de tratamento em nuvem pública prevista no art. 19."
+        },
+        {
+          "texto": "prévia autorização do presidente",
+          "aprofundamento": "O presidente aqui é o da própria comissão, e a autorização precisa ser prévia, observadas as diretrizes fixadas pela Mesa. Como a Casa grava e transmite as reuniões públicas, o alcance prático da regra está nas gravações de terceiros e nas reuniões reservadas."
+        },
+        {
+          "texto": "art. 57, XIX",
+          "aprofundamento": "É o dispositivo que o material chama de regra de captação: gravar, em comissão, depende de autorização. Liga o Regimento à primeira etapa do pipeline, em que o risco típico é microfone aberto ou gravação não autorizada."
+        }
       ]
     },
     "0.5.1": {
       "t": "Exigências ao pipeline sigiloso",
       "prime": "Classificar na entrada",
       "chaves": [
-        "Não enviar a terceiros",
-        "Não indexar para busca pública",
-        "grau de confidencialidade por rótulo",
-        "LAI, art. 25"
+        {
+          "texto": "Não enviar a terceiros",
+          "aprofundamento": "Para o sigiloso, o controle exigido não é o contrato com o fornecedor, que basta para outros dados, mas a vedação de envio. Pegadinha do material: dizer que o áudio de sessão secreta pode ir ao mesmo serviço externo das sessões públicas; o sigiloso é segregado."
+        },
+        {
+          "texto": "Não indexar para busca pública",
+          "aprofundamento": "A regra não impede todo índice: num sistema interno de busca ou de perguntas e respostas, o sistema só pode recuperar o que o usuário tem direito de ver. Pegadinha de questão da FGV comentada no material: dizer que, no RAG, os documentos sigilosos não precisam ser indexados; o RAG exige indexar justamente os documentos, inclusive os sigilosos, o que demanda controle do ciclo de vida do índice."
+        },
+        {
+          "texto": "grau de confidencialidade por rótulo",
+          "aprofundamento": "Pela ISO 27002, classificar é atribuir grau de confidencialidade para que os ativos de informação recebam nível de proteção adequado. Em questão Cebraspe (STJ, 2018), a diretriz correta foi rotular as informações e as saídas dos sistemas segundo seu valor e sensibilidade. No pipeline, é a base para classificar a reunião como pública, reservada ou secreta antes de processá-la."
+        },
+        {
+          "texto": "LAI, art. 25",
+          "aprofundamento": "É o fundamento legal, de alcance geral, para manter o sigiloso fora do caminho público, pois atribui ao Estado o controle do acesso e da divulgação de informações sigilosas. A portaria de IA da Câmara desce ao detalhe técnico, ao vedar o tratamento de dados com restrição de acesso em nuvem pública."
+        }
       ]
     },
     "0.5.2": {
       "t": "Normas de sigilo e de IA",
       "prime": "graus de sigilo",
       "chaves": [
-        "reservada (5 anos)",
+        {
+          "texto": "reservada (5 anos)",
+          "aprofundamento": "Na escala da LAI (art. 24), a reservada é o grau de menor prazo, e os prazos crescem com o grau: 5, 15 e 25 anos. Não confunda a informação reservada da LAI com os documentos reservados do Regimento (art. 98, § 5º), que não recebem publicidade: são previsões de normas diferentes."
+        },
         "secreta (15)",
         "ultrassecreta (25)",
-        "veda o tratamento de dados",
-        "nuvem pública"
+        {
+          "texto": "veda o tratamento de dados",
+          "aprofundamento": "A vedação é de lugar: o art. 19 não proíbe tratar esses dados com IA, mas proíbe fazê-lo em nuvem pública. Repare que a lista do § 1º vai além do sigilo formal, pois as credenciais de acesso e os dados que exponham a risco processos corporativos também ficam fora da nuvem pública."
+        },
+        {
+          "texto": "nuvem pública",
+          "aprofundamento": "É o ambiente vedado pela Portaria para dados com restrição de acesso, e a alternativa, para o sigiloso, é a execução no próprio órgão. No quadro da prática da Câmara, o processamento do áudio aparece como modelo acessado por API, integrado ao sistema interno, e o material não localizou as cláusulas de segurança do serviço de transcrição."
+        }
       ]
     },
     "0.5.3": {
@@ -246,10 +516,22 @@
       "prime": "Incidente de segurança com dados pessoais",
       "chaves": [
         "três dias úteis",
-        "comunica a ANPD",
-        "cinco anos",
-        "LGPD, art. 48",
-        "evento adverso confirmado"
+        {
+          "texto": "comunica a ANPD",
+          "aprofundamento": "Quem comunica é o controlador, e não o titular, o operador, o encarregado ou a área de segurança de TI, como cobrou a Cebraspe (DPE-RO, 2022). Contratar um operador em nuvem não transfere essa obrigação, porque o órgão continua controlador."
+        },
+        {
+          "texto": "cinco anos",
+          "aprofundamento": "É o prazo mínimo de registro dos incidentes, e não um prazo máximo: “no mínimo” é a expressão decisiva. Não o confunda com os 5 anos da informação reservada na LAI, que medem a duração do sigilo, e não a guarda do registro de incidentes."
+        },
+        {
+          "texto": "LGPD, art. 48",
+          "aprofundamento": "É o dispositivo da comunicação de incidente: o controlador comunica à autoridade nacional e ao titular o incidente que possa acarretar risco ou dano relevante. Repare na condição: não é todo incidente que gera comunicação, só o que puder acarretar risco ou dano relevante aos titulares."
+        },
+        {
+          "texto": "evento adverso confirmado",
+          "aprofundamento": "A palavra “confirmado” delimita o conceito: a definição fala em evento adverso confirmado, não em simples suspeita. Como a violação pode ser de qualquer das quatro propriedades, a perda de disponibilidade dos dados também configura incidente, e não só o vazamento."
+        }
       ]
     }
   }
