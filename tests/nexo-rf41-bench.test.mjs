@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { URL } from 'node:url';
 import {
   RF41, RF41_CENA, STEPS, activePart, canAdvance, carry, changedParts, choose, extra, figureSvg, goTo,
   initialState, model, nextHint, partsText, recommendRf41Practice, rf41Activities, sigs, synthesis,
