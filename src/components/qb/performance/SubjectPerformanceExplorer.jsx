@@ -2,7 +2,7 @@ import React from 'react';
 import { Icon } from '../core/Icon.jsx';
 import { Button } from '../core/Button.jsx';
 import { EmptyState } from '../data/EmptyState.jsx';
-import { LevelMarks, LevelDetail, contagem, pct as fmtPct } from './DifficultyLevels.jsx';
+import { LevelMarks, LevelDetail, MIN_AMOSTRA_LINHA, contagem, pct as fmtPct } from './DifficultyLevels.jsx';
 
 const ACTIONS = { edital: { label: 'Ver tópico', icon: 'scroll-text' }, train: { label: 'Treinar', icon: 'target' }, mindmap: { label: 'Abrir mapa', icon: 'map' }, review: { label: 'Revisão ativa', icon: 'layers' }, architect: { label: 'O Arquiteto', icon: 'astrolabe' } };
 const LEVEL = { subject: 'Matéria', group: 'Assunto', topic: 'Subtópico' };
@@ -69,7 +69,7 @@ function Row({ node, open, toggle, onAction, minSample, prep, levels }) {
  * Desempenho por matéria e assunto, com o acerto por nível de dificuldade em cada linha.
  * levels: Map id do nó → { levels, indice } (niveisPorNo). summary: resumo do topo.
  */
-export function SubjectPerformanceExplorer({ nodes = [], onAction, reveal, minSample = 20, levels = null, summary = null, title = 'Desempenho por matéria e assunto', description, emptyTitle = 'Sem dados no escopo', emptyDescription = 'Nenhuma matéria corresponde aos filtros.', style }) {
+export function SubjectPerformanceExplorer({ nodes = [], onAction, reveal, minSample = MIN_AMOSTRA_LINHA, levels = null, summary = null, title = 'Desempenho por matéria e assunto', description, emptyTitle = 'Sem dados no escopo', emptyDescription = 'Nenhuma matéria corresponde aos filtros.', style }) {
   const [open, setOpen] = React.useState(() => new Set());
   const [sort, setSort] = React.useState('edital');
   const [only, setOnly] = React.useState(false);
