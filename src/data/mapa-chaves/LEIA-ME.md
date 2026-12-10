@@ -15,3 +15,28 @@ cp-0, cp-2, cp-7, cp-8, da-1-1, dc-3, dc-4, dc-6, jur-2, lg-2, lg-3-1, lg-3-2, l
 - Mapas importados do banco (ClaudeDocument, coleção `revisao`, kind `markdown-map`), como PL 1.2: `importResult` em `src/lib/map-import.js` não chama `mapKeywords`, então uma marcação aqui não aparece neles. Precisa de mudança de código antes de marcar.
 - Mapas do banco com campo `mapa` usam o mesmo caminho dos kits e já funcionam com estes arquivos.
 - Sem mapa nenhum encontrado em 14–17/12: TI 8.3, TI 2, DA 2.2, DA 3.1–3.3, DA 5.2, TI 4, LP 6.3, DA 10.2, DA 4.3, DA 4.4, DA 9.2, TI 4.1, TI 5, RF 2.1, RF 2.2, RF 2.5, LI 2, LI 3, DA 6.1–6.3, DA 9.3, DA 9.4, DA 10.4, PL 1.1. RF 4 também não tem mapa.
+
+## Aprofundamento das chaves (regra de 10/12/2026)
+Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`. O `texto` continua sendo trecho exato da síntese; só o `aprofundamento` é texto novo.
+- 2 a 4 frases: o que é, por que importa para a prova e a pegadinha mais provável da banca, quando houver base.
+- Fonte: síntese, cartões, itens e fontes do nó, e o material local (Legislativo Facilitado, Estratégia). Número, data, lei, artigo ou julgado só com trecho que o sustente. Sem códigos internos (F1, V2, vacina) nem frases do tipo "cai muito".
+- Sem fonte: a chave fica como texto simples e entra na lista de pendentes abaixo.
+- Nó do 4º nível em diante (`0.a.b.c…`): só rótulo, sem aprofundamento.
+- O teste `tests/map-keywords.test.mjs` confere formato, número de frases e nível.
+- Na tela, tocar na chave (no resumo ou no mapa) mostra o aprofundamento abaixo dela, com "Tirar do mapa". Chave escondida na evocação ou resumo bloqueado não mostram o aprofundamento.
+
+### Feitos
+- CP 11: 98 chaves com aprofundamento; 2 pendentes; 28 chaves em nós do 4º nível ficaram só como rótulo.
+- RF 4.3: 94 chaves com aprofundamento; 6 pendentes.
+
+### Em andamento (redação interrompida pelo limite de uso; retomar)
+RF 4.1, RF 4.2, DA 2.1, DA 2.2.
+
+### Pendentes (fonte insuficiente ou divergente)
+- CP 11 · 0.4.2 "período de dois anos": a fonte não diz nada além da síntese.
+- CP 11 · 0.4.3 "dois terços": idem.
+- RF 4.3 · 0.2 "edição de 2022": a fonte só diz qual edição das ISO/IEC 27001 e 27002 foi adotada, não o que mudou.
+- RF 4.3 · 0.4 "NIST AI Risk Management Framework": a fonte só cita o referencial.
+- RF 4.3 · 0.5.2 "secreta (15)" e "ultrassecreta (25)": a fonte só traz o prazo, que já está na síntese.
+- RF 4.3 · 0.5.3 "três dias úteis": a Etapa 24 atribui o prazo à LGPD, art. 48; a Estratégia, à Resolução CD/ANPD nº 15/2024. Divergência a resolver.
+- RF 4.3 · 0.4.1 "Vazamento por ferramenta externa": a Etapa 24 diz que a Portaria DG nº 227/2025 (art. 19) veda dados com restrição de acesso em nuvem pública; a Estratégia fala de portaria de dez/2025 que proíbe enviar dados pessoais a ferramentas de IA em nuvem pública sem autorização. Texto retirado até conferir a portaria.
