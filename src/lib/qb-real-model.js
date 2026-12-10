@@ -157,7 +157,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
         concepts[id] = nodeConcept(v, d.fontes);
         concepts[id].nexo.central=localRevisions.includes(d);
         const keys = mapKeywords(topicId, path, label, concepts[id].summary);
-        if (keys) { concepts[id].prime = keys.prime; concepts[id].keywords = keys.keywords; }
+        if (keys) { concepts[id].prime = keys.prime; concepts[id].keywords = keys.keywords; concepts[id].keyDepth = keys.depth || {}; }
         for (const qid of new Set([...arr(v.questaoIds), ...arr(v.x?.questaoIds)])) {
           if (typeof qid !== 'string') continue;
           if (!questionNodeLinks.has(qid)) questionNodeLinks.set(qid, []);
