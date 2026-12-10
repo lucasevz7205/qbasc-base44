@@ -53,3 +53,9 @@ Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`
 - RF 4.1 · 0.1.2 "o livre acesso": a fonte só diz que é um dos princípios fora do quadro do capítulo.
 - RF 4.1 · 0.5.0 "confirmar a existência de tratamento": a fonte só lista o direito no art. 18.
 - RF 4.3 · 0.5.3 "três dias úteis": preenchida em 10/12 com a fonte do RF 4.1 (Etapa 22): a LGPD fala em prazo razoável e a Resolução CD/ANPD nº 15/2024 fixou os três dias úteis. Aprovado pelo Lucas.
+
+## LP 5.5 e 5.6: mapa montado dos itens (10/12/2026)
+No banco, o mapa de LP 5.5 e 5.6 é só o modelo vazio do Ambiente de Estudo. O app monta o mapa a partir dos itens
+da revisão (src/lib/map-from-itens.js, padrão de LP 6.3): grupo = ramo (0.i), item = nó (0.i.j), síntese = regra.
+Marcas em lp-5-5.json e lp-5-6.json, conferidas contra o texto do banco. O banco não foi alterado.
+LP 5.1, 5.2, 5.3 e LP 3 também têm só o modelo vazio, mas não têm itens: precisam de kit antes de ganhar mapa.
