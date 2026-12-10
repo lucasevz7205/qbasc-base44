@@ -6,224 +6,497 @@
       "t": "Lei 9.610/1998: o essencial",
       "prime": "Protege as criações do espírito",
       "chaves": [
-        "pessoa física criadora",
-        "atos oficiais",
-        "discursos de reuniões públicas"
+        {
+          "texto": "pessoa física criadora",
+          "aprofundamento": "A expressão vem do art. 11 e exige duas coisas ao mesmo tempo: um ser humano e um ato de criação. O material resume a regra no mnemônico “Autor tem CPF”: sem pessoa natural que cria, não há autor no sentido da lei. A pegadinha é fazer do revisor um coautor, pois quem apenas auxilia não é coautor."
+        },
+        {
+          "texto": "atos oficiais",
+          "aprofundamento": "No art. 8º, IV, os atos oficiais são excluídos da proteção autoral, de modo que o texto oficial circula livremente. O material condensa a ideia no mnemônico “Ato oficial não tem dono”, em contraste com o discurso, que tem autor. A pegadinha é tratar leis e decretos como obras protegidas."
+        },
+        {
+          "texto": "discursos de reuniões públicas",
+          "aprofundamento": "A permissão está no art. 46, I, b: reproduzir em diários ou periódicos discursos pronunciados em reuniões públicas não ofende o direito autoral. É essa regra que dá base tranquila ao registro parlamentar, pois o discurso tem autor e, mesmo assim, pode ser publicado. Na lista de pegadinhas do material, está errado dizer que reproduzir discurso de reunião pública em diário ofende o direito do autor."
+        }
       ]
     },
     "0.0.0": {
       "t": "O que a lei protege",
       "prime": "obras intelectuais: criações do espírito",
       "chaves": [
-        "O rol é exemplificativo",
-        "obras orais",
-        "Lei nº 9.609/1998",
-        "independe de registro"
+        {
+          "texto": "O rol é exemplificativo",
+          "aprofundamento": "Rol exemplificativo quer dizer que a lista de obras do art. 7º apenas ilustra a regra; o indicador no texto é a expressão “tais como”. O que define a obra protegida é ser criação do espírito expressa por qualquer meio ou fixada em qualquer suporte. Por isso uma criação que não esteja nos incisos pode, ainda assim, ser protegida."
+        },
+        {
+          "texto": "obras orais",
+          "aprofundamento": "Obras orais são as do inciso II do art. 7º: conferências, alocuções, sermões e outras obras da mesma natureza. A categoria mostra que uma criação falada, como um discurso, pode ser obra protegida. Daí a importância de a lei limitar o direito do autor justamente no caso que interessa ao registro parlamentar."
+        },
+        {
+          "texto": "Lei nº 9.609/1998",
+          "aprofundamento": "É a lei que dá regime próprio aos programas de computador, que a Lei nº 9.610/1998 também inclui entre as obras protegidas (art. 7º, XII, e § 1º). A remissão serve para não trocar os números: 9.610 é a Lei de Direitos Autorais, e 9.609 é a do programa de computador. Programa de computador é protegido, mas com regras específicas."
+        },
+        {
+          "texto": "independe de registro",
+          "aprofundamento": "Pelo art. 18, trazido pela fonte complementar, a obra é protegida desde a criação, sem depender de registro. A consequência prática é que obras de terceiros continuam protegidas mesmo sem registro, o que exige cuidado ao citá-las. Num exercício dessa fonte, estava errada a alternativa que condicionava a proteção a registro prévio na Biblioteca Nacional."
+        }
       ]
     },
     "0.0.1": {
       "t": "Quem é autor",
       "prime": "pessoa física criadora",
       "chaves": [
-        "pessoa jurídica",
-        "apenas nos casos previstos na lei",
-        "não é coautor",
-        "fiscalizando ou dirigindo sua edição"
+        {
+          "texto": "pessoa jurídica",
+          "aprofundamento": "O parágrafo único do art. 11 permite que a proteção concedida ao autor se aplique às pessoas jurídicas nos casos previstos na lei. A ressalva não muda a definição: autor continua sendo a pessoa física criadora. A pessoa jurídica, portanto, pode ser alcançada pela proteção sem se tornar autora."
+        },
+        {
+          "texto": "apenas nos casos previstos na lei",
+          "aprofundamento": "A ressalva limita a extensão: a proteção alcança a pessoa jurídica apenas onde a Lei nº 9.610/1998 previr, e não como regra geral. Um item que trate a pessoa jurídica como autora por regra geral inverte a lógica do art. 11."
+        },
+        {
+          "texto": "não é coautor",
+          "aprofundamento": "O art. 15, § 1º, nega a condição de coautor a quem simplesmente auxiliou o autor na produção da obra. É a base para julgar errado o item segundo o qual o servidor que revisa a transcrição e lhe dá redação final se torna coautor do pronunciamento. O discurso continua sendo do orador."
+        },
+        {
+          "texto": "fiscalizando ou dirigindo sua edição",
+          "aprofundamento": "Além de rever e atualizar, o § 1º do art. 15 inclui no rol de meros auxiliares quem fiscaliza ou dirige a edição ou a apresentação da obra por qualquer meio. Supervisionar a publicação, portanto, não transforma ninguém em coautor. O material destaca que revisar e atualizar estão nominalmente no rol, o que fecha a questão para o trabalho de revisão."
+        }
       ]
     },
     "0.0.2": {
       "t": "O que não se protege",
       "prime": "não é objeto de proteção",
       "chaves": [
-        "só a forma de expressão",
-        "ideias e estilo",
-        "textos de tratados ou convenções",
-        "atos oficiais"
+        {
+          "texto": "só a forma de expressão",
+          "aprofundamento": "O inciso I do art. 8º exclui da proteção ideias, procedimentos normativos, sistemas, métodos, projetos ou conceitos matemáticos “como tais”. O que a lei protege é a forma concreta em que a criação foi expressa, e não a ideia em si. A ideia isolada não tem dono, mas a obra que a expressa pode ter."
+        },
+        {
+          "texto": "ideias e estilo",
+          "aprofundamento": "Estilo, como a ideia, não é objeto de proteção autoral: imitar a maneira de escrever de alguém não é, por si, violação de direito autoral. Isso ajuda a separar os planos do capítulo, porque gerar texto no estilo de um parlamentar e apresentá-lo como fala real é fabricar registro, problema ético. O par direito autoral × ética faz essa distinção: o que a lei permite e proíbe, e o que a boa conduta exige mesmo quando a lei cala."
+        },
+        {
+          "texto": "textos de tratados ou convenções",
+          "aprofundamento": "O inciso IV começa pelos textos de tratados ou convenções e segue com leis, decretos, regulamentos e decisões judiciais, antes da cláusula geral dos demais atos oficiais. Todos esses textos ficam fora da proteção autoral e circulam livremente. A pegadinha é afirmar que leis e decretos são protegidos por direito autoral."
+        },
+        {
+          "texto": "atos oficiais",
+          "aprofundamento": "“Demais atos oficiais” é a cláusula aberta que fecha o inciso IV e estende a exclusão a outros atos oficiais além dos nomeados. O material aponta este como o inciso que mais interessa a um órgão legislativo, porque a produção normativa da Casa circula livremente. O par obra protegida × ato oficial resume: de um lado a criação do espírito; de outro, lei, decreto, regulamento e demais atos oficiais, fora da proteção."
+        }
       ]
     },
     "0.0.3": {
       "t": "Usos que não ofendem o direito",
       "prime": "não constitui ofensa aos direitos autorais",
       "chaves": [
-        "discursos pronunciados em reuniões públicas",
-        "estudo, crítica ou polêmica",
-        "indicando-se o nome do autor"
+        {
+          "texto": "discursos pronunciados em reuniões públicas",
+          "aprofundamento": "A alínea b do inciso I do art. 46 é uma limitação ao direito do autor: a reprodução desses discursos em diários ou periódicos não constitui ofensa, qualquer que seja a natureza da reunião pública. O texto tem dois requisitos, o veículo (diários ou periódicos) e o local do discurso (reunião pública). Está errado o item que considera essa reprodução ofensa aos direitos autorais, salvo autorização expressa do orador."
+        },
+        {
+          "texto": "estudo, crítica ou polêmica",
+          "aprofundamento": "O inciso III do art. 46 permite citar passagens de qualquer obra em livros, jornais, revistas ou outro meio de comunicação, desde que a finalidade seja estudo, crítica ou polêmica. A citação também tem limite de extensão: só na medida justificada para o fim a atingir. Para o texto gerado por IA que cite obra alheia, é esse o dispositivo que orienta a conferência e a atribuição."
+        },
+        {
+          "texto": "indicando-se o nome do autor",
+          "aprofundamento": "A parte final do dispositivo da citação exige indicar o nome do autor e a origem da obra; sem isso, a citação deixa de estar amparada. Na conduta de quem gera conteúdo com IA, o dever correspondente é atribuir o que é citado e não apresentar como próprio o que é de outro. A pegadinha é dizer que citar trecho de obra dispensa indicar o autor, quando a lei exige nome do autor e origem."
+        }
       ]
     },
     "0.1": {
       "t": "Direito autoral no registro parlamentar",
       "prime": "registro oficial está fora da proteção",
       "chaves": [
-        "Transcrever e revisar não geram autoria",
-        "o resumo é questão em aberto",
-        "protege a integridade da obra",
-        "exigência de fidelidade"
+        {
+          "texto": "Transcrever e revisar não geram autoria",
+          "aprofundamento": "Transcrever e revisar são as duas primeiras linhas do quadro sobre o trabalho de quem registra, e nas duas a resposta sobre autoria é não. O resumo para revisão do capítulo condensa a regra: transcrever e revisar não geram autoria, e o discurso é do orador. A pegadinha é concluir que quem transcreve ou revisa passa a ser autor."
+        },
+        {
+          "texto": "o resumo é questão em aberto",
+          "aprofundamento": "O ramo reúne três atividades, e só uma fica sem resposta fechada: o resumo. Enquanto transcrever e revisar recebem um não claro quanto à autoria, o resumo aparece como questão em aberto. A pegadinha é tratar o resumo como caso já resolvido, afirmando com certeza que ele gera ou que não gera autoria."
+        },
+        {
+          "texto": "protege a integridade da obra",
+          "aprofundamento": "Além de dizer quem é autor e o que se pode reproduzir, a lei assegura ao autor direitos morais, entre eles o de preservar a integridade da obra. No registro parlamentar, o autor protegido é o orador, e a integridade do discurso é o que a transcrição e a revisão devem manter. Nesse ponto, a lei autoral reforça o trabalho de registro em vez de limitá-lo."
+        },
+        {
+          "texto": "exigência de fidelidade",
+          "aprofundamento": "No bloco 2, a fidelidade é estudada como critério do registro; aqui ela ganha um segundo fundamento, o direito autoral. Assim, a fidelidade deixa de ser só regra técnica e passa a se apoiar também na lei. É um ponto de encontro entre as duas metades do subitem, a jurídica e a ética."
+        }
       ]
     },
     "0.1.0": {
       "t": "Discurso e Diário da Câmara",
       "prime": "não há conflito",
       "chaves": [
-        "pronunciados em reuniões públicas",
-        "não é ofensa",
-        "Diário da Câmara dos Deputados",
-        "fora da proteção"
+        {
+          "texto": "pronunciados em reuniões públicas",
+          "aprofundamento": "O requisito de que o discurso tenha sido pronunciado em reunião pública é o que aciona a permissão do art. 46, I, b. A resposta-modelo da discursiva do capítulo aplica a regra a uma audiência pública: a reprodução dos discursos não ofende os direitos autorais, por se tratar de pronunciamentos em reunião pública. O autor continua sendo o orador; o que a lei afasta é a ofensa na reprodução."
+        },
+        {
+          "texto": "não é ofensa",
+          "aprofundamento": "“Não constitui ofensa” é a fórmula do caput do art. 46, que abre o rol de usos permitidos. Ela não nega que o discurso seja obra com autor; apenas declara lícito aquele uso específico. É o par reprodução permitida × ausência de autoria: o discurso tem autor, mas pode ser reproduzido em diários e periódicos."
+        },
+        {
+          "texto": "Diário da Câmara dos Deputados",
+          "aprofundamento": "O Diário da Câmara dos Deputados publica os discursos por dever regimental, assunto do Capítulo 2.1. O material reconhece que o Diário oficial não é jornal, mas entende que a razão da regra vale para ele. O item 5 do capítulo, julgado certo, afirma que a publicação dos discursos no Diário é compatível com a legislação autoral."
+        },
+        {
+          "texto": "fora da proteção",
+          "aprofundamento": "Além da permissão para reproduzir discursos, há um segundo fundamento: o registro oficial, como ato do órgão, está fora da proteção pelo art. 8º, IV. Por isso o material conclui que não há conflito entre o registro e o direito autoral. O par autor × titular do documento oficial separa os papéis: o autor é a pessoa física criadora; o documento oficial é do órgão que o produz e publica."
+        }
       ]
     },
     "0.1.1": {
       "t": "Documentos oficiais da Casa",
       "prime": "não são objeto de proteção",
       "chaves": [
-        "atos oficiais",
-        "reproduzidos, citados e reutilizados",
-        "inclusive por IA",
-        "questão de interpretação",
-        "atas e pareceres"
+        {
+          "texto": "atos oficiais",
+          "aprofundamento": "No contexto da Casa, o material cita resoluções e atos da Mesa ao lado das leis como atos oficiais fora da proteção do art. 8º, IV. São documentos normativos produzidos pelo próprio parlamento, o que faz desse inciso o mais relevante para o órgão legislativo. Para além desses exemplos, a fonte principal não estende a expressão sem ressalva."
+        },
+        {
+          "texto": "reproduzidos, citados e reutilizados",
+          "aprofundamento": "São os três usos livres que o material associa aos atos oficiais, sem depender de autorização. A fonte complementar acrescenta, em seu quadro, que texto de lei, decreto ou ato oficial pode ser reproduzido e resumido livremente. Num exercício dessa fonte, estava errada a alternativa que condicionava a reprodução das leis a autorização prévia do Poder Legislativo."
+        },
+        {
+          "texto": "inclusive por IA",
+          "aprofundamento": "A expressão vem da fonte complementar: atos oficiais podem ser reproduzidos e processados livremente pela IA, sem autorização. Isso dá base para usar modelos que resumem normas da Casa sem problema autoral, porque o insumo não é obra protegida. O risco que sobra nesses usos é o ético, ligado a fidelidade, transparência e responsabilidade."
+        },
+        {
+          "texto": "questão de interpretação",
+          "aprofundamento": "A fonte principal declara que estender a expressão “atos oficiais” a cada documento produzido por um parlamento é questão de interpretação que o material não resolve. Ou seja, não há resposta fechada para saber se todo documento da Casa entra no art. 8º, IV. O cuidado na prova é não transformar essa dúvida em regra, nem num sentido nem no outro."
+        },
+        {
+          "texto": "atas e pareceres",
+          "aprofundamento": "Atas e pareceres são os exemplos que a fonte principal dá de documentos cuja inclusão entre os atos oficiais fica em aberto. A pegadinha é tratar como resolvido que atas e pareceres são atos oficiais, quando a fonte principal deixa a questão em aberto."
+        }
       ]
     },
     "0.1.2": {
       "t": "Trabalho de quem registra",
       "prime": "não gera autoria",
       "chaves": [
-        "auxílio e acabamento",
-        "não fazem coautor",
-        "Redigir sumário ou resumo",
-        "questão em aberto",
-        "revisor não é dono do texto"
+        {
+          "texto": "auxílio e acabamento",
+          "aprofundamento": "É a justificativa do quadro para negar autoria a quem revisa e dá redação final: o trabalho é de auxílio e acabamento sobre obra alheia. A base legal é o art. 15, § 1º, que exclui da coautoria quem apenas revê, atualiza, fiscaliza ou dirige a edição. Por mais trabalho que a redação final exija, o discurso continua sendo do orador."
+        },
+        {
+          "texto": "não fazem coautor",
+          "aprofundamento": "No par coautor × auxiliar do material, coautor é quem cria junto, e auxiliar é quem apenas ajuda na produção. Revisão e redação final ficam do lado do auxiliar, porque não acrescentam criação conjunta ao discurso. A pegadinha da lista do capítulo é afirmar que quem revisa o discurso se torna coautor."
+        },
+        {
+          "texto": "Redigir sumário ou resumo",
+          "aprofundamento": "É a terceira linha do quadro e a única sem resposta fechada sobre autoria. A justificativa tem dois lados: pode haver elaboração própria de quem resume, mas, em regra, o resumo é trabalho funcional do órgão. A pegadinha é estender ao resumo, como se fosse certa, a ausência de autoria que vale para transcrever e revisar."
+        },
+        {
+          "texto": "questão em aberto",
+          "aprofundamento": "Questão em aberto não significa que haja autoria nem que não haja; significa que a fonte não fecha a resposta. O material usa a mesma marca para outro ponto do capítulo: a autoria de texto gerado sem contribuição humana. Na prova, a postura segura é não afirmar como regra o que a própria fonte deixa sem resposta."
+        },
+        {
+          "texto": "revisor não é dono do texto",
+          "aprofundamento": "A frase liga o direito autoral à lição ética do Capítulo 2.3: as duas primeiras linhas do quadro mostram, pelo lado da lei, que quem revisa não se apropria do discurso. Como não é autor, o revisor não tem liberdade para refazer o texto segundo o próprio gosto. Não por acaso, o pré-requisito indicado para o capítulo é a seção 2.3.6, sobre limites éticos da edição."
+        }
       ]
     },
     "0.1.3": {
       "t": "Fidelidade como direito moral",
       "prime": "direitos morais, inalienáveis e irrenunciáveis",
       "chaves": [
-        "integridade da obra",
-        "reputação ou honra",
-        "exigência de fidelidade",
-        "alterar o sentido do que disse"
+        {
+          "texto": "integridade da obra",
+          "aprofundamento": "O direito à integridade, no art. 24, IV, permite ao autor opor-se a quaisquer modificações ou à prática de atos que, de qualquer forma, possam prejudicar a obra. O alcance é amplo, porque o texto fala em “quaisquer” modificações e em atos prejudiciais “de qualquer forma”. Aplicado ao registro, o discurso publicado não pode sofrer alteração que o desfigure."
+        },
+        {
+          "texto": "reputação ou honra",
+          "aprofundamento": "A parte final do art. 24, IV, protege o autor também contra atos que possam atingi-lo, como autor, em sua reputação ou honra. No capítulo, a mesma preocupação reaparece nos riscos da IA: conteúdo sintético que imita um parlamentar e é apresentado como fala real atinge a honra e a imagem da pessoa. Distorcer o que alguém disse, portanto, pode ferir não só o texto, mas a pessoa do orador."
+        },
+        {
+          "texto": "exigência de fidelidade",
+          "aprofundamento": "Como os direitos morais são inalienáveis e irrenunciáveis (art. 27), o orador não os perde por ter discursado em reunião pública. A permissão do art. 46, I, b, é para reproduzir o discurso, e não para modificá-lo. Por isso a fidelidade continua exigida mesmo quando a publicação é livre."
+        },
+        {
+          "texto": "alterar o sentido do que disse",
+          "aprofundamento": "O material afirma que atribuir a alguém palavras que não disse, ou alterar o sentido do que disse, não é só erro de registro. Com o fundamento do art. 24, IV, a distorção toca também o direito do autor à integridade da obra. Basta mudar o sentido para haver o problema, ainda que as palavras pareçam próximas das originais."
+        }
       ]
     },
     "0.2": {
       "t": "Autoria do conteúdo gerado por IA",
       "prime": "autor é a pessoa física criadora",
       "chaves": [
-        "sistema de IA não é pessoa",
-        "uso da IA como instrumento",
-        "texto que sai pronto da máquina",
-        "não tem dispositivo sobre IA"
+        {
+          "texto": "sistema de IA não é pessoa",
+          "aprofundamento": "É o passo lógico que tira a máquina da autoria: se o art. 11 exige pessoa física criadora, quem não é pessoa não preenche o requisito. O flashcard do material qualifica a resposta à pergunta se a IA pode ser autora: não, pela lei vigente. A pegadinha é o item que diz que o sistema de IA é autor do texto que gera."
+        },
+        {
+          "texto": "uso da IA como instrumento",
+          "aprofundamento": "O par IA como instrumento × IA como “autora” separa as duas leituras: no primeiro caso, há pessoa que cria com a ferramenta; no segundo, a lei não reconhece autoria, porque autor é pessoa física. O critério de separação é a contribuição criativa da pessoa, e não o simples fato de ter usado a ferramenta."
+        },
+        {
+          "texto": "texto que sai pronto da máquina",
+          "aprofundamento": "Quando o texto sai pronto da máquina, ninguém seleciona, reescreve ou organiza o texto, e por isso falta o requisito de pessoa física criadora. Num exercício da fonte complementar, estava errado o item segundo o qual resumos gerados por IA e publicados no portal de uma casa legislativa têm como autor o próprio sistema. A conclusão do quadro é que a proteção autoral desse texto é duvidosa."
+        },
+        {
+          "texto": "não tem dispositivo sobre IA",
+          "aprofundamento": "A Lei nº 9.610/1998 não traz nenhum dispositivo sobre IA; por isso o quadro sobre texto gerado descreve o estado do debate, e não uma regra legal. Todo o raciocínio sobre a autoria de texto gerado parte de regras gerais, sobretudo o art. 11. A pegadinha é afirmar que a lei de direitos autorais tem capítulo sobre IA."
+        }
       ]
     },
     "0.2.0": {
       "t": "IA não é autora",
       "prime": "não pode ser titular",
       "chaves": [
-        "pessoa física criadora",
-        "não tem dispositivo sobre IA",
-        "entendimento predominante",
-        "quem digitou o comando"
+        {
+          "texto": "pessoa física criadora",
+          "aprofundamento": "Aqui o requisito do art. 11 funciona como teste negativo: basta faltar a pessoa física para que não haja autor. Um sistema de IA falha no primeiro elemento, porque não é pessoa, e não há dispositivo que atribua autoria a sistema. Por isso está errado o item que diz que o sistema que gera um texto é seu autor."
+        },
+        {
+          "texto": "não tem dispositivo sobre IA",
+          "aprofundamento": "Sem norma específica, vale para o texto gerado a regra geral do art. 11, que só reconhece como autor a pessoa física criadora. Por isso estava errado o item segundo o qual a Lei nº 9.610/1998 contém dispositivo expresso que atribui ao desenvolvedor a autoria das obras geradas por IA. O gabarito comentado resume: a lei não tem regra sobre IA, e a questão está em debate."
+        },
+        {
+          "texto": "entendimento predominante",
+          "aprofundamento": "Na fonte complementar, a conclusão de que a IA não é autora vem qualificada como entendimento predominante: a IA não pode ser titular de direitos autorais. A ressalva lembra que se trata de entendimento sobre uma lei que não regula o tema, e não de texto expresso. O comentário de um exercício da mesma fonte usa esse entendimento para negar que o sistema seja autor de resumos publicados num portal legislativo."
+        },
+        {
+          "texto": "quem digitou o comando",
+          "aprofundamento": "A lei não tem regra que atribua a autoria a quem digitou o comando, assim como não a atribui ao sistema nem ao fornecedor. Pelo quadro do debate, o que conta para haver autor humano são escolhas criativas próprias, como selecionar, reescrever e organizar; quando o texto sai pronto da máquina, falta esse requisito. A pegadinha do tópico é dizer que a lei atribui ao desenvolvedor a autoria das obras geradas por IA."
+        }
       ]
     },
     "0.2.1": {
       "t": "Duas situações no debate",
       "prime": "IA como instrumento",
       "chaves": [
-        "escolhas criativas próprias",
-        "autor humano",
-        "sem contribuição criativa de ninguém",
-        "proteção autoral é duvidosa",
-        "contribuição criativa humana significativa"
+        {
+          "texto": "escolhas criativas próprias",
+          "aprofundamento": "São as três operações que o quadro dá como exemplo: selecionar, reescrever e organizar. Elas marcam a diferença entre usar a IA como instrumento e receber um texto pronto. A pegadinha é tratar esse quadro como regra legal, quando ele descreve o estado do debate."
+        },
+        {
+          "texto": "autor humano",
+          "aprofundamento": "Na primeira situação, a leitura mais aceita é que há autor humano, e a ferramenta não muda isso. A fonte complementar chega à mesma conclusão: com contribuição criativa humana significativa, o humano pode ser considerado autor da obra resultante. Note o “pode ser considerado”: também aqui a fonte fala em possibilidade, e não em regra."
+        },
+        {
+          "texto": "sem contribuição criativa de ninguém",
+          "aprofundamento": "É a condição da segunda situação: o texto sai pronto da máquina, e ninguém seleciona, reescreve ou organiza. A expressão “de ninguém” importa, porque, havendo contribuição criativa humana relevante, o caso passa para a primeira situação. Na falta dela, falta também o requisito de pessoa física criadora."
+        },
+        {
+          "texto": "proteção autoral é duvidosa",
+          "aprofundamento": "A fonte principal escolhe a palavra “duvidosa” para a proteção do texto que sai pronto da máquina: não afirma que há proteção, nem que não há. A pegadinha é afirmar com certeza que esse texto não tem proteção, ou tratar a conclusão como regra legal."
+        },
+        {
+          "texto": "contribuição criativa humana significativa",
+          "aprofundamento": "É a formulação da fonte complementar para o critério de autoria humana: há autor quando a contribuição criativa humana é significativa, como seleção, edição, organização e reescrita. Em relação à fonte principal, que fala em selecionar, reescrever e organizar, ela acrescenta a edição e o adjetivo “significativa” como medida."
+        }
       ]
     },
     "0.2.2": {
       "t": "Autoria × responsabilidade no serviço público",
       "prime": "importa menos que a da responsabilidade",
       "chaves": [
-        "O texto oficial é do órgão",
-        "Pode não haver autor",
-        "haver responsável",
-        "contrato de trabalho ou estatuto"
+        {
+          "texto": "O texto oficial é do órgão",
+          "aprofundamento": "A frase completa da fonte é que o texto oficial é do órgão e de quem o assina, tenha nascido como nasceu. A origem do texto, gerado por IA ou não, não muda a quem ele pertence nem quem responde por ele. A resposta-modelo da discursiva aplica a ideia: o servidor responde pelo resumo que valida."
+        },
+        {
+          "texto": "Pode não haver autor",
+          "aprofundamento": "A expressão vem da lista de pegadinhas do material: autoria e responsabilidade não são a mesma coisa, e pode não haver autor e haver responsável. O caso típico é o texto que sai pronto da máquina, cuja proteção autoral é duvidosa, mas que nem por isso fica sem quem responda. A pegadinha é igualar autoria e responsabilidade."
+        },
+        {
+          "texto": "haver responsável",
+          "aprofundamento": "No par autoria × responsabilidade do quadro Não confunda, a autoria responde à pergunta sobre quem criou, e a responsabilidade, à pergunta sobre quem responde pelo que foi publicado. O flashcard do material identifica esse responsável: quem valida e publica o texto gerado."
+        },
+        {
+          "texto": "contrato de trabalho ou estatuto",
+          "aprofundamento": "Só a fonte complementar traz este ponto: para servidores públicos que produzem material no exercício da função, as regras da instituição e do contrato de trabalho ou estatuto completam a análise. Isso significa que a pergunta sobre o texto produzido pelo servidor não se resolve só com a lei autoral; o vínculo funcional também conta."
+        }
       ]
     },
     "0.2.3": {
       "t": "Panorama comparado",
       "prime": "Panorama comparado",
       "chaves": [
-        "autoria humana para o registro",
+        {
+          "texto": "autoria humana para o registro",
+          "aprofundamento": "Nos Estados Unidos, a exigência tem objeto preciso: autoria humana como condição para o registro da obra no Copyright Office. Ela converge com a regra brasileira de que autor é a pessoa física criadora, mas a fonte lembra que o panorama comparado não é direito brasileiro. No Brasil, aliás, a proteção nem depende de registro (art. 18), segundo a fonte complementar."
+        },
         "Copyright Office",
-        "Regulamento (UE) 2024/1689",
-        "deveres de transparência",
-        "devem ser conferidas antes da prova"
+        {
+          "texto": "Regulamento (UE) 2024/1689",
+          "aprofundamento": "É o regulamento da União Europeia sobre inteligência artificial, chamado de Lei de IA ou AI Act. Entra no capítulo como panorama comparado, ao lado da exigência americana de autoria humana, e não como norma aplicável no Brasil."
+        },
+        {
+          "texto": "deveres de transparência",
+          "aprofundamento": "O dever que o regulamento europeu impõe é de transparência sobre conteúdo gerado por IA, e a fonte complementar fala em conteúdo gerado ou manipulado artificialmente. A ideia converge com o dever ético de ser transparente estudado no capítulo, que é informar que houve apoio de IA quando isso importa a quem lê."
+        },
+        {
+          "texto": "devem ser conferidas antes da prova",
+          "aprofundamento": "É um aviso do próprio material: as datas de entrada em vigor e de aplicação do Regulamento (UE) 2024/1689 não foram fechadas no texto, que remete à verificação de 10/10/2026. Por isso, item que dependa de data exata desse regulamento pede cautela, e não convém memorizar datas que a fonte não conferiu."
+        }
       ]
     },
     "0.3": {
       "t": "Entrada e saída dos modelos",
       "prime": "treinar um modelo com obras protegidas",
       "chaves": [
-        "autorização e remuneração",
-        "PL nº 2.338/2023",
-        "projeto e não lei",
-        "quem publica responde",
-        "trechos parecidos com obras do treino"
+        {
+          "texto": "autorização e remuneração",
+          "aprofundamento": "No par entrada × saída do modelo, autorização e remuneração definem o debate da entrada, isto é, das obras usadas no treino. A saída envolve outra discussão: a autoria do texto gerado e o risco de reprodução. Separar os dois lados evita aplicar à saída uma regra pensada para a entrada."
+        },
+        {
+          "texto": "PL nº 2.338/2023",
+          "aprofundamento": "É o projeto de marco legal da IA, aprovado pelo Senado em 10/12/2024 e em tramitação na Câmara até a última verificação do material. Na parte autoral, o texto aprovado pelo Senado tem seção própria sobre direitos de autor e conexos. O flashcard do capítulo resume o estado do tema: até a última verificação, é projeto em tramitação na Câmara."
+        },
+        {
+          "texto": "projeto e não lei",
+          "aprofundamento": "Projeto em tramitação não é direito vigente, e o material traduz isso no mnemônico “Projeto não é lei”. O edital ainda exclui da avaliação a legislação que entre em vigor após a sua publicação, salvo se listada expressamente nos objetos de avaliação. A pegadinha é tratar o marco legal da IA como norma em vigor."
+        },
+        {
+          "texto": "quem publica responde",
+          "aprofundamento": "Na saída do modelo, a regra prática do capítulo é que quem publica responde pelo que publica, mesmo que o trecho problemático tenha vindo do modelo. Por isso a saída não se discute em termos de autorização, como a entrada, e sim de responsabilidade de quem divulga o texto."
+        },
+        {
+          "texto": "trechos parecidos com obras do treino",
+          "aprofundamento": "É o risco da saída: o modelo pode devolver passagens muito parecidas com obras que viu durante o treinamento. No quadro Não confunda, esse é o risco de reprodução, que aparece ao lado do debate sobre a autoria do texto gerado."
+        }
       ]
     },
     "0.3.0": {
       "t": "Obras protegidas no treinamento",
       "prime": "treinar um modelo com obras protegidas",
       "chaves": [
-        "autorização e remuneração",
-        "em discussão no Congresso",
-        "grandes volumes de textos",
-        "não trata do tema"
+        {
+          "texto": "autorização e remuneração",
+          "aprofundamento": "A pergunta tem duas partes independentes: se o titular precisa consentir com o uso da obra no treino e se precisa ser pago por ele. Até a última verificação do material, nenhuma lei respondia a essa pergunta no Brasil."
+        },
+        {
+          "texto": "em discussão no Congresso",
+          "aprofundamento": "A fonte marca o estado do tema com data de verificação: em 10/10/2026, a resposta estava em discussão no Congresso, sem lei aprovada. O veículo dessa discussão é o PL nº 2.338/2023, aprovado pelo Senado em 2024 e em tramitação na Câmara."
+        },
+        {
+          "texto": "grandes volumes de textos",
+          "aprofundamento": "O ponto de partida do problema é técnico: modelos de linguagem são treinados com grandes volumes de textos, e parte desse material é obra protegida. A fonte complementar estende a observação aos geradores de imagem e fala em enormes volumes de obras protegidas. É essa escala que faz do treinamento uma questão autoral, distinta da autoria do texto gerado."
+        },
+        {
+          "texto": "não trata do tema",
+          "aprofundamento": "A afirmação é da fonte complementar: a LDA, de 1998, não trata do treinamento de modelos com obras protegidas. É o mesmo silêncio que a fonte principal aponta quanto à autoria, pois não há, na Lei nº 9.610/1998, dispositivo sobre IA. Por isso, tanto a autoria do texto gerado quanto o uso de obras no treino dependem de debate e de projeto, e não de regra legal vigente."
+        }
       ]
     },
     "0.3.1": {
       "t": "PL nº 2.338/2023 (marco legal da IA)",
       "prime": "Projeto em tramitação não é direito",
       "chaves": [
-        "aprovado pelo Senado",
-        "titular possa proibir o uso",
-        "dever de informar os conteúdos protegidos",
-        "Aguardando Parecer",
-        "assegura remuneração"
+        {
+          "texto": "aprovado pelo Senado",
+          "aprofundamento": "A aprovação pelo Senado, em 10/12/2024, encerrou só a primeira etapa: o projeto chegou à Câmara no início de 2025, e uma comissão especial foi instalada em maio de 2025, com relatoria do deputado Aguinaldo Ribeiro. A votação foi adiada repetidas vezes ao longo de 2025 e 2026. A pegadinha é confundir aprovado pelo Senado com lei em vigor; a correção do item 12 do capítulo lembra que é projeto."
+        },
+        {
+          "texto": "titular possa proibir o uso",
+          "aprofundamento": "Pelo texto do projeto, o titular poderia proibir o uso de sua obra em sistemas de IA; o item 12 do capítulo usa o verbo vedar e é julgado certo como descrição do projeto. A correção do item adverte que é projeto e que a banca não cobra texto sem vigência. Em item sobre direito vigente, essa faculdade não pode ser apresentada como regra em vigor."
+        },
+        {
+          "texto": "dever de informar os conteúdos protegidos",
+          "aprofundamento": "É o terceiro elemento da seção de direitos de autor e conexos do texto aprovado no Senado, ao lado da proibição pelo titular e da remuneração: informar quais conteúdos protegidos foram usados no treinamento. A fonte complementar chama isso de transparência sobre os conteúdos protegidos usados no treinamento. Como os demais pontos do projeto, é proposta, e não regra vigente."
+        },
+        {
+          "texto": "Aguardando Parecer",
+          "aprofundamento": "É a situação do projeto na ficha de tramitação dos Dados Abertos da Câmara consultada em 10/10/2026, com última movimentação em 2/9/2026, a apensação do PL nº 1.542/2026. A fonte reforça o quadro com a audiência pública que o Conselho de Comunicação Social do Congresso ainda realizava em agosto de 2026 sobre os impactos do projeto, sinal de que ele seguia em tramitação."
+        },
+        {
+          "texto": "assegura remuneração",
+          "aprofundamento": "Além de permitir a proibição, o projeto assegura remuneração aos titulares, e foi a parte de direitos autorais o ponto de maior discordância na comissão especial da Câmara. A fonte complementar registra exceções para instituições de pesquisa, jornalismo, museus, arquivos e bibliotecas sem fins comerciais."
+        }
       ]
     },
     "0.3.2": {
       "t": "O que sai do modelo",
       "prime": "quem publica responde pelo que publica",
       "chaves": [
-        "art. 46, III",
-        "reproduza obra alheia",
-        "risco autoral é menor",
-        "fidelidade, transparência e responsabilidade"
+        {
+          "texto": "art. 46, III",
+          "aprofundamento": "É o dispositivo que o capítulo usa para a saída do modelo: se o texto gerado cita obra alheia, a citação precisa caber no art. 46, III, com finalidade de estudo, crítica ou polêmica, na medida justificada e com nome do autor e origem. O dispositivo responde à saída, e não à entrada; a pegadinha é achar que entrada e saída do modelo são o mesmo problema."
+        },
+        {
+          "texto": "reproduza obra alheia",
+          "aprofundamento": "A hipótese é a do texto gerado que traz trecho de obra de terceiro; nesse caso, o conteúdo deve ser conferido e, se for o caso, atribuído antes de publicar. Note o “se for o caso”: a atribuição é exigida quando o texto cita ou reproduz obra alheia, e não em todo texto gerado."
+        },
+        {
+          "texto": "risco autoral é menor",
+          "aprofundamento": "No registro de debates, o material avalia que o risco autoral é menor, porque a transcrição e a revisão trabalham sobre falas públicas e documentos oficiais. As duas matérias-primas estão cobertas pela lei: discursos de reunião pública podem ser reproduzidos, e atos oficiais estão fora da proteção. O título da seção acrescenta que, ali, o risco também é outro: o ético."
+        },
+        {
+          "texto": "fidelidade, transparência e responsabilidade",
+          "aprofundamento": "São os três riscos que o material aponta como relevantes no registro de debates, todos da metade ética do subitem. Em termos de conduta, quem usa IA para gerar conteúdo oficial continua responsável por ele, deve dizer que usou e não pode inventar nem distorcer. No trabalho de registro, portanto, o cuidado maior não é a lei autoral, e sim a conduta de quem usa a ferramenta."
+        }
       ]
     },
     "0.3.3": {
       "t": "Cláusulas na contratação de IA",
       "prime": "lição prática é contratual",
       "chaves": [
-        "titularidade do conteúdo gerado",
-        "responsabilidade por eventual violação",
-        "usar os dados da instituição"
+        {
+          "texto": "titularidade do conteúdo gerado",
+          "aprofundamento": "A cláusula de titularidade serve para definir, no contrato, a quem pertence o conteúdo que a IA gerar para a instituição. Ela é prudente porque a lei autoral não resolve quem seria o autor do texto gerado, e o entendimento predominante é que a IA não pode ser titular de direitos autorais."
+        },
+        {
+          "texto": "responsabilidade por eventual violação",
+          "aprofundamento": "A segunda cláusula trata de quem responde se o conteúdo gerado violar direitos de terceiros. O risco existe porque o modelo pode devolver trechos muito parecidos com obras que viu no treino. A cláusula não muda a regra do capítulo de que quem publica responde pelo que publica."
+        },
+        {
+          "texto": "usar os dados da instituição",
+          "aprofundamento": "A terceira cláusula proíbe o fornecedor de usar os dados da instituição para treinar seus modelos sem autorização. Ela liga o tema autoral à proteção de dados e ao sigilo, que o capítulo traduz no dever de não entregar a ferramenta externa o que é pessoal, reservado ou sigiloso. Na discursiva, o cuidado equivalente é verificar se o fornecedor guarda ou reutiliza o conteúdo."
+        }
       ]
     },
     "0.4": {
       "t": "Normas de IA da Câmara",
       "prime": "Política de Governança de IA",
       "chaves": [
-        "Portaria DG nº 227/2025",
-        "primazia da decisão humana",
-        "quem publica responde",
-        "Ato da Mesa nº 225/2025",
-        "pelo art. 23 da Portaria"
+        {
+          "texto": "Portaria DG nº 227/2025",
+          "aprofundamento": "É a norma da Câmara que concentra os princípios da política (art. 4º) e a criação do comitê de ética (art. 23), lida na íntegra pelo material em 10/10/2026. Atenção à autoria dos textos de estudo: o quadro dos sete deveres organiza os temas da Portaria, mas a formulação é do material, e não da norma."
+        },
+        {
+          "texto": "primazia da decisão humana",
+          "aprofundamento": "Primazia quer dizer precedência: na política da Câmara, a decisão humana prevalece sobre o resultado do sistema. Por isso está errado o item segundo o qual conteúdo gerado por IA para publicação oficial dispensa revisão humana, desde que o modelo seja de grande porte. O gabarito lembra que texto gerado é minuta e que quem publica responde."
+        },
+        {
+          "texto": "quem publica responde",
+          "aprofundamento": "Na norma da Casa, a regra está no art. 14 da Portaria: os usuários de IA generativa são responsáveis pelos documentos que criarem e publicarem. Com isso, a responsabilidade não se transfere à ferramenta pelo fato de o texto ter sido gerado: quem valida e publica assume o texto."
+        },
+        {
+          "texto": "Ato da Mesa nº 225/2025",
+          "aprofundamento": "É o ato que estabelece diretrizes para a política de governança de IA da Câmara; a política propriamente dita vem na Portaria. Além das diretrizes, o Ato traz uma regra que se repete na Portaria: o art. 3º, VIII, manda assegurar que os usuários sejam informados quando interagirem com agentes de IA."
+        },
+        {
+          "texto": "pelo art. 23 da Portaria",
+          "aprofundamento": "O art. 23 da Portaria DG nº 227/2025 cria o CETIA, o Comitê de Ética no Uso da IA, de caráter permanente e técnico. A fonte não atribui essa criação ao Ato da Mesa nº 225/2025, que fixa as diretrizes. A pegadinha é justamente trocar a norma e dizer que o Ato da Mesa criou o CETIA."
+        }
       ]
     },
     "0.4.0": {
       "t": "Atos normativos da Casa",
       "prime": "Política de Governança de IA",
       "chaves": [
-        "Ato da Mesa nº 225/2025",
-        "Portaria DG nº 227/2025",
-        "princípios éticos aplicáveis",
-        "implementação de sistemas de IA"
+        {
+          "texto": "Ato da Mesa nº 225/2025",
+          "aprofundamento": "No quadro Na prática da Câmara, os dispositivos do Ato usados pelo material são os arts. 1º e 3º, lidos em 10/10/2026. O Ato aparece ali como a fonte das diretrizes gerais, enquanto a Portaria responde pela norma de ética em IA."
+        },
+        {
+          "texto": "Portaria DG nº 227/2025",
+          "aprofundamento": "Enquanto o Ato da Mesa fixa diretrizes, a Portaria DG nº 227/2025 é a norma que estabelece a Política de Governança de IA da Câmara. No quadro Na prática da Câmara, ela aparece como política com princípios éticos e comitê de ética no uso da IA. A pegadinha é misturar as funções das duas normas."
+        },
+        {
+          "texto": "princípios éticos aplicáveis",
+          "aprofundamento": "A Portaria se declara fundamentada em princípios éticos, que o art. 4º enumera em oito incisos. A política, portanto, não é só técnica: parte de valores como transparência, responsabilização e primazia da decisão humana, que reaparecem nos deveres de quem gera conteúdo."
+        },
+        {
+          "texto": "implementação de sistemas de IA",
+          "aprofundamento": "Implementação é a última das quatro frentes cobertas pela política: uso, desenvolvimento, contratação e implementação de sistemas de IA. O alcance mostra que a norma vale tanto para quem usa ferramentas no dia a dia quanto para as fases de contratar e pôr sistemas em funcionamento na Casa. A contratação liga-se às cláusulas que a fonte complementar recomenda ao contratar IA generativa."
+        }
       ]
     },
     "0.4.1": {
@@ -231,104 +504,227 @@
       "prime": "primazia da decisão humana",
       "chaves": [
         "boa-fé e finalidade legítima",
-        "privacidade e proteção de dados pessoais",
-        "supervisão contínua",
-        "respeito à propriedade intelectual",
-        "princípio central"
+        {
+          "texto": "privacidade e proteção de dados pessoais",
+          "aprofundamento": "É o inciso II do art. 4º da Portaria. Para ferramentas externas com dados da Casa, o material remete aos arts. 6º, 8º e 19 da mesma Portaria, tratados no Capítulo 4.1."
+        },
+        {
+          "texto": "supervisão contínua",
+          "aprofundamento": "O inciso VII não se limita à primazia da decisão humana: acrescenta a garantia de autonomia no uso dos sistemas de IA e a supervisão contínua sobre o comportamento deles. Supervisão contínua significa acompanhar o sistema ao longo do uso, e não só aprová-lo uma vez. A pegadinha é trocar a numeração: primazia da decisão humana é o inciso VII; direitos autorais, o VIII."
+        },
+        {
+          "texto": "respeito à propriedade intelectual",
+          "aprofundamento": "O inciso VIII põe na própria política de IA o respeito à propriedade intelectual, ao segredo industrial e aos direitos autorais. É a ponte entre as duas metades do capítulo: a lei autoral deixa de ser só tema jurídico e vira princípio da governança de IA da Câmara."
+        },
+        {
+          "texto": "princípio central",
+          "aprofundamento": "No quadro Na prática da Câmara, o tema princípio central é preenchido pela primazia da decisão humana, com supervisão contínua, com fonte no art. 4º, VII, da Portaria. O flashcard do material cobra a mesma ligação, perguntando qual é o princípio central da política de IA da Câmara."
+        }
       ]
     },
     "0.4.2": {
       "t": "Regras operacionais da Portaria",
       "prime": "usuários de IA generativa são responsáveis",
       "chaves": [
-        "interagirem com agentes de IA",
-        "revisar os resultados",
-        "decisões automatizadas",
-        "Comitê de Ética no Uso da",
-        "sem revisão humana"
+        {
+          "texto": "interagirem com agentes de IA",
+          "aprofundamento": "Pela Portaria, art. 12, os usuários deverão ser informados quando estiverem interagindo com um agente de IA, e o Ato da Mesa, art. 3º, VIII, traz regra no mesmo sentido. O aviso diz respeito à interação com o agente; para a identificação de conteúdo gerado por IA em documentos, a fonte não localizou regra interna."
+        },
+        {
+          "texto": "revisar os resultados",
+          "aprofundamento": "O art. 14 da Portaria não só atribui responsabilidade: impõe aos usuários de IA generativa o dever de revisar os resultados antes de torná-los públicos. A revisão é, portanto, condição prévia da publicação, e não etapa opcional."
+        },
+        {
+          "texto": "decisões automatizadas",
+          "aprofundamento": "Decisão automatizada, no parágrafo único do art. 14, é a criada pelos próprios sistemas de IA, sem que uma pessoa a examine. Deve ser evitada a sua adoção sem revisão humana, o que concretiza o princípio da primazia da decisão humana."
+        },
+        {
+          "texto": "Comitê de Ética no Uso da",
+          "aprofundamento": "O nome completo é Comitê de Ética no Uso da IA, sigla CETIA, criado pelo art. 23 da Portaria como órgão permanente e técnico. No quadro Na prática da Câmara, o comitê aparece ao lado dos princípios éticos como parte da política de governança de IA."
+        },
+        {
+          "texto": "sem revisão humana",
+          "aprofundamento": "A expressão fecha o parágrafo único do art. 14, e a letra importa: o texto diz que deve ser evitada a adoção de decisões automatizadas sem revisão humana, sem usar o verbo proibir. A pegadinha do tópico é dizer que a responsabilidade é do fornecedor do modelo; a fonte a põe em quem valida e publica."
+        }
       ]
     },
     "0.4.3": {
       "t": "Manual de Comunicação e Ulysses",
       "prime": "complementaridade e não substituição",
       "chaves": [
-        "seis critérios",
+        {
+          "texto": "seis critérios",
+          "aprofundamento": "O Manual de Comunicação da Câmara, na parte sobre uso da inteligência artificial, organiza a conduta em seis critérios, conferidos pelo material em 10/10/2026. O primeiro, complementaridade e não substituição, resume a atitude correta diante da ferramenta, e a lista termina no controle de riscos."
+        },
         "precisão e confiabilidade",
         "segurança e privacidade",
         "atualização contínua",
-        "programa Ulysses"
+        {
+          "texto": "programa Ulysses",
+          "aprofundamento": "Ulysses é o conjunto de soluções de IA da Câmara dos Deputados, lançado em 2018 segundo a fonte complementar, e não um modelo de linguagem. A fonte principal registra sua nova fase, que facilita aos servidores o uso de grandes modelos de mercado. Num exercício da fonte complementar, estava errada a alternativa que o descrevia como modelo de linguagem de código aberto da OpenAI."
+        }
       ]
     },
     "0.5": {
       "t": "Deveres de quem gera conteúdo",
       "prime": "sete deveres de quem gera conteúdo",
       "chaves": [
-        "responder pelo conteúdo",
-        "conferir antes de usar",
-        "não fabricar",
-        "mnemônico RECITAR"
+        {
+          "texto": "responder pelo conteúdo",
+          "aprofundamento": "É o primeiro dever da lista e o que sustenta os demais: quem valida e publica assume o texto gerado. A pegadinha é atribuir ao fornecedor do modelo a responsabilidade pelo erro; no item correspondente do capítulo, a palavra que torna a assertiva errada é “exclusivamente”, aplicada ao fornecedor."
+        },
+        {
+          "texto": "conferir antes de usar",
+          "aprofundamento": "É o dever de comparar o texto gerado com a fonte antes de qualquer uso, porque texto gerado é minuta. No item sobre resumo publicado sem conferência por ter redação fluente, o gabarito é errado: fluência não é evidência de fidelidade, e faltou a conferência contra a fonte."
+        },
+        {
+          "texto": "não fabricar",
+          "aprofundamento": "O dever cobre quatro objetos: não se publica fato, número, citação ou fala que a fonte não sustenta. No mnemônico RECITAR, ele aparece como não Inventar, e no padrão de resposta da discursiva, como não fabricar fatos ou falas."
+        },
+        {
+          "texto": "mnemônico RECITAR",
+          "aprofundamento": "RECITAR junta os sete deveres numa palavra: Responder, Equilibrar (imparcialidade), Conferir, não Inventar, ser Transparente, Atribuir, Resguardar dados. A ordem das letras não segue a do quadro de deveres, e vários deveres mudam de nome: imparcialidade vira Equilibrar, não fabricar vira não Inventar, e respeitar a obra alheia vira Atribuir."
+        }
       ]
     },
     "0.5.0": {
       "t": "Deveres sobre o próprio conteúdo",
       "prime": "Responder pelo conteúdo",
       "chaves": [
-        "não é defesa",
-        "texto gerado é minuta",
-        "Não fabricar",
-        "Ser imparcial",
-        "mesmo critério e mesma medida"
+        {
+          "texto": "não é defesa",
+          "aprofundamento": "A fórmula completa é “Foi a IA” não é defesa: o erro do modelo não transfere a responsabilidade de quem valida e publica. O Capítulo 2.2, sobre responsabilidade, é o que aprofunda esse dever. Na política da Casa, a mesma ideia está no art. 14 da Portaria."
+        },
+        {
+          "texto": "texto gerado é minuta",
+          "aprofundamento": "Minuta é versão de trabalho, sujeita a conferência e correção, e é assim que o capítulo manda tratar todo texto gerado. A pegadinha é achar que texto fluente dispensa conferência; fluência não é evidência."
+        },
+        {
+          "texto": "Não fabricar",
+          "aprofundamento": "Na resposta-modelo da discursiva, a razão para conferir o resumo é justamente que o texto gerado pode conter fatos ou falas inexistentes. O dever não depende de má-fé: basta publicar o que a fonte não sustenta, ainda que o conteúdo tenha vindo do modelo."
+        },
+        {
+          "texto": "Ser imparcial",
+          "aprofundamento": "A resposta-modelo da discursiva traduz o dever em prática: preservar a imparcialidade, dando às posições em debate espaço e vocabulário equivalentes. Em órgão público, a falta de imparcialidade toca o dever de impessoalidade."
+        },
+        {
+          "texto": "mesmo critério e mesma medida",
+          "aprofundamento": "A fórmula exige simetria em duas dimensões: entre posições, isto é, o que se defende, e entre oradores, isto é, quem fala. Um resumo pode quebrar essa simetria sem inventar nada, pela escolha de palavras e pelo espaço dado a cada lado. Por isso está errado o item que trata o viés de enquadramento em resumos gerados por IA como questão exclusivamente estilística."
+        }
       ]
     },
     "0.5.1": {
       "t": "Deveres perante o público e terceiros",
       "prime": "Ser transparente",
       "chaves": [
-        "informar que houve apoio de IA",
-        "Proteger dados e sigilo",
-        "Respeitar a obra alheia",
-        "mnemônico RECITAR"
+        {
+          "texto": "informar que houve apoio de IA",
+          "aprofundamento": "O dever de transparência tem um filtro: informar que houve apoio de IA quando isso importa a quem lê. O item do capítulo que trata essa informação como medida de transparência compatível com os princípios éticos aplicáveis ao setor público é julgado certo."
+        },
+        {
+          "texto": "Proteger dados e sigilo",
+          "aprofundamento": "O dever proíbe entregar a ferramenta externa o que é pessoal, reservado ou sigiloso, e é aprofundado nos Capítulos 4.1 e 4.3. Na discursiva, ele se desdobra em cuidados como lembrar que o órgão é controlador e o fornecedor, operador, e atentar para transferência internacional. A pegadinha é tratar o envio de áudio reservado a ferramenta externa como questão só de produtividade, quando é questão de sigilo e de dados pessoais."
+        },
+        {
+          "texto": "Respeitar a obra alheia",
+          "aprofundamento": "Respeitar a obra alheia tem duas faces: atribuir o que é citado e não apresentar como próprio o que é de outro. O capítulo que aprofunda o dever é o próprio 4.2.1, com a regra da citação, e o padrão de resposta da discursiva o resume como atribuir citações."
+        },
+        {
+          "texto": "mnemônico RECITAR",
+          "aprofundamento": "Neste grupo, três letras do RECITAR cobrem os deveres perante o público e terceiros: T de ser Transparente, A de Atribuir e o R final de Resguardar dados. As outras quatro (Responder, Equilibrar, Conferir e não Inventar) tratam do próprio conteúdo, o que ajuda a reconstruir os sete deveres em dois blocos."
+        }
       ]
     },
     "0.5.2": {
       "t": "Casos adequados",
       "prime": "uso da IA como apoio",
       "chaves": [
-        "confere contra o registro",
-        "assume o texto",
-        "decisão humana ao final",
-        "revistos por servidores"
+        {
+          "texto": "confere contra o registro",
+          "aprofundamento": "No primeiro caso adequado, a conferência é feita contra o registro, que serve de base de comparação para o resumo gerado. É exatamente a operação que falta no caso inadequado de publicar o resumo sem ler: a diferença entre os dois casos não está no uso da IA, e sim na conferência."
+        },
+        {
+          "texto": "assume o texto",
+          "aprofundamento": "Assumir o texto é responder por ele depois de conferido e corrigido, o que fecha o ciclo do uso adequado. O item 17 do capítulo descreve o mesmo caso, com o servidor que corrige imprecisões e assume a responsabilidade pelo texto, e conclui que o uso da ferramenta é compatível com os deveres de conferência e de responsabilidade."
+        },
+        {
+          "texto": "decisão humana ao final",
+          "aprofundamento": "A expressão vem do gabarito do item 17 e resume por que o caso é adequado: a IA entra como apoio, mas a última palavra é de uma pessoa. É a aplicação concreta da primazia da decisão humana, princípio central da política de IA da Câmara."
+        },
+        {
+          "texto": "revistos por servidores",
+          "aprofundamento": "No segundo caso adequado, o órgão informa em nota que os resumos são produzidos com apoio de IA e revistos por servidores, e o quadro classifica a conduta como transparência. A nota informa duas coisas ao leitor: que houve IA e que houve revisão humana. Ela não precisa explicar como o sistema chegou ao resultado, pois isso já seria explicabilidade."
+        }
       ]
     },
     "0.5.3": {
       "t": "Casos inadequados",
       "prime": "Cinco casos são inadequados",
       "chaves": [
-        "publicar o resumo gerado sem ler",
-        "fabricação de fala",
-        "falta atribuição",
-        "reescrita não é registro"
+        {
+          "texto": "publicar o resumo gerado sem ler",
+          "aprofundamento": "O caso é inadequado por duas razões dadas pela fonte: falta conferência, e a responsabilidade é do servidor. Estar bem escrito não salva o texto, porque fluência não é evidência de fidelidade. A Portaria reforça, no art. 14, que os usuários devem revisar os resultados antes de torná-los públicos."
+        },
+        {
+          "texto": "fabricação de fala",
+          "aprofundamento": "Pedir à IA uma frase de efeito e atribuí-la a um deputado é o exemplo de fabricação de fala do quadro, porque o parlamentar não disse aquilo. A pegadinha é achar a prática admissível se a frase for coerente com as posições do parlamentar; a coerência não torna verdadeiro o que ele não disse."
+        },
+        {
+          "texto": "falta atribuição",
+          "aprofundamento": "O caso é o texto gerado que reproduz trecho de artigo de jornal sem aspas nem fonte. Falta atribuição porque a citação de obra alheia exige indicar o nome do autor e a origem da obra; sem isso, o texto apresenta como próprio o que é de outro."
+        },
+        {
+          "texto": "reescrita não é registro",
+          "aprofundamento": "O caso é o do modelo que “melhora” o estilo de um discurso, publicado depois como registro integral. A fonte o avalia como inadequado porque reescrita não é registro, remetendo ao Capítulo 2.3. O problema está no rótulo de registro integral: o que se publica deixa de ser o que o orador disse."
+        }
       ]
     },
     "0.6": {
       "t": "Riscos éticos e referências externas",
       "prime": "riscos éticos próprios da IA generativa",
       "chaves": [
-        "falsa autoridade do texto bem escrito",
-        "conteúdo sintético que imita pessoas",
-        "viés que parece neutro",
-        "conceitos que a banca cobra"
+        {
+          "texto": "falsa autoridade do texto bem escrito",
+          "aprofundamento": "O primeiro risco é tomar o texto como confiável só porque está bem escrito. A fonte principal o aponta como raiz da alucinação aceita, tema do Capítulo 3.3, e também do viés de automação, estudado no Capítulo 2.2."
+        },
+        {
+          "texto": "conteúdo sintético que imita pessoas",
+          "aprofundamento": "O segundo risco é o conteúdo gerado para parecer produzido por uma pessoa real, como a voz clonada ou o texto no estilo de um parlamentar. No ambiente parlamentar, a fonte complementar cita o deepfake de voz como ameaça combatida pela cadeia de custódia verificável do áudio oficial."
+        },
+        {
+          "texto": "viés que parece neutro",
+          "aprofundamento": "O nome do risco diz o essencial: o viés não aparece como erro ou invenção, por isso passa por neutro. A fonte dá dois exemplos, um no resumo e outro no reconhecimento de fala, e liga o tema ao dever de impessoalidade em órgão público."
+        },
+        {
+          "texto": "conceitos que a banca cobra",
+          "aprofundamento": "São os pares do quadro Não confunda, como transparência × explicabilidade, autoria × responsabilidade e projeto de lei × lei. A pegadinha do ramo é confundir transparência, que é dizer que houve uso de IA, com explicabilidade, que é conseguir explicar como o sistema chegou ao resultado."
+        }
       ]
     },
     "0.6.0": {
       "t": "Quatro riscos da IA generativa",
       "prime": "Falsa autoridade",
       "chaves": [
-        "a fluência não prova nada",
-        "raiz da alucinação aceita",
-        "Conteúdo sintético que imita pessoas",
-        "Viés que parece neutro",
-        "complementaridade, não a substituição"
+        {
+          "texto": "a fluência não prova nada",
+          "aprofundamento": "A frase sintetiza o primeiro risco: um texto bem escrito pode estar errado, e sua fluência não serve de evidência de fidelidade. O flashcard do material faz a pergunta direta, se fluência prova fidelidade, e a resposta é não."
+        },
+        {
+          "texto": "raiz da alucinação aceita",
+          "aprofundamento": "Alucinação, na fonte complementar, é conteúdo plausível, porém não respaldado pela fonte, como atribuir a um parlamentar algo que ele não disse. Alucinação aceita é a que passa adiante porque o texto parece confiável, e por isso a falsa autoridade é sua raiz; o tema é aprofundado no Capítulo 3.3."
+        },
+        {
+          "texto": "Conteúdo sintético que imita pessoas",
+          "aprofundamento": "Apresentar como fala real o conteúdo que imita um parlamentar é fabricar registro e destrói o que o registro tem de mais valioso, que é dizer o que de fato foi dito. Conteúdo sintético, quando legítimo, deve ser identificado como tal. O item 13 do capítulo, julgado certo, afirma que essa prática compromete a integridade do registro."
+        },
+        {
+          "texto": "Viés que parece neutro",
+          "aprofundamento": "No reconhecimento de fala, o viés aparece quando o modelo erra mais com certos grupos, e a fonte complementar cita sotaques: alguns parlamentares teriam suas falas registradas com menos qualidade, problema de equidade. A pegadinha é dizer que resumo que não inventa é necessariamente ético, quando ele pode ser parcial pela escolha de palavras e de espaço."
+        },
+        {
+          "texto": "complementaridade, não a substituição",
+          "aprofundamento": "É o remédio que o material aponta para o quarto risco, a dependência, pois usar a ferramenta sem entender seus limites é abrir mão do julgamento. A expressão vem do primeiro dos seis critérios do manual de comunicação da Câmara. Na prática, a IA complementa o trabalho do servidor, que mantém o julgamento."
+        }
       ]
     },
     "0.6.1": {
@@ -338,17 +734,32 @@
         "Princípios da OCDE para a IA",
         "Estratégia Brasileira de Inteligência Artificial",
         "Resolução CNJ nº 615/2025",
-        "Resolução TSE nº 23.732/2024"
+        {
+          "texto": "Resolução TSE nº 23.732/2024",
+          "aprofundamento": "A Resolução TSE nº 23.732/2024 exige identificação explícita de conteúdo sintético na propaganda eleitoral e proíbe o uso de deepfakes para prejudicar ou favorecer candidaturas. A fonte complementar a cita como exemplo de que a rotulagem de conteúdo gerado por IA já virou norma em áreas sensíveis. É norma eleitoral, e não regra interna da Câmara."
+        }
       ]
     },
     "0.6.2": {
       "t": "Pares e conceitos cobrados",
       "prime": "Matriz FAT",
       "chaves": [
-        "tríade clássica da ética algorítmica",
-        "explicabilidade é conseguir explicar",
-        "tramitação não é lei",
-        "maximiza a medida de desempenho"
+        {
+          "texto": "tríade clássica da ética algorítmica",
+          "aprofundamento": "FAT é o acrônimo de Fairness (equidade), Accountability (responsabilização) e Transparency (transparência), que o material chama de tríade clássica da ética algorítmica. A questão de concurso reproduzida no capítulo pedia o significado do acrônimo, e as alternativas erradas trocavam os termos por palavras parecidas em inglês, como Feedback, Freedom e Fidelity. Os três valores aparecem entre os deveres de quem usa IA para produzir conteúdo oficial."
+        },
+        {
+          "texto": "explicabilidade é conseguir explicar",
+          "aprofundamento": "A dificuldade da explicabilidade está em entender por que um modelo, muitas vezes uma caixa-preta, produziu certa saída. No item do Cebraspe para o TCU em 2026, a definição foi julgada certa, porque a dificuldade de explicar a previsão é o desafio descrito. A pegadinha é confundir as colunas do par: dizer que houve uso de IA é transparência, e não explicabilidade."
+        },
+        {
+          "texto": "tramitação não é lei",
+          "aprofundamento": "No par projeto de lei × lei do quadro Não confunda, o projeto está em tramitação e não é direito vigente, enquanto a lei é a aprovada e em vigor. Aplicado ao marco legal da IA, o flashcard do material responde que, até a última verificação, ele é projeto em tramitação na Câmara."
+        },
+        {
+          "texto": "maximiza a medida de desempenho",
+          "aprofundamento": "Na questão do Cebraspe para o TCE-MG em 2026, um sistema de triagem processual classificava com menor probabilidade de sucesso os recursos de regiões de baixo IDH do Nordeste. A alternativa correta dizia que ele seguia racional, por maximizar a taxa de acerto, e que o viés estava na definição dessa utilidade ou nos dados de treino. A pegadinha é achar que o viés indica irracionalidade: o sistema é racionalmente tendencioso, mas não irracional."
+        }
       ]
     }
   }

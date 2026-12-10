@@ -6,233 +6,509 @@
       "t": "Natureza do parecer",
       "prime": "ato enunciativo",
       "chaves": [
-        "expressa uma opinião",
-        "não produz efeitos jurídicos",
-        "não se revoga",
-        "motivação para a decisão"
+        {
+          "texto": "expressa uma opinião",
+          "aprofundamento": "Opinião, aqui, é o ponto de vista de agentes administrativos sobre matéria submetida à sua apreciação: o parecer é o ato pelo qual os órgãos consultivos opinam sobre assuntos técnicos ou jurídicos de sua competência. Por isso ele figura entre os atos enunciativos mais conhecidos, ao lado de certidões, atestados e apostila. Um item inédito do material tenta encaixá-lo entre os ordinatórios, que disciplinam o funcionamento interno da Administração; na origem, a opinião é enunciativa."
+        },
+        {
+          "texto": "não produz efeitos jurídicos",
+          "aprofundamento": "Os efeitos jurídicos pretendidos nascem da decisão da autoridade, e não da opinião que a antecede. Essa falta de efeitos próprios também explica por que o parecer não tem imperatividade, atributo que só existe nos atos que impõem obrigações."
+        },
+        {
+          "texto": "não se revoga",
+          "aprofundamento": "A irrevogabilidade alcança os chamados meros atos administrativos, como certidões, atestados e pareceres, que não constituem manifestação de vontade do Estado. Como revogação é a extinção de ato válido que se tornou inconveniente ou inoportuno, falta ao parecer uma vontade a desfazer. O gabarito comentado de um item inédito do material resume a regra: atos enunciativos, como certidões e atestados, não se revogam."
+        },
+        {
+          "texto": "motivação para a decisão",
+          "aprofundamento": "A autoridade que concorda com o parecer pode adotá-lo como fundamento, sem precisar escrever novamente todos os seus argumentos. Indicado na fundamentação, o parecer passa a integrar a decisão e corresponde à própria motivação do ato, que fica motivado com base nele."
+        }
       ]
     },
     "0.0.0": {
       "t": "Ato enunciativo e opinativo",
       "prime": "Órgão consultivo",
       "chaves": [
-        "sem poder de decidir",
-        "serve de subsídio",
-        "não concede nem nega o pedido",
-        "autoridade competente"
+        {
+          "texto": "sem poder de decidir",
+          "aprofundamento": "O órgão consultivo opina sobre assunto técnico ou jurídico de sua competência, mas a palavra final cabe a outra autoridade. O material resume essa divisão numa fórmula: o órgão técnico ou jurídico opina, e a autoridade decide. É dessa separação que parte a pergunta central do tema, se o parecerista responde quando a decisão causa dano ou é ilegal."
+        },
+        {
+          "texto": "serve de subsídio",
+          "aprofundamento": "Dizer que o parecer serve de subsídio é dizer que ele é instrumento de apoio para a autoridade decidir, e não a decisão. Por isso os efeitos jurídicos vêm da decisão da autoridade, e não do parecer. Essa ideia sustenta a regra de que o parecerista não responde pela decisão, que é de quem decide."
+        },
+        {
+          "texto": "não concede nem nega o pedido",
+          "aprofundamento": "No exemplo da aula, a autoridade pede à assessoria jurídica parecer sobre conceder ou não um benefício a um servidor, e o parecer não concede nem nega o ato. Quem defere ou indefere é a autoridade competente, de modo que o efeito sobre o servidor vem do ato de decisão, e não da manifestação que o precedeu."
+        },
+        {
+          "texto": "autoridade competente",
+          "aprofundamento": "A autoridade competente é a destinatária do parecer e a titular da decisão final. É também ela quem aprova pareceres de órgãos especializados, aprovação que pode dar a eles conteúdo normativo. Num caso hipotético, convém identificá-la primeiro e depois perguntar se ela precisa pedir o parecer e se precisa seguir a conclusão, o que define o tipo."
+        }
       ]
     },
     "0.0.1": {
       "t": "Consequências da natureza opinativa",
       "prime": "não manifesta vontade",
       "chaves": [
-        "não há o que revogar",
-        "ato de aprovação do parecer",
-        "motivação aliunde",
-        "per relationem"
+        {
+          "texto": "não há o que revogar",
+          "aprofundamento": "A revogação se funda em conveniência e tem efeito ex nunc: desfaz para o futuro um ato de vontade válido, e a opinião não tem vontade a desfazer. A aula registra, porém, que é comum se falar em revogação dos chamados pareceres normativos ou vinculantes, linguagem que pode aparecer num item."
+        },
+        {
+          "texto": "ato de aprovação do parecer",
+          "aprofundamento": "É o ato pelo qual a autoridade competente acolhe o parecer e, ao contrário da opinião, tem caráter decisório. Por isso, quando se fala em revogar parecer normativo ou vinculante, o que ocorre na verdade é a revogação desse ato de aprovação. Um item inédito do material cobra essa ressalva, e quem lembra só da regra geral da irrevogabilidade tende a julgá-lo errado."
+        },
+        {
+          "texto": "motivação aliunde",
+          "aprofundamento": "Na motivação aliunde, a autoridade não enumera os motivos no próprio ato: faz referência a um parecer ou outro documento anterior e o usa como fonte de suas razões para decidir. Ela se opõe à motivação contextual, em que os motivos vêm expressos no próprio ato. No exemplo da aula, um órgão técnico de engenharia mede a obra e propõe o pagamento, e a autoridade que concorda apenas menciona o parecer."
+        },
+        {
+          "texto": "per relationem",
+          "aprofundamento": "Per relationem é outro nome da mesma técnica, também chamada motivação por referência. Uma questão do banco do material afirma que, segundo súmula do Superior Tribunal de Justiça, a autoridade julgadora pode fundamentar a decisão de processo administrativo disciplinar per relationem, adotando como razões de decidir o parecer ou o relatório da comissão processante. O gabarito é certo e cita a Súmula 674 do STJ."
+        }
       ]
     },
     "0.1": {
       "t": "Tipos quanto à vinculação",
       "prime": "quanto à vinculação",
       "chaves": [
-        "Facultativo: não precisa pedir nem seguir",
-        "Obrigatório: precisa pedir",
-        "Vinculante: precisa pedir e seguir"
+        {
+          "texto": "Facultativo: não precisa pedir nem seguir",
+          "aprofundamento": "No facultativo, a consulta fica a critério da Administração, e por esse motivo o parecer também não vincula a autoridade que o solicitou. No quadro de responsabilidade do material, o parecerista desse tipo, em regra, não responde pela decisão, justamente porque a opinião não vincula."
+        },
+        {
+          "texto": "Obrigatório: precisa pedir",
+          "aprofundamento": "Obrigatório é o parecer que a lei exige como pressuposto para a prática do ato final: a autoridade tem de pedi-lo, mas não precisa segui-lo. O quadro de pares do material põe esse tipo ao lado do vinculante porque os dois exigem a consulta e só diferem no dever de seguir. A mesma ideia aparece na Lei 9.784/1999, que fixa prazo para o parecer de órgão consultivo obrigatoriamente ouvido."
+        },
+        {
+          "texto": "Vinculante: precisa pedir e seguir",
+          "aprofundamento": "No vinculante, a Administração é obrigada a solicitar e a acatar a conclusão, de modo que a autoridade não pode decidir de forma diversa. Para a responsabilidade, é o único dos três tipos em que o material vê partilha do poder de decisão entre parecerista e administrador. Atribuir ao obrigatório esse efeito de prender a autoridade às conclusões é erro: isso vale só para o vinculante."
+        }
       ]
     },
     "0.1.0": {
       "t": "Facultativo: não pede, não segue",
       "prime": "Administração pede se quiser",
       "chaves": [
-        "nenhuma lei exige a consulta",
-        "não vincula",
-        "decidir em sentido contrário",
-        "Solicitação a critério da autoridade"
+        {
+          "texto": "nenhuma lei exige a consulta",
+          "aprofundamento": "É o traço que separa o facultativo do obrigatório: não há norma que imponha ouvir o órgão consultivo. No exemplo da aula, a autoridade competente para promover um servidor fica em dúvida e, embora nenhuma lei exija a manifestação da assessoria jurídica, resolve pedir opinião. Num caso hipotético, verifique se a lei exige a consulta antes de classificar o parecer."
+        },
+        {
+          "texto": "não vincula",
+          "aprofundamento": "Pedir a opinião por vontade própria não transforma o parecer em obrigação de segui-la. Um item inédito do material afirma que o parecer, por ter sido solicitado pelo diretor, passou a vinculá-lo; o gabarito é errado, e a versão correta diz que ele poderia deferir a promoção sem nova manifestação."
+        },
+        {
+          "texto": "decidir em sentido contrário",
+          "aprofundamento": "Mesmo depois de emitido o parecer facultativo, a autoridade pode decidir de forma contrária ao que nele consta. Essa liberdade é o oposto do vinculante, em que a autoridade não pode decidir de forma diversa do que consta no parecer."
+        },
+        {
+          "texto": "Solicitação a critério da autoridade",
+          "aprofundamento": "Ficar a critério da Administração significa que pedir ou não o parecer é escolha da própria autoridade, que sequer precisava ouvir o órgão jurídico. Por isso a falta do parecer facultativo não compromete o ato, ao contrário da falta do obrigatório, que a aula trata como vício de forma."
+        }
       ]
     },
     "0.1.1": {
       "t": "Obrigatório: pede, não segue",
       "prime": "a lei exige como pressuposto",
       "chaves": [
-        "vício de forma",
-        "motivar a discordância",
-        "Lei 9.784, art. 50, VII",
-        "confunde com o vinculante",
-        "Pegadinha da Câmara 2014"
+        {
+          "texto": "vício de forma",
+          "aprofundamento": "Como o parecer obrigatório passa a integrar o processo decisório, sua ausência, por si só, ofende o elemento formal do ato. Forma, nesse sentido, é o modo de exteriorização do ato. Um item inédito do material diz que o ato sem o parecer exigido continuaria válido porque o parecer não vincula; a premissa é certa, mas a conclusão é errada."
+        },
+        {
+          "texto": "motivar a discordância",
+          "aprofundamento": "No obrigatório, a autoridade pode decidir de modo diferente do parecer, mas precisa justificar a escolha. Essa motivação deve indicar os fatos e os fundamentos jurídicos, como a lei do processo administrativo federal exige para os atos que discrepam de pareceres."
+        },
+        {
+          "texto": "Lei 9.784, art. 50, VII",
+          "aprofundamento": "O inciso VII do art. 50 da Lei 9.784 inclui entre os atos que devem ser motivados os que deixem de aplicar jurisprudência firmada sobre a questão ou discrepem de pareceres, laudos, propostas e relatórios oficiais. A regra não proíbe a discordância, só condiciona sua forma, e vale também para laudos e relatórios, não apenas para pareceres."
+        },
+        {
+          "texto": "confunde com o vinculante",
+          "aprofundamento": "A confusão nasce porque os dois tipos exigem a consulta; a diferença está só no dever de seguir a conclusão. Mesmo sendo obrigatório, o parecer terá, em regra, caráter opinativo. Para não errar, guarde a fórmula: obrigatório obriga a pedir; só o vinculante obriga a seguir."
+        },
+        {
+          "texto": "Pegadinha da Câmara 2014",
+          "aprofundamento": "A aula reproduz item atribuído à prova da Câmara dos Deputados de 2014 segundo o qual, quando a lei estabelece a obrigatoriedade de emissão de parecer, a autoridade fica adstrita às suas conclusões, sob pena de responsabilidade. O comentário dá o item como errado: a obrigatoriedade só obriga a submeter o processo ao órgão técnico ou jurídico, e o parecer continua meramente opinativo. O item descreveu, na verdade, o parecer vinculante."
+        }
       ]
     },
     "0.1.2": {
       "t": "Vinculante: pede e segue",
       "prime": "obrigada a pedir e a acatar",
       "chaves": [
-        "aposentadoria por invalidez",
-        "parecer médico",
-        "Di Pietro"
+        {
+          "texto": "aposentadoria por invalidez",
+          "aprofundamento": "O exemplo reúne as duas obrigações do tipo vinculante: a Administração tem de ouvir o órgão médico e não pode decidir em desconformidade com a conclusão dele. Um item inédito do material descreve essa situação e chama a manifestação médica de parecer meramente obrigatório; o gabarito é errado, porque ela exemplifica parecer vinculante."
+        },
+        {
+          "texto": "parecer médico",
+          "aprofundamento": "Parecer médico, aqui, é a conclusão do órgão médico oficial sobre a invalidez, que a Administração não pode contrariar. Ele mostra que o parecer vinculante não precisa ser jurídico: os órgãos consultivos opinam sobre assuntos técnicos ou jurídicos de sua competência."
+        },
+        {
+          "texto": "Di Pietro",
+          "aprofundamento": "Maria Di Pietro é a autora que a aula cita como fonte do exemplo da aposentadoria por invalidez. A mesma autora aparece em nota como fonte da definição de parecer como o ato pelo qual os órgãos consultivos emitem opinião sobre assuntos técnicos ou jurídicos de sua competência."
+        }
       ]
     },
     "0.2": {
       "t": "Parecer aprovado pela autoridade",
       "prime": "conteúdo normativo",
       "chaves": [
-        "Efeito interno",
-        "Efeito externo",
-        "parecer normativo",
-        "publicado em meio oficial",
-        "enunciativo só na origem"
+        {
+          "texto": "Efeito interno",
+          "aprofundamento": "O efeito interno fica restrito aos servidores subordinados à autoridade que emitiu o ato de aprovação: é dentro dessa cadeia que o parecer passa a disciplinar e orientar a atuação. Como ato ordinatório, ele decorre do poder hierárquico, e não do regulamentar, confusão que o material lista entre as pegadinhas."
+        },
+        {
+          "texto": "Efeito externo",
+          "aprofundamento": "Efeito externo é o que alcança quem está fora da Administração: o parecer normativo tem efeitos vinculantes, obrigatórios, para a Administração e para os particulares. Esse alcance o separa do grupo de pareceres aprovados que se limitam a produzir efeitos internos."
+        },
+        {
+          "texto": "parecer normativo",
+          "aprofundamento": "Parecer normativo é o nome do parecer aprovado que produz efeitos externos; antes da aprovação, ele é só a opinião de um órgão especializado. O conteúdo normativo surge da aprovação da autoridade competente, e não da emissão do parecer."
+        },
+        {
+          "texto": "publicado em meio oficial",
+          "aprofundamento": "A publicação em meio oficial é condição para que o parecer normativo produza efeitos externos, mas não age sozinha. O texto exige a aprovação pela autoridade competente e a publicação oficial para que o parecer passe a produzir efeitos de ato administrativo normativo."
+        },
+        {
+          "texto": "enunciativo só na origem",
+          "aprofundamento": "Na origem quer dizer no momento da emissão do parecer: mesmo o parecer normativo nasce como ato enunciativo. Por isso, ao classificar um parecer em prova, a aula recomenda tratá-lo como enunciativo e só considerar efeitos ordinatórios se a questão tratar expressamente desse tema."
+        }
       ]
     },
     "0.2.0": {
       "t": "Efeitos internos: conteúdo ordinatório",
       "prime": "Ato ordinatório",
       "chaves": [
-        "orientação aos subordinados",
-        "enunciativo apenas na origem",
-        "pareceres vinculantes",
-        "nome homônimo"
+        {
+          "texto": "orientação aos subordinados",
+          "aprofundamento": "Orientar subordinados é a função típica dos atos ordinatórios, como portaria, ordem de serviço, circular e aviso, que disciplinam o funcionamento interno da Administração. O parecer aprovado entra nessa categoria pela função que passa a exercer, embora continue a ser, na forma, um parecer."
+        },
+        {
+          "texto": "enunciativo apenas na origem",
+          "aprofundamento": "A expressão significa que a aprovação não apaga a natureza do parecer: ele nasce enunciativo e só depois passa a ter conteúdo ordinatório. Um item inédito do material cobra essa transformação ao dizer que o parecer de órgão especializado, enunciativo na origem, pode passar a ter conteúdo ordinatório após a aprovação, e o gabarito é certo."
+        },
+        {
+          "texto": "pareceres vinculantes",
+          "aprofundamento": "A aula informa que os pareceres aprovados de efeito interno são frequentemente denominados pareceres vinculantes. Ao encontrar a expressão num item, verifique o contexto: se ele fala de orientar subordinados depois da aprovação, trata-se desse grupo, e não do tipo que a autoridade tem de pedir e seguir."
+        },
+        {
+          "texto": "nome homônimo",
+          "aprofundamento": "Homônimo é a palavra igual com sentido diferente: vinculante designa tanto o parecer que a autoridade deve seguir quanto o parecer aprovado que orienta subordinados. A distinção pesa na responsabilidade, porque a partilha do poder decisório reconhecida pelo STF diz respeito ao primeiro sentido, o do parecer que vincula a decisão."
+        }
       ]
     },
     "0.2.1": {
       "t": "Efeitos externos: parecer normativo",
       "prime": "Parecer normativo",
       "chaves": [
-        "não inova na ordem jurídica",
+        {
+          "texto": "não inova na ordem jurídica",
+          "aprofundamento": "Inovar na ordem jurídica é criar direito novo, o que o parecer normativo não tem o objetivo de fazer: seu conteúdo é interpretativo e serve para fazer a interpretação de alguma lei. Um item pode afirmar que o parecer normativo cria direito novo; ele só interpreta a lei."
+        },
         "publicação em meio oficial",
-        "efeitos externos",
-        "ato administrativo normativo"
+        {
+          "texto": "efeitos externos",
+          "aprofundamento": "A razão de o parecer normativo obrigar também os particulares é que, no fim das contas, ele é apenas a forma como a lei deve ser interpretada. Assim, a força externa dele vem da lei interpretada, e não de uma vontade nova do órgão que opinou."
+        },
+        {
+          "texto": "ato administrativo normativo",
+          "aprofundamento": "Depois da aprovação e da publicação, o parecer passa a produzir efeitos de ato normativo, categoria de atos gerais e abstratos ligada ao poder regulamentar. É isso que o diferencia do parecer aprovado de efeito interno, que se comporta como ato ordinatório, de organização interna e poder hierárquico."
+        }
       ]
     },
     "0.3": {
       "t": "Responsabilidade do parecerista (STF)",
       "prime": "parecerista não responde pela decisão",
       "chaves": [
-        "culpa grave",
-        "erro grosseiro",
-        "responder solidariamente",
-        "partilha da decisão",
-        "MS 24.631"
+        {
+          "texto": "culpa grave",
+          "aprofundamento": "Culpa grave é a falta de cuidado muito séria, um grau acima da simples falha. No resumo de julgado do material, ela aparece ao lado do erro grosseiro e do dolo como condição para responsabilizar o parecerista fora do parecer vinculante. Sem uma dessas condutas, o parecerista não responde pela decisão, que é de quem decide."
+        },
+        {
+          "texto": "erro grosseiro",
+          "aprofundamento": "Erro grosseiro é o erro evidente, e é o ponto comum entre o resumo dos julgados sobre o parecerista e o art. 28 da LINDB, que só responsabiliza por dolo ou erro grosseiro. Ao ver o termo num item sobre parecer, lembre que ele descreve falha manifesta, e não erro simples, interpretação razoável ou divergência técnica."
+        },
+        {
+          "texto": "responder solidariamente",
+          "aprofundamento": "Responder solidariamente é responder junto com o administrador pelo mesmo dano. O ponto de partida do STF é negativo: no julgado de 2002 resumido no material, o advogado que emite parecer meramente opinativo não pode ser responsabilizado solidariamente com o administrador pelo dano."
+        },
+        {
+          "texto": "partilha da decisão",
+          "aprofundamento": "Partilha da decisão é a divisão do poder decisório entre parecerista e administrador, que o resumo do julgado de 2007 reconhece no parecer vinculante. É ela que fundamenta a possibilidade de o parecerista ser responsabilizado com o administrador: se a conclusão dele obriga a autoridade, a decisão também passa a ser dele."
+        },
+        {
+          "texto": "MS 24.631",
+          "aprofundamento": "O MS 24.631 é o mandado de segurança impetrado por procurador federal chamado a responder perante o TCU, julgado pelo Plenário do STF em 2007. Para resolver o caso, o tribunal partiu da classificação dos pareceres em facultativo, obrigatório e vinculante, o que faz do tipo de parecer o primeiro dado a verificar num item sobre responsabilidade."
+        }
       ]
     },
     "0.3.0": {
       "t": "Regra: não responde pela decisão",
       "prime": "parecerista não responde por ela",
       "chaves": [
-        "culpa grave",
-        "erro grosseiro",
-        "parecer facultativo e no obrigatório",
-        "Divergência de interpretação"
+        {
+          "texto": "culpa grave",
+          "aprofundamento": "Para o parecerista do facultativo ou do obrigatório, a culpa grave é uma das hipóteses de responsabilização, ao lado do dolo e do erro grosseiro. Uma questão adaptada da FGV reproduzida no material afirma que essa responsabilização é subjetiva e exige a demonstração de dolo, culpa grave ou erro grosseiro, com gabarito certo."
+        },
+        {
+          "texto": "erro grosseiro",
+          "aprofundamento": "Erro grosseiro não se presume: o material exige que a situação de fato seja comprovada. Por isso, para responsabilizar o parecerista do facultativo ou do obrigatório, não basta apontar que a decisão causou prejuízo; é preciso demonstrar a falha evidente."
+        },
+        {
+          "texto": "parecer facultativo e no obrigatório",
+          "aprofundamento": "Nos pareceres facultativo e obrigatório, a decisão é da autoridade, e é por isso que os dois recebem o mesmo tratamento: o parecerista não responde pela decisão em si, só pela própria conduta qualificada. O contraste é com o vinculante, em que há partilha do poder decisório."
+        },
+        {
+          "texto": "Divergência de interpretação",
+          "aprofundamento": "Divergência de interpretação é a situação em que o parecer adota leitura da lei diferente da de outro órgão, como o tribunal de contas. Segundo o resumo do julgado de 2007 no material, essa divergência não basta para responsabilizar o parecerista fora do parecer vinculante. Um item inédito do material soma a simples divergência à lista de culpa grave, erro grosseiro ou dolo, e o acréscimo o torna errado."
+        }
       ]
     },
     "0.3.1": {
       "t": "Vinculante: partilha da decisão",
       "prime": "partilha do poder de decisão",
       "chaves": [
-        "responder solidariamente com o administrador",
-        "parecer vinculante",
-        "seguir o parecer",
-        "não aplica essa solidariedade"
+        {
+          "texto": "responder solidariamente com o administrador",
+          "aprofundamento": "O material resume que o parecer vinculante pode gerar responsabilidade solidária do parecerista com o administrador. O verbo é poder, ou seja, a solidariedade é possível no vinculante porque a autoridade é obrigada a seguir o parecer, e não automática para quem o emitiu."
+        },
+        {
+          "texto": "parecer vinculante",
+          "aprofundamento": "Para fins de responsabilidade, parecer vinculante é o que a autoridade tem de seguir; o quadro de pares do material resume que ele tem de ser seguido e que o parecerista partilha a decisão. É o oposto do obrigatório, que tem de ser pedido, mas não precisa ser seguido."
+        },
+        {
+          "texto": "seguir o parecer",
+          "aprofundamento": "Seguir o parecer é decidir nos termos da conclusão dele; no vinculante, os caminhos que restam à autoridade são decidir nesses termos ou não decidir. Como ela não tem a alternativa de decidir de outro modo, a conclusão do parecerista passa a compor a própria decisão."
+        },
+        {
+          "texto": "não aplica essa solidariedade",
+          "aprofundamento": "O material não estende a responsabilidade solidária ao parecer facultativo, porque nele não há partilha da decisão. Um item inédito do material afirma, com base no STF, que o parecerista do facultativo responde solidariamente por qualquer dano decorrente da decisão; o gabarito é errado, pois só há responsabilidade por dolo, culpa grave ou erro grosseiro."
+        }
       ]
     },
     "0.3.2": {
       "t": "Precedentes do STF",
       "prime": "dois julgados do STF",
       "chaves": [
-        "MS 24.631",
-        "MS 24.073",
-        "responsabilidade solidária sem culpa",
-        "parecer jurídico meramente opinativo"
+        {
+          "texto": "MS 24.631",
+          "aprofundamento": "Além de ligar a responsabilidade ao tipo de parecer, o MS 24.631 é a base que o material indica para a regra do obrigatório: para o STF, quem quer praticar ato diverso do consultado deve pedir novo parecer. O ponto consta só nesse material e ainda deve ser conferido no acórdão."
+        },
+        {
+          "texto": "MS 24.073",
+          "aprofundamento": "O MS 24.073 julgou, no Plenário do STF em 2002, caso de parecer jurídico emitido em contratação direta pela Petrobras. É um dos dois julgados que o material cita como base da regra, e números, anos e teses ainda devem ser conferidos no acórdão."
+        },
+        {
+          "texto": "responsabilidade solidária sem culpa",
+          "aprofundamento": "A expressão resume o que o tribunal recusou: responsabilizar solidariamente o autor de parecer meramente opinativo sem que haja culpa ou erro grave dele. Para o parecerista, isso significa que emitir uma opinião depois adotada pela autoridade não basta, por si, para responder junto com ela pelo dano."
+        },
+        {
+          "texto": "parecer jurídico meramente opinativo",
+          "aprofundamento": "Meramente opinativo é o parecer cuja conclusão a autoridade não é obrigada a seguir: mesmo sendo obrigatório, em regra, o parecer terá caráter opinativo. Nele, a decisão continua sendo de quem decide, e é por isso que o parecerista não é tratado como coautor dela."
+        }
       ]
     },
     "0.4": {
       "t": "LINDB, art. 28, e Decreto 9.830",
       "prime": "art. 28 da LINDB",
       "chaves": [
-        "Lei 13.655/2018",
-        "decisões ou opiniões técnicas",
-        "Decreto 9.830/2019, art. 12",
-        "responde pessoalmente",
-        "erro grosseiro"
+        {
+          "texto": "Lei 13.655/2018",
+          "aprofundamento": "A Lei 13.655/2018 incluiu na LINDB o art. 28, que trata da responsabilidade pessoal do agente por decisões ou opiniões técnicas. A mesma lei trouxe outras mudanças citadas pela aula, como a regra de que a motivação demonstre a necessidade e a adequação da medida imposta ou da invalidação."
+        },
+        {
+          "texto": "decisões ou opiniões técnicas",
+          "aprofundamento": "É o objeto do art. 28 da LINDB: o agente responde pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro. A menção a opiniões técnicas é o que faz a regra alcançar o parecer, que é manifestação opinativa de órgão técnico ou jurídico sobre assunto submetido à sua apreciação."
+        },
+        {
+          "texto": "Decreto 9.830/2019, art. 12",
+          "aprofundamento": "Segundo o material, o art. 12 do Decreto 9.830/2019 dá conteúdo à noção de erro grosseiro. Os parágrafos citados tratam da definição (§1º), do nexo causal (§3º), da complexidade (§4º), do valor do dano (§5º) e do decisor que adota a opinião (§6º). O texto do decreto ainda deve ser conferido na norma."
+        },
+        {
+          "texto": "responde pessoalmente",
+          "aprofundamento": "A responsabilidade por decisões ou opiniões técnicas é pessoal: recai sobre o próprio agente que decidiu ou opinou. Por isso ela não passa automaticamente de quem opinou para quem decidiu com base na opinião, regra que o Decreto 9.830/2019 detalha no art. 12, §6º."
+        },
+        {
+          "texto": "erro grosseiro",
+          "aprofundamento": "Na regra de responsabilização pessoal, o erro grosseiro é a segunda hipótese de responsabilização pessoal, ao lado do dolo. O material o descreve como falha manifesta, evidente e inescusável, por ação ou omissão com elevado grau de negligência, imprudência ou imperícia; a escolha razoável fica de fora."
+        }
       ]
     },
     "0.4.0": {
       "t": "Art. 28: dolo ou erro grosseiro",
       "prime": "dolo ou erro grosseiro",
       "chaves": [
-        "quem decide e para quem opina",
+        {
+          "texto": "quem decide e para quem opina",
+          "aprofundamento": "O material afirma que o art. 28 vale para quem decide e para quem opina, isto é, para a autoridade e para o parecerista. Um item inédito do material cobra essa extensão ao dizer que a responsabilização pessoal alcança a autoridade que decide e o parecerista, exigindo dolo ou erro grosseiro para ambos, e o gabarito é certo."
+        },
         "responsabilidade pessoal",
-        "interpretação razoável",
-        "divergência técnica"
+        {
+          "texto": "interpretação razoável",
+          "aprofundamento": "Interpretação razoável é a leitura defensável da norma, ainda que outra pessoa ou órgão discorde dela. O material diz que ela não basta para responsabilizar, porque erro grosseiro é a falha evidente, e não a escolha razoável."
+        },
+        {
+          "texto": "divergência técnica",
+          "aprofundamento": "Divergência técnica é a discordância sobre a melhor solução técnica, sem que nenhuma das posições seja falha evidente. Pelo art. 28, ela não basta para a responsabilização pessoal, assim como, no resumo dos julgados sobre parecerista, a divergência de interpretação não basta fora do parecer vinculante."
+        }
       ]
     },
     "0.4.1": {
       "t": "Erro grosseiro (Decreto 9.830, art. 12)",
       "prime": "manifesto, evidente e inescusável",
       "chaves": [
-        "culpa grave",
-        "nexo causal",
-        "valor do dano",
+        {
+          "texto": "culpa grave",
+          "aprofundamento": "No Decreto 9.830/2019, a culpa grave entra na própria definição de erro grosseiro: é o erro manifesto, evidente e inescusável praticado com culpa grave (art. 12, §1º). Um item inédito do material rebaixa o grau e fala em culpa leve; a definição exige culpa grave, e o item está errado."
+        },
+        {
+          "texto": "nexo causal",
+          "aprofundamento": "Nexo causal é a ligação entre a conduta do agente e o resultado. Segundo o material, o simples nexo causal entre conduta e resultado não basta (§3º). A numeração dos parágrafos ainda deve ser conferida no decreto."
+        },
+        {
+          "texto": "valor do dano",
+          "aprofundamento": "O montante do dano, ainda que expressivo, não caracteriza por si só erro grosseiro ou dolo (art. 12, §5º). Assim, o parecerista não responde pessoalmente apenas em razão da dimensão do prejuízo. Um item pode inverter a regra e tratar o dano expressivo como prova de erro grosseiro."
+        },
         "complexidade da matéria",
-        "princípio da precaução"
+        {
+          "texto": "princípio da precaução",
+          "aprofundamento": "O princípio da precaução não vem de um parágrafo do decreto: o material o liga à ADI 6.421 (MP 966/2020), em que o STF teria tratado como erro grosseiro violar vida, saúde ou meio ambiente por inobservar critérios técnicos ou esse princípio. A tese da ADI ainda deve ser conferida no julgado."
+        }
       ]
     },
     "0.4.2": {
       "t": "Decisor que adota a opinião (§6º)",
       "prime": "responsabilidade pela opinião técnica",
       "chaves": [
-        "elementos para perceber o dolo",
-        "Decreto 9.830, art. 12, §6º",
-        "erro grosseiro da opinião",
-        "combinação entre as partes"
+        {
+          "texto": "elementos para perceber o dolo",
+          "aprofundamento": "A primeira hipótese em que o decisor responde pela opinião que adotou é ter elementos para perceber o dolo ou o erro grosseiro dela. Sem esses elementos e sem conluio, a responsabilização pela opinião técnica não se estende a quem a usou como fundamento."
+        },
+        {
+          "texto": "Decreto 9.830, art. 12, §6º",
+          "aprofundamento": "O §6º trata do caminho inverso ao do parecerista: pergunta se quem decidiu responde pela opinião que adotou. Uma questão adaptada da Quadrix reproduzida no material afirma que, pelo poder hierárquico, a responsabilização pela opinião técnica se estende automaticamente ao decisor; o gabarito é errado, porque o §6º diz o contrário."
+        },
+        {
+          "texto": "erro grosseiro da opinião",
+          "aprofundamento": "O vício que o decisor deveria perceber não é qualquer falha do parecer, mas o dolo ou o erro grosseiro da opinião técnica. Um item inédito do material diz que a responsabilização se estende ao decisor independentemente de ele dispor de elementos para aferir o vício ou de ter havido conluio; o gabarito é errado, porque a extensão depende dessas condições."
+        },
+        {
+          "texto": "combinação entre as partes",
+          "aprofundamento": "Combinação entre as partes, ou conluio, é o acerto entre quem opina e quem decide. Ela é a segunda hipótese do §6º e basta, sozinha, para estender ao decisor a responsabilização pela opinião técnica, mesmo que não se discuta se ele tinha elementos para perceber o vício."
+        }
       ]
     },
     "0.5": {
       "t": "Parecer jurídico na Lei 14.133",
       "prime": "Lei 14.133/2021",
       "chaves": [
-        "controle prévio de legalidade",
-        "O art. 53",
-        "O art. 10",
-        "advocacia pública",
-        "órgão de assessoramento jurídico"
+        {
+          "texto": "controle prévio de legalidade",
+          "aprofundamento": "Controle prévio de legalidade é a análise jurídica da contratação feita pelo órgão de assessoramento antes de a Administração contratar, e não depois. O material dá o exemplo das contratações da Câmara dos Deputados, em que o processo passa pelo órgão de assessoramento jurídico antes da divulgação do edital."
+        },
+        {
+          "texto": "O art. 53",
+          "aprofundamento": "O material informa que o §2º do art. 53, que tratava da responsabilidade do parecerista, foi vetado. A norma confirma o veto, mas não mostra o conteúdo vetado, de modo que esse ponto depende só da aula e o art. 53 não traz regra própria de responsabilidade do parecerista."
+        },
+        {
+          "texto": "O art. 10",
+          "aprofundamento": "O art. 10 se dirige às autoridades competentes e aos servidores que participaram dos procedimentos de licitações e contratos. A garantia vale quando eles precisam defender-se nas esferas administrativa, controladora ou judicial por ato ligado a parecer jurídico."
+        },
+        {
+          "texto": "advocacia pública",
+          "aprofundamento": "Advocacia pública são os advogados do próprio Estado, e é ela que promove a representação judicial ou extrajudicial do agente que seguiu o parecer. O material dá o exemplo do servidor que seguiu à risca o parecer jurídico e, por isso, pode pedir essa representação."
+        },
+        {
+          "texto": "órgão de assessoramento jurídico",
+          "aprofundamento": "É o órgão jurídico da própria Administração para o qual o processo licitatório segue ao final da fase preparatória e que emite o parecer jurídico. Ao elaborá-lo, deve apreciar o processo conforme critérios objetivos prévios de atribuição de prioridade."
+        }
       ]
     },
     "0.5.0": {
       "t": "Art. 53: controle prévio de legalidade",
       "prime": "controle prévio de legalidade",
       "chaves": [
-        "fim da fase preparatória",
-        "linguagem simples e clara",
-        "contratações diretas",
-        "autoridade jurídica máxima",
-        "baixo valor ou complexidade"
+        {
+          "texto": "fim da fase preparatória",
+          "aprofundamento": "O momento da análise jurídica é o final da fase preparatória, antes de o edital ser divulgado. A lei fecha a sequência no §3º do art. 53: encerrada a instrução do processo sob os aspectos técnico e jurídico, a autoridade determina a divulgação do edital."
+        },
+        {
+          "texto": "linguagem simples e clara",
+          "aprofundamento": "O parecer deve ser redigido em linguagem simples e compreensível, de forma clara e objetiva, com apreciação de todos os elementos indispensáveis à contratação e exposição dos pressupostos de fato e de direito. Um item inédito do material dispensa a exposição dos pressupostos de fato; o gabarito é errado, porque a lei exige os de fato e os de direito."
+        },
+        {
+          "texto": "contratações diretas",
+          "aprofundamento": "O controle prévio não se limita à licitação: alcança também contratações diretas, acordos, termos de cooperação, convênios, ajustes, adesões a atas de registro de preços e os termos aditivos desses instrumentos (§4º). Como o rol é amplo, um item que cite só parte dele, sem restringi-lo, não está errado por isso."
+        },
+        {
+          "texto": "autoridade jurídica máxima",
+          "aprofundamento": "É a autoridade jurídica máxima competente quem define, por ato, as hipóteses em que a análise jurídica é dispensável. Essas hipóteses são fixadas previamente, e não decididas caso a caso por quem conduz a contratação."
+        },
+        {
+          "texto": "baixo valor ou complexidade",
+          "aprofundamento": "A lei fala em baixo valor e em baixa complexidade da contratação, ao lado da entrega imediata do bem e do uso de minutas previamente padronizadas. Um item inédito do material afirma que o ato deve considerar exclusivamente o baixo valor; o gabarito é errado, porque há outros critérios."
+        }
       ]
     },
     "0.5.1": {
       "t": "Art. 10: representação pela advocacia pública",
       "prime": "pela advocacia pública",
       "chaves": [
-        "estrita observância de parecer jurídico",
-        "a critério do agente",
-        "atos ilícitos dolosos",
-        "já não ocupe o cargo",
-        "não isenta de responsabilidade"
+        {
+          "texto": "estrita observância de parecer jurídico",
+          "aprofundamento": "Estrita observância quer dizer seguir à risca a orientação do parecer. A proteção só alcança o ato praticado assim e com base em parecer jurídico elaborado na forma do §1º do art. 53, isto é, com os requisitos de elaboração que a lei impõe ao órgão jurídico."
+        },
+        {
+          "texto": "a critério do agente",
+          "aprofundamento": "A expressão significa que a representação pela advocacia pública depende da escolha do próprio agente público, e não de decisão da Administração. Um item inédito do material afirma que o agente tem direito a que a advocacia pública promova, a seu critério, sua defesa, salvo provas de atos ilícitos dolosos nos autos, e o gabarito é certo."
+        },
+        {
+          "texto": "atos ilícitos dolosos",
+          "aprofundamento": "A exceção do §1º, II, afasta a representação quando provas da prática de atos ilícitos dolosos constarem nos autos do processo administrativo ou judicial. Não basta a suspeita: a lei fala em provas que constem dos autos. O inciso I do mesmo parágrafo foi vetado, de modo que essa é a única exceção em vigor."
+        },
+        {
+          "texto": "já não ocupe o cargo",
+          "aprofundamento": "A garantia continua mesmo que o agente público não mais ocupe o cargo, emprego ou função em que praticou o ato questionado (§2º). O que importa é a ligação do ato com o parecer, e não a situação funcional atual de quem o praticou."
+        },
+        {
+          "texto": "não isenta de responsabilidade",
+          "aprofundamento": "O art. 10 garante a defesa, não a impunidade: quem seguiu o parecer continua sujeito à responsabilização. O material lembra que a regra geral de responsabilização continua a do art. 28 da LINDB e a jurisprudência do STF. Um item pode tratar a representação como isenção, mas ela só garante a defesa pela advocacia pública."
+        }
       ]
     },
     "0.6": {
       "t": "Prazo do parecer (Lei 9.784, art. 42)",
       "prime": "prazo de 15 dias",
       "chaves": [
-        "órgão consultivo obrigatoriamente ouvido",
-        "vinculante ou não",
-        "Lei 9.784/1999"
+        {
+          "texto": "órgão consultivo obrigatoriamente ouvido",
+          "aprofundamento": "O prazo do art. 42 só se aplica quando a oitiva do órgão consultivo é obrigatória, isto é, ao parecer obrigatório. Um item do Cebraspe de 2025 reproduzido no material cobrou esse prazo de quinze dias no processo administrativo federal, com gabarito certo."
+        },
+        {
+          "texto": "vinculante ou não",
+          "aprofundamento": "A distinção entre parecer obrigatório vinculante e não vinculante, que no estudo dos tipos define se a autoridade precisa seguir a conclusão, aqui define o efeito do atraso. Por isso o art. 42 tem dois parágrafos: o §1º para o obrigatório e vinculante e o §2º para o obrigatório e não vinculante."
+        },
+        {
+          "texto": "Lei 9.784/1999",
+          "aprofundamento": "O art. 42 é o ponto da Lei 9.784/1999 que trata do parecer. A mesma lei fixa, no art. 49, prazo de até trinta dias para decidir após a instrução, prorrogável por igual período; um item inédito do material troca os quinze dias do parecer pelos trinta da decisão, e o gabarito é errado."
+        }
       ]
     },
     "0.6.0": {
       "t": "Prazo de 15 dias",
       "prime": "parecer sai em 15 dias",
       "chaves": [
-        "norma especial",
-        "necessidade comprovada de prazo maior",
+        {
+          "texto": "norma especial",
+          "aprofundamento": "A ressalva da norma especial permite que outra lei fixe prazo diferente para o parecer em determinado processo, e então vale a regra específica. Um item do Cebraspe de 2025 reproduzido no material descreve a ressalva justamente como regra específica prevista em norma especial, com gabarito certo."
+        },
+        {
+          "texto": "necessidade comprovada de prazo maior",
+          "aprofundamento": "A segunda ressalva do art. 42 admite prazo superior ao de quinze dias quando houver comprovada necessidade de maior prazo. O adjetivo comprovada indica que a extensão depende de demonstração, e não de simples alegação do órgão consultivo."
+        },
         "órgão consultivo"
       ]
     },
@@ -241,17 +517,32 @@
       "prime": "obrigatório e vinculante",
       "chaves": [
         "não sair no prazo",
-        "não tem seguimento",
-        "responde quem deu causa"
+        {
+          "texto": "não tem seguimento",
+          "aprofundamento": "Não ter seguimento quer dizer que o processo fica parado até a apresentação do parecer, porque a autoridade não pode decidir sem a conclusão que é obrigada a seguir. Um item inédito do material atribui essa suspensão ao parecer obrigatório e não vinculante; o gabarito é errado, pois a paralisação é própria do obrigatório e vinculante."
+        },
+        {
+          "texto": "responde quem deu causa",
+          "aprofundamento": "No parecer obrigatório e vinculante, a lei responsabiliza quem der causa ao atraso. A fórmula é parecida, mas não igual, à do §2º, que fala em quem se omitiu no atendimento; nos dois casos, responde quem falhou."
+        }
       ]
     },
     "0.6.2": {
       "t": "Atraso no obrigatório não vinculante (§2º)",
       "prime": "parecer obrigatório não for vinculante",
       "chaves": [
-        "decidido com dispensa do parecer",
-        "sem prejuízo da responsabilidade",
-        "o processo pode prosseguir",
+        {
+          "texto": "decidido com dispensa do parecer",
+          "aprofundamento": "Decidir com dispensa do parecer é a autoridade resolver o processo sem a manifestação atrasada. Isso é possível porque o parecer não vinculante não a obrigaria a seguir a conclusão; no obrigatório e vinculante, ao contrário, o processo não tem seguimento sem ele."
+        },
+        {
+          "texto": "sem prejuízo da responsabilidade",
+          "aprofundamento": "A expressão indica que prosseguir sem o parecer não apaga a falta de quem deveria tê-lo emitido: a decisão segue, e a responsabilização também. Um item inédito do material atribui essa responsabilidade à autoridade que profere a decisão; o gabarito é errado, porque a lei fala em quem se omitiu no atendimento."
+        },
+        {
+          "texto": "o processo pode prosseguir",
+          "aprofundamento": "A lei diz que o processo poderá ter prosseguimento, o que abre à Administração a possibilidade, e não a obrigação, de seguir sem o parecer atrasado. É o contrário do obrigatório e vinculante, em que o processo fica parado até a apresentação."
+        },
         "de quem se omitiu"
       ]
     }
