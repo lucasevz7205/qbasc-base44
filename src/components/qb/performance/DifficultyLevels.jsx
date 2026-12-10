@@ -22,8 +22,9 @@ export const contagem = (c, w, valid) => c + ' C · ' + w + ' E · ' + plural(va
 export function StatusBadge({ situacao }) {
   const s = SITUACAO[situacao];
   if (!s) return null;
-  if (situacao === 'amostra') return <span className="qb-lvl-state">{s.label}</span>;
-  return <Badge tone={s.tone} icon={s.icon}>{s.label}</Badge>;
+  const label = <span className="qb-lvl-label">{s.label}</span>;
+  if (situacao === 'amostra') return <span className="qb-lvl-state"><Icon name={s.icon} size={14} strokeWidth={2} aria-hidden="true" />{label}</span>;
+  return <Badge tone={s.tone} icon={s.icon}>{label}</Badge>;
 }
 
 const dica = s => {
@@ -64,12 +65,12 @@ export function LevelDetail({ stats, total }) {
     <div className="qb-lvl-detail">
       <table className="qb-table qb-lvl-table">
         <caption className="qb-perf-sr">Acerto por nível de dificuldade</caption>
-        <thead><tr><th scope="col">Nível</th><th scope="col" className="qb-num">Acerto</th><th scope="col" className="qb-num">Acertos</th><th scope="col" className="qb-num">Erros</th><th scope="col" className="qb-num qb-lvl-opt">Em branco</th><th scope="col" className="qb-num">Válidas</th><th scope="col" className="qb-num qb-lvl-opt">Meta</th><th scope="col">Situação</th></tr></thead>
+        <thead><tr><th scope="col">Nível</th><th scope="col" className="qb-num qb-lvl-opt">Acerto</th><th scope="col" className="qb-num">Acertos</th><th scope="col" className="qb-num">Erros</th><th scope="col" className="qb-num qb-lvl-opt">Em branco</th><th scope="col" className="qb-num">Válidas</th><th scope="col" className="qb-num qb-lvl-opt">Meta</th><th scope="col">Situação</th></tr></thead>
         <tbody>
           {rows.map(s => (
             <tr key={s.level} className={situacaoNivel(s) === 'amostra' ? 'is-amostra' : undefined}>
               <th scope="row">{NOME_NIVEL[s.level]}</th>
-              <td className="qb-num">{pct(s.accuracy)}</td><td className="qb-num">{s.correct}</td><td className="qb-num">{s.wrong}</td>
+              <td className="qb-num qb-lvl-opt">{pct(s.accuracy)}</td><td className="qb-num">{s.correct}</td><td className="qb-num">{s.wrong}</td>
               <td className="qb-num qb-lvl-opt">{s.blank || ''}</td><td className="qb-num">{s.valid}</td><td className="qb-num qb-lvl-opt">{pct(s.meta)}</td>
               <td><StatusBadge situacao={situacaoNivel(s)} /></td>
             </tr>
@@ -77,8 +78,8 @@ export function LevelDetail({ stats, total }) {
           {hasRest && (
             <tr className="qb-lvl-table__rest">
               <th scope="row">Sem nível</th>
-              <td className="qb-num">{rest.correct + rest.wrong ? pct(rest.correct / (rest.correct + rest.wrong)) : ''}</td><td className="qb-num">{rest.correct}</td><td className="qb-num">{rest.wrong}</td>
-              <td className="qb-num qb-lvl-opt">{rest.blank || ''}</td><td className="qb-num">{rest.correct + rest.wrong}</td><td className="qb-lvl-opt"></td><td>Fora do índice</td>
+              <td className="qb-num qb-lvl-opt">{rest.correct + rest.wrong ? pct(rest.correct / (rest.correct + rest.wrong)) : ''}</td><td className="qb-num">{rest.correct}</td><td className="qb-num">{rest.wrong}</td>
+              <td className="qb-num qb-lvl-opt">{rest.blank || ''}</td><td className="qb-num">{rest.correct + rest.wrong}</td><td className="qb-lvl-opt"></td><td><span className="qb-lvl-label">Fora do índice</span></td>
             </tr>
           )}
         </tbody>
