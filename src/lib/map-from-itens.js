@@ -10,7 +10,8 @@
 const arr = x => (Array.isArray(x) ? x : []);
 const str = x => (typeof x === 'string' ? x.trim() : '');
 
-export const MAPS_FROM_ITENS = new Set(['lp-3', 'lp-5-1', 'lp-5-2', 'lp-5-3', 'lp-5-5', 'lp-5-6']);
+// LP 5.1, 5.2, 5.3 e LP 3 também têm só o modelo vazio, mas não têm itens: ficam de fora até ganharem kit.
+export const MAPS_FROM_ITENS = new Set(['lp-5-5', 'lp-5-6']);
 
 const TEMPLATE_AUTHOR = 'Criado do zero pelo estudante no Ambiente de Estudo';
 const TEMPLATE = [
