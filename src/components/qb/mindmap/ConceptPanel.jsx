@@ -15,16 +15,20 @@ const H = ({ children }) => (
 );
 
 // Síntese inteira, sem cortes: a palavra prime e as chaves só ganham destaque.
-function HighlightedSummary({ summary, prime, keywords, keyStates, activeKey, onKeyHover, onKeyPick }) {
+function HighlightedSummary({ summary, prime, keywords, keyStates, activeKey, onKeyHover, onKeyPick, canPick, keyDepth }) {
   const parts = React.useMemo(() => segmentSummary(summary, prime, keywords), [summary, prime, keywords]);
   return parts.map((p, i) => {
     if (p.kind === 'prime') return <strong key={i} className="qb-prime-mark" title="Ideia-chave">{p.text}</strong>;
-    if (p.kind === 'key') return (
-      <mark key={i} className="qb-key-mark" data-state={keyStates?.[p.term]} data-active={activeKey === p.term || undefined}
-        data-pickable={onKeyPick ? true : undefined} title={onKeyPick ? 'Tocar para tirar do mapa' : undefined}
-        onClick={onKeyPick ? () => onKeyPick(p.term) : undefined}
-        onPointerEnter={() => onKeyHover?.(p.term)} onPointerLeave={() => onKeyHover?.(null)}>{p.text}</mark>
-    );
+    if (p.kind === 'key') {
+      const pickable = Boolean(onKeyPick && canPick?.(p.term));
+      const deep = Boolean(keyDepth?.[p.term]);
+      return (
+        <mark key={i} className="qb-key-mark" data-state={keyStates?.[p.term]} data-active={activeKey === p.term || undefined}
+          data-pickable={pickable || undefined} title={pickable ? (deep ? 'Tocar para ver o aprofundamento' : 'Tocar para tirar do mapa') : undefined}
+          onClick={pickable ? () => onKeyPick(p.term) : undefined}
+          onPointerEnter={() => onKeyHover?.(p.term)} onPointerLeave={() => onKeyHover?.(null)}>{p.text}</mark>
+      );
+    }
     return <React.Fragment key={i}>{p.text}</React.Fragment>;
   });
 }
@@ -34,6 +38,9 @@ export default function ConceptPanel({
   prime,
   keywords,
   keywordEditor = null,
+  keyDepth = {},
+  pickedKey: pickedKeyProp,
+  onPickedKeyChange,
   keyStates,
   activeKey,
   onKeyHover,
@@ -83,9 +90,23 @@ export default function ConceptPanel({
   // Escolha de rótulos: trecho selecionado no resumo, palavra destacada tocada e painel de edição.
   const summaryRef = React.useRef(null);
   const [pinSelection, setPinSelection] = React.useState('');
-  const [pickedKey, setPickedKey] = React.useState(null);
+  // A chave tocada pode vir de fora (rótulo clicado no mapa) ou ficar só aqui.
+  const [pickedInner, setPickedInner] = React.useState(null);
+  const controlled = pickedKeyProp !== undefined;
+  const pickedKey = controlled ? pickedKeyProp : pickedInner;
+  const pickedRef = React.useRef(pickedKey);
+  pickedRef.current = pickedKey;
+  const setPickedKey = React.useCallback(v => {
+    const next = typeof v === 'function' ? v(pickedRef.current) : v;
+    if (onPickedKeyChange) onPickedKeyChange(next);
+    if (!controlled) setPickedInner(next);
+  }, [onPickedKeyChange, controlled]);
   const [editorOpen, setEditorOpen] = React.useState(false);
-  React.useEffect(() => { setPinSelection(''); setPickedKey(null); }, [nodeId, summary]);
+  const pinBarRef = React.useRef(null);
+  React.useEffect(() => { setPinSelection(''); setPickedInner(null); }, [nodeId, summary]);
+  React.useEffect(() => {
+    if (pickedKey) pinBarRef.current?.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' });
+  }, [pickedKey]);
   React.useEffect(() => {
     if (!keywordEditor || typeof document === 'undefined') return undefined;
     const onSel = () => {
@@ -106,9 +127,12 @@ export default function ConceptPanel({
     setPickedKey(null);
     try { document.getSelection?.()?.removeAllRanges(); } catch { /* ignore */ }
   };
-  const pickKey = keywordEditor && !keywordEditor.locked
-    ? term => { setPinSelection(''); setPickedKey(k => (k === term ? null : term)); }
-    : undefined;
+  const canEditKeys = Boolean(keywordEditor && !keywordEditor.locked);
+  // Chave escondida pela evocação não abre o aprofundamento: ele entregaria a resposta.
+  const depthFor = term => (term && keyStates?.[term] !== 'hidden' ? keyDepth?.[term] || '' : '');
+  const canPick = term => canEditKeys || Boolean(depthFor(term));
+  const pickKey = term => { setPinSelection(''); setPickedKey(k => (k === term ? null : term)); };
+  const shownPicked = pickedKey && keywords?.includes(pickedKey) && canPick(pickedKey) ? pickedKey : null;
   return (
     <aside className="qb-panel" aria-label={`Conceito: ${title}`} style={{ display: 'flex', flexDirection: 'column', padding: 0, overflow: 'hidden', ...style }}>
       {returnTo && (
@@ -187,10 +211,12 @@ export default function ConceptPanel({
               <>
                 <p ref={summaryRef} style={{ font: '400 16px/1.65 var(--font-body)', color: 'var(--text-secondary)', maxWidth: 'var(--measure)', whiteSpace: 'pre-wrap' }}>
                   {prime || keywords?.length
-                    ? <HighlightedSummary summary={summary} prime={prime} keywords={keywords} keyStates={keyStates} activeKey={activeKey} onKeyHover={onKeyHover} onKeyPick={pickKey} />
+                    ? <HighlightedSummary summary={summary} prime={prime} keywords={keywords} keyStates={keyStates} activeKey={activeKey} onKeyHover={onKeyHover} onKeyPick={pickKey} canPick={canPick} keyDepth={keyDepth} />
                     : summary}
                 </p>
-                <SummaryPinBar editor={keywordEditor} selection={pinSelection} picked={pickedKey} onDone={clearPin} />
+                <div ref={pinBarRef}>
+                  <SummaryPinBar editor={keywordEditor} selection={pinSelection} picked={shownPicked} depth={depthFor(shownPicked)} onDone={clearPin} />
+                </div>
               </>
             )}
           </section>
