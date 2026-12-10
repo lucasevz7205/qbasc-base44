@@ -295,7 +295,9 @@ export default function ConceptPanel({
           </section>
         )}
         {sources.length > 0 && (
-          <details key={nodeId}>
+          // Chave com prefixo: o cartão de evocação é irmão deste bloco e também muda com o nó. Chaves
+          // iguais entre irmãos fazem o React deixar o cartão antigo na tela (campo travado, resposta presa).
+          <details key={`fontes:${nodeId}`}>
             <summary className="qb-overline" style={{ color: 'var(--qb-gold)', cursor: 'pointer', padding: '6px 0' }}>
               Fontes ({sources.length})
             </summary>
