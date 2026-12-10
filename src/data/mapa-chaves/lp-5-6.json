@@ -1,0 +1,356 @@
+{
+ "topico": "lp-5-6",
+ "versao": "2026-12-10",
+ "nos": {
+  "0.0": {
+   "t": "1. Fundamentos",
+   "prime": "relação entre o termo que exige",
+   "chaves": [
+    "VTD: complemento sem preposição",
+    "vem antes do pronome",
+    "recebe o seu",
+    "“a ele/a ela”",
+    "admitem voz passiva"
+   ]
+  },
+  "0.0.0": {
+   "t": "VTD · VTI · VTDI · VI",
+   "prime": "relação entre o termo que exige",
+   "chaves": [
+    "VTD: complemento sem preposição",
+    "VTI: com preposição",
+    "VI: sem complemento",
+    "mudar com o sentido"
+   ]
+  },
+  "0.0.1": {
+   "t": "Preposição vai antes do relativo",
+   "prime": "vem antes do pronome",
+   "chaves": [
+    "que, o qual, onde",
+    "retoma um complemento preposicionado",
+    "Desfaça a oração"
+   ]
+  },
+  "0.0.2": {
+   "t": "Regências diferentes não dividem complemento",
+   "prime": "não podem compartilhar o mesmo complemento",
+   "chaves": [
+    "regências diferentes",
+    "recebe o seu"
+   ]
+  },
+  "0.0.3": {
+   "t": "“Lhe” é só objeto indireto",
+   "prime": "não serve de objeto direto",
+   "chaves": [
+    "“a ele/a ela”",
+    "assistir (ver)",
+    "aspirar (almejar)"
+   ]
+  },
+  "0.0.4": {
+   "t": "VTI que aceitam voz passiva",
+   "prime": "admitem voz passiva",
+   "chaves": [
+    "Obedecer, desobedecer, atender",
+    "embora transitivos indiretos"
+   ]
+  },
+  "0.1": {
+   "t": "2. Muda a preposição, muda o sentido",
+   "prime": "Desejar, almejar: VTI “a”",
+   "chaves": [
+    "assiste razão ao réu",
+    "não aceita “implicar em”",
+    "aceita também sem preposição",
+    "Executar, dar início",
+    "“de X” é predicativo"
+   ]
+  },
+  "0.1.0": {
+   "t": "Assistir",
+   "prime": "Ver, presenciar: VTI “a”",
+   "chaves": [
+    "assiste razão ao réu",
+    "Ajudar: VTD",
+    "Residir: VI (arcaico)"
+   ]
+  },
+  "0.1.1": {
+   "t": "Aspirar",
+   "prime": "Desejar, almejar: VTI “a”",
+   "chaves": [
+    "Sugar, inalar: VTD",
+    "não aceita “lhe”"
+   ]
+  },
+  "0.1.2": {
+   "t": "Agradar",
+   "prime": "Satisfazer, contentar: VTI “a”",
+   "chaves": [
+    "Acariciar: VTD"
+   ]
+  },
+  "0.1.3": {
+   "t": "Implicar",
+   "prime": "Acarretar: VTD",
+   "chaves": [
+    "não aceita “implicar em”",
+    "Provocar, hostilizar: VTI “com”",
+    "Envolver(-se): “em”"
+   ]
+  },
+  "0.1.4": {
+   "t": "Visar",
+   "prime": "o Cebraspe aceita também sem preposição",
+   "chaves": [
+    "Objetivo: VTI “a”",
+    "Rubricar ou mirar: VTD"
+   ]
+  },
+  "0.1.5": {
+   "t": "Proceder",
+   "prime": "Executar, dar início: VTI “a”",
+   "chaves": [
+    "Ter fundamento",
+    "ter origem: VI"
+   ]
+  },
+  "0.1.6": {
+   "t": "Precisar, querer, chamar, servir",
+   "prime": "“de X” é predicativo, não objeto",
+   "chaves": [
+    "Precisar de (necessitar)",
+    "Querer a (estimar)",
+    "chamar por (invocar)",
+    "transobjetivo",
+    "Servir (a/o) país"
+   ]
+  },
+  "0.2": {
+   "t": "3. Preposição que o uso erra",
+   "prime": "Verbos de movimento pedem “a”",
+   "chaves": [
+    "“do que”",
+    "“Chegou em Brasília”",
+    "aceitam voz passiva",
+    "“me simpatizo” é erro",
+    "Prescindir de (dispensar)"
+   ]
+  },
+  "0.2.0": {
+   "t": "Preferir uma coisa a outra",
+   "prime": "Só “a”",
+   "chaves": [
+    "“do que”, “mais”, “antes”",
+    "paralelismo"
+   ]
+  },
+  "0.2.1": {
+   "t": "Chegar e ir a (não “em”)",
+   "prime": "Verbos de movimento pedem “a”",
+   "chaves": [
+    "chegar a Brasília",
+    "“Chegou em Brasília”"
+   ]
+  },
+  "0.2.2": {
+   "t": "Obedecer e desobedecer a",
+   "prime": "VTI “a”",
+   "chaves": [
+    "aceitam voz passiva"
+   ]
+  },
+  "0.2.3": {
+   "t": "Referir-se a, aludir a × mencionar",
+   "prime": "Referir-se e aludir pedem “a”",
+   "chaves": [
+    "“mencionar” é VTD",
+    "entra ou sai"
+   ]
+  },
+  "0.2.4": {
+   "t": "Simpatizar com (não pronominal)",
+   "prime": "não são pronominais",
+   "chaves": [
+    "pedem “com”",
+    "“me simpatizo” é erro"
+   ]
+  },
+  "0.2.5": {
+   "t": "Caber a · constar de · concernir a · prescindir de",
+   "prime": "Caber a (competir; sujeito costuma ser oração)",
+   "chaves": [
+    "Constar de (consistir)",
+    "Concernir a",
+    "Prescindir de (dispensar)",
+    "Renunciar (a) algo",
+    "Contribuir para (finalidade)"
+   ]
+  },
+  "0.3": {
+   "t": "4. Pronominais",
+   "prime": "Ou entram pronome e preposição juntos",
+   "chaves": [
+    "Sem pronome: VTD",
+    "Com pronome: VTI “de”",
+    "“Esqueceram-me os documentos”",
+    "Pronominais obrigatórios"
+   ]
+  },
+  "0.3.0": {
+   "t": "Lembrar e esquecer: tudo ou nada",
+   "prime": "Ou entram pronome e preposição juntos",
+   "chaves": [
+    "Sem pronome: VTD",
+    "Com pronome: VTI “de”",
+    "ou nenhum",
+    "Construção literária",
+    "Rocha Lima"
+   ]
+  },
+  "0.3.1": {
+   "t": "Defender-se de, queixar-se de…",
+   "prime": "o verbo pode passar a pedir preposição",
+   "chaves": [
+    "defender-se de",
+    "Pronominais obrigatórios",
+    "suicidar-se"
+   ]
+  },
+  "0.4": {
+   "t": "5. Bitransitivos",
+   "prime": "nunca dois do mesmo tipo",
+   "chaves": [
+    "informar algo a alguém",
+    "perguntar alguém sobre algo",
+    "Luft e o Cebraspe",
+    "atendê-lo",
+    "Também aceita voz passiva"
+   ]
+  },
+  "0.4.0": {
+   "t": "Informar, avisar, notificar",
+   "prime": "nunca dois do mesmo tipo",
+   "chaves": [
+    "informar alguém de/sobre algo",
+    "informar algo a alguém",
+    "avisar, notificar, certificar",
+    "aconselhar"
+   ]
+  },
+  "0.4.1": {
+   "t": "Perguntar, indagar",
+   "prime": "Perguntar algo a alguém",
+   "chaves": [
+    "perguntar alguém sobre algo"
+   ]
+  },
+  "0.4.2": {
+   "t": "Responder",
+   "prime": "aceitam também “responder uma pergunta”",
+   "chaves": [
+    "Declarar como resposta: VTD",
+    "VTI “a”",
+    "Luft e o Cebraspe"
+   ]
+  },
+  "0.4.3": {
+   "t": "Atender",
+   "prime": "Com pronome, só “o, a, os, as”",
+   "chaves": [
+    "VTD ou VTI",
+    "atendê-lo",
+    "aceita voz passiva"
+   ]
+  },
+  "0.5": {
+   "t": "6. Regência nominal",
+   "prime": "sempre com preposição",
+   "chaves": [
+    "salvo pronome átono",
+    "há crase",
+    "não se pode suprimir",
+    "Fernando Pestana",
+    "passível de"
+   ]
+  },
+  "0.5.0": {
+   "t": "Complemento nominal: sempre preposicionado",
+   "prime": "sempre com preposição",
+   "chaves": [
+    "Substantivos, adjetivos e advérbios",
+    "salvo pronome átono",
+    "há crase"
+   ]
+  },
+  "0.5.1": {
+   "t": "Oração completiva: não suprima a preposição",
+   "prime": "não se pode suprimir a preposição",
+   "chaves": [
+    "Precedente Cebraspe",
+    "certeza de que"
+   ]
+  },
+  "0.5.2": {
+   "t": "Lista de regências nominais",
+   "prime": "lista de “A gramática para concursos públicos”",
+   "chaves": [
+    "Fernando Pestana",
+    "ansioso por/para",
+    "imune a/de",
+    "passível de",
+    "preferível a"
+   ]
+  },
+  "0.6": {
+   "t": "7. Complemento ao material",
+   "prime": "a pessoa é objeto indireto",
+   "chaves": [
+    "“eu custo a crer”",
+    "Coisa é objeto direto",
+    "Luft admite",
+    "agradecer-lhe",
+    "permanência pedem “em”"
+   ]
+  },
+  "0.6.0": {
+   "t": "Custar (ser difícil)",
+   "prime": "a pessoa é objeto indireto",
+   "chaves": [
+    "a coisa difícil",
+    "oração infinitiva",
+    "“eu custo a crer”"
+   ]
+  },
+  "0.6.1": {
+   "t": "Pagar e perdoar",
+   "prime": "pessoa é objeto indireto",
+   "chaves": [
+    "Coisa é objeto direto",
+    "pagar-lhe",
+    "Luft admite",
+    "prefira “pagar aos credores”",
+    "aceitam voz passiva"
+   ]
+  },
+  "0.6.2": {
+   "t": "Agradecer algo a alguém",
+   "prime": "A pessoa é objeto indireto",
+   "chaves": [
+    "agradecer-lhe",
+    "coisa é objeto direto"
+   ]
+  },
+  "0.6.3": {
+   "t": "Morar, residir, situar-se em",
+   "prime": "Verbos e nomes de permanência pedem “em”",
+   "chaves": [
+    "domiciliado em",
+    "“sito em”",
+    "ir a, chegar a"
+   ]
+  }
+ }
+}
