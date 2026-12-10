@@ -16,6 +16,7 @@ export const MIN_DIFICEIS_ASSUNTO = 3;
 export const MIN_AMOSTRA_NIVEL = 10;
 
 const vazio = () => ({ correct: 0, wrong: 0, blank: 0 });
+const fecha = group => Object.fromEntries(NIVEIS.map(level => [level, estatisticaNivel(group[level], level)]));
 
 /** Completa as contagens de um nível com volume, válidas, acerto e situação diante da meta. */
 export function estatisticaNivel(counts, level) {
@@ -80,7 +81,6 @@ export function desempenhoPorNivel(attempts, questionsById) {
       porAssunto.set(topicId, t);
     }
   }
-  const fecha = group => Object.fromEntries(NIVEIS.map(level => [level, estatisticaNivel(group[level], level)]));
   const levels = fecha(raw);
   const total = NIVEIS.reduce((s, l) => s + levels[l].n, 0);
   return {
@@ -97,6 +97,44 @@ export function desempenhoPorNivel(attempts, questionsById) {
       return { topicId: group.topicId, subjectId: group.subjectId, levels: lv, indice: indiceErroPonderado(lv) };
     }),
   };
+}
+
+/**
+ * Situação de um nível, com a mesma regra no resumo e nas linhas do Desempenho (só apresentação).
+ * Precedência: sem dados → fácil abaixo da meta (revisão de base, vale mesmo com amostra pequena)
+ * → amostra pequena → abaixo da meta → na meta.
+ * Retorna 'vazio' | 'base' | 'amostra' | 'abaixo' | 'meta'.
+ */
+export function situacaoNivel(s) {
+  if (!s || !s.valid) return 'vazio';
+  if (s.level === 1 && s.belowMeta) return 'base';
+  if (s.smallSample) return 'amostra';
+  return s.belowMeta ? 'abaixo' : 'meta';
+}
+
+/**
+ * Níveis por nó do Desempenho: assunto (topicId) e matéria (id da matéria no edital).
+ * A matéria soma os assuntos dela no edital, para bater com as linhas do explorador.
+ */
+export function niveisPorNo(resultado, subjects) {
+  const out = new Map();
+  const assuntos = new Map((resultado?.porAssunto || []).map(t => [t.topicId, t]));
+  for (const subject of subjects || []) {
+    const raw = { 1: vazio(), 2: vazio(), 3: vazio() };
+    let found = false;
+    for (const topic of subject.topics || []) {
+      const t = assuntos.get(topic.id);
+      if (!t) continue;
+      found = true;
+      out.set(topic.id, { levels: t.levels, indice: t.indice });
+      for (const level of NIVEIS) for (const k of ['correct', 'wrong', 'blank']) raw[level][k] += t.levels[level][k];
+    }
+    if (found) {
+      const levels = fecha(raw);
+      out.set(subject.id, { levels, indice: indiceErroPonderado(levels) });
+    }
+  }
+  return out;
 }
 
 /**

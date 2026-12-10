@@ -1,1 +1,614 @@
-{"topico":"cp-11","versao":"2026-12-09","nos":{"0.0":{"t":"Voto e partidos no Império","prime":"censitário e indireto","chaves":["correntes de opinião","Segundo Reinado","Liberais (luzia)","Conservadores (saquarema)"]},"0.0.0":{"t":"Voto censitário de 1824","prime":"votava quem tinha renda mínima","chaves":["cidadão ativo, eleitor de paróquia","cidadão passivo, eleitor de província","400 mil réis","800 mil réis"]},"0.0.1":{"t":"Liberais e Conservadores","prime":"ambos monarquistas e escravocratas","chaves":["luzia","saquarema","forma de Estado","centralização ou descentralização"]},"0.0.1.0":{"t":"Frase-síntese dos partidos imperiais","prime":"no poder, os dois grupos eram parecidos","chaves":["Luzia = liberal","saquarema = conservador","não que eram idênticos"]},"0.0.2":{"t":"Reformas eleitorais do Império","prime":"eleições diretas e excluiu os analfabetos","chaves":["Lei dos Círculos (1855)","voto distrital","Lei Saraiva (1881)","eleitorado mais restrito"]},"0.0.2.0":{"t":"Lei dos Círculos (1855)","prime":"cada um elegendo um representante","chaves":["distritos","maioria absoluta","nova votação entre os mais votados"]},"0.0.2.1":{"t":"Lei Saraiva (1881)","prime":"estabeleceu eleições diretas","chaves":["imigrantes comerciantes ou industriais","não católicos","excluiu os analfabetos","117.022 eleitores"]},"0.1":{"t":"Voto na Primeira República (1889-1930)","prime":"deixou de ser censitário e seguiu direto","chaves":["art. 70","maiores de 21 anos","mendigos, analfabetos, praças de pré","mulheres não votavam","voto a descoberto, coronelismo e fraudes"]},"0.1.0":{"t":"Lei Saraiva como antecedente","prime":"manteve a vedação ao analfabeto","chaves":["título de eleitor","censo literário","Decreto 200-A/1890","aboliu a renda mínima","só caiu em 1985"]},"0.1.1":{"t":"Voto a descoberto (Lei 426/1896)","prime":"votar a descoberto","chaves":["Lei 426, de 7/12/1896","duas cédulas","não aboliu formalmente o voto secreto","voto de cabresto","Lei Rosa e Silva"]},"0.1.2":{"t":"Coronelismo e fraude","prime":"poder local dos chefes políticos","chaves":["Voto de cabresto","currais eleitorais","bico de pena","Degola","verificação de poderes"]},"0.2":{"t":"Partidos e voto de 1930 a 1964","prime":"voto secreto, voto feminino e Justiça Eleitoral","chaves":["Código Eleitoral de 1932","extinguiu temporariamente os partidos","Lei Agamenon (1945)","partidos nacionais"]},"0.2.0":{"t":"Código de 1932 e Constituição de 1934","prime":"representação profissional (art. 142)","chaves":["Decreto 22.621/1933","40 das 254 vagas","sindicatos e associações","partidos estaduais"]},"0.2.1":{"t":"Estado Novo (1937-1945)","prime":"Os partidos foram extintos temporariamente","chaves":["Golpe de 1937","Constituição outorgada","inspiração fascista","Legião Cívica Brasileira","não prosperou"]},"0.2.2":{"t":"Lei Agamenon, Constituição de 1946 e partidos nacionais","prime":"partido de âmbito nacional","chaves":["10 mil assinaturas","pelo menos 5 estados","candidatura partidária obrigatória","representação proporcional"]},"0.2.2.0":{"t":"PSD, UDN, PTB e PCB","prime":"ex-interventores e burocracia varguista","chaves":["antigetulistas","Ministério do Trabalho","o que mais cresceu","proibida de 1947 a 1985"]},"0.3":{"t":"Regime militar (1964-1985)","prime":"Executivo prevalece sobre o Legislativo","chaves":["Ditadura civil-militar","Atos Institucionais","Lei de Segurança Nacional (1967)","órgãos de repressão"]},"0.3.0":{"t":"Atos Institucionais e Congresso fechado","prime":"se sobrepunham à Constituição","chaves":["podiam modificá-la","Atos Complementares","entre 1968 e 1969","fechado por 10 meses"]},"0.3.1":{"t":"Eleições e reformas eleitorais do regime","prime":"Cargos majoritários passaram a ser indiretos","chaves":["Código Eleitoral de 1965","voto vinculado","proibição de coligação","multas para quem não votava","não se podia votar na legenda"]},"0.3.1.0":{"t":"Lei Falcão (1976)","prime":"resumo da biografia do candidato","chaves":["Armando Falcão","propaganda eleitoral no rádio","sem posições políticas nem propostas"]},"0.3.2":{"t":"Bipartidarismo: ARENA e MDB","prime":"só dois se formaram","chaves":["AI-2","extinguiu os partidos existentes","AC-4","120 deputados federais e 20 senadores","seria possível três partidos"]},"0.3.2.0":{"t":"ARENA e MDB","prime":"controlada e considerada moderada","chaves":["apoio ao governo militar","partido de oposição"]},"0.3.3":{"t":"Abertura e fim do bipartidarismo (1979)","prime":"dissolveram ARENA e MDB","chaves":["Lei da Anistia","Lei Orgânica dos Partidos","PDS e PMDB como sucessores","PP, PTB, PDT e PT"]},"0.3.3.0":{"t":"Partido dos Trabalhadores (PT)","prime":"primeiro partido de massas","chaves":["sindicalistas","intelectuais","Raquel Meneguello","formação exógena"]},"0.3.3.1":{"t":"Diretas Já (1983-1984)","prime":"não atingiu os votos necessários","chaves":["tomou as ruas","Emenda Dante","A eleição de 1985 foi indireta"]},"0.3.3.2":{"t":"Eleição indireta de Figueiredo (1978)","prime":"Colégio Eleitoral elegeu o general Figueiredo","chaves":["Após Geisel","Euler Bentes Monteiro"]},"0.4":{"t":"Voto e partidos após 1985","prime":"restabeleceu a eleição direta para presidente","chaves":["EC 25/1985","voto ao analfabeto","facultativo para analfabetos","Lei 9.096/1995","urna eletrônica estreou em 1996"]},"0.4.0":{"t":"EC 25/1985","prime":"eleitos por sufrágio universal e voto direto","chaves":["maioria absoluta","seguiram inelegíveis","livre criação de partidos","infidelidade partidária","15/11/1985"]},"0.4.1":{"t":"CF/88: voto obrigatório e facultativo (art. 14)","prime":"voto obrigatórios para maiores de 18 anos","chaves":["valor igual para todos","maiores de 70 anos","maiores de 16","conscritos não se alistam","inalistáveis e analfabetos são inelegíveis"]},"0.4.2":{"t":"Lei 9.096/1995 (Lei dos Partidos Políticos)","prime":"pessoa jurídica de direito privado","chaves":["registra o estatuto no TSE","0,5% dos votos","um terço ou mais dos Estados","mínimo de 0,1%","período de dois anos"]},"0.4.3":{"t":"Urna eletrônica (1996)","prime":"eleições municipais de 1996","chaves":["200 mil eleitores","57 cidades","um terço do eleitorado","dois terços","em 2000, todo o eleitorado"]}}}
+{
+  "topico": "cp-11",
+  "versao": "2026-12-10",
+  "nos": {
+    "0.0": {
+      "t": "Voto e partidos no Império",
+      "prime": "censitário e indireto",
+      "chaves": [
+        {
+          "texto": "correntes de opinião",
+          "aprofundamento": "No Primeiro Reinado, os chamados partidos eram grupos de pessoas que compartilhavam as mesmas ideias e os mesmos objetivos, sem organização como instituição estruturada. Essas correntes se expressavam sobretudo por jornais e por clubes de opinião ou associações, onde se debatiam teorias e se organizava a posição diante dos atos do Imperador. Na prova, não as trate como partidos modernos: a própria aula diz que não eram."
+        },
+        {
+          "texto": "Segundo Reinado",
+          "aprofundamento": "É o período em que grande parte da vida política foi marcada pela disputa entre liberais e conservadores, diferente das correntes de opinião do Primeiro Reinado. Nele, em 1847, foi instituído o parlamentarismo, com a criação do cargo de Presidente do Conselho de Ministros. Como existia o Poder Moderador, quem escolhia esse chefe de governo era o próprio Imperador."
+        },
+        {
+          "texto": "Liberais (luzia)",
+          "aprofundamento": "O Partido Liberal, apelidado de luzia, reunia em sua maioria profissionais liberais e proprietários de terras voltados para o abastecimento interno do Império. Tinha maior força em Minas Gerais, Rio Grande do Sul e São Paulo. Na prova, cuidado com a troca de províncias entre os partidos: a força dos conservadores estava no Rio de Janeiro, na Bahia e em Pernambuco."
+        },
+        {
+          "texto": "Conservadores (saquarema)",
+          "aprofundamento": "O Partido Conservador, chamado saquarema, reunia principalmente representantes da elite agrária agroexportadora e escravocrata. No Segundo Reinado, os conservadores tiveram predomínio e maior estabilidade no poder: ficaram 27 anos no governo em 15 ministérios, enquanto os liberais ficaram 15 anos em 17 ministérios. O dado ajuda a não inverter qual dos dois partidos governou por mais tempo."
+        }
+      ]
+    },
+    "0.0.0": {
+      "t": "Voto censitário de 1824",
+      "prime": "votava quem tinha renda mínima",
+      "chaves": [
+        {
+          "texto": "cidadão ativo, eleitor de paróquia",
+          "aprofundamento": "Cidadão ativo era quem podia apenas votar: com renda entre 100 mil e 199 mil réis, votava nas assembleias paroquiais e por isso era chamado eleitor de paróquia. Ele não escolhia deputados e senadores diretamente, e sim os eleitores de província, no primeiro grau da eleição indireta. Na prova, não inverta os termos: ativo é quem vota; passivo é quem pode ser votado."
+        },
+        {
+          "texto": "cidadão passivo, eleitor de província",
+          "aprofundamento": "Cidadão passivo era quem, com renda a partir de 200 mil réis, votava e também podia ser votado; era chamado eleitor de província. Funcionava como uma espécie de delegado, porque, no segundo grau da eleição, votava nos candidatos a deputado e a senador. Na prova, confira o piso: os 200 mil réis são do eleitor de província, e não do votante de paróquia."
+        },
+        {
+          "texto": "400 mil réis",
+          "aprofundamento": "Era a renda mínima exigida para ser candidato a deputado no Império, o dobro dos 200 mil réis exigidos do eleitor de província. A Constituição de 1824 escalonava a renda conforme o degrau de participação: votar, eleger e ser eleito. O material resume a escala assim: 100 vota, 200 elege, 400 se elege."
+        },
+        {
+          "texto": "800 mil réis",
+          "aprofundamento": "Era a renda mínima para ser candidato ao Senado no Império, o dobro da exigida para deputado. Além da renda maior, o senador era vitalício e escolhido pelo Imperador em lista tríplice eleita na província. É mais um degrau da escala de renda que faz do sistema de 1824 um voto censitário."
+        }
+      ]
+    },
+    "0.0.1": {
+      "t": "Liberais e Conservadores",
+      "prime": "ambos monarquistas e escravocratas",
+      "chaves": [
+        {
+          "texto": "luzia",
+          "aprofundamento": "Luzia era o apelido do Partido Liberal do Segundo Reinado. O termo aparece na frase que ficou no imaginário social, segundo a qual nada se assemelha mais a um saquarema do que um luzia no poder. A frase não diz que os partidos eram idênticos em tudo: diz que, uma vez no poder, liberais e conservadores eram parecidos."
+        },
+        {
+          "texto": "saquarema",
+          "aprofundamento": "Saquarema era o apelido do Partido Conservador, rival dos luzias no Segundo Reinado. Apesar da rivalidade, os dois partidos eram compostos pela elite proprietária do período e defendiam a unidade territorial, o regime monárquico e a escravidão. Por isso muitos estudiosos do Império veem neles mais elementos em comum do que diferenças de fato."
+        },
+        {
+          "texto": "forma de Estado",
+          "aprofundamento": "Era o ponto real de divergência entre luzias e saquaremas, ao lado de questões administrativas. Como ambos defendiam a monarquia e a escravidão, a diferença não estava no regime nem na ordem escravista, e sim na organização do Estado. A questão já dividia o Primeiro Reinado, quando os caramurus reivindicavam poderes absolutos para Dom Pedro I, num Estado extremamente centralizador."
+        },
+        {
+          "texto": "centralização ou descentralização",
+          "aprofundamento": "É a tradução prática da divergência sobre a forma de Estado: concentrar o poder político no centro ou distribuí-lo. Para a aula, esse debate continuava sendo o elemento-chave da política imperial e explica os obstáculos para a estabilidade e a consolidação do Estado brasileiro. Na prova, não atribua aos partidos imperiais divergências sobre liberdades civis ou reformas sociais: o que os separava era centralização e descentralização."
+        }
+      ]
+    },
+    "0.0.1.0": {
+      "t": "Frase-síntese dos partidos imperiais",
+      "prime": "no poder, os dois grupos eram parecidos",
+      "chaves": [
+        "Luzia = liberal",
+        "saquarema = conservador",
+        "não que eram idênticos"
+      ]
+    },
+    "0.0.2": {
+      "t": "Reformas eleitorais do Império",
+      "prime": "eleições diretas e excluiu os analfabetos",
+      "chaves": [
+        {
+          "texto": "Lei dos Círculos (1855)",
+          "aprofundamento": "Reforma de 1855 que dividiu as províncias em distritos eleitorais, chamados círculos, cada um responsável por eleger um representante parlamentar. Seus defensores alegavam que ela daria representatividade às minorias, sobretudo às que tinham votação concentrada em regiões específicas. Essa configuração eleitoral durou até 1875."
+        },
+        {
+          "texto": "voto distrital",
+          "aprofundamento": "No voto distrital criado pela Lei dos Círculos, cada distrito elegia um representante. No Império, o modelo funcionava com maioria absoluta: sem 50% mais 1 dos votos, havia nova disputa no dia seguinte entre os quatro mais votados e, depois, entre os dois. Na prova, não o confunda com representação proporcional nem com maioria simples."
+        },
+        {
+          "texto": "Lei Saraiva (1881)",
+          "aprofundamento": "Lei de 1881 (Decreto 3.029) que estabeleceu eleições diretas e proibiu a participação política dos analfabetos, como eleitores ou como candidatos. Também tornou elegíveis os imigrantes comerciantes ou industriais e permitiu a participação de não católicos. Na prova, instituir a eleição direta não significou ampliar o eleitorado: a lei o reduziu fortemente."
+        },
+        {
+          "texto": "eleitorado mais restrito",
+          "aprofundamento": "É o efeito da Lei Saraiva sobre o número de pessoas aptas a votar: em 1872 eram 1.097.698 votantes; em 1886, depois da reforma, apenas 117.022 eleitores. A queda veio da exclusão dos analfabetos, num país em que os índices de alfabetização eram extremamente baixos. Por isso a Lei Saraiva é marco de restrição, e não de ampliação do voto."
+        }
+      ]
+    },
+    "0.0.2.0": {
+      "t": "Lei dos Círculos (1855)",
+      "prime": "cada um elegendo um representante",
+      "chaves": [
+        "distritos",
+        "maioria absoluta",
+        "nova votação entre os mais votados"
+      ]
+    },
+    "0.0.2.1": {
+      "t": "Lei Saraiva (1881)",
+      "prime": "estabeleceu eleições diretas",
+      "chaves": [
+        "imigrantes comerciantes ou industriais",
+        "não católicos",
+        "excluiu os analfabetos",
+        "117.022 eleitores"
+      ]
+    },
+    "0.1": {
+      "t": "Voto na Primeira República (1889-1930)",
+      "prime": "deixou de ser censitário e seguiu direto",
+      "chaves": [
+        {
+          "texto": "art. 70",
+          "aprofundamento": "É o artigo da Constituição de 1891 que definia quem era eleitor: os cidadãos maiores de 21 anos alistados na forma da lei. O § 1º listava quem não podia se alistar, e o § 2º tornava inelegíveis os cidadãos não alistáveis. Ou seja, quem não podia votar também não podia ser votado."
+        },
+        {
+          "texto": "maiores de 21 anos",
+          "aprofundamento": "Era a idade mínima para ser eleitor pela Constituição de 1891, que reduziu a idade exigida no Império e eliminou o censo de renda. Além da idade, era preciso alistar-se na forma da lei. Na prova, cuidado com a troca de 21 por 18 anos: a idade de 18 só veio com a Constituição de 1934."
+        },
+        {
+          "texto": "mendigos, analfabetos, praças de pré",
+          "aprofundamento": "São grupos que a Constituição de 1891 impedia de se alistar, ao lado dos religiosos sujeitos a voto de obediência. Praças de pré eram os militares de base, como recrutas, soldados, cabos e sargentos, mas os alunos das escolas militares de ensino superior ficavam fora da proibição. A exclusão dos analfabetos mantinha fora do eleitorado a maioria da população, mesmo sem o censo de renda."
+        },
+        {
+          "texto": "mulheres não votavam",
+          "aprofundamento": "A primeira Constituição republicana não excluía as mulheres de forma expressa, mas a interpretação dominante lhes negava o voto. O voto feminino só veio com o Código Eleitoral de 1932. Na prova, não o atribua à Constituição de 1934, que apenas constitucionalizou a conquista do Código."
+        },
+        {
+          "texto": "voto a descoberto, coronelismo e fraudes",
+          "aprofundamento": "São as três marcas do processo eleitoral da Primeira República. O voto aberto permitia aos coronéis controlar totalmente os eleitores, e as fraudes iam do alistamento até a apuração dos votos. Elas explicam por que o período combinou rotina eleitoral de base democrática com forte controle político dos poderes locais sobre o eleitorado."
+        }
+      ]
+    },
+    "0.1.0": {
+      "t": "Lei Saraiva como antecedente",
+      "prime": "manteve a vedação ao analfabeto",
+      "chaves": [
+        {
+          "texto": "título de eleitor",
+          "aprofundamento": "O título de eleitor surgiu com a Lei Saraiva, de 1881, junto com a eleição direta. A mesma lei exigia renda de 200 mil réis comprovada e saber ler e escrever para os novos alistamentos, o que fez o eleitorado encolher fortemente."
+        },
+        {
+          "texto": "censo literário",
+          "aprofundamento": "Censo literário é a exigência de saber ler e escrever para votar, que a Lei Saraiva criou ao vedar o voto do analfabeto. Diferentemente da renda, ela não caiu com a República: a Constituição de 1891 aboliu a renda mínima, mas manteve os analfabetos fora do alistamento. Também não a atribua à Constituição de 1824, que não exigia alfabetização dos votantes."
+        },
+        {
+          "texto": "Decreto 200-A/1890",
+          "aprofundamento": "Foi o regulamento da eleição do Congresso Constituinte republicano. Ele manteve o voto direto e incluiu no alistamento todos os eleitores já qualificados pela Lei Saraiva. É a ponte normativa que mostra a continuidade entre o fim do Império e o início da República."
+        },
+        {
+          "texto": "aboliu a renda mínima",
+          "aprofundamento": "Com a República, a renda deixou de ser critério para votar: acabou o voto censitário, e a eleição continuou direta. Assim, um homem alfabetizado maior de 21 anos podia alistar-se mesmo sem renda. Na prova, não conclua que o fim da renda mínima universalizou o voto: analfabetos e mulheres continuaram fora do eleitorado."
+        },
+        {
+          "texto": "só caiu em 1985",
+          "aprofundamento": "A vedação ao voto do analfabeto, imposta em 1881, só foi extinta em 1985, pela EC 25/1985. Essa longa exclusão teve grande impacto no exercício da cidadania política no Brasil. Na prova, não antecipe a data: os analfabetos não votavam sob a Constituição de 1946."
+        }
+      ]
+    },
+    "0.1.1": {
+      "t": "Voto a descoberto (Lei 426/1896)",
+      "prime": "votar a descoberto",
+      "chaves": [
+        {
+          "texto": "Lei 426, de 7/12/1896",
+          "aprofundamento": "É a lei da Primeira República que, no artigo 8º, tornou lícito a qualquer eleitor votar a descoberto. A mesa receptora não podia recusar o pedido, de modo que a escolha era do eleitor. Na prova, desconfie do item que condicione o voto a descoberto à autorização da mesa."
+        },
+        {
+          "texto": "duas cédulas",
+          "aprofundamento": "Para votar a descoberto, o eleitor assinava duas cédulas perante a mesa: uma ia para a urna, e a outra lhe era devolvida datada e rubricada pelos mesários. Não havia registro prévio de candidatura nem cédula oficial, e o eleitor podia votar em quaisquer nomes. A segunda via ficava em poder do eleitor e era justamente o que permitia comprovar o voto dado."
+        },
+        {
+          "texto": "não aboliu formalmente o voto secreto",
+          "aprofundamento": "O voto secreto continuou previsto: a Lei 426/1896 apenas abriu ao eleitor a opção de votar a descoberto. Na prática, porém, a segunda via da cédula comprovava o voto e facilitou o voto de cabresto. Por isso está errado o item que afirme que a lei extinguiu formalmente o voto secreto, embora o voto aberto tenha marcado o período."
+        },
+        {
+          "texto": "voto de cabresto",
+          "aprofundamento": "Voto de cabresto é o voto dado por determinação de um chefe político ou cabo eleitoral, e não pela preferência do eleitor. Aqui, o que importa é o elo com a Lei 426/1896: as lideranças podiam exigir do eleitor a cédula como prova do voto dado. Assim, uma regra apresentada como opção do eleitor acabou reforçando o controle dos chefes locais."
+        },
+        {
+          "texto": "Lei Rosa e Silva",
+          "aprofundamento": "É a Lei 1.269/1904, que manteve a possibilidade de votar a descoberto aberta pela Lei 426/1896. Mostra que o voto a descoberto não foi um episódio isolado: a legislação seguinte conservou a opção. O voto secreto só se firmaria com o Código Eleitoral de 1932."
+        }
+      ]
+    },
+    "0.1.2": {
+      "t": "Coronelismo e fraude",
+      "prime": "poder local dos chefes políticos",
+      "chaves": [
+        {
+          "texto": "Voto de cabresto",
+          "aprofundamento": "Aqui, o voto de cabresto aparece como peça do coronelismo: os coronéis exploravam o voto aberto e usavam coação, inclusive força física, para garantir a vitória de seus candidatos. Na prova, distinga os três termos: cabresto é o voto mandado; bico de pena, a ata fraudada; degola, o mandato invalidado."
+        },
+        {
+          "texto": "currais eleitorais",
+          "aprofundamento": "Eram os eleitores sob controle total de um coronel, que o voto aberto permitia vigiar durante as eleições. Formavam a base da pirâmide de compromissos conhecida como Política dos Governadores: o presidente apoiava os governadores, que se articulavam com os coronéis e seus currais."
+        },
+        {
+          "texto": "bico de pena",
+          "aprofundamento": "Eleição a bico de pena era a fraude feita no papel: atas das mesas e juntas eram redigidas para mostrar resultados que nem sempre correspondiam aos votos. Segundo a aula, essas práticas resultavam num processo em que a vontade dos eleitores era considerada secundária. Na prova, não a confunda com a degola, que ocorria depois da eleição, na verificação de poderes."
+        },
+        {
+          "texto": "Degola",
+          "aprofundamento": "Degola era a invalidação, feita pela Câmara ou pelo Senado depois da eleição, do mandato de eleitos indesejáveis, em geral da oposição. Na Câmara, a comissão de verificação recusava os diplomas desses candidatos por qualquer motivo. As oposições podiam concorrer, mas a degola desestimulava a formação de oposições fortes e de eleições competitivas."
+        },
+        {
+          "texto": "verificação de poderes",
+          "aprofundamento": "É a fase, depois da eleição, em que o próprio Legislativo reconhecia ou não a vitória dos eleitos, pois a Constituição de 1891 lhe dava a tarefa de verificar e reconhecer os poderes de seus membros. Campos Sales fez um pacto com deputados e governadores que mudou o regimento da Câmara: a presidência da comissão passou ao presidente ou vice-presidente da legislatura anterior, se reeleito. Com isso, um aliado do governo passava a controlar a comissão, que virou instrumento da degola."
+        }
+      ]
+    },
+    "0.2": {
+      "t": "Partidos e voto de 1930 a 1964",
+      "prime": "voto secreto, voto feminino e Justiça Eleitoral",
+      "chaves": [
+        {
+          "texto": "Código Eleitoral de 1932",
+          "aprofundamento": "Promulgado pelo Governo Provisório, o Código Eleitoral de 1932 é o marco inicial das mudanças do período: introduziu representação proporcional, voto secreto, voto feminino e a Justiça Eleitoral. Na prova, a Justiça Eleitoral não foi criada pela Constituição de 1988, e sim por esse Código. Ele também não criou partidos nacionais: segundo a aula, o Brasil não deu esse passo naquela época."
+        },
+        {
+          "texto": "extinguiu temporariamente os partidos",
+          "aprofundamento": "No Estado Novo, todos os partidos políticos foram extintos e não houve eleições. A extinção foi temporária: com o fim do regime, a Lei Agamenon (1945) e a Constituição de 1946 reconstruíram o sistema, agora com partidos nacionais. Não confunda com a extinção feita pelo AI-2 em 1965, que deu origem ao bipartidarismo."
+        },
+        {
+          "texto": "Lei Agamenon (1945)",
+          "aprofundamento": "É o Decreto-Lei 7.586/1945, que trouxe um novo Código Eleitoral na redemocratização após o Estado Novo. Além de exigir partidos de âmbito nacional e candidatura partidária obrigatória, restituiu o Tribunal Superior Eleitoral com suas instâncias regionais. Na prova, cuidado com a espécie normativa: apesar do apelido, é decreto-lei, e não lei ordinária."
+        },
+        {
+          "texto": "partidos nacionais",
+          "aprofundamento": "Partido nacional é o que tem caráter nacional, e não apenas estadual, como os partidos da Primeira República. A Constituição de 1946 foi a que reconheceu explicitamente a existência dos partidos políticos nacionais. A exigência foi mantida pela Constituição de 1988 e pela Lei 9.096/1995, de modo que está errado o item que admita hoje partidos estaduais ou regionais."
+        }
+      ]
+    },
+    "0.2.0": {
+      "t": "Código de 1932 e Constituição de 1934",
+      "prime": "representação profissional (art. 142)",
+      "chaves": [
+        {
+          "texto": "Decreto 22.621/1933",
+          "aprofundamento": "Foi o decreto que, no artigo 3º, distribuiu as vagas da Constituinte: dos 254 constituintes, 214 seriam eleitos pelo Código Eleitoral de 1932 e 40 por sindicatos e associações. O Código de 1932 só aludia à representação profissional, no artigo 142. Foi o decreto que deu forma concreta a essa representação na Constituinte."
+        },
+        {
+          "texto": "40 das 254 vagas",
+          "aprofundamento": "Das 254 vagas da Constituinte, 40 ficaram com representantes classistas, com direito a voz e voto. Segundo o material, a divisão era de 18 para sindicatos, 17 para associações patronais, 3 para associações de profissionais liberais e 2 para associações de funcionários públicos. Essa divisão vem do material didático e não foi conferida no texto do decreto."
+        },
+        {
+          "texto": "sindicatos e associações",
+          "aprofundamento": "Eram as entidades que elegiam os deputados classistas: sindicatos legalmente reconhecidos e associações de profissões liberais e de funcionários públicos. A representação classista foi prevista tanto na Assembleia Constituinte quanto nos parlamentos nacionais e estaduais. Na prova, não a confunda com representação partidária: eram associações profissionais, não partidos."
+        },
+        {
+          "texto": "partidos estaduais",
+          "aprofundamento": "Mesmo depois do Código Eleitoral, a Constituição de 1934 não organizou partidos nacionais, e as eleições continuaram disputadas por partidos estaduais. Era uma herança da Primeira República, em que predominavam os partidos republicanos estaduais, como o PRP, de São Paulo, e o PRM. Só a Lei Agamenon, em 1945, passou a exigir caráter nacional."
+        }
+      ]
+    },
+    "0.2.1": {
+      "t": "Estado Novo (1937-1945)",
+      "prime": "Os partidos foram extintos temporariamente",
+      "chaves": [
+        {
+          "texto": "Golpe de 1937",
+          "aprofundamento": "Foi o golpe de Estado que deu origem ao Estado Novo, a ditadura varguista de 1937 a 1945. Com ele, a Constituição de 1934 foi dissolvida e substituída por uma Carta outorgada. Abriu o período em que os partidos foram extintos e não houve eleições."
+        },
+        {
+          "texto": "Constituição outorgada",
+          "aprofundamento": "A Constituição de 1937 foi outorgada, isto é, imposta por Getúlio Vargas em 10 de novembro de 1937, no lugar da Constituição de 1934, dissolvida após o golpe. Ela manteve formalmente a tripartição de poderes, mas o presidente podia colocar o Legislativo em recesso a qualquer momento e acumular as funções dele."
+        },
+        {
+          "texto": "inspiração fascista",
+          "aprofundamento": "A Constituição de 1937 ficou conhecida como Polaca porque tinha influências do fascismo italiano e polonês. O traço autoritário aparece em características como a reintrodução da pena de morte."
+        },
+        {
+          "texto": "Legião Cívica Brasileira",
+          "aprofundamento": "Foi a tentativa de criar um partido único durante o Estado Novo, quando todos os partidos tinham sido extintos. A tentativa não obteve sucesso, de modo que o regime não chegou a ter um partido oficial consolidado. Na prova, desconfie do item que diga que o Estado Novo consolidou um partido único."
+        },
+        {
+          "texto": "não prosperou",
+          "aprofundamento": "A expressão resume o desfecho do partido único do Estado Novo: a Legião Cívica Brasileira falhou. O fim da ditadura veio sob pressão interna e externa, num país que havia combatido o fascismo e o nazismo. Os partidos foram então reconstruídos pela Lei Agamenon (1945) e pela Constituição de 1946, agora com âmbito nacional."
+        }
+      ]
+    },
+    "0.2.2": {
+      "t": "Lei Agamenon, Constituição de 1946 e partidos nacionais",
+      "prime": "partido de âmbito nacional",
+      "chaves": [
+        {
+          "texto": "10 mil assinaturas",
+          "aprofundamento": "Era o número mínimo de assinaturas que a Lei Agamenon exigia para criar um partido político. A exigência servia para dar aos partidos âmbito nacional, ao contrário dos partidos estaduais da Constituição de 1934. Na prova, guarde o par completo: 10 mil assinaturas em pelo menos 5 estados, e não em 10 estados."
+        },
+        {
+          "texto": "pelo menos 5 estados",
+          "aprofundamento": "Era a distribuição mínima das 10 mil assinaturas exigidas pela Lei Agamenon: elas tinham de vir de pelo menos 5 estados, para que o partido não fosse apenas regional. Hoje, a Lei nº 9.096/1995 mantém a exigência de caráter nacional, com outra régua de distribuição dos apoiamentos pelos Estados."
+        },
+        {
+          "texto": "candidatura partidária obrigatória",
+          "aprofundamento": "Com a Lei Agamenon, de 1945, só podia concorrer quem fosse candidato por partido. Na prática, os partidos ganharam o monopólio da representação, e a mesma lei adotou a representação proporcional."
+        },
+        {
+          "texto": "representação proporcional",
+          "aprofundamento": "A representação proporcional foi introduzida pelo Código Eleitoral de 1932 e adotada pela Lei Agamenon. Segundo a aula, ela foi, ao lado do sistema presidencial, um dos fatores-chave na dinâmica dos partidos políticos no Brasil. Na prova, não a confunda com o voto distrital com maioria absoluta da Lei dos Círculos, no Império."
+        }
+      ]
+    },
+    "0.2.2.0": {
+      "t": "PSD, UDN, PTB e PCB",
+      "prime": "ex-interventores e burocracia varguista",
+      "chaves": [
+        "antigetulistas",
+        "Ministério do Trabalho",
+        "o que mais cresceu",
+        "proibida de 1947 a 1985"
+      ]
+    },
+    "0.3": {
+      "t": "Regime militar (1964-1985)",
+      "prime": "Executivo prevalece sobre o Legislativo",
+      "chaves": [
+        {
+          "texto": "Ditadura civil-militar",
+          "aprofundamento": "O termo designa o regime instaurado pelo Golpe Civil-Militar de 1964, que a aula caracteriza como autoritário. Segundo o historiador Boris Fausto, o regime não previa mecanismos de diálogo com os diferentes setores da sociedade, nem mesmo com o Congresso Nacional. Em poucos anos, liberdades democráticas como os direitos civis e políticos foram sendo cerceadas."
+        },
+        {
+          "texto": "Atos Institucionais",
+          "aprofundamento": "Eram atos normativos do Poder Executivo, cada um com alcance próprio: o AI-3, de 1966, por exemplo, suspendeu as eleições diretas para governador, que só voltaram em 1982. O desmonte começou em 1978, quando o presidente Geisel promulgou uma emenda constitucional que revogou alguns Atos Institucionais, como o AI-5."
+        },
+        {
+          "texto": "Lei de Segurança Nacional (1967)",
+          "aprofundamento": "Foi uma das peças da arquitetura do poder autoritário, ao lado dos Atos Institucionais e dos órgãos de repressão. Ela tornava crime diversos atos políticos de oposição ao governo e foi usada para reprimir opositores. É do mesmo ano da Constituição de 1967, elaborada durante o regime militar."
+        },
+        {
+          "texto": "órgãos de repressão",
+          "aprofundamento": "Eram um conjunto de órgãos burocráticos de natureza militar, policial e administrativa, encarregados de censura, monitoramento, perseguição de opositores e aplicação das normas autoritárias. Segundo Boris Fausto, quem mandava no regime era a alta cúpula militar, junto com os órgãos de informação e de repressão. Por meio dessa estrutura, as liberdades democráticas foram sendo suprimidas."
+        }
+      ]
+    },
+    "0.3.0": {
+      "t": "Atos Institucionais e Congresso fechado",
+      "prime": "se sobrepunham à Constituição",
+      "chaves": [
+        {
+          "texto": "podiam modificá-la",
+          "aprofundamento": "A expressão se refere à Constituição: os Atos Institucionais tinham o poder de modificar até a Constituição Federal. Na prática, por meio deles, o Executivo acumulou a função executiva e a legislativa. Por isso, na prova, um ato institucional não deve ser tratado como lei comum."
+        },
+        {
+          "texto": "Atos Complementares",
+          "aprofundamento": "Os Atos Complementares regulamentavam os Atos Institucionais, estabelecendo em geral as formas de implementação dos AI. Um exemplo é o AC-4, que, depois de o AI-2 extinguir os partidos, fixou os trâmites para criar novas legendas, com no mínimo 120 deputados federais e 20 senadores."
+        },
+        {
+          "texto": "entre 1968 e 1969",
+          "aprofundamento": "É o período em que o Congresso Nacional ficou fechado por 10 meses, por meio dos atos do regime. O Congresso foi reaberto na ocasião da eleição indireta para Presidente da República. E esse não foi o único fechamento: o Executivo fechou o Congresso mais de uma vez."
+        },
+        {
+          "texto": "fechado por 10 meses",
+          "aprofundamento": "Foi a duração do fechamento do Congresso Nacional entre 1968 e 1969. A interferência do Executivo, por meio dos AI e AC, não se limitou ao Congresso: atingiu também as Assembleias Legislativas dos Estados e as Câmaras de Vereadores de várias cidades."
+        }
+      ]
+    },
+    "0.3.1": {
+      "t": "Eleições e reformas eleitorais do regime",
+      "prime": "Cargos majoritários passaram a ser indiretos",
+      "chaves": [
+        {
+          "texto": "Código Eleitoral de 1965",
+          "aprofundamento": "É a Lei 4.737, de 1965, que regulou o sistema eleitoral e o voto no regime militar e continua vigente, com alterações, como base das regras atuais. Além do voto vinculado e da proibição de coligações nas eleições proporcionais, fixou prazo máximo de seis meses antes das eleições para o registro de candidatos e previu multas para quem não se alistasse ou não votasse."
+        },
+        {
+          "texto": "voto vinculado",
+          "aprofundamento": "Voto vinculado era a obrigação de o eleitor votar em candidatos do mesmo partido nas eleições para deputado federal e estadual. Para Jairo Nicolau, o período foi marcado por eleições casuísticas e restrição da competição partidária. O voto vinculado foi uma das formas dessa restrição, ao lado das eleições indiretas e da proibição do voto em legenda."
+        },
+        {
+          "texto": "proibição de coligação",
+          "aprofundamento": "O Código Eleitoral de 1965 proibiu coligações entre os partidos nas eleições proporcionais. Era uma das regras do regime ligadas à restrição da competição partidária. Muito depois, entre 2017 e 2021, veio o fim das coligações proporcionais, já em outro contexto."
+        },
+        {
+          "texto": "multas para quem não votava",
+          "aprofundamento": "O Código Eleitoral do regime previu multa de 5% a 20% do salário-mínimo para o eleitor que não comparecesse para votar e não se justificasse perante o juiz eleitoral; para quem não se alistasse, a multa ia de 5% a três salários-mínimos. Sem prova de ter votado, se justificado ou pago a multa, o eleitor não podia, entre outros, tirar passaporte ou carteira de identidade. Na prova, não troque as duas faixas: a de três salários-mínimos é a de quem não se alistou."
+        },
+        {
+          "texto": "não se podia votar na legenda",
+          "aprofundamento": "Em 1982, na última eleição do regime militar, os eleitores não puderam votar na legenda, isto é, dar o voto apenas ao partido. A proibição do voto em legenda somou-se às eleições indiretas e ao voto vinculado como formas de restringir a participação política."
+        }
+      ]
+    },
+    "0.3.1.0": {
+      "t": "Lei Falcão (1976)",
+      "prime": "resumo da biografia do candidato",
+      "chaves": [
+        "Armando Falcão",
+        "propaganda eleitoral no rádio",
+        "sem posições políticas nem propostas"
+      ]
+    },
+    "0.3.2": {
+      "t": "Bipartidarismo: ARENA e MDB",
+      "prime": "só dois se formaram",
+      "chaves": [
+        {
+          "texto": "AI-2",
+          "aprofundamento": "O Ato Institucional nº 2, de 1965, foi o instrumento que extinguiu todos os partidos políticos e cancelou seus registros. Também suspendeu a eleição direta para presidente e vice, que só voltaria em 1989. Na prova, cuidado com a troca: não foi o AI-5 que extinguiu os partidos e criou o bipartidarismo, e sim o AI-2."
+        },
+        {
+          "texto": "extinguiu os partidos existentes",
+          "aprofundamento": "A extinção, feita pelo AI-2, encerrou o sistema partidário formado em 1945, com PSD, UDN e PTB. No lugar dele surgiu um bipartidarismo artificial, criado externamente à sociedade para acomodar um partido governista e uma oposição tolerada. A extinção não veio com uma proibição expressa de criar partidos: o bipartidarismo resultou das regras restritivas que se seguiram."
+        },
+        {
+          "texto": "AC-4",
+          "aprofundamento": "O Ato Complementar nº 4 definiu, depois do AI-2, os trâmites para a criação de novas entidades partidárias. A exigência mínima de parlamentares por legenda é que, na prática, limitou o número de partidos possíveis. Junto com o AI-2, é a base normativa do bipartidarismo entre ARENA e MDB."
+        },
+        {
+          "texto": "120 deputados federais e 20 senadores",
+          "aprofundamento": "Era o número mínimo de parlamentares que o AC-4 exigia para formar uma nova legenda depois que o AI-2 extinguiu os partidos. A exigência fazia os novos partidos nascerem dentro do Congresso, a partir da adesão dos parlamentares já eleitos."
+        },
+        {
+          "texto": "seria possível três partidos",
+          "aprofundamento": "Pela regra de criação de legendas, seria possível formar até três partidos, mas a maioria dos congressistas preferiu aderir à legenda de apoio ao regime. Por isso só se formaram dois: a ARENA, da situação, e o MDB, da oposição. Na prova, o bipartidarismo não decorreu de uma proibição expressa de criar partidos, mas dessa adesão somada às regras restritivas."
+        }
+      ]
+    },
+    "0.3.2.0": {
+      "t": "ARENA e MDB",
+      "prime": "controlada e considerada moderada",
+      "chaves": [
+        "apoio ao governo militar",
+        "partido de oposição"
+      ]
+    },
+    "0.3.3": {
+      "t": "Abertura e fim do bipartidarismo (1979)",
+      "prime": "dissolveram ARENA e MDB",
+      "chaves": [
+        {
+          "texto": "Lei da Anistia",
+          "aprofundamento": "A Lei da Anistia foi promulgada em agosto de 1979, já no governo do general João Figueiredo, depois de grande mobilização popular pela anistia. No Congresso, a comissão especial sobre o tema foi presidida por Teotônio Vilela, dissidente da Arena. Ela é um dos passos decisivos da redemocratização daquele ano, ao lado da reforma partidária."
+        },
+        {
+          "texto": "Lei Orgânica dos Partidos",
+          "aprofundamento": "Em novembro de 1979, a reforma partidária pôs fim ao bipartidarismo e restabeleceu o pluripartidarismo, com a dissolução da ARENA e do MDB. Ela alterou a Lei 5.682/1971, a Lei Orgânica dos Partidos Políticos, por meio da Lei 6.767/1979. Essa lei orgânica de 1971 só foi revogada pela Lei 9.096/1995."
+        },
+        {
+          "texto": "PDS e PMDB como sucessores",
+          "aprofundamento": "Com a dissolução da ARENA e do MDB, o Partido Democrático Social (PDS) foi o sucessor da ARENA, e o Partido do Movimento Democrático Brasileiro (PMDB), o sucessor do MDB. Ou seja, as duas forças do bipartidarismo se reorganizaram sob novas siglas. Na prova, não os trate como partidos criados do zero."
+        },
+        {
+          "texto": "PP, PTB, PDT e PT",
+          "aprofundamento": "São os quatro partidos que surgiram ao lado de PDS e PMDB na reforma partidária. O PP reuniu dissidentes da Arena; o PTB foi resgatado e fundado pela sobrinha de Getúlio Vargas; o PDT, fundado por Leonel Brizola, considerava-se o legítimo sucessor do trabalhismo; e o PT nasceu de sindicalistas, ativistas de movimentos sociais e intelectuais."
+        }
+      ]
+    },
+    "0.3.3.0": {
+      "t": "Partido dos Trabalhadores (PT)",
+      "prime": "primeiro partido de massas",
+      "chaves": [
+        "sindicalistas",
+        "intelectuais",
+        "Raquel Meneguello",
+        "formação exógena"
+      ]
+    },
+    "0.3.3.1": {
+      "t": "Diretas Já (1983-1984)",
+      "prime": "não atingiu os votos necessários",
+      "chaves": [
+        "tomou as ruas",
+        "Emenda Dante",
+        "A eleição de 1985 foi indireta"
+      ]
+    },
+    "0.3.3.2": {
+      "t": "Eleição indireta de Figueiredo (1978)",
+      "prime": "Colégio Eleitoral elegeu o general Figueiredo",
+      "chaves": [
+        "Após Geisel",
+        "Euler Bentes Monteiro"
+      ]
+    },
+    "0.4": {
+      "t": "Voto e partidos após 1985",
+      "prime": "restabeleceu a eleição direta para presidente",
+      "chaves": [
+        {
+          "texto": "EC 25/1985",
+          "aprofundamento": "A Emenda Constitucional 25, de 15/5/1985, restabeleceu a eleição do presidente e do vice por sufrágio universal e voto direto e secreto. A primeira eleição direta sob essa regra só ocorreu em 1989, já com a CF/88. Na prova, cuidado: a eleição presidencial de 1985 ainda foi indireta."
+        },
+        {
+          "texto": "voto ao analfabeto",
+          "aprofundamento": "A EC 25/1985 remeteu à lei a forma pela qual os analfabetos poderiam alistar-se e votar, devolvendo-lhes um direito vedado desde 1881. O direito aberto foi o de votar: os analfabetos continuaram inelegíveis. Na prova, não atribua esse marco à Constituição de 1946."
+        },
+        {
+          "texto": "facultativo para analfabetos",
+          "aprofundamento": "Na CF/88, o analfabeto pode alistar-se e votar, mas não é obrigado: alistamento e voto são facultativos para ele, assim como para os maiores de setenta anos e para os maiores de dezesseis e menores de dezoito anos. A faculdade não muda a inelegibilidade: o analfabeto vota, mas continua sem poder ser votado."
+        },
+        {
+          "texto": "Lei 9.096/1995",
+          "aprofundamento": "É a Lei dos Partidos Políticos, que define o partido como pessoa jurídica de direito privado. Ela revogou a Lei 5.682/1971, a Lei Orgânica dos Partidos Políticos, que tratava os partidos como pessoas jurídicas de direito público interno. Na prova, a natureza jurídica é o ponto sensível: público interno na lei de 1971, privado na de 1995."
+        },
+        {
+          "texto": "urna eletrônica estreou em 1996",
+          "aprofundamento": "A estreia da urna eletrônica nas eleições municipais de 1996 é o marco da informatização do voto, implantada pela Justiça Eleitoral de forma gradual, ao longo de sucessivas eleições. Na estreia, a maioria dos eleitores ainda usou cédula de papel. Na prova, não diga que todo o eleitorado votou eletronicamente já em 1996."
+        }
+      ]
+    },
+    "0.4.0": {
+      "t": "EC 25/1985",
+      "prime": "eleitos por sufrágio universal e voto direto",
+      "chaves": [
+        {
+          "texto": "maioria absoluta",
+          "aprofundamento": "A EC 25 deu nova redação à Constituição de 1967/1969 para exigir maioria absoluta na eleição do presidente: sem ela, haveria segunda votação entre os dois mais votados. Não confunda com a maioria absoluta da Lei dos Círculos, que, no Império, servia para eleger o representante de cada distrito."
+        },
+        {
+          "texto": "seguiram inelegíveis",
+          "aprofundamento": "Mesmo podendo votar a partir da EC 25, os analfabetos continuaram inelegíveis, pela regra de que são inelegíveis os inalistáveis e os analfabetos. A CF/88 repetiu a regra no artigo 14, § 4º. Na prova, alistar-se e votar não torna o analfabeto elegível, nem mesmo para vereador."
+        },
+        {
+          "texto": "livre criação de partidos",
+          "aprofundamento": "A EC 25 assegurou a livre criação de partidos, no artigo 152 da Constituição então vigente. Foi essa emenda, a mesma que restabeleceu as eleições diretas para presidente e o voto dos analfabetos, que legalizou os partidos comunistas. Na prova, não atribua essa legalização à Constituição promulgada depois dela: os partidos comunistas foram legalizados antes, pela EC 25/1985."
+        },
+        {
+          "texto": "infidelidade partidária",
+          "aprofundamento": "A emenda revogou o item V do artigo 35, que previa a perda do mandato por infidelidade partidária. Essa perda atingia o parlamentar que, por atitudes ou pelo voto, se opusesse às diretrizes do partido ou deixasse a legenda pela qual foi eleito. A regra vinha da EC nº 1/1969 e era regulada pela Lei 5.682/1971, a Lei Orgânica dos Partidos Políticos."
+        },
+        {
+          "texto": "15/11/1985",
+          "aprofundamento": "É a data que a emenda fixou, no artigo 2º, para as eleições de prefeito. Segundo o quadro de Jairo Nicolau reproduzido na aula, 1985 marca a primeira eleição direta para prefeito de capital desde a suspensão imposta pelo AI-3, em 1966."
+        }
+      ]
+    },
+    "0.4.1": {
+      "t": "CF/88: voto obrigatório e facultativo (art. 14)",
+      "prime": "voto obrigatórios para maiores de 18 anos",
+      "chaves": [
+        {
+          "texto": "valor igual para todos",
+          "aprofundamento": "Pelo artigo 14 da CF/88, a soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos: cada voto pesa o mesmo. Universal, porém, não quer dizer dever de todos. Está errado o item segundo o qual todas as pessoas têm, ao mesmo tempo, o direito e o dever de votar, pois para alguns grupos o voto é facultativo."
+        },
+        {
+          "texto": "maiores de 70 anos",
+          "aprofundamento": "Para quem tem mais de 70 anos, alistamento e voto são facultativos; na prática, o voto obrigatório vai dos 18 aos 70 anos. A faculdade alcança o alistamento, e não só o voto. Na prova, desconfie da troca de idade: o limite é setenta anos, não sessenta."
+        },
+        {
+          "texto": "maiores de 16",
+          "aprofundamento": "Os maiores de 16 e menores de 18 anos podem alistar-se e votar, mas não são obrigados; essa faculdade é uma inovação de 1988. Ela vale para as duas coisas: tanto o alistamento quanto o voto são facultativos. Está errado o item que diga que, nessa faixa, o voto é facultativo mas o alistamento é obrigatório."
+        },
+        {
+          "texto": "conscritos não se alistam",
+          "aprofundamento": "Pelo § 2º do artigo 14, os conscritos, durante o serviço militar obrigatório, não podem alistar-se como eleitores, assim como os estrangeiros. Como são inalistáveis, também são inelegíveis, pelo § 4º. Isso mostra que o sufrágio universal convive com exceções: nem todos têm o dever de votar, e alguns nem podem se alistar."
+        },
+        {
+          "texto": "inalistáveis e analfabetos são inelegíveis",
+          "aprofundamento": "Pelo § 4º do artigo 14, não pode ser candidato quem não pode alistar-se, como estrangeiros e conscritos, nem o analfabeto, ainda que ele possa votar. A regra já constava da EC 25, que deu o voto ao analfabeto sem lhe dar a elegibilidade. Na prova, guarde: o analfabeto vota desde 1985, mas não pode ser votado."
+        }
+      ]
+    },
+    "0.4.2": {
+      "t": "Lei 9.096/1995 (Lei dos Partidos Políticos)",
+      "prime": "pessoa jurídica de direito privado",
+      "chaves": [
+        {
+          "texto": "registra o estatuto no TSE",
+          "aprofundamento": "O partido primeiro adquire personalidade jurídica na forma da lei civil e, depois, registra o estatuto no Tribunal Superior Eleitoral. Só o partido com estatuto registrado no TSE participa do processo eleitoral, recebe recursos do Fundo Partidário e tem acesso gratuito ao rádio e à televisão. Na prova, desconfie do item que leve esse registro ao Tribunal Regional Eleitoral do estado-sede."
+        },
+        {
+          "texto": "0,5% dos votos",
+          "aprofundamento": "É o apoiamento mínimo para registrar um partido: eleitores não filiados que somem ao menos 0,5% dos votos dados na última eleição para a Câmara dos Deputados, sem contar brancos e nulos. A exigência serve para comprovar o caráter nacional do partido e está no § 1º do artigo 7º, na redação da Lei 13.165/2015."
+        },
+        {
+          "texto": "um terço ou mais dos Estados",
+          "aprofundamento": "Os apoiamentos precisam estar distribuídos por um terço ou mais dos Estados, e não concentrados em poucos. É a versão atual da exigência de caráter nacional, que vem desde a Lei Agamenon, de 1945. Por isso a lei não admite partidos estaduais ou regionais, como os da Primeira República."
+        },
+        {
+          "texto": "mínimo de 0,1%",
+          "aprofundamento": "É o piso por Estado: em cada um dos Estados que compõem o terço exigido, o apoiamento precisa alcançar pelo menos 0,1%. Ele evita que o apoio venha quase todo de um só Estado, com presença apenas simbólica nos demais. Não o confunda com os 0,5%, que se referem ao total dos votos dados na última eleição para a Câmara."
+        },
+        "período de dois anos"
+      ]
+    },
+    "0.4.3": {
+      "t": "Urna eletrônica (1996)",
+      "prime": "eleições municipais de 1996",
+      "chaves": [
+        {
+          "texto": "200 mil eleitores",
+          "aprofundamento": "Era o critério de porte usado na estreia da urna eletrônica: entraram os municípios com mais de 200 mil eleitores, além de todo o estado do Rio de Janeiro e das demais capitais dos estados. Por isso a urna chegou primeiro aos maiores colégios eleitorais do país."
+        },
+        {
+          "texto": "57 cidades",
+          "aprofundamento": "Foi o total de cidades que usaram a urna eletrônica na estreia de 1996. O número confirma que a estreia foi parcial: o voto eletrônico em todo o país só veio em 2000."
+        },
+        {
+          "texto": "um terço do eleitorado",
+          "aprofundamento": "Embora só 57 cidades tenham usado a urna em 1996, elas reuniam cerca de um terço do eleitorado, porque o critério incluiu todo o estado do Rio de Janeiro, as capitais e os municípios com mais de 200 mil eleitores. A maioria dos eleitores, porém, ainda votou em cédula de papel naquele pleito."
+        },
+        "dois terços",
+        {
+          "texto": "em 2000, todo o eleitorado",
+          "aprofundamento": "No ano 2000, o projeto de informatização foi implementado em sua totalidade, e todo o eleitorado votou por meio eletrônico. É o ano a guardar para o voto 100% eletrônico: na prova, a urna não foi nacional na estreia de 1996."
+        }
+      ]
+    }
+  }
+}
