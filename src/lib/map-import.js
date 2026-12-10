@@ -21,7 +21,7 @@ export function parseImport(text) {
   if(tree.warnings.length) throw Error(tree.warnings.join(' '));
   return tree;
 }
-export function importResult(current, tree, entry, concepts, convert) {
+export function importResult(current, tree, entry, concepts, convert, marks) {
   const fresh=entry.mode==='new', merge=entry.mode==='merge';
   const id=fresh ? entry.id : current.id;
   const prior=fresh ? [] : current.nodes;
@@ -29,16 +29,20 @@ export function importResult(current, tree, entry, concepts, convert) {
   const used=new Set();
   const removed=[];
   if(!merge) nodes.push({id,parent:null,label:tree.centro});
-  function visit(branch,parent){
+  function visit(branch,parent,path){
     const matches=prior.filter(n=>n.parent===parent && n.label===branch.t);
     const match=matches.length===1 && !used.has(matches[0].id) ? matches[0] : null;
     const key=match?.id || entry.id+'::'+branch.id;
     used.add(key);
     if(!merge || !match) nodes.push({id:key,parent,label:branch.t});
-    if(!merge || !match || entry.choices?.[branch.id]==='incoming') concepts[key]=convert(branch);
-    for(const child of branch.f||[]) visit(child,key);
+    if(!merge || !match || entry.choices?.[branch.id]==='incoming') {
+      concepts[key]=convert(branch);
+      const keys=marks ? marks(path,branch.t,concepts[key].summary) : null;
+      if(keys){concepts[key].prime=keys.prime;concepts[key].keywords=keys.keywords;}
+    }
+    (branch.f||[]).forEach((child,j)=>visit(child,key,path+'.'+j));
   }
-  for(const branch of tree.ramos) visit(branch,id);
+  tree.ramos.forEach((branch,i)=>visit(branch,id,'0.'+i));
   if(!merge) for(const n of prior) if(n.id!==id && !used.has(n.id)) removed.push(n.label);
   return {id,title:merge?current.title:tree.centro,nodes,removed};
 }

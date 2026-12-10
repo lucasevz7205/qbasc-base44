@@ -199,7 +199,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     const topic=topics[entry.topico];
     const current=mindMaps.find(m=>m.id===entry.target && m.topicId===entry.topico);
     if(!topic || (entry.mode!=='new' && !current)) continue;
-    const next=importResult(current,parseImport(entry.markdown),entry,concepts,nodeConcept);
+    const next=importResult(current,parseImport(entry.markdown),entry,concepts,nodeConcept,(path,label,summary)=>mapKeywords(entry.topico,path,label,summary));
     if(entry.mode==='new'){
       const map={...next,topicId:entry.topico,subjectId:topic.subjectId,topicTitle:topic.title,topicNum:topic.num,subjectName:subjects[topic.subjectId]?.name};
       mindMaps.push(map);
