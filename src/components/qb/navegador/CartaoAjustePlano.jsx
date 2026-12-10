@@ -6,13 +6,21 @@ import { Badge } from '@/components/qb/core/Badge';
 const dataBR = iso => String(iso || '').split('-').reverse().join('/');
 
 export function CartaoAjustePlano({ ajuste, busy, onConfirmar, onCancelar, onDesfazer }) {
-  const { adicionar = [], remover = [], descartadas = [], estado } = ajuste || {};
-  const temMudancas = adicionar.length > 0 || remover.length > 0;
+  const { adicionar = [], remover = [], restaurar = [], descartadas = [], estado } = ajuste || {};
+  const temMudancas = adicionar.length > 0 || remover.length > 0 || restaurar.length > 0;
   const titulo = !temMudancas
     ? 'Nenhum ajuste válido para aplicar'
     : estado === 'confirmada'
-      ? `Planejamento ajustado (${[remover.length && `${remover.length} ${remover.length === 1 ? 'removida' : 'removidas'}`, adicionar.length && `${adicionar.length} ${adicionar.length === 1 ? 'adicionada' : 'adicionadas'}`].filter(Boolean).join(' · ')})`
-      : `Prévia do ajuste (${[remover.length && `−${remover.length}`, adicionar.length && `+${adicionar.length}`].filter(Boolean).join(' · ')})`;
+      ? `Planejamento ajustado (${[
+          remover.length && `${remover.length} ${remover.length === 1 ? 'removida' : 'removidas'}`,
+          restaurar.length && `${restaurar.length} ${restaurar.length === 1 ? 'restaurada' : 'restauradas'}`,
+          adicionar.length && `${adicionar.length} ${adicionar.length === 1 ? 'adicionada' : 'adicionadas'}`,
+        ].filter(Boolean).join(' · ')})`
+      : `Prévia do ajuste (${[
+          remover.length && `−${remover.length}`,
+          restaurar.length && `↺${restaurar.length}`,
+          adicionar.length && `+${adicionar.length}`,
+        ].filter(Boolean).join(' · ')})`;
 
   return (
     <div style={{ border: '1px solid var(--border-accent)', borderRadius: 12, padding: 12, display: 'grid', gap: 10, background: 'var(--surface-sunken)' }}>
@@ -32,6 +40,26 @@ export function CartaoAjustePlano({ ajuste, busy, onConfirmar, onCancelar, onDes
                 {r.materia && <span>· {r.materia}</span>}
               </div>
               <div style={{ color: 'var(--text-primary)', textDecoration: estado === 'confirmada' ? 'line-through' : 'none' }}>{r.titulo}</div>
+              {r.motivo && <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>{r.motivo}</div>}
+            </div>
+          ))}
+        </div>
+      )}
+
+      {restaurar.length > 0 && (
+        <div style={{ display: 'grid', gap: 6 }}>
+          <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>
+            Restaurar metas apagadas ({restaurar.length})
+          </span>
+          {restaurar.map(r => (
+            <div key={r.id} style={{ padding: '6px 8px', borderRadius: 8, border: '1px solid rgba(208,179,134,.45)', background: 'var(--surface)', font: '400 13px/1.4 var(--font-body)' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+                <Icon name="rotate-ccw" size={13} color="var(--qb-gold)" />
+                <strong>{r.dataOriginal && r.dataOriginal !== r.data ? `${dataBR(r.dataOriginal)} → ${dataBR(r.data)}` : dataBR(r.data)}</strong>
+                {r.minutos > 0 && <span>· {r.minutos} min</span>}
+                {r.materia && <span>· {r.materia}</span>}
+              </div>
+              <div style={{ color: 'var(--text-primary)' }}>{r.titulo}</div>
               {r.motivo && <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>{r.motivo}</div>}
             </div>
           ))}

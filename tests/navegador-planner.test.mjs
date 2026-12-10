@@ -276,8 +276,31 @@ test('ajuste de planejamento valida remoções e os 6 tipos de prática (mapa, c
   const lido = lerRespostaPlanner({
     resposta: 'Ajustei sua semana.',
     propostas: [],
-    ajustePlano: { adicionar: [{ topicId: 'da-1', pratica: 'feynman', data: '2026-11-30', minutos: 20, motivo: 'ok' }], remover: [{ taskId: 't-pend', motivo: 'troca' }] },
+    ajustePlano: {
+      adicionar: [{ topicId: 'da-1', pratica: 'feynman', data: '2026-11-30', minutos: 20, motivo: 'ok' }],
+      remover: [{ taskId: 't-pend', motivo: 'troca' }],
+      restaurar: [{ taskId: 't-arq', motivo: 'recuperar meta apagada' }],
+    },
   }, { somenteExplicacao: true });
   assert.equal(lido.ajustePlano.adicionar.length, 1);
   assert.equal(lido.ajustePlano.remover.length, 1);
+  assert.equal(lido.ajustePlano.restaurar.length, 1);
+
+  const archivedTasks = [
+    { id: 't-arq', date: '2026-12-01', title: 'Simulado integral', subject: '', minutes: 180, type: 'simulado', status: 'pending', auto: false, raw: { titulo: 'Simulado integral', data: '2026-12-01', arquivadaEm: '2026-11-27T11:00:00Z' } },
+  ];
+  const valRest = validarAjustePlano({
+    restaurar: [
+      { taskId: 't-arq', motivo: 'colocar de volta' },
+      { taskId: 'inexistente', motivo: 'teste' },
+    ],
+  }, { today, subjects, horas, tasks, archivedTasks });
+  assert.equal(valRest.restaurar.length, 1);
+  assert.equal(valRest.restaurar[0].id, 't-arq');
+  assert.equal(valRest.restaurar[0].data, '2026-12-01');
+  assert.equal(valRest.descartadas.length, 1);
+
+  const restNovaData = registroRestaurada(archivedTasks[0].raw, '2026-11-27T12:10:00Z', '2026-12-05');
+  assert.equal(restNovaData.arquivadaEm, null);
+  assert.equal(restNovaData.data, '2026-12-05');
 });

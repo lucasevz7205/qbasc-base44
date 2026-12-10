@@ -11,7 +11,7 @@ import { useQBStudy } from '@/lib/QBStudyContext';
 import { askNavegadorPlanner } from '@/lib/server-fns';
 import { obterAnaliseNavegadorCache } from '@/lib/navegador-cache';
 import {
-  ajusteMetaRecord, atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, podeRemoverTarefaNoAjuste, registroArquivada, registroConcluida, registroRestaurada, respostaAgenteLocal, resumoParaPlanner, validarAjustePlano,
+  ajusteMetaRecord, atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, podeRemoverTarefaNoAjuste, podeRestaurarTarefaNoAjuste, registroArquivada, registroConcluida, registroRestaurada, respostaAgenteLocal, resumoParaPlanner, validarAjustePlano,
 } from '@/lib/navegador-planner';
 import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
 import { posicaoAtalhoNavegador, posicaoInicialNavegador } from '@/lib/navegador-launcher-position';
@@ -156,7 +156,7 @@ function Painel({ onClose, onOpenPrioridades }) {
 
   const contexto = () => {
     const { topicos, erros, cartoes, prioridades, nexoTopics } = analiseViva;
-    const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, cartoes, nexoTopics });
+    const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, archivedTasks: QB_PLAN.archivedTasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, cartoes, nexoTopics });
     const prioridadesCalculadas = prioridades.map(({ topicId, titulo, materia, tipo, motivo, evidencias, orientacao, acao, medicao }) => ({
       topicId, titulo, materia, tipo, motivo, evidencias,
       metodoEstudo: orientacao?.estudo?.metodo || null,
@@ -170,6 +170,7 @@ function Painel({ onClose, onOpenPrioridades }) {
     };
     if (JSON.stringify(payload).length > 48000) {
       payload.proximasTarefas = (payload.proximasTarefas || []).slice(0, 6);
+      payload.arquivadasTarefas = (payload.arquivadasTarefas || []).slice(0, 15);
       payload.assuntosComSinal = (payload.assuntosComSinal || []).slice(0, 5);
       payload.foco80 = (payload.foco80 || []).slice(0, 5);
       payload.mitigacao = (payload.mitigacao || []).slice(0, 4);
@@ -280,7 +281,7 @@ function Painel({ onClose, onOpenPrioridades }) {
       setBusy(false);
       return;
     }
-    const querTambemAcrescentar = /(acrescent|adicion|coloc|cri[ae]|agend|troc|substitu|mapa|card|cart[aã]o|cart[oõ]es|iten|quest|tutor|feynman|nexo|visual)/i.test(t);
+    const querTambemAcrescentar = /(acrescent|adicion|coloc|cri[ae]|agend|troc|substitu|restaur|recuper|reaver|volta|apagad|arquivad|mapa|card|cart[aã]o|cart[oõ]es|iten|quest|tutor|feynman|nexo|visual)/i.test(t);
     if ((pedidoDeAtrasadas(t) && !querTambemAcrescentar) || t === 'Ver metas atrasadas') {
       const a = atrasadasParaConfirmar(QB_PLAN.tasks);
       setMsgs(m => [...m, { role: 'tutor', text: a.itens.length ? 'Estas são as metas atrasadas. Confirme abaixo se já foram cumpridas; eu não altero nada antes disso.' : 'Não há metas atrasadas no momento.', atrasadas: { ...a, estado: 'pendente' } }]);
@@ -311,7 +312,7 @@ function Painel({ onClose, onOpenPrioridades }) {
             nexoTopics: analiseViva.nexoTopics,
           })
         : null;
-      const temAjuste = !!(ajusteValidado && (ajusteValidado.adicionar.length || ajusteValidado.remover.length || ajusteValidado.descartadas.length));
+      const temAjuste = !!(ajusteValidado && (ajusteValidado.adicionar.length || ajusteValidado.remover.length || ajusteValidado.restaurar.length || ajusteValidado.descartadas.length));
       const querPlano = pedidoDePlano(t) && !temAjuste;
       const querHoras = /\bhoras?\b/i.test(t) && /(defin|configur|escolh|mud|ajust|alter)/i.test(t) && !/\?/.test(t);
       const acoesBotoes = acoes.filter(a => !(querPlano && a.tipo === 'montar_plano') && !(querHoras && a.tipo === 'configurar_horas'));
@@ -415,7 +416,7 @@ function Painel({ onClose, onOpenPrioridades }) {
   const mudarAjuste = (i, estado, extra = {}) => setMsgs(m => m.map((x, j) => (j === i ? { ...x, ajuste: { ...x.ajuste, estado, ...extra } } : x)));
   const confirmarAjuste = async i => {
     const aj = msgs[i]?.ajuste;
-    if (!aj || (!aj.adicionar?.length && !aj.remover?.length)) return;
+    if (!aj || (!aj.adicionar?.length && !aj.remover?.length && !aj.restaurar?.length)) return;
     setBusy(true); setErro('');
     try {
       const ts = new Date().toISOString();
@@ -426,12 +427,20 @@ function Painel({ onClose, onOpenPrioridades }) {
         removidasOriginais[task.id] = task.raw;
         await save('planejamento', task.id, registroArquivada(task, ts));
       }
+      const restauradasOriginais = {};
+      for (const res of aj.restaurar || []) {
+        const task = (QB_PLAN.archivedTasks || []).find(t => t.id === res.id) || QB_PLAN.tasks.find(t => t.id === res.id);
+        if (!task || !podeRestaurarTarefaNoAjuste(task)) continue;
+        restauradasOriginais[task.id] = task.raw;
+        const novaData = res.data && res.data !== task.date ? res.data : undefined;
+        await save('planejamento', task.id, registroRestaurada(task.raw, ts, novaData));
+      }
       const criadasIds = [];
       for (const a of aj.adicionar || []) {
         await save('planejamento', a.id, ajusteMetaRecord(a, today, ts));
         criadasIds.push(a.id);
       }
-      mudarAjuste(i, 'confirmada', { removidasOriginais, criadasIds });
+      mudarAjuste(i, 'confirmada', { removidasOriginais, restauradasOriginais, criadasIds });
     } catch {
       setErro('Não foi possível aplicar o ajuste no Base44. Tente novamente.');
     } finally { setBusy(false); }
@@ -448,6 +457,9 @@ function Painel({ onClose, onOpenPrioridades }) {
       }
       for (const [id, raw] of Object.entries(aj.removidasOriginais || {})) {
         await save('planejamento', id, registroRestaurada(raw, ts));
+      }
+      for (const [id, raw] of Object.entries(aj.restauradasOriginais || {})) {
+        await save('planejamento', id, { ...raw, atualizadoEm: ts });
       }
       mudarAjuste(i, 'desfeita');
     } catch {
