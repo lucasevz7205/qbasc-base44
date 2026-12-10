@@ -63,6 +63,7 @@ import DA_9_2 from '../data/mapa-chaves/da-9-2.json' with { type: 'json' };
 import TI_5 from '../data/mapa-chaves/ti-5.json' with { type: 'json' };
 import DA_10_3 from '../data/mapa-chaves/da-10-3.json' with { type: 'json' };
 import RF_1_2 from '../data/mapa-chaves/rf-1-2.json' with { type: 'json' };
+import RF_1_2_KIT from '../data/mapa-chaves/rf-1-2.kit.json' with { type: 'json' };
 import TI_1_4 from '../data/mapa-chaves/ti-1-4.json' with { type: 'json' };
 import CP_5_REV from '../data/mapa-chaves/cp-5.revisao.json' with { type: 'json' };
 import CP_6_REV from '../data/mapa-chaves/cp-6.revisao.json' with { type: 'json' };
@@ -76,7 +77,7 @@ import RF_1_6_REV from '../data/mapa-chaves/rf-1-6.revisao.json' with { type: 'j
 // Um assunto pode ter mais de um arquivo (ex.: o mapa salvo em revisão e o mapa do kit);
 // vale o primeiro cujo nó tem o mesmo rótulo e trechos presentes na síntese.
 const OVERLAYS = {};
-for (const o of [CP_5_REV, CP_6_REV, RF_1_4_REV, PL_2_1_REV, CP_4_REV, CP_9_REV, RF_1_5_REV, RF_1_6_REV, CP_10, DA_10_1, DA_8_3, LG_4, LG_4_1, LG_4_2, LG_5, LG_5_1, LG_5_2, LG_5_3, LG_6_1, LG_7_1, LG_7_2, LG_7_3, LG_8, LG_6_2, LG_9, LG_10, LG_11, LG_12, LG_13, CP_6, CP_5, LG_3_3, LG_3_8, CP_1, LG_3_4, RF_1_3, DA_8_1, RF_1_4, CP_3, PL_2_1, CP_4, CP_9, DA_8_2, LG_3_6, RF_1_5, RF_1_6, TI_5_2, TI_5_3, CP_11, TI_4_1, TI_4_2, TI_4_3, DA_4_3, TI_7_1, DC_7_4, DC_2E, PL_1_3, CP_0, TI_8_3, TI_2, TI_4, LP_6_3, DA_10_2, DA_4_4, DA_9_2, TI_5, DA_10_3, RF_1_2, TI_1_4]) (OVERLAYS[o.topico] ||= []).push(o);
+for (const o of [CP_5_REV, CP_6_REV, RF_1_4_REV, PL_2_1_REV, CP_4_REV, CP_9_REV, RF_1_5_REV, RF_1_6_REV, CP_10, DA_10_1, DA_8_3, LG_4, LG_4_1, LG_4_2, LG_5, LG_5_1, LG_5_2, LG_5_3, LG_6_1, LG_7_1, LG_7_2, LG_7_3, LG_8, LG_6_2, LG_9, LG_10, LG_11, LG_12, LG_13, CP_6, CP_5, LG_3_3, LG_3_8, CP_1, LG_3_4, RF_1_3, DA_8_1, RF_1_4, CP_3, PL_2_1, CP_4, CP_9, DA_8_2, LG_3_6, RF_1_5, RF_1_6, TI_5_2, TI_5_3, CP_11, TI_4_1, TI_4_2, TI_4_3, DA_4_3, TI_7_1, DC_7_4, DC_2E, PL_1_3, CP_0, TI_8_3, TI_2, TI_4, LP_6_3, DA_10_2, DA_4_4, DA_9_2, TI_5, DA_10_3, RF_1_2, RF_1_2_KIT, TI_1_4]) (OVERLAYS[o.topico] ||= []).push(o);
 
 const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const labelKey = s => fold(s).replace(/[^a-z0-9]+/g, ' ').trim();
