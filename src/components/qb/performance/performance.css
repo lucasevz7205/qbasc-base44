@@ -1,4 +1,7 @@
 /* Desempenho por matéria e assunto, com acerto por nível de dificuldade (10/12/2026). Só tokens do DS. */
+/* Fundo de detalhe e dos cartões: rebaixado no escuro, superfície clara no claro (selos com contraste AA nos dois). */
+.qb-perf-explorer{--qb-perf-well:var(--surface-sunken)}
+[data-qb-theme="light"] .qb-perf-explorer{--qb-perf-well:var(--surface)}
 .qb-perf-explorer{container-type:inline-size;padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-4);min-width:0}
 .qb-perf-explorer__head{display:flex;flex-direction:column;gap:var(--space-1);min-width:0}
 .qb-perf-explorer__title{margin:0;font:var(--type-h2);color:var(--text-primary)}
@@ -32,18 +35,20 @@
 .qb-perf-row__idx-k{display:none}
 .qb-perf-row.is-amostra .qb-perf-row__pct,.qb-perf-row.is-amostra .qb-perf-row__idx,.qb-perf-row.is-amostra .qb-perf-row__counts,.qb-perf-row.is-vazio .qb-perf-row__counts{color:var(--text-muted);font-weight:var(--fw-regular)}
 .qb-perf-children{list-style:none;margin:var(--space-1) 0 var(--space-2) var(--space-4);padding:0 0 0 var(--space-2);border-left:1px solid var(--divider)}
-.qb-perf-detail{display:flex;flex-direction:column;gap:var(--space-3);min-width:0;margin:var(--space-1) 0 var(--space-2) var(--space-4);padding:var(--space-3) var(--space-4);border-left:1px solid var(--divider);background:var(--surface-sunken);border-radius:0 var(--radius-sm) var(--radius-sm) 0}
+.qb-perf-detail{display:flex;flex-direction:column;gap:var(--space-3);min-width:0;margin:var(--space-1) 0 var(--space-2) var(--space-4);padding:var(--space-3) var(--space-4);border:1px solid var(--divider);background:var(--qb-perf-well);border-radius:var(--radius-sm)}
 .qb-perf-actions{display:flex;flex-wrap:wrap;gap:var(--space-2)}
 .qb-perf-note{margin:0;font:var(--type-caption);color:var(--text-secondary)}
 .qb-perf-chart:focus-visible{outline:none;box-shadow:var(--ring-focus);border-radius:var(--radius-control)}
 /* Mini-indicadores por nível: cor fixa (verde na meta, âmbar abaixo, vermelho revisão de base, cinza amostra pequena), sempre com ícone. */
 .qb-lvl-marks{display:grid;grid-template-columns:repeat(3,var(--space-16));gap:var(--space-2)}
-.qb-lvl{display:inline-flex;align-items:center;justify-content:flex-end;gap:var(--space-1);min-height:var(--space-6);padding:0 var(--space-2);border-radius:var(--radius-xs);font:var(--fw-medium) var(--fs-overline)/1 var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
-.qb-lvl__k{margin-right:auto;font-family:var(--font-body);font-weight:var(--fw-semibold)}
-.qb-lvl--meta{color:var(--state-correct);background:var(--state-correct-bg)}
-.qb-lvl--abaixo{color:var(--state-attention);background:var(--state-attention-bg)}
-.qb-lvl--base{color:var(--state-incorrect);background:var(--state-incorrect-bg)}
-.qb-lvl--amostra{color:var(--state-no-evidence);background:var(--state-no-evidence-bg)}
+.qb-lvl{display:inline-flex;align-items:center;justify-content:flex-end;gap:var(--space-1);min-height:var(--space-6);padding:0 var(--space-2);border-radius:var(--radius-xs);font:var(--fw-medium) var(--fs-overline)/1 var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--text-primary)}
+.qb-lvl__k{margin-right:auto;font-family:var(--font-body);font-weight:var(--fw-semibold);color:var(--text-secondary)}
+.qb-lvl svg{flex-shrink:0}
+.qb-lvl--meta{background:var(--state-correct-bg)}.qb-lvl--meta svg{color:var(--state-correct)}
+.qb-lvl--abaixo{background:var(--state-attention-bg)}.qb-lvl--abaixo svg{color:var(--state-attention)}
+.qb-lvl--base{background:var(--state-incorrect-bg)}.qb-lvl--base svg{color:var(--state-incorrect)}
+.qb-lvl--amostra{background:var(--state-no-evidence-bg)}.qb-lvl--amostra svg{color:var(--state-no-evidence)}
+.qb-perf-row.is-amostra .qb-lvl{color:var(--text-secondary)}
 .qb-lvl--vazio{background:transparent}
 .qb-lvl-detail{overflow-x:auto;max-width:100%}
 .qb-lvl-table{font-size:var(--fs-caption)}
@@ -55,7 +60,7 @@
 /* Resumo do topo: mesmo cartão para os quatro números (rótulo, número, legenda, selo). */
 .qb-lvl-summary{display:flex;flex-direction:column;gap:var(--space-2)}
 .qb-lvl-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,calc(var(--space-24) + var(--space-8))),1fr));gap:var(--space-3)}
-.qb-lvl-card{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-1);min-width:0;padding:var(--space-3) var(--space-4);border:var(--border-hairline);border-radius:var(--radius-control);background:var(--surface)}
+.qb-lvl-card{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-1);min-width:0;padding:var(--space-3) var(--space-4);border:var(--border-hairline);border-radius:var(--radius-control);background:var(--qb-perf-well)}
 .qb-lvl-card__label{font:var(--fw-semibold) var(--fs-overline)/var(--lh-ui) var(--font-body);letter-spacing:var(--tracking-overline);text-transform:uppercase;color:var(--text-secondary)}
 .qb-lvl-card__value{min-height:calc(var(--fs-h2) * var(--lh-heading));font:var(--fw-medium) var(--fs-h2)/var(--lh-heading) var(--font-mono);font-variant-numeric:tabular-nums;color:var(--text-primary)}
 .qb-lvl-card__legend{font:var(--type-caption);color:var(--text-secondary)}
