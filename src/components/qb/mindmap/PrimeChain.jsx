@@ -57,7 +57,7 @@ function EdgePrime({ prime, nodeId, parentId, a, b }) {
       <text ref={textRef} className="qb-orbit__prime-text" style={{ fontSize: PRIME_FS, visibility: 'hidden' }}>{prime}</text>
       {flat && layout?.flat && (
         <foreignObject x={layout.x - 110} y={layout.y - 14} width="220" height="28" style={{ overflow: 'visible' }}>
-          <div className="qb-prime-chain__flat">{prime}</div>
+          <div className="qb-prime-chain__flat"><span>{prime}</span></div>
         </foreignObject>
       )}
       {!flat && lines.map((line, i) => (
