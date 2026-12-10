@@ -1,0 +1,31 @@
+{
+  "topico": "rf-1-2",
+  "versao": "2026-12-10",
+  "nos": {
+    "0.0": {"t": "Definição e Fronteiras do End-to-End", "prime": "aprende em conjunto todos os componentes", "chaves": ["end-to-end (E2E)", "sem as peças estatísticas intermediárias", "Três marcas", "léxico de pronúncia feito à mão"]},
+    "0.0.0": {"t": "As Três Marcas do E2E", "prime": "ir do áudio ao texto", "chaves": ["Uma rede só", "Treino conjunto", "um único objetivo", "pares de áudio e texto", "caracteres ou pedaços de palavra"]},
+    "0.0.1": {"t": "O Que o E2E Não Significa", "prime": "parecem decorrer do E2E, mas são falsas", "chaves": ["ausência de pré-processamento", "modelo de linguagem externo", "busca em feixe"]},
+    "0.0.2": {"t": "Alinhamento: Muitos Quadros, Poucos Símbolos", "prime": "muito mais quadros do que o texto tem símbolos", "chaves": ["HMM", "cada família dá sua própria resposta", "branco com memória (transdutor)"]},
+    "0.1": {"t": "CTC: Classificação Temporal Conexionista", "prime": "dispensa dados de treino já segmentados", "chaves": ["um símbolo ou um branco", "basta o áudio e a transcrição", "condicionalmente independentes entre si"]},
+    "0.1.0": {"t": "Origem: Treino Sem Segmentação", "prime": "permitiu treinar com sequências não segmentadas", "chaves": ["bastando o par áudio e transcrição", "soma a probabilidade de todos os caminhos", "a rede descobre sozinha onde cada letra cai"]},
+    "0.1.1": {"t": "Símbolo ou Branco a Cada Quadro", "prime": "o branco (blank)", "chaves": ["nenhum rótulo agora", "não silêncio", "funciona como separador"]},
+    "0.1.2": {"t": "Fusão de Repetições e Remoção de Brancos", "prime": "dois passos, nesta ordem", "chaves": ["se fundem os símbolos repetidos", "se removem os brancos", "impede que elas sejam fundidas em uma só"]},
+    "0.1.3": {"t": "Independência Condicional e Consequências", "prime": "não consulta os símbolos já emitidos", "chaves": ["condicionalmente independentes entre si", "não tem modelo de linguagem interno", "preso a um quadro de áudio", "redator livre"]},
+    "0.2": {"t": "Transdutor (RNN-T)", "prime": "uma rede de predição", "chaves": ["rede conjunta", "o ritmo quadro a quadro", "produzir texto enquanto o áudio ainda chega"]},
+    "0.2.0": {"t": "As Três Peças e a Analogia Clássica", "prime": "três peças", "chaves": ["O codificador acústico", "a rede de predição lembra o que já foi emitido", "a rede conjunta decide o próximo símbolo", "treinadas juntas"]},
+    "0.2.1": {"t": "Herança da CTC: Ritmo Quadro a Quadro", "prime": "a memória do que já foi emitido", "chaves": ["percorre o áudio quadro a quadro", "pode emitir um branco", "produzir texto enquanto o áudio ainda está chegando", "rede de predição"]},
+    "0.2.2": {"t": "Vocação para Streaming", "prime": "o reconhecimento contínuo, em streaming", "chaves": ["superou um modelo convencional baseado em CTC", "em latência e em precisão", "processam a fala inteira antes de produzir a hipótese"]},
+    "0.3": {"t": "Codificador-Decodificador com Atenção e Whisper", "prime": "o alinhamento não segue o áudio quadro a quadro", "chaves": ["uma rede de atenção faz a ponte", "Transformer no codificador e no decodificador", "escreve um token por vez"]},
+    "0.3.0": {"t": "Atenção e Listen, Attend and Spell", "prime": "tem duas partes", "chaves": ["O ouvinte é o codificador", "o soletrador é um decodificador com atenção", "sem supor independência entre os caracteres"]},
+    "0.3.1": {"t": "Whisper: Autorregressivo, Token a Token", "prime": "cada token é escrito com base nos anteriores", "chaves": ["consulta o áudio por atenção", "janelas de 30 segundos", "marcas de tempo previstas por ele mesmo"]},
+    "0.3.2": {"t": "Três Consequências: Fluência, Tempo Real e Risco", "prime": "modelo de linguagem embutido", "chaves": ["precisa de um trecho inteiro para trabalhar", "não obriga o texto a acompanhar o áudio passo a passo", "a porta de entrada da alucinação"]},
+    "0.4": {"t": "Conformer e Estratégias de Dados", "prime": "não é uma quarta família", "chaves": ["um tipo de codificador", "aproveita áudio sem transcrição", "aproveita transcrições imperfeitas em massa"]},
+    "0.4.0": {"t": "Conformer: Convolução + Autoatenção", "prime": "combina convolução e autoatenção", "chaves": ["dependências locais e globais do áudio", "economia de parâmetros", "pode alimentar qualquer uma das três famílias de saída"]},
+    "0.4.1": {"t": "wav2vec 2.0 × Whisper: Dois Modelos, Dois Rótulos", "prime": "pré-treina de forma autossupervisionada", "chaves": ["áudio não rotulado", "ajuste fino com fala transcrita", "supervisão fraca"]},
+    "0.4.2": {"t": "Detalhes: Mascaramento e Escala de Dados", "prime": "mascara trechos das representações da fala", "chaves": ["identificar o trecho correto entre alternativas", "apenas dez minutos de fala transcrita", "uma arquitetura já conhecida, sem inovações", "escala de dados"]},
+    "0.5": {"t": "Vantagens, Limites e Alucinação", "prime": "o texto inventado é fluente", "chaves": ["fome de dados", "adaptação mais difícil", "palavras raras", "costuma surgir em pausas e silêncio"]},
+    "0.5.0": {"t": "Vantagens × Limites", "prime": "um modelo no lugar de vários componentes", "chaves": ["otimização conjunta", "vários idiomas em um só modelo", "dependência de volumes enormes de treino", "alucinação com repetição nos modelos autorregressivos"]},
+    "0.5.1": {"t": "Alucinação: Mecanismo e Gatilhos", "prime": "essa segunda fonte domina", "chaves": ["pouca evidência", "laço de repetição", "decodificação gulosa", "texto sem fala correspondente", "silêncio, ruído ou música"]},
+    "0.5.2": {"t": "Defesas: Nenhuma é Completa", "prime": "Nenhuma defesa automática é completa", "chaves": ["busca em feixe", "recuo de temperatura", "detecção de atividade de voz", "revisão humana"]}
+  }
+}
