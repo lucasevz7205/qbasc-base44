@@ -125,8 +125,10 @@ test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy'
   for (const topicId of ['cp-10', 'da-8-3', 'lg-4-1', 'lg-4-2', 'lg-5-1', 'lg-5-2', 'lg-5-3', 'lg-6-1', 'lg-7-1', 'lg-7-2', 'lg-7-3', 'lg-8', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12', 'lg-13', 'cp-6', 'cp-5', 'lg-3-3', 'lg-3-8', 'cp-1', 'lg-3-4', 'rf-1-3', 'da-8-1', 'rf-1-4', 'cp-3', 'pl-2-1', 'cp-4', 'cp-9', 'da-8-2', 'lg-3-6', 'rf-1-5', 'rf-1-6', 'ti-5-2', 'ti-5-3', 'cp-11', 'cp-0', 'rf-1-2', 'rf-4-1', 'rf-4-2', 'rf-4-3', 'da-2-1', 'da-2-2']) {
     const map = QB_DATA.mindMaps.find(m => m.topicId === topicId);
     assert.ok(map, topicId + ' sem mapa');
-    const withKeys = map.nodes.filter(n => QB_DATA.concepts[n.id]?.prime || QB_DATA.concepts[n.id]?.keywords?.length);
-    assert.ok(withKeys.length >= map.nodes.length * 0.8, `${topicId}: ${withKeys.length}/${map.nodes.length} nós com chaves`);
+    // Folhas sem explicação (sem x) não têm síntese; a cobertura se mede só nos nós explicados.
+    const explained = map.nodes.filter(n => QB_DATA.concepts[n.id]?.summary);
+    const withKeys = explained.filter(n => QB_DATA.concepts[n.id]?.prime || QB_DATA.concepts[n.id]?.keywords?.length);
+    assert.ok(withKeys.length >= explained.length * 0.8, `${topicId}: ${withKeys.length}/${explained.length} nós explicados com chaves`);
     for (const n of withKeys) {
       const c = QB_DATA.concepts[n.id];
       for (const k of [c.prime, ...c.keywords].filter(Boolean)) assert.ok(c.summary.includes(k), `${n.id}: "${k}" fora da síntese`);
