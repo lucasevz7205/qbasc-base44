@@ -23,7 +23,7 @@ import { mapNodePerformance } from '@/lib/mind-map-performance';
 import { buildNodeAssessment } from '@/lib/mind-map-quota';
 import { generateMindMapFlashcards, generateMindMapGanQuestions, evaluateMapEvocation } from '@/lib/server-fns';
 import { EvocationCard, EMPTY_EVOCATION, evocationUnlocked } from '@/components/qb/mindmap/EvocationCard';
-import { primeChain } from '@/lib/prime-chain';
+import { primeChain, readOpened, rememberOpened } from '@/lib/prime-chain';
 import { EvocationMenu, EVOCATION_OFF, readEvocationConfig, saveEvocationConfig } from '@/components/qb/mindmap/EvocationMenu';
 import { keywordHint } from '@/lib/map-keywords';
 import { effectiveKeywords, pinKeyword, unpinKeyword, checkPin, isDefaultChoice } from '@/lib/keyword-choice-logic';
@@ -154,6 +154,14 @@ export default function MindMapView({
   const hasPendingFlashcards = Boolean(flashcardReview?.some(item => item.status !== 'saved' && item.status !== 'discarded'));
 
   const mapId = chosen?.id;
+  // Ramos abertos nesta sessão de estudo: a prime deles fica em evidência no mapa.
+  const [openedNodes, setOpenedNodes] = React.useState({});
+  React.useEffect(() => {
+    if (!mapId || !node?.id) return;
+    const list = rememberOpened(mapId, node.id);
+    setOpenedNodes(all => (all[mapId]?.length === list.length ? all : { ...all, [mapId]: list }));
+  }, [mapId, node?.id]);
+  const openedHere = openedNodes[mapId] || (mapId ? readOpened(mapId) : []);
   const ganReview = ganReviews[mapId];
   const ganReviewPending = Boolean(ganReview?.entries.some(entry => entry.status === 'pending'));
   const openGanReview = React.useCallback(event => {
@@ -377,8 +385,8 @@ export default function MindMapView({
     ? { nodeId: node.id, prime, keys: orbitKeys, activeKey, onKeyHover: setActiveKey, links: nodeLinks,
         onRemoveKey: hideOrbitLabels || !keywordChoices.signedIn ? undefined : unpinKey }
     : undefined;
-  // Primes dos ascendentes em cadeia no caminho destacado, até o núcleo (sem rótulos).
-  const chainPrimes = showOrbit ? primeChain(nodes, node.id, D.concepts) : [];
+  // Primes em evidência: ascendentes do nó aberto até o núcleo e ramos já abertos na sessão (sem rótulos).
+  const chainPrimes = showOrbit ? primeChain(nodes, node.id, D.concepts, openedHere) : [];
   const setEvoState = next => setEvo(all => ({ ...all, [node.id]: next }));
   const evaluateEvocation = architectAccess
     ? (answer, attemptNo) => evaluateEvocationFn({ data: {
