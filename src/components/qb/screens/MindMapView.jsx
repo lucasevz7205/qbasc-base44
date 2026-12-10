@@ -24,6 +24,8 @@ import { buildNodeAssessment } from '@/lib/mind-map-quota';
 import { generateMindMapFlashcards, generateMindMapGanQuestions, evaluateMapEvocation } from '@/lib/server-fns';
 import { EvocationCard, EMPTY_EVOCATION, evocationUnlocked } from '@/components/qb/mindmap/EvocationCard';
 import { primeChain, readOpened, rememberOpened } from '@/lib/prime-chain';
+import { evocationItems, suggestEvocation, configToEvoke } from '@/lib/evocation-items';
+import { TrainedSuggestion } from '@/components/qb/mindmap/TrainedSuggestion';
 import { EvocationMenu, EVOCATION_OFF, readEvocationConfig, saveEvocationConfig } from '@/components/qb/mindmap/EvocationMenu';
 import { keywordHint } from '@/lib/map-keywords';
 import { effectiveKeywords, pinKeyword, unpinKeyword, checkPin, isDefaultChoice } from '@/lib/keyword-choice-logic';
@@ -364,25 +366,30 @@ export default function MindMapView({
   const unpinKey = text => keywordChoices.save(node.id, node.label, unpinKeyword(keyChoice, text, aiKeywords));
   const resetKeys = () => keywordChoices.save(node.id, node.label, { added: [], removed: [] });
   const evoState = evo[node.id] || EMPTY_EVOCATION;
+  // Itens a evocar: as chaves e, com "Ocultar ideia-chave", a prime na frente.
+  const evoItems = evocationItems(prime, keywords, evoConfig);
   const hideOrbitLabels = evoConfig.enabled && evoConfig.hideLabels && keywords.length > 0;
-  const showEvoWriter = evoConfig.enabled && evoConfig.showWriter && keywords.length > 0;
-  const evoOpen = showEvoWriter && evocationUnlocked(evoState, keywords);
+  const showEvoWriter = evoConfig.enabled && evoConfig.showWriter && evoItems.length > 0;
+  const evoOpen = showEvoWriter && evocationUnlocked(evoState, evoItems);
   const summaryLocked = evoConfig.enabled && evoConfig.hideSummary && !evoOpen && !revealedSummaries[node.id];
   const recalledSet = new Set(evoState.recalled);
-  const faded = !hideOrbitLabels && node.mastery === 'correct';
+  // A prime fica oculta até ser lembrada ou até a síntese abrir.
+  const primeHidden = Boolean(prime && evoConfig.enabled && evoConfig.hidePrime && !recalledSet.has(prime) && !evoOpen);
+  const shownPrime = primeHidden ? '· · ·' : prime;
+  // Nó já treinado em itens ou cartões: sugestão de evocar, sem esconder nem abreviar as chaves sozinho.
+  const offerEvocation = suggestEvocation(node, { prime, keywords, config: evoConfig });
   const keyStates = Object.fromEntries(keywords.map(k => [k,
     hideOrbitLabels
       ? (recalledSet.has(k) ? 'recalled' : evoOpen ? 'missed' : 'hidden')
       : (showEvoWriter && recalledSet.has(k) ? 'recalled' : undefined)]));
   const orbitKeys = keywords.map(k => {
-    const state = keyStates[k] || (faded ? 'faded' : 'idle');
-    const display = state === 'hidden' ? (evoState.hints[k] ? keywordHint(k, c.summary, 1) : '· · ·')
-      : state === 'faded' && activeKey !== k ? keywordHint(k, c.summary, 1) : k;
+    const state = keyStates[k] || 'idle';
+    const display = state === 'hidden' ? (evoState.hints[k] ? keywordHint(k, c.summary, 1) : '· · ·') : k;
     return { text: k, display, state };
   });
   const nodeLinks = (chosen.links || []).filter(l => l.from === node.id || l.to === node.id);
   const orbitFocus = showOrbit && (prime || keywords.length)
-    ? { nodeId: node.id, prime, keys: orbitKeys, activeKey, onKeyHover: setActiveKey, links: nodeLinks,
+    ? { nodeId: node.id, prime: shownPrime, keys: orbitKeys, activeKey, onKeyHover: setActiveKey, links: nodeLinks,
         onRemoveKey: hideOrbitLabels || !keywordChoices.signedIn ? undefined : unpinKey }
     : undefined;
   // Primes em evidência: ascendentes do nó aberto até o núcleo e ramos já abertos na sessão (sem rótulos).
@@ -392,13 +399,11 @@ export default function MindMapView({
     ? (answer, attemptNo) => evaluateEvocationFn({ data: {
         subjectLabel: subj?.name, topicId: chosen.topicId, topicLabel: chosen.title,
         node: { id: node.id, label: node.label, path: [...path, node.label], summary: c.summary },
-        prime: prime || undefined, keywords, answer, attemptNo,
+        prime: primeHidden ? undefined : prime || undefined, keywords: evoItems, answer, attemptNo,
       } })
     : undefined;
   const mapToggles = (prime || keywords.length > 0) && <>
-    {keywords.length > 0 && (
-      <EvocationMenu config={evoConfig} onChange={updateEvoConfig} compact={mapMaximized} />
-    )}
+    <EvocationMenu config={evoConfig} onChange={updateEvoConfig} compact={mapMaximized} />
     <Button size="sm" variant="secondary" icon="sparkles" aria-pressed={showOrbit}
       aria-label={showOrbit ? 'Ocultar rótulos no mapa' : 'Mostrar rótulos no mapa'} title={showOrbit ? 'Ocultar rótulos no mapa' : 'Mostrar rótulos no mapa'}
       onClick={toggleOrbit}>
@@ -776,7 +781,7 @@ export default function MindMapView({
               path={path}
               performance={node.performance}
               summary={c.summary}
-              prime={prime}
+              prime={shownPrime}
               keywords={keywords}
               keywordEditor={c.summary && keywordChoices.signedIn ? {
                 ai: aiKeywords,
@@ -797,8 +802,11 @@ export default function MindMapView({
               summaryLocked={summaryLocked}
               onRevealSummary={() => setRevealedSummaries(all => ({ ...all, [node.id]: true }))}
               evocation={showEvoWriter ? (
-                <EvocationCard key={`evocar:${node.id}`} keywords={keywords} summary={c.summary} state={evoState}
+                <EvocationCard key={`evocar:${node.id}`} keywords={evoItems} summary={c.summary} state={evoState}
+                  primeIsItem={evoItems[0] === prime && Boolean(prime) && evoConfig.hidePrime}
                   onChange={setEvoState} onEvaluate={evaluateEvocation} />
+              ) : offerEvocation ? (
+                <TrainedSuggestion key={`sugestao:${node.id}`} onEvoke={() => updateEvoConfig(configToEvoke(evoConfig, keywords))} />
               ) : null}
               example={c.example}
               trap={c.trap}
