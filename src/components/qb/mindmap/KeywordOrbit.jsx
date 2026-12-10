@@ -3,7 +3,7 @@ import { isVerticalBranch, placeKeys, readOffsets, writeOffsets } from './orbit-
 
 // Curva de ligação hierárquica (a mesma desenhada no mapa), sempre escrita da
 // esquerda para a direita para que o texto sobre ela nunca fique de ponta-cabeça.
-function edgeCurve(a, b) {
+export function edgeCurve(a, b) {
   const qx = ((a.x + b.x) / 2) * 1.06;
   const qy = ((a.y + b.y) / 2) * 0.94;
   return a.x <= b.x
@@ -12,13 +12,13 @@ function edgeCurve(a, b) {
 }
 
 // Quanto da linha, a partir do centro de um nó, fica escondido sob a caixa dele.
-function exitDistance(box, ux, uy) {
+export function exitDistance(box, ux, uy) {
   const tx = Math.abs(ux) > 1e-6 ? box.w / 2 / Math.abs(ux) : Infinity;
   const ty = Math.abs(uy) > 1e-6 ? box.h / 2 / Math.abs(uy) : Infinity;
   return Math.min(tx, ty);
 }
 
-function splitInTwo(text) {
+export function splitInTwo(text) {
   const words = text.split(' ');
   if (words.length < 2) return [text];
   let best = 1;
@@ -32,7 +32,7 @@ function splitInTwo(text) {
 
 const KEY_W = 180; // largura máxima de um rótulo, em unidades do mapa
 const KEY_H = 28;
-const PRIME_FS = 12.5;
+export const PRIME_FS = 12.5;
 const DRAG_START = 4; // px de tela antes de o toque virar arraste
 
 // Órbita do nó selecionado, dentro da camada com escala: rótulos, ideia-chave e
