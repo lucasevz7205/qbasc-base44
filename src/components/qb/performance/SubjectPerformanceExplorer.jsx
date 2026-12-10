@@ -109,7 +109,7 @@ export function SubjectPerformanceExplorer({ nodes = [], onAction, reveal, minSa
       </div>
       {!top.length ? <EmptyState tone="empty" compact title={emptyTitle} description={only && nodes.length ? 'Nenhuma matéria tem respostas válidas no período selecionado.' : emptyDescription} /> : (
         <>
-          <div className="qb-perf-head" aria-hidden="true"><span></span><span>Nome</span><span className="qb-num">Acerto</span><span className="qb-perf-head__lvls"><span>Fácil</span><span>Médio</span><span>Difícil</span></span><span className="qb-num" title="Índice de erro ponderado: quanto menor, melhor">Erro pond.</span><span className="qb-num">Acertos · erros · válidas</span></div>
+          <div className="qb-perf-head" aria-hidden="true"><span></span><span>Nome</span><span className="qb-num">Acerto</span><span className="qb-perf-head__lvls"><span>Fácil</span><span>Médio</span><span>Difícil</span></span><span className="qb-num" title="Índice de erro ponderado: quanto menor, melhor">Erro pond.</span><span className="qb-num" title="Acertos · erros · respostas válidas">C · E · válidas</span></div>
           <ul className="qb-perf-list">{top.map(n => <Row key={n.id} node={n} open={open} toggle={toggle} onAction={onAction} minSample={minSample} prep={prep} levels={levels} />)}</ul>
         </>
       )}
