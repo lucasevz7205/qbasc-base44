@@ -4,20 +4,35 @@ import { Icon } from '@/components/qb/core/Icon';
 
 /**
  * Barra que aparece sob o resumo: fixa o trecho selecionado como rótulo
- * ou tira do mapa a palavra destacada que foi tocada.
+ * ou mostra a palavra destacada que foi tocada, com o aprofundamento da chave
+ * (quando houver) e o botão de tirar do mapa.
  */
-export function SummaryPinBar({ editor, selection, picked, onDone }) {
-  if (!editor || editor.locked) return null;
+export function SummaryPinBar({ editor, selection, picked, depth = '', onDone }) {
+  const canEdit = Boolean(editor && !editor.locked);
   if (picked) {
+    if (!depth && !canEdit) return null;
+    const remove = canEdit && (
+      <Button size="sm" variant="secondary" icon="x" disabled={editor.saving}
+        onClick={() => { editor.onUnpin(picked); onDone(); }}>Tirar do mapa</Button>
+    );
+    if (!depth) {
+      return (
+        <div className="qb-keyedit__bar" role="group" aria-label="Rótulo do mapa">
+          <span className="qb-keyedit__quote">“{picked}”</span>
+          {remove}
+        </div>
+      );
+    }
     return (
-      <div className="qb-keyedit__bar" role="group" aria-label="Rótulo do mapa">
+      <div className="qb-keyedit__bar qb-keyedit__bar--deep" role="group" aria-label={`Rótulo do mapa: ${picked}`}>
         <span className="qb-keyedit__quote">“{picked}”</span>
-        <Button size="sm" variant="secondary" icon="x" disabled={editor.saving}
-          onClick={() => { editor.onUnpin(picked); onDone(); }}>Tirar do mapa</Button>
+        <span className="qb-keyedit__depth-label">Aprofundamento</span>
+        <p className="qb-keyedit__depth">{depth}</p>
+        {remove}
       </div>
     );
   }
-  if (!selection) return null;
+  if (!canEdit || !selection) return null;
   const check = editor.check(selection);
   return (
     <div className="qb-keyedit__bar" role="group" aria-label="Fixar rótulo">
