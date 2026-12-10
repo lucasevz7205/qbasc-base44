@@ -87,6 +87,13 @@ export const VISUAL_FIDELITY = Object.freeze({
       'trilho de revisão com a ficha do pedido do titular', 'arquivo oficial com a barra de guarda', 'bandeja de cópias e rascunhos',
       'servidor do fornecedor com o ramal de treinamento'],
   }),
+  // TI 7.1 (ti71-esteira.js): esteira do painel de manifestações. Cada decisão muda uma estação real do
+  // tratamento de dados: as etiquetas de tipo, a escala, a junção, o painel e a ordem ETL/ELT.
+  'ti-7-1': kit(FIDELITY.TEMATICA, {
+    cena: 'esteira-dados',
+    objetosReais: ['tabela de manifestações com etiquetas de tipo por coluna', 'estação de escala (mín–máx, escore z, faixas)',
+      'estação de junção com a tabela de assuntos e a célula vazia', 'painel com métrica, indicador e KPI', 'ordem extrair, transformar e carregar'],
+  }),
   // Cada destino, etapa ou saída da prática é um objeto do assunto no mostruário do fundo da bancada
   // (anatomy/kit-emblemas.mjs): povo, palácio, mapa, cetro, selo, castelo, lanças, escudo, balança…
   // O objeto fica verde ao acertar e vermelho ao errar; em ordenar, acompanha a sua etapa.

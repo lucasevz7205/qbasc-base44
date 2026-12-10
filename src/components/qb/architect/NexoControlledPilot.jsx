@@ -11,6 +11,7 @@ import NexoRf15Practice from './NexoRf15Practice';
 import NexoRf16Practice from './NexoRf16Practice';
 import NexoRf17Practice from './NexoRf17Practice';
 import NexoRf41Bench from './NexoRf41Bench';
+import NexoTi71Esteira from './NexoTi71Esteira';
 import NexoCp9Practice from './NexoCp9Practice';
 import NexoLg37Practice from './NexoLg37Practice';
 import NexoCp10Practice from './NexoCp10Practice';
@@ -290,7 +291,7 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
     : model&&revision?.association ? <NexoLp2Practice key={modelId} revision={revision} reference={decision.reference} />
     : model && revision?.dc82Procedure ? <NexoDc82Procedure key={modelId} procedure={revision.dc82Procedure} />
     : model && revision?.anatomyPractice ? React.createElement(
-      { 'rf-1': NexoRf1Practice, 'rf-1-5': NexoRf15Practice, 'rf-1-6': NexoRf16Practice, 'rf-1-7': NexoRf17Practice, 'rf-4-1': NexoRf41Bench, 'lg-3-4': NexoLg34Practice }[topicId] ?? NexoTi14Practice,
+      { 'rf-1': NexoRf1Practice, 'rf-1-5': NexoRf15Practice, 'rf-1-6': NexoRf16Practice, 'rf-1-7': NexoRf17Practice, 'rf-4-1': NexoRf41Bench, 'ti-7-1': NexoTi71Esteira, 'lg-3-4': NexoLg34Practice }[topicId] ?? NexoTi14Practice,
       { key: modelId, practice: revision.anatomyPractice, reference: decision.reference })
     : model && revision?.kitPractice ? React.createElement(
       { 'cp-9': NexoCp9Practice, 'cp-10': NexoCp10Practice, 'ti-1-1': NexoTi11Practice, 'lg-3-5': NexoLg35Practice, 'lg-3-6': NexoLg36Practice, 'lg-3-7': NexoLg37Practice, 'lg-3-8': NexoLg38Practice, 'lg-6-2': NexoLg62Practice, 'pl-2-1': NexoPl21Practice, 'ti-1-3': NexoTi13Practice, 'rf-1-2': NexoRfNomesPractice }[topicId]
