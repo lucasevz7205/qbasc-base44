@@ -2,10 +2,13 @@ import React from 'react';
 import { Button } from '@/components/qb/core/Button';
 import { Icon } from '@/components/qb/core/Icon';
 
-export const EVOCATION_OFF = { enabled: false, hideLabels: false, hideSummary: false, showWriter: false };
-export const EVOCATION_ALL = { enabled: true, hideLabels: true, hideSummary: true, showWriter: true };
+export const EVOCATION_OFF = { enabled: false, hideLabels: false, hideSummary: false, showWriter: false, hidePrime: false };
+export const EVOCATION_ALL = { enabled: true, hideLabels: true, hideSummary: true, showWriter: true, hidePrime: true };
+
+const anyOption = c => Boolean(c.hideLabels || c.hideSummary || c.showWriter || c.hidePrime);
 
 const OPTIONS = [
+  { key: 'hidePrime', label: 'Ocultar ideia-chave', icon: 'astrolabe' },
   { key: 'hideLabels', label: 'Ocultar rótulos no mapa', icon: 'eye-off' },
   { key: 'hideSummary', label: 'Ocultar resumo', icon: 'file-text' },
   { key: 'showWriter', label: 'Campo de escrita', icon: 'square-pen' },
@@ -19,8 +22,9 @@ export function readEvocationConfig() {
       const hideLabels = Boolean(parsed?.hideLabels);
       const hideSummary = Boolean(parsed?.hideSummary);
       const showWriter = Boolean(parsed?.showWriter);
-      const enabled = Boolean(parsed?.enabled) && (hideLabels || hideSummary || showWriter);
-      return { enabled, hideLabels, hideSummary, showWriter };
+      const hidePrime = Boolean(parsed?.hidePrime);
+      const enabled = Boolean(parsed?.enabled) && anyOption({ hideLabels, hideSummary, showWriter, hidePrime });
+      return { enabled, hideLabels, hideSummary, showWriter, hidePrime };
     }
     if (localStorage.getItem('qb-evocacao') === '1') return EVOCATION_ALL;
   } catch { /* sem armazenamento local */ }
@@ -37,7 +41,7 @@ export function saveEvocationConfig(config) {
 export function EvocationMenu({ config, onChange, compact = false }) {
   const [open, setOpen] = React.useState(false);
   const wrapRef = React.useRef(null);
-  const active = config.enabled && (config.hideLabels || config.hideSummary || config.showWriter);
+  const active = config.enabled && anyOption(config);
 
   React.useEffect(() => {
     if (!open) return undefined;
@@ -55,8 +59,7 @@ export function EvocationMenu({ config, onChange, compact = false }) {
     const next = config.enabled
       ? { ...config, [key]: !config[key] }
       : { ...EVOCATION_OFF, enabled: true, [key]: true };
-    const anyOn = next.hideLabels || next.hideSummary || next.showWriter;
-    onChange(anyOn ? { ...next, enabled: true } : EVOCATION_OFF);
+    onChange(anyOption(next) ? { ...next, enabled: true } : EVOCATION_OFF);
   };
 
   const label = active ? 'Evocação ligada' : 'Evocar';
