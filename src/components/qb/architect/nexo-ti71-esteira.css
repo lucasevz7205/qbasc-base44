@@ -1,0 +1,206 @@
+/* NEXO TI 7.1 · Esteira do painel de manifestações.
+   Só tokens do DS (src/index.css). A figura é desenhada a tinta sobre papel: os cinco tons saem da
+   mistura de --text-on-paper com --surface-paper, e o ponto ativo usa --alert. Vale nos dois temas. */
+
+.nexo-ti71 {
+  --t71-k: color-mix(in srgb, var(--text-on-paper) 90%, var(--surface-paper));
+  --t71-d: color-mix(in srgb, var(--text-on-paper) 70%, var(--surface-paper));
+  --t71-m: color-mix(in srgb, var(--text-on-paper) 50%, var(--surface-paper));
+  --t71-l: color-mix(in srgb, var(--text-on-paper) 32%, var(--surface-paper));
+  --t71-t: color-mix(in srgb, var(--text-on-paper) 10%, var(--surface-paper));
+  display: grid;
+  gap: var(--space-4);
+  color: var(--text-primary);
+  font: var(--type-body);
+}
+
+.nexo-ti71__head h3 { margin: 0; font: var(--type-h3); color: var(--text-primary); }
+.nexo-ti71__head p { margin: var(--space-1) 0 0; font: var(--type-caption); color: var(--text-secondary); }
+
+.nexo-ti71__grid { display: grid; gap: var(--space-4); align-items: start; }
+@media (min-width: 900px) {
+  .nexo-ti71__grid { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); }
+  .nexo-ti71__stage { position: sticky; top: var(--space-3); }
+}
+
+/* ---------- figura ---------- */
+.nexo-ti71__fig {
+  background: var(--surface-paper);
+  color: var(--text-on-paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--space-2) var(--space-2) var(--space-1);
+}
+.nexo-ti71__fig .t71-svg { display: block; width: 100%; height: auto; }
+.nexo-ti71__active { margin: var(--space-1); font: var(--type-caption); color: var(--text-on-paper); }
+
+.t71-card { fill: var(--t71-t); stroke: var(--t71-k); stroke-opacity: .35; stroke-width: 1; }
+.t71-row { fill: var(--surface-paper); stroke: var(--t71-k); stroke-opacity: .28; stroke-width: .8; }
+.t71-dest { fill: none; stroke: var(--t71-m); stroke-width: 1.2; stroke-dasharray: 4 3; }
+.t71-chip { fill: var(--t71-l); stroke: none; }
+.t71-chip.is-empty { fill: none; stroke: var(--t71-m); stroke-width: .8; stroke-dasharray: 3 2; }
+.t71-band { fill: var(--t71-l); stroke: var(--surface-paper); stroke-width: 1; }
+.t71-empty { fill: none; stroke: var(--t71-d); stroke-width: .9; stroke-dasharray: 3 2; }
+.t71-ghost { opacity: .3; }
+.t71-axis { stroke: var(--t71-k); stroke-width: 1.4; stroke-linecap: round; }
+.t71-link { stroke: var(--t71-d); stroke-width: 1.1; }
+.t71-arrow { stroke: var(--t71-d); stroke-width: 1.6; stroke-linecap: round; }
+.t71-belt { stroke: var(--t71-d); stroke-width: 3; stroke-linecap: round; }
+.t71-roller { fill: var(--t71-l); stroke: var(--t71-d); stroke-width: 1; }
+.t71-dot { fill: var(--t71-k); }
+.t71-star { fill: var(--t71-k); }
+.t71-head { fill: var(--t71-k); font: 700 11px var(--font-body); }
+.t71-tx { fill: var(--t71-k); font: 600 10px var(--font-body); }
+.t71-sm { fill: var(--t71-k); font: 500 9.5px var(--font-body); }
+.t71-note { fill: var(--t71-d); font: 400 8.5px var(--font-body); }
+.t71-mid { fill: var(--t71-k); font: 600 9.5px var(--font-body); text-anchor: middle; }
+.t71-chip-tx { fill: var(--t71-k); font: 700 8.5px var(--font-body); text-anchor: middle; letter-spacing: .02em; }
+.t71-ring { fill: var(--alert); fill-opacity: .06; stroke: var(--alert); stroke-width: 2.2; }
+.t71-badge circle { fill: var(--t71-k); stroke: var(--t71-t); stroke-width: 1.2; }
+.t71-badge.is-on circle { fill: var(--alert); }
+.t71-badge text { fill: var(--surface-paper); font: 700 10.5px var(--font-body); text-anchor: middle; dominant-baseline: central; }
+.t71-part.is-pop { animation: t71-pop .34s ease-out; }
+@keyframes t71-pop { from { opacity: .2; transform: translateY(-5px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ---------- painéis ---------- */
+.nexo-ti71__box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  margin-top: var(--space-3);
+}
+.nexo-ti71__box > summary {
+  padding: var(--space-2) var(--space-3);
+  font: var(--type-label);
+  font-weight: var(--fw-semibold);
+  cursor: pointer;
+  min-height: var(--touch-min);
+  display: flex;
+  align-items: center;
+}
+.nexo-ti71__box > p { margin: 0; padding: 0 var(--space-3) var(--space-3); color: var(--text-secondary); }
+
+.nexo-ti71__parts, .nexo-ti71__read { list-style: none; margin: 0; padding: 0 var(--space-2) var(--space-2); }
+.nexo-ti71__parts li, .nexo-ti71__read li {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  padding: var(--space-1) var(--space-2);
+  border-left: 4px solid transparent;
+  font: var(--type-caption);
+  color: var(--text-secondary);
+}
+.nexo-ti71__parts li.is-on { border-left-color: var(--alert); background: color-mix(in srgb, var(--alert) 10%, transparent); color: var(--text-primary); }
+.nexo-ti71__parts b, .nexo-ti71__read b { color: var(--text-primary); }
+.nexo-ti71__num {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.45em;
+  height: 1.45em;
+  border-radius: var(--radius-round);
+  background: var(--text-on-paper);
+  color: var(--surface-paper);
+  font: var(--fw-bold) var(--fs-overline)/1 var(--font-body);
+}
+.nexo-ti71__parts li.is-on .nexo-ti71__num, .nexo-ti71__num.is-on { background: var(--alert); color: var(--surface-paper); }
+
+.nexo-ti71__panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--space-3) var(--space-3) var(--space-4);
+}
+.nexo-ti71__right > .nexo-ti71__box:first-child { margin-top: 0; }
+.nexo-ti71__right > .nexo-ti71__panel { margin-top: var(--space-3); }
+
+.nexo-ti71__steps { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-3); padding: 0; }
+.nexo-ti71__steps button {
+  font: var(--type-label);
+  padding: var(--space-1) var(--space-3);
+  min-height: var(--control-h-sm);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+.nexo-ti71__steps button[aria-current="step"] { border-color: var(--accent); color: var(--text-accent); font-weight: var(--fw-bold); }
+.nexo-ti71__steps button:disabled { border-color: var(--border); color: var(--text-muted); background: var(--surface-sunken); cursor: not-allowed; }
+
+.nexo-ti71__kick { margin: 0; font: var(--fw-medium) var(--fs-overline)/var(--lh-ui) var(--font-body); letter-spacing: var(--tracking-overline); text-transform: uppercase; color: var(--text-muted); }
+.nexo-ti71__title { margin: var(--space-1) 0 var(--space-2); font: var(--type-h3); color: var(--text-primary); }
+.nexo-ti71__title:focus { outline: none; }
+.nexo-ti71__prompt { margin: var(--space-1) 0 var(--space-3); }
+.nexo-ti71__carry {
+  margin: var(--space-1) 0;
+  padding: var(--space-2) var(--space-3);
+  border-left: 4px solid var(--border-strong);
+  background: var(--surface-sunken);
+  border-radius: var(--radius-xs);
+  font: var(--type-caption);
+  color: var(--text-secondary);
+}
+
+.nexo-ti71__opts { display: grid; gap: var(--space-2); }
+.nexo-ti71__opt {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: var(--space-3);
+  text-align: left;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-control);
+  background: var(--surface-sunken);
+  color: var(--text-primary);
+  font: var(--type-body);
+  cursor: pointer;
+}
+.nexo-ti71__opt:hover { background: var(--surface-hover); }
+.nexo-ti71__opt[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--surface-sunken)); }
+.nexo-ti71__mk { flex: none; width: 14px; height: 14px; margin-top: 5px; border: 2px solid var(--text-secondary); border-radius: var(--radius-xs); }
+.nexo-ti71__opt[aria-pressed="true"] .nexo-ti71__mk { background: var(--accent); border-color: var(--accent); }
+.nexo-ti71__ot { display: block; font-weight: var(--fw-semibold); }
+.nexo-ti71__ow { display: block; font: var(--type-caption); color: var(--text-secondary); margin-top: var(--space-1); }
+
+.nexo-ti71__hintbar { margin-top: var(--space-3); }
+.nexo-ti71__hints { margin: var(--space-2) 0 0; padding-left: var(--space-6); font: var(--type-caption); color: var(--text-secondary); }
+
+.nexo-ti71__fb {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  background: var(--surface-sunken);
+}
+.nexo-ti71__fb p { margin: var(--space-2) 0; }
+.nexo-ti71__wait { color: var(--text-muted); }
+.nexo-ti71__verd { font-weight: var(--fw-bold); }
+.nexo-ti71__verd--ok { color: var(--state-correct); }
+.nexo-ti71__verd--part, .nexo-ti71__verd--cond { color: var(--state-attention); }
+.nexo-ti71__verd--no { color: var(--state-incorrect); }
+.nexo-ti71__xtra { border-left: 4px solid var(--border-strong); padding-left: var(--space-2); }
+.nexo-ti71__refs { font: var(--type-caption); color: var(--text-muted); }
+
+.nexo-ti71__nav { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: space-between; margin-top: var(--space-3); }
+.nexo-ti71__synth { font-weight: var(--fw-semibold); }
+.nexo-ti71__var {
+  margin-top: var(--space-3);
+  padding: var(--space-3);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-control);
+}
+.nexo-ti71__var h5 { margin: 0; font: var(--type-label); font-weight: var(--fw-semibold); color: var(--text-primary); }
+.nexo-ti71__var p { margin: var(--space-1) 0 var(--space-3); font: var(--type-caption); color: var(--text-secondary); }
+
+.nexo-ti71__base { margin: 0; font: var(--type-caption); color: var(--text-muted); }
+.nexo-ti71__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.nexo-ti71 button:focus-visible, .nexo-ti71 summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .t71-part.is-pop { animation: none; }
+}

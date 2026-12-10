@@ -6,7 +6,7 @@ import {
 import './nexo-ti71-esteira.css';
 
 // NEXO do TI 7.1: esteira do painel de manifestações. Três decisões e uma variação; cada escolha muda a
-// bancada na hora. A figura, a lista de peças e a descrição acessível saem do mesmo modelo.
+// esteira na hora. A figura, a lista de estações e a descrição acessível saem do mesmo modelo.
 // Revisão apenas: nada aqui grava nota nem entra no planejamento como conteúdo novo.
 
 function Verdict({ v }) {
@@ -142,7 +142,7 @@ export default function NexoTi71Esteira({ reference }) {
           </p>
         </div>
         <details className="nexo-ti71__box">
-          <summary>Estado das peças (mesmo estado da figura)</summary>
+          <summary>Estado das estações (mesmo estado da figura)</summary>
           <ol className="nexo-ti71__parts">
             {parts.map(p => <li key={p.key} className={p === active ? 'is-on' : undefined}>
               <span className="nexo-ti71__num">{p.n}</span>
