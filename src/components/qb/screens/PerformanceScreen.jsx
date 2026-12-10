@@ -23,7 +23,8 @@ import { spacedReviewPerformance } from '@/lib/spaced-review-insights';
 import { spacedReviewCardInsights } from '@/lib/spaced-review-card-insights';
 import { SpacedReviewCardsPanel } from '@/components/qb/performance/SpacedReviewCardsPanel';
 import { SpacedReviewDayPanel } from '@/components/qb/performance/SpacedReviewDayPanel';
-import { DifficultyPerformancePanel } from '@/components/qb/performance/DifficultyPerformancePanel';
+import { DifficultySummary } from '@/components/qb/performance/DifficultyLevels';
+import { desempenhoPorNivel, niveisPorNo } from '@/lib/difficulty-performance';
 
 function DailyQuestionLinks({ responses, data, edital, activeIds, go, title = 'Questões do dia' }) {
   const [open, setOpen] = React.useState(false);
@@ -85,8 +86,11 @@ function DailySubjectBreakdown({ date, scopeLabel = date ? QB_METRICS.fmtDate(da
   const groups = groupResponsesByTopic(responses, data.questions, subjects);
   const unlinked = total - groups.reduce((sum, group) => sum + group.correct + group.wrong + group.blank, 0);
   const nodes = buildPerformanceNodes(groups, responses, data);
+  const porNivel = React.useMemo(() => desempenhoPorNivel(responses, new Map(data.questions.map(q => [q.id, q]))), [responses, data.questions]);
+  const levels = React.useMemo(() => niveisPorNo(porNivel, subjects), [porNivel, subjects]);
   return <section>
-    <SubjectPerformanceExplorer nodes={nodes} description={'Respostas de treino de ' + scopeLabel}
+    <SubjectPerformanceExplorer nodes={nodes} description={'Respostas de treino de ' + scopeLabel + ' · todas as tentativas'}
+      levels={levels} summary={<DifficultySummary resultado={porNivel} />}
       emptyTitle="Sem respostas vinculadas a matérias e assuntos"
       onAction={({ action, topicId, nodeId }) => {
         if (action === 'mindmap') go('map', { topicId, node: nodeId, returnTo: { view: 'performance', label: 'Desempenho' } });
@@ -141,7 +145,6 @@ function Daily({ go }) {
           ...(tiers && subjectId === 'all' ? [{ id: 'heat', kind: 'Baixa precisão', tone: 'attention', title: tiers + ' tópicos abaixo de 60%', reason: 'Cada tópico tem pelo menos 20 respostas válidas no acumulado.', action: { label: 'Mapa de calor', run: () => go('edital', 'calor') } }] : []),
         ]} onAction={item => item.action.run()} />
       </div>
-      <DifficultyPerformancePanel responses={responses} questions={QB_DATA.questions} subjects={QB_EDITAL.subjects} scopeLabel={'Todas as tentativas de ' + M.fmtDate(date)} />
       <DailySubjectBreakdown date={date} total={d.n} responses={responses} data={QB_DATA} subjects={QB_EDITAL.subjects} go={go} />
       {!!responses.length && <DailyQuestionLinks responses={responses} data={QB_DATA} edital={QB_EDITAL} activeIds={activeIds} go={go} />}
     </div>
@@ -329,7 +332,6 @@ function Historic({ go }) {
             <PerformanceMetricCard compact label="Simulados" icon="graduation-cap" value={M.pct(sim.v ? sim.c / sim.v * 100 : null)} />
           </div>
         </div>
-        <DifficultyPerformancePanel responses={responses} questions={D.questions} subjects={E.subjects} scopeLabel={'Todas as tentativas de ' + M.fmtDate(start) + ' a ' + M.fmtDate(end)} />
         <DailySubjectBreakdown scopeLabel={M.fmtDate(start) + ' a ' + M.fmtDate(end)} total={current.n} responses={responses} data={D} subjects={E.subjects} go={go} />
         {!!responses.length && <DailyQuestionLinks responses={responses} data={D} edital={E} activeIds={activeIds} go={go} title="Questões do período" />}
       </>}
