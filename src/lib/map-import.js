@@ -38,7 +38,7 @@ export function importResult(current, tree, entry, concepts, convert, marks) {
     if(!merge || !match || entry.choices?.[branch.id]==='incoming') {
       concepts[key]=convert(branch);
       const keys=marks ? marks(path,branch.t,concepts[key].summary) : null;
-      if(keys){concepts[key].prime=keys.prime;concepts[key].keywords=keys.keywords;}
+      if(keys){concepts[key].prime=keys.prime;concepts[key].keywords=keys.keywords;concepts[key].keyDepth=keys.depth||{};}
     }
     (branch.f||[]).forEach((child,j)=>visit(child,key,path+'.'+j));
   }
