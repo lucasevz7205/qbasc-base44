@@ -281,7 +281,7 @@ function Painel({ onClose, onOpenPrioridades }) {
       setBusy(false);
       return;
     }
-    const querTambemAcrescentar = /(acrescent|adicion|coloc|cri[ae]|agend|troc|substitu|restaur|recuper|reaver|volta|apagad|arquivad|mapa|card|cart[aã]o|cart[oõ]es|iten|quest|tutor|feynman|nexo|visual)/i.test(t);
+    const querTambemAcrescentar = /(acrescent|adicion|coloc|cri[ae]|agend|troc|substitu|restaur|recuper|reaver|volta|apagad|arquivad|mapa|card|cart[aã]o|cart[oõ]es|iten|quest|tutor|feynman|nexo|visual|discursiv|reda[cç][aã]o)/i.test(t);
     if ((pedidoDeAtrasadas(t) && !querTambemAcrescentar) || t === 'Ver metas atrasadas') {
       const a = atrasadasParaConfirmar(QB_PLAN.tasks);
       setMsgs(m => [...m, { role: 'tutor', text: a.itens.length ? 'Estas são as metas atrasadas. Confirme abaixo se já foram cumpridas; eu não altero nada antes disso.' : 'Não há metas atrasadas no momento.', atrasadas: { ...a, estado: 'pendente' } }]);

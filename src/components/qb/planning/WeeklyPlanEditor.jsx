@@ -99,7 +99,11 @@ function TaskForm({ task, date, days, formatDay, subjects, busy, onSave, onArchi
         <datalist id={subjectListId}>{subjects.map(name => <option key={name} value={name} />)}</datalist>
       </label>
       <label style={field}>Tipo
-        <select className="qb-select" value={type} onChange={event => setType(event.target.value)}>
+        <select className="qb-select" value={type} onChange={event => {
+          const next = event.target.value;
+          setType(next);
+          if (next === 'discursiva' && !subject.trim()) setSubject('Discursiva');
+        }}>
           {!TASK_TYPES[type] && <option value={type}>{type}</option>}
           {Object.entries(TASK_TYPES).map(([id, detail]) => <option key={id} value={id}>{detail.label}</option>)}
         </select>

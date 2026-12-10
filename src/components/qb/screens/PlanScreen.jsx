@@ -208,6 +208,8 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
     if (sel.type === 'questoes') return { label: 'Iniciar itens', icon: 'target', disabled: false, run: () => go('questions', selectedTopicId ? { subjectId: sel.subjectId, topicId: selectedTopicId } : undefined) };
     if (sel.type === 'tutor') return { label: 'Conversar com o tutor', icon: 'message-circle', disabled: false, run: () => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date), tutorMode: sel.raw?.modoTutor || 'socratico' }, 'tutor') };
     if (sel.type === 'feynman') return { label: 'Abrir Feynman', icon: 'brain', disabled: false, run: () => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date) }, 'feynman') };
+    if (sel.type === 'discursiva') return { label: 'Abrir discursiva', icon: 'square-pen', disabled: false, run: () => go('simulado') };
+    if (sel.type === 'simulado') return { label: 'Abrir simulado', icon: 'graduation-cap', disabled: false, run: () => go('simulado') };
     return { label: sel.type === 'mapa' ? 'Abrir mapa mental' : 'Iniciar', icon: sel.type === 'mapa' ? 'map' : 'play', disabled: !selectedTopicId, run: () => go('map', { topicId: selectedTopicId, node: selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } }) };
   })();
 
@@ -238,7 +240,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         <Button variant="secondary" icon="check" disabled={saving || sel.status === 'done'} onClick={async () => { if (await updateTasks([[sel, { status: 'concluida', concluidaEm: new Date().toISOString() }]])) toast?.({ tone: 'success', title: 'Tarefa concluída' }); }}>Marcar concluída</Button>
         <Button variant="ghost" icon="astrolabe" onClick={() => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date) })}>O Arquiteto</Button>
       </div>
-      {!selectedTopicId && <small style={{ color: 'var(--text-secondary)' }}>Não encontrei um assunto vinculado a esta meta. Ajuste a matéria e o título no cronograma para abrir o mapa certo.</small>}
+      {!selectedTopicId && sel.type !== 'discursiva' && sel.type !== 'simulado' && <small style={{ color: 'var(--text-secondary)' }}>Não encontrei um assunto vinculado a esta meta. Ajuste a matéria e o título no cronograma para abrir o mapa certo.</small>}
       {selectedTopicId && !selectedMap && <small style={{ color: 'var(--text-secondary)' }}>Este assunto ainda não tem um mapa vinculado.</small>}
       {nexo.isPractice && selectedTopicId && !nexo.shortcut && <small style={{ color: 'var(--text-secondary)' }}>Este assunto ainda não tem prática visual no NEXO. Iniciar abre o mapa.</small>}
       {tab === 'semana' && movable(sel) && <form onSubmit={e => { e.preventDefault(); void moveTask(sel.id, moveDate, sel.date); }} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'end', gap: 8 }}>
@@ -274,7 +276,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
               <WeeklyPlanEditor days={days} date={editorDate} onDayChange={setSelDate} formatDay={dl}
                 dayTasks={days.find(day => day.date === editorDate).tasks} onReorder={reorderTask}
                 archived={P.archivedTasks.filter(task => task.date === editorDate)}
-                subjects={[...new Set(QB_EDITAL.subjects.map(subject => subject.name))]}
+                subjects={[...new Set([...QB_EDITAL.subjects.map(subject => subject.name), 'Discursiva'])]}
                 busy={saving} onSave={saveActivity} onArchive={archiveActivity} />
             </div>
             <section className="qb-plan-hours qb-plan-stack" aria-label="Disponibilidade semanal">
@@ -286,7 +288,10 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         </> : <>
           <CycleConfigurator hours={draft.hours} onHoursChange={hours => setDraft(value => ({ ...value, hours }))}
             cycle={draft.cycle} onCycleChange={cycle => setDraft(value => ({ ...value, cycle }))}
-            available={QB_EDITAL.subjects.map(subject => ({ id: subject.id, name: subject.name }))} />
+            available={[
+              ...QB_EDITAL.subjects.map(subject => ({ id: subject.id, name: subject.name })),
+              ...(QB_EDITAL.subjects.some(s => s.id === 'discursiva') ? [] : [{ id: 'discursiva', name: 'Discursiva' }]),
+            ]} />
           {!QB_EDITAL.subjects.length && <p>Cadastre as matérias no edital para montar o ciclo.</p>}
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
             <Button variant={P.mode === 'cycle' ? 'primary' : 'secondary'} icon="check" disabled={saving || (P.mode === 'cycle' && !draft.cycle.length)} onClick={async () => {

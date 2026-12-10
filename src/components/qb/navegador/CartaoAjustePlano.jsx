@@ -78,7 +78,7 @@ export function CartaoAjustePlano({ ajuste, busy, onConfirmar, onCancelar, onDes
                 <span>· {a.minutos} min</span>
                 <Badge tone="gold" icon={a.icone}>{a.rotuloPratica}</Badge>
               </div>
-              <div style={{ color: 'var(--text-primary)' }}>{a.materia} — {a.titulo}</div>
+              <div style={{ color: 'var(--text-primary)' }}>{a.materia && a.materia !== a.titulo ? `${a.materia} — ${a.titulo}` : a.titulo}</div>
               {a.motivo && <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>{a.motivo}</div>}
               {a.excedeHoras && (
                 <div style={{ fontSize: 11, color: 'var(--state-attention)' }}>Ultrapassa as horas configuradas para este dia.</div>

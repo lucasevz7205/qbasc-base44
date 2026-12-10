@@ -304,3 +304,37 @@ test('ajuste de planejamento valida remoções e os 6 tipos de prática (mapa, c
   assert.equal(restNovaData.arquivadaEm, null);
   assert.equal(restNovaData.data, '2026-12-05');
 });
+
+test('ajuste de planejamento aceita Discursiva sem assunto no edital e também vinculada a um tópico', () => {
+  assert.equal(normalizarPraticaNavegador('discursiva'), 'discursiva');
+  assert.equal(normalizarPraticaNavegador('Redação'), 'discursiva');
+  assert.equal(normalizarPraticaNavegador('prova discursiva'), 'discursiva');
+
+  const validado = validarAjustePlano({
+    adicionar: [
+      { pratica: 'discursiva', titulo: 'Estudo de caso (30 linhas)', data: '2026-12-03', minutos: 90, motivo: 'Treinar estruturação discursiva' },
+      { pratica: 'discursiva', topicId: 'da-1', data: '2026-12-04', minutos: 60, motivo: 'Discursiva sobre atos administrativos' },
+    ],
+  }, { today, subjects, horas, tasks: [] });
+
+  assert.equal(validado.descartadas.length, 0);
+  assert.equal(validado.adicionar.length, 2);
+
+  const livre = validado.adicionar[0];
+  assert.equal(livre.tipoTarefa, 'discursiva');
+  assert.equal(livre.materia, 'Discursiva');
+  assert.equal(livre.topicId, null);
+  assert.equal(livre.titulo, 'Estudo de caso (30 linhas)');
+  const recLivre = ajusteMetaRecord(livre, today, '2026-11-27T12:00:00Z');
+  assert.equal(recLivre.tipo, 'discursiva');
+  assert.equal(recLivre.materia, 'Discursiva');
+  assert.equal(recLivre.titulo, 'Discursiva: Estudo de caso (30 linhas)');
+  assert.equal('topicId' in recLivre, false);
+
+  const vinculada = validado.adicionar[1];
+  assert.equal(vinculada.materia, 'Direito Administrativo');
+  assert.equal(vinculada.topicId, 'da-1');
+  const recVinc = ajusteMetaRecord(vinculada, today, '2026-11-27T12:00:00Z');
+  assert.equal(recVinc.tipo, 'discursiva');
+  assert.equal(recVinc.topicId, 'da-1');
+});
