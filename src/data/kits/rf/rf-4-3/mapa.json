@@ -1,0 +1,629 @@
+{
+  "topico": "rf-4-3",
+  "materia": "rf",
+  "centro": {
+    "id": "c",
+    "t": "Segurança da informação em pipelines de áudio e transcrição",
+    "x": "A segurança da informação protege quatro propriedades: disponibilidade, integridade, confidencialidade e autenticidade. No caminho entre o microfone e o Diário, cada etapa ameaça alguma delas. Os controles são conhecidos: criptografia, acesso restrito, registro de quem fez o quê, verificação de integridade, assinatura digital e cópias. A IA soma riscos próprios. O Parlamento tem ainda o cuidado com reuniões e documentos sigilosos.",
+    "e": {
+      "ex": "Pipeline é a sequência encadeada de etapas pelas quais o dado passa: captação, transmissão, processamento, armazenamento, revisão, publicação e guarda.",
+      "src": "Etapa 24 (4.3), em um minuto"
+    }
+  },
+  "ramos": [
+    {
+      "id": "r1",
+      "cor": "#2563eb",
+      "t": "Quatro propriedades da informação",
+      "n": 4,
+      "x": "As quatro propriedades são a base da matéria. Cada uma responde a uma pergunta sobre a informação. A norma federal (PNSI) e a Resolução CD/ANPD nº 15/2024 adotam as quatro. A MP (Medida Provisória) nº 2.200-2/2001, da ICP-Brasil, e o Ato da Mesa nº 251/2026 tratam de autenticidade e integridade.",
+      "e": {
+        "ex": "Mnemônico DICA: Disponibilidade, Integridade, Confidencialidade, Autenticidade.",
+        "trap": "Confundir integridade com confidencialidade, ou tratar disponibilidade como mero desempenho.",
+        "src": "Etapa 24, 4.3.1"
+      },
+      "f": [
+        {
+          "id": "r1.1",
+          "t": "Propriedades e pergunta-chave",
+          "x": "Quatro propriedades, cada uma com uma pergunta. Disponibilidade: a informação está acessível a quem tem direito, quando precisa? No registro de debates, o áudio abre no dia da revisão e o texto publicado continua no ar. Integridade: está completa e sem alteração indevida? O áudio não foi cortado; o texto publicado é o aprovado. Confidencialidade: só tem acesso quem está autorizado? O áudio de reunião reservada não vaza e o rascunho não circula. Autenticidade: a informação vem de quem diz vir? A gravação é daquela sessão; o texto é do órgão.",
+          "e": {
+            "ex": "Confidencialidade é só quem está autorizado ver; integridade é o conteúdo não ter mudado; autenticidade é a origem ser a declarada.",
+            "trap": "Dizer que integridade é só pessoas autorizadas acessarem (isso é confidencialidade).",
+            "src": "Etapa 24, 4.3.1 (tabela das quatro propriedades) e pegadinhas 1 e 2"
+          },
+          "f": [
+            {
+              "id": "r1.1.1",
+              "t": "Disponibilidade"
+            },
+            {
+              "id": "r1.1.2",
+              "t": "Integridade"
+            },
+            {
+              "id": "r1.1.3",
+              "t": "Confidencialidade"
+            },
+            {
+              "id": "r1.1.4",
+              "t": "Autenticidade"
+            }
+          ]
+        },
+        {
+          "id": "r1.2",
+          "t": "Formulações normativas e técnicas",
+          "x": "O Decreto nº 12.572, de 4/8/2025, art. 1º, institui a PNSI (Política Nacional de Segurança da Informação) na administração pública federal, para assegurar as quatro propriedades. Revogou expressamente o Decreto nº 9.637/2018 (art. 12, I); item que o cite como vigente está desatualizado. Para a Câmara, vale como referência conceitual. A PNSI convive com a Política Nacional de Cibersegurança (Decreto nº 11.856/2023), voltada ao ambiente digital. As normas técnicas ISO/IEC 27000 falam na tríade CID (confidencialidade, integridade, disponibilidade); autenticidade e não repúdio (irretratabilidade: quem assinou não pode negar a autoria) aparecem como adicionais. A tríade não está errada por omitir a autenticidade. A Resolução CD/ANPD nº 15/2024 adota as quatro.",
+          "e": {
+            "ex": "A Etapa 24 adota as quatro propriedades; o material complementar parte da tríade CID e soma autenticidade e não repúdio.",
+            "trap": "Dizer que a tríade CID está errada porque faltou a autenticidade; ou citar o Decreto nº 9.637/2018 como vigente.",
+            "src": "Etapa 24, 4.3.1 e pegadinha 14; IA Aplicada, l.2131-2137"
+          },
+          "f": [
+            {
+              "id": "r1.2.1",
+              "t": "PNSI: Decreto nº 12.572/2025"
+            },
+            {
+              "id": "r1.2.2",
+              "t": "Tríade CID e não repúdio",
+              "refs": [
+                "E24 l.654"
+              ]
+            },
+            {
+              "id": "r1.2.3",
+              "t": "Política Nacional de Cibersegurança: Decreto nº 11.856/2023"
+            }
+          ]
+        },
+        {
+          "id": "r1.3",
+          "t": "Documento eletrônico e fé pública",
+          "x": "A MP (Medida Provisória) nº 2.200-2/2001, art. 1º, instituiu a ICP-Brasil (Infraestrutura de Chaves Públicas Brasileira) para garantir autenticidade, integridade e validade jurídica de documentos eletrônicos. Pelo art. 10, § 1º, as declarações de documentos eletrônicos produzidos com certificação ICP-Brasil se presumem verdadeiras em relação aos signatários. É a ponte entre segurança e fé pública: a assinatura digital diz quem assinou e acusa qualquer alteração posterior. A Lei nº 14.063/2020 classifica as assinaturas eletrônicas em simples, avançada e qualificada. Só a qualificada usa certificado ICP-Brasil e é obrigatória nos atos que a lei indica. Assinatura digital (criptografia de chave pública) é a técnica; a lei diz quando cada nível basta. Na Câmara, o Ato da Mesa nº 251/2026, art. 2º, VI, atribui ao Derep (órgão que produz o registro oficial) garantir a precisão, a veracidade, a integridade e a autenticidade do registro oficial, ensejando fé pública. As propriedades viram atribuição do órgão.",
+          "e": {
+            "ex": "O art. 10, § 1º da MP 2.200-2 presume verdadeiras, em relação aos signatários, as declarações de documentos eletrônicos produzidos com certificação ICP-Brasil.",
+            "trap": "Dizer que toda assinatura eletrônica usa certificado ICP-Brasil; só a qualificada usa certificado da ICP-Brasil.",
+            "src": "Etapa 24, 4.3.1"
+          },
+          "f": [
+            {
+              "id": "r1.3.1",
+              "t": "ICP-Brasil: MP nº 2.200-2/2001"
+            },
+            {
+              "id": "r1.3.2",
+              "t": "Lei nº 14.063/2020: três assinaturas"
+            },
+            {
+              "id": "r1.3.3",
+              "t": "Ato da Mesa nº 251/2026, art. 2º, VI"
+            }
+          ]
+        },
+        {
+          "id": "r1.4",
+          "t": "Dever de segurança na LGPD",
+          "x": "A LGPD (Lei Geral de Proteção de Dados) também impõe o dever de segurança. Art. 46: medidas técnicas e administrativas aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou tratamento inadequado. Segurança não é só tecnologia: é também regra, treinamento e rotina. Art. 47: o dever vale para qualquer pessoa que intervenha no tratamento, mesmo após o término. Art. 49: os sistemas devem ser estruturados para atender a esses requisitos, a ideia de segurança desde a concepção.",
+          "e": {
+            "ex": "Técnicas e administrativas: o par que o art. 46 exige.",
+            "trap": "Dizer que a segurança se resolve só com tecnologia.",
+            "src": "Etapa 24, 4.3.1 e pegadinha 7; questão SEFAZ-AL 2021"
+          },
+          "f": [
+            {
+              "id": "r1.4.1",
+              "t": "Art. 46: técnicas e administrativas"
+            },
+            {
+              "id": "r1.4.2",
+              "t": "Art. 47: após o término"
+            },
+            {
+              "id": "r1.4.3",
+              "t": "Art. 49: desde a concepção"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "cor": "#0d9488",
+      "t": "Pipeline, etapa por etapa",
+      "n": 3,
+      "x": "O quadro percorre o caminho do dado e aponta, em cada etapa, o risco típico e a propriedade ameaçada. A organização em etapas é do material de estudo, não de norma.",
+      "e": {
+        "ex": "Etapas: captação, transmissão, processamento, armazenamento, revisão e edição, publicação, guarda e descarte.",
+        "trap": "Confundir transmissão com armazenamento: a criptografia em trânsito protege o que trafega; para o guardado, há a criptografia em repouso.",
+        "src": "Etapa 24, 4.3.2 e pegadinha 4 (4.3.3)"
+      },
+      "f": [
+        {
+          "id": "r2.1",
+          "t": "Captação, transmissão e processamento",
+          "x": "Captação: microfones registram a sessão; o risco é microfone aberto captar conversa reservada ou gravação não autorizada (confidencialidade). Transmissão: o áudio segue a servidores internos ou de terceiro; o risco é a interceptação no caminho (confidencialidade e integridade). Processamento: o reconhecedor transcreve e modelos pontuam e resumem; o risco é áudio retido ou reutilizado pelo fornecedor, ou falha do serviço (confidencialidade e disponibilidade).",
+          "e": {
+            "src": "Etapa 24, 4.3.2 (quadro)"
+          },
+          "f": [
+            {
+              "id": "r2.1.1",
+              "t": "Captação"
+            },
+            {
+              "id": "r2.1.2",
+              "t": "Transmissão"
+            },
+            {
+              "id": "r2.1.3",
+              "t": "Processamento"
+            }
+          ]
+        },
+        {
+          "id": "r2.2",
+          "t": "Armazenamento, revisão, publicação e guarda",
+          "x": "Armazenamento: áudio, rascunhos e textos ficam guardados; o risco é acesso indevido, alteração ou perda (as quatro propriedades). Revisão e edição: analistas conferem e corrigem; o risco é acesso além do necessário e alteração sem registro (integridade e autenticidade). Publicação: o texto vai ao portal e ao Diário; o risco é texto adulterado ou versão errada publicada (integridade e autenticidade). Guarda e descarte: acervo permanente e eliminação de subprodutos; o risco é cópias esquecidas em servidores e perda do acervo (confidencialidade e disponibilidade).",
+          "e": {
+            "src": "Etapa 24, 4.3.2 (quadro)"
+          },
+          "f": [
+            {
+              "id": "r2.2.1",
+              "t": "Armazenamento"
+            },
+            {
+              "id": "r2.2.2",
+              "t": "Revisão e edição"
+            },
+            {
+              "id": "r2.2.3",
+              "t": "Publicação"
+            },
+            {
+              "id": "r2.2.4",
+              "t": "Guarda e descarte"
+            }
+          ]
+        },
+        {
+          "id": "r2.3",
+          "t": "Pontos críticos do fluxo",
+          "x": "O áudio é a prova: o texto é conferido contra ele, e áudio alterado contamina tudo o que vem depois. Um termo de referência de câmara municipal para sistema de taquigrafia exige gravações que não possam ser alteradas nem editadas pelo próprio sistema. O rascunho também é informação: o texto não revisto pode ter erros, falas que não serão publicadas e dados de terceiros; fora do fluxo, engana. Sobre mídia removível, um comentário de gabarito de questão da ABIN (2018), sobre a ISO 27002, diz que se recomenda destruir o conteúdo do meio magnético retirado da organização, e não apenas deletar, pois a exclusão simples deixa os dados recuperáveis.",
+          "e": {
+            "ex": "Mnemônico: o áudio é a prova; guarda-se sem tocar.",
+            "trap": "Dizer que deletar a mídia removível basta; a recomendação é destruir o conteúdo.",
+            "src": "Etapa 24, 4.3.2 e gabarito da questão ABIN 2018"
+          },
+          "f": [
+            {
+              "id": "r2.3.1",
+              "t": "O áudio é a prova"
+            },
+            {
+              "id": "r2.3.2",
+              "t": "Rascunho também é informação"
+            },
+            {
+              "id": "r2.3.3",
+              "t": "Mídia removível: destruir, não deletar",
+              "refs": [
+                "E24 l.544",
+                "E24 l.626-629"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "cor": "#7c3aed",
+      "t": "Controles técnicos",
+      "n": 3,
+      "x": "Cada controle protege uma ou mais propriedades. As definições são conhecimento consolidado de segurança da informação e seguem o vocabulário das normas técnicas de segurança da informação ISO/IEC 27001 e 27002 (edição de 2022); a Etapa 24 não transcreve norma técnica.",
+      "e": {
+        "ex": "Hash acusa; cifra esconde; assinatura identifica. Trânsito é estrada; repouso é cofre.",
+        "trap": "Confundir o que cada controle faz (cifrar x verificar x assinar).",
+        "src": "Etapa 24, 4.3.3"
+      },
+      "f": [
+        {
+          "id": "r3.1",
+          "t": "Criptografia",
+          "x": "Criptografia em trânsito (exemplo: TLS 1.3) cifra o dado enquanto trafega pela rede e protege confidencialidade e integridade na transmissão. Criptografia em repouso (exemplo: AES-256) cifra o dado armazenado e protege a confidencialidade do que está guardado. Há criptografia para os dois momentos. Criptografar não garante todos os atributos, como a disponibilidade, nem proteção máxima. Na criptografia de chave pública, cifrar com a chave pública do destinatário dá confidencialidade, mas não autenticação: qualquer pessoa conhece essa chave. Autenticar exige assinar com a chave privada do emissor. A segurança da chave pública não depende do sigilo do algoritmo, e sim da chave privada.",
+          "e": {
+            "ex": "TLS 1.3: exemplo de criptografia em trânsito (cifra o dado que trafega pela rede). AES-256: exemplo de criptografia em repouso. Chave pública: qualquer pessoa conhece; chave privada: a do destinatário decifra e a do emissor assina.",
+            "trap": "Dizer que a criptografia em trânsito protege o dado armazenado; ou que cifrar com a chave pública autentica o emissor.",
+            "src": "Etapa 24, 4.3.3, pegadinha 4 e gabaritos CGE-PI 2015 e ANATEL 2014"
+          },
+          "f": [
+            {
+              "id": "r3.1.1",
+              "t": "Em trânsito (TLS 1.3)",
+              "refs": [
+                "E24 l.660"
+              ]
+            },
+            {
+              "id": "r3.1.2",
+              "t": "Em repouso (AES-256)",
+              "refs": [
+                "E24 l.660"
+              ]
+            },
+            {
+              "id": "r3.1.3",
+              "t": "Chave pública e chave privada",
+              "refs": [
+                "E24 l.600-607"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r3.2",
+          "t": "Acesso e identidade",
+          "x": "Controle de acesso por papéis (RBAC) define quem pode ver e alterar cada recurso conforme a função; protege confidencialidade e integridade. Mínimo privilégio dá a cada pessoa só o acesso que a função exige e reduz o dano de erro ou abuso; na política de acesso, tudo é proibido, a menos que expressamente permitido. Autenticação forte (MFA) confirma a identidade com mais de um fator: algo que se sabe (senha), que se tem (token) ou que se é (biometria); protege a autenticidade de quem age. A autenticação de dois fatores combina a senha com um código enviado por e-mail ou gerado por aplicativo autenticador. Autenticação confirma quem é; autorização define o que a pessoa pode fazer. Não são sinônimos.",
+          "e": {
+            "ex": "Fatores: saber (senha), ter (token), ser (biometria).",
+            "trap": "Tratar autenticação e autorização como sinônimos.",
+            "src": "Etapa 24, 4.3.3, pegadinha 6 e gabaritos ABIN 2018, TCE-SC 2022 e SEFAZ-CE 2021"
+          },
+          "f": [
+            {
+              "id": "r3.2.1",
+              "t": "Controle de acesso por papéis (RBAC)"
+            },
+            {
+              "id": "r3.2.2",
+              "t": "Mínimo privilégio",
+              "refs": [
+                "E24 l.572-579"
+              ]
+            },
+            {
+              "id": "r3.2.3",
+              "t": "Autenticação forte (MFA)",
+              "refs": [
+                "E24 l.581-587"
+              ]
+            },
+            {
+              "id": "r3.2.4",
+              "t": "Autenticação × autorização",
+              "refs": [
+                "E24 l.644"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r3.3",
+          "t": "Integridade e rastreabilidade",
+          "x": "Função de resumo (hash, exemplo: SHA-256) gera um valor que muda se o arquivo mudar; detecta alteração e protege a integridade. Não usa chave e não esconde nada. É unidirecional e produz saída de tamanho fixo. Cifrar não é verificar. Assinatura digital liga o documento ao signatário e acusa alteração posterior: autenticidade e integridade. O não repúdio (o autor não pode negar a autoria) é associado à assinatura digital no 'Não confunda' da Etapa 24; a tabela de propriedades da IA Aplicada traz a irretratabilidade (pergunta-chave: o autor pode negar?) e indica como controles típicos a assinatura digital e as trilhas de auditoria. Trilha de auditoria registra quem fez o quê e quando; serve à responsabilização e à apuração de incidentes. Não é a auditoria de amostras, que avalia a qualidade dos textos (Cap. 2.7). Senha compartilhada destrói a trilha: se duas pessoas usam a mesma conta, o registro deixa de dizer quem fez.",
+          "e": {
+            "ex": "Hash: gera um valor que muda se o arquivo mudar; é unidirecional e produz saída de tamanho fixo. Trilha de auditoria: registro das ações no sistema.",
+            "trap": "Dizer que a função de resumo cifra o arquivo; que a trilha de auditoria é amostragem de qualidade; ou que senha compartilhada não afeta a rastreabilidade.",
+            "src": "Etapa 24, 4.3.3, pegadinhas 3, 5 e 12; gabaritos TRT-17 2013 e TRE-RS 2015"
+          },
+          "f": [
+            {
+              "id": "r3.3.1",
+              "t": "Função de resumo (hash, SHA-256)",
+              "refs": [
+                "E24 l.609-616"
+              ]
+            },
+            {
+              "id": "r3.3.2",
+              "t": "Assinatura digital",
+              "refs": [
+                "E24 l.661"
+              ]
+            },
+            {
+              "id": "r3.3.3",
+              "t": "Trilha de auditoria"
+            },
+            {
+              "id": "r3.3.4",
+              "t": "Senha compartilhada destrói a trilha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "cor": "#d97706",
+      "t": "Controles organizacionais e nuvem",
+      "n": 2,
+      "x": "Além das medidas técnicas, a segurança depende de gestão, de contratos e de escolha do local de processamento. O órgão continua responsável pelos dados.",
+      "e": {
+        "trap": "Achar que a segurança passa a ser problema do fornecedor na nuvem.",
+        "src": "Etapa 24, 4.3.3 e pegadinha 8"
+      },
+      "f": [
+        {
+          "id": "r4.1",
+          "t": "Controles de gestão",
+          "x": "Cópia de segurança mantém duplicata em outro lugar, com teste de restauração; regra 3-2-1: três cópias, em dois tipos de mídia, uma fora do local. Protege a disponibilidade. Segregação de ambientes separa o material sigiloso do público e protege a confidencialidade. Gestão de fornecedores fixa em contrato a guarda, o uso e a eliminação dos dados; protege confidencialidade e conformidade. Treinamento ensina as pessoas a reconhecer riscos e a seguir as regras; protege todas as propriedades.",
+          "e": {
+            "ex": "Regra 3-2-1: 3 cópias, 2 mídias, 1 fora do local.",
+            "src": "Etapa 24, 4.3.3 (segunda tabela)"
+          },
+          "f": [
+            {
+              "id": "r4.1.1",
+              "t": "Cópia de segurança (regra 3-2-1)"
+            },
+            {
+              "id": "r4.1.2",
+              "t": "Segregação de ambientes"
+            },
+            {
+              "id": "r4.1.3",
+              "t": "Gestão de fornecedores"
+            },
+            {
+              "id": "r4.1.4",
+              "t": "Treinamento"
+            }
+          ]
+        },
+        {
+          "id": "r4.2",
+          "t": "Nuvem de terceiro × execução local",
+          "x": "Serviço em nuvem de terceiro: o áudio é processado fora, em infraestrutura do fornecedor. Riscos: retenção, reutilização, acesso por terceiros e transferência internacional. Controles: contrato, verificação e, para o sigiloso, vedação de envio. Execução no próprio órgão: o áudio é processado dentro. Riscos: falha de proteção própria e menos recursos para manter. Exige estrutura e equipe. Contratar a nuvem não transfere a responsabilidade: o órgão continua controlador dos dados (Cap. 4.1).",
+          "e": {
+            "trap": "Dizer que, na nuvem, a segurança passa a ser do fornecedor.",
+            "src": "Etapa 24, 4.3.3 (Nuvem ou execução local) e pegadinha 8"
+          },
+          "f": [
+            {
+              "id": "r4.2.1",
+              "t": "Nuvem de terceiro"
+            },
+            {
+              "id": "r4.2.2",
+              "t": "Execução no próprio órgão"
+            },
+            {
+              "id": "r4.2.3",
+              "t": "Responsabilidade não se transfere",
+              "refs": [
+                "E24 l.646"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "cor": "#dc2626",
+      "t": "Ameaças próprias da IA",
+      "n": 3,
+      "x": "As ameaças clássicas continuam valendo. A IA soma as suas. As definições acompanham a lista OWASP Top 10 para aplicações com modelos de linguagem e o referencial NIST AI Risk Management Framework, que a Etapa 24 não transcreve.",
+      "e": {
+        "trap": "Confundir áudio adversarial (entrada) com envenenamento de dados (treino).",
+        "src": "Etapa 24, 4.3.4"
+      },
+      "f": [
+        {
+          "id": "r5.1",
+          "t": "Ataques à entrada e ao treino",
+          "x": "Injeção de prompt é o texto que o modelo de linguagem toma por instrução, embora tenha chegado como dado. No pipeline, alguém diz ao microfone uma frase em forma de comando; a transcrição a leva ao modelo que faz o resumo ou a ata, e o modelo a obedece. Quando o comando vem embutido no conteúdo processado (fala transcrita, documento recuperado), é injeção indireta; quando é digitado pelo usuário, é direta. Áudio adversarial é uma perturbação no som, pouco ou nada perceptível, que faz o reconhecedor transcrever outra coisa; ataca a entrada, na hora do uso. Envenenamento de dados é a contaminação dos dados de treino ou de adaptação (listas de termos, corpos de texto), que piora o sistema; ataca o treino.",
+          "e": {
+            "ex": "Injeção de prompt: texto que o modelo de linguagem toma por instrução, embora tenha chegado como dado.",
+            "trap": "Dizer que a fala transcrita não pode conter comando para um modelo; ou que áudio adversarial e envenenamento são o mesmo ataque.",
+            "src": "Etapa 24, 4.3.4 e pegadinhas 9 e 10"
+          },
+          "f": [
+            {
+              "id": "r5.1.1",
+              "t": "Injeção de prompt (direta × indireta)"
+            },
+            {
+              "id": "r5.1.2",
+              "t": "Áudio adversarial"
+            },
+            {
+              "id": "r5.1.3",
+              "t": "Envenenamento de dados"
+            }
+          ]
+        },
+        {
+          "id": "r5.2",
+          "t": "Riscos de origem e de serviço",
+          "x": "Áudio sintético é voz gerada por IA que imita uma pessoa; a gravação falsa pode ser apresentada como registro de fala real. Ameaça a autenticidade da fonte. Vazamento por ferramenta externa é o envio de dados a serviço não autorizado, por iniciativa do usuário: o servidor cola o áudio em um serviço da internet para adiantar a transcrição. Dependência de fornecedor: o serviço muda, falha ou é descontinuado, o que pode causar indisponibilidade no dia da sessão ou mudança de modelo sem aviso.",
+          "e": {
+            "trap": "Dizer que voz sintética não ameaça o registro escrito.",
+            "src": "Etapa 24, 4.3.4 e pegadinha 11"
+          },
+          "f": [
+            {
+              "id": "r5.2.1",
+              "t": "Áudio sintético",
+              "refs": [
+                "E24 l.649"
+              ]
+            },
+            {
+              "id": "r5.2.2",
+              "t": "Vazamento por ferramenta externa"
+            },
+            {
+              "id": "r5.2.3",
+              "t": "Dependência de fornecedor"
+            }
+          ]
+        },
+        {
+          "id": "r5.3",
+          "t": "Defesas institucionais",
+          "x": "A defesa segue dois princípios. Dado não é instrução: o sistema separa com clareza o comando do operador e o conteúdo a ser processado. A saída é conferida: a validação humana, exigida por outras razões, serve também de barreira contra a injeção. Contra o áudio sintético, a resposta institucional é a cadeia de custódia: o áudio oficial é o captado pelo sistema da Casa, guardado com controle de acesso e verificação de integridade. Gravação de origem desconhecida não é registro. O material complementar reforça: se o registro autêntico tem hash assinado, qualquer versão falsa pode ser desmentida.",
+          "e": {
+            "ex": "Cadeia de custódia: o áudio oficial é o captado pelo sistema da Casa, guardado com controle de acesso e verificação de integridade.",
+            "src": "Etapa 24, 4.3.4; IA Aplicada, l.2317-2321"
+          },
+          "f": [
+            {
+              "id": "r5.3.1",
+              "t": "Dado não é instrução",
+              "refs": [
+                "E24 l.662"
+              ]
+            },
+            {
+              "id": "r5.3.2",
+              "t": "Saída conferida"
+            },
+            {
+              "id": "r5.3.3",
+              "t": "Cadeia de custódia do áudio",
+              "refs": [
+                "IA3 l.2317-2321"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "cor": "#475569",
+      "t": "Informação sigilosa e incidentes",
+      "n": 4,
+      "x": "O Parlamento tem reuniões e documentos sigilosos, que não podem seguir o caminho dos públicos. O Regimento Interno, a LAI (Lei de Acesso à Informação), a Portaria DG nº 227/2025 e a LGPD fixam regras. Incidente de segurança é o evento que compromete alguma das quatro propriedades.",
+      "e": {
+        "trap": "Tratar o áudio sigiloso como o público.",
+        "src": "Etapa 24, 4.3.5"
+      },
+      "f": [
+        {
+          "id": "r6.1",
+          "t": "Regras do Regimento Interno",
+          "x": "Sessão secreta: a ata é lacrada e arquivada; a Câmara decide o que pode constar da ata pública (art. 93, §§ 2º e 3º). Informações e documentos reservados não recebem publicidade (art. 98, § 5º). Trabalhos das comissões: nenhuma irradiação ou gravação pode ser feita sem prévia autorização do presidente, observadas as diretrizes da Mesa (art. 57, XIX). Na prática, as reuniões públicas são gravadas e transmitidas pela própria Casa, sob as diretrizes da Mesa; a norma preserva o controle do presidente sobre gravações de terceiros e sobre reuniões reservadas.",
+          "e": {
+            "ex": "Artigos do Regimento Interno da Câmara: 93 (sessão secreta), 98 § 5º (reservados), 57 XIX (gravação em comissão).",
+            "src": "Etapa 24, 4.3.5 (Regimento)"
+          },
+          "f": [
+            {
+              "id": "r6.1.1",
+              "t": "Sessão secreta: art. 93, §§ 2º e 3º"
+            },
+            {
+              "id": "r6.1.2",
+              "t": "Documentos reservados: art. 98, § 5º"
+            },
+            {
+              "id": "r6.1.3",
+              "t": "Gravação em comissão: art. 57, XIX"
+            }
+          ]
+        },
+        {
+          "id": "r6.2",
+          "t": "Exigências ao pipeline sigiloso",
+          "x": "O caminho do material sigiloso não pode ser o do público. Classificar na entrada: saber, antes de processar, se a reunião é pública, reservada ou secreta; a classificação atribui grau de confidencialidade por rótulo (ISO 27002). Segregar: áudio e texto sigilosos em ambiente separado, com acesso restrito e registrado. Não enviar a terceiros: serviço externo de transcrição não é lugar para áudio secreto; a execução no próprio órgão existe para isso; é dever do Estado controlar o acesso e a divulgação de informações sigilosas (LAI, art. 25). Não indexar para busca pública: o reservado não entra no acervo aberto nem em sistema de perguntas e respostas.",
+          "e": {
+            "ex": "Não indexar para a busca pública: o reservado não entra no acervo aberto nem em sistema de perguntas e respostas.",
+            "trap": "Dizer que áudio de sessão secreta pode ir ao mesmo serviço externo das sessões públicas.",
+            "src": "Etapa 24, 4.3.5 e pegadinha 13"
+          },
+          "f": [
+            {
+              "id": "r6.2.1",
+              "t": "Classificar na entrada"
+            },
+            {
+              "id": "r6.2.2",
+              "t": "Segregar"
+            },
+            {
+              "id": "r6.2.3",
+              "t": "Não enviar a terceiros"
+            },
+            {
+              "id": "r6.2.4",
+              "t": "Não indexar para busca pública"
+            }
+          ]
+        },
+        {
+          "id": "r6.3",
+          "t": "Normas de sigilo e de IA",
+          "x": "Na LAI (Lei nº 12.527/2011), art. 24, os graus de sigilo são reservada (5 anos), secreta (15) e ultrassecreta (25). No Regimento, aparecem a sessão secreta e os documentos reservados. A Portaria DG nº 227/2025 traduz as exigências para o uso de IA. O art. 17 impõe confidencialidade conforme o grau de sigilo da informação. O art. 19 veda o tratamento de dados com restrição de acesso em nuvem pública. O § 1º define esses dados: os protegidos por sigilo da sociedade ou do Estado, por sigilo legal, os que exponham a risco processos corporativos e as credenciais de acesso. O § 3º inclui as minutas de documentos com restrição de acesso. Áudio e minuta de reunião reservada, portanto, não vão a serviço em nuvem pública.",
+          "e": {
+            "src": "Etapa 24, 4.3.5 e Não confunda (público x sigiloso)"
+          },
+          "f": [
+            {
+              "id": "r6.3.1",
+              "t": "LAI, art. 24: graus de sigilo"
+            },
+            {
+              "id": "r6.3.2",
+              "t": "Portaria DG nº 227/2025, art. 17"
+            },
+            {
+              "id": "r6.3.3",
+              "t": "Portaria DG nº 227/2025, art. 19"
+            }
+          ]
+        },
+        {
+          "id": "r6.4",
+          "t": "Incidentes de segurança",
+          "x": "Incidente de segurança com dados pessoais, pela Resolução CD/ANPD nº 15/2024, é evento adverso confirmado, relacionado à violação de confidencialidade, integridade, disponibilidade ou autenticidade. Se puder acarretar risco ou dano relevante aos titulares, o controlador comunica a ANPD (Autoridade Nacional de Proteção de Dados) e os titulares em três dias úteis do conhecimento (LGPD, art. 48). A comunicação menciona, entre outros pontos, a natureza dos dados afetados, os riscos e as medidas adotadas. Os incidentes são registrados por, no mínimo, cinco anos. Antes do incidente, vale a prevenção e a segurança desde a concepção. Depois, vale a trilha de auditoria: sem registro, não se sabe o que foi acessado nem por quem.",
+          "e": {
+            "trap": "Atribuir a comunicação ao operador ou ao titular; ela cabe ao controlador, e contratar operador em nuvem não a transfere.",
+            "src": "Etapa 24, 4.3.5 e gabarito DPE-RO 2022"
+          },
+          "f": [
+            {
+              "id": "r6.4.1",
+              "t": "Conceito: Resolução CD/ANPD nº 15/2024"
+            },
+            {
+              "id": "r6.4.2",
+              "t": "Comunicação em três dias úteis",
+              "refs": [
+                "E24 l.631-633"
+              ]
+            },
+            {
+              "id": "r6.4.3",
+              "t": "Registro por cinco anos"
+            },
+            {
+              "id": "r6.4.4",
+              "t": "Prevenção antes, trilha depois"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lacunas": [
+    "Política de segurança da informação da Câmara: não localizada na fonte (a Etapa 24 diz não ter encontrado).",
+    "Tratamento do áudio de reuniões reservadas no fluxo de transcrição automática: não localizado na fonte.",
+    "Uso de assinatura digital nas notas taquigráficas e no Diário: não localizado na fonte.",
+    "Cláusulas de segurança do serviço de transcrição: não localizadas na fonte.",
+    "Ligação direta entre assinatura digital, certificado ICP-Brasil e não repúdio: a Etapa 24 atribui à assinatura digital autenticidade e integridade (tabela) e cita o não repúdio no 'Não confunda'; a tabela da IA Aplicada (irretratabilidade) lista assinatura digital e trilhas de auditoria; certificado ICP-Brasil não é ligado ao não repúdio.",
+    "Descarte seguro de mídia: vem só de comentário de gabarito da questão ABIN 2018 (ISO 27002), não do texto principal; atribuído como tal.",
+    "Rótulo 'privacy by design' para LGPD arts. 46, 47 e 49: não consta da fonte; usado só 'segurança desde a concepção'.",
+    "SRTP, carimbo do tempo, versionamento, segregação de funções (edita x aprova) e LGPD art. 33 aparecem só no material complementar (art. 33 em IA3 l.2861; os demais em IA3 l.2172-2265 e 2331-2347), fora da estrutura; não escritos.",
+    "Derep: a Etapa 24 só descreve o órgão como o que produz o registro oficial; não decodifica a sigla, que não foi desdobrada.",
+    "Definições de titular e controlador (LGPD): a Etapa 24 só usa os termos, sem defini-los; não escritas.",
+    "Fonte não define 'fé pública', nem 'prompt' ou 'indexar' isoladamente, nem 'TLS' como protocolo; usadas só as formulações da Etapa 24. Não desdobra as siglas DG (Portaria DG), TLS, AES, SHA nem o inglês de RBAC; mantidas sem desdobramento.",
+    "Sigla 'PNCiber': não consta da fonte; a Etapa 24 traz apenas 'Política Nacional de Cibersegurança (Decreto nº 11.856/2023)', usado por extenso.",
+    "Sigla MFA: o desdobramento não consta da fonte; mantida só a sigla."
+  ]
+}
