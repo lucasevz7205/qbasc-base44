@@ -1,0 +1,259 @@
+{
+  "topico": "da-2-2",
+  "versao": "2026-12-10",
+  "nos": {
+    "0.0": {
+      "t": "Natureza do parecer",
+      "prime": "ato enunciativo",
+      "chaves": [
+        "expressa uma opinião",
+        "não produz efeitos jurídicos",
+        "não se revoga",
+        "motivação para a decisão"
+      ]
+    },
+    "0.0.0": {
+      "t": "Ato enunciativo e opinativo",
+      "prime": "Órgão consultivo",
+      "chaves": [
+        "sem poder de decidir",
+        "serve de subsídio",
+        "não concede nem nega o pedido",
+        "autoridade competente"
+      ]
+    },
+    "0.0.1": {
+      "t": "Consequências da natureza opinativa",
+      "prime": "não manifesta vontade",
+      "chaves": [
+        "não há o que revogar",
+        "ato de aprovação do parecer",
+        "motivação aliunde",
+        "per relationem"
+      ]
+    },
+    "0.1": {
+      "t": "Tipos quanto à vinculação",
+      "prime": "quanto à vinculação",
+      "chaves": [
+        "Facultativo: não precisa pedir nem seguir",
+        "Obrigatório: precisa pedir",
+        "Vinculante: precisa pedir e seguir"
+      ]
+    },
+    "0.1.0": {
+      "t": "Facultativo: não pede, não segue",
+      "prime": "Administração pede se quiser",
+      "chaves": [
+        "nenhuma lei exige a consulta",
+        "não vincula",
+        "decidir em sentido contrário",
+        "Solicitação a critério da autoridade"
+      ]
+    },
+    "0.1.1": {
+      "t": "Obrigatório: pede, não segue",
+      "prime": "a lei exige como pressuposto",
+      "chaves": [
+        "vício de forma",
+        "motivar a discordância",
+        "Lei 9.784, art. 50, VII",
+        "confunde com o vinculante",
+        "Pegadinha da Câmara 2014"
+      ]
+    },
+    "0.1.2": {
+      "t": "Vinculante: pede e segue",
+      "prime": "obrigada a pedir e a acatar",
+      "chaves": [
+        "aposentadoria por invalidez",
+        "parecer médico",
+        "Di Pietro"
+      ]
+    },
+    "0.2": {
+      "t": "Parecer aprovado pela autoridade",
+      "prime": "conteúdo normativo",
+      "chaves": [
+        "Efeito interno",
+        "Efeito externo",
+        "parecer normativo",
+        "publicado em meio oficial",
+        "enunciativo só na origem"
+      ]
+    },
+    "0.2.0": {
+      "t": "Efeitos internos: conteúdo ordinatório",
+      "prime": "Ato ordinatório",
+      "chaves": [
+        "orientação aos subordinados",
+        "enunciativo apenas na origem",
+        "pareceres vinculantes",
+        "nome homônimo"
+      ]
+    },
+    "0.2.1": {
+      "t": "Efeitos externos: parecer normativo",
+      "prime": "Parecer normativo",
+      "chaves": [
+        "não inova na ordem jurídica",
+        "publicação em meio oficial",
+        "efeitos externos",
+        "ato administrativo normativo"
+      ]
+    },
+    "0.3": {
+      "t": "Responsabilidade do parecerista (STF)",
+      "prime": "parecerista não responde pela decisão",
+      "chaves": [
+        "culpa grave",
+        "erro grosseiro",
+        "responder solidariamente",
+        "partilha da decisão",
+        "MS 24.631"
+      ]
+    },
+    "0.3.0": {
+      "t": "Regra: não responde pela decisão",
+      "prime": "parecerista não responde por ela",
+      "chaves": [
+        "culpa grave",
+        "erro grosseiro",
+        "parecer facultativo e no obrigatório",
+        "Divergência de interpretação"
+      ]
+    },
+    "0.3.1": {
+      "t": "Vinculante: partilha da decisão",
+      "prime": "partilha do poder de decisão",
+      "chaves": [
+        "responder solidariamente com o administrador",
+        "parecer vinculante",
+        "seguir o parecer",
+        "não aplica essa solidariedade"
+      ]
+    },
+    "0.3.2": {
+      "t": "Precedentes do STF",
+      "prime": "dois julgados do STF",
+      "chaves": [
+        "MS 24.631",
+        "MS 24.073",
+        "responsabilidade solidária sem culpa",
+        "parecer jurídico meramente opinativo"
+      ]
+    },
+    "0.4": {
+      "t": "LINDB, art. 28, e Decreto 9.830",
+      "prime": "art. 28 da LINDB",
+      "chaves": [
+        "Lei 13.655/2018",
+        "decisões ou opiniões técnicas",
+        "Decreto 9.830/2019, art. 12",
+        "responde pessoalmente",
+        "erro grosseiro"
+      ]
+    },
+    "0.4.0": {
+      "t": "Art. 28: dolo ou erro grosseiro",
+      "prime": "dolo ou erro grosseiro",
+      "chaves": [
+        "quem decide e para quem opina",
+        "responsabilidade pessoal",
+        "interpretação razoável",
+        "divergência técnica"
+      ]
+    },
+    "0.4.1": {
+      "t": "Erro grosseiro (Decreto 9.830, art. 12)",
+      "prime": "manifesto, evidente e inescusável",
+      "chaves": [
+        "culpa grave",
+        "nexo causal",
+        "valor do dano",
+        "complexidade da matéria",
+        "princípio da precaução"
+      ]
+    },
+    "0.4.2": {
+      "t": "Decisor que adota a opinião (§6º)",
+      "prime": "responsabilidade pela opinião técnica",
+      "chaves": [
+        "elementos para perceber o dolo",
+        "Decreto 9.830, art. 12, §6º",
+        "erro grosseiro da opinião",
+        "combinação entre as partes"
+      ]
+    },
+    "0.5": {
+      "t": "Parecer jurídico na Lei 14.133",
+      "prime": "Lei 14.133/2021",
+      "chaves": [
+        "controle prévio de legalidade",
+        "O art. 53",
+        "O art. 10",
+        "advocacia pública",
+        "órgão de assessoramento jurídico"
+      ]
+    },
+    "0.5.0": {
+      "t": "Art. 53: controle prévio de legalidade",
+      "prime": "controle prévio de legalidade",
+      "chaves": [
+        "fim da fase preparatória",
+        "linguagem simples e clara",
+        "contratações diretas",
+        "autoridade jurídica máxima",
+        "baixo valor ou complexidade"
+      ]
+    },
+    "0.5.1": {
+      "t": "Art. 10: representação pela advocacia pública",
+      "prime": "pela advocacia pública",
+      "chaves": [
+        "estrita observância de parecer jurídico",
+        "a critério do agente",
+        "atos ilícitos dolosos",
+        "já não ocupe o cargo",
+        "não isenta de responsabilidade"
+      ]
+    },
+    "0.6": {
+      "t": "Prazo do parecer (Lei 9.784, art. 42)",
+      "prime": "prazo de 15 dias",
+      "chaves": [
+        "órgão consultivo obrigatoriamente ouvido",
+        "vinculante ou não",
+        "Lei 9.784/1999"
+      ]
+    },
+    "0.6.0": {
+      "t": "Prazo de 15 dias",
+      "prime": "parecer sai em 15 dias",
+      "chaves": [
+        "norma especial",
+        "necessidade comprovada de prazo maior",
+        "órgão consultivo"
+      ]
+    },
+    "0.6.1": {
+      "t": "Atraso no obrigatório e vinculante (§1º)",
+      "prime": "obrigatório e vinculante",
+      "chaves": [
+        "não sair no prazo",
+        "não tem seguimento",
+        "responde quem deu causa"
+      ]
+    },
+    "0.6.2": {
+      "t": "Atraso no obrigatório não vinculante (§2º)",
+      "prime": "parecer obrigatório não for vinculante",
+      "chaves": [
+        "decidido com dispensa do parecer",
+        "sem prejuízo da responsabilidade",
+        "o processo pode prosseguir",
+        "de quem se omitiu"
+      ]
+    }
+  }
+}
