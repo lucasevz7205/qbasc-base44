@@ -1066,8 +1066,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .qb-table tr.is-group td{color:var(--qb-gold);font:600 13px/1.2 var(--font-body);background:rgba(208,179,134,.05)}
 
 /* Arquiteto */
-.qb-arch-composer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
-.qb-input.qb-arch-composer__input{min-width:0;min-height:44px;height:44px;padding-block:10px;resize:none;line-height:1.4}
+.qb-arch-composer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end}
+.qb-input.qb-arch-composer__input{min-width:0;min-height:104px;max-height:260px;height:auto;padding:12px 14px;resize:vertical;line-height:1.5;overflow-y:auto}
+.qb-arch-composer[data-compact="true"] .qb-input.qb-arch-composer__input{min-height:80px}
 .qb-arch-composer .qb-btn{min-height:44px}
 .qb-arch-transcript{display:flex;flex:1 0 auto;flex-direction:column;gap:4px;min-width:0}
 .qb-arch-transcript__tools{display:flex;justify-content:flex-end}

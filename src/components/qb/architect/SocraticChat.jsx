@@ -8,6 +8,8 @@ import { EmptyState } from '@/components/qb/data/EmptyState';
 import { ConfirmDialog } from '@/components/qb/feedback/ConfirmDialog';
 import { askArchitectTutor, getArchitectProviderStatus, getArchitectModelTelemetry } from '@/lib/server-fns';
 import { DEFAULT_TUTOR_MODE, EMPTY_TUTOR_HISTORY, tutorHistory } from '@/lib/tutor-history';
+import { useRealStudy } from '@/lib/qb-real-data';
+import { buildTutorStudyContext } from '@/lib/tutor-study-context';
 
 const MODES = [['socratico', 'Socrático'], ['feynman', 'Feynman'], ['banca', 'Banca CEBRASPE'], ['oral', 'Arguição oral']];
 const MODEL_OPTIONS = [
@@ -30,6 +32,7 @@ const QUICK_PROMPTS = {
 };
 
 export default function SocraticChat({ accountId, subjects = [], subjectId, topicId, onContextChange, origin, compact = false, personal = false, onOpenFeynman, style }) {
+  const { QB_DATA } = useRealStudy();
   const askTutor = useServerFn(askArchitectTutor);
   const getProviderStatus = useServerFn(getArchitectProviderStatus);
   const getTelemetry = useServerFn(getArchitectModelTelemetry);
@@ -37,6 +40,7 @@ export default function SocraticChat({ accountId, subjects = [], subjectId, topi
   const subj = subjects.find(s => s.id === subjectId) || subjects[0];
   const topic = subj && (subj.topics.find(t => t.id === topicId) || subj.topics[0]);
   const key = topic ? topic.id : 'none';
+  const studyContext = React.useMemo(() => buildTutorStudyContext(QB_DATA, subj, topic), [QB_DATA, subj, topic]);
   const modeLabel = (kind, label) => personal && kind === 'banca' ? 'Questão de banca' : label;
   const tLabel = topic ? (topic.num + ' · ' + (topic.title || 'Tópico ' + topic.num)) : 'Tópico geral';
   const [settingsOpen, setSettingsOpen] = React.useState(false);
@@ -76,7 +80,7 @@ export default function SocraticChat({ accountId, subjects = [], subjectId, topi
     if (topic) tutorHistory.rememberTopic(accountId, topic.id);
     const priorHistory = tutorHistory.read(accountId, key)
       .filter(m => m.role === 'user' || m.role === 'tutor')
-      .slice(-10)
+      .slice(-12)
       .map(m => ({ role: m.role, text: m.text.slice(0, 3000) }));
 
     push({ role: 'user', text: cleanText });
@@ -87,6 +91,7 @@ export default function SocraticChat({ accountId, subjects = [], subjectId, topi
           subjectName: subj?.name,
           topicLabel: tLabel,
           userMessage: cleanText,
+          ...(studyContext ? { studyContext } : {}),
           provider: personal ? "base44" : provider,
           ...(!personal && provider === 'gemini' ? { modelPreference } : {}),
           history: priorHistory,
@@ -255,8 +260,8 @@ export default function SocraticChat({ accountId, subjects = [], subjectId, topi
         ))}
       </div>
       {personal && <small style={{ color: 'var(--text-muted)' }}>Ao enviar, a Base44 usa a mensagem, o assunto selecionado e a conversa recente deste tópico.</small>}
-      <form className="qb-arch-composer" onSubmit={event => { event.preventDefault(); send(); }}>
-        <textarea className="qb-input qb-arch-composer__input" rows={1}
+      <form className="qb-arch-composer" data-compact={compact ? 'true' : undefined} onSubmit={event => { event.preventDefault(); send(); }}>
+        <textarea className="qb-input qb-arch-composer__input" rows={compact ? 3 : 4}
           value={text} maxLength={3000} aria-label="Mensagem ao Arquiteto"
           placeholder={'Responda ou tire sua dúvida sobre ' + (topic ? (topic.title || topic.num) : 'o tópico') + '…'}
           onChange={event => setText(event.target.value)}

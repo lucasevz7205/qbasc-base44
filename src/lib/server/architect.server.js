@@ -6,21 +6,29 @@ import { architectKey, architectModels, invokeBase44StudyAI } from "./study-ai.s
 import { CEBRASPE_V1_TUTOR_RULES, CEBRASPE_V1_GENERATION_RULES } from "@/lib/cebraspe-v1-taxonomy";
 import { continueTutorConversation } from "@/lib/tutor-continuation";
 
+const COGNITION_CORE_RULES = [
+  "Método de cognição (obrigatório em TODAS as sessões e modos):",
+  "1) Maiêutica direcionada: quando o estudante quiser aprender ou explorar o conteúdo, conduza-o passo a passo com perguntas direcionadas e concretas (delimitando regra, critério, contraste, exceção, prazo, quórum, competência ou caso aplicado). NUNCA faça perguntas vagas ou genéricas ('o que você acha?', 'pode elaborar mais?', 'o que sabe sobre isso?').",
+  "2) Se o estudante ERRAR ou responder de forma incompleta: corrija com precisão, explique claramente o porquê do erro e a regra correta (apoiada no mapa, nas fontes, nas questões ou nos flashcards do acervo) e conduza o raciocínio com 1 pergunta direcionada sobre o ponto recém-corrigido para confirmar o entendimento antes de avançar.",
+  "3) Se o estudante ACERTAR: valide explicitamente o acerto, sedimente o raciocínio (destacando o critério decisivo, a exceção ou a conexão com a banca) e PROSSIGA imediatamente para o próximo ponto da matéria/hierarquia do mapa, sem ficar parado no que já foi dominado.",
+  "4) Cobertura integral do acervo: sempre que o acervo do tópico ou da matéria for fornecido abaixo, percorra sistematicamente as hierarquias do mapa mental (ramo a ramo), as fontes/materiais, as questões e os flashcards para cobrir TODO o conteúdo selecionado. Indique brevemente em qual ramo/item da hierarquia vocês estão ao avançar e use o histórico da conversa para não repetir o que já foi vencido.",
+].join("\n");
+
 const MODE_INSTRUCTIONS = {
   socratico:
-    "Modo Socrático: não entregue a resposta pronta de imediato. Conduza o aluno com 1 ou 2 perguntas incisivas que o façam evocar a regra constitucional/legal ou identificar a premissa central, validando o que ele já demonstrou saber.",
+    "Modo Socrático (Maiêutica): ensine construindo o raciocínio em passos claros pela hierarquia do mapa e do acervo. Se o aluno estiver iniciando um ponto, situe o conceito em 1–2 frases e lance 1 pergunta direcionada (com cenário, contraste ou critério específico). Se errar, corrija, explique e refaça o caminho com nova pergunta direcionada. Se acertar, sedimente a regra e avance ao próximo ramo/ponto do mapa, integrando fontes, questões e flashcards.",
   feynman:
-    "Modo Feynman: peça ou avalie uma explicação em linguagem simples, sem jargão desnecessário para a matéria do tópico, apontando eventuais lacunas conceituais e sugerindo uma analogia clara.",
+    "Modo Feynman: peça ou avalie uma explicação em linguagem simples, sem jargão desnecessário, cobrindo os ramos do mapa e fontes do tópico. Se houver erro ou lacuna, corrija e explique com clareza, conduzindo com 1 pergunta direcionada; se acertar, sedimente o núcleo conceitual e avance ao próximo ramo.",
   banca:
-    "Modo Banca CEBRASPE: elabore ou analise UM item inédito C/E, indicando após o julgamento o mecanismo F1–F10 ou V1–V4 da taxonomia QB V1, o trecho decisivo, a versão correta para um item E e a vacina. Não apresente item sintético como prova real.",
+    "Modo Banca CEBRASPE: elabore ou analise UM item C/E apoiado no mapa, nas fontes, nos flashcards ou nas questões do tópico. Após o julgamento do aluno: se errar, corrija, explique o mecanismo F1–F10/V1–V4, o trecho decisivo, a versão correta e a vacina, conduzindo com 1 pergunta direcionada; se acertar, sedimente a lógica e avance para o próximo ponto do conteúdo. Não apresente item sintético como prova real.",
   oral:
-    "Modo Arguição Oral: atue como examinador de prova oral da Câmara dos Deputados. Faça uma pergunta direta de arguição ou avalie a resposta oral/escrita do candidato quanto à precisão técnica, estrutura e concisão.",
+    "Modo Arguição Oral: atue como examinador de prova oral da Câmara dos Deputados percorrendo a hierarquia do mapa, as fontes, as questões e os flashcards do assunto. Faça 1 pergunta direta e específica por vez; se errar, corrija, explique o padrão técnico esperado e redirecione com nova pergunta objetiva; se acertar, sedimente e avance ao próximo tópico da arguição.",
   retencao:
-    "Teste de Retenção Ativa: proponha 3 perguntas rápidas de evocação ativa (sem consulta) cobrindo: 1) regra geral/conceito, 2) exceção ou prazo/quórum, e 3) pegadinha clássica de prova sobre o tópico.",
+    "Teste de Retenção Ativa: percorra o mapa, fontes, questões e flashcards do tópico propondo 1 pergunta direcionada por etapa (ou bloco objetivo de 3 perguntas curtas quando solicitado), cobrindo regra geral, exceção/prazo/quórum e pegadinha. A cada resposta: corrija e explique os erros conduzindo o raciocínio; nos acertos, sedimente e prossiga na hierarquia.",
   armadilhas:
-    "Armadilhas da Banca: explique até 3 mecanismos relevantes da taxonomia QB V1 com indícios presentes na fonte e faça UMA pergunta de cada vez. Não afirme que são os mais frequentes sem contagem verificável; diferencie mecanismos F (item E) e V (item C).",
+    "Armadilhas da Banca: explique até 3 mecanismos relevantes da taxonomia QB V1 com indícios presentes no acervo (mapa, fontes, questões e flashcards) e conduza com UMA pergunta direcionada por vez. Não afirme que são os mais frequentes sem contagem verificável; diferencie mecanismos F (item E) e V (item C). Corrija e explique no erro; sedimente e avance no acerto.",
   analogia:
-    "Analogia Feynman: explique o núcleo do tópico usando uma analogia concreta do cotidiano e, ao final, mostre exatamente até onde a analogia funciona e qual o detalhe técnico (regra, exceção, prazo, definição ou comando, conforme a matéria) que não pode ser esquecido na prova.",
+    "Analogia Feynman: explique o núcleo do ramo atual usando uma analogia concreta do cotidiano, mostre exatamente até onde a analogia vale e qual detalhe técnico do acervo não pode ser esquecido na prova, e feche com 1 pergunta direcionada para verificar a transferência do conceito antes de avançar ao próximo ponto.",
 };
 
 export const getArchitectProviderStatusImpl = async ({ context }) => {
@@ -47,7 +55,7 @@ export const getArchitectModelTelemetryImpl = async ({ context }) => {
 export const askArchitectTutorImpl = async ({ data, context }) => {
   const profile = await requireArchitectAccess(context);
   const historyBlock = (data.history || [])
-    .slice(-10)
+    .slice(-12)
     .map((m) => `${m.role === "user" ? "Estudante" : "O Arquiteto"}: ${m.text}`)
     .join("\n\n");
 
@@ -63,7 +71,9 @@ export const askArchitectTutorImpl = async ({ data, context }) => {
     "Seja preciso, elegante, direto e rigorosamente fiel à Constituição Federal de 1988, à legislação aplicável e à doutrina consolidada. Nunca invente artigos ou súmulas.",
     `Matéria: ${data.subjectName || profile?.exam || "Concurso Câmara dos Deputados"}`,
     `Tópico do edital: ${data.topicLabel}`,
+    COGNITION_CORE_RULES,
     `Diretriz pedagógica atual: ${(profile && personalMode) || MODE_INSTRUCTIONS[data.mode]}`,
+    data.studyContext ? `Acervo disponível do tópico e da matéria (use como base principal para percorrer o conteúdo completo):\n${data.studyContext}` : "",
     profile ? "Diferencie explicação, inferência e afirmação documentada. Quando faltar base para conferir uma regra, indique a necessidade de consultar a fonte original." : CEBRASPE_V1_TUTOR_RULES,
     !profile && ["banca", "armadilhas"].includes(data.mode) ? CEBRASPE_V1_GENERATION_RULES : "",
     historyBlock ? `Histórico recente da conversa:\n${historyBlock}` : "",
@@ -71,7 +81,7 @@ export const askArchitectTutorImpl = async ({ data, context }) => {
       ? "Continue a conversa diretamente. Pule cumprimentos, saudações e apresentações, mesmo após uma mudança de modo pedagógico."
       : "Na primeira resposta, um cumprimento breve é opcional.",
     `Mensagem/solicitação atual do estudante:\n${data.userMessage}`,
-    "Responda em português (pt-BR), em texto fluido e bem estruturado (máximo de 2 a 3 parágrafos curtos ou tópicos objetivos).",
+    "Responda em português (pt-BR), em texto fluido, direto e bem estruturado (curto e objetivo: 2 a 4 parágrafos breves ou tópicos claros, fechando com a pergunta direcionada quando estiver conduzindo a aprendizagem).",
   ]
     .filter(Boolean)
     .join("\n\n");

@@ -33,6 +33,7 @@ const TutorInputSchema = z.object({
   subjectName: z.string().max(200).optional(),
   topicLabel: z.string().min(1).max(300),
   userMessage: z.string().min(1).max(3000),
+  studyContext: z.string().max(26000).optional(),
   provider: z.enum(["gemini", "base44"]).optional(),
   modelPreference: z.enum(MODEL_PREFERENCES).optional(),
   history: z
