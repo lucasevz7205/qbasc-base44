@@ -13,6 +13,7 @@ import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
 import { DC_8_2_REVISAO } from '@/lib/kits/dc-8-2';
 import { loadCentralKits } from '@/lib/kits/central-kits';
 import { mapKeywords } from '@/lib/map-keywords';
+import { revisionMap } from '@/lib/map-from-itens';
 
 const arr = x => Array.isArray(x) ? x : [];
 const str = x => Array.isArray(x) ? x.map(str).filter(Boolean).join('\n') : typeof x === 'string' ? x : '';
@@ -141,7 +142,7 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     const topicId = revisionTopic(d);
     const topic=topics[topicId];
     if(topic)topic.resources.revision.push(...arr(d.itens));
-    const map=d.mapa || d.root;
+    const map=revisionMap(d, topicId, topic?.num);
     const branch=mapBranches(map);
     if(hasMap(map)){
       if (kitAccess && localRevisions.includes(d)) kitAccess.set(topicId, true);
