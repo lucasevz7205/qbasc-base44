@@ -79,6 +79,14 @@ export const VISUAL_FIDELITY = Object.freeze({
     cena: 'fala',
     objetosReais: ['microfone','onda sonora','texto devolvido com atraso visível','cortes de segmento','tela de legenda com texto transcrito'],
   }),
+  // RF 4.1 (rf41-bench.js): bancada de transcrição e guarda. Cada decisão muda uma peça real do fluxo de
+  // registro: a base do rolo, a trava do conector, o servidor do fornecedor, o arquivo e a bandeja.
+  'rf-4-1': kit(FIDELITY.TEMATICA, {
+    cena: 'bancada-lgpd',
+    objetosReais: ['rolo de áudio da audiência', 'módulo local de transcrição', 'conector externo com trava, anel de condições e tampa',
+      'trilho de revisão com a ficha do pedido do titular', 'arquivo oficial com a barra de guarda', 'bandeja de cópias e rascunhos',
+      'servidor do fornecedor com o ramal de treinamento'],
+  }),
   // Cada destino, etapa ou saída da prática é um objeto do assunto no mostruário do fundo da bancada
   // (anatomy/kit-emblemas.mjs): povo, palácio, mapa, cetro, selo, castelo, lanças, escudo, balança…
   // O objeto fica verde ao acertar e vermelho ao errar; em ordenar, acompanha a sua etapa.

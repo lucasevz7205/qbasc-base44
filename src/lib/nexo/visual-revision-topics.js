@@ -22,6 +22,7 @@ const shortcuts = new Map([
   ['rf-1-5', contextual],
   ['rf-1-6', contextual],
   ['rf-1-7', contextual],
+  ['rf-4-1', contextual],
   ['cp-9', contextual],
   ['cp-10', contextual],
   ['lg-3-4', contextual],
