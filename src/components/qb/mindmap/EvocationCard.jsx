@@ -12,7 +12,7 @@ export const evocationUnlocked = (state, keywords) =>
 /** Pistas em ordem: pergunta do Arquiteto (se houver), iniciais e, por último, a frase com lacuna. */
 const hintSteps = (keyword, summary, pista) => [pista, keywordHint(keyword, summary, 1), keywordHint(keyword, summary, 2)].filter(Boolean);
 
-export function EvocationCard({ keywords, summary, state, onChange, onEvaluate }) {
+export function EvocationCard({ keywords, summary, state, onChange, onEvaluate, primeIsItem = false }) {
   const [answer, setAnswer] = React.useState(() => state.answer || '');
   const [loading, setLoading] = React.useState(false);
   const [error, setError] = React.useState('');
@@ -50,7 +50,9 @@ export function EvocationCard({ keywords, summary, state, onChange, onEvaluate }
         <span className="qb-evoke__progress" aria-live="polite">{state.recalled.filter(k => keywords.includes(k)).length} de {keywords.length} chaves evocadas</span>
       </div>
       <label className="qb-evoke__note" htmlFor="qb-evoke-answer">
-        Partindo da ideia-chave, escreva com suas palavras o que este nó diz. Sinônimos contam.
+        {primeIsItem
+          ? 'Escreva com suas palavras a ideia-chave e o que este nó diz. Sinônimos contam.'
+          : 'Partindo da ideia-chave, escreva com suas palavras o que este nó diz. Sinônimos contam.'}
       </label>
       <textarea
         id="qb-evoke-answer"
