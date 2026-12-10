@@ -797,7 +797,7 @@ export default function MindMapView({
               summaryLocked={summaryLocked}
               onRevealSummary={() => setRevealedSummaries(all => ({ ...all, [node.id]: true }))}
               evocation={showEvoWriter ? (
-                <EvocationCard key={node.id} keywords={keywords} summary={c.summary} state={evoState}
+                <EvocationCard key={`evocar:${node.id}`} keywords={keywords} summary={c.summary} state={evoState}
                   onChange={setEvoState} onEvaluate={evaluateEvocation} />
               ) : null}
               example={c.example}
