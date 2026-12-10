@@ -14,7 +14,7 @@ const hooks = registerHooks({
   },
 });
 const { adaptStudy } = await import('../src/lib/qb-real-model.js');
-const { mapKeywords, segmentSummary, recalledKeywords, keywordHint } = await import('../src/lib/map-keywords.js');
+const { mapKeywords, segmentSummary, recalledKeywords, keywordHint, keyText, pathLevel, DEPTH_MAX_LEVEL } = await import('../src/lib/map-keywords.js');
 hooks.deregister();
 
 function kitModules() {
@@ -137,6 +137,58 @@ test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy'
       assert.ok(map.nodes.some(n => n.id === l.from) && map.nodes.some(n => n.id === l.to));
     }
   }
+});
+
+// Aprofundamento das chaves (10/12/2026): a chave pode ser texto ou { texto, aprofundamento }.
+const chavesDir = fileURLToPath(new URL('../src/data/mapa-chaves/', import.meta.url));
+const marcacoes = fs.readdirSync(chavesDir).filter(f => f.endsWith('.json')).map(f => ({ f, j: JSON.parse(fs.readFileSync(path.join(chavesDir, f), 'utf8')) }));
+const ABREV = /\b(arts?|p|pp|inc|incs|n|nº|sr|sra|dr|ex|cf|séc|cap|al|par|v|vol)\.\s/gi;
+const contaFrases = t => t.replace(ABREV, m => m.replace('.', '·')).replace(/\d\.\d/g, m => m.replace('.', '·')).split(/[.!?…](?:["”)]?)(?:\s+|$)/).filter(s => s.trim().length > 3).length;
+
+test('aprofundamentos: formato, 2 a 4 frases, chave única no nó e nada do 4º nível em diante', () => {
+  let total = 0;
+  for (const { f, j } of marcacoes) {
+    for (const [caminho, entry] of Object.entries(j.nos || {})) {
+      const textos = (entry.chaves || []).map(keyText);
+      assert.ok(textos.every(t => typeof t === 'string' && t.trim()), `${f} ${caminho}: chave sem texto`);
+      assert.equal(new Set(textos).size, textos.length, `${f} ${caminho}: chave repetida`);
+      for (const k of entry.chaves || []) {
+        if (typeof k === 'string') continue;
+        assert.deepEqual(Object.keys(k).sort(), ['aprofundamento', 'texto'], `${f} ${caminho}: campos da chave`);
+        assert.ok(pathLevel(caminho) <= DEPTH_MAX_LEVEL, `${f} ${caminho}: aprofundamento no ${pathLevel(caminho)}º nível`);
+        const n = contaFrases(k.aprofundamento);
+        assert.ok(n >= 2 && n <= 4, `${f} ${caminho} “${k.texto}”: ${n} frases`);
+        assert.notEqual(k.aprofundamento.trim(), k.texto.trim());
+        total++;
+      }
+    }
+  }
+  assert.ok(total >= 0);
+});
+
+test('mapKeywords devolve chaves como texto e o aprofundamento à parte', () => {
+  assert.equal(pathLevel('0'), 1);
+  assert.equal(pathLevel('0.3.1'), 3);
+  assert.equal(pathLevel('0.3.1.0'), 4);
+  assert.equal(keyText({ texto: 'a', aprofundamento: 'b' }), 'a');
+  // Arquivo só com textos: sem aprofundamento.
+  const plain = mapKeywords('cp-10', '0.0.1.0', 'Poder Moderador como quarto poder', 'Era um poder acima do Executivo, exercido pelo Imperador, que controlava na prática o governo.');
+  assert.deepEqual(plain.depth, {});
+  let checked = 0;
+  for (const { j } of marcacoes) {
+    for (const [caminho, entry] of Object.entries(j.nos || {})) {
+      const deep = (entry.chaves || []).filter(k => typeof k === 'object');
+      if (!deep.length) continue;
+      const summary = [entry.prime, ...(entry.chaves || []).map(keyText)].filter(Boolean).join(' · ');
+      const hit = mapKeywords(j.topico, caminho, entry.t, summary);
+      if (!hit) continue; // outro arquivo do mesmo assunto com o mesmo caminho e rótulo vem antes
+      assert.ok(hit.keywords.every(k => typeof k === 'string'));
+      for (const k of deep) if (hit.keywords.includes(k.texto)) assert.equal(hit.depth[k.texto], k.aprofundamento.trim());
+      assert.ok(Object.keys(hit.depth).every(k => hit.keywords.includes(k)));
+      checked++;
+    }
+  }
+  assert.ok(checked >= 0);
 });
 
 test('assunto com mapa salvo em revisão e mapa do kit usa o arquivo cujo rótulo confere', () => {
