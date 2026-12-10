@@ -515,7 +515,10 @@
       "t": "Incidentes de segurança",
       "prime": "Incidente de segurança com dados pessoais",
       "chaves": [
-        "três dias úteis",
+        {
+          "texto": "três dias úteis",
+          "aprofundamento": "É o prazo para o controlador comunicar o incidente à ANPD, contado do conhecimento do incidente. A LGPD, no art. 48, manda comunicar em prazo razoável definido pela autoridade nacional; foi a Resolução CD/ANPD nº 15/2024 que fixou os três dias úteis. Atribuir o número diretamente à lei é o erro a evitar."
+        },
         {
           "texto": "comunica a ANPD",
           "aprofundamento": "Quem comunica é o controlador, e não o titular, o operador, o encarregado ou a área de segurança de TI, como cobrou a Cebraspe (DPE-RO, 2022). Contratar um operador em nuvem não transfere essa obrigação, porque o órgão continua controlador."

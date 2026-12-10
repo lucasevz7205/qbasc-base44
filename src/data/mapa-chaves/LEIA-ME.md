@@ -27,7 +27,7 @@ Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`
 
 ### Feitos
 - CP 11: 98 chaves com aprofundamento; 2 pendentes; 28 chaves em nós do 4º nível ficaram só como rótulo.
-- RF 4.3: 94 chaves com aprofundamento; 6 pendentes.
+- RF 4.3: 95 chaves com aprofundamento; 5 pendentes.
 - RF 4.2: 137 chaves com aprofundamento; 8 pendentes.
 - DA 2.2: 97 chaves com aprofundamento; 6 pendentes.
 - DA 2.1: 208 chaves com aprofundamento; 3 pendentes.
@@ -39,7 +39,6 @@ Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`
 - RF 4.3 · 0.2 "edição de 2022": a fonte só diz qual edição das ISO/IEC 27001 e 27002 foi adotada, não o que mudou.
 - RF 4.3 · 0.4 "NIST AI Risk Management Framework": a fonte só cita o referencial.
 - RF 4.3 · 0.5.2 "secreta (15)" e "ultrassecreta (25)": a fonte só traz o prazo, que já está na síntese.
-- RF 4.3 · 0.5.3 "três dias úteis": a Etapa 24 atribui o prazo à LGPD, art. 48; a Estratégia, à Resolução CD/ANPD nº 15/2024. Divergência a resolver.
 - RF 4.3 · 0.4.1 "Vazamento por ferramenta externa": a Etapa 24 diz que a Portaria DG nº 227/2025 (art. 19) veda dados com restrição de acesso em nuvem pública; a Estratégia fala de portaria de dez/2025 que proíbe enviar dados pessoais a ferramentas de IA em nuvem pública sem autorização. Texto retirado até conferir a portaria.
 - RF 4.2 · 0.2.3 "Copyright Office": a fonte tem uma frase só, já usada em "autoria humana para o registro".
 - RF 4.2 · 0.4.1 "boa-fé e finalidade legítima": a fonte só nomeia o princípio.
@@ -53,4 +52,4 @@ Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`
 - DA 2.1 · 0.6.1 "ato posterior, de competência diferente": a exigência de competência diferente aparece numa aula só.
 - RF 4.1 · 0.1.2 "o livre acesso": a fonte só diz que é um dos princípios fora do quadro do capítulo.
 - RF 4.1 · 0.5.0 "confirmar a existência de tratamento": a fonte só lista o direito no art. 18.
-- Observação: em RF 4.1 · 0.6.1 "três dias úteis", a fonte do tópico atribui o número à Resolução CD/ANPD nº 15/2024 (a lei fala em prazo razoável definido pela autoridade). Isso ajuda a resolver a pendência de RF 4.3 · 0.5.3.
+- RF 4.3 · 0.5.3 "três dias úteis": preenchida em 10/12 com a fonte do RF 4.1 (Etapa 22): a LGPD fala em prazo razoável e a Resolução CD/ANPD nº 15/2024 fixou os três dias úteis. Aprovado pelo Lucas.
