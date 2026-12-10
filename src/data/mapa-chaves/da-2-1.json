@@ -1,0 +1,517 @@
+{
+  "topico": "da-2-1",
+  "versao": "2026-12-10",
+  "nos": {
+    "0.0": {
+      "t": "Conceito e figuras afins",
+      "prime": "Vale o critério material",
+      "chaves": [
+        "vontade unilateral",
+        "regime de direito público",
+        "efeito jurídico imediato",
+        "os atos políticos"
+      ]
+    },
+    "0.0.0": {
+      "t": "Conceito cobrado pelo Cebraspe",
+      "prime": "manifestação unilateral de vontade",
+      "chaves": [
+        "regime de direito público",
+        "Efeito jurídico imediato",
+        "controle do Judiciário",
+        "contrato administrativo"
+      ]
+    },
+    "0.0.1": {
+      "t": "Critério material prevalece",
+      "prime": "vale a função exercida",
+      "chaves": [
+        "critério subjetivo",
+        "critério objetivo",
+        "leis e sentenças",
+        "gestão interna do Legislativo"
+      ]
+    },
+    "0.0.2": {
+      "t": "Fato, ato da Administração e ato administrativo",
+      "prime": "Atos da Administração é o gênero",
+      "chaves": [
+        "atos administrativos, a espécie",
+        "fatos administrativos",
+        "atos de direito privado",
+        "atos políticos ou de governo",
+        "Executar a decisão é fato"
+      ]
+    },
+    "0.0.3": {
+      "t": "Silêncio administrativo",
+      "prime": "Em regra não é ato",
+      "chaves": [
+        "Efeito positivo é a aprovação tácita",
+        "Efeito negativo",
+        "quem cala não consente",
+        "dever de decidir"
+      ]
+    },
+    "0.1": {
+      "t": "Requisitos de validade (CO-FI-FO-M-OB)",
+      "prime": "cinco requisitos",
+      "chaves": [
+        "competência, finalidade, forma, motivo e objeto",
+        "mnemônico CO-FI-FO-M-OB",
+        "Lei da Ação Popular",
+        "atributos (PATI)"
+      ]
+    },
+    "0.1.0": {
+      "t": "Lei 4.717/1965, art. 2º",
+      "prime": "são nulos os atos lesivos",
+      "chaves": [
+        "incompetência, vício de forma",
+        "ilegalidade do objeto",
+        "inexistência dos motivos",
+        "desvio de finalidade"
+      ]
+    },
+    "0.1.1": {
+      "t": "Competência (sujeito)",
+      "prime": "poder que a lei atribui",
+      "chaves": [
+        "quem pode praticar",
+        "delegação e avocação",
+        "excesso de poder",
+        "usurpação de função",
+        "função de fato"
+      ]
+    },
+    "0.1.2": {
+      "t": "Finalidade (para quê)",
+      "prime": "resultado de interesse público",
+      "chaves": [
+        "desvio de finalidade",
+        "sempre vinculada",
+        "não integra o mérito",
+        "dois níveis"
+      ]
+    },
+    "0.1.3": {
+      "t": "Forma (exteriorização)",
+      "prime": "revestimento do ato",
+      "chaves": [
+        "formalismo moderado",
+        "A motivação integra a forma",
+        "vício de forma",
+        "forma escrita"
+      ]
+    },
+    "0.1.4": {
+      "t": "Motivo (por quê)",
+      "prime": "pressuposto de fato e de direito",
+      "chaves": [
+        "vinculado quando a lei descreve",
+        "discricionário quando a lei deixa",
+        "motivo inexistente, falso",
+        "não se confunde com motivação"
+      ]
+    },
+    "0.1.5": {
+      "t": "Objeto (conteúdo)",
+      "prime": "efeito jurídico imediato do ato",
+      "chaves": [
+        "objeto ilícito, impossível ou indeterminado",
+        "possível e determinado",
+        "ilegalidade do objeto"
+      ]
+    },
+    "0.2": {
+      "t": "Motivação, motivos determinantes e mérito",
+      "prime": "teoria dos motivos determinantes",
+      "chaves": [
+        "conveniência e oportunidade",
+        "não substitui o mérito",
+        "ato vinculado a lei define tudo",
+        "motivação é a exposição escrita"
+      ]
+    },
+    "0.2.0": {
+      "t": "Motivo × motivação",
+      "prime": "Motivo e motivação são coisas diferentes",
+      "chaves": [
+        "exposição escrita dos fatos",
+        "hipóteses do art. 50",
+        "o vício não convalida",
+        "integra a forma"
+      ]
+    },
+    "0.2.1": {
+      "t": "Modos de motivar",
+      "prime": "motivação deve ser explícita",
+      "chaves": [
+        "clara e congruente",
+        "também chamada por referência",
+        "per relationem",
+        "ata ou termo escrito"
+      ]
+    },
+    "0.2.2": {
+      "t": "Teoria dos motivos determinantes",
+      "prime": "motivou, vinculou",
+      "chaves": [
+        "Motivo falso, inexistente",
+        "ad nutum",
+        "cargo em comissão",
+        "juridicamente inadequado"
+      ]
+    },
+    "0.2.3": {
+      "t": "Vinculação, discricionariedade e mérito",
+      "prime": "essa margem é o mérito",
+      "chaves": [
+        "No ato vinculado",
+        "No ato discricionário",
+        "não reavalia o mérito",
+        "Conceitos jurídicos indeterminados",
+        "zona de certeza positiva"
+      ]
+    },
+    "0.3": {
+      "t": "Atributos (PATI)",
+      "prime": "Atributos são as características",
+      "chaves": [
+        "presunção de legitimidade e veracidade",
+        "autoexecutoriedade, tipicidade e imperatividade",
+        "Atributo responde que força",
+        "não é vício"
+      ]
+    },
+    "0.3.0": {
+      "t": "Presunção de legitimidade e veracidade",
+      "prime": "A presunção é relativa",
+      "chaves": [
+        "juris tantum",
+        "inverte o ônus da prova",
+        "Veracidade é a presunção",
+        "único atributo universal"
+      ]
+    },
+    "0.3.1": {
+      "t": "Imperatividade: impõe obrigações",
+      "prime": "capacidade de o ato impor obrigação",
+      "chaves": [
+        "poder extroverso",
+        "sem a concordância deles",
+        "atos negociais",
+        "certidão, atestado, parecer"
+      ]
+    },
+    "0.3.2": {
+      "t": "Autoexecutoriedade: executa sem juiz",
+      "prime": "executar o ato por meios próprios",
+      "chaves": [
+        "sem precisar de ordem judicial",
+        "meios indiretos de pressão",
+        "meios diretos",
+        "situação de urgência",
+        "execução fiscal"
+      ]
+    },
+    "0.3.3": {
+      "t": "Tipicidade: figura legal prévia",
+      "prime": "figura definida previamente em lei",
+      "chaves": [
+        "atos inominados",
+        "ato típico",
+        "atos unilaterais",
+        "não se aplica aos contratos"
+      ]
+    },
+    "0.3.4": {
+      "t": "Trocas que a banca arma",
+      "prime": "imperatividade obriga, autoexecutoriedade executa",
+      "chaves": [
+        "listas falsas",
+        "Revogabilidade, estabilidade e coercibilidade",
+        "sem ir ao juiz",
+        "lista PATI"
+      ]
+    },
+    "0.4": {
+      "t": "Classificação dos atos",
+      "prime": "Classificar é agrupar os atos",
+      "chaves": [
+        "formação da vontade",
+        "simples, complexo, composto",
+        "império, gestão, expediente",
+        "perfeito, imperfeito, pendente, consumado"
+      ]
+    },
+    "0.4.0": {
+      "t": "Destinatários, estrutura e alcance",
+      "prime": "São três critérios",
+      "chaves": [
+        "destinatários indeterminados",
+        "ato abstrato",
+        "ato interno",
+        "ato externo"
+      ]
+    },
+    "0.4.1": {
+      "t": "Prerrogativas: império, gestão, expediente",
+      "prime": "posição da Administração ao agir",
+      "chaves": [
+        "Atos de império",
+        "Atos de gestão",
+        "Atos de expediente",
+        "sem supremacia"
+      ]
+    },
+    "0.4.2": {
+      "t": "Liberdade: vinculados × discricionários",
+      "prime": "margem de decisão",
+      "chaves": [
+        "Ato vinculado",
+        "Ato discricionário",
+        "único comportamento possível",
+        "valorar o motivo"
+      ]
+    },
+    "0.4.3": {
+      "t": "Formação da vontade",
+      "prime": "quantas vontades formam o ato",
+      "chaves": [
+        "Ato simples",
+        "Ato complexo",
+        "Ato composto",
+        "condição de eficácia ou de exequibilidade",
+        "Complexo não é processo"
+      ]
+    },
+    "0.4.4": {
+      "t": "Quanto aos efeitos",
+      "prime": "o que o ato faz",
+      "chaves": [
+        "extintivo ou desconstitutivo",
+        "reconhece situação preexistente",
+        "atesta ou opina",
+        "cria, modifica ou extingue situação"
+      ]
+    },
+    "0.4.5": {
+      "t": "Exequibilidade e planos do ato",
+      "prime": "Exequibilidade mede o ponto do ciclo",
+      "chaves": [
+        "Pendente é perfeito",
+        "Consumado, ou exaurido",
+        "Não confunda os três planos",
+        "presunção de legitimidade"
+      ]
+    },
+    "0.5": {
+      "t": "Espécies (Hely Lopes Meirelles)",
+      "prime": "agrupam os atos pelo conteúdo",
+      "chaves": [
+        "normativos, ordinatórios, negociais, enunciativos e punitivos",
+        "poder regulamentar",
+        "ordinatórios ao hierárquico"
+      ]
+    },
+    "0.5.0": {
+      "t": "Atos normativos",
+      "prime": "comandos gerais e abstratos",
+      "chaves": [
+        "decreto regulamentar",
+        "poder regulamentar",
+        "nem inovar no ordenamento",
+        "decreto autônomo",
+        "só em sentido formal"
+      ]
+    },
+    "0.5.1": {
+      "t": "Atos ordinatórios",
+      "prime": "funcionamento interno da Administração",
+      "chaves": [
+        "poder hierárquico",
+        "alcance interno",
+        "portaria, ordem de serviço, circular",
+        "não criam direitos ou obrigações"
+      ]
+    },
+    "0.5.2": {
+      "t": "Atos negociais",
+      "prime": "atendem a pedido do particular",
+      "chaves": [
+        "atos de consentimento",
+        "Licença: vinculada e definitiva",
+        "Autorização: discricionária e precária",
+        "Homologação: controle de legalidade",
+        "Visto: controle de legitimidade formal"
+      ]
+    },
+    "0.5.3": {
+      "t": "Atos enunciativos",
+      "prime": "atestam, certificam ou opinam",
+      "chaves": [
+        "Certidão é a cópia fiel",
+        "Atestado declara uma situação de fato",
+        "Parecer é a opinião",
+        "não se revogam",
+        "sigla CAPA"
+      ]
+    },
+    "0.5.4": {
+      "t": "Atos punitivos",
+      "prime": "punir ou reprimir infrações administrativas",
+      "chaves": [
+        "sanções internas",
+        "poder disciplinar",
+        "poder de polícia",
+        "contraditório e ampla defesa"
+      ]
+    },
+    "0.6": {
+      "t": "Extinção, anulação e revogação",
+      "prime": "Extinção é o gênero",
+      "chaves": [
+        "cassação é culpa do beneficiário",
+        "caducidade, lei nova",
+        "contraposição, outro ato de efeito oposto",
+        "decadência de cinco anos",
+        "Súmula 473"
+      ]
+    },
+    "0.6.0": {
+      "t": "Extinção sem retirada",
+      "prime": "extinção sem retirada pelo Estado",
+      "chaves": [
+        "Cumprimento dos efeitos",
+        "Desaparecimento do sujeito",
+        "Desaparecimento do objeto",
+        "Renúncia: o beneficiário abre mão"
+      ]
+    },
+    "0.6.1": {
+      "t": "Retirada: cassação, caducidade, contraposição",
+      "prime": "ato válido deixar de existir",
+      "chaves": [
+        "Cassação: desfaz ato válido",
+        "norma superveniente (lei nova)",
+        "desfazimento volitivo",
+        "ato posterior, de competência diferente",
+        "é sanção"
+      ]
+    },
+    "0.6.2": {
+      "t": "Anulação (invalidação)",
+      "prime": "desfazimento do ato ilegal",
+      "chaves": [
+        "efeito é ex tunc",
+        "É poder-dever",
+        "terceiros de boa-fé",
+        "consequências jurídicas e administrativas",
+        "contraditório e ampla defesa"
+      ]
+    },
+    "0.6.3": {
+      "t": "Decadência do dever de anular",
+      "prime": "Decadência é a perda do direito",
+      "chaves": [
+        "decai em cinco anos",
+        "salvo comprovada má-fé",
+        "primeiro pagamento",
+        "convalidação involuntária ou tácita"
+      ]
+    },
+    "0.6.4": {
+      "t": "Revogação por mérito",
+      "prime": "desfazimento, por conveniência e oportunidade",
+      "chaves": [
+        "O efeito é ex nunc",
+        "Só a Administração que praticou",
+        "Revogar é faculdade",
+        "respeita os direitos adquiridos"
+      ]
+    },
+    "0.6.5": {
+      "t": "Limites à revogação",
+      "prime": "Não se revogam: atos vinculados",
+      "chaves": [
+        "atos consumados",
+        "atos que geraram direito adquirido",
+        "atos enunciativos",
+        "licença para construir"
+      ]
+    },
+    "0.6.6": {
+      "t": "Súmula 473 e art. 53",
+      "prime": "expressam a autotutela",
+      "chaves": [
+        "'deve' anular e 'pode' revogar",
+        "apreciação judicial",
+        "Súmula 473 do STF",
+        "exige motivação"
+      ]
+    },
+    "0.7": {
+      "t": "Nulidades e convalidação",
+      "prime": "teoria dualista",
+      "chaves": [
+        "Convalidar é corrigir o vício",
+        "competência não exclusiva",
+        "forma não essencial",
+        "a falta de motivo não convalida"
+      ]
+    },
+    "0.7.0": {
+      "t": "Teoria das nulidades",
+      "prime": "A dualista, adotada no Brasil",
+      "chaves": [
+        "teoria monista",
+        "Ato nulo tem vício insanável",
+        "Ato anulável tem vício sanável",
+        "Ato inexistente",
+        "Ato irregular"
+      ]
+    },
+    "0.7.1": {
+      "t": "Convalidação: art. 55",
+      "prime": "corrigir o vício e manter",
+      "chaves": [
+        "defeito sanável",
+        "sem lesão ao interesse público",
+        "sem prejuízo a terceiros",
+        "efeito é ex tunc"
+      ]
+    },
+    "0.7.2": {
+      "t": "O que convalida: FO-CO",
+      "prime": "FO-CO convalida, FI-MO-OB não",
+      "chaves": [
+        "se não for exclusiva",
+        "a autoridade competente ratifica",
+        "desvio de finalidade é vício insanável",
+        "converter o ato em outro",
+        "forma essencial não se convalida"
+      ]
+    },
+    "0.7.3": {
+      "t": "Motivo × motivação na convalidação",
+      "prime": "Motivo e motivação são coisas distintas",
+      "chaves": [
+        "vício de motivo",
+        "fato inexistente não se cria depois",
+        "integra a forma",
+        "prévia ou concomitante"
+      ]
+    },
+    "0.7.4": {
+      "t": "Espécies e barreiras da convalidação",
+      "prime": "três espécies de convalidação",
+      "chaves": [
+        "Ratificação: a autoridade sana",
+        "novo ato suprime a parte inválida",
+        "impugnação do interessado impede",
+        "decurso do tempo"
+      ]
+    }
+  }
+}
