@@ -5,7 +5,7 @@ O caminho segue o mapa central do kit (`0`, `0.0`, `0.0.1`...). Prime e chaves s
 Para ligar um arquivo novo: importar em `src/lib/map-keywords.js`, pôr na lista OVERLAYS, e acrescentar o tópico em `tests/map-keywords.test.mjs` (registro do edital e lista do laço).
 
 ## Já marcados (só prévia até ordem de publicar)
-CP 10, DA 8.3, DA 10.1, LG 4 a 13 (com subtópicos), CP 6, CP 5, LG 3.3, LG 3.8, CP 1, LG 3.4, RF 1.3, RF 1.4, DA 8.1, CP 3, PL 2.1, CP 4, CP 9, DA 8.2, LG 3.6, RF 1.5, RF 1.6, TI 5.2, TI 5.3, CP 11, RF 1.2 (RF 1.2 pelo arquivo `rf-1-2.kit.json`, com os 25 nós do kit; o `rf-1-2.json` atende ao mapa salvo no Controle).
+CP 10, DA 8.3, DA 10.1, LG 4 a 13 (com subtópicos), CP 6, CP 5, LG 3.3, LG 3.8, CP 1, LG 3.4, RF 1.3, RF 1.4, DA 8.1, CP 3, PL 2.1, CP 4, CP 9, DA 8.2, LG 3.6, RF 1.5, RF 1.6, TI 5.2, TI 5.3, CP 11, RF 4.1, RF 4.2, RF 4.3, DA 2.1, DA 2.2, RF 1.2 (RF 1.2 pelo arquivo `rf-1-2.kit.json`, com os 25 nós do kit; o `rf-1-2.json` atende ao mapa salvo no Controle).
 
 ## Faltam (27 kits centrais, cerca de 1.350 nós)
 Ordem: seguir a coleção `planejamento` do app, do dia mais próximo ao mais distante (não a planilha).
