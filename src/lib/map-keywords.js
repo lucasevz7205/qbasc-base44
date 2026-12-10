@@ -89,7 +89,16 @@ const labelKey = s => fold(s).replace(/[^a-z0-9]+/g, ' ').trim();
 
 export const hasMapKeywords = topicId => Boolean(OVERLAYS[topicId]?.length);
 
-/** Prime e chaves do nó, só com trechos presentes na síntese. */
+// Uma chave pode vir como texto ou como { texto, aprofundamento }. O texto é sempre
+// trecho literal da síntese; o aprofundamento é explicação nova, com fonte no kit.
+export const keyText = k => (typeof k === 'string' ? k : k && typeof k === 'object' && typeof k.texto === 'string' ? k.texto : '');
+const keyDepthOf = k => (k && typeof k === 'object' && typeof k.aprofundamento === 'string' ? k.aprofundamento.trim() : '');
+/** Nível do nó pelo caminho: "0" é o nó central (nível 1), "0.0" o nível 2... */
+export const pathLevel = path => String(path ?? '').split('.').filter(Boolean).length;
+/** Do 4º nível em diante o mapa leva só rótulos: nada de aprofundamento. */
+export const DEPTH_MAX_LEVEL = 3;
+
+/** Prime, chaves e aprofundamentos do nó, só com trechos presentes na síntese. */
 export function mapKeywords(topicId, path, label, summary) {
   const text = String(summary || '');
   if (!text) return null;
@@ -99,8 +108,17 @@ export function mapKeywords(topicId, path, label, summary) {
     if (!entry) continue;
     if (entry.t && labelKey(entry.t) !== labelKey(label)) continue;
     const prime = inText(entry.prime) ? entry.prime : '';
-    const keywords = [...new Set((entry.chaves || []).filter(inText))].filter(k => k !== prime);
-    if (prime || keywords.length) return { prime, keywords };
+    const raw = entry.chaves || [];
+    const keywords = [...new Set(raw.map(keyText).filter(inText))].filter(k => k !== prime);
+    const depth = {};
+    if (pathLevel(path) <= DEPTH_MAX_LEVEL) {
+      for (const k of raw) {
+        const t = keyText(k);
+        const d = keyDepthOf(k);
+        if (d && keywords.includes(t) && !depth[t]) depth[t] = d;
+      }
+    }
+    if (prime || keywords.length) return { prime, keywords, depth };
   }
   return null;
 }
