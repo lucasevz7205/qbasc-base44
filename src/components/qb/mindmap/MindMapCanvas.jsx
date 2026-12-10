@@ -5,6 +5,7 @@ import { startDrag, moveDrag } from './pan-drag.js';
 import { clampMapZoom, getMapCamera, getTouchPair, projectPinch, readTouch } from './pinch-zoom.js';
 import { describePending } from '@/lib/mind-map-pending';
 import { KeywordOrbit } from './KeywordOrbit.jsx';
+import { PrimeChain } from './PrimeChain.jsx';
 
 const MASTERY = {
   correct: ['circle-check', 'var(--state-correct)', 'Domínio demonstrado'],
@@ -125,6 +126,7 @@ export default function MindMapCanvas({
   maximized: maximizedProp,
   onToggleMaximize,
   focus,
+  primeChain,
   style,
 }) {
   const [localMaximized, setLocalMaximized] = React.useState(false);
@@ -821,6 +823,7 @@ export default function MindMapCanvas({
             </div>
           );
         })}
+        {primeChain?.length > 0 && <PrimeChain items={primeChain} pos={pos} isVisible={isVisible} />}
         {focus && pos[focus.nodeId] && isVisible(focus.nodeId) && (
           <KeywordOrbit
             key={focus.nodeId}
