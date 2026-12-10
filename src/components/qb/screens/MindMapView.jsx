@@ -60,6 +60,8 @@ export default function MindMapView({
   const [showOrbit, setShowOrbit] = React.useState(true);
   const [evo, setEvo] = React.useState({});
   const [activeKey, setActiveKey] = React.useState(null);
+  // Chave tocada (no resumo ou no mapa), guardada com o nó: trocar de nó a fecha.
+  const [pickedKeyAt, setPickedKeyAt] = React.useState(null);
   React.useEffect(() => {
     setEvoConfig(readEvocationConfig());
     try {
@@ -388,9 +390,17 @@ export default function MindMapView({
     return { text: k, display, state };
   });
   const nodeLinks = (chosen.links || []).filter(l => l.from === node.id || l.to === node.id);
+  const keyDepth = c.keyDepth || {};
+  const pickedKey = pickedKeyAt?.nodeId === node.id ? pickedKeyAt.term : null;
+  const setPickedKey = term => setPickedKeyAt(term ? { nodeId: node.id, term } : null);
+  // Rótulo tocado no mapa abre no painel o mesmo quadro do resumo (aprofundamento e "Tirar do mapa").
+  const pickFromOrbit = !hideOrbitLabels && !summaryLocked && (keywordChoices.signedIn || keywords.some(k => keyDepth[k]))
+    ? term => setPickedKey(pickedKey === term ? null : term)
+    : undefined;
   const orbitFocus = showOrbit && (prime || keywords.length)
     ? { nodeId: node.id, prime: shownPrime, keys: orbitKeys, activeKey, onKeyHover: setActiveKey, links: nodeLinks,
-        onRemoveKey: hideOrbitLabels || !keywordChoices.signedIn ? undefined : unpinKey }
+        onRemoveKey: hideOrbitLabels || !keywordChoices.signedIn ? undefined : unpinKey,
+        onKeyPick: pickFromOrbit, pickedKey, keyDepth }
     : undefined;
   // Primes em evidência: ascendentes do nó aberto até o núcleo e ramos já abertos na sessão (sem rótulos).
   const chainPrimes = showOrbit ? primeChain(nodes, node.id, D.concepts, openedHere) : [];
@@ -783,6 +793,9 @@ export default function MindMapView({
               summary={c.summary}
               prime={shownPrime}
               keywords={keywords}
+              keyDepth={keyDepth}
+              pickedKey={pickedKey}
+              onPickedKeyChange={setPickedKey}
               keywordEditor={c.summary && keywordChoices.signedIn ? {
                 ai: aiKeywords,
                 current: keywords,
