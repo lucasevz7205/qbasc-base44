@@ -1,0 +1,781 @@
+{
+  "topico": "da-2-2",
+  "materia": "da",
+  "centro": {
+    "id": "r0",
+    "t": "Parecer e responsabilidade do parecerista",
+    "x": {
+      "e": "Parecer é a opinião técnica ou jurídica que um órgão consultivo dá para apoiar a decisão de uma autoridade. Quem decide é a autoridade. Segundo o LF, a responsabilidade de quem escreve o parecer depende do tipo de parecer (facultativo, obrigatório ou vinculante) e da conduta do parecerista; isso consta só no LF; não conferido na fonte primária. O mapa separa o que está confirmado na Estratégia (natureza e tipos) do que só consta no LF (responsabilidade, LINDB, Lei 14.133 e prazo).",
+      "src": "Estratégia, Aula 06, seção Pareceres; LF Etapa 05, 5.6",
+      "verificar": true
+    }
+  },
+  "ramos": [
+    {
+      "id": "r1",
+      "cor": 1,
+      "t": "Natureza do parecer",
+      "n": "Opinião que apoia a decisão",
+      "x": {
+        "e": "O parecer é ato enunciativo: expressa uma opinião, não uma vontade. Por isso não decide, não concede nem nega nada e, em si, não produz efeitos jurídicos. Dessa natureza decorrem duas consequências: ele não se revoga e pode servir de motivação para a decisão.",
+        "ex": "Servidor pede um benefício; a assessoria jurídica opina; a autoridade decide.",
+        "src": "Estratégia, Aula 06, seção Pareceres (linhas 4926-4937); LF Etapa 05, 5.6"
+      },
+      "f": [
+        {
+          "id": "r1.1",
+          "t": "Ato enunciativo e opinativo",
+          "x": {
+            "e": "Órgão consultivo é o setor da Administração que dá opinião sobre assunto técnico ou jurídico da sua área, sem poder de decidir. O parecer é opinião (opinativo) e serve de subsídio, isto é, de apoio, à autoridade competente. Ele não concede nem nega o pedido. Os efeitos jurídicos vêm da decisão da autoridade, não do parecer.",
+            "ex": "Autoridade pede à assessoria jurídica parecer sobre conceder ou não um benefício a servidor: o parecer só apoia; a decisão é da autoridade.",
+            "src": "Estratégia, Aula 06, seção Pareceres (linhas 4928-4937); LF Etapa 05, 5.6"
+          },
+          "f": [
+            {
+              "id": "r1.1.1",
+              "t": "Opinião de órgão consultivo",
+              "refs": [
+                "B:4928-4930",
+                "A:5.6"
+              ]
+            },
+            {
+              "id": "r1.1.2",
+              "t": "Subsídio, não decisão",
+              "refs": [
+                "B:4932-4934",
+                "A:5.6"
+              ]
+            },
+            {
+              "id": "r1.1.3",
+              "t": "Efeitos vêm da decisão",
+              "refs": [
+                "B:4936-4937"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r1.2",
+          "t": "Consequências da natureza opinativa",
+          "x": {
+            "e": "Como o parecer não manifesta vontade, não há o que revogar. Revogar é desfazer ato válido por conveniência e oportunidade, e isso só faz sentido para ato de vontade. Nos pareceres normativos ou vinculantes, o que se revoga é o ato de aprovação do parecer, que tem caráter decisório. Já a decisão pode usar o parecer como fundamento: é a motivação aliunde, por referência ou per relationem, em que a autoridade cita o parecer como fonte de suas razões.",
+            "ex": "Órgão técnico de engenharia propõe aprovar a obra e pagar; a autoridade concorda e só menciona o parecer como razão de decidir.",
+            "trap": "Dizer que se revoga o parecer. O que se revoga é a aprovação dele, quando houver.",
+            "src": "Estratégia, Aula 06, seção Pareceres (linhas 4926-4937), nota 16 (linhas 6815-6846) e motivação aliunde (linhas 2529-2554); LF Etapa 05, 5.4.1 e 5.6"
+          },
+          "f": [
+            {
+              "id": "r1.2.1",
+              "t": "Parecer não se revoga",
+              "refs": [
+                "B:6815-6819",
+                "A:5.4.1"
+              ]
+            },
+            {
+              "id": "r1.2.2",
+              "t": "Revoga-se a aprovação do parecer",
+              "refs": [
+                "B:6844-6846"
+              ]
+            },
+            {
+              "id": "r1.2.3",
+              "t": "Motivação por referência a parecer",
+              "refs": [
+                "B:2529-2554"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "cor": 2,
+      "t": "Tipos quanto à vinculação",
+      "n": "Pedir? Seguir?",
+      "x": {
+        "e": "A classificação quanto à vinculação responde a duas perguntas: a autoridade precisa pedir o parecer? Precisa seguir a conclusão? Facultativo: não precisa pedir nem seguir. Obrigatório: precisa pedir, mas em regra não precisa seguir. Vinculante: precisa pedir e seguir.",
+        "trap": "Câmara dos Deputados, 2014: afirmar que a autoridade fica adstrita (presa) às conclusões do parecer obrigatório está errado. Isso vale só para o vinculante.",
+        "src": "Estratégia, Aula 06, seção Pareceres (linhas 4939-5000 e questão Câmara 2014, linhas 5007-5014); LF Etapa 05, 5.6 (quadro)"
+      },
+      "f": [
+        {
+          "id": "r2.1",
+          "t": "Facultativo: não pede, não segue",
+          "x": {
+            "e": "Facultativo é o parecer que a Administração pede se quiser, porque nenhuma lei exige a consulta. Por isso não vincula: a autoridade pode decidir em sentido contrário ao parecer, mesmo depois de emitido. Solicitação a critério da autoridade e liberdade de decidir contra o parecer são as duas marcas.",
+            "ex": "Autoridade competente para promover o servidor fica em dúvida e pede opinião ao órgão jurídico, embora nenhuma lei exija isso.",
+            "src": "Estratégia, Aula 06, seção Pareceres (linhas 4942-4949); LF Etapa 05, 5.6"
+          },
+          "f": [
+            {
+              "id": "r2.1.1",
+              "t": "Solicitação a critério da autoridade",
+              "refs": [
+                "B:4942-4947"
+              ]
+            },
+            {
+              "id": "r2.1.2",
+              "t": "Pode decidir contra o parecer",
+              "refs": [
+                "B:4947-4949"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r2.2",
+          "t": "Obrigatório: pede, não segue",
+          "x": {
+            "e": "Obrigatório é o parecer que a lei exige como pressuposto (condição prévia) para o ato final. A obrigatoriedade é de solicitar o parecer, que passa a integrar o processo de decisão. Sem ele, o ato ofende o elemento forma e tem vício de forma (forma é o modo de exteriorização do ato; a Estratégia inclui a motivação nela). Mesmo obrigatório, em regra o parecer continua opinativo: a autoridade pode decidir de modo diferente, mas deve motivar a discordância (Lei 9.784, art. 50, VII). Pegadinha da Câmara 2014: dizer que o obrigatório prende a autoridade confunde com o vinculante. Segundo o LF, para o STF quem quer praticar ato diverso do consultado deve pedir novo parecer. Ponto consta só no LF; não conferido na fonte primária.",
+            "trap": "Tratar obrigatório como vinculante. Obrigatório obriga a pedir; só o vinculante obriga a seguir.",
+            "src": "Estratégia, Aula 06, seção Pareceres (linhas 4951-4958 e 5007-5014); LF Etapa 05, 5.6 (quadro; novo parecer só no LF)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r2.2.1",
+              "t": "Lei exige como pressuposto",
+              "refs": [
+                "B:4951-4953"
+              ]
+            },
+            {
+              "id": "r2.2.2",
+              "t": "Ausência gera vício de forma",
+              "refs": [
+                "B:4953-4954"
+              ]
+            },
+            {
+              "id": "r2.2.3",
+              "t": "Decisão diversa exige motivação",
+              "refs": [
+                "B:2441-2447",
+                "A:5.6 (quadro)"
+              ]
+            },
+            {
+              "id": "r2.2.4",
+              "t": "Novo parecer para ato diverso",
+              "refs": [
+                "A:5.6 (quadro)",
+                "A:5.6 (MS 24.631)"
+              ]
+            },
+            {
+              "id": "r2.2.5",
+              "t": "Pegadinha: obrigatório não vincula",
+              "refs": [
+                "B:5007-5014"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r2.3",
+          "t": "Vinculante: pede e segue",
+          "x": {
+            "e": "Vinculante é o parecer que a Administração é obrigada a pedir e a acatar. A autoridade não pode decidir de forma diversa do parecer. O exemplo de Di Pietro é a aposentadoria por invalidez, em que a Administração deve ouvir o órgão médico e não pode contrariar o parecer médico. Atenção: este é o tipo \"vinculante\" quanto à vinculação, diferente do \"parecer vinculante\" de efeito interno do ramo 3.",
+            "ex": "Aposentadoria por invalidez: órgão médico deve ser ouvido e a decisão segue o parecer médico.",
+            "trap": "Confundir este vinculante (pedir e seguir) com o \"parecer vinculante\" aprovado, de efeito interno (ramo 3).",
+            "src": "Estratégia, Aula 06, seção Pareceres (linhas 4979-4983)"
+          },
+          "f": [
+            {
+              "id": "r2.3.1",
+              "t": "Não decide de forma diversa",
+              "refs": [
+                "B:4979-4980"
+              ]
+            },
+            {
+              "id": "r2.3.2",
+              "t": "Exemplo: aposentadoria por invalidez",
+              "refs": [
+                "B:4981-4983"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "cor": 3,
+      "t": "Parecer aprovado pela autoridade",
+      "n": "Aprovado: ordinatório ou normativo",
+      "x": {
+        "e": "Alguns pareceres de órgãos especializados ganham conteúdo normativo depois que a autoridade competente os aprova. Há duas situações. Efeito interno: o parecer aprovado orienta os subordinados da autoridade (ato ordinatório). Efeito externo: o parecer normativo interpreta a lei e obriga a Administração e os particulares, depois de aprovado e publicado em meio oficial. Nos dois casos o parecer é enunciativo só na origem.",
+        "trap": "Não confundir os dois sentidos de \"vinculante\": o tipo que obriga a seguir (ramo 2) e o parecer aprovado de efeito interno, que a Estratégia chama de \"pareceres vinculantes\". Parecer normativo, de efeito externo, é outra coisa.",
+        "src": "Estratégia, Aula 06, seção Pareceres (linhas 4985-5002)"
+      },
+      "f": [
+        {
+          "id": "r3.1",
+          "t": "Efeitos internos: conteúdo ordinatório",
+          "x": {
+            "e": "Ato ordinatório é o ato interno que disciplina e orienta o trabalho dos servidores subordinados. Aprovado pela autoridade, o parecer passa a funcionar assim: serve de orientação aos subordinados de quem o aprovou. Por isso se diz que ele é enunciativo apenas na origem. A Estratégia lembra que esses pareceres são frequentemente chamados de \"pareceres vinculantes\". É um nome homônimo (mesma palavra, outro sentido) do tipo vinculante do ramo 2. Em prova, trate o parecer como enunciativo; só considere o efeito ordinatório se a questão tratar expressamente desse tema.",
+            "trap": "Ler \"parecer vinculante\" de efeito interno como se fosse o parecer que obriga a autoridade a seguir a conclusão.",
+            "src": "Estratégia, Aula 06, seção Pareceres (linhas 4989-4993 e nota 5, linhas 5019-5021)"
+          },
+          "f": [
+            {
+              "id": "r3.1.1",
+              "t": "Orienta servidores subordinados",
+              "refs": [
+                "B:4989-4991"
+              ]
+            },
+            {
+              "id": "r3.1.2",
+              "t": "Também chamado parecer vinculante",
+              "refs": [
+                "B:4992-4993"
+              ]
+            },
+            {
+              "id": "r3.1.3",
+              "t": "Em prova, é enunciativo",
+              "refs": [
+                "B:5019-5021"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r3.2",
+          "t": "Efeitos externos: parecer normativo",
+          "x": {
+            "e": "Parecer normativo é o parecer aprovado que gera efeitos externos. Ele interpreta a lei e não inova na ordem jurídica, isto é, não cria direito novo. É vinculante, obrigatório, para a Administração e para os particulares, porque indica como a lei deve ser interpretada. Para produzir efeitos externos, depende de publicação em meio oficial. Depois da aprovação e da publicação, passa a produzir efeitos de ato administrativo normativo.",
+            "trap": "Dizer que o parecer normativo cria direito novo. Ele só interpreta a lei.",
+            "src": "Estratégia, Aula 06, seção Pareceres (linhas 4995-5002)"
+          },
+          "f": [
+            {
+              "id": "r3.2.1",
+              "t": "Interpreta, não inova",
+              "refs": [
+                "B:4996-4999"
+              ]
+            },
+            {
+              "id": "r3.2.2",
+              "t": "Vincula Administração e particulares",
+              "refs": [
+                "B:4996-4997"
+              ]
+            },
+            {
+              "id": "r3.2.3",
+              "t": "Depende de publicação oficial",
+              "refs": [
+                "B:4999-5002"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "cor": 4,
+      "t": "Responsabilidade do parecerista (STF)",
+      "n": "Só no LF: parecerista responde por dolo ou erro grosseiro",
+      "x": {
+        "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, a regra é que o parecerista não responde pela decisão, que é de quem decide. Ele responde por dolo (intenção), culpa grave ou erro grosseiro (erro evidente). No parecer vinculante, por haver partilha da decisão, pode responder solidariamente com o administrador. O LF cita MS 24.631 e MS 24.073 do STF. A Estratégia Aula 06 não trata do tema.",
+        "src": "LF Etapa 05, 5.6",
+        "verificar": true
+      },
+      "f": [
+        {
+          "id": "r4.1",
+          "t": "Regra: não responde pela decisão",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, no parecer facultativo e no obrigatório a decisão é de quem decide, então o parecerista não responde por ela. Só responde por dolo (intenção), culpa grave (falta de cuidado muito séria) ou erro grosseiro (erro evidente). Divergência de interpretação, isto é, uma opinião diferente mas razoável, não basta para responsabilizar.",
+            "src": "LF Etapa 05, 5.6 (quadro e MS 24.631)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r4.1.1",
+              "t": "Decisão é de quem decide",
+              "refs": [
+                "A:5.6 (quadro)"
+              ]
+            },
+            {
+              "id": "r4.1.2",
+              "t": "Dolo, culpa grave, erro grosseiro",
+              "refs": [
+                "A:5.6 (quadro)",
+                "A:5.6 (MS 24.631)"
+              ]
+            },
+            {
+              "id": "r4.1.3",
+              "t": "Divergência de interpretação não basta",
+              "refs": [
+                "A:5.6 (MS 24.631)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r4.2",
+          "t": "Vinculante: partilha da decisão",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, no parecer vinculante há partilha do poder de decisão: a autoridade é obrigada a seguir o parecer. Por isso o parecerista pode responder solidariamente com o administrador, isto é, os dois respondem juntos pelo mesmo dano. O LF não aplica essa solidariedade ao parecer facultativo.",
+            "trap": "Atribuir solidariedade ao parecerista do facultativo. O LF diz, no quadro e na pegadinha 10, que no facultativo e no obrigatório só há responsabilidade por dolo ou erro grosseiro.",
+            "src": "LF Etapa 05, 5.6 (quadro; PEGADINHAS, item 10)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r4.2.1",
+              "t": "Responsabilidade solidária possível",
+              "refs": [
+                "A:5.6 (quadro)",
+                "A:5.6 (MS 24.631)"
+              ]
+            },
+            {
+              "id": "r4.2.2",
+              "t": "Facultativo não gera solidariedade",
+              "refs": [
+                "A:5.6 (quadro)",
+                "A:5.6 (PEGADINHAS, item 10)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r4.3",
+          "t": "Precedentes do STF",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). O LF cita dois julgados do STF como base da regra. MS 24.631 (Plenário, 2007): distingue os três tipos de parecer e liga a responsabilidade ao tipo. MS 24.073 (Plenário, 2002): parecer jurídico meramente opinativo não gera responsabilidade solidária sem culpa ou erro grave. Números, anos e teses devem ser conferidos no acórdão.",
+            "src": "LF Etapa 05, 5.6 (julgados)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r4.3.1",
+              "t": "MS 24.631: três tipos",
+              "refs": [
+                "A:5.6",
+                "A:5.6 (MS 24.631)"
+              ]
+            },
+            {
+              "id": "r4.3.2",
+              "t": "MS 24.073: parecer opinativo",
+              "refs": [
+                "A:5.6",
+                "A:5.6 (MS 24.073)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "cor": 5,
+      "t": "LINDB, art. 28, e Decreto 9.830",
+      "n": "Só no LF: LINDB art. 28",
+      "x": {
+        "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, o art. 28 da LINDB (Lei de Introdução às Normas do Direito Brasileiro, incluído pela Lei 13.655/2018) prevê que o agente público responde pessoalmente por decisões ou opiniões técnicas só em caso de dolo (intenção) ou erro grosseiro (erro evidente). O Decreto 9.830/2019, art. 12, detalha o que é erro grosseiro. Texto legal ainda a conferir.",
+        "src": "LF Etapa 05, 5.6 (5.6.1)",
+        "verificar": true
+      },
+      "f": [
+        {
+          "id": "r5.1",
+          "t": "Art. 28: dolo ou erro grosseiro",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, o art. 28 vale para quem decide e para quem opina, inclusive o parecerista. A responsabilidade pessoal exige dolo ou erro grosseiro. Erro simples, interpretação razoável ou divergência técnica não bastam.",
+            "src": "LF Etapa 05, 5.6 (5.6.1)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r5.1.1",
+              "t": "Vale para quem decide e opina",
+              "refs": [
+                "A:5.6.1"
+              ]
+            },
+            {
+              "id": "r5.1.2",
+              "t": "Erro simples não basta",
+              "refs": [
+                "A:5.6.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r5.2",
+          "t": "Erro grosseiro (Decreto 9.830, art. 12)",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, o Decreto 9.830/2019, art. 12, define erro grosseiro como o manifesto, evidente e inescusável (sem justificativa aceitável) praticado com culpa grave (§1º). Não bastam o simples nexo causal entre conduta e resultado (§3º) nem o valor do dano, ainda que alto (§5º). A complexidade da matéria deve ser considerada (§4º). O LF cita ainda a ADI 6.421 (MP 966/2020), em que o STF teria tratado como erro grosseiro violar vida, saúde ou meio ambiente por inobservar critérios técnicos ou o princípio da precaução. Números dos parágrafos e a tese da ADI a conferir.",
+            "src": "LF Etapa 05, 5.6 (5.6.1)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r5.2.1",
+              "t": "Manifesto, evidente, inescusável (§1º)",
+              "refs": [
+                "A:5.6.1"
+              ]
+            },
+            {
+              "id": "r5.2.2",
+              "t": "Nexo causal não basta (§3º)",
+              "refs": [
+                "A:5.6.1"
+              ]
+            },
+            {
+              "id": "r5.2.3",
+              "t": "Complexidade da matéria (§4º)",
+              "refs": [
+                "A:5.6.1"
+              ]
+            },
+            {
+              "id": "r5.2.4",
+              "t": "Valor do dano não basta (§5º)",
+              "refs": [
+                "A:5.6.1"
+              ]
+            },
+            {
+              "id": "r5.2.5",
+              "t": "ADI 6.421: critérios técnicos",
+              "refs": [
+                "A:5.6.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r5.3",
+          "t": "Decisor que adota a opinião (§6º)",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, a responsabilidade pela opinião técnica não passa automaticamente a quem a adotou como fundamento (Decreto 9.830, art. 12, §6º). O decisor só responde se tinha elementos para perceber o dolo ou o erro grosseiro da opinião, ou se houve conluio (combinação entre as partes).",
+            "src": "LF Etapa 05, 5.6 (5.6.1)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r5.3.1",
+              "t": "Não se estende automaticamente",
+              "refs": [
+                "A:5.6.1"
+              ]
+            },
+            {
+              "id": "r5.3.2",
+              "t": "Salvo elementos ou conluio",
+              "refs": [
+                "A:5.6.1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r6",
+      "cor": 6,
+      "t": "Parecer jurídico na Lei 14.133",
+      "n": "Só no LF: Lei 14.133, arts. 53 e 10",
+      "x": {
+        "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, a Lei 14.133/2021 (nova Lei de Licitações) trata do parecer jurídico em dois pontos. O art. 53 prevê o controle prévio de legalidade feito pelo órgão de assessoramento jurídico. O art. 10 prevê a representação, pela advocacia pública (os advogados do próprio Estado), de quem agiu seguindo o parecer. Em síntese no LF; texto legal a conferir.",
+        "src": "LF Etapa 05, 5.6 (5.6.2)",
+        "verificar": true
+      },
+      "f": [
+        {
+          "id": "r6.1",
+          "t": "Art. 53: controle prévio de legalidade",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, no art. 53 o processo vai ao órgão jurídico ao fim da fase preparatória, para análise de legalidade antes da contratação, isto é, controle prévio de legalidade (caput). O parecer deve usar linguagem simples e clara e expor os fundamentos de fato e de direito, seguindo critérios objetivos de prioridade (§1º). O controle alcança contratações diretas, acordos, convênios, adesões a atas e termos aditivos (§4º). A análise é dispensável nas hipóteses fixadas por ato da autoridade jurídica máxima, por baixo valor ou complexidade, entrega imediata ou minutas padronizadas (§5º). O LF diz que o §2º, sobre a responsabilidade do parecerista, foi vetado; conferir.",
+            "src": "LF Etapa 05, 5.6 (5.6.2)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r6.1.1",
+              "t": "Fim da fase preparatória",
+              "refs": [
+                "A:5.6.2"
+              ]
+            },
+            {
+              "id": "r6.1.2",
+              "t": "Linguagem clara, fato e direito (§1º)",
+              "refs": [
+                "A:5.6.2"
+              ]
+            },
+            {
+              "id": "r6.1.3",
+              "t": "Alcança contratação direta e aditivos (§4º)",
+              "refs": [
+                "A:5.6.2"
+              ]
+            },
+            {
+              "id": "r6.1.4",
+              "t": "Dispensa por baixo valor (§5º)",
+              "refs": [
+                "A:5.6.2"
+              ]
+            },
+            {
+              "id": "r6.1.5",
+              "t": "§2º vetado",
+              "refs": [
+                "A:5.6.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r6.2",
+          "t": "Art. 10: representação pela advocacia pública",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, o art. 10 permite que quem agiu em estrita observância de parecer jurídico elaborado na forma do art. 53, §1º, seja representado, judicial ou extrajudicialmente, pela advocacia pública (os advogados do próprio Estado), a critério do agente. Não vale se houver nos autos provas de atos ilícitos dolosos (§1º, II). Vale mesmo que o agente já não ocupe o cargo (§2º). O LF destaca que isso garante a defesa e não isenta de responsabilidade quem seguiu o parecer.",
+            "trap": "Segundo o LF, o art. 10 não isenta de responsabilidade; só garante representação pela advocacia pública.",
+            "src": "LF Etapa 05, 5.6 (5.6.2)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r6.2.1",
+              "t": "Estrita observância do parecer",
+              "refs": [
+                "A:5.6.2"
+              ]
+            },
+            {
+              "id": "r6.2.2",
+              "t": "A critério do agente",
+              "refs": [
+                "A:5.6.2"
+              ]
+            },
+            {
+              "id": "r6.2.3",
+              "t": "Exceção: ilícito doloso provado",
+              "refs": [
+                "A:5.6.2"
+              ]
+            },
+            {
+              "id": "r6.2.4",
+              "t": "Vale fora do cargo (§2º)",
+              "refs": [
+                "A:5.6.2"
+              ]
+            },
+            {
+              "id": "r6.2.5",
+              "t": "Não isenta de responsabilidade",
+              "refs": [
+                "A:5.6.2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r7",
+      "cor": 7,
+      "t": "Prazo do parecer (Lei 9.784, art. 42)",
+      "n": "Só no LF: 15 dias (Lei 9.784, art. 42)",
+      "x": {
+        "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, o art. 42 da Lei 9.784/1999 fixa prazo de 15 dias para o parecer de órgão consultivo obrigatoriamente ouvido, e o efeito do atraso depende de o parecer ser vinculante ou não. Texto legal a conferir.",
+        "src": "LF Etapa 05, 5.6 (5.6.3)",
+        "verificar": true
+      },
+      "f": [
+        {
+          "id": "r7.1",
+          "t": "Prazo de 15 dias",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, quando um órgão consultivo precisa ser ouvido obrigatoriamente, o parecer sai em 15 dias, salvo norma especial ou necessidade comprovada de prazo maior (art. 42).",
+            "src": "LF Etapa 05, 5.6 (5.6.3)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r7.1.1",
+              "t": "Salvo norma especial ou necessidade",
+              "refs": [
+                "A:5.6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r7.2",
+          "t": "Atraso no obrigatório e vinculante (§1º)",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, se o parecer obrigatório e vinculante não sair no prazo, o processo não tem seguimento até ele ser apresentado, e responde quem deu causa ao atraso (§1º).",
+            "src": "LF Etapa 05, 5.6 (5.6.3)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r7.2.1",
+              "t": "Processo fica parado",
+              "refs": [
+                "A:5.6.3"
+              ]
+            },
+            {
+              "id": "r7.2.2",
+              "t": "Responde quem atrasou",
+              "refs": [
+                "A:5.6.3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r7.3",
+          "t": "Atraso no obrigatório não vinculante (§2º)",
+          "x": {
+            "e": "Ponto ainda não conferido na fonte primária: consta só no LF; não conferido na fonte primária. (Etapa 05, 5.6). Segundo o LF, se o parecer obrigatório não for vinculante e atrasar, o processo pode prosseguir e ser decidido com dispensa do parecer, sem prejuízo da responsabilidade de quem se omitiu (§2º).",
+            "src": "LF Etapa 05, 5.6 (5.6.3)",
+            "verificar": true
+          },
+          "f": [
+            {
+              "id": "r7.3.1",
+              "t": "Prossegue com dispensa",
+              "refs": [
+                "A:5.6.3"
+              ]
+            },
+            {
+              "id": "r7.3.2",
+              "t": "Responde quem se omitiu",
+              "refs": [
+                "A:5.6.3"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lacunas": [
+    {
+      "nos": [
+        "r4",
+        "r4.1",
+        "r4.2",
+        "r4.1.1",
+        "r4.1.2",
+        "r4.1.3",
+        "r4.2.1",
+        "r4.2.2"
+      ],
+      "lacuna": "Responsabilidade do parecerista (regra, exceção por dolo, culpa grave ou erro grosseiro, solidariedade no vinculante) só aparece no LF. A Estratégia Aula 06 não trata do tema (busca por 'parecerista', 'erro grosseiro', 'art. 28' sem resultado). Conferir em fonte primária antes de virar fato no x, cartão ou item."
+    },
+    {
+      "nos": [
+        "r4.3.1",
+        "r4.3.2",
+        "r2.2.4"
+      ],
+      "lacuna": "MS 24.631 (Plenário, 2007) e MS 24.073 (Plenário, 2002): números, anos e teses só no LF. Inclui a tese de que, no obrigatório, a autoridade que quer decidir de modo diverso deve pedir novo parecer (r2.2.4). Conferir no acórdão."
+    },
+    {
+      "nos": [
+        "r5",
+        "r5.1",
+        "r5.2",
+        "r5.3",
+        "r5.1.1",
+        "r5.1.2",
+        "r5.2.1",
+        "r5.2.2",
+        "r5.2.3",
+        "r5.2.4",
+        "r5.3.1",
+        "r5.3.2"
+      ],
+      "lacuna": "LINDB art. 28 e Decreto 9.830/2019, art. 12 (§§ 1º, 3º, 4º, 5º e 6º): texto e numeração dos parágrafos só no LF. Conferir no Planalto."
+    },
+    {
+      "nos": [
+        "r5.2.5"
+      ],
+      "lacuna": "ADI 6.421 (MP 966/2020): tese sobre erro grosseiro só no LF. Conferir."
+    },
+    {
+      "nos": [
+        "r6",
+        "r6.1",
+        "r6.2",
+        "r6.1.1",
+        "r6.1.2",
+        "r6.1.3",
+        "r6.1.4",
+        "r6.1.5",
+        "r6.2.1",
+        "r6.2.2",
+        "r6.2.3",
+        "r6.2.4",
+        "r6.2.5"
+      ],
+      "lacuna": "Lei 14.133/2021, arts. 10 e 53: só no LF, em síntese. Conferir o texto legal, sobretudo o veto do §2º do art. 53 (r6.1.5) e os §§ do art. 10."
+    },
+    {
+      "nos": [
+        "r7",
+        "r7.1",
+        "r7.2",
+        "r7.3",
+        "r7.1.1",
+        "r7.2.1",
+        "r7.2.2",
+        "r7.3.1",
+        "r7.3.2"
+      ],
+      "lacuna": "Lei 9.784/1999, art. 42 (prazo de 15 dias e §§ 1º e 2º): só no LF. Conferir o texto legal."
+    },
+    {
+      "nos": [
+        "r3.1.2",
+        "r2.3"
+      ],
+      "lacuna": "Homonímia: a Estratégia chama de 'pareceres vinculantes' os pareceres aprovados com efeito interno (ordinatório), sentido distinto do tipo vinculante (pedir e seguir). O x precisa separar os dois sentidos."
+    },
+    {
+      "nos": [
+        "r2.2.2",
+        "r3"
+      ],
+      "lacuna": "Vício de forma pela ausência de parecer obrigatório e parecer normativo após aprovação estão só na Estratégia (o LF não traz). Respaldados em B; mantidos."
+    },
+    {
+      "nos": [
+        "pre_kit"
+      ],
+      "lacuna": "O pré-kit (Gemini) não lista lacunas e traz só 2 ramos; ignora o vício de forma, o parecer normativo e a pegadinha da Câmara 2014, e cita o trecho 65 como respaldo do obrigatório, embora o trecho trate do art. 42. As linhas da Estratégia sobre parecer (4926-5021) não estão entre os trechos do pré-kit; as refs B:linhas apontam direto ao texto limpo."
+    }
+  ]
+}
