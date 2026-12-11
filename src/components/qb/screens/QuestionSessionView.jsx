@@ -414,6 +414,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
                       error: reflectionError,
                       anchor: reflectionAnchor,
                       onSave: saveReflection,
+                      highConfidence: st.confidence === 'alta' || Number(st.confidence) === 3,
                     } : null}
                     onFlashcards={q.topicId ? () => go('flashcards', { topicId: q.topicId }) : undefined}
                   />
