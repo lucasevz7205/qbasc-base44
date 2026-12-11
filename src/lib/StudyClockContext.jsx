@@ -1,6 +1,15 @@
 import React from 'react';
-import { initialStudyClock, studyClockReducer } from '@/lib/study-clock';
+import { initialStudyClock, studyClockReducer, studyClockTimes, studyTimeTotal } from '@/lib/study-clock';
 import { useStudyClockSync } from '@/lib/study-clock-sync';
+import { blockProgress, clampBlockMinutes, suggestRest } from '@/lib/study-block';
+import { fireBlockAlert } from '@/lib/study-block-alert';
+
+const readPrefs = key => {
+  try {
+    const raw = JSON.parse(window.localStorage.getItem(key) || 'null');
+    return { minutes: clampBlockMinutes(raw?.minutes), alert: raw?.alert !== false };
+  } catch { return { minutes: null, alert: true }; }
+};
 
 const StudyClockContext = React.createContext(null);
 const ActivityRegistration = React.createContext(null);
@@ -11,6 +20,10 @@ export function StudyClockProvider({ children, onOpen, accountId }) {
   const [state, setState] = React.useState(initialStudyClock);
   const activities = React.useRef(new Map());
   const { checkpoint, sync, pending } = useStudyClockSync(accountId);
+  const prefsKey = 'qbasc:bloco:v1:' + accountId;
+  const [prefs, setPrefsState] = React.useState({ minutes: null, alert: true });
+  const prefsRef = React.useRef(prefs);
+  const alerted = React.useRef({ block: null, rest: null });
 
   const send = React.useCallback(action => {
     const previous = stateRef.current;
@@ -26,6 +39,51 @@ export function StudyClockProvider({ children, onOpen, accountId }) {
     if (action.type === 'finish' || action.type === 'toggle' || action.type === 'visibility'
       || (action.type === 'activity' && !action.activity)) void sync();
   }, [checkpoint, sync]);
+
+  const setPrefs = React.useCallback(change => {
+    const nextPrefs = { ...prefsRef.current, ...change };
+    if ('minutes' in change) nextPrefs.minutes = clampBlockMinutes(change.minutes);
+    prefsRef.current = nextPrefs;
+    setPrefsState(nextPrefs);
+    try { window.localStorage.setItem(prefsKey, JSON.stringify(nextPrefs)); }
+    catch { /* A escolha vale para esta aba mesmo sem armazenamento. */ }
+    if ('minutes' in change) send({ type: 'block', minutes: nextPrefs.minutes });
+  }, [prefsKey, send]);
+
+  // Última duração escolhida neste aparelho.
+  React.useEffect(() => {
+    const saved = readPrefs(prefsKey);
+    prefsRef.current = saved;
+    setPrefsState(saved);
+    if (saved.minutes && !stateRef.current.block) send({ type: 'block', minutes: saved.minutes });
+  }, [prefsKey, send]);
+
+  // Aviso no fim do bloco e no fim do descanso, mesmo com o cartão da sessão fechado.
+  React.useEffect(() => {
+    const check = () => {
+      const current = stateRef.current;
+      const block = current.block;
+      if (!block || !prefsRef.current.alert) return;
+      if (block.restUntil) {
+        if (Date.now() >= block.restUntil && alerted.current.rest !== block.restUntil) {
+          alerted.current.rest = block.restUntil;
+          fireBlockAlert('Descanso terminou', 'Volte ao QBAsc quando estiver pronto para o próximo bloco.');
+        }
+        return;
+      }
+      if (current.status !== 'active') return;
+      const total = studyTimeTotal(studyClockTimes(current, performance.now()));
+      const progress = blockProgress(block, total);
+      const key = current.id + ':' + block.startMs + ':' + block.minutes;
+      if (progress?.done && alerted.current.block !== key) {
+        alerted.current.block = key;
+        const rest = suggestRest({ studiedMs: progress.studiedMs, events: current.events.slice(block.eventStart), startT: block.startT, blockDone: true });
+        fireBlockAlert('Bloco de ' + block.minutes + ' min concluído', 'Descanso sugerido: ' + rest.minutes + ' min.');
+      }
+    };
+    const interval = window.setInterval(check, 1000);
+    return () => window.clearInterval(interval);
+  }, []);
 
   const register = React.useCallback(activity => {
     const token = Symbol(activity.kind);
@@ -64,7 +122,7 @@ export function StudyClockProvider({ children, onOpen, accountId }) {
     };
   }, [checkpoint, send, sync]);
 
-  const value = React.useMemo(() => ({ state, send, onOpen, pending, sync }), [state, send, onOpen, pending, sync]);
+  const value = React.useMemo(() => ({ state, send, onOpen, pending, sync, prefs, setPrefs }), [state, send, onOpen, pending, sync, prefs, setPrefs]);
   return (
     <ActivityRegistration.Provider value={register}>
       <StudyClockContext.Provider value={value}>{children}</StudyClockContext.Provider>
@@ -86,5 +144,6 @@ export function useStudyActivity(kind, key) {
 export function useStudyCompletion(kind) {
   const { state, send } = useStudyClock();
   const id = state.status === 'active' && state.visible ? state.id : null;
-  return () => send({ type: 'record', kind, id });
+  // details: { result: 'correct' | 'wrong' | 'blank', level: 1 | 2 | 3 } nas questões; { grade } nos flashcards.
+  return details => send({ type: 'record', kind, id, ...(details || {}) });
 }
