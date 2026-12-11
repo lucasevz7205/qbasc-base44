@@ -1,0 +1,598 @@
+[
+ {
+  "id": "lp-5-3-c001",
+  "no": "lp-5-3-r1.1",
+  "pergunta": "Que perguntas se fazem ao verbo para achar o sujeito e os complementos?",
+  "resposta": [
+   "Sujeito: \"quem/o que?\".",
+   "Complementos: \"o quê?/a quem?\"."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c002",
+  "no": "lp-5-3-r1.1.2",
+  "pergunta": "No período \"a incorporação de tecnologias digitais avançadas, entre elas, a inteligência artificial (IA), deixou de representar...\", qual é o núcleo do sujeito de \"deixou\"?",
+  "resposta": [
+   "\"incorporação\"."
+  ],
+  "explicacao": "A IA é termo intercalado que exemplifica.",
+  "fonte": "LF Reta Final LP, bloco 5, gabarito do item 128",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c003",
+  "no": "lp-5-3-r1.1.1",
+  "pergunta": "Em \"surgiu a necessidade de espaços e práticas específicas\", que função exerce o termo depois de \"surgiu\"?",
+  "resposta": [
+   "Sujeito (posposto)."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1050",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c004",
+  "no": "lp-5-3-r1.1.3",
+  "pergunta": "Em \"Santa Maria, mãe de Deus, rogai por nós\", qual é o sujeito de \"rogai\"?",
+  "resposta": [
+   "\"vós\", implícito."
+  ],
+  "explicacao": "\"Rogai\" está na 2.ª pessoa do plural.",
+  "fonte": "LF Revisão Final LP, bloco 5, item 1053",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:1",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c005",
+  "no": "lp-5-3-r1.2",
+  "pergunta": "Quais são as duas formas de sujeito indeterminado segundo o bizu?",
+  "resposta": [
+   "Verbo na 3.ª pessoa do plural.",
+   "VI ou VTI + se."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c006",
+  "no": "lp-5-3-r1.2",
+  "pergunta": "Em \"Estudamos hoje\", como se classifica o sujeito?",
+  "resposta": [
+   "Oculto (desinencial): nós."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c007",
+  "no": "lp-5-3-r1.3",
+  "pergunta": "Que verbos formam oração sem sujeito?",
+  "resposta": [
+   "Os de fenômenos da natureza.",
+   "Estar, fazer e haver impessoais com sentido de tempo ou estado."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c008",
+  "no": "lp-5-3-r1.3",
+  "pergunta": "Como fica o auxiliar em locução com \"haver\" impessoal?",
+  "resposta": [
+   "No singular (Deve haver mil pessoas aqui)."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c009",
+  "no": "lp-5-3-r1.4",
+  "pergunta": "Em \"sempre existe quem começa a gargalhar\", que função exerce \"quem\" na oração de \"começa\"?",
+  "resposta": [
+   "Sujeito de \"começa\"."
+  ],
+  "explicacao": "A oração inteira é o sujeito de \"existe\".",
+  "fonte": "LF Revisão Final LP, bloco 5, item 1072",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:1",
+  "tema": "Sujeito"
+ },
+ {
+  "id": "lp-5-3-c010",
+  "no": "lp-5-3-r2.2",
+  "pergunta": "Em \"João saiu contente\", que função exerce \"contente\"?",
+  "resposta": [
+   "Predicativo do sujeito (predicado verbo-nominal)."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Predicativos"
+ },
+ {
+  "id": "lp-5-3-c011",
+  "no": "lp-5-3-r2.2",
+  "pergunta": "No item da Cebraspe, que função exerce \"fanhoso e lento\" em \"ordenando, fanhoso e lento, medidas vãs\"?",
+  "resposta": [
+   "Predicativo do sujeito (meu avô)."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1071",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Predicativos"
+ },
+ {
+  "id": "lp-5-3-c012",
+  "no": "lp-5-3-r2.1",
+  "pergunta": "Em \"quanto as cartilhas as fazem parecer\", como se classifica \"parecer\"?",
+  "resposta": [
+   "Verbo de ligação (subentende-se \"simples\")."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1037",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:1",
+  "tema": "Predicativos"
+ },
+ {
+  "id": "lp-5-3-c013",
+  "no": "lp-5-3-r2.3",
+  "pergunta": "Em \"Chamei ao médico de mentiroso\", que função exerce \"de mentiroso\"?",
+  "resposta": [
+   "Predicativo do objeto indireto."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Predicativos"
+ },
+ {
+  "id": "lp-5-3-c014",
+  "no": "lp-5-3-r2.4",
+  "pergunta": "Em \"tornar a vida segura e agradável\", que função exercem \"segura\" e \"agradável\"? E \"mecânico\" em \"progresso mecânico\"?",
+  "resposta": [
+   "Predicativos do objeto.",
+   "Adjunto adnominal."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1057",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Predicativos"
+ },
+ {
+  "id": "lp-5-3-c015",
+  "no": "lp-5-3-r3.1.1",
+  "pergunta": "Em \"a natureza fez iguais a todos\", que funções exercem \"a todos\" e \"iguais\"?",
+  "resposta": [
+   "\"a todos\": objeto direto preposicionado.",
+   "\"iguais\": predicativo do objeto."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, gabarito do item 139",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:3; saliencia:2; resposta:2",
+  "tema": "Objetos e transitividade"
+ },
+ {
+  "id": "lp-5-3-c016",
+  "no": "lp-5-3-r3.1.1",
+  "pergunta": "Segundo o bizu, que pronomes são casos de objeto direto preposicionado?",
+  "resposta": [
+   "\"quem\" e os pronomes oblíquos tônicos."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Objetos e transitividade"
+ },
+ {
+  "id": "lp-5-3-c017",
+  "no": "lp-5-3-r3.1.3",
+  "pergunta": "Em \"nada há que possa atingir...\", que função exerce \"nada\"?",
+  "resposta": [
+   "Objeto direto (núcleo) de \"há\"."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, gabarito do item 137",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Objetos e transitividade"
+ },
+ {
+  "id": "lp-5-3-c018",
+  "no": "lp-5-3-r3.2",
+  "pergunta": "Complete as preposições típicas do objeto indireto listadas no bizu: a, de, em, ___, com.",
+  "resposta": [
+   "para"
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:1",
+  "tema": "Objetos e transitividade"
+ },
+ {
+  "id": "lp-5-3-c019",
+  "no": "lp-5-3-r3.3",
+  "pergunta": "Em \"A tragédia resultou em um grande número de mortos\", que função tem \"em um grande número de mortos\"? Pode ser isolado por vírgulas?",
+  "resposta": [
+   "Objeto indireto.",
+   "Não: separaria o verbo do complemento."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1064",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Objetos e transitividade"
+ },
+ {
+  "id": "lp-5-3-c020",
+  "no": "lp-5-3-r4.1",
+  "pergunta": "Na conversão para a voz passiva, em que se transformam o objeto direto e o sujeito da ativa?",
+  "resposta": [
+   "OD: sujeito paciente.",
+   "Sujeito: agente da passiva."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Vozes verbais e agente da passiva"
+ },
+ {
+  "id": "lp-5-3-c021",
+  "no": "lp-5-3-r4.2.1",
+  "pergunta": "Em \"Não se espera novo concurso em 2025\", que função exerce \"novo concurso\"?",
+  "resposta": [
+   "Sujeito paciente."
+  ],
+  "explicacao": "Tem cara de objeto direto, mas na passiva vira sujeito.",
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Vozes verbais e agente da passiva"
+ },
+ {
+  "id": "lp-5-3-c022",
+  "no": "lp-5-3-r4.2.2",
+  "pergunta": "A que estrutura analítica equivale \"o que se lhes não deve\"?",
+  "resposta": [
+   "\"o que não lhes é devido\"."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1011",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:1",
+  "tema": "Vozes verbais e agente da passiva"
+ },
+ {
+  "id": "lp-5-3-c023",
+  "no": "lp-5-3-r4.4",
+  "pergunta": "Com que tipos de verbo não há voz passiva?",
+  "resposta": [
+   "VTI, VI, VL e verbos de sentido passivo."
+  ],
+  "explicacao": "Ex.: levar, ganhar, receber, sofrer, ter, haver impessoal.",
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Vozes verbais e agente da passiva"
+ },
+ {
+  "id": "lp-5-3-c024",
+  "no": "lp-5-3-r4.5",
+  "pergunta": "Em \"Vendem-se casas\" e \"Vive-se bem aqui\", como se classifica o \"se\"?",
+  "resposta": [
+   "Pronome apassivador.",
+   "Índice de indeterminação do sujeito."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Vozes verbais e agente da passiva"
+ },
+ {
+  "id": "lp-5-3-c025",
+  "no": "lp-5-3-r4.3",
+  "pergunta": "Em \"cuja prestação do serviço já era feita pela CASAL\", que função exerce \"pela CASAL\"?",
+  "resposta": [
+   "Agente da passiva."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1059",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Vozes verbais e agente da passiva"
+ },
+ {
+  "id": "lp-5-3-c026",
+  "no": "lp-5-3-r5.1",
+  "pergunta": "Que sentido caracteriza o complemento nominal, e qual o do adjunto adnominal?",
+  "resposta": [
+   "CN: sentido passivo (alvo).",
+   "Adjunto adnominal: sentido ativo, de posse ou qualidade."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Complemento nominal × adjunto adnominal"
+ },
+ {
+  "id": "lp-5-3-c027",
+  "no": "lp-5-3-r5.1.1",
+  "pergunta": "Em \"a restituição do alheio\", que função exerce \"do alheio\"?",
+  "resposta": [
+   "Complemento nominal (o alheio é restituído)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, gabarito do item 142",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Complemento nominal × adjunto adnominal"
+ },
+ {
+  "id": "lp-5-3-c028",
+  "no": "lp-5-3-r5.1.2",
+  "pergunta": "Em \"Fique longe da multidão\", o que \"da multidão\" completa?",
+  "resposta": [
+   "O advérbio \"longe\" (complemento nominal)."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Complemento nominal × adjunto adnominal"
+ },
+ {
+  "id": "lp-5-3-c029",
+  "no": "lp-5-3-r5.3",
+  "pergunta": "Em \"À pergunta [...] o dataísmo apresenta uma resposta inédita e simples\", que palavra exige a preposição de \"À pergunta\"?",
+  "resposta": [
+   "O substantivo \"resposta\"."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, gabarito do item 141",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:3; saliencia:2; resposta:1",
+  "tema": "Complemento nominal × adjunto adnominal"
+ },
+ {
+  "id": "lp-5-3-c030",
+  "no": "lp-5-3-r5.3",
+  "pergunta": "Em \"impregnando desse modo o universo de significado\", \"de significado\" completa qual termo?",
+  "resposta": [
+   "O verbo \"impregnar\", não o nome \"universo\"."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1068",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:1",
+  "tema": "Complemento nominal × adjunto adnominal"
+ },
+ {
+  "id": "lp-5-3-c031",
+  "no": "lp-5-3-r6.1",
+  "pergunta": "Classifique os adjuntos: \"por amor\" e \"de fome\" em \"Ele morreu por amor / de fome\".",
+  "resposta": [
+   "\"por amor\": motivo.",
+   "\"de fome\": causa."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Adjunto adverbial"
+ },
+ {
+  "id": "lp-5-3-c032",
+  "no": "lp-5-3-r6.2",
+  "pergunta": "Em \"uma força de trabalho digitalmente qualificada\", a que termo se liga \"digitalmente\"?",
+  "resposta": [
+   "Ao adjetivo \"qualificada\"."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1020",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Adjunto adverbial"
+ },
+ {
+  "id": "lp-5-3-c033",
+  "no": "lp-5-3-r7.3",
+  "pergunta": "Dê o exemplo de aposto especificativo do resumo do bloco.",
+  "resposta": [
+   "os biomas amazônia e cerrado"
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Aposto"
+ },
+ {
+  "id": "lp-5-3-c034",
+  "no": "lp-5-3-r7.1",
+  "pergunta": "Em \"Menés, o mais antigo faraó da história\", que função exerce o segmento entre vírgulas?",
+  "resposta": [
+   "Aposto explicativo."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, gabarito do item 144",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Aposto"
+ },
+ {
+  "id": "lp-5-3-c035",
+  "no": "lp-5-3-r8.3",
+  "pergunta": "Um período com um único verbo pode conter oração subordinada?",
+  "resposta": [
+   "Não: é período simples (oração absoluta)."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1048",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Período composto por subordinação"
+ },
+ {
+  "id": "lp-5-3-c036",
+  "no": "lp-5-3-r9.1",
+  "pergunta": "Quais são as marcas de reconhecimento da oração substantiva?",
+  "resposta": [
+   "Conjunção integrante.",
+   "Pode ser trocada por \"isto\"."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Orações substantivas"
+ },
+ {
+  "id": "lp-5-3-c037",
+  "no": "lp-5-3-r9.2",
+  "pergunta": "Complete as expressões típicas da oração subjetiva: é preciso, é necessário, ___, sabe-se, convém.",
+  "resposta": [
+   "estima-se"
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Orações substantivas"
+ },
+ {
+  "id": "lp-5-3-c038",
+  "no": "lp-5-3-r9.2.2",
+  "pergunta": "Em \"estima-se que [...] tenham sido gastos\", que função exerce a oração com \"que\"?",
+  "resposta": [
+   "Sujeito (subjetiva), pois \"estima-se\" está na passiva sintética."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, gabarito do item 136",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:2",
+  "tema": "Orações substantivas"
+ },
+ {
+  "id": "lp-5-3-c039",
+  "no": "lp-5-3-r9.2.1",
+  "pergunta": "Em \"é necessário desenvolver ferramentas\", a oração infinitiva é complemento do adjetivo?",
+  "resposta": [
+   "Não: é sujeito (subjetiva)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, gabarito do item 135",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Orações substantivas"
+ },
+ {
+  "id": "lp-5-3-c040",
+  "no": "lp-5-3-r10.2",
+  "pergunta": "Qual é a marca formal da adjetiva restritiva e o que ela faz com o antecedente?",
+  "resposta": [
+   "Vem sem vírgula.",
+   "Limita o sentido do antecedente."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Orações adjetivas"
+ },
+ {
+  "id": "lp-5-3-c041",
+  "no": "lp-5-3-r10.3",
+  "pergunta": "Qual é a marca formal da adjetiva explicativa e a que parte do antecedente ela se refere?",
+  "resposta": [
+   "Vem entre vírgulas.",
+   "Refere-se a todo o antecedente."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Orações adjetivas"
+ },
+ {
+  "id": "lp-5-3-c042",
+  "no": "lp-5-3-r10.5",
+  "pergunta": "Em \"foi nesse período que os povos passaram a aprimorar técnicas\", como se classifica o \"que\"?",
+  "resposta": [
+   "Partícula expletiva (ser + que), de realce."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1027; Estratégia, Bizu LP, cap. 8",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:1",
+  "tema": "Orações adjetivas"
+ },
+ {
+  "id": "lp-5-3-c043",
+  "no": "lp-5-3-r10.4",
+  "pergunta": "Em \"do momento que as viu nascer\", a oração com \"que\" é complemento nominal de \"momento\"?",
+  "resposta": [
+   "Não: é oração adjetiva (restritiva)."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1058",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Orações adjetivas"
+ },
+ {
+  "id": "lp-5-3-c044",
+  "no": "lp-5-3-r11.2",
+  "pergunta": "Que valor tem \"desde que\" seguido de subjuntivo?",
+  "resposta": [
+   "Condicional (= contanto que)."
+  ],
+  "explicacao": "Não é temporal nem concessivo.",
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Orações adverbiais"
+ },
+ {
+  "id": "lp-5-3-c045",
+  "no": "lp-5-3-r11.3",
+  "pergunta": "\"Para + infinitivo\": quando caracteriza o nome e quando é adverbial final?",
+  "resposta": [
+   "Ligado a substantivo (medidas para garantir): caracteriza o nome.",
+   "Ligado ao verbo (agirem para assegurar): final."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:2",
+  "tema": "Orações adverbiais"
+ },
+ {
+  "id": "lp-5-3-c046",
+  "no": "lp-5-3-r11.4",
+  "pergunta": "Em \"ela tanto mais me incomoda quanto menos reclama\", como se classifica \"quanto menos reclama\"?",
+  "resposta": [
+   "Subordinada adverbial proporcional."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1010",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Orações adverbiais"
+ },
+ {
+  "id": "lp-5-3-c047",
+  "no": "lp-5-3-r12.2",
+  "pergunta": "Que sujeito tem a oração reduzida de gerúndio?",
+  "resposta": [
+   "O do termo de que ela depende pelo sentido."
+  ],
+  "fonte": "LF Reta Final LP, bloco 5, resumo",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Orações reduzidas"
+ },
+ {
+  "id": "lp-5-3-c048",
+  "no": "lp-5-3-r12.3",
+  "pergunta": "Em \"Não sendo um servo, eu resolvo parar de trabalhar\", que valor tem a reduzida de gerúndio?",
+  "resposta": [
+   "Causa (= como não sou um servo)."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 5, item 1067",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:1",
+  "tema": "Orações reduzidas"
+ }
+]

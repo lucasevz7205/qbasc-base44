@@ -1,0 +1,750 @@
+{
+ "topico": "lp-5-3",
+ "materia": "lp",
+ "centro": "Relações de subordinação entre orações e entre termos da oração",
+ "x": {
+  "e": "A subordinação liga um termo ou uma oração a outro de que depende: sujeito e predicado, complementos verbais e nominais, adjuntos, predicativos e apostos são os termos; as orações subordinadas substantivas, adjetivas e adverbiais exercem essas mesmas funções em forma de oração, desenvolvidas ou reduzidas. Quase todo item se resolve encontrando o verbo, perguntando \"quem/o que?\" para achar o sujeito e \"o quê?/a quem?\" para achar os complementos.",
+  "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+ },
+ "ramos": [
+  {
+   "id": "lp-5-3-r1",
+   "t": "Sujeito",
+   "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8",
+   "cor": 1,
+   "conceito": "Termo com que o verbo concorda; pode vir posposto ou em forma de oração.",
+   "x": {
+    "e": "O sujeito é o termo com que o verbo concorda, e pode vir depois do verbo ou ter forma de oração. Classifica-se em simples (1 núcleo), composto (mais de 1), indeterminado e oculto; há ainda orações sem sujeito. A banca cobra sobretudo o núcleo escondido por termos intercalados, o sujeito posposto e o sujeito oracional.",
+    "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r1.1",
+     "t": "Como achar o sujeito",
+     "src": "LF Reta Final LP, bloco 5, resumo",
+     "conceito": "Ache o verbo e pergunte \"quem/o que?\"; confirme pela concordância.",
+     "x": {
+      "e": "Encontre o verbo e pergunte \"quem?\" ou \"o que?\" a ele; o termo que responde e com o qual o verbo concorda é o sujeito. Não se guie pela posição nem pelo termo mais próximo do verbo.",
+      "src": "LF Reta Final LP, bloco 5, resumo"
+     },
+     "f": [
+      {
+       "id": "lp-5-3-r1.1.1",
+       "t": "Sujeito posposto",
+       "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, item 1050",
+       "conceito": "O sujeito pode vir depois do verbo.",
+       "x": {
+        "e": "O sujeito pode vir depois do verbo: em \"À expiação deve suceder um castigo\" e em \"surgiu a necessidade de espaços\", o termo posposto é sujeito, não complemento.",
+        "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, item 1050"
+       }
+      },
+      {
+       "id": "lp-5-3-r1.1.2",
+       "t": "Núcleo × termo intercalado",
+       "src": "LF Reta Final LP, bloco 5, item 128",
+       "conceito": "Termo intercalado entre vírgulas não é o núcleo do sujeito.",
+       "x": {
+        "e": "Em \"a incorporação de tecnologias digitais avançadas, entre elas, a inteligência artificial (IA), deixou...\", o núcleo é \"incorporação\"; a IA é só termo intercalado que exemplifica.",
+        "src": "LF Reta Final LP, bloco 5, item 128"
+       }
+      },
+      {
+       "id": "lp-5-3-r1.1.3",
+       "t": "Concordância como teste",
+       "src": "LF Revisão Final LP, bloco 5, item 1053",
+       "conceito": "O verbo precisa concordar com o termo apontado como sujeito.",
+       "x": {
+        "e": "Em \"Santa Maria, mãe de Deus, rogai por nós\", \"rogai\" está na 2ª pessoa do plural (vós): \"Santa Maria\" não pode ser o sujeito dessa forma verbal.",
+        "src": "LF Revisão Final LP, bloco 5, item 1053"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-3-r1.2",
+     "t": "Simples, composto, indeterminado e oculto",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Sujeito: 1 núcleo, mais de 1, indeterminado ou implícito na desinência.",
+     "x": {
+      "e": "Simples tem 1 núcleo; composto, mais de 1. Indeterminado aparece com verbo na 3ª pessoa do plural (Dizem que ele morreu) ou com VI/VTI + se (Vive-se bem aqui; Gosta-se de cães na China). Oculto, ou desinencial, vem implícito na terminação do verbo: Estudamos hoje (nós).",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-3-r1.3",
+     "t": "Oração sem sujeito",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Fenômenos da natureza e haver/fazer/estar impessoais não têm sujeito.",
+     "x": {
+      "e": "Não têm sujeito os verbos de fenômenos da natureza (Choveu ontem; Anoiteceu) e estar, fazer e haver impessoais com sentido de tempo ou estado (Faz frio em Corumbá). O haver impessoal fica sempre no singular e \"contamina\" o auxiliar: Deve haver mil pessoas aqui.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-3-r1.4",
+     "t": "Sujeito em forma de oração",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, item 1072",
+     "conceito": "Uma oração inteira pode ser o sujeito do verbo.",
+     "x": {
+      "e": "O sujeito pode ser oração reduzida (Estudar é importante) ou desenvolvida (Foi necessário que se estudasse mais). Em \"sempre existe quem começa a gargalhar\", a oração com \"quem\" é o sujeito de \"existe\", e \"quem\" é sujeito de \"começa\".",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, item 1072"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r2",
+   "t": "Predicativos",
+   "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8",
+   "cor": 2,
+   "conceito": "Predicativo atribui qualidade ao sujeito ou ao objeto.",
+   "x": {
+    "e": "O predicativo atribui estado, qualidade ou característica ao sujeito ou ao objeto. Com verbo de ligação, forma predicado nominal (A linha é óbvia); com verbo de ação, predicado verbo-nominal (gritam aterrorizados). O predicativo do objeto aparece com verbos como considerar, julgar, tornar, chamar. A banca confunde predicativo com adjunto adverbial e com adjunto adnominal.",
+    "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r2.1",
+     "t": "Predicativo do sujeito com verbo de ligação",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1036 e 1037",
+     "conceito": "Com ser, tornar-se, parecer, o adjetivo qualifica o sujeito.",
+     "x": {
+      "e": "Com verbo de ligação o predicativo qualifica o sujeito: Fulana é bonita; Ele tornou-se chefe; essas relações não são tão simples. Em \"as cartilhas as fazem parecer [simples]\", \"parecer\" é de ligação, não intransitivo.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1036 e 1037"
+     }
+    },
+    {
+     "id": "lp-5-3-r2.2",
+     "t": "Predicativo com verbo de ação",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 138; LF Revisão Final LP, bloco 5, item 1071",
+     "conceito": "Adjetivo que qualifica o sujeito de verbo de ação é predicativo, não adjunto adverbial.",
+     "x": {
+      "e": "Com verbo intransitivo, o adjetivo que qualifica o sujeito é predicativo (predicado verbo-nominal): João saiu contente; chimpanzés gritam aterrorizados; o avô ordenava, fanhoso e lento, medidas vãs. Não é adjunto adverbial de modo.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 138; LF Revisão Final LP, bloco 5, item 1071"
+     }
+    },
+    {
+     "id": "lp-5-3-r2.3",
+     "t": "Predicativo do objeto",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 139",
+     "conceito": "Atribui característica ao complemento verbal.",
+     "x": {
+      "e": "Atribui característica ao complemento verbal: Considerei o réu culpado (predicativo do OD); Chamei ao médico de mentiroso (predicativo do OI). Também em \"a natureza fez iguais a todos\" e \"uma formação que o torne isento de preconceitos\".",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 139"
+     }
+    },
+    {
+     "id": "lp-5-3-r2.4",
+     "t": "Predicativo × adjunto adnominal",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, itens 1039 e 1057",
+     "conceito": "Adjetivo dentro da expressão nominal é adjunto; o ligado pelo verbo é predicativo.",
+     "x": {
+      "e": "Adjetivo que só caracteriza o núcleo dentro da expressão é adjunto adnominal (processo longo e complexo; progresso mecânico). O que atribui qualidade por meio do verbo é predicativo (tornar a vida segura e agradável).",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, itens 1039 e 1057"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r3",
+   "t": "Objetos e transitividade",
+   "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8",
+   "cor": 3,
+   "conceito": "OD completa o verbo sem preposição obrigatória; OI, com preposição exigida pelo verbo.",
+   "x": {
+    "e": "O objeto direto completa verbo transitivo direto sem preposição obrigatória; o objeto indireto completa verbo transitivo indireto com a preposição que ele exige (a, de, em, para, com). Ambos podem ter forma de nome, pronome ou oração e podem vir pleonásticos. Armadilhas: OD preposicionado, \"a\" artigo × preposição e complemento confundido com adjunto adverbial.",
+    "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r3.1",
+     "t": "Objeto direto",
+     "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8",
+     "conceito": "Completa verbo transitivo direto, sem preposição obrigatória.",
+     "x": {
+      "e": "Pode ser nome (Não vimos a cena), pronome (Ele nos deixou aqui) ou oração (Espero que estudem). Pergunte ao verbo \"o quê?\": em \"forneceram o modelo obrigatório\", o modelo é objeto direto.",
+      "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+     },
+     "f": [
+      {
+       "id": "lp-5-3-r3.1.1",
+       "t": "OD preposicionado",
+       "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 139",
+       "conceito": "Preposição não exigida pelo verbo não faz do termo objeto indireto.",
+       "x": {
+        "e": "Amava a Deus; Deixei a quem me magoava; fez iguais a todos. O pronome \"quem\" e os oblíquos tônicos são casos de OD preposicionado.",
+        "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 139"
+       }
+      },
+      {
+       "id": "lp-5-3-r3.1.2",
+       "t": "OD pleonástico",
+       "src": "Estratégia, Bizu LP, cap. 8",
+       "conceito": "O objeto é repetido por um pronome.",
+       "x": {
+        "e": "O objeto aparece antecipado e é retomado por pronome: As frutas, já as comprei.",
+        "src": "Estratégia, Bizu LP, cap. 8"
+       }
+      },
+      {
+       "id": "lp-5-3-r3.1.3",
+       "t": "Haver = existir: objeto direto",
+       "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, item 137",
+       "conceito": "Haver impessoal não tem sujeito; o termo é OD.",
+       "x": {
+        "e": "Haver no sentido de existir é impessoal e tem objeto direto: em \"nada há que possa atingir...\", \"nada\" é o núcleo do complemento de \"há\".",
+        "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, item 137"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-3-r3.2",
+     "t": "Objeto indireto",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, item 1044",
+     "conceito": "Complemento verbal com a preposição exigida pelo verbo.",
+     "x": {
+      "e": "Complemento verbal com preposição (a, de, em, para, com): Gosto de comida; Concordo com o policial; Ela obedeceu-lhe; Ao pastor, não lhe dei nenhum dinheiro (pleonástico). Em \"Quem escapa a um perigo ama a vida\", \"a um perigo\" é OI, e \"a vida\", OD.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, item 1044"
+     }
+    },
+    {
+     "id": "lp-5-3-r3.3",
+     "t": "Complemento × adjunto adverbial",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, itens 1042 e 1064",
+     "conceito": "Termo exigido pelo verbo é complemento, mesmo que nomeie lugar.",
+     "x": {
+      "e": "Termo exigido pelo verbo é complemento, ainda que indique lugar: em \"divisamos os vales e o céu\", são objetos diretos; em \"resultou em um grande número de mortos\", objeto indireto, que não pode ser isolado por vírgulas.",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, itens 1042 e 1064"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r4",
+   "t": "Vozes verbais e agente da passiva",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 4,
+   "conceito": "Na passiva, o OD da ativa vira sujeito paciente e o sujeito vira agente.",
+   "x": {
+    "e": "Na passiva analítica (ser + particípio), o objeto direto da ativa vira sujeito paciente e o sujeito da ativa vira agente da passiva. Na sintética (VTD ou VTDI + se), o termo com \"cara\" de objeto direto é sujeito. Não há passiva com VTI, VI, VL nem com verbos de sentido passivo; com \"se\", eles indicam sujeito indeterminado.",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r4.1",
+     "t": "Passiva analítica",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Ser + particípio: OD da ativa vira sujeito paciente.",
+     "x": {
+      "e": "Forma-se com ser + particípio. Na conversão da ativa, o sujeito vira agente da passiva e o objeto direto vira sujeito paciente; por isso a passiva depende de haver OD na ativa.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-3-r4.2",
+     "t": "Passiva sintética e sujeito paciente",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 136",
+     "conceito": "VTD + se: o termo que parece OD é sujeito.",
+     "x": {
+      "e": "Com VTD ou VTDI + se, na passiva não há mais o objeto direto da ativa: ele vira sujeito. O termo tem \"cara\" de objeto direto, mas o verbo concorda com ele.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 136"
+     },
+     "f": [
+      {
+       "id": "lp-5-3-r4.2.1",
+       "t": "Sujeito paciente com cara de OD",
+       "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, item 1055",
+       "conceito": "O termo ou a oração após verbo + se é sujeito paciente.",
+       "x": {
+        "e": "Não se espera novo concurso em 2025 (sujeito paciente); estima-se que tenham sido gastos... (oração subjetiva); em que se impõe a impossibilidade (sujeito).",
+        "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, item 1055"
+       }
+      },
+      {
+       "id": "lp-5-3-r4.2.2",
+       "t": "Sintética ↔ analítica",
+       "src": "LF Revisão Final LP, bloco 5, item 1011",
+       "conceito": "A passiva sintética equivale à analítica.",
+       "x": {
+        "e": "\"O que se lhes não deve\" equivale a \"o que não lhes é devido\": o \"se\" apassivador corresponde a ser + particípio.",
+        "src": "LF Revisão Final LP, bloco 5, item 1011"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-3-r4.3",
+     "t": "Agente da passiva",
+     "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8",
+     "conceito": "Quem pratica a ação na voz passiva.",
+     "x": {
+      "e": "É quem pratica a ação na passiva (seja compreendido por cidadãos; era feita pela CASAL). Pode vir com \"de\" e geralmente é omitido na sintética, para enfatizar o sujeito paciente ou esconder a autoria. Não confunda com objeto indireto nem com complemento nominal.",
+      "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-3-r4.4",
+     "t": "Verbos sem passiva",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "VTI, VI, VL e verbos de sentido passivo não têm voz passiva.",
+     "x": {
+      "e": "Não há passiva com VTI, VI, VL nem com verbos de sentido passivo (levar, ganhar, receber, sofrer, ter, haver impessoal). Com \"se\", geralmente indicam sujeito indeterminado.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-3-r4.5",
+     "t": "Funções do \"se\"",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "O \"se\" pode ser apassivador, indeterminador, conjunção, reflexivo, recíproco, parte do verbo ou expletivo.",
+     "x": {
+      "e": "Pronome apassivador (Vendem-se casas); índice de indeterminação (Vive-se bem aqui); conjunção integrante (Não quero saber se ele nasceu pobre) ou condicional (Se eu posso, todos podem); reflexivo e recíproco, com função de objeto direto; parte integrante do verbo pronominal (candidatar-se) e partícula expletiva (Foi-se embora).",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r5",
+   "t": "Complemento nominal × adjunto adnominal",
+   "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8",
+   "cor": 5,
+   "conceito": "CN completa um nome com sentido passivo; adjunto adnominal caracteriza com sentido ativo, posse ou qualidade.",
+   "x": {
+    "e": "O complemento nominal é termo preposicionado que completa substantivo, adjetivo ou advérbio de sentido incompleto, com sentido passivo (é alvo). O adjunto adnominal caracteriza o nome, com sentido ativo, de posse ou de qualidade. O CN parece objeto indireto, mas não completa verbo.",
+    "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r5.1",
+     "t": "Complemento nominal",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+     "conceito": "Termo preposicionado que completa nome com transitividade.",
+     "x": {
+      "e": "Termo preposicionado ligado a nome (substantivo, adjetivo, advérbio) que possui transitividade. Tem sentido passivo: o termo é alvo da ação expressa pelo nome.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+     },
+     "f": [
+      {
+       "id": "lp-5-3-r5.1.1",
+       "t": "CN de substantivo",
+       "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 142; LF Revisão Final LP, bloco 5, item 1041",
+       "conceito": "O termo sofre a ação indicada pelo substantivo.",
+       "x": {
+        "e": "A construção de sua nova sede (a sede é construída); a restituição do alheio (o alheio é restituído); o cumprimento da promessa de construção da escola.",
+        "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 142; LF Revisão Final LP, bloco 5, item 1041"
+       }
+      },
+      {
+       "id": "lp-5-3-r5.1.2",
+       "t": "CN de adjetivo e advérbio",
+       "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1059 e 1060",
+       "conceito": "Adjetivos e advérbios também pedem complemento.",
+       "x": {
+        "e": "Necessária ao bom desenvolvimento (adjetivo); Fique longe da multidão (advérbio); responsáveis pela distribuição de água; diferentemente da desinformação.",
+        "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1059 e 1060"
+       }
+      },
+      {
+       "id": "lp-5-3-r5.1.3",
+       "t": "CN oracional",
+       "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+       "conceito": "O complemento do nome pode ser oração.",
+       "x": {
+        "e": "Ele tinha a necessidade de chamar a atenção; a conclusão de que pessoas felizes...: são complementos nominais em forma de oração.",
+        "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-3-r5.2",
+     "t": "Adjunto adnominal",
+     "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8",
+     "conceito": "Caracteriza o nome: quantidade, qualidade, posse.",
+     "x": {
+      "e": "Fica junto ao nome e lhe atribui característica, como quantidade, qualidade ou posse: bioma brasileiro, Lei do Voluntariado, processo longo e complexo.",
+      "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-3-r5.3",
+     "t": "Como distinguir CN, adjunto e OI",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, item 141; LF Revisão Final LP, bloco 5, item 1068",
+     "conceito": "Teste o sentido passivo e veja quem exige a preposição.",
+     "x": {
+      "e": "Teste o sentido passivo: se o termo é alvo da ação do nome, é CN; se é agente, dono ou qualidade, é adjunto. Veja também quem exige a preposição: \"À pergunta\" completa \"resposta\", e \"de significado\" completa o verbo \"impregnar\", não o nome \"universo\".",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, item 141; LF Revisão Final LP, bloco 5, item 1068"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r6",
+   "t": "Adjunto adverbial",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 1,
+   "conceito": "Exprime circunstância e liga-se ao verbo, ao adjetivo ou ao advérbio.",
+   "x": {
+    "e": "O adjunto adverbial traz circunstância de tempo, modo, causa, meio, lugar, instrumento, motivo, oposição... Em forma de oração, origina as subordinadas adverbiais. A banca cobra a circunstância exata (tempo × causa; concessão) e o termo a que o adjunto se liga.",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r6.1",
+     "t": "Circunstâncias",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1015 e 1047",
+     "conceito": "Classifique pela pergunta que o termo responde.",
+     "x": {
+      "e": "Ele morreu por amor (motivo), de fome (causa), ontem (tempo), aqui (lugar). \"Nos primeiros meses após perder a língua\" indica tempo, não causa; \"Mesmo com esses avanços\" indica concessão.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1015 e 1047"
+     }
+    },
+    {
+     "id": "lp-5-3-r6.2",
+     "t": "A que termo se liga",
+     "src": "LF Revisão Final LP, bloco 5, itens 1020, 1069 e 1070",
+     "conceito": "Localize a palavra modificada antes de classificar.",
+     "x": {
+      "e": "\"Plenamente\" modifica o verbo \"aproveitar\"; \"digitalmente\", o adjetivo \"qualificada\". Em \"conhecimento produzido em nossos centros\", o lugar liga-se a \"produzido\"; em \"antes localizada que distribuída\", \"antes\" liga-se a \"localizada\".",
+      "src": "LF Revisão Final LP, bloco 5, itens 1020, 1069 e 1070"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r7",
+   "t": "Aposto",
+   "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, itens 144 e 145",
+   "cor": 2,
+   "conceito": "Explica, especifica, enumera ou resume um termo.",
+   "x": {
+    "e": "O aposto explica, especifica, enumera ou resume um termo. O explicativo vem isolado por vírgula ou travessão (Menés, o mais antigo faraó); o especificativo se liga diretamente ao nome (os biomas amazônia e cerrado). O resumitivo retoma em uma expressão o que se disse antes.",
+    "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, itens 144 e 145"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r7.1",
+     "t": "Aposto explicativo",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, itens 1046 e 1052",
+     "conceito": "Expressão isolada que esclarece o termo anterior.",
+     "x": {
+      "e": "Menés, o mais antigo faraó da história; Santa Maria, mãe de Deus; políticas de ações afirmativas, fruto de muitas lutas; cargos de direção, os mais elevados na hierarquia.",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, itens 1046 e 1052"
+     }
+    },
+    {
+     "id": "lp-5-3-r7.2",
+     "t": "Aposto resumitivo",
+     "src": "LF Reta Final LP, bloco 5, item 145",
+     "conceito": "Expressão que resume o que se disse antes.",
+     "x": {
+      "e": "Retoma e resume o que vem antes: sua pressão sanguínea cai, presumivelmente uma reação que minimizaria uma perda adicional de sangue.",
+      "src": "LF Reta Final LP, bloco 5, item 145"
+     }
+    },
+    {
+     "id": "lp-5-3-r7.3",
+     "t": "Aposto especificativo",
+     "src": "LF Reta Final LP, bloco 5, resumo",
+     "conceito": "Especifica o nome sem vírgula.",
+     "x": {
+      "e": "Liga-se diretamente ao nome e o especifica: os biomas amazônia e cerrado.",
+      "src": "LF Reta Final LP, bloco 5, resumo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r8",
+   "t": "Período composto por subordinação",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1010, 1045 e 1048",
+   "cor": 3,
+   "conceito": "Oração subordinada exerce função sintática na principal.",
+   "x": {
+    "e": "No período composto por subordinação, uma oração exerce função sintática (sujeito, complemento, adjunto) em outra, a principal. As subordinadas são substantivas, adjetivas ou adverbiais. Período com um só verbo é simples e não tem subordinada.",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1010, 1045 e 1048"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r8.1",
+     "t": "Reconhecer a subordinação",
+     "src": "LF Revisão Final LP, bloco 5, item 1045",
+     "conceito": "Uma oração funciona como termo de outra.",
+     "x": {
+      "e": "Em \"Quem escapa a um perigo ama a vida com outra intensidade\", a oração com \"quem\" é sujeito de \"ama\": o período é composto por subordinação.",
+      "src": "LF Revisão Final LP, bloco 5, item 1045"
+     }
+    },
+    {
+     "id": "lp-5-3-r8.2",
+     "t": "Oração principal",
+     "src": "LF Revisão Final LP, bloco 5, item 1010",
+     "conceito": "A oração da qual a subordinada depende.",
+     "x": {
+      "e": "Em \"ela tanto mais me incomoda quanto menos reclama\", \"tanto mais me incomoda\" é a principal, e \"quanto menos reclama\", a subordinada.",
+      "src": "LF Revisão Final LP, bloco 5, item 1010"
+     }
+    },
+    {
+     "id": "lp-5-3-r8.3",
+     "t": "Período simples",
+     "src": "LF Revisão Final LP, bloco 5, item 1048",
+     "conceito": "Um só verbo: oração absoluta, sem subordinada.",
+     "x": {
+      "e": "\"Em si mesmas, as experiências humanas não são superiores às dos lobos\" tem um só verbo: oração absoluta. A ideia de comparação, aí, não forma oração comparativa.",
+      "src": "LF Revisão Final LP, bloco 5, item 1048"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r9",
+   "t": "Orações substantivas",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 4,
+   "conceito": "Introduzidas por conjunção integrante, trocáveis por \"isto\", com função de substantivo.",
+   "x": {
+    "e": "As substantivas são introduzidas por conjunção integrante (que, se), podem ser substituídas por \"isto\" e exercem função típica de substantivo: sujeito, objeto direto, objeto indireto, complemento nominal. Podem vir reduzidas de infinitivo. A banca troca subjetiva por objetiva e por \"complemento do adjetivo\".",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r9.1",
+     "t": "Reconhecimento",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Conjunção integrante + troca por \"isto\".",
+     "x": {
+      "e": "Introduzidas por conjunção integrante e substituíveis por \"isto\": Quero que você se exploda (quero isto); Não quero saber se ele nasceu pobre (não quero saber isto).",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-3-r9.2",
+     "t": "Subjetiva",
+     "src": "LF Reta Final LP, bloco 5, resumo",
+     "conceito": "Funciona como sujeito; aparece com é preciso, é necessário, estima-se, sabe-se, convém.",
+     "x": {
+      "e": "Funciona como sujeito e aparece com é preciso, é necessário, estima-se, sabe-se, convém: é necessário desenvolver ferramentas; É importante não confundir a língua com o discurso.",
+      "src": "LF Reta Final LP, bloco 5, resumo"
+     },
+     "f": [
+      {
+       "id": "lp-5-3-r9.2.1",
+       "t": "Subjetiva × complemento do adjetivo",
+       "src": "LF Reta Final LP, bloco 5, item 135",
+       "conceito": "\"É necessário + infinitivo\": a oração é sujeito.",
+       "x": {
+        "e": "Em \"é necessário desenvolver ferramentas\", a oração é sujeito de \"é necessário\" (subjetiva), e não complemento do adjetivo.",
+        "src": "LF Reta Final LP, bloco 5, item 135"
+       }
+      },
+      {
+       "id": "lp-5-3-r9.2.2",
+       "t": "Subjetiva × objeto direto na passiva",
+       "src": "LF Reta Final LP, bloco 5, item 136",
+       "conceito": "Com estima-se, a oração é sujeito, não OD.",
+       "x": {
+        "e": "\"Estima-se\" é passiva sintética (= é estimado): a oração \"que tenham sido gastos...\" é sujeito desse verbo, não objeto direto.",
+        "src": "LF Reta Final LP, bloco 5, item 136"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-3-r9.3",
+     "t": "Objetiva direta",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, item 1063",
+     "conceito": "Funciona como OD; troca por isto.",
+     "x": {
+      "e": "Completa verbo transitivo direto: sabemos que diferem profundamente; Espero que estudem; estudos sugerem que a presença de policiais negras aumenta a confiança.",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, item 1063"
+     }
+    },
+    {
+     "id": "lp-5-3-r9.4",
+     "t": "Objetiva indireta",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Completa VTI; a preposição pode ser suprimida.",
+     "x": {
+      "e": "Completa verbo transitivo indireto: Duvidava (de) que ele fosse passar. Essa preposição pode ser suprimida.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-3-r9.5",
+     "t": "Completiva nominal",
+     "src": "LF Reta Final LP, bloco 5, resumo",
+     "conceito": "Oração que completa um nome.",
+     "x": {
+      "e": "Completa um nome: a conclusão de que pessoas felizes...; a necessidade de chamar a atenção.",
+      "src": "LF Reta Final LP, bloco 5, resumo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r10",
+   "t": "Orações adjetivas",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 5,
+   "conceito": "Introduzidas por pronome relativo; modificam o antecedente.",
+   "x": {
+    "e": "As adjetivas são introduzidas por pronome relativo, que retoma um substantivo antecedente, e têm papel de adjetivo. A restritiva vem sem vírgula e limita o antecedente; a explicativa vem entre vírgulas e acrescenta informação sobre todo ele. Cuidado com o \"que\" expletivo e com o \"que\" integrante.",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r10.1",
+     "t": "Relativo e antecedente",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 149",
+     "conceito": "O relativo retoma o nome e equivale a \"o qual\".",
+     "x": {
+      "e": "O pronome relativo retoma o antecedente e pode ser trocado por \"o qual\": \"uma população que buscará fazer a sua própria poupança\" (que = a qual).",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, item 149"
+     }
+    },
+    {
+     "id": "lp-5-3-r10.2",
+     "t": "Restritiva",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, itens 147 e 148",
+     "conceito": "Sem vírgula; limita o sentido do antecedente.",
+     "x": {
+      "e": "Sem vírgula, limita o antecedente: as ilhas que estão mais nítidas (só essas); ferramentas avançadas que informem sistemas de alerta; um agente passivo que utilizará modelos de outros países.",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, itens 147 e 148"
+     }
+    },
+    {
+     "id": "lp-5-3-r10.3",
+     "t": "Explicativa",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, item 1054",
+     "conceito": "Entre vírgulas; vale para todo o antecedente.",
+     "x": {
+      "e": "Entre vírgulas, acrescenta informação sobre todo o antecedente: a geração Z, que abrange jovens...; a concentração de renda e da propriedade da terra, que não se reduziu desde 1930.",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Revisão Final LP, bloco 5, item 1054"
+     }
+    },
+    {
+     "id": "lp-5-3-r10.4",
+     "t": "Adjetiva × substantiva e CN",
+     "src": "LF Reta Final LP, bloco 5, item 149; LF Revisão Final LP, bloco 5, item 1058",
+     "conceito": "\"Que\" relativo forma adjetiva, não completiva nem CN.",
+     "x": {
+      "e": "Se o \"que\" retoma um nome, a oração é adjetiva: \"o momento que as viu nascer\" não é complemento nominal, e \"que buscará fazer...\" não é substantiva.",
+      "src": "LF Reta Final LP, bloco 5, item 149; LF Revisão Final LP, bloco 5, item 1058"
+     }
+    },
+    {
+     "id": "lp-5-3-r10.5",
+     "t": "\"Que\" expletivo: ser + que",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, item 1027",
+     "conceito": "Em \"ser + que\", o \"que\" só realça; não há adjetiva.",
+     "x": {
+      "e": "Fui eu que te sustentei: \"ser + que\" é partícula de realce. Em \"foi nesse período que os povos passaram a...\", não há oração adjetiva.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, item 1027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r11",
+   "t": "Orações adverbiais",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 1,
+   "conceito": "Introduzidas por conjunção adverbial; exprimem circunstância.",
+   "x": {
+    "e": "As adverbiais são introduzidas por conjunções subordinativas e exprimem circunstância: causa, condição, concessão, finalidade, tempo, conformidade, consequência, proporção, comparação. Os pontos mais cobrados são \"desde que\" condicional, \"para + infinitivo\" e a distinção entre os tipos.",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r11.1",
+     "t": "Tipos de circunstância",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+     "conceito": "Causa, condição, concessão, finalidade, tempo, conformidade, consequência, proporção, comparação.",
+     "x": {
+      "e": "Ele morreu assim que chegou (tempo); porque estava doente (causa). Lista: finais, temporais, proporcionais, causais, consecutivas, conformativas, comparativas, concessivas, condicionais.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+     }
+    },
+    {
+     "id": "lp-5-3-r11.2",
+     "t": "Condicionais",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, itens 150 e 151",
+     "conceito": "\"Desde que\" + subjuntivo e \"se\" indicam condição.",
+     "x": {
+      "e": "\"Desde que\" com subjuntivo é condicional (= contanto que), não temporal nem concessivo: Desde que não seja um satélite natural. O \"se\" também: se a pudermos apreciar...; Se eu posso, todos podem.",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, itens 150 e 151"
+     }
+    },
+    {
+     "id": "lp-5-3-r11.3",
+     "t": "Finais",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+     "conceito": "Para que, a fim de que; para + infinitivo ligado ao verbo.",
+     "x": {
+      "e": "Estudo para que meu filho tenha uma vida melhor; a fim de que. \"Para + infinitivo\" ligado ao verbo (agirem para assegurar) é final; ligado a substantivo (medidas para garantir), caracteriza o nome.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+     }
+    },
+    {
+     "id": "lp-5-3-r11.4",
+     "t": "Proporcionais, comparativas e consecutivas",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1010 e 1043",
+     "conceito": "Proporção, comparação e consequência.",
+     "x": {
+      "e": "Proporcional: tanto mais me incomoda quanto menos reclama. Comparativa: Estudo mais (do) que você; o mar, como uma toalha elástica [se dilata]. Consecutiva: Bebi tanto que passei mal.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1010 e 1043"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-3-r12",
+   "t": "Orações reduzidas",
+   "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8",
+   "cor": 2,
+   "conceito": "Sem conectivo, com verbo no infinitivo, gerúndio ou particípio.",
+   "x": {
+    "e": "As reduzidas não têm conectivo e trazem o verbo no infinitivo, no gerúndio ou no particípio; exercem as mesmas funções das desenvolvidas. A reduzida de gerúndio herda o sujeito do termo de que depende pelo sentido, e seu valor circunstancial se descobre pela troca por uma conjunção.",
+    "src": "LF Reta Final LP, bloco 5, resumo; Estratégia, Bizu LP, cap. 8"
+   },
+   "f": [
+    {
+     "id": "lp-5-3-r12.1",
+     "t": "Reduzida de infinitivo",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1038 e 1066",
+     "conceito": "Infinitivo como sujeito ou complemento.",
+     "x": {
+      "e": "Estudar é importante (sujeito); \"Conhecer o funcionamento da escrita\" é sujeito de \"significa\", e \"perceber as relações\", seu complemento; É importante não confundir... (subjetiva).",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1038 e 1066"
+     }
+    },
+    {
+     "id": "lp-5-3-r12.2",
+     "t": "Gerúndio herda o sujeito",
+     "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, itens 131 e 132",
+     "conceito": "O sujeito do gerúndio é o termo de que ele depende pelo sentido.",
+     "x": {
+      "e": "Em \"Estudando como não cientistas ordenam a vida, criando taxonomias populares\", quem cria são os não cientistas. Em \"um humano pode escrever um poema [...], enriquecendo com isso o sistema\", o sujeito é \"um humano\".",
+      "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, itens 131 e 132"
+     }
+    },
+    {
+     "id": "lp-5-3-r12.3",
+     "t": "Valor circunstancial do gerúndio",
+     "src": "LF Revisão Final LP, bloco 5, item 1067",
+     "conceito": "Teste a troca por \"como\", \"embora\", \"se\".",
+     "x": {
+      "e": "\"Não sendo um servo, eu resolvo parar de trabalhar\" equivale a \"como não sou um servo\": valor de causa, não de concessão.",
+      "src": "LF Revisão Final LP, bloco 5, item 1067"
+     }
+    }
+   ]
+  }
+ ],
+ "fontesCentral": {
+  "LP-lp-5-3-central-ia-2026-12-11": {}
+ }
+}

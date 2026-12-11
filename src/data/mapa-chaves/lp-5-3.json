@@ -1,0 +1,612 @@
+{
+ "topico": "lp-5-3",
+ "versao": "2026-12-11",
+ "nos": {
+  "0": {
+   "t": "Relações de subordinação entre orações e entre termos da oração",
+   "prime": "outro de que depende",
+   "chaves": [
+    "complementos verbais e nominais",
+    "substantivas, adjetivas e adverbiais",
+    "desenvolvidas ou reduzidas",
+    "encontrando o verbo"
+   ]
+  },
+  "0.0": {
+   "t": "Sujeito",
+   "prime": "termo com que o verbo concorda",
+   "chaves": [
+    "depois do verbo",
+    "forma de oração",
+    "indeterminado e oculto",
+    "orações sem sujeito",
+    "núcleo escondido"
+   ]
+  },
+  "0.0.0": {
+   "t": "Como achar o sujeito",
+   "prime": "o termo que responde",
+   "chaves": [
+    "Encontre o verbo",
+    "concorda",
+    "termo mais próximo"
+   ]
+  },
+  "0.0.0.0": {
+   "t": "Sujeito posposto",
+   "prime": "O sujeito pode vir depois do verbo",
+   "chaves": [
+    "À expiação deve suceder",
+    "não complemento"
+   ]
+  },
+  "0.0.0.1": {
+   "t": "Núcleo × termo intercalado",
+   "prime": "o núcleo é \"incorporação\"",
+   "chaves": [
+    "entre elas",
+    "termo intercalado"
+   ]
+  },
+  "0.0.0.2": {
+   "t": "Concordância como teste",
+   "prime": "2ª pessoa do plural (vós)",
+   "chaves": [
+    "rogai por nós",
+    "não pode ser"
+   ]
+  },
+  "0.0.1": {
+   "t": "Simples, composto, indeterminado e oculto",
+   "prime": "Simples tem 1 núcleo",
+   "chaves": [
+    "mais de 1",
+    "3ª pessoa do plural",
+    "VI/VTI + se",
+    "terminação do verbo"
+   ]
+  },
+  "0.0.2": {
+   "t": "Oração sem sujeito",
+   "prime": "Não têm sujeito",
+   "chaves": [
+    "fenômenos da natureza",
+    "impessoais",
+    "sempre no singular",
+    "\"contamina\" o auxiliar"
+   ]
+  },
+  "0.0.3": {
+   "t": "Sujeito em forma de oração",
+   "prime": "O sujeito pode ser oração",
+   "chaves": [
+    "reduzida",
+    "desenvolvida",
+    "sujeito de \"existe\"",
+    "sujeito de \"começa\""
+   ]
+  },
+  "0.1": {
+   "t": "Predicativos",
+   "prime": "atribui estado, qualidade ou característica",
+   "chaves": [
+    "verbo de ligação",
+    "predicado verbo-nominal",
+    "predicativo do objeto",
+    "adjunto adverbial"
+   ]
+  },
+  "0.1.0": {
+   "t": "Predicativo do sujeito com verbo de ligação",
+   "prime": "o predicativo qualifica o sujeito",
+   "chaves": [
+    "Ele tornou-se chefe",
+    "não são tão simples",
+    "não intransitivo"
+   ]
+  },
+  "0.1.1": {
+   "t": "Predicativo com verbo de ação",
+   "prime": "Com verbo intransitivo",
+   "chaves": [
+    "predicado verbo-nominal",
+    "João saiu contente",
+    "fanhoso e lento",
+    "adjunto adverbial de modo"
+   ]
+  },
+  "0.1.2": {
+   "t": "Predicativo do objeto",
+   "prime": "Atribui característica ao complemento verbal",
+   "chaves": [
+    "Considerei o réu culpado",
+    "de mentiroso",
+    "fez iguais a todos",
+    "o torne isento"
+   ]
+  },
+  "0.1.3": {
+   "t": "Predicativo × adjunto adnominal",
+   "prime": "só caracteriza o núcleo",
+   "chaves": [
+    "adjunto adnominal",
+    "progresso mecânico",
+    "por meio do verbo"
+   ]
+  },
+  "0.2": {
+   "t": "Objetos e transitividade",
+   "prime": "verbo transitivo direto",
+   "chaves": [
+    "sem preposição obrigatória",
+    "preposição que ele exige",
+    "pleonásticos",
+    "OD preposicionado"
+   ]
+  },
+  "0.2.0": {
+   "t": "Objeto direto",
+   "prime": "Pergunte ao verbo \"o quê?\"",
+   "chaves": [
+    "Ele nos deixou aqui",
+    "Espero que estudem",
+    "forneceram o modelo"
+   ]
+  },
+  "0.2.0.0": {
+   "t": "OD preposicionado",
+   "prime": "casos de OD preposicionado",
+   "chaves": [
+    "Amava a Deus",
+    "fez iguais a todos"
+   ]
+  },
+  "0.2.0.1": {
+   "t": "OD pleonástico",
+   "prime": "retomado por pronome",
+   "chaves": [
+    "antecipado",
+    "já as comprei"
+   ]
+  },
+  "0.2.0.2": {
+   "t": "Haver = existir: objeto direto",
+   "prime": "impessoal e tem objeto direto",
+   "chaves": [
+    "nada há",
+    "núcleo do complemento"
+   ]
+  },
+  "0.2.1": {
+   "t": "Objeto indireto",
+   "prime": "Complemento verbal com preposição",
+   "chaves": [
+    "Concordo com o policial",
+    "pleonástico",
+    "\"a um perigo\""
+   ]
+  },
+  "0.2.2": {
+   "t": "Complemento × adjunto adverbial",
+   "prime": "Termo exigido pelo verbo é complemento",
+   "chaves": [
+    "divisamos os vales",
+    "objetos diretos",
+    "resultou em",
+    "isolado por vírgulas"
+   ]
+  },
+  "0.3": {
+   "t": "Vozes verbais e agente da passiva",
+   "prime": "vira sujeito paciente",
+   "chaves": [
+    "ser + particípio",
+    "agente da passiva",
+    "VTDI + se",
+    "sujeito indeterminado"
+   ]
+  },
+  "0.3.0": {
+   "t": "Passiva analítica",
+   "prime": "Forma-se com ser + particípio",
+   "chaves": [
+    "agente da passiva",
+    "sujeito paciente",
+    "haver OD na ativa"
+   ]
+  },
+  "0.3.1": {
+   "t": "Passiva sintética e sujeito paciente",
+   "prime": "na passiva não há mais",
+   "chaves": [
+    "VTDI + se",
+    "ele vira sujeito",
+    "o verbo concorda"
+   ]
+  },
+  "0.3.1.0": {
+   "t": "Sujeito paciente com cara de OD",
+   "prime": "sujeito paciente",
+   "chaves": [
+    "novo concurso",
+    "oração subjetiva"
+   ]
+  },
+  "0.3.1.1": {
+   "t": "Sintética ↔ analítica",
+   "prime": "o \"se\" apassivador corresponde",
+   "chaves": [
+    "se lhes não deve",
+    "não lhes é devido"
+   ]
+  },
+  "0.3.2": {
+   "t": "Agente da passiva",
+   "prime": "quem pratica a ação na passiva",
+   "chaves": [
+    "era feita pela CASAL",
+    "vir com \"de\"",
+    "geralmente é omitido",
+    "objeto indireto"
+   ]
+  },
+  "0.3.3": {
+   "t": "Verbos sem passiva",
+   "prime": "Não há passiva",
+   "chaves": [
+    "verbos de sentido passivo",
+    "haver impessoal",
+    "sujeito indeterminado"
+   ]
+  },
+  "0.3.4": {
+   "t": "Funções do \"se\"",
+   "prime": "Pronome apassivador",
+   "chaves": [
+    "índice de indeterminação",
+    "conjunção integrante",
+    "reflexivo e recíproco",
+    "verbo pronominal",
+    "partícula expletiva"
+   ]
+  },
+  "0.4": {
+   "t": "Complemento nominal × adjunto adnominal",
+   "prime": "termo preposicionado que completa",
+   "chaves": [
+    "sentido passivo (é alvo)",
+    "caracteriza o nome",
+    "não completa verbo"
+   ]
+  },
+  "0.4.0": {
+   "t": "Complemento nominal",
+   "prime": "nome (substantivo, adjetivo, advérbio)",
+   "chaves": [
+    "possui transitividade",
+    "alvo da ação"
+   ]
+  },
+  "0.4.0.0": {
+   "t": "CN de substantivo",
+   "prime": "a sede é construída",
+   "chaves": [
+    "o alheio é restituído",
+    "construção da escola"
+   ]
+  },
+  "0.4.0.1": {
+   "t": "CN de adjetivo e advérbio",
+   "prime": "Fique longe da multidão",
+   "chaves": [
+    "responsáveis pela distribuição",
+    "diferentemente da desinformação"
+   ]
+  },
+  "0.4.0.2": {
+   "t": "CN oracional",
+   "prime": "complementos nominais em forma de oração",
+   "chaves": [
+    "necessidade de chamar a atenção"
+   ]
+  },
+  "0.4.1": {
+   "t": "Adjunto adnominal",
+   "prime": "lhe atribui característica",
+   "chaves": [
+    "quantidade, qualidade ou posse",
+    "processo longo e complexo"
+   ]
+  },
+  "0.4.2": {
+   "t": "Como distinguir CN, adjunto e OI",
+   "prime": "Teste o sentido passivo",
+   "chaves": [
+    "é adjunto",
+    "quem exige a preposição",
+    "completa \"resposta\"",
+    "verbo \"impregnar\""
+   ]
+  },
+  "0.5": {
+   "t": "Adjunto adverbial",
+   "prime": "circunstância de tempo, modo, causa",
+   "chaves": [
+    "subordinadas adverbiais",
+    "tempo × causa",
+    "o adjunto se liga"
+   ]
+  },
+  "0.5.0": {
+   "t": "Circunstâncias",
+   "prime": "Ele morreu por amor",
+   "chaves": [
+    "de fome (causa)",
+    "não causa",
+    "indica concessão"
+   ]
+  },
+  "0.5.1": {
+   "t": "A que termo se liga",
+   "prime": "modifica o verbo \"aproveitar\"",
+   "chaves": [
+    "o adjetivo \"qualificada\"",
+    "liga-se a \"produzido\"",
+    "liga-se a \"localizada\""
+   ]
+  },
+  "0.6": {
+   "t": "Aposto",
+   "prime": "explica, especifica, enumera ou resume",
+   "chaves": [
+    "vírgula ou travessão",
+    "diretamente ao nome",
+    "O resumitivo"
+   ]
+  },
+  "0.6.0": {
+   "t": "Aposto explicativo",
+   "prime": "o mais antigo faraó da história",
+   "chaves": [
+    "mãe de Deus",
+    "fruto de muitas lutas"
+   ]
+  },
+  "0.6.1": {
+   "t": "Aposto resumitivo",
+   "prime": "Retoma e resume o que vem antes",
+   "chaves": [
+    "presumivelmente uma reação"
+   ]
+  },
+  "0.6.2": {
+   "t": "Aposto especificativo",
+   "prime": "Liga-se diretamente ao nome",
+   "chaves": [
+    "o especifica",
+    "biomas amazônia e cerrado"
+   ]
+  },
+  "0.7": {
+   "t": "Período composto por subordinação",
+   "prime": "uma oração exerce função sintática",
+   "chaves": [
+    "a principal",
+    "substantivas, adjetivas ou adverbiais",
+    "um só verbo"
+   ]
+  },
+  "0.7.0": {
+   "t": "Reconhecer a subordinação",
+   "prime": "é sujeito de \"ama\"",
+   "chaves": [
+    "composto por subordinação"
+   ]
+  },
+  "0.7.1": {
+   "t": "Oração principal",
+   "prime": "\"tanto mais me incomoda\" é a principal",
+   "chaves": [
+    "a subordinada"
+   ]
+  },
+  "0.7.2": {
+   "t": "Período simples",
+   "prime": "oração absoluta",
+   "chaves": [
+    "tem um só verbo",
+    "não forma oração comparativa"
+   ]
+  },
+  "0.8": {
+   "t": "Orações substantivas",
+   "prime": "introduzidas por conjunção integrante",
+   "chaves": [
+    "substituídas por \"isto\"",
+    "função típica de substantivo",
+    "reduzidas de infinitivo",
+    "complemento do adjetivo"
+   ]
+  },
+  "0.8.0": {
+   "t": "Reconhecimento",
+   "prime": "substituíveis por \"isto\"",
+   "chaves": [
+    "conjunção integrante",
+    "Não quero saber se"
+   ]
+  },
+  "0.8.1": {
+   "t": "Subjetiva",
+   "prime": "Funciona como sujeito",
+   "chaves": [
+    "é preciso, é necessário",
+    "estima-se, sabe-se, convém"
+   ]
+  },
+  "0.8.1.0": {
+   "t": "Subjetiva × complemento do adjetivo",
+   "prime": "sujeito de \"é necessário\"",
+   "chaves": [
+    "não complemento do adjetivo"
+   ]
+  },
+  "0.8.1.1": {
+   "t": "Subjetiva × objeto direto na passiva",
+   "prime": "é passiva sintética",
+   "chaves": [
+    "sujeito desse verbo",
+    "não objeto direto"
+   ]
+  },
+  "0.8.2": {
+   "t": "Objetiva direta",
+   "prime": "Completa verbo transitivo direto",
+   "chaves": [
+    "sabemos que",
+    "estudos sugerem que"
+   ]
+  },
+  "0.8.3": {
+   "t": "Objetiva indireta",
+   "prime": "Completa verbo transitivo indireto",
+   "chaves": [
+    "pode ser suprimida"
+   ]
+  },
+  "0.8.4": {
+   "t": "Completiva nominal",
+   "prime": "Completa um nome",
+   "chaves": [
+    "a conclusão de que"
+   ]
+  },
+  "0.9": {
+   "t": "Orações adjetivas",
+   "prime": "introduzidas por pronome relativo",
+   "chaves": [
+    "papel de adjetivo",
+    "sem vírgula e limita",
+    "entre vírgulas",
+    "\"que\" expletivo"
+   ]
+  },
+  "0.9.0": {
+   "t": "Relativo e antecedente",
+   "prime": "retoma o antecedente",
+   "chaves": [
+    "trocado por \"o qual\"",
+    "que = a qual"
+   ]
+  },
+  "0.9.1": {
+   "t": "Restritiva",
+   "prime": "limita o antecedente",
+   "chaves": [
+    "Sem vírgula",
+    "(só essas)",
+    "agente passivo"
+   ]
+  },
+  "0.9.2": {
+   "t": "Explicativa",
+   "prime": "todo o antecedente",
+   "chaves": [
+    "Entre vírgulas",
+    "que não se reduziu"
+   ]
+  },
+  "0.9.3": {
+   "t": "Adjetiva × substantiva e CN",
+   "prime": "a oração é adjetiva",
+   "chaves": [
+    "não é complemento nominal",
+    "não é substantiva"
+   ]
+  },
+  "0.9.4": {
+   "t": "\"Que\" expletivo: ser + que",
+   "prime": "partícula de realce",
+   "chaves": [
+    "Fui eu que",
+    "não há oração adjetiva"
+   ]
+  },
+  "0.10": {
+   "t": "Orações adverbiais",
+   "prime": "exprimem circunstância",
+   "chaves": [
+    "conjunções subordinativas",
+    "proporção, comparação",
+    "\"desde que\" condicional",
+    "\"para + infinitivo\""
+   ]
+  },
+  "0.10.0": {
+   "t": "Tipos de circunstância",
+   "prime": "Ele morreu assim que chegou",
+   "chaves": [
+    "porque estava doente",
+    "conformativas"
+   ]
+  },
+  "0.10.1": {
+   "t": "Condicionais",
+   "prime": "é condicional (= contanto que)",
+   "chaves": [
+    "não temporal nem concessivo",
+    "todos podem"
+   ]
+  },
+  "0.10.2": {
+   "t": "Finais",
+   "prime": "Estudo para que meu filho",
+   "chaves": [
+    "ligado ao verbo",
+    "caracteriza o nome"
+   ]
+  },
+  "0.10.3": {
+   "t": "Proporcionais, comparativas e consecutivas",
+   "prime": "quanto menos reclama",
+   "chaves": [
+    "Estudo mais",
+    "Bebi tanto"
+   ]
+  },
+  "0.11": {
+   "t": "Orações reduzidas",
+   "prime": "não têm conectivo",
+   "chaves": [
+    "no gerúndio",
+    "herda o sujeito",
+    "troca por uma conjunção"
+   ]
+  },
+  "0.11.0": {
+   "t": "Reduzida de infinitivo",
+   "prime": "Estudar é importante",
+   "chaves": [
+    "sujeito de \"significa\"",
+    "(subjetiva)"
+   ]
+  },
+  "0.11.1": {
+   "t": "Gerúndio herda o sujeito",
+   "prime": "quem cria são os não cientistas",
+   "chaves": [
+    "Estudando como",
+    "enriquecendo com isso",
+    "o sujeito é"
+   ]
+  },
+  "0.11.2": {
+   "t": "Valor circunstancial do gerúndio",
+   "prime": "como não sou um servo",
+   "chaves": [
+    "valor de causa",
+    "não de concessão"
+   ]
+  }
+ }
+}
