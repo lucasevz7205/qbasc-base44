@@ -1,0 +1,138 @@
+[
+  {
+    "id": "KIT-ARR-RF-4-1-c01",
+    "no": "r1.3",
+    "tema": "Conceitos e alcance da lei",
+    "pergunta": "Que nome recebe o dado que perde a associação direta ao titular, mas pode ser religado a ele por informação adicional mantida separadamente pelo controlador?",
+    "resposta": [
+      "Dado pseudonimizado"
+    ],
+    "explicacao": "Continua sendo dado pessoal, porque a chave existe (art. 13, § 4º).",
+    "fonte": "Mapa RF 4.1, nó r1.3 (Anonimização × pseudonimização); E22 p. 280, 285-286, 291; IA3 l. 1619-1701",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c02",
+    "no": "r1.3",
+    "tema": "Conceitos e alcance da lei",
+    "pergunta": "Em que caso o dado anonimizado volta a ser considerado dado pessoal, segundo o art. 12 da LGPD?",
+    "resposta": [
+      "Quando o processo de anonimização puder ser revertido com esforços razoáveis"
+    ],
+    "fonte": "Mapa RF 4.1, nó r1.3 (Anonimização × pseudonimização); E22 p. 280, 285-286, 291; IA3 l. 1619-1701",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c03",
+    "no": "r3.1",
+    "tema": "Bases legais e regra pública",
+    "pergunta": "Qual base legal do art. 7º da LGPD é a natural para o registro e a publicação dos debates da Câmara?",
+    "resposta": [
+      "Cumprimento de obrigação legal ou regulatória pelo controlador (art. 7º, II)"
+    ],
+    "explicacao": "O consentimento não é a regra para o poder público.",
+    "fonte": "Mapa RF 4.1, nó r3.1 (Bases do art. 7º no registro); E22 p. 281, 286, 291",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c04",
+    "no": "r4.3",
+    "tema": "Dados sensíveis e voz",
+    "pergunta": "Que requisito o art. 11 da LGPD exige para tratar dado sensível sem consentimento e que não aparece no art. 7º?",
+    "resposta": [
+      "Que o tratamento seja indispensável à finalidade"
+    ],
+    "fonte": "Mapa RF 4.1, nó r4.3 (Art. 11: padrão mais exigente); E22 p. 282, 285",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c05",
+    "no": "r4.2",
+    "tema": "Dados sensíveis e voz",
+    "pergunta": "Na leitura corrente alinhada ao RGPD, quando a voz passa a ser dado biométrico?",
+    "resposta": [
+      "Quando tratada para identificar ou autenticar a pessoa"
+    ],
+    "explicacao": "A LGPD inclui o dado biométrico entre os sensíveis, mas não o define.",
+    "fonte": "Mapa RF 4.1, nó r4.2 (Voz gravada × impressão vocal); E22 p. 282, 291-292",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c06",
+    "no": "r5.1",
+    "tema": "Agentes, nuvem e transferência",
+    "pergunta": "Na transcrição terceirizada, que papel da LGPD cabe ao fornecedor que processa o áudio segundo as instruções da Câmara?",
+    "resposta": [
+      "Operador"
+    ],
+    "explicacao": "A Câmara, que decide sobre o tratamento, continua controladora.",
+    "fonte": "Mapa RF 4.1, nó r5.1 (Controlador, operador, encarregado, ANPD); E22 p. 283, 291; IA3 l. 1565-1607",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c07",
+    "no": "r7.2",
+    "tema": "Segurança, incidentes, sanções, governança",
+    "pergunta": "Qual prazo a Resolução CD/ANPD nº 15/2024 fixou para o controlador comunicar à ANPD incidente de risco ou dano relevante?",
+    "resposta": [
+      "Três dias úteis, contados do conhecimento do incidente pelo controlador"
+    ],
+    "fonte": "Mapa RF 4.1, nó r7.2 (Comunicação de incidentes); E22 p. 285; IA3 l. 1730-1736",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c08",
+    "no": "r7.3",
+    "tema": "Segurança, incidentes, sanções, governança",
+    "pergunta": "Quais sanções do art. 52 da LGPD ficam fora da lista aplicável a entidades e órgãos públicos (§ 3º)?",
+    "resposta": [
+      "As multas (incisos II e III)"
+    ],
+    "fonte": "Mapa RF 4.1, nó r7.3 (Sanções ao poder público); E22 p. 285, 291",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c09",
+    "no": "r6.2",
+    "tema": "Direitos do titular e guarda",
+    "pergunta": "Que inciso do art. 16 da LGPD autoriza conservar os dados após o término do tratamento para cumprir obrigação legal ou regulatória?",
+    "resposta": [
+      "Inciso I"
+    ],
+    "explicacao": "É o que sustenta o registro oficial: não há direito geral de apagá-lo.",
+    "fonte": "Mapa RF 4.1, nó r6.2 (Eliminação × conservação); E22 p. 284, 286, 291",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-1-c10",
+    "no": "r5.4",
+    "tema": "Agentes, nuvem e transferência",
+    "pergunta": "Como a LGPD qualifica o envio do áudio das sessões para processamento em servidores fora do país?",
+    "resposta": [
+      "Transferência internacional de dados (art. 5º, XV)"
+    ],
+    "explicacao": "Só é permitida nas hipóteses do art. 33.",
+    "fonte": "Mapa RF 4.1, nó r5.4 (Compartilhamento e transferência internacional); E22 p. 283-285, 291-292",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  }
+]

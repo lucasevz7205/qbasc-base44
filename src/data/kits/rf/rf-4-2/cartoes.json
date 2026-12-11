@@ -1,0 +1,143 @@
+[
+  {
+    "id": "KIT-ARR-RF-4-2-c01",
+    "no": "r1.2",
+    "tema": "Lei 9.610/1998: o essencial",
+    "pergunta": "Quem é autor, segundo o art. 11 da Lei nº 9.610/1998?",
+    "resposta": [
+      "A pessoa física criadora de obra literária, artística ou científica"
+    ],
+    "explicacao": "À pessoa jurídica, a proteção só se aplica nos casos previstos na lei.",
+    "fonte": "Mapa RF 4.2, nó r1.2 (Quem é autor); Etapa 23 · 4.2.1, p. 297-298, 307, 309",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c02",
+    "no": "r1.3",
+    "tema": "Lei 9.610/1998: o essencial",
+    "pergunta": "Pelo art. 8º, I, da Lei nº 9.610/1998, o que se protege: a ideia ou a forma de expressão?",
+    "resposta": [
+      "Só a forma de expressão"
+    ],
+    "explicacao": "Ideias, métodos e estilo não são protegidos “como tais”.",
+    "fonte": "Mapa RF 4.2, nó r1.3 (O que não se protege); Etapa 23 · 4.2.1, p. 298; IA Aplicada, p. 27",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c03",
+    "no": "r1.4",
+    "tema": "Lei 9.610/1998: o essencial",
+    "pergunta": "Que indicações o art. 46, III, exige na citação de passagens de obra alheia?",
+    "resposta": [
+      "Nome do autor",
+      "Origem da obra"
+    ],
+    "explicacao": "A citação vale na medida justificada para o fim (estudo, crítica ou polêmica).",
+    "fonte": "Mapa RF 4.2, nó r1.4 (Usos que não ofendem o direito); Etapa 23 · 4.2.1, p. 298; IA Aplicada, p. 27",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c04",
+    "no": "r1.1",
+    "tema": "Lei 9.610/1998: o essencial",
+    "pergunta": "Desde quando a obra intelectual é protegida, segundo o art. 18 da Lei nº 9.610/1998?",
+    "resposta": [
+      "Desde a criação, independentemente de registro"
+    ],
+    "fonte": "Mapa RF 4.2, nó r1.1 (O que a lei protege); Etapa 23 · 4.2.1, p. 297-299; IA Aplicada, p. 26-27",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c05",
+    "no": "r2.4",
+    "tema": "Direito autoral no registro parlamentar",
+    "pergunta": "Que duas características o art. 27 da Lei nº 9.610/1998 atribui aos direitos morais do autor?",
+    "resposta": [
+      "Inalienáveis",
+      "Irrenunciáveis"
+    ],
+    "fonte": "Mapa RF 4.2, nó r2.4 (Fidelidade como direito moral); Etapa 23 · 4.2.2, p. 299",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=2"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c06",
+    "no": "r3.1",
+    "tema": "Autoria do conteúdo gerado por IA",
+    "pergunta": "Que requisito do art. 11 da Lei nº 9.610/1998 falta ao sistema de IA para ser autor?",
+    "resposta": [
+      "Ser pessoa física criadora"
+    ],
+    "explicacao": "A lei não tem dispositivo sobre IA.",
+    "fonte": "Mapa RF 4.2, nó r3.1 (IA não é autora); Etapa 23 · 4.2.3, p. 299, 306, 307, 309; IA Aplicada, p. 28",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c07",
+    "no": "r5.3",
+    "tema": "Normas de IA da Câmara",
+    "pergunta": "Que comitê o art. 23 da Portaria DG nº 227/2025 cria na Câmara?",
+    "resposta": [
+      "Comitê de Ética no Uso da IA (CETIA), permanente e técnico"
+    ],
+    "explicacao": "Não é criação do Ato da Mesa nº 225/2025, que fixa diretrizes.",
+    "fonte": "Mapa RF 4.2, nó r5.3 (Regras operacionais da Portaria); Etapa 23 · 4.2.4, p. 301-303, 306, 308-309",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c08",
+    "no": "r5.2",
+    "tema": "Normas de IA da Câmara",
+    "pergunta": "Qual princípio do art. 4º da Portaria DG nº 227/2025 está no inciso VII e é o princípio central?",
+    "resposta": [
+      "Primazia da decisão humana"
+    ],
+    "explicacao": "O inciso VIII trata da propriedade intelectual e dos direitos autorais.",
+    "fonte": "Mapa RF 4.2, nó r5.2 (Oito princípios do art. 4º); Etapa 23 · 4.2.4, p. 300, 302-303",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c09",
+    "no": "r7.3",
+    "tema": "Riscos éticos e referências externas",
+    "pergunta": "Que três conceitos formam a matriz FAT da ética algorítmica?",
+    "resposta": [
+      "Fairness (equidade)",
+      "Accountability (responsabilização)",
+      "Transparency (transparência)"
+    ],
+    "fonte": "Mapa RF 4.2, nó r7.3 (Pares e conceitos cobrados); Etapa 23 · 4.2.4, p. 302-306",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=2"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c10",
+    "no": "r7.3",
+    "tema": "Riscos éticos e referências externas",
+    "pergunta": "Que conceito designa conseguir explicar como o sistema de IA chegou ao resultado?",
+    "resposta": [
+      "Explicabilidade"
+    ],
+    "explicacao": "Transparência é dizer que houve uso de IA.",
+    "fonte": "Mapa RF 4.2, nó r7.3 (Pares e conceitos cobrados); Etapa 23 · 4.2.4, p. 302-306",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  }
+]

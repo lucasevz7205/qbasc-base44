@@ -1,0 +1,138 @@
+[
+  {
+    "id": "KIT-ARR-RF-4-3-c01",
+    "no": "r1.1",
+    "tema": "Quatro propriedades da informação",
+    "pergunta": "Qual propriedade da segurança da informação responde à pergunta “a informação vem de quem diz vir?”?",
+    "resposta": [
+      "Autenticidade"
+    ],
+    "fonte": "Mapa RF 4.3, nó r1.1 (Propriedades e pergunta-chave); Etapa 24, 4.3.1 (tabela das quatro propriedades) e pegadinhas 1 e 2",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c02",
+    "no": "r1.1",
+    "tema": "Quatro propriedades da informação",
+    "pergunta": "Qual propriedade responde à pergunta “a informação está completa e sem alteração indevida?”?",
+    "resposta": [
+      "Integridade"
+    ],
+    "explicacao": "Só quem está autorizado ter acesso é confidencialidade.",
+    "fonte": "Mapa RF 4.3, nó r1.1 (Propriedades e pergunta-chave); Etapa 24, 4.3.1 (tabela das quatro propriedades) e pegadinhas 1 e 2",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c03",
+    "no": "r1.2",
+    "tema": "Quatro propriedades da informação",
+    "pergunta": "Que decreto institui a Política Nacional de Segurança da Informação (PNSI) vigente?",
+    "resposta": [
+      "Decreto nº 12.572/2025"
+    ],
+    "explicacao": "Revogou expressamente o Decreto nº 9.637/2018.",
+    "fonte": "Mapa RF 4.3, nó r1.2 (Formulações normativas e técnicas); Etapa 24, 4.3.1 e pegadinha 14; IA Aplicada, l.2131-2137",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c04",
+    "no": "r1.3",
+    "tema": "Quatro propriedades da informação",
+    "pergunta": "O que o art. 10, § 1º, da MP nº 2.200-2/2001 presume quanto aos documentos eletrônicos produzidos com certificação ICP-Brasil?",
+    "resposta": [
+      "Que suas declarações são verdadeiras em relação aos signatários"
+    ],
+    "fonte": "Mapa RF 4.3, nó r1.3 (Documento eletrônico e fé pública); Etapa 24, 4.3.1",
+    "origem": "inédito Claude",
+    "dificuldade": 3,
+    "dificuldadeCriterios": "E1=3;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c05",
+    "no": "r3.1",
+    "tema": "Controles técnicos",
+    "pergunta": "A AES-256 é exemplo de criptografia em trânsito ou em repouso?",
+    "resposta": [
+      "Em repouso"
+    ],
+    "explicacao": "O TLS 1.3 é exemplo de criptografia em trânsito.",
+    "fonte": "Mapa RF 4.3, nó r3.1 (Criptografia); Etapa 24, 4.3.3, pegadinha 4 e gabaritos CGE-PI 2015 e ANATEL 2014",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c06",
+    "no": "r3.3",
+    "tema": "Controles técnicos",
+    "pergunta": "Por que a senha compartilhada destrói a trilha de auditoria?",
+    "resposta": [
+      "O registro deixa de dizer quem fez"
+    ],
+    "fonte": "Mapa RF 4.3, nó r3.3 (Integridade e rastreabilidade); Etapa 24, 4.3.3, pegadinhas 3, 5 e 12; gabaritos TRT-17 2013 e TRE-RS 2015",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c07",
+    "no": "r5.1",
+    "tema": "Ameaças próprias da IA",
+    "pergunta": "Que ataque contamina os dados de treino ou de adaptação do sistema de IA?",
+    "resposta": [
+      "Envenenamento de dados"
+    ],
+    "explicacao": "O áudio adversarial ataca a entrada, na hora do uso.",
+    "fonte": "Mapa RF 4.3, nó r5.1 (Ataques à entrada e ao treino); Etapa 24, 4.3.4 e pegadinhas 9 e 10",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c08",
+    "no": "r5.3",
+    "tema": "Ameaças próprias da IA",
+    "pergunta": "Qual é a resposta institucional contra o áudio sintético apresentado como registro de fala real?",
+    "resposta": [
+      "Cadeia de custódia do áudio"
+    ],
+    "explicacao": "O áudio oficial é o captado pelo sistema da Casa, com controle de acesso e verificação de integridade.",
+    "fonte": "Mapa RF 4.3, nó r5.3 (Defesas institucionais); Etapa 24, 4.3.4; IA Aplicada, l.2317-2321",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=2;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c09",
+    "no": "r6.1",
+    "tema": "Informação sigilosa e incidentes",
+    "pergunta": "O que o art. 57, XIX, do Regimento Interno exige para irradiação ou gravação dos trabalhos das comissões?",
+    "resposta": [
+      "Prévia autorização do presidente"
+    ],
+    "explicacao": "Observadas as diretrizes da Mesa.",
+    "fonte": "Mapa RF 4.3, nó r6.1 (Regras do Regimento Interno); Etapa 24, 4.3.5 (Regimento)",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=1;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-3-c10",
+    "no": "r6.4",
+    "tema": "Informação sigilosa e incidentes",
+    "pergunta": "Por quanto tempo, no mínimo, os incidentes de segurança com dados pessoais devem ser registrados?",
+    "resposta": [
+      "Cinco anos"
+    ],
+    "fonte": "Mapa RF 4.3, nó r6.4 (Incidentes de segurança); Etapa 24, 4.3.5 e gabarito DPE-RO 2022",
+    "origem": "inédito Claude",
+    "dificuldade": 1,
+    "dificuldadeCriterios": "E1=1;E2=1;E3=1"
+  }
+]
