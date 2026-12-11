@@ -351,8 +351,8 @@ export function QBStudyProvider({ children }) {
             sessionId: crypto.randomUUID(),
           });
         } else {
-          const { subjectId, topicId, nodeId, filter, questionIds, scheduledReview, errorTraining, randomOrder, concept } = arg || {};
-          setSession(startQuestionRound(QB_DATA.questionBank, { subjectId, topicId, nodeId, filter, questionIds, scheduledReview, errorTraining, randomOrder, concept }));
+          const { subjectId, topicId, nodeId, filter, questionIds, scheduledReview, errorTraining, randomOrder, concept, blockOpening, contrastRound } = arg || {};
+          setSession(startQuestionRound(QB_DATA.questionBank, { subjectId, topicId, nodeId, filter, questionIds, scheduledReview, errorTraining, randomOrder, concept, blockOpening, contrastRound }));
         }
       }
       if (nextView === 'flashcards' && !arg?.resume) {
