@@ -61,18 +61,75 @@ export function SummaryPinBar({ editor, selection, picked, depth = '', explain =
   }
   if (!canEdit || !selection) return null;
   const check = editor.check(selection);
+  const primeCheck = editor.checkPrime && !editor.primeLocked ? editor.checkPrime(selection) : null;
   return (
-    <div className="qb-keyedit__bar" role="group" aria-label="Fixar rótulo">
-      <span className="qb-keyedit__quote">“{check.text || selection.trim()}”</span>
+    <div className="qb-keyedit__bar" role="group" aria-label="Fixar rótulo ou ideia-chave">
+      <span className="qb-keyedit__quote">“{check.text || primeCheck?.text || selection.trim()}”</span>
       {check.ok
         ? <Button size="sm" variant="primary" icon="plus" disabled={editor.saving}
             onClick={() => { editor.onPin(check.text); onDone(); }}>Fixar como rótulo</Button>
         : <span className="qb-keyedit__why">{check.reason}</span>}
+      {primeCheck?.ok && (
+        <Button size="sm" variant="secondary" icon="astrolabe" disabled={editor.saving}
+          onClick={() => { editor.onSetPrime(primeCheck.text); onDone(); }}>Usar como ideia-chave</Button>
+      )}
     </div>
   );
 }
 
-/** Painel "Editar rótulos": liga e desliga sugestões da IA, tira as próprias, volta à sugestão. */
+/** Bloco "Ideia-chave" do painel: mostra a que vale, deixa trocar por um trecho do resumo e voltar à da IA. */
+function PrimeEditor({ editor }) {
+  const [draft, setDraft] = React.useState('');
+  const [msg, setMsg] = React.useState('');
+  if (!editor.onSetPrime) return null;
+  const { prime, aiPrime, ownPrime, primeLocked, saving } = editor;
+  if (primeLocked) {
+    return (
+      <div className="qb-keyedit__group">
+        <span className="qb-keyedit__label">Ideia-chave</span>
+        <p className="qb-keyedit__note">A ideia-chave está escondida pela evocação. Desligue “Ocultar ideia-chave” para trocá-la.</p>
+      </div>
+    );
+  }
+  const submit = e => {
+    e.preventDefault();
+    const check = editor.checkPrime(draft);
+    if (!check.ok) { setMsg(check.reason); return; }
+    editor.onSetPrime(check.text);
+    setDraft('');
+    setMsg('');
+  };
+  return (
+    <div className="qb-keyedit__group">
+      <span className="qb-keyedit__label">Ideia-chave</span>
+      {prime ? (
+        <div className="qb-keyedit__chips">
+          <span className="qb-keyedit__chip" data-on="true" data-own={ownPrime || undefined}>
+            <Icon name="astrolabe" size={14} />{prime}
+          </span>
+        </div>
+      ) : <p className="qb-keyedit__note">Este nó ainda não tem ideia-chave.</p>}
+      <p className="qb-keyedit__note">
+        {ownPrime
+          ? (aiPrime ? `Escolha sua. A sugestão da IA era “${aiPrime}”.` : 'Escolha sua.')
+          : 'Para trocar, selecione um trecho do resumo e toque em “Usar como ideia-chave”, ou digite abaixo.'}
+      </p>
+      <form className="qb-keyedit__add" onSubmit={submit}>
+        <input value={draft} onChange={e => { setDraft(e.target.value); setMsg(''); }} placeholder="Trecho exato do resumo"
+          aria-label="Trecho do resumo para usar como ideia-chave" maxLength={80} />
+        <Button size="sm" variant="secondary" icon="astrolabe" type="submit" disabled={saving || !draft.trim()}>Trocar</Button>
+      </form>
+      {msg && <p className="qb-keyedit__why" role="status">{msg}</p>}
+      {ownPrime && aiPrime && (
+        <Button size="sm" variant="ghost" icon="rotate-ccw" disabled={saving} onClick={editor.onResetPrime}>
+          Voltar à ideia-chave da IA
+        </Button>
+      )}
+    </div>
+  );
+}
+
+/** Painel "Editar rótulos": troca a ideia-chave, liga e desliga sugestões da IA, tira as próprias, volta à sugestão. */
 export function KeywordEditorPanel({ editor }) {
   const [draft, setDraft] = React.useState('');
   const [msg, setMsg] = React.useState('');
@@ -89,10 +146,17 @@ export function KeywordEditorPanel({ editor }) {
     setMsg('');
   };
   if (locked) {
-    return <p className="qb-keyedit__note">Os rótulos estão escondidos pela evocação. Desligue a evocação para editá-los.</p>;
+    return (
+      <div className="qb-keyedit" aria-busy={saving || undefined}>
+        <PrimeEditor editor={editor} />
+        <p className="qb-keyedit__note">Os rótulos estão escondidos pela evocação. Desligue a evocação para editá-los.</p>
+        {error && <p className="qb-keyedit__why" role="status">{error}</p>}
+      </div>
+    );
   }
   return (
     <div className="qb-keyedit" aria-busy={saving || undefined}>
+      <PrimeEditor editor={editor} />
       {ai.length > 0 && (
         <div className="qb-keyedit__group">
           <span className="qb-keyedit__label">Sugestão da IA</span>
