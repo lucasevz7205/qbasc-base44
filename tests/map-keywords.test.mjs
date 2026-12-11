@@ -118,14 +118,26 @@ test('mapas de hoje recebem prime, chaves e ligações resolvidas no adaptStudy'
       { id: 'da-2-1', sigla: 'DA', materia: 'Direito Administrativo', num: '2.1', titulo: 'DA-2-1', ordem: 65, materiaOrdem: 2 },
       { id: 'da-2-2', sigla: 'DA', materia: 'Direito Administrativo', num: '2.2', titulo: 'DA-2-2', ordem: 66, materiaOrdem: 2 },
       { id: 'dc-2b', sigla: 'DC', materia: 'Direito Constitucional', num: '2b', titulo: 'DC-2b', ordem: 67, materiaOrdem: 7 },
+      { id: 'lp-3', sigla: 'LP', materia: 'Língua Portuguesa', num: '3', titulo: 'LP-3', ordem: 68, materiaOrdem: 8 },
+      { id: 'lp-5-1', sigla: 'LP', materia: 'Língua Portuguesa', num: '5.1', titulo: 'LP-5-1', ordem: 69, materiaOrdem: 8 },
+      { id: 'lp-5-2', sigla: 'LP', materia: 'Língua Portuguesa', num: '5.2', titulo: 'LP-5-2', ordem: 70, materiaOrdem: 8 },
+      { id: 'lp-5-3', sigla: 'LP', materia: 'Língua Portuguesa', num: '5.3', titulo: 'LP-5-3', ordem: 71, materiaOrdem: 8 },
     ],
-    questoes: [], respostas: [], revisao: [],
+    questoes: [], respostas: [],
+    // (11/12) LP 3 e LP 5.1 têm no banco só o modelo vazio do Ambiente de Estudo: o kit central entra no lugar dele.
+    revisao: ['lp-3', 'lp-5-1'].map(t => ({ id: t + '.mapa', topico: t, mapa: { autor: 'Criado do zero pelo estudante no Ambiente de Estudo', centro: 'Mapa', ramos: [
+      { t: '1. Conceito e Fundamento', x: { e: 'Explique aqui a regra estruturante com suas palavras.' } },
+      { t: '2. Requisitos e Classificação', x: { e: 'Distinção técnica entre as espécies ou requisitos.' } },
+      { t: '3. Exceções e Pegadinhas de Prova', x: { e: 'Casos em que a regra geral não se aplica.' } },
+    ] } })),
   };
   const { QB_DATA } = adaptStudy(records, { role: 'admin' }, new Date('2026-12-09T15:00:00Z'), { centralKitModules: kitModules() });
   // (09/12) lg-4 e lg-5 saíram da central a pedido do Lucas (já estudados).
-  for (const topicId of ['cp-10', 'da-8-3', 'lg-4-1', 'lg-4-2', 'lg-5-1', 'lg-5-2', 'lg-5-3', 'lg-6-1', 'lg-7-1', 'lg-7-2', 'lg-7-3', 'lg-8', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12', 'lg-13', 'cp-6', 'cp-5', 'lg-3-3', 'lg-3-8', 'cp-1', 'lg-3-4', 'rf-1-3', 'da-8-1', 'rf-1-4', 'cp-3', 'pl-2-1', 'cp-4', 'cp-9', 'da-8-2', 'lg-3-6', 'rf-1-5', 'rf-1-6', 'ti-5-2', 'ti-5-3', 'cp-11', 'cp-0', 'rf-1-2', 'rf-4-1', 'rf-4-2', 'rf-4-3', 'da-2-1', 'da-2-2', 'dc-2b']) {
+  for (const topicId of ['cp-10', 'da-8-3', 'lg-4-1', 'lg-4-2', 'lg-5-1', 'lg-5-2', 'lg-5-3', 'lg-6-1', 'lg-7-1', 'lg-7-2', 'lg-7-3', 'lg-8', 'lg-6-2', 'lg-9', 'lg-10', 'lg-11', 'lg-12', 'lg-13', 'cp-6', 'cp-5', 'lg-3-3', 'lg-3-8', 'cp-1', 'lg-3-4', 'rf-1-3', 'da-8-1', 'rf-1-4', 'cp-3', 'pl-2-1', 'cp-4', 'cp-9', 'da-8-2', 'lg-3-6', 'rf-1-5', 'rf-1-6', 'ti-5-2', 'ti-5-3', 'cp-11', 'cp-0', 'rf-1-2', 'rf-4-1', 'rf-4-2', 'rf-4-3', 'da-2-1', 'da-2-2', 'dc-2b', 'lp-3', 'lp-5-1', 'lp-5-2', 'lp-5-3']) {
     const map = QB_DATA.mindMaps.find(m => m.topicId === topicId);
     assert.ok(map, topicId + ' sem mapa');
+    assert.equal(QB_DATA.mindMaps.filter(m => m.topicId === topicId).length, 1, topicId + ' com mais de um mapa');
+    assert.ok(!map.nodes.some(n => /^\d\. (Conceito e Fundamento|Requisitos e Classifica|Exceções e Pegadinhas)/.test(n.label || n.t || n.title || '')), topicId + ' com ramo do modelo vazio');
     // Folhas sem explicação (sem x) não têm síntese; a cobertura se mede só nos nós explicados.
     const explained = map.nodes.filter(n => QB_DATA.concepts[n.id]?.summary);
     const withKeys = explained.filter(n => QB_DATA.concepts[n.id]?.prime || QB_DATA.concepts[n.id]?.keywords?.length);
