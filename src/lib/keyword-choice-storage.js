@@ -18,7 +18,10 @@ export async function saveKeywordChoice({ ownerId, topicId, nodeKey, nodeLabel, 
   if (row && choiceSignature(row) === choiceSignature(next)) return row;
   const revision = Number(row?.revision || 0) + 1;
   const now = new Date().toISOString();
-  const base = { owner_id: String(ownerId), topic_id: String(topicId), node_key: String(nodeKey), node_label: String(nodeLabel || nodeKey), ...next, revision };
+  const { prime, ...lists } = next;
+  const base = { owner_id: String(ownerId), topic_id: String(topicId), node_key: String(nodeKey), node_label: String(nodeLabel || nodeKey), ...lists, revision };
+  // Ideia-chave própria: só vai junto quando existe agora ou existia antes (vazio = volta à da IA).
+  if (prime || row?.prime) base.prime = prime;
   const saved = row
     ? await base44.entities.MapKeywordChoice.update(row.id, { ...base, updated_at: now })
     : await base44.entities.MapKeywordChoice.create({ ...base, updated_at: now });
