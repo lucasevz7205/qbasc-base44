@@ -21,7 +21,8 @@ import { useStudyActivity } from '@/lib/StudyClockContext';
 import { conceptReviewItems } from '@/lib/concept-review';
 import { mapNodePerformance } from '@/lib/mind-map-performance';
 import { buildNodeAssessment } from '@/lib/mind-map-quota';
-import { generateMindMapFlashcards, generateMindMapGanQuestions, evaluateMapEvocation } from '@/lib/server-fns';
+import { generateMindMapFlashcards, generateMindMapGanQuestions, evaluateMapEvocation, explainMapKeyword } from '@/lib/server-fns';
+import { explainCacheKey, readExplain, writeExplain } from '@/lib/keyword-explain-cache';
 import { EvocationCard, EMPTY_EVOCATION, evocationUnlocked } from '@/components/qb/mindmap/EvocationCard';
 import { primeChain, readOpened, rememberOpened } from '@/lib/prime-chain';
 import { evocationItems, suggestEvocation, configToEvoke } from '@/lib/evocation-items';
@@ -53,8 +54,9 @@ export default function MindMapView({
   radialOpen: radialOpenProp,
   setRadialOpen: setRadialOpenProp,
 }) {
-  const { QB_DATA: D, QB_EDITAL: E, save, importMap, isAdmin, cacheGanQuestions, saveNodeFlashcard, architectAccess } = useRealStudy();
+  const { QB_DATA: D, QB_EDITAL: E, save, importMap, isAdmin, cacheGanQuestions, saveNodeFlashcard, architectAccess, accountId } = useRealStudy();
   const evaluateEvocationFn = useServerFn(evaluateMapEvocation);
+  const explainKeyFn = useServerFn(explainMapKeyword);
   const [evoConfig, setEvoConfig] = React.useState(EVOCATION_OFF);
   const [revealedSummaries, setRevealedSummaries] = React.useState({});
   const [showOrbit, setShowOrbit] = React.useState(true);
@@ -391,10 +393,26 @@ export default function MindMapView({
   });
   const nodeLinks = (chosen.links || []).filter(l => l.from === node.id || l.to === node.id);
   const keyDepth = c.keyDepth || {};
+  // Rótulo tocado: o Arquiteto explica o trecho no contexto do nó, só com o material do nó.
+  // A explicação fica guardada no aparelho (por conta, nó, rótulo e síntese) para não gerar de novo.
+  const explainKeyOf = term => explainCacheKey({ accountId, nodeId: node.id, keyword: term, summary: c.summary });
+  const keyExplainer = architectAccess && D.concepts[node.id]?.summary ? {
+    cached: term => readExplain(explainKeyOf(term)),
+    load: async term => {
+      const res = await explainKeyFn({ data: {
+        subjectLabel: subj?.name, topicId: chosen.topicId, topicLabel: chosen.title,
+        node: { id: node.id, label: node.label, path: [...path, node.label], summary: c.summary,
+          example: c.example || undefined, trap: c.trap || undefined },
+        prime: prime || undefined, keyword: term, depth: keyDepth[term] || undefined,
+      } });
+      writeExplain(explainKeyOf(term), res);
+      return res;
+    },
+  } : null;
   const pickedKey = pickedKeyAt?.nodeId === node.id ? pickedKeyAt.term : null;
   const setPickedKey = term => setPickedKeyAt(term ? { nodeId: node.id, term } : null);
-  // Rótulo tocado no mapa abre no painel o mesmo quadro do resumo (aprofundamento e "Tirar do mapa").
-  const pickFromOrbit = !hideOrbitLabels && !summaryLocked && (keywordChoices.signedIn || keywords.some(k => keyDepth[k]))
+  // Rótulo tocado no mapa abre no painel o mesmo quadro do resumo (aprofundamento e explicação do Arquiteto).
+  const pickFromOrbit = !hideOrbitLabels && !summaryLocked && (keywordChoices.signedIn || keyExplainer || keywords.some(k => keyDepth[k]))
     ? term => setPickedKey(pickedKey === term ? null : term)
     : undefined;
   const orbitFocus = showOrbit && (prime || keywords.length)
@@ -794,6 +812,7 @@ export default function MindMapView({
               prime={shownPrime}
               keywords={keywords}
               keyDepth={keyDepth}
+              keyExplainer={keyExplainer}
               pickedKey={pickedKey}
               onPickedKeyChange={setPickedKey}
               keywordEditor={c.summary && keywordChoices.signedIn ? {
