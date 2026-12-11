@@ -121,7 +121,7 @@ export default function NexoTi71Esteira({ reference }) {
   const changed = changedParts(prevSig.current, sg);
   useEffect(() => { prevSig.current = sg; }, [sg]);
 
-  const svg = useMemo(() => figureSvg(m, changed, 'ti71-' + uid), [m, uid]); // eslint-disable-line react-hooks/exhaustive-deps
+  const svg = useMemo(() => figureSvg(m, changed, 'ti71-' + uid), [m, uid]);
   const parts = partsText(m);
   const active = parts.find(p => p.key === activePart(state)) ?? null;
 
