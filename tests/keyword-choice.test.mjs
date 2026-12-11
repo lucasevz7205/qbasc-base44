@@ -45,3 +45,28 @@ test('limite de rótulos por nó', () => {
   assert.equal(effectiveKeywords(many, { added: ['extra'] }, text, '').length, MAX_KEYWORDS);
   assert.equal(checkPin('extra', { summary: text, current: many }).ok, false);
 });
+
+test('ideia-chave própria: troca, guarda junto dos rótulos e volta à da IA', async () => {
+  const { effectivePrime, checkPrime, setPrime, choiceSignature } = await import('../src/lib/keyword-choice-logic.js');
+  const aiPrime = 'direito líquido e certo';
+  assert.equal(effectivePrime(aiPrime, undefined, summary), aiPrime);
+  assert.equal(checkPrime('habeas corpus', { summary }).ok, false);
+  assert.equal(checkPrime(aiPrime, { summary, prime: aiPrime }).ok, false);
+  const ok = checkPrime(' mandado de segurança. ', { summary, prime: aiPrime });
+  assert.deepEqual(ok, { ok: true, text: 'mandado de segurança' });
+  let c = setPrime(undefined, ok.text, aiPrime);
+  assert.equal(effectivePrime(aiPrime, c, summary), 'mandado de segurança');
+  assert.equal(isDefaultChoice(c), false);
+  c = pinKeyword(c, 'ato de autoridade pública', ai);
+  c = unpinKeyword(c, 'ato de autoridade', ai);
+  assert.equal(c.prime, 'mandado de segurança', 'mexer nos rótulos não apaga a ideia-chave');
+  assert.notEqual(choiceSignature(c), choiceSignature({ ...c, prime: '' }));
+  // a prime própria some da lista de rótulos; a antiga da IA não vira rótulo sozinha
+  const withKey = pinKeyword(c, 'mandado de segurança', ai);
+  assert.ok(!effectiveKeywords(ai, withKey, summary, 'mandado de segurança').includes('mandado de segurança'));
+  // trecho que saiu da síntese: volta a valer a da IA
+  assert.equal(effectivePrime(aiPrime, c, 'outra síntese com direito líquido e certo'), aiPrime);
+  c = setPrime(c, '', aiPrime);
+  assert.equal(c.prime, '');
+  assert.equal(setPrime(undefined, aiPrime, aiPrime).prime, '');
+});

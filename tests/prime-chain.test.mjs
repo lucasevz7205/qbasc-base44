@@ -60,3 +60,31 @@ test('rememberOpened guarda por mapa, sem duplicar', async () => {
   assert.deepEqual(readOpened('m3', storage), []);
   assert.deepEqual(readOpened('m1', { getItem: () => '{quebrado' }), []);
 });
+
+test('a mesma ideia-chave aparece uma vez só (maiúscula, acento e artigo não contam)', () => {
+  const ns = [{ id: 'r' }, { id: 'm', parent: 'r' }, { id: 'm.0', parent: 'm' }, { id: 'm.1', parent: 'm' }, { id: 'm.2', parent: 'm' }, { id: 'm.3', parent: 'm' }];
+  const cs = {
+    m: { prime: 'a pessoa é objeto indireto' },
+    'm.0': { prime: 'a pessoa é objeto indireto' },
+    'm.1': { prime: 'pessoa é objeto indireto' },
+    'm.2': { prime: 'A pessoa é objeto indireto' },
+    'm.3': { prime: 'Verbos de permanência pedem “em”' },
+  };
+  const chain = primeChain(ns, 'm.3', cs, ['m.0', 'm.1', 'm.2']);
+  assert.deepEqual(chain.map(x => x.nodeId), ['m']);
+});
+
+test('a prime do nó aberto esconde a igual do ascendente', () => {
+  const ns = [{ id: 'r' }, { id: 'a', parent: 'r' }, { id: 'a.0', parent: 'a' }];
+  const cs = { a: { prime: 'com o núcleo do sujeito' }, 'a.0': { prime: 'Com o núcleo do sujeito' } };
+  assert.deepEqual(primeChain(ns, 'a.0', cs), []);
+});
+
+test('primeOf usa a ideia-chave escolhida pelo estudante', async () => {
+  const { primeKey } = await import('../src/lib/prime-chain.js');
+  assert.equal(primeKey('A pessoa é objeto indireto.'), primeKey('pessoa e objeto indireto'));
+  const ns = [{ id: 'r' }, { id: 'a', parent: 'r' }, { id: 'a.0', parent: 'a' }];
+  const cs = { a: { prime: 'x' }, 'a.0': { prime: 'y' } };
+  const chain = primeChain(ns, 'a.0', cs, [], { primeOf: n => (n.id === 'a' ? 'minha' : cs[n.id]?.prime), focusPrime: 'y' });
+  assert.deepEqual(chain, [{ nodeId: 'a', parentId: 'r', prime: 'minha' }]);
+});
