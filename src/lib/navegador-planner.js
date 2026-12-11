@@ -83,8 +83,8 @@ const iso = /^\d{4}-\d{2}-\d{2}$/;
 const addDays = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + 86400000 * n).toISOString().slice(0, 10);
 const pct = v => (v === null || v === undefined ? null : Math.round(v * 100));
 
-/** Resumo compacto enviado à IA: só números, códigos e títulos de assuntos do edital. Sem texto de questões. */
-export function resumoParaPlanner({ topicos, erros, tasks = [], archivedTasks = [], today, subjects = [], horas = [], cartoes = null, nexoTopics = [] }) {
+/** Resumo compacto enviado à IA: só números, códigos e títulos de assuntos do edital e subtópicos micro. Sem texto de questões. */
+export function resumoParaPlanner({ topicos, erros, tasks = [], archivedTasks = [], today, subjects = [], horas = [], cartoes = null, nexoTopics = [], micro = null }) {
   const dono = new Map(subjects.flatMap(s => s.topics.map(t => [t.id, { materia: s.name, titulo: t.title || '' }])));
   const nomeDe = id => ({ id, ...(dono.get(id) || { materia: '', titulo: '' }) });
   const fracos = topicos.topicos.filter(t => t.sinal === 'fraco' || t.sinal === 'sem-sinal').slice(0, 12).map(t => {
@@ -158,6 +158,26 @@ export function resumoParaPlanner({ topicos, erros, tasks = [], archivedTasks = 
     metaFoco: { alvoPct: pct(erros.meta.alvo), acertoPct: pct(erros.meta.acertoFoco), respostas: erros.meta.nFoco },
     mitigacao: erros.mitigacao.filter(m => m.variacao !== null).slice(0, 8).map(m => ({ ...nomeDe(m.topico), taxaErroAntesPct: pct(m.taxaAntes), taxaErroAgoraPct: pct(m.taxaAgora) })),
     assuntosComSinal: fracos.slice(0, 10),
+    pontosFracosMicro: (micro?.pontosFracosMicro || []).slice(0, 12).map(m => {
+      const info = nomeDe(m.topico);
+      return {
+        topico: m.topico,
+        materia: info.materia,
+        tituloTopico: info.titulo,
+        ...(m.nodeId ? { nodeId: m.nodeId } : {}),
+        subtopico: m.subtopico,
+        respostas: m.validas,
+        erros: m.E,
+        errosComCerteza: m.certezaErros,
+        dano: m.dano,
+        acertoPct: pct(m.acerto),
+        acertoTopicoPct: pct(m.acertoTopico),
+        mascarado: !!m.mascarado,
+        mecanismoDominante: m.mecanismoDominante || null,
+        causaDominante: m.causaDominante || null,
+        questoesNovas: m.questoesNovas || 0,
+      };
+    }),
     ...(cartoes ? {
       cartoes: {
         atrasados: cartoes.atrasados || 0,

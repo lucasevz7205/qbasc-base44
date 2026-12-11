@@ -110,6 +110,8 @@ export function navegadorExport(records, questions, today, { desde } = {}) {
     }
     const q = meta.get(id);
     const mechanism = q?.raw?.mecanismo;
+    const nodeRef = typeof q?.node === 'string' && q.node.trim() ? q.node.trim() : undefined;
+    const temaRef = typeof q?.raw?.tema === 'string' && q.raw.tema.trim() ? q.raw.tema.trim() : undefined;
     for (const a of attempts) {
       if (a.date < begin && a !== first) continue;
       if (!Number.isFinite(a.timestamp)) { limits.tentativasSemHorario++; continue; }
@@ -118,6 +120,8 @@ export function navegadorExport(records, questions, today, { desde } = {}) {
         resultado: outcomes[a.result], confianca: a.confidence,
         origem: gradeOrigin(q?.origin),
         mecanismo: typeof mechanism === 'string' && /^(?:F(?:10|[1-9])|V[0-4])$/.test(mechanism) ? mechanism : undefined,
+        ...(nodeRef ? { no: nodeRef } : {}),
+        ...(temaRef ? { tema: temaRef } : {}),
         ...(a.context === 'simulado' ? { contexto: 'simulado' } : {}),
         ...(a.result === 'wrong' && causaPorTentativa.has(id + '|' + a.timestamp) ? { causa: causaPorTentativa.get(id + '|' + a.timestamp) } : {}),
       });
@@ -461,4 +465,189 @@ export function analiseErros(respostas, today, janela = janelaDe(today)) {
     meta: { alvo: META_ACERTO, acertoFoco, nFoco: focoRows.length, atingiu: acertoFoco === null ? null : acertoFoco >= META_ACERTO },
     mitigacao,
   };
+}
+
+const normMicro = s => String(s || '')
+  .normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '')
+  .toLowerCase()
+  .replace(/\s+/g, ' ')
+  .trim();
+
+const limparRotuloSubtopico = s => {
+  const raw = String(s || '').trim();
+  if (!raw) return '';
+  const partes = raw.split(/\s+(?:-|–|—|·)\s+/);
+  const candidato = partes.length >= 2 && partes[0].length <= 48 ? partes.slice(1).join(' — ').trim() : raw;
+  return candidato.slice(0, 120);
+};
+
+/**
+ * Análise micro dentro de cada assunto: agrupa tentativas válidas por nó do mapa mental ou tema/subtópico
+ * para revelar pontos fracos concentrados — inclusive os mascarados por uma média geral boa no assunto.
+ */
+export function analiseMicroSubtopicos(respostas, today, {
+  janela = janelaDe(today),
+  mapNodes = [],
+  mindMaps = [],
+  questions = [],
+  topicosAnalise = null,
+} = {}) {
+  const { current, previous } = primeiras(respostas, today, janela);
+  const rows = [...previous, ...current];
+  const nodeById = new Map(asList(mapNodes).filter(n => n?.id).map(n => [n.id, n]));
+  const rootIds = new Set(asList(mindMaps).map(m => m?.id).filter(Boolean));
+  const macroStats = new Map();
+  if (topicosAnalise?.topicos) {
+    for (const t of topicosAnalise.topicos) macroStats.set(t.topico, t);
+  } else {
+    const porMacro = new Map();
+    for (const r of rows) {
+      if (r.topico === 'sem-tópico' || r.resultado === 'B') continue;
+      const g = porMacro.get(r.topico) || { C: 0, E: 0 };
+      if (r.resultado === 'C') g.C++;
+      else if (r.resultado === 'E') g.E++;
+      porMacro.set(r.topico, g);
+    }
+    for (const [topico, g] of porMacro) {
+      const validas = g.C + g.E;
+      macroStats.set(topico, { validas, acerto: validas ? g.C / validas : null });
+    }
+  }
+
+  const grupos = new Map();
+  for (const r of rows) {
+    if (r.topico === 'sem-tópico' || r.resultado === 'B') continue;
+    const temNoEspecifico = Boolean(r.no && !rootIds.has(r.no) && nodeById.has(r.no));
+    const nodeObj = temNoEspecifico ? nodeById.get(r.no) : null;
+    const temaLimpo = limparRotuloSubtopico(r.tema);
+    const subtopico = (nodeObj?.label || temaLimpo || '').trim();
+    if (!subtopico) continue;
+    const microKey = temNoEspecifico ? `node:${r.no}` : `tema:${normMicro(subtopico)}`;
+    const chave = `${r.topico}|${microKey}`;
+    const g = grupos.get(chave) || {
+      topico: r.topico,
+      nodeId: temNoEspecifico ? r.no : null,
+      subtopico: subtopico.slice(0, 120),
+      validas: 0,
+      C: 0,
+      E: 0,
+      certezaN: 0,
+      certezaErros: 0,
+      dano: 0,
+      _mecs: new Map(),
+      _causas: new Map(),
+      _itensVistos: new Set(),
+    };
+    g.validas++;
+    if (r.itemId) g._itensVistos.add(r.itemId);
+    if (r.resultado === 'C') {
+      g.C++;
+      if (r.confianca === 3) g.certezaN++;
+    } else if (r.resultado === 'E') {
+      g.E++;
+      const isCerteza = r.confianca === 3 ? 1 : 0;
+      if (isCerteza) { g.certezaN++; g.certezaErros++; }
+      g.dano += 1 + isCerteza;
+      if (r.mecanismo) g._mecs.set(r.mecanismo, (g._mecs.get(r.mecanismo) || 0) + 1);
+      if (r.causa && CAUSAS.includes(r.causa)) g._causas.set(r.causa, (g._causas.get(r.causa) || 0) + 1);
+    }
+    grupos.set(chave, g);
+  }
+
+  const ativos = asList(questions).filter(q => ['C', 'E'].includes(q?.key) && q?.statusConfronto !== 'divergencia_bloqueada');
+  const topMap = map => ([...map.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])))[0]?.[0] || null);
+
+  const candidatos = [];
+  for (const { _mecs, _causas, _itensVistos, ...g } of grupos.values()) {
+    if (!(g.E >= 2 || (g.E >= 1 && g.certezaErros >= 1 && g.validas >= 2))) continue;
+    const acerto = g.validas ? g.C / g.validas : null;
+    const taxaErro = g.validas ? g.E / g.validas : null;
+    const macro = macroStats.get(g.topico);
+    const acertoTopico = macro?.acerto ?? null;
+    const validasTopico = macro?.validas ?? g.validas;
+    // Ponto fraco mascarado: o assunto macro parece bem (>= 65%), mas este subtópico concentra erro ou erro com certeza.
+    const mascarado = Boolean(
+      acertoTopico !== null &&
+      acertoTopico >= 0.65 &&
+      validasTopico > g.validas &&
+      acerto !== null &&
+      acerto <= 0.6 &&
+      (acertoTopico - acerto >= 0.15 || g.certezaErros >= 1),
+    );
+    const subNorm = normMicro(g.subtopico);
+    let questoesDisponiveis = 0;
+    let questoesNovas = 0;
+    if (ativos.length) {
+      for (const q of ativos) {
+        if (q.topicId !== g.topico && !asList(q.relatedTopicIds).includes(g.topico)) continue;
+        const bateNo = Boolean(g.nodeId && q.node === g.nodeId);
+        const bateTema = !g.nodeId && normMicro(limparRotuloSubtopico(q.raw?.tema)) === subNorm;
+        if (!bateNo && !bateTema) continue;
+        questoesDisponiveis++;
+        const jaViu = _itensVistos.has(q.id) || Boolean(q.response?.ultimaMarcada || asList(q.response?.hist).length || Number(q.response?.tentativas) > 0);
+        if (!jaViu) questoesNovas++;
+      }
+    }
+    candidatos.push({
+      ...g,
+      acerto,
+      taxaErro,
+      acertoTopico,
+      validasTopico,
+      mascarado,
+      mecanismoDominante: topMap(_mecs),
+      causaDominante: topMap(_causas),
+      questoesDisponiveis,
+      questoesNovas,
+    });
+  }
+
+  candidatos.sort((a, b) =>
+    (b.dano + (b.mascarado ? 2 : 0)) - (a.dano + (a.mascarado ? 2 : 0)) ||
+    b.certezaErros - a.certezaErros ||
+    b.E - a.E ||
+    (a.acerto ?? 1) - (b.acerto ?? 1) ||
+    a.topico.localeCompare(b.topico) ||
+    a.subtopico.localeCompare(b.subtopico),
+  );
+
+  return {
+    pontosFracosMicro: candidatos.slice(0, 15),
+    totalAnalisados: grupos.size,
+    mascaradosCount: candidatos.filter(c => c.mascarado).length,
+  };
+}
+
+/** Filtra questões do banco para um treino micro em um subtópico/nó específico, priorizando inéditas. */
+export function filtrarQuestoesMicro(questionBank = [], { topicId, nodeId, subtopico } = {}) {
+  const subNorm = normMicro(limparRotuloSubtopico(subtopico));
+  const matches = asList(questionBank).filter(q => {
+    if (!q?.id) return false;
+    if (topicId && q.topicId !== topicId && !asList(q.relatedTopicIds).includes(topicId)) return false;
+    if (nodeId && q.node === nodeId) return true;
+    if (subNorm) {
+      const temaQ = normMicro(limparRotuloSubtopico(q.raw?.tema));
+      if (temaQ && (temaQ === subNorm || temaQ.includes(subNorm) || subNorm.includes(temaQ))) return true;
+      if (Array.isArray(q.tags) && q.tags.some(t => normMicro(t).includes(subNorm))) return true;
+    }
+    return false;
+  });
+  const unseen = matches.filter(q => !(q.response?.ultimaMarcada || asList(q.response?.hist).length || Number(q.response?.tentativas) > 0));
+  return unseen.length ? unseen : matches;
+}
+
+/** Filtra flashcards para revisão micro em um subtópico/nó específico. */
+export function filtrarCartoesMicro(flashcards = [], { topicId, nodeId, subtopico } = {}) {
+  const subNorm = normMicro(limparRotuloSubtopico(subtopico));
+  return asList(flashcards).filter(c => {
+    if (!c?.id) return false;
+    if (topicId && c.topicId !== topicId) return false;
+    if (nodeId && c.node === nodeId) return true;
+    if (subNorm) {
+      const temaC = normMicro(limparRotuloSubtopico(c.tema));
+      if (temaC && (temaC === subNorm || temaC.includes(subNorm) || subNorm.includes(temaC))) return true;
+    }
+    return false;
+  });
 }
