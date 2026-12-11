@@ -10,7 +10,7 @@
 const arr = x => (Array.isArray(x) ? x : []);
 const str = x => (typeof x === 'string' ? x.trim() : '');
 
-// LP 5.1, 5.2, 5.3 e LP 3 também têm só o modelo vazio, mas não têm itens: ficam de fora até ganharem kit.
+// LP 5.1, 5.2, 5.3 e LP 3 também têm só o modelo vazio no banco, mas ganharam kit central (11/12): o modelo vazio é ignorado em qb-real-model quando há kit.
 export const MAPS_FROM_ITENS = new Set(['lp-5-5', 'lp-5-6']);
 
 const TEMPLATE_AUTHOR = 'Criado do zero pelo estudante no Ambiente de Estudo';
