@@ -7,6 +7,14 @@ export const ERROR_ORIGINS = {
   compreensao: 'Não entendi o conceito',
 };
 
+/** Hipercorreção: por que a resposta errada parecia certa (só quando a confiança era 3). */
+export const CERTAINTY_REASONS = {
+  regra_parecida: 'Confundi com uma regra parecida',
+  decorei_errado: 'Decorei a regra errada',
+  li_rapido: 'Li rápido e confiei',
+  pegadinha: 'Caí na pegadinha da banca',
+};
+
 const clean = value => typeof value === 'string' ? value.trim() : '';
 const simple = value => clean(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ');
 const cleanExcerpts = value => {
@@ -111,13 +119,17 @@ export function findErrorReflection(notes, questionId, attemptAt, response) {
     || response?.justificativas?.find?.(note => note?.tentativaEm === attemptAt);
 }
 
-export function buildErrorReflection({ questionId, sessionId, attemptAt, marked, origin, text }) {
+export function buildErrorReflection({ questionId, sessionId, attemptAt, marked, origin, text, highConfidence = false, certainty }) {
   const note = clean(text);
   const instant = Date.parse(attemptAt);
   if (!questionId || !sessionId || !Number.isFinite(instant) || !Object.hasOwn(ERROR_ORIGINS, origin) || !note || note.length > 2000) {
     throw new Error('Marque a origem do erro e escreva uma justificativa de até 2.000 caracteres.');
   }
+  if (highConfidence && !Object.hasOwn(CERTAINTY_REASONS, certainty)) {
+    throw new Error('Marque por que você tinha certeza.');
+  }
   return {
+    ...(highConfidence ? { erroCerteza: true, porqueCerteza: certainty } : {}),
     id: 'just-' + sessionId + '-' + instant,
     qid: questionId,
     tentativaEm: attemptAt,
