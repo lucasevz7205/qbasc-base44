@@ -1,0 +1,502 @@
+{
+ "topico": "lp-3",
+ "materia": "lp",
+ "centro": "Domínio da ortografia",
+ "x": {
+  "e": "O item 3 do edital pesa pouco no Cebraspe (menos de 2% dos itens) e costuma aparecer de dois jeitos: comparação de acentos (\"as palavras X e Y são acentuadas pela mesma regra\") ou grafia com hífen. As fontes tratam da acentuação gráfica pelo Acordo Ortográfico de 1990, do hífen com prefixos e da grafia dos porquês; a estratégia é dominar o quadro de regras e classificar cada palavra antes de comparar.",
+  "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+ },
+ "ramos": [
+  {
+   "id": "lp-3-r1",
+   "t": "Acentuação pela sílaba tônica",
+   "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+   "cor": 1,
+   "conceito": "O acento depende da posição da sílaba tônica e da terminação da palavra.",
+   "x": {
+    "e": "O quadro do Acordo Ortográfico de 1990 organiza a acentuação pela posição da sílaba tônica: proparoxítonas (todas acentuadas), paroxítonas (conforme a terminação), oxítonas e monossílabos tônicos. Para cada classe, o quadro mostra também o que fica sem acento, e é aí que moram as pegadinhas.",
+    "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+   },
+   "f": [
+    {
+     "id": "lp-3-r1.1",
+     "t": "Proparoxítonas: todas acentuadas",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Toda proparoxítona leva acento gráfico.",
+     "x": {
+      "e": "Toda proparoxítona recebe acento gráfico: pirólise, agrícolas, república, cárcere, método, fenômeno. Por isso, duas proparoxítonas são acentuadas pela mesma regra, como pirólise e agrícolas, república e cárcere, explícitas e técnica.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r1.1.1",
+       "t": "\"Todas\" sem exceção",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Nas proparoxítonas, a palavra absoluta é verdadeira.",
+       "x": {
+        "e": "Aqui o \"todas\" é verdadeiro: o quadro não traz exceção para as proparoxítonas, e o item que afirma que todos os vocábulos proparoxítonos são acentuados está certo.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-3-r1.2",
+     "t": "Paroxítonas terminadas em ditongo crescente",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Acentuam-se as paroxítonas terminadas em -ia, -io, -ua, -ea.",
+     "x": {
+      "e": "Acentuam-se as paroxítonas terminadas em ditongo crescente (-ia, -io, -ua, -ea): experiência, usuário, próprio, ciência, área, história, língua. Próprio, ciência e área seguem a mesma regra, embora terminem em ditongos diferentes; o mesmo vale para inteligência, área e prévio.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r1.2.1",
+       "t": "Com ou sem s final",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "O s depois do ditongo não muda a regra.",
+       "x": {
+        "e": "O s final não muda a regra: homicídios é paroxítona terminada em ditongo crescente seguido de s, assim como língua e história o são sem s.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      },
+      {
+       "id": "lp-3-r1.2.2",
+       "t": "Proparoxítonas eventuais",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Essas paroxítonas também são aceitas como proparoxítonas eventuais.",
+       "x": {
+        "e": "O quadro registra que essas palavras são aceitas também como proparoxítonas eventuais; os gabaritos comentados, porém, as classificam como paroxítonas terminadas em ditongo crescente.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-3-r1.3",
+     "t": "Paroxítonas em l, n, r, x, ps, ã, ão, i, us, um, uns, ei",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Acentuam-se as paroxítonas com essas terminações.",
+     "x": {
+      "e": "Acentuam-se as paroxítonas terminadas em l, n, r, x, ps, ã(s), ão(s), i(s), us, um, uns e ei(s): útil, hífen, caráter, tórax, bíceps, órfã, órgão, júri, vírus, álbum, jóquei. Inúteis entra nessa regra (terminação em ei seguida de s), e não na das proparoxítonas nem na do ditongo crescente.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r1.3.1",
+       "t": "Sem acento: -a, -e, -o, -em, -ens",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Paroxítonas terminadas em -a, -e, -o, -em, -ens não se acentuam.",
+       "x": {
+        "e": "Não se acentuam as paroxítonas terminadas em -a, -e, -o, -em, -ens: item, itens, hifens. Daí o contraste: hífen leva acento (termina em n), mas o plural hifens não (termina em ens).",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-3-r1.4",
+     "t": "Oxítonas em a, e, o, em, ens",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Acentuam-se as oxítonas terminadas em a(s), e(s), o(s), em, ens.",
+     "x": {
+      "e": "Acentuam-se as oxítonas terminadas em a(s), e(s), o(s), em e ens: está, você, avô, também, parabéns.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r1.4.1",
+       "t": "Oxítonas em i, u sem hiato",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Oxítonas em i ou u sem hiato ficam sem acento.",
+       "x": {
+        "e": "Oxítonas terminadas em i ou u não levam acento quando não há hiato: aqui, caju.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-3-r1.5",
+     "t": "Monossílabos tônicos em a, e, o",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Acentuam-se os monossílabos tônicos terminados em a, e, o.",
+     "x": {
+      "e": "Acentuam-se os monossílabos tônicos terminados em a, e, o: já, pé, nós. É a regra que acentua só, diferente da que acentua têm (diferencial de plural).",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r1.6",
+     "t": "Formas duplas no VOLP",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Se o VOLP registra duas formas, ambas são corretas.",
+     "x": {
+      "e": "Quando o VOLP registra duas formas, as duas estão corretas: hieróglifo e hieroglifo. Por isso, retirar o acento de hieróglifos não gera erro.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-3-r2",
+   "t": "Ditongos abertos e hiatos",
+   "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+   "cor": 2,
+   "conceito": "Ditongo aberto e hiato têm regra própria, com limites e exceções.",
+   "x": {
+    "e": "Dois encontros vocálicos têm regra própria: o ditongo aberto (éi, ói, éu), acentuado só em oxítonas e monossílabos, e o hiato com i ou u tônicos sozinhos na sílaba. O hiato tem duas exceções no quadro: antes de nh e depois de ditongo em paroxítona.",
+    "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+   },
+   "f": [
+    {
+     "id": "lp-3-r2.1",
+     "t": "Ditongos abertos éi, ói, éu",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "O ditongo aberto só é acentuado em oxítonas e monossílabos.",
+     "x": {
+      "e": "O acento do ditongo aberto ficou restrito às oxítonas e aos monossílabos: papéis, herói, céu. Não confundir com jóquei, paroxítona acentuada pela terminação ei(s).",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r2.1.1",
+       "t": "Paroxítonas com ditongo aberto: sem acento",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Desde o Acordo de 1990, ei e oi abertos não se acentuam nas paroxítonas.",
+       "x": {
+        "e": "Desde o Acordo de 1990, os ditongos abertos ei e oi não se acentuam nas paroxítonas: ideia, assembleia, heroico, jiboia.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-3-r2.2",
+     "t": "Hiato: i e u tônicos",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Acentuam-se i e u tônicos sozinhos na sílaba, ou com s.",
+     "x": {
+      "e": "Acentuam-se o i e o u tônicos que ficam sozinhos na sílaba, ou acompanhados de s: caíram, saúde, conteúdo, país, baú, construídos. Paroxítonas e oxítonas entram na mesma regra: o que decide é o hiato, não a posição da sílaba tônica.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r2.2.1",
+       "t": "Exceção: i seguido de nh",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "O i tônico seguido de nh não se acentua.",
+       "x": {
+        "e": "Não se acentua o i tônico seguido de nh: rainha.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      },
+      {
+       "id": "lp-3-r2.2.2",
+       "t": "Exceção: depois de ditongo em paroxítona",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Em paroxítona, i ou u tônico depois de ditongo fica sem acento.",
+       "x": {
+        "e": "Não se acentua o i ou o u tônico que vem depois de ditongo em paroxítona: feiura.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lp-3-r3",
+   "t": "Acento diferencial",
+   "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+   "cor": 3,
+   "conceito": "Poucas formas mantêm o acento diferencial obrigatório.",
+   "x": {
+    "e": "O quadro mantém como obrigatório o acento diferencial em pôde (passado) × pode, pôr (verbo) × por e têm, vêm (plural). Já pelo, para, pera e polo se escrevem sem acento.",
+    "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+   },
+   "f": [
+    {
+     "id": "lp-3-r3.1",
+     "t": "pôde × pode",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Pôde (passado) leva acento obrigatório.",
+     "x": {
+      "e": "Pôde, com circunflexo, é o passado e se distingue de pode. O acento é obrigatório na ortografia vigente: não se torna opcional porque o contexto já indicaria o tempo.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r3.2",
+     "t": "pôr × por",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Pôr (verbo) leva acento; por (preposição) não.",
+     "x": {
+      "e": "Pôr, verbo, leva acento para se distinguir da preposição por.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r3.3",
+     "t": "têm, vêm (plural)",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Têm e vêm levam circunflexo no plural.",
+     "x": {
+      "e": "Têm e vêm levam circunflexo como marca de plural. É regra diferente da do monossílabo tônico: por isso têm e só são acentuados por regras distintas.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r3.4",
+     "t": "Sem acento: pelo, para, pera, polo",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Pelo, para, pera e polo não têm acento diferencial.",
+     "x": {
+      "e": "Pelo, para, pera e polo se escrevem sem acento.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-3-r4",
+   "t": "Hífen com prefixos",
+   "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+   "cor": 4,
+   "conceito": "O hífen depende da letra inicial do segundo elemento e do prefixo.",
+   "x": {
+    "e": "O hífen depois de prefixo depende da letra que inicia o segundo elemento e do próprio prefixo: há hífen antes de h e de vogal igual à final do prefixo; não há com vogais diferentes nem antes de r ou s, que se dobram. Prefixos tônicos e alguns outros pedem hífen, e co- é a exceção mais cobrada.",
+    "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+   },
+   "f": [
+    {
+     "id": "lp-3-r4.1",
+     "t": "Segundo elemento iniciado por h",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Antes de h, usa-se hífen.",
+     "x": {
+      "e": "Usa-se hífen quando o segundo elemento começa por h: anti-humano, pré-histórico, etno-históricos.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r4.1.1",
+       "t": "Exceção: co-, re-, des-, in-",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Com co-, re-, des- e in-, o h cai e não há hífen.",
+       "x": {
+        "e": "Com co-, re-, des- e in-, não há hífen e o h cai: coerdeiro, reabilitar, desumano, inábil. A exceção é só desses prefixos; etno-históricos mantém o hífen.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-3-r4.2",
+     "t": "Mesma vogal",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Prefixo terminado na vogal que inicia o segundo elemento leva hífen.",
+     "x": {
+      "e": "Usa-se hífen quando o prefixo termina na mesma vogal que inicia o segundo elemento: anti-inflamatório, micro-ondas.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r4.2.1",
+       "t": "Exceção: co- antes de o",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Co- se junta sem hífen mesmo antes de o.",
+       "x": {
+        "e": "O prefixo co- se junta sem hífen mesmo quando o segundo elemento começa por o: coobrigação, coordenar.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-3-r4.3",
+     "t": "Vogais diferentes",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Vogais diferentes se juntam sem hífen.",
+     "x": {
+      "e": "Prefixo terminado em vogal seguido de vogal diferente se junta sem hífen: autoestima, infraestrutura, extraoficial.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r4.4",
+     "t": "Prefixo + r ou s",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Antes de r ou s não há hífen e a consoante dobra.",
+     "x": {
+      "e": "Diante de segundo elemento iniciado por r ou s, não há hífen e a consoante se dobra: antirracismo, ultrassom, minissaia.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r4.5",
+     "t": "Prefixos tônicos pós-, pré-, pró-",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Os prefixos tônicos pós-, pré-, pró- pedem hífen.",
+     "x": {
+      "e": "Os prefixos tônicos pós-, pré- e pró- pedem hífen, assim como ex- (estado anterior), vice-, além-, recém- e sem-: pós-humano, pré-escolar, ex-diretor, vice-presidente, recém-nascido.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r4.5.1",
+       "t": "Formas átonas: sem hífen",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "As formas átonas se juntam sem hífen.",
+       "x": {
+        "e": "Nas formas átonas, os prefixos se juntam ao segundo elemento: pospor, prever, promover.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      },
+      {
+       "id": "lp-3-r4.5.2",
+       "t": "ex-, vice-, além-, recém-, sem-",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Esses prefixos também se ligam por hífen.",
+       "x": {
+        "e": "Ex- no sentido de estado anterior, vice-, além-, recém- e sem- também se ligam por hífen: ex-diretor, vice-presidente, recém-nascido.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-3-r4.6",
+     "t": "sub-, sob-, circum-, pan-",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Esses prefixos só pedem hífen antes de certas letras.",
+     "x": {
+      "e": "Sub- e sob- pedem hífen antes de b e r; circum- e pan-, antes de vogal, h, m e n. Fora desses casos, juntam-se sem hífen: subsolo, panteísmo.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     },
+     "f": [
+      {
+       "id": "lp-3-r4.6.1",
+       "t": "sub- e sob- antes de b, r",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Sub- e sob- levam hífen antes de b e r.",
+       "x": {
+        "e": "Há hífen em sub-base e sub-reitor; quando o segundo elemento não começa por b ou r, não há: subsolo.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      },
+      {
+       "id": "lp-3-r4.6.2",
+       "t": "circum- e pan- antes de vogal, h, m, n",
+       "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+       "conceito": "Circum- e pan- levam hífen antes de vogal, h, m, n.",
+       "x": {
+        "e": "Há hífen em pan-americano, porque pan- vem antes de vogal; antes de outra consoante, junta-se: panteísmo.",
+        "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lp-3-r5",
+   "t": "Os porquês",
+   "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+   "cor": 5,
+   "conceito": "A grafia do porquê segue a função na frase.",
+   "x": {
+    "e": "A grafia dos porquês segue a função: por que (pergunta ou equivalente a pelo qual), por quê (fim de frase), porque (explicação ou causa) e porquê (substantivo, com artigo).",
+    "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+   },
+   "f": [
+    {
+     "id": "lp-3-r5.1",
+     "t": "Por que",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Separado e sem acento: pergunta ou pelo qual.",
+     "x": {
+      "e": "Separado e sem acento na pergunta (Por que faltou?) e quando equivale a pelo qual (A razão por que faltou).",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r5.2",
+     "t": "Por quê",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Separado e com acento no fim de frase.",
+     "x": {
+      "e": "Separado e com acento no fim de frase: Faltou por quê?",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r5.3",
+     "t": "Porque",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Junto e sem acento: explicação ou causa.",
+     "x": {
+      "e": "Junto e sem acento quando introduz explicação ou causa: Faltou porque adoeceu.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r5.4",
+     "t": "Porquê",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Junto e com acento: substantivo, com artigo.",
+     "x": {
+      "e": "Junto e com acento quando é substantivo, sinônimo de motivo, precedido de artigo: Não sei o porquê.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-3-r6",
+   "t": "Pegadinhas: \"mesma regra\" e hífen retirado",
+   "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+   "cor": 1,
+   "conceito": "O Cebraspe mistura regras diferentes ou propõe tirar hífen exigido.",
+   "x": {
+    "e": "O Cebraspe costuma juntar palavras acentuadas por regras diferentes e afirmar que seguem a mesma regra, ou propor a retirada de hífen exigido. Classifique cada palavra antes de comparar: basta uma fora da regra para o item ficar errado.",
+    "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+   },
+   "f": [
+    {
+     "id": "lp-3-r6.1",
+     "t": "Hiato × ditongo crescente",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Conteúdo (hiato) não segue a regra de experiência (ditongo crescente).",
+     "x": {
+      "e": "Conteúdo é hiato; experiência é paroxítona terminada em ditongo crescente. Por isso experiência, usuário, conteúdo e audiência não seguem a mesma regra.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r6.2",
+     "t": "homicídios × caíram",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "O í das duas palavras vem de regras diferentes.",
+     "x": {
+      "e": "Homicídios é paroxítona terminada em ditongo crescente seguido de s; caíram é acentuada pelo hiato com i tônico. São regras diferentes, apesar do í nas duas; o mesmo vale para domínio e construídos.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    },
+    {
+     "id": "lp-3-r6.3",
+     "t": "Hífen retirado",
+     "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14",
+     "conceito": "Retirar o hífen de prefixo tônico ou antes de h é erro.",
+     "x": {
+      "e": "Retirar o hífen de prefixo tônico (pós-humano) ou de prefixo antes de h (anti-humano) é erro, e escrever as duas partes como palavras separadas também não é aceito.",
+      "src": "LF Reta Final LP, bloco 14; LF Revisão Final LP, bloco 14"
+     }
+    }
+   ]
+  }
+ ],
+ "fontesCentral": {
+  "LP-lp-3-central-ia-2026-12-11": {}
+ }
+}

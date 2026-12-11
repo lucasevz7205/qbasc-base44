@@ -1,0 +1,399 @@
+{
+ "topico": "lp-3",
+ "versao": "2026-12-11",
+ "nos": {
+  "0": {
+   "t": "Domínio da ortografia",
+   "prime": "classificar cada palavra antes de comparar",
+   "chaves": [
+    "menos de 2% dos itens",
+    "mesma regra",
+    "hífen",
+    "Acordo Ortográfico de 1990",
+    "porquês"
+   ]
+  },
+  "0.0": {
+   "t": "Acentuação pela sílaba tônica",
+   "prime": "posição da sílaba tônica",
+   "chaves": [
+    "todas acentuadas",
+    "conforme a terminação",
+    "monossílabos tônicos",
+    "fica sem acento"
+   ]
+  },
+  "0.0.0": {
+   "t": "Proparoxítonas: todas acentuadas",
+   "prime": "Toda proparoxítona recebe acento gráfico",
+   "chaves": [
+    "pirólise, agrícolas",
+    "mesma regra",
+    "república e cárcere",
+    "explícitas e técnica"
+   ]
+  },
+  "0.0.0.0": {
+   "t": "\"Todas\" sem exceção",
+   "prime": "não traz exceção",
+   "chaves": [
+    "\"todas\" é verdadeiro",
+    "está certo"
+   ]
+  },
+  "0.0.1": {
+   "t": "Paroxítonas terminadas em ditongo crescente",
+   "prime": "paroxítonas terminadas em ditongo crescente",
+   "chaves": [
+    "-ia, -io, -ua, -ea",
+    "mesma regra",
+    "ditongos diferentes",
+    "inteligência, área e prévio"
+   ]
+  },
+  "0.0.1.0": {
+   "t": "Com ou sem s final",
+   "prime": "O s final não muda a regra",
+   "chaves": [
+    "homicídios",
+    "sem s"
+   ]
+  },
+  "0.0.1.1": {
+   "t": "Proparoxítonas eventuais",
+   "prime": "proparoxítonas eventuais",
+   "chaves": [
+    "gabaritos comentados",
+    "ditongo crescente"
+   ]
+  },
+  "0.0.2": {
+   "t": "Paroxítonas em l, n, r, x, ps, ã, ão, i, us, um, uns, ei",
+   "prime": "Acentuam-se as paroxítonas terminadas em",
+   "chaves": [
+    "l, n, r, x, ps",
+    "ei(s)",
+    "Inúteis",
+    "não na das proparoxítonas"
+   ]
+  },
+  "0.0.2.0": {
+   "t": "Sem acento: -a, -e, -o, -em, -ens",
+   "prime": "Não se acentuam",
+   "chaves": [
+    "-a, -e, -o, -em, -ens",
+    "hífen leva acento",
+    "plural hifens não"
+   ]
+  },
+  "0.0.3": {
+   "t": "Oxítonas em a, e, o, em, ens",
+   "prime": "Acentuam-se as oxítonas",
+   "chaves": [
+    "a(s), e(s), o(s), em e ens",
+    "está, você, avô"
+   ]
+  },
+  "0.0.3.0": {
+   "t": "Oxítonas em i, u sem hiato",
+   "prime": "não levam acento",
+   "chaves": [
+    "i ou u",
+    "não há hiato",
+    "aqui, caju"
+   ]
+  },
+  "0.0.4": {
+   "t": "Monossílabos tônicos em a, e, o",
+   "prime": "monossílabos tônicos terminados em a, e, o",
+   "chaves": [
+    "acentua só",
+    "diferencial de plural"
+   ]
+  },
+  "0.0.5": {
+   "t": "Formas duplas no VOLP",
+   "prime": "as duas estão corretas",
+   "chaves": [
+    "VOLP",
+    "hieróglifo e hieroglifo",
+    "não gera erro"
+   ]
+  },
+  "0.1": {
+   "t": "Ditongos abertos e hiatos",
+   "prime": "Dois encontros vocálicos têm regra própria",
+   "chaves": [
+    "ditongo aberto",
+    "só em oxítonas e monossílabos",
+    "hiato",
+    "antes de nh",
+    "depois de ditongo em paroxítona"
+   ]
+  },
+  "0.1.0": {
+   "t": "Ditongos abertos éi, ói, éu",
+   "prime": "restrito às oxítonas e aos monossílabos",
+   "chaves": [
+    "papéis, herói, céu",
+    "jóquei",
+    "ei(s)"
+   ]
+  },
+  "0.1.0.0": {
+   "t": "Paroxítonas com ditongo aberto: sem acento",
+   "prime": "não se acentuam nas paroxítonas",
+   "chaves": [
+    "Acordo de 1990",
+    "ideia, assembleia, heroico, jiboia"
+   ]
+  },
+  "0.1.1": {
+   "t": "Hiato: i e u tônicos",
+   "prime": "sozinhos na sílaba",
+   "chaves": [
+    "acompanhados de s",
+    "caíram",
+    "mesma regra",
+    "não a posição da sílaba tônica"
+   ]
+  },
+  "0.1.1.0": {
+   "t": "Exceção: i seguido de nh",
+   "prime": "seguido de nh",
+   "chaves": []
+  },
+  "0.1.1.1": {
+   "t": "Exceção: depois de ditongo em paroxítona",
+   "prime": "depois de ditongo em paroxítona",
+   "chaves": [
+    "o i ou o u tônico",
+    "feiura"
+   ]
+  },
+  "0.2": {
+   "t": "Acento diferencial",
+   "prime": "acento diferencial",
+   "chaves": [
+    "obrigatório",
+    "pôde (passado)",
+    "têm, vêm (plural)"
+   ]
+  },
+  "0.2.0": {
+   "t": "pôde × pode",
+   "prime": "O acento é obrigatório",
+   "chaves": [
+    "passado",
+    "não se torna opcional"
+   ]
+  },
+  "0.2.1": {
+   "t": "pôr × por",
+   "prime": "Pôr, verbo, leva acento",
+   "chaves": [
+    "se distinguir",
+    "preposição por"
+   ]
+  },
+  "0.2.2": {
+   "t": "têm, vêm (plural)",
+   "prime": "marca de plural",
+   "chaves": [
+    "regra diferente",
+    "têm e só",
+    "regras distintas"
+   ]
+  },
+  "0.2.3": {
+   "t": "Sem acento: pelo, para, pera, polo",
+   "prime": "se escrevem sem acento",
+   "chaves": []
+  },
+  "0.3": {
+   "t": "Hífen com prefixos",
+   "prime": "letra que inicia o segundo elemento",
+   "chaves": [
+    "antes de h",
+    "vogal igual",
+    "vogais diferentes",
+    "r ou s",
+    "co- é a exceção"
+   ]
+  },
+  "0.3.0": {
+   "t": "Segundo elemento iniciado por h",
+   "prime": "começa por h",
+   "chaves": [
+    "anti-humano",
+    "etno-históricos"
+   ]
+  },
+  "0.3.0.0": {
+   "t": "Exceção: co-, re-, des-, in-",
+   "prime": "não há hífen e o h cai",
+   "chaves": [
+    "co-, re-, des- e in-",
+    "só desses prefixos",
+    "mantém o hífen"
+   ]
+  },
+  "0.3.1": {
+   "t": "Mesma vogal",
+   "prime": "mesma vogal",
+   "chaves": [
+    "Usa-se hífen",
+    "anti-inflamatório, micro-ondas"
+   ]
+  },
+  "0.3.1.0": {
+   "t": "Exceção: co- antes de o",
+   "prime": "se junta sem hífen",
+   "chaves": [
+    "começa por o",
+    "coobrigação, coordenar"
+   ]
+  },
+  "0.3.2": {
+   "t": "Vogais diferentes",
+   "prime": "vogal diferente",
+   "chaves": [
+    "sem hífen",
+    "autoestima"
+   ]
+  },
+  "0.3.3": {
+   "t": "Prefixo + r ou s",
+   "prime": "a consoante se dobra",
+   "chaves": [
+    "r ou s",
+    "não há hífen",
+    "antirracismo, ultrassom"
+   ]
+  },
+  "0.3.4": {
+   "t": "Prefixos tônicos pós-, pré-, pró-",
+   "prime": "prefixos tônicos",
+   "chaves": [
+    "pós-, pré- e pró-",
+    "ex- (estado anterior)",
+    "recém-nascido"
+   ]
+  },
+  "0.3.4.0": {
+   "t": "Formas átonas: sem hífen",
+   "prime": "formas átonas",
+   "chaves": [
+    "se juntam ao segundo elemento",
+    "pospor, prever, promover"
+   ]
+  },
+  "0.3.4.1": {
+   "t": "ex-, vice-, além-, recém-, sem-",
+   "prime": "se ligam por hífen",
+   "chaves": [
+    "estado anterior",
+    "ex-diretor"
+   ]
+  },
+  "0.3.5": {
+   "t": "sub-, sob-, circum-, pan-",
+   "prime": "pedem hífen antes de b e r",
+   "chaves": [
+    "circum- e pan-",
+    "vogal, h, m e n",
+    "subsolo, panteísmo"
+   ]
+  },
+  "0.3.5.0": {
+   "t": "sub- e sob- antes de b, r",
+   "prime": "Há hífen em sub-base e sub-reitor",
+   "chaves": [
+    "b ou r",
+    "subsolo"
+   ]
+  },
+  "0.3.5.1": {
+   "t": "circum- e pan- antes de vogal, h, m, n",
+   "prime": "pan- vem antes de vogal",
+   "chaves": [
+    "pan-americano",
+    "panteísmo"
+   ]
+  },
+  "0.4": {
+   "t": "Os porquês",
+   "prime": "segue a função",
+   "chaves": [
+    "fim de frase",
+    "explicação ou causa",
+    "substantivo, com artigo"
+   ]
+  },
+  "0.4.0": {
+   "t": "Por que",
+   "prime": "Separado e sem acento",
+   "chaves": [
+    "pergunta",
+    "pelo qual"
+   ]
+  },
+  "0.4.1": {
+   "t": "Por quê",
+   "prime": "Separado e com acento",
+   "chaves": []
+  },
+  "0.4.2": {
+   "t": "Porque",
+   "prime": "Junto e sem acento",
+   "chaves": [
+    "explicação ou causa",
+    "Faltou porque adoeceu"
+   ]
+  },
+  "0.4.3": {
+   "t": "Porquê",
+   "prime": "Junto e com acento",
+   "chaves": [
+    "substantivo",
+    "precedido de artigo"
+   ]
+  },
+  "0.5": {
+   "t": "Pegadinhas: \"mesma regra\" e hífen retirado",
+   "prime": "juntar palavras acentuadas por regras diferentes",
+   "chaves": [
+    "mesma regra",
+    "hífen exigido",
+    "Classifique cada palavra",
+    "basta uma fora da regra"
+   ]
+  },
+  "0.5.0": {
+   "t": "Hiato × ditongo crescente",
+   "prime": "Conteúdo é hiato",
+   "chaves": [
+    "ditongo crescente",
+    "não seguem a mesma regra"
+   ]
+  },
+  "0.5.1": {
+   "t": "homicídios × caíram",
+   "prime": "São regras diferentes",
+   "chaves": [
+    "ditongo crescente seguido de s",
+    "hiato com i tônico",
+    "domínio e construídos"
+   ]
+  },
+  "0.5.2": {
+   "t": "Hífen retirado",
+   "prime": "é erro",
+   "chaves": [
+    "prefixo tônico",
+    "antes de h",
+    "palavras separadas"
+   ]
+  }
+ }
+}

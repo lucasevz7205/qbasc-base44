@@ -1,0 +1,544 @@
+[
+ {
+  "id": "lp-3-c001",
+  "no": "lp-3-r1.1",
+  "pergunta": "Pelo quadro de acentuação do Acordo de 1990, quais proparoxítonas recebem acento gráfico?",
+  "resposta": [
+   "Todas, sem exceção."
+  ],
+  "explicacao": "Ex.: pirólise, agrícolas, república, cárcere, método, fenômeno.",
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c002",
+  "no": "lp-3-r1.1.1",
+  "pergunta": "Um item afirma: \"todos os vocábulos proparoxítonos são acentuados\". Certo ou errado?",
+  "resposta": [
+   "Certo: a regra das proparoxítonas não tem exceção."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 14, item 1556",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c003",
+  "no": "lp-3-r1.2",
+  "pergunta": "Que regra acentua experiência, usuário, ciência e área?",
+  "resposta": [
+   "Paroxítonas terminadas em ditongo crescente (-ia, -io, -ua, -ea)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c004",
+  "no": "lp-3-r1.2.1",
+  "pergunta": "O s final de homicídios afasta a regra das paroxítonas terminadas em ditongo crescente?",
+  "resposta": [
+   "Não: ditongo crescente seguido de s segue a mesma regra."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (gabarito do item 302)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c005",
+  "no": "lp-3-r1.2.2",
+  "pergunta": "Além de paroxítonas terminadas em ditongo crescente, como o quadro admite classificar palavras como história e língua?",
+  "resposta": [
+   "Como proparoxítonas eventuais."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:3; saliencia:3; resposta:1",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c006",
+  "no": "lp-3-r1.3",
+  "pergunta": "Quais terminações em consoante fazem a paroxítona ser acentuada (primeira parte da lista: útil, hífen, caráter, tórax, bíceps)?",
+  "resposta": [
+   "l, n, r, x, ps"
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c007",
+  "no": "lp-3-r1.3",
+  "pergunta": "Na lista das paroxítonas acentuadas, depois de l, n, r, x, ps, quais terminações vêm (órfã, órgão, júri, vírus)?",
+  "resposta": [
+   "ã(s), ão(s), i(s), us"
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:3; saliencia:2; resposta:2",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c008",
+  "no": "lp-3-r1.3",
+  "pergunta": "Quais são as últimas terminações da lista das paroxítonas acentuadas, depois de i(s) e us (álbum, jóquei)?",
+  "resposta": [
+   "um, uns, ei(s)"
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:3; saliencia:2; resposta:2",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c009",
+  "no": "lp-3-r1.3.1",
+  "pergunta": "Quais terminações de paroxítonas ficam sem acento, segundo o quadro?",
+  "resposta": [
+   "-a, -e, -o, -em, -ens"
+  ],
+  "explicacao": "Ex.: item, itens, hifens.",
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c010",
+  "no": "lp-3-r1.3.1",
+  "pergunta": "Por que hífen tem acento e o plural hifens não?",
+  "resposta": [
+   "Hífen: paroxítona terminada em n (acentua).",
+   "Hifens: paroxítona terminada em -ens (não acentua)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c011",
+  "no": "lp-3-r1.4",
+  "pergunta": "Oxítonas terminadas em quê recebem acento gráfico?",
+  "resposta": [
+   "a(s), e(s), o(s), em, ens"
+  ],
+  "explicacao": "Ex.: está, você, avô, também, parabéns.",
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c012",
+  "no": "lp-3-r1.4.1",
+  "pergunta": "Oxítonas terminadas em i ou u sem hiato, como aqui e caju, levam acento?",
+  "resposta": [
+   "Não."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c013",
+  "no": "lp-3-r1.5",
+  "pergunta": "Monossílabos tônicos terminados em que vogais recebem acento gráfico?",
+  "resposta": [
+   "a, e, o (já, pé, nós)"
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c014",
+  "no": "lp-3-r1.6",
+  "pergunta": "Retirar o acento de hieróglifos gera erro de grafia?",
+  "resposta": [
+   "Não: o VOLP registra hieróglifo e hieroglifo."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (gabarito do item 303)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:3; saliencia:3; resposta:1",
+  "tema": "Acentuação pela sílaba tônica"
+ },
+ {
+  "id": "lp-3-c015",
+  "no": "lp-3-r2.1",
+  "pergunta": "Em que tipos de palavra o ditongo aberto éi, ói, éu continua acentuado?",
+  "resposta": [
+   "Em oxítonas e monossílabos (papéis, herói, céu)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Ditongos abertos e hiatos"
+ },
+ {
+  "id": "lp-3-c016",
+  "no": "lp-3-r2.1.1",
+  "pergunta": "Pelo Acordo de 1990, ideia, assembleia, heroico e jiboia levam acento?",
+  "resposta": [
+   "Não: ditongo aberto ei e oi em paroxítona não se acentua."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (gabarito do item 307)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Ditongos abertos e hiatos"
+ },
+ {
+  "id": "lp-3-c017",
+  "no": "lp-3-r2.1",
+  "pergunta": "Jóquei × papéis: o acento vem da mesma regra?",
+  "resposta": [
+   "Não. Jóquei: paroxítona terminada em ei(s).",
+   "Papéis: ditongo aberto éi em oxítona."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 3,
+  "dificuldadeCriterios": "recuperacao:3; saliencia:3; resposta:2",
+  "tema": "Ditongos abertos e hiatos"
+ },
+ {
+  "id": "lp-3-c018",
+  "no": "lp-3-r2.2",
+  "pergunta": "Quando o i e o u tônicos levam acento pela regra do hiato?",
+  "resposta": [
+   "Quando ficam sozinhos na sílaba, ou acompanhados de s."
+  ],
+  "explicacao": "Ex.: caíram, saúde, conteúdo, país, baú.",
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Ditongos abertos e hiatos"
+ },
+ {
+  "id": "lp-3-c019",
+  "no": "lp-3-r2.2.1",
+  "pergunta": "Por que rainha não leva acento, embora tenha i tônico em hiato?",
+  "resposta": [
+   "Porque o i vem seguido de nh."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Ditongos abertos e hiatos"
+ },
+ {
+  "id": "lp-3-c020",
+  "no": "lp-3-r2.2.2",
+  "pergunta": "Por que feiura não leva acento, embora tenha u tônico em hiato?",
+  "resposta": [
+   "Porque o u vem depois de ditongo, em paroxítona."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:3; resposta:1",
+  "tema": "Ditongos abertos e hiatos"
+ },
+ {
+  "id": "lp-3-c021",
+  "no": "lp-3-r6.1",
+  "pergunta": "Conteúdo × experiência: que regra acentua cada palavra?",
+  "resposta": [
+   "Conteúdo: hiato.",
+   "Experiência: paroxítona terminada em ditongo crescente."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (pegadinhas do Cebraspe)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Pegadinhas: \"mesma regra\" e hífen retirado"
+ },
+ {
+  "id": "lp-3-c022",
+  "no": "lp-3-r6.2",
+  "pergunta": "Homicídios × caíram: que regra acentua cada palavra?",
+  "resposta": [
+   "Homicídios: paroxítona terminada em ditongo crescente (com s).",
+   "Caíram: hiato com i tônico."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (gabarito do item 302)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Pegadinhas: \"mesma regra\" e hífen retirado"
+ },
+ {
+  "id": "lp-3-c023",
+  "no": "lp-3-r3.1",
+  "pergunta": "O acento diferencial de pôde (passado) é obrigatório ou opcional na ortografia vigente?",
+  "resposta": [
+   "Obrigatório."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Acento diferencial"
+ },
+ {
+  "id": "lp-3-c024",
+  "no": "lp-3-r3.2",
+  "pergunta": "Qual das duas formas leva acento diferencial: o verbo pôr ou a preposição por?",
+  "resposta": [
+   "O verbo pôr."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Acento diferencial"
+ },
+ {
+  "id": "lp-3-c025",
+  "no": "lp-3-r3.3",
+  "pergunta": "Por que têm e vêm levam circunflexo?",
+  "resposta": [
+   "É o acento diferencial que marca o plural."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Acento diferencial"
+ },
+ {
+  "id": "lp-3-c026",
+  "no": "lp-3-r3.3",
+  "pergunta": "Têm × só: o acento vem da mesma regra?",
+  "resposta": [
+   "Não. Têm: diferencial de plural.",
+   "Só: monossílabo tônico terminado em o."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 14, item 1565",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Acento diferencial"
+ },
+ {
+  "id": "lp-3-c027",
+  "no": "lp-3-r3.4",
+  "pergunta": "Pelo, para, pera e polo levam acento diferencial na ortografia vigente?",
+  "resposta": [
+   "Não, escrevem-se sem acento."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro de acentuação)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Acento diferencial"
+ },
+ {
+  "id": "lp-3-c028",
+  "no": "lp-3-r4.1",
+  "pergunta": "Prefixo diante de segundo elemento iniciado por h: com ou sem hífen (regra geral)?",
+  "resposta": [
+   "Com hífen (anti-humano, pré-histórico)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c029",
+  "no": "lp-3-r4.1.1",
+  "pergunta": "Quais prefixos fazem exceção à regra do h, juntando-se sem hífen e com queda do h?",
+  "resposta": [
+   "co-, re-, des-, in-"
+  ],
+  "explicacao": "Ex.: coerdeiro, reabilitar, desumano, inábil.",
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c030",
+  "no": "lp-3-r4.1.1",
+  "pergunta": "Etno-históricos × coabitar: por que um tem hífen e o outro não?",
+  "resposta": [
+   "Etno- segue a regra geral: hífen antes de h.",
+   "Co- é exceção: perde o h e o hífen."
+  ],
+  "fonte": "LF Revisão Final LP, bloco 14, item 1566",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:3; saliencia:2; resposta:2",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c031",
+  "no": "lp-3-r4.2",
+  "pergunta": "Prefixo terminado na mesma vogal que inicia o segundo elemento: com ou sem hífen?",
+  "resposta": [
+   "Com hífen (anti-inflamatório, micro-ondas)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c032",
+  "no": "lp-3-r4.2.1",
+  "pergunta": "Que prefixo se junta sem hífen mesmo diante de vogal igual à sua?",
+  "resposta": [
+   "co- (coobrigação, coordenar)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (gabarito do item 305)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c033",
+  "no": "lp-3-r4.3",
+  "pergunta": "Prefixo terminado em vogal diante de vogal diferente: com ou sem hífen?",
+  "resposta": [
+   "Sem hífen (autoestima, infraestrutura, extraoficial)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c034",
+  "no": "lp-3-r4.4",
+  "pergunta": "Como se escreve prefixo terminado em vogal diante de palavra iniciada por r ou s?",
+  "resposta": [
+   "Sem hífen, dobrando a consoante (antirracismo, ultrassom, minissaia)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c035",
+  "no": "lp-3-r4.5",
+  "pergunta": "Quais prefixos tônicos pedem hífen?",
+  "resposta": [
+   "pós-, pré-, pró-"
+  ],
+  "explicacao": "Ex.: pós-humano, pré-escolar.",
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c036",
+  "no": "lp-3-r4.5.2",
+  "pergunta": "Além de pós-, pré- e pró- tônicos, quais prefixos pedem hífen no quadro?",
+  "resposta": [
+   "ex- (estado anterior), vice-, além-, recém-, sem-"
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:3",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c037",
+  "no": "lp-3-r4.5.1",
+  "pergunta": "Pré-escolar × prever: por que um tem hífen e o outro não?",
+  "resposta": [
+   "Em pré-escolar, o prefixo é tônico (hífen).",
+   "Em prever, é átono (junta-se)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c038",
+  "no": "lp-3-r4.6.1",
+  "pergunta": "Antes de quais letras sub- e sob- pedem hífen?",
+  "resposta": [
+   "b e r (sub-base, sub-reitor)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c039",
+  "no": "lp-3-r4.6.2",
+  "pergunta": "Antes de quais letras circum- e pan- pedem hífen?",
+  "resposta": [
+   "Vogal, h, m, n (pan-americano)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro do hífen)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Hífen com prefixos"
+ },
+ {
+  "id": "lp-3-c040",
+  "no": "lp-3-r5.1",
+  "pergunta": "Em que dois usos se escreve por que, separado e sem acento?",
+  "resposta": [
+   "Na pergunta.",
+   "Quando equivale a pelo qual."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro dos porquês)",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Os porquês"
+ },
+ {
+  "id": "lp-3-c041",
+  "no": "lp-3-r5.2",
+  "pergunta": "Quando se escreve por quê, separado e com acento?",
+  "resposta": [
+   "No fim de frase (Faltou por quê?)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro dos porquês)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Os porquês"
+ },
+ {
+  "id": "lp-3-c042",
+  "no": "lp-3-r5.3",
+  "pergunta": "Quando se escreve porque, junto e sem acento?",
+  "resposta": [
+   "Quando introduz explicação ou causa."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro dos porquês)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Os porquês"
+ },
+ {
+  "id": "lp-3-c043",
+  "no": "lp-3-r5.4",
+  "pergunta": "Quando se escreve porquê, junto e com acento?",
+  "resposta": [
+   "Quando é substantivo, precedido de artigo (o porquê = o motivo)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (quadro dos porquês)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Os porquês"
+ },
+ {
+  "id": "lp-3-c044",
+  "no": "lp-3-r6.3",
+  "pergunta": "Pós-humano e anti-humano podem ser escritos como duas palavras (pós humano, anti humano)?",
+  "resposta": [
+   "Não: as grafias corretas são pós-humano e anti-humano."
+  ],
+  "fonte": "LF Reta Final LP, bloco 14 (gabarito do item 304)",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Pegadinhas: \"mesma regra\" e hífen retirado"
+ }
+]
