@@ -102,7 +102,8 @@ function selectReviewItems(rows, reviewed, items, focusSubjectIds) {
     subjects.get(row.subject).push(row);
   }
   const groups = [...subjects].map(([subject, bucket]) => ({
-    ids: interleaveTopics(bucket).slice(0, Math.max(0, DAILY_SUBJECT_REVIEW_LIMIT - (reviewedBySubject.get(subject) || 0))),
+    // Erros com certeza (prioridade negativa) entram antes do restante da matéria.
+    ids: [...interleaveTopics(bucket.filter(row => row.priority < 0)), ...interleaveTopics(bucket.filter(row => !(row.priority < 0)))].slice(0, Math.max(0, DAILY_SUBJECT_REVIEW_LIMIT - (reviewedBySubject.get(subject) || 0))),
     weight: focusSubjectIds.has(subject) ? 2 : 1,
     alreadySeen: (reviewedBySubject.get(subject) || 0) > 0,
     picked: 0,
@@ -155,9 +156,25 @@ export function scheduledReviewQueues({ questions, flashcards, reviews, rounds =
     if (question.raw?.foraNivel || (topicId && question.topicId !== topicId) || (subjectId && question.subjectId !== subjectId)) continue;
     const date = questionReviewDate(response, examDate);
     if (date && date <= today && !listed.has(question.id)) {
-      questionRows.push({ id: question.id, date, group: question.topicId || question.raw?.cap, subject: question.subjectId || '', priority: response.noCaderno ? 0 : 1 });
+      questionRows.push({ id: question.id, date, group: question.topicId || question.raw?.cap, subject: question.subjectId || '', priority: response.erroCerteza ? -1 : response.noCaderno ? 0 : 1 });
       listed.add(question.id);
     }
+  }
+
+  // Hipercorreção: cada erro com certeza que volta à revisão traz um item irmão
+  // inédito do mesmo tópico e com o mesmo mecanismo de pegadinha, quando houver.
+  const byId = new Map(questions.map(question => [question.id, question]));
+  for (const row of questionRows.slice()) {
+    if (row.priority >= 0 || reviewedQuestions.has(row.id)) continue;
+    const source = byId.get(row.id);
+    const code = source?.trap?.code;
+    if (!code || !source.topicId) continue;
+    const sibling = questions.find(question => question.id !== source.id && !listed.has(question.id) &&
+      question.topicId === source.topicId && question.trap?.code === code && !question.raw?.foraNivel &&
+      !(question.response?.tentativas > 0) && !reviewedQuestions.has(question.id));
+    if (!sibling) continue;
+    questionRows.push({ id: sibling.id, date: row.date, group: row.group, subject: row.subject, priority: -1, irmaoDe: source.id });
+    listed.add(sibling.id);
   }
 
   const reviewedCards = new Set(Object.entries(reviews)
