@@ -402,8 +402,8 @@ export default function MindMapView({
       const res = await explainKeyFn({ data: {
         subjectLabel: subj?.name, topicId: chosen.topicId, topicLabel: chosen.title,
         node: { id: node.id, label: node.label, path: [...path, node.label], summary: c.summary,
-          example: c.example || undefined, trap: c.trap || undefined },
-        prime: prime || undefined, keyword: term, depth: keyDepth[term] || undefined,
+          example: c.example ? String(c.example).slice(0, 4000) : undefined, trap: c.trap ? String(c.trap).slice(0, 4000) : undefined },
+        prime: prime || undefined, keyword: term, depth: keyDepth[term] ? String(keyDepth[term]).slice(0, 4000) : undefined,
       } });
       writeExplain(explainKeyOf(term), res);
       return res;

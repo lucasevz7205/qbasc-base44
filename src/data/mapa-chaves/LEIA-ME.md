@@ -24,7 +24,7 @@ Cada chave pode ser texto simples ou `{"texto": "…", "aprofundamento": "…"}`
 - Sem fonte: a chave fica como texto simples e entra na lista de pendentes abaixo.
 - Nó do 4º nível em diante (`0.a.b.c…`): só rótulo, sem aprofundamento.
 - O teste `tests/map-keywords.test.mjs` confere formato, número de frases e nível.
-- Na tela, tocar na chave (no resumo ou no mapa) mostra o aprofundamento abaixo dela, com "Tirar do mapa". Chave escondida na evocação ou resumo bloqueado não mostram o aprofundamento.
+- Na tela, tocar na chave (no resumo ou no mapa) mostra abaixo dela o aprofundamento (se houver) e a explicação do Arquiteto (contas com Arquiteto; guardada no aparelho). "Tirar do mapa" fica só no painel Editar rótulos. Chave escondida na evocação ou resumo bloqueado não mostram o aprofundamento.
 
 ### Feitos
 - CP 11: 98 chaves com aprofundamento; 2 pendentes; 28 chaves em nós do 4º nível ficaram só como rótulo.

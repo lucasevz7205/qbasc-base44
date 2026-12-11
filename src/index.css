@@ -1549,5 +1549,11 @@ body:has(.qb-plan-task-wrap[data-dragging]) * { cursor: grabbing !important; }
 .qb-keyedit__bar--deep { flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px 14px; }
 .qb-keyedit__depth-label { font: 600 11px/1.2 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--qb-gold); }
 .qb-keyedit__depth { margin: 0; font: 400 14px/1.6 var(--font-body); color: var(--text-secondary); max-width: var(--measure); white-space: pre-wrap; }
+.qb-keyedit__explain { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; width: 100%; padding-top: 8px; border-top: 1px solid var(--accent-line-soft); }
+.qb-keyedit__explain-label { display: inline-flex; align-items: center; gap: 6px; }
+.qb-keyedit__explain-wait { margin: 0; font: italic 400 14px/1.5 var(--font-body); color: var(--text-muted); animation: qb-explain-pulse 1.6s ease-in-out infinite; }
+.qb-keyedit__explain-tag { font-weight: 600; color: var(--text-primary); }
+@keyframes qb-explain-pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .qb-keyedit__explain-wait { animation: none; } }
 .qb-orbit__key[data-picked] { outline: 2px solid var(--qb-gold-bright); outline-offset: 2px; }
 @media (pointer: coarse) { .qb-orbit__key-remove { width: 26px; height: 26px; top: -12px; right: -12px; font-size: 15px; } }

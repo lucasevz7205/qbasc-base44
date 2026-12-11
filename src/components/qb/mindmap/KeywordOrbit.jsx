@@ -191,7 +191,7 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
     e.stopPropagation();
     drag.current = null;
     clearPress();
-    // Toque sem arraste abre a chave no painel (aprofundamento e "Tirar do mapa").
+    // Toque sem arraste abre a chave no painel (aprofundamento e explicação do Arquiteto).
     if (!d.moved) { setDragPos(null); focus.onKeyPick?.(d.text); return; }
     const base = baseOf[d.text];
     const s = zoom || 1;
@@ -285,7 +285,7 @@ export function KeywordOrbit({ focus, center, parentId, kidIds, pos, isVisible, 
             data-removable={focus.onRemoveKey ? true : undefined}
             data-picked={focus.pickedKey === p.text || undefined}
             title={[
-              focus.onKeyPick && p.state !== 'hidden' ? (focus.keyDepth?.[p.text] ? 'Toque para ver o aprofundamento.' : 'Toque para abrir no painel.') : '',
+              focus.onKeyPick && p.state !== 'hidden' ? 'Toque para ver a explicação no painel.' : '',
               offsets[p.text] ? 'Arraste para mover. Duplo clique devolve ao lugar.' : 'Arraste para mover.',
             ].filter(Boolean).join(' ')}
             style={{ left: at.x, top: at.y, '--float-delay': `${-p.i * 1.7}s` }}
