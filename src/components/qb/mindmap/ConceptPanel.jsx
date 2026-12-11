@@ -15,16 +15,17 @@ const H = ({ children }) => (
 );
 
 // Síntese inteira, sem cortes: a palavra prime e as chaves só ganham destaque.
-function HighlightedSummary({ summary, prime, keywords, keyStates, activeKey, onKeyHover, onKeyPick, canPick, keyDepth }) {
+function HighlightedSummary({ summary, prime, keywords, keyStates, activeKey, onKeyHover, onKeyPick, canPick, keyDepth, canExplain }) {
   const parts = React.useMemo(() => segmentSummary(summary, prime, keywords), [summary, prime, keywords]);
   return parts.map((p, i) => {
     if (p.kind === 'prime') return <strong key={i} className="qb-prime-mark" title="Ideia-chave">{p.text}</strong>;
     if (p.kind === 'key') {
       const pickable = Boolean(onKeyPick && canPick?.(p.term));
       const deep = Boolean(keyDepth?.[p.term]);
+      const hint = canExplain?.(p.term) ? 'Tocar para o Arquiteto explicar' : deep ? 'Tocar para ver o aprofundamento' : 'Tocar para ver o rótulo';
       return (
         <mark key={i} className="qb-key-mark" data-state={keyStates?.[p.term]} data-active={activeKey === p.term || undefined}
-          data-pickable={pickable || undefined} title={pickable ? (deep ? 'Tocar para ver o aprofundamento' : 'Tocar para tirar do mapa') : undefined}
+          data-pickable={pickable || undefined} title={pickable ? hint : undefined}
           onClick={pickable ? () => onKeyPick(p.term) : undefined}
           onPointerEnter={() => onKeyHover?.(p.term)} onPointerLeave={() => onKeyHover?.(null)}>{p.text}</mark>
       );
@@ -39,6 +40,7 @@ export default function ConceptPanel({
   keywords,
   keywordEditor = null,
   keyDepth = {},
+  keyExplainer = null,
   pickedKey: pickedKeyProp,
   onPickedKeyChange,
   keyStates,
@@ -130,9 +132,39 @@ export default function ConceptPanel({
   const canEditKeys = Boolean(keywordEditor && !keywordEditor.locked);
   // Chave escondida pela evocação não abre o aprofundamento: ele entregaria a resposta.
   const depthFor = term => (term && keyStates?.[term] !== 'hidden' ? keyDepth?.[term] || '' : '');
-  const canPick = term => canEditKeys || Boolean(depthFor(term));
+  // O Arquiteto explica o rótulo tocado; chave escondida pela evocação também não é explicada.
+  const canExplain = term => Boolean(keyExplainer && term && keyStates?.[term] !== 'hidden');
+  const canPick = term => canEditKeys || Boolean(depthFor(term)) || canExplain(term);
   const pickKey = term => { setPinSelection(''); setPickedKey(k => (k === term ? null : term)); };
   const shownPicked = pickedKey && keywords?.includes(pickedKey) && canPick(pickedKey) ? pickedKey : null;
+  // Explicações do Arquiteto deste nó, por rótulo. Trocar de nó descarta as respostas que ainda chegam.
+  const [explains, setExplains] = React.useState({});
+  const explainGen = React.useRef(0);
+  const inflight = React.useRef(new Set());
+  React.useEffect(() => { explainGen.current += 1; inflight.current = new Set(); setExplains({}); }, [nodeId, summary]);
+  const runExplain = React.useCallback(term => {
+    if (!keyExplainer || inflight.current.has(term)) return;
+    const gen = explainGen.current;
+    inflight.current.add(term);
+    setExplains(m => ({ ...m, [term]: { status: 'loading' } }));
+    Promise.resolve()
+      .then(() => keyExplainer.load(term))
+      .then(data => { if (gen === explainGen.current) setExplains(m => ({ ...m, [term]: { status: 'done', data } })); })
+      .catch(err => { if (gen === explainGen.current) setExplains(m => ({ ...m, [term]: { status: 'error', error: err?.message || '' } })); })
+      .finally(() => { if (gen === explainGen.current) inflight.current.delete(term); });
+  }, [keyExplainer]);
+  React.useEffect(() => {
+    const term = shownPicked;
+    if (!term || !canExplain(term) || explains[term]) return;
+    const hit = keyExplainer.cached?.(term);
+    if (hit) { setExplains(m => ({ ...m, [term]: { status: 'done', data: hit } })); return; }
+    runExplain(term);
+  }, [shownPicked, keyExplainer, explains]);
+  const explainFor = term => {
+    if (!canExplain(term)) return null;
+    const e = explains[term] || { status: 'loading' };
+    return e.status === 'error' ? { ...e, onRetry: () => { setExplains(m => { const n = { ...m }; delete n[term]; return n; }); } } : e;
+  };
   return (
     <aside className="qb-panel" aria-label={`Conceito: ${title}`} style={{ display: 'flex', flexDirection: 'column', padding: 0, overflow: 'hidden', ...style }}>
       {returnTo && (
@@ -211,11 +243,11 @@ export default function ConceptPanel({
               <>
                 <p ref={summaryRef} style={{ font: '400 16px/1.65 var(--font-body)', color: 'var(--text-secondary)', maxWidth: 'var(--measure)', whiteSpace: 'pre-wrap' }}>
                   {prime || keywords?.length
-                    ? <HighlightedSummary summary={summary} prime={prime} keywords={keywords} keyStates={keyStates} activeKey={activeKey} onKeyHover={onKeyHover} onKeyPick={pickKey} canPick={canPick} keyDepth={keyDepth} />
+                    ? <HighlightedSummary summary={summary} prime={prime} keywords={keywords} keyStates={keyStates} activeKey={activeKey} onKeyHover={onKeyHover} onKeyPick={pickKey} canPick={canPick} keyDepth={keyDepth} canExplain={canExplain} />
                     : summary}
                 </p>
                 <div ref={pinBarRef}>
-                  <SummaryPinBar editor={keywordEditor} selection={pinSelection} picked={shownPicked} depth={depthFor(shownPicked)} onDone={clearPin} />
+                  <SummaryPinBar editor={keywordEditor} selection={pinSelection} picked={shownPicked} depth={depthFor(shownPicked)} explain={explainFor(shownPicked)} onDone={clearPin} />
                 </div>
               </>
             )}
