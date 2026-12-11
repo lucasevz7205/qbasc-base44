@@ -1,12 +1,22 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { buildAnswerRecord } from '../src/lib/study-store.js';
+import { registerHooks } from 'node:module';
 import { scheduledReviewQueues } from '../src/lib/spaced-review.js';
 import { buildErrorReflection } from '../src/lib/question-feedback.js';
 
 const q = { id: 'q1', cap: 't1', gabarito: 'E' };
 
-test('erro com confiança 3 marca erroCerteza; acertos seguidos limpam a marca', () => {
+test('erro com confiança 3 marca erroCerteza; acertos seguidos limpam a marca', async () => {
+  const hooks = registerHooks({
+    resolve(specifier, context, next) {
+      if (specifier === '../api/base44Client.js' && context.parentURL?.endsWith('/study-store.js')) {
+        return { url: 'data:text/javascript,export const base44 = {}', shortCircuit: true };
+      }
+      return next(specifier, context);
+    },
+  });
+  const { buildAnswerRecord } = await import('../src/lib/study-store.js');
+  hooks.deregister();
   const now = new Date('2026-12-11T12:00:00Z');
   const wrong = buildAnswerRecord({ question: q, marked: 'C', confidence: 3, now }).record;
   assert.equal(wrong.erroCerteza, true);
