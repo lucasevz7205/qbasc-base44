@@ -10,6 +10,7 @@ import { askNavegadorPlannerImpl } from "./server/navegador.server.js";
 import { proposeEditorialRevisionImpl } from "./server/editorial.server.js";
 import { evaluateFeynmanExplanationImpl, listFeynmanDueImpl } from "./server/feynman.server.js";
 import { evaluateMapEvocationImpl } from "./server/evocation.server.js";
+import { explainMapKeywordImpl } from "./server/keyword-explain.server.js";
 import { generateCornellCuesImpl, assessCornellNotebookImpl } from "./server/cornell.server.js";
 import { extractMaterialTextImpl, generateFlashcardsFromMaterialImpl, generateMindMapFlashcardsImpl } from "./server/materiais.server.js";
 import { generateMindMapGanQuestionsImpl } from "./server/gan.server.js";
@@ -145,6 +146,29 @@ export const evaluateMapEvocation = createServerFn({ method: "POST" })
   .middleware([requireUser])
   .validator(MapEvocationInputSchema)
   .handler(async args => evaluateMapEvocationImpl(args));
+
+const MapKeywordExplainInputSchema = z.object({
+  subjectLabel: z.string().max(300).optional(),
+  topicId: z.string().max(250).optional(),
+  topicLabel: z.string().max(300).optional(),
+  node: z.object({
+    id: z.string().min(1).max(250),
+    label: z.string().min(1).max(300),
+    path: z.array(z.string().min(1).max(300)).min(1).max(12),
+    summary: z.string().min(1).max(8000),
+    example: z.string().max(4000).optional(),
+    trap: z.string().max(4000).optional(),
+  }),
+  prime: z.string().max(300).optional(),
+  keyword: z.string().trim().min(1).max(200),
+  depth: z.string().max(4000).optional(),
+});
+
+/** Rótulo tocado no resumo: O Arquiteto explica o trecho no contexto do nó, só com o material do nó. */
+export const explainMapKeyword = createServerFn({ method: "POST" })
+  .middleware([requireUser])
+  .validator(MapKeywordExplainInputSchema)
+  .handler(async args => explainMapKeywordImpl(args));
 
 /** Recortes que o estudante já explicou e deve reexplicar de memória hoje (1, 3 e 7 dias). */
 export const listFeynmanDue = createServerFn({ method: "GET" })
