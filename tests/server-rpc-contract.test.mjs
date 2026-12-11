@@ -50,6 +50,7 @@ test('fachada conserva todas as declarações, verbos, autenticação explícita
     correctFlashcardWithArchitect: ['POST', ['requireUser'], true],
     evaluateFeynmanExplanation: ['POST', ['requireUser'], true],
     evaluateMapEvocation: ['POST', ['requireUser'], true],
+    explainMapKeyword: ['POST', ['requireUser'], true],
     listFeynmanDue: ['GET', ['requireUser'], false],
     extractMaterialText: ['POST', [], true],
     generateCornellCues: ['POST', ['requireUser'], true],
