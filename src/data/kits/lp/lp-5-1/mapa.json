@@ -1,0 +1,758 @@
+{
+ "topico": "lp-5-1",
+ "materia": "lp",
+ "centro": "Emprego das classes de palavras",
+ "x": {
+  "e": "O Cebraspe não cobra decoreba de classificação: cobra o reconhecimento da classe pelo funcionamento no texto. A mesma palavra muda de classe conforme o contexto (o olhar, substantivo; olhar para o mar, verbo). O teste é perguntar o que a palavra faz na frase: determina um nome, modifica um verbo, liga orações ou retoma um termo. O tópico inclui ainda os valores de que, se e como.",
+  "src": "LF Reta Final LP, bloco 3"
+ },
+ "ramos": [
+  {
+   "id": "lp-5-1-r1",
+   "t": "Classe pelo funcionamento e mudança de classe",
+   "src": "LF Reta Final LP, bloco 3",
+   "cor": 1,
+   "conceito": "A classe se decide pelo papel da palavra na frase, e o contexto pode mudá-la.",
+   "x": {
+    "e": "A classe não é fixa: depende do que a palavra faz no trecho. Um artigo pode transformar verbo, adjetivo ou advérbio em substantivo (derivação imprópria), e a posição da palavra em relação ao substantivo pode trocar a classe e o sentido. O Cebraspe explora justamente as palavras que mudam de classe conforme o contexto.",
+    "src": "LF Reta Final LP, bloco 3"
+   },
+   "f": [
+    {
+     "id": "lp-5-1-r1.1",
+     "t": "O teste do funcionamento",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Pergunte o que a palavra faz na frase, não o que ela costuma ser.",
+     "x": {
+      "e": "O teste é sempre o mesmo: o que a palavra faz na frase? Determina um nome, modifica um verbo, liga orações ou retoma um termo? A resposta aponta a classe; a forma isolada da palavra não decide nada (o olhar é substantivo; olhar para o mar é verbo).",
+      "src": "LF Reta Final LP, bloco 3"
+     }
+    },
+    {
+     "id": "lp-5-1-r1.2",
+     "t": "Derivação imprópria: o artigo substantiva",
+     "src": "LF Reta Final LP, bloco 3; gabarito do item 93",
+     "conceito": "Palavra com artigo e em posição de núcleo nominal é substantivo, qualquer que seja a origem.",
+     "x": {
+      "e": "Palavra precedida de artigo (ou de outro determinante) e funcionando como núcleo nominal é substantivo, ainda que, na origem, seja verbo, adjetivo ou advérbio. É a derivação imprópria: um olhar, do eterno, para o desconhecido, o mais que se consegue.",
+      "src": "LF Reta Final LP, bloco 3; gabarito do item 93"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r1.2.1",
+       "t": "Verbo substantivado: nosso olhar",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 92",
+       "conceito": "Determinado por possessivo, o infinitivo vira substantivo.",
+       "x": {
+        "e": "Em desviar nosso olhar, olhar vem determinado pelo possessivo nosso e é núcleo do objeto direto: é substantivo, não verbo.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 92"
+       }
+      },
+      {
+       "id": "lp-5-1-r1.2.2",
+       "t": "Adjetivo substantivado: o eterno, o desconhecido",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 93",
+       "conceito": "Com artigo e sem substantivo ao lado, o adjetivo é o próprio núcleo.",
+       "x": {
+        "e": "Em do eterno e para o desconhecido, as palavras vêm com artigo e funcionam como núcleos nominais: são substantivos por derivação imprópria.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 93"
+       }
+      },
+      {
+       "id": "lp-5-1-r1.2.3",
+       "t": "Advérbio substantivado: o mais que se consegue",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 91",
+       "conceito": "Com artigo, mais equivale a o máximo e é substantivo.",
+       "x": {
+        "e": "Em o mais que se consegue fazer, mais vem precedido de artigo e equivale a o máximo: é substantivo, não advérbio de consegue.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 91"
+       }
+      },
+      {
+       "id": "lp-5-1-r1.2.4",
+       "t": "Artigo que não substantiva: o então considerado",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 90",
+       "conceito": "O artigo pode determinar um substantivo mais adiante.",
+       "x": {
+        "e": "Em O então ainda considerado nono planeta, o artigo O determina planeta; então continua advérbio de tempo (naquela época) e modifica considerado. Artigo por perto não basta para substantivar.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 90"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r1.3",
+     "t": "A posição muda a classe",
+     "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5",
+     "conceito": "Antes ou depois do substantivo, a mesma palavra pode mudar de classe e de sentido.",
+     "x": {
+      "e": "Deslocar a palavra pode trocar a classe e o sentido. Antes do substantivo, certa é pronome indefinido (certa ousadia = alguma ousadia); depois dele, seria adjetivo (ousadia certa = correta). Com só ocorre o mesmo: a classe depende da parte da frase que a palavra modifica.",
+      "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r1.3.1",
+       "t": "Certo/certa antes do substantivo",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 96",
+       "conceito": "Anteposto e sem artigo, certo equivale a algum.",
+       "x": {
+        "e": "Antes do substantivo e sem artigo, certo funciona como pronome indefinido, com sentido de algum: certo consenso, certa ousadia.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 96"
+       }
+      },
+      {
+       "id": "lp-5-1-r1.3.2",
+       "t": "Só: denotativa, advérbio ou adjetivo",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "A posição de só define sua classe.",
+       "x": {
+        "e": "Só João fuma charutos: palavra denotativa de exclusão. João só fuma charutos: advérbio de exclusão. João fuma charutos só: adjetivo.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r1.4",
+     "t": "Formas parecidas, classes diferentes",
+     "src": "LF Reta Final LP, bloco 3, gabarito do item 94",
+     "conceito": "Semelhança de forma não garante mesma classe.",
+     "x": {
+      "e": "Palavras de forma parecida podem pertencer a classes distintas. Em medos são adaptações, são é verbo (ser); em geralmente em vão, vão é substantivo dentro da locução adverbial em vão (= inutilmente).",
+      "src": "LF Reta Final LP, bloco 3, gabarito do item 94"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-1-r2",
+   "t": "Substantivo, artigo e adjetivo",
+   "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5",
+   "cor": 2,
+   "conceito": "O substantivo é o núcleo nominal; o artigo o determina; o adjetivo o qualifica.",
+   "x": {
+    "e": "O substantivo é o núcleo das funções nominais e aceita artigo; o artigo determina e pode substantivar; o adjetivo qualifica o substantivo e concorda com ele. Os itens cobram o reconhecimento pelo determinante, o efeito de sentido do artigo e a função do adjetivo.",
+    "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5"
+   },
+   "f": [
+    {
+     "id": "lp-5-1-r2.1",
+     "t": "Substantivo: núcleo nominal",
+     "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3; LF Revisão Final LP, bloco 3, item 797",
+     "conceito": "O substantivo recebe os determinantes, que concordam com ele.",
+     "x": {
+      "e": "O substantivo é núcleo de sujeito, objeto e complemento e recebe os modificadores (determinantes), que concordam com ele. O teste rápido é aceitar artigo: em Seria um absurdo mitológico, absurdo é determinado por um e caracterizado por mitológico.",
+      "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3; LF Revisão Final LP, bloco 3, item 797"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r2.1.1",
+       "t": "Plural dos compostos",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "Classes variáveis variam; invariáveis e verbos não.",
+       "x": {
+        "e": "Se o composto é formado por classes variáveis (substantivo, adjetivo, numeral, pronome), ambos variam: couves-flores, quartas-feiras, baixos-relevos. Classes invariáveis e verbos não variam: beija-flores, alto-falantes, ave-marias.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r2.2",
+     "t": "Artigo: determina e generaliza",
+     "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+     "conceito": "Pôr ou tirar o artigo pode mudar o sentido.",
+     "x": {
+      "e": "O artigo definido mostra que o substantivo é familiar, já conhecido ou mencionado; sua ausência deixa o enunciado indefinido, mais genérico. O artigo também pode universalizar a espécie, no sentido de todo (o homem é criativo). Por isso, retirar ou inserir artigo pode alterar o sentido.",
+      "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r2.2.1",
+       "t": "Com e sem artigo",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "Com artigo, ser específico; sem artigo, qualquer um.",
+       "x": {
+        "e": "Não dou ouvidos ao político fala de um político específico; Não dou ouvidos a político fala de qualquer político, de políticos em geral.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      },
+      {
+       "id": "lp-5-1-r2.2.2",
+       "t": "Toda a × toda",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 99",
+       "conceito": "Toda a = inteira; toda sem artigo = qualquer.",
+       "x": {
+        "e": "Toda a sociedade significa a sociedade inteira; toda sociedade significa qualquer sociedade. Suprimir o artigo mantém a gramática, mas altera o sentido.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 99"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r2.3",
+     "t": "Adjetivo: qualifica e concorda",
+     "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+     "conceito": "O adjetivo se refere ao substantivo e varia com ele.",
+     "x": {
+      "e": "O adjetivo é classe variável que se refere ao substantivo e varia com ele: novo estudo, fortes evidências. Sua função típica é a de adjunto adnominal, mas ele pode também ser predicativo.",
+      "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r2.3.1",
+       "t": "Adjetivo como predicativo",
+       "src": "Estratégia, Bizu LP, cap. 5; LF Revisão Final LP, bloco 3, item 810",
+       "conceito": "O adjetivo pode atribuir qualidade como predicativo.",
+       "x": {
+        "e": "Além de adjunto adnominal, o adjetivo pode ser predicativo: em podemos considerá-lo sábio, sábio atribui qualidade ao príncipe (retomado por lo); não indica circunstância de modo.",
+        "src": "Estratégia, Bizu LP, cap. 5; LF Revisão Final LP, bloco 3, item 810"
+       }
+      },
+      {
+       "id": "lp-5-1-r2.3.2",
+       "t": "Locução adjetiva",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "Expressão que equivale a um adjetivo.",
+       "x": {
+        "e": "Locução adjetiva é expressão que equivale a um adjetivo: hábitos de velho equivale a hábitos senis.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      },
+      {
+       "id": "lp-5-1-r2.3.3",
+       "t": "Substantivo + adjetivo",
+       "src": "LF Reta Final LP, bloco 3; LF Revisão Final LP, bloco 3, item 808",
+       "conceito": "Na sequência nome + qualificador, o segundo termo é adjetivo.",
+       "x": {
+        "e": "Em carvalho americano e ursos cinzentos, o segundo vocábulo qualifica o primeiro e concorda com ele: é substantivo seguido de adjetivo, não dois substantivos.",
+        "src": "LF Reta Final LP, bloco 3; LF Revisão Final LP, bloco 3, item 808"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lp-5-1-r3",
+   "t": "Pronomes",
+   "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5",
+   "cor": 3,
+   "conceito": "O pronome substitui ou acompanha o nome e faz referência.",
+   "x": {
+    "e": "O pronome substitui ou acompanha o nome e faz referência. Os itens cobram a subclasse (pessoal, indefinido, demonstrativo, possessivo, relativo), o termo retomado e a função que o pronome exerce; muitas vezes, ele é cobrado como elemento de coesão referencial.",
+    "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5"
+   },
+   "f": [
+    {
+     "id": "lp-5-1-r3.1",
+     "t": "Pessoais: retos e oblíquos",
+     "src": "Estratégia, Bizu LP, cap. 5",
+     "conceito": "Retos substituem o sujeito; oblíquos átonos, os complementos.",
+     "x": {
+      "e": "Os retos (eu, tu, ele, nós, vós, eles) substituem o sujeito. Os oblíquos átonos substituem complementos: me, te, se, nos, vos podem ser objeto direto ou indireto, conforme a regência do verbo.",
+      "src": "Estratégia, Bizu LP, cap. 5"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r3.1.1",
+       "t": "O, a, os, as × lhe",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "O/a substituem objeto direto; lhe, objeto indireto.",
+       "x": {
+        "e": "O, a, os, as substituem somente objetos diretos; lhe(s) tem função somente de objeto indireto: Já lhe disse tudo (disse a ele).",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r3.2",
+     "t": "Indefinidos",
+     "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+     "conceito": "Indicam quantidade de maneira vaga.",
+     "x": {
+      "e": "Os indefinidos indicam quantidade de maneira vaga: ninguém, nenhum, alguém, algum, algo, todo, outro, tudo, nada. Certo, antes do substantivo e sem artigo, também é indefinido (= algum).",
+      "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+     }
+    },
+    {
+     "id": "lp-5-1-r3.3",
+     "t": "Demonstrativos e possessivos",
+     "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+     "conceito": "Possessivos delimitam; demonstrativos situam no tempo, no espaço e no texto.",
+     "x": {
+      "e": "Possessivos delimitam o substantivo (meu, nosso, sua). Demonstrativos indicam a posição dos elementos a que se referem no tempo, no espaço e no texto: este, esse, isto, aquilo e também o (e flexões), quando equivale a aquilo.",
+      "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r3.3.1",
+       "t": "O = aquilo antes de que",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 98",
+       "conceito": "Antes de que, o pode ser demonstrativo obrigatório.",
+       "x": {
+        "e": "Em pelo que acontece, o o é pronome demonstrativo (= aquilo), antecedente do relativo que. Não é facultativo: sem ele, a frase perderia o termo que o que retoma.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 98"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r3.4",
+     "t": "Relativos",
+     "src": "Estratégia, Bizu LP, cap. 5",
+     "conceito": "Retomam substantivos já referidos no texto.",
+     "x": {
+      "e": "Os relativos representam substantivos já referidos no texto: que, o qual, cujo, onde, aonde, quem. Cujo e onde têm restrições próprias de emprego, muito cobradas.",
+      "src": "Estratégia, Bizu LP, cap. 5"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r3.4.1",
+       "t": "Cujo",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "Indica posse e não admite artigo depois.",
+       "x": {
+        "e": "Cujo indica posse e fica entre dois substantivos (possuidor e possuído); não pode ser seguido de artigo (nada de cujo o), pode ser antecedido de preposição e não pode ser trocado por outro relativo.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      },
+      {
+       "id": "lp-5-1-r3.4.2",
+       "t": "Onde × aonde",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "Onde exige lugar físico; aonde acompanha verbos com a.",
+       "x": {
+        "e": "Onde só pode ser usado quando o antecedente indicar lugar físico, com sentido de em. Aonde se usa com verbos que pedem a preposição a, com sentido de em direção a.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lp-5-1-r4",
+   "t": "Verbo, advérbio e palavras denotativas",
+   "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+   "cor": 4,
+   "conceito": "O verbo é cobrado por tempo e modo; o advérbio, por aquilo que modifica e pelo sentido.",
+   "x": {
+    "e": "O verbo é cobrado sobretudo por tempo e modo. O advérbio, classe invariável, modifica verbo, adjetivo ou outro advérbio e costuma indicar circunstância. Os itens pedem para reconhecer o advérbio em locução verbal e o sentido exato de palavras como mais, então e já.",
+    "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+   },
+   "f": [
+    {
+     "id": "lp-5-1-r4.1",
+     "t": "Verbo: tempo, modo e voz",
+     "src": "Estratégia, Bizu LP, cap. 5",
+     "conceito": "Tempo é o momento da ação; modo, a atitude de quem fala.",
+     "x": {
+      "e": "Tempos e modos verbais são o assunto de maior peso nas questões de verbos (mais de 60%). Tempo é o momento da execução da ação; modo é a atitude de quem fala em relação ao fato. Trocar a forma verbal pode, portanto, mudar o momento da ação e o sentido.",
+      "src": "Estratégia, Bizu LP, cap. 5"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r4.1.1",
+       "t": "Modos verbais",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "Certeza, dúvida ou ordem.",
+       "x": {
+        "e": "Indicativo: certeza, fato certo. Subjuntivo: dúvida ou hipótese, fato duvidoso. Imperativo: ordem ou sugestão.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      },
+      {
+       "id": "lp-5-1-r4.1.2",
+       "t": "Vozes verbais",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "O sujeito pratica, sofre ou faz as duas coisas.",
+       "x": {
+        "e": "Voz ativa: o sujeito é agente. Voz passiva: o sujeito é paciente, sofre a ação. Voz reflexiva: o sujeito é agente e paciente ao mesmo tempo.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r4.2",
+     "t": "Advérbio: modifica e não varia",
+     "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+     "conceito": "O advérbio incide sobre verbo, adjetivo ou advérbio e é invariável.",
+     "x": {
+      "e": "Advérbio é classe invariável que pode modificar verbo, adjetivo e outro advérbio e normalmente indica a circunstância do verbo. Há também locuções adverbiais, expressões iniciadas por preposição que exercem função de advérbio.",
+      "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r4.2.1",
+       "t": "Mais e então com valor de tempo",
+       "src": "LF Reta Final LP, bloco 3, gabaritos dos itens 89 e 90",
+       "conceito": "Mais = já não; então = naquela época.",
+       "x": {
+        "e": "Em não consegue mais sustentar, mais é advérbio de tempo (= já não consegue) e modifica a locução verbal. Em o então considerado, então é advérbio de tempo (= naquela época).",
+        "src": "LF Reta Final LP, bloco 3, gabaritos dos itens 89 e 90"
+       }
+      },
+      {
+       "id": "lp-5-1-r4.2.2",
+       "t": "Já não é imediatamente",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 102",
+       "conceito": "Já indica antecipação, não rapidez.",
+       "x": {
+        "e": "Em já é uma característica marcante, já indica que o fato ocorre desde agora, a esta altura, antes do que se esperaria; não significa imediatamente.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 102"
+       }
+      },
+      {
+       "id": "lp-5-1-r4.2.3",
+       "t": "Locuções adverbiais",
+       "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+       "conceito": "Preposição + palavra com valor de advérbio.",
+       "x": {
+        "e": "Expressão iniciada por preposição com valor de advérbio: morreu de fome (causa); em vão (= inutilmente), em que vão é substantivo dentro da locução.",
+        "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r4.3",
+     "t": "Palavras denotativas",
+     "src": "Estratégia, Bizu LP, cap. 5",
+     "conceito": "Muitas vezes tratadas como advérbio; as de realce podem sair.",
+     "x": {
+      "e": "Muitas vezes tratadas como advérbio, as palavras denotativas indicam retificação ou explicação (aliás, ou seja, isto é, ou melhor), inclusão (até, inclusive, também) e realce (é que, é porque, que). A retirada das expletivas ou de realce não causa prejuízo sintático.",
+      "src": "Estratégia, Bizu LP, cap. 5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-1-r5",
+   "t": "Preposição e conjunção",
+   "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+   "cor": 5,
+   "conceito": "A preposição liga termos; a conjunção liga orações ou termos.",
+   "x": {
+    "e": "A preposição liga termos, subordinando um ao outro; a conjunção liga orações ou termos, por coordenação ou subordinação. Os itens cobram o valor semântico do conector (finalidade, adversidade, conformidade) e a correção de trocas entre conectivos.",
+    "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+   },
+   "f": [
+    {
+     "id": "lp-5-1-r5.1",
+     "t": "Preposição",
+     "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+     "conceito": "Liga termos, subordinando um ao outro.",
+     "x": {
+      "e": "A preposição liga termos, subordinando um ao outro. As essenciais só funcionam como preposição: a, com, de, em, para, por, desde, contra, sob, sobre, ante, sem. Há também locuções prepositivas, como frente a e em face de.",
+      "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r5.1.1",
+       "t": "Para: finalidade",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 101",
+       "conceito": "Para introduz finalidade.",
+       "x": {
+        "e": "Em os conventos serviam para formar adultos, para introduz oração de finalidade, não de consequência.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 101"
+       }
+      },
+      {
+       "id": "lp-5-1-r5.1.2",
+       "t": "Frente só em locução",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 100",
+       "conceito": "Frente sozinho não é preposição.",
+       "x": {
+        "e": "Frente só funciona como preposição na locução frente a (proteção frente ao esbulho). Trocar contra por frente sozinho torna o período incorreto.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 100"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r5.2",
+     "t": "Conjunções coordenativas",
+     "src": "Estratégia, Bizu LP, cap. 5",
+     "conceito": "Cinco grupos de coordenativas.",
+     "x": {
+      "e": "Conclusivas: logo, então, portanto, por conseguinte. Explicativas: pois, que, porque. Adversativas: mas, entretanto, todavia, porém, contudo (contrapõem as ideias). Alternativas: ou, quer...quer, seja...seja, ora...ora. Aditivas: e, nem, não só...como.",
+      "src": "Estratégia, Bizu LP, cap. 5"
+     }
+    },
+    {
+     "id": "lp-5-1-r5.3",
+     "t": "Conjunções subordinativas adverbiais",
+     "src": "Estratégia, Bizu LP, cap. 5",
+     "conceito": "Cada conector traz uma circunstância.",
+     "x": {
+      "e": "Finais (para que), temporais (quando, enquanto), proporcionais (à medida que, à proporção que), condicionais (se, caso, contanto que), concessivas (embora, ainda que, mesmo que), conformativas (conforme, como, segundo), comparativas (que, do que), causais (porque, visto que, já que, como) e consecutivas (tal... que, tão... que, de modo que).",
+      "src": "Estratégia, Bizu LP, cap. 5"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r5.3.1",
+       "t": "Conformativas",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "Conforme, como e segundo se equivalem.",
+       "x": {
+        "e": "Conforme, como e segundo expressam conformidade e podem alternar entre si: segundo o estudo equivale a conforme o estudo.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      },
+      {
+       "id": "lp-5-1-r5.3.2",
+       "t": "Causais × consecutivas",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "Causa vem antes do fato; consequência, depois.",
+       "x": {
+        "e": "Causais apresentam a causa (porque, visto que, uma vez que, já que, como); consecutivas apresentam a consequência (tal... que, tanto... que, tão... que, de modo que).",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      },
+      {
+       "id": "lp-5-1-r5.3.3",
+       "t": "Conectores de mais de um valor",
+       "src": "Estratégia, Bizu LP, cap. 5",
+       "conceito": "O contexto decide o valor.",
+       "x": {
+        "e": "Alguns conectores aparecem em mais de um grupo: desde que é temporal ou condicional; porque é explicativo, final ou causal; como é conformativo ou causal. Na medida em que é causal, e à medida que é proporcional.",
+        "src": "Estratégia, Bizu LP, cap. 5"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lp-5-1-r6",
+   "t": "O vocábulo QUE",
+   "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5",
+   "cor": 1,
+   "conceito": "Que pode ser relativo, integrante, adverbial, interrogativo/indefinido ou substantivo.",
+   "x": {
+    "e": "Que pode ser pronome relativo, conjunção integrante, conjunção adverbial, pronome interrogativo ou indefinido e até substantivo (um quê de mistério). As pegadinhas mais frequentes são confundir o relativo com a integrante e atribuir ao antecedente a função que é do relativo.",
+    "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5"
+   },
+   "f": [
+    {
+     "id": "lp-5-1-r6.1",
+     "t": "Pronome relativo",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Retoma, troca por o qual e tem função na oração.",
+     "x": {
+      "e": "O relativo retoma um antecedente, pode ser trocado por o qual e tem função sintática na oração que introduz: a água, que satura as folhas (= a qual; sujeito de satura).",
+      "src": "LF Reta Final LP, bloco 3"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r6.1.1",
+       "t": "A função é do relativo",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 84",
+       "conceito": "Não transfira ao antecedente a função do que.",
+       "x": {
+        "e": "Quem exerce função na oração adjetiva é o relativo, não o antecedente. Em absorvem a água, que satura a superfície, o que é sujeito de satura, e a água é objeto direto de absorvem.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 84"
+       }
+      },
+      {
+       "id": "lp-5-1-r6.1.2",
+       "t": "Funções do relativo que",
+       "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3",
+       "conceito": "O relativo pode exercer quase todas as funções.",
+       "x": {
+        "e": "O que relativo pode ser sujeito (os atletas que representarão), objeto direto (o fone que você queria), objeto indireto (o curso de que preciso), complemento nominal, agente da passiva (o animal por que fui atacado), adjunto adverbial (o dia em que chegaram) e predicativo.",
+        "src": "Estratégia, Bizu LP, cap. 5; LF Reta Final LP, bloco 3"
+       }
+      },
+      {
+       "id": "lp-5-1-r6.1.3",
+       "t": "Ache o antecedente certo",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 87",
+       "conceito": "Confirme qual termo o relativo retoma.",
+       "x": {
+        "e": "Confira qual termo o relativo retoma: em veículos que têm interesse em ensinar conceitos científicos que estão fortemente baseados..., o segundo que retoma conceitos científicos, não veículos.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 87"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r6.2",
+     "t": "Conjunção integrante",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Introduz oração substantiva e troca por isto.",
+     "x": {
+      "e": "A integrante introduz oração substantiva e pode ser trocada por isto: sabemos que diferem (= sabemos isto). Não retoma termo nem exerce função; em sabemos... que diferem profundamente, o sujeito de diferem é esses programas, elíptico.",
+      "src": "LF Reta Final LP, bloco 3"
+     }
+    },
+    {
+     "id": "lp-5-1-r6.3",
+     "t": "Conjunção adverbial",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Que pode marcar causa, consequência ou comparação.",
+     "x": {
+      "e": "O que pode introduzir causa, consequência ou comparação: tão claro que todos entenderam (consequência).",
+      "src": "LF Reta Final LP, bloco 3"
+     }
+    },
+    {
+     "id": "lp-5-1-r6.4",
+     "t": "Interrogativo, indefinido e substantivo",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Pergunta, intensidade ou substantivo com acento.",
+     "x": {
+      "e": "Em pergunta ou intensidade, que é pronome interrogativo ou indefinido: Que paisagem vale o mar? Com artigo e acento, vira substantivo: um quê de mistério.",
+      "src": "LF Reta Final LP, bloco 3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-1-r7",
+   "t": "O vocábulo SE",
+   "src": "LF Reta Final LP, bloco 3",
+   "cor": 2,
+   "conceito": "A classificação do se depende da transitividade do verbo e da presença de sujeito.",
+   "x": {
+    "e": "Se pode ser pronome apassivador, índice de indeterminação do sujeito, pronome reflexivo, parte integrante de verbo pronominal ou conjunção condicional ou integrante. A decisão depende da transitividade do verbo e de haver sujeito expresso: sujeito indeterminado com se só existe com verbo que não é transitivo direto.",
+    "src": "LF Reta Final LP, bloco 3"
+   },
+   "f": [
+    {
+     "id": "lp-5-1-r7.1",
+     "t": "Pronome apassivador",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "VTD + se: há sujeito paciente.",
+     "x": {
+      "e": "Com verbo transitivo direto, o se é apassivador e há sujeito paciente; a frase pode virar passiva analítica: Observou-se uma transformação (= foi observada).",
+      "src": "LF Reta Final LP, bloco 3"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r7.1.1",
+       "t": "Objeto oracional também apassiva",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 81",
+       "conceito": "Se o objeto é uma oração, ela vira o sujeito.",
+       "x": {
+        "e": "Se o objeto direto é uma oração, o se continua apassivador e a oração é o sujeito: perguntou-se o que temiam. Não há sujeito indeterminado.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 81"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r7.2",
+     "t": "Índice de indeterminação do sujeito",
+     "src": "LF Reta Final LP, bloco 3; gabarito do item 82",
+     "conceito": "VTI, VI ou VL + se, verbo no singular.",
+     "x": {
+      "e": "Com verbo transitivo indireto, intransitivo ou de ligação, o se indetermina o sujeito, e o verbo fica sempre no singular: Precisa-se de servidores; vive-se bem aqui. Singular sozinho não prova nada: em É preciso pensar nisso, o sujeito é a oração pensar nisso.",
+      "src": "LF Reta Final LP, bloco 3; gabarito do item 82"
+     }
+    },
+    {
+     "id": "lp-5-1-r7.3",
+     "t": "Pronome reflexivo",
+     "src": "LF Reta Final LP, bloco 3; gabarito do item 83",
+     "conceito": "O sujeito pratica e sofre a ação.",
+     "x": {
+      "e": "No reflexivo, o sujeito pratica e sofre a ação, sobre si mesmo: Ele se cortou. Em A IA se caracteriza por, o sentido é é caracterizada por, não ação da IA sobre si mesma.",
+      "src": "LF Reta Final LP, bloco 3; gabarito do item 83"
+     }
+    },
+    {
+     "id": "lp-5-1-r7.4",
+     "t": "Parte integrante do verbo",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Verbos pronominais trazem o se como parte deles.",
+     "x": {
+      "e": "Há verbos que só existem com o pronome ou mudam de sentido com ele: tornar-se, queixar-se, arrepender-se. Verbo pronominal com sujeito expresso não tem nada de indeterminado.",
+      "src": "LF Reta Final LP, bloco 3"
+     },
+     "f": [
+      {
+       "id": "lp-5-1-r7.4.1",
+       "t": "Tornaram-se com sujeito anteposto",
+       "src": "LF Reta Final LP, bloco 3, gabarito do item 80",
+       "conceito": "O sujeito pode vir escrito antes do verbo.",
+       "x": {
+        "e": "Em a expansão demográfica, as alterações climáticas e o aquecimento global tornaram-se temas centrais, o sujeito é composto e está antes do verbo; o se é parte integrante de tornar-se.",
+        "src": "LF Reta Final LP, bloco 3, gabarito do item 80"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lp-5-1-r7.5",
+     "t": "Conjunção condicional ou integrante",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Se = caso, ou introduz pergunta indireta.",
+     "x": {
+      "e": "Como conjunção, o se introduz condição (= caso) ou pergunta indireta: Se a mudança não fosse adotada...; pergunto se vem.",
+      "src": "LF Reta Final LP, bloco 3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-1-r8",
+   "t": "O vocábulo COMO",
+   "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5",
+   "cor": 3,
+   "conceito": "Como muda de valor conforme o contexto.",
+   "x": {
+    "e": "Como assume valores diferentes conforme o contexto: comparação, conformidade, causa, exemplificação ou qualidade e advérbio interrogativo de modo. Para julgar, substitua pelo equivalente do valor (conforme, porque, na condição de).",
+    "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5"
+   },
+   "f": [
+    {
+     "id": "lp-5-1-r8.1",
+     "t": "Comparação",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Aproxima dois termos.",
+     "x": {
+      "e": "Fala como um especialista: como compara a maneira de falar à de um especialista.",
+      "src": "LF Reta Final LP, bloco 3"
+     }
+    },
+    {
+     "id": "lp-5-1-r8.2",
+     "t": "Conformidade",
+     "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5",
+     "conceito": "Como = conforme.",
+     "x": {
+      "e": "Com valor de conformidade, como equivale a conforme: trabalhar como eu bem escolher.",
+      "src": "LF Reta Final LP, bloco 3; Estratégia, Bizu LP, cap. 5"
+     }
+    },
+    {
+     "id": "lp-5-1-r8.3",
+     "t": "Causa",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "No início do período, como = porque.",
+     "x": {
+      "e": "No início do período, como pode ter valor de causa e equivale a porque: Como choveu, a sessão atrasou.",
+      "src": "LF Reta Final LP, bloco 3"
+     }
+    },
+    {
+     "id": "lp-5-1-r8.4",
+     "t": "Exemplificação, qualidade e interrogação",
+     "src": "LF Reta Final LP, bloco 3",
+     "conceito": "Na condição de, exemplos ou pergunta de modo.",
+     "x": {
+      "e": "Como pode introduzir exemplos ou qualidade (= na condição de): medidas como cotas; atuar como relator. Em pergunta, é advérbio interrogativo de modo: Como fazer?",
+      "src": "LF Reta Final LP, bloco 3"
+     }
+    }
+   ]
+  }
+ ],
+ "fontesCentral": {
+  "LP-5-1-central-ia-2026-12-11": {}
+ }
+}

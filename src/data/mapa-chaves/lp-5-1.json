@@ -1,0 +1,584 @@
+{
+ "topico": "lp-5-1",
+ "versao": "2026-12-11",
+ "nos": {
+  "0": {
+   "t": "Emprego das classes de palavras",
+   "prime": "reconhecimento da classe pelo funcionamento",
+   "chaves": [
+    "decoreba de classificação",
+    "A mesma palavra muda de classe",
+    "o que a palavra faz na frase",
+    "valores de que, se e como"
+   ]
+  },
+  "0.0": {
+   "t": "Classe pelo funcionamento e mudança de classe",
+   "prime": "depende do que a palavra faz",
+   "chaves": [
+    "transformar verbo, adjetivo ou advérbio em substantivo",
+    "derivação imprópria",
+    "trocar a classe e o sentido"
+   ]
+  },
+  "0.0.0": {
+   "t": "O teste do funcionamento",
+   "prime": "o que a palavra faz na frase",
+   "chaves": [
+    "Determina um nome",
+    "liga orações",
+    "a forma isolada da palavra não decide nada"
+   ]
+  },
+  "0.0.1": {
+   "t": "Derivação imprópria: o artigo substantiva",
+   "prime": "precedida de artigo",
+   "chaves": [
+    "núcleo nominal é substantivo",
+    "verbo, adjetivo ou advérbio",
+    "derivação imprópria"
+   ]
+  },
+  "0.0.1.0": {
+   "t": "Verbo substantivado: nosso olhar",
+   "prime": "determinado pelo possessivo nosso",
+   "chaves": [
+    "núcleo do objeto direto",
+    "não verbo"
+   ]
+  },
+  "0.0.1.1": {
+   "t": "Adjetivo substantivado: o eterno, o desconhecido",
+   "prime": "vêm com artigo",
+   "chaves": [
+    "núcleos nominais",
+    "derivação imprópria"
+   ]
+  },
+  "0.0.1.2": {
+   "t": "Advérbio substantivado: o mais que se consegue",
+   "prime": "precedido de artigo",
+   "chaves": [
+    "equivale a o máximo",
+    "não advérbio de consegue"
+   ]
+  },
+  "0.0.1.3": {
+   "t": "Artigo que não substantiva: o então considerado",
+   "prime": "o artigo O determina planeta",
+   "chaves": [
+    "advérbio de tempo",
+    "Artigo por perto não basta"
+   ]
+  },
+  "0.0.2": {
+   "t": "A posição muda a classe",
+   "prime": "Deslocar a palavra",
+   "chaves": [
+    "pronome indefinido",
+    "seria adjetivo",
+    "parte da frase que a palavra modifica"
+   ]
+  },
+  "0.0.2.0": {
+   "t": "Certo/certa antes do substantivo",
+   "prime": "Antes do substantivo e sem artigo",
+   "chaves": [
+    "pronome indefinido",
+    "sentido de algum"
+   ]
+  },
+  "0.0.2.1": {
+   "t": "Só: denotativa, advérbio ou adjetivo",
+   "prime": "palavra denotativa de exclusão",
+   "chaves": [
+    "advérbio de exclusão",
+    "adjetivo"
+   ]
+  },
+  "0.0.3": {
+   "t": "Formas parecidas, classes diferentes",
+   "prime": "classes distintas",
+   "chaves": [
+    "são é verbo",
+    "vão é substantivo",
+    "locução adverbial em vão"
+   ]
+  },
+  "0.1": {
+   "t": "Substantivo, artigo e adjetivo",
+   "prime": "núcleo das funções nominais",
+   "chaves": [
+    "aceita artigo",
+    "pode substantivar",
+    "concorda com ele"
+   ]
+  },
+  "0.1.0": {
+   "t": "Substantivo: núcleo nominal",
+   "prime": "núcleo de sujeito, objeto e complemento",
+   "chaves": [
+    "recebe os modificadores",
+    "aceitar artigo",
+    "determinado por um"
+   ]
+  },
+  "0.1.0.0": {
+   "t": "Plural dos compostos",
+   "prime": "classes variáveis",
+   "chaves": [
+    "ambos variam",
+    "Classes invariáveis e verbos não variam",
+    "beija-flores"
+   ]
+  },
+  "0.1.1": {
+   "t": "Artigo: determina e generaliza",
+   "prime": "familiar, já conhecido ou mencionado",
+   "chaves": [
+    "indefinido, mais genérico",
+    "universalizar a espécie",
+    "alterar o sentido"
+   ]
+  },
+  "0.1.1.0": {
+   "t": "Com e sem artigo",
+   "prime": "um político específico",
+   "chaves": [
+    "qualquer político"
+   ]
+  },
+  "0.1.1.1": {
+   "t": "Toda a × toda",
+   "prime": "a sociedade inteira",
+   "chaves": [
+    "qualquer sociedade",
+    "altera o sentido"
+   ]
+  },
+  "0.1.2": {
+   "t": "Adjetivo: qualifica e concorda",
+   "prime": "se refere ao substantivo",
+   "chaves": [
+    "varia com ele",
+    "adjunto adnominal",
+    "predicativo"
+   ]
+  },
+  "0.1.2.0": {
+   "t": "Adjetivo como predicativo",
+   "prime": "pode ser predicativo",
+   "chaves": [
+    "atribui qualidade ao príncipe",
+    "não indica circunstância de modo"
+   ]
+  },
+  "0.1.2.1": {
+   "t": "Locução adjetiva",
+   "prime": "equivale a um adjetivo",
+   "chaves": [
+    "hábitos senis"
+   ]
+  },
+  "0.1.2.2": {
+   "t": "Substantivo + adjetivo",
+   "prime": "substantivo seguido de adjetivo",
+   "chaves": [
+    "qualifica o primeiro",
+    "não dois substantivos"
+   ]
+  },
+  "0.2": {
+   "t": "Pronomes",
+   "prime": "substitui ou acompanha o nome",
+   "chaves": [
+    "a subclasse",
+    "o termo retomado",
+    "coesão referencial"
+   ]
+  },
+  "0.2.0": {
+   "t": "Pessoais: retos e oblíquos",
+   "prime": "substituem complementos",
+   "chaves": [
+    "substituem o sujeito",
+    "objeto direto ou indireto",
+    "regência do verbo"
+   ]
+  },
+  "0.2.0.0": {
+   "t": "O, a, os, as × lhe",
+   "prime": "somente objetos diretos",
+   "chaves": [
+    "somente de objeto indireto",
+    "disse a ele"
+   ]
+  },
+  "0.2.1": {
+   "t": "Indefinidos",
+   "prime": "quantidade de maneira vaga",
+   "chaves": [
+    "ninguém, nenhum, alguém",
+    "também é indefinido"
+   ]
+  },
+  "0.2.2": {
+   "t": "Demonstrativos e possessivos",
+   "prime": "Possessivos delimitam o substantivo",
+   "chaves": [
+    "posição dos elementos",
+    "no tempo, no espaço e no texto",
+    "quando equivale a aquilo"
+   ]
+  },
+  "0.2.2.0": {
+   "t": "O = aquilo antes de que",
+   "prime": "pronome demonstrativo (= aquilo)",
+   "chaves": [
+    "antecedente do relativo que",
+    "Não é facultativo"
+   ]
+  },
+  "0.2.3": {
+   "t": "Relativos",
+   "prime": "substantivos já referidos no texto",
+   "chaves": [
+    "restrições próprias de emprego"
+   ]
+  },
+  "0.2.3.0": {
+   "t": "Cujo",
+   "prime": "Cujo indica posse",
+   "chaves": [
+    "entre dois substantivos",
+    "não pode ser seguido de artigo",
+    "trocado por outro relativo"
+   ]
+  },
+  "0.2.3.1": {
+   "t": "Onde × aonde",
+   "prime": "lugar físico",
+   "chaves": [
+    "sentido de em",
+    "preposição a",
+    "em direção a"
+   ]
+  },
+  "0.3": {
+   "t": "Verbo, advérbio e palavras denotativas",
+   "prime": "tempo e modo",
+   "chaves": [
+    "classe invariável",
+    "indicar circunstância",
+    "mais, então e já"
+   ]
+  },
+  "0.3.0": {
+   "t": "Verbo: tempo, modo e voz",
+   "prime": "maior peso",
+   "chaves": [
+    "momento da execução da ação",
+    "atitude de quem fala",
+    "mudar o momento da ação"
+   ]
+  },
+  "0.3.0.0": {
+   "t": "Modos verbais",
+   "prime": "Subjuntivo: dúvida ou hipótese",
+   "chaves": [
+    "Indicativo: certeza",
+    "Imperativo: ordem ou sugestão"
+   ]
+  },
+  "0.3.0.1": {
+   "t": "Vozes verbais",
+   "prime": "agente e paciente ao mesmo tempo",
+   "chaves": [
+    "o sujeito é agente",
+    "sofre a ação"
+   ]
+  },
+  "0.3.1": {
+   "t": "Advérbio: modifica e não varia",
+   "prime": "classe invariável",
+   "chaves": [
+    "verbo, adjetivo e outro advérbio",
+    "circunstância do verbo",
+    "iniciadas por preposição"
+   ]
+  },
+  "0.3.1.0": {
+   "t": "Mais e então com valor de tempo",
+   "prime": "advérbio de tempo",
+   "chaves": [
+    "já não consegue",
+    "naquela época"
+   ]
+  },
+  "0.3.1.1": {
+   "t": "Já não é imediatamente",
+   "prime": "desde agora, a esta altura",
+   "chaves": [
+    "não significa imediatamente"
+   ]
+  },
+  "0.3.1.2": {
+   "t": "Locuções adverbiais",
+   "prime": "iniciada por preposição",
+   "chaves": [
+    "morreu de fome (causa)",
+    "inutilmente"
+   ]
+  },
+  "0.3.2": {
+   "t": "Palavras denotativas",
+   "prime": "retificação ou explicação",
+   "chaves": [
+    "inclusão",
+    "realce",
+    "não causa prejuízo sintático"
+   ]
+  },
+  "0.4": {
+   "t": "Preposição e conjunção",
+   "prime": "liga termos, subordinando um ao outro",
+   "chaves": [
+    "liga orações ou termos",
+    "valor semântico do conector",
+    "trocas entre conectivos"
+   ]
+  },
+  "0.4.0": {
+   "t": "Preposição",
+   "prime": "só funcionam como preposição",
+   "chaves": [
+    "subordinando um ao outro",
+    "locuções prepositivas"
+   ]
+  },
+  "0.4.0.0": {
+   "t": "Para: finalidade",
+   "prime": "oração de finalidade",
+   "chaves": [
+    "não de consequência"
+   ]
+  },
+  "0.4.0.1": {
+   "t": "Frente só em locução",
+   "prime": "locução frente a",
+   "chaves": [
+    "torna o período incorreto"
+   ]
+  },
+  "0.4.1": {
+   "t": "Conjunções coordenativas",
+   "prime": "Adversativas: mas",
+   "chaves": [
+    "Conclusivas: logo",
+    "Explicativas: pois",
+    "contrapõem as ideias"
+   ]
+  },
+  "0.4.2": {
+   "t": "Conjunções subordinativas adverbiais",
+   "prime": "concessivas (embora, ainda que, mesmo que)",
+   "chaves": [
+    "proporcionais (à medida que",
+    "condicionais (se, caso",
+    "conformativas (conforme, como, segundo)",
+    "causais (porque"
+   ]
+  },
+  "0.4.2.0": {
+   "t": "Conformativas",
+   "prime": "expressam conformidade",
+   "chaves": [
+    "podem alternar entre si"
+   ]
+  },
+  "0.4.2.1": {
+   "t": "Causais × consecutivas",
+   "prime": "Causais apresentam a causa",
+   "chaves": [
+    "consecutivas apresentam a consequência"
+   ]
+  },
+  "0.4.2.2": {
+   "t": "Conectores de mais de um valor",
+   "prime": "mais de um grupo",
+   "chaves": [
+    "temporal ou condicional",
+    "Na medida em que é causal",
+    "à medida que é proporcional"
+   ]
+  },
+  "0.5": {
+   "t": "O vocábulo QUE",
+   "prime": "pronome relativo, conjunção integrante",
+   "chaves": [
+    "um quê de mistério",
+    "confundir o relativo com a integrante",
+    "atribuir ao antecedente a função"
+   ]
+  },
+  "0.5.0": {
+   "t": "Pronome relativo",
+   "prime": "retoma um antecedente",
+   "chaves": [
+    "trocado por o qual",
+    "tem função sintática"
+   ]
+  },
+  "0.5.0.0": {
+   "t": "A função é do relativo",
+   "prime": "é o relativo, não o antecedente",
+   "chaves": [
+    "o que é sujeito de satura",
+    "objeto direto de absorvem"
+   ]
+  },
+  "0.5.0.1": {
+   "t": "Funções do relativo que",
+   "prime": "sujeito (os atletas que representarão)",
+   "chaves": [
+    "objeto direto",
+    "agente da passiva",
+    "adjunto adverbial"
+   ]
+  },
+  "0.5.0.2": {
+   "t": "Ache o antecedente certo",
+   "prime": "qual termo o relativo retoma",
+   "chaves": [
+    "retoma conceitos científicos",
+    "não veículos"
+   ]
+  },
+  "0.5.1": {
+   "t": "Conjunção integrante",
+   "prime": "introduz oração substantiva",
+   "chaves": [
+    "trocada por isto",
+    "Não retoma termo",
+    "esses programas, elíptico"
+   ]
+  },
+  "0.5.2": {
+   "t": "Conjunção adverbial",
+   "prime": "causa, consequência ou comparação",
+   "chaves": [
+    "tão claro que todos entenderam"
+   ]
+  },
+  "0.5.3": {
+   "t": "Interrogativo, indefinido e substantivo",
+   "prime": "pergunta ou intensidade",
+   "chaves": [
+    "Com artigo e acento",
+    "um quê de mistério"
+   ]
+  },
+  "0.6": {
+   "t": "O vocábulo SE",
+   "prime": "transitividade do verbo",
+   "chaves": [
+    "pronome apassivador",
+    "índice de indeterminação do sujeito",
+    "verbo que não é transitivo direto"
+   ]
+  },
+  "0.6.0": {
+   "t": "Pronome apassivador",
+   "prime": "verbo transitivo direto",
+   "chaves": [
+    "há sujeito paciente",
+    "passiva analítica"
+   ]
+  },
+  "0.6.0.0": {
+   "t": "Objeto oracional também apassiva",
+   "prime": "o objeto direto é uma oração",
+   "chaves": [
+    "a oração é o sujeito"
+   ]
+  },
+  "0.6.1": {
+   "t": "Índice de indeterminação do sujeito",
+   "prime": "verbo transitivo indireto, intransitivo ou de ligação",
+   "chaves": [
+    "sempre no singular",
+    "Singular sozinho não prova nada",
+    "a oração pensar nisso"
+   ]
+  },
+  "0.6.2": {
+   "t": "Pronome reflexivo",
+   "prime": "pratica e sofre a ação",
+   "chaves": [
+    "Ele se cortou",
+    "é caracterizada por"
+   ]
+  },
+  "0.6.3": {
+   "t": "Parte integrante do verbo",
+   "prime": "só existem com o pronome",
+   "chaves": [
+    "mudam de sentido",
+    "sujeito expresso"
+   ]
+  },
+  "0.6.3.0": {
+   "t": "Tornaram-se com sujeito anteposto",
+   "prime": "parte integrante de tornar-se",
+   "chaves": [
+    "sujeito é composto",
+    "antes do verbo"
+   ]
+  },
+  "0.6.4": {
+   "t": "Conjunção condicional ou integrante",
+   "prime": "condição (= caso)",
+   "chaves": [
+    "pergunta indireta"
+   ]
+  },
+  "0.7": {
+   "t": "O vocábulo COMO",
+   "prime": "valores diferentes",
+   "chaves": [
+    "comparação, conformidade, causa",
+    "advérbio interrogativo de modo",
+    "substitua pelo equivalente"
+   ]
+  },
+  "0.7.0": {
+   "t": "Comparação",
+   "prime": "como compara",
+   "chaves": [
+    "à de um especialista"
+   ]
+  },
+  "0.7.1": {
+   "t": "Conformidade",
+   "prime": "equivale a conforme",
+   "chaves": [
+    "trabalhar como eu bem escolher"
+   ]
+  },
+  "0.7.2": {
+   "t": "Causa",
+   "prime": "No início do período",
+   "chaves": [
+    "equivale a porque"
+   ]
+  },
+  "0.7.3": {
+   "t": "Exemplificação, qualidade e interrogação",
+   "prime": "na condição de",
+   "chaves": [
+    "introduzir exemplos",
+    "advérbio interrogativo de modo"
+   ]
+  }
+ }
+}

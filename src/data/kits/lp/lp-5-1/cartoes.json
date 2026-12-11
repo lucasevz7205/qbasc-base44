@@ -1,0 +1,676 @@
+[
+ {
+  "id": "lp-5-1-c001",
+  "no": "lp-5-1-r1.1",
+  "pergunta": "Qual teste decide a classe de uma palavra na prova do Cebraspe?",
+  "resposta": [
+   "Perguntar o que ela faz na frase: determina um nome, modifica um verbo, liga orações ou retoma um termo."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Mudança de classe"
+ },
+ {
+  "id": "lp-5-1-c002",
+  "no": "lp-5-1-r1.2",
+  "pergunta": "O que é derivação imprópria?",
+  "resposta": [
+   "Mudança de classe sem alteração da forma: verbo, adjetivo ou advérbio precedido de artigo passa a funcionar como substantivo."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:1",
+  "tema": "Mudança de classe"
+ },
+ {
+  "id": "lp-5-1-c003",
+  "no": "lp-5-1-r1.2.1",
+  "pergunta": "Em “desviar nosso olhar”, qual a classe de “olhar”, e por quê?",
+  "resposta": [
+   "Substantivo: é determinado pelo possessivo “nosso” e é núcleo do objeto direto."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Mudança de classe"
+ },
+ {
+  "id": "lp-5-1-c004",
+  "no": "lp-5-1-r1.2.3",
+  "pergunta": "Em “o mais que se consegue fazer”, “mais” é advérbio?",
+  "resposta": [
+   "Não. Precedido de artigo, equivale a “o máximo” e é substantivo."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Mudança de classe"
+ },
+ {
+  "id": "lp-5-1-c005",
+  "no": "lp-5-1-r1.2.4",
+  "pergunta": "Em “O então ainda considerado nono planeta”, o artigo substantiva “então”?",
+  "resposta": [
+   "Não. O artigo determina “planeta”; “então” segue advérbio de tempo (= naquela época)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Mudança de classe"
+ },
+ {
+  "id": "lp-5-1-c006",
+  "no": "lp-5-1-r1.3",
+  "pergunta": "“Certa ousadia” × “ousadia certa”: o que muda?",
+  "resposta": [
+   "Antes do substantivo, pronome indefinido (= alguma).",
+   "Depois, adjetivo (= correta)."
+  ],
+  "explicacao": "A posição muda a classe e o sentido.",
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Mudança de classe"
+ },
+ {
+  "id": "lp-5-1-c007",
+  "no": "lp-5-1-r1.3.2",
+  "pergunta": "“Só João fuma charutos”, “João só fuma charutos”, “João fuma charutos só”: qual a classe de “só” em cada uma?",
+  "resposta": [
+   "Palavra denotativa de exclusão.",
+   "Advérbio de exclusão.",
+   "Adjetivo."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:3",
+  "tema": "Mudança de classe"
+ },
+ {
+  "id": "lp-5-1-c008",
+  "no": "lp-5-1-r1.4",
+  "pergunta": "Em “medos são adaptações” e “geralmente em vão”, “são” e “vão” têm a mesma classe?",
+  "resposta": [
+   "Não. “São” é verbo (ser); “vão” é substantivo dentro da locução adverbial “em vão”."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Mudança de classe"
+ },
+ {
+  "id": "lp-5-1-c009",
+  "no": "lp-5-1-r2.1",
+  "pergunta": "Qual o teste rápido para reconhecer o substantivo?",
+  "resposta": [
+   "Aceitar artigo ou outro determinante e funcionar como núcleo nominal."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c010",
+  "no": "lp-5-1-r2.1.1",
+  "pergunta": "Quando os dois elementos de um substantivo composto vão ao plural?",
+  "resposta": [
+   "Quando ambos são de classes variáveis (substantivo, adjetivo, numeral, pronome): couves-flores, quartas-feiras."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c011",
+  "no": "lp-5-1-r2.1.1",
+  "pergunta": "Qual o plural de “beija-flor” e de “alto-falante”, e por quê?",
+  "resposta": [
+   "Beija-flores e alto-falantes: verbo e advérbio não variam no composto."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:1",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c012",
+  "no": "lp-5-1-r2.2.1",
+  "pergunta": "“Não dou ouvidos ao político” × “Não dou ouvidos a político”: qual a diferença?",
+  "resposta": [
+   "Com artigo: um político específico.",
+   "Sem artigo: qualquer político, políticos em geral."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c013",
+  "no": "lp-5-1-r2.2",
+  "pergunta": "Em “o homem é criativo” (afirmação sobre a espécie), que valor tem o artigo?",
+  "resposta": [
+   "Universaliza a espécie, no sentido de “todo”."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c014",
+  "no": "lp-5-1-r2.2.2",
+  "pergunta": "“Toda a sociedade” × “toda sociedade”: o que muda?",
+  "resposta": [
+   "Com artigo: a sociedade inteira.",
+   "Sem artigo: qualquer sociedade."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c015",
+  "no": "lp-5-1-r2.3",
+  "pergunta": "Que funções sintáticas o adjetivo pode exercer?",
+  "resposta": [
+   "Adjunto adnominal, sua função típica, e predicativo."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:1",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c016",
+  "no": "lp-5-1-r2.3.1",
+  "pergunta": "Em “podemos considerá-lo sábio”, que função exerce “sábio”?",
+  "resposta": [
+   "Predicativo: atribui qualidade ao pronome que retoma o príncipe."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c017",
+  "no": "lp-5-1-r2.3.2",
+  "pergunta": "O que é locução adjetiva? Dê um exemplo.",
+  "resposta": [
+   "Expressão que equivale a um adjetivo: hábitos de velho = hábitos senis."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Substantivo, artigo e adjetivo"
+ },
+ {
+  "id": "lp-5-1-c018",
+  "no": "lp-5-1-r3.1.1",
+  "pergunta": "Que função os pronomes o, a, os, as podem exercer?",
+  "resposta": [
+   "Somente objeto direto."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Pronomes"
+ },
+ {
+  "id": "lp-5-1-c019",
+  "no": "lp-5-1-r3.1.1",
+  "pergunta": "Que função o pronome lhe pode exercer?",
+  "resposta": [
+   "Somente objeto indireto (= a ele)."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Pronomes"
+ },
+ {
+  "id": "lp-5-1-c020",
+  "no": "lp-5-1-r3.1",
+  "pergunta": "Me, te, se, nos, vos são objeto direto ou indireto?",
+  "resposta": [
+   "Podem ser um ou outro, a depender da regência do verbo."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:1",
+  "tema": "Pronomes"
+ },
+ {
+  "id": "lp-5-1-c021",
+  "no": "lp-5-1-r3.3.1",
+  "pergunta": "Em “pelo que acontece”, qual a classe do “o”?",
+  "resposta": [
+   "Pronome demonstrativo (= aquilo), antecedente do relativo “que”; não é artigo e não é facultativo."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Pronomes"
+ },
+ {
+  "id": "lp-5-1-c022",
+  "no": "lp-5-1-r3.4.1",
+  "pergunta": "O pronome “cujo” pode ser seguido de artigo?",
+  "resposta": [
+   "Não: nada de cujo o, cuja a. Mas pode ser antecedido de preposição."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Pronomes"
+ },
+ {
+  "id": "lp-5-1-c023",
+  "no": "lp-5-1-r3.4.1",
+  "pergunta": "Que relação o pronome “cujo” estabelece, e entre quais termos?",
+  "resposta": [
+   "Posse, entre dois substantivos: o possuidor e o possuído."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:1",
+  "tema": "Pronomes"
+ },
+ {
+  "id": "lp-5-1-c024",
+  "no": "lp-5-1-r3.4.2",
+  "pergunta": "Quando se pode usar o relativo “onde”?",
+  "resposta": [
+   "Só quando o antecedente indica lugar físico."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Pronomes"
+ },
+ {
+  "id": "lp-5-1-c025",
+  "no": "lp-5-1-r4.1",
+  "pergunta": "Tempo × modo verbal: qual a diferença?",
+  "resposta": [
+   "Tempo: momento da execução da ação.",
+   "Modo: atitude de quem fala em relação ao fato."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Verbo, advérbio e palavras denotativas"
+ },
+ {
+  "id": "lp-5-1-c026",
+  "no": "lp-5-1-r4.1.1",
+  "pergunta": "O que cada modo verbal expressa?",
+  "resposta": [
+   "Indicativo: certeza.",
+   "Subjuntivo: dúvida ou hipótese.",
+   "Imperativo: ordem ou sugestão."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:2",
+  "tema": "Verbo, advérbio e palavras denotativas"
+ },
+ {
+  "id": "lp-5-1-c027",
+  "no": "lp-5-1-r4.1.2",
+  "pergunta": "O que caracteriza a voz reflexiva?",
+  "resposta": [
+   "O sujeito é agente e paciente ao mesmo tempo."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Verbo, advérbio e palavras denotativas"
+ },
+ {
+  "id": "lp-5-1-c028",
+  "no": "lp-5-1-r4.2",
+  "pergunta": "O que o advérbio pode modificar?",
+  "resposta": [
+   "Verbo, adjetivo e outro advérbio; é classe invariável."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Verbo, advérbio e palavras denotativas"
+ },
+ {
+  "id": "lp-5-1-c029",
+  "no": "lp-5-1-r4.2.1",
+  "pergunta": "Em “a Terra não consegue mais sustentar”, qual a classe e o valor de “mais”?",
+  "resposta": [
+   "Advérbio de tempo (= já não consegue), modificando a locução verbal."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Verbo, advérbio e palavras denotativas"
+ },
+ {
+  "id": "lp-5-1-c030",
+  "no": "lp-5-1-r4.2.2",
+  "pergunta": "Em “já é uma característica marcante”, “já” significa “imediatamente”?",
+  "resposta": [
+   "Não. Indica que o fato ocorre desde agora, a esta altura, antes do que se esperaria."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Verbo, advérbio e palavras denotativas"
+ },
+ {
+  "id": "lp-5-1-c031",
+  "no": "lp-5-1-r4.3",
+  "pergunta": "Retirar uma palavra denotativa de realce causa prejuízo sintático?",
+  "resposta": [
+   "Não. As expletivas ou de realce (é que, é porque, que) podem ser retiradas."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:1",
+  "tema": "Verbo, advérbio e palavras denotativas"
+ },
+ {
+  "id": "lp-5-1-c032",
+  "no": "lp-5-1-r4.3",
+  "pergunta": "Aliás, até e é que: a que grupo de palavras denotativas pertence cada uma?",
+  "resposta": [
+   "Aliás: retificação/explicação.",
+   "Até: inclusão.",
+   "É que: realce."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Verbo, advérbio e palavras denotativas"
+ },
+ {
+  "id": "lp-5-1-c033",
+  "no": "lp-5-1-r5.1",
+  "pergunta": "O que são preposições essenciais?",
+  "resposta": [
+   "Palavras que só funcionam como preposição: a, com, de, em, para, por, desde, contra, sob, sobre, ante, sem."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Preposição e conjunção"
+ },
+ {
+  "id": "lp-5-1-c034",
+  "no": "lp-5-1-r5.1.1",
+  "pergunta": "Em “os conventos serviam para formar adultos”, que valor tem “para”?",
+  "resposta": [
+   "Finalidade, não consequência."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Preposição e conjunção"
+ },
+ {
+  "id": "lp-5-1-c035",
+  "no": "lp-5-1-r5.1.2",
+  "pergunta": "“Frente” pode substituir sozinho a preposição “contra”?",
+  "resposta": [
+   "Não. Só funciona como preposição na locução “frente a”."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Preposição e conjunção"
+ },
+ {
+  "id": "lp-5-1-c036",
+  "no": "lp-5-1-r5.2",
+  "pergunta": "Quais são as conjunções coordenativas adversativas?",
+  "resposta": [
+   "Mas, entretanto, todavia, porém, contudo."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Preposição e conjunção"
+ },
+ {
+  "id": "lp-5-1-c037",
+  "no": "lp-5-1-r5.2",
+  "pergunta": "Quais são as conjunções coordenativas conclusivas?",
+  "resposta": [
+   "Logo, então, portanto, por conseguinte."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Preposição e conjunção"
+ },
+ {
+  "id": "lp-5-1-c038",
+  "no": "lp-5-1-r5.3.1",
+  "pergunta": "Quais conjunções expressam conformidade?",
+  "resposta": [
+   "Conforme, como, segundo."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Preposição e conjunção"
+ },
+ {
+  "id": "lp-5-1-c039",
+  "no": "lp-5-1-r5.3.3",
+  "pergunta": "“À medida que” × “na medida em que”: qual o valor de cada uma?",
+  "resposta": [
+   "À medida que: proporção.",
+   "Na medida em que: causa."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Preposição e conjunção"
+ },
+ {
+  "id": "lp-5-1-c040",
+  "no": "lp-5-1-r5.3.3",
+  "pergunta": "Que valores a locução “desde que” pode ter?",
+  "resposta": [
+   "Temporal ou condicional, conforme o contexto."
+  ],
+  "fonte": "Estratégia, Bizu LP, cap. 5",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:1",
+  "tema": "Preposição e conjunção"
+ },
+ {
+  "id": "lp-5-1-c041",
+  "no": "lp-5-1-r6.1",
+  "pergunta": "Quais as três marcas do “que” pronome relativo?",
+  "resposta": [
+   "Retoma um antecedente.",
+   "Pode ser trocado por “o qual”.",
+   "Tem função sintática na oração que introduz."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Vocábulo QUE"
+ },
+ {
+  "id": "lp-5-1-c042",
+  "no": "lp-5-1-r6.2",
+  "pergunta": "Qual o teste da conjunção integrante?",
+  "resposta": [
+   "Introduz oração substantiva e pode ser trocada, com a oração, por “isto”."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Vocábulo QUE"
+ },
+ {
+  "id": "lp-5-1-c043",
+  "no": "lp-5-1-r6",
+  "pergunta": "Relativo × integrante: qual a diferença essencial?",
+  "resposta": [
+   "O relativo retoma um termo; a integrante não retoma nada."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Vocábulo QUE"
+ },
+ {
+  "id": "lp-5-1-c044",
+  "no": "lp-5-1-r6.1.1",
+  "pergunta": "Em “absorvem a água, que satura a superfície”, quem é o sujeito de “satura”?",
+  "resposta": [
+   "O pronome relativo “que”; “a água” é objeto direto de “absorvem”."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Vocábulo QUE"
+ },
+ {
+  "id": "lp-5-1-c045",
+  "no": "lp-5-1-r6.4",
+  "pergunta": "Quando “quê” é substantivo?",
+  "resposta": [
+   "Quando vem com artigo e acento: um quê de mistério."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Vocábulo QUE"
+ },
+ {
+  "id": "lp-5-1-c046",
+  "no": "lp-5-1-r7.1",
+  "pergunta": "Qual o critério do “se” pronome apassivador?",
+  "resposta": [
+   "Verbo transitivo direto + se; há sujeito paciente, e a frase pode virar passiva analítica."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Vocábulo SE"
+ },
+ {
+  "id": "lp-5-1-c047",
+  "no": "lp-5-1-r7.2",
+  "pergunta": "Qual o critério do “se” índice de indeterminação do sujeito?",
+  "resposta": [
+   "Verbo transitivo indireto, intransitivo ou de ligação + se; verbo sempre no singular."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Vocábulo SE"
+ },
+ {
+  "id": "lp-5-1-c048",
+  "no": "lp-5-1-r7.1.1",
+  "pergunta": "Em “perguntou-se o que eles temiam”, o sujeito é indeterminado?",
+  "resposta": [
+   "Não. O verbo é transitivo direto com objeto oracional: o se é apassivador, e a oração é o sujeito."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Vocábulo SE"
+ },
+ {
+  "id": "lp-5-1-c049",
+  "no": "lp-5-1-r7.4.1",
+  "pergunta": "Em “as alterações climáticas e o aquecimento global tornaram-se temas centrais”, o sujeito é indeterminado?",
+  "resposta": [
+   "Não. O se é parte integrante de “tornar-se”, e o sujeito composto está expresso antes do verbo."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:1",
+  "tema": "Vocábulo SE"
+ },
+ {
+  "id": "lp-5-1-c050",
+  "no": "lp-5-1-r7.2",
+  "pergunta": "Em “É preciso pensar nisso”, o verbo no singular indica sujeito indeterminado?",
+  "resposta": [
+   "Não. O sujeito é a oração “pensar nisso”, e oração-sujeito leva o verbo ao singular."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:2; resposta:2",
+  "tema": "Vocábulo SE"
+ },
+ {
+  "id": "lp-5-1-c051",
+  "no": "lp-5-1-r7.5",
+  "pergunta": "Quando o “se” é conjunção, que valores pode ter?",
+  "resposta": [
+   "Condicional (= caso) ou integrante (introduz pergunta indireta)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Vocábulo SE"
+ },
+ {
+  "id": "lp-5-1-c052",
+  "no": "lp-5-1-r8.3",
+  "pergunta": "Em “Como choveu, a sessão atrasou”, que valor tem “como”?",
+  "resposta": [
+   "Causa (= porque), típico do “como” no início do período."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:1; resposta:1",
+  "tema": "Vocábulo COMO"
+ },
+ {
+  "id": "lp-5-1-c053",
+  "no": "lp-5-1-r8.4",
+  "pergunta": "Em “atuar como relator”, que valor tem “como”?",
+  "resposta": [
+   "Qualidade: equivale a “na condição de”."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Vocábulo COMO"
+ },
+ {
+  "id": "lp-5-1-c054",
+  "no": "lp-5-1-r8.2",
+  "pergunta": "Em “trabalhar como eu bem escolher”, que valor tem “como”?",
+  "resposta": [
+   "Conformidade (= conforme)."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 1,
+  "dificuldadeCriterios": "recuperacao:1; saliencia:2; resposta:1",
+  "tema": "Vocábulo COMO"
+ },
+ {
+  "id": "lp-5-1-c055",
+  "no": "lp-5-1-r8",
+  "pergunta": "Quais valores o vocábulo “como” pode assumir?",
+  "resposta": [
+   "Comparação, conformidade, causa, exemplificação/qualidade e advérbio interrogativo de modo."
+  ],
+  "fonte": "LF Reta Final LP, bloco 3",
+  "dificuldade": 2,
+  "dificuldadeCriterios": "recuperacao:2; saliencia:1; resposta:2",
+  "tema": "Vocábulo COMO"
+ }
+]
