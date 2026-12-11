@@ -1,21 +1,70 @@
 {
   "name": "MapKeywordChoice",
-  "type": "object",
   "properties": {
-    "owner_id": { "type": "string" },
-    "topic_id": { "type": "string" },
-    "node_key": { "type": "string" },
-    "node_label": { "type": "string" },
-    "added": { "type": "array", "items": { "type": "string" } },
-    "removed": { "type": "array", "items": { "type": "string" } },
-    "revision": { "type": "number" },
-    "updated_at": { "type": "string" }
+    "added": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "node_key": {
+      "type": "string"
+    },
+    "node_label": {
+      "type": "string"
+    },
+    "owner_id": {
+      "type": "string"
+    },
+    "prime": {
+      "description": "Ideia-chave escolhida pelo estudante (trecho da s\u00edntese). Vazio = usa a da IA.",
+      "type": "string"
+    },
+    "removed": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "revision": {
+      "type": "number"
+    },
+    "topic_id": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    }
   },
-  "required": ["owner_id", "topic_id", "node_key", "added", "removed", "revision", "updated_at"],
+  "required": [
+    "owner_id",
+    "topic_id",
+    "node_key",
+    "added",
+    "removed",
+    "revision",
+    "updated_at"
+  ],
   "rls": {
-    "read": { "$or": [{ "data.owner_id": "{{user.id}}" }, { "user_condition": { "role": "admin" } }] },
-    "create": { "data.owner_id": "{{user.id}}" },
-    "update": { "data.owner_id": "{{user.id}}" },
-    "delete": false
-  }
+    "create": {
+      "data.owner_id": "{{user.id}}"
+    },
+    "delete": false,
+    "read": {
+      "$or": [
+        {
+          "data.owner_id": "{{user.id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "data.owner_id": "{{user.id}}"
+    }
+  },
+  "type": "object"
 }
