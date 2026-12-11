@@ -562,7 +562,8 @@
         {
           "texto": "programa Ulysses",
           "aprofundamento": "Ulysses é o conjunto de soluções de IA da Câmara dos Deputados, lançado em 2018 segundo a fonte complementar, e não um modelo de linguagem. A fonte principal registra sua nova fase, que facilita aos servidores o uso de grandes modelos de mercado. Num exercício da fonte complementar, estava errada a alternativa que o descrevia como modelo de linguagem de código aberto da OpenAI."
-        }
+        },
+        "Ordem de Serviço DIREX nº 1/2026"
       ]
     },
     "0.5": {
@@ -760,6 +761,16 @@
           "texto": "maximiza a medida de desempenho",
           "aprofundamento": "Na questão do Cebraspe para o TCE-MG em 2026, um sistema de triagem processual classificava com menor probabilidade de sucesso os recursos de regiões de baixo IDH do Nordeste. A alternativa correta dizia que ele seguia racional, por maximizar a taxa de acerto, e que o viés estava na definição dessa utilidade ou nos dados de treino. A pegadinha é achar que o viés indica irracionalidade: o sistema é racionalmente tendencioso, mas não irracional."
         }
+      ]
+    },
+    "0.4.3.3": {
+      "t": "Identificação de IA na comunicação institucional",
+      "prime": "Uso meramente acessório",
+      "chaves": [
+        "informação geral",
+        "Gerado por IA",
+        "Feito com suporte de IA",
+        "gestor do veículo decide"
       ]
     }
   }

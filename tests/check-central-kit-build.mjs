@@ -41,7 +41,8 @@ const [{ output }] = await build({
 });
 const { code } = output.find(chunk => chunk.type === 'chunk' && chunk.isEntry);
 const { adaptStudy } = await import(`data:text/javascript;base64,${Buffer.from(code).toString('base64')}`);
-const topic = { id: topicId, materia: kitMap.materia || chapter.slice(0, 2), titulo: kitMap.centro, caps: [chapter] };
+const title = typeof kitMap.centro === 'string' ? kitMap.centro : kitMap.centro?.t || chapter;
+const topic = { id: topicId, materia: kitMap.materia || chapter.slice(0, 2), titulo: title, caps: [chapter] };
 const { QB_DATA } = adaptStudy({ edital: [topic] }, { role: 'user' });
 const map = QB_DATA.mindMaps.find(entry => entry.topicId === topicId);
 assert.ok(map, `O kit compilado deve carregar o mapa de ${topicId}`);
