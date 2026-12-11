@@ -274,7 +274,7 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         <TaskStrength strength={selStrength} />{describeStrength(selStrength).detail}
       </span>}
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-        {blockOpening?.ids.length > 0 && <Button variant="secondary" icon="door-open"
+        {blockOpening?.ids.length > 0 && <Button variant="secondary" icon="flag"
           onClick={() => go('questions', { subjectId: sel.subjectId, topicId: selectedTopicId, filter: 'all', questionIds: blockOpening.ids, blockOpening: { reviewIds: blockOpening.reviewIds, pretestIds: blockOpening.pretestIds } })}>
           Abrir o bloco ({blockOpening.reviewIds.length} revisões · {blockOpening.pretestIds.length} pré-teste)
         </Button>}
