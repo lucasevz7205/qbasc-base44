@@ -135,6 +135,14 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
   }, [session.sessionId]);
 
   const done = session.finished || idx >= qs.length;
+  // Rodada de contraste: oferecida ao fim de um treino comum da matéria, só quando há erros parecidos nela.
+  const offersContrast = done && !ganBatch && !scheduledReview && !specialMode && !session.selection?.errorTraining && !concept;
+  const contrastSubjectId = session.selection?.subjectId || qs[0]?.subjectId;
+  const contrastOffer = React.useMemo(() => {
+    if (!offersContrast || !contrastSubjectId) return null;
+    const round = buildContrastRound(QB_DATA.questionBank, { subjectId: contrastSubjectId, excludedIds: QB_DATA.excludedQuestionIds });
+    return round.ids.length ? { ...round, subjectId: contrastSubjectId } : null;
+  }, [offersContrast, contrastSubjectId, QB_DATA.questionBank, QB_DATA.excludedQuestionIds]);
   const roundProgress = questionRoundProgress(qs, idx, answers, QB_DATA.excludedQuestionIds);
   const q = qs[idx];
   const excluded = q && QB_DATA.excludedQuestionIds.has(q.id);
