@@ -1,0 +1,204 @@
+{
+  "topico": "dc-1",
+  "versao": "2026-12-11",
+  "nos": {
+    "0.2.1": {
+      "t": "Estabilidade: rígida",
+      "prime": "Rígida",
+      "chaves": [
+        "processo mais difícil",
+        "art. 60"
+      ]
+    },
+    "0.2.1.0": {
+      "t": "Quórum e turnos (art. 60, § 2º)",
+      "prime": "três quintos",
+      "chaves": [
+        "em cada Casa",
+        "em dois turnos"
+      ]
+    },
+    "0.2.1.1": {
+      "t": "Iniciativa restrita (art. 60, I a III)",
+      "prime": "um terço, no mínimo",
+      "chaves": [
+        "Presidente da República",
+        "mais da metade das Assembleias Legislativas",
+        "maioria relativa"
+      ]
+    },
+    "0.2.1.2": {
+      "t": "Limites circunstanciais (art. 60, § 1º)",
+      "prime": "não se emenda a Constituição",
+      "chaves": [
+        "intervenção federal",
+        "estado de defesa",
+        "estado de sítio"
+      ]
+    },
+    "0.2.1.3": {
+      "t": "Promulgação pelas Mesas (art. 60, § 3º)",
+      "prime": "promulgada pelas Mesas",
+      "chaves": [
+        "número de ordem",
+        "sanção ou veto"
+      ]
+    },
+    "0.2.1.4": {
+      "t": "Cláusulas pétreas (art. 60, § 4º)",
+      "prime": "proposta tendente a aboli-los",
+      "chaves": [
+        "forma federativa de Estado",
+        "voto direto, secreto, universal e periódico",
+        "separação dos Poderes",
+        "direitos e garantias individuais"
+      ]
+    },
+    "0.2.1.5": {
+      "t": "Proposta rejeitada (art. 60, § 5º)",
+      "prime": "mesma sessão legislativa",
+      "chaves": [
+        "emenda rejeitada ou prejudicada",
+        "nova proposta"
+      ]
+    },
+    "0.3": {
+      "t": "Estrutura do texto",
+      "prime": "três partes",
+      "chaves": [
+        "parte permanente",
+        "nove títulos",
+        "faixas de artigos"
+      ]
+    },
+    "0.3.0": {
+      "t": "Três partes",
+      "prime": "três partes",
+      "chaves": [
+        "preâmbulo",
+        "parte dogmática",
+        "disposições transitórias"
+      ]
+    },
+    "0.3.0.0": {
+      "t": "Preâmbulo: conteúdo",
+      "prime": "texto introdutório",
+      "chaves": [
+        "Assembleia Nacional Constituinte",
+        "Estado Democrático"
+      ]
+    },
+    "0.3.0.2": {
+      "t": "Parte dogmática (arts. 1º a 250)",
+      "prime": "corpo principal da Constituição",
+      "chaves": [
+        "arts. 1º a 250",
+        "alterável por emenda"
+      ]
+    },
+    "0.3.0.3": {
+      "t": "ADCT: numeração própria e recorte do edital",
+      "prime": "numeração própria",
+      "chaves": [
+        "art. 138",
+        "art. 140",
+        "EC 142/2026"
+      ]
+    },
+    "0.3.1": {
+      "t": "Títulos da parte permanente",
+      "prime": "nove títulos",
+      "chaves": [
+        "parte permanente",
+        "faixas de artigos"
+      ]
+    },
+    "0.3.1.0": {
+      "t": "Título I: Dos Princípios Fundamentais (arts. 1º a 4º)",
+      "prime": "arts. 1º a 4º",
+      "chaves": [
+        "fundamentos da República",
+        "separação dos Poderes",
+        "relações internacionais"
+      ]
+    },
+    "0.3.1.1": {
+      "t": "Título II: Dos Direitos e Garantias Fundamentais (arts. 5º a 17)",
+      "prime": "arts. 5º a 17",
+      "chaves": [
+        "direitos individuais e coletivos",
+        "direitos sociais",
+        "nacionalidade",
+        "partidos políticos"
+      ]
+    },
+    "0.3.1.2": {
+      "t": "Título III: Da Organização do Estado (arts. 18 a 43)",
+      "prime": "arts. 18 a 43",
+      "chaves": [
+        "organização político-administrativa",
+        "entes federativos"
+      ]
+    },
+    "0.3.1.3": {
+      "t": "Título IV: Da Organização dos Poderes (arts. 44 a 135)",
+      "prime": "arts. 44 a 135",
+      "chaves": [
+        "Legislativo",
+        "Executivo",
+        "Judiciário",
+        "funções essenciais à Justiça"
+      ]
+    },
+    "0.3.1.4": {
+      "t": "Título V: Defesa do Estado e das Instituições Democráticas",
+      "prime": "segurança pública",
+      "chaves": [
+        "estado de defesa",
+        "estado de sítio",
+        "Forças Armadas"
+      ]
+    },
+    "0.3.1.5": {
+      "t": "Título VI: Da Tributação e do Orçamento (arts. 145 a 169)",
+      "prime": "arts. 145 a 169",
+      "chaves": [
+        "sistema tributário nacional",
+        "finanças públicas"
+      ]
+    },
+    "0.3.1.6": {
+      "t": "Título VII: Da Ordem Econômica e Financeira (arts. 170 a 192)",
+      "prime": "arts. 170 a 192",
+      "chaves": [
+        "atividade econômica",
+        "sistema financeiro nacional"
+      ]
+    },
+    "0.3.1.7": {
+      "t": "Título VIII: Da Ordem Social (arts. 193 a 232)",
+      "prime": "arts. 193 a 232",
+      "chaves": [
+        "seguridade social",
+        "educação",
+        "cultura"
+      ]
+    },
+    "0.3.1.8": {
+      "t": "Título IX: Das Disposições Constitucionais Gerais (arts. 233 a 250)",
+      "prime": "arts. 233 a 250",
+      "chaves": [
+        "disposições gerais",
+        "hoje revogado"
+      ]
+    },
+    "0.3.3.2": {
+      "t": "ADCT: art. 138 e artigos posteriores ao edital",
+      "prime": "arts. 139 e 140",
+      "chaves": [
+        "EC 135/2024",
+        "depois da publicação do edital"
+      ]
+    }
+  }
+}

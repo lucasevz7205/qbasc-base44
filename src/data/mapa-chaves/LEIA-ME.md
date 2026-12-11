@@ -10,6 +10,8 @@ CP 10, DA 8.3, DA 10.1, LG 4 a 13 (com subtópicos), CP 6, CP 5, LG 3.3, LG 3.8,
 
 - LP 2 (11/12, branch de revisão): PRIME e chaves em 35 caminhos com síntese.
 
+- DC 1 (11/12, branch de revisão): PRIME e chaves nos trechos de rigidez e estrutura conferidos na CF. As demais seções continuam pendentes.
+
 ## Faltam (26 kits centrais)
 Ordem: seguir a coleção `planejamento` do app, do dia mais próximo ao mais distante (não a planilha).
 cp-0, cp-2, cp-7, cp-8, da-1-1, dc-3, dc-4, dc-6, jur-2, lg-2, lg-3-1, lg-3-2, lg-3-5, lg-3-7, li-1, lp-1 (194 nós), pl-1, pl-3-1, rf-1, rf-1-1, rf-1-7, rf-3, ti-1-1, ti-1-3, ti-1-4, ti-6.
