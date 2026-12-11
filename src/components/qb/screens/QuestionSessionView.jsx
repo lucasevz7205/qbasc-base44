@@ -17,6 +17,7 @@ import { nextQuestionIndex, questionRoundProgress } from '@/lib/study-session-ru
 import { mechanismOptionList } from '@/lib/cebraspe-v1-taxonomy';
 import { QuestionFilters } from '@/components/qb/questions/QuestionFilters';
 import { useStudyActivity, useStudyCompletion } from '@/lib/StudyClockContext';
+import { normalizeDifficultyLevel } from '@/lib/question-difficulty';
 
 function SessionSummary({ answers, go, qs, ganBatch, scheduledReview, concept, onReturn }) {
   const [showItems, setShowItems] = React.useState(false);
@@ -168,7 +169,10 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
       record.gabaritoUsado = q.key;
       if (q.editorial?.version) record.versaoEditorial = q.editorial.version;
       await save('respostas', q.id, record);
-      recordCompletion();
+      recordCompletion({
+        result: st.answer !== 'C' && st.answer !== 'E' ? 'blank' : st.answer === q.key ? 'correct' : 'wrong',
+        level: normalizeDifficultyLevel(q.difficulty ?? q.raw?.dificuldade),
+      });
       setAns({ revealed: true, answer: st.answer, confidence: st.confidence, keyAtAnswer: q.key, attemptAt: record.atualizadoEm, nextReviewDate: record.proxRevisao });
     } catch {
       setError('Não foi possível salvar a resposta. Tente novamente.');
