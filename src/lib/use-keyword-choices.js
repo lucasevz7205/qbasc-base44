@@ -3,7 +3,7 @@ import { useAuth } from '@/lib/AuthContext';
 import { nodeKey, normalizeChoice } from '@/lib/keyword-choice-logic';
 import { listKeywordChoices, saveKeywordChoice } from '@/lib/keyword-choice-storage';
 
-/** Escolhas de rótulos do estudante para um assunto, guardadas na conta. */
+/** Escolhas de rótulos e da ideia-chave do estudante para um assunto, guardadas na conta. */
 export function useKeywordChoices(topicId) {
   const { user } = useAuth();
   const ownerId = user?.id;
@@ -37,6 +37,7 @@ export function useKeywordChoices(topicId) {
     try {
       const saved = await saveKeywordChoice({ ownerId, topicId, nodeKey: key, nodeLabel, choice, row: before });
       setRows(all => ({ ...all, [key]: saved }));
+      if (normalizeChoice(saved).prime !== choice.prime) setError('Não consegui guardar a ideia-chave. Os rótulos ficaram salvos.');
     } catch {
       setRows(all => { const out = { ...all }; if (before) out[key] = before; else delete out[key]; return out; });
       setError('Não consegui guardar essa mudança. Tente de novo.');
