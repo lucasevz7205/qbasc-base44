@@ -10,15 +10,33 @@ export const STUDY_ACTIVITIES = {
 
 const emptySession = {
   id: null, status: 'idle', startedAt: null, since: null, sinceAt: null,
-  time: {}, daily: {}, counts: { questions: 0, flashcards: 0 }, maps: [],
+  time: {}, daily: {}, counts: { questions: 0, flashcards: 0 }, maps: [], events: [],
 };
-export const initialStudyClock = { ...emptySession, activity: null, visible: true };
+export const initialStudyClock = { ...emptySession, activity: null, visible: true, block: null };
+
+// Bloco com contagem regressiva: começa no tempo ativo atual da sessão.
+function freshBlock(minutes, state) {
+  if (!minutes) return null;
+  return {
+    minutes,
+    startMs: studyTimeTotal(state.time),
+    startT: { ...state.time },
+    eventStart: state.events.length,
+    restUntil: null,
+    restMinutes: null,
+    dismissed: 0,
+  };
+}
 
 export function studyClockReducer(state, action) {
   const { type, now, at, sessionId } = action;
   if (type === 'record') {
     if (!['active', 'paused'].includes(state.status) || action.id !== state.id) return state;
-    return { ...state, counts: { ...state.counts, [action.kind]: state.counts[action.kind] + 1 } };
+    const event = { kind: action.kind, at, t: studyClockTimes(state, now)[action.kind] || 0 };
+    if (action.result) event.result = action.result;
+    if (action.level) event.level = action.level;
+    if (action.grade) event.grade = action.grade;
+    return { ...state, counts: { ...state.counts, [action.kind]: state.counts[action.kind] + 1 }, events: [...state.events, event] };
   }
 
   let next = state.since === null ? { ...state } : {
@@ -38,9 +56,30 @@ export function studyClockReducer(state, action) {
   if (type === 'visibility') next.visible = action.visible;
   if (type === 'start') {
     next = { ...next, ...emptySession, status: 'active', id: sessionId, startedAt: at };
+    next.block = freshBlock(state.block?.minutes, next);
   }
-  if (type === 'toggle') next.status = state.status === 'paused' ? 'active' : 'paused';
-  if (type === 'finish') next.status = 'finished';
+  if (type === 'toggle') {
+    next.status = state.status === 'paused' ? 'active' : 'paused';
+    // Retomar durante o descanso encerra o descanso e abre um bloco novo.
+    if (state.status === 'paused' && state.block?.restUntil) next.block = freshBlock(state.block.minutes, next);
+  }
+  if (type === 'finish') {
+    next.status = 'finished';
+    if (next.block) next.block = { ...next.block, restUntil: null, restMinutes: null };
+  }
+  if (type === 'block') next.block = freshBlock(action.minutes, next);
+  if (type === 'rest-start' && next.block && ['active', 'paused'].includes(next.status) && action.minutes > 0) {
+    next.status = 'paused';
+    next.block = { ...next.block, restUntil: at + action.minutes * 60000, restMinutes: action.minutes };
+  }
+  if (type === 'rest-end' && next.block?.restUntil) {
+    if (next.status === 'paused') next.status = 'active';
+    next.block = freshBlock(next.block.minutes, next);
+  }
+  // Continuar sem descanso: bloco concluído abre outro; aviso antecipado fica oculto até surgir sinal novo.
+  if (type === 'dismiss' && next.block) {
+    next.block = action.blockDone ? freshBlock(next.block.minutes, next) : { ...next.block, dismissed: action.signals || 0 };
+  }
 
   if (next.status === 'active' && next.visible && next.activity) {
     next.since = now;
