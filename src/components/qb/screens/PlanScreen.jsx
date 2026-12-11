@@ -16,6 +16,7 @@ import { PLAN_SETTINGS_ID, advanceCycle, planSettings, taskRecord } from '@/lib/
 import { movablePlanTask, planTaskTarget } from '@/lib/plan-task-target';
 import { describeStrength, planTaskStrengths } from '@/lib/plan-task-strength';
 import { nexoPracticeContext, planTaskNexo } from '@/lib/plan-task-nexo';
+import { filtrarCartoesMicro, filtrarQuestoesMicro } from '@/lib/navegador';
 import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
 import { Button } from '@/components/qb/core/Button';
 import { EmptyState } from '@/components/qb/data/EmptyState';
@@ -203,14 +204,44 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   const openNexo = () => openArchitect?.(nexoPracticeContext(sel, selectedTopicId, nexo.shortcut, 'tarefa de ' + dl(sel.date)), 'visual-lab');
   const startAction = (() => {
     if (!sel) return null;
+    const microNodeId = sel.raw?.nodeId || undefined;
+    const microSubtopico = sel.raw?.subtopico || undefined;
     if (startsInNexo) return { label: 'Iniciar prática', icon: 'network', disabled: false, run: openNexo };
-    if (sel.type === 'flashcards') return { label: 'Iniciar flashcards', icon: 'layers', disabled: false, run: () => go('flashcards', selectedTopicId ? { subjectId: sel.subjectId, topicId: selectedTopicId } : undefined) };
-    if (sel.type === 'questoes') return { label: 'Iniciar itens', icon: 'target', disabled: false, run: () => go('questions', selectedTopicId ? { subjectId: sel.subjectId, topicId: selectedTopicId } : undefined) };
-    if (sel.type === 'tutor') return { label: 'Conversar com o tutor', icon: 'message-circle', disabled: false, run: () => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date), tutorMode: sel.raw?.modoTutor || 'socratico' }, 'tutor') };
-    if (sel.type === 'feynman') return { label: 'Abrir Feynman', icon: 'brain', disabled: false, run: () => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, origin: 'tarefa de ' + dl(sel.date) }, 'feynman') };
+    if (sel.type === 'flashcards') return {
+      label: 'Iniciar flashcards',
+      icon: 'layers',
+      disabled: false,
+      run: () => {
+        if (selectedTopicId && (microNodeId || microSubtopico)) {
+          const microCards = filtrarCartoesMicro(QB_DATA.flashcards, { topicId: selectedTopicId, nodeId: microNodeId, subtopico: microSubtopico });
+          if (microCards.length) {
+            go('flashcards', { subjectId: sel.subjectId, topicId: selectedTopicId, cardIds: microCards.map(c => c.id), ...(microSubtopico ? { concept: microSubtopico } : {}) });
+            return;
+          }
+        }
+        go('flashcards', selectedTopicId ? { subjectId: sel.subjectId, topicId: selectedTopicId } : undefined);
+      },
+    };
+    if (sel.type === 'questoes') return {
+      label: 'Iniciar itens',
+      icon: 'target',
+      disabled: false,
+      run: () => {
+        if (selectedTopicId && (microNodeId || microSubtopico)) {
+          const microQs = filtrarQuestoesMicro(QB_DATA.questionBank, { topicId: selectedTopicId, nodeId: microNodeId, subtopico: microSubtopico });
+          if (microQs.length) {
+            go('questions', { subjectId: sel.subjectId, topicId: selectedTopicId, ...(microNodeId ? { nodeId: microNodeId } : {}), questionIds: microQs.slice(0, 12).map(q => q.id), ...(microSubtopico ? { concept: microSubtopico } : {}) });
+            return;
+          }
+        }
+        go('questions', selectedTopicId ? { subjectId: sel.subjectId, topicId: selectedTopicId } : undefined);
+      },
+    };
+    if (sel.type === 'tutor') return { label: 'Conversar com o tutor', icon: 'message-circle', disabled: false, run: () => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, ...(microNodeId ? { nodeId: microNodeId } : {}), origin: 'tarefa de ' + dl(sel.date), tutorMode: sel.raw?.modoTutor || 'socratico' }, 'tutor') };
+    if (sel.type === 'feynman') return { label: 'Abrir Feynman', icon: 'brain', disabled: false, run: () => openArchitect?.({ subjectId: sel.subjectId, topicId: selectedTopicId, ...(microNodeId ? { nodeId: microNodeId } : {}), origin: 'tarefa de ' + dl(sel.date) }, 'feynman') };
     if (sel.type === 'discursiva') return { label: 'Abrir discursiva', icon: 'square-pen', disabled: false, run: () => go('simulado') };
     if (sel.type === 'simulado') return { label: 'Abrir simulado', icon: 'graduation-cap', disabled: false, run: () => go('simulado') };
-    return { label: sel.type === 'mapa' ? 'Abrir mapa mental' : 'Iniciar', icon: sel.type === 'mapa' ? 'map' : 'play', disabled: !selectedTopicId, run: () => go('map', { topicId: selectedTopicId, node: selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } }) };
+    return { label: sel.type === 'mapa' ? 'Abrir mapa mental' : 'Iniciar', icon: sel.type === 'mapa' ? 'map' : 'play', disabled: !selectedTopicId, run: () => go('map', { topicId: selectedTopicId, node: microNodeId || selectedMap?.id, returnTo: { view: 'plan', label: 'Planejamento' } }) };
   })();
 
   const reschedule = (

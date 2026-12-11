@@ -10,6 +10,7 @@ import { useRealStudy } from '@/lib/qb-real-data';
 import { useQBStudy } from '@/lib/QBStudyContext';
 import { askNavegadorPlanner } from '@/lib/server-fns';
 import { obterAnaliseNavegadorCache } from '@/lib/navegador-cache';
+import { filtrarCartoesMicro, filtrarQuestoesMicro } from '@/lib/navegador';
 import {
   ajusteMetaRecord, atrasadasParaConfirmar, diagnosticarMomentoEstudo, pedidoDeAtrasadas, pedidoDePlano, podeAlterarTarefa, podeRemoverTarefaNoAjuste, podeRestaurarTarefaNoAjuste, registroArquivada, registroConcluida, registroRestaurada, respostaAgenteLocal, resumoParaPlanner, validarAjustePlano,
 } from '@/lib/navegador-planner';
@@ -21,7 +22,7 @@ import './navegador-launcher.css';
 
 const POS_KEY = 'qbasc-navegador-planner-position-v1';
 const HIST_KEY = 'qbasc-navegador-planner-history:v1:';
-const SUGESTOES = ['Ajustar meu planejamento da semana', 'Montar plano no tempo livre', 'Analisar minha semana', 'Onde estou errando mais?', 'Definir minhas horas de estudo', 'Ver metas atrasadas'];
+const SUGESTOES = ['Pontos fracos ocultos (análise micro)', 'Ajustar meu planejamento da semana', 'Montar plano no tempo livre', 'Analisar minha semana', 'Onde estou errando mais?', 'Definir minhas horas de estudo', 'Ver metas atrasadas'];
 
 const isMensagemFalhaAntiga = m =>
   typeof m?.text === 'string' && m.text.startsWith('O chat não conseguiu responder agora.');
@@ -107,11 +108,13 @@ function Painel({ onClose, onOpenPrioridades }) {
   React.useEffect(() => { titleRef.current?.focus({ preventScroll: true }); }, []);
 
   const analiseViva = React.useMemo(() => {
-    const { payload, analise: topicos, erros, cartoes } = obterAnaliseNavegadorCache({
+    const { payload, analise: topicos, erros, micro, cartoes } = obterAnaliseNavegadorCache({
       records,
       questions: QB_DATA.questions,
       flashcards: QB_DATA.flashcards,
       subjects: QB_EDITAL.subjects,
+      mindMaps: QB_DATA.mindMaps,
+      mapNodes: QB_DATA.mapNodes,
       today,
     });
     const nexoTopics = topicosComNexoNavegador(podeNexo, QB_DATA.mindMaps);
@@ -120,10 +123,10 @@ function Painel({ onClose, onOpenPrioridades }) {
       subjects: QB_EDITAL.subjects, today, tasks: QB_PLAN.tasks, nexoTopics,
     });
     const diagnostico = diagnosticarMomentoEstudo({
-      topicos, erros, cartoes, tasks: QB_PLAN.tasks, today, horas: QB_PLAN.hours, prioridades,
+      topicos, erros, cartoes, tasks: QB_PLAN.tasks, today, horas: QB_PLAN.hours, prioridades, micro,
     });
-    return { payload, topicos, erros, cartoes, prioridades, diagnostico, nexoTopics };
-  }, [records, QB_DATA.questions, QB_DATA.questionBank, QB_DATA.mindMaps, QB_DATA.flashcards, QB_EDITAL.subjects, QB_PLAN.tasks, QB_PLAN.hours, today, podeNexo]);
+    return { payload, topicos, erros, micro, cartoes, prioridades, diagnostico, nexoTopics };
+  }, [records, QB_DATA.questions, QB_DATA.questionBank, QB_DATA.mindMaps, QB_DATA.mapNodes, QB_DATA.flashcards, QB_EDITAL.subjects, QB_PLAN.tasks, QB_PLAN.hours, today, podeNexo]);
 
   const iniciarAcaoPrioridade = p => {
     if (!p?.acao) return;
@@ -155,8 +158,8 @@ function Painel({ onClose, onOpenPrioridades }) {
   };
 
   const contexto = () => {
-    const { topicos, erros, cartoes, prioridades, nexoTopics } = analiseViva;
-    const resumo = resumoParaPlanner({ topicos, erros, tasks: QB_PLAN.tasks, archivedTasks: QB_PLAN.archivedTasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, cartoes, nexoTopics });
+    const { topicos, erros, micro, cartoes, prioridades, nexoTopics } = analiseViva;
+    const resumo = resumoParaPlanner({ topicos, erros, micro, tasks: QB_PLAN.tasks, archivedTasks: QB_PLAN.archivedTasks, today, subjects: QB_EDITAL.subjects, horas: QB_PLAN.hours, cartoes, nexoTopics });
     const prioridadesCalculadas = prioridades.map(({ topicId, titulo, materia, tipo, motivo, evidencias, orientacao, acao, medicao }) => ({
       topicId, titulo, materia, tipo, motivo, evidencias,
       metodoEstudo: orientacao?.estudo?.metodo || null,
@@ -172,6 +175,7 @@ function Painel({ onClose, onOpenPrioridades }) {
       payload.proximasTarefas = (payload.proximasTarefas || []).slice(0, 6);
       payload.arquivadasTarefas = (payload.arquivadasTarefas || []).slice(0, 15);
       payload.assuntosComSinal = (payload.assuntosComSinal || []).slice(0, 5);
+      payload.pontosFracosMicro = (payload.pontosFracosMicro || []).slice(0, 6);
       payload.foco80 = (payload.foco80 || []).slice(0, 5);
       payload.mitigacao = (payload.mitigacao || []).slice(0, 4);
     }
@@ -219,7 +223,22 @@ function Painel({ onClose, onOpenPrioridades }) {
     }
     const alvo = resolverAlvo(acao.topicId);
     const prioMatch = analiseViva.prioridades.find(p => p.topicId === alvo.topicId);
+    const temMicro = Boolean(acao.nodeId || acao.subtopico);
     if (acao.tipo === 'iniciar_questoes') {
+      if (temMicro) {
+        const microQs = filtrarQuestoesMicro(QB_DATA.questionBank, { topicId: alvo.topicId, nodeId: acao.nodeId, subtopico: acao.subtopico });
+        if (microQs.length) {
+          onClose();
+          go('questions', {
+            subjectId: alvo.subjectId,
+            topicId: alvo.topicId,
+            ...(acao.nodeId ? { nodeId: acao.nodeId } : {}),
+            questionIds: microQs.slice(0, 12).map(q => q.id),
+            ...(acao.subtopico ? { concept: acao.subtopico } : {}),
+          });
+          return;
+        }
+      }
       if (prioMatch?.treino || prioMatch?.acao?.tipo === 'questoes') {
         iniciarAcaoPrioridade({ acao: prioMatch.treino || prioMatch.acao });
       } else {
@@ -230,17 +249,24 @@ function Painel({ onClose, onOpenPrioridades }) {
     }
     if (acao.tipo === 'abrir_flashcards') {
       onClose();
+      if (temMicro) {
+        const microCards = filtrarCartoesMicro(QB_DATA.flashcards, { topicId: alvo.topicId, nodeId: acao.nodeId, subtopico: acao.subtopico });
+        if (microCards.length) {
+          go('flashcards', { subjectId: alvo.subjectId, topicId: alvo.topicId, cardIds: microCards.map(c => c.id), ...(acao.subtopico ? { concept: acao.subtopico } : {}) });
+          return;
+        }
+      }
       go('flashcards', { subjectId: alvo.subjectId, topicId: alvo.topicId });
       return;
     }
     if (acao.tipo === 'abrir_mapa') {
       onClose();
-      dispatch({ action: 'mindmap', subjectId: alvo.subjectId, topicId: alvo.topicId }, 'performance');
+      dispatch({ action: 'mindmap', subjectId: alvo.subjectId, topicId: alvo.topicId, ...(acao.nodeId ? { nodeId: acao.nodeId } : {}) }, 'performance');
       return;
     }
     if (acao.tipo === 'abrir_feynman') {
       onClose();
-      openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, origin: 'Navegador' }, 'feynman');
+      openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, ...(acao.nodeId ? { nodeId: acao.nodeId } : {}), origin: 'Navegador' }, 'feynman');
       return;
     }
     if (acao.tipo === 'abrir_cornell') {
@@ -260,7 +286,7 @@ function Painel({ onClose, onOpenPrioridades }) {
     }
     if (acao.tipo === 'abrir_tutor') {
       onClose();
-      openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, origin: 'Navegador', tutorMode: acao.modoTutor || 'socratico' }, 'tutor');
+      openArchitect({ subjectId: alvo.subjectId, topicId: alvo.topicId, ...(acao.nodeId ? { nodeId: acao.nodeId } : {}), origin: 'Navegador', tutorMode: acao.modoTutor || 'socratico' }, 'tutor');
       return;
     }
     if (acao.tipo === 'navegar') {
@@ -325,7 +351,7 @@ function Painel({ onClose, onOpenPrioridades }) {
         ...(querHoras ? { horas: { hours: Array.from({ length: 7 }, (_, i) => Number(QB_PLAN.hours?.[i]) || 0), estado: 'pendente' } } : {}),
       }]);
     } catch {
-      const local = respostaAgenteLocal({ userMessage: t, diagnostico: analiseViva.diagnostico, topicos: analiseViva.topicos, erros: analiseViva.erros });
+      const local = respostaAgenteLocal({ userMessage: t, diagnostico: analiseViva.diagnostico, topicos: analiseViva.topicos, erros: analiseViva.erros, micro: analiseViva.micro });
       setMsgs(m => [...m, {
         role: 'tutor',
         text: local.resposta,

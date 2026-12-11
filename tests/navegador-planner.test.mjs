@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { analiseMicroSubtopicos, filtrarCartoesMicro, filtrarQuestoesMicro } from '../src/lib/navegador.js';
 import {
   validarPropostas, revisaoRecord, revisaoId, lerRespostaPlanner, podeAlterarTarefa, plannerPrompt,
   MAX_REVISOES_SEMANA, DATA_PROVA,
@@ -337,4 +338,91 @@ test('ajuste de planejamento aceita Discursiva sem assunto no edital e também v
   const recVinc = ajusteMetaRecord(vinculada, today, '2026-11-27T12:00:00Z');
   assert.equal(recVinc.tipo, 'discursiva');
   assert.equal(recVinc.topicId, 'da-1');
+});
+
+test('análise micro detecta ponto fraco mascarado dentro de assunto forte e integra com ações e metas', () => {
+  const dcSubjects = [{ id: 'dc', name: 'Direito Constitucional', topics: [{ id: 'dc-2b', title: 'Direitos e garantias individuais' }] }];
+  const mindMaps = [{ id: 'dc-2b::mapa', topicId: 'dc-2b' }];
+  const mapNodes = [
+    { id: 'dc-2b::mapa', parent: null, label: 'Art. 5º' },
+    { id: 'dc-2b::mapa::0.1', parent: 'dc-2b::mapa', label: 'Direito à vida e igualdade' },
+    { id: 'dc-2b::mapa::0.8', parent: 'dc-2b::mapa', label: 'Remédios constitucionais' },
+  ];
+  const respostas = [
+    // 10 acertos em outro ramo (assunto macro fica com 11/14 = 79% >= 65%)
+    ...Array.from({ length: 10 }, (_, i) => ({
+      data: `2026-11-2${Math.min(6, i % 7)}T10:00:00Z`,
+      itemId: `q-ok-${i}`,
+      topico: 'dc-2b',
+      no: 'dc-2b::mapa::0.1',
+      resultado: 'C',
+      confianca: 3,
+    })),
+    // 3 erros (2 com certeza) e 1 acerto em Remédios constitucionais (25% -> mascarado!)
+    { data: '2026-11-24T10:00:00Z', itemId: 'q-rem-1', topico: 'dc-2b', no: 'dc-2b::mapa::0.8', resultado: 'E', confianca: 3, mecanismo: 'F3', causa: 'interferencia' },
+    { data: '2026-11-25T10:00:00Z', itemId: 'q-rem-2', topico: 'dc-2b', no: 'dc-2b::mapa::0.8', resultado: 'E', confianca: 3, mecanismo: 'F3', causa: 'interferencia' },
+    { data: '2026-11-26T10:00:00Z', itemId: 'q-rem-3', topico: 'dc-2b', no: 'dc-2b::mapa::0.8', resultado: 'E', confianca: 2, mecanismo: 'F5' },
+    { data: '2026-11-26T11:00:00Z', itemId: 'q-rem-4', topico: 'dc-2b', no: 'dc-2b::mapa::0.8', resultado: 'C', confianca: 2 },
+  ];
+  const questionBank = [
+    { id: 'q-rem-1', topicId: 'dc-2b', node: 'dc-2b::mapa::0.8', key: 'E', raw: { tema: 'Remédios constitucionais' }, response: { tentativas: 1 } },
+    { id: 'q-rem-nova', topicId: 'dc-2b', node: 'dc-2b::mapa::0.8', key: 'C', raw: { tema: 'Remédios constitucionais' } },
+    { id: 'q-outro', topicId: 'dc-2b', node: 'dc-2b::mapa::0.1', key: 'C', raw: { tema: 'Direito à vida' } },
+  ];
+  const flashcards = [
+    { id: 'c-rem-1', topicId: 'dc-2b', node: 'dc-2b::mapa::0.8', tema: 'Remédios constitucionais' },
+    { id: 'c-outro', topicId: 'dc-2b', node: 'dc-2b::mapa::0.1', tema: 'Direito à vida' },
+  ];
+
+  const micro = analiseMicroSubtopicos(respostas, today, { mapNodes, mindMaps, questions: questionBank });
+  assert.equal(micro.pontosFracosMicro.length, 1);
+  assert.equal(micro.mascaradosCount, 1);
+  const rem = micro.pontosFracosMicro[0];
+  assert.equal(rem.subtopico, 'Remédios constitucionais');
+  assert.equal(rem.nodeId, 'dc-2b::mapa::0.8');
+  assert.equal(rem.mascarado, true);
+  assert.equal(rem.mecanismoDominante, 'F3');
+  assert.equal(rem.causaDominante, 'interferencia');
+  assert.equal(rem.questoesNovas, 1);
+
+  const filtradas = filtrarQuestoesMicro(questionBank, { topicId: 'dc-2b', nodeId: 'dc-2b::mapa::0.8', subtopico: 'Remédios constitucionais' });
+  assert.deepEqual(filtradas.map(q => q.id), ['q-rem-nova']);
+  const cardsFiltrados = filtrarCartoesMicro(flashcards, { topicId: 'dc-2b', nodeId: 'dc-2b::mapa::0.8' });
+  assert.deepEqual(cardsFiltrados.map(c => c.id), ['c-rem-1']);
+
+  const resumo = resumoParaPlanner({
+    topicos: { geral: { validas: 14, acerto: 11 / 14, causas: {} }, topicos: [] },
+    erros: { de: '2026-11-20', ate: '2026-11-26', pareto: [], foco: [], recuperacao: { diasMinimos: 2, errosComRetorno: 0, taxa: null }, meta: { alvo: 0.8, acertoFoco: null, nFoco: 0 }, mitigacao: [] },
+    today,
+    subjects: dcSubjects,
+    horas,
+    micro,
+  });
+  assert.equal(resumo.pontosFracosMicro.length, 1);
+  assert.equal(resumo.pontosFracosMicro[0].mascarado, true);
+  assert.equal(resumo.pontosFracosMicro[0].subtopico, 'Remédios constitucionais');
+
+  const diag = diagnosticarMomentoEstudo({ topicos: { geral: { validas: 14 } }, erros: {}, today, horas, micro });
+  assert.equal(diag.microPrincipal?.subtopico, 'Remédios constitucionais');
+  assert.equal(diag.microPrincipal?.mascarado, true);
+
+  const local = respostaAgenteLocal({ userMessage: 'Quais pontos fracos ocultos na análise micro?', diagnostico: diag, topicos: {}, erros: {}, micro });
+  assert.match(local.resposta, /Remédios constitucionais/);
+  assert.equal(local.acoes[0].nodeId, 'dc-2b::mapa::0.8');
+  assert.equal(local.acoes[0].subtopico, 'Remédios constitucionais');
+
+  const acoesNorm = normalizarAcoesAgente([{ tipo: 'iniciar_questoes', rotulo: 'Treino Remédios', topicId: 'dc-2b', nodeId: 'dc-2b::mapa::0.8', subtopico: 'Remédios constitucionais' }]);
+  assert.equal(acoesNorm[0].nodeId, 'dc-2b::mapa::0.8');
+  assert.equal(acoesNorm[0].subtopico, 'Remédios constitucionais');
+
+  const ajuste = validarAjustePlano({
+    adicionar: [{ topicId: 'dc-2b', nodeId: 'dc-2b::mapa::0.8', subtopico: 'Remédios constitucionais', pratica: 'questoes', data: '2026-11-30', minutos: 25, motivo: 'Ponto fraco mascarado' }],
+  }, { today, subjects: dcSubjects, horas, tasks: [] });
+  assert.equal(ajuste.adicionar.length, 1);
+  assert.equal(ajuste.adicionar[0].nodeId, 'dc-2b::mapa::0.8');
+  assert.equal(ajuste.adicionar[0].subtopico, 'Remédios constitucionais');
+  assert.match(ajuste.adicionar[0].titulo, /Remédios constitucionais/);
+  const rec = ajusteMetaRecord(ajuste.adicionar[0], today, '2026-11-27T12:00:00Z');
+  assert.equal(rec.nodeId, 'dc-2b::mapa::0.8');
+  assert.equal(rec.subtopico, 'Remédios constitucionais');
 });

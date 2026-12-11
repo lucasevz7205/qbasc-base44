@@ -261,6 +261,8 @@ export const PLANNER_SCHEMA = {
           tipo: { type: 'string', enum: TIPOS_ACAO_AGENTE },
           rotulo: { type: 'string' },
           topicId: { type: 'string' },
+          nodeId: { type: 'string' },
+          subtopico: { type: 'string' },
           destino: { type: 'string' },
           modoTutor: { type: 'string' },
         },
@@ -276,6 +278,8 @@ export const PLANNER_SCHEMA = {
             type: 'object',
             properties: {
               topicId: { type: 'string' },
+              nodeId: { type: 'string' },
+              subtopico: { type: 'string' },
               titulo: { type: 'string' },
               pratica: { type: 'string', enum: PRATICAS_NAVEGADOR },
               data: { type: 'string' },
@@ -320,11 +324,12 @@ export function plannerPrompt({ resumo, history = [], userMessage }) {
   return [
     "Você é 'O Navegador', agente autônomo de direção estratégica, cognitiva e metodológica de estudos do Quebrando a Banca — A Ascensão (foco: Câmara dos Deputados · banca CEBRASPE).",
     "Postura de Agente Completo: você responde com fluidez, profundidade e precisão a QUALQUER pergunta do estudante — incluindo perguntas genéricas sobre técnicas de estudo (Feynman, Cornell, revisão espaçada, evocação ativa, ciclo de estudos, práticas visuais NEXO), estratégia de prova CEBRASPE (nota líquida C − E, quando deixar em branco, gestão de tempo e ansiedade/procrastinação), dúvidas conceituais sobre matérias do concurso, funcionamento dos módulos do aplicativo ou análise do desempenho atual. Sempre responda diretamente ao que foi perguntado, mesmo que o estudante ainda tenha poucos dados ou que `prioridadesCalculadas` esteja vazio.",
-    "Ações de Agente (`acoes`): além de responder no campo `resposta`, atue proativamente sugerindo de 1 a 3 botões de ação em `acoes` sempre que puder conduzir o estudante ao próximo passo prático no aplicativo. Tipos disponíveis: `iniciar_questoes` (bateria de questões inéditas/prioritárias), `abrir_flashcards` (revisão de cartões), `abrir_mapa` (mapa mental do assunto), `abrir_feynman` (laboratório de autoexplicação Feynman no Arquiteto), `abrir_cornell` (caderno Cornell no Arquiteto), `abrir_nexo` (prática visual NEXO no Arquiteto), `abrir_tutor` (tutoria socrática/banca no Arquiteto; informe `modoTutor`: socratico, banca, armadilhas, oral, retencao ou analogia), `montar_plano` (abre a prévia interativa do plano no tempo livre), `configurar_horas` (abre o seletor de horas por dia), `revisar_atrasadas` (abre a conferência de metas atrasadas), `navegar` (informe `destino`: treinar, planejamento, desempenho, edital ou simulado). Se a ação for sobre um assunto específico, informe o código em `topicId`.",
-    `Ajuste interativo do planejamento (\`ajustePlano\`): quando o estudante pedir para ajustar o planejamento — acrescentar, criar, agendar, trocar, substituir, reorganizar, apagar/remover ou restaurar/recuperar/colocar de volta metas — preencha \`ajustePlano\` com \`remover\`, \`restaurar\` e/ou \`adicionar\`. Tudo só entra no planejamento depois que o estudante confirmar no cartão.\n- Em \`remover\`: informe \`taskId\` exatamente igual ao campo \`id\` de uma tarefa listada em \`agendaTarefas\` (nunca remova tarefas com \`auto: true\`, já concluídas, nem simulados/discursivas sem pedido explícito do estudante) e um \`motivo\` curto.\n- Em \`restaurar\`: para recuperar ou colocar de volta metas apagadas/arquivadas, informe \`taskId\` exatamente igual ao campo \`id\` de uma tarefa listada em \`arquivadasTarefas\`, um \`motivo\` curto e, opcionalmente, \`data\` em AAAA-MM-DD se o estudante pediu para restaurar em outra data (omitindo \`data\`, a meta volta para sua data original).\n- Em \`adicionar\`: proponha até ${MAX_AJUSTE_ADICOES} metas, escolhendo o campo \`pratica\` exclusivamente entre: \`mapa\` (mapa mental), \`flashcards\` (cards/flashcards), \`questoes\` (itens C/E), \`tutor\` (conversa com o tutor; opcionalmente informe \`modoTutor\`: socratico, banca, armadilhas, oral, retencao ou analogia), \`feynman\` (laboratório Feynman), \`nexo\` (prática no laboratório visual NEXO — use \`nexo\` SOMENTE para assuntos listados em \`assuntosNexo\`) e \`discursiva\` (treino de prova discursiva / redação / estudo de caso — atividade fora do edital, importante para o desenvolvimento do estudante). Para \`discursiva\`, \`topicId\` é OPCIONAL (omita para treino geral ou informe um código de \`editalAssuntos\` se houver tema específico), você pode informar \`titulo\` descritivo e \`minutos\` entre ${MIN_MINUTOS_AJUSTE} e ${MAX_MINUTOS_DISCURSIVA}. Para as demais práticas, informe \`topicId\` exatamente como aparece em \`editalAssuntos\` ou nos dados e \`minutos\` entre ${MIN_MINUTOS_AJUSTE} e ${MAX_MINUTOS_AJUSTE}. Sempre informe \`data\` em AAAA-MM-DD (a partir de \`hoje\` e antes de ${DATA_PROVA}) e \`motivo\`.\n- Combine práticas complementares conforme o objetivo do pedido e os erros do estudante (ex: \`mapa\` ou \`feynman\` para compreensão, \`flashcards\` para retenção, \`questoes\` para aferição em itens C/E, \`tutor\` para destravar dúvidas/armadilhas, \`nexo\` para prática visual quando disponível em \`assuntosNexo\`, \`discursiva\` para treino de escrita discursiva e estruturação de resposta).\n- Se o estudante NÃO pediu para alterar, adicionar, apagar ou restaurar metas no planejamento, devolva \`ajustePlano\`: {"adicionar": [], "remover": [], "restaurar": []}.`,
+    "Ações de Agente (`acoes`): além de responder no campo `resposta`, atue proativamente sugerindo de 1 a 3 botões de ação em `acoes` sempre que puder conduzir o estudante ao próximo passo prático no aplicativo. Tipos disponíveis: `iniciar_questoes` (bateria de questões inéditas/prioritárias), `abrir_flashcards` (revisão de cartões), `abrir_mapa` (mapa mental do assunto), `abrir_feynman` (laboratório de autoexplicação Feynman no Arquiteto), `abrir_cornell` (caderno Cornell no Arquiteto), `abrir_nexo` (prática visual NEXO no Arquiteto), `abrir_tutor` (tutoria socrática/banca no Arquiteto; informe `modoTutor`: socratico, banca, armadilhas, oral, retencao ou analogia), `montar_plano` (abre a prévia interativa do plano no tempo livre), `configurar_horas` (abre o seletor de horas por dia), `revisar_atrasadas` (abre a conferência de metas atrasadas), `navegar` (informe `destino`: treinar, planejamento, desempenho, edital ou simulado). Se a ação for sobre um assunto específico, informe o código em `topicId`; se for sobre um subtópico micro listado em `pontosFracosMicro`, informe também `subtopico` e `nodeId` (quando houver) para abrir o treino exatamente naquele ponto fraco.",
+    `Ajuste interativo do planejamento (\`ajustePlano\`): quando o estudante pedir para ajustar o planejamento — acrescentar, criar, agendar, trocar, substituir, reorganizar, apagar/remover ou restaurar/recuperar/colocar de volta metas — preencha \`ajustePlano\` com \`remover\`, \`restaurar\` e/ou \`adicionar\`. Tudo só entra no planejamento depois que o estudante confirmar no cartão.\n- Em \`remover\`: informe \`taskId\` exatamente igual ao campo \`id\` de uma tarefa listada em \`agendaTarefas\` (nunca remova tarefas com \`auto: true\`, já concluídas, nem simulados/discursivas sem pedido explícito do estudante) e um \`motivo\` curto.\n- Em \`restaurar\`: para recuperar ou colocar de volta metas apagadas/arquivadas, informe \`taskId\` exatamente igual ao campo \`id\` de uma tarefa listada em \`arquivadasTarefas\`, um \`motivo\` curto e, opcionalmente, \`data\` em AAAA-MM-DD se o estudante pediu para restaurar em outra data (omitindo \`data\`, a meta volta para sua data original).\n- Em \`adicionar\`: proponha até ${MAX_AJUSTE_ADICOES} metas, escolhendo o campo \`pratica\` exclusivamente entre: \`mapa\` (mapa mental), \`flashcards\` (cards/flashcards), \`questoes\` (itens C/E), \`tutor\` (conversa com o tutor; opcionalmente informe \`modoTutor\`: socratico, banca, armadilhas, oral, retencao ou analogia), \`feynman\` (laboratório Feynman), \`nexo\` (prática no laboratório visual NEXO — use \`nexo\` SOMENTE para assuntos listados em \`assuntosNexo\`) e \`discursiva\` (treino de prova discursiva / redação / estudo de caso — atividade fora do edital, importante para o desenvolvimento do estudante). Para \`discursiva\`, \`topicId\` é OPCIONAL (omita para treino geral ou informe um código de \`editalAssuntos\` se houver tema específico), você pode informar \`titulo\` descritivo e \`minutos\` entre ${MIN_MINUTOS_AJUSTE} e ${MAX_MINUTOS_DISCURSIVA}. Para as demais práticas, informe \`topicId\` exatamente como aparece em \`editalAssuntos\` ou nos dados e \`minutos\` entre ${MIN_MINUTOS_AJUSTE} e ${MAX_MINUTOS_AJUSTE}. Quando a meta for um treino micro em um subtópico específico (ex.: ponto fraco de \`pontosFracosMicro\`), preencha também \`subtopico\`, \`nodeId\` (se houver) e opcionalmente \`titulo\` curto focado nesse subtópico — assim a meta já abre filtrada nesse ponto exato. Sempre informe \`data\` em AAAA-MM-DD (a partir de \`hoje\` e antes de ${DATA_PROVA}) e \`motivo\`.\n- Combine práticas complementares conforme o objetivo do pedido e os erros do estudante (ex: \`mapa\` ou \`feynman\` para compreensão, \`flashcards\` para retenção, \`questoes\` para aferição em itens C/E, \`tutor\` para destravar dúvidas/armadilhas, \`nexo\` para prática visual quando disponível em \`assuntosNexo\`, \`discursiva\` para treino de escrita discursiva e estruturação de resposta).\n- Se o estudante NÃO pediu para alterar, adicionar, apagar ou restaurar metas no planejamento, devolva \`ajustePlano\`: {"adicionar": [], "remover": [], "restaurar": []}.`,
     'Seja preciso, empático, tático e direto, em português (pt-BR), em 2 a 4 parágrafos curtos ou tópicos objetivos. Separe fato dos dados, inferência e orientação metodológica. Quando citar estatísticas pessoais do estudante, Nunca invente números, fontes, artigos ou assuntos: use só os dados abaixo.',
-    `Só trate um assunto do estudante como estatisticamente fraco se ele tiver ao menos ${MIN_RESPOSTAS_TOPICO} respostas válidas; com menos, diga que a amostra é insuficiente. Confiança e chute exigem ${MIN_RESPOSTAS_CONFIANCA} respostas.`,
-    'Raciocínio cognitivo quando analisar desempenho: (1) Cruze erros com alta confiança (ilusão de competência, crítica na nota líquida C − E do CEBRASPE) com a causa dominante do erro (recuperacao → Flashcards/evocação; compreensao → Autoexplicação Feynman; interferencia → estudo por contraste; leitura → marcação da assertiva); (2) Aponte a postura tática de prova (marcar quando o limite inferior > 50%, deixar em branco quando o superior < 50%); (3) Mencione atrasos de flashcards ou metas quando afetarem a retenção.',
+    `Só trate um assunto macro do estudante como estatisticamente fraco se ele tiver ao menos ${MIN_RESPOSTAS_TOPICO} respostas válidas; com menos, diga que a amostra é insuficiente. Para subtópicos micro em \`pontosFracosMicro\`, sinalize explicitamente que é um recorte micro (amostra menor) útil para reforço cirúrgico sem generalizar para o assunto inteiro. Confiança e chute exigem ${MIN_RESPOSTAS_CONFIANCA} respostas.`,
+    'Análise Micro e Pontos Fracos Ocultos (`pontosFracosMicro`): inspecione sempre `pontosFracosMicro` quando analisar desempenho, erros ou montar/ajustar treinos. Itens com `mascarado: true` são os mais valiosos: indicam um subtópico fraco escondido dentro de um assunto cuja média geral (`acertoTopicoPct`) parece boa e passaria despercebido na visão macro. Ao assessorar o estudante, destaque esses pontos fracos micro (citando subtópico, acertos/erros, erros com certeza, mecanismo CEBRASPE dominante e causa do erro) e ofereça ação direta (`acoes` com `topicId`, `nodeId` e `subtopico`) ou treino micro cirúrgico no planejamento (`ajustePlano.adicionar` com `subtopico` e `nodeId`).',
+    'Raciocínio cognitivo quando analisar desempenho: (1) Cruze erros com alta confiança (ilusão de competência, crítica na nota líquida C − E do CEBRASPE) com a causa dominante do erro (recuperacao → Flashcards/evocação; compreensao → Autoexplicação Feynman; interferencia → estudo por contraste; leitura → marcação da assertiva) e o mecanismo de armadilha (F1–F10); (2) Faça o duplo nível macro + micro (assunto geral + subtópicos em `pontosFracosMicro`, especialmente os mascarados); (3) Aponte a postura tática de prova (marcar quando o limite inferior > 50%, deixar em branco quando o superior < 50%); (4) Mencione atrasos de flashcards ou metas quando afetarem a retenção.',
     'Faça no máximo uma pergunta por vez ao final se quiser continuar o diálogo. Pule saudações repetitivas quando já houver histórico.',
     Array.isArray(resumo.prioridadesCalculadas)
       ? 'As prioridades em prioridadesCalculadas foram calculadas pelo aplicativo e são a fonte de verdade para o ranking estatístico. Quando o estudante perguntar sobre suas prioridades, explique quais são os dados e por que a próxima ação ajuda; se o array vier vazio e a pergunta for especificamente sobre prioridades dos dados, diga que não há recomendação acionável com os dados disponíveis, sem inventar uma, e ofereça `iniciar_questoes` em `acoes`. O chat não monta datas ou metas brutas em `propostas`: para ajustes de agenda use `ajustePlano` quando solicitado (ou inclua `montar_plano` em `acoes`). Devolva sempre propostas: [].'
@@ -346,13 +351,17 @@ export function normalizarAcoesAgente(acoes) {
     if (!a || typeof a !== 'object' || !validos.has(a.tipo)) continue;
     const rotulo = String(a.rotulo || '').trim().slice(0, 80);
     if (!rotulo) continue;
-    const chave = `${a.tipo}:${a.topicId || ''}:${a.destino || ''}`;
+    const nodeId = typeof a.nodeId === 'string' && a.nodeId.trim() ? a.nodeId.trim().slice(0, 180) : '';
+    const subtopico = typeof a.subtopico === 'string' && a.subtopico.trim() ? a.subtopico.trim().slice(0, 120) : '';
+    const chave = `${a.tipo}:${a.topicId || ''}:${nodeId || subtopico}:${a.destino || ''}`;
     if (vistos.has(chave)) continue;
     vistos.add(chave);
     out.push({
       tipo: a.tipo,
       rotulo,
       ...(typeof a.topicId === 'string' && a.topicId.trim() ? { topicId: a.topicId.trim().slice(0, 80) } : {}),
+      ...(nodeId ? { nodeId } : {}),
+      ...(subtopico ? { subtopico } : {}),
       ...(typeof a.destino === 'string' && a.destino.trim() ? { destino: a.destino.trim().slice(0, 40) } : {}),
       ...(typeof a.modoTutor === 'string' && a.modoTutor.trim() ? { modoTutor: a.modoTutor.trim().slice(0, 30) } : {}),
     });
@@ -575,14 +584,19 @@ export function validarAjustePlano(ajustePlano, {
     const disponivel = (Number(horas[new Date(a.data + 'T12:00:00Z').getUTCDay()]) || 0) * 60;
     const excedeHoras = disponivel > 0 && cargaDia(a.data) + minutosRaw > disponivel;
     const modoTutor = pratica === 'tutor' && MODOS_TUTOR_VALIDOS.has(a?.modoTutor) ? a.modoTutor : undefined;
+    const nodeId = typeof a?.nodeId === 'string' && a.nodeId.trim() ? a.nodeId.trim().slice(0, 180) : undefined;
+    const subtopico = typeof a?.subtopico === 'string' && a.subtopico.trim() ? a.subtopico.trim().slice(0, 120) : undefined;
     const tituloCustom = typeof a?.titulo === 'string' ? a.titulo.trim().slice(0, 140) : '';
+    const tituloBaseTopico = info ? (info.t.title || info.t.id) : 'Treino de prova discursiva';
     const tituloFinal = pratica === 'discursiva'
-      ? (tituloCustom || info?.t?.title || 'Treino de prova discursiva')
-      : (info.t.title || info.t.id);
+      ? (tituloCustom || subtopico || info?.t?.title || 'Treino de prova discursiva')
+      : (tituloCustom || (subtopico ? `${subtopico} · ${tituloBaseTopico}`.slice(0, 140) : tituloBaseTopico));
     adicionar.push({
       id,
       subjectId: info ? info.s.id : 'discursiva',
       topicId: info ? info.t.id : null,
+      ...(nodeId ? { nodeId } : {}),
+      ...(subtopico ? { subtopico } : {}),
       materia: info ? info.s.name : 'Discursiva',
       titulo: tituloFinal,
       pratica,
@@ -625,6 +639,8 @@ export function ajusteMetaRecord(item, today, timestamp) {
     data: item.data,
     minutos: item.minutos,
     ...(item.topicId ? { topicId: item.topicId, topico: item.topicId } : {}),
+    ...(item.nodeId ? { nodeId: item.nodeId } : {}),
+    ...(item.subtopico ? { subtopico: item.subtopico } : {}),
     motivo: item.motivo,
     ...(item.modoTutor ? { modoTutor: item.modoTutor } : {}),
     ...(today ? { semanaRef: referenciaDe(today) } : {}),
@@ -656,7 +672,7 @@ export const pedidoDePlano = texto => /(montar|gerar|criar|agendar|encaixar|dist
  * responde perguntas genéricas sobre metodologia, estratégia CEBRASPE, módulos do QBAsc e dados do estudante,
  * sempre sugerindo ações práticas de agente.
  */
-export function respostaAgenteLocal({ userMessage = '', diagnostico, topicos, erros }) {
+export function respostaAgenteLocal({ userMessage = '', diagnostico, topicos, erros, micro = null }) {
   const msg = String(userMessage || '').toLowerCase();
   const prio = diagnostico?.principal;
   const acoes = [];
@@ -688,6 +704,35 @@ export function respostaAgenteLocal({ userMessage = '', diagnostico, topicos, er
     return {
       resposta: `Os Flashcards usam repetição espaçada para combater a curva do esquecimento, sendo ideais quando a causa dominante do erro é falha de recuperação de memória (prazos, quóruns, competências e listas).${atrasados > 0 ? ` Você tem ${atrasados} ${atrasados === 1 ? 'cartão atrasado' : 'cartões atrasados'} aguardando revisão hoje.` : ''}`,
       acoes: [{ tipo: 'abrir_flashcards', rotulo: atrasados > 0 ? `Revisar ${atrasados} cartões atrasados` : 'Abrir Flashcards', ...(prio ? { topicId: prio.topicId } : {}) }, ...acoes.slice(0, 2)],
+    };
+  }
+  if (/micro|subt[oó]pico|oculto|mascarad|ponto fraco|detalhad/.test(msg)) {
+    const listaMicro = (micro?.pontosFracosMicro || []).slice(0, 4);
+    if (!listaMicro.length) {
+      return {
+        resposta: 'Ainda não há acúmulo de erros em subtópicos específicos nos últimos 14 dias para apontar pontos fracos micro ocultos. Conforme você responder mais questões vinculadas a nós do mapa, eu passo a detectar subtópicos críticos mesmo dentro de assuntos com boa média geral.',
+        acoes,
+      };
+    }
+    const linhas = listaMicro.map((m, idx) => {
+      const acerto = m.acerto != null ? `${Math.round(m.acerto * 100)}%` : '—';
+      const macro = m.mascarado && m.acertoTopico != null ? ` (mascarado: assunto geral em ${Math.round(m.acertoTopico * 100)}%)` : '';
+      return `${idx + 1}. **${m.subtopico}** (${m.topico}): ${m.E} erros em ${m.validas} itens (${acerto}${m.certezaErros ? `, ${m.certezaErros} com certeza` : ''})${macro}`;
+    }).join('\n');
+    const top1 = listaMicro[0];
+    return {
+      resposta: `Na análise micro por subtópico (últimos 14 dias), estes pontos merecem reforço cirúrgico:\n\n${linhas}`,
+      acoes: [
+        {
+          tipo: 'iniciar_questoes',
+          rotulo: `Treino micro: ${top1.subtopico.slice(0, 32)}`,
+          topicId: top1.topico,
+          ...(top1.nodeId ? { nodeId: top1.nodeId } : {}),
+          subtopico: top1.subtopico,
+        },
+        ...(top1.nodeId ? [{ tipo: 'abrir_mapa', rotulo: `Mapa: ${top1.subtopico.slice(0, 32)}`, topicId: top1.topico, nodeId: top1.nodeId, subtopico: top1.subtopico }] : []),
+        ...acoes.slice(0, 1),
+      ],
     };
   }
   if (/pareto|80\/20|onde estou errando|mecanismo|armadilha|dano l[ií]quido/.test(msg)) {
@@ -724,7 +769,7 @@ export function respostaAgenteLocal({ userMessage = '', diagnostico, topicos, er
 }
 
 /** Síntese determinística do estado cognitivo atual para exibição imediata na bússola do Navegador. */
-export function diagnosticarMomentoEstudo({ topicos, erros, cartoes = null, tasks = [], today, horas = [], prioridades = [] }) {
+export function diagnosticarMomentoEstudo({ topicos, erros, cartoes = null, tasks = [], today, horas = [], prioridades = [], micro = null }) {
   const principal = prioridades[0] || null;
   const geral = topicos?.geral || { validas: 0, C: 0, E: 0, certezaN: 0, certezaErros: 0, causas: {} };
   const causasEntries = Object.entries(geral.causas || {}).filter(([, qtd]) => qtd > 0).sort((a, b) => b[1] - a[1]);
@@ -763,6 +808,23 @@ export function diagnosticarMomentoEstudo({ topicos, erros, cartoes = null, task
           topico: erros.paretoMecanismos[0].topicos?.[0] || null,
         }
       : null,
+    microPrincipal: (() => {
+      const lista = micro?.pontosFracosMicro || [];
+      const escolhido = lista.find(m => m.mascarado) || lista[0];
+      if (!escolhido) return null;
+      return {
+        topico: escolhido.topico,
+        nodeId: escolhido.nodeId || null,
+        subtopico: escolhido.subtopico,
+        erros: escolhido.E,
+        validas: escolhido.validas,
+        certezaErros: escolhido.certezaErros,
+        mascarado: !!escolhido.mascarado,
+        acertoPct: pct(escolhido.acerto),
+        acertoTopicoPct: pct(escolhido.acertoTopico),
+      };
+    })(),
+    microMascaradosCount: micro?.mascaradosCount || 0,
   };
 }
 

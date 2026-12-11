@@ -41,8 +41,13 @@ export function BussolaDirecao({ diagnostico, busy, onIniciarPrioridade, onEnvia
           Pergunte sobre qualquer método de estudo, estratégia CEBRASPE, dúvida do edital ou peça para organizar sua rotina.
         </div>
       )}
-      {(diagnostico?.atrasadasCount > 0 || diagnostico?.cartoesAtrasados > 0 || diagnostico?.certezaErros > 0) && (
+      {(diagnostico?.atrasadasCount > 0 || diagnostico?.cartoesAtrasados > 0 || diagnostico?.certezaErros > 0 || diagnostico?.mecanismoPrincipal || diagnostico?.microPrincipal) && (
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, paddingTop: 4, borderTop: '1px solid var(--divider)' }}>
+          {diagnostico.microPrincipal && (
+            <button type="button" className="qb-chip" onClick={() => onEnviar(`Faça uma análise micro detalhada do ponto fraco "${diagnostico.microPrincipal.subtopico}" em ${diagnostico.microPrincipal.topico} e proponha um reforço cirúrgico.`)}>
+              <Icon name="locate-fixed" size={13} />{diagnostico.microPrincipal.mascarado ? 'Oculto' : 'Micro'}: {diagnostico.microPrincipal.subtopico.slice(0, 34)} ({diagnostico.microPrincipal.erros} {diagnostico.microPrincipal.erros === 1 ? 'erro' : 'erros'})
+            </button>
+          )}
           {diagnostico.atrasadasCount > 0 && (
             <button type="button" className="qb-chip" onClick={() => onEnviar('Ver metas atrasadas')}>
               <Icon name="clock" size={13} />{diagnostico.atrasadasCount} {diagnostico.atrasadasCount === 1 ? 'meta atrasada' : 'metas atrasadas'}
