@@ -22,6 +22,8 @@ import { Button } from '@/components/qb/core/Button';
 import { EmptyState } from '@/components/qb/data/EmptyState';
 import { QB_METRICS } from '@/lib/qb-data';
 import { useRealStudy } from '@/lib/qb-real-data';
+import { buildBlockOpening } from '@/lib/block-opening';
+import { reviewDay } from '@/lib/spaced-review';
 
 const WDL = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
 
@@ -196,6 +198,12 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
   // Força no assunto de cada meta: acertos e erros do edital, pelo mesmo sinal do Navegador.
   const strengths = React.useMemo(() => planTaskStrengths(tasks, studySubjects, QB_EDITAL.subjects), [tasks, studySubjects, QB_EDITAL.subjects]);
   const selStrength = sel ? strengths.get(sel.id) : null;
+  // Abertura do bloco: revisões vencidas da matéria + pré-teste do assunto, antes do material.
+  const opensBlock = !!sel && !!sel.subjectId && sel.type !== 'discursiva' && sel.type !== 'simulado' && sel.status !== 'done';
+  const blockOpening = React.useMemo(() => opensBlock ? buildBlockOpening({
+    questions: QB_DATA.questionBank, flashcards: QB_DATA.flashcards, reviews: QB_DATA.reviews, rounds: records?.rodadas,
+    today: reviewDay(new Date()), subjectId: sel.subjectId, topicId: selectedTopicId, excludedIds: QB_DATA.excludedQuestionIds,
+  }) : null, [opensBlock, QB_DATA, records?.rodadas, sel?.subjectId, selectedTopicId]);
   const selectedMap = selectedTopicId && QB_DATA.mindMaps.find(m => m.topicId === selectedTopicId);
   // Prática visual do NEXO: só aparece se o assunto tem prática no catálogo e a conta tem acesso.
   const nexo = planTaskNexo(sel, selectedTopicId, Boolean(selectedMap));
@@ -266,6 +274,10 @@ export default function PlanScreen({ tab = 'hoje', setTab, go, openArchitect, to
         <TaskStrength strength={selStrength} />{describeStrength(selStrength).detail}
       </span>}
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+        {blockOpening?.ids.length > 0 && <Button variant="secondary" icon="door-open"
+          onClick={() => go('questions', { subjectId: sel.subjectId, topicId: selectedTopicId, filter: 'all', questionIds: blockOpening.ids, blockOpening: { reviewIds: blockOpening.reviewIds, pretestIds: blockOpening.pretestIds } })}>
+          Abrir o bloco ({blockOpening.reviewIds.length} revisões · {blockOpening.pretestIds.length} pré-teste)
+        </Button>}
         {startAction && <Button icon={startAction.icon} disabled={startAction.disabled} onClick={startAction.run}>{startAction.label}</Button>}
         {nexoAllowed && !nexo.isPractice && <Button variant="secondary" icon="network" onClick={openNexo}>Prática visual NEXO</Button>}
         <Button variant="secondary" icon="check" disabled={saving || sel.status === 'done'} onClick={async () => { if (await updateTasks([[sel, { status: 'concluida', concluidaEm: new Date().toISOString() }]])) toast?.({ tone: 'success', title: 'Tarefa concluída' }); }}>Marcar concluída</Button>
