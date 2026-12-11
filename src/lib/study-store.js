@@ -157,6 +157,8 @@ export function buildAnswerRecord({
       r.noCaderno = false;
       r.saiuEm = nowIso;
       r.motivoSaida = "dois acertos seguidos";
+      // Erro com certeza deixa de ter prioridade quando o item sai do caderno.
+      if (prev.erroCerteza) r.erroCerteza = false;
     }
     r.nivel =
       conf === 3
@@ -172,6 +174,12 @@ export function buildAnswerRecord({
     r.motivo =
       isBlank && !(prev.noCaderno && prev.motivo === "erro") ? "branco" : "erro";
     r.nivel = 0;
+    // Hipercorreção: erro marcado com confiança 3 ganha prioridade na revisão.
+    if (!isBlank && conf === 3) {
+      r.erroCerteza = true;
+      r.errosCerteza = (prev.errosCerteza || 0) + 1;
+      r.erroCertezaEm = nowIso;
+    }
   }
 
   const nextInterval = acertou && conf === 1 ? 2 : SRS_INTERVALS[r.nivel];
