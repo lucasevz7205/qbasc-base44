@@ -1,13 +1,19 @@
 import React, { useEffect, useId, useMemo, useRef, useState } from 'react';
 import {
-  TI71, STEPS, STEP_NAMES, VERDICTS, activePart, canAdvance, carry, changedParts, choose, extra,
-  figureSvg, goTo, initialState, model, nextHint, optionOf, partsText, sigs, synthesis,
+  TI71, STEPS, STEP_NAMES, VERDICTS, DECISIONS, READING, VARIATIONS, activePart, canAdvance, carry, changedParts,
+  choose, extra, figureSvg, goTo, initialState, model, nextHint, optionOf, partsText, sigs, synthesis,
 } from '@/lib/nexo/ti71-esteira';
 import './nexo-ti71-esteira.css';
 
-// NEXO do TI 7.1: esteira do painel de manifestações. Três decisões e uma variação; cada escolha muda a
+// NEXO do TI 7.1: esteira do painel de manifestações. Seis decisões e duas variações; cada escolha muda a
 // esteira na hora. A figura, a lista de estações e a descrição acessível saem do mesmo modelo.
 // Revisão apenas: nada aqui grava nota nem entra no planejamento como conteúdo novo.
+
+const ULTIMA = DECISIONS[DECISIONS.length - 1];
+const VARIACAO = {
+  8: { titulo: 'Variação 1: a esteira muda de ordem', texto: 'A equipe passa a carregar os dados brutos antes de transformar. Veja o que muda na faixa de cima.' },
+  9: { titulo: 'Variação 2: publicar como dado aberto', texto: 'A tabela tratada vai ao portal como dado aberto. Veja quais requisitos cada entrega cumpre.' },
+};
 
 function Verdict({ v }) {
   const verdict = VERDICTS[v];
@@ -30,13 +36,14 @@ function Feedback({ state, step, option }) {
 function DecisionCard({ state, titleRef, titleId, onPick, onHint, onGo, onReset }) {
   const n = state.step;
   const S = STEPS[n];
+  const variacao = VARIATIONS.includes(n);
   const selected = state[S.key];
   const option = optionOf(n, selected);
   const c = carry(state, n);
   const shown = state.hints[n];
   const exhausted = shown >= S.hints.length;
   return <>
-    <p className="nexo-ti71__kick">{n === 5 ? 'Variação' : 'Decisão ' + n + ' de 3'}</p>
+    <p className="nexo-ti71__kick">{variacao ? 'Variação ' + (VARIATIONS.indexOf(n) + 1) + ' de ' + VARIATIONS.length : 'Decisão ' + n + ' de ' + DECISIONS.length}</p>
     <h4 className="nexo-ti71__title" id={titleId} ref={titleRef} tabIndex={-1}>{S.title}</h4>
     {c && <p className="nexo-ti71__carry">{c}</p>}
     <p className="nexo-ti71__prompt">{S.prompt}</p>
@@ -61,13 +68,13 @@ function DecisionCard({ state, titleRef, titleId, onPick, onHint, onGo, onReset 
         : <p className="nexo-ti71__wait">Escolha um caminho: a esteira muda na hora, e você pode trocar antes de seguir.</p>}
     </div>
     <div className="nexo-ti71__nav">
-      {n === 5 ? <>
-        <button type="button" className="qb-btn qb-btn--secondary" onClick={() => onGo(4)}>Voltar à leitura</button>
+      {variacao ? <>
+        <button type="button" className="qb-btn qb-btn--secondary" onClick={() => onGo(READING)}>Voltar à leitura</button>
         <button type="button" className="qb-btn qb-btn--secondary" onClick={onReset}>Recomeçar</button>
       </> : <>
         {n > 1 ? <button type="button" className="qb-btn qb-btn--secondary" onClick={() => onGo(n - 1)}>Voltar</button> : <span />}
         <button type="button" className="qb-btn qb-btn--primary" disabled={!canAdvance(state)} onClick={() => onGo(n + 1)}>
-          {n < 3 ? 'Seguir com esta decisão' : 'Ver a leitura da esteira'}
+          {n < ULTIMA ? 'Seguir com esta decisão' : 'Ver a leitura da esteira'}
         </button>
       </>}
     </div>
@@ -80,7 +87,7 @@ function FinalCard({ state, titleRef, titleId, onGo, onReset }) {
     <p className="nexo-ti71__kick">Leitura da esteira</p>
     <h4 className="nexo-ti71__title" id={titleId} ref={titleRef} tabIndex={-1}>O caminho que você montou</h4>
     <ol className="nexo-ti71__read">
-      {[1, 2, 3].map(n => {
+      {DECISIONS.map(n => {
         const o = optionOf(n, state[STEPS[n].key]);
         if (!o) return null;
         return <li key={n}><span className="nexo-ti71__num">{n}</span><span>
@@ -90,13 +97,13 @@ function FinalCard({ state, titleRef, titleId, onGo, onReset }) {
       })}
     </ol>
     <p className="nexo-ti71__synth">{synth.text}</p>
-    <div className="nexo-ti71__var">
-      <h5>Variação: material de acesso restrito</h5>
-      <p>Troque o rolo por um material com acesso restrito e veja o que acontece com o conector externo.</p>
-      <button type="button" className="qb-btn qb-btn--primary" onClick={() => onGo(5)}>Abrir a variação</button>
-    </div>
+    {VARIATIONS.map(n => <div key={n} className="nexo-ti71__var">
+      <h5>{VARIACAO[n].titulo}</h5>
+      <p>{VARIACAO[n].texto}</p>
+      <button type="button" className="qb-btn qb-btn--primary" onClick={() => onGo(n)}>Abrir a variação</button>
+    </div>)}
     <div className="nexo-ti71__nav">
-      <button type="button" className="qb-btn qb-btn--secondary" onClick={() => onGo(3)}>Voltar à decisão 3</button>
+      <button type="button" className="qb-btn qb-btn--secondary" onClick={() => onGo(ULTIMA)}>Voltar à decisão {ULTIMA}</button>
       <button type="button" className="qb-btn qb-btn--secondary" onClick={onReset}>Recomeçar</button>
     </div>
   </>;
@@ -153,7 +160,7 @@ export default function NexoTi71Esteira({ reference }) {
       </section>
       <section className="nexo-ti71__right" aria-label="Decisões">
         <details className="nexo-ti71__box" open>
-          <summary>Caso fictício</summary>
+          <summary>Caso da apostila</summary>
           <p>{TI71.caso}</p>
         </details>
         <div className="nexo-ti71__panel">
@@ -164,7 +171,7 @@ export default function NexoTi71Esteira({ reference }) {
                 disabled={n > state.max} onClick={() => go(n)}>{name}</button></li>;
             })}
           </ol>
-          {state.step === 4
+          {state.step === READING
             ? <FinalCard state={state} titleRef={titleRef} titleId={titleId} onGo={go} onReset={reset} />
             : <DecisionCard state={state} titleRef={titleRef} titleId={titleId} onGo={go} onReset={reset}
               onPick={id => setState(s => choose(s, id))} onHint={() => setState(s => nextHint(s))} />}
