@@ -2,33 +2,60 @@ import React from 'react';
 import { Button } from '@/components/qb/core/Button';
 import { Icon } from '@/components/qb/core/Icon';
 
+/** Explicação do Arquiteto para o rótulo tocado: carregando, pronta ou com erro. */
+function ArchitectExplain({ explain }) {
+  if (!explain) return null;
+  const { status, data, error, onRetry } = explain;
+  return (
+    <div className="qb-keyedit__explain" aria-live="polite" aria-busy={status === 'loading' || undefined}>
+      <span className="qb-keyedit__depth-label qb-keyedit__explain-label">
+        <Icon name="astrolabe" size={14} />O Arquiteto explica
+      </span>
+      {status === 'loading' && <p className="qb-keyedit__explain-wait">O Arquiteto está explicando este rótulo…</p>}
+      {status === 'error' && (
+        <>
+          <p className="qb-keyedit__why" role="status">{error || 'Não foi possível explicar agora.'}</p>
+          {onRetry && <Button size="sm" variant="secondary" icon="rotate-ccw" onClick={onRetry}>Tentar de novo</Button>}
+        </>
+      )}
+      {status === 'done' && data && (
+        <>
+          <p className="qb-keyedit__depth">{data.explicacao}</p>
+          {data.naProva && (
+            <p className="qb-keyedit__depth"><strong className="qb-keyedit__explain-tag">Na prova:</strong> {data.naProva}</p>
+          )}
+          {data.suficiente === false && (
+            <p className="qb-keyedit__note">O material deste nó não vai além disso. Para aprofundar, use o tutor ou o Feynman como revisão.</p>
+          )}
+        </>
+      )}
+    </div>
+  );
+}
+
 /**
  * Barra que aparece sob o resumo: fixa o trecho selecionado como rótulo
  * ou mostra a palavra destacada que foi tocada, com o aprofundamento da chave
- * (quando houver) e o botão de tirar do mapa.
+ * (quando houver) e a explicação do Arquiteto. Tirar do mapa fica só no painel
+ * "Editar rótulos".
  */
-export function SummaryPinBar({ editor, selection, picked, depth = '', onDone }) {
+export function SummaryPinBar({ editor, selection, picked, depth = '', explain = null, onDone }) {
   const canEdit = Boolean(editor && !editor.locked);
   if (picked) {
-    if (!depth && !canEdit) return null;
-    const remove = canEdit && (
-      <Button size="sm" variant="secondary" icon="x" disabled={editor.saving}
-        onClick={() => { editor.onUnpin(picked); onDone(); }}>Tirar do mapa</Button>
-    );
-    if (!depth) {
-      return (
-        <div className="qb-keyedit__bar" role="group" aria-label="Rótulo do mapa">
-          <span className="qb-keyedit__quote">“{picked}”</span>
-          {remove}
-        </div>
-      );
-    }
+    if (!depth && !explain && !canEdit) return null;
     return (
       <div className="qb-keyedit__bar qb-keyedit__bar--deep" role="group" aria-label={`Rótulo do mapa: ${picked}`}>
         <span className="qb-keyedit__quote">“{picked}”</span>
-        <span className="qb-keyedit__depth-label">Aprofundamento</span>
-        <p className="qb-keyedit__depth">{depth}</p>
-        {remove}
+        {depth && (
+          <>
+            <span className="qb-keyedit__depth-label">Aprofundamento</span>
+            <p className="qb-keyedit__depth">{depth}</p>
+          </>
+        )}
+        <ArchitectExplain explain={explain} />
+        {!depth && !explain && (
+          <p className="qb-keyedit__note">Para tirar ou trocar este rótulo, use “Editar rótulos”.</p>
+        )}
       </div>
     );
   }
