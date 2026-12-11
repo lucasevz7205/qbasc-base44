@@ -1,0 +1,19 @@
+{
+ "arquivo": "lp-5-6.json",
+ "em": "2026-12-11",
+ "motivo": "primes repetidas entre 0.6 e filhos (\"a pessoa é objeto indireto\")",
+ "nos": {
+  "0.6.0": {
+   "t": "Custar (ser difícil)",
+   "prime": "a pessoa é objeto indireto"
+  },
+  "0.6.1": {
+   "t": "Pagar e perdoar",
+   "prime": "pessoa é objeto indireto"
+  },
+  "0.6.2": {
+   "t": "Agradecer algo a alguém",
+   "prime": "A pessoa é objeto indireto"
+  }
+ }
+}

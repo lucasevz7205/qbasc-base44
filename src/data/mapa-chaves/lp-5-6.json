@@ -317,7 +317,7 @@
   },
   "0.6.0": {
    "t": "Custar (ser difícil)",
-   "prime": "a pessoa é objeto indireto",
+   "prime": "Sentido de “ser difícil”",
    "chaves": [
     "a coisa difícil",
     "oração infinitiva",
@@ -326,7 +326,7 @@
   },
   "0.6.1": {
    "t": "Pagar e perdoar",
-   "prime": "pessoa é objeto indireto",
+   "prime": "pagar a dívida ao credor",
    "chaves": [
     "Coisa é objeto direto",
     "pagar-lhe",
@@ -337,7 +337,7 @@
   },
   "0.6.2": {
    "t": "Agradecer algo a alguém",
-   "prime": "A pessoa é objeto indireto",
+   "prime": "agradecer o convite a alguém",
    "chaves": [
     "agradecer-lhe",
     "coisa é objeto direto"
