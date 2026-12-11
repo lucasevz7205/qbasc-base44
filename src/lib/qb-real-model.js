@@ -13,7 +13,7 @@ import { PLAN_SETTINGS_ID, planSettings } from '@/lib/plan-settings';
 import { DC_8_2_REVISAO } from '@/lib/kits/dc-8-2';
 import { loadCentralKits } from '@/lib/kits/central-kits';
 import { mapKeywords } from '@/lib/map-keywords';
-import { revisionMap } from '@/lib/map-from-itens';
+import { revisionMap, isTemplateMap } from '@/lib/map-from-itens';
 
 const arr = x => Array.isArray(x) ? x : [];
 const str = x => Array.isArray(x) ? x.map(str).filter(Boolean).join('\n') : typeof x === 'string' ? x : '';
@@ -129,8 +129,9 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
   const revisionTopic = d => d.topico || String(d.id).replace(/\.(mapa|cartoes)$/,'');
   const mapBranches = map => arr(map?.ramos ?? map?.children ?? map?.nos);
   const hasMap = map => Boolean(map?.centro || mapBranches(map).length);
+  // O modelo vazio do Ambiente de Estudo não conta como mapa salvo: se houver kit central do tópico, o kit entra no lugar.
   const storedMapTopics = new Set(revisions.filter(d =>
-    hasMap(d.mapa || d.root) || (d.kind === 'markdown-map' && d.mode === 'new')
+    (hasMap(d.mapa || d.root) && !isTemplateMap(d.mapa)) || (d.kind === 'markdown-map' && d.mode === 'new')
   ).map(revisionTopic));
   const localRevisions = centralKits.revisions.filter(kit =>
     !storedMapTopics.has(kit.topico) && (user?.role === 'admin' || topics[kit.topico])
@@ -142,7 +143,8 @@ export function adaptStudy(records, user, now = new Date(), { examName, centralK
     const topicId = revisionTopic(d);
     const topic=topics[topicId];
     if(topic)topic.resources.revision.push(...arr(d.itens));
-    const map=revisionMap(d, topicId, topic?.num);
+    const templateUnderKit = !localRevisions.includes(d) && isTemplateMap(d.mapa) && localRevisions.some(local => local.topico === topicId);
+    const map=templateUnderKit ? null : revisionMap(d, topicId, topic?.num);
     const branch=mapBranches(map);
     if(hasMap(map)){
       if (kitAccess && localRevisions.includes(d)) kitAccess.set(topicId, true);
