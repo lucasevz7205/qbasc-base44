@@ -16,7 +16,8 @@
     "origem": "inédito Claude",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=2;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i02",
@@ -35,7 +36,8 @@
     "origem": "inédito Claude",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i03",
@@ -54,7 +56,8 @@
     "origem": "inédito Claude",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i04",
@@ -73,7 +76,8 @@
     "origem": "inédito Claude",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=2;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i05",
@@ -92,7 +96,8 @@
     "origem": "inédito Claude",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=2;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i06",
@@ -111,7 +116,8 @@
     "origem": "inédito Claude",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=1;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i07",
@@ -130,7 +136,8 @@
     "origem": "inédito Claude",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i08",
@@ -149,7 +156,8 @@
     "origem": "inédito Claude",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i09",
@@ -168,7 +176,8 @@
     "origem": "inédito Claude",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=3;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i10",
@@ -187,7 +196,8 @@
     "origem": "inédito Claude",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=2;E2=2;E3=2",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i11",
@@ -206,7 +216,8 @@
     "origem": "inédito Claude",
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=2",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   },
   {
     "id": "KIT-ARR-RF-4-1-i12",
@@ -225,6 +236,7 @@
     "origem": "inédito Claude",
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=3;E2=3;E3=1",
-    "revisaoCegaPendente": true
+    "revisaoCegaPendente": false,
+    "revisaoCega": "ok 2026-12-11"
   }
 ]
