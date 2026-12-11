@@ -67,7 +67,12 @@ export function studyClockReducer(state, action) {
     next.status = 'finished';
     if (next.block) next.block = { ...next.block, restUntil: null, restMinutes: null };
   }
-  if (type === 'block') next.block = freshBlock(action.minutes, next);
+  if (type === 'block') {
+    // Trocar a duração no meio do bloco mantém o tempo já estudado nele.
+    next.block = action.minutes && next.block && !next.block.restUntil
+      ? { ...next.block, minutes: action.minutes }
+      : freshBlock(action.minutes, next);
+  }
   if (type === 'rest-start' && next.block && ['active', 'paused'].includes(next.status) && action.minutes > 0) {
     next.status = 'paused';
     next.block = { ...next.block, restUntil: at + action.minutes * 60000, restMinutes: action.minutes };
