@@ -1,0 +1,116 @@
+{
+  "topico": "da-5-1",
+  "versao": "2026-12-11",
+  "nos": {
+    "0": {
+      "t": "Poderes administrativos",
+      "prime": "A finalidade e a competência delimitam os poderes empregados para executar a lei",
+      "chaves": [
+        {
+          "texto": "competência",
+          "aprofundamento": "O ato depende de atribuição legal e de finalidade pública. A espécie de poder indica que relação administrativa precisa ser examinada."
+        }
+      ]
+    },
+    "0.0": {
+      "t": "Poder discricionário",
+      "prime": "A margem de escolha encontra limite na adequação entre meios e fins",
+      "chaves": [
+        {
+          "texto": "adequação entre meios e fins",
+          "aprofundamento": "Quando a lei admite opções, a escolha ainda deve servir à finalidade legal. O risco documentado ajuda a examinar a proporcionalidade da medida."
+        }
+      ]
+    },
+    "0.0.0": {
+      "t": "Como examinar uma medida tomada entre várias opções legais?",
+      "prime": "Identificar a finalidade e conferir se a intensidade da medida se justifica pelos fatos",
+      "chaves": [
+        {
+          "texto": "intensidade",
+          "aprofundamento": "Quando a lei admite opções, a escolha ainda deve servir à finalidade legal. O risco documentado ajuda a examinar a proporcionalidade da medida."
+        }
+      ]
+    },
+    "0.1": {
+      "t": "Poder hierárquico",
+      "prime": "A avocação é excepcional e temporária",
+      "chaves": [
+        {
+          "texto": "excepcional e temporária",
+          "aprofundamento": "A avocação traz temporariamente a decisão ao superior. A delegação segue requisitos próprios e pode alcançar órgão sem subordinação."
+        }
+      ]
+    },
+    "0.1.0": {
+      "t": "O que precisa constar da decisão de avocar?",
+      "prime": "Competência do órgão inferior, excepcionalidade, caráter temporário e motivos relevantes devidamente justificados",
+      "chaves": [
+        {
+          "texto": "motivos relevantes",
+          "aprofundamento": "A avocação traz temporariamente a decisão ao superior. A delegação segue requisitos próprios e pode alcançar órgão sem subordinação."
+        }
+      ]
+    },
+    "0.2": {
+      "t": "Poder disciplinar",
+      "prime": "A notícia de irregularidade funcional exige apuração",
+      "chaves": [
+        {
+          "texto": "irregularidade funcional",
+          "aprofundamento": "A notícia de irregularidade impõe apuração. A sanção depende da instrução e da defesa."
+        }
+      ]
+    },
+    "0.2.0": {
+      "t": "Que providência cabe ao conhecer irregularidade no serviço público federal?",
+      "prime": "Promover apuração imediata por sindicância ou processo administrativo disciplinar, assegurando ampla defesa",
+      "chaves": [
+        {
+          "texto": "ampla defesa",
+          "aprofundamento": "A notícia de irregularidade impõe apuração. A sanção depende da instrução e da defesa."
+        }
+      ]
+    },
+    "0.3": {
+      "t": "Poder regulamentar",
+      "prime": "O regulamento executivo disciplina a fiel execução da lei",
+      "chaves": [
+        {
+          "texto": "fiel execução",
+          "aprofundamento": "O decreto de execução detalha a aplicação da lei. A previsão constitucional do decreto autônomo tem hipóteses específicas."
+        }
+      ]
+    },
+    "0.3.0": {
+      "t": "Que finalidade permite ao presidente expedir um decreto de execução?",
+      "prime": "Dar fiel execução à lei dentro de seus limites",
+      "chaves": [
+        {
+          "texto": "limites",
+          "aprofundamento": "O decreto de execução detalha a aplicação da lei. A previsão constitucional do decreto autônomo tem hipóteses específicas."
+        }
+      ]
+    },
+    "0.4": {
+      "t": "Poder de polícia",
+      "prime": "A Administração pode condicionar o exercício de direitos em razão de interesse público",
+      "chaves": [
+        {
+          "texto": "interesse público",
+          "aprofundamento": "No controle sanitário, identifique a atividade privada limitada e o risco coletivo. A limitação precisa permanecer dentro da competência legal."
+        }
+      ]
+    },
+    "0.4.0": {
+      "t": "Que elementos procurar em uma restrição sanitária ao comércio?",
+      "prime": "Atividade limitada, interesse público protegido, competência e respeito à lei e ao processo legal",
+      "chaves": [
+        {
+          "texto": "respeito à lei",
+          "aprofundamento": "No controle sanitário, identifique a atividade privada limitada e o risco coletivo. A limitação precisa permanecer dentro da competência legal."
+        }
+      ]
+    }
+  }
+}

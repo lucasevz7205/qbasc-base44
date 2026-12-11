@@ -1,0 +1,374 @@
+{
+ "topico": "da-5-2",
+ "materia": "da",
+ "centro": "Uso e abuso do poder",
+ "x": {
+  "e": "Usar o poder é exercê-lo nos limites da lei e para a finalidade da lei; abusar é ultrapassar esses limites ou desviar-se dessa finalidade. O abuso de poder é gênero com duas espécies clássicas, o excesso (vício de competência) e o desvio (vício de finalidade), às quais a doutrina acrescenta a omissão. O ato praticado com abuso é ilegal e pode ser anulado pela própria Administração ou pelo Judiciário.",
+  "ex": "Chefe imediato que aplica suspensão reservada à autoridade superior (excesso); remoção de servidor como castigo (desvio); autoridade que não decide requerimento no prazo legal (omissão).",
+  "trap": "A Cebraspe inverte excesso (competência) e desvio (finalidade), ou exige que a anulação seja judicial.",
+  "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 469-502; 559; 612-613"
+ },
+ "status_revisao": "pendente",
+ "ramos": [
+  {
+   "id": "r1",
+   "cor": 1,
+   "t": "Uso regular do poder",
+   "n": "Nos limites e para a finalidade da lei",
+   "x": {
+    "e": "O uso regular do poder é o exercício das prerrogativas administrativas dentro dos limites que a lei fixa e para a finalidade que a lei define. Os poderes administrativos são instrumentos para o interesse público, não privilégios de quem os exerce; por isso a doutrina os chama de poderes-deveres. O que fica fora desses limites, ou sem essa finalidade, já é abuso.",
+    "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 91-97; 470"
+   },
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "Usar × abusar",
+     "n": "Limites da lei e finalidade da lei",
+     "x": {
+      "e": "Usar o poder é exercê-lo nos limites da lei e para a finalidade da lei. Abusar é ultrapassar esses limites (o que leva ao excesso) ou desviar-se dessa finalidade (o que leva ao desvio).",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 470-471"
+     }
+    },
+    {
+     "id": "r1.2",
+     "t": "Poderes-deveres irrenunciáveis",
+     "n": "Omissão também pode ser abuso",
+     "x": {
+      "e": "Poder-dever quer dizer que o poder existe para cumprir um dever de interesse público. Irrenunciável: o agente não pode abrir mão dele nem ficar inerte quando a lei exige atuação. De exercício obrigatório: a omissão em exercê-lo também é ilegal e pode configurar abuso de poder.",
+      "trap": "Tratar a inércia do agente como indiferente para a legalidade.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 93-96; 564"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "cor": 2,
+   "t": "Abuso de poder: o gênero",
+   "n": "Espécie de ilegalidade",
+   "x": {
+    "e": "O exercício ilegítimo das prerrogativas que o ordenamento dá à Administração caracteriza, de forma genérica, abuso de poder, que é uma espécie de ilegalidade. É gênero: comporta duas espécies clássicas (excesso e desvio de poder), e a doutrina acrescenta a omissão. Pode ser praticado por ação ou por omissão.",
+    "trap": "Dizer que o abuso só ocorre por ação (conduta comissiva).",
+    "src": "SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5300-5324; 5360-5362; ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 471; 489"
+   },
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "Espécie de ilegalidade",
+     "n": "Exercício ilegítimo das prerrogativas",
+     "x": {
+      "e": "Prerrogativas são os poderes especiais que a lei dá à Administração. Exercê-las de modo ilegítimo caracteriza, de forma genérica, abuso de poder, e o abuso é uma espécie de ilegalidade (não um problema de conveniência).",
+      "src": "SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5296-5304"
+     }
+    },
+    {
+     "id": "r2.2",
+     "t": "Duas espécies clássicas",
+     "n": "Excesso (competência) e desvio (finalidade)",
+     "x": {
+      "e": "O abuso de poder é gênero que comporta duas categorias clássicas: o excesso de poder, em que o vício está na competência (o agente atua fora dos limites da sua esfera de competência), e o desvio de poder, em que o vício está na finalidade (o agente atua dentro da competência, mas para fim diverso do previsto em lei).",
+      "trap": "Inverter: excesso com vício de finalidade, desvio com vício de competência.",
+      "src": "SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5308-5320; ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 475-483"
+     }
+    },
+    {
+     "id": "r2.3",
+     "t": "Comissivo ou omissivo",
+     "n": "Fazer ou não fazer",
+     "x": {
+      "e": "Comissivo é o abuso por ação: o agente age além da competência ou fora da finalidade. Omissivo é o abuso por inação: o agente deixa de agir. O abuso de poder pode se manifestar das duas formas.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 489; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5360-5362"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "cor": 3,
+   "t": "Excesso de poder",
+   "n": "Vício de competência",
+   "x": {
+    "e": "Há excesso de poder quando o agente atua além do que a lei lhe permite, fora dos limites da sua esfera de competência. O requisito viciado é a competência. Exemplos da fonte: sanção aplicada além da alçada e licença concedida sem competência nem delegação. Quando a competência não é exclusiva, o excesso pode ser convalidado.",
+    "ex": "Chefe imediato aplica suspensão que só a autoridade superior podia aplicar.",
+    "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 478-479; 492; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5312-5334"
+   },
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Atuação fora da competência",
+     "n": "Vai além do que a lei permite",
+     "x": {
+      "e": "Competência é o conjunto de atribuições que a lei dá ao agente. No excesso, ele age fora desse limite. Os dois exemplos da fonte: a autoridade que aplica sanção além da sua alçada (alçada = o limite de penas que ela pode aplicar) e a autoridade que concede licença a servidor sem ter competência ou sem ter recebido delegação da autoridade competente.",
+      "src": "SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5312-5334"
+     },
+     "f": [
+      {
+       "id": "r3.1.1",
+       "t": "Sanção além da alçada"
+      },
+      {
+       "id": "r3.1.2",
+       "t": "Licença sem competência nem delegação"
+      }
+     ]
+    },
+    {
+     "id": "r3.2",
+     "t": "Impedimento e excesso",
+     "n": "Caso CAU-BR 2024",
+     "x": {
+      "e": "Item Cebraspe (CAU-BR, 2024, gabarito certo): João, chefe do órgão, julgou recurso administrativo da própria esposa e o acatou, e a banca considerou que ele praticou abuso de poder. O comentário do professor (não a banca) explica: o marido é impedido de atuar no processo, o impedimento integra os vícios de competência e, por isso, houve excesso de poder.",
+      "trap": "Achar que só há abuso quando o agente persegue fim pessoal: o impedimento já vicia a competência.",
+      "src": "SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 6439-6513"
+     }
+    },
+    {
+     "id": "r3.3",
+     "t": "\"Além do necessário\" na banca",
+     "n": "Item TC-DF 2023, gabarito certo",
+     "x": {
+      "e": "Item Cebraspe (TC-DF, 2023) dado como certo: \"Excesso de poder é uma das formas de abuso de poder e ocorre quando a administração pública persegue uma finalidade legal, mas vai além do necessário para atingi-la.\" O professor que comenta o item lê \"além do necessário\" como \"além das competências legais\" e registra que não concorda integralmente com a redação.",
+      "trap": "A banca pode descrever o excesso como ir \"além do necessário\" com finalidade legal; o núcleo continua sendo a competência.",
+      "src": "SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 6518-6599"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "cor": 4,
+   "t": "Desvio de poder",
+   "n": "Vício de finalidade",
+   "x": {
+    "e": "Há desvio de poder (ou desvio de finalidade) quando o agente atua dentro da sua competência, mas de forma contrária à finalidade explícita ou implícita na lei que determinou ou autorizou o ato. O requisito viciado é a finalidade. Vale tanto contra a finalidade geral (interesse público) quanto contra a específica do ato. Não se confunde com vício de forma e nunca é convalidado.",
+    "ex": "Remoção de servidor como castigo; desapropriação para prejudicar inimigo político.",
+    "trap": "Descrever falta de competência e chamar de desvio de poder (STJ 2018).",
+    "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 481-483; 492-493; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5318-5356"
+   },
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Dentro da competência, fim diverso",
+     "n": "Contra a finalidade da lei",
+     "x": {
+      "e": "No desvio, o agente é competente; o problema é o fim. Ele pratica o ato para fim diverso do interesse público ou do fim específico previsto em lei. Se o agente não tem competência, o vício é outro: excesso de poder.",
+      "trap": "O desvio de poder não ocorre quando o agente não tem competência.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 481-483; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5464-5468"
+     }
+    },
+    {
+     "id": "r4.2",
+     "t": "Finalidade geral e específica",
+     "n": "Mediata e imediata",
+     "x": {
+      "e": "Há desvio de poder tanto na conduta contrária à finalidade geral quanto na contrária à finalidade específica. Finalidade geral (ou mediata) é o interesse público, que todo ato deve buscar. Finalidade específica (ou imediata) é o fim próprio daquele tipo de ato, definido na lei que o prevê.",
+      "trap": "Trocar os rótulos: a geral é a mediata (interesse público); a específica é a imediata.",
+      "src": "SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5318-5324"
+     },
+     "f": [
+      {
+       "id": "r4.2.1",
+       "t": "Geral: interesse público (mediata)"
+      },
+      {
+       "id": "r4.2.2",
+       "t": "Específica: fim do ato (imediata)"
+      }
+     ]
+    },
+    {
+     "id": "r4.3",
+     "t": "Exemplos de desvio",
+     "n": "Remoção-castigo; desapropriação pessoal",
+     "x": {
+      "e": "Remoção é o deslocamento do servidor de uma unidade para outra; ela existe, em regra, para adequar o número de servidores em cada unidade, não para punir. Usá-la como castigo é desvio de poder. Desapropriação é a retirada compulsória de um bem pelo Poder Público; ela deve ter finalidade pública, e o prefeito que desapropria para beneficiar ou prejudicar alguém pratica desvio de finalidade.",
+      "src": "SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5338-5356; ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 481-483"
+     },
+     "f": [
+      {
+       "id": "r4.3.1",
+       "t": "Remoção para punir"
+      },
+      {
+       "id": "r4.3.2",
+       "t": "Desapropriação para beneficiar ou prejudicar"
+      }
+     ]
+    },
+    {
+     "id": "r4.4",
+     "t": "Formalidade omitida: vício de forma",
+     "n": "Não é desvio de finalidade",
+     "x": {
+      "e": "A omissão ou a observância incompleta ou irregular de formalidades indispensáveis à existência ou seriedade do ato é vício de forma (Lei 4.717/1965, art. 2º, parágrafo único, b, segundo a fonte), não desvio de finalidade. Desvio é perseguir fim diverso do previsto na lei.",
+      "trap": "Item TRF-6 2025 (errado): chamava a omissão de formalidade de desvio de finalidade.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 493; 955-956; 1049-1051"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "cor": 5,
+   "t": "Omissão",
+   "n": "Dever de agir descumprido",
+   "x": {
+    "e": "A omissão é a terceira forma de abuso, acrescentada pela doutrina às duas espécies clássicas. O requisito violado é o dever de agir: o agente deixa de agir quando a lei exige. Liga-se à ideia de poder-dever: como os poderes são irrenunciáveis, a inércia também pode ser abuso.",
+    "ex": "Autoridade que não decide requerimento no prazo legal.",
+    "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 471; 485-486; 564"
+   },
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Deixar de agir quando a lei exige",
+     "n": "Requerimento não decidido no prazo",
+     "x": {
+      "e": "Dever de agir é a obrigação que a lei impõe ao agente de atuar em certa situação. Na omissão, ele não atua. O exemplo da fonte é a autoridade que não decide requerimento no prazo legal.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 485-486"
+     }
+    },
+    {
+     "id": "r5.2",
+     "t": "Acréscimo da doutrina",
+     "n": "Às duas espécies clássicas",
+     "x": {
+      "e": "As duas espécies clássicas de abuso são o excesso e o desvio; a doutrina acrescenta a omissão. Por isso algumas fontes falam em \"duas categorias\" (excesso e desvio) e outras incluem a omissão como terceira.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 471; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5308"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "cor": 6,
+   "t": "Efeitos e controle",
+   "n": "Ato ilegal, anulável sem ir ao Judiciário",
+   "x": {
+    "e": "O ato praticado com abuso é ilegal. Pode ser anulado pela própria Administração (autotutela) ou pelo Judiciário, por mandado de segurança, ação popular ou ação comum; não é preciso ir ao Judiciário. O excesso, quando a competência não é exclusiva, pode ser convalidado; o desvio, nunca. O abuso pode gerar, ao mesmo tempo, nulidade do ato e responsabilidade disciplinar, civil e penal.",
+    "trap": "Exigir que a anulação do ato com abuso seja judicial (STM 2025, errado).",
+    "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 490-492; 502; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5366-5380"
+   },
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Ato ilegal",
+     "n": "Arbitrário e ilícito",
+     "x": {
+      "e": "O ato praticado com abuso de poder é ilegal; a fonte de terceiros o chama de arbitrário e, por consequência, ilícito. Ilegal quer dizer contrário à lei, o que leva à nulidade do ato.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 490; 85; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5366"
+     }
+    },
+    {
+     "id": "r6.2",
+     "t": "Quem anula",
+     "n": "Administração ou Judiciário",
+     "x": {
+      "e": "Autotutela é o poder da Administração de anular os próprios atos ilegais sem precisar do Judiciário. A via judicial também cabe: mandado de segurança (ação para proteger direito líquido e certo contra autoridade), ação popular e ação comum. Além disso, a Constituição assegura a todos, independentemente do pagamento de taxas, o direito de petição aos Poderes Públicos contra ilegalidade ou abuso de poder (CF, art. 5º, XXXIV).",
+      "trap": "\"Necessariamente em âmbito judicial\": errado.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 490-491; 1053-1054; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5370-5380"
+     },
+     "f": [
+      {
+       "id": "r6.2.1",
+       "t": "Administração: autotutela"
+      },
+      {
+       "id": "r6.2.2",
+       "t": "Judiciário: MS, ação popular, ação comum"
+      },
+      {
+       "id": "r6.2.3",
+       "t": "Direito de petição sem taxas"
+      }
+     ]
+    },
+    {
+     "id": "r6.3",
+     "t": "Convalidação",
+     "n": "Excesso às vezes; desvio nunca",
+     "x": {
+      "e": "Convalidar é corrigir o vício do ato e mantê-lo válido. O excesso de poder pode ser convalidado quando a competência não é exclusiva; o desvio de finalidade nunca é convalidado.",
+      "trap": "Estender ao desvio a convalidação admitida para o excesso.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 492"
+     }
+    },
+    {
+     "id": "r6.4",
+     "t": "Responsabilização do agente",
+     "n": "Disciplinar, civil e penal",
+     "x": {
+      "e": "Além da nulidade do ato, o abuso de poder pode gerar, ao mesmo tempo, responsabilidade disciplinar (administrativa), civil e penal do agente. A responsabilidade penal inclui a Lei 13.869/2019, de abuso de autoridade.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 502; SEXTA (material\\texto\\D Adm\\Direito Administrativo\\6. Poderes da administração pública.txt), l. 5366-5368; REF02 (material\\reta-final-texto\\02-P1-LP-LI-DA-DC-TI.txt), l. 13676-13677"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "cor": 7,
+   "t": "Lei 13.869/2019",
+   "n": "Abuso de autoridade, de passagem",
+   "x": {
+    "e": "A Lei 13.869/2019 define os crimes de abuso de autoridade cometidos por agente público, servidor ou não, que, no exercício das funções ou a pretexto de exercê-las, abuse do poder que lhe foi atribuído. Os crimes exigem dolo específico, e a divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade. Para a P1, basta saber que o abuso de poder pode gerar responsabilidade penal ao lado das outras.",
+    "trap": "Restringir o sujeito ativo a servidores efetivos ou remunerados.",
+    "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 496-502"
+   },
+   "f": [
+    {
+     "id": "r7.1",
+     "t": "Sujeito ativo amplo",
+     "n": "Qualquer agente público",
+     "x": {
+      "e": "Sujeito ativo é quem pode cometer o crime. Na Lei 13.869/2019, alcança qualquer agente público, servidor ou não, inclusive quem exerce função transitória ou sem remuneração (art. 2º), desde que atue no exercício das funções ou a pretexto de exercê-las.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 497; 500-501"
+     }
+    },
+    {
+     "id": "r7.2",
+     "t": "Dolo específico",
+     "n": "Três finalidades",
+     "x": {
+      "e": "Dolo específico é a intenção de alcançar um fim determinado, além de praticar a conduta. A lei exige uma destas finalidades: prejudicar outrem; beneficiar a si mesmo ou a terceiro; ou mero capricho ou satisfação pessoal (art. 1º, §1º).",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 498-500"
+     }
+    },
+    {
+     "id": "r7.3",
+     "t": "Divergência interpretativa",
+     "n": "Não configura abuso de autoridade",
+     "x": {
+      "e": "A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade (art. 1º, §2º). Ou seja, decidir de modo diferente de outro intérprete, por si só, não é crime.",
+      "src": "ETAPA06 (material\\texto\\D Adm\\Direito Administrativo · Etapa 06 · Poderes administrativos, uso e abuso do poder.txt), l. 499-500"
+     }
+    }
+   ]
+  }
+ ],
+ "ligacoes": [
+  [
+   "r2.3",
+   "r5",
+   "a forma omissiva é a espécie omissão"
+  ],
+  [
+   "r3",
+   "r6.3",
+   "excesso convalidável se a competência não for exclusiva"
+  ],
+  [
+   "r4.4",
+   "r4.1",
+   "formalidade omitida é vício de forma, não de finalidade"
+  ],
+  [
+   "r6.4",
+   "r7",
+   "responsabilidade penal pela Lei 13.869/2019"
+  ],
+  [
+   "r1.2",
+   "r5",
+   "poder irrenunciável: inércia pode ser abuso"
+  ]
+ ]
+}

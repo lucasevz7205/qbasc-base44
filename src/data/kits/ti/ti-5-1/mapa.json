@@ -1,0 +1,84 @@
+{
+  "topico": "ti-5-1",
+  "materia": "ti",
+  "centro": "Engenharia de prompts",
+  "x": {
+    "e": "O pedido especifica a tarefa, fornece material de referência e define como a resposta será avaliada.",
+    "src": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering | OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering | OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering | OpenAI, Evaluation best practices, https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+  },
+  "ramos": [
+    {
+      "id": "r1",
+      "t": "Definir a tarefa",
+      "x": {
+        "e": "Declare a operação e seus limites. Indicar quem vai ler o resultado ajuda a ajustar o vocabulário.",
+        "src": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+      },
+      "f": [
+        {
+          "id": "r1.1",
+          "t": "Como tornar verificável um pedido de síntese?",
+          "x": {
+            "e": "Indicar documento, público, limite e fatos que a síntese deve preservar.",
+            "src": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "t": "Fornecer contexto e exemplos",
+      "x": {
+        "e": "Separe as instruções do documento de referência. Pares de entrada e saída demonstram a classificação pretendida.",
+        "src": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+      },
+      "f": [
+        {
+          "id": "r2.1",
+          "t": "Como ensinar um padrão de classificação no próprio pedido?",
+          "x": {
+            "e": "Fornecer exemplos representativos de entradas e saídas com rótulos consistentes.",
+            "src": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "t": "Especificar a saída",
+      "x": {
+        "e": "Um esquema define campos e tipos. A conferência com a fonte detecta valores inventados mesmo em registros bem formados.",
+        "src": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+      },
+      "f": [
+        {
+          "id": "r3.1",
+          "t": "Como conferir a data extraída de uma ata?",
+          "x": {
+            "e": "Validar o campo e comparar seu valor com a passagem correspondente. Registrar ausência se a ata não informa data.",
+            "src": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "t": "Avaliar e revisar",
+      "x": {
+        "e": "Reserve exemplos independentes para avaliar a versão escolhida. Casos usados para ajustar o pedido já influenciaram seu desenho.",
+        "src": "OpenAI, Evaluation best practices, https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+      },
+      "f": [
+        {
+          "id": "r4.1",
+          "t": "Que amostra permite estimar o desempenho depois de ajustar o pedido?",
+          "x": {
+            "e": "Casos representativos do uso real que ficaram fora do ajuste, avaliados com critérios definidos previamente.",
+            "src": "OpenAI, Evaluation best practices, https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": []
+}

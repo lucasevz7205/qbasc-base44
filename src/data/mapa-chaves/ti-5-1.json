@@ -1,0 +1,96 @@
+{
+  "topico": "ti-5-1",
+  "versao": "2026-12-11",
+  "nos": {
+    "0": {
+      "t": "Engenharia de prompts",
+      "prime": "O pedido especifica a tarefa, fornece material de referência e define como a resposta será avaliada",
+      "chaves": [
+        {
+          "texto": "material de referência",
+          "aprofundamento": "O pedido estabelece o resultado esperado. A avaliação compara a resposta com critérios definidos antes do teste."
+        }
+      ]
+    },
+    "0.0": {
+      "t": "Definir a tarefa",
+      "prime": "Declare a operação e seus limites",
+      "chaves": [
+        {
+          "texto": "operação",
+          "aprofundamento": "Especificar a operação permite distinguir resumir de classificar. O público e o limite orientam como apresentar o resultado."
+        }
+      ]
+    },
+    "0.0.0": {
+      "t": "Como tornar verificável um pedido de síntese?",
+      "prime": "Indicar documento, público, limite e fatos que a síntese deve preservar",
+      "chaves": [
+        {
+          "texto": "público",
+          "aprofundamento": "Especificar a operação permite distinguir resumir de classificar. O público e o limite orientam como apresentar o resultado."
+        }
+      ]
+    },
+    "0.1": {
+      "t": "Fornecer contexto e exemplos",
+      "prime": "Separe as instruções do documento de referência",
+      "chaves": [
+        {
+          "texto": "instruções",
+          "aprofundamento": "Um exemplo mostra como transformar uma entrada em saída. O texto de referência fornece os fatos sobre os quais a operação será feita."
+        }
+      ]
+    },
+    "0.1.0": {
+      "t": "Como ensinar um padrão de classificação no próprio pedido?",
+      "prime": "Fornecer exemplos representativos de entradas e saídas com rótulos consistentes",
+      "chaves": [
+        {
+          "texto": "rótulos consistentes",
+          "aprofundamento": "Um exemplo mostra como transformar uma entrada em saída. O texto de referência fornece os fatos sobre os quais a operação será feita."
+        }
+      ]
+    },
+    "0.2": {
+      "t": "Especificar a saída",
+      "prime": "Um esquema define campos e tipos",
+      "chaves": [
+        {
+          "texto": "campos e tipos",
+          "aprofundamento": "Um valor inventado pode ter o tipo exigido. Confira separadamente o esquema e o trecho do documento que sustenta o valor."
+        }
+      ]
+    },
+    "0.2.0": {
+      "t": "Como conferir a data extraída de uma ata?",
+      "prime": "Validar o campo e comparar seu valor com a passagem correspondente",
+      "chaves": [
+        {
+          "texto": "passagem correspondente",
+          "aprofundamento": "Um valor inventado pode ter o tipo exigido. Confira separadamente o esquema e o trecho do documento que sustenta o valor."
+        }
+      ]
+    },
+    "0.3": {
+      "t": "Avaliar e revisar",
+      "prime": "Reserve exemplos independentes para avaliar a versão escolhida",
+      "chaves": [
+        {
+          "texto": "exemplos independentes",
+          "aprofundamento": "Casos reservados estimam a capacidade de lidar com entradas novas. Usá-los repetidamente para escolher o pedido compromete essa estimativa."
+        }
+      ]
+    },
+    "0.3.0": {
+      "t": "Que amostra permite estimar o desempenho depois de ajustar o pedido?",
+      "prime": "Casos representativos do uso real que ficaram fora do ajuste, avaliados com critérios definidos previamente",
+      "chaves": [
+        {
+          "texto": "fora do ajuste",
+          "aprofundamento": "Casos reservados estimam a capacidade de lidar com entradas novas. Usá-los repetidamente para escolher o pedido compromete essa estimativa."
+        }
+      ]
+    }
+  }
+}

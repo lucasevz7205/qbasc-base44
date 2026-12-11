@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ti-5-1-astra-q01",
+    "topico": "ti-5-1",
+    "no": "r2",
+    "assertiva": "Uma equipe pode fornecer exemplos de entradas e saídas no próprio pedido para orientar a classificação de novos textos sem executar uma etapa de treinamento dos parâmetros do modelo.",
+    "enunciado": "Uma equipe pode fornecer exemplos de entradas e saídas no próprio pedido para orientar a classificação de novos textos sem executar uma etapa de treinamento dos parâmetros do modelo.",
+    "gabarito": "C",
+    "comentario": "Os pares demonstram o padrão esperado no contexto da solicitação. Alterar os exemplos não exige ajustar os pesos do modelo.",
+    "fonte": "OpenAI, Prompt engineering",
+    "origem": "inédito Codex",
+    "dificuldade": "fácil"
+  },
+  {
+    "id": "ti-5-1-astra-q02",
+    "topico": "ti-5-1",
+    "no": "r3",
+    "assertiva": "Na extração de dados de uma ata, a conformidade da resposta ao esquema de campos solicitado basta para demonstrar que os valores extraídos correspondem ao documento usado como fonte.",
+    "enunciado": "Na extração de dados de uma ata, a conformidade da resposta ao esquema de campos solicitado basta para demonstrar que os valores extraídos correspondem ao documento usado como fonte.",
+    "gabarito": "E",
+    "comentario": "O esquema restringe a estrutura. Um nome ou uma data podem ter o tipo correto e divergir da ata. É preciso cotejar os valores com a fonte.",
+    "fonte": "OpenAI, Structured Outputs",
+    "origem": "inédito Codex",
+    "dificuldade": "média"
+  }
+]
