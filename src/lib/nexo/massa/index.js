@@ -119,6 +119,11 @@ import defCp8 from '../../../data/nexo-massa/cp-8.json' with { type: 'json' };
 import mapaCp8 from '../../../data/kits/cp/cp-8/mapa.json' with { type: 'json' };
 import cartoesCp8 from '../../../data/kits/cp/cp-8/cartoes.json' with { type: 'json' };
 
+// RF 4.2 está em src/data/nexo-massa/rf-4-2.json (ramo r5, cartões c15–c19, com o
+// cenário de vídeo ligado a c18 e c19). Não entra em MASSA_KITS: a conferência
+// (node scripts/check-nexo-massa.mjs rf-4-2) recusa o arquivo — só cobre r5, falta
+// objetosReais, dois períodos do treino passam de três linhas e o item ilustracao
+// repete o rótulo do gabarito «integral».
 export const MASSA_KITS = Object.freeze([
   montarKitMassa(defLg41, mapaLg41, cartoesLg41),
   montarKitMassa(defLg42, mapaLg42, cartoesLg42),

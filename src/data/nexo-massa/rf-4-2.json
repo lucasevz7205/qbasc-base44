@@ -1,0 +1,163 @@
+{
+  "topicId": "rf-4-2",
+  "subjectId": "rf",
+  "rotulo": "RF 4.2",
+  "kitTitulo": "RF 4.2 · Normas de IA da Câmara",
+  "etiqueta": "Comunicação institucional",
+  "practices": [
+    {
+      "nodeId": "r5",
+      "title": "Indicar uso de IA em peças de comunicação",
+      "objetivo": "Definir a indicação de uso de IA pela intervenção efetiva na peça e pelo local da informação.",
+      "exemplo": {
+        "caso": "Uma entrevista gravada foi transcrita com apoio de IA. Nenhuma fala, imagem ou locução foi gerada para a peça.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "geral",
+              "label": "Informação geral",
+              "curto": "Geral",
+              "desc": "IA como apoio acessório, sem gerar o conteúdo."
+            },
+            {
+              "value": "integral",
+              "label": "Geração integral",
+              "curto": "Integral",
+              "desc": "Peça inteiramente gerada, com apenas supervisão humana."
+            }
+          ],
+          "itens": [
+            {
+              "id": "entrevista",
+              "label": "Transcrição da entrevista gravada",
+              "expected": "geral",
+              "cartao": "KIT-ARR-RF-4-2-c15",
+              "why": "A transcrição é acessória. O art. 3º prevê informação geral no Manual e nos Termos do Portal."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Localizar o uso da ferramenta",
+            "acao": "Leia o registro de produção e identifique se a ferramenta gerou algum conteúdo da peça.",
+            "resposta": {},
+            "efeito": "O registro aponta o uso apenas na transcrição.",
+            "porque": "O tipo de participação da ferramenta orienta a regra de divulgação."
+          },
+          {
+            "titulo": "Definir onde informar",
+            "acao": "Coloque a ficha da entrevista em Informação geral.",
+            "resposta": {
+              "entrevista": "geral"
+            },
+            "efeito": "A indicação fica no Manual de Comunicação e nos Termos do Portal.",
+            "porque": "A Ordem de Serviço DIREX nº 1/2026 trata a transcrição meramente acessória no art. 3º."
+          }
+        ],
+        "resumo": "Compare a participação da ferramenta e a intervenção humana antes de escolher a indicação."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "geral",
+            "label": "Informação geral",
+            "curto": "Geral",
+            "desc": "IA como apoio acessório, sem gerar o conteúdo."
+          },
+          {
+            "value": "integral",
+            "label": "Geração integral",
+            "curto": "Integral",
+            "desc": "Peça inteiramente gerada, com apenas supervisão humana."
+          },
+          {
+            "value": "intervencao",
+            "label": "Geração com intervenção",
+            "curto": "Intervenção",
+            "desc": "A equipe modifica o conteúdo gerado."
+          },
+          {
+            "value": "parcial",
+            "label": "Parte audiovisual",
+            "curto": "Parte AV",
+            "desc": "A indicação acompanha a parte gerada ou aparece nos créditos ou na descrição, conforme o caso."
+          }
+        ],
+        "itens": [
+          {
+            "id": "ilustracao",
+            "label": "Ilustração de uma campanha interna produzida integralmente pelo sistema para o Portal Institucional. A equipe somente supervisionou a geração.",
+            "expected": "integral",
+            "cartao": "KIT-ARR-RF-4-2-c16",
+            "why": "A supervisão sem intervenção mantém a hipótese do art. 4º, I, a. A indicação da imagem é “Gerado por IA”."
+          },
+          {
+            "id": "boletim",
+            "label": "Notícia institucional sobre uma audiência produzida pelo sistema a partir de um prompt e reeditada pela equipe antes da publicação.",
+            "expected": "intervencao",
+            "cartao": "KIT-ARR-RF-4-2-c17",
+            "why": "A edição da notícia é intervenção sobre o conteúdo gerado. O art. 4º, II, a, prevê “Feito com suporte de IA”."
+          },
+          {
+            "id": "audio",
+            "label": "Em uma reportagem gravada, a ferramenta apenas reduziu o ruído do áudio original.",
+            "expected": "geral",
+            "cartao": "KIT-ARR-RF-4-2-c15",
+            "why": "O ajuste acessório do áudio se enquadra no art. 3º. A informação é geral."
+          },
+          {
+            "id": "trecho",
+            "label": "Em um vídeo institucional captado pela equipe, apenas uma curta cena foi gerada artificialmente. A montagem mantém esse segmento identificável.",
+            "expected": "parcial",
+            "cartao": [
+              "KIT-ARR-RF-4-2-c19",
+              "KIT-ARR-RF-4-2-c18"
+            ],
+            "why": "Para trecho audiovisual gerado, o art. 4º, III, prevê informação nos créditos, na descrição ou marca d’água no trecho, conforme o caso. O gestor decide a identificação conforme o fluxo informado."
+          }
+        ],
+        "caso": "Chegaram quatro peças de comunicação institucional produzidas por fluxos diferentes.",
+        "instrucao": "Classifique cada peça pela participação da IA e confira a forma de indicar o uso."
+      },
+      "treinosExtras": [
+        {
+          "mecanica": "ordenar",
+          "caso": "O gestor recebeu uma peça inédita sobre a tramitação de um projeto. A equipe ainda precisa transformar o fluxo da produção em uma decisão de publicação.",
+          "instrucao": "Monte a ordem em que a informação sobre uso de IA chega à peça publicada.",
+          "etapas": [
+            {
+              "id": "registrar",
+              "label": "O produtor informa ao gestor como o texto saiu do prompt e quais trechos foram editados.",
+              "cartao": "KIT-ARR-RF-4-2-c18",
+              "why": "O fluxo informado sustenta a decisão do gestor, conforme o art. 4º, § 2º."
+            },
+            {
+              "id": "decidir",
+              "label": "O gestor decide qual identificação cabe com base no fluxo de produção.",
+              "cartao": "KIT-ARR-RF-4-2-c18",
+              "why": "A competência para decidir cabe ao gestor do veículo."
+            },
+            {
+              "id": "publicar",
+              "label": "A notícia é publicada com a indicação de suporte de IA.",
+              "cartao": "KIT-ARR-RF-4-2-c17",
+              "why": "A indicação do art. 4º, II, a, torna visível que houve intervenção humana."
+            }
+          ],
+          "ordemInicial": [
+            "publicar",
+            "registrar",
+            "decidir"
+          ],
+          "ordemCorreta": [
+            "registrar",
+            "decidir",
+            "publicar"
+          ]
+        }
+      ]
+    }
+  ]
+}
