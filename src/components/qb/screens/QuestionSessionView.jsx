@@ -18,9 +18,11 @@ import { mechanismOptionList } from '@/lib/cebraspe-v1-taxonomy';
 import { QuestionFilters } from '@/components/qb/questions/QuestionFilters';
 import { useStudyActivity, useStudyCompletion } from '@/lib/StudyClockContext';
 import { normalizeDifficultyLevel } from '@/lib/question-difficulty';
+import { buildContrastRound, contrastConfusions } from '@/lib/contrast-round';
 
-function SessionSummary({ answers, go, qs, ganBatch, scheduledReview, concept, onReturn }) {
+function SessionSummary({ answers, go, qs, ganBatch, scheduledReview, concept, onReturn, mode, contrast }) {
   const [showItems, setShowItems] = React.useState(false);
+  const confusions = mode === 'contrast' ? contrastConfusions(qs, answers).filter(row => row.wrong > 0) : [];
   const answered = qs.filter(q => answers[q.id]?.revealed);
   const right = answered.filter(q => answers[q.id].answer === (answers[q.id].keyAtAnswer || q.key)).length;
   const blocked = ganBatch?.blocked || [];
@@ -38,6 +40,23 @@ function SessionSummary({ answers, go, qs, ganBatch, scheduledReview, concept, o
           {ganBatch.summary.aprovadasDireto > 0 && <Badge tone="correct">Aprovadas no teste cego: {ganBatch.summary.aprovadasDireto}</Badge>}
           {ganBatch.summary.refinadasGan > 0 && <Badge tone="attention">Refinadas pela GAN: {ganBatch.summary.refinadasGan}</Badge>}
           {blocked.length > 0 && <Badge tone="incorrect">Bloqueadas por divergência: {blocked.length}</Badge>}
+        </div>
+      )}
+      {mode === 'contrast' && (
+        <div style={{ display: 'grid', gap: 6 }}>
+          <span className="qb-overline">Onde você mais confundiu</span>
+          {confusions.length ? confusions.map(row => (
+            <span key={row.label} style={{ font: '400 14px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>{row.label}: {row.wrong} de {row.total} erradas</span>
+          )) : <span style={{ font: '400 14px/1.4 var(--font-body)', color: 'var(--text-secondary)' }}>Nenhuma confusão nesta rodada.</span>}
+        </div>
+      )}
+      {contrast && (
+        <div style={{ display: 'grid', gap: 8, padding: 16, borderRadius: 12, background: 'var(--surface-sunken)', border: '1px solid var(--divider)' }}>
+          <span className="qb-overline" style={{ color: 'var(--qb-gold)' }}>Rodada de contraste</span>
+          <span style={{ font: '400 14px/1.45 var(--font-body)', color: 'var(--text-secondary)' }}>
+            Você tem {contrast.errors} erros com a mesma pegadinha nesta matéria. A rodada mistura {contrast.ids.length} itens Certo e Errado de {contrast.topicIds.length} {contrast.topicIds.length === 1 ? 'assunto' : 'assuntos'} parecidos para separar o que você confunde.
+          </span>
+          <div><Button size="sm" icon="contrast" onClick={() => go('questions', { subjectId: contrast.subjectId, filter: 'all', questionIds: contrast.ids, contrastRound: { code: contrast.code, topicIds: contrast.topicIds } })}>Fazer a rodada de contraste</Button></div>
         </div>
       )}
       <div><Button variant="secondary" size="sm" aria-expanded={showItems} onClick={() => setShowItems(open => !open)}>{showItems ? 'Recolher resultados' : 'Ver resultados por questão'}</Button></div>
@@ -80,7 +99,8 @@ function SessionSummary({ answers, go, qs, ganBatch, scheduledReview, concept, o
           </Button>
         )}
         {concept && <Button icon="network" onClick={onReturn}>Voltar ao conceito</Button>}
-        {!scheduledReview && (!concept || concept.cardIds.length > 0) && <Button variant={ganBatch?.originNodeId || concept ? 'secondary' : 'primary'} iconRight="arrow-right"
+        {mode === 'opening' && <Button icon="calendar-days" onClick={() => go('plan', 'hoje')}>Seguir para o bloco</Button>}
+        {!scheduledReview && !mode && (!concept || concept.cardIds.length > 0) && <Button variant={ganBatch?.originNodeId || concept ? 'secondary' : 'primary'} iconRight="arrow-right"
           onClick={() => go('flashcards', concept ? { topicId: concept.topicId, cardIds: concept.cardIds, concept } : { topicId: ganBatch?.topicId })}>
           Seguir para flashcards
         </Button>}
@@ -103,6 +123,9 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
 
   const { idx, answers, focus, ganBatch } = session;
   const scheduledReview = !!session.selection?.scheduledReview;
+  const blockOpening = session.selection?.blockOpening;
+  const contrastRound = session.selection?.contrastRound;
+  const specialMode = blockOpening ? 'opening' : contrastRound ? 'contrast' : null;
   const concept = session.selection?.concept;
   const origin = concept || (ganBatch?.originNodeId ? { nodeId: ganBatch.originNodeId, topicId: ganBatch.topicId } : null);
   const returnFromQuestions = () => origin ? go('map', { node: origin.nodeId, topicId: origin.topicId }) : go(backTo || 'dashboard');
@@ -162,7 +185,9 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
         confidence: numericConf,
       }).record;
       const attempt = { ...record.hist.at(-1), sessionId: session.sessionId, gabarito: q.key };
-      if (scheduledReview) attempt.rev = true;
+      if (scheduledReview || blockOpening?.reviewIds?.includes(q.id)) attempt.rev = true;
+      if (blockOpening?.pretestIds?.includes(q.id)) attempt.preTeste = true;
+      if (contrastRound) attempt.contraste = contrastRound.code;
       if (markedMechanism) attempt.mecanismoIdentificado = markedMechanism.value;
       if (st.clue?.trim()) attempt.trechoIdentificado = st.clue.trim();
       record.hist = [...(Array.isArray(previous?.hist) ? previous.hist : []), attempt];
@@ -219,7 +244,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
           await save('rodadas', 'qbasc-' + (session.sessionId || items[0].qid + '-' + Date.now()), {
             inicio: session.startedAt || new Date().toISOString(),
             fim: new Date().toISOString(),
-            modo: scheduledReview ? 'revisao-qbasc' : session.selection?.errorTraining ? 'treino-erros-qbasc' : ganBatch ? 'gan-mapa-qbasc' : 'treino-qbasc',
+            modo: scheduledReview ? 'revisao-qbasc' : blockOpening ? 'abertura-bloco-qbasc' : contrastRound ? 'contraste-qbasc' : session.selection?.errorTraining ? 'treino-erros-qbasc' : ganBatch ? 'gan-mapa-qbasc' : 'treino-qbasc',
             itens: items,
             total: items.length,
             certos,
@@ -291,7 +316,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       {!focus && (
         <BrandHeader variant="compact" floating={false} onExit={returnFromQuestions}>
-          <span className="qb-overline">{ganBatch ? 'Sessão GAN · Mapa Mental' : scheduledReview ? 'Revisão espaçada · Questões' : session.selection?.errorTraining ? 'Caderno de erros · 20 questões' : session.selection?.randomOrder ? 'Treino aleatório' : 'Sessão de questões'}</span>
+          <span className="qb-overline">{ganBatch ? 'Sessão GAN · Mapa Mental' : scheduledReview ? 'Revisão espaçada · Questões' : blockOpening ? 'Abertura do bloco · revisão e pré-teste' : contrastRound ? 'Rodada de contraste' : session.selection?.errorTraining ? 'Caderno de erros · 20 questões' : session.selection?.randomOrder ? 'Treino aleatório' : 'Sessão de questões'}</span>
           <span style={{ font: '600 16px/1.2 var(--font-heading)', color: 'var(--text-primary)' }}>{concept?.label || q?.chapter || 'Treinar'}</span>
         </BrandHeader>
       )}
@@ -308,7 +333,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
       <div style={{ position: 'relative', flex: 1, display: 'flex', flexDirection: 'column' }}>
         <main key={stageKey} ref={stageRef} tabIndex={-1} data-current-question={done ? undefined : questionId} className="qb-desktop-session qb-desktop-session--questions">
           {error && <p role="alert">{error}</p>}
-          {!ganBatch && !scheduledReview && !session.selection?.errorTraining && (!done && idx === 0 && !st.revealed || !qs.length) && session.questionIds && (
+          {!ganBatch && !scheduledReview && !specialMode && !session.selection?.errorTraining && (!done && idx === 0 && !st.revealed || !qs.length) && session.questionIds && (
             <QuestionFilters value={session.selection?.filter} disabled={loading} onChange={filter => {
               setError('');
               go('questions', { ...session.selection, filter });
@@ -320,7 +345,7 @@ export default function QuestionSessionView({ session, setSession, go, backTo })
               <Button onClick={concept ? returnFromQuestions : () => go('train')}>{concept ? 'Voltar ao conceito' : 'Voltar a Treinar'}</Button>
             </Panel>
           ) : done ? (
-            <SessionSummary key={session.sessionId} answers={answers} go={go} qs={qs.filter(item => answers[item.id]?.revealed || !QB_DATA.excludedQuestionIds.has(item.id))} ganBatch={ganBatch} scheduledReview={scheduledReview} concept={concept} onReturn={returnFromQuestions} />
+            <SessionSummary key={session.sessionId} answers={answers} go={go} qs={qs.filter(item => answers[item.id]?.revealed || !QB_DATA.excludedQuestionIds.has(item.id))} ganBatch={ganBatch} scheduledReview={scheduledReview} concept={concept} onReturn={returnFromQuestions} mode={specialMode} contrast={contrastOffer} />
           ) : excluded ? (
             <Panel>
               <p>Esta questão foi excluída do banco ativo.</p>
