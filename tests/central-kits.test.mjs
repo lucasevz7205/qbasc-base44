@@ -186,3 +186,18 @@ test('TI 1.1 aparece em Estudo e no Treinar mesmo se o edital só contém o agru
   const declared = run('admin', { edital: [parent, explicit] });
   assert.deepEqual(declared.QB_EDITAL.subjects[0].topics.filter(t => t.id === word.id).map(t => t.title), ['Word oficial']);
 });
+
+test('TI 5.1 carrega os dois itens anteriores e os 17 substitutos aprovados na revisão cega de 14/12', () => {
+  const topic = 'ti-5-1';
+  const records = { edital: [{ id: topic, materia: 'Tecnologia da Informação', sigla: 'TI',
+    num: '5.1', titulo: 'Engenharia de prompts', ordem: 1, materiaOrdem: 1, caps: [topic] }] };
+  const { QB_DATA } = adaptStudy(records, { role: 'admin' }, new Date('2026-12-14T15:00:00Z'),
+    { centralKitModules: readKitModulesFromDisk() });
+  const ids = QB_DATA.questionBank.filter(q => q.topicId === topic).map(q => q.id);
+  const expected = ['ti-5-1-astra-q01', 'ti-5-1-astra-q02'];
+  for (let n = 1; n <= 18; n++) {
+    if (n !== 4) expected.push('ti-5-1-suplemento-20261211-' + String(n).padStart(2, '0'));
+  }
+  for (const id of expected) assert.equal(ids.filter(value => value === id).length, 1, id);
+  assert.ok(!ids.includes('ti-5-1-suplemento-20261211-04'));
+});
