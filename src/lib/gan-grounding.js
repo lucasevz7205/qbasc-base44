@@ -81,15 +81,35 @@ export function ganMapExercisePassages({ mapa, targetNodeId }) {
   }).slice(0, 4);
 }
 
+const looseMatchText = value => compact(value)
+  .toLowerCase()
+  .replace(/[“”«»"'`´]/g, '')
+  .replace(/\s*([.,;:!?()[\]])\s*/g, '$1 ')
+  .replace(/\s+/g, ' ')
+  .trim();
+
+function passageContainsQuote(sourceText, quote) {
+  if (!sourceText || !quote) return false;
+  if (compact(sourceText).includes(compact(quote))) return true;
+  const normSource = looseMatchText(sourceText);
+  const parts = quote.split(/\.{3}|…/).map(looseMatchText).filter(part => part.length >= 16);
+  if (!parts.length) {
+    const whole = looseMatchText(quote);
+    return whole.length >= 12 && normSource.includes(whole);
+  }
+  return parts.every(part => normSource.includes(part));
+}
+
 export function verifyGanEvidence(fundamento, sources) {
   const fonteId = text(fundamento?.fonteId).slice(0, 220);
   const trecho = text(fundamento?.trecho).slice(0, 1600);
   const explicacao = text(fundamento?.explicacao).slice(0, 1600);
   const limitacao = text(fundamento?.limitacao).slice(0, 600);
-  const source = sources.find(entry => entry.id === fonteId);
-  const verified = Boolean(source && trecho && compact(source.texto).includes(compact(trecho)));
+  const source = sources.find(entry => entry.id === fonteId)
+    || (trecho ? sources.find(entry => passageContainsQuote(entry.texto, trecho)) : null);
+  const verified = Boolean(source && trecho && passageContainsQuote(source.texto, trecho));
   return {
-    fonteId, trecho, explicacao, limitacao,
+    fonteId: source?.id || fonteId, trecho, explicacao, limitacao,
     titulo: source?.titulo || '',
     natureza: source?.natureza || '',
     verificacao: verified ? 'trecho_localizado' : sources.length ? 'trecho_nao_localizado' : 'sem_fonte',

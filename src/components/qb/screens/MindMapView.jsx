@@ -34,7 +34,8 @@ import { useKeywordChoices } from '@/lib/use-keyword-choices';
 import { approvePersonalMapGan } from '@/lib/study-accounts';
 import { buildNodeFlashcardRecord, canPersistFlashcardCandidate } from '@/lib/node-flashcards';
 import { approveGanReview, runGanRound } from '@/lib/gan-review';
-import { centralGanRound, buildGanSource, buildGanQuestionRecord } from '@/lib/gan-queue';
+import { GAN_NODE_LIMIT, centralGanRound, buildGanSource, buildGanQuestionRecord } from '@/lib/gan-queue';
+import { computeGanKeyMix } from '@/lib/mindmap-gan';
 import { splitDifficultyMix } from '@/lib/question-difficulty';
 import { QUESTION_FILTERS, pickQuestionRound } from '@/lib/study-session-rules';
 
@@ -187,10 +188,10 @@ export default function MindMapView({
 
   }, [mapId, isRadialOpen]);
 
-  const generateNode = async (target, count, extraContext, dificuldades) => {
+  const generateNode = async (target, count, extraContext, dificuldades, keyMix) => {
     const data = isAdmin
-      ? buildGanSource({ chosen, nodes, concepts: D.concepts, node: target, count, subjectName: subj?.name, dificuldades })
-      : { topicId: chosen.topicId, targetNodeId: target.id, count, ...(dificuldades ? { dificuldades } : {}) };
+      ? buildGanSource({ chosen, nodes, concepts: D.concepts, node: target, count, subjectName: subj?.name, dificuldades, keyMix })
+      : { topicId: chosen.topicId, targetNodeId: target.id, count, ...(dificuldades ? { dificuldades } : {}), ...(keyMix ? { keyMix } : {}) };
     if (isAdmin && extraContext) data.sourceContext = [data.sourceContext, extraContext].filter(Boolean).join('\n\n').slice(0, 7500);
     const result = await generateGanFn({ data });
     if (result?.registros?.length) await cacheGanQuestions(result.registros);
@@ -646,13 +647,22 @@ export default function MindMapView({
         ].filter(Boolean).join('\n\n');
       }
       const requested = batches.reduce((sum, batch) => sum + batch.count, 0);
-      const rawParts = batches.flatMap(({ target, count }) => Array.from({length: Math.ceil(count / 4)}, (_, i) => ({ target, count: Math.min(4, count - 4 * i) })));
-      // Regra 3-2-1 (ou nível único) planejada no pacote inteiro e repartida entre os lotes de até 4.
+      const rawParts = batches.flatMap(({ target, count }) => Array.from({ length: Math.ceil(count / GAN_NODE_LIMIT) }, (_, i) => ({ target, count: Math.min(GAN_NODE_LIMIT, count - GAN_NODE_LIMIT * i) })));
+      // Regra 3-2-1 (ou nível único) planejada no pacote inteiro e repartida entre os lotes de até 3.
       const mixes = splitDifficultyMix(difficulty, rawParts.map(part => part.count));
-      const parts = rawParts.map((part, index) => ({ ...part, mix: mixes[index] }));
+      // Equilíbrio C/E dinâmico: compensa eventual excesso de itens C já existentes no assunto e alterna nos lotes ímpares.
+      const topicQs = (D.questionBank || []).filter(q => q.topicId === chosen.topicId);
+      let balanceC = topicQs.filter(q => q.key === 'C').length;
+      let balanceE = topicQs.filter(q => q.key === 'E').length;
+      const parts = rawParts.map((part, index) => {
+        const keyMix = computeGanKeyMix(part.count, balanceC >= balanceE);
+        balanceC += keyMix.C;
+        balanceE += keyMix.E;
+        return { ...part, mix: mixes[index], keyMix };
+      });
       const result = await runGanRound(
         parts,
-        (target, count, mix) => generateNode(target, count, additionalContext, mix),
+        (target, count, mix, keyMix) => generateNode(target, count, additionalContext, mix, keyMix),
         () => task.discard,
         { targetSaved: !isAdmin },
       );

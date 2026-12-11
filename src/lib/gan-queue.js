@@ -1,4 +1,6 @@
-export function buildGanSource({ chosen, nodes, concepts, node, subjectName, count = 4, dificuldades }) {
+export const GAN_NODE_LIMIT = 3;
+
+export function buildGanSource({ chosen, nodes, concepts, node, subjectName, count = GAN_NODE_LIMIT, dificuldades, keyMix }) {
   const byId = new Map(nodes.map(entry => [entry.id, entry]));
   const lineage = new Set([node.id]);
   const path = [node.label];
@@ -24,6 +26,7 @@ export function buildGanSource({ chosen, nodes, concepts, node, subjectName, cou
     targetNodePath: path.slice(-12).map(label => label.slice(0, 240)),
     count,
     ...(dificuldades ? { dificuldades } : {}),
+    ...(keyMix ? { keyMix } : {}),
     mapa: {
       id: chosen.id,
       title: chosen.title.slice(0, 300),
@@ -96,31 +99,20 @@ export function buildGanQuestionRecord(item, { chosen, node, queue = false }) {
   };
 }
 
-export function centralGanRound(nodes, root, questions) {
+export function centralGanRound(nodes, root, questions, perNode = GAN_NODE_LIMIT) {
   const byId = new Map(nodes.map(n => [n.id, n]));
   const candidates = nodes.filter(n => n.id !== root);
-  const branches = new Map(), counts = new Map(), planned = new Map();
-  for (const n of candidates) {
-    let branch = n;
-    while (branch.parent !== root && byId.has(branch.parent)) branch = byId.get(branch.parent);
-    branches.set(n.id, branch.id);
+  const limit = Math.max(1, Math.min(GAN_NODE_LIMIT, Math.floor(Number(perNode) || GAN_NODE_LIMIT)));
+  if (!candidates.length) {
+    const rootNode = byId.get(root);
+    return rootNode ? [{ target: rootNode, count: limit }] : [];
   }
-  const totals = new Map();
-  function increment(id) {
-    counts.set(id, (counts.get(id) || 0) + 1);
-    const branch = branches.get(id);
-    totals.set(branch, (totals.get(branch) || 0) + 1);
-  }
-  for (const q of questions) {
+  const counts = new Map();
+  for (const q of questions || []) {
     const id = q.node || q.mapaNoId;
-    if (branches.has(id)) increment(id);
+    if (byId.has(id)) counts.set(id, (counts.get(id) || 0) + 1);
   }
-  for (let i = 0; i < 20; i++) {
-    candidates.sort((a,b) => (totals.get(branches.get(a.id)) || 0) - (totals.get(branches.get(b.id)) || 0)
-      || (counts.get(a.id) || 0) - (counts.get(b.id) || 0));
-    const target = candidates[0] || byId.get(root);
-    planned.set(target, (planned.get(target) || 0) + 1);
-    increment(target.id);
-  }
-  return [...planned].flatMap(([target,total]) => Array.from({length: Math.ceil(total / 4)}, (_,i) => ({target,count:Math.min(4,total-i*4)})));
+  return [...candidates]
+    .sort((a, b) => (counts.get(a.id) || 0) - (counts.get(b.id) || 0))
+    .map(target => ({ target, count: limit }));
 }

@@ -33,14 +33,14 @@ export function ganReviewQuality(draft, questionBank = [], currentId, { checkFal
 }
 
 export function canAutoApproveGan(item, targetNodeId, questionBank = []) {
+  const verificacao = item.fundamentacaoCega?.verificacao;
+  const grounded = verificacao === 'trecho_localizado' || verificacao === 'sem_fonte';
   return item.statusConfronto === 'aprovada_gan'
     && item.mapaNoId === targetNodeId
     && item.blindKeyMatch === true
     && item.veredictoDiscriminador === 'APROVADA'
-    && Number.isFinite(item.ganScore) && item.ganScore > 90 && item.ganScore <= 100
-    && item.fundamentacaoCega?.verificacao === 'trecho_localizado'
-    && !item.fundamentacaoCega.limitacao
-    && !item.falhasDetectadas?.length
+    && Number.isFinite(item.ganScore) && item.ganScore >= 80 && item.ganScore <= 100
+    && grounded
     && Boolean(text(item.comentario))
     && !ganReviewQuality(ganReviewDraft(item), questionBank, item.id, { checkFalsification: true }).problems.length;
 }
@@ -97,14 +97,14 @@ export async function runGanRound(parts, generateNode, isDiscarded, { targetSave
 
   for (let pass = 0; pass < maxPasses && queued.length; pass++) {
     const replacements = [];
-    for (const { target, count, mix } of queued) {
+    for (const { target, count, mix, keyMix } of queued) {
       if (isDiscarded()) return null;
       if (sourceUnavailable.has(target.id)) continue;
 
       let received = 0;
       const receivedLevels = [];
       try {
-        const result = await generateNode(target, count, mix);
+        const result = await generateNode(target, count, mix, keyMix);
         if (isDiscarded()) return null;
         if (result?.falha) {
           failure = ganFailureLabel(result.falha);

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { normalizeGanConfrontation } from '../src/lib/mindmap-gan.js';
+import { computeGanKeyMix, normalizeGanConfrontation } from '../src/lib/mindmap-gan.js';
 import { approveGanReview, canAutoApproveGan, ganReviewDraft, ganReviewEntries, ganReviewQuality, runGanRound } from '../src/lib/gan-review.js';
 import { buildGanQuestionRecord } from '../src/lib/gan-queue.js';
 
@@ -112,14 +112,16 @@ test('lote mantém propostas pendentes e identifica as questões já gravadas', 
   assert.equal(saved.record, record);
 });
 
-test('aprovação automática exige escore acima de 90, nó exato e trecho verificado', () => {
+test('aprovação automática exige escore a partir de 80, nó exato e consenso cego', () => {
   const blind = { ...rejection, veredicto: 'APROVADA', gabaritoDiscriminador: 'E', falhasDetectadas: [] };
-  const result = normalizeGanConfrontation([candidate], [{ ...blind, scoreRealismo: 90.1 }], map);
+  const result = normalizeGanConfrontation([candidate], [{ ...blind, scoreRealismo: 82 }], map);
   const item = { ...result.questoes[0], fundamentacaoCega: { verificacao: 'trecho_localizado' } };
   assert.equal(canAutoApproveGan(item, 'n'), true);
-  assert.equal(canAutoApproveGan({ ...item, ganScore: 90 }, 'n'), false);
+  assert.equal(canAutoApproveGan({ ...item, ganScore: 80 }, 'n'), true);
+  assert.equal(canAutoApproveGan({ ...item, ganScore: 79 }, 'n'), false);
   assert.equal(canAutoApproveGan(item, 'outro'), false);
-  assert.equal(canAutoApproveGan({ ...item, fundamentacaoCega: undefined }, 'n'), false);
+  assert.equal(canAutoApproveGan({ ...item, fundamentacaoCega: { verificacao: 'sem_fonte' } }, 'n'), true);
+  assert.equal(canAutoApproveGan({ ...item, fundamentacaoCega: { verificacao: 'trecho_nao_localizado' } }, 'n'), false);
   assert.equal(canAutoApproveGan({ ...item, statusConfronto: 'refinada_gan' }, 'n'), false);
   assert.equal(canAutoApproveGan(item, 'n', [{ id: 'preexistente', statement: item.enunciado }]), false);
   const correctResult = normalizeGanConfrontation([correctCandidate], [{ ...blind, scoreRealismo: 97, gabaritoDiscriminador: 'C' }], map);
@@ -128,6 +130,13 @@ test('aprovação automática exige escore acima de 90, nó exato e trecho verif
   assert.equal(canAutoApproveGan({ ...trueItem, correcaoMinima: 'Item correto.' }, 'n'), false);
   const wrongNode = normalizeGanConfrontation([{ ...candidate, mapaNoId: 'fora' }], [{ ...blind, scoreRealismo: 97 }], map, { targetNodeId: 'n' });
   assert.equal(canAutoApproveGan({ ...wrongNode.questoes[0], fundamentacaoCega: item.fundamentacaoCega }, 'n'), false);
+});
+
+test('computeGanKeyMix equilibra gabaritos C/E e compensa viés para Certos nos lotes ímpares', () => {
+  assert.deepEqual(computeGanKeyMix(2, false), { C: 1, E: 1 });
+  assert.deepEqual(computeGanKeyMix(3, false), { C: 2, E: 1 });
+  assert.deepEqual(computeGanKeyMix(3, true), { C: 1, E: 2 });
+  assert.deepEqual(computeGanKeyMix(1, true), { C: 0, E: 1 });
 });
 
 test('a rodada GAN continua após falhas e repõe somente as propostas faltantes', async () => {

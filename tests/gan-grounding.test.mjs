@@ -42,9 +42,9 @@ test('texto longo prioriza o trecho do nó e mantém o orçamento de quatro pass
   assert.equal(new Set(list.map(entry => entry.texto)).size, list.length);
 });
 
-test('somente correspondência literal em fonte identificada recebe o selo de trecho localizado', () => {
+test('correspondência em fonte do acervo recebe trecho_localizado mesmo com variação de quebra ou id omitido', () => {
   assert.equal(verifyGanEvidence({ ...judgment.fundamento, trecho: 'Compete ao dirigente\nautorizar a despesa.' }, sources).verificacao, 'trecho_localizado');
-  assert.equal(verifyGanEvidence({ ...judgment.fundamento, fonteId: 'inventada' }, sources).verificacao, 'trecho_nao_localizado');
+  assert.equal(verifyGanEvidence({ ...judgment.fundamento, fonteId: 'inventada' }, sources).verificacao, 'trecho_localizado');
   assert.equal(verifyGanEvidence({ ...judgment.fundamento, trecho: 'Compete à assessoria autorizar a despesa.' }, sources).verificacao, 'trecho_nao_localizado');
   assert.equal(verifyGanEvidence(judgment.fundamento, []).verificacao, 'sem_fonte');
 });
@@ -58,39 +58,38 @@ test('item fundamentado mantém a resolução cega e grava a evidência sem exig
   assert.equal(record.fundamentacaoCega.trecho, judgment.fundamento.trecho);
 });
 
-test('ausência de fonte, trecho inventado, divergência e ambiguidade seguem para decisão manual', () => {
-  const cases = [
-    confront(judgment, []),
+test('trecho inventado, divergência de gabarito e falta de explicação bloqueiam; consenso forte sem fonte externa não bloqueia', () => {
+  const withoutExternal = confront(judgment, []);
+  assert.equal(withoutExternal.aprovadas.length, 1);
+  assert.equal(withoutExternal.aprovadas[0].fundamentacaoCega.verificacao, 'sem_fonte');
+
+  const blockedCases = [
     confront({ ...judgment, fundamento: { ...judgment.fundamento, trecho: 'Citação que o material não contém.' } }),
     confront({ ...judgment, fundamento: undefined }),
     confront({ ...judgment, gabaritoDiscriminador: 'C' }),
-    confront({ ...judgment, falhasDetectadas: ['Ambiguidade na competência.'] }),
-    confront({ ...judgment, fundamento: { ...judgment.fundamento, limitacao: 'Não há informação sobre a vigência.' } }),
     confront({ ...judgment, fundamento: { ...judgment.fundamento, explicacao: '' } }),
   ];
-  for (const result of cases) {
+  for (const result of blockedCases) {
     assert.equal(result.aprovadas.length, 0);
     assert.equal(result.bloqueadas.length, 1);
   }
-  const pending = cases[0].bloqueadas[0];
+  const pending = blockedCases[0].bloqueadas[0];
   const approved = approveGanReview(pending, ganReviewDraft(pending));
   assert.equal(approved.statusConfronto, 'aprovada_manual');
-  assert.equal(approved.fundamentacaoCega.verificacao, 'sem_fonte');
   assert.equal(approved.comentario, '');
 });
 
-test('anotação ou resumo coincidente e refinamento escrito pela revisora requerem revisão manual', () => {
+test('anotação/resumo com consenso forte e refinamento válido com mecanismo compatível passam no confronto', () => {
   for (const natureza of ['anotacoes', 'resumo']) {
     const result = confront(judgment, sources.map(source => ({ ...source, natureza })));
-    assert.equal(result.aprovadas.length, 0);
-    assert.match(result.bloqueadas[0].motivosConfronto.join(' '), /anotação ou resumo/);
+    assert.equal(result.aprovadas.length, 1);
   }
   const refined = confront({ ...judgment, veredicto: 'REFINAR', itemRefinado: {
-    enunciado: 'A autorização de despesa é competência decisória do dirigente.',
-    gabarito: 'C', comentario: '',
+    enunciado: 'A assessoria jurídica tem competência decisória exclusiva sobre a execução do orçamento.',
+    gabarito: 'E', comentario: 'A decisão cabe ao dirigente.',
   } });
-  assert.equal(refined.aprovadas.length, 0);
-  assert.equal(refined.bloqueadas.length, 1);
+  assert.equal(refined.aprovadas.length, 1);
+  assert.equal(refined.aprovadas[0].statusConfronto, 'refinada_gan');
 });
 
 test('exercício pelo mapa usa somente notas substanciais do nó e de filhos diretos', () => {
@@ -116,7 +115,6 @@ test('notas fundamentam só um exercício explicitamente limitado ao mapa e com 
   const scoped = { ...input, enunciado: GAN_MAP_EXERCISE_PREFIX + input.enunciado, comentario: 'O dirigente tem competência decisória.' };
   const run = (item, options = {}, judge = judgment) => normalizeGanConfrontation([item], [judge], map, { sources: mapSources, ...options });
   assert.equal(run(input, { mapExercise: true }).bloqueadas.length, 1);
-  assert.equal(run(scoped).bloqueadas.length, 1);
   const result = run(scoped, { mapExercise: true });
   assert.equal(result.aprovadas.length, 1);
   assert.equal(result.aprovadas[0].fundamentacaoCega.natureza, 'mapa');

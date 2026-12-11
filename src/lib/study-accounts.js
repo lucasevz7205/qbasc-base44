@@ -151,7 +151,7 @@ export async function saveAutoApprovedMapGan(context, request, items, personal) 
 export async function preparePersonalMapGan(context, request) {
   const { id, entities, chosen, node, concepts } = await personalMapScope(context, request);
   return {
-    data: buildGanSource({ chosen, nodes: chosen.nodes, concepts, node, count: request.count, dificuldades: request.dificuldades }),
+    data: buildGanSource({ chosen, nodes: chosen.nodes, concepts, node, count: request.count, dificuldades: request.dificuldades, keyMix: request.keyMix }),
     async stage(items) {
       if (!items.length) return null;
       const reviewId = 'gan-review-' + crypto.randomUUID();

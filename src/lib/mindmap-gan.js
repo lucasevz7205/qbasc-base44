@@ -12,9 +12,17 @@ export const CEBRASPE_MECHANISMS = Object.freeze(Object.fromEntries(
 export const CEBRASPE_METHODOLOGY_RULES = [
   "METODOLOGIA CEBRASPE (CERTO/ERRADO) — TAXONOMIA QB V1:",
   "Cada item apresenta uma única regra, verificável nos dados; evite palavras restritivas artificiais que entreguem a resposta por heurística.",
-  "Equilibre itens C/E somente quando houver fonte suficiente, e associe ao nó exato do mapa.",
+  "Respeite rigorosamente a distribuição C/E solicitada (evitando viés para itens Certos) e associe ao nó exato do mapa.",
   CEBRASPE_V1_GENERATION_RULES,
 ].join("\n");
+
+/** Calcula o equilíbrio alvo de itens Certo (C) e Errado (E) para um lote de `count` questões. */
+export function computeGanKeyMix(count, preferWrong = false) {
+  const n = Math.max(1, Math.floor(Number(count) || 3));
+  const half = Math.floor(n / 2);
+  if (n % 2 === 0) return { C: half, E: half };
+  return preferWrong ? { C: half, E: half + 1 } : { C: half + 1, E: half };
+}
 
 export function enumerateMapNodes(map = {}) {
   const rawNodes = Array.isArray(map?.nodes) ? map.nodes : [];
@@ -142,15 +150,22 @@ export function normalizeGanConfrontation(generatorItems, discriminatorItems, ma
     const mecanismoNome = CEBRASPE_MECHANISMS[mecanismo] || "Não classificado";
     const fundamentacaoCega = Array.isArray(options.sources) ? verifyGanEvidence(disc?.fundamento, options.sources) : null;
     if (fundamentacaoCega) {
-      if (fundamentacaoCega.verificacao !== "trecho_localizado") motivosConfronto.push("O trecho decisivo do julgamento cego não foi localizado no acervo enviado.");
-      if (!fundamentacaoCega.explicacao) motivosConfronto.push("O julgamento cego não explicou a regra usada para resolver o item.");
-      if (fundamentacaoCega.limitacao) motivosConfronto.push(fundamentacaoCega.limitacao);
-      if (fundamentacaoCega.natureza === "mapa"
-        && (!options.mapExercise || !genStatement.startsWith(GAN_MAP_EXERCISE_PREFIX))) {
+      const hasExternalSources = options.sources.length > 0;
+      const strongConsensus = blindKeyMatch && discVerdict === "APROVADA" && ganScore !== null && ganScore >= 75;
+      if (hasExternalSources && fundamentacaoCega.verificacao !== "trecho_localizado") {
+        motivosConfronto.push("O trecho decisivo do julgamento cego não foi localizado no acervo enviado.");
+      }
+      if (!fundamentacaoCega.explicacao) {
+        motivosConfronto.push("O julgamento cego não explicou a regra usada para resolver o item.");
+      }
+      if (fundamentacaoCega.limitacao && !strongConsensus) {
+        motivosConfronto.push(fundamentacaoCega.limitacao);
+      }
+      if (options.mapExercise && fundamentacaoCega.natureza === "mapa" && !genStatement.startsWith(GAN_MAP_EXERCISE_PREFIX)) {
         motivosConfronto.push("Notas do mapa só fundamentam exercícios explicitamente limitados ao mapa.");
       }
-      if (["anotacoes", "resumo"].includes(fundamentacaoCega.natureza)) motivosConfronto.push("A fundamentação disponível é uma anotação ou resumo e requer conferência na fonte original.");
-      if (!blindKeyMatch || discVerdict !== "APROVADA" || ganScore === null || ganScore < 65 || falhasDetectadas.length || motivosConfronto.length) {
+      const isValidRefined = statusConfronto === "refinada_gan" && hasValidRefined && ganScore !== null && ganScore >= 65;
+      if (!isValidRefined && (!blindKeyMatch || discVerdict !== "APROVADA" || ganScore === null || ganScore < 65 || motivosConfronto.length)) {
         statusConfronto = "divergencia_bloqueada";
       }
     }

@@ -133,15 +133,14 @@ test('GAN individual recusa conta suspensa', async () => {
   await assert.rejects(preparePersonalMapGan(context, { topicId: 'lucas-t', targetNodeId: 'lucas-t::importacao::0.0' }), /indisponível/);
 });
 
-test('gerador distribui vinte questões equilibrando os ramos pelo acervo existente', () => {
+test('gerador distribui até 3 questões por tópico priorizando ramos com menos questões', () => {
   const root = { id: 'root', label: 'Mapa' };
   const first = { id: 'a', label: 'Ramo A', parent: root.id };
   const second = { id: 'b', label: 'Ramo B', parent: root.id };
   const nodes = [root, first, second];
   const batches = centralGanRound(nodes, root.id, [{ node: first.id }, { mapaNoId: first.id }]);
-  assert.ok(batches.every(batch => batch.count > 0 && batch.count <= 4));
-  assert.equal(batches.filter(batch => batch.target.id === first.id).reduce((total, batch) => total + batch.count, 0), 9);
-  assert.equal(batches.filter(batch => batch.target.id === second.id).reduce((total, batch) => total + batch.count, 0), 11);
+  assert.ok(batches.every(batch => batch.count === 3));
+  assert.deepEqual(batches.map(b => b.target.id), [second.id, first.id]);
 });
 
 test('consulta do acervo do servidor mantém a separação entre administrador e contas', async () => {

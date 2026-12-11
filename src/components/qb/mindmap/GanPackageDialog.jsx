@@ -2,16 +2,15 @@ import React from 'react';
 import * as Dialog from '@radix-ui/react-dialog';
 import { Button } from '@/components/qb/core/Button';
 import { GAN_DIFFICULTY_MODES, difficultyTargets } from '@/lib/question-difficulty';
+import { GAN_NODE_LIMIT } from '@/lib/gan-queue';
 
-const PACKAGE_LIMIT = 20;
-const NODE_LIMIT = 20;
+const NODE_LIMIT = GAN_NODE_LIMIT;
 
 export function GanPackageDialog({ nodes, initialNode, open, onOpenChange, onGenerate, onDistribute }) {
-  const [counts, setCounts] = React.useState(() => ({ [initialNode.id]: 4 }));
+  const [counts, setCounts] = React.useState(() => ({ [initialNode.id]: NODE_LIMIT }));
   const [difficulty, setDifficulty] = React.useState('321');
   const allocations = nodes.flatMap(target => counts[target.id] ? [{ target, count: counts[target.id] }] : []);
   const total = allocations.reduce((sum, row) => sum + row.count, 0);
-  const exceedsLimit = total > PACKAGE_LIMIT;
   const targets = difficultyTargets(total);
   const difficultyHint = difficulty === '321'
     ? `${targets[1]} fáceis, ${targets[2]} médias e ${targets[3]} difíceis`
@@ -31,7 +30,7 @@ export function GanPackageDialog({ nodes, initialNode, open, onOpenChange, onGen
           <header className="qb-gan-review__header">
             <div>
               <Dialog.Title>Gerar questões com O Arquiteto</Dialog.Title>
-              <Dialog.Description>Escolha a quantidade de cada nó. O pacote aceita até {PACKAGE_LIMIT} questões, com até {NODE_LIMIT} por nó.</Dialog.Description>
+              <Dialog.Description>Escolha até {NODE_LIMIT} questões por tópico do mapa. Os lotes rodam em sequência para preservar qualidade e equilíbrio C/E.</Dialog.Description>
             </div>
             <Dialog.Close asChild><Button size="sm" variant="secondary" icon="x" aria-label="Fechar gerador" /></Dialog.Close>
           </header>
@@ -59,12 +58,12 @@ export function GanPackageDialog({ nodes, initialNode, open, onOpenChange, onGen
             {total > 0 && <span className="qb-gan-package__difficulty-hint">{difficultyHint}</span>}
           </label>
           <footer className="qb-gan-review__footer qb-gan-package__footer">
-            <span className="qb-gan-package__total" role="status" data-over-limit={exceedsLimit}>
-              <strong>{total} / {PACKAGE_LIMIT}</strong> questões no pacote
+            <span className="qb-gan-package__total" role="status">
+              <strong>{total}</strong> {total === 1 ? 'questão' : 'questões'} em <strong>{allocations.length}</strong> {allocations.length === 1 ? 'tópico' : 'tópicos'} (máx. {NODE_LIMIT}/tópico · ~{allocations.length * 2} chamadas)
             </span>
             <div className="qb-gan-package__actions">
-              {onDistribute && <Button variant="secondary" onClick={() => onDistribute(difficulty)}>Distribuir 20 pelos ramos</Button>}
-              <Button disabled={!total || exceedsLimit} onClick={() => onGenerate(allocations, difficulty)}>
+              {onDistribute && <Button variant="secondary" onClick={() => onDistribute(difficulty)}>Distribuir {NODE_LIMIT} por tópico</Button>}
+              <Button disabled={!total} onClick={() => onGenerate(allocations, difficulty)}>
                 Gerar pacote
               </Button>
             </div>

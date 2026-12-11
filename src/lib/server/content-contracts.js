@@ -53,6 +53,11 @@ export const DifficultyMixSchema = z.object({
   dificil: z.number().int().min(0).max(6),
 }).strict();
 
+export const KeyMixSchema = z.object({
+  C: z.number().int().min(0).max(6),
+  E: z.number().int().min(0).max(6),
+}).strict();
+
 export const GenerateMindMapGanSchema = z.object({
   topicId: z.string().min(1).max(160),
   topicTitle: z.string().min(1).max(300),
@@ -62,6 +67,7 @@ export const GenerateMindMapGanSchema = z.object({
   targetNodePath: z.array(z.string().max(240)).max(12).optional(),
   count: z.number().int().min(1).max(6).optional(),
   dificuldades: DifficultyMixSchema.optional(),
+  keyMix: KeyMixSchema.optional(),
   provider: z.enum(["base44", "gemini"]).optional(),
   existingCards: z.array(ExistingCardPeerSchema).max(200).optional().default([]),
   mapa: z.object({
@@ -72,6 +78,6 @@ export const GenerateMindMapGanSchema = z.object({
   sourceContext: z.string().max(8000).optional(),
 });
 
-export const PersonalMapGanSchema = GenerateMindMapGanSchema.pick({ topicId: true, count: true, dificuldades: true })
+export const PersonalMapGanSchema = GenerateMindMapGanSchema.pick({ topicId: true, count: true, dificuldades: true, keyMix: true })
   .extend({ targetNodeId: z.string().min(1).max(250) })
   .extend({ queue: z.boolean().optional() }).strict();
