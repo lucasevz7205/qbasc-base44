@@ -29,7 +29,7 @@ import { evocationItems, suggestEvocation, configToEvoke } from '@/lib/evocation
 import { TrainedSuggestion } from '@/components/qb/mindmap/TrainedSuggestion';
 import { EvocationMenu, EVOCATION_OFF, readEvocationConfig, saveEvocationConfig } from '@/components/qb/mindmap/EvocationMenu';
 import { keywordHint } from '@/lib/map-keywords';
-import { effectiveKeywords, pinKeyword, unpinKeyword, checkPin, isDefaultChoice } from '@/lib/keyword-choice-logic';
+import { effectiveKeywords, effectivePrime, pinKeyword, unpinKeyword, checkPin, checkPrime, setPrime, isDefaultChoice } from '@/lib/keyword-choice-logic';
 import { useKeywordChoices } from '@/lib/use-keyword-choices';
 import { approvePersonalMapGan } from '@/lib/study-accounts';
 import { buildNodeFlashcardRecord, canPersistFlashcardCandidate } from '@/lib/node-flashcards';
@@ -361,14 +361,17 @@ export default function MindMapView({
   const reviewQuestions = () => go('questions', { topicId: chosen.topicId, questionIds: review.questionIds, filter: questionFilter, concept });
   const reviewCards = () => go('flashcards', { topicId: chosen.topicId, cardIds: review.cardIds, concept });
 
-  const prime = c.prime || null;
-  // A marcação da IA fica intacta; a lista final soma as escolhas do estudante.
-  const aiKeywords = c.keywords || [];
+  // A marcação da IA fica intacta; a ideia-chave e a lista final somam as escolhas do estudante.
+  const aiPrime = c.prime || '';
   const keyChoice = keywordChoices.choiceFor(node.id, node.label);
+  const prime = effectivePrime(aiPrime, keyChoice, c.summary) || null;
+  const aiKeywords = c.keywords || [];
   const keywords = effectiveKeywords(aiKeywords, keyChoice, c.summary, prime || '');
   const pinKey = text => keywordChoices.save(node.id, node.label, pinKeyword(keyChoice, text, aiKeywords));
   const unpinKey = text => keywordChoices.save(node.id, node.label, unpinKeyword(keyChoice, text, aiKeywords));
-  const resetKeys = () => keywordChoices.save(node.id, node.label, { added: [], removed: [] });
+  const choosePrime = text => keywordChoices.save(node.id, node.label, setPrime(keyChoice, text, aiPrime));
+  const resetPrime = () => keywordChoices.save(node.id, node.label, setPrime(keyChoice, '', aiPrime));
+  const resetKeys = () => keywordChoices.save(node.id, node.label, { added: [], removed: [], prime: '' });
   const evoState = evo[node.id] || EMPTY_EVOCATION;
   // Itens a evocar: as chaves e, com "Ocultar ideia-chave", a prime na frente.
   const evoItems = evocationItems(prime, keywords, evoConfig);
@@ -421,7 +424,9 @@ export default function MindMapView({
         onKeyPick: pickFromOrbit, pickedKey, keyDepth }
     : undefined;
   // Primes em evidência: ascendentes do nó aberto até o núcleo e ramos já abertos na sessão (sem rótulos).
-  const chainPrimes = showOrbit ? primeChain(nodes, node.id, D.concepts, openedHere) : [];
+  // Cada ligação usa a ideia-chave que vale no nó (a escolhida ou a da IA); a mesma ideia-chave aparece uma vez só.
+  const primeOfNode = n => effectivePrime(D.concepts[n.id]?.prime, keywordChoices.choiceFor(n.id, n.label), D.concepts[n.id]?.summary);
+  const chainPrimes = showOrbit ? primeChain(nodes, node.id, D.concepts, openedHere, { primeOf: primeOfNode, focusPrime: prime || '' }) : [];
   const setEvoState = next => setEvo(all => ({ ...all, [node.id]: next }));
   const evaluateEvocation = architectAccess
     ? (answer, attemptNo) => evaluateEvocationFn({ data: {
@@ -827,6 +832,13 @@ export default function MindMapView({
                 onPin: pinKey,
                 onUnpin: unpinKey,
                 onReset: resetKeys,
+                aiPrime,
+                prime: prime || '',
+                ownPrime: Boolean(keyChoice.prime && prime === keyChoice.prime),
+                primeLocked: primeHidden,
+                checkPrime: raw => checkPrime(raw, { summary: c.summary, prime: prime || '' }),
+                onSetPrime: choosePrime,
+                onResetPrime: resetPrime,
               } : null}
               keyStates={keyStates}
               activeKey={activeKey}
