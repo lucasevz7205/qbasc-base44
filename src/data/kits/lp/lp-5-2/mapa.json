@@ -1,0 +1,255 @@
+{
+ "topico": "lp-5-2",
+ "materia": "lp",
+ "centro": "Relações de coordenação entre orações e entre termos da oração",
+ "x": {
+  "e": "Na coordenação, orações ou termos se encadeiam lado a lado, com conjunção coordenativa (sindética) ou só por justaposição (assindética). As sindéticas se classificam pela conjunção: aditivas, adversativas, alternativas, conclusivas e explicativas (mnemônico C&A). Termos também se coordenam, como os núcleos do sujeito composto. A banca cobra o valor de cada conjunção, a posição do \"pois\", a oração que vem com \"e\" no fim de uma série e a conferência, verbo por verbo, do sujeito e da função de cada coordenada.",
+  "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+ },
+ "ramos": [
+  {
+   "id": "lp-5-2-r1",
+   "t": "Coordenadas sindéticas e assindéticas",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1033 e 1040",
+   "cor": 1,
+   "conceito": "Sindética vem introduzida por conjunção coordenativa; assindética se liga às demais sem conjunção.",
+   "x": {
+    "e": "O bizu classifica as orações coordenadas sindéticas pela conjunção que as introduz. Quando a oração apenas se enfileira às outras, separada por vírgula e sem conjunção, a coordenação é assindética. Nos itens da Cebraspe, a armadilha é chamar de assindética uma série inteira de orações sem notar que a última vem introduzida por \"e\".",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Revisão Final LP, bloco 5, itens 1033 e 1040"
+   },
+   "f": [
+    {
+     "id": "lp-5-2-r1.1",
+     "t": "Sindética: introduzida por conjunção",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "A conjunção que introduz a oração dá nome ao tipo de coordenada.",
+     "x": {
+      "e": "Cada tipo de coordenada sindética tem sua lista de conjunções: aditivas (e, nem...), adversativas (mas, porém...), alternativas (ou... ou...), conclusivas (logo, portanto...) e explicativas (que, porque...). É a conjunção, com seu valor de sentido, que classifica a oração.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-2-r1.2",
+     "t": "Assindética: justaposição sem conjunção",
+     "src": "LF Revisão Final LP, bloco 5, itens 1033 e 1040",
+     "conceito": "Orações só enfileiradas por vírgulas são assindéticas; a que vem com \"e\" é sindética.",
+     "x": {
+      "e": "Orações apenas justapostas por vírgulas, sem conjunção, são coordenadas assindéticas. Se a última da série vier com \"e\" (ficou furiosa, e agarrou-a por uma orelha), essa oração é sindética aditiva, e dizer que todas são assindéticas torna o item errado.",
+      "src": "LF Revisão Final LP, bloco 5, itens 1033 e 1040"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-2-r2",
+   "t": "Aditivas",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 2,
+   "conceito": "Somam fatos ou termos: e, nem (= e não), não só... mas também, bem como.",
+   "x": {
+    "e": "As coordenadas aditivas acrescentam um fato a outro. O bizu lista e, nem (equivalente a \"e não\"), bem como e os pares correlatos não só... mas também, não só... como também e não só... mas ainda (Comprei não só frutas como legumes). Até o \"que\" pode ser aditivo, como em \"Você fala que fala\".",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-2-r2.1",
+     "t": "Nem = e não",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "\"Nem\" é aditiva e já carrega a negação.",
+     "x": {
+      "e": "\"Nem\" é conjunção aditiva que equivale a \"e não\": soma a segunda oração à primeira já negando-a.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-2-r2.2",
+     "t": "Correlação: não só... mas também",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Os pares correlatos aditivos somam termos ou orações, sem ideia de oposição.",
+     "x": {
+      "e": "Os pares não só... mas também, não só... como também e não só... mas ainda são aditivos. Em \"Comprei não só frutas como legumes\", frutas e legumes se somam como objetos da mesma compra; não há contraste entre eles.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-2-r2.3",
+     "t": "\"Que\" aditivo",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Em \"Você fala que fala\", o \"que\" soma duas ocorrências do verbo.",
+     "x": {
+      "e": "O \"que\" também pode ser conjunção aditiva: em \"Você fala que fala\", ele liga duas ocorrências do mesmo verbo com valor de soma (fala e fala).",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-2-r3",
+   "t": "Adversativas",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 3,
+   "conceito": "Opõem ideias: mas, porém, contudo, todavia, entretanto, no entanto, não obstante.",
+   "x": {
+    "e": "As coordenadas adversativas introduzem contraste com a oração anterior. A lista do bizu traz mas, porém, contudo, todavia, entretanto, no entanto e não obstante, com o exemplo \"Estudei pouco, não obstante passei no concurso\".",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-2-r3.1",
+     "t": "\"Não obstante\" adversativo",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "\"Não obstante\" introduz coordenada adversativa.",
+     "x": {
+      "e": "A locução \"não obstante\" fecha a lista das adversativas: em \"Estudei pouco, não obstante passei no concurso\", a aprovação se opõe ao pouco estudo.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-2-r4",
+   "t": "Alternativas",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 4,
+   "conceito": "Alternam ou excluem: ou, ou... ou, ora... ora, já... já, quer... quer, seja... seja, talvez... talvez.",
+   "x": {
+    "e": "As alternativas apresentam fatos que se alternam ou se excluem. Além do \"ou\" simples, o bizu destaca os pares correlatos ou... ou, ora... ora, já... já, quer... quer, seja... seja e talvez... talvez. Exemplos: \"Ou você mergulha no projeto ou desiste de vez\" (orações) e \"Seja por bem, seja por mal\" (termos).",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-2-r4.1",
+     "t": "Pares correlatos alternativos",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "No par correlato, a conjunção se repete diante de cada membro.",
+     "x": {
+      "e": "Nos pares correlatos a conjunção se repete diante de cada membro (ou... ou, ora... ora, quer... quer, seja... seja). O par pode ligar orações inteiras ou apenas termos, como em \"Seja por bem, seja por mal\".",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-2-r5",
+   "t": "Conclusivas × explicativas: o caso do \"pois\"",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+   "cor": 5,
+   "conceito": "Conclusivas tiram consequência; explicativas justificam. \"Pois\" depois do verbo conclui; antes do verbo explica.",
+   "x": {
+    "e": "Conclusivas e explicativas são as mais confundidas. Conclusivas: logo, portanto, por conseguinte, por isso, assim, sendo assim, desse modo e \"pois\" deslocado, depois do verbo (Estudei pouco, por conseguinte não passei). Explicativas: que, porque, porquanto e \"pois\" antes do verbo (Estude muito, porque não vai vir fácil a prova). O \"pois\" só se classifica pela posição.",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+   },
+   "f": [
+    {
+     "id": "lp-5-2-r5.1",
+     "t": "Conclusivas",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Introduzem a conclusão do que se disse antes.",
+     "x": {
+      "e": "Introduzidas por logo, portanto, por conseguinte, por isso, assim, sendo assim, desse modo e pelo \"pois\" deslocado para depois do verbo. A oração apresenta a conclusão do que se afirmou antes.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-2-r5.2",
+     "t": "Explicativas",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Introduzem a justificativa do que se disse ou se ordenou.",
+     "x": {
+      "e": "Introduzidas por que, porque, pois (antes do verbo) e porquanto. O bizu dá \"Estude, que o edital já vai sair\": o \"que\" justifica a ordem dada, por isso é explicativo.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-2-r5.3",
+     "t": "\"Pois\": a posição decide",
+     "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo",
+     "conceito": "Antes do verbo, explicativo; depois do verbo, conclusivo.",
+     "x": {
+      "e": "Antes do verbo, \"pois\" é explicativo; deslocado para depois do verbo, é conclusivo. Antes de classificar, localize o verbo da oração em que o \"pois\" está.",
+      "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, resumo"
+     }
+    },
+    {
+     "id": "lp-5-2-r5.4",
+     "t": "Mnemônico C&A",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "C&A: conclusivas, explicativas, aditivas, adversativas e alternativas.",
+     "x": {
+      "e": "O mnemônico C&A resume os cinco tipos de coordenadas sindéticas: conclusivas, explicativas, aditivas, adversativas e alternativas.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-2-r6",
+   "t": "Coordenação entre termos e sujeito composto",
+   "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, gabarito do item 153",
+   "cor": 1,
+   "conceito": "Termos de mesma função também se coordenam; sujeito com mais de um núcleo é composto.",
+   "x": {
+    "e": "A coordenação não liga só orações: liga também termos de mesma função. O sujeito composto tem mais de um núcleo (o simples, um só). Até orações reduzidas se coordenam numa mesma função: em \"medir e reduzir as emissões [...] está longe de ser suficiente\", as duas formam o sujeito de \"está\"; em \"para descarbonizar a economia e conter o avanço\", são finais coordenadas entre si.",
+    "src": "Estratégia, Bizu LP, cap. 8; LF Reta Final LP, bloco 5, gabarito do item 153"
+   },
+   "f": [
+    {
+     "id": "lp-5-2-r6.1",
+     "t": "Sujeito composto",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Sujeito composto tem mais de um núcleo.",
+     "x": {
+      "e": "Composto é o sujeito com mais de um núcleo; simples, o de um núcleo só. Em \"Medos e fobias compõem uma lista breve e universal\", medos e fobias são os dois núcleos do sujeito.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    },
+    {
+     "id": "lp-5-2-r6.2",
+     "t": "Orações coordenadas numa mesma função",
+     "src": "LF Reta Final LP, bloco 5, gabarito do item 153",
+     "conceito": "Pares de orações coordenadas podem ter funções diferentes entre si.",
+     "x": {
+      "e": "\"Descarbonizar\" e \"conter\" são orações finais coordenadas entre si; \"medir\" e \"reduzir as emissões\", também coordenadas, formam juntas o sujeito de \"está\". Cada par é coordenado internamente, mas os dois pares exercem funções diferentes.",
+      "src": "LF Reta Final LP, bloco 5, gabarito do item 153"
+     }
+    },
+    {
+     "id": "lp-5-2-r6.3",
+     "t": "Termos correlacionados",
+     "src": "Estratégia, Bizu LP, cap. 8",
+     "conceito": "Pares correlatos também coordenam termos, não só orações.",
+     "x": {
+      "e": "Pares correlatos coordenam termos: \"não só frutas como legumes\" soma dois objetos do verbo; \"Seja por bem, seja por mal\" alterna duas maneiras de agir.",
+      "src": "Estratégia, Bizu LP, cap. 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lp-5-2-r7",
+   "t": "Pegadinhas da coordenação",
+   "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, gabarito do item 133",
+   "cor": 2,
+   "conceito": "Confira verbo por verbo: sujeito e função de cada coordenada podem mudar.",
+   "x": {
+    "e": "Duas armadilhas recorrentes: afirmar que todas as orações de um período têm o mesmo sujeito sem conferir verbo por verbo e afirmar que orações coordenadas exercem a mesma função quando cada par cumpre papel diferente. No período sobre Plutão e Éris, \"barrou\", \"expulsou\" e \"reduziu\" têm o mesmo sujeito, mas \"chegou a ser anunciado\" tem outro.",
+    "src": "LF Reta Final LP, bloco 5, resumo; LF Reta Final LP, bloco 5, gabarito do item 133"
+   },
+   "f": [
+    {
+     "id": "lp-5-2-r7.1",
+     "t": "Sujeito de cada coordenada",
+     "src": "LF Reta Final LP, bloco 5, gabarito do item 133",
+     "conceito": "Coordenadas podem ou não partilhar o sujeito.",
+     "x": {
+      "e": "Em \"até que a resolução da IAU barrou sua entrada no clube planetário, expulsou Plutão da turma e reduziu seus membros a oito\", as três orações partilham o sujeito \"a resolução da IAU\"; já \"chegou a ser anunciado como um novo planeta\" tem por sujeito Éris.",
+      "src": "LF Reta Final LP, bloco 5, gabarito do item 133"
+     }
+    }
+   ]
+  }
+ ],
+ "fontesCentral": {
+  "LP-lp-5-2-central-ia-2026-12-11": {}
+ }
+}

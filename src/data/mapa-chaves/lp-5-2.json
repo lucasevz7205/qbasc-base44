@@ -1,0 +1,203 @@
+{
+ "topico": "lp-5-2",
+ "versao": "2026-12-11",
+ "nos": {
+  "0": {
+   "t": "Relações de coordenação entre orações e entre termos da oração",
+   "prime": "termos se encadeiam lado a lado",
+   "chaves": [
+    "conjunção coordenativa (sindética)",
+    "justaposição (assindética)",
+    "mnemônico C&A",
+    "posição do \"pois\"",
+    "verbo por verbo"
+   ]
+  },
+  "0.0": {
+   "t": "Coordenadas sindéticas e assindéticas",
+   "prime": "pela conjunção que as introduz",
+   "chaves": [
+    "separada por vírgula e sem conjunção",
+    "assindética",
+    "última vem introduzida por \"e\""
+   ]
+  },
+  "0.0.0": {
+   "t": "Sindética: introduzida por conjunção",
+   "prime": "com seu valor de sentido",
+   "chaves": [
+    "aditivas (e, nem...)",
+    "explicativas (que, porque...)"
+   ]
+  },
+  "0.0.1": {
+   "t": "Assindética: justaposição sem conjunção",
+   "prime": "essa oração é sindética aditiva",
+   "chaves": [
+    "sem conjunção",
+    "ficou furiosa, e agarrou-a",
+    "torna o item errado"
+   ]
+  },
+  "0.1": {
+   "t": "Aditivas",
+   "prime": "acrescentam um fato a outro",
+   "chaves": [
+    "equivalente a \"e não\"",
+    "bem como",
+    "não só... mas também",
+    "Você fala que fala"
+   ]
+  },
+  "0.1.0": {
+   "t": "Nem = e não",
+   "prime": "equivale a \"e não\"",
+   "chaves": [
+    "conjunção aditiva"
+   ]
+  },
+  "0.1.1": {
+   "t": "Correlação: não só... mas também",
+   "prime": "frutas e legumes se somam",
+   "chaves": [
+    "não só... mas também",
+    "não só... como também",
+    "não há contraste"
+   ]
+  },
+  "0.1.2": {
+   "t": "\"Que\" aditivo",
+   "prime": "valor de soma",
+   "chaves": [
+    "conjunção aditiva",
+    "mesmo verbo"
+   ]
+  },
+  "0.2": {
+   "t": "Adversativas",
+   "prime": "introduzem contraste",
+   "chaves": [
+    "mas, porém, contudo, todavia",
+    "não obstante"
+   ]
+  },
+  "0.2.0": {
+   "t": "\"Não obstante\" adversativo",
+   "prime": "fecha a lista das adversativas",
+   "chaves": [
+    "não obstante",
+    "se opõe ao pouco estudo"
+   ]
+  },
+  "0.3": {
+   "t": "Alternativas",
+   "prime": "se alternam ou se excluem",
+   "chaves": [
+    "pares correlatos",
+    "talvez... talvez",
+    "Seja por bem, seja por mal"
+   ]
+  },
+  "0.3.0": {
+   "t": "Pares correlatos alternativos",
+   "prime": "se repete diante de cada membro",
+   "chaves": [
+    "orações inteiras",
+    "apenas termos"
+   ]
+  },
+  "0.4": {
+   "t": "Conclusivas × explicativas: o caso do \"pois\"",
+   "prime": "O \"pois\" só se classifica pela posição",
+   "chaves": [
+    "por conseguinte",
+    "depois do verbo",
+    "porquanto",
+    "antes do verbo"
+   ]
+  },
+  "0.4.0": {
+   "t": "Conclusivas",
+   "prime": "a conclusão do que se afirmou antes",
+   "chaves": [
+    "por conseguinte",
+    "deslocado para depois do verbo"
+   ]
+  },
+  "0.4.1": {
+   "t": "Explicativas",
+   "prime": "o \"que\" justifica a ordem dada",
+   "chaves": [
+    "porquanto",
+    "Estude, que o edital já vai sair"
+   ]
+  },
+  "0.4.2": {
+   "t": "\"Pois\": a posição decide",
+   "prime": "localize o verbo da oração",
+   "chaves": [
+    "Antes do verbo",
+    "explicativo",
+    "conclusivo"
+   ]
+  },
+  "0.4.3": {
+   "t": "Mnemônico C&A",
+   "prime": "cinco tipos de coordenadas sindéticas",
+   "chaves": [
+    "conclusivas, explicativas",
+    "alternativas"
+   ]
+  },
+  "0.5": {
+   "t": "Coordenação entre termos e sujeito composto",
+   "prime": "liga também termos de mesma função",
+   "chaves": [
+    "mais de um núcleo",
+    "formam o sujeito de \"está\"",
+    "finais coordenadas entre si"
+   ]
+  },
+  "0.5.0": {
+   "t": "Sujeito composto",
+   "prime": "sujeito com mais de um núcleo",
+   "chaves": [
+    "um núcleo só",
+    "dois núcleos do sujeito"
+   ]
+  },
+  "0.5.1": {
+   "t": "Orações coordenadas numa mesma função",
+   "prime": "os dois pares exercem funções diferentes",
+   "chaves": [
+    "orações finais coordenadas",
+    "sujeito de \"está\""
+   ]
+  },
+  "0.5.2": {
+   "t": "Termos correlacionados",
+   "prime": "Pares correlatos coordenam termos",
+   "chaves": [
+    "soma dois objetos",
+    "alterna duas maneiras"
+   ]
+  },
+  "0.6": {
+   "t": "Pegadinhas da coordenação",
+   "prime": "sem conferir verbo por verbo",
+   "chaves": [
+    "mesmo sujeito",
+    "mesma função",
+    "tem outro"
+   ]
+  },
+  "0.6.0": {
+   "t": "Sujeito de cada coordenada",
+   "prime": "partilham o sujeito \"a resolução da IAU\"",
+   "chaves": [
+    "chegou a ser anunciado",
+    "Éris"
+   ]
+  }
+ }
+}
