@@ -20,6 +20,10 @@ const kit = (status, detalhe) => Object.freeze({ status, ...detalhe });
 // `objetosReais`: o que o aluno reconhece do assunto em cada figura.
 // `pendencia`: o que falta para a figura ser verossímil (só para kits genéricos).
 export const VISUAL_FIDELITY = Object.freeze({
+  'ti-5-1': kit(FIDELITY.PARCIAL, { objetosReais: ["pedido","exemplo de entrada e saída","documento de referência"], pendencia: 'A bancada ainda representa os trechos por fichas genéricas.' }),
+  'dc-2a': kit(FIDELITY.PARCIAL, { objetosReais: ["parecer","anotações constitucionais","categorias do Título I"], pendencia: 'A bancada usa fichas e ainda cobre apenas a classificação dos três róis.' }),
+  'da-5-1': kit(FIDELITY.PARCIAL, { objetosReais: ["parecer","relato do processo","campos de fundamentação"], pendencia: 'O formulário ainda não destaca os trechos na peça administrativa.' }),
+  'da-5-2': kit(FIDELITY.PARCIAL, { objetosReais: ["processo administrativo","parecer","campo de transcrição"], pendencia: 'A ficha de análise ainda precisa incorporar destaque visual sobre o documento.' }),
   // RF 1.2 e RF 1.3 (anatomy/rf-modelos-figura.mjs): cada estação mostra o objeto que a decisão põe
   // na bancada; a marca de acerto ou erro só entra depois de conferir.
   'rf-1-2': kit(FIDELITY.TEMATICA, {

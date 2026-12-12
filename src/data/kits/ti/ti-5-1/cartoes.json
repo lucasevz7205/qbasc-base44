@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ti-5-1-astra-c-r1.1",
+    "no": "r1.1",
+    "tema": "Definir a tarefa",
+    "pergunta": "Como tornar verificável um pedido de síntese?",
+    "resposta": [
+      "Indicar documento, público, limite e fatos que a síntese deve preservar."
+    ],
+    "fonte": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+  },
+  {
+    "id": "ti-5-1-astra-c-r2.1",
+    "no": "r2.1",
+    "tema": "Fornecer contexto e exemplos",
+    "pergunta": "Como ensinar um padrão de classificação no próprio pedido?",
+    "resposta": [
+      "Fornecer exemplos representativos de entradas e saídas com rótulos consistentes."
+    ],
+    "fonte": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+  },
+  {
+    "id": "ti-5-1-astra-c-r3.1",
+    "no": "r3.1",
+    "tema": "Especificar a saída",
+    "pergunta": "Como conferir a data extraída de uma ata?",
+    "resposta": [
+      "Validar o campo e comparar seu valor com a passagem correspondente. Registrar ausência se a ata não informa data."
+    ],
+    "fonte": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+  },
+  {
+    "id": "ti-5-1-astra-c-r4.1",
+    "no": "r4.1",
+    "tema": "Avaliar e revisar",
+    "pergunta": "Que amostra permite estimar o desempenho depois de ajustar o pedido?",
+    "resposta": [
+      "Casos representativos do uso real que ficaram fora do ajuste, avaliados com critérios definidos previamente."
+    ],
+    "fonte": "OpenAI, Evaluation best practices, https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+  },
+  {
+    "id": "ti-5-1-astra-c-r1",
+    "no": "r1",
+    "tema": "Definir a tarefa",
+    "pergunta": "Uma ata será resumida para dois públicos. Que parte do pedido adapta a apresentação sem mudar os fatos?",
+    "resposta": [
+      "A indicação do leitor e da finalidade, mantendo o mesmo documento como fonte."
+    ],
+    "fonte": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+  },
+  {
+    "id": "ti-5-1-astra-c-r2",
+    "no": "r2",
+    "tema": "Fornecer contexto e exemplos",
+    "pergunta": "Que sinal distingue um exemplo de classificação do documento a classificar?",
+    "resposta": [
+      "O exemplo já contém um par entrada e rótulo. A nova entrada ainda precisa ser classificada."
+    ],
+    "fonte": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+  },
+  {
+    "id": "ti-5-1-astra-c-r3",
+    "no": "r3",
+    "tema": "Especificar a saída",
+    "pergunta": "Por que um campo numérico válido pode precisar de correção?",
+    "resposta": [
+      "O número pode respeitar o tipo e ainda divergir da fonte. Confira o documento."
+    ],
+    "fonte": "OpenAI, Prompt engineering, https://developers.openai.com/api/docs/guides/prompt-engineering"
+  },
+  {
+    "id": "ti-5-1-astra-c-r4",
+    "no": "r4",
+    "tema": "Avaliar e revisar",
+    "pergunta": "Como comparar duas versões do pedido sem confundir a mudança com a dificuldade dos casos?",
+    "resposta": [
+      "Submeter ambas aos mesmos casos reservados, com os mesmos critérios de correção."
+    ],
+    "fonte": "OpenAI, Evaluation best practices, https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+  }
+]

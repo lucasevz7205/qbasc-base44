@@ -178,7 +178,7 @@ test('the bench model uses the grading: marks appear only after checking', () =>
 
 test('registry dispatches each kit and lists the pending registration', () => {
   const activities = kitPracticeActivities();
-  assert.equal(activities.length, 53 + massaActivities().length); // 24 de CP 9, CP 10 e TI 1.1 + 6 de cada um dos LG 3.5, 3.6 e 3.7 + 5 do LG 3.8 + 6 do LG 6.2 + os kits em massa
+  assert.equal(activities.length, 53 + 17 + massaActivities().length); // 17 do lote de segunda + 24 de CP 9, CP 10 e TI 1.1 + 6 de cada um dos LG 3.5, 3.6 e 3.7 + 5 do LG 3.8 + 6 do LG 6.2 + os kits em massa
   for (const a of activities) assert.equal(recommendKitPractice(a).status, 'recommended', a.label);
   // O validador do TI 1.4 não aceita estas práticas: o despachante atual precisa ser ajustado.
   assert.equal(recommendTi14Practice(activities[0]).status, 'review');

@@ -1,0 +1,102 @@
+{
+  "topico": "da-5-1",
+  "materia": "da",
+  "centro": "Poderes administrativos",
+  "x": {
+    "e": "A finalidade e a competência delimitam os poderes empregados para executar a lei.",
+    "src": "Lei 9.784/1999, art. 2º, parágrafo único, VI | Lei 9.784/1999, art. 15 | Lei 8.112/1990, art. 143 | Constituição Federal, art. 84, IV | Código Tributário Nacional, art. 78"
+  },
+  "ramos": [
+    {
+      "id": "r1",
+      "t": "Poder discricionário",
+      "x": {
+        "e": "A margem de escolha encontra limite na adequação entre meios e fins. Exigências acima do necessário podem ser controladas.",
+        "src": "Lei 9.784/1999, art. 2º, parágrafo único, VI"
+      },
+      "f": [
+        {
+          "id": "r1.1",
+          "t": "Como examinar uma medida tomada entre várias opções legais?",
+          "x": {
+            "e": "Identificar a finalidade e conferir se a intensidade da medida se justifica pelos fatos.",
+            "src": "Lei 9.784/1999, art. 2º, parágrafo único, VI"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "t": "Poder hierárquico",
+      "x": {
+        "e": "A avocação é excepcional e temporária. A competência pertence ao órgão inferior e motivos relevantes devem ser justificados.",
+        "src": "Lei 9.784/1999, art. 15"
+      },
+      "f": [
+        {
+          "id": "r2.1",
+          "t": "O que precisa constar da decisão de avocar?",
+          "x": {
+            "e": "Competência do órgão inferior, excepcionalidade, caráter temporário e motivos relevantes devidamente justificados.",
+            "src": "Lei 9.784/1999, art. 15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "t": "Poder disciplinar",
+      "x": {
+        "e": "A notícia de irregularidade funcional exige apuração. A autoridade assegura ampla defesa no procedimento cabível.",
+        "src": "Lei 8.112/1990, art. 143"
+      },
+      "f": [
+        {
+          "id": "r3.1",
+          "t": "Que providência cabe ao conhecer irregularidade no serviço público federal?",
+          "x": {
+            "e": "Promover apuração imediata por sindicância ou processo administrativo disciplinar, assegurando ampla defesa.",
+            "src": "Lei 8.112/1990, art. 143"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "t": "Poder regulamentar",
+      "x": {
+        "e": "O regulamento executivo disciplina a fiel execução da lei. A regra regulamentada limita o conteúdo do ato.",
+        "src": "Constituição Federal, art. 84, IV"
+      },
+      "f": [
+        {
+          "id": "r4.1",
+          "t": "Que finalidade permite ao presidente expedir um decreto de execução?",
+          "x": {
+            "e": "Dar fiel execução à lei dentro de seus limites.",
+            "src": "Constituição Federal, art. 84, IV"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "t": "Poder de polícia",
+      "x": {
+        "e": "A Administração pode condicionar o exercício de direitos em razão de interesse público. O exercício regular exige competência e observância dos limites legais.",
+        "src": "Código Tributário Nacional, art. 78"
+      },
+      "f": [
+        {
+          "id": "r5.1",
+          "t": "Que elementos procurar em uma restrição sanitária ao comércio?",
+          "x": {
+            "e": "Atividade limitada, interesse público protegido, competência e respeito à lei e ao processo legal.",
+            "src": "Código Tributário Nacional, art. 78"
+          }
+        }
+      ]
+    }
+  ],
+  "ligacoes": []
+}

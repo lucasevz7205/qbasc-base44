@@ -1,0 +1,860 @@
+{
+  "topicId": "rf-4-2",
+  "subjectId": "rf",
+  "rotulo": "RF 4.2",
+  "kitTitulo": "RF 4.2 · Direitos autorais e ética no uso de IA",
+  "etiqueta": "RF 4.2 · Ética e autoria",
+  "inedito": "Casos inéditos do treino, sem valor de regra.",
+  "objetosReais": [
+    "trecho de lei, ato da Câmara ou peça de comunicação, um por linha",
+    "etiqueta na margem (autoria, indicação de uso de IA ou dever de quem publica)"
+  ],
+  "practices": [
+    {
+      "nodeId": "r1",
+      "title": "O que a Lei 9.610 protege e o que permite",
+      "objetivo": "Separar obra protegida desde a criação, o que o art. 8º deixa fora e o uso que o art. 46 não considera ofensa.",
+      "exemplo": {
+        "caso": "Um discurso é obra oral. Ninguém o depositou em cartório.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "protege",
+              "label": "Obra protegida",
+              "curto": "Desde já",
+              "desc": "Criação do espírito, protegida desde a criação, mesmo sem registro."
+            },
+            {
+              "value": "fora",
+              "label": "Fora da proteção",
+              "curto": "Art. 8º",
+              "desc": "Ideias como tais e atos oficiais não são objeto de proteção."
+            },
+            {
+              "value": "limite",
+              "label": "Uso permitido",
+              "curto": "Art. 46",
+              "desc": "Discurso em reunião pública, ou citação com autor, origem e extensão justificada."
+            }
+          ],
+          "itens": [
+            {
+              "id": "fala",
+              "label": "Discurso oral, sem depósito formal.",
+              "expected": "protege",
+              "cartao": "KIT-ARR-RF-4-2-c04",
+              "why": "A obra oral entra no rol do art. 7º e a proteção do art. 18 nasce na criação."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Ver se houve criação",
+            "acao": "Leia o caso e veja se existe obra ou só uma formalidade.",
+            "resposta": {},
+            "efeito": "Há discurso oral e nenhum depósito.",
+            "porque": "O depósito não é o que a lei exige para proteger."
+          },
+          {
+            "titulo": "Classificar a obra",
+            "acao": "Marque a ficha como obra protegida desde a criação.",
+            "resposta": { "fala": "protege" },
+            "efeito": "A ficha fica em obra protegida.",
+            "porque": "O art. 18 protege desde a criação, sem registro."
+          }
+        ],
+        "resumo": "Proteção, exclusão e uso permitido saem dos arts. 7º, 8º, 18 e 46, não do registro."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "protege",
+            "label": "Obra protegida",
+            "curto": "Desde já",
+            "desc": "Criação do espírito, protegida desde a criação, mesmo sem registro."
+          },
+          {
+            "value": "fora",
+            "label": "Fora da proteção",
+            "curto": "Art. 8º",
+            "desc": "Ideias como tais e atos oficiais não são objeto de proteção."
+          },
+          {
+            "value": "limite",
+            "label": "Uso permitido",
+            "curto": "Art. 46",
+            "desc": "Discurso em reunião pública, ou citação com autor, origem e extensão justificada."
+          }
+        ],
+        "itens": [
+          {
+            "id": "palestra",
+            "label": "Palestra falada e gravada em arquivo, sem depósito em cartório.",
+            "expected": "protege",
+            "cartao": "KIT-ARR-RF-4-2-c04",
+            "why": "Obra oral protegida desde a criação. O art. 18 dispensa o registro."
+          },
+          {
+            "id": "metodo",
+            "label": "Um conceito de método, ainda sem redação que o expresse.",
+            "expected": "fora",
+            "cartao": "KIT-ARR-RF-4-2-c02",
+            "why": "O art. 8º, I, deixa de fora ideias e métodos como tais. Protege-se a forma."
+          },
+          {
+            "id": "decreto",
+            "label": "Decreto copiado na íntegra para uma apostila da equipe.",
+            "expected": "fora",
+            "cartao": "KIT-ARR-RF-4-2-c02",
+            "why": "Atos oficiais ficam fora da proteção, no art. 8º, IV."
+          },
+          {
+            "id": "critica",
+            "label": "Dois períodos alheios, com o nome de quem escreveu e a fonte, no tamanho que a crítica exige.",
+            "expected": "limite",
+            "cartao": ["KIT-ARR-RF-4-2-c03", "KIT-ARR-RF-4-2-c11"],
+            "why": "A citação pede autor e origem, e a extensão tem de se justificar pela finalidade."
+          },
+          {
+            "id": "sessao",
+            "label": "Fala em sessão com acesso do público, reproduzida em periódico.",
+            "expected": "limite",
+            "cartao": "KIT-ARR-RF-4-2-c12",
+            "why": "Reproduzir em periódico discurso de reunião pública não ofende o direito."
+          }
+        ],
+        "caso": "Cinco materiais chegaram à revisão de um texto da Casa.",
+        "instrucao": "Classifique cada material: obra protegida, fora da proteção ou uso permitido."
+      }
+    },
+    {
+      "nodeId": "r2",
+      "title": "Direito autoral no registro parlamentar",
+      "objetivo": "Distinguir a publicação devida do discurso, o direito moral de integridade e o trabalho de quem só transcreve ou revisa.",
+      "exemplo": {
+        "caso": "O Diário publica a íntegra de um discurso de sessão aberta, por dever do regimento.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "diario",
+              "label": "Publicação devida",
+              "curto": "Pelo regimento",
+              "desc": "O Diário publica o discurso de reunião pública por dever regimental, sem ofensa."
+            },
+            {
+              "value": "moral",
+              "label": "Direito moral",
+              "curto": "Não cede",
+              "desc": "A integridade da obra é direito moral, inalienável e irrenunciável."
+            },
+            {
+              "value": "apoio",
+              "label": "Apoio sem autoria",
+              "curto": "Não cria",
+              "desc": "Transcrever ou revisar não gera autoria nem faz coautor."
+            }
+          ],
+          "itens": [
+            {
+              "id": "diario",
+              "label": "Íntegra da fala de sessão aberta no periódico oficial.",
+              "expected": "diario",
+              "cartao": "KIT-ARR-RF-4-2-c05",
+              "why": "A reprodução do discurso de reunião pública não ofende, e o Diário publica por dever."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Ver o que foi feito com a fala",
+            "acao": "Identifique se houve publicação, mudança ou só apoio.",
+            "resposta": {},
+            "efeito": "Houve publicação da íntegra, sem mudança do sentido.",
+            "porque": "O tipo de ato decide se há ofensa, direito moral ou ausência de autoria."
+          },
+          {
+            "titulo": "Enquadrar a publicação",
+            "acao": "Marque a ficha como publicação devida.",
+            "resposta": { "diario": "diario" },
+            "efeito": "A ficha fica em publicação devida.",
+            "porque": "O art. 46, I, b, e o dever regimental sustentam o Diário."
+          }
+        ],
+        "resumo": "Publicar o discurso não ofende; deformá-lo fere o direito moral; transcrever não cria autor."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "diario",
+            "label": "Publicação devida",
+            "curto": "Pelo regimento",
+            "desc": "O Diário publica o discurso de reunião pública por dever regimental, sem ofensa."
+          },
+          {
+            "value": "moral",
+            "label": "Direito moral",
+            "curto": "Não cede",
+            "desc": "A integridade da obra é direito moral, inalienável e irrenunciável."
+          },
+          {
+            "value": "apoio",
+            "label": "Apoio sem autoria",
+            "curto": "Não cria",
+            "desc": "Transcrever ou revisar não gera autoria nem faz coautor."
+          }
+        ],
+        "itens": [
+          {
+            "id": "integra",
+            "label": "O periódico da Casa publica a fala inteira da sessão aberta, por obrigação interna.",
+            "expected": "diario",
+            "cartao": "KIT-ARR-RF-4-2-c05",
+            "why": "O Diário publica por dever regimental. Discurso de reunião pública pode ser reproduzido."
+          },
+          {
+            "id": "sentido",
+            "label": "A equipe troca o sentido da fala para deixá-la mais forte.",
+            "expected": "moral",
+            "cartao": "KIT-ARR-RF-4-2-c05",
+            "why": "Distorcer a fala fere a integridade da obra, direito moral do art. 27."
+          },
+          {
+            "id": "cessao",
+            "label": "Um contrato transfere a oposição a mudanças que mutilam a fala.",
+            "expected": "moral",
+            "cartao": "KIT-ARR-RF-4-2-c05",
+            "why": "Os direitos morais são inalienáveis e irrenunciáveis. O art. 27 não admite essa cessão."
+          },
+          {
+            "id": "digita",
+            "label": "A pessoa só digita o que foi dito, sem acrescentar criação própria.",
+            "expected": "apoio",
+            "cartao": "KIT-ARR-RF-4-2-c05",
+            "why": "Transcrever a fala de outro não gera autoria: não há criação."
+          },
+          {
+            "id": "revisao",
+            "label": "A revisão dá acabamento ao texto dito por outra pessoa.",
+            "expected": "apoio",
+            "cartao": "KIT-ARR-RF-4-2-c05",
+            "why": "Revisar e dar redação final é auxílio. O art. 15, § 1º, não faz coautor."
+          }
+        ],
+        "caso": "Cinco anotações descrevem o tratamento de discursos na Casa.",
+        "instrucao": "Classifique cada anotação: publicação devida, direito moral ou apoio sem autoria."
+      }
+    },
+    {
+      "nodeId": "r3",
+      "title": "Autoria do conteúdo gerado por IA",
+      "objetivo": "Aplicar o art. 11: o sistema não é pessoa, há autor humano quando a pessoa faz escolhas criativas, e o texto pronto da máquina tem proteção duvidosa.",
+      "exemplo": {
+        "caso": "A minuta sai nomeando o sistema como autor.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "maquina",
+              "label": "Sem autor máquina",
+              "curto": "Não pessoa",
+              "desc": "O sistema não é pessoa física criadora, e a lei não lhe atribui autoria."
+            },
+            {
+              "value": "humano",
+              "label": "Autor humano",
+              "curto": "Escolheu",
+              "desc": "A pessoa usa a ferramenta como instrumento e faz escolhas criativas próprias."
+            },
+            {
+              "value": "duvida",
+              "label": "Proteção duvidosa",
+              "curto": "Texto pronto",
+              "desc": "Texto que sai fechado, sem contribuição criativa humana: o quadro descreve debate, não lei."
+            }
+          ],
+          "itens": [
+            {
+              "id": "nome",
+              "label": "A minuta indica o sistema como autor.",
+              "expected": "maquina",
+              "cartao": "KIT-ARR-RF-4-2-c06",
+              "why": "Falta ao sistema ser pessoa física criadora, requisito do art. 11."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Ver quem é apontado como autor",
+            "acao": "Leia a minuta e identifique o nome lançado como autor.",
+            "resposta": {},
+            "efeito": "O nome é o do sistema.",
+            "porque": "O art. 11 exige pessoa física criadora."
+          },
+          {
+            "titulo": "Recusar a autoria da máquina",
+            "acao": "Marque a ficha como sem autor máquina.",
+            "resposta": { "nome": "maquina" },
+            "efeito": "A ficha fica em sem autor máquina.",
+            "porque": "A Lei nº 9.610/1998 não atribui autoria ao sistema."
+          }
+        ],
+        "resumo": "Autor é pessoa física. Ferramenta como instrumento não apaga o autor humano; texto pronto da máquina não vira regra da lei."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "maquina",
+            "label": "Sem autor máquina",
+            "curto": "Não pessoa",
+            "desc": "O sistema não é pessoa física criadora, e a lei não lhe atribui autoria."
+          },
+          {
+            "value": "humano",
+            "label": "Autor humano",
+            "curto": "Escolheu",
+            "desc": "A pessoa usa a ferramenta como instrumento e faz escolhas criativas próprias."
+          },
+          {
+            "value": "duvida",
+            "label": "Proteção duvidosa",
+            "curto": "Texto pronto",
+            "desc": "Texto que sai fechado, sem contribuição criativa humana: o quadro descreve debate, não lei."
+          }
+        ],
+        "itens": [
+          {
+            "id": "sistema",
+            "label": "O sistema aparece como autor da minuta.",
+            "expected": "maquina",
+            "cartao": "KIT-ARR-RF-4-2-c06",
+            "why": "O sistema não é pessoa. O art. 11 não se completa, e a lei não tem regra que o faça autor."
+          },
+          {
+            "id": "fornecedor",
+            "label": "O fornecedor do modelo é lançado como autor por ter treinado a ferramenta.",
+            "expected": "maquina",
+            "cartao": "KIT-ARR-RF-4-2-c06",
+            "why": "Nenhuma regra atribui a autoria ao fornecedor nem a quem digitou o comando."
+          },
+          {
+            "id": "servidora",
+            "label": "A servidora seleciona, reescreve e organiza com critérios próprios.",
+            "expected": "humano",
+            "cartao": "KIT-ARR-RF-4-2-c06",
+            "why": "Na leitura mais aceita, escolhas criativas próprias mantêm autor humano. A ferramenta é instrumento."
+          },
+          {
+            "id": "fechado",
+            "label": "O texto sai fechado da ferramenta e ninguém seleciona nem reescreve.",
+            "expected": "duvida",
+            "cartao": "KIT-ARR-RF-4-2-c06",
+            "why": "Sem contribuição criativa humana, a proteção é duvidosa. O quadro descreve o debate, não uma regra da lei."
+          }
+        ],
+        "caso": "Quatro minutas disputam quem seria o autor do texto.",
+        "instrucao": "Classifique cada minuta: sem autor máquina, autor humano ou proteção duvidosa."
+      }
+    },
+    {
+      "nodeId": "r4",
+      "title": "Entrada e saída dos modelos",
+      "objetivo": "Separar o projeto que ainda não é lei, a saída que precisa ser conferida e o treino com obras protegidas, que segue em debate.",
+      "exemplo": {
+        "caso": "A ficha do PL nº 2.338/2023 está em Aguardando Parecer na Câmara.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "projeto",
+              "label": "Ainda não é lei",
+              "curto": "Não vigente",
+              "desc": "O PL nº 2.338/2023 tramita. Projeto não é direito vigente."
+            },
+            {
+              "value": "copia",
+              "label": "Reprodução a checar",
+              "curto": "Cópia cheia",
+              "desc": "Saída que reproduz obra protegida por completo exige autorização ou hipótese legal."
+            },
+            {
+              "value": "credito",
+              "label": "Citação conferida",
+              "curto": "Com crédito",
+              "desc": "Trecho curto, com autor e origem, na medida da crítica."
+            },
+            {
+              "value": "treino",
+              "label": "Treino em aberto",
+              "curto": "Sem lei ainda",
+              "desc": "Autorização e pagamento pelo uso de obras no treino seguem em discussão."
+            }
+          ],
+          "itens": [
+            {
+              "id": "pl",
+              "label": "Ficha do marco da IA em Aguardando Parecer.",
+              "expected": "projeto",
+              "cartao": "KIT-ARR-RF-4-2-c13",
+              "why": "O PL foi aprovado no Senado e aguarda parecer na Câmara. Não é lei."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Ler a situação da ficha",
+            "acao": "Veja se o texto já é norma ou ainda tramita.",
+            "resposta": {},
+            "efeito": "A ficha diz Aguardando Parecer.",
+            "porque": "A situação da tramitação diz se a regra já vale."
+          },
+          {
+            "titulo": "Marcar como projeto",
+            "acao": "Classifique a ficha como ainda não lei.",
+            "resposta": { "pl": "projeto" },
+            "efeito": "A ficha fica em ainda não é lei.",
+            "porque": "Projeto de lei não se aplica como direito vigente."
+          }
+        ],
+        "resumo": "O marco da IA ainda tramita. Na saída, reprodução integral pede autorização; citação curta pede crédito. O treino com obras protegidas não tem lei fechada."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "projeto",
+            "label": "Ainda não é lei",
+            "curto": "Não vigente",
+            "desc": "O PL nº 2.338/2023 tramita. Projeto não é direito vigente."
+          },
+          {
+            "value": "copia",
+            "label": "Reprodução a checar",
+            "curto": "Cópia cheia",
+            "desc": "Saída que reproduz obra protegida por completo exige autorização ou hipótese legal."
+          },
+          {
+            "value": "credito",
+            "label": "Citação conferida",
+            "curto": "Com crédito",
+            "desc": "Trecho curto, com autor e origem, na medida da crítica."
+          },
+          {
+            "value": "treino",
+            "label": "Treino em aberto",
+            "curto": "Sem lei ainda",
+            "desc": "Autorização e pagamento pelo uso de obras no treino seguem em discussão."
+          }
+        ],
+        "itens": [
+          {
+            "id": "ficha",
+            "label": "A ficha do PL nº 2.338/2023 indica Aguardando Parecer.",
+            "expected": "projeto",
+            "cartao": "KIT-ARR-RF-4-2-c13",
+            "why": "Em 10/10/2026 a situação era Aguardando Parecer. Projeto não é direito vigente."
+          },
+          {
+            "id": "obra",
+            "label": "A nota reproduz por completo uma obra protegida, sem checar se cabe.",
+            "expected": "copia",
+            "cartao": "KIT-ARR-RF-4-2-c13",
+            "why": "Antes de publicar a reprodução integral, cabe autorização prévia ou hipótese legal."
+          },
+          {
+            "id": "trechos",
+            "label": "Dois períodos alheios saem na nota com autor e origem, no tamanho da crítica.",
+            "expected": "credito",
+            "cartao": "KIT-ARR-RF-4-2-c13",
+            "why": "Citação com autor e origem, na extensão da crítica, cabe no art. 46, III. A saída ainda se confere."
+          },
+          {
+            "id": "livros",
+            "label": "Livros protegidos entram no ajuste do modelo, e o pagamento ao titular segue em discussão no Congresso.",
+            "expected": "treino",
+            "cartao": "KIT-ARR-RF-4-2-c13",
+            "why": "Autorização e remuneração do treino estão em debate. O PL nº 2.338/2023 não é lei."
+          }
+        ],
+        "caso": "Quatro registros misturam tramitação, saída do modelo e material de treino.",
+        "instrucao": "Classifique cada registro: projeto, reprodução a checar, citação conferida ou treino em aberto."
+      }
+    },
+    {
+      "nodeId": "r5",
+      "title": "Indicar uso de IA em peças de comunicação",
+      "objetivo": "Definir a indicação de uso de IA pela intervenção efetiva na peça e pelo local da informação.",
+      "exemplo": {
+        "caso": "Uma entrevista gravada foi transcrita com apoio de IA. Nenhuma fala, imagem ou locução foi gerada para a peça.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "geral",
+              "label": "Informação geral",
+              "curto": "Geral",
+              "desc": "IA como apoio acessório, sem gerar o conteúdo."
+            },
+            {
+              "value": "integral",
+              "label": "Geração integral",
+              "curto": "Integral",
+              "desc": "Peça inteiramente gerada, com apenas supervisão humana."
+            }
+          ],
+          "itens": [
+            {
+              "id": "entrevista",
+              "label": "Transcrição da entrevista gravada",
+              "expected": "geral",
+              "cartao": "KIT-ARR-RF-4-2-c15",
+              "why": "A transcrição é acessória. O art. 3º prevê informação geral no Manual e nos Termos do Portal."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Localizar o uso da ferramenta",
+            "acao": "Leia o registro de produção e identifique se a ferramenta gerou algum conteúdo da peça.",
+            "resposta": {},
+            "efeito": "O registro aponta o uso apenas na transcrição.",
+            "porque": "O tipo de participação da ferramenta orienta a regra de divulgação."
+          },
+          {
+            "titulo": "Definir onde informar",
+            "acao": "Coloque a ficha da entrevista em Informação geral.",
+            "resposta": { "entrevista": "geral" },
+            "efeito": "A indicação fica no Manual de Comunicação e nos Termos do Portal.",
+            "porque": "A Ordem de Serviço DIREX nº 1/2026 trata a transcrição meramente acessória no art. 3º."
+          }
+        ],
+        "resumo": "Compare a participação da ferramenta e a intervenção humana antes de escolher a indicação."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "geral",
+            "label": "Informação geral",
+            "curto": "Geral",
+            "desc": "IA como apoio acessório, sem gerar o conteúdo."
+          },
+          {
+            "value": "integral",
+            "label": "Geração integral",
+            "curto": "Integral",
+            "desc": "Peça inteiramente gerada, com apenas supervisão humana."
+          },
+          {
+            "value": "intervencao",
+            "label": "Geração com intervenção",
+            "curto": "Intervenção",
+            "desc": "A equipe modifica o conteúdo gerado."
+          },
+          {
+            "value": "parcial",
+            "label": "Parte audiovisual",
+            "curto": "Parte AV",
+            "desc": "A indicação acompanha a parte gerada ou aparece nos créditos ou na descrição, conforme o caso."
+          }
+        ],
+        "itens": [
+          {
+            "id": "ilustracao",
+            "label": "Ilustração de campanha interna feita pelo sistema. A equipe só supervisionou.",
+            "expected": "integral",
+            "cartao": "KIT-ARR-RF-4-2-c16",
+            "why": "A supervisão sem intervenção mantém a hipótese do art. 4º, I, a. A indicação da imagem é “Gerado por IA”."
+          },
+          {
+            "id": "boletim",
+            "label": "Notícia institucional sobre uma audiência produzida pelo sistema a partir de um prompt e reeditada pela equipe antes da publicação.",
+            "expected": "intervencao",
+            "cartao": "KIT-ARR-RF-4-2-c17",
+            "why": "A edição da notícia é intervenção sobre o conteúdo gerado. O art. 4º, II, a, prevê “Feito com suporte de IA”."
+          },
+          {
+            "id": "audio",
+            "label": "Em uma reportagem gravada, a ferramenta apenas reduziu o ruído do áudio original.",
+            "expected": "geral",
+            "cartao": "KIT-ARR-RF-4-2-c15",
+            "why": "O ajuste acessório do áudio se enquadra no art. 3º. A informação é geral."
+          },
+          {
+            "id": "trecho",
+            "label": "Vídeo gravado pela equipe, com uma cena curta artificial ainda reconhecível.",
+            "expected": "parcial",
+            "cartao": ["KIT-ARR-RF-4-2-c19", "KIT-ARR-RF-4-2-c18"],
+            "why": "Para trecho audiovisual gerado, o art. 4º, III, prevê informação nos créditos, na descrição ou marca d’água no trecho, conforme o caso. O gestor decide a identificação conforme o fluxo informado."
+          }
+        ],
+        "caso": "Chegaram quatro peças de comunicação institucional produzidas por fluxos diferentes.",
+        "instrucao": "Classifique cada peça pela participação da IA e confira a forma de indicar o uso."
+      },
+      "treinosExtras": [
+        {
+          "mecanica": "ordenar",
+          "caso": "O gestor recebeu uma peça inédita sobre a tramitação de um projeto. A equipe ainda precisa transformar o fluxo da produção em uma decisão de publicação.",
+          "instrucao": "Monte a ordem em que a informação sobre uso de IA chega à peça publicada.",
+          "etapas": [
+            {
+              "id": "registrar",
+              "label": "O produtor informa ao gestor como o texto saiu do prompt e quais trechos foram editados.",
+              "cartao": "KIT-ARR-RF-4-2-c18",
+              "why": "O fluxo informado sustenta a decisão do gestor, conforme o art. 4º, § 2º."
+            },
+            {
+              "id": "decidir",
+              "label": "O gestor decide qual identificação cabe com base no fluxo de produção.",
+              "cartao": "KIT-ARR-RF-4-2-c18",
+              "why": "A competência para decidir cabe ao gestor do veículo."
+            },
+            {
+              "id": "publicar",
+              "label": "A notícia é publicada com a indicação de suporte de IA.",
+              "cartao": "KIT-ARR-RF-4-2-c17",
+              "why": "A indicação do art. 4º, II, a, torna visível que houve intervenção humana."
+            }
+          ],
+          "ordemInicial": ["publicar", "registrar", "decidir"],
+          "ordemCorreta": ["registrar", "decidir", "publicar"]
+        }
+      ]
+    },
+    {
+      "nodeId": "r6",
+      "title": "Deveres de quem gera conteúdo",
+      "objetivo": "Separar o uso em que a pessoa confere, corrige e assume o texto do uso que fabrica, publica sem ler ou expõe dado reservado.",
+      "exemplo": {
+        "caso": "O servidor gera a minuta, confere contra o registro, corrige e assume o texto.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "devido",
+              "label": "Uso adequado",
+              "curto": "Adequado",
+              "desc": "Apoio da ferramenta com conferência, correção e responsabilidade de quem publica."
+            },
+            {
+              "value": "vedado",
+              "label": "Uso inadequado",
+              "curto": "Vedado",
+              "desc": "Publicar sem ler, fabricar fala, expor reserva ou copiar obra sem crédito."
+            }
+          ],
+          "itens": [
+            {
+              "id": "minuta",
+              "label": "Minuta conferida no registro, corrigida e assumida.",
+              "expected": "devido",
+              "cartao": "KIT-ARR-RF-4-2-c20",
+              "why": "É o uso da ferramenta como apoio, com decisão humana ao final."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Ver o que a pessoa fez depois da minuta",
+            "acao": "Procure conferência, correção e assunção do texto.",
+            "resposta": {},
+            "efeito": "Houve conferência, correção e assunção.",
+            "porque": "O dever não acaba quando a ferramenta devolve o texto."
+          },
+          {
+            "titulo": "Marcar o uso",
+            "acao": "Classifique a minuta como uso adequado.",
+            "resposta": { "minuta": "devido" },
+            "efeito": "A ficha fica em uso adequado.",
+            "porque": "Conferir, corrigir e assumir cumpre o dever de quem valida e publica."
+          }
+        ],
+        "resumo": "Quem valida responde pelo texto. Fluência, coerência com posições alheias e ferramenta externa não dispensam conferência, verdade e sigilo."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "devido",
+            "label": "Uso adequado",
+            "curto": "Adequado",
+            "desc": "Apoio da ferramenta com conferência, correção e responsabilidade de quem publica."
+          },
+          {
+            "value": "vedado",
+            "label": "Uso inadequado",
+            "curto": "Vedado",
+            "desc": "Publicar sem ler, fabricar fala, expor reserva ou copiar obra sem crédito."
+          }
+        ],
+        "itens": [
+          {
+            "id": "assume",
+            "label": "Gera a minuta, confere no registro, corrige e assume o texto.",
+            "expected": "devido",
+            "cartao": "KIT-ARR-RF-4-2-c20",
+            "why": "A ferramenta apoia. A decisão humana fecha o texto e quem publica responde por ele."
+          },
+          {
+            "id": "nota",
+            "label": "A nota ao leitor informa que houve apoio da ferramenta.",
+            "expected": "devido",
+            "cartao": "KIT-ARR-RF-4-2-c20",
+            "why": "Informar o apoio, quando isso importa a quem lê, cumpre o dever de transparência."
+          },
+          {
+            "id": "fluente",
+            "label": "Publica o resumo sem ler, porque a redação saiu fluente.",
+            "expected": "vedado",
+            "cartao": "KIT-ARR-RF-4-2-c20",
+            "why": "Falta conferência. Texto bem escrito não dispensa quem valida e publica."
+          },
+          {
+            "id": "audio",
+            "label": "Envia a ferramenta externa o áudio de uma reunião fechada.",
+            "expected": "vedado",
+            "cartao": "KIT-ARR-RF-4-2-c20",
+            "why": "Áudio reservado em ferramenta externa expõe informação que devia ficar protegida."
+          },
+          {
+            "id": "frase",
+            "label": "Publica, entre aspas, frase que o deputado nunca pronunciou.",
+            "expected": "vedado",
+            "cartao": "KIT-ARR-RF-4-2-c20",
+            "why": "É fabricação de fala. Combinar com as posições do deputado não torna verdadeiro o que ele não disse."
+          }
+        ],
+        "caso": "Cinco condutas de quem produziu texto com apoio de IA.",
+        "instrucao": "Classifique cada conduta como uso adequado ou uso inadequado."
+      }
+    },
+    {
+      "nodeId": "r7",
+      "title": "Riscos éticos e referências externas",
+      "objetivo": "Reconhecer a tríade FAT, a explicabilidade, a falsa autoridade do texto fluente e as normas de fora da Câmara.",
+      "exemplo": {
+        "caso": "O material nomeia equidade, responsabilização e transparência como a tríade clássica.",
+        "modelo": {
+          "mecanica": "classificar",
+          "categorias": [
+            {
+              "value": "fat",
+              "label": "Matriz FAT",
+              "curto": "F-A-T",
+              "desc": "Fairness, accountability e transparency: equidade, responsabilização e transparência."
+            },
+            {
+              "value": "explica",
+              "label": "Explicabilidade",
+              "curto": "O caminho",
+              "desc": "Conseguir explicar como o sistema chegou ao resultado."
+            },
+            {
+              "value": "fluencia",
+              "label": "Falsa autoridade",
+              "curto": "Só fluente",
+              "desc": "Texto bem escrito não prova o fato. É a raiz da alucinação aceita."
+            },
+            {
+              "value": "fora",
+              "label": "Norma externa",
+              "curto": "Fora da Casa",
+              "desc": "UNESCO, OCDE, EBIA, CNJ ou TSE: princípio de fora da Câmara."
+            }
+          ],
+          "itens": [
+            {
+              "id": "triade",
+              "label": "Equidade, responsabilização e transparência como tríade.",
+              "expected": "fat",
+              "cartao": "KIT-ARR-RF-4-2-c09",
+              "why": "É a matriz FAT da ética algorítmica."
+            }
+          ]
+        },
+        "passos": [
+          {
+            "titulo": "Ler os três nomes",
+            "acao": "Veja se o trio é a tríade ou outro conceito.",
+            "resposta": {},
+            "efeito": "Os três nomes são equidade, responsabilização e transparência.",
+            "porque": "O trio tem nome próprio na ética algorítmica."
+          },
+          {
+            "titulo": "Marcar a tríade",
+            "acao": "Classifique a ficha como matriz FAT.",
+            "resposta": { "triade": "fat" },
+            "efeito": "A ficha fica na matriz FAT.",
+            "porque": "Fairness, accountability e transparency são essa tríade."
+          }
+        ],
+        "resumo": "FAT é a tríade. Explicabilidade diz como o sistema chegou lá. Fluência não prova. UNESCO e OCDE não são norma da Câmara."
+      },
+      "treino": {
+        "mecanica": "classificar",
+        "categorias": [
+          {
+            "value": "fat",
+            "label": "Matriz FAT",
+            "curto": "F-A-T",
+            "desc": "Fairness, accountability e transparency: equidade, responsabilização e transparência."
+          },
+          {
+            "value": "explica",
+            "label": "Explicabilidade",
+            "curto": "O caminho",
+            "desc": "Conseguir explicar como o sistema chegou ao resultado."
+          },
+          {
+            "value": "fluencia",
+            "label": "Falsa autoridade",
+            "curto": "Só fluente",
+            "desc": "Texto bem escrito não prova o fato. É a raiz da alucinação aceita."
+          },
+          {
+            "value": "fora",
+            "label": "Norma externa",
+            "curto": "Fora da Casa",
+            "desc": "UNESCO, OCDE, EBIA, CNJ ou TSE: princípio de fora da Câmara."
+          }
+        ],
+        "itens": [
+          {
+            "id": "triade",
+            "label": "Equidade, responsabilização e transparência tratadas como tríade.",
+            "expected": "fat",
+            "cartao": "KIT-ARR-RF-4-2-c09",
+            "why": "A matriz FAT reúne fairness, accountability e transparency."
+          },
+          {
+            "id": "chegada",
+            "label": "Conseguir mostrar como o sistema chegou ao resultado.",
+            "expected": "explica",
+            "cartao": "KIT-ARR-RF-4-2-c10",
+            "why": "Explicabilidade é explicar o caminho até o resultado. Transparência só diz que houve uso de IA."
+          },
+          {
+            "id": "fonte",
+            "label": "Texto bem escrito, sem fonte, aceito como se provasse o fato.",
+            "expected": "fluencia",
+            "cartao": "KIT-ARR-RF-4-2-c09",
+            "why": "A fluência não prova. Aceitar o texto bem escrito é a falsa autoridade, raiz da alucinação aceita."
+          },
+          {
+            "id": "unesco",
+            "label": "Recomendação de 2021 sobre ética da IA, externa ao regimento da Câmara.",
+            "expected": "fora",
+            "cartao": "KIT-ARR-RF-4-2-c09",
+            "why": "A Recomendação da UNESCO (2021) e os Princípios da OCDE estão fora das normas da Câmara."
+          }
+        ],
+        "caso": "Quatro fichas misturam tríade, conceito, risco e norma de fora.",
+        "instrucao": "Classifique cada ficha: matriz FAT, explicabilidade, falsa autoridade ou norma externa."
+      }
+    }
+  ]
+}

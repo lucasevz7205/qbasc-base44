@@ -139,5 +139,127 @@
     "origem": "inédito Claude",
     "dificuldade": 3,
     "dificuldadeCriterios": "E1=2;E2=3;E3=1"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c11",
+    "no": "r1.4",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Além de atribuir, qual limite se aplica ao tamanho de uma citação para crítica?",
+    "resposta": [
+      "A extensão deve ser justificada pela finalidade da crítica."
+    ],
+    "fonte": "Lei nº 9.610/1998, art. 46, III — https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c12",
+    "no": "r1.4",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Que característica da reunião é exigida pela exceção de reprodução de discursos em periódicos?",
+    "resposta": [
+      "A reunião em que o discurso foi pronunciado deve ser pública."
+    ],
+    "fonte": "Lei nº 9.610/1998, art. 46, I, b — https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c13",
+    "no": "r4.3",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Que providência vem antes de publicar uma saída de IA que reproduz integralmente uma obra protegida?",
+    "resposta": [
+      "Verificar autorização prévia ou uma hipótese legal aplicável à reprodução."
+    ],
+    "fonte": "Lei nº 9.610/1998, arts. 29, I, 33 e 46, III — https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c14",
+    "no": "r5.3",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Qual informação deve receber quem interage com um agente de IA da Câmara?",
+    "resposta": [
+      "Que está interagindo com um agente de IA."
+    ],
+    "fonte": "Portaria DG nº 227/2025, art. 12 — https://www2.camara.leg.br/legin/int/portar/2025/portaria-227-23-dezembro-2025-798596-publicacaooriginal-177616-cd-dg.html",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c15",
+    "no": "r5.4.4",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Onde se informa o uso meramente acessório de IA na comunicação institucional da Câmara?",
+    "resposta": [
+      "No Manual de Comunicação e nos Termos de Uso do Portal Institucional."
+    ],
+    "fonte": "Ordem de Serviço DIREX nº 1/2026, art. 3º — https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c16",
+    "no": "r5.4.4",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Qual indicação recebe a imagem institucional inteiramente gerada por IA com apenas supervisão humana?",
+    "resposta": [
+      "Gerado por IA."
+    ],
+    "fonte": "Ordem de Serviço DIREX nº 1/2026, art. 4º, I, a — https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c17",
+    "no": "r5.4.4",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Qual indicação recebe a notícia institucional gerada a partir de prompt e depois editada por pessoa?",
+    "resposta": [
+      "Feito com suporte de IA."
+    ],
+    "fonte": "Ordem de Serviço DIREX nº 1/2026, art. 4º, II, a — https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c18",
+    "no": "r5.4.4",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Quem decide sobre a identificação do uso de IA e com base em que informação?",
+    "resposta": [
+      "O gestor do veículo, com base no fluxo informado pelo responsável pela produção."
+    ],
+    "fonte": "Ordem de Serviço DIREX nº 1/2026, art. 4º, § 2º — https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c19",
+    "no": "r5.4.4",
+    "tema": "Direitos autorais e transparência no uso de IA",
+    "pergunta": "Em que lugares pode aparecer a indicação de partes audiovisuais geradas por IA na comunicação institucional?",
+    "resposta": [
+      "Nos créditos, na descrição ou em marca d’água no trecho, conforme o caso."
+    ],
+    "fonte": "Ordem de Serviço DIREX nº 1/2026, art. 4º, III — https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html",
+    "fonteVerificada": true,
+    "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c20",
+    "no": "r6.4",
+    "tema": "Deveres de quem gera conteúdo",
+    "pergunta": "Atribuir a um deputado uma frase de efeito que ele nunca pronunciou, só porque combina com as posições dele, é uso adequado da IA?",
+    "resposta": [
+      "Não. É fabricação de fala, ainda que a frase combine com as posições dele."
+    ],
+    "explicacao": "Coerência não é veracidade: frase que o deputado não disse é fala fabricada.",
+    "fonte": "Mapa RF 4.2, nó r6.4 (Casos inadequados); Etapa 23 · 4.2.4, p. 301-302, 309-310",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2"
   }
 ]

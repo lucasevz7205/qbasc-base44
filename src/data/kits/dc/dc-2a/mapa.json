@@ -1,0 +1,444 @@
+{
+ "topico": "dc-2a",
+ "materia": "Direito Constitucional",
+ "centro": "Princípios fundamentais (CF, arts. 1º a 4º)",
+ "x": {
+  "e": "Princípios fundamentais são as escolhas políticas fundamentais do constituinte originário, reunidas no Título I da CF (arts. 1º a 4º). O art. 1º traz a forma de Estado (federação), a forma de governo (república), o regime (Estado Democrático de Direito) e os cinco fundamentos; o art. 2º, a separação de Poderes; o art. 3º, os objetivos fundamentais; o art. 4º, os princípios das relações internacionais. Os quatro artigos são, todos, espécies de princípio fundamental.",
+  "ex": "Cebraspe 2025 (Aracaju): dignidade da pessoa humana (art. 1º), cooperação entre os povos (art. 4º) e sociedade livre, justa e solidária (art. 3º) são todos princípios fundamentais.",
+  "trap": "Trocar os róis: apresentar princípio das relações internacionais como fundamento, ou fundamento como objetivo.",
+  "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 149-195 e Resumo 2.2 (linhas 1948-2199); CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), arts. 1º a 4º; Edital camara.txt, linhas 1960-1963"
+ },
+ "status_revisao": "pendente",
+ "ramos": [
+  {
+   "id": "r1",
+   "cor": 1,
+   "t": "Regras, princípios e o Título I",
+   "n": "princípios fundamentais = princípios político-constitucionais",
+   "x": {
+    "e": "Normas constitucionais são regras ou princípios. Entre os princípios, Canotilho separa os político-constitucionais, que são as decisões políticas fundamentais (os princípios fundamentais do Título I), dos jurídico-constitucionais, dispersos pelo texto. O Título I tem quatro artigos, cada um com um tipo de princípio fundamental, e reunir esses princípios num título próprio, logo na abertura, foi a novidade de 1988.",
+    "trap": "Dizer que os princípios fundamentais são criação de 1988.",
+    "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 60-195; material/reta-final-texto/07-DC-etapas-01-22.txt, linhas 439-443"
+   },
+   "f": [
+    {
+     "id": "r1.1",
+     "t": "Regras × princípios",
+     "n": "tudo ou nada × ponderação",
+     "x": {
+      "e": "Regras são concretas e definem condutas: seguem a lógica do “tudo ou nada”, ou seja, ou se cumprem inteiramente ou se descumprem; no conflito entre regras, uma suprime a outra. Princípios são abstratos, dão diretrizes e admitem cumprimento parcial; na colisão entre princípios o conflito é só aparente e se resolve por juízo de ponderação, sem que um exclua o outro.",
+      "ex": "A livre manifestação do pensamento (art. 5º, IV) encontra limite na proteção à vida privada (art. 5º, X).",
+      "trap": "Aplicar a ponderação ao conflito entre regras, ou o tudo ou nada à colisão de princípios.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 67-99; Resumo, item 1"
+     }
+    },
+    {
+     "id": "r1.2",
+     "t": "Político × jurídico-constitucionais",
+     "n": "Canotilho: decisões políticas × princípios gerais dispersos",
+     "x": {
+      "e": "Princípios político-constitucionais são as decisões políticas fundamentais que conformam a Constituição; são os chamados princípios fundamentais (ex.: separação de Poderes, indissolubilidade do vínculo federativo, pluralismo político, dignidade da pessoa humana). Princípios jurídico-constitucionais são princípios gerais da ordem jurídica, espalhados pelo texto e em regra derivados dos primeiros (ex.: devido processo legal, juiz natural, legalidade).",
+      "trap": "Pôr o juiz natural ou o devido processo legal entre os político-constitucionais.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 104-145; Resumo, item 2"
+     }
+    },
+    {
+     "id": "r1.3",
+     "t": "Arts. 1º a 4º: todos princípios fundamentais",
+     "n": "fundamento, objetivo e princípio internacional são espécies",
+     "x": {
+      "e": "Cada artigo do Título I traz uma espécie de princípio fundamental: fundamentos (art. 1º), separação de Poderes (art. 2º), objetivos fundamentais (art. 3º) e princípios das relações internacionais (art. 4º). Por isso, chamar de princípio fundamental um fundamento, um objetivo ou um princípio das relações internacionais está correto.",
+      "ex": "“Igualdade entre os Estados” (art. 4º, V) é princípio fundamental.",
+      "trap": "Negar o rótulo de princípio fundamental a um objetivo ou a um princípio das relações internacionais.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 164-195; Resumo, item 3"
+     }
+    },
+    {
+     "id": "r1.4",
+     "t": "Não são novidade de 1988",
+     "n": "a novidade foi o título próprio na abertura",
+     "x": {
+      "e": "Constituições anteriores já tinham normas de estrutura principiológica, como república, federação e separação de Poderes. O que a CF/88 fez foi reunir os princípios fundamentais num título próprio, logo na abertura do texto, e dar-lhes força normativa plena.",
+      "trap": "Afirmar que as Constituições anteriores não tinham dispositivos principiológicos.",
+      "src": "material/reta-final-texto/07-DC-etapas-01-22.txt, linhas 439-443 e 1121-1123"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "cor": 2,
+   "t": "Estado, governo e regime (art. 1º)",
+   "n": "federação, república, Estado Democrático de Direito",
+   "x": {
+    "e": "O caput do art. 1º fixa três escolhas: a forma de Estado (federação, pela união indissolúvel de Estados, Municípios e DF), a forma de governo (república) e o regime político (democracia, no Estado Democrático de Direito). O parágrafo único completa o regime: todo o poder emana do povo, exercido por representantes eleitos ou diretamente.",
+    "trap": "Confundir forma de Estado (federação) com forma de governo (república) ou com regime (democracia).",
+    "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 646-895; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 1º, caput e parágrafo único"
+   },
+   "f": [
+    {
+     "id": "r2.1",
+     "t": "Federação: união indissolúvel",
+     "n": "sem secessão; só a RFB é soberana",
+     "x": {
+      "e": "Federação é a forma de Estado em que o poder está territorialmente descentralizado entre entes autônomos (União, Estados, DF e Municípios). O vínculo é indissolúvel: não há direito de secessão (separação de um ente), e a forma federativa é cláusula pétrea (art. 60, § 4º, I). Os entes têm só autonomia; soberania tem apenas a República Federativa do Brasil, que a União representa no plano internacional. Em 1988 os Municípios passaram, pela primeira vez, a ser entes federativos (federalismo de terceiro grau). A federação brasileira nasceu por segregação, em movimento centrífugo: um Estado unitário que se desmembrou, ao contrário da agregação (centrípeta) dos EUA.",
+      "trap": "Admitir secessão por plebiscito; atribuir soberania à União ou aos Estados.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 656-765; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 1º, caput"
+     },
+     "f": [
+      {
+       "id": "r2.1.1",
+       "t": "Sem direito de secessão"
+      },
+      {
+       "id": "r2.1.2",
+       "t": "Entes autônomos; só a RFB soberana"
+      },
+      {
+       "id": "r2.1.3",
+       "t": "Município: ente federativo desde 1988"
+      },
+      {
+       "id": "r2.1.4",
+       "t": "Formação por segregação (centrífuga)"
+      }
+     ]
+    },
+    {
+     "id": "r2.2",
+     "t": "República",
+     "n": "eletiva, representativa, transitória e responsável",
+     "x": {
+      "e": "Forma de governo é o modo como se institui o poder e como se relacionam governantes e governados: monarquia ou república. O Brasil adota a república, marcada pelo caráter eletivo, representativo e transitório dos detentores do poder e pela responsabilidade dos governantes, com base na igualdade formal das pessoas. A transitoriedade aparece, por exemplo, na proteção do voto periódico como cláusula pétrea.",
+      "trap": "Atribuir à república o “governo pelo povo”, ideia própria do princípio democrático; a república é governo para o povo.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 775-811 e 1038-1110"
+     }
+    },
+    {
+     "id": "r2.3",
+     "t": "Regime: Estado Democrático de Direito",
+     "n": "conceito novo, não mera soma",
+     "x": {
+      "e": "Estado de Direito é o que limita os poderes estatais. O Estado Democrático de Direito não é mera reunião do Estado de Direito com o Estado Democrático: traz conceito novo, mais abrangente, de sociedade pluralista em que todos se submetem às leis criadas pelo povo por meio de representantes, com igualdade material. O Brasil é uma democracia semidireta ou participativa.",
+      "trap": "Tratar o Estado Democrático de Direito como simples soma dos dois modelos.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 815-895"
+     }
+    },
+    {
+     "id": "r2.4",
+     "t": "Todo o poder emana do povo",
+     "n": "por representantes eleitos ou diretamente",
+     "x": {
+      "e": "O parágrafo único do art. 1º consagra a soberania popular: o povo exerce o poder por representantes eleitos ou diretamente, nos termos da Constituição. Daí a democracia semidireta: a regra é a representação, e a decisão direta ocorre nos casos previstos na CF. Os instrumentos de participação direta (plebiscito, referendo, iniciativa popular) são detalhados no kit dc-2e.",
+      "trap": "Dizer que não há exercício direto do poder, ou que a decisão direta é a regra.",
+      "src": "CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 1º, parágrafo único; material/texto/D Const/2. Princípios Fundamentais.txt, linhas 879-895; material/texto/D Const/3. Aula 03 - Princípios Fundamentais.txt, linhas 5196-5200"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "cor": 3,
+   "t": "Fundamentos (art. 1º, I a V)",
+   "n": "SOCIDIVAPLU",
+   "x": {
+    "e": "Os fundamentos são os pilares do ordenamento: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político (sigla SOCIDIVAPLU). Estão nos incisos do art. 1º e não se confundem com os objetivos do art. 3º nem com os princípios do art. 4º.",
+    "trap": "Pôr no rol dos fundamentos um objetivo (desenvolvimento nacional) ou um princípio internacional (independência nacional).",
+    "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 200-495; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 1º, I a V"
+   },
+   "f": [
+    {
+     "id": "r3.1",
+     "t": "Soberania",
+     "n": "poder supremo (interno) e independente (externo)",
+     "x": {
+      "e": "Soberania é o atributo que impede a vontade do Estado de se subordinar a outro poder. É suprema na ordem interna (prevalece sobre grupos como família, escola e igreja) e independente no plano internacional (o Estado só se submete a regras com que consentiu). Liga-se à igualdade entre os Estados (art. 4º, V) e, em sentido democrático, à soberania popular.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 258-301"
+     }
+    },
+    {
+     "id": "r3.2",
+     "t": "Cidadania",
+     "n": "status de participar da vida política",
+     "x": {
+      "e": "Cidadania é o status do ser humano de ser cidadão e ter assegurada a participação na vida política do Estado. Como fundamento, exige que o Poder Público incentive a participação popular nas decisões políticas, e por isso se liga à democracia.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 305-317"
+     }
+    },
+    {
+     "id": "r3.3",
+     "t": "Dignidade da pessoa humana",
+     "n": "valor-fonte; aplicável sem regulamentação",
+     "x": {
+      "e": "É o valor-fonte do ordenamento e a base de todos os direitos fundamentais: põe o ser humano como fim em si mesmo. Tem elevada densidade normativa, serve por si só, sem regulamentação, de fundamento de decisão judicial, invalida normas contrárias (eficácia negativa) e obriga o Poder Público a agir. Com base nela o STF: reconheceu a união homoafetiva como entidade familiar, ao lado do direito à busca da felicidade; admitiu a pesquisa com células-tronco de embriões de fertilização in vitro não utilizados no procedimento; e vedou a submissão compulsória do pai ao exame de DNA na investigação de paternidade.",
+      "trap": "Exigir lei regulamentadora para aplicar a dignidade, ou dizer que ela autoriza o DNA compulsório.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 321-419"
+     },
+     "f": [
+      {
+       "id": "r3.3.1",
+       "t": "União homoafetiva: entidade familiar"
+      },
+      {
+       "id": "r3.3.2",
+       "t": "DNA compulsório do pai: vedado"
+      },
+      {
+       "id": "r3.3.3",
+       "t": "Células-tronco embrionárias: pesquisa admitida"
+      }
+     ]
+    },
+    {
+     "id": "r3.4",
+     "t": "Valores sociais do trabalho e da livre iniciativa",
+     "n": "Estado capitalista; livre iniciativa não afasta regulação",
+     "x": {
+      "e": "O fundamento mostra que o Estado é capitalista e que o trabalho tem valor social, ideia repetida no art. 170 (ordem econômica fundada na valorização do trabalho e na livre iniciativa). Para o STF, a livre iniciativa não pode ser invocada para afastar regras de regulamentação do mercado e de defesa do consumidor.",
+      "ex": "Norma de agência reguladora que restringe a distribuição de petróleo não afronta a livre iniciativa.",
+      "trap": "Usar a livre iniciativa para invalidar regulação de mercado.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 428-460"
+     }
+    },
+    {
+     "id": "r3.5",
+     "t": "Pluralismo político",
+     "n": "inclusão dos grupos; exclui discurso de ódio",
+     "x": {
+      "e": "O pluralismo político garante a inclusão dos diferentes grupos sociais no processo político e dá liberdade de convicção filosófica e política; seu corolário é a liberdade de criar partidos. Para o STF, a crítica jornalística se apoia nele. O pluralismo não ampara discursos de ódio, isto é, comunicação que inferioriza alguém por raça, gênero, nacionalidade, religião ou orientação sexual.",
+      "trap": "Restringir o pluralismo a preferências partidárias.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 465-495"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "cor": 4,
+   "t": "Separação de Poderes (art. 2º)",
+   "n": "independentes e harmônicos",
+   "x": {
+    "e": "O art. 2º diz que são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. A separação é técnica de limitação do poder: concentrado, ele tende ao abuso. A CF/88 adota uma separação flexível, temperada pelos freios e contrapesos.",
+    "trap": "Incluir o Ministério Público entre os Poderes, ou tratar a separação como rígida.",
+    "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1185-1296; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 2º"
+   },
+   "f": [
+    {
+     "id": "r4.1",
+     "t": "Origem e finalidade",
+     "n": "Aristóteles, Locke, Montesquieu",
+     "x": {
+      "e": "A separação de Poderes busca evitar arbitrariedades e o desrespeito aos direitos fundamentais. Suas origens remontam a Aristóteles (A Política), passam por Locke e chegam a Montesquieu, em O espírito das leis.",
+      "trap": "Atribuir a teoria a Maquiavel (O Príncipe).",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1186-1201"
+     }
+    },
+    {
+     "id": "r4.2",
+     "t": "Separação flexível de funções",
+     "n": "poder uno; funções típicas e atípicas",
+     "x": {
+      "e": "O poder político é uno e indivisível; separam-se as funções estatais (legislativa, executiva e judiciária). Na separação flexível, cada Poder exerce sua função típica e também funções atípicas: o Judiciário e o Legislativo administram seus servidores; o Executivo legisla ao editar medidas provisórias e leis delegadas.",
+      "trap": "Dizer que cada Poder está impedido de exercer função de outro.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1205-1225; Resumo, item 5"
+     }
+    },
+    {
+     "id": "r4.3",
+     "t": "Independência e harmonia",
+     "n": "limitadas por freios e contrapesos",
+     "x": {
+      "e": "Independência é ausência de subordinação ou hierarquia entre os Poderes; harmonia é colaboração e cooperação. A independência não é absoluta: o sistema de freios e contrapesos, de origem norte-americana, admite a interferência legítima de um Poder sobre outro nos limites da CF.",
+      "ex": "O Congresso fiscaliza os atos do Executivo (art. 49, X); o Judiciário controla a constitucionalidade das leis.",
+      "trap": "Ler a separação de forma rígida, como obstáculo à colaboração.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1229-1267"
+     }
+    },
+    {
+     "id": "r4.4",
+     "t": "Freios e contrapesos nos Estados",
+     "n": "Constituição Estadual não cria outros (ADI 3046)",
+     "x": {
+      "e": "Para o STF, os freios e contrapesos estão previstos na Constituição Federal, e a Constituição Estadual não pode criar outras formas de interferência de um Poder sobre o outro (ADI 3046); os mecanismos estaduais só valem se guardarem estreita similaridade com os federais (ADI 1.905-MC). É inconstitucional, por exemplo, exigir aprovação da Assembleia para atos de Secretários de Estado (ADI 676).",
+      "trap": "Admitir que a Constituição Estadual amplie os mecanismos de controle entre Poderes.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1272-1296; Resumo, item 5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "cor": 5,
+   "t": "Objetivos fundamentais (art. 3º)",
+   "n": "construir, garantir, erradicar, promover",
+   "x": {
+    "e": "Os objetivos fundamentais são as finalidades que o Estado deve perseguir. Começam todos por verbo no infinitivo: construir, garantir, erradicar (e reduzir) e promover. Essa marca ajuda a separá-los dos fundamentos do art. 1º e dos princípios do art. 4º.",
+    "trap": "Chamar de objetivo um fundamento (dignidade, valores sociais do trabalho) ou um princípio internacional (independência nacional).",
+    "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1301-1470; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 3º"
+   },
+   "f": [
+    {
+     "id": "r5.1",
+     "t": "Quatro verbos no infinitivo",
+     "n": "“Conga Erra Pro”",
+     "x": {
+      "e": "O art. 3º tem quatro incisos: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação. A sigla “Conga Erra Pro” guarda os verbos.",
+      "trap": "Trocar “desenvolvimento nacional” (objetivo) por “independência nacional” (princípio do art. 4º).",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1316-1361; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 3º, I a IV"
+     },
+     "f": [
+      {
+       "id": "r5.1.1",
+       "t": "Construir sociedade livre, justa e solidária"
+      },
+      {
+       "id": "r5.1.2",
+       "t": "Garantir o desenvolvimento nacional"
+      },
+      {
+       "id": "r5.1.3",
+       "t": "Erradicar pobreza; reduzir desigualdades"
+      },
+      {
+       "id": "r5.1.4",
+       "t": "Promover o bem de todos"
+      }
+     ]
+    },
+    {
+     "id": "r5.2",
+     "t": "Bem de todos: igualdade material",
+     "n": "ações afirmativas; ADI 5668",
+     "x": {
+      "e": "Promover o bem de todos, sem preconceitos, consagra a igualdade material: o Estado não se contenta com a igualdade perante a lei e deve reduzir disparidades econômicas e sociais. Exemplo são as ações afirmativas, como a reserva de vagas para egressos de escolas públicas. O STF (ADI 5668) incluiu nesse objetivo o combate às desigualdades de gênero e de orientação sexual. A igualdade do art. 5º é tratada no kit dc-2b.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1366-1470"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "cor": 6,
+   "t": "Relações internacionais (art. 4º)",
+   "n": "dez princípios e a integração latino-americana",
+   "x": {
+    "e": "O art. 4º lista dez princípios das relações internacionais: independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não-intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade e concessão de asilo político. O constituinte se inspirou na Carta da ONU (1945). O parágrafo único traz a busca da integração latino-americana.",
+    "trap": "Misturar esses princípios com fundamentos ou objetivos.",
+    "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1645-1783; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 4º"
+   },
+   "f": [
+    {
+     "id": "r6.1",
+     "t": "Independência e igualdade entre Estados",
+     "n": "respeito mútuo à soberania",
+     "x": {
+      "e": "Independência nacional é ter a soberania respeitada pelas outras nações; igualdade entre os Estados é sua contrapartida, o compromisso de que uns respeitem a soberania dos outros. Autodeterminação dos povos e não-intervenção completam a ideia: respeitar as decisões de cada povo sem intervir nelas.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1726-1756"
+     }
+    },
+    {
+     "id": "r6.2",
+     "t": "Paz e cooperação",
+     "n": "defesa da paz, solução pacífica, cooperação",
+     "x": {
+      "e": "Defesa da paz, solução pacífica dos conflitos e cooperação entre os povos para o progresso da humanidade refletem o anseio de paz da Carta da ONU após a II Guerra. Esses princípios não impedem o Brasil de participar de guerra externa: a CF prevê a declaração de guerra no caso de agressão estrangeira (art. 84, XIX).",
+      "trap": "Dizer que a defesa da paz obriga o Brasil à neutralidade em qualquer conflito.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1720-1732 e 4409-4412; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 84, XIX"
+     }
+    },
+    {
+     "id": "r6.3",
+     "t": "Direitos humanos e asilo",
+     "n": "prevalência dos DH; repúdio ao terrorismo e ao racismo; asilo",
+     "x": {
+      "e": "Inspirado na Carta da ONU, o constituinte elevou a princípios das relações internacionais a prevalência dos direitos humanos e o repúdio ao terrorismo e ao racismo. A concessão de asilo político também é princípio, mas é ato de soberania estatal, discricionário: o Brasil não está obrigado a concedê-lo.",
+      "trap": "Tratar o asilo como dever do Estado, ou o repúdio ao terrorismo como fundamento.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1760-1770 e 4226-4260"
+     }
+    },
+    {
+     "id": "r6.4",
+     "t": "Integração latino-americana",
+     "n": "América Latina, não América do Sul",
+     "x": {
+      "e": "Pelo parágrafo único do art. 4º, o Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações. O curso a descreve como objetivo a ser buscado nas relações internacionais.",
+      "trap": "Trocar América Latina por América do Sul ou por toda a América (comunidade “pan-americana”).",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1775-1783; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 4º, parágrafo único"
+     }
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "cor": 7,
+   "t": "Fundamento, objetivo ou princípio internacional?",
+   "n": "a banca troca os róis",
+   "x": {
+    "e": "A cobrança mais comum do Título I é trocar elementos entre os três róis: fundamentos (art. 1º), objetivos (art. 3º, sempre com verbo no infinitivo) e princípios das relações internacionais (art. 4º, voltados às relações com outros Estados). Pares que confundem: soberania (fundamento) × independência nacional (princípio internacional); desenvolvimento nacional (objetivo) × independência nacional; dignidade (fundamento) × promoção do bem de todos (objetivo).",
+    "trap": "Item com lista mista em que só um elemento é de outro rol.",
+    "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 591-641, 1475-1634 e 1712-1716"
+   },
+   "f": [
+    {
+     "id": "r7.1",
+     "t": "Fundamento apresentado como objetivo",
+     "n": "dignidade e valores sociais são fundamentos",
+     "x": {
+      "e": "Dignidade da pessoa humana, cidadania e valores sociais do trabalho e da livre iniciativa são fundamentos (art. 1º, II a IV), não objetivos. A pista é o verbo: todo objetivo do art. 3º começa por verbo no infinitivo, e nenhum fundamento começa assim.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1577-1629; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), art. 1º"
+     }
+    },
+    {
+     "id": "r7.2",
+     "t": "Objetivo × princípio internacional",
+     "n": "desenvolvimento nacional × independência nacional",
+     "x": {
+      "e": "Garantir o desenvolvimento nacional é objetivo fundamental (art. 3º, II). Independência nacional é princípio das relações internacionais (art. 4º, I). Os nomes parecidos são a armadilha.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 1520-1528; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), arts. 3º e 4º"
+     }
+    },
+    {
+     "id": "r7.3",
+     "t": "Princípio internacional apresentado como fundamento",
+     "n": "repúdio ao terrorismo e defesa da paz não são fundamentos",
+     "x": {
+      "e": "Repúdio ao terrorismo e ao racismo, defesa da paz e solução pacífica dos conflitos regem as relações internacionais (art. 4º); não estão entre os cinco fundamentos do art. 1º. A soberania é fundamento; a independência nacional, seu reflexo externo, é princípio do art. 4º.",
+      "src": "material/texto/D Const/2. Princípios Fundamentais.txt, linhas 634-636; CF/88, texto Planalto (material/CD - ARR/acervo-normas/cf88_texto_planalto_2026-11-26.txt), arts. 1º e 4º"
+     }
+    }
+   ]
+  }
+ ],
+ "ligacoes": [
+  [
+   "r3.1",
+   "r6.1",
+   "soberania e igualdade entre os Estados"
+  ],
+  [
+   "r2.1",
+   "r3.1",
+   "só a RFB é soberana"
+  ],
+  [
+   "r7.2",
+   "r5.1",
+   "desenvolvimento nacional é objetivo"
+  ],
+  [
+   "r7.3",
+   "r6.3",
+   "repúdio ao terrorismo é princípio internacional"
+  ],
+  [
+   "r2.4",
+   "r3.2",
+   "cidadania e soberania popular"
+  ],
+  [
+   "r1.3",
+   "r7.1",
+   "todos são princípios fundamentais; muda o rol"
+  ]
+ ]
+}

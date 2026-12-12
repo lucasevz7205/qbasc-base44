@@ -18,6 +18,8 @@ import NexoCp10Practice from './NexoCp10Practice';
 import NexoTi11Practice from './NexoTi11Practice';
 import NexoLg35Practice from './NexoLg35Practice';
 import NexoLg36Practice from './NexoLg36Practice';
+import NexoDaPoderesPractice from './NexoDaPoderesPractice';
+import NexoSegundaTiDcPractice from './NexoSegundaTiDcPractice';
 import NexoLg38Practice from './NexoLg38Practice';
 import NexoLg62Practice from './NexoLg62Practice';
 import NexoMassaPractice from './NexoMassaPractice';
@@ -294,9 +296,10 @@ export default function NexoControlledPilot({ accountId, recommend, renderers, s
       { 'rf-1': NexoRf1Practice, 'rf-1-5': NexoRf15Practice, 'rf-1-6': NexoRf16Practice, 'rf-1-7': NexoRf17Practice, 'rf-4-1': NexoRf41Bench, 'ti-7-1': NexoTi71Esteira, 'lg-3-4': NexoLg34Practice }[topicId] ?? NexoTi14Practice,
       { key: modelId, practice: revision.anatomyPractice, reference: decision.reference })
     : model && revision?.kitPractice ? React.createElement(
-      { 'cp-9': NexoCp9Practice, 'cp-10': NexoCp10Practice, 'ti-1-1': NexoTi11Practice, 'lg-3-5': NexoLg35Practice, 'lg-3-6': NexoLg36Practice, 'lg-3-7': NexoLg37Practice, 'lg-3-8': NexoLg38Practice, 'lg-6-2': NexoLg62Practice, 'pl-2-1': NexoPl21Practice, 'ti-1-3': NexoTi13Practice, 'rf-1-2': NexoRfNomesPractice }[topicId]
+      { 'ti-5-1': NexoSegundaTiDcPractice, 'dc-2a': NexoSegundaTiDcPractice, 'da-5-1': NexoDaPoderesPractice, 'da-5-2': NexoDaPoderesPractice,
+        'cp-9': NexoCp9Practice, 'cp-10': NexoCp10Practice, 'ti-1-1': NexoTi11Practice, 'lg-3-5': NexoLg35Practice, 'lg-3-6': NexoLg36Practice, 'lg-3-7': NexoLg37Practice, 'lg-3-8': NexoLg38Practice, 'lg-6-2': NexoLg62Practice, 'pl-2-1': NexoPl21Practice, 'ti-1-3': NexoTi13Practice, 'rf-1-2': NexoRfNomesPractice }[topicId]
         ?? (MASSA_TOPIC_IDS.has(topicId) ? NexoMassaPractice : undefined),
-      { key: modelId, practice: revision.kitPractice, reference: decision.reference })
+      { key: modelId, topicId, practice: revision.kitPractice, reference: decision.reference })
     : model && rotatingRevision && topicId === 'ti-6' ? <NexoTi6Bench key={modelId} nodeId={nodeId}
       revision={revision} reference={decision.reference} rotationKey={accountId + ':' + modelId} />
     : model && rotatingRevision && topicId === 'lg-2' ? <NexoLg2Visual key={modelId} nodeId={nodeId}

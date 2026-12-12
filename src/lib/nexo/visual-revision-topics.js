@@ -1,3 +1,4 @@
+import { MONDAY_KITS } from './monday-kits.js';
 import { MASSA_TOPIC_IDS } from './massa/index.js';
 
 export const LP2_TOPIC = 'lp-2';
@@ -40,6 +41,7 @@ const shortcuts = new Map([
   ['ti-6', mapped],
   ['lg-2', mapped],
   // Produção em massa (dez. 2026): todo kit ligado em massa/index.js ganha atalho sem mapa.
+  ...MONDAY_KITS.map(kit => [kit.topicId, contextual]),
   ...[...MASSA_TOPIC_IDS].map(topicId => [topicId, contextual]),
 ]);
 

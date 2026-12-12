@@ -119,6 +119,11 @@ import defCp8 from '../../../data/nexo-massa/cp-8.json' with { type: 'json' };
 import mapaCp8 from '../../../data/kits/cp/cp-8/mapa.json' with { type: 'json' };
 import cartoesCp8 from '../../../data/kits/cp/cp-8/cartoes.json' with { type: 'json' };
 
+// RF 4.2: uma prática por ramo direto (r1–r7), com o cenário de vídeo de r5 ligado a c18 e c19.
+import defRf42 from '../../../data/nexo-massa/rf-4-2.json' with { type: 'json' };
+import mapaRf42 from '../../../data/kits/rf/rf-4-2/mapa.json' with { type: 'json' };
+import cartoesRf42 from '../../../data/kits/rf/rf-4-2/cartoes.json' with { type: 'json' };
+
 export const MASSA_KITS = Object.freeze([
   montarKitMassa(defLg41, mapaLg41, cartoesLg41),
   montarKitMassa(defLg42, mapaLg42, cartoesLg42),
@@ -155,6 +160,7 @@ export const MASSA_KITS = Object.freeze([
   montarKitMassa(defDc6, mapaDc6, cartoesDc6),
   montarKitMassa(defCp7, mapaCp7, cartoesCp7),
   montarKitMassa(defCp8, mapaCp8, cartoesCp8),
+  montarKitMassa(defRf42, mapaRf42, cartoesRf42),
 ]);
 
 export const MASSA_TOPIC_IDS = new Set(MASSA_KITS.map(kit => kit.topicId));

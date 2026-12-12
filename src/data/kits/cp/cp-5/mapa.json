@@ -64,12 +64,12 @@
       {
        "id": "est-a04-r6.2.1",
        "t": "Maioria absoluta",
-       "n": "Metade dos votos mais um.",
+       "n": "Menor inteiro superior à metade dos votos válidos.",
        "x": {
-        "e": "A maioria absoluta consiste em metade dos votos dos eleitores mais um voto.",
-        "src": "Aula 04, p. 45",
-        "cit": "A maioria absoluta consiste em metade dos votos dos eleitores mais um voto",
-        "trap": "Não confundir maioria absoluta com maioria relativa (simples), em que basta o maior número de votos."
+        "e": "Em eleição majoritária que exige maioria absoluta, vence no primeiro turno quem obtém mais da metade dos votos válidos. O mínimo é o menor inteiro superior à metade. Votos em branco e nulos ficam fora do cálculo.",
+        "src": "CF, arts. 28 e 77, § 2º (https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm); Lei nº 9.504/1997, art. 2º (https://www.planalto.gov.br/ccivil_03/leis/l9504compilado.htm).",
+        "trap": "Não confundir maioria absoluta com maioria relativa (simples), em que basta o maior número de votos.",
+        "ex": "Com 100.001 votos válidos, a maioria absoluta começa em 50.001 votos."
        }
       },
       {
@@ -95,11 +95,10 @@
       {
        "id": "est-a04-r6.2.4",
        "t": "Turno único no Brasil",
-       "n": "Senador e prefeito em municípios com menos de 200.000 eleitores.",
+       "n": "Senador e prefeito em municípios com até 200.000 eleitores.",
        "x": {
-        "e": "No Brasil, o turno único ocorre nas eleições para Senador e para Prefeito em municípios com menos de 200.000 eleitores.",
-        "src": "Aula 04, p. 46",
-        "cit": "Isso ocorre nas eleições para Senador e nas eleições para Prefeito em municípios com menos de 200.000 eleitores"
+        "e": "No Brasil, há turno único para Senador e para Prefeito em municípios com até 200.000 eleitores. A regra que permite segundo turno para Prefeito vale onde o eleitorado supera 200.000.",
+        "src": "CF, arts. 29, II, e 46 (https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm); Lei nº 9.504/1997, art. 3º, § 2º (https://www.planalto.gov.br/ccivil_03/leis/l9504compilado.htm)."
        }
       },
       {

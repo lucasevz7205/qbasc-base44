@@ -1018,12 +1018,12 @@
     "id": "dc-1-c73",
     "no": "kit-dc-1-2026-12-08-r4.1.3",
     "tema": "Parte dogmática (arts. 1º a 250)",
-    "pergunta": "Quantos artigos tem a parte permanente da CF/88?",
+    "pergunta": "Qual é o último artigo numerado da parte permanente da CF/88?",
     "resposta": [
       "250"
     ],
-    "explicacao": "Parte dogmática: arts. 1º a 250.",
-    "fonte": "Apostila \"1. Constituição Federal de 1988- con\" (material/texto/D Const), l. 3995-3999; CF, art. 250",
+    "explicacao": "O corpo permanente termina no art. 250. Há dispositivos inseridos com letras e dispositivos revogados.",
+    "fonte": "CF/88, art. 250 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988).",
     "origem": "inédito Claude",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=1;E2=1;E3=1"
@@ -1031,13 +1031,13 @@
   {
     "id": "dc-1-c74",
     "no": "kit-dc-1-2026-12-08-r4.1.4",
-    "tema": "ADCT (arts. 1º a 138)",
-    "pergunta": "Até que artigo vai o ADCT no texto vigente?",
+    "tema": "ADCT: numeração própria e recorte do edital",
+    "pergunta": "Qual era o último artigo numerado do ADCT no recorte legislativo do edital do Cargo 11?",
     "resposta": [
       "138"
     ],
-    "explicacao": "A aula cita 98, número superado por emendas.",
-    "fonte": "CF, ADCT, art. 138",
+    "explicacao": "O art. 138 era o último na publicação do edital. A EC 142/2026 acrescentou os arts. 139 e 140 posteriormente.",
+    "fonte": "Edital nº 1, item 13.33 (https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf); EC 142/2026, arts. 1º, 4º e 6º (https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm).",
     "origem": "inédito Claude",
     "dificuldade": 1,
     "dificuldadeCriterios": "E1=2;E2=2;E3=1"
@@ -1277,13 +1277,13 @@
   {
     "id": "dc-1-c91",
     "no": "kit-dc-1-2026-12-08-r4.4.3",
-    "tema": "ADCT art. 138 incluído (EC 135/2024)",
-    "pergunta": "Que emenda incluiu o art. 138 do ADCT, hoje o último?",
+    "tema": "ADCT: art. 138 e artigos posteriores ao edital",
+    "pergunta": "Que emenda incluiu o art. 138 do ADCT?",
     "resposta": [
       "EC 135/2024"
     ],
-    "explicacao": "Nota de inclusão no próprio texto do art. 138 (confirmada no arquivo da CF).",
-    "fonte": "CF, ADCT, art. 138",
+    "explicacao": "A EC 135/2024 incluiu o art. 138. A EC 142/2026 acrescentou os arts. 139 e 140 após o edital.",
+    "fonte": "CF, ADCT, art. 138 (https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988). Edital nº 1, item 13.33 (https://cdn.cebraspe.org.br/concursos/CD_26_ANALISTA/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf); EC 142/2026, arts. 1º, 4º e 6º (https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm).",
     "origem": "inédito Claude",
     "dificuldade": 2,
     "dificuldadeCriterios": "E1=1;E2=3;E3=1"

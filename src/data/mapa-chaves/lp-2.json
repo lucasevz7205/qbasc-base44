@@ -1,0 +1,304 @@
+{
+  "topico": "lp-2",
+  "versao": "2026-12-11",
+  "nos": {
+    "0.0": {
+      "t": "Distinção: Tipos Textuais × Gêneros Textuais",
+      "prime": "plano estrutural-linguístico",
+      "chaves": [
+        "plano sociointeracional e comunicativo",
+        "critério de predominância"
+      ]
+    },
+    "0.0.0": {
+      "t": "Tipos textuais: traços internos e conjunto limitado",
+      "prime": "traços linguísticos predominantes",
+      "chaves": [
+        "finalidade discursiva",
+        "conjunto pequeno e fechado"
+      ]
+    },
+    "0.0.1": {
+      "t": "Gêneros textuais: função social e conjunto aberto",
+      "prime": "realização concreta",
+      "chaves": [
+        "conteúdo temático",
+        "estilo verbal",
+        "construção composicional",
+        "conjunto aberto e ilimitado"
+      ]
+    },
+    "0.0.2": {
+      "t": "Relação funcional: tipologia a serviço do gênero",
+      "prime": "ferramentas estruturais e linguísticas",
+      "chaves": [
+        "combina modos de organização tipológica",
+        "função social"
+      ]
+    },
+    "0.0.3": {
+      "t": "Heterogeneidade tipológica e tipo predominante",
+      "prime": "predominância ou prevalência",
+      "chaves": [
+        "mesclam sequências",
+        "finalidade comunicativa principal"
+      ]
+    },
+    "0.1": {
+      "t": "Tipologia Narrativa e Seus Elementos",
+      "prime": "contar uma história",
+      "chaves": [
+        "mudança de estado",
+        "progressão temporal",
+        "anterioridade e posterioridade"
+      ]
+    },
+    "0.1.0": {
+      "t": "Dinamicidade, sequência temporal e ritmo",
+      "prime": "ações sucessivas",
+      "chaves": [
+        "pretérito perfeito",
+        "tempo psicológico",
+        "flashback"
+      ]
+    },
+    "0.1.1": {
+      "t": "Os cinco elementos estruturais da narrativa",
+      "prime": "cinco elementos",
+      "chaves": [
+        "encadeamento lógico e causal",
+        "clímax e desfecho"
+      ]
+    },
+    "0.1.2": {
+      "t": "Tipos de narrador (foco narrativo)",
+      "prime": "grau de participação e conhecimento",
+      "chaves": [
+        "visão externa limitada",
+        "conhecimento total"
+      ]
+    },
+    "0.1.2.0": {
+      "t": "Narrador personagem (1ª pessoa)",
+      "prime": "faz parte dela",
+      "chaves": [
+        "vive, vê ou ouve",
+        "opiniões, impressões e sentimentos"
+      ]
+    },
+    "0.1.2.1": {
+      "t": "Narrador observador (3ª pessoa)",
+      "prime": "sem participar da história",
+      "chaves": [
+        "externamente observáveis",
+        "sem acesso direto à mente"
+      ]
+    },
+    "0.1.2.2": {
+      "t": "Narrador onisciente (3ª pessoa)",
+      "prime": "conhece tudo",
+      "chaves": [
+        "pensamentos secretos",
+        "passado e futuro dos personagens"
+      ]
+    },
+    "0.1.3": {
+      "t": "Modalidades de discurso do narrador",
+      "prime": "introduzir falas, pensamentos e emoções",
+      "chaves": [
+        "literalidade",
+        "pontuação",
+        "interferência da voz do narrador"
+      ]
+    },
+    "0.1.3.0": {
+      "t": "Discurso direto (reprodução literal)",
+      "prime": "exatas palavras do personagem",
+      "chaves": [
+        "verbos dicendi/declarativos",
+        "pontuação isoladora",
+        "alternância de falas"
+      ]
+    },
+    "0.1.3.1": {
+      "t": "Discurso indireto e conversão",
+      "prime": "incorpora a fala do personagem",
+      "chaves": [
+        "conjunção integrante",
+        "mudam-se pronomes",
+        "advérbios de tempo/lugar"
+      ]
+    },
+    "0.1.3.2": {
+      "t": "Discurso indireto livre (híbrido)",
+      "prime": "Discurso híbrido",
+      "chaves": [
+        "sem verbos de elocução",
+        "sem conjunções integrantes",
+        "falar em uníssono"
+      ]
+    },
+    "0.1.4": {
+      "t": "Modalizadores e opinião do narrador/autor",
+      "prime": "revelam a subjetividade",
+      "chaves": [
+        "advérbios",
+        "verbos de modalidade",
+        "adjetivos valorativos"
+      ]
+    },
+    "0.2": {
+      "t": "Tipologia Descritiva e Tipologia Injuntiva/Instrucional",
+      "prime": "caracterização estática e simultânea",
+      "chaves": [
+        "orientar, ensinar ou obrigar"
+      ]
+    },
+    "0.2.0": {
+      "t": "Descrição: conceito, estaticidade e traços linguísticos",
+      "prime": "pausa no tempo",
+      "chaves": [
+        "sem progressão temporal",
+        "verbos de ligação/estado",
+        "pretérito imperfeito"
+      ]
+    },
+    "0.2.1": {
+      "t": "Descrição objetiva vs. descrição subjetiva",
+      "prime": "juízo de valor",
+      "chaves": [
+        "adjetivos objetivos ou relacionais",
+        "isentos de opinião pessoal",
+        "podem ser graduados"
+      ]
+    },
+    "0.2.2": {
+      "t": "Injunção/Instrucional: finalidade e marcas verbais",
+      "prime": "adotar um comportamento",
+      "chaves": [
+        "comandos neutros, genéricos e impessoais",
+        "verbos no imperativo",
+        "infinitivo impessoal"
+      ]
+    },
+    "0.2.3": {
+      "t": "Injunção coercitiva/normativa vs. instrucional/orientadora",
+      "prime": "caráter vinculante",
+      "chaves": [
+        "impõe deveres jurídicos",
+        "ensina ou recomenda"
+      ]
+    },
+    "0.3": {
+      "t": "Tipologia Dissertativa: Expositiva vs. Argumentativa",
+      "prime": "relações lógicas sequenciadas",
+      "chaves": [
+        "explicar/informar",
+        "defender tese e persuadir"
+      ]
+    },
+    "0.3.0": {
+      "t": "Estrutura e traços da dissertação",
+      "prime": "macroestrutura tripartite",
+      "chaves": [
+        "tópico frasal",
+        "presente do indicativo"
+      ]
+    },
+    "0.3.1": {
+      "t": "Dissertação expositiva (pura e informativa)",
+      "prime": "finalidade predominante continua sendo informar",
+      "chaves": [
+        "sem pressupor novidade",
+        "acrescentar informação nova"
+      ]
+    },
+    "0.3.2": {
+      "t": "Dissertação argumentativa (e variante polêmica)",
+      "prime": "defende explicitamente uma tese",
+      "chaves": [
+        "persuadir/convencer",
+        "operadores argumentativos",
+        "dois pontos de vista distintos"
+      ]
+    },
+    "0.3.3": {
+      "t": "Estratégias argumentativas e raciocínios lógicos",
+      "prime": "tese é sustentada",
+      "chaves": [
+        "exemplificação",
+        "generalização provável",
+        "conclusão necessária ao caso particular"
+      ]
+    },
+    "0.3.4": {
+      "t": "Operadores argumentativos e relações de sentido",
+      "prime": "marcam a orientação argumentativa",
+      "chaves": [
+        "soma/adição",
+        "oposição/concessão",
+        "causa/explicação",
+        "conclusão"
+      ]
+    },
+    "0.4": {
+      "t": "Gêneros Recorrentes no Cebraspe e Esferas Jornalística/Parlamentar",
+      "prime": "tipos predominantes",
+      "chaves": [
+        "gêneros jornalísticos e literários",
+        "gêneros oficiais e legislativos"
+      ]
+    },
+    "0.4.0": {
+      "t": "Gêneros jornalísticos e híbridos (fato × opinião)",
+      "prime": "ponto de vista institucional",
+      "chaves": [
+        "lide informativo",
+        "dados e depoimentos",
+        "texto assinado",
+        "gênero narrativo híbrido"
+      ]
+    },
+    "0.4.1": {
+      "t": "Gêneros oficiais e legislativos × sequência predominante",
+      "prime": "critério funcional",
+      "chaves": [
+        "predomínio injuntivo/normativo",
+        "sequência temporal",
+        "exposição/descrição de dados e fatos"
+      ]
+    },
+    "0.4.2": {
+      "t": "Pegadinhas clássicas do Cebraspe em tipologia",
+      "prime": "nível de análise",
+      "chaves": [
+        "sequências secundárias",
+        "fronteira entre informar e persuadir"
+      ]
+    },
+    "0.4.2.0": {
+      "t": "Pegadinha 1: Confundir gênero com tipo textual (F3)",
+      "prime": "gênero concreto",
+      "chaves": [
+        "tipo textual",
+        "lista de gêneros textuais"
+      ]
+    },
+    "0.4.2.1": {
+      "t": "Pegadinha 2: Ignorar predominância em texto híbrido (F1/F6)",
+      "prime": "finalidade global do texto",
+      "chaves": [
+        "predominantemente dissertativo",
+        "frase no passado"
+      ]
+    },
+    "0.4.2.2": {
+      "t": "Pegadinha 3: Confundir exposição com argumentação (F3)",
+      "prime": "sem tese persuasiva",
+      "chaves": [
+        "apenas apresenta dados",
+        "juízo de valor"
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "topico": "da-5-2",
+  "versao": "2026-12-11",
+  "nos": {
+    "0": {
+      "t": "Uso e abuso do poder",
+      "prime": "Usar o poder é exercê-lo nos limites da lei e para a finalidade da lei; abusar é ultrapassar esses limites ou desviar-se dessa finalidade",
+      "chaves": [
+        {
+          "texto": "finalidade da lei",
+          "aprofundamento": "Compare a atribuição legal com o ato e com o fim efetivamente buscado. São verificações distintas."
+        }
+      ]
+    },
+    "0.0": {
+      "t": "Uso regular do poder",
+      "prime": "O uso regular do poder é o exercício das prerrogativas administrativas dentro dos limites que a lei fixa e para a finalidade que a lei define",
+      "chaves": [
+        {
+          "texto": "limites que a lei fixa",
+          "aprofundamento": "Verifique quem podia agir e com qual finalidade. A existência de um interesse público genérico não basta para justificar o uso de qualquer competência."
+        }
+      ]
+    },
+    "0.0.0": {
+      "t": "Usar × abusar",
+      "prime": "Usar o poder é exercê-lo nos limites da lei e para a finalidade da lei",
+      "chaves": [
+        {
+          "texto": "finalidade da lei",
+          "aprofundamento": "Verifique quem podia agir e com qual finalidade. A existência de um interesse público genérico não basta para justificar o uso de qualquer competência."
+        }
+      ]
+    },
+    "0.0.1": {
+      "t": "Poderes-deveres irrenunciáveis",
+      "prime": "Poder-dever quer dizer que o poder existe para cumprir um dever de interesse público",
+      "chaves": [
+        {
+          "texto": "interesse público",
+          "aprofundamento": "Verifique quem podia agir e com qual finalidade. A existência de um interesse público genérico não basta para justificar o uso de qualquer competência."
+        }
+      ]
+    },
+    "0.1": {
+      "t": "Abuso de poder: o gênero",
+      "prime": "O exercício ilegítimo das prerrogativas que o ordenamento dá à Administração caracteriza, de forma genérica, abuso de poder, que é uma espécie de ilegalidade",
+      "chaves": [
+        {
+          "texto": "exercício ilegítimo",
+          "aprofundamento": "O exercício de uma prerrogativa pode se tornar ilegítimo. Localize no caso o limite que o agente ultrapassou."
+        }
+      ]
+    },
+    "0.1.0": {
+      "t": "Espécie de ilegalidade",
+      "prime": "Prerrogativas são os poderes especiais que a lei dá à Administração",
+      "chaves": [
+        {
+          "texto": "poderes especiais",
+          "aprofundamento": "O exercício de uma prerrogativa pode se tornar ilegítimo. Localize no caso o limite que o agente ultrapassou."
+        }
+      ]
+    },
+    "0.1.1": {
+      "t": "Duas espécies clássicas",
+      "prime": "O abuso de poder é gênero que comporta duas categorias clássicas: o excesso de poder, em que o vício está na competência (o agente atua fora dos limites da sua esfera de competência), e o desvio de poder, em que o vício está na finalidade (o agente atua dentro da competência, mas para fim diverso do previsto em lei)",
+      "chaves": [
+        {
+          "texto": "duas categorias clássicas",
+          "aprofundamento": "O exercício de uma prerrogativa pode se tornar ilegítimo. Localize no caso o limite que o agente ultrapassou."
+        }
+      ]
+    },
+    "0.1.2": {
+      "t": "Comissivo ou omissivo",
+      "prime": "Comissivo é o abuso por ação: o agente age além da competência ou fora da finalidade",
+      "chaves": [
+        {
+          "texto": "abuso por ação",
+          "aprofundamento": "O exercício de uma prerrogativa pode se tornar ilegítimo. Localize no caso o limite que o agente ultrapassou."
+        }
+      ]
+    },
+    "0.2": {
+      "t": "Excesso de poder",
+      "prime": "Há excesso de poder quando o agente atua além do que a lei lhe permite, fora dos limites da sua esfera de competência",
+      "chaves": [
+        {
+          "texto": "esfera de competência",
+          "aprofundamento": "A regra de competência delimita o campo de atuação do agente. Identifique a atribuição legal antes de classificar o vício."
+        }
+      ]
+    },
+    "0.2.0": {
+      "t": "Atuação fora da competência",
+      "prime": "Competência é o conjunto de atribuições que a lei dá ao agente",
+      "chaves": [
+        {
+          "texto": "conjunto de atribuições",
+          "aprofundamento": "A regra de competência delimita o campo de atuação do agente. Identifique a atribuição legal antes de classificar o vício."
+        }
+      ]
+    },
+    "0.3": {
+      "t": "Desvio de poder",
+      "prime": "Há desvio de poder (ou desvio de finalidade) quando o agente atua dentro da sua competência, mas de forma contrária à finalidade explícita ou implícita na lei que determinou ou autorizou o ato",
+      "chaves": [
+        {
+          "texto": "dentro da sua competência",
+          "aprofundamento": "A atribuição pode pertencer ao agente e ainda assim ser usada para finalidade indevida. A remoção usada para retaliar ilustra a distinção."
+        }
+      ]
+    },
+    "0.3.0": {
+      "t": "Dentro da competência, fim diverso",
+      "prime": "Ele pratica o ato para fim diverso do interesse público ou do fim específico previsto em lei",
+      "chaves": [
+        {
+          "texto": "fim diverso",
+          "aprofundamento": "A atribuição pode pertencer ao agente e ainda assim ser usada para finalidade indevida. A remoção usada para retaliar ilustra a distinção."
+        }
+      ]
+    },
+    "0.3.1": {
+      "t": "Finalidade geral e específica",
+      "prime": "Há desvio de poder tanto na conduta contrária à finalidade geral quanto na contrária à finalidade específica",
+      "chaves": [
+        {
+          "texto": "finalidade específica",
+          "aprofundamento": "A atribuição pode pertencer ao agente e ainda assim ser usada para finalidade indevida. A remoção usada para retaliar ilustra a distinção."
+        }
+      ]
+    },
+    "0.3.2": {
+      "t": "Exemplos de desvio",
+      "prime": "Remoção é o deslocamento do servidor de uma unidade para outra; ela existe, em regra, para adequar o número de servidores em cada unidade, não para punir",
+      "chaves": [
+        {
+          "texto": "deslocamento do servidor",
+          "aprofundamento": "A atribuição pode pertencer ao agente e ainda assim ser usada para finalidade indevida. A remoção usada para retaliar ilustra a distinção."
+        }
+      ]
+    },
+    "0.3.3": {
+      "t": "Formalidade omitida: vício de forma",
+      "prime": "A omissão ou a observância incompleta ou irregular de formalidades indispensáveis à existência ou seriedade do ato é vício de forma (Lei 4.717/1965, art. 2º, parágrafo único, b, segundo a fonte), não desvio de finalidade",
+      "chaves": [
+        {
+          "texto": "formalidades indispensáveis",
+          "aprofundamento": "A atribuição pode pertencer ao agente e ainda assim ser usada para finalidade indevida. A remoção usada para retaliar ilustra a distinção."
+        }
+      ]
+    },
+    "0.4": {
+      "t": "Omissão",
+      "prime": "O requisito violado é o dever de agir: o agente deixa de agir quando a lei exige",
+      "chaves": [
+        {
+          "texto": "dever de agir",
+          "aprofundamento": "Uma omissão pressupõe verificar se havia dever jurídico de agir. A mera ausência de uma providência não resolve essa questão."
+        }
+      ]
+    },
+    "0.4.0": {
+      "t": "Deixar de agir quando a lei exige",
+      "prime": "Dever de agir é a obrigação que a lei impõe ao agente de atuar em certa situação",
+      "chaves": [
+        {
+          "texto": "obrigação",
+          "aprofundamento": "Uma omissão pressupõe verificar se havia dever jurídico de agir. A mera ausência de uma providência não resolve essa questão."
+        }
+      ]
+    },
+    "0.4.1": {
+      "t": "Acréscimo da doutrina",
+      "prime": "As duas espécies clássicas de abuso são o excesso e o desvio; a doutrina acrescenta a omissão",
+      "chaves": [
+        {
+          "texto": "espécies clássicas",
+          "aprofundamento": "Uma omissão pressupõe verificar se havia dever jurídico de agir. A mera ausência de uma providência não resolve essa questão."
+        }
+      ]
+    },
+    "0.5": {
+      "t": "Efeitos e controle",
+      "prime": "O ato praticado com abuso é ilegal",
+      "chaves": [
+        {
+          "texto": "ilegal",
+          "aprofundamento": "A revisão do ato e a responsabilização pessoal exigem análises distintas. Examine separadamente o vício e os requisitos da consequência jurídica."
+        }
+      ]
+    },
+    "0.5.0": {
+      "t": "Ato ilegal",
+      "prime": "O ato praticado com abuso de poder é ilegal; a fonte de terceiros o chama de arbitrário e, por consequência, ilícito",
+      "chaves": [
+        {
+          "texto": "abuso de poder",
+          "aprofundamento": "A revisão do ato e a responsabilização pessoal exigem análises distintas. Examine separadamente o vício e os requisitos da consequência jurídica."
+        }
+      ]
+    },
+    "0.5.1": {
+      "t": "Quem anula",
+      "prime": "Autotutela é o poder da Administração de anular os próprios atos ilegais sem precisar do Judiciário",
+      "chaves": [
+        {
+          "texto": "atos ilegais",
+          "aprofundamento": "A revisão do ato e a responsabilização pessoal exigem análises distintas. Examine separadamente o vício e os requisitos da consequência jurídica."
+        }
+      ]
+    },
+    "0.5.2": {
+      "t": "Convalidação",
+      "prime": "Convalidar é corrigir o vício do ato e mantê-lo válido",
+      "chaves": [
+        {
+          "texto": "corrigir o vício",
+          "aprofundamento": "A revisão do ato e a responsabilização pessoal exigem análises distintas. Examine separadamente o vício e os requisitos da consequência jurídica."
+        }
+      ]
+    },
+    "0.5.3": {
+      "t": "Responsabilização do agente",
+      "prime": "Além da nulidade do ato, o abuso de poder pode gerar, ao mesmo tempo, responsabilidade disciplinar (administrativa), civil e penal do agente",
+      "chaves": [
+        {
+          "texto": "responsabilidade disciplinar",
+          "aprofundamento": "A revisão do ato e a responsabilização pessoal exigem análises distintas. Examine separadamente o vício e os requisitos da consequência jurídica."
+        }
+      ]
+    },
+    "0.6": {
+      "t": "Lei 13.869/2019",
+      "prime": "A Lei 13.869/2019 define os crimes de abuso de autoridade cometidos por agente público, servidor ou não, que, no exercício das funções ou a pretexto de exercê-las, abuse do poder que lhe foi atribuído",
+      "chaves": [
+        {
+          "texto": "agente público",
+          "aprofundamento": "A lei penal exige os elementos da figura típica e a finalidade específica prevista em lei. A ilegalidade administrativa sozinha não demonstra o crime."
+        }
+      ]
+    },
+    "0.6.0": {
+      "t": "Sujeito ativo amplo",
+      "prime": "Na Lei 13.869/2019, alcança qualquer agente público, servidor ou não, inclusive quem exerce função transitória ou sem remuneração (art. 2º), desde que atue no exercício das funções ou a pretexto de exercê-las",
+      "chaves": [
+        {
+          "texto": "qualquer agente público",
+          "aprofundamento": "A lei penal exige os elementos da figura típica e a finalidade específica prevista em lei. A ilegalidade administrativa sozinha não demonstra o crime."
+        }
+      ]
+    },
+    "0.6.1": {
+      "t": "Dolo específico",
+      "prime": "Dolo específico é a intenção de alcançar um fim determinado, além de praticar a conduta",
+      "chaves": [
+        {
+          "texto": "fim determinado",
+          "aprofundamento": "A lei penal exige os elementos da figura típica e a finalidade específica prevista em lei. A ilegalidade administrativa sozinha não demonstra o crime."
+        }
+      ]
+    },
+    "0.6.2": {
+      "t": "Divergência interpretativa",
+      "prime": "A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade (art. 1º, §2º)",
+      "chaves": [
+        {
+          "texto": "avaliação de fatos e provas",
+          "aprofundamento": "A lei penal exige os elementos da figura típica e a finalidade específica prevista em lei. A ilegalidade administrativa sozinha não demonstra o crime."
+        }
+      ]
+    }
+  }
+}

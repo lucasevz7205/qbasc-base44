@@ -3,10 +3,13 @@
 // Uso: node scripts/check-kit-dificuldade.mjs            -> relatório de todos os kits (não falha)
 //      node scripts/check-kit-dificuldade.mjs lg-5-3 ...  -> confere só esses kits e falha se algum sair da regra
 import fs from 'node:fs';
+import console from 'node:console';
+import process from 'node:process';
+import { URL, fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { difficultyTargets, normalizeDifficultyLevel } from '../src/lib/question-difficulty.js';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../src/data/kits');
+const ROOT = fileURLToPath(new URL('../src/data/kits', import.meta.url));
 const TOLERANCE = 1;
 
 function findKits(dir, out = []) {

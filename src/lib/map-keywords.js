@@ -1,3 +1,7 @@
+import TI_5_1 from '../data/mapa-chaves/ti-5-1.json' with { type: 'json' };
+import DA_5_1 from '../data/mapa-chaves/da-5-1.json' with { type: 'json' };
+import DC_2A from '../data/mapa-chaves/dc-2a.json' with { type: 'json' };
+import DA_5_2 from '../data/mapa-chaves/da-5-2.json' with { type: 'json' };
 // Palavra prime e rótulos orbitantes do mapa mental.
 // Os trechos vêm de arquivos curados por assunto (src/data/mapa-chaves) e são
 // sempre trechos literais da síntese do nó. Aqui eles são conferidos de novo
@@ -51,12 +55,14 @@ import DA_4_3 from '../data/mapa-chaves/da-4-3.json' with { type: 'json' };
 import TI_7_1 from '../data/mapa-chaves/ti-7-1.json' with { type: 'json' };
 import DC_7_4 from '../data/mapa-chaves/dc-7-4.json' with { type: 'json' };
 import DC_2E from '../data/mapa-chaves/dc-2e.json' with { type: 'json' };
+import DC_1 from '../data/mapa-chaves/dc-1.json' with { type: 'json' };
 import DC_2B from '../data/mapa-chaves/dc-2b.json' with { type: 'json' };
 import PL_1_3 from '../data/mapa-chaves/pl-1-3.json' with { type: 'json' };
 import CP_0 from '../data/mapa-chaves/cp-0.json' with { type: 'json' };
 import TI_8_3 from '../data/mapa-chaves/ti-8-3.json' with { type: 'json' };
 import TI_2 from '../data/mapa-chaves/ti-2.json' with { type: 'json' };
 import TI_4 from '../data/mapa-chaves/ti-4.json' with { type: 'json' };
+import LP_2 from '../data/mapa-chaves/lp-2.json' with { type: 'json' };
 import LP_6_3 from '../data/mapa-chaves/lp-6-3.json' with { type: 'json' };
 import LP_5_5 from '../data/mapa-chaves/lp-5-5.json' with { type: 'json' };
 import LP_5_6 from '../data/mapa-chaves/lp-5-6.json' with { type: 'json' };
@@ -89,7 +95,7 @@ import RF_1_6_REV from '../data/mapa-chaves/rf-1-6.revisao.json' with { type: 'j
 // Um assunto pode ter mais de um arquivo (ex.: o mapa salvo em revisão e o mapa do kit);
 // vale o primeiro cujo nó tem o mesmo rótulo e trechos presentes na síntese.
 const OVERLAYS = {};
-for (const o of [CP_5_REV, CP_6_REV, RF_1_4_REV, PL_2_1_REV, CP_4_REV, CP_9_REV, RF_1_5_REV, RF_1_6_REV, CP_10, DA_10_1, DA_8_3, LG_4, LG_4_1, LG_4_2, LG_5, LG_5_1, LG_5_2, LG_5_3, LG_6_1, LG_7_1, LG_7_2, LG_7_3, LG_8, LG_6_2, LG_9, LG_10, LG_11, LG_12, LG_13, CP_6, CP_5, LG_3_3, LG_3_8, CP_1, LG_3_4, RF_1_3, DA_8_1, RF_1_4, CP_3, PL_2_1, CP_4, CP_9, DA_8_2, LG_3_6, RF_1_5, RF_1_6, TI_5_2, TI_5_3, CP_11, TI_4_1, TI_4_2, TI_4_3, DA_4_3, TI_7_1, DC_7_4, DC_2E, DC_2B, PL_1_3, CP_0, TI_8_3, TI_2, TI_4, LP_6_3, DA_10_2, DA_4_4, DA_9_2, TI_5, DA_10_3, RF_1_2, RF_1_2_KIT, TI_1_4, RF_4_1, RF_4_2, RF_4_3, DA_2_1, DA_2_2, LP_5_5, LP_5_6, LP_3, LP_5_1, LP_5_2, LP_5_3]) (OVERLAYS[o.topico] ||= []).push(o);
+for (const o of [TI_5_1, DA_5_1, DC_2A, DA_5_2, CP_5_REV, CP_6_REV, RF_1_4_REV, PL_2_1_REV, CP_4_REV, CP_9_REV, RF_1_5_REV, RF_1_6_REV, CP_10, DA_10_1, DA_8_3, LG_4, LG_4_1, LG_4_2, LG_5, LG_5_1, LG_5_2, LG_5_3, LG_6_1, LG_7_1, LG_7_2, LG_7_3, LG_8, LG_6_2, LG_9, LG_10, LG_11, LG_12, LG_13, CP_6, CP_5, LG_3_3, LG_3_8, CP_1, LG_3_4, RF_1_3, DA_8_1, RF_1_4, CP_3, PL_2_1, CP_4, CP_9, DA_8_2, LG_3_6, RF_1_5, RF_1_6, TI_5_2, TI_5_3, CP_11, TI_4_1, TI_4_2, TI_4_3, DA_4_3, TI_7_1, DC_7_4, DC_2E, DC_1, DC_2B, PL_1_3, CP_0, TI_8_3, TI_2, TI_4, LP_2, LP_6_3, DA_10_2, DA_4_4, DA_9_2, TI_5, DA_10_3, RF_1_2, RF_1_2_KIT, TI_1_4, RF_4_1, RF_4_2, RF_4_3, DA_2_1, DA_2_2, LP_5_5, LP_5_6, LP_3, LP_5_1, LP_5_2, LP_5_3]) (OVERLAYS[o.topico] ||= []).push(o);
 
 const fold = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const labelKey = s => fold(s).replace(/[^a-z0-9]+/g, ' ').trim();

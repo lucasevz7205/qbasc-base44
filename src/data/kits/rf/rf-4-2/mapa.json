@@ -544,11 +544,11 @@
         {
           "id": "r5.4",
           "t": "Manual de Comunicação e Ulysses",
-          "n": "Seis critérios e Ulysses",
+          "n": "Manual, Ulysses e identificação de IA na comunicação",
           "x": {
-            "e": "O Manual de Comunicação da Câmara (uso da inteligência artificial, conferido em 10/10/2026) traz seis critérios: o primeiro, que resume a atitude correta, é complementaridade e não substituição, e os outros cinco são precisão e confiabilidade, transparência, segurança e privacidade, atualização contínua e controle de riscos. A nova fase do programa Ulysses (conjunto de soluções de IA da Câmara, lançado em 2018, segundo a fonte complementar) facilita aos servidores o uso de grandes modelos de mercado (Agência Câmara, dezembro de 2025). A fonte avisa que não localizou, em fonte confiável, regra interna sobre a identificação de conteúdo gerado por IA em documentos.",
-            "trap": "Afirmar que a Câmara tem regra interna de rotulagem de conteúdo gerado por IA. A fonte não a localizou.",
-            "src": "Etapa 23 · 4.2.4, p. 301-303; IA Aplicada, p. 4"
+            "e": "O Manual de Comunicação da Câmara (uso da inteligência artificial, conferido em 10/10/2026) traz seis critérios: o primeiro, que resume a atitude correta, é complementaridade e não substituição, e os outros cinco são precisão e confiabilidade, transparência, segurança e privacidade, atualização contínua e controle de riscos. A nova fase do programa Ulysses (conjunto de soluções de IA da Câmara, lançado em 2018, segundo a fonte complementar) facilita aos servidores o uso de grandes modelos de mercado (Agência Câmara, dezembro de 2025). Na comunicação institucional da Câmara, a Ordem de Serviço DIREX nº 1/2026 distingue o uso meramente acessório, informado em caráter geral, da geração de conteúdo, que exige indicação específica.",
+            "trap": "Tratar a transcrição meramente acessória como geração de conteúdo ou aplicar a regra da comunicação institucional a qualquer documento da Câmara.",
+            "src": "Etapa 23 · 4.2.4, p. 301-303; IA Aplicada, p. 4; Ordem de Serviço DIREX nº 1/2026, arts. 1º, 3º e 4º (https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html)"
           },
           "f": [
             {
@@ -565,7 +565,13 @@
             },
             {
               "id": "r5.4.4",
-              "t": "Sem regra interna de rotulagem localizada"
+              "t": "Identificação de IA na comunicação institucional",
+              "x": {
+                "e": "Uso meramente acessório, como transcrição ou revisão: informação geral no Manual de Comunicação e nos Termos de Uso do Portal Institucional. Geração integral com apenas supervisão humana: “Gerado por IA”. Geração com intervenção humana, como notícia gerada por prompt e depois editada: “Feito com suporte de IA”. Nas peças audiovisuais com partes geradas por IA, a informação fica nos créditos, na descrição ou em marca d’água no trecho, conforme o caso. O gestor do veículo decide com base no fluxo informado pelo responsável pela produção.",
+                "ex": "A imagem gerada integralmente e só supervisionada recebe identificação específica. Já a IA usada só para transcrever uma entrevista entra na informação geral.",
+                "trap": "Atribuir a decisão ao responsável pela produção. Ele informa o fluxo; o gestor do veículo decide.",
+                "src": "Ordem de Serviço DIREX nº 1/2026, arts. 3º e 4º (https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html)"
+              }
             }
           ]
         }
