@@ -135,3 +135,5 @@ export const correctFlashcardWithArchitectImpl = async ({ data, context }) => {
     prompt,
   });
 };
+
+export { cognitionTurnImpl as guideArchitectLearningImpl } from "./cognition.server.js";

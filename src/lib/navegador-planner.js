@@ -850,3 +850,18 @@ export async function chamarComBackup({ principal, backup }) {
     throw new Error('A Base44 falhou (' + msg(falhaPrincipal) + ') e o backup no Gemini também (' + msg(falhaBackup) + ').');
   }
 }
+/** Cognitive suggestion contract: deliberately no write payload, scheduled date or task IDs. */
+export function propostaCognitivaNavegador(recommendation) {
+  if (!recommendation) return null;
+  const { topicId, subjectId, title, next, stage, gaps, rankingReason } = recommendation;
+  const porQue = {
+    corrigir: 'A última tentativa não demonstrou o critério. Retome a base antes de tentar um caso novo.',
+    pista: gaps?.length ? 'Ficou uma lacuna: ' + gaps.join('; ') + '.' : 'Há uma pergunta em andamento com ajuda.',
+    evocar: 'Ainda falta uma resposta independente neste subtópico.',
+    transferir: 'Há evocação registrada; falta aplicar o critério em um caso novo.',
+    revisar: 'Já passou o intervalo recomendado para conferir a retenção.',
+    fonte: 'O acervo ainda não sustenta uma correção; confirme o material antes de avaliar o domínio.',
+  };
+  return { topicId, subjectId, title, action: next, stage, reason: porQue[next],
+    rankingReason, block: next === 'fonte' ? null : { minutes: 45, topics: 1, separateBreak: true } };
+}

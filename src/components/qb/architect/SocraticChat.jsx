@@ -1,3 +1,4 @@
+import { CognitionGuide } from '@/components/qb/architect/CognitionGuide';
 import React from 'react';
 import { useServerFn } from '@tanstack/react-start';
 import { Icon } from '@/components/qb/core/Icon';
@@ -230,6 +231,8 @@ export default function SocraticChat({ accountId, subjects = [], subjectId, topi
           Este modo conversa sobre a sua explicação. Para avaliar por nó do mapa, escolher o público e voltar ao assunto em 1, 3 e 7 dias, use o <button type="button" className="qb-chip" onClick={onOpenFeynman}>Laboratório Feynman</button>.
         </p>
       )}
+      {topic && <CognitionGuide key={accountId + ':' + key + ':' + origin} accountId={accountId} topic={topic}
+        openedFromNavigator={origin === 'Navegador · Aprendizagem por evidências'} />}
       <div className="qb-arch-transcript" data-compact={compact} data-expanded="true">
         <div ref={listRef} role="log" aria-live="polite" aria-label="Conversa"
           className="qb-panel qb-panel--sunken qb-arch-transcript__messages">

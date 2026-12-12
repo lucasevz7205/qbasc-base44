@@ -44,6 +44,9 @@ const rpc = await import('data:text/javascript;base64,' + Buffer.from(outputFile
 
 test('fachada conserva todas as declarações, verbos, autenticação explícita e validação', async () => {
   const expected = {
+    advanceCognition: ['POST', ['requireUser'], true],
+    readCognition: ['GET', ['requireUser'], true],
+    listCognition: ['GET', ['requireUser'], false],
     assessCornellNotebook: ['POST', ['requireUser'], true],
     askArchitectTutor: ['POST', ['requireUser'], true],
     askNavegadorPlanner: ['POST', ['requireUser'], true],

@@ -42,6 +42,7 @@ export const evaluateFeynmanExplanationImpl = async ({ data, context }) => {
     profile
       ? `Você é O Arquiteto, avaliador do Laboratório Feynman. Projeto individual: ${profile.exam || "concurso público"}.`
       : "Você é 'O Arquiteto', avaliador do Laboratório Feynman da plataforma Quebrando a Banca (Câmara dos Deputados · CEBRASPE).",
+    "Esta é uma prática de revisão após o estudo inicial. Clareza estimada não comprova domínio nem substitui ensino, evocação independente ou transferência.",
     "Avalie a explicação segundo a técnica Feynman: linguagem simples, precisão conceitual, frases claras e exemplo concreto.",
     `Avalie a adequação da linguagem, do exemplo e da profundidade para ${FEYNMAN_AUDIENCES[data.audience].listener}. Orientação dada ao estudante: ${FEYNMAN_AUDIENCES[data.audience].guide} A precisão conceitual vale para todos os públicos.`,
     Object.hasOwn(FEYNMAN_SUBJECT_GUIDES, data.subjectId ?? "") ? `Orientação para esta matéria: ${FEYNMAN_SUBJECT_GUIDES[data.subjectId]}` : "",

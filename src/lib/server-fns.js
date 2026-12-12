@@ -1,3 +1,4 @@
+import { listCognitionImpl, readCognitionImpl } from "./server/cognition.server.js";
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { requireUser } from "@/lib/auth-middleware";
@@ -5,7 +6,7 @@ import { MODEL_PREFERENCES } from "@/lib/gemini-router";
 import { notebookBody, notebookNotes } from "@/lib/cornell-assessment";
 import { FEYNMAN_AUDIENCES, FEYNMAN_SCOPE_LIMITS, FEYNMAN_SOURCE_LIMITS } from "@/lib/feynman-scope";
 import { EditorialSuggestionSchema, GenerateFlashcardsSchema, GenerateMindMapGanSchema, PersonalMapGanSchema } from "./server/content-contracts.js";
-import { getArchitectProviderStatusImpl, getArchitectModelTelemetryImpl, askArchitectTutorImpl, correctFlashcardWithArchitectImpl } from "./server/architect.server.js";
+import { guideArchitectLearningImpl, getArchitectProviderStatusImpl, getArchitectModelTelemetryImpl, askArchitectTutorImpl, correctFlashcardWithArchitectImpl } from "./server/architect.server.js";
 import { askNavegadorPlannerImpl } from "./server/navegador.server.js";
 import { proposeEditorialRevisionImpl } from "./server/editorial.server.js";
 import { evaluateFeynmanExplanationImpl, listFeynmanDueImpl } from "./server/feynman.server.js";
@@ -235,3 +236,17 @@ export const generateMindMapGanQuestions = createServerFn({ method: "POST" })
   .middleware([requireUser])
   .validator(z.union([PersonalMapGanSchema, GenerateMindMapGanSchema]))
   .handler(args => generateMindMapGanQuestionsImpl(args));
+const cognitionTopic = z.object({ topicId: z.string().trim().min(1).max(160) });
+const cognitionRequest = cognitionTopic.extend({
+  requestId: z.uuid(), cursor: z.union([z.literal(""), z.uuid()]),
+});
+export const readCognition = createServerFn({ method: "GET" })
+  .middleware([requireUser]).validator(cognitionTopic.strict()).handler(readCognitionImpl);
+export const listCognition = createServerFn({ method: "GET" })
+  .middleware([requireUser]).handler(listCognitionImpl);
+export const advanceCognition = createServerFn({ method: "POST" })
+  .middleware([requireUser]).validator(z.discriminatedUnion("command", [
+    cognitionRequest.extend({ command: z.literal("next"), feynman: z.boolean().optional() }).strict(),
+    cognitionRequest.extend({ command: z.literal("hint") }).strict(),
+    cognitionRequest.extend({ command: z.literal("respond"), answer: z.string().trim().min(2).max(3000) }).strict(),
+  ])).handler(guideArchitectLearningImpl);

@@ -537,3 +537,26 @@ export const importStudyBank = createServerFn({ method: 'POST' })
     for (const id of ids) if (await write(entities, workspaceCollection(data.id, 'questoes'), id, available.get(id), true)) created++;
     return { created, skipped: ids.length - created };
   });
+// Reuse the same authenticated catalog and per-account material partitions as the study gate.
+export async function loadCognitionCatalog(context) {
+  await requireArchitectAccess(context);
+  const { user } = context;
+  const uid = accountId.parse(user.id);
+  const entities = context.getBase44().asServiceRole.entities;
+  const collection = name => user.role === 'admin' ? name : workspaceCollection(uid, name);
+  const edital = await loadDocuments(entities, collection('edital'));
+  // Resolve exactly the app's IDs, including its existing virtual Office subtópicos.
+  const { QB_DATA } = adaptStudy({ edital }, user);
+  return {
+    topics: new Map(QB_DATA.studySubjects.flatMap(subject =>
+      subject.topics.map(topic => [topic.id, {
+        id: topic.id, title: String(topic.title || topic.id).slice(0, 240), subjectId: subject.id, subject: String(subject.name).slice(0, 120),
+      }]))),
+    async sources(topic, preferredId) {
+      const materials = await loadDocuments(entities, collection('materiais'));
+      return ganSourcePassages(materials.map(({ id, titulo, topicos, referenceText, textoExtraido, texto_extraido, texto, conteudo }) =>
+        ({ id, titulo, topicos, referenceText, textoExtraido, texto_extraido, texto, conteudo })),
+      { topicId: topic.id, targetNodeLabel: topic.title, preferredId });
+    },
+  };
+}

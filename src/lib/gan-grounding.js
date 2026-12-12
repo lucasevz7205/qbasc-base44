@@ -22,7 +22,7 @@ function passages(body) {
   return chunks;
 }
 
-export function ganSourcePassages(materials, { topicId, targetNodeLabel, targetNodePath = [] }) {
+export function ganSourcePassages(materials, { topicId, targetNodeLabel, targetNodePath = [], preferredId }) {
   const terms = words([targetNodeLabel, ...targetNodePath].join(' '));
   const candidates = [];
   for (const material of materials) {
@@ -49,7 +49,7 @@ export function ganSourcePassages(materials, { topicId, targetNodeLabel, targetN
       }
     }
   }
-  candidates.sort((a, b) => b.score - a.score);
+  candidates.sort((a, b) => Number(b.id === preferredId) - Number(a.id === preferredId) || b.score - a.score);
   const unique = new Set();
   return candidates.filter(source => {
     const key = compact(source.texto);

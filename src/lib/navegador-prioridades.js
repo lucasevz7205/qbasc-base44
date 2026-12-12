@@ -222,3 +222,17 @@ export function registroMetaPrioridade(p, timestamp) {
     topicId: p.topicId, topico: p.topicId, motivo: p.motivo,
   };
 }
+/** Supplements the existing ranking; never reclassifies question statistics or changes tasks. */
+export function recomendarCognicao({ prioridades = [], evidence = [], subjects = [], now = new Date() }) {
+  const rank = new Map(prioridades.map((p, i) => [p.topicId, { position: i, priority: p }]));
+  const options = new Map(subjects.flatMap(s => s.topics.map(t => [t.id, { subjectId: s.id, title: t.title || t.id }])));
+  const pesos = { corrigir: 7, pista: 7, evocar: 4, transferir: 4, revisar: 6, fonte: 1 };
+  const list = evidence.flatMap(entry => {
+    const topic = options.get(entry.topicId);
+    if (!topic || !Object.hasOwn(pesos, entry.next) || (entry.dueAt && Date.parse(entry.dueAt) > +now && entry.next === 'revisar')) return [];
+    const match = rank.get(entry.topicId);
+    const score = pesos[entry.next] + (match ? Math.max(1, 4 - match.position) : 0);
+    return [{ ...topic, ...entry, score, rankingReason: match?.priority.motivo ?? null }];
+  });
+  return list.sort((a, b) => b.score - a.score || a.topicId.localeCompare(b.topicId))[0] ?? null;
+}

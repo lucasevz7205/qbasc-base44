@@ -1,14 +1,17 @@
+import { propostaCognitivaNavegador } from '@/lib/navegador-planner';
+import { useQuery } from '@tanstack/react-query';
+import { COGNITION_ACTION } from '@/lib/cognition';
 import React from 'react';
 import { useServerFn } from '@tanstack/react-start';
 import { ArchitectLauncher } from '@/components/qb/architect/ArchitectLauncher';
 import { useAccountPilotAccess } from '@/lib/useAccountPilotAccess';
-import { calcularPrioridadesNavegador, montarPlanoNavegador, registroMetaPrioridade, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
+import { recomendarCognicao, calcularPrioridadesNavegador, montarPlanoNavegador, registroMetaPrioridade, topicosComNexoNavegador } from '@/lib/navegador-prioridades';
 import { nexoShortcutFor } from '@/lib/nexo/visual-revision-topics';
 import { Icon } from '@/components/qb/core/Icon';
 import { Button } from '@/components/qb/core/Button';
 import { useRealStudy } from '@/lib/qb-real-data';
 import { useQBStudy } from '@/lib/QBStudyContext';
-import { askNavegadorPlanner } from '@/lib/server-fns';
+import { askNavegadorPlanner, listCognition } from '@/lib/server-fns';
 import { obterAnaliseNavegadorCache } from '@/lib/navegador-cache';
 import { filtrarCartoesMicro, filtrarQuestoesMicro } from '@/lib/navegador';
 import {
@@ -88,6 +91,11 @@ function Painel({ onClose, onOpenPrioridades }) {
   const { records, QB_DATA, QB_PLAN, QB_EDITAL, accountId, save } = useRealStudy();
   const { state: studyState, go, dispatch, openArchitect } = useQBStudy();
   const ask = useServerFn(askNavegadorPlanner);
+  const listEvidence = useServerFn(listCognition);
+  const { data: cognicao } = useQuery({
+    queryKey: ['qbasc-cognition-overview', accountId], queryFn: () => listEvidence(),
+    retry: false, staleTime: 0, enabled: Boolean(accountId),
+  });
   const podeNexo = useAccountPilotAccess(true);
   const [msgs, setMsgs] = React.useState(() => lerHistorico(accountId));
   const [texto, setTexto] = React.useState('');
@@ -127,6 +135,10 @@ function Painel({ onClose, onOpenPrioridades }) {
     });
     return { payload, topicos, erros, micro, cartoes, prioridades, diagnostico, nexoTopics };
   }, [records, QB_DATA.questions, QB_DATA.questionBank, QB_DATA.mindMaps, QB_DATA.mapNodes, QB_DATA.flashcards, QB_EDITAL.subjects, QB_PLAN.tasks, QB_PLAN.hours, today, podeNexo]);
+
+  const propostaCognitiva = cognicao?.enabled && propostaCognitivaNavegador(recomendarCognicao({
+    prioridades: analiseViva.prioridades, evidence: cognicao.evidence, subjects: QB_EDITAL.subjects,
+  }));
 
   const iniciarAcaoPrioridade = p => {
     if (!p?.acao) return;
@@ -512,6 +524,11 @@ function Painel({ onClose, onOpenPrioridades }) {
         <button type="button" className="qb-iconbtn" aria-label="Fechar o Navegador" onClick={onClose}><Icon name="x" size={16} /></button>
       </header>
       <div style={{ flex: 1, minHeight: 0, overflowY: 'auto', padding: 12, display: 'grid', gap: 10, alignContent: 'start' }} aria-live="polite">
+        <CartaoCognicao proposta={propostaCognitiva} onResume={proposal => {
+          onClose();
+          openArchitect({ subjectId: proposal.subjectId, topicId: proposal.topicId,
+            origin: 'Navegador · Aprendizagem por evidências' }, 'socratico');
+        }} />
         <BussolaDirecao
           diagnostico={diagnostico}
           busy={busy}
@@ -554,17 +571,60 @@ function Painel({ onClose, onOpenPrioridades }) {
   );
 }
 
-/** O launcher acompanha as telas autenticadas, inclusive o chat do Arquiteto. */
-export function NavegadorPlannerLayer({ open, setOpen, onOpenPrioridades }) {
-  const { isAdmin } = useRealStudy();
-  const actionRef = React.useRef(null);
-  const close = React.useCallback(() => {
-    setOpen(false);
-    window.requestAnimationFrame(() => actionRef.current?.focus({ preventScroll: true }));
-  }, [setOpen]);
-  if (!isAdmin) return null;
+function CartaoCognicao({ proposta, onResume }) {
+  if (!proposta) return null;
+  return <section className="nv-cartao" aria-label="Sugestão por evidências">
+    <strong>{COGNITION_ACTION[proposta.action]}: {proposta.title}</strong>
+    <p>{proposta.reason}</p>
+    {proposta.rankingReason && <p>Ranking atual: {proposta.rankingReason}</p>}
+    {proposta.block && <p>45 min · um subtópico · intervalo separado. Nada será alterado na grade.</p>}
+    <button type="button" className="qb-chip" onClick={() => onResume(proposta)}>Retomar no Arquiteto</button>
+  </section>;
+}
+
+// The new student surface is read-only. It does not mount admin chat, editing, or scheduling.
+function NavegadorCognitivoAluno({ open, setOpen, close, actionRef }) {
+  const { accountId, records, QB_DATA, QB_EDITAL, QB_PLAN } = useRealStudy();
+  const { openArchitect } = useQBStudy();
+  const listEvidence = useServerFn(listCognition);
+  const top = useTopoLivre();
+  const { data } = useQuery({
+    queryKey: ['qbasc-cognition-overview', accountId], queryFn: () => listEvidence(),
+    retry: false, staleTime: 0, enabled: Boolean(accountId),
+  });
+  const proposta = React.useMemo(() => {
+    if (!data?.enabled || !data.evidence.length) return null;
+    const { payload } = obterAnaliseNavegadorCache({
+      records, questions: QB_DATA.questions, flashcards: QB_DATA.flashcards,
+      subjects: QB_EDITAL.subjects, mindMaps: QB_DATA.mindMaps, mapNodes: QB_DATA.mapNodes, today: QB_PLAN.today,
+    });
+    const prioridades = calcularPrioridadesNavegador({
+      respostas: payload.respostas, records, questions: QB_DATA.questionBank, mindMaps: QB_DATA.mindMaps,
+      subjects: QB_EDITAL.subjects, today: QB_PLAN.today, tasks: QB_PLAN.tasks,
+    });
+    return propostaCognitivaNavegador(recomendarCognicao({
+      prioridades, evidence: data.evidence, subjects: QB_EDITAL.subjects,
+    }));
+  }, [data, records, QB_DATA, QB_EDITAL, QB_PLAN]);
+  if (!data?.enabled || (!proposta && !open)) return null;
   return <>
-    <ArchitectLauncher
+    <LancadorNavegador open={open} actionRef={actionRef} onOpen={() => setOpen(true)} />
+    {open && <aside className="qb-panel" role="dialog" aria-label="O Navegador"
+      style={{ position: 'fixed', zIndex: 79, top, left: 10, width: 'min(420px, calc(100vw - 20px))', padding: 16 }}
+      onKeyDown={event => { if (event.key === 'Escape') close(); }}>
+      <button type="button" className="qb-iconbtn" aria-label="Fechar o Navegador" onClick={close}><Icon name="x" size={16} /></button>
+      <CartaoCognicao proposta={proposta} onResume={proposal => {
+        close();
+        openArchitect({ subjectId: proposal.subjectId, topicId: proposal.topicId,
+          origin: 'Navegador · Aprendizagem por evidências' }, 'socratico');
+      }} />
+      {!proposta && <p>Nenhuma etapa cognitiva está pendente agora.</p>}
+    </aside>}
+  </>;
+}
+
+function LancadorNavegador({ open, actionRef, onOpen }) {
+  return <ArchitectLauncher
       hidden={open}
       className="qb-navegador-launcher"
       label="O Navegador"
@@ -576,8 +636,21 @@ export function NavegadorPlannerLayer({ open, setOpen, onOpenPrioridades }) {
       emblem={<Bussola />}
       actionRef={actionRef}
       zIndex={78}
-      onOpen={() => setOpen(true)}
-    />
+      onOpen={onOpen}
+    />;
+}
+
+/** O launcher acompanha as telas autenticadas, inclusive o chat do Arquiteto. */
+export function NavegadorPlannerLayer({ open, setOpen, onOpenPrioridades }) {
+  const { isAdmin, architectAccess } = useRealStudy();
+  const actionRef = React.useRef(null);
+  const close = React.useCallback(() => {
+    setOpen(false);
+    window.requestAnimationFrame(() => actionRef.current?.focus({ preventScroll: true }));
+  }, [setOpen]);
+  if (!isAdmin) return architectAccess ? <NavegadorCognitivoAluno open={open} setOpen={setOpen} close={close} actionRef={actionRef} /> : null;
+  return <>
+    <LancadorNavegador open={open} actionRef={actionRef} onOpen={() => setOpen(true)} />
     {open && <Painel onClose={close} onOpenPrioridades={() => { setOpen(false); onOpenPrioridades(); }} />}
   </>;
 }

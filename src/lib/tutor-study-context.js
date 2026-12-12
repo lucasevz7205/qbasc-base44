@@ -209,3 +209,9 @@ export function buildTutorStudyContext(qbData, subject, topic) {
   const full = sections.join('\n\n').trim();
   return full.length > MAX_TOTAL_CHARS ? full.slice(0, MAX_TOTAL_CHARS - 1).trimEnd() + '…' : full;
 }
+// Server caller supplies passages read from the account's acervo, not browser summaries or titles.
+export function cognitionSourceContext(passages) {
+  return passages.map(({ id, titulo, texto }) => ({
+    id: String(id).slice(0, 220), title: cleanText(titulo, 140), text: cleanText(texto, 1600).normalize('NFC'),
+  })).filter(entry => entry.text.length >= 40);
+}

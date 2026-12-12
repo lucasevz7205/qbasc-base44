@@ -1,0 +1,16 @@
+{
+  "name": "CognitionEvidence",
+  "type": "object",
+  "properties": {
+    "owner_id": { "type": "string" },
+    "topic_id": { "type": "string" },
+    "turn_id": { "type": "string" },
+    "previous_turn": { "type": "string" },
+    "day": { "type": "string" },
+    "recorded_at": { "type": "string" },
+    "action": { "type": "string" },
+    "state_json": { "type": "string" }
+  },
+  "required": ["owner_id", "topic_id", "turn_id", "previous_turn", "day", "recorded_at", "action", "state_json"],
+  "rls": { "read": false, "create": false, "update": false, "delete": false }
+}
