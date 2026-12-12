@@ -247,5 +247,19 @@
     "fonte": "Ordem de Serviço DIREX nº 1/2026, art. 4º, III — https://www2.camara.leg.br/legin/int/ordser/2026/ordemdeservico-1-11-setembro-2026-799917-publicacaooriginal-181316-direx.html",
     "fonteVerificada": true,
     "origem": "inédito GPT"
+  },
+  {
+    "id": "KIT-ARR-RF-4-2-c20",
+    "no": "r6.4",
+    "tema": "Deveres de quem gera conteúdo",
+    "pergunta": "Atribuir a um deputado uma frase de efeito que ele nunca pronunciou, só porque combina com as posições dele, é uso adequado da IA?",
+    "resposta": [
+      "Não. É fabricação de fala, ainda que a frase combine com as posições dele."
+    ],
+    "explicacao": "Coerência não é veracidade: frase que o deputado não disse é fala fabricada.",
+    "fonte": "Mapa RF 4.2, nó r6.4 (Casos inadequados); Etapa 23 · 4.2.4, p. 301-302, 309-310",
+    "origem": "inédito Claude",
+    "dificuldade": 2,
+    "dificuldadeCriterios": "E1=2;E2=3;E3=2"
   }
 ]
