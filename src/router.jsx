@@ -5,15 +5,6 @@ import { DefaultCatchBoundary, isModuleImportError, reloadOnceForModuleError } f
 import { NotFound } from "@/components/NotFound";
 import { createQueryClient } from "@/lib/query-client";
 
-function isBrowserExtensionError(error) {
-  const stack = typeof error?.stack === "string" ? error.stack : "";
-  const message = typeof error?.message === "string" ? error.message : String(error ?? "");
-  if (!/(?:chrome|moz|safari-web)-extension:\/\//i.test(stack)) return false;
-  if (/Failed to connect to MetaMask/i.test(message)) return true;
-  const frames = stack.split("\n").filter((line) => /^\s*at\s/.test(line));
-  return frames.length > 0 && frames.every((line) => /(?:chrome|moz|safari-web)-extension:\/\//i.test(line));
-}
-
 if (typeof window !== "undefined") {
   window.addEventListener("vite:preloadError", (event) => {
     event.preventDefault();
@@ -22,26 +13,8 @@ if (typeof window !== "undefined") {
   window.addEventListener(
     "unhandledrejection",
     (event) => {
-      if (isBrowserExtensionError(event?.reason)) {
-        event.preventDefault();
-        event.stopImmediatePropagation();
-        return;
-      }
       if (isModuleImportError(event?.reason) && reloadOnceForModuleError()) {
         event.preventDefault();
-      }
-    },
-    true,
-  );
-  window.addEventListener(
-    "error",
-    (event) => {
-      if (
-        /^(?:chrome|moz|safari-web)-extension:\/\//i.test(event?.filename || "") ||
-        isBrowserExtensionError(event?.error)
-      ) {
-        event.preventDefault();
-        event.stopImmediatePropagation();
       }
     },
     true,

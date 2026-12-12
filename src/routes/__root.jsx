@@ -39,6 +39,10 @@ export const Route = createRootRoute({
 // não piscar escuro. As telas de entrada têm cores próprias e ficam sempre no tema escuro.
 const THEME_BOOT = createStudyThemeBoot();
 
+// Filtra erros originados exclusivamente em extensões do navegador (ex.: MetaMask) antes que
+// outros scripts registrem listeners globais de erro.
+const EXTENSION_ERROR_GUARD = `(function(){var ext=/(?:chrome|moz|safari-web)-extension:\\/\\//i;function isExt(e){var s=e&&typeof e.stack==='string'?e.stack:'',m=e&&typeof e.message==='string'?e.message:String(e||'');if(!ext.test(s))return false;if(/Failed to connect to MetaMask/i.test(m))return true;var f=s.split('\\n').filter(function(l){return /^\\s*at\\s/.test(l)});return f.length>0&&f.every(function(l){return ext.test(l)})}window.addEventListener('unhandledrejection',function(ev){if(isExt(ev&&ev.reason)){ev.preventDefault();ev.stopImmediatePropagation()}},true);window.addEventListener('error',function(ev){if((ev&&typeof ev.filename==='string'&&ext.test(ev.filename))||isExt(ev&&ev.error)){ev.preventDefault();ev.stopImmediatePropagation()}},true)})();`;
+
 function RootComponent() {
   const pathname = useLocation({ select: location => location.pathname });
   useEffect(() => {
@@ -77,6 +81,7 @@ function RootDocument({ children }) {
     <html lang="pt-BR" suppressHydrationWarning>
       <head>
         <HeadContent />
+        <script dangerouslySetInnerHTML={{ __html: EXTENSION_ERROR_GUARD }} />
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
       </head>
       {/* data-react-root: the builder's preview bridge looks for #root and falls back to this. */}
